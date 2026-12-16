@@ -9,7 +9,9 @@ build_aep.py checks every print against its raw figures, so a print's control ra
 statement's control (dated by its 10-Q or 10-K) raises its revenues 10%, each Q4 print's full-year ongoing EPS is raised $0.01, each
 vintage's last-year EPS and revenue are raised, each ongoing EPS guide is raised by $0.10, each dividend is set to $0.99 a quarter and
 the listing's exchange is set to CTRL. For 2010-2013 (AEP 2010-2013): --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end
-2013-12-31; each 2012 guidance withdrawal is also removed and the Q4 2011 release's 2012 words are set to CTRL.
+2013-12-31; each 2012 guidance withdrawal is also removed and the Q4 2011 release's 2012 words are set to CTRL. For 2014-2017
+(AEP 2014-2017): --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31; each vintage's theme readings and watch-list words
+are also set to CTRL (the display-only guides are raised like the others: their range is quoted).
 """
 import argparse
 import contextlib
@@ -92,6 +94,11 @@ for i, w in enumerate(facts0.get("eps_guide_words", [])):           # (AEP 2010-
     if inside(w):
         cs.append((f"FY{w['fy']} guide words of {w['published']} ({w['doc']}), quote CTRL", w["published"],
                    lambda f, i=i: f["eps_guide_words"][i].update(quote="CTRL")))
+for i, v in enumerate(facts0["history_vintages"]):        # (AEP 2014-2017) each vintage's theme readings and watch-list words: CTRL
+    if inside(v) and v.get("theme_reads"):
+        cs.append((f"{v['fy_label']} vintage, theme readings and watch-list words CTRL", v["published"],
+                   lambda f, i=i: (f["history_vintages"][i]["theme_reads"].update({k: "CTRL" for k in f["history_vintages"][i]["theme_reads"]}),
+                                   f["history_vintages"][i].update(reserves_quote="CTRL", transition_quote="CTRL"))))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))

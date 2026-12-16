@@ -34,6 +34,17 @@ release withdraws the 2012 guidance ('eps_guide_withdrawals': no guide of the ye
 year's ongoing EPS stands), and a release's words on the year with no number are text only ('eps_guide_words'); each vintage holds the
 ten fiscal years to the latest one, and the FY2000 note leaves with FY2001; CLOUD (live from 2012-10-30) is read as out of scope (its
 scope quoted; no AEP 10-K of FY2009-FY2012 contains the word cloud).
+From 2014 (retro/README.md, "AEP 2014-2017"): from the Q1 2014 release the operating measure also removes the mark-to-market impact of
+economic hedging activities, a recurring item, so the history is GAAP basic EPS from continuing operations from FY2014 (2013 and earlier
+keep the company's figures) and every operating guide from that release is display only ('unused': the latest guide of the year being
+unused, no guide of the year counts and the last full year's EPS stands, the rollover rule); AEP's 'estimated earnings per share on a GAAP
+basis' from Q3 2016 reflect only the special items recorded to date, so they are shown, never a field ('gaap_quote'); the prints' EPS is
+GAAP from Q1 2014 ('eps_basis') and the Utility signal is Vertically Integrated Utilities plus Transmission & Distribution Utilities
+(retail KWH their two retail totals), through aep2_engine.py.tmpl (the wording copy, which must equal aep2_engine() of the engine);
+FY2016 fails the AAPL FY2002 test ('eps_excluded' on the vintage, 'excluded' on the Q4 print's year): as the latest year and then a
+gap, its days out of the P/E window ("ex-FY16"); ECOMMERCE, STREAMING and ENERGY_TRANSITION go live, each vintage carrying its own
+reading of every live theme ('theme_reads'), and SWEPCo's lignite mine with the CO2 risk factor puts ENERGY_TRANSITION on the watch list
+from its live date (the SO encoding: company-acknowledged, no market read, text only).
 The kind is DURABLE: no AEP 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 electric utility in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a split or
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -48,6 +59,7 @@ Output goes to staging/retrospective/AEP until the series is added to the archiv
 Usage
   python3 retro/build_aep.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_aep.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_aep.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_aep.py 2008-01-30
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AEP/<AS_OF>
 """
@@ -69,6 +81,7 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "AEP.json")
 ENGINE = os.path.join(HERE, "templates", "aep_engine.py.tmpl")
+ENGINE2 = os.path.join(HERE, "templates", "aep2_engine.py.tmpl")   # (AEP 2014-2017) the wording copy for the prints from Q1 2014
 OUT = os.path.join(ROOT, "staging", "retrospective", "AEP")
 SYMBOL = "AEP"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -77,13 +90,16 @@ ENGINE_THRESHOLDS = {"utility": (-27, -14, -1, 4), "kwh": (-5, -2, 1, 5), "reven
 RULE_T_KEYS = {"utility": (1, False), "kwh": (1, False), "revenue": (1, False), "op_margin": (10, False), "eps": (1, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct",
               "util_pct", "kwh_pct", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "sales_note", "util_note", "kwh_note",
-              "eps_note", "next_print", "source_title", "stmt", "fy_actual"}
+              "eps_note", "next_print", "source_title", "stmt", "fy_actual",
+              "eps_basis"}                  # (AEP 2014-2017) 'GAAP' from Q1 2014
 RAW_KEYS = {"rev_b_release", "rev_b_release_prior", "util_m", "util_prior_m", "kwh_m", "kwh_prior_m", "eps_q", "eps_q_prior",
             "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m"}
 STMT_KEYS = {"published", "source", "rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "rows", "sales_pct", "opm", "opm_bp", "note"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note"}
+FYA_OPT = {"excluded"}                      # (AEP 2014-2017) a year excluded by the one-off tests: its reason
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
-GUIDE_OPT = {"measure"}                     # 'operating' from the Q4 2012 release ('ongoing' when absent): the same measure renamed
+GUIDE_OPT = {"measure",                    # 'operating' from the Q4 2012 release ('ongoing' when absent): the same measure renamed
+             "unused", "gaap_quote"}        # (AEP 2014-2017) display only, with its reason; a GAAP figure to date, shown
 WITHDRAW_KEYS = {"fy", "published", "source", "doc", "quote"}
 
 
@@ -127,6 +143,32 @@ g1 = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) 
 mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
 
 
+def aep2_engine(text):
+    """(AEP 2014-2017) The engine's wording for the prints from Q1 2014: the Utility signal is the regulated utilities' operating
+    earnings (Vertically Integrated Utilities plus Transmission & Distribution Utilities) and the EPS signal GAAP; every threshold,
+    weight and rule is aep_engine.py.tmpl's (aep2_engine.py.tmpl must equal this function of it)."""
+    subs = [("# margin change is n/r (None scores BASE).\n",
+             "# margin change is n/r (None scores BASE).\n# aep2: the AEP engine for the prints from the Q1 2014 release (retro/README.md, \"AEP 2014-2017\"): the\n"
+             "# Utility signal is the regulated utilities' operating earnings (Vertically Integrated Utilities plus Transmission &\n"
+             "# Distribution Utilities) and the EPS signal GAAP basic EPS (the operating measure then also removes mark-to-market marks);\n"
+             "# only the signal names and the report wording change, every threshold, weight and rule is aep_engine.py.tmpl's.\n"),
+            ("release shows it: Utility Operations' ongoing earnings and\n# total domestic retail KWH",
+             "release shows it: the regulated utilities' operating earnings and\n# their retail KWH"),
+            ("before it), and ongoing EPS growth", "before it), and GAAP EPS growth"),
+            ('("Utility ongoing earnings growth"', '("Utility operating earnings growth"'),
+            ('"Ongoing earnings per share fall"', '"GAAP earnings per share fall"'),
+            ("# Utility Operations' ongoing earnings growth in the text", "# the regulated utilities' operating earnings growth in the text"),
+            ('f"Utility Operations ongoing earnings growth went from', 'f"Regulated utilities\' operating earnings growth went from'),
+            ("; Utility Operations ongoing earnings {", "; regulated utilities' operating earnings {"),
+            ('f"; ongoing EPS {', 'f"; GAAP EPS {'),
+            ("the next read on Utility Operations (", "the next read on the regulated utilities ("),
+            ('f"Utility Operations ongoing earnings {', 'f"Regulated utilities\' operating earnings {')]
+    for a, b in subs:
+        assert text.count(a) == 1, a
+        text = text.replace(a, b)
+    return text
+
+
 def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
@@ -138,6 +180,9 @@ def check_print(p):
             "util_pct": g1(r["util_prior_m"], r["util_m"]), "kwh_pct": g1(r["kwh_prior_m"], r["kwh_m"]),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g1(r["eps_q_prior"], r["eps_q"]),
             "diluted_shares_m": r["dil_sh_m"]}
+    if p.get("eps_basis") is not None:          # (AEP 2014-2017) the print's EPS is GAAP
+        assert p["eps_basis"] == "GAAP", (p["quarter"], "an EPS basis with no encoding yet")
+        want.update(eps_q=r["eps_gaap_q"], eps_q_prior=r["eps_gaap_q_prior"], eps_pct=g1(r["eps_gaap_q_prior"], r["eps_gaap_q"]))
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     ws = {"sales_pct": g1(s["rev_prior_m"], s["rev_m"]), "opm": mg(s["oi_m"], s["rev_m"]),
@@ -145,7 +190,7 @@ def check_print(p):
     for k, v in ws.items():
         assert s[k] == v or abs(s[k] - v) < 1e-9, (p["quarter"], "stmt", k, s[k], v)
     if "fy_actual" in p:
-        assert p["q"] == 4 and set(p["fy_actual"]) == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and FYA_KEYS <= set(p["fy_actual"]) <= FYA_KEYS | FYA_OPT and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
 
 
 def shares_lit(x):
@@ -162,7 +207,9 @@ def num_lit(x, as_of):
     return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
 
 
-def build(as_of, facts, raw, spx, engine, out):
+def build(as_of, facts, raw, spx, engine, out, engine2=None):
+    if engine2 is None:
+        engine2 = aep2_engine(engine)
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
@@ -184,7 +231,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
         assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPT and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet")
-        assert g.get("measure", "ongoing") in ("ongoing", "operating"), (g["doc"], "a guide measure with no encoding yet")
+        assert g.get("measure", "ongoing") in ("ongoing", "operating", "GAAP and operating"), (g["doc"], "a guide measure with no encoding yet")
     for w in [w for w in facts.get("eps_guide_withdrawals", []) + facts.get("eps_guide_words", []) if w["published"] <= as_of]:
         assert set(w) == WITHDRAW_KEYS, (w["doc"], "a withdrawal or guide-words field with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
@@ -194,7 +241,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in public:
         check_print(p)
     h = copy.deepcopy(vintages[-1])
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in public if guide_fy(p) >= first_fy]
@@ -206,7 +253,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] not in reported(h):
             y = str(a["fy"])
             keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
-            h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], y: a["eps_normalized"]}),
+            if a.get("excluded"):                  # (AEP 2014-2017) the year excluded by the one-off tests: a gap with its reason
+                h["eps_excluded"] = keep({**h.get("eps_excluded", {}), y: a["excluded"]})
+            h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], **({} if a.get("excluded") else {y: a["eps_normalized"]})}),
                      eps_gaap=keep({**h["eps_gaap"], y: a["eps_gaap"]}),
                      revenue_usd_b=keep({**h["revenue_usd_b"], y: a["revenue_usd_b"]}),
                      diluted_shares_m=keep({**h["diluted_shares_m"], y: a["diluted_shares_m"]}),
@@ -249,6 +298,10 @@ def build(as_of, facts, raw, spx, engine, out):
     wd = wds[-1] if wds else None
     egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy
            and not (wds and g["published"] <= wds[-1]["published"])]
+    # (AEP 2014-2017) a display-only guide ('unused') supersedes the year's earlier ones and gives no field itself
+    ug = egs[-1] if egs and egs[-1].get("unused") else None
+    if ug:
+        egs = []
     later = [x["published"] for x in facts["eps_guides"] + facts.get("eps_guide_withdrawals", []) if x["published"] <= as_of and x["fy"] == cur_fy]
     words = [w for w in facts.get("eps_guide_words", []) if w["published"] <= as_of and w["fy"] == cur_fy
              and all(w["published"] > d for d in later)]
@@ -265,10 +318,14 @@ def build(as_of, facts, raw, spx, engine, out):
         eg = None
         eps_now = eps_hist[last_fy]
         how = None
-        eps_label = (f"{fy_e}: the {wd['doc']} withdraws the year's ongoing EPS guide, FY{last_fy % 100:02d}'s ongoing ${money(eps_now)} "
+        meas_h = "GAAP" if last_fy >= 2014 else "operating" if last_fy >= 2012 else "ongoing"
+        eps_label = (f"{fy_e}: the {ug['doc']}'s {ug.get('measure', 'ongoing')} EPS range ${money(ug['eps_guide'][0])}-"
+                     f"{money(ug['eps_guide'][1])} is display only (it also removes mark-to-market marks; no GAAP forecast of the year), "
+                     f"FY{last_fy % 100:02d}'s {meas_h} ${money(eps_now)} stands" if ug else
+                     f"{fy_e}: the {wd['doc']} withdraws the year's ongoing EPS guide, FY{last_fy % 100:02d}'s ongoing ${money(eps_now)} "
                      "stands" if wd else
                      f"{fy_e}: no ongoing EPS guide for the year in scope, FY{last_fy % 100:02d}'s ongoing ${money(eps_now)} stands")
-        guide_ids = ([wd["source"]] if wd else []) + [w["source"] for w in words]
+        guide_ids = ([ug["source"]] if ug else []) + ([wd["source"]] if wd else []) + [w["source"] for w in words]
     fwd = [sales_pct] * 2
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth "
                                         + ("(the statement of income)" if st_public else "(the release, to $0.1 billion)"),
@@ -279,6 +336,10 @@ def build(as_of, facts, raw, spx, engine, out):
                         "operating EPS, the ongoing measure renamed (earnings excluding special items); " + facts['eps_guide_basis'].split('; ', 1)[1])
                      + ")"
                      if eg else
+                     (f"{ug.get('measure', 'ongoing')} EPS ${money(ug['eps_guide'][0])}-{money(ug['eps_guide'][1])} from the {ug['doc']}: "
+                      f"'{ug['quote']}' ({ug['unused']}" + (f"; '{ug['gaap_quote']}': the special items recorded to date, not a GAAP "
+                                                              "forecast of the year" if ug.get("gaap_quote") else "")
+                      + f"), so FY{last_fy % 100:02d}'s EPS stands") if ug else
                      f"no ongoing EPS guide for the year: the {wd['doc']}: '{wd['quote']}'" if wd else
                      "no ongoing EPS guide for the year")
                   + "".join(f"; the {w['doc']}, words with no number: '{w['quote']}'" for w in words))
@@ -308,9 +369,12 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
-    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    excluded = {int(k) for k in h.get("eps_excluded", {})}       # (AEP 2014-2017) an excluded year's own days leave the window
+    gone = sorted({fy(d) for d in window} & excluded)
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window = [d for d in window if fy(d) not in excluded]
+    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -325,7 +389,11 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text: no disruption theme in the registry is live for an electric utility on these dates (OFFSHORE is scoped to IT
     # services; CLOUD, live from 2012-10-30, to on-premise IT, and no AEP 10-K of FY2009-FY2012 contains the word cloud) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for AEP first", live)
+    later_live = [k for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")]
+    assert [k for _, k, _ in live][:2] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live)
+    # (AEP 2014-2017) a theme live after CLOUD is read on the vintage's own words ('theme_reads'); the builder refuses one without
+    assert not later_live or set(later_live) <= set(h.get("theme_reads", {})) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING",
+                                                                                  "ENERGY_TRANSITION"}, (as_of, "a live theme needs its reading", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric utility holding company on this date; none has dated evidence"
@@ -336,9 +404,37 @@ def build(as_of, facts, raw, spx, engine, out):
                       "; no disruption theme in the registry covers an electric utility on this date: "
                       + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
                       + "; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty")
+    if h.get("theme_reads"):
+        # (AEP 2014-2017) each live theme's reading on the vintage's own 10-K; ENERGY_TRANSITION, scoped to oil, gas and coal reserves and
+        # refining, is in scope as SWEPCo owns and operates a lignite mine, and the CO2 risk factor is the company's own acknowledgement:
+        # on the watch list, no market read, no factor pair, text only (the SO encoding, retro/README.md, "SO 2014-2017")
+        rd = h["theme_reads"]
+        why = h["why"] + "; the live themes read on the " + h["fy_label"].replace("FY", "FY20") + " 10-K's own words: " + "; ".join(
+            f"{k} (live from {d}): {rd[k]}" for d, k, _ in live)
+        if "ENERGY_TRANSITION" in later_live:
+            assert h.get("reserves_quote") and h.get("transition_quote"), (as_of, "the vintage needs its own words for the watch list")
+            val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
+            stage = "transition"
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: American Electric Power's own {h['fy_label'].replace('FY', 'FY20')} 10-K says '{h['reserves_quote']}' "
+                                 f"and, of CO2 regulation, '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
+                                 f"{val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market "
+                                 "pricing decarbonisation of AEP's lignite mine and the coal-fired units it serves specifically.")}]
+            sig_name = "Energy transition: CO2 rules on coal units and the lignite mine"
+            trigger = "CO2 rules retire coal units and strand the mine faster than rates recover them"
+            theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+            why += ("; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for "
+                    "American Electric Power")
+        else:
+            why += "; no live theme's scope names an electric utility, so the watch list is empty"
+    if latest.get("eps_basis") == "GAAP":        # (AEP 2014-2017) the segments from Q1 2014
+        key_tail = ("The two regulated utility segments and AEP Transmission Holdco carry most\n"
+                    "  of the earnings, Generation & Marketing the rest; the bear needs the utilities to give way.")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — {eg.get('measure', 'ongoing')} EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers"
             if eg else
+            f"(3) The {fy_now} outlook — {ug.get('measure', 'ongoing')} EPS ${money(ug['eps_guide'][0])}-{money(ug['eps_guide'][1])} "
+            f"({ug['doc']}), display only: it also removes mark-to-market marks, and AEP gives no GAAP forecast of the year" if ug else
             f"(3) The {fy_now} outlook — guidance withdrawn by the {wd['doc']}: AEP guides ongoing EPS, not revenue or a margin" if wd else
             f"(3) The {fy_now} outlook — no ongoing EPS guide for the year in scope: AEP guides ongoing EPS, not revenue or a margin")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
@@ -369,6 +465,7 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
+    first_excl = "; ".join([x for x in [first_excl] if x] + [t for _, t in sorted(h.get("eps_excluded", {}).items())])   # (AEP 2014-2017)
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     rw = latest["raw"]
     activity = (f"Activity: {rev_note}; {latest['util_note']}; {latest['kwh_note']}; EPS {latest['eps_note']}")
@@ -437,7 +534,7 @@ CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {shares_lit(h["tax_rate"])}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R("EPS growth (GAAP)" if latest.get("eps_basis") == "GAAP" else h["margin_signal_name"])}
 KIND_TEXT     = {R(h["kind_text"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
@@ -470,7 +567,7 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        fh.write(head + (engine2 if latest.get("eps_basis") == "GAAP" else engine))
     return tag, latest["quarter"], stage
 
 
@@ -484,12 +581,15 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE2, encoding="utf-8") as fh:
+        engine2 = fh.read()
+    assert engine2 == aep2_engine(engine), "aep2_engine.py.tmpl must equal aep2_engine() of aep_engine.py.tmpl"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
-        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
+        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out), engine2)
         print(f"{d}  {tag:<34}  latest print {q:<8}  theme evidence: {stage}")
 
 
