@@ -163,7 +163,8 @@ def build(as_of, facts, raw, spx, engine, out):
     unencoded = sorted(yahoo)
     if unencoded and as_of >= unencoded[0]:
         sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its encoding first")
-    assert not facts.get("splits"), (as_of, "a split record needs its encoding first")
+    assert not [s for s in facts.get("splits", []) if s["published"] <= as_of or s["effective"] <= as_of], \
+        (as_of, "a split record needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     assert fx == 2.0, (as_of, "every built date precedes the 2023-08-22 split: the price as traded is Yahoo's close times 2")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
