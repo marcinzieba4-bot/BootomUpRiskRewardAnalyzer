@@ -502,7 +502,7 @@ def build(as_of, facts, raw, spx, engine, out):
         cat3 = f"(3) A {fy_now} EPS guidance range — none in any filing; FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple"
     rw = latest["raw"]
     gen_name = latest.get("gen_label", "Dominion Generation")          # (D 2014-2017) Power Generation from the Q2 2017 release
-    cat4 = (f"(4) {gen_name}'s operating earnings — {latest['gen_pct']:+.1f}% in {latest['quarter']} (${rw['gen_prior_m']:,.0f}M "
+    cat4 = (f"(4) {gen_name}{chr(39) if gen_name.endswith('s') else chr(39) + 's'} operating earnings — {latest['gen_pct']:+.1f}% in {latest['quarter']} (${rw['gen_prior_m']:,.0f}M "
             f"to ${rw['gen_m']:,.0f}M): merchant power prices, outages and the Virginia fuel factor")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -549,8 +549,9 @@ def build(as_of, facts, raw, spx, engine, out):
                + (f"; {latest['signal_note']}" if latest.get("signal_note") else ""))     # (D 2018-2021) the successor segments read
     fyrev_txt = "revenue n/r (the release prints none)" if h["prev_fy_sales_growth"] is None else f"revenue {h['prev_fy_sales_growth']:+.1f}%"
     marg_txt = ("n/r (revenue not yet public)" if latest["margin"] is None else f"{latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
-    hg = f"{h['gen_label']}'s" if h.get("gen_label") else "Dominion Generation's"      # (D 2018-2021) the vintage's own segments
-    hi = f"{h['infra_label']}'s" if h.get("infra_label") else "the delivery and energy segments'"
+    poss = lambda n: n + ("'" if n.endswith("s") else "'s")
+    hg = poss(h["gen_label"]) if h.get("gen_label") else "Dominion Generation's"      # (D 2018-2021) the vintage's own segments
+    hi = poss(h["infra_label"]) if h.get("infra_label") else "the delivery and energy segments'"
     share_gain = (f"Franchise: {h['fy_label']} {fyrev_txt}, {hg} earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
                   f"{hi} {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
                   f"earnings margin {marg_txt}" if latest["margin"] is None else
