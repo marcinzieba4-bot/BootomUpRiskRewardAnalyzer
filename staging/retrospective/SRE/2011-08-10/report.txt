@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SRE  ·  Sempra Energy  ·  $45.71  ·  RETROSPECTIVE as of 2011-08-10
+  Signal: ◎ ACCUMULATE   Ratio B: 1.08x   Adj gap: +0.76  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2011-08-10; latest print Q2 2011 (Aug 9)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Sempra Utilities          $     8.2  $   8.2  $   8.5      +0.0      +0.3
+    +9.6% revenues in FY10
+  Sempra Global and parent  $     2.6  $   2.6  $   2.7      +0.0      +0.1
+    +15.8% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    10.8  $  10.8  $  11.2      +0.0      +0.4
+  FY2011E = FY10 $9.00B × (1 + 20.6%: no FY11 revenue guide in numbers, Q2 2011 revenue as reported, applied to the year (no FY11 revenue guide)); split pro rata to FY10 revenues by line (the statement of operations)
+  Q2 2011 (Aug 9): revenues $2.42B +20.6%; Utilities earnings -9.7%, utilities revenues +24.0%;
+  pre-tax margin 24.19% (+1239.0bp); diluted EPS $0.97 vs $0.89
+  Activity: total revenues $2,422M vs $2,008M a year earlier; the California utilities' net income (SDG&E $71M, SoCalGas $59M) $130M vs $144M; Utilities revenues (Table A's first revenue row) $1,922M vs $1,550M; income before income taxes $586M (24.19% of revenues) vs $237M (11.80%); dividends declared $0.48 a share in the quarter; EPS the company's adjusted diluted EPS $0.97 vs $0.89 (GAAP $2.12 vs $0.89); the release: 'Excluding this gain, Sempra Energy’s diluted earnings per share in the second quarter 2011 increased approximately 9 percent to $0.97 over second-quarter 2010 earnings per share of $0.89.'
+  FY11: no revenue or margin guide in numbers (BASE takes Q2 2011 revenue growth as reported); EPS $4.15 from the Q2 2011 release: 'Sempra Energy today reaffirmed its 2011 earnings-per-share guidance of $4 to $4.30, excluding the $1.15 related to the company’s acquisition of controlling interests in the Chile and Peru utilities (earnings-per-share guidance of $5.15 to $5.45, on a GAAP basis).' (excluding the remeasurement gain, a listed one-off (the ACN rule))
+
+  FY2011E EPS check:  $10.8B × 8.7% pre-tax × (1−13.0%) ÷ 0.241B  =  $3.41  (FY2011E: EPS guide (GAAP, diluted), the Q2 2011 release's EPS guidance $4.00-4.30, midpoint = $4.15)
+  FY2013E BEAR check: $10.8B × 8.7% ÷ 0.251B  =  $3.27  (scenario $1.80)
+  FY2013E BULL check: $11.2B × 9.1% ÷ 0.251B  =  $3.55  (scenario $5.83)
+  Every 1pp of pre-tax margin ≈ $0.39 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utilities earnings growth          -46.0%  ≥-19.0%    ≥8.0%   ≥31.0%     -9.7%  ◦ BASE  ██░░
+  Utilities revenue growth           -58.0%  ≥-25.0%    ≥9.0%   ≥28.0%    +24.0%  ▲ BULL  ███░
+  Revenue growth                     -57.0%  ≥-22.0%   ≥14.0%   ≥30.0%    +20.6%  ▲ BULL  ███░
+  Pre-tax margin change             -1060.0bp  ≥-570.0bp  ≥-80.0bp  ≥850.0bp  +1239.0bp  ★ XBULL  ████
+  EPS growth (continuing operations)   -79.0%  ≥-32.0%   ≥15.0%   ≥34.0%     +9.0%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   2.13 / 4.00  (back-solved from $46 + 15% hurdle)
+  SCA adjustment:    +0.24  ·  EPP-distance adj +0.00  →  Adj composite 2.89  →  Gap +0.76  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenues +11.1%; Q2 Sempra Utilities earnings -9.7%, pre-tax margin 24.19% (+1239bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.0x FY11E vs a 11.2x 10-yr median (47th percentile of its own range)  (+0.05 × 25%  =  +0.013)
+    +  Growth vs own history: no FY11 revenue guide in numbers, Q2 2011 revenue as reported +20.6% vs a 2.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY10 free cash flow $0.09B (consolidated), dividend $1.92 a year, common dividends paid $364M in 2010; repurchases of common stock $502M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utilities earnings growth            -9.7%    -46.0%  -36.3%  Rate cases and cost recovery go again…
+  Utilities revenue growth            +24.0%    -58.0%  -82.0%  Utility rates, loads and gas and powe…
+  Revenue growth                      +20.6%    -57.0%  -77.6%  Commodity prices, volumes and the glo…
+  Pre-tax margin change             +1239.0bp  -1060.0bp  -2299.0bp  Costs, charges and write-downs outrun…
+  EPS growth (continuing operations)     +9.0%    -79.0%  -88.0%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29  (model)  /  $14 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: Utilities earnings growth went from +6.1% (Q1 2011) to -9.7% (Q2 2011);
+  the bear case needs the utilities' revenues (+24.0% now) and revenues
+  (+20.6% now) to give way as well. SDG&E's and SoCalGas's rate-regulated earnings carry about half of it;
+  the bear needs the rate cases and the global businesses to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.15  (FY2011E: EPS guide (GAAP, diluted), the Q2 2011 release's EPS guidance $4.00-4.30, midpoint = $4.15)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2001 8.8x, 2002 5.6x, 2003 6.5x, 2004 7.6x, 2005 9.9x, 2006 10.4x, 2007 12.3x, 2008 8.3x, 2009 8.1x, 2010 14.9x, 2011 11.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $46 vs Updated EPP $33:  +38%  moderate distance to floor
+  Bear $14 vs Updated EPP $33:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utilities earnings growth                  -19.0       -9.3   BASE floor (vs -10 now)
+  Utilities revenue growth                   -25.0      -49.0   BASE floor (vs +24 now)
+  Revenue growth                             -22.0      -42.6   BASE floor (vs +21 now)
+  Pre-tax margin change                     -570.0    -1809.0   BASE floor (vs +1239 now)
+  EPS growth (continuing operations)           -32.0      -41.0   BASE floor (vs +9 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.15 × (1+16.5%)² = $5.64
+  At 11x P/E (conservative):  $62/share
+  + Cumul. dividends (2yr):  +$3.96/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $62  (▲16 from $46)
+  Conservative total return:  +44% over 2yr  = +22%/yr
+
+  At 11.0x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2013E EPS of $3.80,
+  i.e. -4.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $44.78  –  $55.97  (at 8th pct of range)
+  Annual dividend:      $1.92/share  (yield 4.2%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.74
+  1-sigma range (1yr):  $38  –  $53  ($46 ± 16%)
+  2-sigma range (1yr):  $31  –  $60
+  ────────────────────────────────────────────────────────────
+  Bear $14 requires:  ~4.4σ price move  (unusual — requires fundamental break)
+  A California utility holding company with energy infrastructure and commodities businesses with a 0.7 beta: the stock is +0% off its August
+  low while Utilities earnings growth went from +6.1% (Q1 2011) to -9.7% (Q2 2011).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.80   7.9x  $     14     6.7%     15.8%    -9.1pp  EPS -34.1%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        5.83  11.2x  $     65    23.5%     55.2%   -31.7pp  EPS +18.5%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.83  12.9x  $     75    58.7%     24.4%   +34.3pp  EPS +18.5%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.83  15.1x  $     88    11.1%      4.6%    +6.5pp  EPS +18.5%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70  /  Market EV: $60  /  Current: $46
+  Conservative EV (2yr, ④): $62 + $3.96 divs = $66 total value
+  Downside (→ Bear $14): 69.4%   Upside (→ Bull $75): 64.1%   Ratio B 1.08x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $46 the market needs $60 in two years —
+  at or below the BASE case. That is a market composite of 2.13 against a model
+  read of 2.89: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.08x     +38%    +0.76  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.70x     +38%    +1.09  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.70x     +38%    +0.17  FAIRLY VALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.98x     +38%    +0.89  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.16x     +38%    +0.66  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.08x     +38%    +1.06  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.08x      +0%    +0.76  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.08x     +38%    +1.00  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (early November) — the next read on the utilities' earnings (-9.7% now) and revenues (+24.0% now)
+  (2) Margins — pre-tax +1239.0bp in Q2 2011: rate cases, commodity markets, the global businesses and charges
+  (3) The FY11 outlook — EPS $4.15 (the Q2 2011 release's EPS guidance $4.00-4.30, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY10 net cash provided by operating activities $2,154M less expenditures for property, plant and equipment $2,062M (consolidated)
+  (5) Capital return at 11x — common dividends paid $364M in 2010; repurchases of common stock $502M (the statement of cash flows): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $33  |  ADD below ~$55  |  TRIM above $75
+════════════════════════════════════════════════════════════════════════
+
