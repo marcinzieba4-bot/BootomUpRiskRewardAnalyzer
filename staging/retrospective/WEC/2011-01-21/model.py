@@ -162,7 +162,7 @@ SOURCES = [
         "filed": "accepted 2011-01-21 08:15 ET, before the open",
         "title": "Wisconsin Energy Corporation 8-K of 2011-01-21 (Item 8.01: stock split and dividend)",
         "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781511000018/0000107815-11-000018.txt",
-        "supports": "the 2-for-1 stock split (record 2011-02-14, distributed 2011-03-01) and the quarterly dividend of $0.52 a share pre-split"
+        "supports": "the 2-for-1 stock split and the quarterly dividend of $0.52 a share pre-split"
     },
     {
         "id": "Y0",

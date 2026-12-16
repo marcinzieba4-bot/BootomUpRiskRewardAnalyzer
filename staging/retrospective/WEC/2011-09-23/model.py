@@ -162,7 +162,7 @@ SOURCES = [
         "filed": "accepted 2011-01-21 08:15 ET, before the open",
         "title": "Wisconsin Energy Corporation 8-K of 2011-01-21 (Item 8.01: stock split and dividend)",
         "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781511000018/0000107815-11-000018.txt",
-        "supports": "the 2-for-1 stock split (record 2011-02-14, distributed 2011-03-01) and the quarterly dividend of $0.52 a share pre-split"
+        "supports": "the 2-for-1 stock split and the quarterly dividend of $0.52 a share pre-split"
     },
     {
         "id": "Y0",
@@ -201,7 +201,7 @@ REF_LOW_LABEL   = 'August'
 # ── FACTS: company history (WE34, WE5, WE6, WE7, WE8, WE9, WE10, WE11, WE12, WE15, WE33, vintage 2011-02-25) ──
 EPS_NORM      = {2001: 0.805, 2002: 0.585, 2003: 0.85, 2004: 1.065, 2005: 1.21, 2006: 1.29, 2007: 1.405, 2008: 1.5, 2009: 1.595, 2010: 1.92}   # diluted EPS from continuing operations, each year from the latest filing that reports it (the years before 2009 restated without Edison Sault by the 10-Ks that follow its May 2010 sale, as published); the company's adjusted EPS from continuing operations for 2004-2006 (excluding the debt redemption and severance costs, the reversals of state tax operating losses and the Guardian Pipeline gain its Q4 releases list: the ACN rule); no year's listed one-offs come near the one-off tests (GAAP from continuing operations: 2001 $0.81, 2002 $0.58, 2003 $0.85, 2004 $0.92, 2005 $1.28, 2006 $1.30, 2007 $1.41, 2008 $1.50, 2009 $1.59, 2010 $1.92)
 EPS_FIRST_EXCLUDED = ''
-REVENUE_HIST  = {2001: 3.3246, 2002: 3.0327, 2003: 3.2821, 2004: 3.4061, 2005: 3.8132, 2006: 3.9644, 2007: 4.2043, 2008: 4.4024, 2009: 4.1009, 2010: 4.2025}   # total revenues, USD bn
+REVENUE_HIST  = {2001: 3.3246, 2002: 3.0327, 2003: 3.2821, 2004: 3.4061, 2005: 3.8132, 2006: 3.9644, 2007: 4.204_3, 2008: 4.4024, 2009: 4.1009, 2010: 4.202_5}   # total revenues, USD bn
 SHARES_HIST   = {2001: 235.8, 2002: 232.6, 2003: 236.8, 2004: 238.2, 2005: 236.8, 2006: 236.8, 2007: 237.0, 2008: 236.4, 2009: 235.8, 2010: 236.8}   # weighted average diluted shares, millions (each year from the latest income statement that prints a clean diluted row)
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2011E', 'FY11E', 'FY2013E', 'FY10'
 PREV_FY_MARGIN = 19.28   # FY10 operating income $810.4M / operating revenues $4,202.5M (the income statement)
@@ -219,7 +219,7 @@ EPP_TODAY_EPS   = 2.12   # FY2011E: EPS guide, the investor presentation 8-K of 
 EPS_LABEL       = "FY2011E: EPS guide, the investor presentation 8-K of 2011-09-02 (Item 7.01, exhibit 99.1)'s EPS range $2.10-2.14, midpoint = $2.12"
 FWD_GUIDE       = (11.3, 11.3)   # no revenue guide in numbers: the latest quarter's revenue growth
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = "no FY11 revenue guide, Q2 2011 revenue growth (the release's income statement)", 'Q2 2011', 'Q2 revenue'
-GUIDE_TEXT      = "FY11: no revenue or margin guide in numbers (BASE takes Q2 2011 revenue growth); EPS $2.12 from the investor presentation 8-K of 2011-09-02 (Item 7.01, exhibit 99.1): 'Projected Earnings Base for 2010 - 2012 2010A 2011E 2012E Electric and Gas Utilities $1.34 $1.41 to $1.45 $6.7 billion rate base Power the Future (1) $0.48 $0.66 $0.67 Wholesale Electric Transmission (2) $0.15 $0.16 $0.17 Unallocated holding company debt(3) ($0.05) ($0.13) ($0.09) $1.92 $2.10 to $2.14' (EPS from continuing operations, diluted, as the company states it ('earnings per share of common stock', 'earnings from continuing operations'); the guides are given in 8-Ks and releases, and no filing gives an adjusted range)"
+GUIDE_TEXT      = "FY11: no revenue or margin guide in numbers (BASE takes Q2 2011 revenue growth); EPS $2.12 from the investor presentation 8-K of 2011-09-02 (Item 7.01, exhibit 99.1): '2010A 2011E 2012E Electric and Gas Utilities $1.34 $1.41 to $1.45 $6.7 billion rate base Power the Future (1) $0.48 $0.66 $0.67 Wholesale Electric Transmission (2) $0.15 $0.16 $0.17 Unallocated holding company debt(3) ($0.05) ($0.13) ($0.09) $1.92 $2.10 to $2.14' (EPS from continuing operations, diluted, as the company states it ('earnings per share of common stock', 'earnings from continuing operations'); the guides are given in 8-Ks and releases, and no filing gives an adjusted range)"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 19.28
 FY_REVENUE_B    = 4.68

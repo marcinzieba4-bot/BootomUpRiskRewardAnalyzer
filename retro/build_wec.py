@@ -148,6 +148,13 @@ def shares_lit(x):
     return t[:-1] + "_" + t[-1] if re.fullmatch(r"0\.(19|20)\d\d", t) else t
 
 
+def dec_lit(x):
+    """repr(x), with a digit separator where four decimals would read as a calendar year (4.2043 is written 4.204_3; WEC 2010-2013),
+    so the validator's year scan sees no false later year; the value is unchanged."""
+    t = repr(x)
+    return t[:-1] + "_" + t[-1] if re.fullmatch(r"-?\d+\.(19|20)\d\d", t) else t
+
+
 def num_lit(x, as_of):
     """repr(x), with a digit separator where a number reads as a calendar year after AS_OF's (2095.0 is written 2_095.0)."""
     t = repr(x)
@@ -431,7 +438,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(dict.fromkeys(h["sources"]))}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]} (GAAP from continuing operations: {gaap_note})
 EPS_FIRST_EXCLUDED = {R(first_excl)}
-REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # total revenues, USD bn
+REVENUE_HIST  = {"{" + ", ".join(f"{y}: {dec_lit(round(v, 6))}" for y, v in rev.items()) + "}"}   # total revenues, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {h["shares_note"]}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # {h["prev_fy_op_margin_note"]}

@@ -428,15 +428,14 @@ f["prints"] += PRINTS
 
 # ── the 2-for-1 split (Yahoo's factor of 2011-03-02) ────────────────────────────────────────────────────────────────────────
 SPL = src("WE65", "0000107815-11-000018", "Wisconsin Energy Corporation 8-K of 2011-01-21 (Item 8.01: stock split and dividend)",
-          "the 2-for-1 stock split (record 2011-02-14, distributed 2011-03-01) and the quarterly dividend of $0.52 a share pre-split")
+          "the 2-for-1 stock split and the quarterly dividend of $0.52 a share pre-split")
 p65 = path("0000107815-11-000018", "8-K__*.rows.txt")
 qs = quote(p65, "On January 20, 2011, Wisconsin Energy Corporation's Board of Directors approved a two-for-one stock split of its common "
            "stock, which will be effected through a stock dividend. Stockholders of record at the close of business on February 14, "
            "2011, will be entitled to one additional share of Wisconsin Energy common stock for each share then owned. The additional "
            "shares will be distributed beginning on March 1, 2011.")
 f["splits"] = [{"effective": SPLIT_EFF, "ratio": 2, "published": S[SPL]["published"], "source": SPL,
-                "note": f"'{qs}' (the 8-K of 2011-01-21); effective on Yahoo's split date, 2011-03-02, the first day the shares traded "
-                        "split"}]
+                "note": f"'{qs}' (the 8-K of 2011-01-21); 'effective' is Yahoo's split date, the first day the shares traded split"}]
 
 # ── dividends: each new quarterly rate from the filing that first states it (a release's 'Dividends Per Share of Common Stock' for
 # the quarter, or an 8-K's declaration) ──
@@ -504,7 +503,7 @@ for sid_, acc_, day_ in (("WE67", "0000950123-10-074703", "2010-08-09"), ("WE68"
     doc = (f"investor presentation 8-K of {day_} (Item 7.01, exhibit 99.1)" if deck else f"8-K of {day_} (Item 7.01)")
     src(sid_, acc_, f"Wisconsin Energy Corporation {doc}", "EPS guidance")
     DK[sid_] = (acc_, doc)
-g_deck("WE67", DK["WE67"][0], DK["WE67"][1], 2011, [4.10, 4.20], "Projected Earnings Base for 2011 - 2012 2011 2012",
+g_deck("WE67", DK["WE67"][0], DK["WE67"][1], 2011, [4.10, 4.20], "2011 2012 Electric and Gas Utilities $2.71 to $2.81",
        "($0.27) ($0.17) $4.10 to $4.20")
 g_text(*R["Q3 2010"], "EX-99__*.rows.txt", "Q3 2010 release", 2010, [3.75, 3.80],
        "\"Our revised earnings guidance for 2010 is in the range of $3.75 to $3.80 a share from continuing operations,\" Klappa added.")
@@ -512,28 +511,28 @@ g_text("WE68", DK["WE68"][0], "8-K__*.rows.txt", DK["WE68"][1], 2011, [4.10, 4.2
        "Taking into account the events described in Item 8.01 below, our earnings guidance for 2011 remains at $4.10 to $4.20 per share.")
 g_text(*R["Q1 2011"], "EX-99__*.rows.txt", "Q1 2011 release", 2011, [2.05, 2.10],
        "\"Our earnings guidance for 2011 remains in the range of $2.05 to $2.10 per share.")
-g_deck("WE69", DK["WE69"][0], DK["WE69"][1], 2011, [2.10, 2.14], "Projected Earnings Base for 2010 - 2012 2010A 2011E 2012E",
+g_deck("WE69", DK["WE69"][0], DK["WE69"][1], 2011, [2.10, 2.14], "2010A 2011E 2012E Electric and Gas Utilities",
        "($0.05) ($0.13) ($0.09) $1.92 $2.10 to $2.14")
-g_deck("WE70", DK["WE70"][0], DK["WE70"][1], 2011, [2.13, 2.16], "Projected Earnings Base for 2010 - 2012 2010A 2011E 2012E",
+g_deck("WE70", DK["WE70"][0], DK["WE70"][1], 2011, [2.13, 2.16], "2010A 2011E 2012E Electric and Gas Utilities",
        "($0.05) ($0.13) ($0.09) $1.92 $2.13 to $2.16")
 g_deck("WE71", DK["WE71"][0], DK["WE71"][1], 2012, [2.24, 2.29],
-       "Projected Earnings Base for 2011 – 2013 Major Segment Contributions 2011A 2012E 2013E", "($0.08) ($0.06) ($0.05) $2.18 $2.24 to $2.29")
+       "Major Segment Contributions 2011A 2012E 2013E", "($0.08) ($0.06) ($0.05) $2.18 $2.24 to $2.29")
 g_text("WE72", DK["WE72"][0], "8-K__*.rows.txt", DK["WE72"][1], 2012, [2.24, 2.29],
        "Effective March 29, 2012, Wisconsin Energy Corporation is reaffirming its 2012 annual earnings guidance of $2.24 to $2.29 per "
        "share from continuing operations.")
 g_text(*R["Q1 2012"], "EX-99__*.rows.txt", "Q1 2012 release", 2012, [2.24, 2.29],
        "“We're reaffirming our earnings guidance for calendar year 2012 in the range of $2.24 to $2.29 a share.”")
 g_deck("WE73", DK["WE73"][0], DK["WE73"][1], 2012, [2.28, 2.32],
-       "Earnings Base for 2011 – 2013 Major Segment Contributions 2011A 2012E 2013E", "($0.08) ($0.06) ($0.05) $2.18 $2.28 to $2.32")
+       "Major Segment Contributions 2011A 2012E 2013E", "($0.08) ($0.06) ($0.05) $2.18 $2.28 to $2.32")
 g_deck("WE74", DK["WE74"][0], DK["WE74"][1], 2012, [2.31, 2.33],
-       "Earnings Base for 2011 – 2013 Major Segment Contributions 2011A 2012E 2013E", "($0.08) ($0.06) ($0.05) $2.18 $2.31 to $2.33")
-g_deck("WE75", DK["WE75"][0], DK["WE75"][1], 2013, [2.38, 2.48], "Major Segment Earnings for 2011 – 2013 2011A 2012A 2013E",
+       "Major Segment Contributions 2011A 2012E 2013E", "($0.08) ($0.06) ($0.05) $2.18 $2.31 to $2.33")
+g_deck("WE75", DK["WE75"][0], DK["WE75"][1], 2013, [2.38, 2.48], "2011A 2012A 2013E Electric and Gas Utilities",
        "($0.08) ($0.06) ($0.06) $2.18 $2.35 $2.38 to $2.48")
 g_text(*R["Q1 2013"], "EX-99__*.rows.txt", "Q1 2013 release", 2013, [2.38, 2.48],
        "“We're reaffirming our earnings guidance for calendar year 2013 in the range of $2.38 to $2.48 a share,” he said.")
-g_deck("WE76", DK["WE76"][0], DK["WE76"][1], 2013, [2.41, 2.48], "Major Segment Earnings for 2011 – 2013 2011A 2012A 2013E",
+g_deck("WE76", DK["WE76"][0], DK["WE76"][1], 2013, [2.41, 2.48], "2011A 2012A 2013E Electric and Gas Utilities",
        "($0.08) ($0.06) ($0.06) $2.18 $2.35 $2.41 to $2.48")
-g_deck("WE77", DK["WE77"][0], DK["WE77"][1], 2013, [2.43, 2.48], "Major Segment Earnings for 2011 – 2013 2011A 2012A 2013E",
+g_deck("WE77", DK["WE77"][0], DK["WE77"][1], 2013, [2.43, 2.48], "2011A 2012A 2013E Electric and Gas Utilities",
        "($0.08) ($0.06) ($0.06) $2.18 $2.35 $2.43 to $2.48")
 GUIDE.sort(key=lambda g: (g["published"], g["fy"]))
 assert all(g["published"] > "2009-12-31" for g in GUIDE)

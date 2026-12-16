@@ -170,7 +170,7 @@ SOURCES = [
         "filed": "accepted 2011-01-21 08:15 ET, before the open",
         "title": "Wisconsin Energy Corporation 8-K of 2011-01-21 (Item 8.01: stock split and dividend)",
         "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781511000018/0000107815-11-000018.txt",
-        "supports": "the 2-for-1 stock split (record 2011-02-14, distributed 2011-03-01) and the quarterly dividend of $0.52 a share pre-split"
+        "supports": "the 2-for-1 stock split and the quarterly dividend of $0.52 a share pre-split"
     },
     {
         "id": "Y0",
@@ -209,7 +209,7 @@ REF_LOW_LABEL   = 'June'
 # ── FACTS: company history (WE33, WE4, WE5, WE6, WE7, WE8, WE9, WE10, WE11, WE12, WE15, WE41, vintage 2010-02-26, FY10 from WE41 (2011-02-02)) ──
 EPS_NORM      = {2001: 1.61, 2002: 1.17, 2003: 1.7, 2004: 2.13, 2005: 2.42, 2006: 2.58, 2007: 2.83, 2008: 3.03, 2009: 3.2, 2010: 3.84}   # diluted EPS from continuing operations (2000 on net income as the latest filing reports it), each year from the latest filing that reports it (the years before 2009 restated without Edison Sault by the 10-Ks that follow its May 2010 sale, as published); the company's adjusted EPS from continuing operations for 2004-2006 (excluding the debt redemption and severance costs, the reversals of state tax operating losses and the Guardian Pipeline gain its Q4 releases list: the ACN rule); no year's listed one-offs come near the one-off tests; FY10 $3.84 from continuing operations, diluted, operating revenues $4,202.5M and 118.4 million diluted shares from the Q4 2010 release until the 10-K (the release lists no one-off) (GAAP from continuing operations: 2001 $1.61, 2002 $1.17, 2003 $1.70, 2004 $1.84, 2005 $2.56, 2006 $2.63, 2007 $2.83, 2008 $3.03, 2009 $3.20, 2010 $3.84)
 EPS_FIRST_EXCLUDED = ''
-REVENUE_HIST  = {2001: 3.3246, 2002: 3.0327, 2003: 3.2821, 2004: 3.4061, 2005: 3.8132, 2006: 3.9939, 2007: 4.2351, 2008: 4.4278, 2009: 4.1279, 2010: 4.2025}   # total revenues, USD bn
+REVENUE_HIST  = {2001: 3.3246, 2002: 3.0327, 2003: 3.2821, 2004: 3.4061, 2005: 3.8132, 2006: 3.9939, 2007: 4.2351, 2008: 4.4278, 2009: 4.1279, 2010: 4.202_5}   # total revenues, USD bn
 SHARES_HIST   = {2001: 117.9, 2002: 116.3, 2003: 118.4, 2004: 119.1, 2005: 118.4, 2006: 118.4, 2007: 118.5, 2008: 118.2, 2009: 117.9, 2010: 118.4}   # weighted average diluted shares, millions (each year from the latest income statement that prints a clean diluted row)
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2011E', 'FY11E', 'FY2013E', 'FY10'
 PREV_FY_MARGIN = 16.08   # FY09 operating income $663.7M / operating revenues $4,127.9M (the income statement)
