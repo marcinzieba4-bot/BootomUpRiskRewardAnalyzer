@@ -62383,6 +62383,189 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PCG/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
 
+### PCG 2018-2021: the wildfire and Chapter 11 years, earnings from operations to 2019, GAAP from the Wildfire Fund amortization
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for PCG, 2018-2021. same rules as before"); the code is the
+coordinating session's branch `claude/peaceful-goodall-nfkhoa` (2901cd5c, "Merge PCG 2014-2017"); nothing else was merged in. Built in a
+new session without opening the 2008-2017 outcomes or findings (`staging/retrospective/PCG/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); any PCG profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any live model at the
+repository root are 2026 analyses and were not opened. The AEP, D, VST and CEG batches built in parallel sessions are separate, though
+PG&E's filings name some of them. Every judgement call below was decided before any 2018-2021 outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py index 1004980 <dir>
+python3 retro/tools/edgar.py fetch 1004980 <dir> --from 2017-10-30 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/pcg/gen_pcg_1821.py --filings <dir> --facts-in <scratch>/PCG0817.json   # -> retro/facts/PCG.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_pcg_1821.json                                   # 287/287
+python3 retro/build_pcg.py --weekly 2008-01-01 2009-12-31; python3 retro/build_pcg.py --weekly 2010-01-01 2013-12-31
+python3 retro/build_pcg.py --weekly 2014-01-06 2017-12-31                                          # the 522 earlier models, byte-identical
+python3 retro/build_pcg.py --weekly 2018-01-01 2021-12-31                                          # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/PCG/201[89]-*/ staging/retrospective/PCG/202[01]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/pcg/controls_pcg.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/pcg/sens_pcg_1821.py <scratch>
+python3 retro/tools/firewall.py 2022-01-01 PCG      # and the cutoffs listed below
+```
+
+`<scratch>/PCG0817.json` is the 2008-2017 sheet (`gen_pcg_1417.py`'s output, or `git show 2901cd5c:retro/facts/PCG.json`). (The earlier
+ranges are rebuilt with their own commands: one `--weekly` span over 2008-2017 would also write 2014-01-03, a date of the week of
+2013-12-31 that no range builds.)
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address); nothing here is reduced. Yahoo's PCG series answered without a refusal and
+still records no split or distribution factor (the Plan's equity issuance was sold and exchanged, not distributed), so the close is the
+price as traded and the builder's refusal of a later factor never fires.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K exhibit
+99.1: the consolidated statements of income, the reconciliations of PG&E Corporation's earnings from operations, named non-GAAP core
+earnings from the Q4 2019 release, to GAAP with their items impacting comparability (non-core items), and from the Q2 2020 release the
+earnings guidance tables); the Q3 2019 release is slide images whose text layer holds the release's words and tables, so its figures are
+read from that text by label and number (`trow`, each matched span asserted word for word, the OKE and LLY slide encoding); the Q1 2020
+8-K/A, which removes two extraneous columns from the original release's statement of income (the first two columns, which the print reads,
+equal the revised statement's: asserted); the Q1 2019 8-K/A (it corrects an Adjusted EBITDA slide, a measure the series does not read);
+the Q3 2017 release (PC63, already a source) for the nine months the Q4 2017 print subtracts; the FY2017-FY2020 10-Ks (Selected Financial
+Data to FY2019, the FY2020 10-K's Item 6 "Not applicable." so its statement of income's three years; the statements of income and cash
+flows, the risk factors, Item 5's listing sentence); the 10-K/As of 2019-04-30 and 2020-03-31 are Part III only, so neither is a vintage;
+and every other 8-K of November 2017 to December 2021 by its items, scanned for any EPS figure for a year: the release-day slide 8-Ks of
+2018 restate the release, the Chapter 11 8-Ks, the Plan, financing and equity offering 8-Ks and the investor presentations give none for a
+current year (the 2021-2025 "10% Non-GAAP Core EPS CAGR" is a multi-year target on the core basis, display at most and not encoded), and the
+Q4 2019 release's exhibit 99.4 (the disclosure statement's financial projections, core earnings in dollars) is read as no guide, as the
+release itself says "PG&E Corporation is not providing guidance for 2020 GAAP earnings and non-GAAP core earnings.". **Not read:** the
+10-Qs (no release lacks statements), the exhibits 99.2 (presentation slides) beyond that scan, the proxy statements, the plan documents
+beyond their 8-K text, and the call transcripts. The fact sheet is generated by `gen_pcg_1821.py`, appending to the 2008-2017 sheet with
+every earlier fact asserted unchanged; the 287 strings were checked with `verbatim.py` (287/287). Sources `PC67`-`PC86`. Decided on
+2026-12-16, before any 2018-2021 outcome:
+
+- **The company and its listing.** PG&E Corporation, NYSE: PCG, on every date ("PG&E Corporation common stock is listed on the New York
+  Stock Exchange and is traded under the symbol “PCG”.", the FY2017-FY2020 10-Ks); no change of name; the Chapter 11 cases (2019-01-29 to
+  the 2020-07-01 emergence) changed neither the listing nor the registrant (the statements' "(DEBTOR-IN-POSSESSION)" heading is read by the
+  generator). The Utility's own securities are never priced, its consolidation in as published.
+- **Release timing.** Every earnings 8-K of the range was accepted before the open (08:01-09:10 ET); three came on a Friday (2018-02-09,
+  2019-08-09, 2020-05-01) and date their own week (the 2008 rule). Each Q4 release's 10-K was public by the first weekly date after it
+  (2018-02-09 during the session, the Friday release's own day; 2019-02-28 after the close, so from 2019-03-01, the weekly date; 2020-02-18
+  and 2021-02-25 before the open), so **no Q4 print extends a vintage** (asserted). The fourth quarters remain the year less the Q3
+  release's nine months (`figures_source`; the Q4 2019 print's from the Q3 2019 text layer), their share count the year's.
+- **EPS to 2019: the company's earnings from operations per diluted share, as decided in 2008, where every item impacting comparability of
+  the year is a one-off** (the ACN rule), each year from the latest Q4 release that prints it: 2017 $3.68 (GAAP $3.21: the Tax Cuts and Jobs
+  Act's transition charge, the Northern California wildfires' and the Butte fire's costs, the pipeline rights-of-way work, fines and
+  penalties, the Diablo Canyon disallowance, the GT&S revenue timing and the derivative litigation settlement), 2018 $4.00 (GAAP $(13.25):
+  the 2018 Camp fire's and the 2017 wildfires' third-party claims net of insurance, clean-up, legal costs and the prepaid insurance
+  amortization, the Butte fire, the pipeline work, a reduction in gas capital disallowances and 2017's insurance premium recoveries), 2019
+  $3.93, as non-GAAP core earnings, the same measure renamed (GAAP $(14.50): the wildfire-related costs and the wildfire OII settlement, the
+  enhanced and accelerated electric asset inspections, the Locate and Mark fine, the Chapter 11 costs, the 2019 GT&S capital disallowance).
+  The wildfires' claims are read as one-offs as the San Bruno accident's and the Butte fire's were; the inspections ("for incremental
+  operating expenses related to enhanced and accelerated inspections of electric transmission and distribution assets, and resulting repairs
+  that are not probable of recovery") as 2009's accelerated gas system work was; the Chapter 11 costs as the 2001-2004 bankruptcy costs
+  were. No year needs the AAPL FY2002 test, as a company figure excluding only one-offs exists (the 2004 reading: $2.12 against GAAP $8.97).
+  The quarterly prints' EPS is that figure too, to Q1 2020.
+- **From the Q2 2020 release, GAAP.** At its emergence PG&E contributed to the AB 1054 Wildfire Fund, and from the Q2 2020 release every
+  reconciliation lists "Amortization of wildfire fund contribution" among the non-core items: an expense of every year of the fund's life,
+  which recurs, so the non-GAAP core figures remove more than one-offs and GAAP stands (the EIX 2019 reading, decided there for the same
+  fund; the AVGO, PFE, V, SPGI and HON rule). So the prints from Q2 2020 carry GAAP EPS (`eps_basis`, new in `build_pcg.py`; the signal is
+  named "EPS growth (GAAP)" and the model runs on `pcg2_engine.py.tmpl`, which must equal `pcg_engine.py.tmpl` with the EPS trigger worded
+  for GAAP, asserted by the builder), and **FY2020 is GAAP, $(1.05), a loss, excluded as the latest year** (`eps_excluded`, the MU, NEM and
+  EIX encoding; "ex-FY20", its own days out of the P/E window; its non-GAAP core $1.61 shown in the note). FY2017-FY2019 keep the earlier
+  measure, which no 2017-2019 item makes recurring (a seam, as published). No filing of the range restates any earlier year.
+  - **The ten fiscal years to the latest one:** the FY2017 vintage holds 2008-2017, FY2018 2009-2018, FY2019 2010-2019 (2019 core), FY2020
+    2011-2020 with 2020 excluded. GAAP EPS and revenue for the five latest years from each 10-K's Selected Financial Data (FY2020: the
+    statement's three), diluted shares for three from its statement of income, earlier years carried.
+- **Current-FY EPS.** **No range for 2018, 2019 or 2020 until the Q2 2020 release**: every release of 2018-2020 says so in words (the
+  Q4 2017 release: "PG&E Corporation is not providing at this time guidance for 2018 GAAP earnings and non-GAAP earnings from operations due to
+  the uncertainty related to the October 2017 Northern California wildfires."; the 2019 releases add the Chapter 11 proceedings; the Q4 2019
+  and Q1 2020 releases "PG&E Corporation is not providing guidance for 2020 GAAP earnings and non-GAAP core earnings."), recorded as
+  `guide_words` (the 2014 encoding), so the last full year's EPS stands (the rollover rule): FY17's $3.68 to 2019-02-22, FY18's $4.00 to
+  2020-02-14, FY19's $3.93 after. The items-impacting-comparability guidance of 2018-2019 is a range of costs, not of EPS (no field). **From
+  the Q2 2020 release each guidance table gives two ranges per year:** "Estimated Earnings (Loss) on a GAAP basis", which includes the year's
+  estimated non-core items, and "Estimated EPS on a non-GAAP Core Earnings basis", which also excludes the Wildfire Fund amortization. The
+  core ranges are shown only (`core_guides`); **the GAAP range is the year's guide** (`gaap_guides`, new in `build_pcg.py`: a full-year
+  estimate with the one-offs in, used where the company's adjusted range removes a recurring item, the SPGI 2017, SYK 2016-2018 and UNH 2016
+  rule; EIX's 2019-2021 GAAP basic ranges were left unused because they held only the items to date, which PG&E's do not), and **a range whose
+  midpoint is a loss has no P/E, so it gives no field** (the LLY 2008 rule). So FY2020 (-$1.05 to -$0.99, then -$1.06 to -$1.00) gives no
+  field and FY19's $3.93 stands through 2020; FY2021 is current from the FY2020 10-K (2021-02-26): the Q4 2020 range (-$0.52 to -$0.38, the
+  net securitization inception charge in) gives no field, so FY19's $3.93 stands to 2021-04-23; the Q1 2021 range $0.07-0.21 (FY21E $0.14,
+  2021-04-30 to 2021-07-23) and the Q2 2021 range $0.01-0.15 ($0.08, to 2021-10-29) are fields; the Q3 2021 range -$0.12 to $0.07 has a loss
+  midpoint, so FY19's $3.93 stands again from 2021-11-02 (the batch's deciding call, measured below). The 2021 ranges given in 2020 are
+  recorded and never read (FY2021 not yet current, and superseded).
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's total operating revenue growth as reported plus the buyback (the
+  diluted share counts' CAGR over the history: about -3%/yr to the FY2019 vintage, about -13%/yr from the FY2020 vintage, whose 2020 count
+  of 1,257 million holds the Plan's equity issuance; measured below: no class).
+- **The Utility's earnings from operations stay n/r** (no Utility reconciliation in any release, asserted), scored at BASE.
+- **Dividends:** none declared in the range (suspended by the 8-K of 2017-12-20; every statement that prints the row shows none), so every
+  model carries the nil dividend from 2017-12-21.
+- **Durability: DURABLE, risk 2**, as before: no FY2017-FY2020 10-K uses the word cyclical (asserted). The "why" quotes each vintage's
+  holding company sentence and its first risk factor (the FY2017 10-K's Northern California wildfires, the FY2018 and FY2019 10-Ks' Chapter 11
+  cases, the FY2020 10-K's indebtedness after emergence).
+- **Live themes.** EV (2020-01-01) and CRYPTO (2020-10-21) join OFFSHORE, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION, each read on
+  the vintage 10-K's own words (`theme_reads`): no FY2017-FY2020 10-K contains "e-commerce", "streaming", "crypto" or "blockchain" and none
+  names oil, gas or coal reserves or a refinery (asserted); the FY2018-FY2020 10-Ks name the cloud only in an accounting standard; EV is read
+  as out of scope, the 10-Ks naming electric vehicles as load the Utility serves and charging it builds ("The CPUC also authorized
+  development of two new, five-year programs aimed at accelerating widespread electric vehicle adoption and combating climate change.", the
+  EIX reading of an electric utility). So the watch list stays empty.
+- **Anachronism list:** nothing added; the registered "Camp Fire", "Kincade Fire", "Public Safety Power Shutoff", "Fire Victim Trust" and
+  "Wildfire Fund" enter the models only from filings dated after them (the validator's check passes on every date).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning** (run through `retro_tool`'s own `cmd_run`, the index rebuilt once at the
+  end).
+- **Verbatim** 287/287; **forward references** 0 in the 66 dated facts of 2018-2021 (a first-draft forward reference, the FY2017 and FY2018
+  vintages' note naming the core earnings rename of the Q4 2019 release, was caught by the validator's year warning and fixed before any
+  validation output was kept); **self-text** 8 misses of 935 tokens over 66 facts: 6 derived fourth quarters' figures (the year less the
+  nine months, which no filing prints) and 2 the FY2017 and FY2018 vintages' carried row labels for 2008, from filings outside this batch's
+  download set; **leak scan** 1 hit in 67,890 (model, later token) pairs after dropping the 12,867 later tokens an earlier fact or the
+  engine already carries: the 2020-01-31 close of $15.21 equal to a later print's 15.21% operating margin, a coincidence (read); the latest
+  print's own token is in each of the 209 models.
+- **Controls** (`controls_pcg.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31`, in memory, now also raising each GAAP
+  range and each core range by $0.10): 46 controls, 42 change the first weekly date on or after their publication and 4 are inert (the
+  FY2021 GAAP and core ranges of the Q2 and Q3 2020 releases, whose year is not current until the FY2020 10-K and which the Q4 2020 release
+  supersedes the same day); none changes an earlier date.
+- **Regression:** the shared code is untouched but for `build_pcg.py` (`eps_basis`, `gaap_guides`, `core_guides`, the EV and CRYPTO readings,
+  the pcg2 engine), `controls_pcg.py` (the new guide controls), `firewall.py`'s PCG plant and its doc line; the 522 2008-2017 PCG models
+  rebuild byte-identically and no other ticker's model changes.
+- **Firewall** (run after the build, validation outputs and this section are committed and pushed, before any outcome): it passes at all 22 cutoffs (2018-01-06; 2018-02-09 and 2018-02-10 around the Friday Q4 2017 print and its 10-K; 2018-05-04, 2018-07-27, 2018-11-06; 2019-03-01 and 2019-03-02 around the FY2018 10-K, accepted after the close; 2019-05-03, 2019-08-10 after the Friday Q2 2019 release, 2019-11-08 after the text-layer release; 2020-01-02 after EV's live date; 2020-02-19, 2020-05-02 after the Friday Q1 2020 release, 2020-07-31 with the first GAAP-basis print and the first GAAP and core ranges; 2020-10-22 after CRYPTO's live date; 2020-10-30, 2021-02-26 with FY2020 excluded, 2021-04-30, 2021-07-30, 2021-11-02 and 2022-01-01: 523 to 731 dates each, the 2008-2017 dates included), 0 files changed and no planted text; the price caches parse after the runs. The PCG plant now adds the later vintage's EV and CRYPTO readings, a later GAAP range and a later core range for every year guided before the cutoff and the next, and a later print whose EPS is GAAP.
+
+Seen in the build (method behaviour, not tuned). CHEAP 146, RICH 60, FAIR 3 of 209 dates (the offline classifier); legacy tiers BUY 163,
+AVOID 27, ACCUMULATE 14, WATCHLIST 5; robustness: all eight variants agree on the class on 172 dates.
+- **January 2018 on FY17E $3.65** (5 dates, the Q3 2017 range's midpoint): $41.44-44.39, 11.4-12.2x against a 13.6x median: RICH 4, FAIR 1.
+- **FY17's $3.68 standing for 2018** (2018-02-09 to 2018-11-06, 40 dates): $38.57-48.85, 10.5-13.3x against a 13.5-13.6x median and an
+  11.7-11.8x 10th percentile: RICH 29, CHEAP 9, FAIR 2, BASE between -13.0% and -0.4%/yr on the quarters' revenue.
+- **After the Camp fire** (2018-11-16 to 2019-02-22, 15 dates, FY17's $3.68): $7.23-26.38, 2.0-7.2x: CHEAP and BUY on all 15.
+- **FY18's $4.00 standing for 2019** (2019-03-01 to 2020-02-14, 51 dates) and **FY19's $3.93 for 2020 and early 2021** (2020-02-19 to
+  2021-04-23, 62 dates): $5.00-23.41, 1.2-5.9x: CHEAP and BUY on all, the window's 10th percentile falling from 11x to 3x as the
+  bankruptcy-era prices enter it on per-share earnings of the old share count (the Plan's 2020 issuance quadrupled the shares; the EPS stays
+  per share of each year as published).
+- **FY21E $0.14 and $0.08** (2021-04-30 to 2021-10-29, 27 dates, the Q1 and Q2 2021 GAAP ranges): $8.53-11.90, 66-149x: RICH and AVOID on
+  all 27; **FY19's $3.93 again** from the Q3 2021 range's loss midpoint (2021-11-02 to 2021-12-31, 9 dates): $11.34-12.38, 2.9-3.2x: CHEAP.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_pcg_1821.py`; no outcome consulted):
+- **the Wildfire Fund amortization read as a one-off** (FY2020 at its core $1.61, kept; the core ranges as the guides): **34 classes** (CHEAP
+  to RICH 18, RICH to CHEAP 14, RICH to FAIR 2) and 31 tiers, all from 2021-02-26: the batch's own largest call;
+- **every non-core item of 2011-2019 as recurring** (those years at GAAP; 2018 and 2019, losses, excluded, so FY17's GAAP $3.21 anchors
+  2019-2021): 33 classes (RICH to FAIR 27, CHEAP to FAIR 4, RICH to CHEAP 2) and 33 tiers, all in 2018;
+- **the GAAP ranges unused** (the EIX reading; FY19's $3.93 on every date from 2020-02-19): 27 classes (RICH to CHEAP, the 27 dates of
+  2021-04-30 to 2021-10-29) and 27 tiers;
+- **a loss-midpoint GAAP range keeping the last positive range** (the CRM 2012 alternative): 18 classes (CHEAP to RICH: 2021-02-26 to
+  2021-04-23 on the Q3 2020 range, and from 2021-11-02 on the Q2 2021 range) and 18 tiers;
+- **every data signal at its XBULL value:** 36 classes (RICH to CHEAP 31, FAIR to CHEAP 3, RICH to FAIR 2), all in 2018; **at BEAR:** 12;
+- **a five-year P/E window:** 30 classes (RICH to CHEAP 24, FAIR to CHEAP 3, RICH to FAIR 3) and 14 tiers, all in 2018;
+- **the Utility's earnings at their BEAR value where n/r:** 11 classes;
+- **the Plan's 2020 share issuance unread in the buyback term:** none.
+
+Judgement calls that could carry hindsight:
+- the 2017 and 2018 wildfires' claims, the Chapter 11 costs and the electric asset inspections read as one-offs, so earnings from operations
+  stand for 2017-2019 against GAAP losses of $(13.25) and $(14.50) (33 classes on GAAP for 2011-2019), decided by a builder who knows how
+  PG&E's wildfire liabilities and its bankruptcy ran and what followed the emergence;
+- the Wildfire Fund amortization read as recurring from the Q2 2020 release (the EIX reading), so FY2020 is a GAAP loss and excluded (34
+  classes the other way);
+- the GAAP ranges of 2020-2021 used as the guide, and a loss-midpoint range read as no field (27 and 18 classes the other way): the
+  27 RICH dates of mid-2021 and the 18 CHEAP dates around them rest on these readings;
+- FY19's $3.93 per share of the old share count standing for 2020-2021 after the Plan's issuance (the rollover rule as frozen; the
+  P/E of 1.2-5.9x is on that basis);
+- DURABLE, risk 2, and every live theme out of scope (EV for an electric utility; ENERGY_TRANSITION with no reserves or refinery);
+- the parts of the filings listed as not read: a number guided only on a call or in a slide image would be missed, though every release
+  (the Q3 2019 one through its text layer) and every 8-K's text was read.
+
+The hindsight results are in `staging/retrospective/PCG/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

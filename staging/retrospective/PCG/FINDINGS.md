@@ -317,3 +317,117 @@ drawdown -93.3 -75.2
   RICH calls into FAIR calls that lagged SPY far beyond 15pp: recorded as a label, not a reason to change the call or the rule.
 - **The dividend suspension** (2017-12-20) left the two last dates RICH (the tier BUY and ACCUMULATE as the price fell to 12.2x); both lost
   about three quarters of their value over two years.
+
+# PCG 2018-2021: hindsight findings
+
+HINDSIGHT. Computed from `outcome.json` (labels, never inputs) after the 2018-2021 build. Everything below is a label on the archive; its
+patterns are hypotheses to test on other tickers or periods, never rules to fold back into this archive (retro/README.md, "The one rule").
+Written after the 2018-2021 build, the validation outputs, the README section and the firewall result were committed and pushed. Tables from
+`python3 retro/generators/pcg/findings_tables.py 2018,2019,2020,2021`; "Call held" is `retro_tool`'s check (RICH: misses the 15%/yr hurdle
+and lags SPY; FAIR: within 15pp of SPY; CHEAP: clears the hurdle or beats SPY).
+
+## The 209 dates at a glance
+
+| Class | Dates | Median 2-yr total return | Median vs SPY | Median m12-24 avg price | Cleared hurdle | Beat SPY | Call held |
+|---|---|---|---|---|---|---|---|
+| CHEAP (BUY 146) | 146 | +8.4% | -36.3pp | +1.2% | 39 | 52 | 55 |
+| RICH (AVOID 27, BUY 14, ACCUMULATE 14, WATCHLIST 5) | 60 | -68.6% | -75.4pp | -65.3% | 27 | 27 | 33 |
+| FAIR (BUY 3) | 3 | -71.9% | -87.6pp | -69.9% | 0 | 0 | 0 |
+
+All dates: median 2-year total return +4.1%; 66 of 209 cleared the 15%/yr hurdle, 79 beat SPY, 88 calls held. The 2-year price landed
+nearest BEAR on 182 dates (every date of 2018-2020 and 25 of 2021), BULL on 14 and XBULL on 13 (all in 2021). The first date with a
+positive 2-year return is 2019-01-18 (the week of the Chapter 11 announcement, $7.23).
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2018-01-05 to 2018-07-13) | 14 | -73.9% | -81.2% to -56.4% | 0 | 0 | -66.5% | 14 |
+| class FAIR, legacy tier BUY (2018-02-02 to 2018-06-29) | 3 | -71.9% | -78.7% to -63.3% | 0 | 0 | -69.9% | 0 |
+| class CHEAP, legacy tier BUY (2018-02-09 to 2018-12-28) | 16 | -55.0% | -79.2% to -46.1% | 0 | 0 | -61.3% | 0 |
+| class RICH, legacy tier ACCUMULATE (2018-03-16 to 2018-10-26) | 14 | -79.4% | -80.2% to -73.8% | 0 | 0 | -73.9% | 14 |
+| class RICH, legacy tier WATCHLIST (2018-10-05 to 2018-11-06) | 5 | -79.1% | -79.7% to -77.9% | 0 | 0 | -77.9% | 5 |
+| FY17E $3.65 (the Q3 2017 release's $3.55-3.75) (2018-01-05 to 2018-02-02) | 5 | -70.5% | -76.7% to -63.3% | 0 | 0 | -66.5% | 4 |
+| FY18E $3.68 (last full year, FY17) (2018-02-09 to 2018-12-28) | 47 | -77.5% | -81.2% to -46.1% | 0 | 0 | -70.4% | 29 |
+| latest print Q3 2017 (2018-01-05 to 2018-02-02) | 5 | -70.5% | -76.7% to -63.3% | 0 | 0 | -66.5% | 4 |
+| latest print Q4 2017 (2018-02-09 to 2018-04-27) | 12 | -74.4% | -81.2% to -55.0% | 0 | 0 | -66.5% | 10 |
+| latest print Q1 2018 (2018-05-04 to 2018-07-20) | 12 | -73.9% | -79.7% to -69.7% | 0 | 0 | -70.4% | 7 |
+| latest print Q2 2018 (2018-07-27 to 2018-11-02) | 15 | -79.3% | -80.2% to -77.9% | 0 | 0 | -77.1% | 11 |
+| latest print Q3 2018 (2018-11-06 to 2018-12-28) | 8 | -51.4% | -79.1% to -46.1% | 0 | 0 | -55.6% | 1 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -80.5% to -46.9%
+1y range -89.2 -44.9 excess 2y -110.5 -71.1
+drawdown -92.2 -84.4
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2019-01-04 to 2019-12-27) | 52 | -35.3% | -55.3% to +133.2% | 8 | 7 | -36.2% | 8 |
+| FY18E $3.68 (last full year, FY17) (2019-01-04 to 2019-02-22) | 8 | -16.3% | -50.0% to +69.3% | 1 | 1 | -22.4% | 1 |
+| FY19E $4.0 (last full year, FY18) (2019-03-01 to 2019-12-27) | 44 | -36.3% | -55.3% to +133.2% | 7 | 6 | -37.0% | 7 |
+| latest print Q3 2018 (2019-01-04 to 2019-02-22) | 8 | -16.3% | -50.0% to +69.3% | 1 | 1 | -22.4% | 1 |
+| latest print Q4 2018 (2019-03-01 to 2019-04-26) | 9 | -42.4% | -53.9% to -35.3% | 0 | 0 | -45.2% | 0 |
+| latest print Q1 2019 (2019-05-03 to 2019-08-02) | 14 | -47.4% | -55.3% to -36.3% | 0 | 0 | -42.4% | 0 |
+| latest print Q2 2019 (2019-08-09 to 2019-11-01) | 13 | -10.2% | -52.4% to +133.2% | 3 | 2 | +2.9% | 3 |
+| latest print Q3 2019 (2019-11-08 to 2019-12-27) | 8 | +66.0% | +9.1% to +79.2% | 4 | 4 | +45.9% | 4 |
+3y (52 dates with one): 11 of 52 cleared, 12 beat SPY; range -56.4% to +202.6%
+1y range -62.8 105.0 excess 2y -107.9 78.4
+drawdown -84.4 -60.0
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2020-01-03 to 2020-12-31) | 53 | +18.6% | -34.8% to +60.4% | 11 | 20 | +6.7% | 22 |
+| FY19E $4.0 (last full year, FY18) (2020-01-03 to 2020-02-14) | 7 | -14.7% | -30.4% to +19.9% | 0 | 0 | -23.7% | 0 |
+| FY20E $3.93 (last full year, FY19) (2020-02-19 to 2020-12-31) | 46 | +24.8% | -34.8% to +60.4% | 11 | 20 | +10.1% | 22 |
+| latest print Q3 2019 (2020-01-03 to 2020-02-14) | 7 | -14.7% | -30.4% to +19.9% | 0 | 0 | -23.7% | 0 |
+| latest print Q4 2019 (2020-02-19 to 2020-04-24) | 10 | +7.8% | -34.8% to +60.4% | 2 | 0 | +3.4% | 2 |
+| latest print Q1 2020 (2020-05-01 to 2020-07-24) | 13 | +8.4% | -4.3% to +24.8% | 0 | 0 | +8.5% | 0 |
+| latest print Q2 2020 (2020-07-31 to 2020-10-23) | 13 | +33.6% | +16.1% to +42.3% | 7 | 10 | +20.2% | 10 |
+| latest print Q3 2020 (2020-10-30 to 2020-12-31) | 10 | +30.2% | +18.6% to +59.5% | 2 | 10 | +1.6% | 10 |
+3y (53 dates with one): 28 of 53 cleared, 40 beat SPY; range -11.1% to +121.6%
+1y range -33.5 56.0 excess 2y -77.9 40.0
+drawdown -60.0 -33.5
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2021-01-08 to 2021-12-31) | 25 | +43.0% | +29.6% to +54.0% | 20 | 25 | +19.3% | 25 |
+| class RICH, legacy tier AVOID (2021-04-30 to 2021-10-29) | 27 | +67.8% | +34.6% to +100.9% | 27 | 27 | +45.7% | 0 |
+| FY20E $3.93 (last full year, FY19) (2021-01-08 to 2021-02-19) | 7 | +31.7% | +29.8% to +40.5% | 3 | 7 | +9.1% | 7 |
+| FY21E $3.93 (last full year, FY19) (2021-02-26 to 2021-12-31) | 18 | +46.8% | +29.6% to +54.0% | 17 | 18 | +33.2% | 18 |
+| FY21E $0.14 (the Q1 2021 release's GAAP $0.07 to $0.21) (2021-04-30 to 2021-07-23) | 13 | +62.9% | +51.1% to +94.8% | 13 | 13 | +41.2% | 0 |
+| FY21E $0.08 (the Q2 2021 release's GAAP $0.01 to $0.15) (2021-07-30 to 2021-10-29) | 14 | +79.9% | +34.6% to +100.9% | 14 | 14 | +70.0% | 0 |
+| latest print Q3 2020 (2021-01-08 to 2021-02-19) | 7 | +31.7% | +29.8% to +40.5% | 3 | 7 | +9.1% | 7 |
+| latest print Q4 2020 (2021-02-26 to 2021-04-23) | 9 | +45.2% | +29.6% to +54.0% | 8 | 9 | +18.7% | 9 |
+| latest print Q1 2021 (2021-04-30 to 2021-07-23) | 13 | +62.9% | +51.1% to +94.8% | 13 | 13 | +41.2% | 0 |
+| latest print Q2 2021 (2021-07-30 to 2021-10-29) | 14 | +79.9% | +34.6% to +100.9% | 14 | 14 | +70.0% | 0 |
+| latest print Q3 2021 (2021-11-02 to 2021-12-31) | 9 | +47.2% | +36.9% to +48.6% | 9 | 9 | +37.6% | 9 |
+3y (52 dates with one): 37 of 52 cleared, 51 beat SPY; range +35.0% to +118.3%
+1y range -6.3 39.4 excess 2y 20.5 96.4
+drawdown -32.3 -24.9
+
+## What it suggests (hypotheses, not rules)
+
+- **CHEAP on earnings the company no longer earned per share.** The 146 CHEAP dates split by period: the 9 of 2018 to the Camp fire lost a
+  median 77.5% (no call held); the 59 from 2018-11-16 to 2019 lost a median 39.2% (8 held); the 53 of 2020 returned +18.6% (22 held); the 25
+  of 2021 +43.0% (all held). Every CHEAP date from the Camp fire on rests on FY17's, FY18's or FY19's earnings from operations ($3.68-$4.00)
+  per share of a company whose wildfire liabilities were being settled for stock: the 2020 Plan's issuance took the diluted count from 528
+  million to 1,257 million for the year (about 2,100 million by 2021), so the 1.2-5.9x P/E was on a per-share figure no later year was
+  likely to repeat. A hypothesis to test elsewhere: when a bankruptcy plan pays claims in new equity, the rollover rule's last full year of
+  per-share earnings overstates the next ones; the price-state call needs the post-plan share count, which no frozen rule here reads.
+- **The 2018 RICH and FAIR dates held, for reasons the model did not carry** (as in 2016-2017). The 36 RICH and FAIR dates of 2018 (to
+  2018-11-06) lost 56-81% over two years; the model's RICH came from the price against a 13.5x window median on FY17's $3.68, its BEAR
+  (worst year -15.5%/yr at an 11.7x P/E, about $31) far above where the stock went. The wildfire liability that drove it was outside any
+  earnings-based band (DURABLE, risk 2, no theme), the 2014-2017 findings' hypothesis seen again.
+- **The 27 RICH dates of mid-2021 failed on the GAAP ranges.** FY21E $0.14 and $0.08, the Q1 and Q2 2021 GAAP ranges with $1.8-2.0 billion of
+  non-core items in, put the price at 66-149x; the stock returned +35% to +101% over two years and every one beat SPY. The non-GAAP core
+  range ($0.95-1.05) would have put it near 10x; the core range was left unused because it excludes the Wildfire Fund amortization, a
+  recurring expense (the EIX reading). The sensitivity "the GAAP ranges unused" moves exactly these 27 dates to CHEAP. A hypothesis:
+  a GAAP range dominated by one-time items (here a securitization charge and Chapter 11 costs) is a poor anchor even when the company's
+  adjusted range removes one recurring line; recorded as a label, not a reason to change the rule.
+- **The loss-midpoint reading held.** The 18 CHEAP dates that fell back on FY19's $3.93 because the Q4 2020 and Q3 2021 GAAP ranges had loss
+  midpoints all held (+30% to +54%), where keeping the last positive range would have made them RICH.
+- **No date of 2018-2020 escaped the BEAR landing.** Every 2018-2020 date's two-year price landed nearest BEAR; only the 2021 dates landed near BULL or XBULL, as the stock rose from about $9 to $16-17 by 2023.

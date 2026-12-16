@@ -34,6 +34,13 @@ for an electric and gas utility in 2008-2009 (OFFSHORE is scoped to IT services)
 any other live theme until an encoding is decided. Pacific Gas and Electric Company's own securities (its preferred stock) are never
 priced; its consolidation is in as published.
 
+2018-2021 (retro/README.md, "PCG 2018-2021"): earnings from operations, named non-GAAP core earnings from the Q4 2019 release, stand for
+2017-2019 (their listed items are one-offs: the wildfires' claims, the Chapter 11 costs, the electric asset inspections); from the Q2 2020
+release the non-core items hold the amortization of the Wildfire Fund contribution, a recurring expense (the EIX 2019 reading), so the
+prints' EPS is GAAP ('eps_basis', the GAAP-worded engine pcg2_engine.py.tmpl), FY2020 is GAAP, a loss, excluded ('eps_excluded'), the
+GAAP ranges are the year's guide ('gaap_guides', a loss midpoint giving no field) and the core ranges are shown only ('core_guides');
+the releases of 2018-2020 give no range in words ('guide_words'); EV and CRYPTO join the live themes, each read on the 10-K's words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open; the one released on a Friday
 (2008-02-22) dates its own week (the ACN Good Friday and AVGO rule).
@@ -73,12 +80,19 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "util_pct", "elec_pct", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
               "shares_note", "sales_note", "util_note", "elec_note", "margin_note", "eps_note", "div_note", "next_print", "source_title",
               "figures_source", "figures_sources",     # a Q4 print: the year less the Q3 release's nine months
-              "fy_actual"}     # (PCG 2010-2013) a Q4 print whose 10-K comes after the first weekly date: the year's actuals
+              "fy_actual",     # (PCG 2010-2013) a Q4 print whose 10-K comes after the first weekly date: the year's actuals
+              "eps_basis"}     # (PCG 2018-2021) the quarter's EPS: EFO (from operations), CORE (non-GAAP core, its new name) or GAAP
 RAW_KEYS = {"rev_m", "rev_prior_m", "elec_m", "elec_prior_m", "oi_m", "oi_prior_m", "pti_m", "pti_prior_m", "util_m", "util_prior_m",
             "eps_q", "eps_q_prior", "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m", "dividend_q"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 WORDS_KEYS = {"fy", "published", "source", "doc", "quote"}     # (PCG 2014-2017) 'guide_words': no range given for the year, text only
 DISPLAY_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "basis_note"}
+# (PCG 2018-2021) from the Q2 2020 release the non-GAAP core range also excludes the recurring Wildfire Fund amortization, so it is shown
+# only ('core_guides', DISPLAY_KEYS) and the GAAP range, a full-year estimate with the non-core items in, is the year's guide
+# ('gaap_guides'; the SPGI 2017, SYK and UNH rule); a range whose midpoint is a loss has no P/E, so it gives no field (the LLY 2008 rule)
+GAAP_GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "why"}
+ENGINE2 = os.path.join(HERE, "templates", "pcg2_engine.py.tmpl")
+BASIS_WORDS = {"EFO": "from operations", "CORE": "non-GAAP core", "GAAP": "GAAP"}
 # Yahoo's PCG series records no split or distribution factor; any factor refuses the dates from it until it is encoded
 YAHOO_FACTORS = {}
 
@@ -144,6 +158,7 @@ def check_print(p):
             "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or (p[k] is not None and v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
+    assert p.get("eps_basis", "EFO") in BASIS_WORDS, p["quarter"]
     a = p.get("fy_actual")
     if a:                                              # (PCG 2010-2013) the Q4 release's year, its EPS from operations
         assert p["q"] == 4 and a["fy"] == p["fy"] and a["eps_basis"] == "EFO", p["quarter"]
@@ -162,6 +177,19 @@ def num_lit(x, as_of):
     t = repr(x)
     m = re.fullmatch(r"()((?:19|20)\d\d)(\.\d+)?", t) if isinstance(x, (int, float)) and not isinstance(x, bool) else None
     return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
+
+
+def engine2(engine):
+    """(PCG 2018-2021) the engine for a print whose EPS is GAAP: pcg2_engine.py.tmpl, which must equal pcg_engine.py.tmpl with the EPS
+    signal's trigger and comment worded for GAAP EPS (no threshold or rule changes)."""
+    a, b = '"Earnings from operations per share fall"),', '"GAAP earnings per share fall"),'
+    with open(ENGINE, encoding="utf-8") as fh:
+        base = fh.read()
+    with open(ENGINE2, encoding="utf-8") as fh:
+        e2 = fh.read()
+    assert base.count(a) == 1 and e2 == base.replace(a, b), "pcg2_engine.py.tmpl must equal pcg_engine.py.tmpl with the GAAP trigger wording"
+    assert engine.count(a) == 1, "the engine's EPS trigger"
+    return engine.replace(a, b)      # the engine passed in (a sensitivity's variant), worded for GAAP EPS
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -193,6 +221,10 @@ def build(as_of, facts, raw, spx, engine, out):
         assert set(g) == DISPLAY_KEYS, (g["doc"], "a display guide field with no encoding yet; decide one first")
     for g in [g for g in facts.get("guide_words", []) if g["published"] <= as_of]:
         assert set(g) == WORDS_KEYS, (g["doc"], "a guide-words field with no encoding yet; decide one first")
+    for g in [g for g in facts.get("gaap_guides", []) if g["published"] <= as_of]:
+        assert set(g) == GAAP_GUIDE_KEYS, (g["doc"], "a GAAP guide field with no encoding yet; decide one first")
+    for g in [g for g in facts.get("core_guides", []) if g["published"] <= as_of]:
+        assert set(g) == DISPLAY_KEYS, (g["doc"], "a core guide field with no encoding yet; decide one first")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -259,13 +291,35 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         how = None
         eps_label = (f"{fy_e}: no EPS guide for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} "
-                     f"({'from operations' if h['eps_basis'][str(last_fy)] == 'EFO' else 'GAAP'}) stands")
+                     f"({BASIS_WORDS.get(h['eps_basis'][str(last_fy)], 'GAAP')}) stands")
         guide_ids = []
+    # (PCG 2018-2021) the GAAP range, where the year's non-GAAP core range excludes a recurring item; a loss midpoint gives no field
+    ggs = [g for g in facts.get("gaap_guides", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    cgs = [g for g in facts.get("core_guides", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    gg = None
+    if ggs and not eg:
+        lo, hi = ggs[-1]["eps_guide"]
+        mid = round((lo + hi) / 2, 3)
+        dl = lambda x: f"${x:.2f}" if x >= 0 else f"$({-x:.2f})"
+        rng = f"{dl(lo)} to {dl(hi)}"
+        if mid > 0:
+            gg = ggs[-1]
+            eps_now = mid
+            how = f"the {gg['doc']}'s GAAP EPS range {rng}, midpoint"
+            eps_label = f"{fy_e}: GAAP EPS guide, {how} = ${money(eps_now)} ({gg['why']})"
+        else:
+            eps_label += (f" (the {ggs[-1]['doc']}'s GAAP EPS range {rng} has a loss midpoint, which has no P/E, so it gives no field; "
+                          f"{ggs[-1]['why']})")
+        guide_ids.append(ggs[-1]["source"])
     # (PCG 2014-2017) a release that gives no range for the year says so in words ('not at this time providing guidance'): text only
     gws = [g for g in facts.get("guide_words", []) if g["published"] <= as_of and g["fy"] == cur_fy]
-    if gws and not eg:
+    if gws and not eg and not ggs:
         eps_label += f" (the {gws[-1]['doc']}: '{gws[-1]['quote']}')"
         guide_ids.append(gws[-1]["source"])
+    if cgs:       # (PCG 2018-2021) the non-GAAP core range: shown only
+        eps_label += (f"; the {cgs[-1]['doc']}'s non-GAAP core ${money(cgs[-1]['eps_guide'][0])}-{money(cgs[-1]['eps_guide'][1])} is "
+                      f"{cgs[-1]['basis_note']}, so it is shown only")
+        guide_ids.append(cgs[-1]["source"])
     if dgs:       # the GAAP ranges, with the estimated items impacting comparability: shown only
         dg = dgs[-1]
         eps_label += (f"; the {dg['doc']}'s ${money(dg['eps_guide'][0])}-{money(dg['eps_guide'][1])} is {dg['basis_note']}, so it is "
@@ -276,8 +330,11 @@ def build(as_of, facts, raw, spx, engine, out):
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); "
                   + (f"EPS from operations ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else
+                     f"GAAP EPS ${money(eps_now)} from the {gg['doc']}: '{gg['quote']}'" if gg else
+                     f"no EPS guide in a field for the year (the {ggs[-1]['doc']}: '{ggs[-1]['quote']}', a loss midpoint)" if ggs else
                      "no EPS guide for the year" + (f" (the {gws[-1]['doc']}: '{gws[-1]['quote']}')" if gws else ""))
-                  + (f"; shown only: '{dgs[-1]['quote']}' ({dgs[-1]['doc']}, {dgs[-1]['basis_note']})" if dgs else ""))
+                  + (f"; shown only: '{dgs[-1]['quote']}' ({dgs[-1]['doc']}, {dgs[-1]['basis_note']})" if dgs else "")
+                  + (f"; shown only: '{cgs[-1]['quote']}' ({cgs[-1]['doc']}, {cgs[-1]['basis_note']})" if cgs else ""))
     margin_guided = False                          # no margin guide: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -326,9 +383,11 @@ def build(as_of, facts, raw, spx, engine, out):
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (PCG 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION join from 2015, each read on the vintage 10-K's own words (theme_reads)
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
-    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 6)], (as_of, "a live theme needs its scope reading for PCG first", live)
+    # (PCG 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21) join, each read on the vintage 10-K's own words
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 8)], (as_of, "a live theme needs its scope reading for PCG first", live)
     assert len(live) <= 2 or "theme_reads" in h, (as_of, "a theme live from 2015 needs the vintage's reading")
+    assert len(live) <= 5 or all(k in h["theme_reads"] for _, k, _ in live if k != "OFFSHORE"), (as_of, "a theme live from 2020 needs the vintage's reading")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and natural gas utility holding company on this date; none has dated evidence"
@@ -353,6 +412,7 @@ def build(as_of, facts, raw, spx, engine, out):
     notes = []
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS from operations ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
+            f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if gg else
             f"(3) The {fy_now} outlook — no EPS guide for the year in scope: PG&E Corporation guides EPS from operations, not revenue or a margin")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
@@ -382,7 +442,7 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
-    basis_note = ", ".join(f"{y} {'from operations' if b == 'EFO' else 'GAAP'}" for y, b in sorted(h["eps_basis"].items()))
+    basis_note = ", ".join(f"{y} {BASIS_WORDS.get(b, 'GAAP')}" for y, b in sorted(h["eps_basis"].items()))
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     activity = (f"Activity: {latest['sales_note']}; {latest['util_note']}; {latest['elec_note']}; {latest['margin_note']}; "
                 f"{latest['div_note']}; EPS {latest['eps_note']}"
@@ -397,6 +457,11 @@ def build(as_of, facts, raw, spx, engine, out):
                    f"{latest['opm']:.2f}% ({bp_txt}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
+    # (PCG 2018-2021) the EPS signal's name follows the latest print's basis; a GAAP print takes the GAAP-worded engine (pcg2)
+    lb = latest.get("eps_basis", "EFO")
+    margin_name = {"EFO": h["margin_signal_name"], "CORE": "EPS growth (non-GAAP core)", "GAAP": "EPS growth (GAAP)"}[lb]
+    if lb == "GAAP":
+        engine = engine2(engine)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -457,7 +522,7 @@ CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {shares_lit(h["tax_rate"])}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R(margin_name)}
 KIND_TEXT     = {R(h["kind_text"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
