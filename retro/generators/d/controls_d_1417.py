@@ -61,7 +61,7 @@ for i, p in enumerate(facts0["prints"]):
             C.append((f"{p['quarter']} full-year EPS", p["published"],
                       lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.5)))
         if p.get("rev_later"):
-            C.append((f"{p['quarter']} revenue from the 10-K", p["rev_later"]["published"], lambda f, i=i: revl(f, i)))
+            C.append((f"{p['quarter']} revenue from a later 10-Q or 10-K", p["rev_later"]["published"], lambda f, i=i: revl(f, i)))
         for j, r in enumerate(p.get("revisions", [])):
             C.append((f"{p['quarter']} revision of {r['published']}", r["published"],
                       lambda f, i=i, j=j: f["prints"][i]["revisions"][j].update(gaap_m=f["prints"][i]["revisions"][j]["gaap_m"] + 77.0)))

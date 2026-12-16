@@ -135,6 +135,11 @@ for lab, vals in (("BEAR", ("-46.0", "-52.0", "-47.0", "-25.0", "-540.0")), ("XB
 V["a five-year P/E window"] = (facts0, engine0, variant_module(
     "    window = [d for d in days if d > minus_years(as_of, 10) and (not pe_start or d >= pe_start) and fiscal_year(d) not in gaps]",
     "    window = [d for d in days if d > minus_years(as_of, 5) and (not pe_start or d >= pe_start) and fiscal_year(d) not in gaps]"))
+# 11. BASE at 0% on the prints whose revenue growth carries Questar against a year-ago quarter without it (Q4 2016 to Q3 2017; pro forma
+#     figures unused in the main build)
+V["BASE at 0% on the Questar quarters (Q4 2016 to Q3 2017)"] = (facts0, engine0, variant_module(
+    '    fwd = [rev_print["sales_pct"]] * 2\n',
+    '    fwd = [0.0 if rev_print["quarter"] in ("Q4 2016", "Q1 2017", "Q2 2017", "Q3 2017") else rev_print["sales_pct"]] * 2\n'))
 for name, (f, e, m) in V.items():
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)
