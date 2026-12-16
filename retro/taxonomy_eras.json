@@ -4710,6 +4710,24 @@
     "first_seen": "2022-03-02",
     "approx": false,
     "note": "a component of Citigroup's Legacy Franchises (C 2022-2026): first in the filings read for C 2018-2026 in the summary historical financial information of the 8-K 0001104659-22-028867 (Item 7.01), accepted 2022-03-01 19:31 ET (after the close: counts from 2022-03-02); no earlier filing read names it"
+   },
+   {
+    "term": "Atlantic Coast Pipeline",
+    "first_seen": "2014-09-02",
+    "approx": false,
+    "note": "the natural gas pipeline Dominion, Duke Energy and others announced in 2014 (D 2008-2009): first in EDGAR full-text search on 2014-09-02 (the 8-K 0000715957-14-000022 among three filings that day); no filing of 2001-01-01 to 2014-09-01 names it"
+   },
+   {
+    "term": "Coastal Virginia Offshore Wind",
+    "first_seen": "2017-08-03",
+    "approx": false,
+    "note": "Dominion's offshore wind project (D 2008-2009): first in EDGAR full-text search on 2017-08-03 (0001564590-17-015133); no filing of 2001-01-01 to 2017-08-02 names it"
+   },
+   {
+    "term": "Dominion Energy South Carolina",
+    "first_seen": "2018-01-29",
+    "approx": false,
+    "note": "the utility Dominion acquired with SCANA, renamed later (D 2008-2009): first in EDGAR full-text search on 2018-01-29 (0001193125-18-023774); no filing of 2001-01-01 to 2018-01-28 names it"
    }
   ]
  }
