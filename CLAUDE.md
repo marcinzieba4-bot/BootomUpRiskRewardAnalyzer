@@ -3641,7 +3641,19 @@ touching either directory.
   anachronism list; CHEAP 42, FAIR 41, RICH 22 of 105 dates; the signals at BEAR move 58 classes; verbatim 279/279, controls 39 (10 inert,
   0 earlier) and the split control, leak scan 6 hits all arithmetic, forward references 0, self-text 0 misses, firewall 0 changes at 15 cutoffs; any PEG
   profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any root signal model is a 2026 analysis,
-  never an input; the D, DTE, DUK, EXC, SRE and WEC batches are separate (retro/README.md, "PEG").
+  never an input; the D, DTE, DUK, EXC, SRE and WEC batches are separate (retro/README.md, "PEG"). From 2010 (a full-data batch, `gen_peg_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages; as PSEG's
+  operating earnings from the Q1 2009 release also exclude the NDT fund's and MTM results (recurring marks), each year from 2009 is GAAP
+  diluted EPS from continuing operations (FY09 $3.14, FY10 $3.07, FY11 $2.77 with the $173 million lease loss, FY12 $2.51; each kept by the
+  one-off tests on its Q4 release's listed items, `one_off_test`), 2003-2008 keeping the company's operating figures (2008 $2.92; a seam, the
+  AEP 2014 encoding); every 2010-2013 operating EPS range carries that basis (`basis_recurring`), so none gives a field and the last full
+  year's EPS stands on every date; a Q4 print's GAAP year extends the history until its 10-K (`fy_actual`); the consolidating statements read
+  by their own header columns (the Energy Holdings/Enterprise column from Q1 2012); most releases accepted during the session, a release
+  counting from a Friday dating that Friday's model; the selected data no longer prints PSE&G's revenues, so the bridge reads the segment
+  note; dividends $0.3425 to $0.36 a quarter from the 10-Qs; DURABLE; CLOUD (live 2012-10-30) read on each vintage's own 10-K and out of scope
+  (no FY2009-FY2012 10-K contains the word cloud; `theme_reads`), OFFSHORE as before (the 10-Ks' offshore wind quoted); no anachronism added;
+  CHEAP 102, FAIR 55, RICH 52 of 209 dates; the signals at BEAR move 150 classes, 2008 at GAAP 79, GAAP throughout 68, the guides as fields
+  48; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PEG 2010-2013").
   SRE (Sempra Energy, NYSE: SRE, CIK 1032208), the eighty-seventh ticker, sits in `staging/retrospective/SRE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the PCG
   machinery (`build_sre.py`, `sre_engine.py.tmpl`, `retro/generators/sre/`) for the holding company of San Diego Gas & Electric and
