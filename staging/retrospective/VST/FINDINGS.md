@@ -138,3 +138,81 @@ no 2-year horizon yet: 0 [] []
 1y 2023 CHEAP: 47 dates, median +198.6%, beat SPY 47
 1y 2023 RICH: 5 dates, median +286.8%, beat SPY 5
 ```
+
+---
+
+# VST 2024-01-05 to 2026-12-11: findings (HINDSIGHT)
+
+**Hindsight.** Everything below comes from `outcome.json` (labels), computed on 2026-12-16 after the 2024-2026 build, validation outputs,
+README section and firewall result were committed and pushed. These are hypotheses for the live model, never inputs: nothing here may feed
+`retro/facts/VST.json`, `retro/build_vst.py`, the engine or any rule (retro/README.md, "The one rule"). Tables:
+`retro/generators/vst/findings_tables.py 2024,2025,2026`. Only the 50 dates to 2024-12-13 have a 2-year horizon; 104 (2024-12-20 to
+2026-12-11) do not, so 2025 is read on one year and 2026 on six months at most (and the last 24 dates on nothing yet). The 2020-2023
+outcomes above were not recomputed. Vistra's stock went from about $39 (January 2024) to about $218 (September 2025) and back to about $113
+(November 2026), so the range holds both a run that cleared every hurdle and a fall that cleared none.
+
+## What the series says
+
+- **2024 (RICH 40, FAIR 12): the RICH calls missed, as in 2021-2023.** Every class returned far above the hurdle over one and two years;
+  the 33 RICH-AVOID dates returned a median +92.2% over two years (+2.5% to +344.6%) and held the call on 7 (every RICH hold of 2024
+  falls on the FY24E $5.57 and $7.23 dates, September to December 2024). The guided EPS rose faster than the stock until mid-2024 (FY24E $4.57 to $7.23), yet the price stayed
+  above the band of a ten-year window whose median (12.7-14.2x) holds the 2019-2020 and 2023 days.
+- **2025 (RICH 48 of 52): the RICH calls held on a one-year view.** The 46 RICH dates with a one-year horizon returned a median -15.7%
+  and beat SPY on 3; from the Q1 2025 print (FY25E $6.42-6.65, then $4.71 on the narrowed range) every RICH date's one-year return is
+  negative against the benchmark. The FAIR and CHEAP dates of March-April 2025 returned +39.6% to +55.1%.
+- **2026 (RICH 29, CHEAP 19, FAIR 2): too early.** Six-month returns exist only to June; the CHEAP dates of May 2026 (FY26E $9.06, the
+  stock at $148) fell a median -14.9% over six months, RICH -6.7%; none beat SPY. Nothing about the 2026 calls can be read yet.
+- **Scenario landings** (2-year, 50 dates): XBULL 42, BEAR 5, BULL 2, BASE 1.
+- **Profile drift:** the live profile reads Vistra as CYCLICAL ("merchant power + nuclear; earnings ride power prices and AI-load PPAs");
+  every built date read DURABLE, as no 10-K of the range calls the business cyclical (its only "countercyclical" is its own hedge).
+
+## Hypotheses (to test on other tickers and periods, never to fold back here)
+
+1. **A trailing window anchored on depressed years reads a re-rating as RICH for years.** The window's median stayed 13-14x while the
+   market moved Vistra to 20-40x the guided EPS on the data-center load story; RICH missed through 2024 and held through 2025. Whether the
+   window should weight recent regimes is a method question (untested here).
+2. **The 10-Ks' AI words came before the multiple.** The FY2024 10-K (2025-02-28) ties load growth to AI data centers, by which time the
+   stock had already re-rated; GENAI as scoped (a substitute for the product) cannot see a theme that raises demand. A demand-side theme
+   would be a taxonomy change, with its own live date and a full re-run.
+3. **GAAP guides of a hedger swing with marks in both directions.** FY25E fell from $6.65 to $4.71 on the narrowed 2025 range (unrealized
+   hedging losses), FY26E rose from $9.15 to $11.62; the class moved with them (RICH to CHEAP in November 2026). The 2020-2023 hypothesis 2
+   holds again.
+
+## Tables
+
+```
+## 2024 (50 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-11-01) | 33 | +92.2% | +2.5% to +344.6% | 26 | 26 | +107.0% | 7 |
+| class FAIR, legacy tier ACCUMULATE (2024-02-29 to 2024-12-13) | 5 | -5.2% | -12.2% to +222.1% | 2 | 2 | +9.8% | 0 |
+| class RICH, legacy tier WATCHLIST (2024-03-08 to 2024-12-06) | 7 | +107.1% | -27.7% to +165.2% | 4 | 4 | +136.4% | 3 |
+| class FAIR, legacy tier WATCHLIST (2024-08-09 to 2024-09-13) | 5 | +75.5% | +60.9% to +88.9% | 5 | 5 | +95.6% | 0 |
+| FY23E $4.68 (guide) (2024-01-05 to 2024-02-23) | 8 | +293.8% | +248.8% to +344.6% | 8 | 8 | +315.5% | 0 |
+| FY24E $4.57 (guide) (2024-02-29 to 2024-05-03) | 10 | +128.5% | +92.7% to +222.1% | 10 | 10 | +150.3% | 0 |
+| FY24E $5.30 (guide) (2024-05-09 to 2024-08-02) | 13 | +75.9% | +50.4% to +132.3% | 13 | 13 | +100.5% | 0 |
+| FY24E $5.57 (guide) (2024-08-09 to 2024-11-01) | 13 | +31.9% | +2.5% to +105.0% | 6 | 6 | +51.6% | 7 |
+| FY24E $7.23 (guide) (2024-11-08 to 2024-12-13) | 6 | -12.2% | -27.7% to -5.2% | 0 | 0 | +4.6% | 3 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-23) | 8 | +293.8% | +248.8% to +344.6% | 8 | 8 | +315.5% | 0 |
+| latest print Q4 2023 (2024-02-29 to 2024-05-03) | 10 | +128.5% | +92.7% to +222.1% | 10 | 10 | +150.3% | 0 |
+| latest print Q1 2024 (2024-05-09 to 2024-08-02) | 13 | +75.9% | +50.4% to +132.3% | 13 | 13 | +100.5% | 0 |
+| latest print Q2 2024 (2024-08-09 to 2024-11-01) | 13 | +31.9% | +2.5% to +105.0% | 6 | 6 | +51.6% | 7 |
+| latest print Q3 2024 (2024-11-08 to 2024-12-13) | 6 | -12.2% | -27.7% to -5.2% | 0 | 0 | +4.6% | 3 |
+3y: none yet
+1y range 4.7 370.8 excess 2y -46.0 295.7
+drawdown -48.9 -48.9
+1y 2024 FAIR: 12 dates, median +123.1%, beat SPY 11
+1y 2024 RICH: 40 dates, median +90.4%, beat SPY 37
+1y 2025 CHEAP: 1 dates, median +55.1%, beat SPY 1
+1y 2025 FAIR: 3 dates, median +39.6%, beat SPY 3
+1y 2025 RICH: 46 dates, median -15.7%, beat SPY 3
+6m 2024 FAIR: 12 dates, median +55.8%, range -0.4% to +112.8%, beat SPY 12
+6m 2024 RICH: 40 dates, median +63.6%, range -28.8% to +169.3%, beat SPY 36
+6m 2025 CHEAP: 1 dates, median +106.4%, range +106.4% to +106.4%, beat SPY 1
+6m 2025 FAIR: 3 dates, median +74.8%, range +64.8% to +76.6%, beat SPY 3
+6m 2025 RICH: 48 dates, median -9.8%, range -26.3% to +74.4%, beat SPY 14
+6m 2026 CHEAP: 6 dates, median -14.9%, range -26.0% to -4.4%, beat SPY 0
+6m 2026 FAIR: 2 dates, median -3.5%, range -7.1% to -3.5%, beat SPY 0
+6m 2026 RICH: 16 dates, median -6.7%, range -19.3% to +5.8%, beat SPY 0
+```

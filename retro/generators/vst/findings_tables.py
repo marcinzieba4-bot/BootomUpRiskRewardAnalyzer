@@ -89,3 +89,16 @@ for d in sorted(glob.glob(os.path.join(REPO, "staging", "retrospective", "VST", 
         one.setdefault((a["as_of"][:4], a["classification"]["price_state"]), []).append((h1["total_return_pct"], h1["excess_pct"]))
 for (yr, c), v in sorted(one.items()):
     print(f"1y {yr} {c}: {len(v)} dates, median {statistics.median_high([x for x, _ in v]):+.1f}%, beat SPY {sum(e > 0 for _, e in v)}")
+# six-month returns by class over every date with a six-month horizon (added for "VST 2024-2026", whose later dates have no longer one)
+six = {}
+for d in sorted(glob.glob(os.path.join(REPO, "staging", "retrospective", "VST", "20*"))):
+    if not os.path.exists(os.path.join(d, "outcome.json")):
+        continue
+    a = json.load(open(os.path.join(d, "analysis.json")))
+    o = json.load(open(os.path.join(d, "outcome.json")))
+    h6 = o["horizons"].get("6m")
+    if h6 and a["as_of"][:4] in sys.argv[1].split(","):
+        six.setdefault((a["as_of"][:4], a["classification"]["price_state"]), []).append((h6["total_return_pct"], h6["excess_pct"]))
+for (yr, c), v in sorted(six.items()):
+    print(f"6m {yr} {c}: {len(v)} dates, median {statistics.median_high([x for x, _ in v]):+.1f}%, range {min(x for x, _ in v):+.1f}% to "
+          f"{max(x for x, _ in v):+.1f}%, beat SPY {sum(e > 0 for _, e in v)}")
