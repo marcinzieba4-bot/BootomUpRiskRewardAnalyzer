@@ -61774,6 +61774,11 @@ Controls and checks (before any outcome):
   2026-10-28), never current before the next Q4 release restates it or the range ends.
 - **Regression:** the 733 models of 2008-2021 rebuild byte for byte; the shared code is untouched but for the firewall tool's AEP entries
   (the planted vintage also reads GENAI and GLP1); no other ticker's model changes.
+- **Firewall** (run serially after the set-up, build and validation outputs were committed and pushed, before any outcome): it passes at all
+  11 cutoffs (the first week after the first built date, 2022-01-08; every print, vintage, guide or theme date that opens a new reading:
+  2022-02-24 (the Q4 2021 print and the FY2021 10-K the same day), 2022-11-30 (GENAI), 2023-02-23, 2023-04-17 (the guide 8-K), 2023-08-08
+  (GLP1), 2024-02-27 (the FY2023 10-K, ENERGY_TRANSITION off the watch list), 2025-02-13, 2026-02-12, 2026-10-28 (the last print); and
+  2026-12-12: 732 to 989 dates each, the 2008-2021 models included), 0 files changed and no planted text; the price caches parse afterwards.
 
 Seen in the build (method behaviour, not tuned). The window (the ten years to AS_OF, ex-FY16) has a median of 17.2x-18.9x, while the
 current-FY P/E on the last full year's GAAP EPS runs 16.0x to 24.5x:
