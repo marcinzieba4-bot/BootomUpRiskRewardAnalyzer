@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCG  ·  PG&E Corporation  ·  $15.45  ·  RETROSPECTIVE as of 2025-09-12
+  Signal: ✕ AVOID   Ratio B: 6.10x   Adj gap: -0.61  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2025-09-12; latest print Q2 2025 (Jul 31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric                  $    17.5  $  17.5  $  19.1      +0.0      +1.6
+    +2.2% revenues in FY24
+  Natural gas               $     6.5  $   6.5  $   7.1      +0.0      +0.6
+    -5.7% revenues in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    24.0  $  24.0  $  26.2      +0.0      +2.2
+  FY2025E = FY24 $24.42B × (1 − 1.5%: no FY25 revenue guide in numbers, Q2 2025 revenue as reported, applied to the year (no FY25 revenue guide)); split pro rata to FY24 operating revenues by line (the statement of income)
+  Q2 2025 (Jul 31): revenues $5.90B -1.5%; Utility earnings n/r, electric revenues -1.0%;
+  operating margin 18.58% (-36.0bp); pre-tax margin 9.65% (-47.0bp); EPS from operations $0.24 vs $0.24
+  Activity: total operating revenues $5,898M vs $5,986M a year earlier; Pacific Gas and Electric Company earnings from operations not reported (the release reconciles PG&E Corporation's only, from Q1 2013): n/r; electric operating revenues $4,414M vs $4,458M; operating income $1,096M, income before income taxes $569M; the release's statement of income prints no dividend row (the quarterly common dividend, reinstated from the fourth quarter of 2023, is in the dividend line); EPS GAAP net $0.24 vs $0.24 (non-GAAP core earnings $0.31 vs $0.31, which exclude the amortization of the Wildfire Fund contribution, a recurring expense, so GAAP is used); non-core items excluded from non-GAAP core earnings: Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Investigation remedies, Prior period net regulatory impact, SB 901 securitization, Wildfire-related costs, net of recoveries
+  FY25: no revenue or margin guide in numbers (BASE takes Q2 2025 revenue growth as reported); GAAP EPS $1.29 from the Q2 2025 release: 'PG&E Corporation is updating its full year 2025 GAAP earnings guidance to the range of $1.26 to $1.32 per share, from the range of $1.29 to $1.35 per share provided last quarter.'; shown only: 'PG&E Corporation is reaffirming guidance for its full year 2025 non-GAAP core earnings of $1.48 to $1.52 per share.' (Q2 2025 release, non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life))
+
+  FY2025E EPS check:  $24.0B × 9.5% pre-tax × (1−-8.6%) ÷ 2.203B  =  $1.12  (FY2025E: GAAP EPS guide, the Q2 2025 release's GAAP EPS range $1.26 to $1.32, midpoint = $1.29 (GAAP diluted EPS, which includes the year's estimated non-core items (Estimated non-core items:, Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Investigation remedies, Prior period net regulatory impact, SB 901 securitization, Wildfire-related costs, net of recoveries); the company's non-GAAP core range also excludes the amortization of the Wildfire Fund contribution, a recurring expense); the Q2 2025 release's non-GAAP core $1.48-1.52 is non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life), so it is shown only)
+  FY2027E BEAR check: $24.0B × 9.5% ÷ 2.923B  =  $0.84  (scenario $1.24)
+  FY2027E BULL check: $26.2B × 9.9% ÷ 2.923B  =  $0.96  (scenario $1.03)
+  Every 1pp of pre-tax margin ≈ $0.12 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility earnings growth           -1123.0%  ≥-560.0%    ≥4.0%  ≥340.0%       n/r  ◦ BASE  ██░░
+  Electric revenue growth            -17.0%   ≥-7.0%    ≥2.0%   ≥12.0%     -1.0%  ◦ BASE  ██░░
+  Revenue growth                     -16.0%   ≥-5.0%    ≥6.0%   ≥59.0%     -1.5%  ◦ BASE  ██░░
+  Operating margin change           -14390.0bp  ≥-7420.0bp  ≥-450.0bp  ≥7780.0bp   -36.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                 -125.0%  ≥-57.0%   ≥10.0%   ≥60.0%     +0.0%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.08 / 4.00  (back-solved from $15 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj +0.20  →  Adj composite 2.47  →  Gap -0.61  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenues -0.0%; Q2 Utility earnings from operations n/r (not reported from Q1 2013), operating margin 18.58% (-36bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.0x FY25E vs a 15.0x 10-yr ex-FY20 ex-FY21 median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
+    -  Growth vs own history: no FY25 revenue guide in numbers, Q2 2025 revenue as reported -1.5% vs a 4.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY24 free cash flow $(2.33)B (consolidated), dividend $0.10 a year, common stock dividends paid $86M in 2024; common stock issued $1,128M, none repurchased (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility earnings growth                n/r  -1123.0%     n/r  Rate cases and cost recovery go again…
+  Electric revenue growth              -1.0%    -17.0%  -16.0%  Electric rates, loads and procurement…
+  Revenue growth                       -1.5%    -16.0%  -14.5%  Gas and power prices and volumes fall
+  Operating margin change            -36.0bp  -14390.0bp  -14354.0bp  Costs and charges outrun revenues
+  EPS growth (GAAP)                    +0.0%   -125.0%  -125.0%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$9  (model)  /  $6 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Utility earnings growth went from n/r (Q1 2025) to n/r (Q2 2025);
+  the bear case needs electric revenues (-1.0% now) and revenues
+  (-1.5% now) to give way as well. the Utility's rate-regulated earnings on its rate base carry almost
+  all of it; the bear needs the rate cases to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.29  (FY2025E: GAAP EPS guide, the Q2 2025 release's GAAP EPS range $1.26 to $1.32, midpoint = $1.29 (GAAP diluted EPS, which includes the year's estimated non-core items (Estimated non-core items:, Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Investigation remedies, Prior period net regulatory impact, SB 901 securitization, Wildfire-related costs, net of recoveries); the company's non-GAAP core range also excludes the amortization of the Wildfire Fund contribution, a recurring expense); the Q2 2025 release's non-GAAP core $1.48-1.52 is non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life), so it is shown only)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2015 15.5x, 2016 13.6x, 2017 12.1x, 2018 4.4x, 2019 1.0x, 2022 11.6x, 2023 14.5x, 2024 13.9x, 2025 10.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15/share
+  Current $15 vs Updated EPP $15:  -0%  ✓ BELOW panic floor — deep-value zone
+  Bear $6 vs Updated EPP $15:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility earnings growth                   -560.0        n/r   BASE floor (not reported now)
+  Electric revenue growth                     -7.0       -6.0   BASE floor (vs -1 now)
+  Revenue growth                              -5.0       -3.5   BASE floor (vs -2 now)
+  Operating margin change                  -7420.0    -7384.0   BASE floor (vs -36 now)
+  EPS growth (GAAP)                          -57.0      -57.0   BASE floor (vs +0 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.29 × (1+0.0%)² = $1.29
+  At 15x P/E (conservative):  $19/share
+  + Cumul. dividends (2yr):  +$0.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $19  (▲4 from $15)
+  Conservative total return:  +27% over 2yr  = +13%/yr
+
+  At 12.0x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2027E EPS of $1.02,
+  i.e. -11.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $12.97  –  $21.72  (at 28th pct of range)
+  Annual dividend:      $0.10/share  (yield 0.6%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 0.61
+  1-sigma range (1yr):  $11  –  $20  ($15 ± 30%)
+  2-sigma range (1yr):  $6  –  $25
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A regulated electric and natural gas utility holding company with a 0.6 beta: the stock is +19% off its July
+  low while Utility earnings growth went from n/r (Q1 2025) to n/r (Q2 2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.24   4.9x  $      6    15.5%      4.2%   +11.3pp  EPS -2.1%/yr (worst year FY15-FY24 ex-FY20 ex-FY21, capped at 0%); P/E to its 10th pct
+  BASE        0.90  15.0x  $     14    54.1%     14.8%   +39.3pp  EPS -16.7%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr ex-FY20 ex-FY21 median
+  BULL        1.03  16.6x  $     17    25.6%     51.7%   -26.1pp  EPS -10.5%/yr (FY15-FY24 ex-FY20 ex-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.77  17.9x  $     32     4.8%     29.3%   -24.5pp  EPS +17.0%/yr (best 2-yr run FY15-FY24 ex-FY20 ex-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $14  /  Market EV: $20  /  Current: $15
+  Conservative EV (2yr, ④): $19 + $0.21 divs = $20 total value
+  Downside (→ Bear $6): 61.2%   Upside (→ Bull $17): 10.0%   Ratio B 6.10x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $15 the market needs $20 in two years —
+  above the BULL case. That is a market composite of 3.08 against a model
+  read of 2.47: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.10x      -0%    -0.61  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.57x      -0%    -0.43  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx      -0%    -0.82  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.71x      -0%    -0.53  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.10x      -0%    -0.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.10x      -0%    -0.31  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.10x     -20%    -0.61  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.10x      -0%    -0.43  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on the Utility's earnings (n/r now) and electric revenues (-1.0% now)
+  (2) Margins — operating -36.0bp and pre-tax -47.0bp in Q2 2025: rate cases, power prices and charges
+  (3) The FY25 outlook — GAAP EPS $1.29 (the Q2 2025 release's GAAP EPS range $1.26 to $1.32, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY24 net cash provided by operating activities $8,035M less capital expenditures $10,369M (consolidated: the Utility's investment in its rate base above all)
+  (5) Capital return at 12x — common stock dividends paid $86M in 2024; common stock issued $1,128M, none repurchased (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $15  |  ADD below ~$12  |  TRIM above $17
+════════════════════════════════════════════════════════════════════════
+

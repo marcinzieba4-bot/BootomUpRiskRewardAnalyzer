@@ -1,0 +1,350 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PCG",
+ "company": "PG&E Corporation",
+ "as_of": "2022-12-30",
+ "price_date": "2022-12-30",
+ "price": 16.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and natural gas utility signals with PG&E Corporation's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary operating subsidiary is Pacific Gas and Electric Company, a public utility operating in Northern and Central California.' 'The Wildfire Fund and other provisions of AB 1054 may not effectively mitigate the risk of liability for damages arising from catastrophic wildfires.' (the FY2021 10-K's own words, its first risk factor; no PG&E Corporation 10-K of FY2006-FY2021 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule); no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names utilities; CLOUD: the FY2021 10-K does not contain the word cloud; ECOMMERCE: the FY2021 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2021 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: PG&E Corporation holds no oil, gas or coal reserves and no refinery (the FY2021 10-K names none): it buys the natural gas and electricity it delivers through regulated rates; EV: the FY2021 10-K names electric vehicles as load the Utility serves ('Environmental Protection Agency EPS | earnings per common share EPSS | Enhanced Powerline Safety Settings EV | electric vehicle EVM | enhanced vegetation management Exchange Act | Securities Exchange Act of 1934 FASB | Financial Accounting Standards Board 7 FERC | Federal Energy Regulatory Commission FHPMA | Fire Hazard Prevention Memorandum Account Fire Victim Trust | The trust established pursuant to the Plan for the benefit of holders of the Fire Victim Claims into which the Aggregate Fire Victim Consideration (as defined in the Plan) has been, and will continue to be funded FRMMA | Fire Risk Mitigation Memorandum Account GAAP | U.S.'): battery-electric vehicles add to an electric utility's sales rather than displace it; CRYPTO: the FY2021 10-K does not contain the words crypto or blockchain; GENAI: the FY2021 10-K does not contain the words artificial intelligence or generative), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary operating subsidiary is Pacific Gas and Electric Company, a public utility operating in Northern and Central California.' 'The Wildfire Fund and other provisions of AB 1054 may not effectively mitigate the risk of liability for damages arising from catastrophic wildfires.' (the FY2021 10-K's own words, its first risk factor; no PG&E Corporation 10-K of FY2006-FY2021 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule); no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names utilities; CLOUD: the FY2021 10-K does not contain the word cloud; ECOMMERCE: the FY2021 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2021 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: PG&E Corporation holds no oil, gas or coal reserves and no refinery (the FY2021 10-K names none): it buys the natural gas and electricity it delivers through regulated rates; EV: the FY2021 10-K names electric vehicles as load the Utility serves ('Environmental Protection Agency EPS | earnings per common share EPSS | Enhanced Powerline Safety Settings EV | electric vehicle EVM | enhanced vegetation management Exchange Act | Securities Exchange Act of 1934 FASB | Financial Accounting Standards Board 7 FERC | Federal Energy Regulatory Commission FHPMA | Fire Hazard Prevention Memorandum Account Fire Victim Trust | The trust established pursuant to the Plan for the benefit of holders of the Fire Victim Claims into which the Aggregate Fire Victim Consideration (as defined in the Plan) has been, and will continue to be funded FRMMA | Fire Risk Mitigation Memorandum Account GAAP | U.S.'): battery-electric vehicles add to an electric utility's sales rather than displace it; CRYPTO: the FY2021 10-K does not contain the words crypto or blockchain; GENAI: the FY2021 10-K does not contain the words artificial intelligence or generative), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +50% to EPP floor; model-vs-market gap -1.68; conservative 2yr -22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 10.86,
+  "epp_gap_pct": 49.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.45,
+  "sca": -0.1,
+  "adj_composite": 2.25,
+  "market_composite": 3.93,
+  "adj_gap": -1.68,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -22.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.65,
+    "pe": 4.9,
+    "price": 3,
+    "desc": "EPS -15.5%/yr (worst year FY12-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.62,
+    "pe": 14.9,
+    "price": 9,
+    "desc": "EPS -17.0%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY20 ex-FY21 median"
+   },
+   "BULL": {
+    "eps": 0.96,
+    "pe": 16.7,
+    "price": 16,
+    "desc": "EPS +2.9%/yr (FY12-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.07,
+    "pe": 17.6,
+    "price": 19,
+    "desc": "EPS +8.6%/yr (best 2-yr run FY12-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 11.16,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 17.92,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 19.8,
+   "adj_gap": -1.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 49.7,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PCG (retrospective, 2022-12-30) ✕ AVOID — Ratio B infx (81.5% downside to Bear $3 / +-1.6% upside to Bull $16) | Adj composite 2.25 vs market 3.93: gap -1.68 [OVERVALUED] | +50% above the EPP floor $11 (12x FY22E $0.91) | Conservative 2-yr case: -22.1% total (-11.0%/yr) | At 18.0x FY22E the 15% hurdle price $22 sits above the BULL case; Utility earnings n/r and electric revenues -6.8% in Q3 2022, forward revenues -1.3% (no FY22 revenue guide in numbers, Q3 2022 revenue as reported); no theme in the registry is live for an electric and natural gas utility holding company on this date (each live theme's scope names other businesses, and the 10-K's words give none a reading for the Utility); none has dated evidence.",
+ "sources": [
+  {
+   "id": "PC39",
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-21 08:01 ET, before the open",
+   "title": "PG&E Corporation Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498013000007/0001004980-13-000007.txt",
+   "supports": "the Q4 2012 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC44",
+   "published": "2014-02-11",
+   "filed": "accepted 2014-02-11 09:02 ET, before the open",
+   "title": "PG&E Corporation Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498014000020/0001004980-14-000020.txt",
+   "supports": "the Q4 2013 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC49",
+   "published": "2015-02-10",
+   "filed": "accepted 2015-02-10 09:01 ET, before the open",
+   "title": "PG&E Corporation Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498015000005/0001004980-15-000005.txt",
+   "supports": "the Q4 2014 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC50",
+   "published": "2015-02-11",
+   "filed": "accepted 2015-02-10 17:03 ET, after the close: counts from 2015-02-11",
+   "title": "PG&E Corporation FY2014 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498015000010/0001004980-15-000010.txt",
+   "supports": "history vintage FY2014; the 'why'"
+  },
+  {
+   "id": "PC54",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 09:00 ET, before the open",
+   "title": "PG&E Corporation Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000114036116053830/0001140361-16-053830.txt",
+   "supports": "the Q4 2015 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC55",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 15:28 ET, during the session",
+   "title": "PG&E Corporation FY2015 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498016000065/0001004980-16-000065.txt",
+   "supports": "history vintage FY2015; the 'why'"
+  },
+  {
+   "id": "PC59",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 08:30 ET, before the open",
+   "title": "PG&E Corporation Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312517045959/0001193125-17-045959.txt",
+   "supports": "the Q4 2016 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC60",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-16 16:00 ET, after the close: counts from 2017-02-17",
+   "title": "PG&E Corporation FY2016 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498017000006/0001004980-17-000006.txt",
+   "supports": "history vintage FY2016; the 'why'"
+  },
+  {
+   "id": "PC67",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 08:30 ET, before the open",
+   "title": "PG&E Corporation Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312518037140/0001193125-18-037140.txt",
+   "supports": "the Q4 2017 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC68",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 13:54 ET, during the session",
+   "title": "PG&E Corporation FY2017 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498018000003/0001004980-18-000003.txt",
+   "supports": "history vintage FY2017; the 'why'"
+  },
+  {
+   "id": "PC72",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-28 08:32 ET, before the open",
+   "title": "PG&E Corporation Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312519055751/0001193125-19-055751.txt",
+   "supports": "the Q4 2018 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC73",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-02-28 17:20 ET, after the close: counts from 2019-03-01",
+   "title": "PG&E Corporation FY2018 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498019000004/0001004980-19-000004.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "PC77",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 08:38 ET, before the open",
+   "title": "PG&E Corporation Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498020000008/0001004980-20-000008.txt",
+   "supports": "the Q4 2019 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC78",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 08:46 ET, before the open",
+   "title": "PG&E Corporation FY2019 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498020000009/0001004980-20-000009.txt",
+   "supports": "history vintage FY2019; the 'why'"
+  },
+  {
+   "id": "PC82",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 08:16 ET, before the open",
+   "title": "PG&E Corporation Q4 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498021000005/0001004980-21-000005.txt",
+   "supports": "the Q4 2020 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC83",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 08:28 ET, before the open",
+   "title": "PG&E Corporation FY2020 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498021000007/0001004980-21-000007.txt",
+   "supports": "history vintage FY2020; the 'why'"
+  },
+  {
+   "id": "PC88",
+   "published": "2022-02-10",
+   "filed": "accepted 2022-02-10 08:07 ET, before the open",
+   "title": "PG&E Corporation FY2021 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000009/0001004980-22-000009.txt",
+   "supports": "history vintage FY2021; the 'why'"
+  },
+  {
+   "id": "PC87",
+   "published": "2022-02-10",
+   "filed": "accepted 2022-02-10 07:54 ET, before the open",
+   "title": "PG&E Corporation Q4 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000008/0001004980-22-000008.txt",
+   "supports": "the Q4 2021 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC89",
+   "published": "2022-04-28",
+   "filed": "accepted 2022-04-28 08:01 ET, before the open",
+   "title": "PG&E Corporation Q1 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000069/0001004980-22-000069.txt",
+   "supports": "the Q1 2022 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC90",
+   "published": "2022-07-28",
+   "filed": "accepted 2022-07-28 07:57 ET, before the open",
+   "title": "PG&E Corporation Q2 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000111/0001004980-22-000111.txt",
+   "supports": "the Q2 2022 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC91",
+   "published": "2022-10-27",
+   "filed": "accepted 2022-10-27 07:54 ET, before the open",
+   "title": "PG&E Corporation Q3 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000132/0001004980-22-000132.txt",
+   "supports": "the Q3 2022 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC86",
+   "published": "2021-11-01",
+   "filed": "accepted 2021-11-01 08:01 ET, before the open",
+   "title": "PG&E Corporation Q3 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498021000038/0001004980-21-000038.txt",
+   "supports": "the Q3 2021 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC66",
+   "published": "2017-12-21",
+   "filed": "accepted 2017-12-20 17:28 ET, after the close: counts from 2017-12-21",
+   "title": "PG&E Corporation 8-K of 2017-12-20 (dividend suspension)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312517375028/0001193125-17-375028.txt",
+   "supports": "the quarterly common stock dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-12-30",
+   "title": "Yahoo Finance daily prices, PG&E Corporation common stock (NYSE: PCG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PCG/history",
+   "supports": "close $16.26 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY20 ex-FY21 P/E distribution from 2012-12-31"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

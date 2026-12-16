@@ -4832,6 +4832,12 @@
     "note": "PG&E's later generation subsidiary (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "Mosquito Fire",
+    "first_seen": "2022-09-26",
+    "approx": true,
+    "note": "the September 2022 wildfire in Placer and El Dorado Counties (PCG 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15), the 8-K of 2022-09-26; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
     "term": "Butte fire",
     "first_seen": "2015-09-18",
     "approx": true,
