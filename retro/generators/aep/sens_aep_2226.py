@@ -116,11 +116,18 @@ for v in f["history_vintages"]:
         v["reserves_quote"] = "Dolet Hills Lignite Company, LLC, a wholly-owned lignite mining subsidiary of SWEPCo."
         v["transition_quote"] = "(variant) the greenhouse gas risk factor."
 V["ENERGY_TRANSITION kept on the watch list from the FY2023 10-K"] = (f, engine0, B)
-# 5. the release's rounded revenue throughout (no statement used)
+# 5b. FY2025 at the company's operating $5.97 (its FERC NOLC Order benefit and the other listed items out, the MTM line too), the rest
+# GAAP: the 2026 dates' last full year
+f = copy.deepcopy(facts0)
+for v in f["history_vintages"]:
+    if "2025" in v["eps_normalized"]:
+        v["eps_normalized"]["2025"] = OPER["2025"]
+V["FY2025 at the operating $5.97 (the FERC NOLC Order benefit out)"] = (f, engine0, B)
+# 5. the release's revenue throughout (no statement used; to $0.1 billion to Q3 2024, in millions from Q4 2024)
 f = copy.deepcopy(facts0)
 for p in f["prints"]:
     p["stmt"]["published"] = "2099-01-01"
-V["the release's rounded revenue throughout (no statement)"] = (f, engine0, B)
+V["the release's revenue throughout (no statement)"] = (f, engine0, B)
 # 7./8. every data signal at its BEAR or XBULL value
 for lab, vals in (("BEAR", ("-27.0", "-5.0", "-62.0", "-1260.0", "-19.0")), ("XBULL", ("4.0", "5.0", "61.0", "600.0", "17.0"))):
     e = engine0

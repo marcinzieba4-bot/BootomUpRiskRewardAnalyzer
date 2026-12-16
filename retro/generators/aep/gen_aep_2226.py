@@ -385,7 +385,9 @@ for acc, fy, q, rel, nxt in REL:
         "sales_b": r_["rev"][0], "sales_pct": g1(r_["rev"][1], r_["rev"][0]), "util_pct": g1(uo[1], uo[0]),
         "kwh_pct": g1(ku[1], ku[0]), "eps_q": eq[0], "eps_q_prior": eq[1], "eps_pct": g1(eq[1], eq[0]),
         "diluted_shares_m": r_["qsh"],
-        "sales_note": f"revenue ${r_['rev'][0]:.1f}B vs ${r_['rev'][1]:.1f}B a year earlier (the release, to $0.1 billion)",
+        "sales_note": (f"revenue ${r_['rev'][0]:.1f}B vs ${r_['rev'][1]:.1f}B a year earlier (the release, to $0.1 billion)"
+                       if "billions" in r_["rows"]["revenue"].split("|")[0] else
+                       f"revenue ${r_['rev'][0] * 1000:,.1f}M vs ${r_['rev'][1] * 1000:,.1f}M a year earlier (the release, in millions)"),
         "util_note": unote, "kwh_note": knote, "eps_note": enote,
         "next_print": nxt, "source_title": SOURCES[sid]["title"],
         "stmt": {"published": SOURCES[qsid]["published"], "source": qsid, **st,
