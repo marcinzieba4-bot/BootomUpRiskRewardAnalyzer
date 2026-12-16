@@ -94,6 +94,14 @@ for v in f["history_vintages"][1:]:
         v[d] = {y: x for y, x in v[d].items() if int(y) >= 2003}
     v["eps_excluded"] = {"2002": "sensitivity: the years with synthetic fuel in continuing operations left out"}
 V["the synthetic fuel seam closed (1998-2002 out of the FY2007 and FY2008 vintages)"] = (f, engine0, B)
+# 4b. no restatement for synthetic fuel: in the FY2007 and FY2008 vintages, 2003-2005 keep the FY2006 10-K's continuing-operations EPS
+#     with synthetic fuel ($2.83, $2.68, $3.28), as if the later 10-Ks' restatement were unused
+f = copy.deepcopy(facts0)
+for v in f["history_vintages"][1:]:
+    for y, e in (("2003", 2.83), ("2004", 2.68), ("2005", 3.28)):
+        if y in v["eps_normalized"]:
+            v["eps_normalized"][y] = e
+V["2003-2005 with synthetic fuel (the FY2006 10-K's figures kept in the later vintages)"] = (f, engine0, B)
 # 5. the quarterly EPS signal on the operating figure for every print
 f = copy.deepcopy(facts0)
 for p in f["prints"]:

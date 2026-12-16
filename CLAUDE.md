@@ -3504,5 +3504,33 @@ touching either directory.
   of 258 dates (the window's 10th percentile 4.9x on the bankruptcy-era prices and the old share count's per-share earnings); the pre-2022
   per-share years out of the window move 118 classes, a five-year window 68, the GAAP ranges unused 41, the amortization as a one-off 18;
   built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "PCG 2022-2026").
+  DTE (DTE Energy Company, NYSE: DTE, CIK 936340), the eighty-third ticker, sits in `staging/retrospective/DTE` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D machinery (`build_dte.py`,
+  `dte_engine.py.tmpl`, `retro/generators/dte/`) for the holding company of Detroit Edison (an electric utility) and MichCon (a gas utility)
+  with non-utility businesses; DTE Energy's consolidated figures and per-share data are used; prices as traded (Yahoo's one factor,
+  1175:1000 on 2021-07-01, the DT Midstream spin-off, follows every built date and is undone; the builder refuses a date on or after an
+  unencoded factor). Synthetic fuel (Section 29 credits, through 2007) is a business with recurring results, so it enters each year as each
+  filing reports it: in continuing operations to the FY2006 10-K, discontinued from the Q4 2007 release and the FY2007 10-K, which restate
+  2003-2007, 1998-2002 keeping it (a seam, as published). EPS is GAAP diluted EPS from continuing operations, each year from the latest
+  filing that reports it, except 2006 $2.89, 2007 $2.82 and 2008 $2.90 at the company's operating EPS on the synthetic-fuel-free basis,
+  whose excluded items are all one-offs (the Antrim and Barnett sales, impairments, disallowances, reserves, the Performance Excellence
+  Process costs; the ACN rule); the earlier operating figures also remove synthetic fuel's oil-hedge marks and, without synthetic fuel, a
+  business then in continuing operations (the ETR 2004/2006 and D 2008 readings), so the FY2006 vintage is GAAP throughout (2006 $2.45)
+  and the later vintages carry 2003-2005 at the restated $1.63, $1.53, $1.55; no year near the one-off tests (2001's merger line $(204)
+  million against $332 million), so the window runs ten full years; every release after the close (the Q2 2007 one before the open), so
+  each counts from the next trading day, three from a Friday dated that Friday; a Q4 print's year extends the history until the 10-K with
+  the year it restates (`fy_actual`, `restates`: FY2006 at $2.89, FY2007's revenue); current-FY EPS the latest operating range's midpoint
+  (FY2008 $2.70-3.10, then $2.80-3.20; FY2009 $2.75-3.05, then $3.20-3.40 from the 8-K of 2009-10-19), the 2007 ranges 'excluding synthetic
+  fuels' display only by a dated `basis_statements` record (the D encoding), so January 2008 takes FY06's $2.45; no revenue or margin guide
+  (BASE the latest quarter's revenue growth plus the buyback); the quarterly EPS signal diluted EPS from continuing operations as reported
+  (the quarterly operating figures normalize the tax rate across quarters); signals the Electric Utility segment's reported earnings,
+  Detroit Edison's electric sales (GWh), revenue, EPS and the operating margin under rule T over 1997-2006 (the segment and sales on the
+  FY2005-FY2006 10-Ks' 2004-2006, the bounds rule); dividend $0.53 a quarter; DURABLE (no 10-K says cyclical), no live theme; "DTE Electric
+  Company", "DTE Gas Company", "DT Midstream" and "DTE Vantage" join the anachronism list; CHEAP 92, RICH 10, FAIR 3 of 105 dates (RICH on
+  FY06's $2.45 to 2008-03-07, CHEAP from the FY2007 10-K, whose restated 2003-2005 lift the window's median from 14.0x to 16.3x); 2003-2005
+  kept with synthetic fuel moves 49 classes (the batch's deciding call), the signals at BEAR 41, no EPS guide 19, GAAP throughout 12;
+  verbatim 209/209, controls 45/45 (5 inert), leak scan 0, self-text 0 misses, firewall 0 changes at 14 cutoffs; the root `dtegy_signal_model.py`
+  is Deutsche Telekom (Xetra: DTE), and any DTE profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
+  `reports/*.json` is a 2026 analysis, never an input; the D, DUK, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DTE").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

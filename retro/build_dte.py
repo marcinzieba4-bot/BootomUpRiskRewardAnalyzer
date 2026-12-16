@@ -133,7 +133,8 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {ydate(v): v["numerator"] / v["denominator"] for v in chart.get("events", {}).get("splits", {}).values()}
     # no split or distribution is encoded: every factor in the price data must follow AS_OF (on_basis then restates nothing, and
     # split_factor undoes the later factor, so the close is the price as traded and the window is on the AS_OF share basis)
-    assert not facts["splits"] and not facts.get("distributions"), "the DTE builder has no split or distribution encoding yet"
+    assert not [x for x in facts["splits"] + facts.get("distributions", []) if x["published"] <= as_of or x["effective"] <= as_of], \
+        (as_of, "the DTE builder has no split or distribution encoding yet")
     assert not [d for d in yahoo if d <= as_of and d not in ENCODED_FACTORS], (as_of, "a factor of the price data on or before AS_OF "
                                                                                       "that the DTE builder has not encoded")
     fx = retro_tool.split_factor(chart, as_of)
