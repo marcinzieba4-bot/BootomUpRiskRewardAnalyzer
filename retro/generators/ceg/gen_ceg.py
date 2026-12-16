@@ -380,7 +380,7 @@ facts = {
     "amendments": [{"published": SOURCES["CE3"]["published"], "source": "CE3", "quote": amend_quote,
                     "note": "the Form 10's Amendment No. 2 files the cover and an exhibit only: not a vintage (no figure the gate reads)"},
                    {"published": SOURCES["CE6"]["published"], "source": "CE6", "quote": item6,
-                    "note": "the FY2021 10-K's Item 6 (Selected Financial Data)"}],
+                    "note": "the FY2021 10-K's Item 6 ('SELECTED FINANCIAL DATA')"}],
     "prints": [], "guides": [], "dividends": [], "events": [], "splits": [],
 }
 out = A.out or os.path.join(REPO, "retro", "facts", "CEG.json")
