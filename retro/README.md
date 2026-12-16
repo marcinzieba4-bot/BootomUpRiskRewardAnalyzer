@@ -61677,8 +61677,14 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for `build_pcg.py` (the five-theme reading, `theme_reads`, `guide_words`),
   `controls_pcg.py` (the guide-words control), `firewall.py`'s PCG plant and `taxonomy_eras.json`'s two terms; the 314 2008-2013 PCG
   models rebuild byte-identically and no other ticker's model changes (the new terms appear in none).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): pending at
-  this commit; the result is recorded in the next commit.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 27 cutoffs (2014-01-11; 2014-02-12 and 2014-02-13 around the Q4 2013 print and the FY2013 10-K; 2014-05-02, 2014-08-01, 2014-10-29
+  with the first 2014 range; 2015-01-02 after ECOMMERCE's live date; 2015-02-11 and 2015-02-12; 2015-04-30, 2015-07-30, 2015-08-05 after
+  STREAMING's; 2015-10-29; 2015-12-14 after ENERGY_TRANSITION's; 2016-02-19, 2016-05-05, 2016-05-24 after the first dividend 8-K,
+  2016-07-29, 2016-11-05 after the Friday release; 2017-02-17 and 2017-02-18; 2017-05-03, 2017-06-02 after the second dividend 8-K,
+  2017-07-28, 2017-11-03; 2017-12-22 after the suspension; and 2018-01-01: 315 to 522 dates each, the 2008-2013 dates included), 0 files
+  changed and no planted text; the price caches parse after the runs. The PCG plant now adds the later vintage's theme readings and
+  listing sentence, later no-guidance words for every year guided before the cutoff and the next, and a later print with no dividend row.
 
 Seen in the build (method behaviour, not tuned). RICH 195, CHEAP 8, FAIR 5 of 208 dates (the offline classifier); legacy tiers AVOID
 192, ACCUMULATE 9, WATCHLIST 5, BUY 2.
