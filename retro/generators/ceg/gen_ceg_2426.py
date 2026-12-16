@@ -295,7 +295,7 @@ THEMES = {
            "EV": "the 10-K names electric vehicles only in its glossary (no sentence on a shift from internal combustion engines)",
            "CRYPTO": "the 10-K contains no crypto, blockchain or digital-asset words",
            "GENAI": "the 10-K names AI only as a tool of cyber threat actors: '{ai}' (text only)",
-           "GLP1": "the 10-K contains no GLP-1 or weight-loss drug words; the theme is scoped to snacks, beverages and devices"},
+           "GLP1": "the 10-K contains no weight-loss drug words; the theme is scoped to snacks, beverages and devices"},
 }
 THEMES[2024] = dict(THEMES[2023], GENAI=("the 10-K names AI as a source of demand for Constellation's own output (data centers), not a "
                                          "substitute for it: '{ai}' (text only; the NVDA, AVGO and ETR reading of AI as one's own market)"))
@@ -383,8 +383,8 @@ for fy in (2023, 2024, 2025):
         "prev_fy_gen_pct": round((gwh / gwh_prior - 1) * 100, 1), "prev_fy_gwh": gwh,
         "cash_b": round(cash / 1000, 3),
         "groups": groups,
-        "groups_basis": (f"FY{fy} operating revenues by reportable segment (electric revenues by region) and Other, as the MD&A tabulates "
-                         f"them; mark-to-market gains (losses) of ${mtm:,.0f}M left out of the split"),
+        "groups_basis": (f"FY{fy} operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations "
+                         f"tabulate them; mark-to-market gains (losses) of ${mtm:,.0f}M left out of the split"),
         "dividend_annual": round(float(re.search(r"\$([0-9.]+)", div).group(1)) * 4, 4),
         "dividend_note": f"4 x the quarterly dividend the {sid} states: '{div}'",
         "why": ("no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); "
@@ -605,7 +605,7 @@ for acc, pat, sid, kind, title in EVS:
     s = EV_Q[sid]
     events.append({"published": published(acc)[0], "source": sid, "kind": kind, "quote": quote(p, s),
                    "note": ("pending: text only until it closes (a pending deal is text)" if kind == "acquisition_agreed" else
-                            "Calpine in the figures as published from the Q1 2026 print (pro forma figures unused)")})
+                            "Calpine in the figures as published from the first release that includes it (pro forma figures unused)")})
 
 # ── write ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 F["sources"] = SRC

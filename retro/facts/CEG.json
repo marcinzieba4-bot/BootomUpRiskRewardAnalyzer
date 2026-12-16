@@ -672,7 +672,7 @@
      -24.2
     ]
    ],
-   "groups_basis": "FY2023 operating revenues by reportable segment (electric revenues by region) and Other, as the MD&A tabulates them; mark-to-market gains (losses) of $1,399M left out of the split",
+   "groups_basis": "FY2023 operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations tabulate them; mark-to-market gains (losses) of $1,399M left out of the split",
    "dividend_annual": 1.41,
    "dividend_note": "4 x the quarterly dividend the CE16 states: 'The 2024 quarterly dividend will be $0.3525 per share.'",
    "why": "no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE16's own description: 'We are the nation’s largest producer of carbon-free energy and a leading supplier of energy products and services to businesses, homes, community aggregations and public sector customers across the continental United States'",
@@ -685,7 +685,7 @@
     "EV": "the 10-K names electric vehicles only in its glossary (no sentence on a shift from internal combustion engines)",
     "CRYPTO": "the 10-K contains no crypto, blockchain or digital-asset words",
     "GENAI": "the 10-K names AI only as a tool of cyber threat actors: 'For example, as Artificial Intelligence (AI) continues to evolve, threat actors could use AI to develop malicious code and sophisticated phishing attempts.' (text only)",
-    "GLP1": "the 10-K contains no GLP-1 or weight-loss drug words; the theme is scoped to snacks, beverages and devices"
+    "GLP1": "the 10-K contains no weight-loss drug words; the theme is scoped to snacks, beverages and devices"
    },
    "margin_signal_name": "Operating margin change",
    "one_off_test": {
@@ -878,7 +878,7 @@
      -15.2
     ]
    ],
-   "groups_basis": "FY2024 operating revenues by reportable segment (electric revenues by region) and Other, as the MD&A tabulates them; mark-to-market gains (losses) of $316M left out of the split",
+   "groups_basis": "FY2024 operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations tabulate them; mark-to-market gains (losses) of $316M left out of the split",
    "dividend_annual": 1.5512,
    "dividend_note": "4 x the quarterly dividend the CE21 states: 'The 2025 quarterly dividend will be $0.3878 per share.'",
    "why": "no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE21's own description: 'We are the nation’s largest producer of reliable, emissions-free energy and a leading energy supplier to businesses, homes and public sector customers nationwide'",
@@ -891,7 +891,7 @@
     "EV": "the 10-K names electric vehicles only in its glossary (no sentence on a shift from internal combustion engines)",
     "CRYPTO": "the 10-K contains no crypto, blockchain or digital-asset words",
     "GENAI": "the 10-K names AI as a source of demand for Constellation's own output (data centers), not a substitute for it: 'Significant planned investments from hyperscalers such as Microsoft, Google, and Amazon in artificial intelligence (AI) technology and infrastructure are further contributing to unprecedented demand for reliable, around-the-clock energy in the U.S and abroad.' (text only; the NVDA, AVGO and ETR reading of AI as one's own market)",
-    "GLP1": "the 10-K contains no GLP-1 or weight-loss drug words; the theme is scoped to snacks, beverages and devices"
+    "GLP1": "the 10-K contains no weight-loss drug words; the theme is scoped to snacks, beverages and devices"
    },
    "margin_signal_name": "Operating margin change",
    "one_off_test": {
@@ -1141,7 +1141,7 @@
      14.4
     ]
    ],
-   "groups_basis": "FY2025 operating revenues by reportable segment (electric revenues by region) and Other, as the MD&A tabulates them; mark-to-market gains (losses) of $-805M left out of the split",
+   "groups_basis": "FY2025 operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations tabulate them; mark-to-market gains (losses) of $-805M left out of the split",
    "dividend_annual": 1.706,
    "dividend_note": "4 x the quarterly dividend the CE26 states: 'The 2026 quarterly dividend will be $0.4265 per share.'",
    "why": "no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE26's own description: 'We are the nation’s largest producer of clean and reliable energy and following the Calpine merger we are the largest private-sector power producer in the world'",
@@ -1154,7 +1154,7 @@
     "EV": "the 10-K names electric vehicles only in its glossary (no sentence on a shift from internal combustion engines)",
     "CRYPTO": "the 10-K contains no crypto, blockchain or digital-asset words",
     "GENAI": "the 10-K names generative AI as Constellation's own tool: 'Our implementation of generative AI to improve business and operational performance has led to the introduction of enhanced technologies that pose distinct governance and security risk management challenges.' (text only)",
-    "GLP1": "the 10-K contains no GLP-1 or weight-loss drug words; the theme is scoped to snacks, beverages and devices"
+    "GLP1": "the 10-K contains no weight-loss drug words; the theme is scoped to snacks, beverages and devices"
    },
    "margin_signal_name": "Operating margin change",
    "one_off_test": {
@@ -2264,7 +2264,7 @@
    "source": "CE26a",
    "kind": "acquisition_closed",
    "quote": "Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation from Energy Capital Partners (ECP)",
-   "note": "Calpine in the figures as published from the Q1 2026 print (pro forma figures unused)"
+   "note": "Calpine in the figures as published from the first release that includes it (pro forma figures unused)"
   }
  ],
  "splits": [],

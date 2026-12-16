@@ -398,7 +398,8 @@ def build(as_of, facts, raw, spx, engine, out):
     ev_txt = events_text(as_of, facts)
     ev_ids = [e["source"] for e in facts["events"] if e["published"] <= as_of]
     ids = [h["source"]] + [p["source"] for p in prints] + [prev_p["source"]] + [dividend_src, lst[-1]["source"]] + \
-        ([allg[-1]["source"]] if allg else []) + ev_ids
+        ([allg[-1]["source"]] if allg else []) + \
+        [w["source"] for x in facts["guides"] for w in [x.get("words_later")] if w and x["fy"] == cur_fy and w["published"] <= as_of] + ev_ids
     sources = [dict(id=x, **{k: v for k, v in facts["sources"][x].items() if k != "accession"}) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": "Yahoo Finance daily prices, Constellation Energy Corporation common stock (Nasdaq: CEG) and S&P 500, truncated at AS_OF",
