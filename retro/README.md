@@ -64211,7 +64211,13 @@ Controls and checks (before any outcome):
 - **Forward references:** 0 in the 76 dated facts' own words. **Self-text scan:** 0 misses of 692 tokens over 76 facts (157 dated filings;
   the source-id prefix "DK", the signal name's "Gas EBIT" and the next-print month "May" allowed as method words).
 - **Regression:** the 105 models of 2008-2009 rebuild byte-identical; the shared code is untouched but for the firewall tool's DUK plant.
-- **Firewall:** see below.
+- **Firewall** (run after the set-up, build and validation outputs were committed, serially): 0 files changed and no planted text at
+  all 17 cutoffs above (110 to 314 dates each). The plant (the 2008-2009 one, extended): a print with absurd revenue, segment EBIT, GWh,
+  margins, EPS and notes; absurd full-year actuals restating every year of the vintage; a later 8-K revision; a later vintage whose texts,
+  figures, groups, excluded year, carried-year dates, listing words and CLOUD reading are planted; a later guide and basis statement for
+  every year guided before the cutoff, the cutoff's year and the next; a later 1-for-3 split record with the builder's own fields; a
+  dividend, a listing with a planted symbol, a later distribution, a later successor-issuer note, a company name and prices from the
+  cutoff multiplied by 10.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: CHEAP 140, RICH 58, FAIR 11; BUY 151, ACCUMULATE 49, WATCHLIST 8, AVOID 1.** RICH on the 5 dates of January 2010 (16.7x FY08's
