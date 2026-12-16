@@ -3600,5 +3600,28 @@ touching either directory.
   calls), no other tested call more than 3; verbatim 315/315, controls 29/29, leak scan 0, forward references 0, self-text 0 misses, firewall
   0 changes at 13 cutoffs; any DUK profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and any
   root signal model are 2026 analyses, never inputs; the D, DTE, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DUK").
+  PEG (Public Service Enterprise Group Incorporated, NYSE: PEG, CIK 788784), the eighty-sixth ticker, sits in `staging/retrospective/PEG` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the AEP machinery (`build_peg.py`,
+  `peg_engine.py.tmpl`, `retro/generators/peg/`); the 10-K and 10-Q are combined filings with PSE&G, PSEG Power and PSEG Energy Holdings, so
+  only PSEG's consolidated figures and per-share data are read (each statement asserted under PSEG's own heading); Yahoo's 2-for-1 split of
+  2008-02-05 is the `splits` record (per-share figures published before it halved and share counts doubled by each one's own publication date,
+  `on_basis` with PEG's fields; prices as traded; the builder refuses a factor without a record); EPS is GAAP diluted from continuing
+  operations before extraordinary items for 1997-2002, each from the latest 10-K that reports it, 2002 at GAAP $1.94 as the company's $3.70
+  ("excluding losses from Argentine investments") also removes the Argentine businesses' own operating loss (the D and ETR reading; the
+  listed $368M of charges under the year's $403M, so the AAPL test keeps it; BEAR -47.3%/yr on every date, the deciding call: $3.70 moves 37
+  classes), and the company's operating EPS from 2003, each year from the latest release that prints it (2003 $3.72 to 2008 $2.92; the Exelon
+  merger costs, the RGE loss, the international sales and 2008's $490M lease transaction reserves read as one-offs; GAAP throughout moves 58
+  classes, 2008 alone 35); every earnings 8-K accepted after the close, so each print counts from the next trading day; each Q4 print extends
+  the history until its 10-K (`fy_actual`, 3 dates each); current-FY EPS the latest operating range's midpoint (FY2007 $5.15-5.45, FY2008
+  $5.60-6.10 = $2.80-3.05, FY2009 $3.00-3.25) until the Q1 2009 release moves the NDT fund's and MTM results out of operating earnings
+  (recurring marks: `basis_recurring`, the D rule), so FY08's $2.92 stands from 2009-05-06 (19 classes); no revenue or margin guide, so BASE is
+  the latest quarter's revenue growth from the release's consolidating statement of operations plus the buyback; signals PSEG Power's and
+  PSE&G's earnings (operating, GAAP from Q1 2009), revenue, the operating margin and EPS (operating, GAAP from Q1 2009: Q2 2009's +290.6% over
+  the lease quarter), rule T over 1997-2006 (the subsidiaries on the Q4 2003-2006 releases); dividends from the 10-Qs; DURABLE (no 10-K says
+  cyclical), no live theme; "PSEG Long Island", "Energy Strong", "Keys Energy Center", "Clean Energy Future" and "Ocean Wind" join the
+  anachronism list; CHEAP 42, FAIR 41, RICH 22 of 105 dates; the signals at BEAR move 58 classes; verbatim 279/279, controls 39 (10 inert,
+  0 earlier) and the split control, leak scan 6 hits all arithmetic, forward references 0, self-text 0 misses, firewall 0 changes at 15 cutoffs; any PEG
+  profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any root signal model is a 2026 analysis,
+  never an input; the D, DTE, DUK, EXC, SRE and WEC batches are separate (retro/README.md, "PEG").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

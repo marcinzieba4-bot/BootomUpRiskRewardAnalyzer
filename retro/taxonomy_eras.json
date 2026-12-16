@@ -4944,6 +4944,36 @@
     "first_seen": "2013-05-03",
     "approx": false,
     "note": "Progress Energy Florida's later name after the 2012 merger (DUK 2008-2009): first in EDGAR full-text search on 2013-05-03 (0001193125-13-197473); no filing of 2001-01-01 to 2013-05-02 names it"
+   },
+   {
+    "term": "PSEG Long Island",
+    "first_seen": "2012-02-27",
+    "approx": false,
+    "note": "PSEG's Long Island electric operations under its LIPA contract (PEG 2008-2009): first in EDGAR full-text search for filings under CIK 788784 on 2012-02-27 (the FY2011 10-K; 264 hits from 2001, none of 2001-01-01 to 2012-02-26 in a search to 2026-12-15); no model of any ticker contains it"
+   },
+   {
+    "term": "Energy Strong",
+    "first_seen": "2013-02-26",
+    "approx": false,
+    "note": "PSE&G's storm-hardening investment program (PEG 2008-2009): first in EDGAR full-text search for filings under CIK 788784 on 2013-02-26 (the FY2012 10-K; 171 hits from 2001, none of 2001-01-01 to 2013-02-25 in a search to 2026-12-15); no model of any ticker contains it"
+   },
+   {
+    "term": "Keys Energy Center",
+    "first_seen": "2015-07-31",
+    "approx": false,
+    "note": "PSEG Power's Maryland gas-fired station (PEG 2008-2009): first in EDGAR full-text search for filings under CIK 788784 on 2015-07-31 (49 hits from 2001, none of 2001-01-01 to 2015-07-30 in a search to 2026-12-15); no model of any ticker contains it"
+   },
+   {
+    "term": "Clean Energy Future",
+    "first_seen": "2018-05-31",
+    "approx": false,
+    "note": "PSE&G's energy efficiency and grid modernization filings (PEG 2008-2009): first in EDGAR full-text search for filings under CIK 788784 on 2018-05-31 (132 hits from 2001, none of 2001-01-01 to 2018-05-30 in a search to 2026-12-15); no model of any ticker contains it"
+   },
+   {
+    "term": "Ocean Wind",
+    "first_seen": "2019-02-28",
+    "approx": false,
+    "note": "the offshore wind project PSEG later invested in (PEG 2008-2009): first in EDGAR full-text search for filings under CIK 788784 on 2019-02-28 (80 hits from 2001, none of 2001-01-01 to 2019-02-27 in a search to 2026-12-15); no model of any ticker contains it"
    }
   ]
  }
