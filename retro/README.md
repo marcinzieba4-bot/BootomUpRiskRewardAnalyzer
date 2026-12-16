@@ -62134,8 +62134,12 @@ Controls and checks (before any outcome):
   shows a token of its own in 209 of 209 models.
 - **Forward references:** 0 in 63 dated facts; its first run found one, fixed before any validation output (the 8-K of 2020-07-06's 2021
   words, now quoted). **Self-text:** 0 misses of 1,083 tokens over 63 facts (115 dated filings).
-- **Firewall:** run serially after the build, validation outputs and this section were committed and pushed, before any outcome (the
-  result is recorded here with its commit).
+- **Firewall:** it passes at all 25 cutoffs (2018-01-12, the first week after the first built date; every print, vintage, revision, guide,
+  basis statement and dividend date of the range; the EV and CRYPTO live dates, 2020-01-01 and 2020-10-21; and 2022-01-01: 523 to 731 dates
+  each), 0 files changed and no planted text. Besides the 2008-2017 plants, the D plant now carries planted EV and CRYPTO readings, the
+  vintage's segment names and a planted excluded year, the planted print's successor segments (`gen_parts`), signal note and EPS scope, and a
+  planted full year excluded as distorted; run after the build, validation outputs and this section were committed and pushed, before any
+  outcome.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 127, CHEAP 53, FAIR 29.** 2018: CHEAP 37, RICH 11, FAIR 4; 2019: RICH 26, FAIR 22, CHEAP 4; 2020: RICH 38, CHEAP 12,
