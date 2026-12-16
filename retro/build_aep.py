@@ -45,6 +45,12 @@ FY2016 fails the AAPL FY2002 test ('eps_excluded' on the vintage, 'excluded' on 
 gap, its days out of the P/E window ("ex-FY16"); ECOMMERCE, STREAMING and ENERGY_TRANSITION go live, each vintage carrying its own
 reading of every live theme ('theme_reads'), and SWEPCo's lignite mine with the CO2 risk factor puts ENERGY_TRANSITION on the watch list
 from its live date (the SO encoding: company-acknowledged, no market read, text only).
+From 2018 (retro/README.md, "AEP 2018-2021"): the same readings, with no builder rule changed but one: the theme check also accepts
+EV (live 2020-01-01) and CRYPTO (live 2020-10-21), each read on the vintage's own words (out of scope: no AEP 10-K of FY2017-FY2020
+names electric vehicles or crypto). Every operating guide is display only, the Q4 2017 release's 2018 range included; FY2017-FY2020 pass
+both one-off tests ('one_off_tests', documentation the builder does not read); the FY2020 10-K omits Item 6 and the quarterly data, so
+its vintage takes the statements' three years and the Q4 2020 quarter is the year less the Q3 2020 10-Q's nine months (in the fact
+sheet); the listing moves to The NASDAQ Stock Market on 2020-10-01 ('listings', which the builder already reads by date).
 The kind is DURABLE: no AEP 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 electric utility in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a split or
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -60,6 +66,7 @@ Usage
   python3 retro/build_aep.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_aep.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_aep.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_aep.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_aep.py 2008-01-30
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AEP/<AS_OF>
 """
@@ -393,7 +400,9 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
     assert [k for _, k, _ in live][:2] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live)
     # (AEP 2014-2017) a theme live after CLOUD is read on the vintage's own words ('theme_reads'); the builder refuses one without
     assert not later_live or set(later_live) <= set(h.get("theme_reads", {})) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING",
-                                                                                  "ENERGY_TRANSITION"}, (as_of, "a live theme needs its reading", live)
+                                                                                  "ENERGY_TRANSITION",
+                                                                                  "EV", "CRYPTO"}, (as_of, "a live theme needs its reading", live)
+    # (AEP 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21) are read on each vintage's own words like the others: out of scope
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric utility holding company on this date; none has dated evidence"

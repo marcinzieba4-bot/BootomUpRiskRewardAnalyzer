@@ -126,6 +126,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 AEP          # the AEP series (American Electric Power Company, Inc.) in staging/retrospective (retro/README.md, "AEP")
     python3 retro/tools/firewall.py 2014-01-01 AEP          # AEP 2010-2013, and the cutoffs retro/README.md, "AEP 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 AEP          # AEP 2014-2017: also a GAAP-basis print, a display-only guide, theme readings and a gap
+    python3 retro/tools/firewall.py 2022-01-01 AEP          # AEP 2018-2021, and the cutoffs retro/README.md, "AEP 2018-2021" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -3765,7 +3766,8 @@ try:
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
                  eps_first_excluded={"2097": "PLANTED"})
         # (AEP 2014-2017) the planted vintage also reads every live theme, plants the watch-list words and a gap at its latest year
-        v.update(theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+        v.update(theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
+                                                     "EV", "CRYPTO")},     # (AEP 2018-2021) EV and CRYPTO read too
                  reserves_quote="PLANTED", transition_quote="PLANTED",
                  eps_excluded={max(v["eps_normalized"], key=int): "PLANTED"})
         last["eps_basis"] = "GAAP"            # (AEP 2014-2017) the planted print on the GAAP basis (its raw GAAP and EPS figures agree)

@@ -320,3 +320,111 @@ drawdown -18.9 -18.4
 3y (52 dates with one): 10 of 52 cleared, 19 beat SPY; range +16.6% to +74.7%
 1y range -7.4 15.9 excess 2y -0.9 19.7
 drawdown -18.9 -14.5
+
+## 2018-2021 (209 dates): HINDSIGHT, hypotheses only
+
+**Everything below is hindsight.** It was written after the 209 models of 2018-01-05 to 2021-12-31 were built, validated, firewalled,
+committed and pushed (retro/README.md, "AEP 2018-2021"), and after the 2008-2017 findings above were first opened. These are hypotheses
+for the live model, to be tested on other tickers and periods; none may feed `retro/facts/AEP.json`, `retro/build_aep.py`, the engine
+or any rule of any ticker (CLAUDE.md, "Tickers are separate"). Tables: `python3 retro/generators/aep/findings_tables.py
+2018,2019,2020,2021` (2-year total returns from `outcome.json`; "call held" is `call_check_2y`).
+
+### What happened, in one paragraph
+
+The stock went from $70.80 on 2018-01-05 to $88.97 on 2021-12-31, through a high above $100 in February 2020 and the March 2020 crash.
+Two-year total returns ranged from -11.2% to +64.8% (median +13.1%, dividends in); 27 of 209 dates cleared the 15%/yr hurdle, 90 beat SPY,
+36 lost money. The models read the stock RICH on 197 dates, FAIR on 11 and CHEAP on 1 (all the non-RICH in 2021); calls held on 124 of
+209 (2018 13 of 52, 2019 52 of 52, 2020 33 of 53, 2021 26 of 52). Scenario landings at two years: XBULL 156, BULL 16, BASE 30, BEAR 7.
+
+### Observations (hypotheses)
+
+1. **RICH finally held, but late and by timing.** After failing in 2010-2017, RICH held on all 52 dates of 2019 (two-year returns -7.5% to
+   +18.6%, none beating SPY) and on most of 2020's from the February 2020 peak. The 2018 dates still failed (+9.7% to +64.8%, the
+   re-rating continued into early 2020). The multiple was at the 78th-100th percentile of its own decade throughout, so the model was
+   "right" only when the window happened to end in the 2020-2021 de-rating of utilities against a rising SPY. Hypothesis, as in 2014-2017:
+   for a utility the own-decade percentile is a lagging anchor; what it caught here was relative underperformance against a strong equity
+   market, not absolute loss (only 36 of 209 dates lost money).
+2. **The 2021 FAIR and CHEAP dates were the worst of the year** (+0.7% to +10.8%, median +2.7%, against +6.1% for the RICH dates on the
+   same FY20 anchor): the only non-RICH calls of four years came as the window median rose to 16.4-17.5x and the multiple fell to the
+   53rd-88th percentile, yet those dates' next two years returned less than the RICH dates'. The class flip was a lagging
+   median catching up, not cheapness.
+3. **The operating-guide rule mattered little.** Every guide as a field moves 23 classes, all in 2021 and toward FAIR/CHEAP, i.e. toward the
+   calls that did worst; the mark-to-market line as a one-off moves 4. AEP's operating guide midpoints ran -1% to +12% from the last full year's GAAP EPS,
+   and the multiple, not the anchor, decided the class, as in 2014-2017.
+4. **BASE stayed irrelevant to the class in 2018-2020** (revenue growth from the statements, -11% to +12%), and mattered at the margin
+   in 2021 (the rounded release revenue moves 15 classes, all in 2021).
+5. **COVID-19 left no mark on the inputs** (no withdrawal, the 2020 range reaffirmed every quarter, FY20 GAAP EPS up 14%); the March 2020
+   drawdown (-32.9% within two years of the 2018 dates) is a market move the RICH call did not anticipate by design.
+6. Profile drift: today's profile reads AEP as DURABLE, risk 1; on these dates the filings gave DURABLE, risk 2, with ENERGY_TRANSITION on
+   the watch list (company-acknowledged, text only). EV and CRYPTO were read as out of scope. Nothing of it enters a model.
+
+### Tables
+
+
+#### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +28.3% | +9.7% to +64.8% | 16 | 39 | +27.4% | 13 |
+| FY17E $3.59 (last full year, FY15) (2018-01-05 to 2018-01-19) | 3 | +47.6% | +39.3% to +53.2% | 3 | 3 | +30.4% | 0 |
+| FY18E $3.89 (last full year, FY17) (2018-01-26 to 2018-12-28) | 49 | +28.1% | +9.7% to +64.8% | 13 | 36 | +27.1% | 13 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-19) | 3 | +47.6% | +39.3% to +53.2% | 3 | 3 | +30.4% | 0 |
+| latest print Q4 2017 (2018-01-26 to 2018-04-20) | 13 | +52.7% | +13.5% to +64.8% | 7 | 13 | +34.3% | 0 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-20) | 13 | +27.7% | +22.3% to +45.5% | 3 | 13 | +33.7% | 0 |
+| latest print Q2 2018 (2018-07-26 to 2018-10-19) | 13 | +21.5% | +16.3% to +35.3% | 1 | 8 | +23.4% | 5 |
+| latest print Q3 2018 (2018-10-26 to 2018-12-28) | 10 | +17.3% | +9.7% to +36.2% | 2 | 2 | +15.0% | 8 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +15.3% to +44.9%
+1y range 7.3 43.8 excess 2y -42.8 50.6
+drawdown -32.9 -10.8
+
+#### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 52 | +4.6% | -7.5% to +18.6% | 0 | 0 | -5.5% | 52 |
+| FY18E $3.89 (last full year, FY17) (2019-01-04 to 2019-01-18) | 3 | +13.3% | +13.1% to +18.6% | 0 | 0 | +15.5% | 3 |
+| FY19E $3.9 (last full year, FY18) (2019-01-25 to 2019-12-27) | 49 | +2.9% | -7.5% to +14.8% | 0 | 0 | -5.7% | 49 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-18) | 3 | +13.3% | +13.1% to +18.6% | 0 | 0 | +15.5% | 3 |
+| latest print Q4 2018 (2019-01-25 to 2019-04-18) | 13 | +7.3% | +0.8% to +14.8% | 0 | 0 | +1.1% | 13 |
+| latest print Q1 2019 (2019-04-26 to 2019-07-19) | 13 | +2.9% | -2.9% to +10.4% | 0 | 0 | -5.1% | 13 |
+| latest print Q2 2019 (2019-07-26 to 2019-10-18) | 13 | +4.6% | -7.5% to +7.0% | 0 | 0 | -7.1% | 13 |
+| latest print Q3 2019 (2019-10-25 to 2019-12-27) | 10 | -1.5% | -4.2% to -0.1% | 0 | 0 | -8.3% | 10 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +1.4% to +32.9%
+1y range -12.9 36.5 excess 2y -61.2 -32.0
+drawdown -32.9 -32.9
+
+#### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +21.0% | -11.2% to +48.2% | 11 | 15 | +5.9% | 33 |
+| FY19E $3.9 (last full year, FY18) (2020-01-03 to 2020-02-14) | 7 | -6.3% | -11.2% to +2.1% | 0 | 0 | -15.6% | 7 |
+| FY20E $3.89 (last full year, FY19) (2020-02-21 to 2020-12-31) | 46 | +24.2% | -9.9% to +48.2% | 11 | 15 | +9.7% | 26 |
+| latest print Q3 2019 (2020-01-03 to 2020-02-14) | 7 | -6.3% | -11.2% to +2.1% | 0 | 0 | -15.6% | 7 |
+| latest print Q4 2019 (2020-02-21 to 2020-05-01) | 11 | +25.0% | -9.9% to +48.2% | 2 | 0 | +1.7% | 9 |
+| latest print Q1 2020 (2020-05-07 to 2020-07-31) | 13 | +26.2% | +14.0% to +34.8% | 3 | 1 | +9.7% | 9 |
+| latest print Q2 2020 (2020-08-07 to 2020-10-16) | 11 | +32.4% | -2.1% to +40.4% | 6 | 7 | +15.6% | 4 |
+| latest print Q3 2020 (2020-10-23 to 2020-12-31) | 11 | +19.7% | -0.2% to +25.1% | 0 | 7 | +13.2% | 4 |
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -9.9% to +41.2%
+1y range -21.5 22.0 excess 2y -59.9 18.8
+drawdown -32.9 -20.0
+
+#### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-10-22) | 24 | +13.7% | -7.1% to +29.7% | 0 | 16 | +11.2% | 8 |
+| class RICH, legacy tier WATCHLIST (2021-02-26 to 2021-12-31) | 16 | +6.1% | -5.9% to +29.2% | 0 | 10 | +8.2% | 6 |
+| class FAIR, legacy tier WATCHLIST (2021-06-11 to 2021-12-23) | 5 | +2.6% | -3.9% to +6.2% | 0 | 3 | +2.8% | 5 |
+| class FAIR, legacy tier ACCUMULATE (2021-06-18 to 2021-12-10) | 6 | +3.0% | +0.7% to +10.8% | 0 | 6 | +4.2% | 6 |
+| class CHEAP, legacy tier ACCUMULATE (2021-11-12 to 2021-11-12) | 1 | +2.7% | +2.7% to +2.7% | 0 | 1 | +5.6% | 1 |
+| FY20E $3.89 (last full year, FY19) (2021-01-08 to 2021-02-19) | 7 | +23.2% | +19.6% to +29.7% | 0 | 7 | +18.5% | 0 |
+| FY21E $4.44 (last full year, FY20) (2021-02-26 to 2021-12-31) | 45 | +4.3% | -7.1% to +29.2% | 0 | 29 | +6.5% | 26 |
+| latest print Q3 2020 (2021-01-08 to 2021-02-19) | 7 | +23.2% | +19.6% to +29.7% | 0 | 7 | +18.5% | 0 |
+| latest print Q4 2020 (2021-02-26 to 2021-04-16) | 8 | +15.9% | +11.5% to +29.2% | 0 | 8 | +14.1% | 0 |
+| latest print Q1 2021 (2021-04-23 to 2021-07-16) | 13 | +6.9% | +3.0% to +14.2% | 0 | 12 | +8.4% | 4 |
+| latest print Q2 2021 (2021-07-23 to 2021-10-22) | 14 | -2.4% | -7.1% to +9.7% | 0 | 2 | +4.2% | 12 |
+| latest print Q3 2021 (2021-10-29 to 2021-12-31) | 10 | +2.6% | -3.9% to +5.7% | 0 | 7 | +2.8% | 10 |
+3y (52 dates with one): 0 of 52 cleared, 4 beat SPY; range +0.7% to +37.8%
+1y range 3.0 25.9 excess 2y -9.5 24.8
+drawdown -32.2 -22.3
