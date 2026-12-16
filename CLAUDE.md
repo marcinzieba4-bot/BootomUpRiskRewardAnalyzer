@@ -3338,7 +3338,23 @@ touching either directory.
   anachronism added; RICH 197, FAIR 11, CHEAP 1 of 209 dates (FAIR and CHEAP only in 2021, on FY20's $4.44 against a window median that
   rises from 13.4x to 17.5x); a five-year window moves 34 classes, every data signal at XBULL 25, every operating guide a field 23, FY2016
   kept 12, the mark-to-market line as a one-off 4; built in a new session without opening the 2008-2017 outcomes or findings
-  (retro/README.md, "AEP 2018-2021").
+  (retro/README.md, "AEP 2018-2021"). From 2022 (a full-data batch, `gen_aep_2226.py` appending to the 2008-2021 sheet, every earlier
+  fact asserted unchanged; AEP's last range): 258 dates, 2022-01-07 to 2026-12-11 (the last complete week before the 2026-12-16 build),
+  none refused, no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6 and print no quarterly data, so each vintage takes its statement
+  of income's three years, the rest carried, and each Q4 quarter is the year less the Q3 10-Q's nine months; every Q4 release came the
+  same day as its 10-K (the Q4 2023 pair after the close on 2024-02-26, counting from 2024-02-27), so no Q4 print extends a vintage; the
+  8-K of 2023-05-26 recasts only the FY2022 balance sheets (no vintage, asserted); GAAP basic EPS from continuing operations as decided in
+  2014, as every reconciliation still removes the recurring mark-to-market line (FY21 $4.97, FY22 $4.51, FY23 $4.26, FY24 $5.60, FY25
+  $6.70, the last with the FERC NOLC Order's $480 million benefit; each kept by the one-off tests on its Q4 release's listed items), FY2016
+  still excluded ("10-yr ex-FY16"); every operating EPS guide display only (`unused`, the 8-K of 2023-04-17's reaffirmation included), so
+  the last full year's GAAP EPS stands on every date; from Q3 2022 the mark-to-market line also carries amounts in Vertically Integrated
+  Utilities' column, the frozen Utility signal staying the segments' operating earnings (noted); dividends $0.78 to $0.95 a quarter from
+  the 10-Qs; DURABLE; GENAI and GLP1 read on each 10-K's words and out of scope (AI a technology AEP adopts, cryptocurrency operations and
+  data centers as load; the builder's theme check now accepts them), ENERGY_TRANSITION on the watch list on the FY2021-FY2022 10-Ks'
+  lignite-mine sentence and out of scope from the FY2023 10-K, whose mining operator "previously sold" its lignite (the LYB business-exit
+  reading, text only); no anachronism added; RICH 120, FAIR 95, CHEAP 43 of 258 dates; every data signal at BEAR moves 135 classes,
+  every operating guide a field 131, the mark-to-market line as a one-off 125, FY2016 kept 121, FY2025 at the operating $5.97 41 (all of
+  2026); built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "AEP 2022-2026").
   D (Dominion Resources, Inc., NYSE: D, CIK 715957; EDGAR's current name Dominion Energy, Inc.), the seventy-ninth ticker, sits in `staging/retrospective/D` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the ETR
   machinery (`build_d.py`, `d_engine.py.tmpl`, `retro/generators/d/`); the 10-K is a combined filing with Virginia Electric and Power, so only
