@@ -130,6 +130,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-12 AEP          # AEP 2022-2026, and the cutoffs retro/README.md, "AEP 2022-2026" lists
     python3 retro/tools/firewall.py 2010-01-01 WEC          # the WEC series (Wisconsin Energy Corporation) in staging/retrospective (retro/README.md, "WEC")
     python3 retro/tools/firewall.py 2010-01-01 PEG          # the PEG series (Public Service Enterprise Group Incorporated) in staging/retrospective (retro/README.md, "PEG")
+    python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -3886,6 +3887,11 @@ try:
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
                  eps_published={y: later for y in yrs}, eps_gaap_published={y: later for y in list(v["eps_gaap"]) + ["2099"]},
                  shares_published={y: later for y in list(v["diluted_shares_m"]) + ["2099"]}, eps_2002_note="PLANTED")
+        if "theme_reads" in v:   # (PEG 2010-2013) each live theme's reading on the planted vintage's own words
+            v["theme_reads"] = {k: "PLANTED" for k in v["theme_reads"]}
+        for x in ("eps_basis_note", "one_off_test"):
+            if x in v:
+                v[x] = "PLANTED"
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],

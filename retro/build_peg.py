@@ -32,6 +32,12 @@ The method r2 inputs map as follows (retro/README.md, "PEG"; decided before any 
   - guided margin step: none (no margin guide); the fifth signal is EPS growth, operating where both quarters' reconciling items are
     one-offs, as reported from the Q1 2009 release (the D and ETR rule);
   - dividend: the latest 10-Q's dividends paid per share for the quarter, x4, else the vintage's year (the statement of operations).
+(PEG 2010-2013) The FY2009-FY2012 10-Ks are four more vintages: from 2009 each year is GAAP diluted EPS from continuing operations (the
+operating basis of the Q1 2009 release on also removes the NDT fund's and MTM results), 2003-2008 keeping the company's operating figures
+(a seam); every 2010-2013 operating EPS guide is on that basis and gives no field, so the last full year's EPS stands on every date; the
+prints' EPS and subsidiary signals stay GAAP; the releases' consolidating statements are read by their own header columns; a release
+accepted after the previous day's close or during a Friday's session dates its own week's model; CLOUD (live from 2012-10-30) is read on
+each vintage's own 10-K ('theme_reads': no FY2009-FY2012 10-K uses the word cloud) and is out of scope.
 The kind is DURABLE: no PSEG 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 energy holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -45,6 +51,7 @@ Output goes to staging/retrospective/PEG until the series is added to the archiv
 
 Usage
   python3 retro/build_peg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_peg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_peg.py 2008-02-05
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PEG/<AS_OF>
 """
@@ -266,13 +273,16 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: the latest operating EPS range for the year (midpoint), else the last full year's operating EPS ──
     egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     recurring = [g for g in egs if "basis_recurring" in g]
+    # (PEG 2010-2013) from 2009 the history's years are GAAP from continuing operations (the operating basis then also removes the
+    # NDT fund's and MTM results); earlier years are the company's operating figures
+    yb = "GAAP" if last_fy >= 2009 else "operating"
     if recurring:                                  # the year's guide now also excludes a recurring item: no field (the D rule)
         eg = None
         eps_now = eps_hist[last_fy]
         how = None
         rq = recurring[0]
         eps_label = (f"{fy_e}: the {rq['doc']}'s operating EPS guide also excludes recurring items, so it gives no field; "
-                     f"FY{last_fy % 100:02d}'s operating ${money(eps_now)} stands")
+                     f"FY{last_fy % 100:02d}'s {yb} ${money(eps_now)} stands")
         guide_ids = [rq["source"]]
     elif egs:
         eg = egs[-1]
@@ -287,7 +297,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eg = None
         eps_now = eps_hist[last_fy]
         how = None
-        eps_label = f"{fy_e}: no operating EPS guide for the year in scope, FY{last_fy % 100:02d}'s operating ${money(eps_now)} stands"
+        eps_label = f"{fy_e}: no operating EPS guide for the year in scope, FY{last_fy % 100:02d}'s {yb} ${money(eps_now)} stands"
         guide_ids = []
     fwd = [sales_pct] * 2
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth (the release's "
@@ -295,7 +305,8 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); "
                   + (f"operating EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ({facts['eps_guide_basis']})" if eg else
                      (f"the {rq['doc']}: '{rq['quote']}', but '{rq['basis_recurring']}' (the NDT fund's and MTM results recur, so a "
-                      "guide on that basis gives no field: the D rule; the last full year's operating EPS stands)" if recurring
+                      "guide on that basis gives no field: the D rule; the last full year's " + ("operating EPS" if yb == "operating" else
+                      "GAAP EPS from continuing operations") + " stands)" if recurring
                       else "no operating EPS guide for the year")))
     margin_guided = False
     fy_margin_base = h["prev_fy_op_margin"]
@@ -339,7 +350,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry is live for an energy holding company on these dates ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for PEG first", live)
+    # (PEG 2010-2013) CLOUD, live from 2012-10-30, is read on the vintage's own 10-K ('theme_reads'); any other live theme is refused
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for PEG first", live)
+    assert len(live) == 1 or set(h.get("theme_reads", {})) >= {"OFFSHORE", "CLOUD"}, (as_of, "CLOUD needs the vintage's reading")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an energy holding company on this date; none has dated evidence"
@@ -347,6 +360,12 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  rest; the bear needs the merchant fleet's prices to give way.")
     why = h["why"] + (f"; no disruption theme in the registry is live for an energy holding company on this date (OFFSHORE is scoped "
                       f"to '{live[0][2]}'), so the watch list is empty")
+    if len(live) > 1:                              # (PEG 2010-2013) each live theme's reading on the vintage's own 10-K
+        rd = h["theme_reads"]
+        why = h["why"] + ("; the live themes read on the " + h["fy_label"].replace("FY", "FY20") + " 10-K's own words: "
+                          + "; ".join(f"{k} (live from {d}, scoped to '{sc}'): {rd[k]}" for d, k, sc in live)
+                          + "; no live theme's scope names an energy holding company, so the watch list is empty")
+        theme_summary = "no live theme in the registry covers an energy holding company on this date; none has dated evidence"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — operating EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no operating EPS guide on a one-off basis in scope: PSEG guides operating EPS, not "
@@ -358,8 +377,13 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        # (PEG 2010-2013) a release accepted after the previous day's close counts from AS_OF (a Thursday-evening release on a Friday),
+        # and one accepted during a Friday's session dates its own week (the SCHW and UNP rule, "released during the session")
+        assert "before the open" in rt or f"counts from {as_of}" in rt or "during the session" in rt, (
+            as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
+               f"(day of the {same_day[-1]['quarter']} print, released during the session)" if "during the session" in rt else
+               f"(day after the {same_day[-1]['quarter']} print)")
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
