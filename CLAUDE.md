@@ -3250,7 +3250,23 @@ touching either directory.
   lignite mines and climate risk factor (the SO rule, text only), EV, CRYPTO, CLOUD, GENAI and GLP1 out of scope on the 10-Ks' words; "Winter
   Storm Uri" joins the anachronism list; CHEAP 86, RICH 108, FAIR 7 of 201 dates; no earnings guide moves 47 classes, the signals at XBULL 45,
   FY2020 excluded 33, the preferred deduction 17; verbatim 333/333, model controls 66/66; built in a new session without opening any outcome
-  (retro/README.md, "VST 2020-2023").
+  (retro/README.md, "VST 2020-2023"). From 2024 (a full-data batch, `gen_vst_2426.py` appending to the 2008-2023 sheet, every earlier fact
+  asserted unchanged; VST's last range): 154 dates, 2024-01-05 to 2026-12-11 (the last complete week before the 2026-12-16 build), none
+  refused, no Yahoo factor; the FY2023-FY2025 10-Ks are three more vintages, each filed the evening of its Q4 release (counting from the
+  next trading day, the week's model date; no year restated); GAAP diluted EPS, FY23 $3.58, FY24 $7.00 and FY25 $2.18 (its $808M of
+  unrealized hedging losses in) each kept by the one-off tests on its Q4 release's listed lines (new: Winter Storm Elliott's PJM penalties,
+  ERP costs and insurance income as one-offs, purchase accounting and decommissioning as recurring), FY2021-FY2022 still excluded; new: from
+  2024 the 10-Q or 10-K comes after the close, the evening of the release or the next day, so its EPS and diluted shares count from its own
+  date (n/r on 3 dates, the shares carried), and the GAAP earnings guides (each guidance reconciliation's consolidated net income less 4 x
+  the quarterly preferred dividends) take the latest 10-Q or 10-K public on the guide's date (FY24E $4.68 to $7.23, the standalone range
+  without the pending Energy Harbor used as published; FY25E $6.46 to $4.71; FY26E $9.08 to $11.62), the Vistra Vision noncontrolling
+  interest left in (disclosed); the dividend from the 10-Qs and 10-Ks ($0.215 to $0.231); Energy Harbor (2024-03-01), the Vistra Vision
+  minority interest, Lotus and Cogentrix in the figures as published, the completions closing the pending deals in the text
+  (`completed_acquisition`, new); DURABLE; ENERGY_TRANSITION stays on the watch list (text only), GENAI out of scope on the 10-Ks' AI words
+  (data-center load for its own output, a technology it adopts; `ai_quote`, the CEG reading, text only), GLP1 and the rest out of scope;
+  RICH 117, CHEAP 20, FAIR 17 of 154 dates; no earnings guide moves 38 classes, the signals at BEAR 31, the preferred deduction 13;
+  verbatim 257/257, controls 72/72, firewall 19 of 19 cutoffs; built in a new session without opening any outcome (retro/README.md,
+  "VST 2024-2026").
   AEP (American Electric Power Company, Inc., NYSE: AEP, CIK 4904), the seventy-eighth ticker, sits in `staging/retrospective/AEP` (2008-01-04 to 2009-12-31),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX builder for a utility holding
   company with ETR's Q4 extension (`build_aep.py`, `aep_engine.py.tmpl`, `retro/generators/aep/`); the 10-K and 10-Q are combined filings

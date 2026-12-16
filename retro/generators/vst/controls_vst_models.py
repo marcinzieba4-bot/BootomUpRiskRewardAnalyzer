@@ -4,11 +4,14 @@ before its publication changes, and say whether the first weekly date on or afte
 repository changes. (The gate's own controls, 2008-2019, are controls_vst.py.)
 
     python3 retro/generators/vst/controls_vst_models.py [START END]     # default 2020-01-01 2023-12-31
+    python3 retro/generators/vst/controls_vst_models.py 2023-11-01 2026-12-11   # the 2024-2026 range (retro/README.md, "VST 2024-2026")
 
 build_vst.py's check_print re-derives every rate from a print's raw figures, so a print's control raises its Retail Adjusted EBITDA by
 $10 million and re-derives the Retail growth; a vintage's control raises its last year's revenue and its last kept year's EPS, and alters
 its mines sentence; an earnings guide's control raises its net income range by $10 million (re-deriving its loss flag); guide words, an
 event and a company name alter their text; a dividend sets its rate to 0.99. Only the facts published from START to END are controlled.
+From 2024 a print's 10-Q or 10-K comes after its release, so a second control on such a print raises its 10-Q EPS (or, for a Q4, its
+diluted shares) and is dated by that filing, not the release ("VST 2024-2026").
 """
 import contextlib
 import copy
@@ -66,6 +69,12 @@ inrange = lambda pub: START <= pub <= END
 for i, p in enumerate(facts0["prints"]):
     if inrange(p["published"]):
         C.append((f"{p['quarter']} print, its Retail Adjusted EBITDA", p["published"], lambda f, i=i: retail(f, i)))
+for i, p in enumerate(facts0["prints"]):
+    fpub = facts0["sources"][p["filing_source"]]["published"]
+    if inrange(fpub) and fpub > p["published"]:
+        k = "eps_q" if p["q"] != 4 else "dil_sh_m"
+        C.append((f"{p['quarter']} print, its {'10-Q EPS' if k == 'eps_q' else '10-K diluted shares'} (the filing of {fpub})", fpub,
+                  lambda f, i=i, k=k: f["prints"][i]["raw"].update({k: f["prints"][i]["raw"][k] + 1.0})))
 for i, v in enumerate(facts0["history_vintages"]):
     if "eps_normalized" not in v or not inrange(v["published"]):
         continue

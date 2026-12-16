@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VST  ·  Vistra Corp.  ·  $99.08  ·  RETROSPECTIVE as of 2024-05-31
+  Signal: ✕ AVOID   Ratio B: 11.72x   Adj gap: -2.32  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2024-05-31; latest print Q1 2024 (2024-05-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Retail                    $   7.295  $ 7.295  $ 8.161    +0.000    +0.866
+    +11.8% revenues in FY2023
+  Generation, corporate an  $   2.903  $ 2.903  $ 3.247    +0.000    +0.344
+    -1.5% revenues in FY2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  10.198  $10.198  $11.408    +0.000    +1.210
+  FY2024E = FY23 $14.779B × (1 − 31.0%: no FY24 revenue guide in numbers, Q1 2024 operating revenues as reported, applied to the year); split pro rata to FY2023 operating revenues by segment (the VS62 MD&A results by segment: Retail, and the generation segments, Asset Closure, Corporate and Other and the eliminations together; the prior year as this 10-K recasts it)
+  Q1 2024 (2024-05-08): operating revenues $3.054B -31.0%; Adjusted EBITDA: Retail +3.5%, generation +44.2%;
+  operating margin 2.82% (-2274.3bp); pre-tax margin -0.07% (-1986.2bp); EPS $(0.24) vs $1.71
+  Activity: operating revenues $3,054M vs $4,425M; Ongoing Operations Adjusted EBITDA $813M vs $554M (Retail $(28)M vs $(29)M); operating income $86M vs $1,131M; income (loss) before income taxes $(2)M vs $876M; EPS GAAP, diluted, from the Q1 2024 10-Q; the 10-Q that gives EPS and diluted shares came after the release (2024-05-09 18:49 ET (after the close)), so its figures count from 2024-05-10
+  FY24: the guidance reconciliation's net income, 'Net income (loss) | 2,030 | 2,430 | (90) | (90) | 1,940 | 2,340' (its last two columns, Vistra consolidated; VS66, 2024-05-08), read as a GAAP earnings guide (the KMI, TRGP, VMC and OKE rule); the Adjusted EBITDA and free cash flow ranges are non-GAAP, display only; no revenue or margin guide in numbers (BASE takes Q1 2024 operating revenue growth as reported)
+
+  FY2024E EPS check:  $10.198B × 13.5% pre-tax × (1−25.4%) ÷ 0.349B  =  $2.95  (FY2024E: the GAAP earnings guide, consolidated net income $1,940 to $2,340M (VS66, 2024-05-08): midpoint $2,140.0M less 4 x the Q4 2023 quarter's $38M of cumulative preferred dividends, over 375.2M diluted shares (Q4 2023) = $5.30)
+  FY2026E BEAR check: $10.198B × 13.5% ÷ 0.299B  =  $3.44  (scenario $2.59)
+  FY2026E BULL check: $11.408B × 13.9% ÷ 0.299B  =  $3.96  (scenario $7.35)
+  Every 1pp of pre-tax margin ≈ $0.22 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Retail Adjusted EBITDA growth      -11.0%   ≥-4.0%    ≥2.0%    ≥8.0%     +3.5%  ▲ BULL  ███░
+  Generation Adjusted EBITDA growth   -93.0%   ≥31.0%  ≥155.0%  ≥279.0%    +44.2%  ◦ BASE  ██░░
+  Revenue growth                     +10.0%   ≥29.0%   ≥49.0%   ≥68.0%    -31.0%  ⚠ BEAR  █░░░
+  Operating margin change           -320.0bp  ≥170.0bp  ≥660.0bp  ≥1150.0bp  -2274.3bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1430.0bp  ≥-570.0bp  ≥280.0bp  ≥1140.0bp  -1986.2bp  ⚠ BEAR  █░░░
+  Energy transition: CO2 rules on lignite mines and coal units   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $99 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.45  →  Gap -2.32  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 operating revenues +7.7%; Q1 Retail Adjusted EBITDA +3.5%, operating margin 2.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.7x FY24E vs a 13.1x 5.4-yr ex-FY21 ex-FY22 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY24 revenue guide in numbers, Q1 2024 operating revenues as reported -31% vs a 6.6% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $1.07B (Q1 2024), dividend $0.870 a year; preferred stock: '(NYSE: VST) (the “Company” or “Vistra”) today announced a new $2 billion share repurchase program and the pricing of a private offering (the “Offering”) of 1,000,000 shares of its 8% Series A Fixed-Rate Reset Cumulative Redeemable Perpetual Preferred Stock' (VS58); 'Vistra Corp. (NYSE: VST) today announced the pricing of an upsized private offering of 1,000,000 shares of its 7.0% Series B Fixed-Rate Reset Cumulative Redeemable Green Perpetual Preferred Stock' (VS59); completed, in the figures as the filings state them from the completion (pro forma unused): 'Today, Vistra (NYSE: VST) announced that it has completed the acquisition of Energy Harbor Corp., growing its leading integrated zero-carbon generation and retail electricity business with the addition of approximately 4,000' (VS86, 2024-03-08)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Retail Adjusted EBITDA growth        +3.5%    -11.0%  -14.5%  Power costs and churn squeeze retail …
+  Generation Adjusted EBITDA growth    +44.2%    -93.0%  -137.2%  Power prices, outages and fuel costs …
+  Revenue growth                      -31.0%    +10.0%  +41.0%  Prices, volumes and hedge marks pull …
+  Operating margin change           -2274.3bp  -320.0bp  +1954.3bp  Fuel and purchased power outrun revenue
+  Pre-tax margin change             -1986.2bp  -1430.0bp  +556.2bp  Hedge marks, interest and charges as …
+  Energy transition: CO2 rules on lignite mines and coal units    +2.0/4    +1.0/4  -1.0/4  CO2 rules retire coal units and stran…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29  (model)  /  $18 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: Retail Adjusted EBITDA growth went from +29.0% (Q4 2023) to +3.5% (Q1 2024);
+  the bear case needs generation Adjusted EBITDA (+44.2% now) and the
+  pre-tax margin (-1986bp now) to give way as well. Hedges set most of a year's margin in advance; weather, ERCOT
+  scarcity pricing and fuel supply decide the rest.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.30  (FY2024E: the GAAP earnings guide, consolidated net income $1,940 to $2,340M (VS66, 2024-05-08): midpoint $2,140.0M less 4 x the Q4 2023 quarter's $38M of cumulative preferred dividends, over 375.2M diluted shares (Q4 2023) = $5.30)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2019 11.5x, 2020 9.7x, 2023 5.9x, 2024 7.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $42/share
+  Current $99 vs Updated EPP $42:  +134%  ⚠ far above floor — large drawdown room
+  Bear $18 vs Updated EPP $42:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Retail Adjusted EBITDA growth               -4.0       -7.5   BASE floor (vs +4 now)
+  Generation Adjusted EBITDA growth            31.0      -13.2   BASE floor (vs +44 now)
+  Revenue growth                              29.0      +60.0   BASE floor (vs -31 now)
+  Operating margin change                    170.0    +2444.3   BASE floor (vs -2274 now)
+  Pre-tax margin change                     -570.0    +1416.2   BASE floor (vs -1986 now)
+  Energy transition: CO2 rules on lignite mines and coal units             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.30 × (1+0.0%)² = $5.30
+  At 13x P/E (conservative):  $69/share
+  + Cumul. dividends (2yr):  +$1.79/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $69  (▼30 from $99)
+  Conservative total return:  -29% over 2yr  = -14%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (18.7x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2026E EPS of $7.48,
+  i.e. 18.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $23.99  –  $107.24  (at 90th pct of range)
+  Annual dividend:      $0.87/share  (yield 0.9%)
+  Realized vol (1yr):   33% annualized
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $66  –  $132  ($99 ± 33%)
+  2-sigma range (1yr):  $33  –  $165
+  ────────────────────────────────────────────────────────────
+  Bear $18 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A retail electricity and power generation company with a 0.8 beta: the stock is +302% off its June
+  low while Retail Adjusted EBITDA growth went from +29.0% (Q4 2023) to +3.5% (Q1 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.59   6.8x  $     18    33.0%      1.2%   +31.7pp  EPS -30.1%/yr (worst year FY19-FY23 ex-FY21 ex-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.10  13.1x  $     41    50.0%      4.3%   +45.7pp  EPS -23.6%/yr (Q1 revenue + margin + buyback); P/E at its 5.4-yr ex-FY21 ex-FY22 median
+  BULL        7.35  14.4x  $    106    14.3%     15.0%    -0.7pp  EPS +17.8%/yr (FY19-FY23 ex-FY21 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.35  15.2x  $    112     2.7%     79.5%   -76.8pp  EPS +17.8%/yr (no 2-yr run in FY19-FY23 ex-FY21 ex-FY22: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $45  /  Market EV: $107  /  Current: $99
+  Conservative EV (2yr, ④): $69 + $1.79 divs = $71 total value
+  Downside (→ Bear $18): 81.8%   Upside (→ Bull $106): 7.0%   Ratio B 11.72x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $99 the market needs $131 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.45: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      11.72x    +134%    -2.32  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.89x    +134%    -2.16  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +134%    -2.32  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          8.17x    +134%    -2.35  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         20.94x    +134%    -2.30  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            11.72x    +134%    -2.02  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                11.72x     +70%    -2.22  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   11.72x    +134%    -2.32  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q2 2024 results — the next read on Retail (+3.5% now) and generation (+44.2% now) Adjusted EBITDA
+  (2) Margins — operating -2274.3bp and pre-tax -1986.2bp in Q1 2024: power prices, fuel, hedge marks and charges
+  (3) The FY24 earnings guide — $5.30 a share from the guidance reconciliation's net income
+  (4) Generation — Adjusted EBITDA +44.2% and the operating margin -2274bp in Q1 2024: power prices, fuel and outages against the hedges
+  (5) Capital return at 19x — a $0.870 dividend a year; share repurchases reach BASE through the diluted share count; the latest repurchase authorization: 'Vistra’s Board of Directors authorized an additional $1.5 billion of share repurchases.' (VS65): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $42  |  ADD below ~$35  |  TRIM above $106
+════════════════════════════════════════════════════════════════════════
+

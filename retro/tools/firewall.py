@@ -84,6 +84,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
                                                             # and from 2024-02-28 its models ("CEG 2024-2026")
     python3 retro/tools/firewall.py 2017-11-03 VST          # the VST gate, and from 2020-02-28 its models (retro/README.md, "VST", "VST 2020-2023")
+    python3 retro/tools/firewall.py 2026-12-01 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
@@ -1252,7 +1253,7 @@ if TICKER == "CEG":    # (retro/README.md, "CEG") the gate's test (the MRNA enco
         git("checkout", "--", OUTDIR)
     sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 
-if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023") the gate's test (the MRNA encoding): in memory, a later history vintage whose
+if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023", "VST 2024-2026") the gate's test (the MRNA encoding): in memory, a later history vintage whose
                        # every period is a full year of Vistra Energy's own shares, a later Q4 release's year, a later interim, a later pro
                        # forma figure, a later listing and a later dividend record; the planted years are positive where the real facts
                        # refuse the dates after the plant and losses where they pass them, so that the control sees it; every weekly date
@@ -1325,7 +1326,7 @@ if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023") the gate's te
                  diluted_shares_m={k: 1.0 for k in v["diluted_shares_m"]}, groups=[["PLANTED", 1, -99], ["PLANTED", 1, -99]],
                  **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "groups_basis", "history_start_note",
                                             "countercyclical_quote", "mines_quote", "climate_quote", "ev_quote", "cloud_quote",
-                                            "crypto_quote")},
+                                            "crypto_quote", "ai_quote", "genai_quote")},
                  **{k: -99.0 for k in ("prev_fy_pretax_margin", "check_pretax_margin", "tax_rate")})
         f["history_vintages"].append(v)
         for fy_ in range(2020, 2100):
@@ -1336,6 +1337,15 @@ if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023") the gate's te
         f["dividends"].append({"published": later, "source": "PLANTED", "per_share_q": 9.99, "quote": "PLANTED"})
         f["events"] += [{"published": later, "source": "PLANTED", "kind": k, "quote": "PLANTED", "note": "PLANTED"}
                         for k in ("buyback", "preferred", "pending_acquisition")]
+        # (2024-2026, retro/README.md, "VST 2024-2026") a completed acquisition closing every real pending one, and a 10-Q dated after
+        # its release (the planted print's filing, a day later than the release)
+        f["events"] += [{"published": later, "source": "PLANTED", "kind": "completed_acquisition", "quote": "PLANTED", "note": "PLANTED",
+                         "closes": e["source"]} for e in f0["events"] if e["kind"] == "pending_acquisition"]
+        nxt_day = min([d for d in build_vst.trading_days("^GSPC") if d > later] or [later])
+        f["sources"]["PLANTED-10Q"] = {"published": nxt_day, "filed": "PLANTED (after the close)", "accession": "PLANTED",
+                                       "title": "PLANTED", "url": "PLANTED", "supports": "PLANTED"}
+        last["filing_source"] = "PLANTED-10Q"
+        last["raw"].update(eps_q=99.0, dil_sh_m=1.0)
         f["company_names"].append({"published": later, "effective": later, "source": "PLANTED", "company": "PLANTED", "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
