@@ -46,6 +46,14 @@ reported) and each year's operating guide gives no field from its first such rel
 ('gen_parts', 'infra_parts', 'signal_note'), the prints' EPS from continuing operations where the release prints it; EV and CRYPTO join the
 themes read on each vintage's 10-K (out of scope); the 8-K/A of 2018-02-27 revises the Q4 2017 release's reported earnings ('revisions').
 
+(D 2022-2026) The same rules on the FY2021-FY2025 vintages (Item 6 reserved: each statement of income's three years, the earlier years
+carried) and the releases of Q4 2021 to Q3 2026: every year's reconciliation still leaves the decommissioning trusts' and the hedging marks
+out (and from the Q4 2024 release the pension and OPEB plans' mark-to-market, read as recurring too), so each year is GAAP from continuing
+operations and each year's operating guide gives no field from its Q1 release; FY2022 is excluded as distorted; from the Q3 2023 release no
+segment succeeds Gas Distribution, so the delivery and energy signal is n/r through d3_engine.py.tmpl (nr3_engine); GENAI and GLP1 join the
+themes read on each vintage's 10-K (out of scope); ENERGY_TRANSITION leaves the watch list with the FY2023 10-K (Wexpro under sale, then
+sold); the pending NextEra Energy merger is text only ('pending_deals').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open, but the Q1 2009 release (accepted 09:32 ET, during
 the session); the Q3 2009 release came on a Friday (2009-10-30), so that week is dated the release day and the print meets that day's
@@ -58,6 +66,7 @@ Usage
   python3 retro/build_d.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_d.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_d.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_d.py --weekly 2022-01-03 2026-12-11
   python3 retro/build_d.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/D/<AS_OF>
 """
@@ -79,6 +88,7 @@ from build_unp import money, on_basis  # noqa: E402
 FACTS = os.path.join(HERE, "facts", "D.json")
 ENGINE = os.path.join(HERE, "templates", "d_engine.py.tmpl")
 ENGINE_NR = os.path.join(HERE, "templates", "d2_engine.py.tmpl")     # (D 2010-2013) the None-tolerant copy: nr_engine(ENGINE)
+ENGINE_NR3 = os.path.join(HERE, "templates", "d3_engine.py.tmpl")    # (D 2022-2026) the delivery and energy line n/r: nr3_engine(ENGINE)
 OUT = os.path.join(ROOT, "staging", "retrospective", "D")
 SYMBOL = "D"                     # the series key and Yahoo's symbol; the listing of each date comes from 'listings'
 # rule T, the engine's signal thresholds over 1997-2006 (the FY2006 10-K, the vintage public on 2008-01-04): (BEAR, BASE, BULL, XBULL);
@@ -100,12 +110,16 @@ RECURRING = {"Peoples and Hope operations",
              # (D 2018-2021) the trusts' gains or losses under their 2018-2021 labels, and the mark-to-market impact of economic hedging
              # activities listed from Q1 2020, a recurring mark (retro/README.md, "D 2018-2021")
              "Net loss on NDT funds", "Net (gain) loss on NDT funds", "Net loss (gain) on NDT funds",
-             "Mark-to-market impact of economic hedging activities"}
+             "Mark-to-market impact of economic hedging activities",
+             # (D 2022-2026) the trusts' labels of 2022-2026 and, from the Q4 2024 release, the mark-to-market of the pension and OPEB plans,
+             # listed with the other two as a 'net market' item (retro/README.md, "D 2022-2026")
+             "Net gain (loss) on NDT funds", "Net loss on Nuclear Decommissioning Trust (NDT) funds", "Mark-to-market of pension and OPEB plans"}
 # (D 2014-2017) the live themes whose reading a vintage carries on its own 10-K's words ('theme_reads', from the FY2013 vintage; the ETR
 # encoding): from ECOMMERCE's 2015-01-01 every live theme's reading is printed, and ENERGY_TRANSITION goes on the watch list where the
 # vintage's 10-K names reserves of Dominion's own ('reserves_quote', 'transition_quote': the FY2016 10-K's Wexpro; the SO and NEE rule)
 READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
-               "EV", "CRYPTO"}         # (D 2018-2021) EV from 2020-01-01 and CRYPTO from 2020-10-21, read on each vintage's 10-K (out of scope)
+               "EV", "CRYPTO",         # (D 2018-2021) EV from 2020-01-01 and CRYPTO from 2020-10-21, read on each vintage's 10-K (out of scope)
+               "GENAI", "GLP1"}        # (D 2022-2026) GENAI from 2022-11-30 and GLP1 from 2023-08-08, read on each vintage's 10-K (out of scope)
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "gen_pct", "infra_pct", "gen_m", "infra_m", "carried_note", "raw",
                   "excluded", "test_note"}       # (D 2010-2013) 'excluded' (a distorted year) and 'test_note' (the one-off test passed)
@@ -132,6 +146,29 @@ NR_EDITS = [
     ("operating earnings margin ({L['margin_bp']:+.1f}bp now)", "operating earnings margin ({_now(L['margin_bp'], 'bp')} now)"),
     ("Operating earnings margin — {L['margin_bp']:+.1f}bp in {L['quarter']}:", "Operating earnings margin — {_now(L['margin_bp'], 'bp')} in {L['quarter']}:"),
 ]
+
+
+# (D 2022-2026) the n/r edits for the delivery and energy signal: from the Q3 2023 release (the September 2023 realignment, the gas
+# distribution operations discontinued) no segment succeeds Gas Distribution, so the signal is None, scores BASE and prints n/r (the
+# WMB, SYK and NEE encoding); each edit asserted once
+NR3_EDITS = [
+    ("# bridge (its operating segments) and the report wording differ.\n",
+     "# bridge (its operating segments) and the report wording differ.\n"
+     "# This copy is the one used when the latest print has no delivery and energy line (from the Q3 2023 release\n"
+     "# no segment succeeds Gas Distribution): the signal stays None, scores BASE and prints \"n/r\". Rules,\n"
+     "# thresholds and weights are those of d_engine.py.tmpl, line for line (retro/README.md, \"D 2022-2026\").\n"),
+    ('float(LATEST["infra_pct"])', '(None if LATEST["infra_pct"] is None else float(LATEST["infra_pct"]))'),
+    ("delivery and energy operating earnings {L['infra_pct']:+.1f}%;", "delivery and energy operating earnings {_now(L['infra_pct'], '%')};"),
+    ("the delivery and energy segments ({L['infra_pct']:+.1f}% now)", "the delivery and energy segments ({_now(L['infra_pct'], '%')} now)"),
+]
+
+
+def nr3_engine(engine):
+    """(D 2022-2026) The engine with the delivery and energy signal None-tolerant."""
+    for old, new in NR3_EDITS:
+        assert engine.count(old) == 1, ("an n/r edit must match the engine once", old)
+        engine = engine.replace(old, new)
+    return engine
 
 
 def nr_engine(engine):
@@ -183,10 +220,13 @@ def check_print(p):
     its EPS basis from the recurring items it names."""
     r = p["raw"]
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
-    assert r["infra_m"] == sum(x[1] for x in r["infra_parts"]) and r["infra_prior_m"] == sum(x[2] for x in r["infra_parts"]), p["quarter"]
+    if r["infra_parts"]:
+        assert r["infra_m"] == sum(x[1] for x in r["infra_parts"]) and r["infra_prior_m"] == sum(x[2] for x in r["infra_parts"]), p["quarter"]
+    else:                                          # (D 2022-2026) no segment succeeds Gas Distribution from the Q3 2023 release
+        assert r["infra_m"] is None and r["infra_prior_m"] is None and p["infra_pct"] is None, p["quarter"]
     if "gen_parts" in r:                           # (D 2018-2021) Generation read on its successor segments from the 2019 realignment
         assert r["gen_m"] == sum(x[1] for x in r["gen_parts"]) and r["gen_prior_m"] == sum(x[2] for x in r["gen_parts"]), p["quarter"]
-    want = {"gen_pct": pct(r["gen_prior_m"], r["gen_m"]), "infra_pct": pct(r["infra_prior_m"], r["infra_m"]),
+    want = {"gen_pct": pct(r["gen_prior_m"], r["gen_m"]), "infra_pct": pct(r["infra_prior_m"], r["infra_m"]) if r["infra_parts"] else None,
             "eps_pct": (pct(p["eps_q_prior"], p["eps_q"]) if p["eps_q_prior"] > 0 else      # a year-ago loss: on its absolute value
                         round(round((p["eps_q"] - p["eps_q_prior"]) / abs(p["eps_q_prior"]) * 100, 2), 1))}
     if r["rev_m"] is not None:                     # (D 2010-2013) a Q4 print's revenue comes with the next 10-K ('rev_later')
@@ -542,21 +582,26 @@ def build(as_of, facts, raw, spx, engine, out):
         rev_txt = (f"operating revenue {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M, GAAP based"
                    + (f"; {latest['rev_note']}" if latest.get("rev_note") else
                       f"; the same-day 10-Q's statement of income, {latest['rev_source']}" if latest.get("rev_source") else "") + ")")
-    volumes = (f"Schedule 1's operating earnings: {gen_txt}, {latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts}); {rev_txt}; operating earnings "
+    infra_txt = (f"{latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts})" if latest["infra_pct"] is not None else
+                 f"{latest['infra_label']} n/r")          # (D 2022-2026) no successor to Gas Distribution from the Q3 2023 release
+    volumes = (f"Schedule 1's operating earnings: {gen_txt}, {infra_txt}; {rev_txt}; operating earnings "
                f"${rw['op_prior_m']:,.0f}M to ${rw['op_m']:,.0f}M, GAAP earnings ${rw['gaap_prior_m']:,.0f}M to ${rw['gaap_m']:,.0f}M; "
                f"EPS: {latest['eps_note']}" + basis_note(latest["published"])
                + (f"; '{latest['segment_note']}' ({latest['source']})" if latest.get("segment_note") else "")
-               + (f"; {latest['signal_note']}" if latest.get("signal_note") else ""))     # (D 2018-2021) the successor segments read
+               + (f"; {latest['signal_note']}" if latest.get("signal_note") else "")      # (D 2018-2021) the successor segments read
+               + "".join(f"; {d['note']}" for d in facts.get("pending_deals", []) if d["published"] <= as_of))   # (D 2022-2026) text only
     fyrev_txt = "revenue n/r (the release prints none)" if h["prev_fy_sales_growth"] is None else f"revenue {h['prev_fy_sales_growth']:+.1f}%"
     marg_txt = ("n/r (revenue not yet public)" if latest["margin"] is None else f"{latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
     poss = lambda n: n + ("'" if n.endswith("s") else "'s")
     hg = poss(h["gen_label"]) if h.get("gen_label") else "Dominion Generation's"      # (D 2018-2021) the vintage's own segments
     hi = poss(h["infra_label"]) if h.get("infra_label") else "the delivery and energy segments'"
+    hinf = (f"{hi} {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M)" if h.get("prev_fy_infra_pct") is not None else
+            "the delivery and energy line n/r (no successor to Gas Distribution)")     # (D 2022-2026)
     share_gain = (f"Franchise: {h['fy_label']} {fyrev_txt}, {hg} earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
-                  f"{hi} {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
+                  f"{hinf}; {latest['quarter']} operating "
                   f"earnings margin {marg_txt}" if latest["margin"] is None else
                   f"Franchise: {h['fy_label']} {fyrev_txt}, {hg} earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
-                  f"{hi} {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
+                  f"{hinf}; {latest['quarter']} operating "
                   f"earnings margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
     fy_prev_label = h["fy_label"] if max(rev) == top else f"FY{max(rev) % 100:02d}"   # (D 2010-2013) the revenue history's last year
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
@@ -651,7 +696,8 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + (nr_engine(engine) if latest["sales_pct"] is None else engine))
+        assert not (latest["sales_pct"] is None and latest["infra_pct"] is None), (as_of, "no engine copy for both n/r")
+        fh.write(head + (nr_engine(engine) if latest["sales_pct"] is None else nr3_engine(engine) if latest["infra_pct"] is None else engine))
     return tag, latest["quarter"], stage
 
 
@@ -667,6 +713,8 @@ def main():
         engine = fh.read()
     with open(ENGINE_NR, encoding="utf-8") as fh:      # the committed None-tolerant copy must be nr_engine(ENGINE), line for line
         assert fh.read() == nr_engine(engine), "d2_engine.py.tmpl must equal nr_engine(d_engine.py.tmpl)"
+    with open(ENGINE_NR3, encoding="utf-8") as fh:     # (D 2022-2026) the committed copy must be nr3_engine(ENGINE)
+        assert fh.read() == nr3_engine(engine), "d3_engine.py.tmpl must equal nr3_engine(d_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
