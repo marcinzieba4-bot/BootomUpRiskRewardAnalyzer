@@ -3323,7 +3323,22 @@ touching either directory.
   list from 2015-12-12 on "SWEPCo also owns and operates a lignite coal mining operation." and the CO2 risk factor (the SO encoding, text
   only); the Q3 2017 release's 2018 GAAP and operating $3.75-3.95 recorded, never current; RICH 207, FAIR 1 of 208 dates (14.4-21.5x
   against a 13.0-13.9x median); the MTM line as a one-off moves 12 classes, no other tested call more than 1; built in a new session
-  without opening the 2008-2013 outcomes or findings (retro/README.md, "AEP 2014-2017").
+  without opening the 2008-2013 outcomes or findings (retro/README.md, "AEP 2014-2017"). From 2018: the FY2017-FY2020 10-Ks are four more vintages (the ten fiscal years to the latest one; 2008 leaves with the
+  FY2018 10-K, so BEAR moves from 2009's -8.3%/yr to 2012's -1.0%/yr); GAAP basic EPS from continuing operations as decided in 2014, as
+  every reconciliation still removes the recurring mark-to-market line (FY17 $3.89, FY18 $3.90, FY19 $3.89, FY20 $4.44; each kept by the
+  AAPL FY2002 test and its mirror on its Q4 release's listed items, `one_off_tests`), FY2016 still excluded ("10-yr ex-FY16"); every
+  operating EPS guide display only (`unused`), the Q4 2017 release's 2018 range too, though its headline says "GAAP and operating" (its
+  guidance section reaffirms the operating range with no GAAP equivalent; a field, it moves no class), so the last full year's GAAP EPS
+  stands on every date; the Q4 2017 and Q4 2018 prints extend the history until their 10-Ks, the Q4 2019 and Q4 2020 releases came the
+  morning of theirs; the FY2020 10-K omits Item 6 and the quarterly data, so its vintage takes the statement of income's three years and
+  the Q4 2020 quarter is the year less the Q3 2020 10-Q's nine months (the NEM and PCG reading); dividends $0.62 to $0.74 a quarter, from
+  2019 from the 10-Qs' statements of changes in equity; NASDAQ: AEP from 2020-10-01 (the 8-K of 2020-09-15, `listings`); EV and CRYPTO
+  read on each 10-K's words and out of scope (no 10-K names electric vehicles or crypto; the builder's theme check now accepts them),
+  ENERGY_TRANSITION stays on the watch list on the lignite-mine sentence and the CO2 risk factor's new words (text only), DURABLE; no
+  anachronism added; RICH 197, FAIR 11, CHEAP 1 of 209 dates (FAIR and CHEAP only in 2021, on FY20's $4.44 against a window median that
+  rises from 13.4x to 17.5x); a five-year window moves 34 classes, every data signal at XBULL 25, every operating guide a field 23, FY2016
+  kept 12, the mark-to-market line as a one-off 4; built in a new session without opening the 2008-2017 outcomes or findings
+  (retro/README.md, "AEP 2018-2021").
   D (Dominion Resources, Inc., NYSE: D, CIK 715957; EDGAR's current name Dominion Energy, Inc.), the seventy-ninth ticker, sits in `staging/retrospective/D` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the ETR
   machinery (`build_d.py`, `d_engine.py.tmpl`, `retro/generators/d/`); the 10-K is a combined filing with Virginia Electric and Power, so only
