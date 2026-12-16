@@ -103,6 +103,12 @@ for p in f["prints"]:
     if (p["fy"], p["q"]) >= (2012, 1):
         p["usfeg_pct"] = 2.0
 V["the derived USFE&G EBIT from Q1 2012 read as n/r (BASE)"] = (f, engine0, variant_module(NOCHECK, ""))
+# Progress Energy (from 2012-07-02) in the figures as published: its four quarters' revenue growth against Duke stand-alone quarters read as 0%
+f = copy.deepcopy(facts0)
+for p in f["prints"]:
+    if (p["fy"], p["q"]) in ((2012, 3), (2012, 4), (2013, 1), (2013, 2)):
+        p["sales_pct"] = 0.0
+V["the Progress merger quarters' revenue growth at 0% (Q3 2012-Q2 2013)"] = (f, engine0, variant_module(NOCHECK, ""))
 for lab, vals in (("BEAR", ("-8.0", "-6.0", "-14.0", "-24.0", "-920.0")), ("XBULL", ("21.0", "3.0", "55.0", "44.0", "560.0"))):
     e = engine0
     i0, i1 = e.index("SIGNALS = ["), e.index("THEME_SIGNAL_NAME, \"/4\"")

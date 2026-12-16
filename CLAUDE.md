@@ -3599,6 +3599,25 @@ touching either directory.
   CHEAP 104, RICH 1 of 105 dates, BUY on all; the window from the spin-off only moves 58 classes, the spin-off as a split 45 (the largest
   calls), no other tested call more than 3; verbatim 315/315, controls 29/29, leak scan 0, forward references 0, self-text 0 misses, firewall
   0 changes at 13 cutoffs; any DUK profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and any
-  root signal model are 2026 analyses, never inputs; the D, DTE, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DUK").
+  root signal model are 2026 analyses, never inputs; the D, DTE, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DUK"). From 2010 (a
+  full-data batch, `gen_duk_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to
+  2013-12-31, none refused; the FY2009-FY2012 10-Ks are four more vintages, each carrying the years its five-year data no longer print with
+  their own sources and dates (`carried_from`, `eps_published`, `shares_published`; the FY2012 10-K's 2010-2012 pre-tax income and shares from
+  its statement of operations); GAAP diluted EPS from continuing operations every new year (FY09 $0.82, FY10 $1.00, FY11 $1.28, FY12 $3.01 after
+  the split), as the adjusted measure still removes Commercial Power's economic hedge marks, each year far from the one-off tests on its Q4
+  release's special items (`one_off_tests`), 2006-2007 keeping the ongoing figures; every guide an adjusted EPS range (2010 $1.25-1.30 to
+  2013 $4.25-4.45) with a `basis_statements` record, so the last full year's GAAP EPS stands on every date; the Q4 2009 8-K, accepted during
+  the session of Friday 2010-02-12, dates its own week (the UNP Good Friday rule, now in `build_duk.py`); a year-ago quarterly loss (Q2 2010)
+  measures EPS growth on its absolute value (the CAT rule, new); the Progress Energy merger (agreed 2011-01-08, completed 2012-07-02) text
+  until it closes, then in the figures as published (BASE +62-70% on four quarters, its shares as dilution); the 1-for-3 reverse split of
+  2012-07-03 (approved 2011-08-23, effected by the 8-K of 2012-07-03, public 2012-07-05) is a `splits` record, per-share facts published
+  before it x3 and share counts /3 from it, each by its own date (`on_split_basis`, new), prices as traded; from Q1 2012 the segments are
+  measured on net income, so the frozen USFE&G EBIT signal is derived from each release's segment operating income plus other income and
+  expenses (a governance-cost seam: 2011 $2,422M against the printed $2,604M); revenue, pre-tax and net income from each release's statement
+  of operations, a Q4 quarter the year less the nine months; dividends $0.24 to $0.78 a quarter; DURABLE (the FY2011 10-K's "commodity
+  cyclical" sentence read as the 2008 one), CLOUD out of scope from 2012-10-30, no 10-K containing "cloud" (`theme_note`, text only); no
+  anachronism added; CHEAP 140, RICH 58, FAIR 11 of 209 dates; every signal at BEAR moves 109 classes, the Spectra window reading 99, a
+  five-year window 77, the Progress quarters at 0% 38, the adjusted measure 30; built in a new session without opening the 2008-2009
+  outcomes or findings (retro/README.md, "DUK 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
