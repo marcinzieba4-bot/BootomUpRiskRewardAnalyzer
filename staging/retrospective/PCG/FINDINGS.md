@@ -77,3 +77,118 @@ The 2-year price landed nearest the BASE scenario on 91 dates and the BULL one o
   wildfire liabilities and the 2019 Chapter 11 case, none of it public before 2010 and none of it an input).
 
 The judgement calls that could carry hindsight are listed in retro/README.md, "PCG"; nothing here changes them.
+
+
+# PCG 2010-2013: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It reads `outcome.json` (labels), which no model, builder, fact sheet or rule may use. The
+patterns are hypotheses to test on other tickers or periods, never rules to fold back into this archive (retro/README.md, "The one rule").
+Written after the 2010-2013 build, the validation outputs, the README section and the firewall result were committed and pushed. Tables from
+`python3 retro/generators/pcg/findings_tables.py 2010,2011,2012,2013`; "Call held" is `retro_tool`'s check (RICH: misses the 15%/yr hurdle
+and lags SPY; FAIR: within 15pp of SPY; CHEAP: clears the hurdle or beats SPY).
+
+## The 209 dates at a glance
+
+| Class | Dates | Median 2-yr total return | Median vs SPY | Median m12-24 avg price | Cleared hurdle | Beat SPY | Call held |
+|---|---|---|---|---|---|---|---|
+| RICH (AVOID) | 181 | +13.5% | -17.0pp | +0.6% | 32 | 25 | 145 |
+| FAIR (WATCHLIST) | 28 | +9.4% | -38.7pp | +5.3% | 0 | 0 | 0 |
+
+All dates: median 2-year total return +12.8%; 32 of 209 cleared the 15%/yr hurdle, 25 beat SPY, 145 calls held. The 2-year price landed
+nearest the BASE scenario on 127 dates, BULL on 38 and XBULL on 44; never near BEAR.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2010-01-08 to 2010-12-31) | 52 | +6.9% | -9.4% to +20.7% | 0 | 0 | -4.2% | 52 |
+| FY09E $3.2 (the Q3 2009 release's $3.15-3.25) (2010-01-08 to 2010-02-12) | 6 | +5.3% | -0.2% to +9.4% | 0 | 0 | +0.7% | 6 |
+| FY10E $3.425 (the Q4 2009 release's $3.35-3.50) (2010-02-19 to 2010-04-30) | 11 | +8.3% | +6.3% to +10.1% | 0 | 0 | -1.8% | 11 |
+| FY10E $3.425 (the Q1 2010 release's $3.35-3.50) (2010-05-07 to 2010-07-30) | 13 | +13.2% | +9.4% to +20.7% | 0 | 0 | -1.0% | 13 |
+| FY10E $3.425 (the Q2 2010 release's $3.35-3.50) (2010-08-05 to 2010-10-29) | 13 | +0.7% | -4.6% to +10.9% | 0 | 0 | -7.3% | 13 |
+| FY10E $3.425 (the Q3 2010 release's $3.35-3.50) (2010-11-05 to 2010-12-31) | 9 | -7.0% | -9.4% to -5.3% | 0 | 0 | -10.3% | 9 |
+| latest print Q3 2009 (2010-01-08 to 2010-02-12) | 6 | +5.3% | -0.2% to +9.4% | 0 | 0 | +0.7% | 6 |
+| latest print Q4 2009 (2010-02-19 to 2010-04-30) | 11 | +8.3% | +6.3% to +10.1% | 0 | 0 | -1.8% | 11 |
+| latest print Q1 2010 (2010-05-07 to 2010-07-30) | 13 | +13.2% | +9.4% to +20.7% | 0 | 0 | -1.0% | 13 |
+| latest print Q2 2010 (2010-08-05 to 2010-10-29) | 13 | +0.7% | -4.6% to +10.9% | 0 | 0 | -7.3% | 13 |
+| latest print Q3 2010 (2010-11-05 to 2010-12-31) | 9 | -7.0% | -9.4% to -5.3% | 0 | 0 | -10.3% | 9 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -4.4% to +26.5%
+1y range -17.2 17.9 excess 2y -37.3 -6.8
+drawdown -24.1 -23.0
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2011-01-07 to 2011-07-29) | 30 | +12.4% | -6.2% to +20.4% | 0 | 0 | -3.7% | 30 |
+| class FAIR, legacy tier WATCHLIST (2011-08-05 to 2011-12-30) | 22 | +9.8% | +1.7% to +21.3% | 0 | 0 | +5.8% | 0 |
+| FY10E $3.425 (the Q3 2010 release's $3.35-3.50) (2011-01-07 to 2011-02-11) | 6 | -1.8% | -6.2% to -0.4% | 0 | 0 | -7.7% | 6 |
+| FY11E $3.725 (the Q4 2010 release's $3.65-3.80) (2011-02-18 to 2011-04-29) | 11 | +8.7% | -1.5% to +13.8% | 0 | 0 | -4.3% | 11 |
+| FY11E $3.525 (the Q1 2011 release's $3.45-3.60) (2011-05-05 to 2011-07-29) | 13 | +14.7% | +9.0% to +20.4% | 0 | 0 | +2.8% | 13 |
+| FY11E $3.525 (the Q2 2011 release's $3.45-3.60) (2011-08-05 to 2011-10-28) | 13 | +6.4% | +1.7% to +21.3% | 0 | 0 | +2.6% | 0 |
+| FY11E $3.525 (the Q3 2011 release's $3.45-3.60) (2011-11-04 to 2011-12-30) | 9 | +12.4% | +6.5% to +18.8% | 0 | 0 | +8.2% | 0 |
+| latest print Q3 2010 (2011-01-07 to 2011-02-11) | 6 | -1.8% | -6.2% to -0.4% | 0 | 0 | -7.7% | 6 |
+| latest print Q4 2010 (2011-02-18 to 2011-04-29) | 11 | +8.7% | -1.5% to +13.8% | 0 | 0 | -4.3% | 11 |
+| latest print Q1 2011 (2011-05-05 to 2011-07-29) | 13 | +14.7% | +9.0% to +20.4% | 0 | 0 | +2.8% | 13 |
+| latest print Q2 2011 (2011-08-05 to 2011-10-28) | 13 | +6.4% | +1.7% to +21.3% | 0 | 0 | +2.6% | 0 |
+| latest print Q3 2011 (2011-11-04 to 2011-12-30) | 9 | +12.4% | +6.5% to +18.8% | 0 | 0 | +8.2% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -3.3% to +49.9%
+1y range -10.1 18.1 excess 2y -48.8 -6.8
+drawdown -22.3 -14.9
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2012-01-06 to 2012-02-10) | 6 | +9.1% | +5.5% to +11.2% | 0 | 0 | +5.3% | 0 |
+| class RICH, legacy tier AVOID (2012-02-17 to 2012-12-28) | 46 | +13.0% | +4.4% to +46.2% | 6 | 0 | -0.1% | 40 |
+| FY11E $3.525 (the Q3 2011 release's $3.45-3.60) (2012-01-06 to 2012-02-10) | 6 | +9.1% | +5.5% to +11.2% | 0 | 0 | +5.3% | 0 |
+| FY12E $3.2 (the Q4 2011 release's $3.10-3.30) (2012-02-17 to 2012-04-27) | 11 | +12.2% | +4.9% to +14.3% | 0 | 0 | +0.8% | 11 |
+| FY12E $3.2 (the Q1 2012 release's $3.10-3.30) (2012-05-03 to 2012-08-03) | 14 | +10.8% | +4.4% to +18.2% | 0 | 0 | -4.3% | 14 |
+| FY12E $3.2 (the Q2 2012 release's $3.10-3.30) (2012-08-08 to 2012-10-26) | 12 | +15.2% | +5.8% to +21.0% | 0 | 0 | +2.3% | 12 |
+| FY12E $3.2 (the Q3 2012 release's $3.10-3.30) (2012-11-02 to 2012-12-28) | 9 | +33.7% | +28.5% to +46.2% | 6 | 0 | +10.0% | 3 |
+| latest print Q3 2011 (2012-01-06 to 2012-02-10) | 6 | +9.1% | +5.5% to +11.2% | 0 | 0 | +5.3% | 0 |
+| latest print Q4 2011 (2012-02-17 to 2012-04-27) | 11 | +12.2% | +4.9% to +14.3% | 0 | 0 | +0.8% | 11 |
+| latest print Q1 2012 (2012-05-03 to 2012-08-03) | 14 | +10.8% | +4.4% to +18.2% | 0 | 0 | -4.3% | 14 |
+| latest print Q2 2012 (2012-08-08 to 2012-10-26) | 12 | +15.2% | +5.8% to +21.0% | 0 | 0 | +2.3% | 12 |
+| latest print Q3 2012 (2012-11-02 to 2012-12-28) | 9 | +33.7% | +28.5% to +46.2% | 6 | 0 | +10.0% | 3 |
+3y (52 dates with one): 3 of 52 cleared, 0 beat SPY; range +21.0% to +58.9%
+1y range -1.8 16.1 excess 2y -42.3 -7.8
+drawdown -18.2 -18.2
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2013-01-04 to 2013-12-31) | 53 | +31.5% | +16.6% to +50.7% | 26 | 25 | +13.1% | 23 |
+| FY12E $3.2 (the Q3 2012 release's $3.10-3.30) (2013-01-04 to 2013-02-15) | 7 | +45.2% | +35.1% to +50.7% | 7 | 4 | +11.8% | 0 |
+| FY13E $2.65 (the Q4 2012 release's $2.55-2.75) (2013-02-22 to 2013-04-26) | 10 | +27.3% | +17.2% to +39.6% | 2 | 0 | +11.2% | 8 |
+| FY13E $2.65 (the Q1 2013 release's $2.55-2.75) (2013-05-03 to 2013-07-26) | 13 | +20.3% | +16.6% to +27.2% | 0 | 0 | +11.3% | 13 |
+| FY13E $2.65 (the Q2 2013 release's $2.55-2.75) (2013-08-01 to 2013-10-25) | 13 | +35.4% | +21.2% to +40.7% | 7 | 11 | +24.8% | 2 |
+| FY13E $2.65 (the Q3 2013 release's $2.55-2.75) (2013-10-31 to 2013-12-31) | 10 | +39.7% | +33.0% to +42.9% | 10 | 10 | +30.3% | 0 |
+| latest print Q3 2012 (2013-01-04 to 2013-02-15) | 7 | +45.2% | +35.1% to +50.7% | 7 | 4 | +11.8% | 0 |
+| latest print Q4 2012 (2013-02-22 to 2013-04-26) | 10 | +27.3% | +17.2% to +39.6% | 2 | 0 | +11.2% | 8 |
+| latest print Q1 2013 (2013-05-03 to 2013-07-26) | 13 | +20.3% | +16.6% to +27.2% | 0 | 0 | +11.3% | 13 |
+| latest print Q2 2013 (2013-08-01 to 2013-10-25) | 13 | +35.4% | +21.2% to +40.7% | 7 | 11 | +24.8% | 2 |
+| latest print Q3 2013 (2013-10-31 to 2013-12-31) | 10 | +39.7% | +33.0% to +42.9% | 10 | 10 | +30.3% | 0 |
+3y (53 dates with one): 25 of 53 cleared, 48 beat SPY; range +30.3% to +67.5%
+1y range -3.7 39.6 excess 2y -21.3 27.0
+drawdown -20.9 -15.3
+
+## What it suggests (hypotheses, not rules)
+
+- **RICH held through 2010-2012 and failed in 2013.** On the 128 RICH dates of 2010-2012 the stock trailed SPY on every date and missed the
+  hurdle on all but 6 (the late-2012 dates); on the 53 dates of 2013 it cleared the hurdle 26 times and beat SPY 25 times. The 2013 RICH
+  call rests on the FY2013 guide ($2.55-2.75, the lowest since 2005, with the San Bruno costs and a lower authorized return on equity in
+  it) putting the price at 15-18x against a 13-14x window median; the next two years' prices did not follow the guide down. A hypothesis to
+  test elsewhere: a guided trough year after a one-off shock reads as RICH on the guide while the market prices the recovery.
+- **The 28 FAIR dates (2011-08-05 to 2012-02-10) held none.** They lagged SPY by a median 38.7pp. They sit on the FY2011 guide after its
+  cut and on BASE taken from the Q2 and Q3 2011 revenue growth (+14.0%, +9.9%); with the natural gas matters read as recurring (GAAP
+  for 2011-2012 and the GAAP ranges as guides), or with every signal at BEAR, the same 28 dates would have been RICH. That is an outcome
+  that favours the other reading of the batch's deciding call: recorded here as a label, not a reason to change the call or the rule.
+- **The window's floor.** BEAR stayed -57.2%/yr (2003's GAAP EPS against 2002's) and the 10th-percentile P/E near 4.5x into 2011, so the
+  bear price sat far below any traded price; the 2-year price never landed near BEAR. As the 2001-2003 prices aged out (2012-2013) the
+  10th percentile rose to 11.6x and BEAR to -10.1%/yr, and the classes stopped depending on the Chapter 11 years: with those years out the
+  rebuild moves 128 classes, nearly all before 2013.
+- **San Bruno itself** (2010-09-09) did not move a class: the dates around it were RICH before and after, as the Q3 2010 release's earnings
+  from operations kept the FY2010 guide and the window and BEAR were unchanged.
