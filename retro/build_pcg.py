@@ -41,6 +41,13 @@ prints' EPS is GAAP ('eps_basis', the GAAP-worded engine pcg2_engine.py.tmpl), F
 GAAP ranges are the year's guide ('gaap_guides', a loss midpoint giving no field) and the core ranges are shown only ('core_guides');
 the releases of 2018-2020 give no range in words ('guide_words'); EV and CRYPTO join the live themes, each read on the 10-K's words.
 
+2022-2026 (retro/README.md, "PCG 2022-2026"): GAAP still (every release keeps the Wildfire Fund amortization among its non-core items);
+FY2021 a GAAP loss, excluded like FY2020; FY2022 on GAAP, each kept by the one-off tests the generator runs; the GAAP ranges stay the
+year's guide to the Q2 2025 release; from the Q3 2025 release the releases guide non-GAAP core EPS only ('unable to provide GAAP
+guidance', 'guide_words'), so the last GAAP range stands for 2025 and FY2026 has no field; releases after the close from Q4 2022 (each
+counts from the next trading day); the dividend reinstated ($0.01 from the FY2023 10-K); GENAI and GLP1 join the live themes, each read on
+the 10-K's words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open; the one released on a Friday
 (2008-02-22) dates its own week (the ACN Good Friday and AVGO rule).
@@ -384,8 +391,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (PCG 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION join from 2015, each read on the vintage 10-K's own words (theme_reads)
     # (PCG 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21) join, each read on the vintage 10-K's own words
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
-    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 8)], (as_of, "a live theme needs its scope reading for PCG first", live)
+    # (PCG 2022-2026) GENAI (2022-11-30) and GLP1 (2023-08-08) join, each read on the vintage 10-K's own words
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
+    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 10)], (as_of, "a live theme needs its scope reading for PCG first", live)
     assert len(live) <= 2 or "theme_reads" in h, (as_of, "a theme live from 2015 needs the vintage's reading")
     assert len(live) <= 5 or all(k in h["theme_reads"] for _, k, _ in live if k != "OFFSHORE"), (as_of, "a theme live from 2020 needs the vintage's reading")
     stage, watch, factors = "none", [], []
@@ -413,6 +421,9 @@ def build(as_of, facts, raw, spx, engine, out):
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS from operations ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if gg else
+            # (PCG 2022-2026) a year guided on the non-GAAP core basis only ('unable to provide GAAP guidance')
+            f"(3) The {fy_now} outlook — no GAAP EPS guide for the year: PG&E Corporation guides non-GAAP core EPS only (shown), not "
+            "revenue or a margin" if cgs and not ggs else
             f"(3) The {fy_now} outlook — no EPS guide for the year in scope: PG&E Corporation guides EPS from operations, not revenue or a margin")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 

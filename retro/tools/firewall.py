@@ -384,7 +384,8 @@ and a later GAAP display guide for every year guided before CUTOFF and for the c
 listing, and prices from the cutoff multiplied by 10; from PCG 2014-2017 the later vintage's planted theme readings and listing
 sentence, later no-guidance words for every year guided before CUTOFF and the next, and a later print with no dividend row; from PCG
 2018-2021 the later vintage's EV and CRYPTO readings, a later GAAP range and a later non-GAAP core range for every year guided before
-CUTOFF and the next, and a later print whose EPS is GAAP). Run
+CUTOFF and the next, and a later print whose EPS is GAAP; from PCG 2022-2026 the later vintage's GENAI and GLP1 readings and later
+core-only guide words for every year guided before CUTOFF and the next). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -4092,6 +4093,13 @@ try:
         ng.update(quarter="Q1 2099", q=1, published=(dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(), eps_basis="GAAP",
                   eps_note="PLANTED")
         f["prints"].append(ng)
+        # (PCG 2022-2026) the later vintage's GENAI and GLP1 readings; later core-only guide words for every year guided before CUTOFF and
+        # for the cutoff's year and the next (the 'unable to provide GAAP guidance' releases)
+        v["theme_reads"].update(GENAI="PLANTED", GLP1="PLANTED")
+        for y in sorted({g["fy"] for g in f.get("gaap_guides", []) + f.get("core_guides", []) if g["published"] < cutoff}
+                        | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f.setdefault("guide_words", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                    "quote": "PLANTED"})
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)
