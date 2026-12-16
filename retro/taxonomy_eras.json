@@ -4830,6 +4830,12 @@
     "first_seen": "2022-10-27",
     "approx": true,
     "note": "PG&E's later generation subsidiary (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Crane Clean Energy Center",
+    "first_seen": "2024-09-20",
+    "approx": true,
+    "note": "Constellation's name for the Three Mile Island Unit 1 restart (CEG 2024-2026): first in the CEG filings read for the batch (2023-11 to 2026-12) in the 8-K 0001868275-24-000058 (Items 7.01, 8.01), accepted 2024-09-20 07:06 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
    }
   ]
  }

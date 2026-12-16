@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  CEG  ·  Constellation Energy Corporation  ·  $254.71  ·  RETROSPECTIVE as of 2026-09-18
+  Signal: ◎ ACCUMULATE   Ratio B: 1.05x   Adj gap: -0.75  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2026-09-18; latest print Q2 2026 (2026-08-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Mid-Atlantic              $   7.735  $ 7.735  $ 7.926    +0.000    +0.191
+    +17.5% revenues in FY2025
+  Midwest                   $   6.921  $ 6.921  $ 7.092    +0.000    +0.171
+    +20.8% revenues in FY2025
+  New York                  $   2.611  $ 2.611  $ 2.676    +0.000    +0.065
+    +6.8% revenues in FY2025
+  ERCOT                     $   2.270  $ 2.270  $ 2.326    +0.000    +0.056
+    +22.8% revenues in FY2025
+  Other Power Regions       $   6.657  $ 6.657  $ 6.822    +0.000    +0.165
+    +1.4% revenues in FY2025
+  Other                     $   5.211  $ 5.211  $ 5.339    +0.000    +0.128
+    +14.4% revenues in FY2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  31.405  $31.405  $32.181    +0.000    +0.776
+  FY2026E = FY25 $25.533B × (1 + 23.0%: no Q3 2026 revenue guide, Q2 2026 revenue as reported, applied to the year (no FY26 revenue guide)); split pro rata to FY2025 operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations tabulate them; mark-to-market gains (losses) of $-805M left out of the split
+  Q2 2026 (2026-08-06): operating revenues $7.504B +23.0%; nuclear generation -2.2%; O&M +39.3%;
+  operating margin 7.73% (-785.8bp); pre-tax margin 11.99% (-887.2bp); EPS $1.42 vs $2.67
+  Activity: operating revenues $7,504M vs $6,101M; operating and maintenance $2,253M vs $1,617M; operating income (loss) $580M vs $951M; income (loss) before income taxes $900M vs $1,273M; total nuclear generation 44,160 vs 45,170 GWh; EPS GAAP, diluted; the Calpine acquisition closed: 'Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation from Energy Capital Partners (ECP)' (CE26a, 2026-01-08): Calpine in the figures as published from the first release that includes it (pro forma figures unused)
+  FY26: Adjusted (non-GAAP) Operating Earnings guidance $11.50-12.50 per share (Constellation Q2 2026 release, 2026-08-06, display only): 'Raising full-year Adjusted (non-GAAP) Operating Earnings guidance range to $11.50 – $12.50 per share' — the company's Adjusted (non-GAAP) Operating Earnings exclude the unrealized impacts of fair value adjustments and the decommissioning-related activities (the nuclear decommissioning trusts' gains and losses and the ARO accretion and remeasurement), marks and costs that recur, as well as listed one-offs: no field (the NEE hedge and decommissioning-fund marks rule, the PEP 2008 core rule), so the last full year's GAAP EPS stands (the rollover rule); no revenue or margin guide in numbers (BASE takes Q2 2026 revenue growth)
+
+  FY2026E EPS check:  $31.405B × 13.8% pre-tax × (1−33.8%) ÷ 0.360B  =  $7.94  (FY2026E: no EPS guide on a usable basis (the Constellation Q2 2026 release's adjusted operating earnings range removes recurring marks), FY25's GAAP $7.40 stands)
+  FY2028E BEAR check: $31.405B × 13.8% ÷ 0.349B  =  $8.20  (scenario $2.87)
+  FY2028E BULL check: $32.181B × 14.2% ÷ 0.349B  =  $8.64  (scenario $11.48)
+  Every 1pp of pre-tax margin ≈ $0.58 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nuclear generation (GWh)            -0.3%   ≥-0.1%    ≥0.2%    ≥0.4%     -2.2%  ⚠ BEAR  █░░░
+  Revenue growth                     -21.0%   ≥-7.0%    ≥7.0%   ≥24.0%    +23.0%  ▲ BULL  ███░
+  O&M expense growth                 +27.0%   ≤17.0%    ≤8.0%  ≤-12.0%    +39.3%  ⚠ BEAR  █░░░
+  Operating margin change           -1140.0bp  ≥-550.0bp  ≥30.0bp  ≥440.0bp  -785.8bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -730.0bp  ≥-540.0bp  ≥-350.0bp  ≥1200.0bp  -887.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.55 / 4.00
+  Market composite:   2.38 / 4.00  (back-solved from $255 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj -0.10  →  Adj composite 1.63  →  Gap -0.75  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 operating revenues +8.3%, nuclear generation +0.5% (182,690 GWh); Q2 2026 operating margin 7.7% (-785.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 34.4x FY26E vs a 23.3x 3.7-yr median (61st percentile of its own range)  (-0.18 × 25%  =  -0.045)
+    +  Growth vs own history: no Q3 2026 revenue guide, Q2 2026 revenue as reported +23% vs a 1.5% 2-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY25 year-end cash and cash equivalents $3.641B (CE26), dividend $1.71 a year; the Calpine acquisition closed: 'Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation from Energy Capital Partners (ECP)' (CE26a, 2026-01-08): Calpine in the figures as published from the first release that includes it (pro forma figures unused)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nuclear generation (GWh)             -2.2%     -0.3%   +1.9%  Outages and refuelings cut the fleet'…
+  Revenue growth                      +23.0%    -21.0%  -44.0%  Power prices and load volumes fall
+  O&M expense growth                  +39.3%    +27.0%  -12.3%  Labor, contracting and outage costs o…
+  Operating margin change           -785.8bp  -1140.0bp  -354.2bp  Hedge marks and costs squeeze operati…
+  Pre-tax margin change             -887.2bp  -730.0bp  +157.2bp  Trust losses and marks below the oper…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a nuc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$120  (model)  /  $44 (defined)
+  Bear probability (proxy model):  48.9%
+
+  KEY TRIGGER: revenue growth went from +63.9% (Q1 2026) to +23.0% (Q2 2026);
+  the bear case needs the nuclear fleet's output (-2.2% now) and the
+  operating margin (-786bp now) to give way as well. Hedges and the nuclear trusts' marks move the GAAP margins
+  quarter to quarter: one quarter's margins do not make a year.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.40  (FY2026E: no EPS guide on a usable basis (the Constellation Q2 2026 release's adjusted operating earnings range removes recurring marks), FY25's GAAP $7.40 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2023 14.7x, 2024 9.4x, 2025 23.1x, 2026 32.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $133/share
+  Current $255 vs Updated EPP $133:  +91%  ⚠ far above floor — large drawdown room
+  Bear $44 vs Updated EPP $133:  -67%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nuclear generation (GWh)                    -0.1       +2.1   BASE floor (vs -2 now)
+  Revenue growth                              -7.0      -30.0   BASE floor (vs +23 now)
+  O&M expense growth                          17.0      -22.3   BASE floor (vs +39 now)
+  Operating margin change                   -550.0     +235.8   BASE floor (vs -786 now)
+  Pre-tax margin change                     -540.0     +347.2   BASE floor (vs -887 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.40 × (1+22.6%)² = $11.12
+  At 23x P/E (conservative):  $256/share
+  + Cumul. dividends (2yr):  +$3.51/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $256  (▲1 from $255)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  22.6% EPS growth is what is left once the premium multiple (34.4x)
+  mean-reverts to 23x. Breakeven at 23x needs FY2028E EPS of $10.92,
+  i.e. 21.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $228.63  –  $412.70  (at 14th pct of range)
+  Annual dividend:      $1.71/share  (yield 0.7%)
+  Realized vol (1yr):   48% annualized
+  Beta vs broad market: 1.36
+  1-sigma range (1yr):  $133  –  $376  ($255 ± 48%)
+  2-sigma range (1yr):  $11  –  $498
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A nuclear and natural gas power generator and energy supplier with a 1.4 beta: the stock is +8% off its July
+  low while revenue growth went from +63.9% (Q1 2026) to +23.0% (Q2 2026).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.87  15.3x  $     44    48.9%     11.5%   +37.4pp  EPS -37.8%/yr (worst year FY23-FY25, capped at 0%); P/E to its 10th pct
+  BASE       11.48  23.3x  $    267    38.1%     40.1%    -2.0pp  EPS +24.6%/yr (Q2 revenue + margin + buyback); P/E at its 3.7-yr median
+  BULL       11.48  39.7x  $    456    10.9%     40.7%   -29.8pp  EPS +24.6%/yr (FY23-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.48  44.7x  $    513     2.1%      7.7%    -5.6pp  EPS +24.6%/yr (best 2-yr run FY23-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $184  /  Market EV: $337  /  Current: $255
+  Conservative EV (2yr, ④): $256 + $3.51 divs = $259 total value
+  Downside (→ Bear $44): 82.7%   Upside (→ Bull $456): 79.0%   Ratio B 1.05x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $255 the market needs $337 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.38 against a model
+  read of 1.63: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.05x     +91%    -0.75  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.80x     +91%    -0.13  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    17.39x     +91%    -1.66  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.97x     +91%    -0.70  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.13x     +91%    -0.80  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.05x     +91%    -0.45  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.05x     +64%    -0.75  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.05x     +91%    -0.60  OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2026 print (November) — the next read on revenue (+23.0% now) and nuclear output (-2.2% now)
+  (2) Operating margin — -785.8bp in Q2 2026: power prices and hedges against fuel, purchased power and O&M
+  (3) The FY26 adjusted operating earnings guidance ($11.50-12.50, Constellation Q2 2026 release) — display only: it removes the unrealized fair value adjustments and the decommissioning-related activities, so FY25's GAAP $7.40 anchors the multiple
+  (4) Costs — O&M +39.3% in Q2 2026 against revenue +23.0%: labor, contracting and outage costs against the power the fleet sells
+  (5) Capital return at 34x — dividend $0.4265 a quarter; share repurchases reach BASE through the diluted share count: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $133  |  ADD below ~$227  |  TRIM above $456
+════════════════════════════════════════════════════════════════════════
+
