@@ -3332,6 +3332,25 @@ touching either directory.
   earnings from operations n/r from the Q1 2013 release (scored at BASE); the dividend $0.455 a quarter from the Q4 2009 release; DURABLE,
   CLOUD out of scope (no 10-K contains the word cloud); nothing added to the anachronism list; RICH 181, FAIR 28 (2011-08-05 to
   2012-02-10) of 209 dates; the 2001-2003 years out of the window move 128 classes, GAAP throughout 48; built in a new session without
-  opening the 2008-2009 outcomes or findings (retro/README.md, "PCG 2010-2013").
+  opening the 2008-2009 outcomes or findings (retro/README.md, "PCG 2010-2013"). From 2014 (a full-data batch,
+  `gen_pcg_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none
+  refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages (the annual report inside the 10-K from FY2014; the 10-K/A of
+  2015-02-18 adds exhibits only), the ten fiscal years to the latest one, so every year is from operations (2003 and FY2004's $2.12 leave);
+  EPS at the company's earnings from operations as decided in 2008 (2013 $2.72, 2014 $3.50, 2015 $3.12, 2016 $3.76; GAAP $1.83, $3.06,
+  $1.79, $2.78), the natural gas matters and the CPUC's San Bruno penalties, the Butte fire's costs net of insurance (read as the San Bruno
+  claims were, the batch's deciding call), the GT&S capital disallowance and revenue timing (2015's revenue recorded in 2016), the Diablo
+  Canyon disallowance and a derivative litigation benefit all read as listed one-offs; the Q4 2013 and Q4 2014 releases give no range for
+  the year in words (`guide_words`, new in `build_pcg.py`, text only), so FY13's $2.72 and FY14's $3.50 stand to the Q3 2014 and Q1 2015
+  ranges; the EFO ranges' midpoints (FY2014 $3.45-3.55; FY2015 $3.50-3.70, $2.90-3.10, $3.00-3.10; FY2016 $3.65-3.85; FY2017 $3.55-3.75,
+  the Q3 2017 range with its stated wildfire assumption as published), the GAAP ranges shown only; from Q1 2017 the tables run from GAAP
+  to EFO (read in either order); no revenue or margin guide (BASE the latest quarter's revenue growth plus the buyback); the Utility's
+  figure n/r throughout; each Q4 release's 10-K public by the first weekly date (no `fy_actual`); the Friday Q3 2016 release dates its own
+  week; dividends $0.49 (8-K of 2016-05-23), $0.53 (8-K of 2017-05-31, from 2017-06-01) and nil from the 8-K of 2017-12-20's suspension
+  (from 2017-12-21), the FY2017 guide standing as no filing withdraws it; DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION join
+  OFFSHORE and CLOUD, each read on the vintage 10-K's words (`theme_reads`, new, text only: no e-commerce or streaming words, the FY2015-
+  FY2016 cloud words an accounting standard, no reserves or refinery), the watch list empty; "Butte fire" and "Northern California
+  wildfires" join the anachronism list; RICH 195, CHEAP 8, FAIR 5 of 208 dates (CHEAP and FAIR only from the Q3 2014 range to 2015-02-06);
+  GAAP throughout moves 25 classes, the items as recurring 24, no EPS guide 16, the Butte fire alone 0; built in a new session without
+  opening the 2008-2013 outcomes or findings (retro/README.md, "PCG 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
