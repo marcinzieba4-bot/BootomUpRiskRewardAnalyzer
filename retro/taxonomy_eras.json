@@ -4710,6 +4710,24 @@
     "first_seen": "2022-03-02",
     "approx": false,
     "note": "a component of Citigroup's Legacy Franchises (C 2022-2026): first in the filings read for C 2018-2026 in the summary historical financial information of the 8-K 0001104659-22-028867 (Item 7.01), accepted 2022-03-01 19:31 ET (after the close: counts from 2022-03-02); no earlier filing read names it"
+   },
+   {
+    "term": "AEP OnSite Partners",
+    "first_seen": "2016-02-24",
+    "approx": true,
+    "note": "AEP's distributed generation subsidiary (AEP 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 4904 (from 2001; 100 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Wind Catcher",
+    "first_seen": "2017-07-27",
+    "approx": true,
+    "note": "AEP's Wind Catcher Energy Connection wind project (AEP 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 4904 (from 2001; 20 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "North Central Wind",
+    "first_seen": "2019-07-25",
+    "approx": true,
+    "note": "AEP's North Central Wind Energy Facilities (AEP 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 4904 (from 2001; 49 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
