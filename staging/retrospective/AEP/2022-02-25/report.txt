@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AEP  ·  American Electric Power Company, Inc.  ·  $89.46  ·  RETROSPECTIVE as of 2022-02-25
+  Signal: ◎ ACCUMULATE   Ratio B: 0.77x   Adj gap: +0.29  [MODESTLY UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2022-02-25; latest print Q4 2021 (Feb 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Vertically Integrated Ut  $    11.1  $  11.1  $  11.5      +0.0      +0.4
+    +12.6% revenues in FY21
+  Transmission and Distrib  $     5.0  $   5.0  $   5.2      +0.0      +0.2
+    +5.3% revenues in FY21
+  Generation & Marketing    $     2.4  $   2.4  $   2.5      +0.0      +0.1
+    +30.1% revenues in FY21
+  Other Revenues            $     0.4  $   0.4  $   0.4      +0.0      +0.0
+    +20.2% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.9  $  18.9  $  19.6      +0.0      +0.7
+  FY2022E = FY21 $16.79B × (1 + 12.5%: no FY22 revenue guide, Q4 2021 revenue growth (the statement of income), applied to the year (no FY22 revenue guide)); split pro rata to FY21 revenues by line (the statement of income's revenue lines)
+  Q4 2021 (Feb 24): revenues $4.06B +12.5%; regulated utilities' operating earnings +30.4%, retail KWH +1.3%;
+  operating margin 16.83% (+104.0bp); GAAP EPS $1.07 vs $0.88
+  Activity: revenues $4,061.4M vs $3,610.6M, operating income $683.7M vs $570.2M (the FY2021 10-K's statement of income less the Q3 2021 10-Q's nine months (no quarterly data in the 10-K)), public 2022-02-24; regulated utilities' operating earnings $324.6M vs $248.9M (Vertically Integrated Utilities $196.1M vs $155.1M plus Transmission & Distribution Utilities $128.5M vs $93.8M, both columns as this release shows them; their special items are one-offs, the mark-to-market line falling in Generation & Marketing); total retail sales 39,890 vs 39,374 million KWH (the two utility segments' retail totals); EPS GAAP $1.07 vs $0.88 (operating $0.98 vs $0.87: the operating measure also removes the mark-to-market impact of commodity hedging activities, a recurring item)
+  FY22: no revenue or margin guide in numbers (BASE takes Q4 2021 revenue growth); operating EPS $4.87-5.07 from the Q4 2021 release: 'AEP management raised its 2022 operating earnings guidance range to $4.87 to $5.07 per share.' (display only: the operating measure also removes the mark-to-market impact of commodity hedging activities, a recurring item, and AEP gives no GAAP forecast of the year), so FY21's EPS stands
+
+  FY2022E EPS check:  $18.9B × 15.0% pre-tax × (1−4.6%) ÷ 0.504B  =  $5.35  (FY2022E: the Q4 2021 release's operating EPS range $4.87-5.07 is display only (it also removes mark-to-market marks; no GAAP forecast of the year), FY21's GAAP $4.97 stands)
+  FY2024E BEAR check: $18.9B × 15.0% ÷ 0.508B  =  $5.31  (scenario $4.94)
+  FY2024E BULL check: $19.6B × 15.4% ÷ 0.508B  =  $5.66  (scenario $6.25)
+  Every 1pp of pre-tax margin ≈ $0.36 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility operating earnings growth   -27.0%  ≥-14.0%   ≥-1.0%    ≥4.0%    +30.4%  ★ XBULL  ████
+  Retail KWH sales growth             -5.0%   ≥-2.0%    ≥1.0%    ≥5.0%     +1.3%  ▲ BULL  ███░
+  Revenue growth                     -62.0%  ≥-29.0%    ≥4.0%   ≥61.0%    +12.5%  ▲ BULL  ███░
+  Operating margin change           -1260.0bp  ≥-680.0bp  ≥-110.0bp  ≥600.0bp  +104.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                  -19.0%  ≥-12.0%   ≥-4.0%   ≥17.0%    +21.6%  ★ XBULL  ████
+  Energy transition: CO2 rules on coal units and the lignite mine   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   3.07 / 4.00  (back-solved from $89 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 3.36  →  Gap +0.29  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenues +12.6%; Q4 Utility Operations ongoing earnings +30.4%, retail KWH +1.3%, operating margin 16.83% (+104bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.0x FY22E vs a 17.1x 10-yr ex-FY16 median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    +  Growth vs own history: no FY22 revenue guide, Q4 2021 revenue growth (the statement of income) +12.5% vs a 0.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $(1.82)B (consolidated), dividend $3.00 a year, dividends paid on common stock $1,519.5M in 2021 ($3.00 a share declared); no repurchase program in the statement of cash flows  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility operating earnings growth    +30.4%    -27.0%  -57.4%  Rate cases, weather and costs go agai…
+  Retail KWH sales growth              +1.3%     -5.0%   -6.3%  Industrial and retail demand falls
+  Revenue growth                      +12.5%    -62.0%  -74.5%  Fuel, wholesale prices and volumes fall
+  Operating margin change           +104.0bp  -1260.0bp  -1364.0bp  Costs and charges outrun revenues
+  EPS growth (GAAP)                   +21.6%    -19.0%  -40.6%  GAAP earnings per share fall
+  Energy transition: CO2 rules on coal units and the lignite mine    +2.0/4    +1.0/4  -1.0/4  CO2 rules retire coal units and stran…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$80  (model)  /  $69 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: Regulated utilities' operating earnings growth went from +3.2% (Q3 2021) to +30.4% (Q4 2021);
+  the bear case needs retail KWH (+1.3% now) and revenues
+  (+12.5% now) to give way as well. The two regulated utility segments and AEP Transmission Holdco carry most
+  of the earnings, Generation & Marketing the rest; the bear needs the utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.97  (FY2022E: the Q4 2021 release's operating EPS range $4.87-5.07 is display only (it also removes mark-to-market marks; no GAAP forecast of the year), FY21's GAAP $4.97 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 12.0x, 2013 13.0x, 2014 14.2x, 2015 14.6x, 2017 16.0x, 2018 16.1x, 2019 18.7x, 2020 15.8x, 2021 15.1x, 2022 17.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $75/share
+  Current $89 vs Updated EPP $75:  +20%  moderate distance to floor
+  Bear $69 vs Updated EPP $75:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility operating earnings growth           -14.0      -44.4   BASE floor (vs +30 now)
+  Retail KWH sales growth                     -2.0       -3.3   BASE floor (vs +1 now)
+  Revenue growth                             -29.0      -41.5   BASE floor (vs +12 now)
+  Operating margin change                   -680.0     -784.0   BASE floor (vs +104 now)
+  EPS growth (GAAP)                          -12.0      -33.6   BASE floor (vs +22 now)
+  Energy transition: CO2 rules on coal units and the lignite mine             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.97 × (1+10.1%)² = $6.03
+  At 17x P/E (conservative):  $103/share
+  + Cumul. dividends (2yr):  +$6.18/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $103  (▲13 from $89)
+  Conservative total return:  +21% over 2yr  = +11%/yr
+
+  At 18.0x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2024E EPS of $4.90,
+  i.e. -0.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $74.80  –  $91.66  (at 87th pct of range)
+  Annual dividend:      $3.00/share  (yield 3.4%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.31
+  1-sigma range (1yr):  $75  –  $104  ($89 ± 16%)
+  2-sigma range (1yr):  $61  –  $118
+  ────────────────────────────────────────────────────────────
+  Bear $69 requires:  ~1.4σ price move  (within normal vol range)
+  An electric utility holding company (rate-regulated utilities with wholesale sales) with a 0.3 beta: the stock is +20% off its February
+  low while Regulated utilities' operating earnings growth went from +3.2% (Q3 2021) to +30.4% (Q4 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.94  13.9x  $     69     3.7%      4.3%    -0.6pp  EPS -0.3%/yr (worst year FY12-FY21 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        6.25  17.1x  $    107    12.9%     14.9%    -2.0pp  EPS +12.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        6.25  18.6x  $    116    45.1%     52.2%    -7.0pp  EPS +12.1%/yr (FY12-FY21 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.35  21.4x  $    136    38.2%     28.6%    +9.6pp  EPS +13.0%/yr (best 2-yr run FY12-FY21 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $121  /  Market EV: $118  /  Current: $89
+  Conservative EV (2yr, ④): $103 + $6.18 divs = $109 total value
+  Downside (→ Bear $69): 22.9%   Upside (→ Bull $116): 29.7%   Ratio B 0.77x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $89 the market needs $118 in two years —
+  above the BULL case. That is a market composite of 3.07 against a model
+  read of 3.36: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.77x     +20%    +0.29  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.30x     +20%    +1.12  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.34x     +20%    -0.44  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.60x     +20%    +0.58  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.95x     +20%    +0.11  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.77x     +20%    +0.59  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.77x      +0%    +0.49  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.77x     +20%    +1.00  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April or early May) — the next read on the regulated utilities (+30.4% now) and retail KWH (+1.3% now)
+  (2) Margins — operating +104.0bp in Q4 2021: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY22 outlook — operating EPS $4.87-5.07 (Q4 2021 release), display only: it also removes mark-to-market marks, and AEP gives no GAAP forecast of the year
+  (4) Free cash flow — FY21 net cash flows from operating activities $3,839.9M less construction expenditures $5,659.6M (the utilities' generation, transmission and distribution build-out)
+  (5) Capital return at 18x — dividends paid on common stock $1,519.5M in 2021 ($3.00 a share declared); no repurchase program in the statement of cash flows: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $75  |  ADD below ~$91  |  TRIM above $116
+════════════════════════════════════════════════════════════════════════
+
