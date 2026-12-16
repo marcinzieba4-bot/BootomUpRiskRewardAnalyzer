@@ -110,6 +110,11 @@ for lab, vals in (("BEAR", ("-46.0", "-58.0", "-57.0", "-1060.0", "-79.0")), ("X
 mod = variant_module('    window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]\n',
                      '    window = [d for d in days if d > minus_years(as_of, 5) and d >= h["pe_window_start"]]\n')
 V["a five-year P/E window"] = (facts0, engine0, mod)
+# 8. BASE's revenue term at 0% on the four prints whose year-ago quarter holds Sempra Commodities before its 2008-04-01 transfer to
+#    the RBS Sempra Commodities joint venture (Q2 2008 to Q1 2009: the deconsolidation in the growth rate as published)
+mod = variant_module('    fwd = [latest["sales_pct"]] * 2\n',
+                     '    fwd = [0.0 if latest["quarter"] in ("Q2 2008", "Q3 2008", "Q4 2008", "Q1 2009") else latest["sales_pct"]] * 2\n')
+V["BASE revenue at 0% across the commodities deconsolidation (Q2 2008-Q1 2009 prints)"] = (facts0, engine0, mod)
 for name, (f, e, m) in V.items():
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)

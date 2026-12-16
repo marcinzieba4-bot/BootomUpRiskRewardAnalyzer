@@ -3504,5 +3504,30 @@ touching either directory.
   of 258 dates (the window's 10th percentile 4.9x on the bankruptcy-era prices and the old share count's per-share earnings); the pre-2022
   per-share years out of the window move 118 classes, a five-year window 68, the GAAP ranges unused 41, the amortization as a one-off 18;
   built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "PCG 2022-2026").
+  SRE (Sempra Energy, NYSE: SRE, CIK 1032208), the eighty-seventh ticker, sits in `staging/retrospective/SRE` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the PCG
+  machinery (`build_sre.py`, `sre_engine.py.tmpl`, `retro/generators/sre/`) for the holding company of San Diego Gas & Electric and
+  Southern California Gas (the Sempra Utilities) and Sempra Global (commodities, generation, pipelines and storage, LNG), formed by the
+  1998-06-26 pooling of Pacific Enterprises and Enova; Sempra's consolidated figures only (the FY2008 10-K is combined with its
+  subsidiaries, whose securities are never priced); prices as traded (Yahoo's 2023-08-22 two-for-one split undone, x2; the builder refuses
+  a date on or after an unencoded factor); the P/E window from the stock's first trading day, 1998-06-29 (the AVGO listing rule), the pooled
+  1997 in EPS growth and rule T only. EPS is GAAP diluted from continuing operations before extraordinary items and accounting changes,
+  each year from the latest filing that reports it (1997 $1.82 to 2008 $4.43), no filing publishing a year excluding one-offs and no year
+  meeting the AAPL FY2002 test or its mirror (1998's $85M of business combination expenses against $294M, 2005's energy crisis litigation,
+  2006's asset sale gain and Argentine write-down), so the history is the ten fiscal years to the latest one with no gap; current-FY EPS
+  the latest GAAP EPS guidance range's midpoint (FY2007 $3.75-3.95, the Q3 2007 "exceed $4" a bound with no field; FY2008 $3.65-3.85 then
+  $3.80-4.00; FY2009 $4.35-4.60, each first filed in a release; "on track" words keep it); no revenue or margin guide, so BASE is the latest
+  quarter's total revenue growth plus the buyback, the RBS Sempra Commodities joint venture (2008-04-01) and EnergySouth (2008-10-01) in
+  the figures as published (BASE -26% to -36%/yr on the 2009 quarters' gas prices and deconsolidation); every earnings 8-K accepted during
+  the session, the two on a Friday (2008-05-02, 2009-07-31) dating their own week (the SCHW rule), no Q4 print extending a vintage;
+  dividends $0.31, $0.32 (the Q4 2007 release's current rate), $0.35, $0.39; signals the Sempra Utilities' net income (SDG&E plus SoCalGas)
+  and revenue, total revenue, the pre-tax margin (the 2008-2009 releases drop operating income) and EPS, rule T over 1997-2006 (the
+  utilities' earnings on the business unit tables' 2001-2006); DURABLE (no 10-K says cyclical), no live theme (OFFSHORE is IT services);
+  "Sempra U.S. Gas & Power", "Sempra Renewables", "Sempra South American Utilities", "IEnova" and "Sempra Infrastructure" join the
+  anachronism list; RICH 70, CHEAP 33, FAIR 2 of 105 dates (RICH on all 40 to 2008-10-03 at 12.7-16.3x against a 10.6-10.8x median,
+  CHEAP from 2008-10-10 to 2009-06-05); net income EPS for the history moves 29 classes, the signals at BEAR 35 and at XBULL 26, FY1998 excluded 10;
+  verbatim 171/171, controls 34 (3 inert, 0 earlier), leak scan 14 hits (one coincidence), forward references 0, self-text 0 misses; any SRE
+  profile in `data/business_profiles.json`, `reports/*.json`, `scripts/quality_classify.py` and any root signal model is a 2026 analysis,
+  never an input; the D, DTE, DUK, EXC, PEG and WEC batches are separate (retro/README.md, "SRE").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
