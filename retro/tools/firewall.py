@@ -381,7 +381,9 @@ with a planted own crypto offering); PCG: the EIX plants (a print with absurd re
 notes, a later vintage whose texts, figures, EPS bases, window start and excluded years are planted, a later EPS guide from operations
 and a later GAAP display guide for every year guided before CUTOFF and for the cutoff's year and the next; the generic dividend and
 listing, and prices from the cutoff multiplied by 10; from PCG 2014-2017 the later vintage's planted theme readings and listing
-sentence, later no-guidance words for every year guided before CUTOFF and the next, and a later print with no dividend row). Run
+sentence, later no-guidance words for every year guided before CUTOFF and the next, and a later print with no dividend row; from PCG
+2018-2021 the later vintage's EV and CRYPTO readings, a later GAAP range and a later non-GAAP core range for every year guided before
+CUTOFF and the next, and a later print whose EPS is GAAP). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -4068,6 +4070,19 @@ try:
         nd.update(quarter="Q3 2099", q=3, published=(dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(), div_note="PLANTED")
         nd["raw"] = dict(nd["raw"], dividend_q=None)
         f["prints"].append(nd)
+        # (PCG 2018-2021) the later vintage's EV and CRYPTO readings; a later GAAP range (a field) and a later non-GAAP core range (shown
+        # only) for every year guided before CUTOFF and for the cutoff's year and the next; a later print whose EPS is GAAP (the pcg2 engine)
+        v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")
+        for y in sorted({g["fy"] for g in f["eps_guides"] + f.get("gaap_guides", []) if g["published"] < cutoff}
+                        | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f.setdefault("gaap_guides", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                    "eps_guide": [0.01, 0.02], "quote": "PLANTED", "why": "PLANTED"})
+            f.setdefault("core_guides", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                    "eps_guide": [0.01, 0.02], "quote": "PLANTED", "basis_note": "PLANTED"})
+        ng = copy.deepcopy(nd)
+        ng.update(quarter="Q1 2099", q=1, published=(dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(), eps_basis="GAAP",
+                  eps_note="PLANTED")
+        f["prints"].append(ng)
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)
