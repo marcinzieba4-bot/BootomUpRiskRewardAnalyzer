@@ -64,3 +64,113 @@ Scenario landing over two years (the price against the model's four scenario pri
 What this batch does not show: one utility over one cycle. The RICH calls failed only against SPY's 2008-2009 fall (none cleared the
 hurdle), and the deciding call that made most of them is a basis reading the README records with its size; a test of it needs other
 tickers and other years, never this archive.
+
+## D 2010-2013 (209 dates, scored 2026-12-16)
+
+The 2010-2013 batch was scored only after its build, validation outputs, README section and firewall result were committed and pushed
+(279c8e2c4d, its validation commit, c6eac22521), and its models were built in a new session without opening the 2008-2009 outcomes,
+SERIES.md or this file. Every date has its 2- and 3-year horizons (the last ends 2016-12-30). The `profile_drift` label (today
+"SPECIAL", being acquired) is the 2026 profile, first seen in the outcomes.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-01-22) | 3 | +43.2% | +40.0% to +43.8% | 3 | 3 | +24.1% | 3 |
+| class RICH, legacy tier BUY (2010-01-29 to 2010-02-12) | 3 | +44.6% | +42.5% to +47.4% | 3 | 3 | +30.7% | 0 |
+| class RICH, legacy tier ACCUMULATE (2010-02-19 to 2010-02-26) | 2 | +43.9% | +38.8% to +43.9% | 2 | 2 | +28.3% | 0 |
+| class RICH, legacy tier WATCHLIST (2010-03-05 to 2010-07-23) | 15 | +35.4% | +31.0% to +42.6% | 12 | 15 | +20.6% | 0 |
+| class CHEAP, legacy tier WATCHLIST (2010-05-21 to 2010-12-23) | 16 | +33.8% | +24.1% to +50.9% | 8 | 16 | +24.2% | 16 |
+| class RICH, legacy tier AVOID (2010-08-06 to 2010-10-22) | 12 | +30.4% | +27.5% to +33.4% | 4 | 3 | +17.2% | 6 |
+| class FAIR, legacy tier WATCHLIST (2010-12-31 to 2010-12-31) | 1 | +29.1% | +29.1% to +29.1% | 0 | 1 | +21.7% | 1 |
+| FY09E $3.16 (2010-01-08 to 2010-01-22) | 3 | +43.2% | +40.0% to +43.8% | 3 | 3 | +24.1% | 3 |
+| FY10E $3.30 (2010-01-29 to 2010-07-23) | 26 | +39.8% | +31.0% to +50.9% | 23 | 26 | +24.2% | 6 |
+| FY10E $3.33 (2010-07-29 to 2010-10-22) | 13 | +30.4% | +27.5% to +41.3% | 5 | 4 | +17.2% | 7 |
+| FY10E $3.35 (2010-10-29 to 2010-12-31) | 10 | +29.3% | +24.1% to +33.8% | 1 | 10 | +21.7% | 10 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-22) | 3 | +43.2% | +40.0% to +43.8% | 3 | 3 | +24.1% | 3 |
+| latest print Q4 2009 (2010-01-29 to 2010-04-23) | 13 | +38.8% | +31.0% to +47.4% | 10 | 13 | +23.4% | 0 |
+| latest print Q1 2010 (2010-04-30 to 2010-07-23) | 13 | +41.1% | +34.1% to +50.9% | 13 | 13 | +24.2% | 6 |
+| latest print Q2 2010 (2010-07-29 to 2010-10-22) | 13 | +30.4% | +27.5% to +41.3% | 5 | 4 | +17.2% | 7 |
+| latest print Q3 2010 (2010-10-29 to 2010-12-31) | 10 | +29.3% | +24.1% to +33.8% | 1 | 10 | +21.7% | 10 |
+
+- **The CHEAP calls of 2010 held on all 19 dates** (January on FY08's $3.16; 2010-05-21 to 2010-12-23 on the guide's midpoints):
+  +24.1% to +50.9% over two years, 11 over the hurdle, all 19 ahead of SPY.
+- **The RICH calls of 2010 held on 6 of 32 dates**: +27.5% to +47.4%, 21 over the hurdle and 23 ahead of SPY; the 20 of 2010-01-29 to
+  2010-07-23 rest on BASE's year-ago revenue falls (Q4 2009 -21.7%, Q1 2010 -9.1%) while the multiple sat at the 5th-20th percentile of its
+  window, and missed every one; the 6 held are among the 12 of August-October 2010 (most of which lagged SPY). That a revenue-driven BASE
+  failed here is a hypothesis about that frozen rule, never an input.
+- Over three years 41 of the 52 dates of 2010 cleared the hurdle (+44.2% to +72.9%) and 36 beat SPY; drawdowns inside two years were
+  8-11%.
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2011-01-07 to 2011-04-21) | 14 | +33.0% | +31.3% to +45.7% | 11 | 14 | +18.9% | 9 |
+| class CHEAP, legacy tier ACCUMULATE (2011-03-18 to 2011-03-18) | 1 | +38.4% | +38.4% to +38.4% | 1 | 1 | +20.6% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2011-04-15 to 2011-04-15) | 1 | +42.6% | +42.6% to +42.6% | 1 | 1 | +20.1% | 0 |
+| class RICH, legacy tier AVOID (2011-04-29 to 2011-12-30) | 36 | +31.5% | +23.4% to +42.7% | 15 | 5 | +13.5% | 20 |
+| FY10E $3.35 (2011-01-07 to 2011-01-21) | 3 | +31.4% | +31.3% to +31.5% | 0 | 3 | +20.3% | 3 |
+| FY11E $3.15 (2011-01-28 to 2011-04-21) | 13 | +33.3% | +32.4% to +45.7% | 13 | 13 | +18.7% | 7 |
+| FY11E $3.34 (2011-04-29 to 2011-12-30) | 36 | +31.5% | +23.4% to +42.7% | 15 | 5 | +13.5% | 20 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-21) | 3 | +31.4% | +31.3% to +31.5% | 0 | 3 | +20.3% | 3 |
+| latest print Q4 2010 (2011-01-28 to 2011-04-21) | 13 | +33.3% | +32.4% to +45.7% | 13 | 13 | +18.7% | 7 |
+| latest print Q1 2011 (2011-04-29 to 2011-07-22) | 13 | +28.6% | +23.4% to +40.8% | 4 | 5 | +14.6% | 8 |
+| latest print Q2 2011 (2011-07-29 to 2011-10-21) | 13 | +31.2% | +28.1% to +34.8% | 3 | 0 | +13.5% | 10 |
+| latest print Q3 2011 (2011-10-28 to 2011-12-30) | 10 | +34.7% | +29.3% to +42.7% | 8 | 0 | +13.3% | 2 |
+
+- **FAIR on 15 of the 16 dates to 2011-04-21** (FY11E $3.15): +31.3% to +45.7%, 12 over the hurdle, all ahead of SPY; 9 of 15 held (within
+  15pp of SPY); the one CHEAP date (2011-03-18) held.
+- **The RICH calls from 2011-04-29 held on 20 of 36 dates**, all of them in the guide-unused months on FY10's operating $3.34 (Kewaunee's
+  own results read as recurring): +23.4% to +42.7%, 15 over the hurdle but only 5 ahead of SPY (excess -23.3pp to +25.2pp); the misses
+  are mostly dates that cleared the hurdle.
+- Over three years 46 of 52 cleared the hurdle and 25 beat SPY.
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2012-01-06 to 2012-12-28) | 52 | +42.7% | +32.0% to +64.3% | 51 | 25 | +23.6% | 1 |
+| FY11E $3.34 (2012-01-06 to 2012-01-20) | 3 | +39.7% | +32.0% to +41.4% | 2 | 0 | +18.1% | 1 |
+| FY12E $3.23 (2012-01-27 to 2012-04-20) | 13 | +46.9% | +41.9% to +49.2% | 13 | 13 | +21.8% | 0 |
+| FY12E $2.45 (2012-04-27 to 2012-12-28) | 36 | +42.3% | +34.0% to +64.3% | 36 | 12 | +26.9% | 0 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-20) | 3 | +39.7% | +32.0% to +41.4% | 2 | 0 | +18.1% | 1 |
+| latest print Q4 2011 (2012-01-27 to 2012-04-20) | 13 | +46.9% | +41.9% to +49.2% | 13 | 13 | +21.8% | 0 |
+| latest print Q1 2012 (2012-04-27 to 2012-07-27) | 14 | +39.7% | +35.3% to +47.4% | 14 | 2 | +22.0% | 0 |
+| latest print Q2 2012 (2012-08-02 to 2012-10-19) | 12 | +38.5% | +34.0% to +42.7% | 12 | 3 | +27.8% | 0 |
+| latest print Q3 2012 (2012-10-26 to 2012-12-28) | 10 | +51.8% | +44.6% to +64.3% | 10 | 7 | +35.6% | 0 |
+
+- **The RICH calls of 2012 failed on 51 of 52 dates**: +32.0% to +64.3% over two years, 51 over the hurdle, 25 ahead of SPY. Every date
+  of the year stood on FY11's GAAP $2.45 (Kewaunee's results read as recurring, the 2012 guide unused from 2012-04-26) or the guide's
+  $3.225, at 15-21x against a 15x window median; the stock's multiple kept rising instead of mean-reverting. That RICH failed under the
+  basis reading is a hypothesis about that reading's cost (the README: guides used all year move 0 classes here, as the guide's own
+  midpoint is RICH too), never an input.
+- Over three years only 19 of 52 cleared the hurdle (+37.6% to +73.0%) and 11 beat SPY: the 2015 pullback (drawdowns of 12%) gave part
+  back.
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2013-01-04 to 2013-12-31) | 53 | +27.8% | +8.3% to +55.7% | 16 | 15 | +20.0% | 31 |
+| FY12E $2.45 (2013-01-04 to 2013-01-25) | 4 | +55.4% | +53.4% to +55.7% | 4 | 4 | +33.2% | 0 |
+| FY13E $3.35 (2013-02-01 to 2013-04-19) | 12 | +35.5% | +24.8% to +50.5% | 7 | 2 | +26.4% | 5 |
+| FY13E $2.49 (2013-04-26 to 2013-12-31) | 37 | +24.8% | +8.3% to +39.6% | 5 | 9 | +17.2% | 26 |
+| latest print Q3 2012 (2013-01-04 to 2013-01-25) | 4 | +55.4% | +53.4% to +55.7% | 4 | 4 | +33.2% | 0 |
+| latest print Q4 2012 (2013-02-01 to 2013-04-19) | 12 | +35.5% | +24.8% to +50.5% | 7 | 2 | +26.4% | 5 |
+| latest print Q1 2013 (2013-04-26 to 2013-08-02) | 15 | +28.1% | +23.3% to +34.2% | 3 | 2 | +21.5% | 11 |
+| latest print Q2 2013 (2013-08-07 to 2013-11-01) | 13 | +20.6% | +18.6% to +39.6% | 2 | 7 | +15.4% | 6 |
+| latest print Q3 2013 (2013-11-06 to 2013-12-31) | 9 | +11.1% | +8.3% to +13.9% | 0 | 0 | +10.3% | 9 |
+
+- **The RICH calls of 2013 held on 31 of 53 dates**: +8.3% to +55.7% over two years, 16 over the hurdle (the 4 of January 2013 at +53-56%
+  among them, all failed calls), 15 ahead of SPY; the 37 dates from 2013-04-26 on FY11's $2.49 (FY2012 excluded, the 2013 guide unused on the
+  trusts' gains) returned +8.3% to +39.6% and held on 26; the 9 from the Q3 2013 print (+8.3% to +13.9%) all held.
+- Over three years 1 of 53 cleared the hurdle (+16.8% to +52.8%) and 32 beat SPY; the worst drawdown inside two years was 19%.
+
+Across 2010-2013: call held on 88 of 209 dates (CHEAP 20 of 20, FAIR 10 of 16, RICH 58 of 173); 103 of the 173 RICH dates cleared the
+hurdle anyway. Scenario landing over two years: XBULL 116, BULL 67, BASE 26, BEAR 0.
+
+What this batch does not show: one utility in a rising market for regulated utilities. The RICH calls rest mostly on the basis readings
+(the decommissioning trusts' gains and the plants' own results read as recurring, so GAAP or the last full year stood) and on a window
+median the 2008-2009 GAAP years pulled down; the README records each reading's size. That the stock rose through every RICH call of 2012
+is a label, never an input: changing a reading would be a new method version and a full re-run, with the reason recorded.
