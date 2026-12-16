@@ -63429,7 +63429,14 @@ Controls and checks (before any outcome):
 - **Self-text scan:** 0 misses of 455 tokens over 56 facts.
 - **Regression:** the shared code is untouched but for the firewall tool's SRE entries and `taxonomy_eras.json`'s five terms; no other
   ticker's model changes (the new terms appear in none).
-- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): see the result below.
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 10
+  cutoffs above (the first week after the first built date, every print, vintage, guide and dividend date of the range, and 2010-01-01: 1 to
+  105 dates each), 0 files changed and no planted text. The plant: a print with absurd revenue, utilities' earnings and revenue figures,
+  margins, EPS, notes and raw figures, a later vintage whose texts, figures, window start and excluded years are planted, a later EPS guide,
+  later guide words and a later segment range for every year guided before the cutoff and for the cutoff's year and the next, a dividend,
+  a listing, a split record on a later split date of the price data and prices from the cutoff multiplied by 10. The first run stopped in
+  the builder at that later split record (it refused any split record at all); the builder now refuses only a split record published or
+  effective by the date, every model rebuilding byte for byte. The price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 70, CHEAP 33, FAIR 2.** Legacy tiers: AVOID 47, BUY 22, WATCHLIST 19, ACCUMULATE 17. Robustness: all eight variants agree
