@@ -4932,6 +4932,18 @@
     "first_seen": "2021-10-27",
     "approx": true,
     "note": "the later name of DTE Energy's Power and Industrial Projects business (DTE 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 936340 (2021-10-27); a search of 2001-01-01 to 2021-10-26 finds none; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Duke Energy Renewables",
+    "first_seen": "2011-05-09",
+    "approx": false,
+    "note": "Duke Energy's later renewables business name (DUK 2008-2009): first in EDGAR full-text search on 2011-05-09 (0001193125-11-132025); no filing of 2001-01-01 to 2011-05-08 names it"
+   },
+   {
+    "term": "Duke Energy Florida",
+    "first_seen": "2013-05-03",
+    "approx": false,
+    "note": "Progress Energy Florida's later name after the 2012 merger (DUK 2008-2009): first in EDGAR full-text search on 2013-05-03 (0001193125-13-197473); no filing of 2001-01-01 to 2013-05-02 names it"
    }
   ]
  }

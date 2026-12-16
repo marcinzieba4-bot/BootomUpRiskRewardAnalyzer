@@ -3576,5 +3576,29 @@ touching either directory.
   verbatim 209/209, controls 45/45 (5 inert), leak scan 0, self-text 0 misses, firewall 0 changes at 14 cutoffs; the root `dtegy_signal_model.py`
   is Deutsche Telekom (Xetra: DTE), and any DTE profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
   `reports/*.json` is a 2026 analysis, never an input; the D, DUK, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DTE").
+  DUK (Duke Energy Corporation, NYSE: DUK, CIK 1326160), the eighty-fourth ticker, sits in `staging/retrospective/DUK` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D 2008-2009 machinery
+  (`build_duk.py`, `duk_engine.py.tmpl`, `retro/generators/duk/`) with the WMB `distributions` encoding; the registrant (formerly Duke
+  Energy Holding Corp.) became the parent at the 2006-04-03 Cinergy merger, one share for each old Duke Energy Corporation (CIK 30371)
+  share, so by the VMC and MNST successor-issuer reading the price series carries on and the old company's years in its filings count as
+  Duke's own (`successor_issuers`, text only); the 10-K is combined with Duke Energy Carolinas, Ohio and Indiana, the parent's consolidated
+  figures used; the Spectra Energy spin-off (one-half share each, Yahoo's 10000:5811 factor of 2007-01-03) is the `distributions` record,
+  prices as traded, so the window's 2004-2006 days are priced with Spectra (the SO Mirant reading), and Yahoo's 1-for-3 reverse split of
+  2012-07-03 follows every date and is undone (the builder refuses dates from it); the 8-K of 2007-10-01 recasting the FY2006 10-K for the
+  spin-off is a vintage of its own, so every date reads a Spectra-free history; FY2003 is a loss on that basis ($(0.46)) and takes the years
+  before it, so the history and the P/E window start with FY2004 (4-6 years); EPS is the company's ongoing EPS where every item it excludes
+  is a one-off (2006 $0.99 from the Q4 2007 release, 2007 $1.25 revised to $1.24 by the 8-K of 2008-02-22, `revisions`), GAAP from
+  continuing operations otherwise (2004 $0.64, 2005 $0.92; 2008 $1.01, as from Q1 2008 the adjusted measure also removes the mark-to-market
+  of Commercial Power's economic hedges, a recurring mark: the NEE, WMB and AEP reading); current-FY EPS is the employee incentive EPS
+  target, a point (FY2007 $1.15, FY2008 $1.27; decided here), until a filing states that its basis removes the marks (`basis_statements`,
+  the D 2008 encoding: the Q1 2008 release for 2008, the Q4 2008 release for the $1.20 of 2009), then the last full year's EPS; no revenue
+  or margin guide, so BASE is the latest quarter's revenue growth plus the buyback; dividends from the releases (a Q2 release's two
+  declarations less the Q1 rate); signals USFE&G segment EBIT, Duke Energy Carolinas GWh sales, revenue, EPS and the pre-tax margin, rule
+  T on the recast's Spectra-free 2004-2006 only (two changes each, the bounds rule); DURABLE (the 10-Ks' "stable, less cyclical businesses
+  like U.S. Franchised Electric and Gas"), no live theme; "Duke Energy Renewables" and "Duke Energy Florida" join the anachronism list;
+  CHEAP 104, RICH 1 of 105 dates, BUY on all; the window from the spin-off only moves 58 classes, the spin-off as a split 45 (the largest
+  calls), no other tested call more than 3; verbatim 315/315, controls 29/29, leak scan 0, forward references 0, self-text 0 misses, firewall
+  0 changes at 13 cutoffs; any DUK profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and any
+  root signal model are 2026 analyses, never inputs; the D, DTE, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DUK").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
