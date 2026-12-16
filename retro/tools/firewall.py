@@ -139,6 +139,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 MA           # the MA series (MasterCard Incorporated) in staging/retrospective (retro/README.md, "MA")
     python3 retro/tools/firewall.py 2026-12-12 MA           # MA 2022-2026: also planted GENAI and GLP1 readings and a later vintage with no gross revenue
     python3 retro/tools/firewall.py 2010-01-01 D            # the D series (Dominion Resources, Inc.) in staging/retrospective (retro/README.md, "D")
+    python3 retro/tools/firewall.py 2018-01-01 D            # D 2014-2017: also planted theme readings, watch-list quotes, 2017 segment names and a later name
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
