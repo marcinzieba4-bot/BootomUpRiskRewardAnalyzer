@@ -61207,7 +61207,12 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for `build_pcg.py` (the `fy_actual` extension, the n/r Utility check, the CLOUD reading,
   a None-tolerant franchise line, the vintage line's extension note) and `firewall.py`'s PCG plant; the 105 2008-2009 PCG models rebuild
   byte-identically and no other ticker's model changes.
-- **Firewall:** see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 20 cutoffs (2010-01-15, 2010-02-20 with the Q4 2009 print's year read before its 10-K, 2010-02-23, 2010-05-08, 2010-08-05,
+  2010-11-05, 2011-02-18, 2011-05-05, 2011-08-05, 2011-11-04, 2012-02-18, 2012-05-03, 2012-08-08, 2012-10-30, 2012-11-01 after CLOUD's
+  live date, 2013-02-22, 2013-05-03, 2013-08-01, 2013-10-31 and 2014-01-01: 106 to 314 dates each, the 2008-2009 dates included), 0 files
+  changed and no planted text; the price caches parse after the runs. The PCG plant now adds the later vintage's cloud reading, a later Q4
+  print with absurd full-year actuals (`fy_actual`) for the year after the latest vintage, and a later print whose Utility figure is n/r.
 
 Seen in the build (method behaviour, not tuned). RICH 181, FAIR 28, CHEAP 0 of 209 dates (the offline classifier); legacy tiers AVOID 181,
 WATCHLIST 28.
