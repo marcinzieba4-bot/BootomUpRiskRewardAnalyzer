@@ -93,7 +93,12 @@ for v in f["history_vintages"]:
     if "eps_normalized" in v and "2020" in v["eps_normalized"]:
         del v["eps_normalized"]["2020"]
         v["eps_excluded"]["2020"] = "sensitivity: distorted"
+        t = v["one_off_tests"]["2020"]
+        t.update(listed_charges_m=t["pretax_m"] + 1.0, distorted=True, kept=False)
 V["FY2020 excluded (its listed charges counted as distorting)"] = (f, engine0)
+ONLY = sys.argv[2:]     # optional: run only the variants whose names start with these words
 for name, (f, e) in V.items():
+    if ONLY and not any(name.startswith(o) for o in ONLY):
+        continue
     n, nt, mv, span = diff(base, classify_all(f, e, "v"))
     print(f"{name}: {n} classes {mv}{f' ({span[0]} .. {span[1]})' if span else ''}, {nt} tiers", flush=True)
