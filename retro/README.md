@@ -63783,7 +63783,13 @@ Controls and checks (before any outcome):
   range, restated by the 8-K of 2010-12-28 before FY2011 is current).
 - **Regression:** the 105 models of 2008-2009 rebuild byte for byte; the shared code is untouched but for the firewall tool's WEC entries
   (a later declared dividend and the later vintage's `cloud_words` and basis dates among its plants); no other ticker's model changes.
-- **Firewall**: run serially after the set-up, build and validation outputs were committed (the result is recorded in the next commit).
+- **Firewall** (run serially after the set-up, build and validation outputs were committed): it passes at all 21 cutoffs (the first week
+  after the first built date of the range, 2010-01-09; every print, vintage, guide, dividend, split and theme date that opens a new
+  reading: 2010-02-02, 2010-02-26, 2010-05-04, 2010-07-29, 2010-08-09, 2010-10-26, 2010-12-29, 2011-01-21, 2011-02-02, 2011-02-25,
+  2011-03-02, 2011-09-02, 2012-02-02, 2012-02-09, 2012-10-30, 2013-01-30, 2013-02-27, 2013-07-19, 2013-11-06; and 2014-01-01: 106 to
+  314 dates each, the 2008-2009 models included), 0 files changed and no planted text; the price caches parse afterwards. The plant adds
+  to the 2008-2009 one a later declared dividend and the later vintage's `cloud_words` and per-year basis dates; the generic plant's split
+  on Yahoo's next split date (2011-03-02, for the cutoffs before it) never reaches a model dated before its effective day.
 
 Seen in the build (method behaviour, not tuned). The window (the ten years to AS_OF) keeps the median at 15.2-15.5x and the EPP floor at
 13x on every date, while the current-FY P/E runs 12.9x (2010-02-12) to 18.2x:
