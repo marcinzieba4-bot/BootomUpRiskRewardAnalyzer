@@ -3318,6 +3318,20 @@ touching either directory.
   "Dixie Fire" and "Pacific Generation" join the anachronism list; RICH 63, FAIR 40, CHEAP 2 of 105 dates (AVOID 86); the 2001-2003 years out
   of the window moves 93 classes, the series' largest call, GAAP throughout 98, FY2004 excluded 92; verbatim 223/223, controls 46 (0 earlier),
   leak scan 0, forward references 0, firewall 0 changes at 11 cutoffs; the AEP, D, VST and CEG batches are separate; any PCG profile in `data/business_profiles.json`,
-  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "PCG").
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "PCG"). From 2010 (a full-data
+  batch, `gen_pcg_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31,
+  none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (the ten fiscal years to the latest one: FY2001 and the
+  FY2000 note leave with the FY2011 10-K, 2002 with the FY2012 10-K); EPS at the company's earnings from operations as decided in 2008
+  (2009 $3.21, 2010 $3.42, 2011 $3.58, 2012 $3.22; GAAP $3.20, $2.82, $2.10, $1.92), the San Bruno accident's claims and the natural gas
+  matters that follow it (unrecovered pipeline safety work the company calls extraordinary, third-party claims, penalties, disallowed
+  capital, insurance recoveries) and the Hinkley environmental-related costs read as listed one-offs, as 2009's accelerated gas system work
+  was (the batch's deciding call: as recurring, 28 classes); the Q4 2009 release (Friday 2010-02-19, its 10-K after that day's close)
+  extends the FY2008 vintage on one date (`fy_actual`, new in `build_pcg.py`); the EFO ranges' midpoints (FY2010 $3.35-3.50, FY2011
+  $3.65-3.80 then $3.45-3.60, FY2012 $3.10-3.30, FY2013 $2.55-2.75), the GAAP ranges shown only, a quotation cut before a later year's
+  range; no revenue or margin guide (BASE the latest quarter's revenue growth plus the buyback, the share issuance negative); the Utility's
+  earnings from operations n/r from the Q1 2013 release (scored at BASE); the dividend $0.455 a quarter from the Q4 2009 release; DURABLE,
+  CLOUD out of scope (no 10-K contains the word cloud); nothing added to the anachronism list; RICH 181, FAIR 28 (2011-08-05 to
+  2012-02-10) of 209 dates; the 2001-2003 years out of the window move 128 classes, GAAP throughout 48; built in a new session without
+  opening the 2008-2009 outcomes or findings (retro/README.md, "PCG 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

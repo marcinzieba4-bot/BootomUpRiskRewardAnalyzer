@@ -4009,6 +4009,28 @@ try:
                                     "quote": "PLANTED"})
             f["display_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                         "quote": "PLANTED", "basis_note": "PLANTED"})
+        # (PCG 2010-2013) the later vintage's cloud reading; a later Q4 print with absurd full-year actuals for the year after the latest
+        # vintage before CUTOFF; a later print whose Utility figure is not reported (n/r)
+        v["theme_quotes"] = {"CLOUD_absent": "PLANTED"}
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        fy4 = max(int(y) for y in v0["eps_normalized"]) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 {fy4}", fy=fy4, q=4, published=(dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
+                  figures_source="PLANTED", figures_sources=[last["source"]])
+        q4["fy_actual"] = {"fy": fy4, "fy_label": "FY99", "eps_normalized": 0.01, "eps_gaap": 0.01, "eps_row": "PLANTED", "eps_basis": "EFO",
+                           "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "prev_fy_op_margin": -50.0,
+                           "prev_fy_op_margin_note": "PLANTED", "check_pretax_margin": -50.0, "check_pretax_note": "PLANTED",
+                           "prev_fy_sales_growth": -60.0, "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED", "tax_rate": 0.99,
+                           "tax_note": "PLANTED", "rows": ["PLANTED"]}
+        f["prints"].append(q4)
+        nr = copy.deepcopy(last)
+        nr.update(quarter="Q2 2099", fy=2099, q=2, published=(dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
+                  util_pct=None, util_note="PLANTED")
+        nr.pop("fy_actual", None)
+        nr.pop("figures_source", None)
+        nr.pop("figures_sources", None)
+        nr["raw"] = dict(nr["raw"], util_m=None, util_prior_m=None)
+        f["prints"].append(nr)
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)
