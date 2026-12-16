@@ -4746,6 +4746,12 @@
     "first_seen": "2023-03-07",
     "approx": true,
     "note": "Vistra's nuclear, retail and renewables subsidiary (VST): the earliest EDGAR full-text search hit under Vistra's CIK 1692819 (10-K, 10-Q and 8-K, every page), the 8-K 0001193125-23-062837 (Items 1.01 and 8.01), accepted 2023-03-07 14:47 ET (during the session); not read beyond the search result; no model of any ticker contains it (retro/README.md, \"VST\")"
+   },
+   {
+    "term": "Winter Storm Uri",
+    "first_seen": "2021-02-26",
+    "approx": true,
+    "note": "the February 2021 storm in Texas (VST): first named in Vistra's filings by the Q4 2020 release (8-K 0001193125-21-058302, accepted 2021-02-26 06:31 ET, before the open), after the storm of 2021-02-13 to 2021-02-18; other issuers' filings not searched; no model of another ticker contains it (retro/README.md, \"VST 2020-2023\")"
    }
   ]
  }

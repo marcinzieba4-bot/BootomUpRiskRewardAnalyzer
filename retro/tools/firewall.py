@@ -81,7 +81,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG")
-    python3 retro/tools/firewall.py 2017-11-03 VST          # the VST gate (Vistra Energy Corp.; every date of 2008-2019 refused; retro/README.md, "VST")
+    python3 retro/tools/firewall.py 2017-11-03 VST          # the VST gate, and from 2020-02-28 its models (retro/README.md, "VST", "VST 2020-2023")
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
@@ -1148,11 +1148,12 @@ if TICKER == "CEG":    # (retro/README.md, "CEG") the gate's test (the MRNA enco
     print(f"0 models before {cutoff}: the model test does not apply")
     sys.exit(1 if changed or not after or len(moved) != len(after) else 0)
 
-if TICKER == "VST":    # (retro/README.md, "VST") no VST date of 2008-2019 is built, so the test is the gate's (the MRNA encoding): in memory,
-                       # a later history vintage whose every period is a full year of Vistra Energy's own shares at a positive EPS, a later
-                       # Q4 release's positive year, a later interim, a later pro forma figure, a later listing and a later dividend record;
-                       # every weekly date before CUTOFF must keep its exact refusal, and the planted vintage must change the gate's result
-                       # on the dates after it until a real later vintage or Q4 year replaces it
+if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023") the gate's test (the MRNA encoding): in memory, a later history vintage whose
+                       # every period is a full year of Vistra Energy's own shares, a later Q4 release's year, a later interim, a later pro
+                       # forma figure, a later listing and a later dividend record; the planted years are positive where the real facts
+                       # refuse the dates after the plant and losses where they pass them, so that the control sees it; every weekly date
+                       # before CUTOFF must keep its exact refusal or pass, and the planted vintage must change the gate's result on the
+                       # dates after it until a real later vintage or Q4 year replaces it
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_vst
     with open(FACTS, encoding="utf-8") as fh:
@@ -1160,10 +1161,15 @@ if TICKER == "VST":    # (retro/README.md, "VST") no VST date of 2008-2019 is bu
     f1 = copy.deepcopy(f0)
     vstp, spx = build_vst.trading_days("VST"), build_vst.trading_days("^GSPC")
     g = lambda d, f: build_vst.gate(d, f, {k: c for k, c in vstp.items() if k <= d})
+    probe = [d for d in sorted(spx) if d >= later][:1]
+    sign = -1 if probe and not g(probe[0], f0) else 1
     yr = lambda y: {"issuer": build_vst.ISSUER, "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
-                    "net_income_m": 99.99, "eps_diluted": 99.99, "diluted_shares_m": 1.0, "eps_pro_forma": 99.99}
+                    "net_income_m": 99.99, "eps_diluted": 99.99 * sign, "diluted_shares_m": 1.0, "eps_pro_forma": 99.99}
+    vs = [v for v in f0["history_vintages"] if v["published"] <= later]
+    years = ({k: yr(k) for k in max(vs, key=lambda v: v["published"])["periods"] if k.isdigit()} if vs else {}) | \
+        {str(x["fy"]): yr(x["fy"]) for x in f0["q4_actuals"] if x["published"] <= later}
     f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99",
-                                   "periods": {"2098": yr(2098), "2099": yr(2099)}})
+                                   "periods": {**years, "2098": yr(2098), "2099": yr(2099)}})
     f1["q4_actuals"].append({"published": later, "source": "PLANTED", "fy": 2097, "period": yr(2097)})
     f1["interims"].append({"published": later, "source": "PLANTED", "fy": 2096, "q": 3, "months": 9, "quarter_eps_diluted": 99.99,
                            "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
@@ -1174,15 +1180,83 @@ if TICKER == "VST":    # (retro/README.md, "VST") no VST date of 2008-2019 is bu
     before = build_vst.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
     nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
     after = [d for d in build_vst.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
-             if d < nxt]
+             if d < nxt and d in vstp]
     changed = [d for d in before if g(d, f0) != g(d, f1)]
     moved = [d for d in after if g(d, f0) != g(d, f1)]
-    passing = [d for d in after if not g(d, f1) and d in vstp]
     print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
-          f"control: {len(moved)} of {len(after)} dates after {later} changed ({len(passing)} with a VST close would pass)")
-    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")))
-    assert not built, "a VST model exists: extend this test to the models (the MRNA 2022-2026 encoding)"
-    sys.exit(1 if changed or not after or len(moved) != len(after) else 0)
+          f"control: {len(moved)} of {len(after)} dates after {later} changed")
+    gate_bad = bool(changed) or not after or len(moved) != len(after)
+    # (2020-2023, retro/README.md, "VST 2020-2023") the built models: on disk, every kind of fact the builder reads planted after the
+    # cutoff with absurd values (a print, a 10-K vintage with its model fields, an earnings guide, guide words, a dividend, an event, a
+    # company name), and every price of VST and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must
+    # rebuild byte for byte with no planted text
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        raw = {k: (1.0 if not isinstance(v, (dict, list)) else v) for k, v in last["raw"].items()}
+        raw.update(retail_prior_m=2.0, ongoing_prior_m=5.0, ongoing_m=3.0, eps_q=None, eps_q_prior=None)
+        last.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q1 2099", fy=2099, q=1,
+                    source="PLANTED", filing_source="PLANTED", raw=raw, next_print="PLANTED")
+        last.pop("figures_note", None)
+        last.update(sales_b=0.001, sales_pct=0.0, retail_pct=-50.0, gen_pct=-33.3, op_margin=100.0, op_margin_bp=0.0, pretax_margin=100.0,
+                    pretax_margin_bp=0.0)
+        f["prints"].append(last)
+        f["sources"]["PLANTED"] = {"published": later, "filed": "PLANTED (before the open)", "accession": "PLANTED", "title": "PLANTED",
+                                   "url": "PLANTED", "supports": "PLANTED"}
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff and "eps_normalized" in x),
+                              key=lambda x: x["published"]))
+        v.update(published=later, source="PLANTED", fy_label="FY99")
+        for k in v["periods"]:
+            v["periods"][k].update(eps_diluted=0.01, revenue_m=0.01)
+        v.update(eps_normalized={k: 0.01 for k in v["eps_normalized"]}, revenue_usd_b={k: 0.01 for k in v["revenue_usd_b"]},
+                 diluted_shares_m={k: 1.0 for k in v["diluted_shares_m"]}, groups=[["PLANTED", 1, -99], ["PLANTED", 1, -99]],
+                 **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "groups_basis", "history_start_note",
+                                            "countercyclical_quote", "mines_quote", "climate_quote", "ev_quote", "cloud_quote",
+                                            "crypto_quote")},
+                 **{k: -99.0 for k in ("prev_fy_pretax_margin", "check_pretax_margin", "tax_rate")})
+        f["history_vintages"].append(v)
+        for fy_ in range(2020, 2100):
+            f["ni_guides"].append({"fy": fy_, "published": later, "source": "PLANTED", "title": "PLANTED", "kind": "ni_range",
+                                   "ni_m": [1.0, 3.0], "row": "PLANTED", "shares_print": "PLANTED", "shares_m": 1000.0, "pref_q_m": 0.0,
+                                   "shares_note": "PLANTED", "loss": False})
+            f["guide_words"].append({"fy": fy_, "published": later, "source": "PLANTED", "quote": "PLANTED", "why": "PLANTED"})
+        f["dividends"].append({"published": later, "source": "PLANTED", "per_share_q": 9.99, "quote": "PLANTED"})
+        f["events"] += [{"published": later, "source": "PLANTED", "kind": k, "quote": "PLANTED", "note": "PLANTED"}
+                        for k in ("buyback", "preferred", "pending_acquisition")]
+        f["company_names"].append({"published": later, "effective": later, "source": "PLANTED", "company": "PLANTED", "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 
 if TICKER == "DOW":    # (retro/README.md, "DOW") the gate's test (the MRNA encoding): in memory, a later history vintage with a positive
                        # kept year where the real facts refuse the dates after the plant (none, where they already pass: then it must
