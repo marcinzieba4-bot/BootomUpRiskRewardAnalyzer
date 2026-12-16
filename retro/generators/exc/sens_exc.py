@@ -88,7 +88,10 @@ f = copy.deepcopy(facts0)
 for v in f["history_vintages"]:
     add_years(v, [("2005", 1.40, 15.357, 676.0), ("2004", 2.79, 14.133, 669.0), ("2003", 1.36, 15.148, 657.0),
                   ("2002", 2.60, 14.060, 649.0), ("2001", 2.24, 13.978, 645.0)], "2001-01-01")
-V["FY2001-FY2005 kept at GAAP (window from 2001)"] = (f, engine0, B)
+# the window then reaches before the 2004 split: Yahoo's prices are on the post-split basis there, as the FY2005 10-K's EPS is, so the
+# builder's assertion that the window starts after the split is lifted for this variant only
+mod2 = variant_module('''    assert window[0] >= FIRST_PER_SHARE, (as_of, "the window's days are after the 2004 split")\n''', "")
+V["FY2001-FY2005 kept at GAAP (window from 2001)"] = (f, engine0, mod2)
 # 3. the company's adjusted (non-GAAP) operating EPS throughout: the history (2006-2008) and every guide (adjusted ranges as fields);
 #    FY2005 stays excluded
 ADJ = {"2005": 3.11, "2006": 3.22, "2007": 4.31, "2008": 4.20}
