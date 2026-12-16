@@ -4722,6 +4722,12 @@
     "first_seen": "2022-02-04",
     "approx": true,
     "note": "the name of Exelon Generation Company, LLC after the separation (CEG 2008-2023): first in the CEG filings read for the batch (2021-12 to 2023-12) in the 8-K 0001104659-22-011412 (Items 1.01, 1.02), accepted 2022-02-03 17:02 ET (after the close: counts from 2022-02-04); not in the Form 10 filings or the 8-K of 2022-02-02; other issuers' filings (Exelon's included) not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Crane Clean Energy Center",
+    "first_seen": "2024-09-20",
+    "approx": true,
+    "note": "Constellation's name for the Three Mile Island Unit 1 restart (CEG 2024-2026): first in the CEG filings read for the batch (2023-11 to 2026-12) in the 8-K 0001868275-24-000058 (Items 7.01, 8.01), accepted 2024-09-20 07:06 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
    }
   ]
  }

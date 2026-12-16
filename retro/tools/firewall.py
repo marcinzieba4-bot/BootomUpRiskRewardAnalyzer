@@ -80,7 +80,8 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 PYPL         # PYPL's 310 models to 2021-12-31 (retro/README.md, "PYPL 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
-    python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG")
+    python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
+                                                            # and from 2024-02-28 its models ("CEG 2024-2026")
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
@@ -1108,11 +1109,12 @@ if TICKER == "MRNA":   # the gate's test (the CHTR and FANG encoding; retro/READ
             shutil.copy(b, p)
         git("checkout", "--", OUTDIR)
     sys.exit(1 if gate_bad or mchanged or mplanted else 0)
-if TICKER == "CEG":    # (retro/README.md, "CEG") the gate's test (the MRNA encoding): in memory, a later 10-K vintage whose years are all
-                       # positive, a later Q4 release's year, a later interim, a later listing fact and a later corporate-history sentence;
-                       # every weekly date before CUTOFF must keep its exact refusal, and the planted vintage must change the gate's result
-                       # on every weekly date after it until a real later vintage or Q4 release's year replaces it. No model exists, so
-                       # the model test does not apply
+if TICKER == "CEG":    # (retro/README.md, "CEG") the gate's test (the MRNA encoding): in memory, a later 10-K vintage, a later Q4 release's
+                       # year, a later interim, a later listing fact and a later corporate-history sentence; the planted vintage's years are
+                       # positive where the real facts refuse the dates after the plant and losses where they pass them ("CEG 2024-2026", the
+                       # MRNA 2022-2026 encoding), so that the control sees it; every weekly date before CUTOFF must keep its exact refusal or
+                       # pass, and the planted vintage must change the gate's result on every weekly date after it until a real later vintage
+                       # or Q4 release's year replaces it
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_ceg
     with open(FACTS, encoding="utf-8") as fh:
@@ -1120,8 +1122,10 @@ if TICKER == "CEG":    # (retro/README.md, "CEG") the gate's test (the MRNA enco
     f1 = copy.deepcopy(f0)
     cegp, spx = build_ceg.trading_days("CEG"), build_ceg.trading_days("^GSPC")
     g = lambda d, f: build_ceg.gate(d, f, {k: c for k, c in cegp.items() if k <= d})
+    probe = [d for d in sorted(spx) if d >= later][:1]
+    sign = -1 if probe and not g(probe[0], f0) else 1
     yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
-                    "net_income_m": 99.99, "net_income_basis": "PLANTED", "eps_diluted": 99.99, "eps_pro_forma": None}
+                    "net_income_m": 99.99, "net_income_basis": "PLANTED", "eps_diluted": 99.99 * sign, "eps_pro_forma": None}
     vs = [v for v in f0["history_vintages"] if v["published"] <= later]
     years = ({k: yr(k) for k in max(vs, key=lambda v: v["published"])["periods"] if k.isdigit()} if vs else {}) | \
         {str(a["fy"]): yr(a["fy"]) for a in f0["q4_actuals"] if a["published"] <= later}
@@ -1141,11 +1145,79 @@ if TICKER == "CEG":    # (retro/README.md, "CEG") the gate's test (the MRNA enco
     moved = [d for d in after if g(d, f0) != g(d, f1)]
     print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
           f"control: {len(moved)} of {len(after)} dates after {later} changed")
+    gate_bad = bool(changed) or not after or len(moved) != len(after)
+    # (2024-2026, retro/README.md, "CEG 2024-2026") the built models: on disk, every kind of fact the builder reads planted after the
+    # cutoff with absurd values (a print with a full year, a 10-K vintage with its model fields, a guide, a dividend, an event and a
+    # listing), and every price of CEG and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild
+    # byte for byte with no planted text
     built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
-    assert not built, "CEG models exist: extend this test with the model rebuild first (the MRNA and DOW encodings)"
-    print(f"0 models before {cutoff}: the model test does not apply")
-    sys.exit(1 if changed or not after or len(moved) != len(after) else 0)
-
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        raw = {k: 1.0 for k in last["raw"]}
+        last.update(published=later, release=later, release_time="before the open", quarter="Q4 2099", fy=2099, q=4, source="PLANTED",
+                    sales_b=0.001, sales_pct=0.0, gen_pct=0.0, om_pct=0.0, margin=100.0, margin_prior=100.0, margin_bp=0.0,
+                    pretax_margin=100.0, pretax_margin_bp=0.0, next_print="PLANTED", raw=raw,
+                    fy_actual={"fy": 2099, "fy_label": "FY99", "eps_gaap": 0.01, "revenue_m": 0.01, "revenue_usd_b": 0.0,
+                               "diluted_shares_m": 1.0, "margin": -99.0, "check_pretax_margin": -99.0, "tax_rate": 0.9, "gwh": 1.0,
+                               "gwh_prior": 1.0, "gen_pct": 0.0, "pretax_m": 0.01, "tax_m": 0.0,
+                               "one_off_test": {"basis": "PLANTED", "items": [], "listed_charges_m": 0.0, "listed_benefits_m": 0.0,
+                                                "net_income_m": 0.01, "income_without_m": 0.01, "loss": False, "distorted": False,
+                                                "kept": True}})
+        f["prints"].append(last)
+        f["sources"]["PLANTED"] = {"published": later, "filed": "PLANTED", "accession": "PLANTED", "title": "PLANTED", "url": "PLANTED",
+                                   "supports": "PLANTED"}
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff and "eps_normalized" in x),
+                              key=lambda x: x["published"]))
+        v.update(published=later, source="PLANTED", fy_label="FY99")
+        for k in v["periods"]:
+            v["periods"][k].update(eps_diluted=0.01, revenue_m=0.01)
+        v.update(eps_normalized={k: 0.01 for k in v["eps_normalized"]}, revenue_usd_b={k: 0.01 for k in v["revenue_usd_b"]},
+                 diluted_shares_m={k: 1.0 for k in v["diluted_shares_m"]}, groups=[["PLANTED", 1, -99], ["PLANTED", 1, -99]],
+                 theme_reads={k: "PLANTED" for k in v["theme_reads"]},
+                 **{k: "PLANTED" for k in ("normalization", "shares_note", "why", "groups_basis", "business_line", "dividend_note",
+                                            "prev_fy_margin_note", "check_pretax_note", "tax_note")},
+                 **{k: -99.0 for k in ("prev_fy_margin", "check_pretax_margin", "tax_rate", "prev_fy_sales_growth", "prev_fy_gen_pct",
+                                       "cash_b", "dividend_annual")})
+        f["history_vintages"].append(v)
+        f["guides"].append({"fy": 2099, "published": later, "source": "PLANTED", "doc": "PLANTED", "eps_lo": 0.1, "eps_hi": 0.2,
+                            "display": "PLANTED", "basis": "PLANTED", "unused": "PLANTED"})
+        f["dividends"].append({"published": later, "source": "PLANTED", "quarterly": 9.99, "note": "PLANTED"})
+        f["events"].append({"published": later, "source": "PLANTED", "kind": "acquisition_closed", "quote": "PLANTED", "note": "PLANTED"})
+        f["listings"].append({"published": later, "source": "PLANTED", "kind": "listing", "issuer": "PLANTED", "exchange": "PLANTED",
+                              "symbol": "PLANTED", "effective": later, "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *[d for d in built if d >= build_ceg.MODEL_FROM]], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 if TICKER == "DOW":    # (retro/README.md, "DOW") the gate's test (the MRNA encoding): in memory, a later history vintage with a positive
                        # kept year where the real facts refuse the dates after the plant (none, where they already pass: then it must
                        # leave them passing), and a later gate document; every weekly date before CUTOFF must keep its exact refusal or
