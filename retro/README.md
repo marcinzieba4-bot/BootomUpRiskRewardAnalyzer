@@ -60768,7 +60768,12 @@ Controls and checks (before any outcome):
   current; the 2014 range, never current here).
 - **Regression:** the 105 models of 2008-2009 rebuild byte for byte; the shared code is untouched but for the firewall tool's AEP entries
   (a later point guide with the renamed measure, a later withdrawal and later guide words among its plants); no other ticker's model changes.
-- **Firewall** (run serially after the set-up and build were committed): the result is recorded in the next commit.
+- **Firewall** (run serially after the set-up and build were committed): it passes at all 18 cutoffs (the first week after the first
+  built date of the range, 2010-01-09; every print, statement, vintage, guide, withdrawal and theme date that opens a new reading:
+  2010-01-28, 2010-02-26, 2010-05-03, 2010-10-19, 2011-01-28, 2011-04-21, 2011-07-29, 2012-01-27, 2012-02-21, 2012-02-28,
+  2012-04-20, 2012-10-30, 2013-02-15, 2013-02-26, 2013-10-23, 2013-10-25; and 2014-01-01: 106 to 314 dates each, the 2008-2009 models
+  included), 0 files changed and no planted text. The plant adds to the 2008-2009 one a later point guide with the renamed measure, a
+  later withdrawal and later guide words for every year guided before the cutoff, the cutoff's year and the next.
 
 Seen in the build (method behaviour, not tuned). The window (2001 on, then the ten years to AS_OF) holds the 2002-2003 lows, so the median
 is 12.3-13.2x throughout, while the current-FY P/E runs 10.4x (2010-06-04) to 14.6x (2013-12-31):
