@@ -31,6 +31,14 @@ taxonomy_eras.json is live for a utility holding company in 2008-2009 (OFFSHORE 
 events, a change of name and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; the
 RBS Sempra Commodities joint venture (from 2008-04-01) and EnergySouth (from 2008-10-01) are in the figures as published.
 
+From 2010 (retro/README.md, "SRE 2010-2013"): the company's adjusted EPS where a filing on the vintage's basis prints the year
+excluding only its listed one-offs (the ACN rule: 2010 $3.93 and 2011 $4.47 from the Q4 2011 release, 2011 $4.36 and 2012 $4.35 from
+the Q4 2012 release), GAAP otherwise; the 8-K of 2012-05-11 recasting the FY2011 10-K for the deferral method of accounting for
+investment tax credits is a vintage of its own, GAAP on the new basis; the ranges excluding a listed one-off are the guides (GAAP ranges
+in the quotes), and the 2010 range from the Q3 2010 release, stated 'excluding Sempra Commodities', is display only
+('basis_statements', the D 2008 encoding); the prints' EPS (and the California utilities' earnings) at the company's adjusted figures
+where a release states both quarters'; CLOUD (live 2012-10-30) out of scope, the watch list empty.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted during the session; the two released on a Friday
 (2008-05-02, 2009-07-31) date their own week and meet that day's close (the SCHW rule).
@@ -39,6 +47,7 @@ Output goes to staging/retrospective/SRE until the series is added to the archiv
 
 Usage
   python3 retro/build_sre.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_sre.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_sre.py 2008-05-02
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SRE/<AS_OF>
 """
@@ -70,8 +79,12 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "util_pct", "urev_pct", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
               "shares_note", "sales_note", "util_note", "urev_note", "margin_note", "eps_note", "div_note", "next_print", "source_title"}
 RAW_KEYS = {"rev_m", "rev_prior_m", "urev_m", "urev_prior_m", "pti_m", "pti_prior_m", "util_m", "util_prior_m", "sdge_m", "socalgas_m",
-            "eps_q", "eps_q_prior", "dil_sh_m", "dividend_q"}
+            "eps_q", "eps_q_prior", "dil_sh_m", "dividend_q",
+            # (SRE 2010-2013) the company's adjusted EPS, and the California utilities' adjusted earnings, where a release states both
+            # quarters' figures excluding only listed one-offs (the ACN rule)
+            "eps_adj", "eps_adj_prior", "util_adj_m", "util_adj_prior_m"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
+GUIDE_OPTIONAL = {"note"}           # (SRE 2010-2013) the reading of a range given with an item excluded
 # Yahoo's SRE series records one factor, the 2023-08-22 two-for-one split, after every built date (the price as traded is Yahoo's close
 # times it); the builder refuses a date on or after any factor until it is encoded (no split record is in the fact sheet)
 YAHOO_FACTORS = {"2023-08-22": 2.0}
@@ -127,10 +140,13 @@ def check_print(p):
     assert set(r) <= RAW_KEYS, (p["quarter"], sorted(set(r) - RAW_KEYS), "a raw field with no encoding yet")
     g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)   # over a loss's |value|
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
+    assert ("eps_adj" in r) == ("eps_adj_prior" in r) and ("util_adj_m" in r) == ("util_adj_prior_m" in r), (p["quarter"], "both quarters")
+    e1, e0 = r.get("eps_adj", r["eps_q"]), r.get("eps_adj_prior", r["eps_q_prior"])
+    u1, u0 = r.get("util_adj_m", r["util_m"]), r.get("util_adj_prior_m", r["util_prior_m"])
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]),
-            "util_pct": g(r["util_prior_m"], r["util_m"]), "urev_pct": g(r["urev_prior_m"], r["urev_m"]),
+            "util_pct": g(u0, u1), "urev_pct": g(r["urev_prior_m"], r["urev_m"]),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
-            "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g(r["eps_q_prior"], r["eps_q"]),
+            "eps_q": e1, "eps_q_prior": e0, "eps_pct": g(e0, e1),
             "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or (p[k] is not None and v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
@@ -177,7 +193,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
         assert not [d for d in yahoo if v["pe_window_start"] <= d <= as_of], (as_of, "an unencoded split inside the P/E window")
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -213,6 +229,12 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: the latest earnings-per-share guidance range for the year (midpoint), else the last full year's; words and
     # one-sided bounds published after it keep the range (shown in the note) ──
     egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    # (SRE 2010-2013) a filing that states the year's range leaves a business's own results out ('basis_statements': Sempra
+    # Commodities in 2010) makes the range display only, and the last full year's EPS stands (the D 2008 encoding)
+    stated = [b for b in facts.get("basis_statements", []) if b["published"] <= as_of and b["fy"] == cur_fy]
+    unused = egs[-1] if egs and stated else None
+    if unused:
+        egs = []
     if egs:
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
@@ -224,8 +246,12 @@ def build(as_of, facts, raw, spx, engine, out):
         eg = None
         eps_now = eps_hist[last_fy]
         how = None
-        eps_label = f"{fy_e}: no EPS guide for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands"
+        eps_label = f"{fy_e}: no EPS guide for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
         guide_ids = []
+        if unused:
+            eps_label = (f"{fy_e}: no EPS guide on a usable basis (the {stated[-1]['doc']} states the year's range leaves "
+                         f"{stated[-1]['what']} out), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+            guide_ids = [unused["source"], stated[-1]["source"]]
     words = [w for w in facts["guide_words"] if w["published"] <= as_of and w["fy"] == cur_fy
              and (eg is None or w["published"] > eg["published"])]
     seg_r = [x for x in facts["segment_ranges"] if x["published"] <= as_of and x["fy"] == cur_fy]
@@ -234,7 +260,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenue as reported",
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); "
-                  + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else "no EPS guide for the year")
+                  + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" + (f" ({eg['note']})" if eg.get("note") else "")
+                     if eg else
+                     f"EPS guidance ${money(unused['eps_guide'][0])}-{money(unused['eps_guide'][1])} from the {unused['doc']}, display "
+                     f"only: '{stated[-1]['quote']}' ({stated[-1]['source']}): {stated[-1]['note']}" if unused else "no EPS guide for the year")
                   + "".join(f"; words, no field (the last numeric range stands): '{w['quote']}' ({w['source']})" for w in words)
                   + "".join(f"; a segment component, display only: '{x['quote']}' ({x['source']})" for x in seg_r))
     margin_guided = False                          # no margin guide: no guided step
@@ -284,13 +313,20 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a utility holding company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for SRE first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for SRE first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for a utility holding company on this date; none has dated evidence"
     key_tail = ("SDG&E's and SoCalGas's rate-regulated earnings carry about half of it;\n"
                 "  the bear needs the rate cases and the global businesses to give way.")
     why = h["why"]
+    if len(live) > 1:   # (SRE 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, EIX and PCG
+        # wording); no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud (the generator asserts it)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a utility holding company on this date (of the live themes, {scopes}: "
+                f"none names utilities, and {h['theme_quotes']['CLOUD_absent']}), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for a utility holding company on this date (CLOUD and OFFSHORE are scoped to "
+                         "other businesses); none has dated evidence")
     notes = []
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else

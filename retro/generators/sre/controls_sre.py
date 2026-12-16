@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_sre.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each EPS guide is raised by $0.10, each guide's words and the segment range are replaced by planted text, each
-dividend is set to $0.99 a quarter and the listing's exchange is set to CTRL (the EIX and PCG controls).
+dividend is set to $0.99 a quarter and the listing's exchange is set to CTRL (the EIX and PCG controls); from 2010 each basis
+statement's quote is planted too.
 """
 import argparse
 import contextlib
@@ -80,6 +81,10 @@ for i, g in enumerate(facts0["segment_ranges"]):
     if inside(g):
         cs.append((f"segment range of {g['published']}, planted text", g["published"],
                    lambda f, i=i: f["segment_ranges"][i].update(quote="CTRL PLANTED RANGE")))
+for i, g in enumerate(facts0.get("basis_statements", [])):     # (SRE 2010-2013)
+    if inside(g):
+        cs.append((f"FY{g['fy']} basis statement of {g['published']}, planted text", g["published"],
+                   lambda f, i=i: f["basis_statements"][i].update(quote="CTRL PLANTED BASIS")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))

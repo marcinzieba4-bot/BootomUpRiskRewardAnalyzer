@@ -893,7 +893,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      margin_note="PLANTED", eps_note="PLANTED", div_note="PLANTED", next_print="PLANTED", source_title="PLANTED",
                      rows={"PLANTED": "PLANTED"},
                      raw=dict(rev_m=4, rev_prior_m=10, urev_m=1, urev_prior_m=10, pti_m=-2, pti_prior_m=5, util_m=-99, util_prior_m=99,
-                              sdge_m=-50, socalgas_m=-49, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0, dividend_q=9.99)),   # (SRE 2008-2009)
+                              sdge_m=-50, socalgas_m=-49, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0, dividend_q=9.99,
+                              # (SRE 2010-2013) the company's adjusted EPS and the California utilities' adjusted earnings
+                              eps_adj=0.01, eps_adj_prior=9.99, util_adj_m=-99, util_adj_prior_m=99)),   # (SRE 2008-2009)
          "PG": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period="PLANTED", sales_b=0.01,
                     sales_pct=-60.0, org_pct=-60.0, vol_pct=-60.0, gm=1.0, gm_bp=-999.0, opm=-50.0, opm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                     diluted_shares_m=1.0, sales_note="PLANTED", org_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
@@ -4313,11 +4315,16 @@ try:
                  fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
                  eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
                  shares_sources={**v["shares_sources"], "2099": last["source"]}, eps_rows={**v["eps_rows"], "2099": "PLANTED"},
-                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"})
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
+                 # (SRE 2010-2013) the later vintage's cloud reading and recast note
+                 theme_quotes={"CLOUD_absent": "PLANTED"}, vintage_note="PLANTED")
         for y in sorted({g["fy"] for g in f["eps_guides"] + f["guide_words"] + f["segment_ranges"] if g["published"] < cutoff}
                         | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
-                                    "quote": "PLANTED"})
+                                    "quote": "PLANTED", "note": "PLANTED"})
+            # (SRE 2010-2013) a later statement that the year's range leaves a business's results out
+            f.setdefault("basis_statements", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                         "quote": "PLANTED", "what": "PLANTED", "note": "PLANTED"})
             f["guide_words"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED"})
             f["segment_ranges"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
