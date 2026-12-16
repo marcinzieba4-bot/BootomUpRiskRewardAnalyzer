@@ -3647,6 +3647,25 @@ touching either directory.
   CHEAP from 2008-10-10 to 2009-06-05); net income EPS for the history moves 29 classes, the signals at BEAR 35 and at XBULL 26, FY1998 excluded 10;
   verbatim 171/171, controls 34 (3 inert, 0 earlier), leak scan 14 hits (one coincidence), forward references 0, self-text 0 misses; any SRE
   profile in `data/business_profiles.json`, `reports/*.json`, `scripts/quality_classify.py` and any root signal model is a 2026 analysis,
-  never an input; the D, DTE, DUK, EXC, PEG and WEC batches are separate (retro/README.md, "SRE").
+  never an input; the D, DTE, DUK, EXC, PEG and WEC batches are separate (retro/README.md, "SRE"). From 2010 (a full-data batch,
+  `gen_sre_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused, no Yahoo factor before 2023; five more vintages (the FY2009-FY2012 10-Ks and the 8-K of 2012-05-11 recasting the FY2011 10-K for
+  the deferral method of accounting for investment tax credits, a vintage of its own that restates 2008-2011: 2008 $4.40, 2010 $2.86, 2011
+  $5.51), no Q4 print extending a vintage; EPS at the company's adjusted figure where a filing on the vintage's basis prints the year
+  excluding only listed one-offs (the ACN rule: 2010 $3.93 and 2011 $4.47 from the Q4 2011 release, without the litigation charge, the RBS
+  Sempra Commodities write-down and the Chile and Peru remeasurement gain; 2011 $4.36 and 2012 $4.35 from the Q4 2012 release, without the
+  gain and the Rockies Express write-down), GAAP otherwise (2009 $4.52, the write-off's per-share effect only; 2010 $2.98 in the FY2010
+  vintage, the Q4 2010 release's $3.61 "excluding the results of Sempra Commodities" leaving out a business's own results; every year of the
+  recast vintage and 2010 in the FY2012 vintage, the earlier adjusted figures being on the flow-through basis: the PG and UNP rule); no year
+  meets the one-off tests, so BEAR runs from -7.7% to -36.7%/yr (2010's GAAP year); current-FY EPS the latest range's midpoint, the range
+  excluding a listed one-off where given (FY2011 and FY2012 $4.00-4.30 without the gain, then the Rockies Express charge and a tax benefit;
+  FY2013 $4.30-4.80, then $4.30-4.60 without the SONGS charge, the retroactive rate case benefit in), the GAAP ranges in the quotes, and the
+  Q3 2010 release's 2010 range "excluding Sempra Commodities" display only (`basis_statements`, the D 2008 encoding, new in
+  `build_sre.py`), so FY09's $4.52 stands for 15 dates; still no revenue or margin guide (BASE the latest quarter's revenue growth plus the
+  buyback); the prints' EPS (and in Q2 2013 the California utilities' earnings) at the company's adjusted figures where a release states
+  both quarters' (`eps_adj`, `util_adj_m`, new); the first revenue row "Utilities" from Q2 2011 (a seam, as published); dividends $0.39, then
+  $0.48, $0.60 and $0.63 from the Q4 releases; DURABLE, CLOUD out of scope (no 10-K or annual report names the cloud, `theme_quotes`, text
+  only); no anachronism added; RICH 192, FAIR 16, CHEAP 1 of 209 dates; a five-year window moves 59 classes, no EPS guide 41, the signals at
+  XBULL 35, GAAP throughout 28; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "SRE 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
