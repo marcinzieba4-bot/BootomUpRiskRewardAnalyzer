@@ -492,6 +492,246 @@
    "title": "Vistra Energy 8-K of 2020-06-30 (Item 5.03)",
    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312520182350/d949852d8k",
    "supports": "the name change (effective 2020-07-02)"
+  },
+  "VS62": {
+   "published": "2024-02-29",
+   "filed": "2024-02-28 21:35 ET (after the close)",
+   "accession": "0001692819-24-000012",
+   "title": "Vistra FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000012/vistra-20231231",
+   "supports": "the statements of consolidated income (operating revenues, operating income, income before income taxes, income tax, net income attributable to the company, the preferred dividends, diluted shares and diluted EPS), the MD&A results by segment (Retail's operating revenues), Item 1A and Item 1 (the business's own words: the mines, climate change, emerging technologies, artificial intelligence), Item 5 and the equity note (the dividend)"
+  },
+  "VS63": {
+   "published": "2025-02-28",
+   "filed": "2025-02-27 18:59 ET (after the close)",
+   "accession": "0001692819-25-000013",
+   "title": "Vistra FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000013/vistra-20241231",
+   "supports": "the statements of consolidated income (operating revenues, operating income, income before income taxes, income tax, net income attributable to the company, the preferred dividends, diluted shares and diluted EPS), the MD&A results by segment (Retail's operating revenues), Item 1A and Item 1 (the business's own words: the mines, climate change, emerging technologies, artificial intelligence), Item 5 and the equity note (the dividend)"
+  },
+  "VS64": {
+   "published": "2026-02-27",
+   "filed": "2026-02-26 20:27 ET (after the close)",
+   "accession": "0001692819-26-000006",
+   "title": "Vistra FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231",
+   "supports": "the statements of consolidated income (operating revenues, operating income, income before income taxes, income tax, net income attributable to the company, the preferred dividends, diluted shares and diluted EPS), the MD&A results by segment (Retail's operating revenues), Item 1A and Item 1 (the business's own words: the mines, climate change, emerging technologies, artificial intelligence), Item 5 and the equity note (the dividend)"
+  },
+  "VS65": {
+   "published": "2024-02-28",
+   "filed": "2024-02-28 07:06 ET (before the open)",
+   "accession": "0001193125-24-049124",
+   "title": "Vistra Q4 2023 release (8-K of 2024-02-28, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524049124/d784050dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS66": {
+   "published": "2024-05-08",
+   "filed": "2024-05-08 07:01 ET (before the open)",
+   "accession": "0001193125-24-133760",
+   "title": "Vistra Q1 2024 release (8-K of 2024-05-08, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524133760/d837065dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS67": {
+   "published": "2024-05-10",
+   "filed": "2024-05-09 18:49 ET (after the close)",
+   "accession": "0001692819-24-000033",
+   "title": "Vistra Q1 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000033/vistra-20240331",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS68": {
+   "published": "2024-08-08",
+   "filed": "2024-08-08 07:13 ET (before the open)",
+   "accession": "0001193125-24-196470",
+   "title": "Vistra Q2 2024 release (8-K of 2024-08-08, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524196470/d829534dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS69": {
+   "published": "2024-08-09",
+   "filed": "2024-08-08 18:03 ET (after the close)",
+   "accession": "0001692819-24-000061",
+   "title": "Vistra Q2 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000061/vistra-20240630",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS70": {
+   "published": "2024-11-07",
+   "filed": "2024-11-07 07:22 ET (before the open)",
+   "accession": "0001193125-24-252608",
+   "title": "Vistra Q3 2024 release (8-K of 2024-11-07, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524252608/d852941dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS71": {
+   "published": "2024-11-08",
+   "filed": "2024-11-07 19:13 ET (after the close)",
+   "accession": "0001692819-24-000069",
+   "title": "Vistra Q3 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000069/vistra-20240930",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS72": {
+   "published": "2025-02-27",
+   "filed": "2025-02-27 07:55 ET (before the open)",
+   "accession": "0001193125-25-037636",
+   "title": "Vistra Q4 2024 release (8-K of 2025-02-27, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525037636/d126557dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS73": {
+   "published": "2025-05-07",
+   "filed": "2025-05-07 07:00 ET (before the open)",
+   "accession": "0001193125-25-114425",
+   "title": "Vistra Q1 2025 release (8-K of 2025-05-07, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525114425/d932115dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS74": {
+   "published": "2025-05-08",
+   "filed": "2025-05-07 20:27 ET (after the close)",
+   "accession": "0001692819-25-000035",
+   "title": "Vistra Q1 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000035/vistra-20250331",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS75": {
+   "published": "2025-08-07",
+   "filed": "2025-08-07 07:00 ET (before the open)",
+   "accession": "0001193125-25-174942",
+   "title": "Vistra Q2 2025 release (8-K of 2025-08-07, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525174942/d929557dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS76": {
+   "published": "2025-08-08",
+   "filed": "2025-08-07 18:40 ET (after the close)",
+   "accession": "0001692819-25-000085",
+   "title": "Vistra Q2 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000085/vistra-20250630",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS77": {
+   "published": "2025-11-06",
+   "filed": "2025-11-06 07:00 ET (before the open)",
+   "accession": "0001193125-25-268033",
+   "title": "Vistra Q3 2025 release (8-K of 2025-11-06, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525268033/d33941dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS78": {
+   "published": "2025-11-07",
+   "filed": "2025-11-06 21:28 ET (after the close)",
+   "accession": "0001692819-25-000094",
+   "title": "Vistra Q3 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000094/vistra-20250930",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS79": {
+   "published": "2026-02-26",
+   "filed": "2026-02-26 07:00 ET (before the open)",
+   "accession": "0001193125-26-073364",
+   "title": "Vistra Q4 2025 release (8-K of 2026-02-26, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526073364/d21122dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS80": {
+   "published": "2026-05-07",
+   "filed": "2026-05-07 07:01 ET (before the open)",
+   "accession": "0001692819-26-000011",
+   "title": "Vistra Q1 2026 release (8-K of 2026-05-07, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000011/vistra-20260331xearningsre",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS81": {
+   "published": "2026-05-08",
+   "filed": "2026-05-07 19:30 ET (after the close)",
+   "accession": "0001692819-26-000014",
+   "title": "Vistra Q1 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000014/vistra-20260331",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS82": {
+   "published": "2026-08-07",
+   "filed": "2026-08-07 07:00 ET (before the open)",
+   "accession": "0001692819-26-000017",
+   "title": "Vistra Q2 2026 release (8-K of 2026-08-07, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000017/vistra-20260630xearningsre",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS83": {
+   "published": "2026-08-10",
+   "filed": "2026-08-07 18:11 ET (after the close)",
+   "accession": "0001692819-26-000019",
+   "title": "Vistra Q2 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS84": {
+   "published": "2026-11-06",
+   "filed": "2026-11-06 07:01 ET (before the open)",
+   "accession": "0001692819-26-000023",
+   "title": "Vistra Q3 2026 release (8-K of 2026-11-06, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000023/vistra-20260930xearningsre",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the guidance and its net income reconciliation"
+  },
+  "VS85": {
+   "published": "2026-11-09",
+   "filed": "2026-11-06 17:46 ET (after the close)",
+   "accession": "0001692819-26-000025",
+   "title": "Vistra Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930",
+   "supports": "the condensed statements of consolidated income (diluted shares, diluted EPS, the preferred dividends); the equity note (the declared quarterly dividend)"
+  },
+  "VS86": {
+   "published": "2024-03-08",
+   "filed": "2024-03-07 16:34 ET (after the close)",
+   "accession": "0001193125-24-062246",
+   "title": "Vistra 8-K of 2024-03-08 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524062246/d763091dex991",
+   "supports": "the announcement (text only)"
+  },
+  "VS87": {
+   "published": "2024-09-24",
+   "filed": "2024-09-24 09:41 ET (during the session)",
+   "accession": "0001193125-24-224221",
+   "title": "Vistra 8-K of 2024-09-24 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524224221/d872243dex991",
+   "supports": "the announcement (text only)"
+  },
+  "VS88": {
+   "published": "2025-05-21",
+   "filed": "2025-05-21 08:13 ET (before the open)",
+   "accession": "0001193125-25-123660",
+   "title": "Vistra 8-K of 2025-05-21 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525123660/d948204dex991",
+   "supports": "the announcement (text only)"
+  },
+  "VS89": {
+   "published": "2025-10-29",
+   "filed": "2025-10-28 16:30 ET (after the close)",
+   "accession": "0001193125-25-253608",
+   "title": "Vistra 8-K of 2025-10-29 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525253608/d912702dex991",
+   "supports": "the announcement (text only)"
+  },
+  "VS90": {
+   "published": "2026-01-06",
+   "filed": "2026-01-05 16:42 ET (after the close)",
+   "accession": "0001193125-26-002589",
+   "title": "Vistra 8-K of 2026-01-06 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526002589/d62722dex991",
+   "supports": "the announcement (text only)"
+  },
+  "VS91": {
+   "published": "2026-11-05",
+   "filed": "2026-11-05 06:02 ET (before the open)",
+   "accession": "0001140361-26-042013",
+   "title": "Vistra 8-K of 2026-11-05 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_ex99-1",
+   "supports": "the announcement (text only)"
   }
  },
  "history_vintages": [
@@ -1692,6 +1932,711 @@
    "ev_quote": "Some of these emerging technologies are shale gas production, distributed renewable energy technologies, energy efficiency, broad consumer adoption of electric vehicles, distributed generation and energy storage devices.",
    "cloud_quote": "The ASU requires a customer in a cloud hosting arrangement that is a service contract to determine which implementation costs to capitalize and which costs to expense based on the project stage of the implementation.",
    "crypto_quote": "Additionally, large-scale cryptocurrency mining is becoming increasingly prevalent in certain markets, including ERCOT, and many of these cryptocurrency mining facilities are \"behind-the-meter.\" Such emerging technologies could affect the price of energy, levels of customer-owned generation, customer expectations and current business models and make portions of our electric system power supply and transmission and/or distribution facilities obsolete prior to the end of their useful lives."
+  },
+  {
+   "published": "2024-02-29",
+   "source": "VS62",
+   "kind": "10-K",
+   "fy_label": "FY23",
+   "periods": {
+    "2023": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "months": 12,
+     "revenue_m": 14779.0,
+     "net_income_m": 1493.0,
+     "eps_diluted": 3.58,
+     "diluted_shares_m": 375.19311,
+     "eps_pro_forma": null
+    },
+    "2022": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "months": 12,
+     "revenue_m": 13728.0,
+     "net_income_m": -1227.0,
+     "eps_diluted": -3.26,
+     "diluted_shares_m": 422.447074,
+     "eps_pro_forma": null
+    },
+    "2021": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "months": 12,
+     "revenue_m": 12077.0,
+     "net_income_m": -1274.0,
+     "eps_diluted": -2.69,
+     "diluted_shares_m": 482.214544,
+     "eps_pro_forma": null
+    }
+   },
+   "history_start": 2019,
+   "eps_basis": "GAAP diluted net income (loss) per weighted average share of common stock outstanding (after the cumulative preferred dividends, from the 2021 statement); Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow)",
+   "history_start_note": "FY2017 ($(0.59)) and FY2018 ($(0.11)) are losses with no figure excluding one-offs, so FY2018 takes the years before it and the history starts with FY2019 (the MU FY2003, NEM, DOW and MRNA rule); the Successor's 2016 period is not a year and the Predecessor's periods are another issuer's",
+   "eps_normalized": {
+    "2019": 1.86,
+    "2020": 1.3,
+    "2023": 3.58
+   },
+   "eps_excluded": {
+    "2021": "a GAAP loss, $(2.69) diluted (VS26, its statement of consolidated income); Vistra publishes no per-share figure excluding one-offs, and the reported EPS is a loss",
+    "2022": "a GAAP loss, $(3.26) diluted (VS26, its statement of consolidated income); Vistra publishes no per-share figure excluding one-offs, and the reported EPS is a loss"
+   },
+   "one_off_tests": {
+    "2019": {
+     "pretax_m": 1216.0,
+     "listed_charges_m": 169.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS29",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2020": {
+     "pretax_m": 890.0,
+     "listed_charges_m": 469.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS36",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; Impairment of long-lived assets; Loss on disposal of investment in NELP; COVID-19-related expenses (c) (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2021": {
+     "pretax_m": -1722.0,
+     "listed_charges_m": 716.0,
+     "listed_benefits_m": 0.0,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "VS42",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; COVID-19-related expenses (c); Winter Storm Uri (d) (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2022": {
+     "pretax_m": -1560.0,
+     "listed_charges_m": -228.0,
+     "listed_benefits_m": 0.0,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "VS49",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; Winter Storm Uri (c); Impairment of long-lived and other assets (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2023": {
+     "pretax_m": 2000.0,
+     "listed_charges_m": 60.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS65",
+     "lines": "Transition and merger expenses +50; Winter Storm Uri (e) -48; Impairment of long-lived and other assets +49; PJM capacity performance default impacts (d) +9 (pre-tax $M, net, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    }
+   },
+   "revenue_usd_b": {
+    "2019": 11.809,
+    "2020": 11.443,
+    "2021": 12.077,
+    "2022": 13.728,
+    "2023": 14.779
+   },
+   "diluted_shares_m": {
+    "2019": 499.93549,
+    "2020": 491.090468,
+    "2021": 482.214544,
+    "2022": 422.447074,
+    "2023": 375.19311
+   },
+   "prev_fy_pretax_margin": 13.53,
+   "check_year": 2023,
+   "check_pretax_margin": 13.53,
+   "tax_rate": 0.254,
+   "groups": [
+    [
+     "Retail",
+     10.572,
+     11.8
+    ],
+    [
+     "Generation, corporate and eliminations",
+     4.207,
+     -1.5
+    ]
+   ],
+   "groups_basis": "FY2023 operating revenues by segment (the VS62 MD&A results by segment: Retail, and the generation segments, Asset Closure, Corporate and Other and the eliminations together; the prior year as this 10-K recasts it)",
+   "normalization": "GAAP diluted EPS (Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow))",
+   "revenue_note": "operating revenues from FY2019 (each year from the latest 10-K that reports it, the VS62 vintage)",
+   "shares_note": "diluted weighted average shares (each year's statement of consolidated income)",
+   "years": {
+    "2019": {
+     "revenue_m": 11809.0,
+     "oi_m": 1993.0,
+     "pretax_m": 1216.0,
+     "tax_m": 290.0,
+     "ni_attrib_m": 928.0,
+     "pref_m": -0.0,
+     "diluted_shares_m": 499.93549,
+     "eps_diluted": 1.86,
+     "retail_rev_m": 6872.0,
+     "from_vintage": 2021
+    },
+    "2020": {
+     "revenue_m": 11443.0,
+     "oi_m": 1519.0,
+     "pretax_m": 890.0,
+     "tax_m": 266.0,
+     "ni_attrib_m": 636.0,
+     "pref_m": -0.0,
+     "diluted_shares_m": 491.090468,
+     "eps_diluted": 1.3,
+     "retail_rev_m": 8270.0,
+     "from_vintage": 2022
+    },
+    "2021": {
+     "revenue_m": 12077.0,
+     "oi_m": -1515.0,
+     "pretax_m": -1722.0,
+     "tax_m": -458.0,
+     "ni_attrib_m": -1274.0,
+     "pref_m": 21.0,
+     "diluted_shares_m": 482.214544,
+     "eps_diluted": -2.69,
+     "retail_rev_m": null,
+     "from_vintage": 2023
+    },
+    "2022": {
+     "revenue_m": 13728.0,
+     "oi_m": -1177.0,
+     "pretax_m": -1560.0,
+     "tax_m": -350.0,
+     "ni_attrib_m": -1227.0,
+     "pref_m": 150.0,
+     "diluted_shares_m": 422.447074,
+     "eps_diluted": -3.26,
+     "retail_rev_m": 9455.0,
+     "from_vintage": 2023
+    },
+    "2023": {
+     "revenue_m": 14779.0,
+     "oi_m": 2661.0,
+     "pretax_m": 2000.0,
+     "tax_m": 508.0,
+     "ni_attrib_m": 1493.0,
+     "pref_m": 150.0,
+     "diluted_shares_m": 375.19311,
+     "eps_diluted": 3.58,
+     "retail_rev_m": 10572.0,
+     "from_vintage": 2023
+    }
+   },
+   "cloud_note": "no 10-K from FY2023 uses the word 'cloud' (asserted)",
+   "countercyclical_quote": "Our wholesale and retail businesses are to some extent countercyclical in nature, particularly for the wholesale power and ancillary services supplied to the retail business.",
+   "mines_quote": "We currently own and operate, or are in the process of reclaiming, various surface lignite coal mines in Texas to provide fuel for our electricity generation facilities.",
+   "climate_quote": "GHG emissions from the combustion of fossil fuels, primarily by our coal-fueled-generation plants as well as our natural gas-fueled generation plants represent the substantial majority of our total GHG emissions.",
+   "ev_quote": "Some of these emerging technologies are shale gas production, distributed renewable energy technologies, energy efficiency, broad consumer adoption of electric vehicles, distributed generation and energy storage devices.",
+   "cloud_quote": null,
+   "crypto_quote": "Additionally, large-scale cryptocurrency mining is becoming increasingly prevalent in certain markets, including ERCOT, and many of these cryptocurrency mining facilities are \"behind-the-meter.\" Such emerging technologies could affect the price of energy, levels of customer-owned generation, customer expectations and current business models and make portions of our electric system power supply and transmission and/or distribution facilities obsolete prior to the end of their useful lives.",
+   "ai_quote": "As we adopt new technologies, like artificial intelligence (AI), there is a risk that the content, analyses, recommendations, or judgments that AI applications assist in producing are alleged to be deficient, inaccurate, biased, or infringe on other's rights or property interests.",
+   "genai_quote": "To grow and remain competitive, we will need to adapt to changes in available technology like generative AI, continually invest in our assets, increase generation capacity, increase our use of renewable technologies, enhance our existing offerings, and introduce new offerings to meet our current and potential customers’ changing service demands."
+  },
+  {
+   "published": "2025-02-28",
+   "source": "VS63",
+   "kind": "10-K",
+   "fy_label": "FY24",
+   "periods": {
+    "2024": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "months": 12,
+     "revenue_m": 17224.0,
+     "net_income_m": 2659.0,
+     "eps_diluted": 7.0,
+     "diluted_shares_m": 352.56706,
+     "eps_pro_forma": null
+    },
+    "2023": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "months": 12,
+     "revenue_m": 14779.0,
+     "net_income_m": 1493.0,
+     "eps_diluted": 3.58,
+     "diluted_shares_m": 375.19311,
+     "eps_pro_forma": null
+    },
+    "2022": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "months": 12,
+     "revenue_m": 13728.0,
+     "net_income_m": -1227.0,
+     "eps_diluted": -3.26,
+     "diluted_shares_m": 422.447074,
+     "eps_pro_forma": null
+    }
+   },
+   "history_start": 2019,
+   "eps_basis": "GAAP diluted net income (loss) per weighted average share of common stock outstanding (after the cumulative preferred dividends, from the 2021 statement); Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow)",
+   "history_start_note": "FY2017 ($(0.59)) and FY2018 ($(0.11)) are losses with no figure excluding one-offs, so FY2018 takes the years before it and the history starts with FY2019 (the MU FY2003, NEM, DOW and MRNA rule); the Successor's 2016 period is not a year and the Predecessor's periods are another issuer's",
+   "eps_normalized": {
+    "2019": 1.86,
+    "2020": 1.3,
+    "2023": 3.58,
+    "2024": 7.0
+   },
+   "eps_excluded": {
+    "2021": "a GAAP loss, $(2.69) diluted (VS26, its statement of consolidated income); Vistra publishes no per-share figure excluding one-offs, and the reported EPS is a loss",
+    "2022": "a GAAP loss, $(3.26) diluted (VS26, its statement of consolidated income); Vistra publishes no per-share figure excluding one-offs, and the reported EPS is a loss"
+   },
+   "one_off_tests": {
+    "2019": {
+     "pretax_m": 1216.0,
+     "listed_charges_m": 169.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS29",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2020": {
+     "pretax_m": 890.0,
+     "listed_charges_m": 469.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS36",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; Impairment of long-lived assets; Loss on disposal of investment in NELP; COVID-19-related expenses (c) (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2021": {
+     "pretax_m": -1722.0,
+     "listed_charges_m": 716.0,
+     "listed_benefits_m": 0.0,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "VS42",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; COVID-19-related expenses (c); Winter Storm Uri (d) (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2022": {
+     "pretax_m": -1560.0,
+     "listed_charges_m": -228.0,
+     "listed_benefits_m": 0.0,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "VS49",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; Winter Storm Uri (c); Impairment of long-lived and other assets (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2023": {
+     "pretax_m": 2000.0,
+     "listed_charges_m": 60.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS65",
+     "lines": "Transition and merger expenses +50; Winter Storm Uri (e) -48; Impairment of long-lived and other assets +49; PJM capacity performance default impacts (d) +9 (pre-tax $M, net, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2024": {
+     "pretax_m": 3467.0,
+     "listed_charges_m": 159.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS72",
+     "lines": "Transition and merger expenses +136; ERP system implementation expenses +23 (pre-tax $M, net, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    }
+   },
+   "revenue_usd_b": {
+    "2019": 11.809,
+    "2020": 11.443,
+    "2021": 12.077,
+    "2022": 13.728,
+    "2023": 14.779,
+    "2024": 17.224
+   },
+   "diluted_shares_m": {
+    "2019": 499.93549,
+    "2020": 491.090468,
+    "2021": 482.214544,
+    "2022": 422.447074,
+    "2023": 375.19311,
+    "2024": 352.56706
+   },
+   "prev_fy_pretax_margin": 20.13,
+   "check_year": 2024,
+   "check_pretax_margin": 20.13,
+   "tax_rate": 0.1889,
+   "groups": [
+    [
+     "Retail",
+     12.797,
+     21.0
+    ],
+    [
+     "Generation, corporate and eliminations",
+     4.427,
+     5.2
+    ]
+   ],
+   "groups_basis": "FY2024 operating revenues by segment (the VS63 MD&A results by segment: Retail, and the generation segments, Asset Closure, Corporate and Other and the eliminations together; the prior year as this 10-K recasts it)",
+   "normalization": "GAAP diluted EPS (Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow))",
+   "revenue_note": "operating revenues from FY2019 (each year from the latest 10-K that reports it, the VS63 vintage)",
+   "shares_note": "diluted weighted average shares (each year's statement of consolidated income)",
+   "years": {
+    "2019": {
+     "revenue_m": 11809.0,
+     "oi_m": 1993.0,
+     "pretax_m": 1216.0,
+     "tax_m": 290.0,
+     "ni_attrib_m": 928.0,
+     "pref_m": -0.0,
+     "diluted_shares_m": 499.93549,
+     "eps_diluted": 1.86,
+     "retail_rev_m": 6872.0,
+     "from_vintage": 2021
+    },
+    "2020": {
+     "revenue_m": 11443.0,
+     "oi_m": 1519.0,
+     "pretax_m": 890.0,
+     "tax_m": 266.0,
+     "ni_attrib_m": 636.0,
+     "pref_m": -0.0,
+     "diluted_shares_m": 491.090468,
+     "eps_diluted": 1.3,
+     "retail_rev_m": 8270.0,
+     "from_vintage": 2022
+    },
+    "2021": {
+     "revenue_m": 12077.0,
+     "oi_m": -1515.0,
+     "pretax_m": -1722.0,
+     "tax_m": -458.0,
+     "ni_attrib_m": -1274.0,
+     "pref_m": 21.0,
+     "diluted_shares_m": 482.214544,
+     "eps_diluted": -2.69,
+     "retail_rev_m": null,
+     "from_vintage": 2023
+    },
+    "2022": {
+     "revenue_m": 13728.0,
+     "oi_m": -1177.0,
+     "pretax_m": -1560.0,
+     "tax_m": -350.0,
+     "ni_attrib_m": -1227.0,
+     "pref_m": 150.0,
+     "diluted_shares_m": 422.447074,
+     "eps_diluted": -3.26,
+     "retail_rev_m": null,
+     "from_vintage": 2024
+    },
+    "2023": {
+     "revenue_m": 14779.0,
+     "oi_m": 2661.0,
+     "pretax_m": 2000.0,
+     "tax_m": 508.0,
+     "ni_attrib_m": 1493.0,
+     "pref_m": 150.0,
+     "diluted_shares_m": 375.19311,
+     "eps_diluted": 3.58,
+     "retail_rev_m": 10572.0,
+     "from_vintage": 2024
+    },
+    "2024": {
+     "revenue_m": 17224.0,
+     "oi_m": 4081.0,
+     "pretax_m": 3467.0,
+     "tax_m": 655.0,
+     "ni_attrib_m": 2659.0,
+     "pref_m": 192.0,
+     "diluted_shares_m": 352.56706,
+     "eps_diluted": 7.0,
+     "retail_rev_m": 12797.0,
+     "from_vintage": 2024
+    }
+   },
+   "cloud_note": "no 10-K from FY2023 uses the word 'cloud' (asserted)",
+   "countercyclical_quote": "Our wholesale and retail businesses are to some extent countercyclical in nature, particularly for the wholesale power and ancillary services supplied to the retail business.",
+   "mines_quote": "We currently own and operate, or are in the process of reclaiming, various surface lignite coal mines in Texas to provide fuel for our electricity generation facilities.",
+   "climate_quote": "GHG emissions from the combustion of fossil fuels, primarily by our coal-fueled-generation plants as well as our natural gas-fueled generation plants represent the substantial majority of our total GHG emissions.",
+   "ev_quote": "Some of these emerging technologies are distributed renewable energy technologies, energy efficiency, broad consumer adoption of electric vehicles, distributed generation, energy storage devices, fuel cells, nuclear small modular reactors, and linear generators.",
+   "cloud_quote": null,
+   "crypto_quote": "Additionally, large-scale cryptocurrency mining, AI data centers, and increased industrial electrification are becoming increasingly prevalent in certain markets, including ERCOT, and many of these facilities are \"behind-the-meter.\" Such emerging technologies could affect the price of energy, levels of customer-owned generation, customer expectations and current business models and make portions of our electric system power supply and transmission and/or distribution facilities obsolete prior to the end of their useful lives.",
+   "ai_quote": "Multiple demand drivers such as emergence of large load data centers, including in response to transformations in technologies like artificial intelligence (AI) and electrification of oil field operations (specifically in the Permian Basin of west Texas), have accelerated, and are expected to continue to accelerate, load growth in the geographic regions we serve.",
+   "genai_quote": "Competitors may also incorporate emerging technology like generative AI into their businesses, services, and products more quickly or more successfully than we do."
+  },
+  {
+   "published": "2026-02-27",
+   "source": "VS64",
+   "kind": "10-K",
+   "fy_label": "FY25",
+   "periods": {
+    "2025": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "months": 12,
+     "revenue_m": 17738.0,
+     "net_income_m": 944.0,
+     "eps_diluted": 2.18,
+     "diluted_shares_m": 345.656067,
+     "eps_pro_forma": null
+    },
+    "2024": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "months": 12,
+     "revenue_m": 17224.0,
+     "net_income_m": 2659.0,
+     "eps_diluted": 7.0,
+     "diluted_shares_m": 352.56706,
+     "eps_pro_forma": null
+    },
+    "2023": {
+     "issuer": "Vistra Energy Corp.",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "months": 12,
+     "revenue_m": 14779.0,
+     "net_income_m": 1493.0,
+     "eps_diluted": 3.58,
+     "diluted_shares_m": 375.19311,
+     "eps_pro_forma": null
+    }
+   },
+   "history_start": 2019,
+   "eps_basis": "GAAP diluted net income (loss) per weighted average share of common stock outstanding (after the cumulative preferred dividends, from the 2021 statement); Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow)",
+   "history_start_note": "FY2017 ($(0.59)) and FY2018 ($(0.11)) are losses with no figure excluding one-offs, so FY2018 takes the years before it and the history starts with FY2019 (the MU FY2003, NEM, DOW and MRNA rule); the Successor's 2016 period is not a year and the Predecessor's periods are another issuer's",
+   "eps_normalized": {
+    "2019": 1.86,
+    "2020": 1.3,
+    "2023": 3.58,
+    "2024": 7.0,
+    "2025": 2.18
+   },
+   "eps_excluded": {
+    "2021": "a GAAP loss, $(2.69) diluted (VS26, its statement of consolidated income); Vistra publishes no per-share figure excluding one-offs, and the reported EPS is a loss",
+    "2022": "a GAAP loss, $(3.26) diluted (VS26, its statement of consolidated income); Vistra publishes no per-share figure excluding one-offs, and the reported EPS is a loss"
+   },
+   "one_off_tests": {
+    "2019": {
+     "pretax_m": 1216.0,
+     "listed_charges_m": 169.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS29",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2020": {
+     "pretax_m": 890.0,
+     "listed_charges_m": 469.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS36",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; Impairment of long-lived assets; Loss on disposal of investment in NELP; COVID-19-related expenses (c) (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2021": {
+     "pretax_m": -1722.0,
+     "listed_charges_m": 716.0,
+     "listed_benefits_m": 0.0,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "VS42",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; COVID-19-related expenses (c); Winter Storm Uri (d) (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2022": {
+     "pretax_m": -1560.0,
+     "listed_charges_m": -228.0,
+     "listed_benefits_m": 0.0,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "VS49",
+     "lines": "Generation plant retirement expenses; Transition and merger expenses; Winter Storm Uri (c); Impairment of long-lived and other assets (pre-tax, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2023": {
+     "pretax_m": 2000.0,
+     "listed_charges_m": 60.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS65",
+     "lines": "Transition and merger expenses +50; Winter Storm Uri (e) -48; Impairment of long-lived and other assets +49; PJM capacity performance default impacts (d) +9 (pre-tax $M, net, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2024": {
+     "pretax_m": 3467.0,
+     "listed_charges_m": 159.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS72",
+     "lines": "Transition and merger expenses +136; ERP system implementation expenses +23 (pre-tax $M, net, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    },
+    "2025": {
+     "pretax_m": 1123.0,
+     "listed_charges_m": 123.0,
+     "listed_benefits_m": 0.0,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "VS79",
+     "lines": "Transition and merger expenses +75; Impairment of long-lived and other assets +228; ERP system implementation expenses +11; Insurance income (c) -191 (pre-tax $M, net, the Q4 release's consolidated Adjusted EBITDA reconciliation for the year)"
+    }
+   },
+   "revenue_usd_b": {
+    "2019": 11.809,
+    "2020": 11.443,
+    "2021": 12.077,
+    "2022": 13.728,
+    "2023": 14.779,
+    "2024": 17.224,
+    "2025": 17.738
+   },
+   "diluted_shares_m": {
+    "2019": 499.93549,
+    "2020": 491.090468,
+    "2021": 482.214544,
+    "2022": 422.447074,
+    "2023": 375.19311,
+    "2024": 352.56706,
+    "2025": 345.656067
+   },
+   "prev_fy_pretax_margin": 6.33,
+   "check_year": 2025,
+   "check_pretax_margin": 6.33,
+   "tax_rate": 0.1594,
+   "groups": [
+    [
+     "Retail",
+     14.34,
+     12.1
+    ],
+    [
+     "Generation, corporate and eliminations",
+     3.398,
+     -23.2
+    ]
+   ],
+   "groups_basis": "FY2025 operating revenues by segment (the VS64 MD&A results by segment: Retail, and the generation segments, Asset Closure, Corporate and Other and the eliminations together; the prior year as this 10-K recasts it)",
+   "normalization": "GAAP diluted EPS (Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow))",
+   "revenue_note": "operating revenues from FY2019 (each year from the latest 10-K that reports it, the VS64 vintage)",
+   "shares_note": "diluted weighted average shares (each year's statement of consolidated income)",
+   "years": {
+    "2019": {
+     "revenue_m": 11809.0,
+     "oi_m": 1993.0,
+     "pretax_m": 1216.0,
+     "tax_m": 290.0,
+     "ni_attrib_m": 928.0,
+     "pref_m": -0.0,
+     "diluted_shares_m": 499.93549,
+     "eps_diluted": 1.86,
+     "retail_rev_m": 6872.0,
+     "from_vintage": 2021
+    },
+    "2020": {
+     "revenue_m": 11443.0,
+     "oi_m": 1519.0,
+     "pretax_m": 890.0,
+     "tax_m": 266.0,
+     "ni_attrib_m": 636.0,
+     "pref_m": -0.0,
+     "diluted_shares_m": 491.090468,
+     "eps_diluted": 1.3,
+     "retail_rev_m": 8270.0,
+     "from_vintage": 2022
+    },
+    "2021": {
+     "revenue_m": 12077.0,
+     "oi_m": -1515.0,
+     "pretax_m": -1722.0,
+     "tax_m": -458.0,
+     "ni_attrib_m": -1274.0,
+     "pref_m": 21.0,
+     "diluted_shares_m": 482.214544,
+     "eps_diluted": -2.69,
+     "retail_rev_m": null,
+     "from_vintage": 2023
+    },
+    "2022": {
+     "revenue_m": 13728.0,
+     "oi_m": -1177.0,
+     "pretax_m": -1560.0,
+     "tax_m": -350.0,
+     "ni_attrib_m": -1227.0,
+     "pref_m": 150.0,
+     "diluted_shares_m": 422.447074,
+     "eps_diluted": -3.26,
+     "retail_rev_m": null,
+     "from_vintage": 2024
+    },
+    "2023": {
+     "revenue_m": 14779.0,
+     "oi_m": 2661.0,
+     "pretax_m": 2000.0,
+     "tax_m": 508.0,
+     "ni_attrib_m": 1493.0,
+     "pref_m": 150.0,
+     "diluted_shares_m": 375.19311,
+     "eps_diluted": 3.58,
+     "retail_rev_m": null,
+     "from_vintage": 2025
+    },
+    "2024": {
+     "revenue_m": 17224.0,
+     "oi_m": 4081.0,
+     "pretax_m": 3467.0,
+     "tax_m": 655.0,
+     "ni_attrib_m": 2659.0,
+     "pref_m": 192.0,
+     "diluted_shares_m": 352.56706,
+     "eps_diluted": 7.0,
+     "retail_rev_m": 12797.0,
+     "from_vintage": 2025
+    },
+    "2025": {
+     "revenue_m": 17738.0,
+     "oi_m": 1906.0,
+     "pretax_m": 1123.0,
+     "tax_m": 179.0,
+     "ni_attrib_m": 944.0,
+     "pref_m": 192.0,
+     "diluted_shares_m": 345.656067,
+     "eps_diluted": 2.18,
+     "retail_rev_m": 14340.0,
+     "from_vintage": 2025
+    }
+   },
+   "cloud_note": "no 10-K from FY2023 uses the word 'cloud' (asserted)",
+   "countercyclical_quote": "Our wholesale and retail businesses are to some extent countercyclical in nature, particularly for the wholesale power and ancillary services supplied to the retail business.",
+   "mines_quote": "We currently own and operate, or are in the process of reclaiming, various surface lignite coal mines in Texas to provide fuel for our electricity generation facilities.",
+   "climate_quote": "GHG emissions from the combustion of fossil fuels, primarily by our coal-fueled-generation plants as well as our natural gas-fueled generation plants represent the substantial majority of our total GHG emissions.",
+   "ev_quote": "Emerging technologies such as distributed renewable energy technologies, energy efficiency, electric vehicles, distributed generation, energy storage devices, fuel cells, nuclear small modular reactors, and linear generators could have a significant impact on the energy industry.",
+   "cloud_quote": null,
+   "crypto_quote": "Additionally, large-scale cryptocurrency mining, AI data centers, and increased industrial electrification are becoming increasingly prevalent in certain markets, including ERCOT, and many of these facilities are \"behind-the-meter.\" Such emerging technologies could affect the price of energy, levels of customer-owned generation, customer expectations and current business models and make portions of our electric system power supply and transmission and/or distribution facilities obsolete prior to the end of their useful lives.",
+   "ai_quote": "Multiple demand drivers such as emergence of large load data centers, including in response to transformations in technologies like artificial intelligence (AI) and electrification of oil field operations (specifically in the Permian Basin of west Texas), have accelerated, and are expected to continue to accelerate, load growth in the geographic regions we serve.",
+   "genai_quote": "Competitors may also incorporate emerging technology like generative AI into their businesses, services, and products more quickly or more successfully than we do."
   }
  ],
  "q4_actuals": [
@@ -2687,6 +3632,548 @@
    "pretax_margin": 16.42,
    "pretax_margin_bp": -133.9,
    "next_print": "the Q4 2023 results"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-28",
+   "source": "VS65",
+   "filing_source": "VS62",
+   "release": "2024-02-28",
+   "release_time": "2024-02-28 07:06 ET (before the open)",
+   "raw": {
+    "rev_m": 3078.0,
+    "rev_prior_m": 3869.0,
+    "oi_m": 102.0,
+    "oi_prior_m": -98.0,
+    "pti_m": -146.0,
+    "pti_prior_m": -336.0,
+    "year_m": {
+     "rev": [
+      14779.0,
+      13728.0
+     ],
+     "oi": [
+      2661.0,
+      -1177.0
+     ],
+     "pti": [
+      2000.0,
+      -1560.0
+     ]
+    },
+    "nine_m": {
+     "rev": [
+      11701.0,
+      9859.0
+     ],
+     "oi": [
+      2559.0,
+      -1079.0
+     ],
+     "pti": [
+      2146.0,
+      -1224.0
+     ]
+    },
+    "ongoing_m": 966.0,
+    "ongoing_prior_m": 784.0,
+    "retail_m": 463.0,
+    "retail_prior_m": 359.0,
+    "ebitda_year_m": {
+     "ongoing": [
+      4140.0,
+      3119.0
+     ],
+     "retail": [
+      1105.0,
+      923.0
+     ]
+    },
+    "ebitda_nine_m": {
+     "ongoing": [
+      3174.0,
+      2335.0
+     ],
+     "retail": [
+      642.0,
+      564.0
+     ]
+    },
+    "eps_q": null,
+    "eps_q_prior": null,
+    "dil_sh_m": 375.19311,
+    "pref_q_m": 38.0,
+    "cash_m": 3485.0
+   },
+   "sales_b": 3.078,
+   "sales_pct": -20.4,
+   "retail_pct": 29.0,
+   "gen_pct": 18.4,
+   "op_margin": 3.31,
+   "op_margin_bp": 584.7,
+   "pretax_margin": -4.74,
+   "pretax_margin_bp": 394.1,
+   "figures_note": "the release's statements give the years only, so the quarter's revenue, operating income and income before income taxes are the year less the Q3 2023 release's nine months on both sides; so are its Ongoing Operations and Retail Adjusted EBITDA (the summary gives the years only); diluted shares are the year's, from the 10-K; no quarterly EPS is published",
+   "next_print": "the Q1 2024 results"
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-08",
+   "source": "VS66",
+   "filing_source": "VS67",
+   "release": "2024-05-08",
+   "release_time": "2024-05-08 07:01 ET (before the open)",
+   "raw": {
+    "rev_m": 3054.0,
+    "rev_prior_m": 4425.0,
+    "oi_m": 86.0,
+    "oi_prior_m": 1131.0,
+    "pti_m": -2.0,
+    "pti_prior_m": 876.0,
+    "ongoing_m": 813.0,
+    "ongoing_prior_m": 554.0,
+    "retail_m": -28.0,
+    "retail_prior_m": -29.0,
+    "eps_q": -0.24,
+    "eps_q_prior": 1.71,
+    "dil_sh_m": 348.966197,
+    "pref_q_m": 49.0,
+    "cash_m": 1070.0
+   },
+   "sales_b": 3.054,
+   "sales_pct": -31.0,
+   "retail_pct": 3.5,
+   "gen_pct": 44.2,
+   "op_margin": 2.82,
+   "op_margin_bp": -2274.3,
+   "pretax_margin": -0.07,
+   "pretax_margin_bp": -1986.2,
+   "next_print": "the Q2 2024 results"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-08",
+   "source": "VS68",
+   "filing_source": "VS69",
+   "release": "2024-08-08",
+   "release_time": "2024-08-08 07:13 ET (before the open)",
+   "raw": {
+    "rev_m": 3845.0,
+    "rev_prior_m": 3189.0,
+    "oi_m": 808.0,
+    "oi_prior_m": 591.0,
+    "pti_m": 626.0,
+    "pti_prior_m": 599.0,
+    "ongoing_m": 1414.0,
+    "ongoing_prior_m": 1008.0,
+    "retail_m": 789.0,
+    "retail_prior_m": 498.0,
+    "eps_q": 0.9,
+    "eps_q_prior": 1.17,
+    "dil_sh_m": 354.327393,
+    "pref_q_m": 47.0,
+    "cash_m": 1624.0
+   },
+   "sales_b": 3.845,
+   "sales_pct": 20.6,
+   "retail_pct": 58.4,
+   "gen_pct": 22.6,
+   "op_margin": 21.01,
+   "op_margin_bp": 248.2,
+   "pretax_margin": 16.28,
+   "pretax_margin_bp": -250.2,
+   "next_print": "the Q3 2024 results"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-11-07",
+   "source": "VS70",
+   "filing_source": "VS71",
+   "release": "2024-11-07",
+   "release_time": "2024-11-07 07:22 ET (before the open)",
+   "raw": {
+    "rev_m": 6288.0,
+    "rev_prior_m": 4086.0,
+    "oi_m": 2588.0,
+    "oi_prior_m": 834.0,
+    "pti_m": 2392.0,
+    "pti_prior_m": 671.0,
+    "ongoing_m": 1444.0,
+    "ongoing_prior_m": 1613.0,
+    "retail_m": 102.0,
+    "retail_prior_m": 173.0,
+    "eps_q": 5.25,
+    "eps_q_prior": 1.25,
+    "dil_sh_m": 350.203692,
+    "pref_q_m": 48.0,
+    "pref_ytd_m": 144.0,
+    "cash_m": 905.0
+   },
+   "sales_b": 6.288,
+   "sales_pct": 53.9,
+   "retail_pct": -41.0,
+   "gen_pct": -6.8,
+   "op_margin": 41.16,
+   "op_margin_bp": 2074.7,
+   "pretax_margin": 38.04,
+   "pretax_margin_bp": 2161.9,
+   "next_print": "the Q4 2024 results"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-27",
+   "source": "VS72",
+   "filing_source": "VS63",
+   "release": "2025-02-27",
+   "release_time": "2025-02-27 07:55 ET (before the open)",
+   "raw": {
+    "rev_m": 4037.0,
+    "rev_prior_m": 3078.0,
+    "oi_m": 599.0,
+    "oi_prior_m": 102.0,
+    "pti_m": 451.0,
+    "pti_prior_m": -146.0,
+    "year_m": {
+     "rev": [
+      17224.0,
+      14779.0
+     ],
+     "oi": [
+      4081.0,
+      2661.0
+     ],
+     "pti": [
+      3467.0,
+      2000.0
+     ]
+    },
+    "nine_m": {
+     "rev": [
+      13187.0,
+      11701.0
+     ],
+     "oi": [
+      3482.0,
+      2559.0
+     ],
+     "pti": [
+      3016.0,
+      2146.0
+     ]
+    },
+    "ongoing_m": 1985.0,
+    "ongoing_prior_m": 965.0,
+    "retail_m": 600.0,
+    "retail_prior_m": 463.0,
+    "eps_q": null,
+    "eps_q_prior": null,
+    "dil_sh_m": 352.56706,
+    "pref_q_m": 48.0,
+    "cash_m": 1188.0
+   },
+   "sales_b": 4.037,
+   "sales_pct": 31.2,
+   "retail_pct": 29.6,
+   "gen_pct": 175.9,
+   "op_margin": 14.84,
+   "op_margin_bp": 1152.4,
+   "pretax_margin": 11.17,
+   "pretax_margin_bp": 1591.5,
+   "figures_note": "the release's statements give the years only, so the quarter's revenue, operating income and income before income taxes are the year less the Q3 2024 release's nine months on both sides; diluted shares are the year's, from the 10-K; no quarterly EPS is published",
+   "next_print": "the Q1 2025 results"
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-07",
+   "source": "VS73",
+   "filing_source": "VS74",
+   "release": "2025-05-07",
+   "release_time": "2025-05-07 07:00 ET (before the open)",
+   "raw": {
+    "rev_m": 3933.0,
+    "rev_prior_m": 3054.0,
+    "oi_m": -120.0,
+    "oi_prior_m": 86.0,
+    "pti_m": -444.0,
+    "pti_prior_m": -2.0,
+    "ongoing_m": 1240.0,
+    "ongoing_prior_m": 810.0,
+    "retail_m": 184.0,
+    "retail_prior_m": -28.0,
+    "eps_q": -0.93,
+    "eps_q_prior": -0.24,
+    "dil_sh_m": 339.799989,
+    "pref_q_m": 49.0,
+    "cash_m": 561.0
+   },
+   "sales_b": 3.933,
+   "sales_pct": 28.8,
+   "retail_pct": 757.1,
+   "gen_pct": 26.0,
+   "op_margin": -3.05,
+   "op_margin_bp": -586.7,
+   "pretax_margin": -11.29,
+   "pretax_margin_bp": -1122.4,
+   "next_print": "the Q2 2025 results"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-08-07",
+   "source": "VS75",
+   "filing_source": "VS76",
+   "release": "2025-08-07",
+   "release_time": "2025-08-07 07:00 ET (before the open)",
+   "raw": {
+    "rev_m": 4250.0,
+    "rev_prior_m": 3845.0,
+    "oi_m": 515.0,
+    "oi_prior_m": 808.0,
+    "pti_m": 403.0,
+    "pti_prior_m": 626.0,
+    "ongoing_m": 1349.0,
+    "ongoing_prior_m": 1412.0,
+    "retail_m": 756.0,
+    "retail_prior_m": 789.0,
+    "eps_q": 0.81,
+    "eps_q_prior": 0.9,
+    "dil_sh_m": 345.505188,
+    "pref_q_m": 47.0,
+    "cash_m": 458.0
+   },
+   "sales_b": 4.25,
+   "sales_pct": 10.5,
+   "retail_pct": -4.2,
+   "gen_pct": -4.8,
+   "op_margin": 12.12,
+   "op_margin_bp": -889.7,
+   "pretax_margin": 9.48,
+   "pretax_margin_bp": -679.9,
+   "next_print": "the Q3 2025 results"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-11-06",
+   "source": "VS77",
+   "filing_source": "VS78",
+   "release": "2025-11-06",
+   "release_time": "2025-11-06 07:00 ET (before the open)",
+   "raw": {
+    "rev_m": 4971.0,
+    "rev_prior_m": 6288.0,
+    "oi_m": 1037.0,
+    "oi_prior_m": 2588.0,
+    "pti_m": 856.0,
+    "pti_prior_m": 2392.0,
+    "ongoing_m": 1581.0,
+    "ongoing_prior_m": 1438.0,
+    "retail_m": 37.0,
+    "retail_prior_m": 102.0,
+    "eps_q": 1.75,
+    "eps_q_prior": 5.25,
+    "dil_sh_m": 345.03516,
+    "pref_q_m": 48.0,
+    "pref_ytd_m": 144.0,
+    "cash_m": 602.0
+   },
+   "sales_b": 4.971,
+   "sales_pct": -20.9,
+   "retail_pct": -63.7,
+   "gen_pct": 15.6,
+   "op_margin": 20.86,
+   "op_margin_bp": -2029.7,
+   "pretax_margin": 17.22,
+   "pretax_margin_bp": -2082.1,
+   "next_print": "the Q4 2025 results"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-26",
+   "source": "VS79",
+   "filing_source": "VS64",
+   "release": "2026-02-26",
+   "release_time": "2026-02-26 07:00 ET (before the open)",
+   "raw": {
+    "rev_m": 4584.0,
+    "rev_prior_m": 4037.0,
+    "oi_m": 474.0,
+    "oi_prior_m": 599.0,
+    "pti_m": 308.0,
+    "pti_prior_m": 451.0,
+    "year_m": {
+     "rev": [
+      17738.0,
+      17224.0
+     ],
+     "oi": [
+      1906.0,
+      4081.0
+     ],
+     "pti": [
+      1123.0,
+      3467.0
+     ]
+    },
+    "nine_m": {
+     "rev": [
+      13154.0,
+      13187.0
+     ],
+     "oi": [
+      1432.0,
+      3482.0
+     ],
+     "pti": [
+      815.0,
+      3016.0
+     ]
+    },
+    "ongoing_m": 1742.0,
+    "ongoing_prior_m": 1983.0,
+    "retail_m": 645.0,
+    "retail_prior_m": 600.0,
+    "eps_q": null,
+    "eps_q_prior": null,
+    "dil_sh_m": 345.656067,
+    "pref_q_m": 48.0,
+    "cash_m": 785.0
+   },
+   "sales_b": 4.584,
+   "sales_pct": 13.6,
+   "retail_pct": 7.5,
+   "gen_pct": -20.7,
+   "op_margin": 10.34,
+   "op_margin_bp": -449.7,
+   "pretax_margin": 6.72,
+   "pretax_margin_bp": -445.3,
+   "figures_note": "the release's statements give the years only, so the quarter's revenue, operating income and income before income taxes are the year less the Q3 2025 release's nine months on both sides; diluted shares are the year's, from the 10-K; no quarterly EPS is published",
+   "next_print": "the Q1 2026 results"
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-07",
+   "source": "VS80",
+   "filing_source": "VS81",
+   "release": "2026-05-07",
+   "release_time": "2026-05-07 07:01 ET (before the open)",
+   "raw": {
+    "rev_m": 5640.0,
+    "rev_prior_m": 3933.0,
+    "oi_m": 1499.0,
+    "oi_prior_m": -120.0,
+    "pti_m": 1212.0,
+    "pti_prior_m": -444.0,
+    "ongoing_m": 1494.0,
+    "ongoing_prior_m": 1240.0,
+    "retail_m": 68.0,
+    "retail_prior_m": 184.0,
+    "eps_q": 2.87,
+    "eps_q_prior": -0.93,
+    "dil_sh_m": 341.856774,
+    "pref_q_m": 49.0,
+    "cash_m": 634.0
+   },
+   "sales_b": 5.64,
+   "sales_pct": 43.4,
+   "retail_pct": -63.0,
+   "gen_pct": 35.0,
+   "op_margin": 26.58,
+   "op_margin_bp": 2962.9,
+   "pretax_margin": 21.49,
+   "pretax_margin_bp": 3277.8,
+   "next_print": "the Q2 2026 results"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-08-07",
+   "source": "VS82",
+   "filing_source": "VS83",
+   "release": "2026-08-07",
+   "release_time": "2026-08-07 07:00 ET (before the open)",
+   "raw": {
+    "rev_m": 4017.0,
+    "rev_prior_m": 4250.0,
+    "oi_m": 553.0,
+    "oi_prior_m": 515.0,
+    "pti_m": 427.0,
+    "pti_prior_m": 403.0,
+    "ongoing_m": 1767.0,
+    "ongoing_prior_m": 1349.0,
+    "retail_m": 773.0,
+    "retail_prior_m": 756.0,
+    "eps_q": 0.76,
+    "eps_q_prior": 0.81,
+    "dil_sh_m": 339.230976,
+    "pref_q_m": 47.0,
+    "cash_m": 435.0
+   },
+   "sales_b": 4.017,
+   "sales_pct": -5.5,
+   "retail_pct": 2.2,
+   "gen_pct": 67.6,
+   "op_margin": 13.77,
+   "op_margin_bp": 164.9,
+   "pretax_margin": 10.63,
+   "pretax_margin_bp": 114.7,
+   "next_print": "the Q3 2026 results"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-11-06",
+   "source": "VS84",
+   "filing_source": "VS85",
+   "release": "2026-11-06",
+   "release_time": "2026-11-06 07:01 ET (before the open)",
+   "raw": {
+    "rev_m": 6347.0,
+    "rev_prior_m": 4971.0,
+    "oi_m": 1706.0,
+    "oi_prior_m": 1037.0,
+    "pti_m": 1496.0,
+    "pti_prior_m": 856.0,
+    "ongoing_m": 2378.0,
+    "ongoing_prior_m": 1581.0,
+    "retail_m": 98.0,
+    "retail_prior_m": 37.0,
+    "eps_q": 3.23,
+    "eps_q_prior": 1.75,
+    "dil_sh_m": 337.852657,
+    "pref_q_m": 48.0,
+    "pref_ytd_m": 144.0,
+    "cash_m": 2743.0
+   },
+   "sales_b": 6.347,
+   "sales_pct": 27.7,
+   "retail_pct": 164.9,
+   "gen_pct": 47.7,
+   "op_margin": 26.88,
+   "op_margin_bp": 601.8,
+   "pretax_margin": 23.57,
+   "pretax_margin_bp": 635.0,
+   "next_print": "the Q4 2026 results"
   }
  ],
  "guides": [],
@@ -2750,6 +4237,78 @@
    "source": "VS54",
    "per_share_q": 0.213,
    "quote": "a fourth quarter 2023 dividend of $0.213 per share of common stock declared"
+  },
+  {
+   "published": "2024-02-29",
+   "source": "VS62",
+   "per_share_q": 0.215,
+   "quote": "In February 2024, the Board declared a quarterly dividend of $0.215 per share of common stock that will be paid in March 2024."
+  },
+  {
+   "published": "2024-05-10",
+   "source": "VS67",
+   "per_share_q": 0.2175,
+   "quote": "In May 2024, the Board declared a quarterly dividend of $0.2175 per share of common stock that will be paid in June 2024."
+  },
+  {
+   "published": "2024-08-09",
+   "source": "VS69",
+   "per_share_q": 0.2195,
+   "quote": "In July 2024, the Board declared a quarterly dividend of $0.2195 per share of common stock that will be paid in September 2024."
+  },
+  {
+   "published": "2024-11-08",
+   "source": "VS71",
+   "per_share_q": 0.2215,
+   "quote": "In October 2024, the Board declared a quarterly dividend of $0.2215 per share of common stock that will be paid in December 2024."
+  },
+  {
+   "published": "2025-02-28",
+   "source": "VS63",
+   "per_share_q": 0.2235,
+   "quote": "In February 2025, the Board declared a quarterly dividend of $0.2235 per share of common stock that will be paid in March 2025."
+  },
+  {
+   "published": "2025-05-08",
+   "source": "VS74",
+   "per_share_q": 0.225,
+   "quote": "In May 2025, the Board declared a quarterly dividend of $0.225 per share of common stock that will be paid in June 2025."
+  },
+  {
+   "published": "2025-08-08",
+   "source": "VS76",
+   "per_share_q": 0.226,
+   "quote": "In July 2025, the Board declared a quarterly dividend of $0.2260 per share of common stock that will be paid in September 2025."
+  },
+  {
+   "published": "2025-11-07",
+   "source": "VS78",
+   "per_share_q": 0.227,
+   "quote": "In October 2025, the Board declared a quarterly dividend of $0.2270 per share of common stock that will be paid in December 2025."
+  },
+  {
+   "published": "2026-02-27",
+   "source": "VS64",
+   "per_share_q": 0.228,
+   "quote": "In February 2026, the Board declared a quarterly dividend of $0.2280 per share of common stock that will be paid in March 2026."
+  },
+  {
+   "published": "2026-05-08",
+   "source": "VS81",
+   "per_share_q": 0.229,
+   "quote": "In April 2026, the Board declared a quarterly dividend of $0.2290 per share of common stock that will be paid in June 2026."
+  },
+  {
+   "published": "2026-08-10",
+   "source": "VS83",
+   "per_share_q": 0.23,
+   "quote": "In July 2026, the Board declared a quarterly dividend of $0.2300 per share of common stock that will be paid in September 2026."
+  },
+  {
+   "published": "2026-11-09",
+   "source": "VS85",
+   "per_share_q": 0.231,
+   "quote": "In October 2026, the Board declared a quarterly dividend of $0.2310 per share of common stock that will be paid in December 2026."
   }
  ],
  "events": [
@@ -2794,6 +4353,66 @@
    "kind": "buyback",
    "quote": "Continued to execute on the $4.25 billion share repurchase program, repurchasing ~$2.7 billion from Nov. 2, 2021 through May 4, 2023, representing a repurchase of ~23% of the shares outstanding.",
    "note": "a repurchase authorization: text only (repurchases reach BASE through the diluted share count)"
+  },
+  {
+   "published": "2024-02-28",
+   "source": "VS65",
+   "kind": "buyback",
+   "quote": "Vistra’s Board of Directors authorized an additional $1.5 billion of share repurchases.",
+   "note": "a repurchase authorization: text only (repurchases reach BASE through the diluted share count)"
+  },
+  {
+   "published": "2024-03-08",
+   "source": "VS86",
+   "kind": "completed_acquisition",
+   "quote": "Today, Vistra (NYSE: VST) announced that it has completed the acquisition of Energy Harbor Corp., growing its leading integrated zero-carbon generation and retail electricity business with the addition of approximately 4,000",
+   "note": "a completed acquisition: in the figures as the filings state them from its completion, pro forma unused",
+   "closes": "VS60"
+  },
+  {
+   "published": "2024-09-24",
+   "source": "VS87",
+   "kind": "pending_acquisition",
+   "quote": "Transaction, consisting of the acquisition of the entire 15% equity interest in Vistra Vision currently owned by affiliates of Nuveen and Avenue, is expected to close on Dec. 31, 2024.",
+   "note": "a pending acquisition: text until it closes (not in any figure before its completion)"
+  },
+  {
+   "published": "2025-02-27",
+   "source": "VS72",
+   "kind": "completed_acquisition",
+   "quote": "Growing its ownership interest in nuclear by closing on an agreement to acquire the entire 15% minority interest in its Vistra Vision subsidiary, making Vistra the sole owner of its highly valuable, carbon-free assets.",
+   "note": "a completed acquisition: in the figures as the filings state them from its completion, pro forma unused",
+   "closes": "VS87"
+  },
+  {
+   "published": "2025-05-21",
+   "source": "VS88",
+   "kind": "pending_acquisition",
+   "quote": "Transaction includes approximately 2,600 megawatts of modern natural gas generation assets at an attractive price of approximately $743/kW of capacity.",
+   "note": "a pending acquisition: text until it closes (not in any figure before its completion)"
+  },
+  {
+   "published": "2025-10-29",
+   "source": "VS89",
+   "kind": "completed_acquisition",
+   "quote": "Vistra Completes Acquisition of Seven Natural Gas",
+   "note": "a completed acquisition: in the figures as the filings state them from its completion, pro forma unused",
+   "closes": "VS88"
+  },
+  {
+   "published": "2026-01-06",
+   "source": "VS90",
+   "kind": "pending_acquisition",
+   "quote": "Acquisition of Cogentrix includes ~5,500 megawatts of modern natural gas generation assets at an attractive purchase price, net of expected tax benefits, of approximately $730/kW of capacity.",
+   "note": "a pending acquisition: text until it closes (not in any figure before its completion)"
+  },
+  {
+   "published": "2026-11-05",
+   "source": "VS91",
+   "kind": "completed_acquisition",
+   "quote": "Vistra Completes Acquisition of Cogentrix Energy, Expanding Diverse Generation Fleet",
+   "note": "a completed acquisition: in the figures as the filings state them from its completion, pro forma unused",
+   "closes": "VS90"
   }
  ],
  "splits": [],
@@ -3155,6 +4774,280 @@
    "pref_q_m": 37.0,
    "shares_note": "the Q3 2023 10-Q quarter's diluted weighted average shares, 372.1M (VS55)",
    "loss": false
+  },
+  {
+   "fy": 2024,
+   "published": "2023-11-07",
+   "source": "VS54",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2024 GUIDANCE2",
+   "kind": "ni_range",
+   "ni_m": [
+    1650.0,
+    2050.0
+   ],
+   "row": "Net Income (loss) | 1,790 | 2,090 | (140) | (40) | 1,650 | 2,050",
+   "shares_print": "Q3 2023",
+   "shares_m": 372.149099,
+   "pref_q_m": 37.0,
+   "shares_note": "the Q3 2023 10-Q quarter's diluted weighted average shares, 372.1M (VS55), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false,
+   "note": "Initiated 2024 guidance ranges are for Vistra standalone, without any estimated impacts of Energy Harbor performance."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-28",
+   "source": "VS65",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2024 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    1650.0,
+    2050.0
+   ],
+   "row": "Net Income (loss) | 1,790 | 2,090 | (140) | (40) | 1,650 | 2,050",
+   "shares_print": "Q3 2023",
+   "shares_m": 372.149099,
+   "pref_q_m": 37.0,
+   "shares_note": "the Q3 2023 10-Q quarter's diluted weighted average shares, 372.1M (VS55), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false,
+   "note": "2024 guidance ranges are for Vistra standalone, without any estimated impacts of Energy Harbor performance."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-05-08",
+   "source": "VS66",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2024 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    1940.0,
+    2340.0
+   ],
+   "row": "Net income (loss) | 2,030 | 2,430 | (90) | (90) | 1,940 | 2,340",
+   "shares_print": "Q4 2023",
+   "shares_m": 375.19311,
+   "pref_q_m": 38.0,
+   "shares_note": "the Q4 2023 10-K year's diluted weighted average shares, 375.2M (VS62), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2024,
+   "published": "2024-08-08",
+   "source": "VS68",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2024 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    1940.0,
+    2340.0
+   ],
+   "row": "Net income (loss) | 2,030 | 2,430 | (90) | (90) | 1,940 | 2,340",
+   "shares_print": "Q1 2024",
+   "shares_m": 348.966197,
+   "pref_q_m": 49.0,
+   "shares_note": "the Q1 2024 10-Q quarter's diluted weighted average shares, 349.0M (VS67), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2024,
+   "published": "2024-11-07",
+   "source": "VS70",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2024 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    2670.0,
+    2830.0
+   ],
+   "row": "Net income (loss) | 2,750 | 2,910 | (80) | (80) | 2,670 | 2,830",
+   "shares_print": "Q2 2024",
+   "shares_m": 354.327393,
+   "pref_q_m": 47.0,
+   "shares_note": "the Q2 2024 10-Q quarter's diluted weighted average shares, 354.3M (VS69), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2025,
+   "published": "2024-11-07",
+   "source": "VS70",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2025 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    2220.0,
+    2690.0
+   ],
+   "row": "Net income (loss) | 2,310 | 2,780 | (90) | (90) | 2,220 | 2,690",
+   "shares_print": "Q2 2024",
+   "shares_m": 354.327393,
+   "pref_q_m": 47.0,
+   "shares_note": "the Q2 2024 10-Q quarter's diluted weighted average shares, 354.3M (VS69), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-27",
+   "source": "VS72",
+   "title": "NON-GAAP RECONCILIATIONS - 2025 GUIDANCE",
+   "kind": "ni_range",
+   "ni_m": [
+    2220.0,
+    2690.0
+   ],
+   "row": "Net Income (loss) | 2,310 | 2,780 | (90) | (90) | 2,220 | 2,690",
+   "shares_print": "Q3 2024",
+   "shares_m": 350.203692,
+   "pref_q_m": 48.0,
+   "shares_note": "the Q3 2024 10-Q quarter's diluted weighted average shares, 350.2M (VS71), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-07",
+   "source": "VS73",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2025 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    2220.0,
+    2690.0
+   ],
+   "row": "Net Income (loss) | 2,310 | 2,780 | (90) | (90) | 2,220 | 2,690",
+   "shares_print": "Q4 2024",
+   "shares_m": 352.56706,
+   "pref_q_m": 48.0,
+   "shares_note": "the Q4 2024 10-K year's diluted weighted average shares, 352.6M (VS63), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2025,
+   "published": "2025-08-07",
+   "source": "VS75",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2025 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    2220.0,
+    2690.0
+   ],
+   "row": "Net income (loss) | 2,310 | 2,780 | (90) | (90) | 2,220 | 2,690",
+   "shares_print": "Q1 2025",
+   "shares_m": 339.799989,
+   "pref_q_m": 49.0,
+   "shares_note": "the Q1 2025 10-Q quarter's diluted weighted average shares, 339.8M (VS74), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2025,
+   "published": "2025-11-06",
+   "source": "VS77",
+   "title": "VISTRA CORP. – NON-GAAP RECONCILIATIONS 2025 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    1740.0,
+    1890.0
+   ],
+   "row": "Net income (loss) | 1,920 | 2,070 | (180) | (180) | 1,740 | 1,890",
+   "shares_print": "Q2 2025",
+   "shares_m": 345.505188,
+   "pref_q_m": 47.0,
+   "shares_note": "the Q2 2025 10-Q quarter's diluted weighted average shares, 345.5M (VS76), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2026,
+   "published": "2025-11-06",
+   "source": "VS77",
+   "title": "VISTRA CORP. – NON-GAAP RECONCILIATIONS 2026 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    3010.0,
+    3640.0
+   ],
+   "row": "Net income (loss) | 3,100 | 3,730 | (90) | (90) | 3,010 | 3,640",
+   "shares_print": "Q2 2025",
+   "shares_m": 345.505188,
+   "pref_q_m": 47.0,
+   "shares_note": "the Q2 2025 10-Q quarter's diluted weighted average shares, 345.5M (VS76), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-26",
+   "source": "VS79",
+   "title": "NON-GAAP RECONCILIATIONS - 2026 GUIDANCE",
+   "kind": "ni_range",
+   "ni_m": [
+    3010.0,
+    3640.0
+   ],
+   "row": "Net Income (loss) | 3,100 | 3,730 | (90) | (90) | 3,010 | 3,640",
+   "shares_print": "Q3 2025",
+   "shares_m": 345.03516,
+   "pref_q_m": 48.0,
+   "shares_note": "the Q3 2025 10-Q quarter's diluted weighted average shares, 345.0M (VS78), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-07",
+   "source": "VS80",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2026 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    3010.0,
+    3640.0
+   ],
+   "row": "Net income (loss) | 3,100 | 3,730 | (90) | (90) | 3,010 | 3,640",
+   "shares_print": "Q4 2025",
+   "shares_m": 345.656067,
+   "pref_q_m": 48.0,
+   "shares_note": "the Q4 2025 10-K year's diluted weighted average shares, 345.7M (VS64), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2026,
+   "published": "2026-08-07",
+   "source": "VS82",
+   "title": "VISTRA CORP. - NON-GAAP RECONCILIATIONS 2026 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    3010.0,
+    3640.0
+   ],
+   "row": "Net income (loss) | 3,100 | 3,730 | (90) | (90) | 3,010 | 3,640",
+   "shares_print": "Q1 2026",
+   "shares_m": 341.856774,
+   "pref_q_m": 49.0,
+   "shares_note": "the Q1 2026 10-Q quarter's diluted weighted average shares, 341.9M (VS81), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2026,
+   "published": "2026-11-06",
+   "source": "VS84",
+   "title": "NON-GAAP RECONCILIATIONS - 2026 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    3970.0,
+    4290.0
+   ],
+   "row": "Net income (loss) | 4,140 | 4,460 | (170) | (170) | 3,970 | 4,290",
+   "shares_print": "Q2 2026",
+   "shares_m": 339.230976,
+   "pref_q_m": 47.0,
+   "shares_note": "the Q2 2026 10-Q quarter's diluted weighted average shares, 339.2M (VS83), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
+  },
+  {
+   "fy": 2027,
+   "published": "2026-11-06",
+   "source": "VS84",
+   "title": "NON-GAAP RECONCILIATIONS - 2027 GUIDANCE1",
+   "kind": "ni_range",
+   "ni_m": [
+    3360.0,
+    3990.0
+   ],
+   "row": "Net income (loss) | 3,470 | 4,100 | (110) | (110) | 3,360 | 3,990",
+   "shares_print": "Q2 2026",
+   "shares_m": 339.230976,
+   "pref_q_m": 47.0,
+   "shares_note": "the Q2 2026 10-Q quarter's diluted weighted average shares, 339.2M (VS83), the latest 10-Q or 10-K public on the guide's date",
+   "loss": false
   }
  ],
  "guide_words": [
@@ -3290,5 +5183,6 @@
   }
  },
  "listing_date": "2016-10-05",
- "_doc_2023": "Extended by retro/generators/vst/gen_vst_2023.py with 2020-2023 (retro/README.md, \"VST 2020-2023\"): the FY2019-FY2022 10-K vintages with the model fields, the 17 prints from Q3 2019 (each release with its same-morning 10-Q or 10-K; Q1 2021 the 10-Q alone), the GAAP earnings guides (each guidance reconciliation's consolidated net income), the declared dividends, the text-only events and rule T on the Successor's 2017-2019; every earlier fact unchanged."
+ "_doc_2023": "Extended by retro/generators/vst/gen_vst_2023.py with 2020-2023 (retro/README.md, \"VST 2020-2023\"): the FY2019-FY2022 10-K vintages with the model fields, the 17 prints from Q3 2019 (each release with its same-morning 10-Q or 10-K; Q1 2021 the 10-Q alone), the GAAP earnings guides (each guidance reconciliation's consolidated net income), the declared dividends, the text-only events and rule T on the Successor's 2017-2019; every earlier fact unchanged.",
+ "_doc_2026": "Extended by retro/generators/vst/gen_vst_2426.py with 2024-2026 (retro/README.md, \"VST 2024-2026\"): the FY2023-FY2025 10-K vintages, the 12 prints from Q4 2023 (each release with its 10-Q or 10-K, whose figures count from its own date), the GAAP earnings guides, the declared dividends from the 10-Qs and 10-Ks, and the text-only events; every earlier fact unchanged."
 }

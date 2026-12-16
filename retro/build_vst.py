@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
 VST (Vistra Energy Corp.; Vistra Corp. from 2020-07-02) retrospective builder: the buildability gate, then the models of the dates that
-pass it (retro/README.md, "VST", "VST 2020-2023").
+pass it (retro/README.md, "VST", "VST 2020-2023", "VST 2024-2026").
 
     python3 retro/build_vst.py --weekly 2008-01-01 2019-12-31        # every date refused, with its reason; nothing written
     python3 retro/build_vst.py --weekly 2020-01-01 2023-12-31        # 8 refused (2020-01-03 .. 2020-02-21), 201 built (2020-02-28 ..)
+    python3 retro/build_vst.py --weekly 2024-01-01 2026-12-11        # every date built (retro/README.md, "VST 2024-2026")
     python3 retro/build_vst.py --gate-md                             # rewrite staging/retrospective/VST/GATE.md (every range)
     python3 retro/build_vst.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's VST gate test)
     python3 retro/build_vst.py --ttm --weekly START END              # sensitivity only: a trailing-twelve-month EPS counted as a year
@@ -34,9 +35,11 @@ full year (FY2019 $1.86 diluted), so the first weekly date that passes is 2020-0
 trading day, both public before the open); 2020-01-03 .. 2020-02-21 stay refused on the FY2018 10-K.
 
 The model (method r2, the LYB, MRNA and DOW new-listing code path; retro/README.md, "VST 2020-2023"). For each date that passes the gate:
-  1. the latest 10-K vintage public on AS_OF (FY2019-FY2022, each filed the morning of its Q4 release), the prints public on AS_OF that
-     guide a year after it (each release with its same-morning 10-Q or 10-K, which print the EPS and diluted shares the releases do
-     not; Q1 2021 the 10-Q alone, as no earnings release was filed);
+  1. the latest 10-K vintage public on AS_OF (FY2019-FY2022, each filed the morning of its Q4 release; FY2023-FY2025 the evening of
+     it, so dated the next trading day), the prints public on AS_OF that guide a year after it (each release with its 10-Q or 10-K,
+     which print the EPS and diluted shares the releases do not; Q1 2021 the 10-Q alone, as no earnings release was filed; from 2024
+     the 10-Q or 10-K comes after the close, and its figures count from its own date: before it the quarter's EPS is n/r and the
+     diluted shares are the latest public ones);
   2. every market statistic from Yahoo's daily prices truncated at AS_OF (no split: the close is the price as traded); the P/E window
      runs from the history start (2019-01-01; the listing is 2016-10-05, and the Successor's 2016 period and the 2017-2018 losses come
      before the history), up to ten years, and an excluded year's own days leave it;
@@ -72,7 +75,7 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "VST")
 SYMBOL = "VST"
 ISSUER = "Vistra Energy Corp."
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2019-12-31"),
-               ("2020-01-01", "2023-12-31")]
+               ("2020-01-01", "2023-12-31"), ("2024-01-01", "2026-12-11")]
 MODEL_FROM = "2020-01-01"   # from here the weekly dates are the builder's (the earnings-week rule)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"retail": (-11, -4, 2, 8), "generation": (-93, 31, 155, 279), "revenue": (10, 29, 49, 68),
@@ -305,6 +308,20 @@ def build(as_of, facts, raw, spx, engine, out):
     latest = prints[-1]
     i = public.index(latest)
     prev_p = public[i - 1]
+    # the 10-Q's or 10-K's figures (EPS, diluted shares) count from that filing's own date (from 2024 it comes after the release)
+    filing_day = facts["sources"][latest["filing_source"]]["published"]
+    filing_public = filing_day <= as_of
+    raw_now = dict(latest["raw"])
+    if not filing_public:
+        sh_p = [p for p in public if facts["sources"][p["filing_source"]]["published"] <= as_of][-1]
+        raw_now.update(eps_q=None, eps_q_prior=None, dil_sh_m=sh_p["raw"]["dil_sh_m"])
+        filing_wait = (f"the {'10-K' if latest['q'] == 4 else '10-Q'} that gives EPS and diluted shares is not public on this date, so "
+                       f"EPS is n/r here and the diluted shares are the {sh_p['quarter']} {'10-K year' if sh_p['q'] == 4 else '10-Q quarter'}'s")
+    elif filing_day > latest["published"]:
+        filing_wait = (f"the {'10-K' if latest['q'] == 4 else '10-Q'} that gives EPS and diluted shares came after the release "
+                       f"({facts['sources'][latest['filing_source']]['filed']}), so its figures count from {filing_day}")
+    else:
+        filing_wait = ""
     prev_seg = (prev_p["retail_pct"], prev_p["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     excluded = {int(k): v for k, v in h["eps_excluded"].items()}
@@ -399,8 +416,16 @@ def build(as_of, facts, raw, spx, engine, out):
         why += f"; cryptocurrency mining appears only as electricity load: '{h['crypto_quote']}' (CRYPTO out of scope, text only)"
     elif "CRYPTO" in live_k:
         why += f"; the {h['fy_label']} 10-K uses no crypto words (CRYPTO out of scope, text only)"
-    why += f"; the cloud appears only in an accounting standard: '{h['cloud_quote']}' (text only)"
-    if "GENAI" in live_k or "GLP1" in live_k:
+    if h.get("cloud_quote"):
+        why += f"; the cloud appears only in an accounting standard: '{h['cloud_quote']}' (text only)"
+    else:
+        why += f"; the {h['fy_label']} 10-K does not use the word 'cloud' (CLOUD out of scope, text only)"
+    if "ai_quote" in h:
+        why += (f"; GENAI is scoped to '{retro_tool.load_taxonomy()['themes']['GENAI']['scope']}': the {h['fy_label']} 10-K's AI words "
+                f"are demand for its own output or a technology it adopts, '{h['ai_quote']}', and a risk of change and competition, "
+                f"'{h['genai_quote']}' (GENAI out of scope, the CEG reading, text only); it uses none of the words 'GLP-1', 'obesity', "
+                "'weight-loss', 'e-commerce', 'streaming' or 'offshore' (text only)")
+    elif "GENAI" in live_k or "GLP1" in live_k:
         why += (f"; the {h['fy_label']} 10-K uses none of the words 'artificial intelligence', 'generative', 'GLP-1', 'obesity', "
                 "'e-commerce', 'streaming' or 'offshore' (text only)")
     et = retro_tool.load_taxonomy()["themes"]["ENERGY_TRANSITION"]
@@ -428,11 +453,12 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]
-    if same_day:   # a print dated AS_OF: public before that close (every VST release and its 10-Q or 10-K came before the open)
+    if same_day:   # a print dated AS_OF: public before that close (every VST release came before the open)
         assert "(before the open)" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"])
-        # its 10-Q or 10-K came the same day, before the open or during the session (the Q3 2022 10-Q at 10:24 ET): public before
-        # that close, so the Friday's model holds it (the SCHW, LYB and VMC rule)
-        assert "(after the close)" not in gsrc[same_day[-1]["filing_source"]]["filed"], (as_of, same_day[-1]["quarter"])
+        # to 2023 its 10-Q or 10-K came the same day, before the open or during the session (the Q3 2022 10-Q at 10:24 ET): public
+        # before that close, so the Friday's model holds it (the SCHW, LYB and VMC rule); from 2024 it comes after the close and
+        # counts from its own date (the release's figures are in the model, the filing's are not)
+        assert ("(after the close)" not in gsrc[same_day[-1]["filing_source"]]["filed"]) or not filing_public, (as_of, same_day[-1]["quarter"])
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
     names = [n for n in facts["company_names"] if n["published"] <= as_of and n.get("effective", n["published"]) <= as_of]
@@ -445,11 +471,15 @@ def build(as_of, facts, raw, spx, engine, out):
     evs = [e for e in facts["events"] if e["published"] <= as_of]
     buy = [e for e in evs if e["kind"] in ("buyback", "buyback_preferred")]
     prefs = [e for e in evs if e["kind"] in ("buyback_preferred", "preferred")]
-    pend = [e for e in evs if e["kind"] == "pending_acquisition"]
-    ev_ids = ([buy[-1]["source"]] if buy else []) + [e["source"] for e in prefs] + [e["source"] for e in pend]
+    done = [e for e in evs if e["kind"] == "completed_acquisition"]
+    closed = {e["closes"] for e in done}
+    pend = [e for e in evs if e["kind"] == "pending_acquisition" and e["source"] not in closed]
+    ev_ids = ([buy[-1]["source"]] if buy else []) + [e["source"] for e in prefs] + [e["source"] for e in pend] + [e["source"] for e in done]
     ids = [h["source"]] + [x for p in prints for x in (p["source"], p["filing_source"])] + [prev_p["source"], div["source"]] + \
         ([g["source"]] if g else []) + [w["source"] for w in words] + ev_ids + \
         ([names[-1]["source"]] if len(names) > 1 else [])
+    if not filing_public:      # the latest print's 10-Q or 10-K is not public yet: it is not a source of this date's model
+        ids = [x for x in ids if x != latest["filing_source"]]
     sources = [dict(id=x, **gsrc[x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock (NYSE: VST) and S&P 500, truncated at AS_OF",
@@ -462,7 +492,7 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "retail_pct", "gen_pct", "op_margin", "op_margin_bp", "pretax_margin",
                    "pretax_margin_bp")
     LATEST = {k: latest[k] for k in latest_keys}
-    LATEST["eps_q"], LATEST["eps_q_prior"] = latest["raw"]["eps_q"], latest["raw"]["eps_q_prior"]
+    LATEST["eps_q"], LATEST["eps_q_prior"] = raw_now["eps_q"], raw_now["eps_q_prior"]
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     r_ = latest["raw"]
@@ -472,7 +502,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 f"operating income {mm(r_['oi_m'])} vs {mm(r_['oi_prior_m'])}; income (loss) before income taxes {mm(r_['pti_m'])} vs "
                 f"{mm(r_['pti_prior_m'])}; EPS GAAP, diluted, from the {latest['quarter']} "
                 + ("10-K (no quarterly figure published)" if latest["q"] == 4 else "10-Q")
-                + (f"; {latest['figures_note']}" if latest.get("figures_note") else ""))
+                + (f"; {latest['figures_note']}" if latest.get("figures_note") else "")
+                + (f"; {filing_wait}" if filing_wait else ""))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year"
     ry = sorted(rev)
@@ -482,6 +513,8 @@ def build(as_of, facts, raw, spx, engine, out):
                  f"operating margin {latest['op_margin']:.1f}%")
     pref_txt = ("; preferred stock: " + "; ".join(f"'{e['quote']}' ({e['source']})" for e in prefs)) if prefs else ""
     pend_txt = ("; pending, text only: " + "; ".join(f"'{e['quote']}' ({e['source']})" for e in pend)) if pend else ""
+    pend_txt += ("; completed, in the figures as the filings state them from the completion (pro forma unused): "
+                 + "; ".join(f"'{e['quote']}' ({e['source']}, {e['published']})" for e in done)) if done else ""
     buy_txt = (f"; the latest repurchase authorization: '{buy[-1]['quote']}' ({buy[-1]['source']})") if buy else ""
     R = repr
     norm_note = h["normalization"] + f"; {h['history_start_note']}"
@@ -556,7 +589,7 @@ MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the
 FY_MARGIN_BASE  = {h["prev_fy_pretax_margin"]}
 FY_REVENUE_B    = {fy_rev:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
-SHARES_DIL_B    = {round(latest["raw"]["dil_sh_m"] / 1000, 5)!r}   # diluted shares, bn ({latest["quarter"]})
+SHARES_DIL_B    = {round(raw_now["dil_sh_m"] / 1000, 5)!r}   # diluted shares, bn ({latest["quarter"] if filing_public else sh_p["quarter"]})
 GROUPS          = {R([tuple(x) for x in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
