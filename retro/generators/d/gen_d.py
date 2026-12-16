@@ -366,10 +366,13 @@ ITEM_NAMES = {
     2001: "the estimated Enron exposure, the buyout of power purchase contracts and non-utility generating units, the divestiture of Saxon Capital, restructuring charges, the write-down of Dominion Capital assets",
     2002: "a Dominion Capital asset impairment, an adjustment to the 2001 restructuring liabilities",
     2003: "the charges for Dominion Telecom, Hurricane Isabel restoration, Dominion Capital and CNG International impairments, a power purchase contract termination, accounting changes and related items, severance",
-    2004: "the power-tolling contract, Hurricane Ivan's oil hedge de-designation, Dominion Capital charges, NUG buyouts, discontinued telecommunications, the British Columbia E&P sale expenses, a class action settlement, impairments, the Hurricane Isabel true-up, the CNG International assets held for sale",
+    2004: "the power-tolling contract, Hurricane Ivan's oil hedge de-designation, Dominion Capital charges, NUG buyouts, discontinued telecommunications, the expenses related to the sale of E&P assets (British Columbia), a class action settlement, impairments, the Hurricane Isabel true-up, the CNG International assets held for sale",
     2005: "Hurricanes Katrina and Rita (the hedge de-designations), the Calpine note impairment and merchant generation equity sales, NUG buyouts, exiting businesses (Dominion Capital, discontinued trading activities, telecommunications), the discontinued merchant generation plants, accounting changes",
-    2006: "the discontinued merchant generation plants (impairment and operations), the Canadian E&P discontinued operations, Dominion Capital impairments, the pending Peoples and Hope sale's charges, the interest rate swaps' SFAS 133 charge, impairments, Hurricanes Katrina and Rita, a contract write-off, the storage project gain, other",
+    2006: "the discontinued merchant generation plants (impairment and operations), Dominion Capital impairments, the pending Peoples and Hope sale's charges, the interest rate swaps' SFAS 133 charge, impairments, Hurricanes Katrina and Rita, a contract write-off, the storage project gain, other",
 }
+# the Q4 2007 release (D19) restates 2006's operating EPS to $2.53: its list adds the discontinued operations of the Canadian E&P business
+ITEM_NAMES_D19 = {2006: ITEM_NAMES[2006].replace("(impairment and operations), ", "(impairment and operations), the discontinued operations of the Canadian E&P business, ")}
+quote(REL_P_Q407 := path("0001193125-08-015008", "EX-99*.rows.txt"), "$33 million in income from the discontinued operations of our Canadian E&P business sold in June 2007;")
 
 
 # ── the earnings releases of Q2 2007 to Q3 2009: Schedule 1 (segment operating earnings) and the reconciliations ───────────────────
@@ -628,7 +631,7 @@ def basis_txt(eps, src, fy):
         elif y == 2008:
             out.append(f"2008 ${e:.2f} GAAP ({src[str(y)]}): the release's operating $3.16 also removes Peoples' and Hope's own earnings")
         else:
-            nm = ITEM_NAMES.get(y, "the non-Appalachian E&P sales and related items, the debt tender offer, tax valuation releases, merchant generation impairments, the State Line termination, the extraordinary item, Dominion Capital impairments, litigation reserves, other charges")
+            nm = (ITEM_NAMES_D19 if src[str(y)] == "D19" else ITEM_NAMES).get(y, "the non-Appalachian E&P sales and related items, the debt tender offer, tax valuation releases, merchant generation impairments, the State Line termination, the extraordinary item, Dominion Capital impairments, litigation reserves, other charges")
             out.append(f"{y} ${e:.2f} operating ({src[str(y)]}: its excluded items, {nm}, are one-offs)")
     return "; ".join(out)
 
@@ -768,7 +771,7 @@ GUIDES = [
     {"fy": 2010, "published": PRINTS[6]["published"], "source": "D23", "doc": "Dominion Q4 2008 earnings release",
      "eps_lo": 3.33, "eps_hi": 3.50,
      "display": "'" + g_quote(REL_P[(2008, 4)], "Introduces 2010 operating earnings outlook of $3.33 to $3.50 per share") + "'",
-     "basis": "operating earnings (an outlook for the year after next; its year is current only from the Q4 2009 print)"},
+     "basis": "operating earnings (an outlook for the year after next)"},
     {"fy": 2009, "published": PRINTS[7]["published"], "source": "D24", "doc": "Dominion Q1 2009 earnings release",
      "eps_lo": 3.20, "eps_hi": 3.30,
      "display": "'" + g_quote(REL_P[(2009, 1)], "Company affirms 2009 operating earnings guidance of $3.20 to $3.30 per share") + "'",
@@ -780,7 +783,7 @@ GUIDES = [
     {"fy": 2010, "published": PRINTS[8]["published"], "source": "D25", "doc": "Dominion Q2 2009 earnings release",
      "eps_lo": 3.20, "eps_hi": 3.40,
      "display": "'" + g_quote(REL_P[(2009, 2)], "Company revises 2010 outlook from $3.33 to $3.50 per share") + " to $3.20 to $3.40 per share' (the release's bullet)",
-     "basis": "operating earnings (its year is current only from the Q4 2009 print)"},
+     "basis": "operating earnings (an outlook for the year after next)"},
     {"fy": 2009, "published": PRINTS[9]["published"], "source": "D26", "doc": "Dominion Q3 2009 earnings release",
      "eps_lo": 3.20, "eps_hi": 3.30,
      "display": "'" + g_quote(REL_P[(2009, 3)], "we are affirming our 2009 operating earnings guidance range of $3.20 to $3.30 per share") + "'",
@@ -812,7 +815,7 @@ source("D28", "0000715957-07-000063", _pdiv, "Dominion 8-K (Items 5.02 and 8.01,
 SPLIT_Q = quote(_pdiv, "On October 26, 2007, the Company’s Board of Directors approved a two-for-one split of the Common Stock (the “Stock Split”).")
 SPLIT_Q2 = quote(_pdiv, "Each holder of record at the close of business on November 9, 2007 will receive one additional share of the Company’s Common Stock for each share of the Company’s Common Stock held at the close of business on that da")
 SPLITS = [{"effective": "2007-11-20", "ratio": 2, "published": SOURCES["D28"]["published"], "source": "D28",
-           "note": f"'{SPLIT_Q}' '{SPLIT_Q2}...' (D28); Yahoo's D series records the split on 2007-11-20, the first day of trading on the split basis"}]
+           "note": f"'{SPLIT_Q}' '{SPLIT_Q2}...' (D28); the effective date is Yahoo's split date in its D series, the first day of trading on the split basis"}]
 DIVIDENDS = [
     {"published": SOURCES["D28"]["published"], "source": "D28", "quarterly": 0.79,
      "note": "'" + quote(_pdx, "The board increased the quarterly dividend rate to 79 cents per share, an 11 percent increase over the company’s existing quarterly dividend rate of 71 cents per share.") + "' (D28)"},
