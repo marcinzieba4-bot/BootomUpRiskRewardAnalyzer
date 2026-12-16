@@ -11,7 +11,9 @@ vintage's last-year EPS and revenue are raised, each ongoing EPS guide is raised
 the listing's exchange is set to CTRL. For 2010-2013 (AEP 2010-2013): --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end
 2013-12-31; each 2012 guidance withdrawal is also removed and the Q4 2011 release's 2012 words are set to CTRL. For 2014-2017
 (AEP 2014-2017): --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31; each vintage's theme readings and watch-list words
-are also set to CTRL (the display-only guides are raised like the others: their range is quoted).
+are also set to CTRL (the display-only guides are raised like the others: their range is quoted). For 2018-2021 and 2022-2026 (AEP
+2022-2026): --from 2022-01-01 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11, with no change to the controls (a vintage's
+theme-reading control also plants the watch-list words, so from the FY2023 10-K it puts ENERGY_TRANSITION back on the list).
 """
 import argparse
 import contextlib

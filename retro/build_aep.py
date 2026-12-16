@@ -51,6 +51,12 @@ names electric vehicles or crypto). Every operating guide is display only, the Q
 both one-off tests ('one_off_tests', documentation the builder does not read); the FY2020 10-K omits Item 6 and the quarterly data, so
 its vintage takes the statements' three years and the Q4 2020 quarter is the year less the Q3 2020 10-Q's nine months (in the fact
 sheet); the listing moves to The NASDAQ Stock Market on 2020-10-01 ('listings', which the builder already reads by date).
+From 2022 (retro/README.md, "AEP 2022-2026"): the same readings, with two builder rules added: the theme check also accepts GENAI
+(live 2022-11-30) and GLP1 (live 2023-08-08), each read on the vintage's own words (out of scope); and ENERGY_TRANSITION goes on the
+watch list only while the vintage carries the 10-K's own lignite-mine words ('reserves_quote', FY2021 and FY2022), its reading out of
+scope from the FY2023 10-K (the mine sentence gone, the mining operator having "previously sold" its lignite). Every operating guide is
+still display only (the mark-to-market line stays in every reconciliation); every Q4 release came the same day as its 10-K, so no Q4
+print extends a vintage; the Q4 2023 release came after the close on 2024-02-26, so its week's date, 2024-02-27, holds it from the open.
 The kind is DURABLE: no AEP 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 electric utility in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a split or
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -67,6 +73,7 @@ Usage
   python3 retro/build_aep.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_aep.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_aep.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_aep.py --weekly 2022-01-03 2026-12-11
   python3 retro/build_aep.py 2008-01-30
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AEP/<AS_OF>
 """
@@ -401,7 +408,9 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
     # (AEP 2014-2017) a theme live after CLOUD is read on the vintage's own words ('theme_reads'); the builder refuses one without
     assert not later_live or set(later_live) <= set(h.get("theme_reads", {})) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING",
                                                                                   "ENERGY_TRANSITION",
-                                                                                  "EV", "CRYPTO"}, (as_of, "a live theme needs its reading", live)
+                                                                                  "EV", "CRYPTO",
+                                                                                  "GENAI", "GLP1"}, (as_of, "a live theme needs its reading", live)
+    # (AEP 2022-2026) GENAI (2022-11-30) and GLP1 (2023-08-08) are read on each vintage's own words like the others: out of scope
     # (AEP 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21) are read on each vintage's own words like the others: out of scope
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
@@ -420,7 +429,10 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
         rd = h["theme_reads"]
         why = h["why"] + "; the live themes read on the " + h["fy_label"].replace("FY", "FY20") + " 10-K's own words: " + "; ".join(
             f"{k} (live from {d}): {rd[k]}" for d, k, _ in live)
-        if "ENERGY_TRANSITION" in later_live:
+        # (AEP 2022-2026) the watch list only while the vintage carries the 10-K's own lignite-mine words (to the FY2022 10-K); from the
+        # FY2023 10-K its ENERGY_TRANSITION reading is out of scope, and the watch list is empty
+        et_watch = "ENERGY_TRANSITION" in later_live and (h.get("reserves_quote") or not rd["ENERGY_TRANSITION"].startswith("out of scope"))
+        if et_watch:
             assert h.get("reserves_quote") and h.get("transition_quote"), (as_of, "the vintage needs its own words for the watch list")
             val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
             stage = "transition"
@@ -434,6 +446,9 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
             theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
             why += ("; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for "
                     "American Electric Power")
+        elif "ENERGY_TRANSITION" in later_live:        # (AEP 2022-2026) from the FY2023 10-K
+            why += ("; ENERGY_TRANSITION leaves the watch list, as the 10-K no longer says SWEPCo owns and operates a lignite mining "
+                    "operation; no live theme is in scope, so the watch list is empty")
         else:
             why += "; no live theme's scope names an electric utility, so the watch list is empty"
     if latest.get("eps_basis") == "GAAP":        # (AEP 2014-2017) the segments from Q1 2014
@@ -453,8 +468,10 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        assert "before the open" in rt or f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"],
+                                                                                         "released on AS_OF, not before the open")
+        tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
+               f"(day after the {same_day[-1]['quarter']} print, released after the previous close)")   # (AEP 2022-2026) Q4 2023
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + ([st["source"]] if st_public else [])

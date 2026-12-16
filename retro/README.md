@@ -61624,6 +61624,198 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AEP/FINDINGS.md`: hypotheses, never inputs.
 
+### AEP 2022-2026: the FY2021-FY2025 vintages, every operating guide still display only, the 10-Ks without Item 6, GENAI and GLP1 read, ENERGY_TRANSITION off the watch list from the FY2023 10-K
+
+The coordinating session asked for 2022-2026 ("find newest code. do retrospective analysis for AEP, 2022-2026. same rules as before"),
+from its branch `claude/peaceful-goodall-nfkhoa` (d1665425b3, "Merge AEP 2018-2021", 82 tickers); nothing else was merged in. AEP's last
+range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/AEP/FINDINGS.md`, `SERIES.md`,
+the `outcome.json` files); any AEP profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any live
+model at the repository root are 2026 analyses and were not opened. The D, PCG, VST and CEG batches built in parallel sessions are
+separate; SO, NEE, ETR, EIX and AWK were read for method encodings only (the LYB 2022-2026 business-exit reading of ENERGY_TRANSITION,
+the ETR and EIX readings of GENAI and GLP1 for an electric utility). Every judgement call below was decided before any 2022-2026 outcome
+was computed.
+
+```bash
+python3 retro/tools/edgar.py index 4904 <dir>
+python3 retro/tools/edgar.py fetch 4904 <dir> --from 2021-12-01 --to 2026-12-16 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 4904 <dir> --from 2021-10-28 --to 2021-10-28 --forms 10-Q      # the Q3 2021 10-Q's nine months
+python3 -I retro/generators/aep/gen_aep_2226.py --filings <dir> --facts-in <scratch>/AEP0821.json   # -> retro/facts/AEP.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_aep_2226.json                                     # 481/481
+python3 retro/build_aep.py --weekly 2008-01-01 2009-12-31                                            # the 733 earlier models,
+python3 retro/build_aep.py --weekly 2010-01-04 2013-12-31                                            #   byte-identical
+python3 retro/build_aep.py --weekly 2014-01-06 2017-12-31
+python3 retro/build_aep.py --weekly 2018-01-01 2021-12-31
+python3 retro/build_aep.py --weekly 2022-01-03 2026-12-11                                            # 258 dates, 2022-01-07 .. 2026-12-11
+for d in staging/retrospective/AEP/202{2,3,4,5,6}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/aep/controls_aep.py --from 2022-01-01 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11
+python3 retro/generators/aep/sens_aep_2226.py <scratch>
+python3 retro/tools/firewall.py 2026-12-12 AEP      # and the cutoffs listed below
+```
+
+`<scratch>/AEP0821.json` is the 2008-2021 sheet (`git show d1665425b3:retro/facts/AEP.json`). The `run` loop rebuilds
+`staging/retrospective/index.json` after every date (about 20 seconds each); the session ran `retro_tool`'s own `cmd_run` on the 258
+folders in one process with the index rebuilt once at the end (the same checks; nothing else differs).
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name (no contact address); nothing here is reduced. Yahoo's AEP series still records no split or distribution factor (checked on
+the day's download, to 2026-12-16), so the close is the price as traded and the builder's refusal of a later factor never fires.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K exhibit
+99.1, exhibit 99 from the Q4 2023 release: the headline table, the segment summaries, the reconciliations of GAAP to operating earnings
+with each special item, the summary of selected sales data, the guidance paragraph and the 'EPS Guidance Reconciliation' table); the
+parent's statements of income, of changes in equity and of cash flows and Items 1, 1A, 5 and 6 in the FY2021-FY2025 10-Ks; the parent's
+condensed consolidated statements of income and of changes in equity in the fifteen 10-Qs of Q1 2022 to Q3 2026 and the Q3 2021 10-Q's
+nine months (a 2018-2021 source, `AE132`); the 8-K of 2023-05-26 recasting the FY2022 10-K; the Item 7.01 and 2.06 8-Ks of 2022-09-30 (the
+amended Kentucky sale), 2023-04-17 (the Kentucky sale agreement ended), 2023-12-20 and 2024-01-11 (the ENEC fuel and other disallowances),
+2024-02-12 (the Icahn agreement and two directors), 2024-06-26, 2024-08-28, 2024-10-31, 2025-01-07 and 2026-12-08 (officers), 2025-01-10
+and 2025-06-09 (the transmission minority interest sale to KKR and PSP Investments, agreed and closed). Every other 8-K of December 2021
+to 2026-12-11 was read by its items and first paragraph (officers and directors, annual meeting votes, bylaws, credit agreements, senior
+notes and the forward sale agreements of 2025-03-26 and 2026-05-14, the 8.01 filings: none states an EPS range or another guide).
+**Not read:** the 10-Qs beyond the two statements named, the subsidiary registrants' sections, the proxy statements, the investor-meeting
+presentations and calls the releases point to (not filed; the November 2023 guidance the 2.06 8-Ks reaffirm was issued there). The fact
+sheet is generated by `gen_aep_2226.py`, appending to the 2008-2021 sheet with every earlier fact asserted unchanged: each figure from its
+own labelled row under the parent's heading, every column located from its own header row, every rate, margin and change computed, every
+quotation asserted in its own filing; the 481 strings were checked with `verbatim.py` (481/481). Sources `AE134`-`AE174`. Decided on
+2026-12-16, before any 2022-2026 outcome:
+
+- **The company and its listing.** American Electric Power Company, Inc., NASDAQ: AEP, on every date (each 10-K: "AEP common stock is
+  principally traded using the trading symbol “AEP” on the NASDAQ Stock Market."); no change of name, no split, no distribution. The
+  segments are unchanged (Vertically Integrated Utilities, Transmission and Distribution Utilities, AEP Transmission Holdco, Generation &
+  Marketing; asserted in each 10-K). The Kentucky Power sale (agreed 2021, amended 2022, terminated 2023-04-17), the sale of the contracted
+  renewables portfolio (2023), the sale of AEP OnSite Partners (2024) and the 19.9% minority interests in the Ohio and Indiana Michigan
+  transmission companies sold to KKR and PSP Investments (agreed 2025-01-10, closed 2025-06) are in the figures as published, pending deals
+  text only (the noncontrolling interest in the statements from the close); the 2023-2026 equity issues and forward sales reach the models
+  only through the share counts.
+- **Release timing.** Every earnings 8-K was accepted before the open (06:59-07:04 ET), but the Q4 2023 release, accepted at 16:37 ET on
+  2024-02-26 with the FY2023 10-K at 16:44 ET, both counting from 2024-02-27 (its week's date is 2024-02-28, the first trading day after
+  it; the builder also accepts a print counted from AS_OF after the previous close, never reached). **Every Q4 release came the same day as
+  its 10-K** (asserted), so no Q4 print extends a vintage. The 10-Qs came the same morning as their releases to Q3 2024 and during the
+  session of the release's day from Q1 2025: each statement is public on its print's own date.
+- **EPS: GAAP basic EPS from continuing operations, as decided in 2014.** Every release's reconciliation still carries the "Mark-to-Market
+  Impact of Commodity Hedging Activities" line (asserted in all twenty), a recurring item, so the operating measure does not exclude only
+  one-offs: FY21 $4.97, FY22 $4.51, FY23 $4.26, FY24 $5.60, FY25 $6.70 (operating $4.74, $5.09, $5.25, $5.62, $5.97). **Each year faces the
+  AAPL FY2002 test and its mirror** on its Q4 release's listed special items (from Q4 2025 'Adjustments to GAAP Earnings') other than the
+  marks (the commodity line and, in 2022, the "Mark-to-Market Impact of Certain Investments", both recurring: the NEE and PEP 2008 core
+  rule), summed (`one_off_tests`): FY2021 $43.1M of net benefits; FY2022 $378.2M of net charges (the pending Kentucky sale's $306.8M loss,
+  the Flat Ridge 2 impairment, the mineral rights gain); FY2023 $288.1M of net charges (the $181.0M ENEC fuel disallowance, the Turk impairment and the renewables sale
+  among them); FY2024 $95.6M of net charges (the Turk refund, the coal combustion residuals rule, severance and pension settlements against the
+  NOLC rate-making benefit); FY2025 $399.0M of net benefits (the FERC NOLC Order's $480M for 2021-2024 against the software impairment and
+  others) against $3,580M: none is near either test, so no year is excluded. FY2016 stays excluded ("10-yr ex-FY16" on every date, as it
+  stays in the ten years to FY2025) and 2013 and earlier keep the company's operating figures (the 2014 seam, gone from the window once
+  2013 leaves with the FY2023 10-K). The FY2025 10-K prints whole millions, the rounded figures replacing the exact ones (the OKE and LLY
+  rule).
+- **Every operating EPS guide is display only** (`unused`, the 2014 rule): AEP still gives no GAAP equivalent ("AEP is not able to provide a
+  corresponding GAAP equivalent for ...", every release, asserted), and its "estimated earnings per share on a GAAP basis" (every Q1-Q3
+  release, `gaap_quote`) reflect only the items recorded to date. So the last full year's GAAP EPS stands on every date: FY21's $4.97 for
+  FY2022 (the 7 dates of January-February 2022 hold FY20's $4.44 for FY2021), FY22's $4.51 for FY2023, FY23's $4.26 for FY2024, FY24's $5.60
+  for FY2025 and FY25's $6.70 for FY2026; the ranges ($4.87-5.07 to $6.25-6.55) are quoted. Read like the releases' ranges: the 8-K of
+  2023-04-17's reaffirmed 2023 range (Item 7.01), and the next year's ranges first given in the Q3 2024, Q3 2025 and Q3 2026 releases (the
+  2027 and 2028 ranges of the last, recorded, never current: 7 models warn on their years, forecasts). The Q2 and Q3 2025 releases' "upper
+  half" and the Q3 2026 release's "at or above the high end" are words, quoted with their range.
+- **The prints:** the EPS signal is GAAP (`eps_basis`), the Utility signal Vertically Integrated Utilities plus Transmission &
+  Distribution Utilities operating earnings, retail KWH their two "Total Retail" rows, each print's own two columns (from Q3 2025 the
+  releases put the year-ago column first; every column is located by its header's year), through `aep2_engine.py.tmpl` as before. **From Q3
+  2022 the mark-to-market line also carries amounts in Vertically Integrated Utilities' column** (up to about $26M a quarter, never in
+  Transmission & Distribution's; asserted): the frozen signal stays the segments' operating earnings, which leave them out, and the print's
+  note says so (decided here; the amounts are a few percent of the segment's quarter). From Q4 2024 the releases print revenue in millions
+  (carried in billions, unrounded) and from the Q4 2025 release whole millions; from Q1 2026 the share count is a footnote ("EPS is
+  calculated using the weighted average basic common shares outstanding of ...").
+- **The statements.** **The FY2021-FY2025 10-Ks reserve Item 6 ("ITEM 6. RESERVED") and print no quarterly data**, so each vintage takes
+  its statement of income's three years, basic EPS (no discontinued operations, asserted) and basic share count in millions, the earlier
+  years carried from the latest earlier vintage, and **each Q4 quarter is the year's statement of income less the Q3 10-Q's nine months**,
+  both years (the 2020 reading). The 8-K of 2023-05-26 recasts the FY2022 10-K's balance sheets (the Kentucky operations no longer held for
+  sale); every figure the models read from the FY2022 10-K is unchanged in it (asserted), so it is no vintage (the MSFT recast rule needs a
+  figure that moves).
+- **The ten fiscal years to the latest one** as before: the FY2021 vintage holds 2012-2021, FY2025's 2016-2025, 2016 a gap in each.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's revenue growth plus the buyback (net issuance), as before.
+- **Dividends,** the latest 10-Q's cash dividends declared per share for the quarter (the statement of changes in equity's footnote), x4,
+  else the vintage's year: $0.78, $0.83, $0.88, $0.93 and $0.95 a quarter; the 10-Ks' $3.00, $3.17, $3.37, $3.57 and $3.74 a year between.
+- **Durability: DURABLE, risk 2**, as before: no FY2021-FY2025 10-K uses the word cyclical (asserted). The "why" quotes each vintage's
+  holding company sentence (FY2025: "It is a public utility holding company that directly owns all of the outstanding common stock of the
+  public utility subsidiaries identified below.") and its seasonal sentence ("The consumption and delivery of electric power is generally
+  seasonal which impacts the results of operations of AEP’s reportable segments." from the FY2023 10-K).
+- **Live themes** (`theme_reads`, each vintage's own reading of every live theme): **GENAI (2022-11-30) and GLP1 (2023-08-08) join** (the
+  builder's theme check now accepts them; every vintage of the range carries their readings), both out of scope: GENAI's scope is software
+  seats, IT services and BPO hours, and the FY2024 and FY2025 10-Ks name artificial intelligence only as a technology AEP and its vendors
+  adopt and a risk to its own systems and workforce (quoted, text only; no "generative" in any 10-K, asserted; data centers appear as load
+  AEP serves); GLP1's scope is snacks, beverages and medical devices, and no 10-K contains GLP-1, obesity or weight-loss (asserted). CRYPTO
+  stays out of scope, the FY2023-FY2025 10-Ks naming "cryptocurrency operations" only as commercial load ("Primarily includes data centers
+  and cryptocurrency operations.", a table note, quoted); CLOUD out of scope, the FY2023-FY2025 10-Ks naming cloud service providers only
+  for AEP's own information technology; OFFSHORE, ECOMMERCE, STREAMING and EV out of scope, none of their words in any 10-K (asserted).
+  **ENERGY_TRANSITION stays on the watch list on the FY2021 and FY2022 10-Ks**, which still say "SWEPCo also owns and operates a lignite
+  coal-mining operation." with the greenhouse gas risk factor (FY2021 the CO2 sentence of 2020, FY2022 "Any future limits on greenhouse gas
+  emissions could create substantial additional costs ... and/or could cause AEP to retire generating capacity prior to the end of its
+  estimated useful life."). **From the FY2023 10-K (2024-02-27) it is out of scope and the watch list is empty** (decided here: the LYB
+  2022-2026 business-exit reading): the mine sentence is gone (asserted absent) and the 10-K says of the mining subsidiary "DHLC is a mining
+  operator which previously sold 50% of the lignite produced to SWEPCo and 50% to CLECO." (the FY2025 10-K adds "Deliveries of lignite ended
+  after the first quarter of 2023."); its glossary still defines DHLC as "a wholly-owned lignite mining subsidiary of SWEPCo", which this
+  reading does not take as reserves in operation. The builder keeps ENERGY_TRANSITION on the list only while the vintage carries the
+  10-K's own mine words (`reserves_quote`), and the "why" says it leaves. Text only either way (0 classes).
+- **Adds nothing:** the 2.06 and 7.01 8-Ks of 2023-12-20 and 2024-01-11 (the disallowances "will be excluded from AEP’s 2023 Operating
+  Earnings (Non-GAAP)", and they reaffirm "the forecasted financial data previously issued on November 10, 2023", a guide never filed), the
+  Kentucky, Icahn, officer, transmission-sale, financing and forward sale 8-Ks, the annual meetings and bylaws.
+- **Anachronism list:** nothing added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates**; 7 (2026-10-29 to 2026-12-11) warn on "2027" and "2028", the Q3 2026 release's guidance
+  years in its quoted range (forecasts).
+- **Verbatim** 481/481; **forward references** 0 in the 126 dated facts of 2022-2026; **self-text** 36 misses of 1,353 tokens over 126
+  facts ("April" allowed, as before), each read: "TV" and "GLP" (the theme readings' own scope words, "linear TV", "GLP-1"), the FY2016
+  exclusion note carried in every vintage (its item names "Commercial Barge Operations", "Federal Tax Audit Settlement", "Capital Loss
+  Valuation Adjustment", "UK Windfall Tax", "Certain Merchant Generation Assets" and its $1,332.6M, from the 2017 filings, not this batch's
+  downloads) and five computed figures (Q4 quarters as the year less the nine months: $3,610.6M, $4,061.4M, $4,577.2M, $4,881.1M), none a
+  later fact; **leak scan** 13 hits in 126,120 (model, later token) pairs, all the same token on 2025-07-31 to 2025-10-24: "5.087", the
+  Q2 2025 statement's own revenue ($5,086.9M, public 2025-07-30), equal to the Q2 2026 release's rounded year-ago figure; the latest
+  print in force shows a token of its own in 258 of 258 models.
+- **Controls** (`controls_aep.py`, in memory): 90 controls (each print's retail KWH and each statement's revenues +10%, each vintage's
+  last-year EPS and revenue, each guide +$0.10, the display-only ones included as their range is quoted, each vintage's theme readings and
+  watch-list words CTRL, each dividend $0.99): 0 change a model dated before its publication; 86 change the first weekly date on or after
+  it; 4 are inert, each a next year's range given in a Q3 release (FY2025 of 2024-11-06, FY2026 of 2025-10-29, FY2027 and FY2028 of
+  2026-10-28), never current before the next Q4 release restates it or the range ends.
+- **Regression:** the 733 models of 2008-2021 rebuild byte for byte; the shared code is untouched but for the firewall tool's AEP entries
+  (the planted vintage also reads GENAI and GLP1); no other ticker's model changes.
+- **Firewall** (run serially after the set-up, build and validation outputs were committed and pushed, before any outcome): it passes at all
+  11 cutoffs (the first week after the first built date, 2022-01-08; every print, vintage, guide or theme date that opens a new reading:
+  2022-02-24 (the Q4 2021 print and the FY2021 10-K the same day), 2022-11-30 (GENAI), 2023-02-23, 2023-04-17 (the guide 8-K), 2023-08-08
+  (GLP1), 2024-02-27 (the FY2023 10-K, ENERGY_TRANSITION off the watch list), 2025-02-13, 2026-02-12, 2026-10-28 (the last print); and
+  2026-12-12: 732 to 989 dates each, the 2008-2021 models included), 0 files changed and no planted text; the price caches parse afterwards.
+
+Seen in the build (method behaviour, not tuned). The window (the ten years to AS_OF, ex-FY16) has a median of 17.2x-18.9x, while the
+current-FY P/E on the last full year's GAAP EPS runs 16.0x to 24.5x:
+- **Totals: RICH 120, FAIR 95, CHEAP 43.** Legacy tiers: AVOID 102, WATCHLIST 74, ACCUMULATE 55, BUY 27.
+- 2022 (FY21's $4.97): CHEAP 21, FAIR 9, RICH 22; 2023 (FY22's $4.51): CHEAP 10, FAIR 16, RICH 26; 2024 (FY23's $4.26): FAIR 7, RICH 45;
+  2025 (FY24's $5.60): FAIR 32, RICH 20; 2026 (FY25's $6.70): CHEAP 12, FAIR 31, RICH 7.
+
+How far each call moves the classes (the 258 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_aep_2226.py`; no outcome consulted):
+- every data signal at its BEAR value: 135 classes (FAIR to RICH 95, CHEAP to RICH 39, CHEAP to FAIR 1); at its XBULL value: 76 (FAIR to
+  CHEAP 48, RICH to FAIR 18, RICH to CHEAP 10); no tier either way;
+- every 2022-2026 operating guide a field (the history GAAP): 131 classes (RICH to CHEAP 38, RICH to FAIR 37, FAIR to CHEAP 36, FAIR to
+  RICH 14, CHEAP to FAIR 6) and 157 tiers: the batch's largest own call;
+- the mark-to-market line read as a one-off (operating EPS from 2014, FY2016 not excluded, every operating guide a field): 125 classes and
+  158 tiers;
+- FY2016 kept at GAAP (not excluded; the 2014 call, still in the ten years): 121 classes and 159 tiers;
+- a five-year P/E window: 75 classes and 113 tiers;
+- FY2025 at the company's operating $5.97 (the FERC NOLC Order benefit and the other listed items out): 41 classes (FAIR to RICH 30, CHEAP
+  to FAIR 6, CHEAP to RICH 5) and 40 tiers, all from 2026-02-13: of the 44 dates of 2026, 41 rest on FY2025 kept at GAAP;
+- the release's revenue throughout (no statement used): 12 classes, 9 tiers;
+- ENERGY_TRANSITION kept on the watch list from the FY2023 10-K (the glossary's mining subsidiary as its reserves words): 0 classes, 0
+  tiers.
+
+Judgement calls that could carry hindsight:
+- the mark-to-market line read as recurring, so GAAP EPS and every operating guide display only (the 2014 decision, kept), by a builder who
+  knows how AEP's earnings and guidance ran after each date (every guide a field: the batch's largest own call, below);
+- the one-off tests on each Q4 release's listed items summed, every year kept (FY2025's FERC NOLC Order benefit of $480M among them, which
+  the 2026 dates' last full year carries: 41 classes at the operating figure);
+- the Utility signal kept on the segments' operating earnings when Vertically Integrated Utilities' column starts carrying mark-to-market
+  amounts (from Q3 2022);
+- ENERGY_TRANSITION off the watch list from the FY2023 10-K on its own words (text only, 0 classes), GENAI and GLP1 out of scope, by a
+  builder who knows how the themes later priced utilities; DURABLE, risk 2; the signals as frozen in 2008;
+- the parts of the filings listed above as not read: a number guided only on a call or in an investor-meeting presentation would be
+  missed, though every release and every 8-K's text was read.
+
+The hindsight results are in `staging/retrospective/AEP/FINDINGS.md`: hypotheses, never inputs.
+
 ## D (Dominion Resources, Inc.): the seventy-ninth ticker, in staging, 2008-2009
 
 The D series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
