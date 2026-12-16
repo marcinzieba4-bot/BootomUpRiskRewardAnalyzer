@@ -4,6 +4,7 @@ class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-y
 
     python3 retro/generators/aep/findings_tables.py 2008,2009
     python3 retro/generators/aep/findings_tables.py 2010,2011,2012,2013
+    python3 retro/generators/aep/findings_tables.py 2014,2015,2016,2017
     python3 retro/generators/aep/findings_tables.py 2018,2019,2020,2021
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
@@ -32,7 +33,10 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     g = re.search(r"(FY\d{4}E): (?:ongoing|operating) EPS guide, the (.+?)'s (?:ongoing|operating) EPS (?:range|figure) \$([\d.]+(?:-[\d.]+)?)", eps)
     n = re.search(r"(FY\d{4}E): (?:no ongoing EPS guide for the year in scope|the .+? withdraws the year's ongoing EPS guide), "
                   r"(FY\d\d)'s ongoing \$([\d.]+) stands", eps)   # (AEP 2010-2013) points, the operating measure, a withdrawal
-    src = f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}"
+    u = re.search(r"(FY\d{4}E): the (.+?)'s operating EPS range \$[\d.-]+ is display only .*?, (FY\d\d)'s (?:operating|GAAP) \$([\d.]+) "
+                  r"stands", eps)   # (AEP 2014-2017) a display-only guide: the last full year's EPS
+    n = n or u
+    src = f"the {g.group(2)}'s ${g.group(3)}" if g else (f"last full year, {u.group(3)}" if u and n is u else f"last full year, {n.group(2)}")
     fyl = (g or n).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)

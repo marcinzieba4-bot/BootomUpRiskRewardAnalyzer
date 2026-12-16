@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AEP  ·  American Electric Power Company, Inc.  ·  $48.89  ·  RETROSPECTIVE as of 2014-03-21
+  Signal: ✕ AVOID   Ratio B: 17.92x   Adj gap: -0.85  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2014-03-21; latest print Q4 2013 (Jan 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Vertically Integrated Ut  $     9.8  $   9.8  $   9.9      +0.0      +0.1
+    +6.4% revenues in FY13
+  Transmission and Distrib  $     4.5  $   4.5  $   4.5      +0.0      +0.0
+    -8.2% revenues in FY13
+  Generation & Marketing    $     1.3  $   1.3  $   1.3      +0.0      +0.0
+    +37.0% revenues in FY13
+  Other Revenues            $     0.5  $   0.5  $   0.6      +0.0      +0.1
+    -15.5% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.1  $  16.1  $  16.3      +0.0      +0.2
+  FY2014E = FY13 $15.36B × (1 + 4.4%: no FY14 revenue guide, Q4 2013 revenue growth (the statement of income), applied to the year (no FY14 revenue guide)); split pro rata to FY13 revenues by line (the statement of income's revenue lines)
+  Q4 2013 (Jan 27): revenues $3.77B +4.4%; Utility Operations ongoing earnings -13.8%, retail KWH +1.5%;
+  operating margin 17.97% (+1108.0bp); ongoing EPS $0.60 vs $0.50
+  Activity: revenues $3,773.0M vs $3,613.0M, operating income $678.0M vs $249.0M (the FY2013 10-K quarterly data), public 2014-02-25; Utility Operations operating earnings $244M vs $283M (Transmission Operations a segment of its own from the Q1 2012 release; both columns as this release shows them); total retail sales 40,892 vs 40,287 million KWH; EPS operating $0.60 vs $0.50 (GAAP $0.71 vs $0.05)
+  FY14: no revenue or margin guide in numbers (BASE takes Q4 2013 revenue growth); operating EPS $3.30 from the Q4 2013 release: 'Management reaffirmed 2014 operating earnings guidance of $3.20 to $3.40 per share.' (operating EPS, the ongoing measure renamed (earnings excluding special items); 'Therefore, AEP is not able to provide a corresponding GAAP equivalent for earnings guidance.' (each release))
+
+  FY2014E EPS check:  $16.1B × 13.7% pre-tax × (1−32.4%) ÷ 0.487B  =  $3.07  (FY2014E: operating EPS guide, the Q4 2013 release's operating EPS range $3.20-3.40, midpoint = $3.30)
+  FY2016E BEAR check: $16.1B × 13.7% ÷ 0.509B  =  $2.93  (scenario $2.77)
+  FY2016E BULL check: $16.3B × 14.1% ÷ 0.509B  =  $3.06  (scenario $3.55)
+  Every 1pp of pre-tax margin ≈ $0.22 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility ongoing earnings growth    -27.0%  ≥-14.0%   ≥-1.0%    ≥4.0%    -13.8%  ◦ BASE  ██░░
+  Retail KWH sales growth             -5.0%   ≥-2.0%    ≥1.0%    ≥5.0%     +1.5%  ▲ BULL  ███░
+  Revenue growth                     -62.0%  ≥-29.0%    ≥4.0%   ≥61.0%     +4.4%  ▲ BULL  ███░
+  Operating margin change           -1260.0bp  ≥-680.0bp  ≥-110.0bp  ≥600.0bp  +1108.0bp  ★ XBULL  ████
+  EPS growth (ongoing)               -19.0%  ≥-12.0%   ≥-4.0%   ≥17.0%    +20.0%  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.95 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $49 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj +0.00  →  Adj composite 2.95  →  Gap -0.85  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +2.8%; Q4 Utility Operations ongoing earnings -13.8%, retail KWH +1.5%, operating margin 17.97% (+1108bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.8x FY14E vs a 13.0x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY14 revenue guide, Q4 2013 revenue growth (the statement of income) +4.4% vs a 4.2% 9-yr median  (+0.02 × 20%  =  +0.004)
+    +  FY13 free cash flow $0.48B (consolidated), dividend $1.95 a year, dividends paid on common stock $954.0M in 2013 ($1.95 a share declared); no repurchase program in the statement of cash flows  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility ongoing earnings growth     -13.8%    -27.0%  -13.2%  Rate cases, weather and costs go agai…
+  Retail KWH sales growth              +1.5%     -5.0%   -6.5%  Industrial and retail demand falls
+  Revenue growth                       +4.4%    -62.0%  -66.4%  Fuel, wholesale prices and volumes fall
+  Operating margin change           +1108.0bp  -1260.0bp  -2368.0bp  Costs and charges outrun revenues
+  EPS growth (ongoing)                +20.0%    -19.0%  -39.0%  Ongoing earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$34  (model)  /  $29 (defined)
+  Bear probability (proxy model):  4.7%
+
+  KEY TRIGGER: Utility Operations ongoing earnings growth went from +6.1% (Q3 2013) to -13.8% (Q4 2013);
+  the bear case needs retail KWH (+1.5% now) and revenues
+  (+4.4% now) to give way as well. Utility Operations carries nearly all of the ongoing earnings; off-system
+  sales and the barges the rest; the bear needs the utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.30  (FY2014E: operating EPS guide, the Q4 2013 release's operating EPS range $3.20-3.40, midpoint = $3.30)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2004 12.5x, 2005 11.9x, 2006 11.7x, 2007 14.0x, 2008 8.6x, 2009 8.2x, 2010 10.2x, 2011 10.8x, 2012 12.0x, 2013 13.0x, 2014 14.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $36/share
+  Current $49 vs Updated EPP $36:  +35%  moderate distance to floor
+  Bear $29 vs Updated EPP $36:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility ongoing earnings growth            -14.0       -0.2   BASE floor (vs -14 now)
+  Retail KWH sales growth                     -2.0       -3.5   BASE floor (vs +2 now)
+  Revenue growth                             -29.0      -33.4   BASE floor (vs +4 now)
+  Operating margin change                   -680.0    -1788.0   BASE floor (vs +1108 now)
+  EPS growth (ongoing)                       -12.0      -32.0   BASE floor (vs +20 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.30 × (1+0.1%)² = $3.31
+  At 13x P/E (conservative):  $43/share
+  + Cumul. dividends (2yr):  +$4.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $43  (▼6 from $49)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  0.1% EPS growth is what is left once the premium multiple (14.8x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2016E EPS of $3.45,
+  i.e. 2.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $41.83  –  $51.60  (at 72th pct of range)
+  Annual dividend:      $1.95/share  (yield 4.0%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $41  –  $56  ($49 ± 15%)
+  2-sigma range (1yr):  $34  –  $64
+  ────────────────────────────────────────────────────────────
+  Bear $29 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  An electric utility holding company (rate-regulated utilities with wholesale sales) with a 0.7 beta: the stock is +17% off its September
+  low while Utility Operations ongoing earnings growth went from +6.1% (Q3 2013) to -13.8% (Q4 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.77  10.6x  $     29     4.7%      1.2%    +3.5pp  EPS -8.3%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        3.44  13.0x  $     45    16.5%      4.3%   +12.2pp  EPS +2.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.55  14.1x  $     50    57.6%     15.0%   +42.6pp  EPS +3.7%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.92  15.1x  $     59    21.2%     79.5%   -58.3pp  EPS +9.0%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $50  /  Market EV: $57  /  Current: $49
+  Conservative EV (2yr, ④): $43 + $4.02 divs = $47 total value
+  Downside (→ Bear $29): 40.7%   Upside (→ Bull $50): 2.3%   Ratio B 17.92x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $49 the market needs $65 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      17.92x     +35%    -0.85  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.11x     +35%    -0.98  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +35%    -0.80  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.07x     +35%    -0.98  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                        189.91x     +35%    -0.82  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            17.92x     +35%    -0.55  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                17.92x      +6%    -0.85  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   17.92x     +35%    -0.85  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on Utility Operations (-13.8% now) and retail KWH (+1.5% now)
+  (2) Margins — operating +1108.0bp in Q4 2013: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY14 outlook — operating EPS $3.30 (the Q4 2013 release's operating EPS range $3.20-3.40, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY13 net cash flows from operating activities $4,106.0M less construction expenditures $3,624.0M (the utilities' environmental, generation and transmission build-out)
+  (5) Capital return at 15x — dividends paid on common stock $954.0M in 2013 ($1.95 a share declared); no repurchase program in the statement of cash flows: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $36  |  ADD below ~$38  |  TRIM above $50
+════════════════════════════════════════════════════════════════════════
+

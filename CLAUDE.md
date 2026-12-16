@@ -3306,7 +3306,24 @@ touching either directory.
   AEP 10-K containing cloud or offshore; no anachronism added; RICH 153, FAIR 33, CHEAP 23 of 209 dates (RICH on all 105 of 2012-2013);
   GAAP EPS throughout moves 91 classes, the signals at BEAR 56, at XBULL 38, no EPS guide 20, the FY2012 readings 0; a first-draft forward
   reference (the 2012 rename and later years' items in the FY2009-FY2011 vintages' note) was caught by `forward_refs.py` and fixed before
-  any validation output; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "AEP 2010-2013").
+  any validation output; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "AEP 2010-2013"). From 2014 (a full-data batch,
+  `gen_aep_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none
+  refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages (the ten fiscal years to the latest one); from the Q1 2014
+  release every reconciliation also removes "Mark-to-Market Impact of Economic Hedging Activities", a recurring item (the NEE, WMB, VST and
+  CEG reading), so the history is GAAP basic EPS from continuing operations from FY2014 (FY14 $3.34, then $3.24 with the barges
+  discontinued; FY15 $4.17 on the Q4 print with the barge gain, then $3.59), 2013 and earlier keeping the company's operating figures (a
+  seam), and every operating guide from that release is display only (`unused`, new in `build_aep.py`; the 'estimated earnings per share
+  on a GAAP basis' of Q3 2016 to Q3 2017 reflect only special items recorded to date, the EIX `no_field` reading, shown as `gaap_quote`), so
+  the last full year's EPS stands (FY13's $3.23, FY14's $3.34, FY15's $4.17 then $3.59), the Q4 2013 release's 2014 range ($3.20-3.40) the
+  one field; FY2016 ($1.24; the $1,466.9M merchant generation impairment among $1,332.6M of net listed items against $610.9M) is excluded
+  by the AAPL FY2002 test ("ex-FY16", `eps_excluded`, `fy_actual.excluded`); the prints' EPS is GAAP from Q1 2014 (`eps_basis`) and the
+  Utility signal the two regulated utility segments (Vertically Integrated plus Transmission & Distribution Utilities) with their retail
+  KWH, through `aep2_engine.py.tmpl` (the wording copy); dividends $0.50 to $0.59 from the 10-Qs; DURABLE; ECOMMERCE, STREAMING, OFFSHORE
+  and CLOUD out of scope on each 10-K's words (`theme_reads`, new for AEP; the cloud only in ASU 2015-05), ENERGY_TRANSITION on the watch
+  list from 2015-12-12 on "SWEPCo also owns and operates a lignite coal mining operation." and the CO2 risk factor (the SO encoding, text
+  only); the Q3 2017 release's 2018 GAAP and operating $3.75-3.95 recorded, never current; RICH 207, FAIR 1 of 208 dates (14.4-21.5x
+  against a 13.0-13.9x median); the MTM line as a one-off moves 12 classes, no other tested call more than 1; built in a new session
+  without opening the 2008-2013 outcomes or findings (retro/README.md, "AEP 2014-2017").
   D (Dominion Resources, Inc., NYSE: D, CIK 715957; EDGAR's current name Dominion Energy, Inc.), the seventy-ninth ticker, sits in `staging/retrospective/D` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the ETR
   machinery (`build_d.py`, `d_engine.py.tmpl`, `retro/generators/d/`); the 10-K is a combined filing with Virginia Electric and Power, so only
