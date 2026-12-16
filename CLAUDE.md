@@ -3385,7 +3385,26 @@ touching either directory.
   (company-acknowledged, text only; the SO and NEE rule); "Dominion Energy Virginia", "Dominion Energy Midstream" and "Virginia Clean
   Economy Act" join the anachronism list; RICH 191, FAIR 16, CHEAP 1 of 208 dates (RICH on every date to 2017-01-27); a five-year window
   moves 25 classes, the signals at BEAR 17; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "D 2014-2017").
+  "D 2014-2017"). From 2018 (a full-data batch, `gen_d_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged):
+  209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (the FY2020 10-K
+  restates 2016-2020 from continuing operations, the gas transmission and storage operations sold to BHE discontinued; 2016 keeps its
+  operating $3.80, a seam); every year's reconciliation lists the decommissioning trusts' net gains or losses and from Q1 2020 the
+  mark-to-market impact of economic hedging activities, both read as recurring marks, so every year is GAAP (FY17 $4.93, then $4.72 from the
+  8-K/A of 2018-02-27 and $4.26 continuing; FY18 $3.74, then $3.19) and each year's operating guide is a field only to its Q1 release
+  (`basis_statements`: FY18E $4.025, FY19E $4.225, FY20E $4.425, FY21E $3.85; the 8-K of 2020-07-06's revised 2020 range display only);
+  FY2019 (the SCANA charges: $1,999M of listed items after tax against $1,448M) and FY2020 (continuing $1.82: operating $3.54 less $1.82 is
+  $1.72 a share of items net of the trusts' and hedging marks' $0.54 of pre-tax gains; the batch's deciding call, the 10-K footnote's partial
+  list would keep it, 0 classes) are excluded as distorted ("ex-FY19 ex-FY20"), so FY18's EPS anchors 2019-2021 once each guide is unused;
+  each print's revenue from the release's own statement, SCANA (2019-01-01) and the BHE sale as published (BASE +11-33% on the SCANA
+  quarters, 34 classes at 0%); from the December 2019 realignment the Generation signal reads Dominion Energy Virginia plus Contracted
+  Generation (Contracted Assets from Q3 2020) and the delivery and energy line Gas Transmission & Storage plus Gas Distribution (Gas
+  Distribution alone from Q3 2020), Southeast Energy and Dominion Energy South Carolina in neither (`gen_parts`, `infra_parts`, new in
+  `build_d.py`; n/r instead moves 0 classes); the prints' EPS from continuing operations from Q3 2020 (`eps_scope`); dividends $3.34 from
+  the Q4 2017 release, $3.67, $3.76 and $2.52 from the 10-Ks; EV and CRYPTO out of scope on the 10-Ks' words (the EV words Virginia Power's
+  own charging pilot), ENERGY_TRANSITION still on the watch list on each 10-K's Wexpro words (text only); "Chesterfield Energy Reliability
+  Center" joins the anachronism list; RICH 127, CHEAP 53, FAIR 29 of 209 dates (CHEAP on all 40 of FY17's $4.72 and all 12 of FY20E, RICH
+  on all 52 of 2021); operating EPS throughout moves 81 classes, the guides used all year 65, the signals at BEAR 48; built in a new session
+  without opening the 2008-2017 outcomes or findings (retro/README.md, "D 2018-2021").
   PCG (PG&E Corporation, NYSE: PCG, CIK 1004980), the eightieth ticker, sits in `staging/retrospective/PCG` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX machinery (`build_pcg.py`,
   `pcg_engine.py.tmpl`, `retro/generators/pcg/`); the 10-K is combined with Pacific Gas and Electric Company, so PG&E Corporation's
