@@ -4890,6 +4890,18 @@
     "first_seen": "2020-03-16",
     "approx": false,
     "note": "the Virginia law of 2020 Dominion's later filings discuss (D 2014-2017): first in EDGAR full-text search on 2020-03-16 (0001193125-20-073988); no filing of 2001-01-01 to 2020-03-15 names it"
+   },
+   {
+    "term": "WEC Energy Group",
+    "first_seen": "2014-06-23",
+    "approx": true,
+    "note": "Wisconsin Energy Corporation's later name (WEC 2008-2009), proposed with the Integrys acquisition: the earliest file date in EDGAR full-text search results for filings under CIK 783325 (from 2001; 60 hits to 2015-06-28, all returned, none before it); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Badger Hollow",
+    "first_seen": "2018-06-19",
+    "approx": true,
+    "note": "the Badger Hollow solar project of WEC Energy Group's later filings (WEC 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 783325 (from 2001; none in a search to 2018-06-18); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
