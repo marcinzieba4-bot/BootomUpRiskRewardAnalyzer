@@ -62555,6 +62555,175 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
 
+### D 2022-2026: 258 weekly dates, 2022-01-07 to 2026-12-11
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for D, 2022-2026. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at 1d2a47abf1 (the coordinating session's merge of D 2018-2021, 82 tickers), and nothing else was merged
+in. D's last range. Built in a new session without opening D's 2008-2021 outcomes, `SERIES.md` or `FINDINGS.md`; only D's own sections and
+builder and the SO, NEE, ETR, EIX, KMI and WMB sections were read, for method encodings (AEP, PCG, VST, CEG, DTE, DUK, EXC, PEG, SRE and WEC,
+built in other sessions, are separate though Dominion's filings name some of them, and NEE's sheet holds facts naming Dominion: none was
+used). A full-data batch: on 2026-12-16 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name.
+
+```bash
+python3 retro/tools/edgar.py fetch 715957 DIR --from 2022-01-01 --to 2026-12-16 --forms 10-K 10-K/A 8-K 8-K/A
+python3 -I retro/generators/d/gen_d_2226.py --filings DIR     # appends to retro/facts/D.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_d_2226.json  # 1280/1280
+python3 retro/build_d.py --weekly 2008-01-01 2021-12-31       # the regression: the 731 earlier models byte for byte (2013-12-31 by its own date)
+python3 retro/build_d.py --weekly 2022-01-03 2026-12-11       # 258 dates
+python3 retro/generators/d/controls_d_2226.py; python3 retro/generators/d/sens_d_2226.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02,
+exhibit 99: the consolidated statement of income with its diluted EPS from continuing operations; Schedule 1's segment and consolidated
+operating earnings, reported earnings, EPS and diluted shares, its twelve-month block or, from 2025, its year-to-date columns; Schedules 2
+and 3, the reconciliations of each year's reported to operating earnings with their pre-tax items and tax lines; the headline guidance
+bullets and paragraphs and the 'net market' bullets); the FY2021-FY2025 10-Ks (Item 6 "[Reserved]" in every one: the statement of income's
+three years, the EPS note's diluted shares, the cash flows, the MD&A segment table, the segment note, Item 1, Item 1A and the dividend
+sentence); the 8-K of 2024-03-01 (Item 7.01, the investor meeting presentation: the first 2024 and 2025 ranges); the 8-K of 2023-09-05
+(Items 1.01 and 7.01, the gas distribution sales to Enbridge: 'Given the pending business review, the company has not provided full-year
+2023 earnings guidance.'); the NextEra Energy merger 8-Ks (2026-05-18, Items 1.01 and 7.01; 2026-05-22 and 2026-08-25, proxy material;
+2026-09-03, Item 5.07; 2026-11-20, the expired HSR waiting period); the Item 7.01 8-Ks of 2025-02-03 (a reaffirmation in words), 2025-12-23
+and 2026-01-20 (the offshore wind suspension and injunction), 2026-01-30 (a project update: "No change to existing operating EPS and
+credit-related financial guidance"), 2026-09-14 and 2026-12-09 (merger and South Carolina settlement material), none adding a number for a
+year the models use; every other 8-K by its items and first paragraph (officers and compensation, annual meetings, bylaws, debt and equity
+offerings, credit agreements, the divestiture closings). **Not read:** the 10-Qs (the releases carry their own statements), the Earnings
+Release Kits on the website, the earnings call slides, the proxies and the calls. Sources `D111`-`D139`. Decided on 2026-12-16, before any
+2022-2026 outcome was computed:
+
+- **The reconciliation tables are read from the text rows**, not the HTML (`recon` in `gen_d_2226.py`): the 2022-2026 releases' HTML
+  layouts vary (the 2018-2021 cell reader fails on four of them), while the text rows fill the quarters from the left: a row with q + 1
+  figures is the q quarters and the year to date, a row with five figures all four quarter columns (the later ones printed '-', asserted
+  zero) and the year to date; every detail block sums to its main block, and reported earnings plus the adjustments equal operating earnings,
+  in every column (asserted).
+- **EPS, the frozen rule applied item by item on each year's final reconciliation, as in 2018-2021.** Every year of the range lists the
+  decommissioning trusts' net gains or losses and the mark-to-market impact of economic hedging activities (recurring marks, the 2018-2021
+  reading), and from the Q4 2024 release the **'Mark-to-market of pension and OPEB plans'**, which the releases list with the other two as
+  a "net market" item: read as a recurring mark too (D's own reading of its marks, decided here; the HON, UPS and CAT pension
+  mark-to-market was read as a one-off, and that reading gives the same verdicts here, asserted). So no year's operating EPS is the company's
+  figure excluding only one-offs, and each year is GAAP diluted EPS from continuing operations, each from the latest filing that reports it.
+  Every other item is a one-off (the kinds of 2000-2021): regulated asset retirements, nonregulated impairments, the Kewaunee, Hope Gas and
+  solar sales, real estate dispositions, the business review and the NextEra merger costs, storms and the 'DEV severe weather impacts', the
+  discontinued gas transmission and storage and gas distribution operations, the divestitures' deferred taxes.
+  - **The one-off test** (`test_q4`, the 2020 encoding made general): operating EPS less EPS from continuing operations is every listed item
+    inside continuing operations after tax, the marks among them; the marks are printed only pre-tax, so the one-offs lie between that figure
+    and that figure less the marks' pre-tax amount per share (any tax rate from 0 to 100%), and a year is decided only where the AAPL FY2002
+    test and its mirror give the same verdict at both ends (asserted). FY2021 ($3.19; one-offs $0.67-$1.05 a share against $3.19), FY2023
+    ($2.48; $(0.49) to $0.91), FY2024 ($2.20; $0.56-$0.57) and FY2025 ($3.47; $(0.05) to $0.52) are kept; **FY2022 is excluded as distorted**:
+    operating $4.11 less the continuing $1.08 is $3.03 a share of listed items with the marks a net $51M pre-tax loss among them, so the
+    one-offs (the $649M Kewaunee sale loss, the $1,511M nonregulated impairments, the $830M regulated retirements, the storms) are at least
+    $2.97 a share, more than the year's income; it stays excluded on the FY2023 10-K's restated $0.41 and the FY2024 10-K's $0.22 (the WFC
+    re-test, against the restated operating earnings of $2,724M and $2,634M), as the latest year and then a gap ("ex-FY19 ex-FY20 ex-FY22").
+  - FY2019 and FY2020 stay excluded on the 2018-2021 reasons (the FY2021 and FY2022 10-Ks reprint the same continuing figures, asserted), so
+    on the 2022 dates before the Q4 2021 print the last kept year is FY18's continuing $3.19, then FY21's $3.19 to 2024-02-16 (FY2022 excluded).
+  - **The gas distribution sales to Enbridge** (agreed 2023-09-05; East Ohio, Questar Gas with Wexpro, PSNC; closed in 2024) are discontinued
+    from the Q3 2023 release: the FY2023 10-K restates 2021-2023 without them (FY21 $2.44, FY22 $0.41, revenue $11,419M and $13,938M), 2020
+    and earlier carried as the earlier vintages hold them (a seam in EPS and revenue, as published); the Q4 2023 release restates FY2022 and
+    the Q4 2025 release FY2024 ($2.09, the trusts' income tax revision) until each 10-K (`restates`, the next day and the same day).
+- **The guides and their basis.** Every guide is an operating EPS range (no GAAP equivalent: "Dominion Energy is not able to provide a
+  corresponding GAAP equivalent for its operating earnings guidance"), used at its midpoint until the year's Q1 release, whose reconciliation
+  shows the recurring marks year to date (`basis_statements`, computed from the tables and asserted to be each Q1 release). So FY2022E $4.10
+  ($3.95-4.25) from 2022-02-11 to 2022-04-29; no 2023 range in any filing (the business review), so FY21's $3.19 stands through 2023; FY2024E
+  $2.745 ($2.62-2.87, the investor meeting 8-K of 2024-03-01) from 2024-03-01 to 2024-04-26 (the week of 2024-02-23 keeps FY23's $2.48);
+  FY2025E $3.40 ($3.28-3.52, the Q4 2024 release's narrowing of the investor meeting's $3.25-3.54, both with the estimated RNG 45Z income as
+  published, the range without it shown) from 2025-02-13 to 2025-04-25; FY2026E $3.57 ($3.45-3.69) from 2026-02-24 to 2026-04-24; then the
+  last full year's GAAP EPS (FY21 $3.19, FY23 $2.48, FY24 $2.20, FY25 $3.47; the rollover rule). The later ranges are shown, display only
+  (2022 narrowed to $4.03-4.18, 2024 to $2.68-2.83, 2025 to $3.33-3.48, 2026's "top half" words). No revenue or margin guide in numbers, so
+  BASE stays the latest quarter's operating revenue growth plus the buyback (net issuance).
+- **The signals' segments: the September 2023 realignment** ('Effective September 2023, Dominion Energy revised its primary operating
+  segments', the FY2023 10-K): to Q2 2023 the releases print Dominion Energy Virginia, Gas Distribution, Dominion Energy South Carolina and
+  Contracted Assets (the 2020-2021 reading: Generation is Dominion Energy Virginia plus Contracted Assets, the delivery and energy line Gas
+  Distribution); from the Q3 2023 release Dominion Energy Virginia, Dominion Energy South Carolina and Contracted Energy, so Generation reads
+  Dominion Energy Virginia plus Contracted Energy (Contracted Assets' successor: Millstone and the nonregulated fleet) and **the delivery and
+  energy line has no successor** (Gas Distribution sold and discontinued): n/r, scored at BASE, through `d3_engine.py.tmpl`, which must equal
+  `nr3_engine(d_engine.py.tmpl)` (new in `build_d.py`; the WMB, SYK and NEE n/r encoding); the FY2023-FY2025 vintages' franchise line prints
+  it n/r too. Dominion Energy South Carolina stays in neither (`out_parts`, kept for the sensitivity). Decided here; reading Dominion Energy
+  South Carolina as the line moves 1 class.
+- **The prints' EPS signal** is the reported EPS from continuing operations on every print (each quarter or its year-ago quarter carries the
+  marks; asserted), a year-ago loss on its absolute value (Q2 2023 against Q2 2022's $(0.58)).
+- **Release timing.** Every release came before the open; eleven on a Friday (Q4 2021, Q3 2022, Q1-Q3 2023, Q3 2024, Q2-Q3 2025, Q1-Q3
+  2026: those weeks are dated the release day). The 10-Ks: FY2021 2022-02-24 12:58 ET, FY2022 2023-02-21 07:00 ET, FY2023 2024-02-23 07:30
+  ET, FY2024 2025-02-27 08:17 ET and FY2025 2026-02-23 12:00 ET, so the Q4 2021, Q4 2022 and Q4 2024 prints extend the history (`fy_actual`)
+  for 2 dates each, the Q4 2023 and Q4 2025 prints for none.
+- **Dividends:** $2.67 a year from each vintage's "established an annual dividend rate" sentence (2022 to 2026, unchanged); no release
+  states a new rate first, so the January and early February 2022 dates keep the FY2020 vintage's $2.52.
+- **The NextEra Energy merger** (agreed 2026-05-15, the 8-K of 2026-05-18; approved by the shareholders on 2026-09-03; the HSR waiting period
+  expired 2026-11-18) is pending through the last date: text only (`pending_deals`, new in `build_d.py`, appended to the volumes line from
+  each 8-K's date), no figure pro forma. The offering and credit 8-Ks, Cove Point's sale and the CVOW noncontrolling interest are in the
+  figures as published.
+- **Themes.** GENAI (2022-11-30) and GLP1 (2023-08-08) go live in the range and join the readings each vintage carries on its own 10-K
+  (`theme_reads`): GENAI out of scope (its scope names software seats, IT services, BPO, professional information, search and education
+  content; the FY2021-FY2022 10-Ks contain no 'artificial intelligence', the FY2023-FY2025 10-Ks' words are a cyber risk and data-center and
+  AI load the utility serves, no 'generative': the AEP, EIX and CEG reading), GLP1 out of scope (no word), EV out of scope (the 10-Ks' words
+  are charging rebates and EV load it serves), CRYPTO, ECOMMERCE and STREAMING out of scope (no word), CLOUD out of scope (the FY2021 10-K's
+  only 'cloud' is the Cloud Switching Station, a place; no later 10-K contains the word), all asserted. **ENERGY_TRANSITION** stays on the
+  watch list on the FY2021 and FY2022 10-Ks' Wexpro sentence ("Wexpro’s gas development and production operations serve over half of Questar
+  Gas’ gas supply requirements ...", text only) and goes **out of scope from the FY2023 10-K** (2024-02-23), which no longer describes Wexpro's
+  production as Dominion's: Questar Gas and Wexpro are under sale to Enbridge and in discontinued operations, then sold (May 2024; the FY2024
+  and FY2025 10-Ks: "a subsidiary of Enbridge effective May 2024"), the AEP and LYB business-exit reading, decided here (text only, no class
+  either way). DURABLE, risk 2: no FY2021-FY2025 10-K contains "cyclical" (asserted).
+- **No split, distribution, name or listing change** in the range (Yahoo's D series records none after 2007); the builder still refuses an
+  unencoded one, and a theme outside the nine read.
+- **Anachronism list:** nothing added (Dominion's later segment and project names are generic words or already listed).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates** (no error); 9 dates (2024-03-01 to 2024-04-26) carry a false calendar-year warning: the
+  investor meeting 8-K's source line, "2024 and 2025 operating earnings guidance ranges", a 2025 range public on its date.
+- **Verbatim:** 1,280 of 1,280 strings in their own filings. **Regression:** the 731 models of 2008-2021 rebuild byte for byte with the
+  extended builder and sheet (2013-12-31 rebuilt by its own date, as before), and the 258 new ones rebuild byte for byte too.
+- **Controls** (`controls_d_2226.py`, in memory): 80 controls (each print's Generation earnings, each Q4 print's full-year EPS, each
+  vintage's last-year revenue, each guide's lower bound, each basis statement removed, the FY2021-FY2022 vintages' reserves quote, each
+  excluded year's reason on the vintages and the Q4 2022 print, each vintage's GENAI reading, each pending-deal note): none changes a model
+  dated before its publication; 71 change the first weekly date on or after it, the FY2021 vintage's GENAI reading first changes 2022-12-02
+  (GENAI live from 2022-11-30), and 8 are inert (the Q4 2022 full-year EPS, an excluded year; the Q4 2023 and Q4 2025 full years, each 10-K
+  public the same day; the four FY2025 ranges of 2024, superseded before FY2025 became the current year; the FY2023 basis statement, no 2023
+  range).
+- **Leak scan:** 0 hits in 74,411 (model, later token) pairs (17,436 later tokens dropped as already carried). The latest print in force
+  shows a token of its own in 258 of 258 models.
+- **Forward references:** 0 in 82 dated facts. **Self-text:** 0 misses of 1,533 tokens over 82 facts (115 dated filings), with `--allow 2002
+  April May Generation` (method words) and the five derived dollar figures of the excluded years' reasons ($1,423M, $1,687M, $2,222M, $2,875M
+  from the 2021 filings the FY2020 vintage cited, carried; $2,297M, the Q3 2023 release's restated $2,724M less the FY2023 10-K's $427M).
+- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (the result is recorded by the next commit).
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 131, CHEAP 120, FAIR 7.** 2022: RICH 38, CHEAP 9, FAIR 5; 2023: CHEAP 52; 2024: RICH 44, CHEAP 8; 2025: RICH 41, CHEAP 11;
+  2026: CHEAP 40, RICH 8, FAIR 2. Legacy tiers: AVOID 129, BUY 101, ACCUMULATE 18, WATCHLIST 10.
+- Dominion's window median runs 20.1x-22.5x (its 10th percentile 16.6x-18.4x). By anchor: January 2022 on FY18's continuing $3.19 (24.8-25.1x,
+  the 99th-100th percentile): RICH on all 5; FY22E $4.10 (2022-02-11 to 2022-04-29; 19.3-21.6x, the 26th-74th): RICH on all 12; FY21's $3.19
+  standing for FY2022 (2022-05-06 to 2023-02-03; 18.3-26.8x, the 10th-99th): RICH 21, CHEAP 14, FAIR 5; FY21's $3.19 for FY2023, FY2022
+  excluded (2023-02-09 to 2024-02-16; 12.5-18.4x, the 0th-13th): CHEAP on all 54; FY23's $2.48 (2024-02-23): RICH; FY24E $2.745 (2024-03-01
+  to 2024-04-26; 16.3-18.3x, the 1st-15th): RICH 8, CHEAP 1; FY23's $2.48 (2024-05-03 to 2025-02-07; 19.8-24.2x, the 38th-84th): RICH on all
+  41; FY25E $3.40 (2025-02-13 to 2025-04-25; 15.5-16.9x, the 0th-3rd): CHEAP on all 11; FY24's $2.20 (2025-05-02 to 2026-02-20; 24.6-30.2x,
+  the 75th-90th): RICH on all 43; FY26E $3.57 (2026-02-24 to 2026-04-24; 16.6-18.0x, the 8th-22nd): CHEAP on all 9; FY25's $3.47 (2026-05-01
+  to 2026-12-11; 17.5-20.5x, the 15th-50th): CHEAP 31, FAIR 2. The RICH calls at low percentiles (2024-03-08 to 2024-04-26) come with a bear scenario of EPS
+  -25.1%/yr (the decade's worst year) and the price above the EPP floor, the frozen rules as written.
+
+How far each call moves the classes (`sens_d_2226.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- operating EPS throughout 2021-2025 (the marks read as one-offs, no year excluded, every guide used): 83 classes (2022-06-17 to 2026-12-04)
+  and 94 tiers, the largest call;
+- the operating guides used all year (no basis statement from 2022): 64 classes (RICH to CHEAP 39, RICH to FAIR 18, FAIR to CHEAP 7) and 66
+  tiers;
+- FY2022 kept at GAAP ($1.08, then $0.41 and $0.22): 58 classes (CHEAP to RICH 56: 2023's dates; 2023-02-09 to 2026-08-14) and 103 tiers,
+  the batch's own deciding call;
+- every data signal at its BEAR value: 56 classes (to RICH 48, CHEAP to FAIR 8); at XBULL: 10;
+- a five-year P/E window: 56 classes and 87 tiers;
+- no EPS guide at all: 12 classes (CHEAP to RICH, the guide weeks of 2024 and 2025);
+- Dominion Energy South Carolina read as the delivery and energy line from Q3 2023: 1 class (2024-03-01).
+The CHEAP calls of 2023 rest on FY2022's exclusion (FY21's $3.19 standing); the RICH calls of 2024-2025 rest on the guides being unused from
+each Q1 release and on the last full year's GAAP EPS (the trusts' marks read as recurring).
+
+Judgement calls that could carry hindsight:
+- the decommissioning trusts', the hedges' and, from the Q4 2024 release, the pension plans' marks read as recurring, so every year is GAAP
+  and every guide unused from its Q1 release, by a builder who knows how Dominion's operating and GAAP earnings ran later (83 classes on
+  operating EPS throughout; 64 on the guides used all year);
+- FY2022 excluded as distorted (58 classes kept at GAAP), FY2021, FY2023, FY2024 and FY2025 kept;
+- the September 2023 realignment: Contracted Energy read as Contracted Assets' successor, the delivery and energy line n/r (1 class with
+  Dominion Energy South Carolina instead);
+- ENERGY_TRANSITION off the watch list from the FY2023 10-K (text only), GENAI, GLP1, EV and CRYPTO out of scope on the 10-Ks' words;
+- the signals and their 1997-2006 thresholds, frozen in 2008 (56 classes at BEAR, 10 at XBULL);
+- the parts of the filings not read (above), and the NextEra merger left as text while pending.
+
+The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
+
 ## PCG (PG&E Corporation): the eightieth ticker, in staging, 2008-2009
 
 The PCG series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

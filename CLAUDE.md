@@ -3435,7 +3435,26 @@ touching either directory.
   own charging pilot), ENERGY_TRANSITION still on the watch list on each 10-K's Wexpro words (text only); "Chesterfield Energy Reliability
   Center" joins the anachronism list; RICH 127, CHEAP 53, FAIR 29 of 209 dates (CHEAP on all 40 of FY17's $4.72 and all 12 of FY20E, RICH
   on all 52 of 2021); operating EPS throughout moves 81 classes, the guides used all year 65, the signals at BEAR 48; built in a new session
-  without opening the 2008-2017 outcomes or findings (retro/README.md, "D 2018-2021").
+  without opening the 2008-2017 outcomes or findings (retro/README.md, "D 2018-2021"). From 2022 (a full-data batch, `gen_d_2226.py`
+  appending to the 2008-2021 sheet, every earlier fact asserted unchanged; D's last range): 258 dates, 2022-01-07 to 2026-12-11 (the
+  last complete week before the 2026-12-16 build), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6, so each vintage
+  takes its statement of income's three years and carries the rest (`carried_from`); the releases' reconciliation tables are read from their
+  text rows (the HTML layouts vary), every block asserted to sum; every year's reconciliation still leaves the decommissioning trusts' and
+  hedging marks out, and from the Q4 2024 release the pension and OPEB plans' mark-to-market, read as recurring too (decided here; the
+  verdicts are the same either way), so each year is GAAP from continuing operations (FY21 $3.19, then $2.44; FY23 $2.48, then $2.40; FY24
+  $2.20, then $2.09; FY25 $3.47), each faced with the AAPL FY2002 test and its mirror per share on its Q4 release's items, at both ends of
+  the marks' unknown tax: FY2022 ($1.08, then $0.41 and $0.22; the Kewaunee sale, the impairments and retirements) excluded as distorted
+  ("ex-FY19 ex-FY20 ex-FY22"; kept at GAAP, 58 classes, the batch's deciding call), so FY21's $3.19 stands through 2023 (no 2023 range: the
+  business review); each year's operating guide is used to its Q1 release (`basis_statements`: FY22E $4.10, FY24E $2.745 from the investor
+  meeting 8-K of 2024-03-01, FY25E $3.40 with RNG 45Z as published, FY26E $3.57), then the last full year's EPS; the gas distribution sales
+  to Enbridge (2024) discontinued from the Q3 2023 release, the FY2023 10-K restating 2021-2023 (a seam); from the September 2023
+  realignment Generation reads Dominion Energy Virginia plus Contracted Energy and the delivery and energy line has no successor, n/r
+  through `d3_engine.py.tmpl` (`nr3_engine`, new); BASE the latest quarter's revenue growth plus the buyback; dividends $2.67 from each 10-K;
+  the NextEra Energy merger (agreed 2026-05-15, pending on every date) text only (`pending_deals`, new); GENAI and GLP1 join the themes,
+  out of scope on each 10-K's words (AI as cyber risk and load), ENERGY_TRANSITION on the watch list on the FY2021-FY2022 10-Ks' Wexpro words
+  and out of scope from the FY2023 10-K (Wexpro under sale, then sold to Enbridge; text only); no anachronism added; RICH 131, CHEAP 120,
+  FAIR 7 of 258 dates (CHEAP on all 52 of 2023); operating EPS throughout moves 83 classes, the guides used all year 64, the signals at BEAR
+  56, a five-year window 56; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "D 2022-2026").
   PCG (PG&E Corporation, NYSE: PCG, CIK 1004980), the eightieth ticker, sits in `staging/retrospective/PCG` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX machinery (`build_pcg.py`,
   `pcg_engine.py.tmpl`, `retro/generators/pcg/`); the 10-K is combined with Pacific Gas and Electric Company, so PG&E Corporation's
