@@ -64659,7 +64659,13 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for `build_sre.py` (the adjusted EPS fields of a print, the guides' optional note, the
   basis statements, the CLOUD reading), `controls_sre.py` (the basis-statement control) and `firewall.py`'s SRE plant; the 105 2008-2009 SRE
   models rebuild byte-identically and no other ticker's model changes.
-- FIREWALL_LINE
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 22 cutoffs (2010-01-15, 2010-02-26 (the Q4 2009 print and the FY2009 10-K), 2010-02-27, 2010-04-30 (the guidance 8-K), 2010-05-05,
+  2010-08-04, 2010-11-10 (the basis statement), 2011-02-25, 2011-05-10, 2011-08-10, 2011-11-04, 2012-02-29, 2012-05-04, 2012-05-15 (the
+  recast vintage), 2012-08-03, 2012-10-31 (after CLOUD's live date), 2012-11-07, 2013-02-27, 2013-05-03, 2013-08-07, 2013-11-06 and
+  2014-01-01: 106 to 314 dates each, the 2008-2009 dates included), 0 files changed and no planted text; the price caches parse after the
+  runs. The SRE plant now adds a later vintage's cloud reading and recast note, a later guide's note, a later basis statement for every
+  year guided before the cutoff and for the cutoff's year and the next, and the planted print's adjusted EPS and utilities' earnings.
 
 Seen in the build (method behaviour, not tuned). RICH 192, FAIR 16, CHEAP 1 of 209 dates (the offline classifier); legacy tiers AVOID 169,
 WATCHLIST 39, ACCUMULATE 1.
