@@ -262,3 +262,111 @@ being acquired by NextEra in an all-stock deal) is the 2026 profile, first seen 
 Across 2014-2017: the RICH calls held on 157 of 191 dates; the 17 FAIR and CHEAP calls of 2017 on 4. No date cleared the 15%/yr hurdle
 over three years, and 3 of 208 did over two. Where the stock beat SPY over two years (2014-2015, 33 dates) the RICH call missed, 31 of them
 with the stock's own return under the hurdle. These are labels: none of them feeds the fact sheet, the builder or a rule.
+
+## D 2018-2021 (209 dates, scored 2026-12-16)
+
+The 2018-2021 batch was scored only after its set-up, build, validation outputs, README section and firewall result were committed and
+pushed (5e73ae70de, 70de92ed85, 5aa42dad58, 6d0fe0edd7), and its models were built in a new session without opening the 2008-2017 outcomes,
+SERIES.md or this file. Every date has its 2- and 3-year horizons (the last ends 2024-12-31). The `profile_drift` label (today "SPECIAL",
+being acquired by NextEra in an all-stock deal) is the 2026 profile, first seen in the outcomes. Total returns include the dividends, cut
+by a third for 2021 (no factor: every price is as traded).
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-03-16) | 11 | +21.4% | +7.3% to +27.6% | 0 | 6 | +3.9% | 5 |
+| class FAIR, legacy tier WATCHLIST (2018-03-23 to 2018-04-20) | 4 | +22.7% | -1.2% to +32.0% | 0 | 4 | +19.5% | 1 |
+| class CHEAP, legacy tier WATCHLIST (2018-04-13 to 2018-12-14) | 3 | +10.1% | +6.1% to +35.5% | 1 | 1 | +6.3% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2018-04-27 to 2018-12-28) | 27 | +20.5% | +9.0% to +35.2% | 1 | 10 | +12.6% | 10 |
+| class CHEAP, legacy tier BUY (2018-05-04 to 2018-06-15) | 7 | +37.4% | +26.5% to +49.6% | 6 | 7 | +23.9% | 7 |
+| FY17E $3.80 (2018-01-05 to 2018-01-26) | 4 | +20.5% | +15.5% to +21.4% | 0 | 1 | +3.3% | 3 |
+| FY18E $4.03 (2018-01-30 to 2018-04-20) | 12 | +24.1% | -1.2% to +35.5% | 1 | 10 | +12.5% | 4 |
+| FY18E $4.72 (2018-04-27 to 2018-12-28) | 36 | +22.7% | +6.1% to +49.6% | 7 | 17 | +13.0% | 17 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +20.5% | +15.5% to +21.4% | 0 | 1 | +3.3% | 3 |
+| latest print Q4 2017 (2018-01-30 to 2018-04-20) | 12 | +24.1% | -1.2% to +35.5% | 1 | 10 | +12.5% | 4 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-27) | 14 | +33.5% | +15.4% to +49.6% | 7 | 11 | +20.7% | 11 |
+| latest print Q2 2018 (2018-08-02 to 2018-10-26) | 13 | +20.5% | +19.7% to +25.7% | 0 | 5 | +12.8% | 5 |
+| latest print Q3 2018 (2018-11-02 to 2018-12-28) | 9 | +15.2% | +6.1% to +27.3% | 0 | 1 | +9.3% | 1 |
+
+- **The CHEAP calls of 2018 held on 18 of 37**: all 7 BUY dates of May-June 2018 (+26.5% to +49.6% over two years, 6 over the hurdle, all
+  ahead of SPY), 10 of the 27 ACCUMULATE dates and 1 of 3 WATCHLIST; the 19 misses (2018-07-06 to 2018-12-28) returned +6.1% to +26.9%,
+  under the hurdle and behind SPY. Every one rests on FY17's GAAP $4.72 with its tax remeasurement benefit standing once the 2018 guide was unused
+  (the README: the guides used all year or operating EPS throughout move most of them).
+- **The RICH calls held on 5 of 11** (+7.3% to +27.6%; the misses beat SPY), **the FAIR calls on 1 of 4**.
+- Over three years none of the 52 cleared the hurdle (+7.6% to +38.3%) and none beat SPY; drawdowns inside two years reached 34%.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2019-01-04 to 2019-01-25) | 4 | +15.2% | +12.2% to +16.7% | 0 | 0 | +14.7% | 0 |
+| class RICH, legacy tier WATCHLIST (2019-02-01 to 2019-02-01) | 1 | +12.4% | +12.4% to +12.4% | 0 | 0 | +11.4% | 1 |
+| class RICH, legacy tier AVOID (2019-02-08 to 2019-07-26) | 25 | +8.0% | +1.8% to +15.7% | 0 | 0 | +1.8% | 25 |
+| class FAIR, legacy tier ACCUMULATE (2019-08-01 to 2019-09-13) | 7 | +10.3% | +5.4% to +12.6% | 0 | 0 | +0.4% | 0 |
+| class FAIR, legacy tier WATCHLIST (2019-09-20 to 2019-12-27) | 15 | -0.9% | -4.8% to +2.3% | 0 | 0 | -7.2% | 0 |
+| FY18E $4.72 (2019-01-04 to 2019-01-25) | 4 | +15.2% | +12.2% to +16.7% | 0 | 0 | +14.7% | 0 |
+| FY19E $4.22 (2019-02-01 to 2019-04-26) | 13 | +7.8% | +1.8% to +14.4% | 0 | 0 | +2.8% | 13 |
+| FY19E $3.74 (2019-05-03 to 2019-12-27) | 35 | +5.4% | -4.8% to +15.7% | 0 | 0 | -1.2% | 13 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | +15.2% | +12.2% to +16.7% | 0 | 0 | +14.7% | 0 |
+| latest print Q4 2018 (2019-02-01 to 2019-04-26) | 13 | +7.8% | +1.8% to +14.4% | 0 | 0 | +2.8% | 13 |
+| latest print Q1 2019 (2019-05-03 to 2019-07-26) | 13 | +8.6% | +3.7% to +15.7% | 0 | 0 | +0.9% | 13 |
+| latest print Q2 2019 (2019-08-01 to 2019-10-25) | 13 | +5.4% | -4.8% to +12.6% | 0 | 0 | -2.4% | 0 |
+| latest print Q3 2019 (2019-11-01 to 2019-12-27) | 9 | +0.0% | -3.5% to +2.3% | 0 | 0 | -8.2% | 0 |
+
+- **The RICH calls of 2019 held on all 26** (+1.8% to +15.7%, none over the hurdle or ahead of SPY).
+- **The FAIR calls held on none of 22** (2019-08-01 to 2019-12-27: -4.8% to +12.6%, every one more than 15pp behind SPY) and **the CHEAP calls
+  on none of 4** (January 2019, on FY17's $4.72: +12.2% to +16.7%, behind SPY). The 22 FAIR dates rest on BASE carrying SCANA's acquired
+  revenue (Q2 2019 +28.6%, Q3 2019 +23.7%, Q4 2019 +33.1% against year-ago quarters without it); with BASE at 0% on the SCANA quarters 24
+  FAIR and 9 CHEAP calls turn RICH (the README's sensitivity), which would have held. As with Questar in 2017, that an acquisition's revenue
+  in the frozen BASE rule lifted the class is a hypothesis about that rule, never an input (pro forma figures stay unused).
+- Over three years none cleared the hurdle (-17.5% to +28.4%) or beat SPY.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2020-01-03 to 2020-07-10) | 3 | +4.5% | +3.1% to +15.3% | 0 | 0 | -7.8% | 1 |
+| class RICH, legacy tier WATCHLIST (2020-01-17 to 2020-02-07) | 4 | +1.3% | -0.4% to +1.6% | 0 | 0 | -10.0% | 4 |
+| class CHEAP, legacy tier BUY (2020-02-12 to 2020-05-01) | 11 | +15.3% | -0.9% to +32.3% | 1 | 0 | -1.9% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2020-02-21 to 2020-02-21) | 1 | -4.8% | -4.8% to -4.8% | 0 | 0 | -14.7% | 0 |
+| class RICH, legacy tier AVOID (2020-05-06 to 2020-12-31) | 34 | +4.6% | -21.3% to +15.8% | 0 | 0 | -0.4% | 34 |
+| FY19E $3.74 (2020-01-03 to 2020-02-07) | 6 | +1.6% | -0.4% to +4.5% | 0 | 0 | -9.8% | 4 |
+| FY20E $4.42 (2020-02-12 to 2020-05-01) | 12 | +15.3% | -4.8% to +32.3% | 1 | 0 | -1.9% | 1 |
+| FY20E $3.74 (2020-05-06 to 2020-12-31) | 35 | +4.6% | -21.3% to +15.8% | 0 | 0 | -0.4% | 35 |
+| latest print Q3 2019 (2020-01-03 to 2020-02-07) | 6 | +1.6% | -0.4% to +4.5% | 0 | 0 | -9.8% | 4 |
+| latest print Q4 2019 (2020-02-12 to 2020-05-01) | 12 | +15.3% | -4.8% to +32.3% | 1 | 0 | -1.9% | 1 |
+| latest print Q1 2020 (2020-05-06 to 2020-07-24) | 12 | +6.9% | -3.5% to +15.4% | 0 | 0 | -2.0% | 12 |
+| latest print Q2 2020 (2020-07-31 to 2020-10-30) | 14 | +9.1% | -15.0% to +15.8% | 0 | 0 | -0.1% | 14 |
+| latest print Q3 2020 (2020-11-06 to 2020-12-31) | 9 | -15.3% | -21.3% to -11.1% | 0 | 0 | +1.8% | 9 |
+
+- **The RICH calls of 2020 held on all 38** (-21.3% to +15.8%), the 34 of May-December on FY18's $3.74 standing once the 2020 guide was
+  unused and FY2019 excluded.
+- **The CHEAP calls held on 1 of 12** (2020-02-12 to 2020-05-01, on FY20E $4.425 and the March 2020 lows: -4.8% to +32.3%, one over the
+  hurdle, none ahead of SPY), **the FAIR calls on 1 of 3**.
+- Over three years none cleared the hurdle (-41.6% to -4.8%) or beat SPY; drawdowns inside two years reached 34%.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | -24.5% | -41.4% to -5.5% | 0 | 0 | -15.3% | 52 |
+| FY20E $3.74 (2021-01-08 to 2021-02-05) | 5 | -7.2% | -11.3% to -5.5% | 0 | 0 | +4.2% | 5 |
+| FY21E $3.85 (2021-02-12 to 2021-04-30) | 12 | -17.3% | -22.1% to -9.0% | 0 | 0 | -1.4% | 12 |
+| FY21E $3.19 (2021-05-05 to 2021-12-31) | 35 | -29.1% | -41.4% to -20.8% | 0 | 0 | -23.2% | 35 |
+| latest print Q3 2020 (2021-01-08 to 2021-02-05) | 5 | -7.2% | -11.3% to -5.5% | 0 | 0 | +4.2% | 5 |
+| latest print Q4 2020 (2021-02-12 to 2021-04-30) | 12 | -17.3% | -22.1% to -9.0% | 0 | 0 | -1.4% | 12 |
+| latest print Q1 2021 (2021-05-05 to 2021-07-30) | 13 | -23.9% | -28.0% to -20.8% | 0 | 0 | -13.8% | 13 |
+| latest print Q2 2021 (2021-08-06 to 2021-10-29) | 13 | -32.1% | -41.4% to -27.4% | 0 | 0 | -24.0% | 13 |
+| latest print Q3 2021 (2021-11-05 to 2021-12-31) | 9 | -30.4% | -36.1% to -28.8% | 0 | 0 | -29.7% | 9 |
+
+- **The RICH calls of 2021 held on all 52**: -41.4% to -5.5% over two years, every one behind SPY by 13pp or more. They hold under every
+  tested encoding (FY2020 kept at its $1.82 or excluded with FY18's $3.19 standing, the README), so the batch's deciding call moved no
+  outcome.
+- Over three years none cleared the hurdle (-30.6% to -8.4%) or beat SPY; drawdowns inside two years reached 55%.
+
+Across 2018-2021: the RICH calls held on 121 of 127 dates, the CHEAP calls on 19 of 53 (all of May-June 2018's BUY dates among them), the
+FAIR calls on 2 of 29. No date cleared the 15%/yr hurdle over three years, and 9 of 209 did over two. Where the stock beat SPY over two years
+(28 dates, all to 2018-11-02) the CHEAP calls of 2018 held and the RICH calls of January-March 2018 and three of the four
+FAIR calls missed. These are labels: none of
+them feeds the fact sheet, the builder or a rule.
