@@ -3648,5 +3648,30 @@ touching either directory.
   verbatim 171/171, controls 34 (3 inert, 0 earlier), leak scan 14 hits (one coincidence), forward references 0, self-text 0 misses; any SRE
   profile in `data/business_profiles.json`, `reports/*.json`, `scripts/quality_classify.py` and any root signal model is a 2026 analysis,
   never an input; the D, DTE, DUK, EXC, PEG and WEC batches are separate (retro/README.md, "SRE").
+  EXC (Exelon Corporation, NYSE: EXC, CIK 1109357), the eighty-fifth ticker, sits in `staging/retrospective/EXC` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the AEP
+  machinery (`build_exc.py`, `exc_engine.py.tmpl`, `retro/generators/exc/`) for the holding company of Exelon Generation, ComEd and PECO;
+  the 10-K is a combined filing with them, so only Exelon's consolidated figures and per-share data are read. Exelon was formed by the
+  2000-10-20 merger of Unicom and PECO Energy with PECO as the accounting acquirer, so its 10-Ks tabulate PECO's results as its own and
+  Yahoo's EXC series is PECO's stock before the merger (the C and VMC reading); neither reaches a model of this range, as the history
+  starts with FY2006 and rule T takes 2002-2006, the combined company's full years (the HON reading), and Unicom's history is never read.
+  Prices as traded: Yahoo's 2-for-1 split of 2004-05-06 is the `splits` record, before every per-share fact a model reads (asserted), and
+  its 1402:1000 factor of 2022-02-02 follows every date and is undone, the builder refusing a date on or after an unencoded factor. EPS
+  is GAAP diluted EPS from continuing operations (FY06 $2.35, FY07 $4.03, FY08 $4.10), as the company's adjusted (non-GAAP) operating
+  earnings also remove the recurring mark-to-market of economic hedging, the synthetic fuel investments' own earnings and the nuclear
+  decommissioning trust funds' unrealized results (the NEE, AEP and D readings); FY2005 ($1.40, the $1.78 a share impairment of ComEd's
+  goodwill) is excluded by the AAPL FY2002 test and takes the years before it, so the history and the P/E window start with FY2006 (a 2.0
+  to 4.0-yr window; the bounds rule to the Q4 2007 print); FY2006-FY2008 pass both one-off tests on each Q4 release's listed items; each
+  Q4 print extends the history until its 10-K (`fy_actual`, 2 and 3 dates); current-FY EPS is the midpoint of the company's GAAP EPS range
+  (FY2007 $4.05-4.20 from the 8-K of 2007-12-19, FY2008 $3.70-4.10 then $3.90-4.30 from the 8-K of 2008-09-04), the adjusted ranges display
+  only, and FY2009 has none in any filing (adjusted $4.00-4.30 only), so FY08's $4.10 stands on all 50 FY2009 dates; no revenue or margin
+  guide, so BASE is the latest quarter's revenue growth from the release's own consolidating statements plus the buyback; signals
+  Generation's nuclear output, ComEd's and PECO's retail deliveries, revenue, the operating margin and GAAP EPS, rule T over the FY2003-FY2006
+  10-Ks' 2002-2006 changes; four Friday releases date their own week; dividends $0.44, $0.50 and $0.525 a quarter from the first filing
+  that states each; DURABLE, no live theme; the NRG exchange offer (from 2008-10-19) text only; "Future Energy Jobs Act" and "Climate and
+  Equitable Jobs Act" join the anachronism list; CHEAP 104, FAIR 1 of 105 dates, BUY on all; FY2001-FY2005 kept at GAAP (window from 2001) moves 39 classes, the adjusted EPS throughout 19, the signals at BEAR 16; verbatim 259/259, controls 37 (6 inert, 0 earlier), leak scan 0, forward
+  references 0, self-text 0 misses, firewall 0 changes at 17 cutoffs; any EXC profile in `data/business_profiles.json`, `scripts/quality_classify.py`,
+  `reports/*.json` and any live model are 2026 analyses, never inputs; CEG and the D, DTE, DUK, PEG, SRE and WEC batches are separate
+  (retro/README.md, "EXC").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
