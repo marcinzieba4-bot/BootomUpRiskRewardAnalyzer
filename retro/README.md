@@ -60398,7 +60398,7 @@ Judgement calls that could carry hindsight (the builder knows what Constellation
 The outcomes (`retro_tool.py outcome`, run serially after the above was committed and pushed) and `staging/retrospective/CEG/FINDINGS.md`
 are hindsight labels, never inputs: 42 dates (2024) have a two-year horizon, 92 more a one-year horizon only.
 
-## VST (Vistra Energy Corp.): the eighty-first ticker, in staging, 2008-2019 requested (from its 2016 trading start; every date refused)
+## VST (Vistra Energy Corp.): the eighty-first ticker, in staging, built from 2020-02-28 (to 2023-12-29 so far; 2008-2019: every date refused)
 
 The VST series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/VST.json`, generated from Vistra Energy's own filings by `retro/generators/vst/gen_vst.py`), builder (`retro/build_vst.py`, a
@@ -60565,6 +60565,155 @@ Judgement calls that could carry hindsight (the builder knows what Vistra's stoc
 - the four anachronism terms and their dates (approximate, from EDGAR full-text search under Vistra's CIK only).
 
 No outcome was computed, so there is no `FINDINGS.md`.
+
+### VST 2020-2023: FY2019 the first anchor, 201 models from 2020-02-28, the GAAP earnings guides, Winter Storm Uri, FY2021-FY2022 losses excluded
+
+**What the owner asked for and what was built.** On 2026-12-16 the owner asked for VST 2020-2023 on the same rules ("find newest code. do
+retrospective analysis for VST, 2020-2023. same rules as before"), through the coordinating session; the newest code is its branch
+(`claude/peaceful-goodall-nfkhoa` at 25c903c2, 79 tickers), checked out as the base with nothing else merged in, and this batch is on
+`claude/vst-retro-2020-2023`. The range is the gate's next one, 2020-01-01 to 2023-12-31 (209 weekly dates; 2019-12-31 and 2020-01-03 share
+an ISO week across the ranges' boundary, the CHTR, FANG and MRNA convention). **201 dates are built, 2020-02-28 to 2023-12-29; 8 are refused,
+2020-01-03 to 2020-02-21**, each with the 2008-2019 reason (the FY2018 10-K's years are losses; the latest interim, nine months of 2019 at
+$1.42, is not a year). The FY2019 10-K (accepted 2020-02-28 09:15 ET, before the open; the Q4 2019 release that morning at 06:30 ET) is the
+first filing with a positive full year of Vistra Energy's own shares, FY2019 $1.86 diluted, so the first built date is that Friday (its
+week's last trading day, both public before the open). From 2020 the weekly dates are the builder's (the earnings-week rule); 2008-2019 keep
+the gate's ISO-week dates, and every one of their 627 refusals is unchanged (`GATE.md` regenerated: its header names the two kinds of date,
+and the 2020-2023 range is appended). The trailing-twelve-month alternative of the 2008-2019 batch (`--ttm`) stays the owner's call, not
+adopted; it would change none of the 8 refused dates' standing anyway (the Q3 2019 interim reading gives about $1.05, but no rule of r2 counts
+it).
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov` and `data.sec.gov` served every request to `edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address; the owner's email was not used): every 10-K, 10-Q and 8-K of 2019-10-01 to 2024-01-05
+(and, for the self-text scan and rule T, the 2016-2019 filings again), 92 more in all. Read by the session's model directly, with no delegated
+transcription: the four 10-Ks (statements of consolidated income, the segment note's operating revenues, the FY2018 and FY2019 MD&A segment
+Adjusted EBITDA tables for rule T, Items 1 and 1A for the themes and durability), the 16 earnings releases (statements, summary of results,
+liquidity, dividend, guidance and its net income reconciliation, the year's Adjusted EBITDA reconciliation in each Q4 release), the 16 10-Qs
+(EPS, diluted shares, the preferred dividends; Q1 2021's statements and segment reconciliations), the guidance 8-Ks of 2020-09-29 and
+2021-04-26, the repurchase, preferred stock and Energy Harbor 8-Ks and the name-change 8-K. Every other 8-K of the range was opened: the
+Item 7.01 8-Ks without an exhibit are the annual Tax Receivable Agreement payment notices, the 5.02 releases name officers and directors, and
+the 2023 Item 7.01 exhibits are Energy Harbor's own financial statements and debt offerings (no guide in any). The fact sheet is extended by a
+script (`gen_vst_2023.py`) that reads every figure from its labelled row in its own filing, asserts every 2008-2019 fact unchanged (the gate
+sheet regenerates byte for byte from `gen_vst.py`, 78/78 verbatim), and writes a checklist: 333 of 333 strings verbatim.
+
+```bash
+python3 retro/tools/edgar.py fetch 1692819 <dir> --from 2019-10-01 --to 2024-01-05 --forms 8-K 10-Q 10-K
+python3 -I retro/generators/vst/gen_vst.py --filings <dir>                 # the 2008-2019 sheet (byte for byte)
+python3 -I retro/generators/vst/gen_vst_2023.py --filings <dir>            # appends 2020-2023
+python3 -I retro/tools/verbatim.py <dir>/checklist_vst_2023.json           # 333/333
+python3 retro/build_vst.py --weekly 2020-01-01 2023-12-31                  # 8 refused, 201 built
+python3 retro/generators/vst/controls_vst_models.py                         # 66 model controls
+python3 retro/generators/vst/sens_vst_2023.py <scratch>                     # the sensitivities below
+```
+
+**The history.** Each 10-K was filed the morning of its Q4 release (the FY2022 10-K at 09:41 ET, during the session, the release at 07:00
+ET), so the vintage replaces the year on the release's own date and no Q4 print extends a vintage. EPS is GAAP diluted EPS (after the
+cumulative preferred dividends from the 2021 statement): Vistra publishes no per-share figure excluding one-offs (its non-GAAP measures are
+Adjusted EBITDA, Net Income from Ongoing Operations, which leaves out the Asset Closure segment's own results, and free cash flow). FY2017 and
+FY2018 are losses, so FY2018 takes the years before it and the history starts with FY2019 (the MU, NEM, DOW and MRNA rule); the window
+runs from 2019-01-01 (the listing of 2016-10-05 and the Successor's 2016 period come before it). FY2019 ($1.86) and FY2020 ($1.30) are kept by
+the AAPL FY2002 test on the items each Q4 release's consolidated Adjusted EBITDA reconciliation lists as one-offs (plant retirements,
+transition and merger, impairments, the NELP disposal loss, COVID-19: $169M and $469M pre-tax against $1,216M and $890M of income before
+income taxes; the unrealized hedging results, the Tax Receivable Agreement, non-cash compensation and fresh-start lines left out as
+recurring); FY2021 ($(2.69), Winter Storm Uri) and FY2022 ($(3.26)) are losses, each excluded as the latest year and then a gap ("ex-FY21",
+"ex-FY22"), so FY20's $1.30 is the last full year from 2022-02-25. Operating revenues and diluted shares are kept for every year (2019-2022);
+no year is restated in a later 10-K (asserted).
+
+**The current year's EPS: the GAAP earnings guides (`ni_guides`).** Every guidance release reconciles the year's Ongoing Operations Adjusted
+EBITDA range to a net income range, the last two columns Vistra consolidated; it is read as a GAAP earnings guide (the KMI, TRGP, VMC and OKE
+rule): the midpoint less four times the latest print's quarterly cumulative preferred dividends (the TRGP 2018-2021 rule; from the Q4 2021
+print, $21M, then $37-38M a quarter), over that print's diluted shares (a 10-Q's quarter, a Q4 print's year; the KMI and OKE share basis). The
+noncontrolling interests (a few million a year) are not stated in the guide and not deducted. FY20E $1.76 to $1.82 (the Q3 2019 range
+$754-1,006M, raised to $810-976M by the 8-K of 2020-09-29); FY21E $1.41 on the 2021 range of the same 8-K ($527-860M), which the Q4 2020
+release's words ("not able to reaffirm or adjust its 2021 guidance", `guide_words`) leave standing (a guide restated in words keeps the last
+numeric range; its ~$900-1,300 million estimate is an Adjusted EBITDA figure, no field), to the reissued loss range of 2021-04-26
+($(1,209) to $(877)M), after which FY20's $1.30 stands (a loss guide gives no P/E: the LLY 2008 and TRGP rule) through the 2021 loss ranges;
+FY22E $2.16 to $2.27 on $887-1,361M (initiated in the Q3 2021 release) to the Q3 2022 release's loss range ($(840) to $(600)M), then $1.30;
+FY23E $2.36 to $2.57 on $870-1,430M, $5.88 on the Q2 2023 release's $2,170-2,560M and $4.68 on the Q3 2023 release's $1,790-1,990M. A
+next year's range given before its year becomes current is read only once it does (the Q3 2020 release's 2021 range reaches 9 dates; the
+2022-11-04 range for 2023 is replaced the day its year becomes current; three model controls are inert for this reason).
+
+**The prints.** Each release with its same-morning 10-Q or 10-K (the releases print no EPS or share count: the TRGP rule; the Q3 2022 10-Q
+came at 10:24 ET, during the session, so that Friday's model holds it, the SCHW, LYB and VMC rule). Q1 2021 had no earnings release (the
+investor update of 2021-04-26 replaced the call), so its 10-Q, filed before the open on 2021-05-04, is the print, its segment Adjusted EBITDA
+from the 10-Q's reconciliations (consolidated less Asset Closure; the VMC rule). The Q4 releases' statements give the years only, so a Q4
+quarter's revenue, operating income and income before income taxes are the year less the Q3 release's nine months on both sides (the EIX and
+WMB rule); the Q4 2022 release's summary of results gives the years only too, so its Retail and Ongoing Operations Adjusted EBITDA are derived
+the same way (the year-ago side on the Q3 2022 release's recast nine months, as published); no quarterly EPS is published for a Q4.
+The year-ago columns are each release's own (the MISO recast of 2019, the 2021 segments, the Asset Closure recasts of 2022 and 2023).
+
+**The engine** (`vst_engine.py.tmpl`, which replaces the 2008-2019 placeholder: the DOW engine with Vistra's signals and wording). The
+signals, chosen here before any outcome: the Retail segment's Adjusted EBITDA growth, the generation segments' (Ongoing Operations Adjusted
+EBITDA less Retail, Corporate and Other in it; the release states the generation total in those words), operating revenue growth, the operating
+margin change and the pre-tax margin change. Adjusted EBITDA growth is measured on the year-ago quarter's absolute value where it is negative
+(the CAT rule: Retail's third quarters are seasonal losses; Q3 2023's +8,750% against a $(2)M year-ago quarter scores XBULL as any positive
+swing would). Rule T on the Successor's years only, as the 2008-2019 batch decided: two annual changes (2018 against 2017 from the FY2018 10-K,
+2019 against 2018 from the FY2019 10-K), so the bounds rule's "at least two": Retail -11/-4/2/8%, generation -93/31/155/279%, revenue
+10/29/49/68%, operating margin -320/170/660/1,150bp, pre-tax margin -1,430/-570/280/1,140bp. The Dynegy merger of 2018-04-09 is in the 2018
+changes as published, which puts revenue's BEAR threshold at +10% and generation's BASE at +31%: most quarters score BEAR on both (the frozen
+rule, recorded, not changed; the sensitivities below). No revenue or margin guide in numbers (the Adjusted EBITDA and free cash flow ranges are
+non-GAAP), so BASE is the latest quarter's operating revenue growth plus the net buyback, which swings with the hedge marks inside operating
+revenues (-38% in Q2 2022, +101% in Q2 2023), and there is no guided margin step. The dividend is the latest declared quarterly rate ($0.135
+from the Q4 2019 release, $0.15, then $0.17 to $0.213 from the Q4 2021 release on, each from the release that first states it).
+
+**Name, events, themes.** Vistra Corp. from 2020-07-02, the effective date the 8-K of 2020-06-29 states (`company_names`, after the close,
+dated 2020-06-30); NYSE: VST throughout; no split (Yahoo's series records dividends only). The repurchase authorizations ($1.5 billion of
+September 2020, $2 billion of October 2021, the incremental $1.25 billion of the Q2 2022 release, $4.25 billion in all by the Q1 2023 release),
+the Series A and B preferred stock (October and December 2021) and the Energy Harbor acquisition (agreed 2023-03-07, pending through the range)
+are text only; the repurchases reach BASE through the diluted shares, the preferred dividends through the earnings guides. DURABLE: no 10-K
+calls the business cyclical, and its one "countercyclical" is the hedge between its own wholesale and retail businesses (the AXP reading of a
+"countercyclical" that is not the business cycle). **ENERGY_TRANSITION is on the watch list on every date**, company-acknowledged (the SO
+rule): each 10-K says Vistra owns and operates surface lignite mines to fuel its own plants ("We currently own and operate, or are in the
+process of reclaiming, 12 surface lignite coal mines in Texas to provide fuel for our electricity generation facilities", the FY2019 10-K; the
+FY2022 10-K's "various" mines) and its climate risk factor names their emissions; no dated evidence ties the multiple to it, so no factor. EV
+(the 10-Ks' "broad consumer adoption of electric vehicles" among emerging technologies that could affect prices and demand), CRYPTO (from the
+FY2021 10-K, cryptocurrency mining as ERCOT load), CLOUD (an accounting standard only), GENAI and GLP1 are read on each 10-K's words and out of
+scope; no 10-K uses "artificial intelligence", "generative", "GLP-1", "e-commerce", "streaming" or "offshore" (asserted). "Winter Storm Uri"
+joins the anachronism list (2021-02-26, the Q4 2020 release, Vistra's first filing that names it).
+
+Decided here (no outcome existed to consult):
+- the five signals and the generation line as Ongoing Operations less Retail; growth on a negative year-ago quarter's absolute value;
+- the guidance reconciliations' net income as the GAAP earnings guide (an existing rule), the preferred deduction at four times the latest
+  quarter (the TRGP 2018-2021 rule, which understates the 2022 run rate on the Q4 2021 print's dates, the Series B having been issued in
+  December) and noncontrolling interests not deducted;
+- the Q4 2020 release's words read as words (the 2021 range stands), not a withdrawal;
+- the one-off tests on the release's listed reconciling items (the hedge marks, the Tax Receivable Agreement and non-cash compensation as
+  recurring);
+- Q1 2021's 10-Q as the print; the Q4 quarters as the year less the nine months.
+
+Checks:
+- **Validation** (`retro_tool.py run`): 201 of 201 dates pass (13 false calendar-year warnings on the dividend quote's "$0.2060"). A first draft named the later company name and its date in the engine's header
+  comment, which every model carries: `run` refused the dates before 2020-07-02, and the comment was reworded before any output was kept.
+- **Verbatim** 333/333; the gate sheet 78/78, byte for byte. **Forward references** (`forward_refs.py VST`): 0 in 151 dated facts (a first draft's
+  basis text on the FY2019 vintage named the 2021 preferred dividends: caught and made vintage-specific). **Self-text** (`selftext.py VST
+  --allow VS`): 0 misses of 661 tokens across 179 dated filings. **Leak scan**: 1 hit of 62,472 (model, later token) pairs, a coincidence: the 2020-10-30 close, $17.37, equals Q3 2022's operating margin, 17.37%; the positive control finds the latest print's own token in 201 of 201 models.
+- **Controls**: the gate's (`controls_vst.py`) 25 of 25; the models' (`controls_vst_models.py`) 66 of 66 change no earlier model, 62 change the
+  first weekly date on or after their publication, 3 change none (next-year guides superseded before their year becomes current).
+- **Firewall** (the VST branch: the gate test with planted later facts, the planted years losses where the real facts pass, and the on-disk
+  model test, every kind of fact the builder reads planted with absurd values and every price after the cutoff times 10): all 18 cutoffs pass (2020-01-01, 2020-03-02, 2020-05-05, 2020-07-02, 2020-09-29, 2020-11-04, 2021-02-26, 2021-04-26, 2021-05-04, 2021-10-18, 2022-02-25, 2022-08-05, 2022-11-04, 2023-03-01, 2023-03-07, 2023-08-09, 2023-11-07, 2024-01-01): 0 of 627-835 earlier gate results change, every control date after the plant changes, and 1-201 earlier models rebuild byte for byte with no planted text; the price caches parse after the runs.
+
+Classes (method r2, no outcome consulted): CHEAP 86, RICH 108, FAIR 7 of 201 dates (BUY 108, ACCUMULATE 7, WATCHLIST 15, AVOID 71); by
+year 2020 CHEAP 19, RICH 26; 2021 RICH 50, CHEAP 1, FAIR 1; 2022 RICH 27, CHEAP 19, FAIR 6; 2023 CHEAP 47, RICH 5.
+
+Sensitivity (`sens_vst_2023.py`, the classes rebuilt in memory with one encoding changed; no outcome consulted):
+- no earnings guide read (the last full year's EPS on every date): 47 classes, 44 tiers (the batch's largest own call);
+- every signal at its XBULL value: 45 classes (30 RICH to CHEAP); at its BEAR value: 23;
+- FY2020 excluded as distorted (its listed charges counted against it): 33 classes, 46 tiers;
+- the preferred dividends not deducted: 17 classes (all from 2022-05-06);
+- no net share change in BASE: 7 classes;
+- the Q4 2020 words read as a withdrawal of the 2021 guide: 0 classes, 0 tiers.
+
+Judgement calls that could carry hindsight (the builder knows how Vistra's earnings, Winter Storm Uri and the stock went after each date):
+- the signal choice and the generation line, made by a builder who knows the 2021 and 2022 losses and the 2023 recovery (the bounds-rule
+  thresholds from two merger-year changes are mechanical, but the choice of what to measure is not);
+- the earnings-guide reading (47 classes) and its preferred deduction (17), both existing rules, but applied by the same builder;
+- FY2020 kept against its $469M of listed charges (33 classes);
+- the Q4 2020 words read as leaving the 2021 range standing (0 classes either way);
+- the one-off tests' split of reconciling items into one-offs and recurring lines (FY2019 and FY2020 pass either way by a wide margin);
+- ENERGY_TRANSITION on the watch list on the lignite-mine sentence (text only, no factor; the SO rule);
+- the anachronism date for "Winter Storm Uri" (Vistra's own first filing; other issuers' filings not searched).
+
+Built in a new session without opening any outcome before the models, validation, controls and firewall were final; the hindsight outcomes
+and `FINDINGS.md` follow in their own commit.
 
 ## AEP (American Electric Power Company, Inc.): the seventy-eighth ticker, in staging, 2008-2009
 

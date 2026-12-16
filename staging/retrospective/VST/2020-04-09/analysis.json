@@ -1,0 +1,199 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VST",
+ "company": "Vistra Energy Corp.",
+ "as_of": "2020-04-09",
+ "price_date": "2020-04-09",
+ "price": 17.79,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); retail electricity and power generation signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY19 10-K (VS23): no 10-K calls the business cyclical, and its one 'countercyclical' is the natural hedge between its own wholesale and retail businesses: 'Our wholesale and retail businesses are to some extent countercyclical in nature, particularly for the wholesale power and ancillary services supplied to the retail business.', so the kind is DURABLE (label only; the LLY, AMD and AXP rule); of the other live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a retail electricity and power generation company; the FY19 10-K's emerging technologies are a demand and price risk, not a substitute for its product: 'Some of these emerging technologies are shale gas production, distributed renewable energy technologies, energy efficiency, broad consumer adoption of electric vehicles, distributed generation and energy storage devices.' (EV out of scope, text only); the cloud appears only in an accounting standard: 'The ASU requires a customer in a cloud hosting arrangement that is a service contract to determine which implementation costs to capitalize and which costs to expense based on the project stage of the implementation.' (text only); ENERGY_TRANSITION is live (from 2015-12-12) and in scope ('decarbonisation strands oil, gas and coal reserves and refining'): Vistra owns and operates lignite mines for its own coal-fueled plants and its climate risk factor names their emissions, so the theme is on the watch list, company-acknowledged, with no dated evidence that the market prices it for Vistra (the SO rule)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Vistra's own FY19 10-K says 'We currently own and operate, or are in the process of reclaiming, 12 surface lignite coal mines in Texas to provide fuel for our electricity generation facilities.' and, of climate change, 'GHG emissions from the combustion of fossil fuels, primarily by our coal/lignite-fueled-generation plants, represent the substantial majority of our total GHG emissions.' The stock trades at 10.1x FY20E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Vistra's lignite mines and the coal-fueled units they supply specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY19 10-K (VS23): no 10-K calls the business cyclical, and its one 'countercyclical' is the natural hedge between its own wholesale and retail businesses: 'Our wholesale and retail businesses are to some extent countercyclical in nature, particularly for the wholesale power and ancillary services supplied to the retail business.', so the kind is DURABLE (label only; the LLY, AMD and AXP rule); of the other live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a retail electricity and power generation company; the FY19 10-K's emerging technologies are a demand and price risk, not a substitute for its product: 'Some of these emerging technologies are shale gas production, distributed renewable energy technologies, energy efficiency, broad consumer adoption of electric vehicles, distributed generation and energy storage devices.' (EV out of scope, text only); the cloud appears only in an accounting standard: 'The ASU requires a customer in a cloud hosting arrangement that is a service contract to determine which implementation costs to capitalize and which costs to expense based on the project stage of the implementation.' (text only); ENERGY_TRANSITION is live (from 2015-12-12) and in scope ('decarbonisation strands oil, gas and coal reserves and refining'): Vistra owns and operates lignite mines for its own coal-fueled plants and its climate risk factor names their emissions, so the theme is on the watch list, company-acknowledged, with no dated evidence that the market prices it for Vistra (the SO rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.24x; +12% to EPP floor; model-vs-market gap +1.47; conservative 2yr +61%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.24,
+  "ratio_b_fmt": "-0.24x",
+  "epp": 15.84,
+  "epp_gap_pct": 12.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.25,
+  "adj_composite": 2.75,
+  "market_composite": 1.28,
+  "adj_gap": 1.47,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 60.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.76,
+    "pe": 11.7,
+    "price": 21,
+    "desc": "Flat EPS (no EPS change in FY19-FY19 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.19,
+    "pe": 13.2,
+    "price": 29,
+    "desc": "EPS +11.6%/yr (Q4 revenue + margin + buyback); P/E at its 1.3-yr median"
+   },
+   "BULL": {
+    "eps": 2.19,
+    "pe": 14.0,
+    "price": 31,
+    "desc": "EPS +11.6%/yr (no FY19-FY19 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.19,
+    "pe": 14.4,
+    "price": 32,
+    "desc": "EPS +11.6%/yr (no 2-yr run in FY19-FY19: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.24,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.3,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.23,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.18,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.24,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.24,
+   "epp_gap_pct": -15.8,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.24,
+   "epp_gap_pct": 12.3,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 60.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "VST (retrospective, 2020-04-09) ◉ BUY — Ratio B -0.24x (-18.0% downside to Bear $21 / +74.3% upside to Bull $31) | Adj composite 2.75 vs market 1.28: gap +1.47 [UNDERVALUED] | +12% above the EPP floor $16 (9x FY20E $1.76) | Conservative 2-yr case: +60.8% total (+30.4%/yr) | At 10.1x FY20E the 15% hurdle price $24 sits at or below the BASE case; Retail Adjusted EBITDA +37.2% and generation -8.1% in Q4 2019, forward revenues +11.6% (no FY20 revenue guide in numbers, Q4 2019 operating revenues as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "VS23",
+   "published": "2020-02-28",
+   "filed": "2020-02-28 09:15 ET (before the open)",
+   "accession": "0001692819-20-000005",
+   "title": "Vistra Energy FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281920000005/vistra-20191231",
+   "supports": "the statements of consolidated income (operating revenues, operating income, income before income taxes, income tax, net income attributable to the company, the preferred dividends, diluted shares and diluted EPS), the segment note's operating revenues, Item 1A and Item 1 (the business's own words: the mines, climate change, emerging technologies), Item 5 (the dividend)"
+  },
+  {
+   "id": "VS29",
+   "published": "2020-02-28",
+   "filed": "2020-02-28 06:30 ET (before the open)",
+   "accession": "0001193125-20-054048",
+   "title": "Vistra Energy Q4 2019 release (8-K of 2020-02-28, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312520054048/d872307dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the dividend, the guidance and its net income reconciliation"
+  },
+  {
+   "id": "VS27",
+   "published": "2019-11-05",
+   "filed": "2019-11-05 06:30 ET (before the open)",
+   "accession": "0001193125-19-283984",
+   "title": "Vistra Energy Q3 2019 release (8-K of 2019-11-05, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312519283984/d816091dex991",
+   "supports": "the condensed statements of consolidated income, the summary of financial results (Ongoing Operations and Retail Adjusted EBITDA), the liquidity paragraph (cash), the dividend, the guidance and its net income reconciliation"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-04-09",
+   "title": "Yahoo Finance daily prices, Vistra Energy Corp. common stock (NYSE: VST) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VST/history",
+   "supports": "close $17.79 as traded on AS_OF, 52-week range, realized vol, beta, the 1.3-yr P/E distribution from the history start (2019-01-02)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

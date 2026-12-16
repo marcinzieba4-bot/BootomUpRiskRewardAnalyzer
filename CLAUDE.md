@@ -3228,7 +3228,29 @@ touching either directory.
   buildable date was not determined; no print, guide, signal or theme event is transcribed; "Vistra Corp.", "Vistra Zero", "Energy Harbor"
   and "Vistra Vision" join the anachronism list; verbatim 78/78, forward references 0, self-text 0 misses, controls 21/21, firewall 0
   changes at 14 cutoffs; any VST profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and any live
-  model are 2026 analyses, never inputs; the AEP, D, PCG and CEG batches are separate (retro/README.md, "VST").
+  model are 2026 analyses, never inputs; the AEP, D, PCG and CEG batches are separate (retro/README.md, "VST"). From 2020 (a full-data batch,
+  `gen_vst_2023.py` appending to the 2008-2019 sheet, every earlier fact asserted unchanged): 209 dates, 2020-01-03 to 2023-12-29; 8 refused
+  (2020-01-03 to 2020-02-21, on the FY2018 10-K's losses, every 2008-2019 refusal unchanged), 201 built from 2020-02-28, the Friday of the
+  Q4 2019 release and the FY2019 10-K (both before the open), FY2019 $1.86 the first positive year; the `--ttm` alternative stays the owner's
+  call, not adopted; the placeholder engine is replaced by `vst_engine.py.tmpl` (the DOW engine) with Vistra's own signals: Retail and
+  generation (Ongoing Operations less Retail) Adjusted EBITDA growth, on a negative year-ago quarter's absolute value (the CAT rule), operating
+  revenue growth, the operating and pre-tax margin changes, rule T on the Successor's 2018-2019 changes (two values, the bounds rule; the
+  Dynegy merger in as published); four vintages (the FY2019-FY2022 10-Ks, each filed the morning of its Q4 release); GAAP diluted EPS (no
+  figure excluding one-offs is published): FY19 $1.86 and FY20 $1.30 kept by the one-off tests on each Q4 release's listed reconciling items
+  (hedge marks, the Tax Receivable Agreement and non-cash compensation recurring), FY2021 $(2.69) (Winter Storm Uri) and FY2022 $(3.26)
+  losses, excluded ("ex-FY21 ex-FY22"); the history and window from 2019; each guidance reconciliation's consolidated net income range is a
+  GAAP earnings guide (the KMI, TRGP, VMC and OKE rule, `ni_guides`): the midpoint less 4 x the latest print's quarterly cumulative preferred
+  dividends (the TRGP 2018-2021 rule), over its diluted shares (FY20E $1.76-1.82, FY21E $1.41, FY22E $2.16-2.27, FY23E $2.36-5.88), a loss
+  range leaving FY20's $1.30 (2021-04-26 to 2022-02-24, 2022-11-04 to 2023-02-28), the Q4 2020 release's "not able to reaffirm or adjust" words
+  keeping the last range (`guide_words`); the releases print no EPS or shares, so each print takes them from the same-morning 10-Q or 10-K (the
+  TRGP rule), Q1 2021 (no release) the 10-Q alone, the Q4 quarters the year less the nine months (and Q4 2022's Adjusted EBITDA likewise);
+  no revenue or margin guide in numbers, so BASE is the latest quarter's revenue growth plus the buyback; dividends $0.135 to $0.213 a quarter;
+  Vistra Corp. from 2020-07-02; repurchases, the Series A and B preferred stock and the pending Energy Harbor acquisition text only; DURABLE
+  (the one "countercyclical" is its wholesale-retail hedge); ENERGY_TRANSITION on the watch list, company-acknowledged, on each 10-K's own
+  lignite mines and climate risk factor (the SO rule, text only), EV, CRYPTO, CLOUD, GENAI and GLP1 out of scope on the 10-Ks' words; "Winter
+  Storm Uri" joins the anachronism list; CHEAP 86, RICH 108, FAIR 7 of 201 dates; no earnings guide moves 47 classes, the signals at XBULL 45,
+  FY2020 excluded 33, the preferred deduction 17; verbatim 333/333, model controls 66/66; built in a new session without opening any outcome
+  (retro/README.md, "VST 2020-2023").
   AEP (American Electric Power Company, Inc., NYSE: AEP, CIK 4904), the seventy-eighth ticker, sits in `staging/retrospective/AEP` (2008-01-04 to 2009-12-31),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX builder for a utility holding
   company with ETR's Q4 extension (`build_aep.py`, `aep_engine.py.tmpl`, `retro/generators/aep/`); the 10-K and 10-Q are combined filings

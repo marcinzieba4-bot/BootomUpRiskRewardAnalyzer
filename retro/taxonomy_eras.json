@@ -4836,6 +4836,12 @@
     "first_seen": "2024-09-20",
     "approx": true,
     "note": "Constellation's name for the Three Mile Island Unit 1 restart (CEG 2024-2026): first in the CEG filings read for the batch (2023-11 to 2026-12) in the 8-K 0001868275-24-000058 (Items 7.01, 8.01), accepted 2024-09-20 07:06 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Winter Storm Uri",
+    "first_seen": "2021-02-26",
+    "approx": true,
+    "note": "the February 2021 storm in Texas (VST): first named in Vistra's filings by the Q4 2020 release (8-K 0001193125-21-058302, accepted 2021-02-26 06:31 ET, before the open), after the storm of 2021-02-13 to 2021-02-18; other issuers' filings not searched; no model of another ticker contains it (retro/README.md, \"VST 2020-2023\")"
    }
   ]
  }
