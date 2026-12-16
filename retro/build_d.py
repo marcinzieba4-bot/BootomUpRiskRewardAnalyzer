@@ -38,6 +38,14 @@ same lines ('gen_label', 'segment_note'); Dominion Energy, Inc. from 2017-05-11 
 ECOMMERCE's 2015-01-01 every live theme is read on the vintage's own 10-K ('theme_reads', the ETR encoding), and from the FY2016 10-K,
 which names Wexpro's gas reserves, ENERGY_TRANSITION is on the watch list (text only; the SO and NEE rule).
 
+(D 2018-2021) The same rules on the FY2017-FY2020 vintages and the releases of Q4 2017 to Q3 2021, each print's revenue from the release's
+own statement of income: every year's reconciliation leaves the decommissioning trusts' net gains or losses out (and from 2020 the
+mark-to-market impact of economic hedging activities, a recurring mark too), so each year is GAAP (from continuing operations where
+reported) and each year's operating guide gives no field from its first such release; FY2019 and FY2020 are excluded as distorted
+('eps_excluded' in the vintages, 'excluded' on the Q4 prints); from the December 2019 realignment the signals read the successor segments
+('gen_parts', 'infra_parts', 'signal_note'), the prints' EPS from continuing operations where the release prints it; EV and CRYPTO join the
+themes read on each vintage's 10-K (out of scope); the 8-K/A of 2018-02-27 revises the Q4 2017 release's reported earnings ('revisions').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open, but the Q1 2009 release (accepted 09:32 ET, during
 the session); the Q3 2009 release came on a Friday (2009-10-30), so that week is dated the release day and the print meets that day's
@@ -49,6 +57,7 @@ Usage
   python3 retro/build_d.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_d.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_d.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_d.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_d.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/D/<AS_OF>
 """
@@ -87,11 +96,16 @@ RECURRING = {"Peoples and Hope operations",
              "Kewaunee operations", "Brayton Point, Kincaid, Elwood operations", "Kewaunee", "Kewaunee power station",
              "Fossil fuel-fired merchant power stations",
              # (D 2014-2017) the trusts' gains under their Q1 2017 label (retro/README.md, "D 2014-2017")
-             "Net gain on NDT funds"}
+             "Net gain on NDT funds",
+             # (D 2018-2021) the trusts' gains or losses under their 2018-2021 labels, and the mark-to-market impact of economic hedging
+             # activities listed from Q1 2020, a recurring mark (retro/README.md, "D 2018-2021")
+             "Net loss on NDT funds", "Net (gain) loss on NDT funds", "Net loss (gain) on NDT funds",
+             "Mark-to-market impact of economic hedging activities"}
 # (D 2014-2017) the live themes whose reading a vintage carries on its own 10-K's words ('theme_reads', from the FY2013 vintage; the ETR
 # encoding): from ECOMMERCE's 2015-01-01 every live theme's reading is printed, and ENERGY_TRANSITION goes on the watch list where the
 # vintage's 10-K names reserves of Dominion's own ('reserves_quote', 'transition_quote': the FY2016 10-K's Wexpro; the SO and NEE rule)
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
+               "EV", "CRYPTO"}         # (D 2018-2021) EV from 2020-01-01 and CRYPTO from 2020-10-21, read on each vintage's 10-K (out of scope)
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "gen_pct", "infra_pct", "gen_m", "infra_m", "carried_note", "raw",
                   "excluded", "test_note"}       # (D 2010-2013) 'excluded' (a distorted year) and 'test_note' (the one-off test passed)
@@ -170,6 +184,8 @@ def check_print(p):
     r = p["raw"]
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
     assert r["infra_m"] == sum(x[1] for x in r["infra_parts"]) and r["infra_prior_m"] == sum(x[2] for x in r["infra_parts"]), p["quarter"]
+    if "gen_parts" in r:                           # (D 2018-2021) Generation read on its successor segments from the 2019 realignment
+        assert r["gen_m"] == sum(x[1] for x in r["gen_parts"]) and r["gen_prior_m"] == sum(x[2] for x in r["gen_parts"]), p["quarter"]
     want = {"gen_pct": pct(r["gen_prior_m"], r["gen_m"]), "infra_pct": pct(r["infra_prior_m"], r["infra_m"]),
             "eps_pct": (pct(p["eps_q_prior"], p["eps_q"]) if p["eps_q_prior"] > 0 else      # a year-ago loss: on its absolute value
                         round(round((p["eps_q"] - p["eps_q_prior"]) / abs(p["eps_q_prior"]) * 100, 2), 1))}
@@ -486,7 +502,7 @@ def build(as_of, facts, raw, spx, engine, out):
         cat3 = f"(3) A {fy_now} EPS guidance range — none in any filing; FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple"
     rw = latest["raw"]
     gen_name = latest.get("gen_label", "Dominion Generation")          # (D 2014-2017) Power Generation from the Q2 2017 release
-    cat4 = (f"(4) {gen_name}'s operating earnings — {latest['gen_pct']:+.1f}% in {latest['quarter']} (${rw['gen_prior_m']:,.0f}M "
+    cat4 = (f"(4) {gen_name}{chr(39) if gen_name.endswith('s') else chr(39) + 's'} operating earnings — {latest['gen_pct']:+.1f}% in {latest['quarter']} (${rw['gen_prior_m']:,.0f}M "
             f"to ${rw['gen_m']:,.0f}M): merchant power prices, outages and the Virginia fuel factor")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -513,26 +529,34 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "margin", "margin_bp", "gen_pct", "infra_pct",
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
     renamed = latest["infra_label"].startswith("Power Delivery")     # (D 2014-2017) the segments renamed from the Q2 2017 release
-    parts = ", ".join(f"{('Power Delivery' if renamed else 'Dominion Delivery' if latest['infra_label'].startswith('Dominion Delivery') else 'Dominion Virginia Power') if n == 'Delivery' else ('Gas Infrastructure' if renamed else 'Dominion Energy')} "
+    parts = ", ".join(f"{('Power Delivery' if renamed else 'Dominion Delivery' if latest['infra_label'].startswith('Dominion Delivery') else 'Dominion Virginia Power') if n == 'Delivery' else ('Gas Infrastructure' if renamed else 'Dominion Energy') if n == 'Energy' else n} "
                       f"${b:,.0f}M to ${a:,.0f}M" for n, a, b in rw["infra_parts"])
+    if "gen_parts" in rw:                          # (D 2018-2021) the segments by name, as the release prints them
+        gparts = "; ".join(f"{n} ${b:,.0f}M to ${a:,.0f}M" for n, a, b in rw["gen_parts"])
+        gen_txt = f"{gen_name} {latest['gen_pct']:+.1f}% ({gparts})"
+    else:
+        gen_txt = f"{gen_name} {latest['gen_pct']:+.1f}% (${rw['gen_prior_m']:,.0f}M to ${rw['gen_m']:,.0f}M)"
     if rw["rev_m"] is None:                        # (D 2010-2013) a Q4 release with no revenue, before the 10-K
         rev_txt = "operating revenue n/r (the release prints none; the next 10-K's quarterly data gives the quarter)"
     else:
         rev_txt = (f"operating revenue {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M, GAAP based"
                    + (f"; {latest['rev_note']}" if latest.get("rev_note") else
                       f"; the same-day 10-Q's statement of income, {latest['rev_source']}" if latest.get("rev_source") else "") + ")")
-    volumes = (f"Schedule 1's operating earnings: {gen_name} {latest['gen_pct']:+.1f}% (${rw['gen_prior_m']:,.0f}M to "
-               f"${rw['gen_m']:,.0f}M), {latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts}); {rev_txt}; operating earnings "
+    volumes = (f"Schedule 1's operating earnings: {gen_txt}, {latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts}); {rev_txt}; operating earnings "
                f"${rw['op_prior_m']:,.0f}M to ${rw['op_m']:,.0f}M, GAAP earnings ${rw['gaap_prior_m']:,.0f}M to ${rw['gaap_m']:,.0f}M; "
                f"EPS: {latest['eps_note']}" + basis_note(latest["published"])
-               + (f"; '{latest['segment_note']}' ({latest['source']})" if latest.get("segment_note") else ""))
+               + (f"; '{latest['segment_note']}' ({latest['source']})" if latest.get("segment_note") else "")
+               + (f"; {latest['signal_note']}" if latest.get("signal_note") else ""))     # (D 2018-2021) the successor segments read
     fyrev_txt = "revenue n/r (the release prints none)" if h["prev_fy_sales_growth"] is None else f"revenue {h['prev_fy_sales_growth']:+.1f}%"
     marg_txt = ("n/r (revenue not yet public)" if latest["margin"] is None else f"{latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
-    share_gain = (f"Franchise: {h['fy_label']} {fyrev_txt}, Dominion Generation's earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
-                  f"the delivery and energy segments' {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
+    poss = lambda n: n + ("'" if n.endswith("s") else "'s")
+    hg = poss(h["gen_label"]) if h.get("gen_label") else "Dominion Generation's"      # (D 2018-2021) the vintage's own segments
+    hi = poss(h["infra_label"]) if h.get("infra_label") else "the delivery and energy segments'"
+    share_gain = (f"Franchise: {h['fy_label']} {fyrev_txt}, {hg} earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
+                  f"{hi} {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
                   f"earnings margin {marg_txt}" if latest["margin"] is None else
-                  f"Franchise: {h['fy_label']} {fyrev_txt}, Dominion Generation's earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
-                  f"the delivery and energy segments' {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
+                  f"Franchise: {h['fy_label']} {fyrev_txt}, {hg} earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
+                  f"{hi} {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
                   f"earnings margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
     fy_prev_label = h["fy_label"] if max(rev) == top else f"FY{max(rev) % 100:02d}"   # (D 2010-2013) the revenue history's last year
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)

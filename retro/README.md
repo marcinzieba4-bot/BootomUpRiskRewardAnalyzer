@@ -62380,6 +62380,181 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
 
+### D 2018-2021: 209 weekly dates, 2018-01-05 to 2021-12-31
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for D, 2018-2021. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at 587f975faf (the coordinating session's merge of D 2014-2017, 82 tickers), and nothing else was merged
+in. Built in a new session without opening D's 2008-2017 outcomes, `SERIES.md` or `FINDINGS.md`; only D's own sections and builder and the
+SO, NEE, ETR, EIX, KMI and WMB sections were read, for method encodings (AEP, PCG, VST and CEG, built in other sessions at the same time,
+are separate though Dominion's filings name some of them). A full-data batch: on 2026-12-16 `www.sec.gov` and `data.sec.gov` served
+`edgar.py`'s generic client name, and EDGAR full-text search answered it for the anachronism term.
+
+```bash
+python3 retro/tools/edgar.py fetch 715957 DIR --from 2018-01-01 --to 2021-12-31 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 -I retro/generators/d/gen_d_1821.py --filings DIR     # appends to retro/facts/D.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_d_1821.json  # 401/401
+python3 retro/build_d.py --weekly 2008-01-01 2017-12-31       # the regression: the 522 earlier models byte for byte
+python3 retro/build_d.py --weekly 2018-01-01 2021-12-31       # 209 dates
+python3 retro/generators/d/controls_d_1821.py; python3 retro/generators/d/sens_d_1821.py SCRATCH
+```
+
+(The regression's single weekly range also writes a 2014-01-03 folder, a date the 2010-2013 and 2014-2017 ranges never built as it shares
+ISO week 2014-W01 with 2013-12-31: it is deleted, as before.) Read, by the session's model directly with no delegated transcription: the
+sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item 2.02, exhibit 99: the consolidated statement of income, now printed in every
+release, with its diluted EPS from continuing operations from Q3 2020; Schedule 1's segment and consolidated operating earnings, reported
+earnings, EPS and diluted shares; Schedules 2 and 3, the pre-tax reconciliations of each year's reported to operating earnings with their tax
+lines, read cell by cell from the HTML, each detail table summed to its main block and reported earnings plus the adjustments to operating
+earnings in every column; the headline guidance bullets and paragraphs); the FY2017-FY2020 10-Ks (Item 6's five years, the statements of
+income and cash flows, the MD&A segment table, the segment note, Item 1, Item 1A and the dividend sentence); the 8-K/A of 2018-02-27 (the
+Q4 2017 release's reported earnings revised) and the 8-K/A of 2018-01-29 (a hyperlink only); the 8-K of 2020-07-06 (Items 1.01 and 7.01, the
+GT&S sale to BHE and the cancellation of the Atlantic Coast Pipeline, with the revised 2020 guidance); the IR update 8-Ks of 2020 (2020-03-27,
+2020-04-06, 2020-05-27, 2020-09-30: words on the guidance), the SCANA merger 8-Ks (2018-01-04, 2018-01-05, 2019-01-02) and the BHE closing
+8-K of 2020-11-02, none adding a number for a year the models use; every other 8-K by its items and first paragraph (officers and
+compensation, annual meetings, bylaws, debt and equity offerings, the equity units and preferred stock). **Not read:** the 10-Qs (the
+releases now carry their own statements), the Earnings Release Kits and Guidance Kits on the website, the earnings call slides, the proxies
+and the calls. Sources `D89`-`D110`. Decided on 2026-12-16, before any 2018-2021 outcome was computed:
+
+- **EPS, the frozen rule applied item by item on each year's final reconciliation.** Every year of the range lists the decommissioning
+  trusts' net gains or losses ('Net gain on NDT funds', 'Net (gain) loss on NDT funds', 'Net loss on NDT funds': large every quarter once
+  ASU 2016-01 put equity securities' unrealized changes through income), the recurring mark of 2010-2017, and from Q1 2020 the
+  **'Mark-to-market impact of economic hedging activities'**, read as a recurring mark too (the NEE and WMB 'after mark-to-market' reading;
+  `RECURRING`): so no year's operating EPS is the company's figure excluding only one-offs, and each year is GAAP diluted EPS, from
+  continuing operations where reported, each from the latest filing that reports it. Every other item is a one-off (the kinds of 2000-2017):
+  the SCANA merger and integration costs, the Virginia rate legislation credits and asset retirements, the FERC plant disallowance, the ash
+  pond revisions, the non-core asset sales and the gathering impairment, the tax remeasurements and valuation allowance, the merchant solar
+  charges, liability management, the COVID credit allowance, the Atlantic Coast Pipeline cancellation and the discontinued gas transmission
+  and storage operations. 2010 and 2014-2016 keep their operating figures (their last tables list no recurring item; 2016's last, the Q4 2017
+  release's, asserted), so the FY2020 vintage carries 2016's operating $3.80 beside its restated continuing years (a seam, as published).
+  - **2017 GAAP $4.93**, then **$4.72**: the Q4 2017 release (2018-01-29) prints $4.93; the 8-K/A of 2018-02-27, accepted 09:20 ET, revises
+    the tax remeasurement (Q4 2017 reported $2.25 to $2.04, the year $3,136M to $2,999M: `revisions`, the 2010-2013 encoding), and the FY2017
+    10-K (09:13 ET the same morning) prints $4.72; the FY2020 10-K restates it to $4.26 from continuing operations. Its listed items net
+    $(710)M after tax (benefits, the $851M remeasurement above all) against $2,289M without them: the mirror of the AAPL FY2002 test is not met.
+  - **2018 GAAP $3.74** (the Q4 2018 release and the FY2018 10-K), then **$3.19** from continuing operations (the FY2020 10-K); its listed
+    items, $204M after tax with the trusts' $170M pre-tax loss inside, are far under its income.
+  - **2019 excluded as distorted** (the AAPL FY2002 test): the Q4 2019 release's listed items, $1,999M after tax with the trusts' $553M pre-tax
+    gain netted in (so the one-offs alone are larger still: the SCANA merger and integration costs, the Virginia retirements, the SCANA tax
+    write-off), exceed its $1,448M reported net income; the FY2019 10-K's $1,358M and $1.62 ($2,089M of items) and the FY2020 10-K's
+    continuing $653M and $0.75 ($2,222M against the restated $2,875M operating earnings; the WFC re-test) are distorted too. Excluded as the
+    latest year and then a gap (`fy_actual.excluded`, `eps_excluded`), its days out of the window ("ex-FY19").
+  - **2020 excluded as distorted, the batch's deciding call**: the Q4 2020 release prints EPS from continuing operations of $1.82 (net loss
+    $(0.57) with the discontinued operations); operating EPS $3.54 less $1.82 is $1.72 a share of listed items inside continuing operations
+    after tax, net of the trusts' $335M and the hedging marks' $117M of pre-tax gains ($0.54 a share before tax), so the one-offs exceed $1.82
+    unless those gains keep less than $0.10 a share after tax (a tax rate above 81%; asserted); the FY2020 10-K's figures confirm it ($3,006M
+    of operating earnings less $1,583M of continuing net income, plus the trusts' "$264 million after-tax net gain", is at least $1,687M of
+    one-offs). The 10-K's own footnote, which lists only the larger charges ($559M + $496M + $191M + $93M = $1,339M after tax), is not
+    complete, so it is not the test (read as the test it keeps 2020: 0 classes, as below). Excluded with its days ("ex-FY19 ex-FY20"),
+    so FY18's EPS stands for 2021 once the guide is unused. The Q4 2020 release restates FY2019 to $0.75 and $14,401M of revenue until the
+    10-K (`restates`).
+- **The guides and their basis.** Every guide is an operating EPS range (no GAAP equivalent), used at its midpoint until the year's first
+  release whose reconciliation shows a recurring item with a nonzero year-to-date figure (`basis_statements`, computed from the tables):
+  2018 from the Q1 2018 release (a $43M trusts loss), 2019 from Q1 2019 ($253M gain), 2020 from Q1 2020 ($538M loss and the hedging marks),
+  2021 from Q1 2021 (a $412M combined benefit). So FY2018E $4.025 ($3.80-4.25) from 2018-01-30 to 2018-04-20, then FY17's $4.72; FY2019E
+  $4.225 ($4.05-4.40) from 2019-02-01 to 2019-04-26, then FY18's $3.74; FY2020E $4.425 ($4.25-4.60) from 2020-02-12 to 2020-05-01, then FY18's
+  $3.74 (FY2019 excluded); FY2021E $3.85 ($3.70-4.00) from 2021-02-12 to 2021-04-30, then FY18's $3.19 (FY2019-FY2020 excluded); the four
+  January 2018 dates keep FY16's $3.80 (the 2017 basis statement of 2017-05-04). The later ranges are shown, display only: 2018 narrowed to
+  $3.95-4.10, 2019 to $4.15-4.30, 2021 to $3.80-3.90, and **the 8-K of 2020-07-06's revised 2020 range, $3.37-3.63** for the assets to be
+  divested (its 2021 "grow around 10 to 11 percent" words, `words`, no field). No revenue or margin guide in numbers, so BASE stays the
+  latest quarter's operating revenue growth plus the buyback.
+- **Revenue** is the release's own statement of income on every print (no `rev_later` in the range), the year-ago quarter as each release
+  prints it (from Q3 2020 restated without the discontinued operations).
+- **SCANA** (completed 2019-01-01), the Dominion Energy Midstream buy-in (2019-01-28), the Cove Point and non-core asset sales, the GT&S sale
+  to BHE (closed 2020-11-01, Questar Pipeline pending through the range) and the Atlantic Coast Pipeline cancellation are in the figures as
+  published, pro forma figures unused: BASE carries SCANA's revenue in Q1-Q4 2019 against year-ago quarters without it (+11.3% to +33.1%)
+  and the share issuance through the diluted count.
+- **The signals' segments: the 2019 and 2020 realignments read through their successors** (`gen_parts`, `infra_parts`, `signal_note`; new
+  in `build_d.py`). To Q3 2019 the releases print Power Delivery, Power Generation and Gas Infrastructure, as before (and Southeast Energy,
+  SCANA's businesses, from Q1 2019). "In December 2019, Dominion Energy strategically realigned its segments which resulted in the formation
+  of five primary operating segments" (the FY2019 10-K): Dominion Energy Virginia (Virginia Power's distribution, transmission and regulated
+  generation fleet), Gas Transmission & Storage, Gas Distribution, Dominion Energy South Carolina and Contracted Generation (the merchant
+  fleet), and in September 2020, after the BHE agreement, Contracted Assets replaces Contracted Generation and Gas Transmission & Storage
+  leaves. So from the Q4 2019 release the Generation signal reads Dominion Energy Virginia plus Contracted Generation (then Contracted
+  Assets), the segments that hold the two fleets (Virginia's wires come with them: no release separates them), and the delivery and energy
+  line Gas Transmission & Storage plus Gas Distribution (Gas Distribution alone from Q3 2020), each against the year-ago quarter as the
+  release recasts it; Southeast Energy and Dominion Energy South Carolina are in neither (a new segment of the acquired company). Decided
+  here; reading both signals as n/r (BASE) from Q4 2019 moves no class.
+- **The prints' EPS signal** is the reported EPS on every print (each quarter or its year-ago quarter carries the trusts' or hedging marks),
+  from continuing operations where the release prints it (Q3 2020 on, `eps_scope`); a year-ago loss measures growth on its absolute value
+  (Q1 2020 against Q1 2019's $(0.86), Q1 2021 against Q1 2020's continuing $(0.57)).
+- **Release timing.** Every release came before the open; eight on a Friday (2018-04-27, 2019-02-01, 2019-05-03, 2019-11-01, 2020-07-31,
+  2021-02-12, 2021-08-06, 2021-11-05: those weeks are dated the release day). The 10-Ks: FY2017 2018-02-27 09:13 ET, FY2018 2019-02-28 17:17
+  ET (dated 2019-03-01), FY2019 2020-02-28 08:56 ET and FY2020 2021-02-25 08:17 ET, so the Q4 2018, Q4 2019 and Q4 2020 prints extend the
+  history (`fy_actual`) for 4, 2 and 2 dates (the Q4 2017 print for 4).
+- **Dividends:** $3.34 a year from the Q4 2017 release's "established a 2018 dividend of $3.34 per share"; 2019's $3.67, 2020's $3.76 and
+  2021's $2.52 (the reduction after the BHE sale) first appear in the FY2018-FY2020 10-Ks, so the vintages carry them from their dates; the
+  8-K of 2020-07-06's expected fourth-quarter payment of "approximately 63 cents" is an intention, unused.
+- **Themes.** EV (2020-01-01) and CRYPTO (2020-10-21) go live in the range and join the readings each vintage carries on its own 10-K
+  (`theme_reads`): EV out of scope (no FY2018 10-K word 'electric vehicle'; the FY2019-FY2020 10-Ks' words are Virginia Power's own smart
+  charging pilot, load it serves: the AEP and EIX reading), CRYPTO out of scope (its scope names payments networks, banks, exchanges and
+  remittance; no 10-K contains 'crypto', 'bitcoin', 'blockchain' or 'digital currency'), CLOUD, ECOMMERCE and STREAMING out of scope (no
+  word), all asserted. ENERGY_TRANSITION stays on the watch list on each vintage's own Wexpro sentence ("Wexpro develops and produces natural
+  gas from reserves supplied to Questar Gas under a cost-of-service framework.", FY2017-FY2018; "Wexpro’s gas development and production
+  operations serve over half of Questar Gas’ gas supply requirements ...", FY2019-FY2020) and greenhouse gas sentence (text only, no factor
+  pair). DURABLE, risk 2: no FY2017-FY2020 10-K contains "cyclical" (asserted).
+- **No split, distribution, name or listing change** in the range (Yahoo's D series records none); the builder still refuses an unencoded
+  one, and a theme outside the seven read.
+- **Anachronism list:** "Chesterfield Energy Reliability Center" (first in EDGAR full-text search on 2025-02-27, 0000950170-25-028387, a
+  Dominion 10-K) joins `taxonomy_eras.json`; no model of any ticker contains it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates** (no error); 26 dates (2020-07-10 to 2020-12-31) carry a false calendar-year warning: the
+  8-K of 2020-07-06's 2021 words in the guide line, a figure public on its date.
+- **Verbatim:** 401 of 401 strings in their own filings. **Regression:** the 522 models of 2008-2017 rebuild byte for byte with the
+  extended builder and sheet.
+- **Controls** (`controls_d_1821.py`, in memory): 54 controls (each print's Generation earnings, each Q4 print's full-year EPS, the 8-K/A
+  revision, each vintage's last-year revenue, each guide's lower bound, the dividend, each basis statement removed, each vintage's reserves
+  quote, each excluded year's reason on the vintages and the Q4 prints): none changes a model dated before its publication; 52 change the first
+  weekly date on or after it and 2 are inert (the Q4 2019 and Q4 2020 full-year EPS, excluded years).
+- **Leak scan:** 0 hits in 49,952 (model, later token) pairs (12,293 later tokens dropped as already carried). The latest print in force
+  shows a token of its own in 209 of 209 models.
+- **Forward references:** 0 in 63 dated facts; its first run found one, fixed before any validation output (the 8-K of 2020-07-06's 2021
+  words, now quoted). **Self-text:** 0 misses of 1,083 tokens over 63 facts (115 dated filings).
+- **Firewall:** it passes at all 25 cutoffs (2018-01-12, the first week after the first built date; every print, vintage, revision, guide,
+  basis statement and dividend date of the range; the EV and CRYPTO live dates, 2020-01-01 and 2020-10-21; and 2022-01-01: 523 to 731 dates
+  each), 0 files changed and no planted text. Besides the 2008-2017 plants, the D plant now carries planted EV and CRYPTO readings, the
+  vintage's segment names and a planted excluded year, the planted print's successor segments (`gen_parts`), signal note and EPS scope, and a
+  planted full year excluded as distorted; run after the build, validation outputs and this section were committed and pushed, before any
+  outcome.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 127, CHEAP 53, FAIR 29.** 2018: CHEAP 37, RICH 11, FAIR 4; 2019: RICH 26, FAIR 22, CHEAP 4; 2020: RICH 38, CHEAP 12,
+  FAIR 3; 2021: RICH 52. Legacy tiers: AVOID 122, ACCUMULATE 39, WATCHLIST 30, BUY 18.
+- Dominion's window median runs 18.6x-20.4x, its 10th percentile rising from 13.1x to 18.3x as 2008-2011's low multiples leave and the 2019
+  and 2020 days drop out of the window. By anchor: January 2018 on FY16's $3.80 (19.7-20.2x, the 55th-67th percentile): RICH on all 4;
+  FY18E $4.025 (2018-01-30 to 2018-04-20; 15.9-18.8x, the 22nd-51st): RICH 7, FAIR 4, CHEAP 1; FY17's GAAP $4.72, with the tax
+  remeasurement benefit, standing for FY2018 (2018-04-27 to 2019-01-25; 13.3-16.3x, the 12th-31st): CHEAP on all 40; FY19E $4.225
+  (2019-02-01 to 2019-04-26; 16.8-18.4x, the 26th-40th): RICH on all 13; FY18's $3.74 (2019-05-03 to 2020-02-07; 19.9-22.9x, the 64th-100th):
+  FAIR 24, RICH 17; FY20E $4.425 (2020-02-12 to 2020-05-01; 15.2-20.2x, the 9th-71st, $67.22 on 2020-03-20): CHEAP on all 12; FY18's $3.74
+  again (2020-05-06 to 2021-02-05; 19.3-22.7x, the 38th-99th): RICH 39, FAIR 1; FY21E $3.85 (2021-02-12 to 2021-04-30; 17.7-20.8x, the
+  4th-73rd): RICH on all 12; FY18's continuing $3.19 (2021-05-05 to 2021-12-31; 22.7-25.1x, the 86th-100th): RICH on all 35.
+
+How far each call moves the classes (`sens_d_1821.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- operating EPS throughout 2017-2020 ($3.60, $4.05, $4.24, $3.54: the trusts' and hedging marks read as one-offs, no year excluded, every
+  guide used): 81 classes (2018-03-23 to 2020-07-10) and 104 tiers, the largest call;
+- the operating guides used all year (no basis statement from 2018): 65 classes and 87 tiers;
+- every data signal at its BEAR value: 48 classes (to RICH 43, to FAIR 5); at XBULL: 23 (to FAIR or CHEAP);
+- BASE at 0% on the SCANA quarters (Q1-Q4 2019's revenue growth against year-ago quarters without SCANA): 34 classes (FAIR to RICH 24, CHEAP
+  to RICH 9, CHEAP to FAIR 1; 2019-08-01 to 2020-05-01);
+- no EPS guide at all: 12 classes; a five-year P/E window: 11 classes and 43 tiers;
+- FY2019 and FY2020 kept at GAAP: 1 class (2020-07-10) and 10 tiers; FY2020 alone kept at its $1.82 (the 10-K footnote's list as the test):
+  0 classes (every 2021 date stays RICH: $1.82 or $3.19 alike leave the stock far above its window);
+- 2016 at the FY2020 10-K's continuing $2.93 (no seam): 0 classes, 2 tiers; the successor segments read as n/r (BASE) from Q4 2019: 0 classes.
+The CHEAP calls of 2018 rest on FY17's GAAP EPS with its tax remeasurement benefit and on the basis statements (the operating guides used
+all year, or operating EPS throughout, move most of them); the RICH calls of 2021 hold under every tested encoding.
+
+Judgement calls that could carry hindsight:
+- the decommissioning trusts' gains and losses and, from 2020, the hedging marks read as recurring, so every year is GAAP and every guide
+  unused from April or May, by a builder who knows how Dominion's operating and GAAP earnings ran later (81 classes on operating EPS
+  throughout; 65 on the guides used all year);
+- FY2020 excluded as distorted on the release's full list of items (not the 10-K footnote's partial list), and FY2019 excluded on its SCANA
+  charges (0 and 1 classes here: both leave the stock RICH in 2021);
+- the 2019 and 2020 realignments read through their successor segments, Dominion Energy Virginia's wires inside the Generation line (0
+  classes as n/r);
+- SCANA's revenue in BASE as published, pro forma unused (34 classes at 0%);
+- the signals and their 1997-2006 thresholds, frozen in 2008 (48 classes at BEAR, 23 at XBULL);
+- DURABLE, risk 2, ENERGY_TRANSITION on the watch list (text only), EV and CRYPTO out of scope; and the parts of the filings not read (above).
+
+The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
+
 ## PCG (PG&E Corporation): the eightieth ticker, in staging, 2008-2009
 
 The PCG series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

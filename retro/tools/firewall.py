@@ -143,6 +143,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-12 MA           # MA 2022-2026: also planted GENAI and GLP1 readings and a later vintage with no gross revenue
     python3 retro/tools/firewall.py 2010-01-01 D            # the D series (Dominion Resources, Inc.) in staging/retrospective (retro/README.md, "D")
     python3 retro/tools/firewall.py 2018-01-01 D            # D 2014-2017: also planted theme readings, watch-list quotes, 2017 segment names and a later name
+    python3 retro/tools/firewall.py 2022-01-01 D            # D 2018-2021: also planted EV and CRYPTO readings, vintage segment names, an excluded year, successor segments and an EPS scope
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -3838,6 +3839,13 @@ try:
                  reserves_quote="PLANTED", transition_quote="PLANTED")
         last.update(gen_label="PLANTED", segment_note="PLANTED", infra_label="Power Delivery and Gas Infrastructure PLANTED")
         f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"], "note": "PLANTED"})
+        # (D 2018-2021) the vintage's EV and CRYPTO readings, its segment names and an excluded year; the planted print's successor
+        # segments ('gen_parts' summing to its Generation earnings), its signal note and EPS scope; the full year excluded as distorted
+        v["theme_reads"].update({"EV": "PLANTED", "CRYPTO": "PLANTED"})
+        v.update(gen_label="PLANTED", infra_label="PLANTED", eps_excluded={**v.get("eps_excluded", {}), str(fy0 - 1): "PLANTED"})
+        last["raw"]["gen_parts"] = [["PLANTED A", 3, 6], ["PLANTED B", 1, 4]]
+        last.update(signal_note="PLANTED", eps_scope="PLANTED")
+        last["fy_actual"]["excluded"] = "PLANTED"
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
                            # display-only outlook for every year (NEM 2008-2009); the generic plant's guide carries fields the builder
                            # refuses, so it is made display-only
