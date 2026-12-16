@@ -1,0 +1,334 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PCG",
+ "company": "PG&E Corporation",
+ "as_of": "2023-06-16",
+ "price_date": "2023-06-16",
+ "price": 17.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and natural gas utility signals with PG&E Corporation's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary operating subsidiary is Pacific Gas and Electric Company, a public utility operating in Northern and Central California.' 'The Wildfire Fund and other provisions of AB 1054 may not effectively mitigate the risk of liability for damages arising from catastrophic wildfires.' (the FY2022 10-K's own words, its first risk factor; no PG&E Corporation 10-K of FY2006-FY2022 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule); no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names utilities; CLOUD: the FY2022 10-K does not contain the word cloud; ECOMMERCE: the FY2022 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2022 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: PG&E Corporation holds no oil, gas or coal reserves and no refinery (the FY2022 10-K names none): it buys the natural gas and electricity it delivers through regulated rates; EV: the FY2022 10-K names electric vehicles as load the Utility serves ('Some of the factors that could cause future results to differ materially from those expressed or implied by the forward-looking statements, or from historical results, include, but are not limited to: •the extent to which the Wildfire Fund and revised prudency standard under AB 1054 effectively mitigate the risk of liability for damages arising from catastrophic wildfires, including whether the Utility maintains an approved WMP and a valid safety certification and whether the Wildfire Fund has sufficient remaining funds; •the risks and uncertainties associated with wildfires that have occurred or may occur in the Utility’s service area, including the wildfire that began on October 23, 2019 northeast of Geyserville in Sonoma County, California (the “2019 Kincade fire”), the wildfire that began on September 27, 2020 in the area of Zogg Mine Road and Jenny Bird Lane, north of Igo in Shasta County, California (the “2020 Zogg fire”), the wildfire that began on July 13, 2021 near the Cresta Dam in the Feather River Canyon in Plumas County, California (the “2021 Dixie fire”), the wildfire that began on September 6, 2022 near OxBow Reservoir in Placer County, California (the “2022 Mosquito fire”), and any other wildfires for which the causes have yet to be determined; the damage caused by such wildfires; the extent of the Utility’s liability in connection with such wildfires (including the risk that the Utility may be found liable for damages regardless of fault); investigations into such wildfires, including those being conducted by the CPUC; the outcome of the criminal proceeding initiated against the Utility in connection with the 2020 Zogg fire; potential liabilities in connection with fines or penalties that could be imposed on the Utility if the CPUC or any other enforcement agency were to bring an enforcement action in respect of any such fire; the risk that the Utility is not able to recover costs from the Wildfire Fund or other third parties or through rates; and the effect on PG&E Corporation’s and the Utility’s reputations of such wildfires, investigations, and proceedings; •the extent to which the Utility’s wildfire mitigation initiatives are effective, including the Utility’s ability to comply with the targets and metrics set forth in its WMP; or to retain or contract for the workforce necessary to execute its WMP; the effectiveness of its system hardening, including undergrounding; the cost of the program and the timing and outcome of any proceeding to recover such costs through rates; and any determination by OEIS that the Utility has not complied with its WMP; •the impact of the Utility’s implementation of its PSPS program, and whether any fines, penalties, or civil liability for damages will be imposed on the Utility as a result; the costs in connection with PSPS events, the timing and outcome of any proceeding to recover such costs through rates, and the effects on PG&E Corporation’s and the Utility’s reputations caused by implementation of the PSPS program; •the Utility’s ability to safely, reliably, and efficiently construct, maintain, operate, protect, and decommission its facilities, and provide electricity and natural gas services safely and reliably; •significant changes to the electric power and gas industries driven by technological advancements, electrification, and the transition to a decarbonized economy; the impact of reductions in Utility customer demand for electricity and natural gas, driven by customer departures to CCAs, DA providers, and legislative mandates to replace gas-fuel technologies; and whether the Utility is successful in addressing the impact of growing distributed and renewable generation resources and changing customer demand for its natural gas and electric services; •cyber or physical attacks, including acts of terrorism, war, and vandalism, on the Utility or its third-party vendors, contractors, or customers (or others with whom they have shared data) which could result in operational disruption; the misappropriation or loss of confidential or proprietary assets, information or data, including customer, employee, financial, or operating system information, or intellectual property; corruption of data; or potential costs, lost revenues, litigation, or reputational harm incurred in connection therewith; 8 •the impact of severe weather events and other natural disasters, including wildfires and other fires, storms, tornadoes, floods, extreme heat events, drought, earthquakes, lightning, tsunamis, rising sea levels, mudslides, pandemics, solar events, electromagnetic events, wind events or other weather-related conditions, climate change, or natural disasters, and other events that can cause unplanned outages, reduce generating output, disrupt the Utility’s service to customers, or damage or disrupt the facilities, operations, or information technology and systems owned by the Utility, its customers, or third parties on which the Utility relies, and the effectiveness of the Utility’s efforts to prevent, mitigate, or respond to such conditions or events; the reparation and other costs that the Utility may incur in connection with such conditions or events; the impact of the adequacy of the Utility’s emergency preparedness; whether the Utility incurs liability to third parties for property damage or personal injury caused by such events; whether the Utility is able to procure replacement power; and whether the Utility is subject to civil, criminal, or regulatory penalties in connection with such events; •existing and future regulation and federal, state or local legislation, their implementation, and their interpretation; the cost to comply with such regulation and legislation; and the extent to which the Utility recovers its associated compliance and investment costs, including those regarding: ◦wildfires, including inverse condemnation reform, wildfire insurance, and additional wildfire mitigation measures or other reforms targeted at the Utility or its industry; ◦the environment, including the costs incurred to discharge the Utility’s remediation obligations or the costs to comply with standards for GHG emissions, renewable energy targets, energy efficiency standards, distributed energy resources, and electric vehicles; ◦the nuclear industry, including operations, seismic design, security, safety, relicensing, the storage of spent nuclear fuel, decommissioning, and cooling water intake, and whether Diablo Canyon’s operations are extended; and the Utility’s ability to continue operating Diablo Canyon until its planned retirement; ◦the regulation of utilities and their affiliates, including the conditions that apply to PG&E Corporation as the Utility’s holding company; ◦privacy and cyber security; and ◦taxes and tax audits; •the timing and outcomes of the Utility’s pending and future ratemaking and regulatory proceedings, including the extent to which PG&E Corporation and the Utility are able to recover their costs through rates as recorded in memorandum accounts or balancing accounts, or as otherwise requested; the Utility’s application to transfer its non-nuclear generation assets to Pacific Generation and the potential sale of a minority interest in Pacific Generation; and the transfer of ownership of the Utility’s assets to municipalities or other public entities, including as a result of the City and County of San Francisco’s valuation petition; •whether the Utility can control its operating costs within the authorized levels of spending; whether the Utility can continue implementing the Lean operating system and achieve projected savings; the extent to which the Utility incurs unrecoverable costs that are higher than the forecasts of such costs; the risks and uncertainties associated with inflation; and changes in cost forecasts or the scope and timing of planned work resulting from changes in customer demand for electricity and natural gas or other reasons; •the outcome of current and future self-reports, investigations or other enforcement actions, or notices of violation that could be issued related to the Utility’s compliance with laws, rules, regulations, or orders applicable to its gas and electric operations; the construction, expansion, or replacement of its electric and gas facilities; electric grid reliability; audit, inspection and maintenance practices; customer billing and privacy; physical and cyber security protections; environmental laws and regulations; or otherwise, such as fines; penalties; remediation obligations; or the implementation of corporate governance, operational or other changes in connection with the EOEP; •the risks and uncertainties associated with PG&E Corporation’s and the Utility’s substantial indebtedness and the limitations on their operating flexibility in the documents governing that indebtedness; 9 •the risks and uncertainties associated with the timing and outcomes of PG&E Corporation’s and the Utility’s ongoing litigation, including appeals of the Confirmation Order; certain indemnity obligations to current and former officers and directors, as well as potential indemnity obligations to underwriters for certain of the Utility’s note offerings; three purported class actions that have been consolidated and denominated In re PG&E Corporation Securities Litigation, U.S.'): battery-electric vehicles add to an electric utility's sales rather than displace it; CRYPTO: the FY2022 10-K does not contain the words crypto or blockchain; GENAI: the FY2022 10-K does not contain the words artificial intelligence or generative), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary operating subsidiary is Pacific Gas and Electric Company, a public utility operating in Northern and Central California.' 'The Wildfire Fund and other provisions of AB 1054 may not effectively mitigate the risk of liability for damages arising from catastrophic wildfires.' (the FY2022 10-K's own words, its first risk factor; no PG&E Corporation 10-K of FY2006-FY2022 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule); no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names utilities; CLOUD: the FY2022 10-K does not contain the word cloud; ECOMMERCE: the FY2022 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2022 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: PG&E Corporation holds no oil, gas or coal reserves and no refinery (the FY2022 10-K names none): it buys the natural gas and electricity it delivers through regulated rates; EV: the FY2022 10-K names electric vehicles as load the Utility serves ('Some of the factors that could cause future results to differ materially from those expressed or implied by the forward-looking statements, or from historical results, include, but are not limited to: •the extent to which the Wildfire Fund and revised prudency standard under AB 1054 effectively mitigate the risk of liability for damages arising from catastrophic wildfires, including whether the Utility maintains an approved WMP and a valid safety certification and whether the Wildfire Fund has sufficient remaining funds; •the risks and uncertainties associated with wildfires that have occurred or may occur in the Utility’s service area, including the wildfire that began on October 23, 2019 northeast of Geyserville in Sonoma County, California (the “2019 Kincade fire”), the wildfire that began on September 27, 2020 in the area of Zogg Mine Road and Jenny Bird Lane, north of Igo in Shasta County, California (the “2020 Zogg fire”), the wildfire that began on July 13, 2021 near the Cresta Dam in the Feather River Canyon in Plumas County, California (the “2021 Dixie fire”), the wildfire that began on September 6, 2022 near OxBow Reservoir in Placer County, California (the “2022 Mosquito fire”), and any other wildfires for which the causes have yet to be determined; the damage caused by such wildfires; the extent of the Utility’s liability in connection with such wildfires (including the risk that the Utility may be found liable for damages regardless of fault); investigations into such wildfires, including those being conducted by the CPUC; the outcome of the criminal proceeding initiated against the Utility in connection with the 2020 Zogg fire; potential liabilities in connection with fines or penalties that could be imposed on the Utility if the CPUC or any other enforcement agency were to bring an enforcement action in respect of any such fire; the risk that the Utility is not able to recover costs from the Wildfire Fund or other third parties or through rates; and the effect on PG&E Corporation’s and the Utility’s reputations of such wildfires, investigations, and proceedings; •the extent to which the Utility’s wildfire mitigation initiatives are effective, including the Utility’s ability to comply with the targets and metrics set forth in its WMP; or to retain or contract for the workforce necessary to execute its WMP; the effectiveness of its system hardening, including undergrounding; the cost of the program and the timing and outcome of any proceeding to recover such costs through rates; and any determination by OEIS that the Utility has not complied with its WMP; •the impact of the Utility’s implementation of its PSPS program, and whether any fines, penalties, or civil liability for damages will be imposed on the Utility as a result; the costs in connection with PSPS events, the timing and outcome of any proceeding to recover such costs through rates, and the effects on PG&E Corporation’s and the Utility’s reputations caused by implementation of the PSPS program; •the Utility’s ability to safely, reliably, and efficiently construct, maintain, operate, protect, and decommission its facilities, and provide electricity and natural gas services safely and reliably; •significant changes to the electric power and gas industries driven by technological advancements, electrification, and the transition to a decarbonized economy; the impact of reductions in Utility customer demand for electricity and natural gas, driven by customer departures to CCAs, DA providers, and legislative mandates to replace gas-fuel technologies; and whether the Utility is successful in addressing the impact of growing distributed and renewable generation resources and changing customer demand for its natural gas and electric services; •cyber or physical attacks, including acts of terrorism, war, and vandalism, on the Utility or its third-party vendors, contractors, or customers (or others with whom they have shared data) which could result in operational disruption; the misappropriation or loss of confidential or proprietary assets, information or data, including customer, employee, financial, or operating system information, or intellectual property; corruption of data; or potential costs, lost revenues, litigation, or reputational harm incurred in connection therewith; 8 •the impact of severe weather events and other natural disasters, including wildfires and other fires, storms, tornadoes, floods, extreme heat events, drought, earthquakes, lightning, tsunamis, rising sea levels, mudslides, pandemics, solar events, electromagnetic events, wind events or other weather-related conditions, climate change, or natural disasters, and other events that can cause unplanned outages, reduce generating output, disrupt the Utility’s service to customers, or damage or disrupt the facilities, operations, or information technology and systems owned by the Utility, its customers, or third parties on which the Utility relies, and the effectiveness of the Utility’s efforts to prevent, mitigate, or respond to such conditions or events; the reparation and other costs that the Utility may incur in connection with such conditions or events; the impact of the adequacy of the Utility’s emergency preparedness; whether the Utility incurs liability to third parties for property damage or personal injury caused by such events; whether the Utility is able to procure replacement power; and whether the Utility is subject to civil, criminal, or regulatory penalties in connection with such events; •existing and future regulation and federal, state or local legislation, their implementation, and their interpretation; the cost to comply with such regulation and legislation; and the extent to which the Utility recovers its associated compliance and investment costs, including those regarding: ◦wildfires, including inverse condemnation reform, wildfire insurance, and additional wildfire mitigation measures or other reforms targeted at the Utility or its industry; ◦the environment, including the costs incurred to discharge the Utility’s remediation obligations or the costs to comply with standards for GHG emissions, renewable energy targets, energy efficiency standards, distributed energy resources, and electric vehicles; ◦the nuclear industry, including operations, seismic design, security, safety, relicensing, the storage of spent nuclear fuel, decommissioning, and cooling water intake, and whether Diablo Canyon’s operations are extended; and the Utility’s ability to continue operating Diablo Canyon until its planned retirement; ◦the regulation of utilities and their affiliates, including the conditions that apply to PG&E Corporation as the Utility’s holding company; ◦privacy and cyber security; and ◦taxes and tax audits; •the timing and outcomes of the Utility’s pending and future ratemaking and regulatory proceedings, including the extent to which PG&E Corporation and the Utility are able to recover their costs through rates as recorded in memorandum accounts or balancing accounts, or as otherwise requested; the Utility’s application to transfer its non-nuclear generation assets to Pacific Generation and the potential sale of a minority interest in Pacific Generation; and the transfer of ownership of the Utility’s assets to municipalities or other public entities, including as a result of the City and County of San Francisco’s valuation petition; •whether the Utility can control its operating costs within the authorized levels of spending; whether the Utility can continue implementing the Lean operating system and achieve projected savings; the extent to which the Utility incurs unrecoverable costs that are higher than the forecasts of such costs; the risks and uncertainties associated with inflation; and changes in cost forecasts or the scope and timing of planned work resulting from changes in customer demand for electricity and natural gas or other reasons; •the outcome of current and future self-reports, investigations or other enforcement actions, or notices of violation that could be issued related to the Utility’s compliance with laws, rules, regulations, or orders applicable to its gas and electric operations; the construction, expansion, or replacement of its electric and gas facilities; electric grid reliability; audit, inspection and maintenance practices; customer billing and privacy; physical and cyber security protections; environmental laws and regulations; or otherwise, such as fines; penalties; remediation obligations; or the implementation of corporate governance, operational or other changes in connection with the EOEP; •the risks and uncertainties associated with PG&E Corporation’s and the Utility’s substantial indebtedness and the limitations on their operating flexibility in the documents governing that indebtedness; 9 •the risks and uncertainties associated with the timing and outcomes of PG&E Corporation’s and the Utility’s ongoing litigation, including appeals of the Confirmation Order; certain indemnity obligations to current and former officers and directors, as well as potential indemnity obligations to underwriters for certain of the Utility’s note offerings; three purported class actions that have been consolidated and denominated In re PG&E Corporation Securities Litigation, U.S.'): battery-electric vehicles add to an electric utility's sales rather than displace it; CRYPTO: the FY2022 10-K does not contain the words crypto or blockchain; GENAI: the FY2022 10-K does not contain the words artificial intelligence or generative), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +36% to EPP floor; model-vs-market gap -1.24; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 12.78,
+  "epp_gap_pct": 36.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.082,
+  "adj_composite": 2.531,
+  "market_composite": 3.77,
+  "adj_gap": -1.24,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -14.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.85,
+    "pe": 4.9,
+    "price": 4,
+    "desc": "EPS -10.9%/yr (worst year FY13-FY22 ex-FY20 ex-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.88,
+    "pe": 14.9,
+    "price": 13,
+    "desc": "EPS -8.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY20 ex-FY21 median"
+   },
+   "BULL": {
+    "eps": 0.88,
+    "pe": 16.6,
+    "price": 15,
+    "desc": "EPS -8.9%/yr (FY13-FY22 ex-FY20 ex-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.26,
+    "pe": 17.8,
+    "price": 22,
+    "desc": "EPS +8.6%/yr (best 2-yr run FY13-FY22 ex-FY20 ex-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 8.9,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.2,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PCG (retrospective, 2023-06-16) ✕ AVOID — Ratio B infx (77.0% downside to Bear $4 / +-13.8% upside to Bull $15) | Adj composite 2.53 vs market 3.77: gap -1.24 [OVERVALUED] | +36% above the EPP floor $13 (12x FY23E $1.06) | Conservative 2-yr case: -14.3% total (-7.2%/yr) | At 16.3x FY23E the 15% hurdle price $23 sits above the BULL case; Utility earnings n/r and electric revenues -0.9% in Q1 2023, forward revenues +7.1% (no FY23 revenue guide in numbers, Q1 2023 revenue as reported); no theme in the registry is live for an electric and natural gas utility holding company on this date (each live theme's scope names other businesses, and the 10-K's words give none a reading for the Utility); none has dated evidence.",
+ "sources": [
+  {
+   "id": "PC44",
+   "published": "2014-02-11",
+   "filed": "accepted 2014-02-11 09:02 ET, before the open",
+   "title": "PG&E Corporation Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498014000020/0001004980-14-000020.txt",
+   "supports": "the Q4 2013 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC49",
+   "published": "2015-02-10",
+   "filed": "accepted 2015-02-10 09:01 ET, before the open",
+   "title": "PG&E Corporation Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498015000005/0001004980-15-000005.txt",
+   "supports": "the Q4 2014 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC54",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 09:00 ET, before the open",
+   "title": "PG&E Corporation Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000114036116053830/0001140361-16-053830.txt",
+   "supports": "the Q4 2015 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC55",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 15:28 ET, during the session",
+   "title": "PG&E Corporation FY2015 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498016000065/0001004980-16-000065.txt",
+   "supports": "history vintage FY2015; the 'why'"
+  },
+  {
+   "id": "PC59",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 08:30 ET, before the open",
+   "title": "PG&E Corporation Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312517045959/0001193125-17-045959.txt",
+   "supports": "the Q4 2016 print, its EPS guidance and items impacting comparability"
+  },
+  {
+   "id": "PC60",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-16 16:00 ET, after the close: counts from 2017-02-17",
+   "title": "PG&E Corporation FY2016 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498017000006/0001004980-17-000006.txt",
+   "supports": "history vintage FY2016; the 'why'"
+  },
+  {
+   "id": "PC67",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 08:30 ET, before the open",
+   "title": "PG&E Corporation Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312518037140/0001193125-18-037140.txt",
+   "supports": "the Q4 2017 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC68",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 13:54 ET, during the session",
+   "title": "PG&E Corporation FY2017 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498018000003/0001004980-18-000003.txt",
+   "supports": "history vintage FY2017; the 'why'"
+  },
+  {
+   "id": "PC72",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-28 08:32 ET, before the open",
+   "title": "PG&E Corporation Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312519055751/0001193125-19-055751.txt",
+   "supports": "the Q4 2018 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC73",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-02-28 17:20 ET, after the close: counts from 2019-03-01",
+   "title": "PG&E Corporation FY2018 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498019000004/0001004980-19-000004.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "PC77",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 08:38 ET, before the open",
+   "title": "PG&E Corporation Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498020000008/0001004980-20-000008.txt",
+   "supports": "the Q4 2019 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC78",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 08:46 ET, before the open",
+   "title": "PG&E Corporation FY2019 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498020000009/0001004980-20-000009.txt",
+   "supports": "history vintage FY2019; the 'why'"
+  },
+  {
+   "id": "PC82",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 08:16 ET, before the open",
+   "title": "PG&E Corporation Q4 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498021000005/0001004980-21-000005.txt",
+   "supports": "the Q4 2020 print, its EPS guidance or no-guidance words and its items impacting comparability (non-core items)"
+  },
+  {
+   "id": "PC83",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 08:28 ET, before the open",
+   "title": "PG&E Corporation FY2020 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498021000007/0001004980-21-000007.txt",
+   "supports": "history vintage FY2020; the 'why'"
+  },
+  {
+   "id": "PC88",
+   "published": "2022-02-10",
+   "filed": "accepted 2022-02-10 08:07 ET, before the open",
+   "title": "PG&E Corporation FY2021 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000009/0001004980-22-000009.txt",
+   "supports": "history vintage FY2021; the 'why'"
+  },
+  {
+   "id": "PC93",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-22 22:00 ET, after the close: counts from 2023-02-23",
+   "title": "PG&E Corporation FY2022 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498023000029/0001004980-23-000029.txt",
+   "supports": "history vintage FY2022; the 'why'"
+  },
+  {
+   "id": "PC92",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-22 21:34 ET, after the close: counts from 2023-02-23",
+   "title": "PG&E Corporation Q4 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498023000028/0001004980-23-000028.txt",
+   "supports": "the Q4 2022 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC94",
+   "published": "2023-05-04",
+   "filed": "accepted 2023-05-03 20:08 ET, after the close: counts from 2023-05-04",
+   "title": "PG&E Corporation Q1 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498023000088/0001004980-23-000088.txt",
+   "supports": "the Q1 2023 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC91",
+   "published": "2022-10-27",
+   "filed": "accepted 2022-10-27 07:54 ET, before the open",
+   "title": "PG&E Corporation Q3 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498022000132/0001004980-22-000132.txt",
+   "supports": "the Q3 2022 print, its EPS guidance and its non-core items"
+  },
+  {
+   "id": "PC66",
+   "published": "2017-12-21",
+   "filed": "accepted 2017-12-20 17:28 ET, after the close: counts from 2017-12-21",
+   "title": "PG&E Corporation 8-K of 2017-12-20 (dividend suspension)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000119312517375028/0001193125-17-375028.txt",
+   "supports": "the quarterly common stock dividend"
+  },
+  {
+   "id": "PC50",
+   "published": "2015-02-11",
+   "filed": "accepted 2015-02-10 17:03 ET, after the close: counts from 2015-02-11",
+   "title": "PG&E Corporation FY2014 10-K (combined with Pacific Gas and Electric Company)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498015000010/0001004980-15-000010.txt",
+   "supports": "history vintage FY2014; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-06-16",
+   "title": "Yahoo Finance daily prices, PG&E Corporation common stock (NYSE: PCG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PCG/history",
+   "supports": "close $17.40 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY20 ex-FY21 P/E distribution from 2013-06-17"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}
