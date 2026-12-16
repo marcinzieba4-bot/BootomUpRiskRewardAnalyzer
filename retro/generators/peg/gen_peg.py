@@ -709,7 +709,7 @@ for cand in (p7, path("0000930413-08-000721", "EX-99.1__*.rows.txt")):
         break
 assert SPLIT_Q, "the release's split sentence"
 facts["splits"] = [{"effective": SPLIT_EFF, "ratio": 2.0, "published": SOURCES["PG35"]["published"], "source": "PG35",
-                    "note": (SPLIT_Q or "two-for-one split") + " (Yahoo's split date 2008-02-05)"}]
+                    "note": "'" + SPLIT_Q + "' (the Q4 2007 release; the effective date is Yahoo's split date)"}]
 th = rule_t(RT)
 facts["rule_t"] = RT
 for k, t in th.items():
