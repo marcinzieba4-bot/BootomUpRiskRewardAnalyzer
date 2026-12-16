@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WEC",
+ "company": "Wisconsin Energy Corporation",
+ "as_of": "2012-05-18",
+ "price_date": "2012-05-18",
+ "price": 36.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and gas utility signals with Wisconsin Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Wisconsin Energy Corporation is a diversified holding company with subsidiaries primarily in a utility energy segment and a non-utility energy segment.' 'Energy sales are impacted by seasonal factors and varying weather conditions from year-to-year.' 'Our gas utility business is highly seasonal due to the heating requirements of residential and commercial customers, and annual gas sales are impacted by the variability of winter temperatures.' (the FY2011 10-K's own words; its one use of the word cyclical is a risk to real estate investments, 'The cyclical nature of property values that could affect our real estate investments.', not the utility business, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Wisconsin Energy Corporation is a diversified holding company with subsidiaries primarily in a utility energy segment and a non-utility energy segment.' 'Energy sales are impacted by seasonal factors and varying weather conditions from year-to-year.' 'Our gas utility business is highly seasonal due to the heating requirements of residential and commercial customers, and annual gas sales are impacted by the variability of winter temperatures.' (the FY2011 10-K's own words; its one use of the word cyclical is a risk to real estate investments, 'The cyclical nature of property values that could affect our real estate investments.', not the utility business, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.55x; +25% to EPP floor; model-vs-market gap -0.69; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.55,
+  "ratio_b_fmt": "0.55x",
+  "epp": 29.45,
+  "epp_gap_pct": 24.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.25,
+  "sca": -0.08,
+  "adj_composite": 2.17,
+  "market_composite": 2.86,
+  "adj_gap": -0.69,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -0.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.27,
+    "pe": 13.4,
+    "price": 30,
+    "desc": "EPS +0.0%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.82,
+    "pe": 15.3,
+    "price": 28,
+    "desc": "EPS -10.4%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.03,
+    "pe": 16.2,
+    "price": 49,
+    "desc": "EPS +15.7%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.12,
+    "pe": 18.0,
+    "price": 74,
+    "desc": "EPS +34.9%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.83,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.59,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 1.3,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 24.7,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "WEC (retrospective, 2012-05-18) ◉ BUY — Ratio B 0.55x (18.3% downside to Bear $30 / +33.5% upside to Bull $49) | Adj composite 2.17 vs market 2.86: gap -0.69 [OVERVALUED] | +25% above the EPP floor $29 (13x FY12E $2.27) | Conservative 2-yr case: -0.7% total (-0.4%/yr) | At 16.2x FY12E the 15% hurdle price $49 sits between the BASE and BULL cases; electric MWh sales -2.4% and operating margin +257.0bp in Q1 2012, forward revenues -10.3% (no FY12 revenue guide, Q1 2012 revenue growth (the release's income statement)); no theme in the registry is live for an electric and gas utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "WE35",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-28 11:15 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781512000039/0000107815-12-000039.txt",
+   "supports": "history vintage FY2011 (selected data, income statement, cash flows); the Q4 2011 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE6",
+   "published": "2005-03-04",
+   "filed": "accepted 2005-03-04 15:14 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312505042628/0001193125-05-042628.txt",
+   "supports": "2000's EPS and revenue (the latest filing reporting the year); rule T: revenue and MWh of 2001 against 2000 (selected data: 2000-2004), the margins of 2003 against 2002 (the income statement, continuing operations: 2002-2004); 2002's and 2003's diluted shares"
+  },
+  {
+   "id": "WE8",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 18:36 ET, after the close: counts from 2007-02-28",
+   "title": "Wisconsin Energy Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/0001193125-07-041253.txt",
+   "supports": "history vintage FY2006; rule T: revenue, MWh and the margins of 2003-2006 (selected data, Item 1's electric operating data and the income statement); the 'why'"
+  },
+  {
+   "id": "WE9",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-27 21:12 ET, after the close: counts from 2008-02-28",
+   "title": "Wisconsin Energy Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781508000059/0000107815-08-000059.txt",
+   "supports": "history vintage FY2007; the Q4 2007 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE10",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-26 18:11 ET, after the close: counts from 2009-02-27",
+   "title": "Wisconsin Energy Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781509000025/0000107815-09-000025.txt",
+   "supports": "history vintage FY2008; the Q4 2008 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE11",
+   "published": "2006-02-08",
+   "filed": "accepted 2006-02-08 08:00 ET, before the open",
+   "title": "Wisconsin Energy posts fourth quarter and full-year results for 2005 (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781506000071/0000107815-06-000071.txt",
+   "supports": "the company's adjusted EPS from continuing operations for 2004"
+  },
+  {
+   "id": "WE12",
+   "published": "2007-02-07",
+   "filed": "accepted 2007-02-07 07:48 ET, before the open",
+   "title": "Wisconsin Energy posts fourth quarter and full-year results for 2006 (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781507000035/0000107815-07-000035.txt",
+   "supports": "the company's adjusted EPS from continuing operations for 2005 and 2006"
+  },
+  {
+   "id": "WE15",
+   "published": "2008-02-05",
+   "filed": "accepted 2008-02-05 08:09 ET, before the open",
+   "title": "Wisconsin Energy Q4 2007 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781508000042/0000107815-08-000042.txt",
+   "supports": "the Q4 2007 print"
+  },
+  {
+   "id": "WE33",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 10:05 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781510000046/0000107815-10-000046.txt",
+   "supports": "history vintage FY2009 (selected data, income statement, cash flows); the Q4 2009 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE34",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 11:08 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781511000028/0000107815-11-000028.txt",
+   "supports": "history vintage FY2010 (selected data, income statement, cash flows); the Q4 2010 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE45",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-02 07:30 ET, before the open",
+   "title": "Wisconsin Energy Q4 2011 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781512000026/0000107815-12-000026.txt",
+   "supports": "the Q4 2011 print"
+  },
+  {
+   "id": "WE46",
+   "published": "2012-05-01",
+   "filed": "accepted 2012-05-01 07:30 ET, before the open",
+   "title": "Wisconsin Energy Q1 2012 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781512000064/0000107815-12-000064.txt",
+   "supports": "the Q1 2012 print"
+  },
+  {
+   "id": "WE59",
+   "published": "2012-05-03",
+   "filed": "accepted 2012-05-03 12:34 ET, during the session",
+   "title": "Wisconsin Energy Corporation Q1 2012 10-Q (electric utility operations: MWh sales)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781512000071/0000107815-12-000071.txt",
+   "supports": "the Q1 2012 quarter's electric MWh sales"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-05-18",
+   "title": "Yahoo Finance daily prices, Wisconsin Energy Corporation common stock (NYSE: WEC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WEC/history",
+   "supports": "close $36.71 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2002-05-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

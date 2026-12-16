@@ -3566,7 +3566,22 @@ touching either directory.
   and "Badger Hollow" join the anachronism list; RICH 65, FAIR 35, CHEAP 5 of 105 dates; the signals at BEAR move 40 classes, at XBULL 31;
   verbatim 194/194, controls 41 (3 inert, 0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 20
   cutoffs; any WEC profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any root signal model is a
-  2026 analysis, never an input; the D, DTE, DUK, EXC, PEG and SRE batches are separate (retro/README.md, "WEC").
+  2026 analysis, never an input; the D, DTE, DUK, EXC, PEG and SRE batches are separate (retro/README.md, "WEC"). From 2010 (a full-data batch, `gen_wec_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused; the FY2009-FY2012 10-Ks are four more vintages (each year from the latest
+  filing that reports it, the years before 2009 restated without Edison Sault, sold in May 2010 and discontinued from the Q2 2010 release, as
+  published); GAAP diluted EPS from continuing operations (2009 $3.20, then $3.19; 2010 $3.84; 2011 $2.18 and 2012 $2.35 after the split),
+  2004-2006 at the company's adjusted figures as decided in 2008, no release of the range listing a one-off; the 2-for-1 split (Yahoo's
+  factor of 2011-03-02) is the `splits` record of the 8-K of 2011-01-21 (build_unp's shared `on_basis`, each vintage year by its own
+  `eps_published` and `shares_published`; the builder restates the EPS guides and the GAAP figures shown too; prices as traded), the builder
+  accepting a factor in the window only with its record; current-FY EPS the latest range's midpoint, now including the Item 7.01 investor
+  presentations' consolidated totals from the presentation that first states each new range (decided here; FY2011 $4.10-4.20, then $2.05-2.10
+  to $2.13-2.16 after the split; FY2012 $2.24-2.29 to $2.31-2.33; FY2013 $2.38-2.48 to $2.43-2.48; unused, 18 classes); no revenue or margin
+  guide (BASE the latest quarter's revenue growth plus the buyback); dividends from the filing that first states each rate, the 8-Ks of
+  2011-01-21 ($0.52 pre-split) and 2013-07-19 ($0.3825) declaring two (`declared`, in force over the next 10-K's year); BEAR -27.3%/yr from
+  2010-02-03 and the 0% cap from 2012-02-03; DURABLE; CLOUD (live 2012-10-30) out of scope, no FY2009-FY2012 10-K containing cloud or offshore
+  (`cloud_words`, text only); no anachronism added; RICH 88, FAIR 75, CHEAP 46 of 209 dates (RICH on all 49 of FY13E); the signals at BEAR
+  move 121 classes, no EPS guide 111, a five-year window 62; built in a new session without opening the 2008-2009 outcomes or findings
+  (retro/README.md, "WEC 2010-2013").
   DTE (DTE Energy Company, NYSE: DTE, CIK 936340), the eighty-third ticker, sits in `staging/retrospective/DTE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D machinery (`build_dte.py`,
   `dte_engine.py.tmpl`, `retro/generators/dte/`) for the holding company of Detroit Edison (an electric utility) and MichCon (a gas utility)

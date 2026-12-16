@@ -63833,6 +63833,182 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WEC/FINDINGS.md`: hypotheses, never inputs.
 
+### WEC 2010-2013: the FY2009-FY2012 vintages, the 2011 split, the investor presentations' ranges, the declared dividends, CLOUD read
+
+The coordinating session asked for 2010-2013 ("find newest code. do retrospective analysis for WEC, 2010-2013. same rules as before"),
+from its branch `claude/peaceful-goodall-nfkhoa` (8032b33202, "Merge WEC 2008-2009", 83 tickers); nothing else was merged in. Built in a
+new session without opening the 2008-2009 outcomes or findings (`staging/retrospective/WEC/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); any WEC profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any live model at the
+repository root are 2026 analyses and were not opened. The D, DTE, DUK, EXC, PEG and SRE batches built in parallel sessions are separate;
+AEP, D and PCG, then SO, NEE, ETR and AWK, were read for method encodings only. Every judgement call below was decided before any
+2010-2013 outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 783325 <dir> --from 2010-01-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 783325 <dir> --acc 0000107815-09-000062          # the Q3 2009 10-Q (Q4 2009's nine months)
+python3 -I retro/generators/wec/gen_wec_1013.py --filings <dir> --facts-in <scratch>/WEC0809.json   # -> retro/facts/WEC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_wec_1013.json                                     # 211/211
+python3 retro/build_wec.py --weekly 2008-01-01 2009-12-31                                            # the 105 earlier models, byte-identical
+python3 retro/build_wec.py --weekly 2010-01-04 2013-12-31                                            # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/WEC/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/wec/controls_wec.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/wec/sens_wec_1013.py <scratch>
+python3 retro/tools/firewall.py 2014-01-01 WEC      # and the cutoffs listed below
+```
+
+`<scratch>/WEC0809.json` is the 2008-2009 sheet (`gen_wec.py`'s output, or `git show 8032b33202:retro/facts/WEC.json`).
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address); Yahoo answered without a 429. Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item 2.02,
+exhibit 99: the headline paragraphs and guidance sentences, Wisconsin Energy's consolidated condensed income statement, the
+dividends-per-share row; Wisconsin Electric's statements, printed after the parent's, never read); the selected financial and statistical
+data, consolidated income statements and statements of cash flows of the FY2009-FY2012 10-Ks, and their Items 1, 1A and 5; the electric
+utility operations tables (revenues and MWh sales by customer class) in the twelve 10-Qs of Q1 2010 to Q3 2013, the Q3 2009 10-Q's nine
+months and the four 10-Ks' annual tables; the Item 7.01 investor presentations (exhibit 99.1, filed, 2010-03-01 to 2013-12-09: their
+"Projected Earnings Base" and "Major Segment Contributions/Earnings" tables and every guidance line) and the text 8-Ks with a guidance
+sentence (2010-12-28, 2012-03-29); every other 8-K of January 2010 to December 2013 by its items and first paragraph (the split and dividend
+8-Ks of 2011-01-21 and 2013-07-19, the S-8 amendment of 2011-02-28, annual meeting votes, officers and directors, rate case, fuel recovery
+and Oak Creek filings, the Item 2.02 and 7.01 8-K of 2012-04-04 and the 7.01 8-K of 2012-03-29 with a first-quarter 2012 estimate, a quarter's
+guide and no print). **Not read:** the 10-Qs beyond their electric tables, Wisconsin Electric's own filings, the proxy statements, the
+financial packages the releases say are posted on the company's web site and the conference calls (none filed). The fact sheet is generated
+by `gen_wec_1013.py`, appending to the 2008-2009 sheet with every earlier fact asserted unchanged: each figure read from its own labelled row
+(each income statement located by its heading and asserted to be the parent's), every rate, margin and change computed, every quotation
+(the presentations' table fragments included) asserted in its own filing; the 211 strings were checked with `verbatim.py` (211/211).
+Sources `WE33`-`WE77`. Decided on 2026-12-16, before any 2010-2013 outcome:
+
+- **The company and its listing.** Wisconsin Energy Corporation, NYSE: WEC, on every date ('Our common stock is listed on the New York
+  Stock Exchange under the ticker symbol "WEC."', each FY2009-FY2012 10-K); no change of name. Edison Sault Electric was sold in May 2010
+  and is a discontinued operation from the Q2 2010 release ("Continuing results exclude the operations of Edison Sault Electric Company,
+  which was sold in May 2010 and is reported in discontinued operations."): the prints read each quarter as its own release shows it, and
+  the FY2010-FY2012 10-Ks restate the years they print without it, as published (the vintages' business line drops it from FY2010).
+- **The 2-for-1 split** (record 2011-02-14, distributed 2011-03-01; Yahoo's factor of 2011-03-02) is the `splits` record of the 8-K of
+  2011-01-21 (the ETR and NEE encoding), effective on Yahoo's date. From 2011-03-02 build_unp's shared `on_basis` divides every per-share
+  fact published before it by 2 and doubles its share counts (each vintage year by its own publication date, `eps_published` and
+  `shares_published`, new in the 2010-2013 vintages, since a post-split 10-K carries pre-split years from earlier filings), and the builder
+  restates the EPS guides and the GAAP figures shown beside the history the same way (`build_wec.py`, new); every text with a per-share
+  figure published before the split says so in the model. Prices are as traded: Yahoo's close times the splits after AS_OF. The builder
+  now accepts a factor inside the window only with its record (date and ratio matching Yahoo's) and still refuses any other. Before
+  2011-03-02 nothing changes (the 8-K of 2011-01-21 and the Q4 2010 release, "do not reflect the impact of the previously announced
+  two-for-one stock split", stay on the pre-split basis); the FY2010 10-K's "Pro Forma Earnings Per Share" after the split is unused.
+- **Release timing.** Every earnings 8-K of Q4 2009 to Q3 2013 was accepted before the open (07:26-07:42 ET) but Q4 2010's, accepted
+  2011-02-01 16:46 ET, which counts from 2011-02-02; none on a Friday. The 10-Ks came weeks after the Q4 releases (2010-02-26, 2011-02-25,
+  2012-02-28, 2013-02-27, each during the session), so **each Q4 print extends the history** (`fy_actual`, as decided in 2008): FY2009 on
+  2010-02-03 to 2010-02-19 and FY2010 on 2011-02-03 to 2011-02-18 (3 dates each), FY2011 on 2012-02-03 to 2012-02-24 and FY2012 on
+  2013-01-31 to 2013-02-22 (4 each).
+- **EPS: diluted EPS from continuing operations, each year from the latest filing that reports it, as decided in 2008** (2009 $3.20, then
+  $3.19 without Edison Sault; 2010 $3.84; 2011 $2.18 and 2012 $2.35 after the split), 2004-2006 at the company's adjusted figures as first
+  published ($2.13, $2.42, $2.58: the 10-Ks' restated GAAP 2005 and 2006 beside them), 2007 GAAP from the latest 10-K ($2.83, then $2.81,
+  then $1.40 post-split), 2001-2003 GAAP as before. No release of 2010-2013 prints an adjusted figure or lists a one-off (the releases
+  print GAAP only; asserted by reading each), and the 10-Ks' selected data carry no note for 2009-2012, so **no year meets the one-off
+  tests** and the history is the ten fiscal years to the latest one (2000 on in the FY2009 vintage, 2003 on in the FY2012 vintage). BEAR
+  is 2000's -29.1%/yr (against 1999) to 2010-01-29, 2002's -27.3%/yr from the FY2009 extension (2010-02-03, the history 2000-2009, so
+  2000's change is no longer measured), and the 0% cap from the FY2011 extension (2012-02-03, the history 2002-2011: no later year fell);
+  XBULL is the 2002-2004 run (+34.9%/yr) to 2013-01-25 and the 2003-2005 one (+19.3%/yr) from 2013-01-31.
+- **Current-FY EPS: the midpoint of the latest EPS range for the year, as decided in 2008, now including the Item 7.01 investor
+  presentations' consolidated totals** (decided here: each is a filed exhibit 99.1 whose "Projected Earnings Base" or "Major Segment
+  Earnings" table totals the year's EPS from continuing operations as a range, the AEP, EIX and PCG reading of investor-presentation 8-Ks;
+  a presentation is encoded only where it first states a new range, the restatements adding nothing). FY2009 $3.12-3.17 (the 2008-2009
+  sheet's 8-K of 2009-12-22) to the Q4 2009 print. FY2010 $3.65-3.75 (the 8-K of 2009-12-22, reaffirmed by the Q1 2010 release),
+  $3.70-3.75 (Q2 2010 release), $3.75-3.80 (Q3 2010 release). FY2011 $4.10-4.20 (first in the presentation of 2010-08-09, then "remains" in
+  the 8-K of 2010-12-28), $2.05-2.10 after the split (Q1 2011 release), $2.10-2.14 (presentation of 2011-09-02), $2.13-2.16 (2011-11-03).
+  FY2012: no range until the presentation of 2012-02-09 ($2.24-2.29; the Q4 2011 release gives none, the call's not filed), so FY11's $2.18
+  stands on 2012-02-03; reaffirmed by the 8-K of 2012-03-29 and the Q1 2012 release, then $2.28-2.32 (2012-08-13) and $2.31-2.33
+  (2012-11-07). FY2013: FY12's $2.35 on 2013-01-31, then $2.38-2.48 (presentation of 2013-02-01, reaffirmed by the Q1 2013 release),
+  $2.41-2.48 (2013-08-06), $2.43-2.48 (2013-11-06). The March-July 2010 presentations' 2011 "Projected Earnings Base" of $4.00 is
+  superseded before FY2011 is current and not encoded; the segment lines ("Electric and Gas Utilities $1.46 to $1.51" and the like),
+  first-quarter estimates and the "Targeted EPS growth of 4 - 6%" (multi-year words) give no field; no filing of the range states a 2014
+  figure.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's revenue growth (the release's income statement) plus the
+  buyback, as before; the share repurchases of 2011-2013 reach BASE through the diluted share counts. BASE runs -11.0% (Q4 2009) to +19.3%
+  (Q3 2010), as gas and fuel costs pass through revenues.
+- **Dividends: each new quarterly rate from the filing that first states it** (decided here, the TMO, SBUX and OKE reading, as an 8-K now
+  declares a rate): $0.40 (the Q1 2010 release), $0.52 pre-split (declared by the 8-K of 2011-01-21, $0.26 after the split), $0.30 (the
+  Q1 2012 release), $0.34 (the Q1 2013 release), $0.3825 (declared by the 8-K of 2013-07-19); a release restating a rate adds nothing, and
+  the Q4 2010 release's $0.40 for that quarter, reported after the 8-K had declared the 2011 rate, is not a new rate. A declared rate
+  published after the vintage's fiscal year ends is in force over the 10-K's year that follows it (`declared`, new in `build_wec.py`: the
+  FY2010 10-K's $1.60 for 2010 does not replace the declared $2.08 from 2011-02-25). 0 classes either way.
+- **Signals and thresholds unchanged** (frozen in 2008): electric MWh sales from the 10-Q's table (a Q4 the 10-K's year less the third
+  quarter's nine months), from its own date, n/r before it; revenue, the operating and pre-tax margin changes and EPS growth from each
+  release's own two columns. From Q1 2012 the statements print no discontinued operations ("Income Before Income Taxes", net income): those
+  quarters' EPS is net income per share, the same as continuing (the print note says so).
+- **Durability: DURABLE, risk 2,** as before: each FY2009-FY2012 10-K uses the word cyclical once, for the real estate investments
+  (asserted); the "why" quotes each vintage's holding company, energy sales and gas seasonality sentences.
+- **Live themes.** CLOUD is live from 2012-10-30; from 2012-11-02 each "why" quotes both live themes' registered scopes (the AEP, EIX and
+  NEE wording): neither OFFSHORE (IT services) nor CLOUD (on-premise IT) names an electric and gas utility, and no WEC 10-K of FY2009-FY2012
+  contains the word cloud or offshore (asserted, `cloud_words`), so the watch list stays empty; the builder accepts OFFSHORE alone or with
+  CLOUD and refuses any later theme until its reading is encoded.
+- **Adds nothing:** the presentations restating a filed range, the S-8 amendment for the split, the Bechtel, rate case, fuel and Oak Creek
+  8-Ks, the dividend policy and repurchase words of the presentations, the officer and annual meeting 8-Ks.
+- **Anachronism list:** nothing added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning.**
+- **Verbatim** 211/211; **forward references** 0 in the 104 dated facts of 2010-2013 (a first draft's split record named Yahoo's
+  effective date in the author's words; reworded before any validation output); **self-text** 0 misses of 543 tokens over 104 facts with
+  "Ks" allowed (the vintages' "10-Ks"); **leak scan** 1 hit in 69,382 (model, later token) pairs, the 2011-06-10 model's 52-week low close
+  ($24.82) equal to a later print's operating margin (24.82%): no fact leaks; the latest print in force shows a token of its own in 209 of
+  209 models.
+- **Controls** (`controls_wec.py`, in memory, over 2010-2013): 62 controls (each print's revenues and each MWh table's quarter +10%, each
+  Q4 print's full-year EPS +$0.01, each vintage's last-year EPS and revenue, each guide +$0.10, each dividend $0.99): 0 change a model dated
+  before its publication; 61 change the first weekly date on or after it or a later one, 1 is inert (the presentation of 2010-08-09's 2011
+  range, restated by the 8-K of 2010-12-28 before FY2011 is current).
+- **Regression:** the 105 models of 2008-2009 rebuild byte for byte; the shared code is untouched but for the firewall tool's WEC entries
+  (a later declared dividend and the later vintage's `cloud_words` and basis dates among its plants); no other ticker's model changes.
+- **Firewall** (run serially after the set-up, build and validation outputs were committed): it passes at all 21 cutoffs (the first week
+  after the first built date of the range, 2010-01-09; every print, vintage, guide, dividend, split and theme date that opens a new
+  reading: 2010-02-02, 2010-02-26, 2010-05-04, 2010-07-29, 2010-08-09, 2010-10-26, 2010-12-29, 2011-01-21, 2011-02-02, 2011-02-25,
+  2011-03-02, 2011-09-02, 2012-02-02, 2012-02-09, 2012-10-30, 2013-01-30, 2013-02-27, 2013-07-19, 2013-11-06; and 2014-01-01: 106 to
+  314 dates each, the 2008-2009 models included), 0 files changed and no planted text; the price caches parse afterwards. The plant adds
+  to the 2008-2009 one a later declared dividend and the later vintage's `cloud_words` and per-year basis dates; the generic plant's split
+  on Yahoo's next split date (2011-03-02, for the cutoffs before it) never reaches a model dated before its effective day.
+
+Seen in the build (method behaviour, not tuned). The window (the ten years to AS_OF) keeps the median at 15.2-15.5x and the EPP floor at
+13x on every date, while the current-FY P/E runs 12.9x (2010-02-12) to 18.2x:
+- **Totals: RICH 88, FAIR 75, CHEAP 46.** 2010: FAIR 30, CHEAP 13, RICH 9. 2011: FAIR 39, RICH 9, CHEAP 4. 2012: CHEAP 25, RICH 21, FAIR 6.
+  2013: RICH 49, CHEAP 4. Legacy tiers: WATCHLIST 79, ACCUMULATE 48, BUY 47, AVOID 35.
+- **January 2010 on FY09E $3.145** (4 dates): RICH at 15.6-16.0x.
+- **FY10E** ($3.70, $3.725, $3.775; 52 dates): FAIR on 30 at 13.4-16.0x, CHEAP and ACCUMULATE on 3 (2010-02-12, 2010-02-26, 2010-06-04 at
+  12.9-13.1x, the 5th-6th percentile), RICH on 5, and CHEAP on all 14 from the Q3 2010 print to 2011-01-28 (15.5-16.0x, at the 54th-68th
+  percentile) as Q3 2010's revenue growth (+19.3%, the hot summer) and its margins (+806bp operating) put BASE and the signals at their
+  best.
+- **FY11E** (4.15 pre-split, then $2.075, $2.12, $2.145; 52 dates): FAIR on 39 at 14.1-15.5x, RICH on 13 (10 of the 13 from the
+  2011-11-03 range, at 14.9-16.3x).
+- **FY12E** (FY11's $2.18 on 2012-02-03, then $2.265, $2.30, $2.32; 52 dates): RICH on 17, CHEAP and BUY on 29 at 15.1-16.7x (2012-02-10
+  to 2012-04-20 and from 2012-08-31) though at the 45th-86th percentile: the 2012 prints' operating and pre-tax margins (+569bp and +471bp
+  on Q3 2012, lower fuel costs passed through revenues) score at XBULL and lift the composite over the price, FAIR on 6.
+- **FY13E** (FY12's $2.35 on 2013-01-31, then $2.43, $2.445, $2.455; 49 dates): **RICH on all 49** at 16.3-18.2x (the 78th-97th
+  percentile), the margins back at BASE and BULL.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_wec_1013.py`; no outcome consulted):
+- every data signal at its BEAR value: 121 classes (FAIR to RICH 75, CHEAP to RICH 46); at its XBULL value: 96 (RICH to FAIR 48, FAIR to
+  CHEAP 27, RICH to CHEAP 21); no tier either way;
+- no EPS guide used (the last full year's EPS on every date): 111 classes (FAIR to RICH 73, CHEAP to RICH 21, CHEAP to FAIR 17) and 152
+  tiers: the largest call;
+- a five-year P/E window: 62 classes and 86 tiers;
+- GAAP EPS throughout (2004-2006 unadjusted): 28 classes and 79 tiers;
+- electric MWh n/r on every latest print (the 10-Q and 10-K tables unused): 21 classes, no tier;
+- the investor presentations' ranges unused (only the releases' and text 8-Ks' ranges): 18 classes (FAIR to RICH 9, CHEAP to RICH 5,
+  CHEAP to FAIR 4) and 28 tiers, all from 2011-11-04 to 2013-01-25: the batch's own call;
+- 2000 excluded as if distorted (the history and window from 2001): 10 classes and 10 tiers, all in 2010;
+- the 8-K dividend declarations unused: 0 classes.
+
+Judgement calls that could carry hindsight:
+- the Item 7.01 investor presentations' consolidated EPS totals read as guides, each from the presentation that first states it (18
+  classes, 28 tiers unused);
+- the company's adjusted EPS for 2004-2006 kept as decided in 2008 beside the restated GAAP years, by a builder who knows how WEC's
+  earnings ran after 2013 (GAAP throughout: 28 classes, 79 tiers); and no 2009-2012 item read as a one-off (none listed);
+- the signals as frozen in 2008 (121 classes at BEAR, 96 at XBULL): the 2012 CHEAP calls rest on the margin signals scoring at XBULL
+  while revenues fell on lower fuel and gas costs;
+- the dividend rates from the filing that first states each (0 classes);
+- DURABLE, risk 2, and CLOUD read as out of scope for an electric and gas utility;
+- the parts of the filings listed above as not read: a number guided only on a call or in the posted financial package would be missed,
+  though every release, every 8-K's text and every filed presentation was read.
+
+The hindsight results are in `staging/retrospective/WEC/FINDINGS.md`: hypotheses, never inputs.
+
 ## DTE (DTE Energy Company): the eighty-third ticker, in staging, 2008-2009
 
 The DTE series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

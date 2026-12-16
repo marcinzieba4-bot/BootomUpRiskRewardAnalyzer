@@ -10,8 +10,10 @@ and the same market statistics, with WEC's own signals and rule-T thresholds (re
 the builder
   1. selects only the history vintage, prints, MWh tables, EPS guides and dividends whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF (Yahoo's WEC close is adjusted for the 2-for-1 split of
-     2011-03-02, after every date of the range, so the builder multiplies by that later factor: the price as traded; the builder
-     refuses a date within ten years after any other factor until it is encoded),
+     2011-03-02, so the builder multiplies by the splits after AS_OF: the price as traded; from 2011-03-02 the split is the 'splits'
+     record of the 8-K of 2011-01-21 (WEC 2010-2013), build_unp's shared on_basis restating every per-share fact published before it,
+     the EPS guides and the GAAP figures shown beside the history too; the builder refuses a date within ten years after any other
+     factor until it is encoded),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs map as follows (retro/README.md, "WEC"; decided before any WEC model was built or scored):
@@ -30,6 +32,10 @@ The method r2 inputs map as follows (retro/README.md, "WEC"; decided before any 
 The kind is DURABLE: the FY2006-FY2008 10-Ks' one use of 'cyclical' is a risk to real estate investments. No disruption theme in
 taxonomy_eras.json is live for a utility in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of
 name, a split or distribution and any other live theme until an encoding is decided.
+(WEC 2010-2013, retro/README.md "WEC 2010-2013") The FY2009-FY2012 vintages carry each year's own publication date ('eps_published',
+'shares_published') for the split; the Item 7.01 investor presentations' consolidated ranges are EPS guides like the releases' and the
+text 8-Ks'; a dividend an 8-K declares ('declared') is the rate in force from its date, before the 10-K's year that follows it; CLOUD,
+live from 2012-10-30, is read as out of scope (scoped to on-premise IT; the vintage's 10-K contains neither 'cloud' nor 'offshore').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open, none on a Friday.
@@ -55,7 +61,7 @@ ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
 import retro_tool  # noqa: E402
 from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E402
-from build_unp import money  # noqa: E402
+from build_unp import money, on_basis  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "WEC.json")
 ENGINE = os.path.join(HERE, "templates", "wec_engine.py.tmpl")
@@ -142,6 +148,13 @@ def shares_lit(x):
     return t[:-1] + "_" + t[-1] if re.fullmatch(r"0\.(19|20)\d\d", t) else t
 
 
+def dec_lit(x):
+    """repr(x), with a digit separator where four decimals would read as a calendar year (4.2043 is written 4.204_3; WEC 2010-2013),
+    so the validator's year scan sees no false later year; the value is unchanged."""
+    t = repr(x)
+    return t[:-1] + "_" + t[-1] if re.fullmatch(r"-?\d+\.(19|20)\d\d", t) else t
+
+
 def num_lit(x, as_of):
     """repr(x), with a digit separator where a number reads as a calendar year after AS_OF's (2095.0 is written 2_095.0)."""
     t = repr(x)
@@ -156,13 +169,39 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
-    if [d for d in yahoo if minus_years(as_of, 10) < d <= as_of]:      # a factor inside the P/E window (the 1992 3-for-2 precedes it)
-        sys.exit(f"{as_of}: Yahoo's factor of {min(d for d in yahoo if d > minus_years(as_of, 10))} needs its encoding first")
-    assert not [x for x in facts.get("splits", []) + facts.get("distributions", [])
-                if min(x.get("published", "9"), x.get("effective", "9")) <= as_of], (as_of, "a split or distribution needs its encoding first")
+    # (WEC 2010-2013) a split record must sit on a split date of the price data with its ratio, and every factor of the price data inside
+    # the P/E window on or before AS_OF needs one (the 1992 3-for-2 precedes every window): the 2-for-1 split of 2011-03-02, the
+    # 'splits' record of the 8-K of 2011-01-21 (the ETR and NEE encoding: build_unp's shared on_basis restates the per-share facts
+    # published before it); the splits after AS_OF put the window on the AS_OF share basis, the price as traded
+    assert all(x["effective"] in yahoo and yahoo[x["effective"]] == x["ratio"] for x in facts.get("splits", []) if x["effective"] <= as_of), \
+        (as_of, "a split's effective date and ratio must match the price data")
+    unencoded = [d for d in yahoo if minus_years(as_of, 10) < d <= as_of and d not in {x["effective"] for x in facts.get("splits", [])}]
+    if unencoded:
+        sys.exit(f"{as_of}: Yahoo's factor of {min(unencoded)} needs its encoding first")
+    assert not [x for x in facts.get("distributions", []) if min(x.get("published", "9"), x.get("effective", "9")) <= as_of], \
+        (as_of, "a distribution needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
-    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors (2011's x2): as traded
+    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the splits after AS_OF: as traded
     facts = copy.deepcopy(facts)
+    for p in [p for p in facts["prints"] if p["published"] <= as_of]:      # a print must match its raw figures (before any restatement)
+        check_print(p)
+    splits_in = [x for x in facts.get("splits", []) if x["effective"] <= as_of]
+    ratio = lambda pub: math.prod(x["ratio"] for x in splits_in if pub < x["effective"])
+    split_text = "; ".join(f"the {x['ratio']}-for-1 split effective {x['effective']} ({x['source']})" for x in splits_in)
+    basis_note = lambda pub: (f" (per-share figures in this text as published, before {split_text}; the model's per-share values are "
+                              "restated)") if ratio(pub) != 1 else ""
+    if splits_in:
+        facts, _ = on_basis(facts, as_of)              # eps, shares, dividends, prints and fy_actual on the AS_OF share basis
+        for v in facts["history_vintages"]:            # the GAAP figures shown beside them, each year by its own publication date
+            v["eps_gaap"] = {y: e / ratio(v.get("eps_published", {}).get(y, v["published"])) for y, e in v["eps_gaap"].items()}
+        for p in facts["prints"]:
+            if "fy_actual" in p:
+                p["fy_actual"]["eps_gaap"] /= ratio(p["published"])
+        for g in facts["eps_guides"]:                  # the EPS ranges (on_basis knows 'guides' only)
+            r_ = ratio(g["published"])
+            if r_ != 1:
+                g["eps_guide"] = [e / r_ for e in g["eps_guide"]]
+                g["quote"] += basis_note(g["published"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -175,8 +214,6 @@ def build(as_of, facts, raw, spx, engine, out):
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
-    for p in public:
-        check_print(p)
     h = copy.deepcopy(vintages[-1])
     reported = lambda h: {int(k) for k in h["eps_normalized"]}
     first_fy = max(reported(h)) + 1
@@ -251,8 +288,12 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── dividend: the latest release's quarterly dividend, else the vintage's year ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
-    divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
-    _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+    # (WEC 2010-2013) an 8-K's declared rate published after the vintage's fiscal year ends is the rate in force, not the vintage's
+    # year (the 8-K of 2011-01-21's $0.52 before the FY2010 10-K's $1.60 for 2010)
+    if not [d for d in facts["dividends"] if d.get("declared") and f"{max(reported(h))}-12-31" < d["published"] <= as_of]:
+        divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
+    dpub, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+    dividend_note += basis_note(dpub)
 
     listing = [x for x in facts["listings"] if x["published"] <= as_of and x["effective"] <= as_of]
     assert listing, (as_of, "no listing in scope")
@@ -288,14 +329,23 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry is live for a utility on these dates ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for WEC first", live)
+    # (WEC 2010-2013) CLOUD, live from 2012-10-30, is scoped to on-premise IT: out of scope for an electric and gas utility, and the
+    # vintage's 10-K contains neither 'cloud' nor 'offshore' (asserted by the generator: 'cloud_words'); a later theme needs its reading
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for WEC first", live)
+    assert len(live) == 1 or h.get("cloud_words") == 0, (as_of, "CLOUD is live: the vintage's 10-K words must be read first")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and gas utility holding company on this date; none has dated evidence"
+    if len(live) > 1:
+        theme_summary = ("no live theme in the registry covers an electric and gas utility holding company on this date; none has dated "
+                         "evidence")
     key_tail = ("the utility energy segment carries nearly all of the revenues and earnings;\n"
                 "  We Power's leases the rest; the bear needs the regulated utilities to give way.")
     why = h["why"] + (f"; no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to "
-                      f"'{live[0][2]}'), so the watch list is empty")
+                      f"'{live[0][2]}'), so the watch list is empty" if len(live) == 1 else
+                      "; no live disruption theme's scope names an electric and gas utility ("
+                      + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
+                      + f"), and the {h['fy_label']} vintage's 10-K contains neither 'cloud' nor 'offshore', so the watch list is empty")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no EPS guide for the year in any filing public on this date: Wisconsin Energy guides EPS, not "
@@ -330,7 +380,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     rw = latest["raw"]
-    activity = (f"Activity: {latest['sales_note']}; {mwh_note}; EPS {latest['eps_note']}")
+    activity = (f"Activity: {latest['sales_note']}; {mwh_note}; EPS {latest['eps_note']}{basis_note(latest['published'])}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     franchise_q = (f"{latest['quarter'].split()[0]} electric MWh sales " + (f"{mwh_pct:+.1f}%" if mwh_pct is not None else "n/r")
@@ -388,7 +438,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(dict.fromkeys(h["sources"]))}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]} (GAAP from continuing operations: {gaap_note})
 EPS_FIRST_EXCLUDED = {R(first_excl)}
-REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # total revenues, USD bn
+REVENUE_HIST  = {"{" + ", ".join(f"{y}: {dec_lit(round(v, 6))}" for y, v in rev.items()) + "}"}   # total revenues, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {h["shares_note"]}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # {h["prev_fy_op_margin_note"]}
