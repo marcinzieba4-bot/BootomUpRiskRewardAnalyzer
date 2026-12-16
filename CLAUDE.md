@@ -3188,7 +3188,7 @@ touching either directory.
   DURABLE, no live theme; "San Bruno", "Public Safety Power Shutoff", "Camp Fire", "Tubbs Fire", "Kincade Fire", "Fire Victim Trust",
   "Dixie Fire" and "Pacific Generation" join the anachronism list; RICH 63, FAIR 40, CHEAP 2 of 105 dates (AVOID 86); the 2001-2003 years out
   of the window moves 93 classes, the series' largest call, GAAP throughout 98, FY2004 excluded 92; verbatim 223/223, controls 46 (0 earlier),
-  leak scan 0, forward references 0; the AEP, D, VST and CEG batches are separate; any PCG profile in `data/business_profiles.json`,
+  leak scan 0, forward references 0, firewall 0 changes at 11 cutoffs; the AEP, D, VST and CEG batches are separate; any PCG profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "PCG").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

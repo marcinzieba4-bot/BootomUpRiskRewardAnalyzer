@@ -60106,7 +60106,7 @@ python3 retro/build_pcg.py --weekly 2008-01-01 2009-12-31                       
 for d in staging/retrospective/PCG/20*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
 python3 retro/generators/pcg/controls_pcg.py                                       # 46 controls, 0 change an earlier date
 python3 retro/generators/pcg/sens_pcg.py <scratch>                                 # the calls below
-for c in 2008-01-11 2008-02-22 2008-02-25 2008-05-07 2008-08-07 2008-11-07 2009-02-25 2009-05-07 2009-08-06 2009-10-30 \
+for c in 2008-01-11 2008-02-22 2008-05-06 2008-08-06 2008-11-06 2009-02-24 2009-02-25 2009-05-06 2009-08-05 2009-10-29 \
          2010-01-01; do python3 retro/tools/firewall.py $c PCG; done
 ```
 
@@ -60233,6 +60233,12 @@ Controls and checks (before any outcome):
   months, a figure no filing prints: the Q4 2007 and Q4 2008 prints' notes), as in PGR.
 - **Regression:** the shared code is untouched but for the firewall tool's PCG entries and `taxonomy_eras.json`'s eight terms; no other
   ticker's model changes (the new terms appear in none).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 11
+  cutoffs above (the first week after the first built date, every print, vintage, guide and dividend date of the range, and 2010-01-01: 1 to
+  105 dates each), 0 files changed and no planted text. The plant: a print with absurd revenue, Utility and electric figures, margins, EPS,
+  notes and raw figures, a later vintage whose texts, figures, EPS bases, share counts, window start and excluded years are planted, a later
+  EPS guide from operations and a later GAAP display guide for every year guided before the cutoff and for the cutoff's year and the next, a
+  dividend, a listing and prices from the cutoff multiplied by 10. The price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 63, FAIR 40, CHEAP 2.** Legacy tiers: AVOID 86, WATCHLIST 17, ACCUMULATE 2. Robustness: all eight variants agree on the
