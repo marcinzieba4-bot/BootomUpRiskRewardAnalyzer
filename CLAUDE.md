@@ -3742,5 +3742,20 @@ touching either directory.
   references 0, self-text 0 misses, firewall 0 changes at 17 cutoffs; any EXC profile in `data/business_profiles.json`, `scripts/quality_classify.py`,
   `reports/*.json` and any live model are 2026 analyses, never inputs; CEG and the D, DTE, DUK, PEG, SRE and WEC batches are separate
   (retro/README.md, "EXC").
+  From 2010 (a full-data batch, `gen_exc_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates,
+  2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages, the years from 2006 that
+  Item 6 no longer prints carried from the latest earlier vintage (`carried_from`); GAAP diluted EPS every year (FY09 $4.09, FY10 $3.87,
+  FY11 $3.75, FY12 $1.42), each kept by the one-off tests on its Q4 release's listed lines, the marks and, from 2012, the purchase
+  accounting's amortization of the acquired Constellation commodity contract intangibles read as recurring (the AVGO, PFE, V and TMO
+  rule; read as a one-off, FY2012 is excluded and 46 classes of 2013 move, the batch's deciding call); no filing of 2010-2013 gives a
+  GAAP EPS range (asserted), so the last full year's GAAP EPS stands on every date, the adjusted ranges display only; each Q4 print's
+  year until its 10-K (`fy_actual`, 8 dates); no revenue or margin guide, so BASE is the latest quarter's revenue growth plus the
+  buyback; the Constellation merger (agreed 2011-04-28) text until its 2012-03-12 completion, then in the figures as published (a BGE
+  column in the releases' statements, BASE +25% to +44% on the merger quarters, the share issuance read as dilution), the deliveries
+  signal still ComEd and PECO; dividends $0.525, then $0.31 from the Q1 2013 10-Q (the February 2013 policy an intention); DURABLE;
+  CLOUD (live 2012-10-30) out of scope, no FY2009-FY2012 10-K containing the word cloud (`theme_note`, text only); nothing added to the
+  anachronism list; CHEAP 163 (every date of 2010-2012), FAIR 14, RICH 32 (2013, on FY12's $1.42) of 209 dates; the adjusted EPS moves
+  54 classes, the signals at BEAR 45, a five-year window 20; built in a new session without opening the 2008-2009 outcomes or findings
+  (retro/README.md, "EXC 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

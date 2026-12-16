@@ -133,6 +133,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 PEG          # the PEG series (Public Service Enterprise Group Incorporated) in staging/retrospective (retro/README.md, "PEG")
     python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
     python3 retro/tools/firewall.py 2010-01-01 EXC          # the EXC series (Exelon Corporation) in staging/retrospective (retro/README.md, "EXC")
+    python3 retro/tools/firewall.py 2014-01-01 EXC          # EXC 2010-2013: also a later vintage's theme reading (CLOUD live), and the cutoffs retro/README.md, "EXC 2010-2013" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -403,7 +404,8 @@ segment range for those years; the generic dividend and listing, and prices from
 supply, retail deliveries, EPS and notes, with absurd full-year actuals for the year after the latest vintage; a later vintage whose
 texts, figures, window start and first excluded year are planted; a later GAAP range with a planted adjusted companion and a later
 adjusted-only range for every year guided before CUTOFF and for the cutoff's year and the next; the generic dividend and listing (with
-a planted symbol), a later split and prices from the cutoff multiplied by 10. Run
+a planted symbol), a later split and prices from the cutoff multiplied by 10; from EXC 2010-2013 also the later vintage's reading of
+the live themes' words. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -3950,6 +3952,9 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
                  eps_first_excluded={"2097": "PLANTED"})
+        # (EXC 2010-2013) the later encodings: the vintage's reading of the live themes' words (read once CLOUD is live) and its
+        # carried years' sources
+        v.update(theme_note="PLANTED", carried_from={"2097": "PLANTED"})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "basis": "GAAP",
