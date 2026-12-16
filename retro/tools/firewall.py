@@ -4007,6 +4007,12 @@ try:
         last["raw"]["gen_parts"] = [["PLANTED A", 3, 6], ["PLANTED B", 1, 4]]
         last.update(signal_note="PLANTED", eps_scope="PLANTED")
         last["fy_actual"]["excluded"] = "PLANTED"
+        # (D 2022-2026) the vintage's GENAI and GLP1 readings and its carried-from map; the planted print's segment in neither signal
+        # ('out_parts'); a later pending-deal note (text only)
+        v["theme_reads"].update({"GENAI": "PLANTED", "GLP1": "PLANTED"})
+        v.update(carried_from={y: "PLANTED" for y in v["eps_normalized"]})
+        last["raw"]["out_parts"] = [["PLANTED", 1, 9]]
+        f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "note": "PLANTED"})
     if TICKER == "DTE":    # (retro/README.md, "DTE") absurd full-year actuals on the planted print, for the year after the latest vintage
                            # before CUTOFF, restating every year of that vintage; a later vintage whose every text and figure the models
                            # quote is planted; a later EPS guide with the builder's own fields for every year guided before CUTOFF, the

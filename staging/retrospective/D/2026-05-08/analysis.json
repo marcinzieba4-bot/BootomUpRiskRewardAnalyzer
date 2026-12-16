@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "D",
+ "company": "Dominion Energy, Inc.",
+ "as_of": "2026-05-08",
+ "price_date": "2026-05-08",
+ "price": 61.89,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on Dominion's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Dominion Energy manages its daily operations through three primary operating segments: Dominion Energy Virginia, Dominion Energy South Carolina and Contracted Energy.' (D115); 'Variability in earnings provided by Millstone relates to changes in market-based prices received for electricity and capacity as well as the timing, duration and costs of scheduled and unscheduled outages.' (D115); no FY2025 10-K word 'cyclical' (asserted); among the rules it faces: 'However, such expenditures, if significant, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ financial condition, results of operations and/or cash flows.' (D115); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; read on the vintage's own 10-K: CLOUD: out of scope: the FY2025 10-K does not contain the word 'cloud' (asserted); ECOMMERCE: out of scope: the FY2025 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted); a utility's sales are not retail; STREAMING: out of scope: the FY2025 10-K does not contain the word 'streaming' (asserted); ENERGY_TRANSITION: out of scope: the FY2025 10-K no longer describes Wexpro's gas production as Dominion's (asserted); 'In September 2023, Dominion Energy entered into an agreement with Enbridge for the Questar Gas Transaction, which included the sale of Questar Gas, Wexpro and related affiliates and was valued at approximately $4.3 billion, consisting of a purchase price of approximately $3.0 billion in cash and approximately $1.3 billion of assumed indebtedness.' ('Wexpro | The legal entity, Wexpro Company, one or more of its consolidated subsidiaries, or the entirety of Wexpro Company and its consolidated subsidiaries (a subsidiary of Enbridge effective May 2024)'): with no reserves or refinery of its own, Dominion is a power and gas utility the rules reach through its fossil units, read with its greenhouse gas words in the 'why' (the AEP and LYB business-exit reading); EV: out of scope: battery-electric vehicles displace internal combustion powertrains, auto parts and fuel retail, none a business of Dominion's; the FY2025 10-K's 'electric vehicle' words are load it serves ('qualified electric vehicle chargers.'), not a displacement (the AEP and EIX reading); CRYPTO: out of scope: its scope names payments networks, banks, exchanges and remittance, no utility; the FY2025 10-K contains neither 'crypto', 'bitcoin', 'blockchain' nor 'digital currency' (asserted); GENAI: out of scope: its scope names software seats, IT services and BPO hours, professional information, search and education content, no utility; the FY2025 10-K's artificial intelligence words are a cyber risk and load it serves ('Increased energy demand or significant accelerated growth in demand due to new data centers, expanded use of artificial intelligence, widespread adoption of electric vehicles or other customer changes could require enhancements to the Companies’ infrastructure.'), no 'generative' (asserted): demand for its own output, not a substitute for it (the AEP, EIX and CEG reading); GLP1: out of scope: its scope names snacks, beverages and medical devices, no utility; the FY2025 10-K contains neither 'GLP-1', 'obesity' nor 'weight loss' (asserted)), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Dominion Energy manages its daily operations through three primary operating segments: Dominion Energy Virginia, Dominion Energy South Carolina and Contracted Energy.' (D115); 'Variability in earnings provided by Millstone relates to changes in market-based prices received for electricity and capacity as well as the timing, duration and costs of scheduled and unscheduled outages.' (D115); no FY2025 10-K word 'cyclical' (asserted); among the rules it faces: 'However, such expenditures, if significant, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ financial condition, results of operations and/or cash flows.' (D115); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; read on the vintage's own 10-K: CLOUD: out of scope: the FY2025 10-K does not contain the word 'cloud' (asserted); ECOMMERCE: out of scope: the FY2025 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted); a utility's sales are not retail; STREAMING: out of scope: the FY2025 10-K does not contain the word 'streaming' (asserted); ENERGY_TRANSITION: out of scope: the FY2025 10-K no longer describes Wexpro's gas production as Dominion's (asserted); 'In September 2023, Dominion Energy entered into an agreement with Enbridge for the Questar Gas Transaction, which included the sale of Questar Gas, Wexpro and related affiliates and was valued at approximately $4.3 billion, consisting of a purchase price of approximately $3.0 billion in cash and approximately $1.3 billion of assumed indebtedness.' ('Wexpro | The legal entity, Wexpro Company, one or more of its consolidated subsidiaries, or the entirety of Wexpro Company and its consolidated subsidiaries (a subsidiary of Enbridge effective May 2024)'): with no reserves or refinery of its own, Dominion is a power and gas utility the rules reach through its fossil units, read with its greenhouse gas words in the 'why' (the AEP and LYB business-exit reading); EV: out of scope: battery-electric vehicles displace internal combustion powertrains, auto parts and fuel retail, none a business of Dominion's; the FY2025 10-K's 'electric vehicle' words are load it serves ('qualified electric vehicle chargers.'), not a displacement (the AEP and EIX reading); CRYPTO: out of scope: its scope names payments networks, banks, exchanges and remittance, no utility; the FY2025 10-K contains neither 'crypto', 'bitcoin', 'blockchain' nor 'digital currency' (asserted); GENAI: out of scope: its scope names software seats, IT services and BPO hours, professional information, search and education content, no utility; the FY2025 10-K's artificial intelligence words are a cyber risk and load it serves ('Increased energy demand or significant accelerated growth in demand due to new data centers, expanded use of artificial intelligence, widespread adoption of electric vehicles or other customer changes could require enhancements to the Companies’ infrastructure.'), no 'generative' (asserted): demand for its own output, not a substitute for it (the AEP, EIX and CEG reading); GLP1: out of scope: its scope names snacks, beverages and medical devices, no utility; the FY2025 10-K contains neither 'GLP-1', 'obesity' nor 'weight loss' (asserted)), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.49x; +5% to EPP floor; model-vs-market gap +0.68; conservative 2yr +64%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.49,
+  "ratio_b_fmt": "0.49x",
+  "epp": 58.99,
+  "epp_gap_pct": 4.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": 0.35,
+  "adj_composite": 2.4,
+  "market_composite": 1.72,
+  "adj_gap": 0.68,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 63.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.95,
+    "pe": 16.9,
+    "price": 33,
+    "desc": "EPS -25.1%/yr (worst year FY16-FY25 ex-FY19 ex-FY20 ex-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.96,
+    "pe": 20.5,
+    "price": 102,
+    "desc": "EPS +19.5%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY20 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 4.96,
+    "pe": 24.3,
+    "price": 121,
+    "desc": "EPS +19.5%/yr (FY16-FY25 ex-FY19 ex-FY20 ex-FY22 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.02,
+    "pe": 30.4,
+    "price": 153,
+    "desc": "EPS +20.2%/yr (best 2-yr run FY16-FY25 ex-FY19 ex-FY20 ex-FY22); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": -10.8,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 4.9,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 63.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "D (retrospective, 2026-05-08) ◉ BUY — Ratio B 0.49x (46.7% downside to Bear $33 / +95.5% upside to Bull $121) | Adj composite 2.40 vs market 1.72: gap +0.68 [UNDERVALUED] | +5% above the EPP floor $59 (17x FY26E $3.47) | Conservative 2-yr case: +63.8% total (+31.9%/yr) | At 17.8x FY26E the 15% hurdle price $82 sits at or below the BASE case; Dominion Generation operating earnings +17.8% in Q1 2026, forward revenues +23.1% (no Q2 2026 revenue guide, Q1 2026 revenue as reported); no disruption theme is live for an electric utility on this date.",
+ "sources": [
+  {
+   "id": "D84",
+   "published": "2017-02-01",
+   "filed": "2017-02-01 08:01 ET (before the open)",
+   "title": "Dominion Q4 2016 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595717000007/ex99",
+   "supports": "Q4 2016: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, the statement of income (operating revenue), and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D90",
+   "published": "2019-03-01",
+   "filed": "2019-02-28 17:17 ET (after the close)",
+   "title": "Dominion Energy, Inc. FY2018 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312519057924/d662998d10k",
+   "supports": "FY2018 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D91",
+   "published": "2020-02-28",
+   "filed": "2020-02-28 08:56 ET (before the open)",
+   "title": "Dominion Energy, Inc. FY2019 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312520054469/d854390d10k",
+   "supports": "FY2019 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D92",
+   "published": "2021-02-25",
+   "filed": "2021-02-25 08:17 ET (before the open)",
+   "title": "Dominion Energy, Inc. FY2020 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000156459021008442/d-10k_20201231",
+   "supports": "FY2020 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D111",
+   "published": "2022-02-24",
+   "filed": "2022-02-24 12:58 ET (during the session)",
+   "title": "Dominion Energy, Inc. FY2021 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000156459022006589/d-10k_20211231",
+   "supports": "FY2021 annual report (Item 6 reserved): the consolidated statements of income and cash flows, the EPS note's share counts, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D112",
+   "published": "2023-02-21",
+   "filed": "2023-02-21 07:00 ET (before the open)",
+   "title": "Dominion Energy, Inc. FY2022 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000095017023003287/d-20221231",
+   "supports": "FY2022 annual report (Item 6 reserved): the consolidated statements of income and cash flows, the EPS note's share counts, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D113",
+   "published": "2024-02-23",
+   "filed": "2024-02-23 07:30 ET (before the open)",
+   "title": "Dominion Energy, Inc. FY2023 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000095017024019110/d-20231231",
+   "supports": "FY2023 annual report (Item 6 reserved): the consolidated statements of income and cash flows, the EPS note's share counts, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D114",
+   "published": "2025-02-27",
+   "filed": "2025-02-27 08:17 ET (before the open)",
+   "title": "Dominion Energy, Inc. FY2024 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000095017025028387/d-20241231",
+   "supports": "FY2024 annual report (Item 6 reserved): the consolidated statements of income and cash flows, the EPS note's share counts, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D115",
+   "published": "2026-02-23",
+   "filed": "2026-02-23 12:00 ET (during the session)",
+   "title": "Dominion Energy, Inc. FY2025 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231",
+   "supports": "FY2025 annual report (Item 6 reserved): the consolidated statements of income and cash flows, the EPS note's share counts, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D132",
+   "published": "2026-02-23",
+   "filed": "2026-02-23 07:31 ET (before the open)",
+   "title": "Dominion Energy Q4 2025 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526062432/d-ex99",
+   "supports": "Q4 2025: the consolidated statement of income (operating revenue, diluted EPS from continuing operations), Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, and the reconciliations of reported to operating earnings"
+  },
+  {
+   "id": "D133",
+   "published": "2026-05-01",
+   "filed": "2026-05-01 07:31 ET (before the open)",
+   "title": "Dominion Energy Q1 2026 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526199099/d-ex99",
+   "supports": "Q1 2026: the consolidated statement of income (operating revenue, diluted EPS from continuing operations), Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, and the reconciliations of reported to operating earnings"
+  },
+  {
+   "id": "D17",
+   "published": "2007-08-01",
+   "filed": "2007-08-01 09:37 ET (during the session)",
+   "title": "Dominion Q2 2007 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-07-000048.txt",
+   "supports": "Q2 2007: Schedule 1's operating revenue, segment and consolidated operating earnings and EPS, GAAP earnings and EPS, the diluted share count, and the reconciliations of operating to GAAP earnings"
+  },
+  {
+   "id": "D28",
+   "published": "2007-10-30",
+   "filed": "2007-10-29 17:08 ET (after the close)",
+   "title": "Dominion 8-K (Items 5.02 and 8.01, exhibit 99): the two-for-one stock split and the dividend increase",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-07-000063.txt",
+   "supports": "the two-for-one split of the common stock and the quarterly dividend rate of $0.79 (39.5 cents after the split)"
+  },
+  {
+   "id": "W0",
+   "published": "2026-05-08",
+   "title": "Yahoo Finance daily prices, D and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/D/history",
+   "supports": "close $61.89 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY19 ex-FY20 ex-FY22 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}
