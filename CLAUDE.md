@@ -3608,7 +3608,22 @@ touching either directory.
   intentions; DURABLE; EV and CRYPTO join the themes read on each 10-K's words, all out of scope, the cloud words quoted as an accounting
   standard and the company's own hosted service contracts (`theme_reads`, `cloud_words`, text only); "ESG Progress Plan" joins the
   anachronism list; RICH 197, CHEAP 8, FAIR 4 of 209 dates; the signals at XBULL move 17 classes, a five-year window 13; built in a new
-  session without opening the 2008-2017 outcomes or findings (retro/README.md, "WEC 2018-2021").
+  session without opening the 2008-2017 outcomes or findings (retro/README.md, "WEC 2018-2021"). From 2022 (a full-data batch, `gen_wec_2226.py`
+  appending to the 2008-2021 sheet, every earlier fact asserted unchanged; WEC's last range): 258 dates, 2022-01-07 to 2026-12-11 (the
+  last-date rule), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6, so each vintage takes its income statement's
+  three years and carries the rest (`statement_years`, `carried_from`; no year restated); EPS at the company's figure excluding only
+  listed one-offs as decided in 2008: 2021 $4.11 and 2022 $4.45 GAAP, 2023 $4.63 without the $0.41 impairment of the Peoples Gas capital
+  costs the ICC disallowed (GAAP $4.22), 2024 $4.88 without the $0.06 QIP rider disallowance (GAAP $4.83), 2025 $5.27 without the $0.46
+  charge of the QIP and UEA riders settlement (GAAP $4.81): three Illinois charges in three years read as listed one-offs, the batch's
+  deciding call (GAAP moves 16 classes); the quarters at the releases' adjusted figures where printed; the EPS ranges' midpoints, the
+  adjusted range where a filing gives both (the 8-Ks of 2024-01-08 and 2026-01-05, the Q3 2024 release; `basis`, a guide's own field,
+  new in `build_wec.py`), FY2023-FY2026 each first in an investor presentation, FY2024 none for three weeks after the Q4 2023 release
+  (FY23's $4.63 stands); no revenue or margin guide, so BASE is the latest quarter's revenue growth plus the buyback (the gas cost
+  pass-through in it: 64 classes at 0%); dividends $0.7275 to $0.9525 a quarter from the Q4 releases' declaration sentences; DURABLE;
+  GENAI and GLP1 join the themes read on each 10-K's words, all out of scope (AI a technology it adopts, data centers load; the EV
+  charging pilots its own; the FY2022 10-K's "offshore pipelines" gas supply; `theme_reads`, text only); "VLC Tariff" joins the
+  anachronism list; RICH 152, CHEAP 102, FAIR 4 of 258 dates; the signals at XBULL move 135 classes, at BEAR 102, a five-year window 61;
+  built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "WEC 2022-2026").
   DTE (DTE Energy Company, NYSE: DTE, CIK 936340), the eighty-third ticker, sits in `staging/retrospective/DTE` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D machinery (`build_dte.py`,
   `dte_engine.py.tmpl`, `retro/generators/dte/`) for the holding company of Detroit Edison (an electric utility) and MichCon (a gas utility)

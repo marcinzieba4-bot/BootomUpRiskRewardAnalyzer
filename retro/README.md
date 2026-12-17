@@ -64369,6 +64369,209 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WEC/FINDINGS.md`: hypotheses, never inputs.
 
+### WEC 2022-2026: the FY2021-FY2025 vintages without Item 6, the company's adjusted 2023-2025 (the Illinois charges), the two-basis ranges, the Q4 releases' declared dividends, GENAI and GLP1 read
+
+The coordinating session asked for 2022-2026 ("find newest code. do retrospective analysis for WEC, 2022-2026. same rules as before"),
+from its branch `claude/peaceful-goodall-nfkhoa` (de586694bf, "Merge WEC 2018-2021", 88 tickers); nothing else was merged in. WEC's last
+range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/WEC/FINDINGS.md`, `SERIES.md`,
+the `outcome.json` files); any WEC profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any live
+model at the repository root are 2026 analyses and were not opened. AEP, D and PCG, then SO, NEE, ETR and AWK, were read for method
+encodings only; the DTE, DUK, EXC, PEG and SRE batches built in parallel sessions are separate (their names appear in no WEC fact; the
+8-K of 2026-08-18's Point Beach power purchase agreement names NextEra's Point Beach subsidiary as the counterparty, read by its items
+and not encoded). Every judgement call below was decided before any 2022-2026 outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py index 783325 <dir>
+python3 retro/tools/edgar.py fetch 783325 <dir> --from 2022-01-01 --to 2026-12-11 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 783325 <dir> --acc 0000107815-21-000264 0000107815-21-000296   # the Q3 2021 10-Q, the 2021-12-03 deck
+python3 -I retro/generators/wec/gen_wec_2226.py --filings <dir> --facts-in <scratch>/WEC0821.json   # -> retro/facts/WEC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_wec_2226.json                                     # 320/320
+python3 retro/build_wec.py --weekly 2008-01-01 2009-12-31                                            # the 731 earlier models,
+python3 retro/build_wec.py --weekly 2010-01-04 2013-12-31                                            #   byte-identical (each range
+python3 retro/build_wec.py --weekly 2014-01-06 2017-12-31                                            #   built as first built)
+python3 retro/build_wec.py --weekly 2018-01-01 2021-12-31
+python3 retro/build_wec.py --weekly 2022-01-03 2026-12-11                                            # 258 dates, 2022-01-07 .. 2026-12-11
+for d in staging/retrospective/WEC/202{2,3,4,5,6}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/wec/controls_wec.py --from 2022-01-01 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11
+python3 retro/generators/wec/sens_wec_2226.py <scratch>
+python3 retro/tools/firewall.py 2026-12-12 WEC      # and the cutoffs listed below
+```
+
+`<scratch>/WEC0821.json` is the 2008-2021 sheet (`git show de586694bf:retro/facts/WEC.json`). The `run` loop rebuilds
+`staging/retrospective/index.json` after every date; the session ran `retro_tool`'s own `cmd_run` on the 258 folders in one process with
+the index rebuilt once at the end (the same checks; nothing else differs), as the AEP 2022-2026 batch did.
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address), and EDGAR full-text search answered it too; Yahoo's cached series ran to
+2026-12-16 with no factor after the 2011 split (checked). Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02,
+exhibit 99.1: the headline paragraphs, every adjusted-EPS sentence and reconciliation table, every guidance sentence and the Q3 2024
+release's guidance reconciliation, the dividend sentences, the parent's income statement and the dividends-per-share row); the consolidated
+income statements, statements of cash flows and of equity (the dividends per share), Item 1's regulated-rates table and electric sales
+volumes, Items 1, 1A and 5 of the FY2021-FY2025 10-Ks; the Wisconsin segment's electric sales volumes (three and nine months) of the fifteen
+10-Qs of Q1 2022 to Q3 2026 and the Q3 2021 10-Q's nine months (a 2018-2021 source, `WE152`); the Item 2.02 8-Ks of 2024-01-08 (the ICC
+disallowance's impairment and the two-basis 2023 guidance), 2026-01-05 (the rider reserve increase and the two-basis 2025 guidance, with an
+investor deck) and 2026-02-03 (the QIP and UEA riders settlement, no exhibit); every Item 7.01 investor presentation (exhibit 99.1, filed)
+of November 2021 to December 2026 for its EPS ranges and dividend statements; every other 8-K of the period by its items and first
+paragraph (officers and directors, annual meeting votes, rate case filings, orders and settlements in Wisconsin and Illinois, the Oak Creek
+units' extensions, the Point Beach power purchase agreement, the 2024 and 2025 convertible notes and the debt offerings filed through
+financial printers). **Not read:** the 10-Qs beyond their electric tables, the subsidiaries' own filings, the proxy statements, the
+financial packages the releases say are posted on the web site and the calls (none filed). The fact sheet is generated by
+`gen_wec_2226.py`, appending to the 2008-2021 sheet with every earlier fact asserted unchanged: each figure from its own labelled row,
+every rate computed, every quotation and table fragment asserted in its own filing; the 320 strings were checked with `verbatim.py`
+(320/320). Sources `WE159`-`WE205`. Decided on 2026-12-17, before any 2022-2026 outcome:
+
+- **The company and its listing.** WEC Energy Group, Inc., NYSE: WEC, on every date (each FY2021-FY2025 10-K: 'Our common stock is listed
+  on the New York Stock Exchange under the ticker symbol "WEC."'); no change of name, no split, no distribution, no Yahoo factor (prices as
+  traded; the 2011 split stays the `splits` record). The renewable generation purchases (Sapphire Sky, Samson I, Red Barn, West Riverside,
+  Hardin Solar III, Whitewater and the other plants the statements of cash flows name), the 2024 and 2025 convertible notes and the 2025
+  equity issuance are in the figures as published (the shares reach BASE only through the diluted counts); none is a merger paid in shares
+  like the Integrys acquisition the builder's `pending_deals` encodes, so nothing is text-only.
+- **Release timing.** Every earnings 8-K of Q4 2021 to Q3 2026 was accepted before the open (07:2x ET), none on a Friday. The 10-Ks came
+  weeks after the Q4 releases (2022-02-24, 2023-02-23, 2024-02-22, 2025-02-21, 2026-02-20, each during the session), so **each Q4 print
+  extends the history** (`fy_actual`, as decided in 2008): FY2021 on 2022-02-04 to 2022-02-18, FY2022 on 2023-02-03 to 2023-02-17, FY2023 on
+  2024-02-02 to 2024-02-16, FY2024 on 2025-02-05 to 2025-02-14 and FY2025 on 2026-02-06 to 2026-02-13.
+- **The vintages: Item 6 is reserved in every FY2021-FY2025 10-K**, so each vintage takes its income statement's three years (revenue,
+  diluted EPS, diluted shares) and carries the earlier years from the latest earlier vintage with their own sources and publication dates
+  (`statement_years`, `carried_from`; the AEP, PEG and AWK encoding), the ten fiscal years to the latest one; every overlapping year equals
+  the earlier vintage's figure (asserted: no restatement); the dividend for the year from the statement of equity ("Common stock dividends of
+  $2.71 per share", ...). The 2011 net-income seam leaves with the FY2021 10-K.
+- **EPS: diluted EPS from continuing operations, each year from the latest filing that reports it, at the company's figure excluding only
+  listed one-offs where a filing prints it (the ACN rule, as decided in 2008).** 2021 ($4.11) and 2022 ($4.45) are GAAP: the Q4 2021 and
+  Q4 2022 releases print no adjusted figure (asserted; the Q4 2023 release adds "There were no adjustments to GAAP net income or earnings per
+  share in 2022.", read but not cited by the FY2022 vintage, which precedes it). **2023 is the Q4 2023 release's $4.63** without the $0.41
+  non-cash impairment of the Peoples Gas capital costs the ICC disallowed (GAAP $4.22: "Full-year 2023 earnings include a non-cash charge of
+  41 cents per share related to previous capital investments that were disallowed by the Illinois Commerce Commission. Excluding this charge,
+  WEC Energy Group's adjusted earnings for 2023 rose to $4.63 per share"; the 8-K of 2024-01-08 calls the disallowance "highly unusual and
+  not indicative of WEC's operating performance"); **2024 the Q4 2024 release's $4.88** without the $0.06 QIP rider disallowance (GAAP
+  $4.83); **2025 the Q4 2025 release's $5.27** without the $0.46 charge of the proposed QIP and UEA riders settlement with the Illinois
+  Attorney General (GAAP $4.81). Each is a listed charge from a named regulatory decision, the reconciliation's only line besides its tax
+  (the AEP disallowance, ETR special-item and PCG San Bruno readings); that three Illinois charges came in three successive years is the
+  batch's deciding call (a recurring reading moves 16 classes, below). No year comes near the one-off tests (2023's charge $129.8 million
+  after tax against $1,461.5 million of net income without it, 2025's $148.7 million against $1,706.2 million). The earlier years keep the
+  2018-2021 sheet's figures (2014-2016 and 2017 at the company's). BEAR is 2015's -0.4%/yr to the Q4 2024 print and the 0% cap from
+  2025-02-05, when 2015 leaves the ten years (the history never falls after it).
+- **The quarters' EPS signal** at the company's figure where a release prints one excluding a listed item, each against the year-ago quarter
+  as the release shows it (the 2008 rule): Q4 2023 at $1.10 (GAAP $0.69) against Q4 2022's $0.80, Q3 2024 at $0.82 (GAAP $0.76) against
+  $1.00, Q4 2024's year-ago quarter at $1.10, Q3 2025's at $0.82, and Q4 2025 at $1.42 (GAAP $0.97) against $1.43; every other quarter GAAP.
+  The margins stay as reported (the impairments in operating income), the frozen definition.
+- **Current-FY EPS: the midpoint of the latest EPS range for the year**, the releases' sentences and the investor presentations' ranges
+  where a presentation first states one, as decided in 2008 and 2010 (the releases' reaffirmations encoded, the presentations' restatements
+  not; "top end", "upper end" and "upper half" words keep the range). January 2022: FY2021E $4.06 (the 2018-2021 sheet). FY2022 $4.29-4.33
+  (the Q4 2021 release, reaffirming the 2021-12-03 deck's range), $4.34-4.38 (Q1 2022), $4.36-4.40 (Q2), $4.38-4.40 (Q3). FY2023 $4.58-4.62,
+  first in a filing in the deck of 2023-01-11 (after the close, so 2023-01-12; the November and December 2022 decks state none), reaffirmed
+  by the Q4 2022 to Q3 2023 releases. **FY2024 has no range in a filing until the deck of 2024-02-16** (after the close on a Friday before
+  the Presidents' Day holiday, so 2024-02-20: $4.80-4.90): the Q4 2023 release gives no guidance at all, so FY23's $4.63 stands on 2024-02-02
+  to 2024-02-16 (3 dates, the rollover rule); reaffirmed in Q1 and Q2 2024. FY2025 $5.17-5.27 first in the deck of 2024-12-06 (2024-12-09),
+  reaffirmed by the Q4 2024 to Q3 2025 releases; FY2026 $5.51-5.61 first in the deck of 2025-12-05 (2025-12-08), reaffirmed by the Q4 2025,
+  Q1 and Q2 2026 releases, then $5.60-5.64 (Q3 2026). The deck of 2026-12-04's FY2027 $5.97-6.07 (2026-12-07) is recorded, never current.
+- **The two-basis ranges** (`basis`, a guide's own field, new in `build_wec.py`; the builder shows it in the guide line): the 8-K of
+  2024-01-08 gives 2023 "on a GAAP basis ... $4.17 to $4.21" and "on an adjusted basis (non-GAAP) ... $4.58 to $4.62", the Q3 2024 release
+  2024's $4.74-4.84 GAAP and $4.80-4.90 adjusted, and the 8-K of 2026-01-05 2025's $4.83-4.93 GAAP and $5.17-5.27 adjusted; **each adjusted
+  range is the year's guide** (the ACN rule for a guide given with and without an announced one-off, as for the 2015 range in 2014-2017),
+  the GAAP range shown. Each excludes only the charge that the year's EPS excludes, so guide and history stay on one basis.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's revenue growth plus the buyback, as before. The prints read
+  +26.9% (Q2 2022) to -14.0% (Q2 2023), the natural gas cost pass-through of 2022 and its reversal in 2023-2024 in them as published, and
+  +17.5% to +8.9% in 2025-2026; the year-ago columns are each release's own.
+- **Dividends: each new quarterly rate from the filing that first states it as set** (as decided in 2010-2021): from 2022 the Q4 releases'
+  sentences, each the first filing after the board's January declaration ("On Jan. 20, the board of directors declared a quarterly cash
+  dividend of 72.75 cents per share", then 78, 83.5, 89.25 and 95.25 cents, on 2022-02-03, 2023-02-02, 2024-02-01, 2025-02-04 and
+  2026-02-05); the December and January decks' "planning to raise" sentences are intentions (read and asserted, not encoded), and the
+  later decks' "Annualized based on 1st quarter ... dividend" restate a rate already stated. 0 classes either way.
+- **Signals and thresholds unchanged** (frozen in 2008). Electric MWh sales from the 10-Q's Wisconsin segment table (headed "Electric Sales
+  Volumes (MWh - in thousands)" from the FY2021 10-K and the 2026 10-Qs, read by its columns), a Q4 the 10-K's year less the third quarter's
+  nine months, from its own date (n/r before it); every total includes the Michigan customer-choice sales in both columns (footnoted). The
+  Q2 2024 10-Q came the afternoon of its release, so the week's model has it.
+- **Durability: DURABLE, risk 2.** No FY2021-FY2025 10-K uses the word cyclical (asserted). The "why" quotes each vintage's
+  holding-company, electric-sales seasonality and seasonal-results sentences (the FY2025 10-K's own wording of the last).
+- **Live themes.** GENAI (2022-11-30) and GLP1 (2023-08-08) join OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO,
+  each read on the vintage's own 10-K (`theme_reads`; `build_wec.py` now reads GENAI and GLP1, and a vintage's own OFFSHORE reading where
+  it has one): no e-commerce, streaming, crypto, GLP-1, obesity or weight-loss words in any FY2021-FY2025 10-K and no reserves, mine or
+  refinery of its own (asserted), so each is out of scope; the words a 10-K does contain are quoted (text only): CLOUD, the company's own
+  "cloud computing arrangements that are hosted service contracts" (a buyer of the service) and from the FY2023 10-K the solar panels'
+  "cloudy and rainy days"; EV, the FY2021-FY2022 10-Ks' "pilot programs for WE and WPS to install and maintain electric vehicle (EV) charging
+  equipment" and the glossary's "EV | Electric Vehicle" to the FY2024 10-K (an electric utility sells the power such vehicles use: the EIX,
+  AEP and D reading); OFFSHORE, the FY2022 10-K's one "offshore pipelines" (natural gas supply infrastructure); GENAI, the FY2024-FY2025
+  10-Ks' "We are using AI primarily through services provided by our third party vendors" (a technology it adopts) and data centers as load
+  its utilities forecast and serve (the ETR, AEP and PCG reading); ENERGY_TRANSITION, its greenhouse gas risk factor as a cost of its own
+  generating fleet. The watch list stays empty.
+- **Adds nothing:** the presentations restating a filed range or rate, the "6.5 to 7 percent" and "7 to 8 percent" long-term growth words,
+  the capital plans' amounts, the rate case filings, orders and settlements (8.01), the Oak Creek extensions, the Point Beach power purchase
+  agreement (subject to approval), the convertible notes and debt offerings, officer, director and annual meeting 8-Ks.
+- **Anachronism list:** "VLC Tariff" (2025-04-04, We Energies' Very Large Customer tariff for data centers) joins `taxonomy_eras.json`,
+  dated by EDGAR full-text search under CIK 783325 (27 hits to 2026-12-11, all returned, the first the investor presentation 8-K of
+  2025-04-04; marked approx). No model of any ticker contains it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates, with no warning.**
+- **Verbatim** 320/320; **forward references** 0 in the 123 dated facts of 2022-2026 (a first draft cited the Q4 2023 release's "no
+  adjustments ... in 2022" in the FY2022 vintage's one-off test, a filing a year later: caught by `forward_refs.py` and fixed before any
+  model was validated); **self-text** 12 misses of 1,220 tokens over 123 facts with "Ks" and "TV" allowed, all method words ("GLP" of the
+  GLP1 reading and "Western IT" of the OFFSHORE scope, both registry text) or carried text ("Treasury Grant", the 2013 one-off test the
+  vintages carry, whose filing predates this download); **leak scan** 0 hits in 108,746 (model, later token) pairs; the latest print in force
+  shows a token of its own in 258 of 258 models.
+- **Controls** (`controls_wec.py`, in memory, over 2022-2026): 81 controls (each print's revenues and each MWh table's quarter +10%,
+  each Q4 print's full-year EPS +$0.01, each vintage's last-year EPS and revenue, each guide +$0.10, each dividend $0.99): 0 change a model
+  dated before its publication; 77 change the first weekly date on or after it, 4 are inert (the decks of 2023-01-11, 2024-12-06 and
+  2025-12-05, each range reaffirmed by a Q4 release before its year is current, and the deck of 2026-12-04's FY2027 range, never current).
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte; the shared code is untouched but for the firewall tool's WEC entries
+  and `taxonomy_eras.json`'s one term; no other ticker's model changes.
+- **Firewall** (run serially after the set-up, build and validation outputs were committed): it passes at all 24 cutoffs (the first week
+  after the first built date, 2022-01-08; every print, vintage, guide and dividend date that opens a new reading: 2022-02-03, 2022-02-24,
+  2022-05-02, 2022-08-02, 2022-11-01, 2023-01-12, 2023-02-02, 2023-02-23, 2024-01-08, 2024-02-01, 2024-02-20, 2024-02-22, 2024-10-31,
+  2024-12-09, 2025-02-04, 2025-02-21, 2025-12-08, 2026-01-06, 2026-02-05, 2026-02-20, 2026-10-29, 2026-12-07; and 2026-12-12: 732 to 989
+  dates each, the 2008-2021 models included), 0 files changed and no planted text; the price caches parse afterwards. The plant adds to the
+  2008-2021 one the later vintage's GENAI, GLP1 and OFFSHORE readings and statement years and a planted basis on every planted guide.
+
+Seen in the build (method behaviour, not tuned). The window's median runs 19.5x to 20.6x and the EPP floor 17x, then 18x; BEAR is -0.4%/yr
+to the Q4 2024 print and 0% after; the current-FY P/E runs 16.1x to 24.6x (the 0th to 90th percentile), so the class turns on Ratio B,
+whose upside leg follows BASE, that is the latest quarter's revenue growth:
+- **Totals: RICH 152, CHEAP 102, FAIR 4.** 2022: RICH 42, CHEAP 9, FAIR 1. 2023: RICH 29, CHEAP 21, FAIR 2. 2024: CHEAP 29, RICH 23. 2025:
+  RICH 27, CHEAP 24, FAIR 1. 2026: RICH 31, CHEAP 19. Legacy tiers: BUY 214, AVOID 21, ACCUMULATE 17, WATCHLIST 6.
+- **FY21E $4.06 to FY22E $4.39** (2022-01-07 to 2023-01-27, 56 dates): RICH on 46 at 20.6-24.6x; CHEAP on 9 (19.2-23.8x) and FAIR on 1
+  from the Q2 2022 print (BASE on its +26.9% revenue growth) to the Q3 2022 print, through the autumn 2022 low (2022-10-14 at $84.30, 19.2x).
+- **FY23E $4.60, then FY23's $4.63** (2023-02-03 to 2024-02-16, 55 dates): CHEAP on 26 (16.7-21.1x: 12 on the Q4 2022 print's +16.2%,
+  February-April 2023, and 14 from the Q3 2023 print to 2024-02-16), RICH on 27 (17.2-21.4x, the Q1 and Q2 2023 prints' revenue declines
+  among them), FAIR on 2 (2023-09-29, 2023-10-06).
+- **FY24E $4.85** (2024-02-23 to 2025-01-31, 50 dates): CHEAP on 24 to 2024-08-09 (16.1-18.1x, from the window's 0th percentile), RICH on
+  26 from the Q2 2024 print (18.3-20.8x) as the price rose to $101.
+- **FY25E $5.22** (2025-02-05 to 2026-01-30, 52 dates): CHEAP on 28 (19.3-21.0x: the Q4 2024 print's dates, the Q1 2025 print's +17.5%
+  from 2025-05-07, December 2025 and January 2026), RICH on 23 (20.4-22.4x), FAIR on 1.
+- **FY26E $5.56, then $5.62** (2026-02-06 to 2026-12-11, 45 dates): RICH on 30 (19.6-21.4x), CHEAP on 15 (18.2-20.8x: 2026-02-06, the Q2
+  2026 print's dates to 2026-10-09, and four after the Q3 2026 raise).
+
+How far each call moves the classes (the 258 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_wec_2226.py`; no outcome consulted):
+- 2023-2025 at GAAP (the three Illinois charges kept as recurring; their quarters and the two-basis years' guides at GAAP): 16 classes
+  (CHEAP to RICH 9, RICH to FAIR 4, RICH to CHEAP 2, FAIR to CHEAP 1) and 34 tiers, 2024-01-12 to 2026-11-13: the batch's own EPS call;
+- GAAP EPS throughout (2014-2017 and 2023-2025 unadjusted, the quarters and guides too): 90 classes (CHEAP to FAIR 43, RICH to FAIR 35) and
+  181 tiers, mostly through BEAR (2015's GAAP $2.34 against 2014's $2.59 holds the ten years to 2025);
+- no EPS guide used (the last full year's EPS on every date): 51 classes (CHEAP to RICH 42) and 80 tiers;
+- BASE at 0% on every print (no revenue growth read): 64 classes (CHEAP to RICH 51) and 47 tiers; every data signal at its BEAR value: 102
+  classes (CHEAP to RICH 98); at its XBULL value: 135 (RICH to CHEAP 118); no tier either way;
+- a five-year P/E window: 61 classes (RICH to CHEAP 33, CHEAP to RICH 17) and 56 tiers;
+- electric MWh n/r on every latest print: 17 classes;
+- the investor presentations' ranges unused: 4 classes (2024-03-08 to 2024-04-26: the FY2024 range would wait for the Q1 2024 release);
+  the "top end", "upper end" and "upper half" words read as the top: 3 classes; the 2022-2026 declared dividends unused: 0.
+
+Judgement calls that could carry hindsight:
+- 2023, 2024 and 2025 at the company's adjusted $4.63, $4.88 and $5.27, reading three Illinois regulatory charges in three successive years
+  (the ICC's capital disallowance, the QIP rider disallowance, the riders settlement) as listed one-offs, by a builder who knows how those
+  proceedings ended (GAAP: 16 classes, 34 tiers), with the adjusted ranges beside the GAAP ones as the guides;
+- BASE on the latest quarter's reported revenue growth, so the natural gas cost pass-through carries most CHEAP dates (64 classes at 0%)
+  (the frozen rule, not tuned here);
+- the guides counted from the first filing that states each (FY2023, FY2024, FY2025 and FY2026 from investor presentations; FY2024 none
+  for three weeks after the Q4 2023 release), the "top end"/"upper end" words read as keeping the range (3 classes);
+- the signals as frozen in 2008, with the Wisconsin segment's MWh (102 classes at BEAR, 135 at XBULL);
+- the dividend rates from the Q4 releases, the "planning to raise" sentences read as intentions (0 classes), DURABLE, risk 2, and every live
+  theme read as out of scope for an electric and gas utility with no reserves of its own, the AI and data center words read as a technology
+  it adopts and load it serves, the EV words as its own charging pilots;
+- the parts of the filings listed above as not read: a number guided only on a call or in the posted financial package would be missed,
+  though every release, every 8-K's text and every filed presentation was read.
+
+The hindsight results are in `staging/retrospective/WEC/FINDINGS.md`: hypotheses, never inputs.
+
 ## DTE (DTE Energy Company): the eighty-third ticker, in staging, 2008-2009
 
 The DTE series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

@@ -44,6 +44,10 @@ close ('pending_deals', the D encoding); ECOMMERCE, STREAMING and ENERGY_TRANSIT
 ('theme_reads', the D, AEP and ETR encoding), all out of scope; a vintage may carry its own key-trigger text ('key_tail').
 (WEC 2018-2021, retro/README.md "WEC 2018-2021") EV (2020-01-01) and CRYPTO (2020-10-21) are read on the vintage's own 10-K like the
 2015 themes, all out of scope; from the FY2018 10-K the vintage's cloud words are quoted in its CLOUD reading ('cloud_words' counts them).
+(WEC 2022-2026, retro/README.md "WEC 2022-2026") The FY2021-FY2025 10-Ks reserve Item 6, so each vintage holds its income statement's three
+years and carries the rest ('statement_years', 'carried_from'); a guide may state its own basis ('basis': the adjusted ranges for 2023-2025
+beside the GAAP ones, the ACN rule); GENAI (2022-11-30) and GLP1 (2023-08-08) are read on the vintage's own 10-K, and a vintage may read
+OFFSHORE on its own words, all out of scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open, none on a Friday.
@@ -90,7 +94,9 @@ FYA_OPTIONAL = {"restates"}         # (WEC 2014-2017) the year before, restated 
 # (WEC 2014-2017) the live themes a vintage reads on its own 10-K's words ('theme_reads'), all out of scope for WEC on these dates
 READ_THEMES = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 READ_THEMES |= {"EV", "CRYPTO"}     # (WEC 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21), read on the vintage's own 10-K too
+READ_THEMES |= {"GENAI", "GLP1"}    # (WEC 2022-2026) GENAI (2022-11-30) and GLP1 (2023-08-08), read on the vintage's own 10-K too
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
+GUIDE_OPTIONAL = {"basis"}          # (WEC 2022-2026) a range's own basis (the adjusted ranges beside a GAAP one: the ACN rule)
 
 
 def fiscal_year_end(n):
@@ -221,7 +227,7 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet")
+        assert set(g) - GUIDE_OPTIONAL == GUIDE_KEYS and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     # (WEC 2014-2017) a name changed since the vintage applies from its publication until a vintage carries it (the D and SPGI encoding)
     renames = [n for n in facts["company_names"] if n["published"] <= as_of]
@@ -313,7 +319,7 @@ def build(as_of, facts, raw, spx, engine, out):
                                         + "(the release's income statement)",
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); "
-                  + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ({facts['eps_guide_basis']})" if eg else
+                  + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ({eg.get('basis', facts['eps_guide_basis'])})" if eg else
                      f"no EPS range for the year gives a field: the {shown[-1]['doc']}'s '{shown[-1]['quote']}' is display only, as "
                      f"{ends[-1]['note']} ({ends[-1]['source']})" if shown else
                      "no EPS guide for the year in any filing public on this date"))
@@ -391,8 +397,10 @@ def build(as_of, facts, raw, spx, engine, out):
                       + f"), and the {h['fy_label']} vintage's 10-K contains neither 'cloud' nor 'offshore', so the watch list is empty")
     if later:          # (WEC 2014-2017) every live theme with its registered scope and the vintage's own reading of its 10-K's words
         reads = h["theme_reads"]
-        why = h["why"] + ("; no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from "
-                          f"{live[0][0]}) is scoped to '{live[0][2]}', and the {h['fy_label']} vintage's 10-K contains no 'offshore'; read on "
+        # (WEC 2022-2026) a vintage may read OFFSHORE on its own 10-K's words too (the FY2022 10-K's one 'offshore' is gas supply pipelines)
+        off_text = (f"OFFSHORE (live from {live[0][0]}): {reads['OFFSHORE']}" if "OFFSHORE" in reads else
+                    f"OFFSHORE (live from {live[0][0]}) is scoped to '{live[0][2]}', and the {h['fy_label']} vintage's 10-K contains no 'offshore'")
+        why = h["why"] + ("; no live disruption theme's scope names an electric and gas utility (" + off_text + "; read on "
                           "that 10-K: " + "; ".join(f"{k} (live from {d}): {reads[k]}" for d, k, _ in live if k != "OFFSHORE")
                           + "), so the watch list is empty")
     kind, pit_risk = "DURABLE", 2

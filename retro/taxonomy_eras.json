@@ -4916,6 +4916,12 @@
     "note": "WEC Energy Group's 2021-2025 capital plan name (WEC 2018-2021): the earliest file date in EDGAR full-text search results for filings under CIK 783325 (from 2001; 20 hits to 2021-12-31, all returned, the first the investor presentation 8-K of 2020-11-06); an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "VLC Tariff",
+    "first_seen": "2025-04-04",
+    "approx": true,
+    "note": "We Energies' Very Large Customer tariff for data centers of WEC Energy Group's later filings (WEC 2022-2026): the earliest file date in EDGAR full-text search results for filings under CIK 783325 (from 2015; 27 hits to 2026-12-11, all returned, the first the investor presentation 8-K of 2025-04-04); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
     "term": "DTE Electric Company",
     "first_seen": "2013-01-02",
     "approx": true,

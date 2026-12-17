@@ -135,6 +135,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 WEC          # WEC 2010-2013 (the 2011 split, the investor presentations' ranges, the declared dividends; retro/README.md, "WEC 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WEC          # WEC 2014-2017 (the Integrys acquisition, the name, the FY2015 guide basis, the live themes; retro/README.md, "WEC 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WEC          # WEC 2018-2021 (the Tax Act's 2017, the presentations' ranges and dividends, EV and CRYPTO read; retro/README.md, "WEC 2018-2021")
+    python3 retro/tools/firewall.py 2026-12-12 WEC          # WEC 2022-2026 (the statement-only vintages, the adjusted 2023-2025, the two-basis ranges, GENAI and GLP1 read; retro/README.md, "WEC 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 PEG          # the PEG series (Public Service Enterprise Group Incorporated) in staging/retrospective (retro/README.md, "PEG")
     python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 PEG          # PEG 2014-2017: the plant unchanged (the later vintage's five theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2014-2017" lists
@@ -3911,6 +3912,8 @@ try:
         # full-year actuals, a later name, a later pending deal (and its close), and a later end of every guided year's guide basis
         v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, key_tail="PLANTED")
         v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")         # (WEC 2018-2021) the later vintage's EV and CRYPTO readings
+        v["theme_reads"].update(GENAI="PLANTED", GLP1="PLANTED", OFFSHORE="PLANTED")   # (WEC 2022-2026) and its GENAI, GLP1, OFFSHORE
+        v.update(statement_years=["2099"], carried_from={"2099": "PLANTED"})          #   readings and its statement years
         last["fy_actual"]["restates"] = {y: {"eps_normalized": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"], "note": "PLANTED"})
         f.setdefault("pending_deals", []).append({"published": later, "source": "PLANTED", "note": "PLANTED"})
@@ -3921,7 +3924,7 @@ try:
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
-                                    "quote": "PLANTED"})
+                                    "quote": "PLANTED", "basis": "PLANTED"})    # (WEC 2022-2026) a planted basis too
         for x in f.get("listings", []):
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"
