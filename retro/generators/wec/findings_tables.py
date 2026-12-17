@@ -30,8 +30,10 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
     g = re.search(r"(FY\d{4}E): EPS guide, the (.+?)'s EPS range \$([\d.]+-[\d.]+)", eps)
     n = re.search(r"(FY\d{4}E): no EPS guide for the year in scope, (FY\d\d)'s \$([\d.]+) stands", eps)
-    src = f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}"
-    fyl = (g or n).group(1)
+    b = re.search(r"(FY\d{4}E): the .+?'s range \$[\d.]+-[\d.]+ gives no field from [\d-]+ \(WE\d+\), (FY\d\d)'s", eps)   # (WEC 2014-2017)
+    src = (f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}" if n else
+           f"last full year, {b.group(2)} (the stand-alone range without a field)")
+    fyl = (g or n or b).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")

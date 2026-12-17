@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $41.56 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.34 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | +14.2pp | +20.4% | ✗ |
 | 2013-12-27 | $41.29 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.31 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.9% | +16.7pp | +21.1% | ✗ |
 | 2013-12-31 | $41.34 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.32 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | +18.5pp | +20.9% | ✗ |
+| 2014-01-10 | $41.44 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.33 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +23.6pp | +20.5% | ✗ |
+| 2014-01-17 | $41.14 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.29 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.3% | +29.6pp | +21.3% | ✗ |
+| 2014-01-24 | $41.43 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.33 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.4% | +26.4pp | +20.3% | ✗ |
+| 2014-01-31 | $42.67 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.20 | -1.50 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +23.9pp | +16.7% | ✗ |
+| 2014-02-07 | $42.10 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.95 | -0.64 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +43.4% | +34.3pp | +18.3% | ✗ |
+| 2014-02-14 | $43.62 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.95 | -0.68 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +35.4% | +29.7pp | +14.4% | ✗ |
+| 2014-02-21 | $43.92 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.95 | -0.72 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +36.5% | +27.7pp | +13.8% | ✗ |
+| 2014-02-28 | $43.96 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.32 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.1% | +27.1pp | +13.9% | ✗ |
+| 2014-03-07 | $43.66 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.29 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.2% | +27.3pp | +15.0% | ✗ |
+| 2014-03-14 | $45.31 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.32 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +35.6% | +21.6pp | +11.3% | ✗ |
+| 2014-03-21 | $45.11 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.32 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.4% | +23.0pp | +12.2% | ✗ |
+| 2014-03-28 | $45.94 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.32 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +35.2% | +21.1pp | +10.5% | ✗ |
+| 2014-04-04 | $46.99 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.42 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.2% | +20.1pp | +8.4% | ✗ |
+| 2014-04-11 | $46.91 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.32 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.5% | +15.5pp | +9.0% | ✗ |
+| 2014-04-17 | $47.61 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.42 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.6% | +14.7pp | +7.7% | ✗ |
+| 2014-04-25 | $48.63 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 3.35 | -0.42 | 5.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | +7.4pp | +5.8% | ✗ |
+| 2014-05-01 | $48.95 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.35 | +0.39 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +25.9% | +11.9pp | +5.4% | ✓ |
+| 2014-05-09 | $46.33 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.85 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.0% | +23.1pp | +11.9% | ✓ |
+| 2014-05-16 | $45.37 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.90 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.3% | +26.0pp | +14.8% | ✓ |
+| 2014-05-23 | $45.13 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.91 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.3% | +24.1pp | +15.8% | ✓ |
+| 2014-05-30 | $45.52 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.89 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.9% | +25.5pp | +15.2% | ✓ |
+| 2014-06-06 | $45.76 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.88 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.2% | +28.8pp | +15.2% | ✓ |
+| 2014-06-13 | $45.07 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.92 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.5% | +34.9pp | +17.7% | ✓ |
+| 2014-06-20 | $46.89 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.83 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.7% | +31.4pp | +13.9% | ✓ |
+| 2014-06-27 | $46.79 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.83 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.3% | +39.1pp | +14.8% | ✓ |
+| 2014-07-03 | $44.91 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.93 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.7% | +42.5pp | +20.3% | ✓ |
+| 2014-07-11 | $45.22 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.91 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.3% | +38.5pp | +20.3% | ✓ |
+| 2014-07-18 | $45.38 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.90 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.3% | +35.6pp | +20.6% | ✓ |
+| 2014-07-25 | $45.15 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.91 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.7% | +38.9pp | +21.9% | ✓ |
+| 2014-07-31 | $43.58 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.43 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.0% | +40.2pp | +26.9% | ✗ |
+| 2014-08-08 | $43.41 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.40 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.8% | +34.6pp | +28.2% | ✗ |
+| 2014-08-15 | $43.47 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.41 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.0% | +32.8pp | +28.6% | ✗ |
+| 2014-08-22 | $43.98 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.48 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.3% | +34.4pp | +27.5% | ✗ |
+| 2014-08-29 | $45.33 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.65 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | +28.1pp | +24.3% | ✗ |
+| 2014-09-05 | $45.57 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.65 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.8% | +28.1pp | +24.2% | ✗ |
+| 2014-09-12 | $44.11 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.50 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.6% | +31.8pp | +28.8% | ✗ |
+| 2014-09-19 | $44.20 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.52 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +36.7pp | +29.1% | ✗ |
+| 2014-09-26 | $42.82 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.31 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.0% | +42.4pp | +33.8% | ✗ |
+| 2014-10-03 | $43.81 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.46 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +28.8pp | +31.2% | ✗ |
+| 2014-10-10 | $45.56 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.65 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.9% | +16.0pp | +26.3% | ✗ |
+| 2014-10-17 | $47.19 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.65 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | +13.4pp | +22.2% | ✗ |
+| 2014-10-24 | $48.62 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.15 | -1.65 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +12.6pp | +18.8% | ✗ |
+| 2014-10-30 | $49.57 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 6.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | +14.5pp | +16.8% | ✗ |
+| 2014-11-07 | $49.26 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 5.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +17.2pp | +17.8% | ✗ |
+| 2014-11-14 | $47.82 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.9% | +11.7pp | +21.6% | ✗ |
+| 2014-11-21 | $48.62 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | +12.2pp | +19.8% | ✗ |
+| 2014-11-28 | $49.40 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 5.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.0% | +14.5pp | +18.2% | ✗ |
+| 2014-12-05 | $50.14 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 8.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.5% | +8.1pp | +16.7% | ✗ |
+| 2014-12-12 | $50.38 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.90 | 9.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.4% | +5.5pp | +16.4% | ✗ |
+| 2014-12-19 | $52.32 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | +4.8pp | +12.4% | ✗ |
+| 2014-12-26 | $54.55 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.5% | +2.0pp | +8.0% | ✗ |
+| 2015-01-02 | $53.19 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | +4.2pp | +11.0% | ✗ |
+| 2015-01-09 | $53.62 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.1% | -0.1pp | +10.3% | ✓ |
+| 2015-01-16 | $55.86 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -5.1pp | +6.1% | ✓ |
+| 2015-01-23 | $56.95 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.1% | -5.5pp | +4.3% | ✓ |
+| 2015-01-30 | $55.77 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.1% | -7.4pp | +6.6% | ✓ |
+| 2015-02-06 | $53.43 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -1.1pp | +11.3% | ✓ |
+| 2015-02-12 | $52.27 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | +2.4pp | +13.9% | ✗ |
+| 2015-02-20 | $51.93 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 227.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.2% | +2.7pp | +14.6% | ✗ |
+| 2015-02-27 | $50.98 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 14.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | +7.6pp | +16.8% | ✗ |
+| 2015-03-06 | $48.40 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | +11.3pp | +23.2% | ✗ |
+| 2015-03-13 | $48.21 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | +11.0pp | +23.7% | ✗ |
+| 2015-03-20 | $50.19 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 7.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +9.9pp | +18.9% | ✗ |
+| 2015-03-27 | $49.45 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 5.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | +13.2pp | +20.8% | ✗ |
+| 2015-04-02 | $49.79 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 6.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.4% | +11.0pp | +20.0% | ✗ |
+| 2015-04-10 | $49.65 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 5.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | +13.4pp | +20.4% | ✗ |
+| 2015-04-17 | $49.54 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 5.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | +13.7pp | +20.7% | ✗ |
+| 2015-04-24 | $51.11 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 16.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +10.0pp | +17.1% | ✗ |
+| 2015-05-01 | $49.60 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -1.78 | 5.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.4% | +11.9pp | +20.8% | ✗ |
+| 2015-05-06 | $47.65 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.25 | -1.62 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.3% | +17.8pp | +25.8% | ✗ |
+| 2015-05-15 | $48.00 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | +18.0pp | +24.9% | ✗ |
+| 2015-05-22 | $48.34 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +18.9pp | +24.2% | ✗ |
+| 2015-05-29 | $48.28 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | +18.8pp | +24.4% | ✗ |
+| 2015-06-05 | $45.51 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.01 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.1% | +26.6pp | +32.1% | ✗ |
+| 2015-06-12 | $45.57 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.02 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.4% | +27.3pp | +32.0% | ✗ |
+| 2015-06-19 | $46.58 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.14 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.4% | +25.1pp | +29.2% | ✗ |
+| 2015-06-26 | $46.21 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.10 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.2% | +26.0pp | +30.2% | ✗ |
+| 2015-07-02 | $46.65 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.5% | +18.6pp | +28.9% | ✗ |
+| 2015-07-10 | $47.26 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | +15.4pp | +27.1% | ✗ |
+| 2015-07-17 | $47.86 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | +16.7pp | +25.4% | ✗ |
+| 2015-07-24 | $47.12 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.65 | -1.22 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | +17.5pp | +27.2% | ✗ |
+| 2015-07-30 | $48.77 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.00 | -2.03 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +14.1pp | +22.8% | ✗ |
+| 2015-08-07 | $50.04 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 4.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +12.4pp | +19.7% | ✗ |
+| 2015-08-14 | $51.34 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 9.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | +10.5pp | +16.8% | ✗ |
+| 2015-08-21 | $51.30 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 9.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.0% | +6.7pp | +17.0% | ✗ |
+| 2015-08-28 | $48.20 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +16.7pp | +24.7% | ✗ |
+| 2015-09-04 | $46.57 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.44 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.4% | +15.1pp | +29.2% | ✗ |
+| 2015-09-11 | $47.88 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.4% | +17.1pp | +25.9% | ✗ |
+| 2015-09-18 | $49.33 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.8% | +8.4pp | +22.4% | ✗ |
+| 2015-09-25 | $51.01 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 7.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | -0.1pp | +18.5% | ✗ |
+| 2015-10-02 | $52.62 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.73 | 43.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | -5.6pp | +15.0% | ✓ |
+| 2015-10-09 | $52.36 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.73 | 25.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -0.3pp | +15.8% | ✓ |
+| 2015-10-16 | $53.30 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | -0.6pp | +14.0% | ✓ |
+| 2015-10-23 | $52.81 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.73 | 88.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | +6.2pp | +15.4% | ✗ |
+| 2015-10-30 | $51.56 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | -1.63 | 10.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | +10.7pp | +18.5% | ✗ |
+| 2015-11-05 | $51.68 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.40 | +1.08 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.6% | +12.3pp | +18.5% | ✓ |
+| 2015-11-13 | $49.02 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.54 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.7% | +15.6pp | +25.5% | ✓ |
+| 2015-11-20 | $50.51 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.51 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.6% | +14.8pp | +22.3% | ✓ |
+| 2015-11-27 | $49.54 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.53 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.0% | +18.4pp | +25.1% | ✓ |
+| 2015-12-04 | $49.45 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.53 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.9% | +16.5pp | +25.8% | ✓ |
+| 2015-12-11 | $48.56 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.55 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.8% | +14.3pp | +28.6% | ✓ |
+| 2015-12-18 | $50.24 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.51 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.4% | +3.6pp | +24.7% | ✓ |
+| 2015-12-24 | $51.57 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.48 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.3% | +0.7pp | +21.8% | ✓ |
+| 2015-12-31 | $51.31 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.49 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.4% | +1.9pp | +22.6% | ✓ |
+| 2016-01-08 | $51.47 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.49 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.0% | -12.6pp | +22.5% | ✓ |
+| 2016-01-15 | $52.75 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.36 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.3% | -24.6pp | +19.7% | ✗ |
+| 2016-01-22 | $53.62 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.34 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.1% | -28.2pp | +17.9% | ✗ |
+| 2016-01-29 | $55.23 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.80 | +1.31 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.5% | -30.3pp | +14.6% | ✗ |
+| 2016-02-05 | $57.05 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +0.89 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.3% | -31.1pp | +11.1% | ✗ |
+| 2016-02-12 | $55.67 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +1.02 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | -30.7pp | +14.0% | ✗ |
+| 2016-02-19 | $56.53 | Wisconsin Energy posts fourth quarter and full-year results for 2006 | 2.55 | +1.00 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.8% | -30.3pp | +12.4% | ✗ |
+| 2016-02-26 | $56.44 | - | 2.95 | +1.40 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | -30.8pp | +12.6% | ✗ |
+| 2016-03-04 | $57.04 | - | 2.95 | +1.29 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.5% | -27.4pp | +11.5% | ✗ |
+| 2016-03-11 | $58.15 | - | 2.95 | +1.27 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.2% | -30.9pp | +9.4% | ✗ |
+| 2016-03-18 | $58.50 | - | 2.95 | +1.26 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.8% | -25.0pp | +8.8% | ✗ |
+| 2016-03-24 | $58.89 | - | 2.95 | +1.25 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.7% | -21.9pp | +8.1% | ✗ |
+| 2016-04-01 | $59.97 | - | 2.95 | +1.23 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.4% | -20.3pp | +6.2% | ✗ |
+| 2016-04-08 | $58.93 | - | 2.95 | +1.25 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.0% | -17.6pp | +8.2% | ✗ |
+| 2016-04-15 | $58.79 | - | 2.95 | +1.26 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.8% | -20.4pp | +8.4% | ✗ |
+| 2016-04-22 | $56.65 | - | 2.95 | +1.40 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.0% | -15.1pp | +12.6% | ✗ |
+| 2016-04-29 | $58.21 | - | 2.95 | +1.27 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.8% | -15.9pp | +9.7% | ✗ |
+| 2016-05-04 | $60.10 | - | 3.00 | +1.37 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.0% | -20.3pp | +6.3% | ✗ |
+| 2016-05-13 | $59.91 | - | 3.40 | +1.78 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.3% | -27.6pp | +6.7% | ✗ |
+| 2016-05-20 | $58.51 | - | 3.40 | +1.80 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.5% | -26.1pp | +9.3% | ✗ |
+| 2016-05-27 | $59.73 | - | 3.40 | +1.78 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.7% | -22.3pp | +7.0% | ✗ |
+| 2016-06-03 | $61.52 | - | 3.40 | +1.75 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.1% | -26.5pp | +3.9% | ✗ |
+| 2016-06-10 | $62.53 | - | 3.40 | +1.73 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.8% | -35.1pp | +2.1% | ✗ |
+| 2016-06-17 | $63.30 | - | 3.40 | +1.71 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.3% | -36.5pp | +0.8% | ✗ |
+| 2016-06-24 | $63.32 | - | 3.40 | +1.71 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.0% | -34.9pp | +0.7% | ✗ |
+| 2016-07-01 | $65.05 | - | 3.40 | +1.69 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.8% | -28.0pp | -2.0% | ✗ |
+| 2016-07-08 | $65.03 | - | 3.40 | +1.69 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.5% | -25.5pp | -1.8% | ✗ |
+| 2016-07-15 | $63.96 | - | 3.40 | +1.71 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.5% | -25.5pp | -0.0% | ✗ |
+| 2016-07-22 | $65.39 | - | 3.40 | +1.68 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.5% | -27.6pp | -2.2% | ✗ |
+| 2016-07-28 | $64.17 | - | 2.85 | +1.20 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.9% | -25.4pp | -0.2% | ✗ |
+| 2016-08-05 | $62.58 | - | 3.25 | +1.63 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.7% | -21.7pp | +2.4% | ✗ |
+| 2016-08-12 | $62.46 | - | 3.25 | +1.63 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.4% | -20.6pp | +2.7% | ✗ |
+| 2016-08-19 | $61.31 | - | 3.25 | +1.65 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.2% | -16.6pp | +4.7% | ✗ |
+| 2016-08-26 | $59.68 | - | 3.25 | +1.68 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.7% | -16.0pp | +7.6% | ✗ |
+| 2016-09-02 | $60.56 | - | 3.25 | +1.66 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.6% | -18.7pp | +6.1% | ✗ |
+| 2016-09-09 | $59.09 | - | 3.25 | +1.69 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.2% | -16.1pp | +8.9% | ✗ |
+| 2016-09-16 | $60.79 | - | 3.25 | +1.66 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.1% | -20.2pp | +5.9% | ✗ |
+| 2016-09-23 | $62.97 | - | 3.25 | +1.62 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.5% | -26.2pp | +2.3% | ✗ |
+| 2016-09-30 | $59.88 | - | 3.25 | +1.68 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.6% | -20.4pp | +7.7% | ✗ |
+| 2016-10-07 | $57.09 | - | 3.25 | +1.73 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.0% | -11.4pp | +13.1% | ✗ |
+| 2016-10-14 | $57.74 | - | 3.25 | +1.71 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.2% | -9.9pp | +11.9% | ✗ |
+| 2016-10-21 | $57.69 | - | 3.25 | +1.72 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.7% | -4.0pp | +12.2% | ✗ |
+| 2016-10-27 | $58.29 | - | 2.60 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -3.6pp | +11.1% | ✓ |
+| 2016-11-04 | $57.72 | - | 2.80 | -1.03 | 99.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -11.7pp | +12.2% | ✓ |
+| 2016-11-11 | $54.95 | - | 2.80 | -0.77 | 8.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.2% | +1.3pp | +17.9% | ✗ |
+| 2016-11-18 | $55.53 | - | 2.80 | -0.80 | 10.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | +5.7pp | +16.8% | ✗ |
+| 2016-11-25 | $56.56 | - | 2.80 | -0.86 | 18.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +8.9pp | +14.7% | ✗ |
+| 2016-12-02 | $55.64 | - | 2.80 | -0.81 | 10.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.0% | +8.0pp | +16.7% | ✗ |
+| 2016-12-09 | $57.16 | - | 2.80 | -1.00 | 32.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | +15.9pp | +13.7% | ✗ |
+| 2016-12-16 | $58.01 | - | 2.80 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.6% | +16.1pp | +12.2% | ✗ |
+| 2016-12-23 | $58.73 | - | 2.80 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | +17.9pp | +11.1% | ✗ |
+| 2016-12-30 | $58.65 | - | 2.80 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.0% | +9.7pp | +11.3% | ✗ |
+| 2017-01-06 | $58.78 | - | 2.80 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | +8.0pp | +11.1% | ✗ |
+| 2017-01-13 | $58.74 | - | 2.80 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | +7.1pp | +11.3% | ✗ |
+| 2017-01-20 | $58.50 | - | 2.80 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | +6.6pp | +12.0% | ✗ |
+| 2017-01-27 | $58.23 | - | 2.80 | -1.05 | 36.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.4% | +9.0pp | +12.8% | ✗ |
+| 2017-02-02 | $57.32 | - | 2.00 | -1.54 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | +11.6pp | +14.9% | ✗ |
+| 2017-02-10 | $57.54 | - | 2.00 | -1.56 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | +15.3pp | +14.9% | ✗ |
+| 2017-02-17 | $57.54 | - | 2.00 | -1.56 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | +14.8pp | +15.3% | ✗ |
+| 2017-02-24 | $59.49 | - | 2.00 | -1.72 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | +14.1pp | +12.0% | ✗ |
+| 2017-03-03 | $59.29 | - | 1.80 | -1.90 | 3.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.6% | +13.8pp | +12.9% | ✗ |
+| 2017-03-10 | $58.72 | - | 1.80 | -1.84 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | +18.9pp | +14.5% | ✗ |
+| 2017-03-17 | $60.01 | - | 1.80 | -1.97 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.7% | +15.8pp | +12.6% | ✗ |
+| 2017-03-24 | $61.08 | - | 1.80 | -2.07 | 5.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | +13.3pp | +11.2% | ✗ |
+| 2017-03-31 | $60.63 | - | 1.80 | -2.07 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | +13.5pp | +12.5% | ✗ |
+| 2017-04-07 | $60.36 | - | 1.80 | -1.93 | 4.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | +9.8pp | +13.5% | ✗ |
+| 2017-04-13 | $60.68 | - | 1.80 | -2.07 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | +6.3pp | +13.4% | ✗ |
+| 2017-04-21 | $60.30 | - | 1.80 | -1.93 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | +5.8pp | +14.6% | ✗ |
+| 2017-04-28 | $60.52 | - | 1.80 | -1.97 | 4.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +8.0pp | +14.6% | ✗ |
+| 2017-05-03 | $60.68 | - | 2.00 | -1.90 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | +8.7pp | +14.7% | ✗ |
+| 2017-05-12 | $60.79 | - | 2.00 | -1.90 | 4.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | +11.8pp | +15.1% | ✗ |
+| 2017-05-19 | $61.01 | - | 2.00 | -1.90 | 5.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | +15.7pp | +15.3% | ✗ |
+| 2017-05-26 | $62.45 | - | 2.00 | -1.90 | 8.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.1% | +17.9pp | +13.3% | ✗ |
+| 2017-06-02 | $63.57 | - | 2.00 | -1.90 | 15.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | +16.8pp | +11.7% | ✗ |
+| 2017-06-09 | $63.13 | - | 2.00 | -1.90 | 11.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.4% | +16.1pp | +13.2% | ✗ |
+| 2017-06-16 | $64.23 | - | 2.00 | -1.90 | 13.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.2% | +15.3pp | +12.0% | ✗ |
+| 2017-06-23 | $63.46 | - | 2.00 | -1.90 | 8.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.6% | +16.4pp | +14.1% | ✗ |
+| 2017-06-30 | $61.38 | - | 2.00 | -1.90 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +17.6pp | +18.6% | ✗ |
+| 2017-07-07 | $60.92 | - | 2.00 | -1.85 | 3.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | +19.3pp | +20.0% | ✗ |
+| 2017-07-14 | $61.23 | - | 2.00 | -1.90 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | +20.2pp | +20.1% | ✗ |
+| 2017-07-21 | $63.37 | - | 2.00 | -1.90 | 8.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +18.6pp | +16.7% | ✗ |
+| 2017-07-27 | $62.50 | - | 2.30 | -1.69 | 6.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | +19.4pp | +19.0% | ✗ |
+| 2017-08-04 | $64.09 | - | 2.10 | -1.89 | 12.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.0% | +19.5pp | +16.7% | ✗ |
+| 2017-08-11 | $63.84 | - | 2.10 | -1.89 | 10.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.9% | +23.2pp | +17.8% | ✗ |
+| 2017-08-18 | $64.59 | - | 2.10 | -2.02 | 9.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | +23.7pp | +17.2% | ✗ |
+| 2017-08-25 | $65.10 | - | 2.10 | -2.02 | 12.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.1% | +28.4pp | +17.0% | ✗ |
+| 2017-09-01 | $65.13 | - | 2.10 | -2.02 | 12.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.0% | +31.8pp | +17.8% | ✗ |
+| 2017-09-08 | $66.64 | - | 2.10 | -2.02 | 71.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.5% | +21.4pp | +15.8% | ✗ |
+| 2017-09-15 | $66.07 | - | 2.10 | -2.02 | 26.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.8% | +20.3pp | +17.5% | ✗ |
+| 2017-09-22 | $63.61 | - | 2.10 | -2.02 | 6.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.4% | +30.6pp | +22.8% | ✗ |
+| 2017-09-29 | $62.78 | - | 2.10 | -2.02 | 5.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.3% | +36.5pp | +25.3% | ✗ |
+| 2017-10-06 | $64.30 | - | 2.10 | -2.02 | 8.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.4% | +36.6pp | +23.2% | ✗ |
+| 2017-10-13 | $65.10 | - | 2.10 | -1.88 | 12.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +30.7pp | +22.5% | ✗ |
+| 2017-10-20 | $66.81 | - | 2.10 | -1.99 | 21.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.9% | +25.9pp | +20.1% | ✗ |
+| 2017-10-27 | $67.84 | - | 2.15 | -1.95 | 167.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.9% | +23.8pp | +19.0% | ✗ |
+| 2017-11-03 | $68.17 | - | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.8% | +21.3pp | +19.1% | ✗ |
+| 2017-11-10 | $67.92 | - | 1.95 | -2.15 | 336.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +12.2pp | +20.2% | ✗ |
+| 2017-11-17 | $68.19 | - | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +10.9pp | +20.2% | ✗ |
+| 2017-11-24 | $68.53 | - | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +12.4pp | +20.0% | ✗ |
+| 2017-12-01 | $69.14 | - | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +12.0pp | +19.5% | ✗ |
+| 2017-12-08 | $68.96 | - | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.8% | +13.2pp | +20.2% | ✗ |
+| 2017-12-15 | $68.17 | - | 1.95 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | +15.0pp | +22.0% | ✗ |
+| 2017-12-22 | $65.72 | - | 1.95 | -2.18 | 10.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | +24.3pp | +27.1% | ✗ |
+| 2017-12-29 | $66.43 | - | 1.95 | -2.18 | 16.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.8% | +20.8pp | +26.3% | ✗ |
