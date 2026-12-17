@@ -9,7 +9,7 @@ The generic retro/tools/controls.py alters a print's eps_q alone, which build_sr
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each EPS guide is raised by $0.10, each guide's words and the segment range are replaced by planted text, each
 dividend is set to $0.99 a quarter and the listing's exchange is set to CTRL (the EIX and PCG controls); from 2010 each basis
-statement's quote is planted too.
+statement's quote is planted too; from 2022 each change of company name is set to CTRL NAME.
 """
 import argparse
 import contextlib
@@ -88,6 +88,10 @@ for i, g in enumerate(facts0.get("basis_statements", [])):     # (SRE 2010-2013)
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+for i, n in enumerate(facts0.get("company_names", [])):     # (SRE 2022-2026)
+    if inside(n):
+        cs.append((f"company name of {n['published']}, CTRL NAME", n["published"],
+                   lambda f, i=i: f["company_names"][i].update(name="CTRL NAME")))
 for i, x in enumerate(facts0["listings"]):
     if inside(x):
         cs.append((f"listing of {x['published']}, exchange CTRL", x["published"], lambda f, i=i: f["listings"][i].update(exchange="CTRL")))

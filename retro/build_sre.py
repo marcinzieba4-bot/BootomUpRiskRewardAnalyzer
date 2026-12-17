@@ -56,6 +56,15 @@ prints' EPS at the company's adjusted figures (a quarter whose reconciliation li
 vintage 10-K's words, out of scope. Oncor (from 2018-03-09, equity method), the South American businesses (discontinued from 2019, sold
 2020), the 2018 equity and preferred issues, the IEnova exchange offer and the KKR minority sale are in the figures as published.
 
+From 2022 (retro/README.md, "SRE 2022-2026"): GAAP diluted EPS for every year from 2021, as the company's adjusted measure keeps
+leaving out the recurring marks; FY2021 is excluded as distorted by the AAPL FY2002 test ('eps_excluded', its days out of the window),
+2022-2025 are kept; 2011-2020 keep the company's adjusted EPS (2020 $8.03 from the Q4 2020 release); each year's range is used as
+published until that year's first basis statement, then the GAAP ranges ('basis': 'GAAP'); the two-for-one split effective 2023-08-22
+(Yahoo's split date) is the 'splits' record of the Q2 2023 release: per-share facts published before it are divided by 2 and share counts
+multiplied by 2, each by its own publication date (a vintage year by its source's), prices as traded; the legal name is Sempra from the
+8-K of 2023-05-16 ('company_names'); the California utilities' earnings are Table D's 'Sempra California' row from the Q4 2023 release
+(SDG&E plus SoCalGas, one segment); GENAI and GLP1 read on each vintage 10-K's words, out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted during the session; the two released on a Friday
 (2008-05-02, 2009-07-31) date their own week and meet that day's close (the SCHW rule).
@@ -67,6 +76,7 @@ Usage
   python3 retro/build_sre.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_sre.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_sre.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_sre.py --weekly 2022-01-03 2026-12-11
   python3 retro/build_sre.py 2008-05-02
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SRE/<AS_OF>
 """
@@ -105,9 +115,11 @@ RAW_KEYS = {"rev_m", "rev_prior_m", "urev_m", "urev_prior_m", "pti_m", "pti_prio
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 GUIDE_OPTIONAL = {"note",           # (SRE 2010-2013) the reading of a range given with an item excluded
                   "basis"}          # (SRE 2018-2021) 'GAAP': a GAAP range, the guide once a basis statement voids the year's adjusted range
-# Yahoo's SRE series records one factor, the 2023-08-22 two-for-one split, after every built date (the price as traded is Yahoo's close
-# times it); the builder refuses a date on or after any factor until it is encoded (no split record is in the fact sheet)
+# Yahoo's SRE series records one factor, the 2023-08-22 two-for-one split (the price as traded is Yahoo's close times the factors after
+# AS_OF); the builder refuses a date on or after any factor that no 'splits' record encodes (SRE 2022-2026: the Q2 2023 release's record)
 YAHOO_FACTORS = {"2023-08-22": 2.0}
+SPLIT_KEYS = {"published", "effective", "ratio", "source", "quote", "note"}
+NAME_KEYS = {"published", "name", "source", "note"}
 
 
 def fiscal_year_end(n):
@@ -196,30 +208,62 @@ def build(as_of, facts, raw, spx, engine, out):
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
     assert not facts.get("distributions"), (as_of, "a distribution needs its encoding first")
-    unencoded = sorted(yahoo)
+    # (SRE 2022-2026) a split record in force on AS_OF must sit on a split date of the price data with its ratio; a factor of the price
+    # data on or before AS_OF that no record encodes stops the build
+    splits_in = [x for x in facts.get("splits", []) if x["effective"] <= as_of]
+    for x in splits_in:
+        assert set(x) == SPLIT_KEYS and x["published"] <= x["effective"] and yahoo.get(x["effective"]) == x["ratio"], \
+            (as_of, "a split's fields, effective date and ratio must match the price data")
+    unencoded = sorted(d for d in yahoo if d not in {x["effective"] for x in splits_in})
     if unencoded and as_of >= unencoded[0]:
         sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its encoding first")
-    assert not [s for s in facts.get("splits", []) if s["published"] <= as_of or s["effective"] <= as_of], \
-        (as_of, "a split record needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
-    assert fx == 2.0, (as_of, "every built date precedes the 2023-08-22 split: the price as traded is Yahoo's close times 2")
+    assert fx == math.prod(r for d, r in yahoo.items() if d > as_of), (as_of, "the price as traded is Yahoo's close times the later factors")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     facts = copy.deepcopy(facts)
+    for p in [p for p in facts["prints"] if p["published"] <= as_of]:    # a print must match its raw figures (before any restatement)
+        check_print(p)
+    ratio = lambda pub: math.prod(x["ratio"] for x in splits_in if pub < x["effective"])
+    split_text = "; ".join(f"the {x['ratio']:g}-for-1 split effective {x['effective']} ({x['source']})" for x in splits_in)
+    basis_note = (f" (per-share figures in this text as published, before {split_text}; the model's per-share values are restated)")
+    if splits_in:          # (SRE 2022-2026) every per-share fact on the AS_OF share basis, each by its own publication date
+        pubs = lambda sid: facts["sources"][sid]["published"]
+        for v in facts["history_vintages"]:
+            v["eps_normalized"] = {y: e / ratio(pubs(v["eps_sources"][y])) for y, e in v["eps_normalized"].items()}
+            v["diluted_shares_m"] = {y: n * ratio(pubs(v["shares_sources"][y])) for y, n in v["diluted_shares_m"].items()}
+            if any(ratio(pubs(s_)) != 1 for s_ in v["eps_sources"].values()):
+                v["normalization"] += "; per share figures published before " + split_text + " divided by its ratio"
+        for p in facts["prints"]:
+            r_ = ratio(p["published"])
+            if r_ != 1:
+                p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = p["eps_q"] / r_, p["eps_q_prior"] / r_, p["diluted_shares_m"] * r_
+                p["eps_note"] += basis_note
+        for g in facts["eps_guides"]:
+            r_ = ratio(g["published"])
+            if r_ != 1:
+                g["eps_guide"] = [e / r_ for e in g["eps_guide"]]
+                g["quote"] += basis_note
+        for d in facts["dividends"]:
+            r_ = ratio(d["published"])
+            if r_ != 1:
+                d["quarterly"] /= r_
+                d["note"] += basis_note
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
-        assert not [d for d in yahoo if v["pe_window_start"] <= d <= as_of], (as_of, "an unencoded split inside the P/E window")
+        assert not [d for d in yahoo if v["pe_window_start"] <= d <= as_of and d not in {x["effective"] for x in splits_in}], \
+            (as_of, "an unencoded split inside the P/E window")
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
         assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
-    assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
+    # (SRE 2022-2026) a name changed since the vintage applies from its publication until a vintage carries it (the D and WEC encoding)
+    renames = [n for n in facts["company_names"] if n["published"] <= as_of]
+    assert all(set(n) == NAME_KEYS for n in renames), "a company name field with no encoding yet"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
-    for p in public:                                   # a print public on AS_OF must match its raw (as published) figures
-        check_print(p)
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # every Q4 release's year is in a 10-K public by the first weekly date after the release, so no Q4 print extends a vintage
@@ -342,7 +386,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (SRE 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION join from 2015, each read on the vintage 10-K's own words (theme_reads)
     # (SRE 2018-2021) EV (from 2020-01-01) and CRYPTO (from 2020-10-21) likewise
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    # (SRE 2022-2026) GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) likewise
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert [k for _, k, _ in live] in [order[:n] for n in range(1, len(order) + 1)], \
         (as_of, "a live theme needs its scope reading for SRE first", live)
     assert len(live) <= 2 or all(k in h.get("theme_reads", {}) for _, k, _ in live if k != "OFFSHORE"), \
@@ -386,6 +431,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
     company = h["company"]
+    if renames and renames[-1]["published"] > h["published"]:
+        company = renames[-1]["name"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
            + [dividend_src, listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
