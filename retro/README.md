@@ -69431,6 +69431,158 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
 
+### ISRG 2010-2013: four more vintages, GAAP every year, no guide but one preliminary quarter, 209 dates
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for ISRG, 2010-2013. same rules as before"); the code is
+the branch `claude/peaceful-feynman-bldrsl` at 3fab452973 (92 tickers), as the coordinating session named it; nothing else was merged
+in. The batch was built in a new session without opening ISRG's 2008-2009 outcome.json files, SERIES.md or FINDINGS.md before its own
+models were built and committed; XEL, IBE and ENEL (built at the same time in other sessions) were not touched. 209 weekly dates,
+2010-01-08 to 2013-12-31 (from the Monday after the last built week, 2009-12-31), none refused.
+
+```bash
+python3 retro/tools/edgar.py index 1035267 <dir>
+python3 retro/tools/edgar.py fetch 1035267 <dir> --from 2009-12-01 --to 2014-01-01 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 1035267 <dir> --acc 0001193125-06-055046 0001193125-07-032981 0001193125-08-031448 0001193125-09-021360
+python3 -I retro/generators/isrg/gen_isrg_1013.py --filings <dir> --facts-in <the 2008-2009 sheet>    # -> retro/facts/ISRG.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_isrg_1013.json                                     # 253/253
+python3 retro/build_isrg.py --weekly 2008-01-01 2009-12-31 --out <scratch>                           # the regression: 105 of 105 byte for byte
+python3 retro/build_isrg.py --weekly 2010-01-04 2013-12-31                                           # 209 dates
+for d in staging/retrospective/ISRG/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/isrg/controls_isrg.py --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31
+python3 retro/generators/isrg/sens_isrg_1013.py <scratch>
+for c in <the 29 cutoffs below>; do python3 retro/tools/firewall.py $c ISRG; done
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). Read, by the
+session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item 2.02, exhibit
+99.1: the text, the footnotes and the unaudited quarterly and year-to-date statements of income); Items 1, 1A, 5, 6 and 7 and the
+statements of income and cash flows of the FY2009-FY2012 10-Ks; the 8-K of 2013-07-08 (preliminary second quarter 2013 results); the
+repurchase 8-Ks of 2010-07-23, 2011-02-08, 2011-10-28, 2013-03-20 and 2013-07-29 (the last also the $500 million accelerated
+repurchase); and every other 8-K of 2010-2013 by its items and exhibits (officers and directors, the annual meetings, the 2012-09-18
+Item 7.01 on an unauthorized field disclosure of single-site procedure counts, the 2013-03-13 release on medical device reporting
+practices, the 2013-04-25 independent lead director): none states a guided number. **Not read:** the 10-Qs beyond their listing (the
+releases carry every figure the models use), the proxy statements, and the conference calls and website material every release points
+to (never filed). The FY2005-FY2008 10-Ks were fetched again only so the self-text scan sees the carried 2004 note's words. Every figure
+is read from its labelled row of a named table of its own filing; every quote is asserted verbatim (253/253). The new source ids are
+`IS19`-`IS44`. Decided before any 2010-2013 model was built:
+
+- **The machinery is unchanged but for three builder additions** (each moves no 2008-2009 model, asserted by the regression): the
+  CLOUD scope reading (below); the vintage's capital expenditure label in the balance text (from the FY2009 10-K the cash-flow row is
+  "Purchase of property and equipment and acquisition of intellectual property", from the FY2012 10-K "... intellectual property and
+  business", as published); and the guide line now lists a guide only if it states the year's revenue or the next quarter's (so the
+  8-K of 2013-07-08, a guide for Q2 2013, is not repeated as the year's outlook after the Q2 2013 print). The engine and its rule-T
+  thresholds are the 2008-2009 ones, frozen (rule T over 1997-2006).
+- **The listing and name:** Intuitive Surgical, Inc., Nasdaq: ISRG on every date (each release: "Intuitive Surgical, Inc. (NASDAQ:
+  ISRG)"). No split, dividend or distribution: Yahoo's next factor is the three-for-one of 2017-10-06, which follows every date and is
+  undone (Yahoo's close x9), as in 2008-2009.
+- **Release timing.** Every earnings 8-K of the range was accepted after the 16:00 close (16:06-16:55 ET), so each print counts from the
+  next trading day: Q4 2009 from Friday 2010-01-22 to Q3 2013 from Friday 2013-10-18 (a Thursday-evening release dates the Friday's
+  model, whose tag reads "day of the ... print, public before the open"). The FY2009 (2010-01-29 15:05 ET) and FY2010 (2011-02-01 15:32)
+  10-Ks were accepted during the session and count that day; the FY2011 (Friday 2012-02-03 19:13) and FY2012 (2013-02-04 16:09) 10-Ks
+  count from 2012-02-06 and 2013-02-05. The 8-K of 2013-07-08 (18:31 ET) counts from 2013-07-09.
+- **Four more history vintages** (the FY2009-FY2012 10-Ks), each year from the latest filing that reports it: Item 6's five years
+  (revenue, diluted EPS and shares), the years back to FY2004 (the history's first year, the 2008-2009 loss-year call) carried from the
+  latest earlier vintage with their source named (`carried_from`); the latest year's margins and tax rate from the statement of income;
+  the product lines from the MD&A revenue table. No 10-K restates an earlier year (asserted). From the FY2010 10-K the figures are in
+  USD millions and the shares to 0.1 million, so the rounded figures replace the exact ones for the years each 10-K reprints (the OKE and
+  LLY reading; FY2006's 38.093 million shares become 38.1). Each Q4 print's twelve-month statement extends the history from its date
+  until the 10-K (`fy_actual`, 1 to 3 dates each).
+- **EPS: GAAP diluted EPS every year,** as decided in 2008 (FY09 $5.93, FY10 $9.47, FY11 $12.32, FY12 $15.98): the releases publish no
+  non-GAAP figure in the range, and the one-off tests on the items the filings list (`one_off_tests`) keep every year: the FY2012 10-K
+  states "There were no significant discrete tax benefits for years ended December 31, 2008 through December 31, 2011.", and 2012's
+  $46.5 million of discrete tax benefits (the Q4 2012 release: $38.0 million of reversals in Q3 on the expiry of statutes of
+  limitations, $8.5 million on new IRS guidance) is under half of the $610.1 million the year earned without them, so the mirror of the
+  AAPL FY2002 test is not met. The prints stay as reported: Q3 2012's EPS ($4.46, +46.2%) carries "one-time tax benefits of
+  approximately $38 million" (no per-share figure without them is published) and Q3 2013's its $26 million of discrete tax benefits.
+- **Current-FY EPS: the last full year's GAAP EPS** (the rollover rule): no filing of 2010-2013 gives an EPS or revenue guide for a
+  year; every release gives the outlook on the conference call and the website, never filed (the 2008 reading). So FY09's $5.93 stands
+  for FY2010E (from the Q4 2009 print, 2010-01-22), FY10's $9.47 for FY2011E, FY11's $12.32 for FY2012E and FY12's $15.98 for FY2013E;
+  the two dates of January 2010 keep FY08's $5.12 and the FY2009 15% revenue guide, as in 2009.
+- **Forward revenue growth: the latest quarter's revenue growth as reported** (method r2's fallback), but on 2013-07-12, where the 8-K
+  of 2013-07-08 ("The Company expects revenue for the second quarter of 2013 of approximately $575 million, up approximately 7% from $537
+  million for the second quarter of 2012.") is read as the Q2 2013 guide, an estimate for the quarter just ended (the TMO and AMD rule,
+  as the 8-K of 2009-01-07 was); it is not a print (no statement; the Q2 2013 release reports revenue "consistent with its July 8th
+  release"). BASE runs from +74.4% (Q1 2010, against Q1 2009's revenue reduced by the Si upgrade deferral) to -7.2% (Q3 2013).
+- **The Si upgrade deferral in the year-ago quarters:** Q1-Q3 2010 compare with Q1-Q3 2009 as reported (the 2008-2009 decision that
+  the deferral is revenue timing, not a listed one-off); the Q1-Q3 2010 releases' words on it are in each print's note.
+- **No margin guide, no dividend** (each 10-K: "We have never declared or paid any cash dividends", from the FY2011 10-K "... on our
+  common stock"). The repurchase authorizations (2010-07-23 $150 million more, 2011-02-08 up to $400 million, 2011-10-28 $500 million
+  more, 2013-03-20 $1 billion more, 2013-07-29 $779 million more with the $500 million accelerated repurchase) are text from their dates
+  (`buyback_programs`), the repurchases reaching BASE only through the diluted share count (the decade rate of the history's shares,
+  dilution throughout: 34.976 million in 2004 to 41.1 million in 2012). The balance text names the 8-K by its publication date (2013-03-21
+  for the filing of 2013-03-20 evening), the 2008-2009 format.
+- **Signals and thresholds** as in 2008-2009 (instruments and accessories, systems and revenue growth, the GAAP operating and gross
+  margin changes; rule T over 1997-2006, frozen), each print against the year-ago column of its own release (the 2010-2013 releases
+  print three columns: the quarter, the prior quarter and the year-ago quarter; USD thousands for Q4 2009, USD millions from Q1 2010).
+- **Durability: DURABLE, risk 2:** no FY2009-FY2012 10-K contains the word "cyclical" (asserted); the "why" quotes each 10-K's first
+  business sentence and its economic risk factor ("ECONOMIC CONDITIONS COULD MATERIALLY ADVERSELY AFFECT OUR COMPANY."). **CLOUD**
+  (live 2012-10-30) is read as out of scope, as OFFSHORE was: from that date the "why" quotes every live theme's registered scope (the TMO
+  and SYK wording; neither names a medical device company) and the vintage's own reading ("the FY2011 10-K does not name cloud computing
+  (the word 'cloud' does not occur in it)"; the same for FY2012), so the watch list stays empty.
+- **Anachronism list:** nothing added. The product names first filed in the range (da Vinci Si-e, from the Q3 2010 release; Firefly,
+  from the Q4 2011 release; Single-Site, a generic phrase in EDGAR search from 2003) are dated inside it, and no model quotes them; the
+  later names (da Vinci Xi, SP, X, SureForm, Ion, da Vinci 5) were listed by the 2008-2009 batch.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2009 models rebuild byte for byte from the extended sheet and builder (105 of 105); the generator asserts
+  every 2008-2009 fact unchanged.
+- **`retro_tool run` passes on all 209 dates, with no warning** (the first full run; `analysis.json` warnings empty on every date).
+- **Controls** (`controls_isrg.py --from 2010-01-01 --to 2013-12-31`, over all 314 dates, in memory): each 2010-2013 print's revenue
+  +10% with its fields re-derived, each Q4 print's full-year EPS and revenue, each vintage's last-year EPS and revenue, the Q2 2013
+  estimate +5 points and each repurchase text: 30 controls, all 30 change dates on or after their publication (each from the first
+  weekly date on or after it), none inert, none changes an earlier date (2008-2009 included).
+- **Leak scan** (all 314 models): 29 hits in 152,982 (model, later token) pairs, all benign: the builder's own wording "FYnn income from
+  operations on revenue, as reported" on the dates a Q4 print extends the history (the next vintage carries the same words), and
+  coincident figures in 2008 models (a P/E 90th percentile of 108.8, an operating margin change of +162.0bp, the 2007 close of $116.20);
+  positive control 314 of 314. **Forward references:** 0 in 88 facts. **Self-text scan** (`--from 2010-01-01 --allow IS Ks MD&A USD`):
+  0 misses in 331 tokens (its first run, with only the 2009-2013 filings fetched, flagged "Goleta" in the carried 2004 note; with the
+  FY2005 10-K that states it, 0).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 29 cutoffs
+  (2010-01-08, every print, vintage, guide and repurchase date of the range, CLOUD's 2012-10-30 and 2014-01-01: 105 to 314 dates each),
+  0 files changed and no planted text. The ISRG plants gain the later vintage's cloud reading and capex label. Both price caches parse
+  after the runs.
+
+Seen in the build (method behaviour, not tuned). The window holds Intuitive Surgical's own 2004-2013 multiples on its GAAP earnings, a
+median of 41x falling to 33x; the EPP floor rises with each year's EPS ($113 in January 2010, $130-136 in 2010, $218 from the Q4
+2010 print, $271-283 in 2012, $352-368 in 2013):
+- **FAIR 155, CHEAP 46, RICH 8 of 209 dates;** legacy tier BUY on all 209; the eight robustness variants agree on 48.
+- **FY09E $5.12** (2010-01-08, 2010-01-15): RICH at 58-60x on the FY2009 15% guide.
+- **FY10E $5.93** (2010-01-22 to 2011-01-14, 52 dates): FAIR on every date (42-62x; the forward revenue input +74.4% to +20.5%, the
+  2010 quarters' growth as reported).
+- **FY11E $9.47** (2011-01-21 to 2012-01-13, 52 dates): FAIR on 46, RICH on 6 between 2011-04-21 and 2011-07-21 (38-44x, at or above
+  the window's median, as Q1 2011's growth slowed to +18.1%).
+- **FY12E $12.32** (2012-01-20 to 2013-01-18, 53 dates): FAIR on 51, CHEAP on the first two (36x).
+- **FY13E $15.98** (2013-01-24 to 2013-12-31, 50 dates): FAIR on 6 to 2013-03-01, then CHEAP on all 44 from 2013-03-08 (32x falling to
+  23x against a 33-34x median, the price from $515 to $384) while the forward revenue input falls from
+  +22.6% to -7.2% (BASE EPS from +20.6%/yr to -9.2%/yr; Q2 2013 +7.8%, Q3 2013 -7.2%), the Q2-Q3 2013 signals near or below
+  their BEAR lines (instruments and accessories +18.2% and +9.7% against a 43% BEAR line, systems -5.9% and -31.7% against -8%,
+  revenue +7.8% and -7.2% against -9%; operating margin -422bp and -440bp, gross margin -198bp and -106bp, between BEAR and BASE).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_isrg_1013.py`; no outcome consulted):
+- **every data signal at its BEAR value:** 149 classes (146 FAIR and 3 CHEAP to RICH); **at its XBULL value:** 101 (93 FAIR and 6 RICH
+  to CHEAP, 2 RICH to FAIR): the frozen rule-T bands, set on 1999-2006's start-up growth, are the largest call;
+- **a five-year P/E window:** 39 classes (15 FAIR to CHEAP, 12 FAIR to RICH, 5 CHEAP to FAIR, 4 RICH to FAIR, 3 CHEAP to RICH);
+- **FY2004-FY2005 out of the EPS history and the window** (the 2008-2009 batch's largest call): 37 classes (31 FAIR to CHEAP, 6 RICH to
+  FAIR), 2010-10-21 to 2012-06-01;
+- **FY2012 and Q3 2012 EPS without the 2012 discrete tax benefits** (derived at the period's diluted shares: $14.85 and $3.54, never
+  published): 14 classes, CHEAP to FAIR, 2013-03-08 to 2013-07-05; **no net buyback term:** 2;
+- **the 8-K of 2013-07-08 unused**, **Q1-Q3 2010 against year-ago quarters excluding the Si deferral** and **rule T from 2002:** no class,
+  no tier.
+
+Judgement calls that could carry hindsight:
+- the frozen rule-T bands (over 1997-2006, start-up years in): they set every signal of 2010-2013 at FAIR or worse, and the signals at
+  BEAR or XBULL move 101-149 classes; the signal choice itself was made by the 2008-2009 builder, who knows 2008-2013;
+- keeping FY2004-FY2005 in the history at GAAP (the 2008-2009 call; 37 classes here);
+- FY2012 kept at GAAP with its discrete tax benefits, and the Q3 2012 and Q3 2013 prints as reported (14 classes);
+- the 8-K of 2013-07-08 read as the Q2 2013 guide (no class either way), and the call-only guidance left unused;
+- DURABLE rather than CYCLICAL (label only), though Q3 2013's release attributes the fall in systems sales to "changing hospital capital
+  spending priorities associated with the implementation of the Affordable Care Act";
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
