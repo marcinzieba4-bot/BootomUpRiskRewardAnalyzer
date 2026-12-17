@@ -69147,6 +69147,88 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/EXC/FINDINGS.md`: hypotheses, never inputs.
 
+## Weekly coverage for MS, BRK.B and MRSH
+
+Each series has one observation per ISO week. The earnings-week rule uses the first trading day after a release becomes eligible when that day is still in the week. Otherwise it uses the final session. To reproduce the calendar with each builder's `--weekly` option, use the five ranges separately. December 31, 2013 already covers the first ISO week of 2014.
+
+| First day requested | Last day requested | First snapshot | Last snapshot | Weeks per ticker |
+|---|---|---|---|---:|
+| 2008-01-01 | 2009-12-31 | 2008-01-04 | 2009-12-31 | 105 |
+| 2010-01-04 | 2013-12-31 | 2010-01-08 | 2013-12-31 | 209 |
+| 2014-01-06 | 2017-12-29 | 2014-01-10 | 2017-12-29 | 208 |
+| 2018-01-01 | 2021-12-31 | 2018-01-05 | 2021-12-31 | 209 |
+| 2022-01-03 | 2026-12-11 | 2022-01-07 | 2026-12-11 | 258 |
+
+**Reproduction checks.** From the repository root, run `python3 retro/tools/replay_staged.py MS`, then repeat with `BRK.B` and `MRSH`. Use the same price vintages for an exact comparison. Yahoo can revise historical series. The script checks the calendar, rebuilds each model with later dated facts and prices removed, and compares it byte for byte with the staged copy. It also changes the latest quarter's revenue at the first snapshot using that quarter and verifies that the model changes. All 2,967 snapshots matched, and all 230 quarterly controls changed their respective snapshots. No outcome file enters the test. The separate publication checks cover source dates, as-traded closes, reports, classifications and completed return horizons.
+
+**Hindsight.** The three models use independent fact sheets. We froze each stock's dated models before computing its returns. The December 16, 2026 market cutoff gives 963 completed six-month returns, 937 one-year returns, 885 two-year returns and 833 three-year returns per ticker. The most recent 104 observations per ticker still have partial two-year paths. The series tables show the months 12–24 averages as they become available. The findings use only complete two-year paths for those averages. When the BULL case offers no upside, the house tools still write `Infinity` for Ratio B, which needs special handling in strict JSON readers.
+
+| Ticker | Point-in-time reports and subsequent outcomes | Hindsight only |
+|---|---|---|
+| MS | [Morgan Stanley series](../staging/retrospective/MS/SERIES.md) | [Findings](../staging/retrospective/MS/FINDINGS.md) |
+| BRK.B | [Berkshire Hathaway series](../staging/retrospective/BRK.B/SERIES.md) | [Findings](../staging/retrospective/BRK.B/FINDINGS.md) |
+| MRSH | [Marsh McLennan series](../staging/retrospective/MRSH/SERIES.md) | [Findings](../staging/retrospective/MRSH/FINDINGS.md) |
+
+## MS (Morgan Stanley)
+
+[Staged weekly series](../staging/retrospective/MS/SERIES.md) · [Dated fact sheet](facts/MS.json) · [Source preparation](generators/ms/README.md)
+
+From January 4, 2008 through December 11, 2026, MS has 989 weekly models. The five batches contain 105, 209, 208, 209 and 258 dates. Every period uses the same investment-bank engine and MS-specific Rule T calibration. The last session of the week is the normal observation. In an earnings week, use the first session after the release becomes usable if one remains in that week.
+
+**What entered the model.** The 77 original earnings submissions from Q3 FY2007 through Q3 FY2026 include the release and the financial supplement. The Q4 print extends the annual history. Updated annual statements and comparatives enter with the relevant 10-K, and the ledger separately dates selected 10-Q corrections and accounting or settlement filings. The after-close Q3 FY2008 release enters on September 17, 2008. The fiscal year moved from November to December after FY2008. The intervening stub month is not a full year. Q1 FY2009 uses the issuer's calendar-quarter comparative. The annual series stays on the reported fiscal years.
+
+No consolidated numeric next-quarter or current-year revenue, margin or EPS guide was found in the covered materials. The latest net revenue change therefore drives growth, the guided margin step is zero, and the regular dividend is annualized from each declaration. The scope includes a text screen of 93 additional filings. Image-only material, conference call remarks and every possible interim correction are outside the verified scope.
+
+**Calibration and classification.** The five operating signals use nine changes in MS annual data from FY1997–2006. They measure net revenue growth, compensation as a share of revenue, expense growth less revenue growth, assets relative to shareholders' equity, and pre-tax margin. The October 2007 Discover recast covers FY2002–06, so the first change into that period crosses a change in business scope. Earlier prices retain the distributed business as traded. We assigned DURABLE with risk 2 based on the mix of businesses disclosed before 2008. The [FY2006 Form 10-K](https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm) identifies Institutional Securities, Global Wealth Management Group and Asset Management and cites “political, economic and market conditions” as a risk. That mix supports the diversified-bank classification while preserving trading and underwriting sensitivity in the signals. As a subsequent check, the FY2007–25 annual reports did not describe the business as cyclical. References to generative AI in operational risks from the FY2023 filing do not establish displacement of the franchise. This classification, the signal choice and treatment of unusual items remain judgment calls.
+
+**Two sensitivities matter for training.** In the first 11 weeks, Q4 FY2007 net revenue of −$450 million against $7,849 million produces a mechanical growth input of −105.7%. The resulting projection has limited economic meaning. On the 31 dates following Q4 FY2008 and Q4 FY2009, a negative year-ago quarterly denominator makes quarterly growth unavailable. As in RCL, the same-release year-to-date comparisons supply −11.6% and +28.1% respectively. Unavailable ratios keep their neutral signal scores.
+
+FY2012 initially reported a $0.03 continuing loss per diluted share. After the revised tax benefit in the 10-K became public on February 27, 2013, that year's continuing diluted EPS was positive $0.02. It anchors 46 weeks from March 1, 2013 through January 10, 2014 and remains in 516 rolling histories through January 13, 2023. Tiny positive EPS can produce extreme P/E and growth estimates. Debit valuation adjustments remain in earnings as recurring marks under the bank precedent. The model uses the issuer's EPS excluding discrete taxes in FY2017–19 and integration expenses in FY2020–22. It excludes FY2009's loss from the P/E history.
+
+**Restatements.** The August 2009 MSCI recast changes FY2008 continuing diluted EPS to $0.65. The FHFA filing cuts FY2013 continuing EPS from $1.43 to $1.38 effective February 5, 2014. The DOJ settlement filing cuts FY2014 continuing EPS from $2.96 to $1.61 effective February 26, 2015. The 10-K confirms $1.61 from continuing operations and $1.60 total diluted EPS. Exact revised Q4 FY2014 operating data wait for the March 2, 2015 filing. The November 20, 2026 after-close carried-interest recast first affects the November 27 snapshot. FY2025 EPS changes from $10.21 to $10.14 and Q3 FY2026 EPS from $3.03 to $3.08. Leverage and share counts retain the latest separately disclosed values.
+
+All 989 dates passed the point-in-time run and close check. The year scanner flagged 13 occurrences of 2075.4 basis points for compensation share and 13 of 2036.7 basis points for pre-tax margin. Neither value is a date. The later-fact scan also matched the independently verified $27.28 close on November 5, 2010 with FY2020 Institutional Securities growth of 27.2834% rounded to two decimals.
+
+## BRK.B (Berkshire Hathaway, Class B)
+
+The [989 weekly snapshots](../staging/retrospective/BRK.B/SERIES.md) cover January 4, 2008 through December 11, 2026. Each uses the latest complete statement available by the close. Four Fridays also show preliminary Q1 figures for reference while retaining the previous complete quarter for scoring. These were May 8, 2009, May 7, 2010, May 6, 2011 and May 6, 2016.
+
+| Window | Weeks | CHEAP | FAIR | RICH |
+|---|---:|---:|---:|---:|
+| 2008–2009 | 105 | 43 | 5 | 57 |
+| 2010–2013 | 209 | 33 | 30 | 146 |
+| 2014–2017 | 208 | 0 | 16 | 192 |
+| 2018–2021 | 209 | 53 | 19 | 137 |
+| 2022–2026 | 258 | 146 | 53 | 59 |
+
+**Filings and dates.** [The ledger](facts/BRK.B.json) contains 20 annual vintages, 78 quarterly observations including a prior quarter for sequential comparisons, and 169 source records. [Berkshire’s reports](https://www.berkshirehathaway.com/reports.html) supply the consolidated earnings statements, quarterly tables, selected financial data, dividend statements and the after-tax earnings breakdown in management’s discussion. We checked 444 current and comparative earnings, underwriting and investment income figures against 74 releases. The generator checks the components against attributable net income and reconciles equivalent Class A EPS to the rounded earnings and share count. It uses [SEC acceptance times](https://data.sec.gov/submissions/CIK0001067983.json) in New York time and rolls after-close and non-trading-day disclosures to the next trading day. A release uses its corresponding complete statement’s effective date. A keyword review covered 113 primary Form 8-K documents with relevant items from 2006 on. The source review did not cover every attached exhibit or conference call.
+
+**Share basis.** The listed symbol is BRK.B and Yahoo supplies BRK-B. One Class A equivalent represented 30 Class B shares until the [50-for-1 split](https://www.berkshirehathaway.com/news/jan2010.pdf) effective at the January 21, 2010 open, then 1,500. Each snapshot uses its own units for the entire price and EPS window. The January 15 and January 22 closes were $3,247 and $70.10 respectively. The operating bridge uses the annual average equivalent share count for Q4 2008–2011 because the quarterly averages were unavailable in the reports used. This affects the displayed cross-check only. Berkshire’s annual reports confirm no cash dividend.
+
+**GAAP earnings.** Following the CB insurer precedent, the valuation retains recurring investment gains and losses. Berkshire’s operating earnings remove those items and can better describe underlying operations, particularly after [unrealized equity gains and losses began entering net earnings in 2018](https://www.berkshirehathaway.com/news/may0518.pdf). The opening EPS window begins in FY2002. The individually disclosed FY2001 attack loss was about $1.5 billion after tax against $795 million of net earnings. Treating it as a one-off is a judgment. Rule T still uses all ten annual comparisons from FY1997–2006.
+
+[The FY2017 tax benefit](https://www.berkshirehathaway.com/news/feb2418.pdf) of $29,106 million exceeded half of $44,940 million in net income. The release separated the benefit in dollars. Its operating earnings also removed $1,377 million of investment and derivative gains. We found no published EPS excluding only the tax benefit. Under r2 the EPS and P/E histories skip FY2017 and the FY2022 loss. Revenue and shares remain in both years. The most recent positive, eligible annual EPS anchors the valuation in the absence of a numerical guide. The FY2018 and FY2023 reports’ comparative changes apply from those reports onward.
+
+**Sensitivity to investment marks.** In a separate check on March 15, 2019, replacing only FY2018 EPS with Berkshire’s operating earnings divided by equivalent shares raised the anchor from $1.63 to $10.05 and the EPP floor from $21.20 to $130.65. On December 11, 2026, using each original FY2016–2025 release’s operating earnings divided by equivalent shares changed the anchor from $31.04 to $20.62, median P/E from 10.9× to 22.0× and the floor from $279.38 to $371.17. Both dates remained RICH and AVOID. The staged models use the GAAP rule throughout.
+
+**Signals and assumptions.** The signals use consolidated revenue growth, after-tax underwriting profit divided by premiums earned (year-over-year change), insurance investment income growth, earned-premium growth and the change in net margin attributable to Berkshire shareholders. Reported revenue includes investment results where the consolidated statement includes them. Q4 uses the annual figures less the third-quarter report’s nine-month figures, with the direct quarterly revenue table taking precedence where available. Comparative recasts can cause differences between the annual and interim bases. The latest full quarter’s revenue growth stands in for forward growth because we found no consolidated numerical guide. The bridge separates premiums from all remaining revenue. The DURABLE profile at risk 2 and neutral theme slot reflect a judgment about the breadth of Berkshire’s insurance and operating businesses.
+
+**Reproduction.** Run `python3 retro/generators/brkb/gen_brkb.py SCRATCH --download` with `pdftotext` installed and the BRK-B daily chart cached. The [calibration transcription](generators/brkb/gen_early.py) cites each report and printed page. Run `python3 retro/build_brkb.py 2010-01-22` for one model or use `--weekly START END` for each window in this batch.
+
+All 989 dates passed the point-in-time run with closing-price checks and zero warnings. The forward-reference scan found none across 273 dated facts. The leak scan found the active quarter in all 989 models. Its 44 matches were nine share-count labels, six prices or lows and 29 numeric prefixes of calculated margin changes. Review found no later disclosure in an earlier snapshot.
+
+## MRSH — Marsh & McLennan Companies, Inc.
+
+[Generator, accounting choices and rebuild commands](generators/mrsh/README.md) · [Dated facts](facts/MRSH.json) · [Series](../staging/retrospective/MRSH/SERIES.md)
+
+The 989 weekly observations span 2008-01-04 to 2026-12-11. The five ranges contain 105, 209, 208, 209 and 258 dates. MRSH serves as the series key throughout. Reports show NYSE MMC on 941 dates through 2026-01-09 and MRSH on 48 dates from 2026-01-16. The ticker changed January 14. The Form 8-K was accepted after the close and entered January 15.
+
+The fact sheet uses 111 SEC sources, including 79 earnings releases, 46 versions of annual history and 19 documented dividend rates. These counts overlap. The latest quarter supplies year-over-year comparisons for revenue, Risk and Insurance Services, Consulting, expense growth relative to revenue and operating margin. No numeric consolidated guide qualified, so reported revenue growth and historical net buybacks supply BASE. Rule T uses the pre-start decade. DURABLE, risk 2, with generative AI on watch from the FY2023 10-K.
+
+The June 2007 Putnam recast leaves FY2004 and FY2005 distorted by settlements and restructuring, so valuation starts in FY2006. The series uses issuer-adjusted continuing EPS when comparable through FY2017, then GAAP because the adjustments remove recurring investment marks. Six 8-K recasts, including Kroll, take effect on their own publication dates. Judgments include the treatment of adjustments and segment comparability, signals and durability. Some filed dividend changes lag ex-dates, understating cash in the conservative case. The FY2008 tax rate exceeds 100%, so the display-only operating EPS check is omitted for that vintage.
+
+All 989 dates passed point-in-time checks without warnings. Verbatim 1,085/1,085. The dated text scans found no forward references or missing source words. The 140 annual controls changed no earlier date. The last dividend equaled the control's $0.99 test amount, so a separate $0.98 control verified that only the 21 dates from 2026-07-22 moved. The later-fact scan matched all 989 latest releases. All 383 numeric hits were reviewed. In 356 cases 1610 was the frozen −1,610 bp margin threshold. The other 27 were prefixes of reported margin changes, −1,638.8 bp in Q1 FY2008 and −1,382.1 bp in Q2 FY2010. The price-state counts are 484 RICH, 214 FAIR and 291 CHEAP.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
