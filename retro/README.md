@@ -69893,7 +69893,11 @@ Controls and checks (before any outcome):
   from operations on revenue, as reported" on the dates the Q4 2017 print extends the history, and a 52-week low of $247.50 equal to a
   later quarter's systems revenue in USD millions; positive control 209 of 209. **Forward references:** 0 in 59 facts. **Self-text
   scan** (`--from 2018-01-01 --allow IS Ks MD&A USD`): 0 misses in 449 tokens.
-- **Firewall:** see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes
+  at all 33 cutoffs (2018-01-05, every print, vintage, preliminary estimate, withdrawal, repurchase and split date of the range, the
+  split's effective 2021-10-05, EV's 2020-01-01, CRYPTO's 2020-10-21 and 2022-01-01: 522 to 731 dates each), 0 files changed and no
+  planted text. The ISRG plants gain the later vintage's EV and CRYPTO reading and a later withdrawal of every guided year's estimate.
+  Both price caches (ISRG, ^GSPC) parse after the runs.
 
 Seen in the build (method behaviour, not tuned). The window holds Intuitive Surgical's own 2008-2021 multiples on its last full year's
 GAAP EPS, a median of 34-42x:
