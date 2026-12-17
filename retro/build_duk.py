@@ -67,6 +67,8 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "DUK.json")
 ENGINE = os.path.join(HERE, "templates", "duk_engine.py.tmpl")
+# (DUK 2014-2017) the wording copy for prints that name the renamed franchise segment ('seg_label'); every number identical
+ENGINE2 = os.path.join(HERE, "templates", "duk2_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "DUK")
 SYMBOL = "DUK"
 # rule T on the recast 8-K's Spectra-free 2004-2006 (the vintage public on 2008-01-04): (BEAR, BASE, BULL, XBULL); re-derived here
@@ -81,7 +83,7 @@ FIRST_FACT = "2002-01-01"
 # it is multiplied by 3 and every share count divided by 3, each by its own filing's date (the shared on_basis rule of build_unp.py, here
 # for DUK's own fields); before it Yahoo's series is put on the as-traded basis by its factor
 SPLIT_KEYS = {"effective", "ratio", "per_share_multiplier", "published", "source", "approved", "approved_source", "note"}
-READ_THEMES = {"OFFSHORE", "CLOUD"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "usfeg_pct", "usfeg_m", "gwh_pct", "carried_note", "raw"}
@@ -247,7 +249,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) - {"words"} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
+        assert set(g) - {"words", "measure_note"} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
         assert 0 < g["eps_lo"] <= g["eps_hi"], (g["doc"], "a guide must be a positive range or point")
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
@@ -287,6 +289,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      check_pretax_note=f'{h["check_pretax_note"]}; {a["carried_note"]}',
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_usfeg_pct=a["usfeg_pct"], prev_fy_gwh_pct=a["gwh_pct"],
                      prev_fy_usfeg_m=a["usfeg_m"],
+                     **({"seg_label": p["seg_label"]} if p.get("seg_label") else {}),
                      sources=h["sources"] + [p.get("revision_source") or p["source"], p["source"]],
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
@@ -311,10 +314,19 @@ def build(as_of, facts, raw, spx, engine, out):
     allg = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     latest_g = allg[-1] if allg else None
     stated = [b for b in facts["basis_statements"] if b["published"] <= as_of and b["fy"] == cur_fy]
-    g = latest_g if latest_g is not None and not stated else None
-    shown = dict(latest_g, unused=stated[0]["note"], unused_source=stated[0]["source"]) if latest_g is not None and stated else None
+    # (DUK 2014-2017) a range the company states on a measure that removes only special items ('measure_note') is usable whatever an
+    # earlier basis statement of the year said
+    usable = latest_g is not None and "measure_note" in latest_g
+    g = latest_g if latest_g is not None and (not stated or usable) else None
+    shown = dict(latest_g, unused=stated[0]["note"], unused_source=stated[0]["source"]) if latest_g is not None and stated and not usable else None
     tail = f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth)"
-    if g:
+    if g and usable:
+        eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
+        rng = f"${money(g['eps_lo'])}-{money(g['eps_hi'])}"
+        eps_label = f"{fy_e} adjusted diluted EPS guidance range {rng}, midpoint ${money(eps_now)} ({g['doc']}, {g['published']})"
+        guide_text = (f"{fy_now}: adjusted diluted EPS guidance range {rng}, midpoint ${money(eps_now)} ({g['doc']}, {g['published']}): "
+                      f"{g['display']} — basis: {g['basis']}; {g['measure_note']}" + (f"; {g['words']}" if g.get("words") else "") + tail)
+    elif g:
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
         eps_label = f"{fy_e} employee incentive EPS target ${money(eps_now)}, a point ({g['doc']}, {g['published']})"
         guide_text = (f"{fy_now}: employee incentive EPS target ${money(eps_now)} ({g['doc']}, {g['published']}): {g['display']} — basis: "
@@ -398,10 +410,23 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
                           f"{scopes}: none names an electric utility, and {h['theme_note']}), so the watch list is empty and the "
                           "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
+    elif set(k for _, k, _ in live) <= READ_THEMES:
+        # (DUK 2014-2017) every live theme with its registered scope and the vintage's own reading of its 10-K (the D and ETR 2014-2017
+        # encoding, 'theme_reads')
+        reads = h.get("theme_reads", {})
+        assert all(k in reads for _, k, _ in live if k != "OFFSHORE"), (as_of, "the vintage needs its own reading of every live theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(live))
+        rd = "; ".join(f"{k}: {reads[k]}" for _, k, _ in live if k != "OFFSHORE")
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
+                          f"{scopes}: none names an electric utility; the vintage's readings: {rd}), so the watch list is empty and the "
+                          "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
     else:
         sys.exit(f"{as_of}: a theme beyond {sorted(READ_THEMES)} is live ({[k for _, k, _ in live]}); decide its reading on Duke's own words first")
     kind, pit_risk = "DURABLE", 2
-    if shown and shown["fy"] >= 2010:
+    if g and usable:
+        cat3 = (f"(3) The {fy_now} adjusted EPS guidance range (${money(g['eps_lo'])}-{money(g['eps_hi'])}, {g['doc']}) — on a measure that "
+                f"removes only special items: its midpoint ${money(eps_now)} anchors the multiple")
+    elif shown and shown["fy"] >= 2010:
         cat3 = (f"(3) The {fy_now} adjusted EPS guidance range (${money(shown['eps_lo'])}-{money(shown['eps_hi'])}, {shown['doc']}) — display "
                 f"only: it removes the mark-to-market of economic hedges, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple")
     elif shown:
@@ -412,7 +437,10 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         cat3 = f"(3) A {fy_now} EPS target — none in any filing; FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple"
     rw = latest["raw"]
-    cat4 = (f"(4) U.S. Franchised Electric and Gas segment EBIT — {latest['usfeg_pct']:+.1f}% in {latest['quarter']} "
+    seg_name = (f"the franchise segment's EBIT ({latest['seg_label']}; U.S. Franchised Electric and Gas on the old definition)"
+                if latest.get("seg_label") else "U.S. Franchised Electric and Gas segment EBIT")
+    seg_cap = seg_name[0].upper() + seg_name[1:]
+    cat4 = (f"(4) {seg_cap} — {latest['usfeg_pct']:+.1f}% in {latest['quarter']} "
             f"(${rw['usfeg_prior_m']:,.0f}M to ${rw['usfeg_m']:,.0f}M): weather, rate cases, the Carolinas and Midwest volumes and O&M")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -442,7 +470,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "margin", "margin_bp", "usfeg_pct", "gwh_pct",
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
-    volumes = (f"the release's quarterly highlights: U.S. Franchised Electric and Gas segment EBIT {latest['usfeg_pct']:+.1f}% "
+    volumes = (f"the release's quarterly highlights: {seg_name} {latest['usfeg_pct']:+.1f}% "
                f"(${rw['usfeg_prior_m']:,.0f}M to ${rw['usfeg_m']:,.0f}M), Duke Energy Carolinas GWh sales {latest['gwh_pct']:+.1f}% "
                f"({rw['gwh_prior']:,.0f} to {rw['gwh']:,.0f}); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
                f"${rw['rev_m']:,.0f}M); pre-tax income from continuing operations ${rw['pt_prior_m']:,.0f}M to ${rw['pt_m']:,.0f}M, net income "
@@ -530,7 +558,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # {dil_note}
 GROUPS          = {R([tuple(g_) for g_ in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, U.S. Franchised Electric and Gas EBIT {h['prev_fy_usfeg_pct']:+.1f}% (${h['prev_fy_usfeg_m']:,.0f}M), Duke Energy Carolinas GWh sales {h['prev_fy_gwh_pct']:+.1f}%; {latest['quarter']} pre-tax margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, {h.get('seg_label', 'U.S. Franchised Electric and Gas')} EBIT {h['prev_fy_usfeg_pct']:+.1f}% (${h['prev_fy_usfeg_m']:,.0f}M), Duke Energy Carolinas GWh sales {h['prev_fy_gwh_pct']:+.1f}%; {latest['quarter']} pre-tax margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash ${h['cash_b']:.3f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
@@ -540,10 +568,12 @@ THEME_SIGNAL_TRIGGER = {R(trigger)}
 THEME_SUMMARY        = {R(theme_summary)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
-'''
+''' + (f"""SEG_NAME        = {R(seg_name)}
+SEG_SHORT       = {R("Franchise segment EBIT")}
+""" if latest.get("seg_label") else "")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        fh.write(head + (engine[1] if latest.get("seg_label") else engine[0]))
     return tag, latest["quarter"], stage
 
 
@@ -555,8 +585,8 @@ def main():
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
-    with open(ENGINE, encoding="utf-8") as fh:
-        engine = fh.read()
+    with open(ENGINE, encoding="utf-8") as fh, open(ENGINE2, encoding="utf-8") as fh2:
+        engine = (fh.read(), fh2.read())
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
