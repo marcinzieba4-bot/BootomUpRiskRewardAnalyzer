@@ -235,6 +235,10 @@ WHY_SEASON = "Our operating results may fluctuate on a seasonal and quarterly ba
 LISTING = {2009: "Xcel Energy's common stock is listed on the New York Stock Exchange (NYSE). The trading symbol is XEL.",
            2010: "Xcel Energy’s common stock is listed on the New York Stock Exchange (NYSE). The trading symbol is XEL."}
 BUSINESS = old["history_vintages"][-1]["business_line"]
+CLOUD_WORDS = {2009: "Approximately 8,700 customers in the St. Cloud and East Grand Forks areas of Minnesota",
+               2010: "the MPUC issued route permits for the Monticello, Minn. to St. Cloud, Minn. project",
+               2011: "In December 2011, the Monticello, Minn. to St. Cloud, Minn. project was placed in service",
+               2012: "In December 2011, the Monticello, Minn. to St. Cloud, Minn. portion of the Monticello, Minn. to Fargo, N.D. project"}
 
 
 def selected(fy):
@@ -361,9 +365,8 @@ def vintage(fy, prev):
          "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
          "why": (f"'{why_hold}' '{why_season}' (the FY{fy} 10-K's own words; no FY2006-FY{fy} 10-K uses the word cyclical, so DURABLE)"),
          # (XEL 2010-2013) CLOUD, live from 2012-10-30: the vintage's 10-K words read (none is offshore; every 'cloud' is the city)
-         "cloud_reading": (f"the FY{fy} 10-K contains no 'offshore', and its only 'cloud' words are the city of St. Cloud, Minnesota "
-                           f"({len(clouds)} times, on transmission line routes and service areas)" if clouds else
-                           f"the FY{fy} 10-K contains neither 'cloud' nor 'offshore'"),
+         "cloud_reading": (f"the FY{fy} 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota "
+                           f"({['once', 'twice'][len(clouds) - 1]}: '{quote(p, CLOUD_WORDS[fy])}')"),
          "rows": [srows[k] for k in ("rev", "sh", "eps", "dps")] + strows}
     return v
 

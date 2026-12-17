@@ -998,7 +998,7 @@
    "kind": "DURABLE",
    "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
    "why": "'Xcel Energy is a public utility holding company. In 2009, Xcel Energy's continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2009 10-K's own words; no FY2006-FY2009 10-K uses the word cyclical, so DURABLE)",
-   "cloud_reading": "the FY2009 10-K contains no 'offshore', and its only 'cloud' words are the city of St. Cloud, Minnesota (1 times, on transmission line routes and service areas)",
+   "cloud_reading": "the FY2009 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota (once: 'Approximately 8,700 customers in the St. Cloud and East Grand Forks areas of Minnesota')",
    "rows": [
     "Operating revenues | 9,644 | 11,203 | 10,034 | 9,840 | 9,625",
     "Diluted | 457,139 | 441,813 | 433,131 | 429,605 | 425,671",
@@ -1176,7 +1176,7 @@
    "kind": "DURABLE",
    "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
    "why": "'Xcel Energy is a public utility holding company. In 2010, Xcel Energy’s continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2010 10-K's own words; no FY2006-FY2010 10-K uses the word cyclical, so DURABLE)",
-   "cloud_reading": "the FY2010 10-K contains no 'offshore', and its only 'cloud' words are the city of St. Cloud, Minnesota (1 times, on transmission line routes and service areas)",
+   "cloud_reading": "the FY2010 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota (once: 'the MPUC issued route permits for the Monticello, Minn. to St. Cloud, Minn. project')",
    "rows": [
     "Operating revenues | 10,311 | 9,644 | 11,203 | 10,034 | 9,840",
     "Diluted | 463,391 | 457,139 | 441,813 | 433,131 | 429,605",
@@ -1356,7 +1356,7 @@
    "kind": "DURABLE",
    "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
    "why": "'Xcel Energy Inc. is a public utility holding company. In 2011, Xcel Energy’s continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2011 10-K's own words; no FY2006-FY2011 10-K uses the word cyclical, so DURABLE)",
-   "cloud_reading": "the FY2011 10-K contains no 'offshore', and its only 'cloud' words are the city of St. Cloud, Minnesota (2 times, on transmission line routes and service areas)",
+   "cloud_reading": "the FY2011 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota (twice: 'In December 2011, the Monticello, Minn. to St. Cloud, Minn. project was placed in service')",
    "rows": [
     "Operating revenues | 10,655 | 10,311 | 9,644 | 11,203 | 10,034",
     "Diluted | 485,615 | 463,391 | 457,139 | 441,813 | 433,131",
@@ -1538,7 +1538,7 @@
    "kind": "DURABLE",
    "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
    "why": "'Xcel Energy Inc. is a public utility holding company. In 2012, Xcel Energy’s continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2012 10-K's own words; no FY2006-FY2012 10-K uses the word cyclical, so DURABLE)",
-   "cloud_reading": "the FY2012 10-K contains no 'offshore', and its only 'cloud' words are the city of St. Cloud, Minnesota (2 times, on transmission line routes and service areas)",
+   "cloud_reading": "the FY2012 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota (twice: 'In December 2011, the Monticello, Minn. to St. Cloud, Minn. portion of the Monticello, Minn. to Fargo, N.D. project')",
    "rows": [
     "Operating revenues | 10,128 | 10,655 | 10,311 | 9,644 | 11,203",
     "Diluted | 488,434 | 485,615 | 463,391 | 457,139 | 441,813",
