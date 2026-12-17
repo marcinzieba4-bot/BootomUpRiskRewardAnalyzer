@@ -416,3 +416,102 @@ drawdown -40.3 -12.8
 3y (52 dates with one): 7 of 52 cleared, 28 beat SPY; range +9.0% to +63.2%
 1y range -11.6 24.3 excess 2y -4.5 14.0
 drawdown -28.4 -28.4
+
+# PEG 2022-2026: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 258 models were built, validated, firewalled, committed and pushed
+(retro/README.md, "PEG 2022-2026"). These are hypotheses for the live model, to be tested on other tickers and periods; none may feed
+`retro/facts/PEG.json`, `retro/build_peg.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are separate").
+Tables: `python3 retro/generators/peg/findings_tables.py 2022,2023,2024` (2-year total returns from `outcome.json`; "call held" is
+`call_check_2y`). The 104 dates from 2024-12-20 have no two-year horizon yet (the 52 to 2025-12-12 have a one-year one).
+
+## What happened, in one paragraph
+
+The stock traded at $54-74 in 2022 (high in April, low in October), $56-65 in 2023, rose from $58 in January 2024 to $94 in November 2024,
+held $78-89 in 2025 and fell from $86 in February 2026 to $67 in September 2026, ending the range at $71.92. Two-year total returns were
+positive on almost every date with one (median +26.9% for the FY2022E dates of 2022, +41.2% for 2023's FY2023E dates, +10.4% for 2024's
+FY2024E dates); the hurdle was cleared on 18 of 52 2022 dates, 50 of 52 2023 dates and 12 of 50 2024 dates, and SPY was beaten on 10, 9
+and 11. One-year returns from the 2025 dates were flat to negative (RICH 46: median -0.6%, none beat SPY; FAIR 6: median -5.4%). Scenario
+landings at two years: BULL 77, BASE 59, XBULL 18, BEAR 0.
+
+## Observations (hypotheses)
+
+1. **The classes ranked the outcomes in order:** CHEAP 7 dates, median two-year return +58.8% (5 cleared the hurdle); FAIR 37, +41.9%;
+   RICH 110, +28.3%. The CHEAP dates were the two after the Q4 2021 print and five in November-December 2022, each with BASE carrying a
+   high revenue growth rate (+27.2%, +19.4%) from MTM-swollen operating revenues; they worked, but for a reason the method did not see.
+2. **The MTM-depressed FY2022 ($2.06 GAAP against the company's operating $3.47) as the FY2023E anchor** made every 2023 date FAIR or RICH
+   at 27-32x; the 32 RICH dates of 2023 returned +30% to +55% over two years and 31 cleared the hurdle (call held on 0 of 32). This repeats
+   the 2018 observation on FY2016: a GAAP year far under the company's operating figure, kept because the shortfall is a recurring mark
+   rather than a listed one-off, is a weak anchor. Hypothesis (as in 2018-2021, now on marks): a year whose GAAP EPS is under 65% of the
+   company's operating figure should not anchor alone; test on other mark-heavy utilities (NEE, D, AEP, DTE).
+3. **The MTM-swollen FY2023 ($5.13 against operating $3.48) as the FY2024E anchor** put the stock at 12-18x, yet the class stayed RICH on
+   all 52 dates because BASE took Q4 2023's -17.0% and Q1 2024's -26.5% revenue growth (the same marks leaving operating revenues). The
+   2024 RICH dates returned -20.5% to +52.7% (median -3.1% for the AVOID tier; the dates after the Q2 and Q3 2024 prints negative, so the
+   call held on 35 of 42 FY2024E dates). Revenue growth of a company with large MTM marks in revenue is a noisy BASE input.
+4. **The EPS-basis alternatives did not rank better in hindsight.** With every operating guide a field, CHEAP 13 / FAIR 37 / RICH 104
+   returned medians of +37.5% / +46.0% / +24.1%; with FY2022-FY2025 at operating EPS, CHEAP 20 / FAIR 36 / RICH 98 returned +40.5% /
+   +44.9% / +25.1%; with FY2021 kept at $3.65, +39.1% / +44.9% / +28.4%. The main reading kept the order CHEAP > FAIR > RICH; each
+   alternative breaks it at CHEAP. (Hindsight only; no rule changes.)
+5. **The operating guides were met every year** (2022 $3.47 against $3.40-3.50, 2023 $3.48 against $3.40-3.50, 2024 $3.68 against
+   $3.64-3.68, 2025 $4.05 against $4.00-4.06), as in 2018-2021; the NDT/MTM-basis rule left them unused (87 classes).
+6. **BEAR at -47.0%/yr (FY2016) to February 2026 and -31.0%/yr (FY2024 against the MTM-swollen FY2023) after** was never approached
+   (the trough was $53.81 in October 2022); as in every PEG range, a single depressed GAAP year sets an unreachable bear.
+7. Profile drift: today's profile reads PSEG as DURABLE, risk 1 (a regulated New Jersey utility plus nuclear); on these dates the filings
+   gave DURABLE, risk 2 and no theme in scope (AI words read as a cyber risk and data-center load). Nothing of it enters a model.
+
+## Tables
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-09-23) | 28 | +23.1% | -6.0% to +47.0% | 4 | 0 | -3.2% | 24 |
+| class CHEAP, legacy tier WATCHLIST (2022-02-25 to 2022-12-16) | 6 | +58.8% | +0.5% to +64.9% | 4 | 3 | +23.4% | 4 |
+| class FAIR, legacy tier WATCHLIST (2022-03-04 to 2022-12-30) | 17 | +45.5% | -3.6% to +74.6% | 9 | 6 | +20.5% | 9 |
+| class CHEAP, legacy tier ACCUMULATE (2022-11-01 to 2022-11-01) | 1 | +63.2% | +63.2% to +63.2% | 1 | 1 | +26.7% | 1 |
+| FY21E $3.76 (last full year, FY20) (2022-01-07 to 2022-02-18) | 7 | -3.7% | -6.0% to -0.7% | 0 | 0 | -7.1% | 7 |
+| FY22E $3.76 (last full year, FY20) (2022-02-25 to 2022-12-30) | 45 | +26.9% | -3.6% to +74.6% | 18 | 10 | -0.6% | 31 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-18) | 7 | -3.7% | -6.0% to -0.7% | 0 | 0 | -7.1% | 7 |
+| latest print Q4 2021 (2022-02-25 to 2022-04-29) | 10 | +0.5% | -3.6% to +5.7% | 0 | 0 | -9.9% | 0 |
+| latest print Q1 2022 (2022-05-04 to 2022-07-29) | 13 | +20.9% | +8.2% to +33.7% | 1 | 0 | -1.4% | 12 |
+| latest print Q2 2022 (2022-08-03 to 2022-10-28) | 13 | +34.7% | +23.1% to +74.6% | 8 | 5 | +4.0% | 10 |
+| latest print Q3 2022 (2022-11-01 to 2022-12-30) | 9 | +58.8% | +45.5% to +64.9% | 9 | 5 | +23.4% | 9 |
+3y (52 dates with one): 9 of 52 cleared, 5 beat SPY; range +17.4% to +66.4%
+1y range -10.9 17.2 excess 2y -25.6 15.0
+drawdown -28.4 -16.0
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2023-01-06 to 2023-02-17) | 7 | +44.3% | +41.7% to +53.6% | 7 | 0 | +26.7% | 7 |
+| class RICH, legacy tier AVOID (2023-02-22 to 2023-12-29) | 32 | +43.0% | +30.3% to +54.5% | 31 | 6 | +36.0% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2023-05-03 to 2023-07-28) | 13 | +37.5% | +31.2% to +45.2% | 12 | 3 | +32.7% | 13 |
+| FY22E $3.76 (last full year, FY20) (2023-01-06 to 2023-02-17) | 7 | +44.3% | +41.7% to +53.6% | 7 | 0 | +26.7% | 7 |
+| FY23E $2.06 (last full year, FY22) (2023-02-22 to 2023-12-29) | 45 | +41.2% | +30.3% to +54.5% | 43 | 9 | +33.8% | 13 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-17) | 7 | +44.3% | +41.7% to +53.6% | 7 | 0 | +26.7% | 7 |
+| latest print Q4 2022 (2023-02-22 to 2023-04-28) | 10 | +43.2% | +30.3% to +49.8% | 9 | 4 | +29.8% | 0 |
+| latest print Q1 2023 (2023-05-03 to 2023-07-28) | 13 | +37.5% | +31.2% to +45.2% | 12 | 3 | +32.7% | 13 |
+| latest print Q2 2023 (2023-08-02 to 2023-10-27) | 13 | +46.2% | +38.9% to +54.5% | 13 | 2 | +38.8% | 0 |
+| latest print Q3 2023 (2023-11-01 to 2023-12-29) | 9 | +37.0% | +32.7% to +43.0% | 9 | 0 | +33.8% | 0 |
+3y (50 dates with one): 3 of 52 cleared, 0 beat SPY; range +26.6% to +60.7%
+1y range -1.1 64.7 excess 2y -27.8 7.3
+drawdown -18.4 -16.0
+
+## 2024 (50 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-13) | 31 | -3.1% | -20.5% to +52.7% | 8 | 5 | -0.2% | 23 |
+| class RICH, legacy tier ACCUMULATE (2024-02-27 to 2024-03-22) | 4 | +39.1% | +29.8% to +47.8% | 3 | 4 | +28.7% | 0 |
+| class RICH, legacy tier WATCHLIST (2024-03-28 to 2024-07-19) | 15 | +17.0% | +9.2% to +33.8% | 1 | 2 | +12.4% | 12 |
+| FY23E $2.06 (last full year, FY22) (2024-01-05 to 2024-02-23) | 8 | +46.4% | +36.5% to +52.7% | 8 | 5 | +40.1% | 0 |
+| FY24E $5.13 (last full year, FY23) (2024-02-27 to 2024-12-13) | 42 | +10.4% | -20.5% to +47.8% | 4 | 6 | +7.4% | 35 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-23) | 8 | +46.4% | +36.5% to +52.7% | 8 | 5 | +40.1% | 0 |
+| latest print Q4 2023 (2024-02-27 to 2024-04-26) | 9 | +31.7% | +26.4% to +47.8% | 4 | 6 | +24.8% | 2 |
+| latest print Q1 2024 (2024-05-01 to 2024-07-26) | 13 | +12.6% | +9.2% to +22.0% | 0 | 0 | +10.5% | 13 |
+| latest print Q2 2024 (2024-07-31 to 2024-11-01) | 14 | -7.9% | -20.5% to +3.6% | 0 | 0 | -4.6% | 14 |
+| latest print Q3 2024 (2024-11-05 to 2024-12-13) | 6 | -9.6% | -14.7% to -6.6% | 0 | 0 | -12.1% | 6 |
+3y: none yet
+1y range -9.4 56.8 excess 2y -57.4 13.3
+drawdown -29.6 -18.4
