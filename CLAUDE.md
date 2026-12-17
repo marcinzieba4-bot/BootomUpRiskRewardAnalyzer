@@ -3892,6 +3892,24 @@ touching either directory.
   10-K's words (`theme_reads`, new for EXC), ENERGY_TRANSITION on the watch list from 2015-12-12 on the FY2014-FY2015 10-Ks' Upstream
   natural gas and oil properties and climate words (company-acknowledged, text only), out of scope from the FY2016 10-K (sold December
   2016); no anachronism added; RICH 123, FAIR 54, CHEAP 31 of 208 dates; the adjusted EPS moves 89 classes, the signals at BEAR 83;
-  built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "EXC 2014-2017").
+  built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "EXC 2014-2017"). From 2018 (a full-data
+  batch, `gen_exc_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31,
+  none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages, the ten fiscal years to the latest one (Item 6 prints no
+  share count, so the statements' three years; the FY2020 10-K has no Item 6, so every figure from its statement of operations, ComEd's
+  and PECO's from theirs; the FY2018 and FY2019 10-Ks' recasts of 2016-2018 as published); GAAP diluted EPS as decided in 2008, every year
+  kept by the one-off tests on its Q4 release's listed lines (from the Q4 2019 release the reconciliation by business unit's per-share
+  column): FY17 $3.97 with the Tax Act's $(1.37) remeasurement ($1.30 of net listed benefits under its $2.67 without them; then $3.99 and
+  $3.98), FY18 $2.07, FY19 $3.01, FY20 $2.01 (56% of its $3.60 without the plant retirement decisions, impairments and DPA payments, the
+  closest test), FY2016 still excluded ("10-yr ex-FY16"); no GAAP range in any filing, so the last full year's GAAP EPS stands on every
+  date, the adjusted ranges display only (none withdrawn in 2020); only the Q4 2017 print extends the history (the other 10-Ks public by
+  their first weekly date); ComEd's deliveries are not reported in the Q4 2018 to Q3 2019 releases (revenue only, decoupled) or their
+  10-K and 10-Q, so the deliveries signal is n/r on those four prints and scores BASE (the engine already None-tolerant; PECO alone moves
+  no class), the later rows labelled "Total rate-regulated electric revenues" checked against their customer classes; Nasdaq from
+  2019-09-25 (`listings`, the 8-K of 2019-09-13, the AEP encoding); dividends $0.345 to $0.3825 from the 10-Ks; the planned separation of
+  Generation (8-K of 2021-02-24) text only while pending (`pending_deals`, new in `build_exc.py`), CEG's facts never read; DURABLE; EV and
+  CRYPTO join the themes read on each 10-K's words, all out of scope (EV as load), the watch list empty; no anachronism added; RICH 168,
+  CHEAP 25 (23 of them on FY17's $3.97 in 2018), FAIR 16 of 209 dates; FY2016 kept moves 47 classes, FY2017 excluded 45 (at a derived
+  $2.67, 40: the batch's deciding call), the adjusted figures 40-42, the signals at BEAR 33; built in a new session without opening the
+  2008-2017 outcomes or findings (retro/README.md, "EXC 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

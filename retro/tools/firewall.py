@@ -139,6 +139,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 EXC          # the EXC series (Exelon Corporation) in staging/retrospective (retro/README.md, "EXC")
     python3 retro/tools/firewall.py 2014-01-01 EXC          # EXC 2010-2013: also a later vintage's theme reading (CLOUD live), and the cutoffs retro/README.md, "EXC 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 EXC          # EXC 2014-2017: also later theme readings, watch-list words, an excluded year and a later share count, and the cutoffs retro/README.md, "EXC 2014-2017" lists
+    python3 retro/tools/firewall.py 2022-01-01 EXC          # EXC 2018-2021: also later EV and CRYPTO readings, a later pending deal and an n/r print, and the cutoffs retro/README.md, "EXC 2018-2021" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -413,7 +414,8 @@ supply, retail deliveries, EPS and notes, with absurd full-year actuals for the 
 texts, figures, window start and first excluded year are planted; a later GAAP range with a planted adjusted companion and a later
 adjusted-only range for every year guided before CUTOFF and for the cutoff's year and the next; the generic dividend and listing (with
 a planted symbol), a later split and prices from the cutoff multiplied by 10; from EXC 2010-2013 also the later vintage's reading of
-the live themes' words. Run
+the live themes' words; from EXC 2018-2021 also its EV and CRYPTO readings, a later pending deal's note and a later print whose
+ComEd deliveries are not reported. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -3985,6 +3987,12 @@ try:
         last["fy_actual"]["excluded"] = "PLANTED"
         last.update(shares_note="PLANTED", shares_later={"published": (dt.date.fromisoformat(last["published"]) + dt.timedelta(days=1)).isoformat(),
                                                          "source": last["source"], "dil_sh_m": 1.0, "note": "PLANTED", "row": "PLANTED"})
+        # (EXC 2018-2021) the later vintage also reads EV and CRYPTO; a later pending deal's note; the planted print's ComEd deliveries
+        # not reported (both quarters None, the deliveries signal n/r)
+        v["theme_reads"].update(EV="in scope: PLANTED", CRYPTO="in scope: PLANTED")
+        f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "kind": "separation", "note": "PLANTED"})
+        last["raw"].update(comed_gwh=None, comed_prior_gwh=None)
+        last["dlv_pct"] = None
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "basis": "GAAP",
