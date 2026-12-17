@@ -282,11 +282,12 @@ for y in (2013, 2014, 2015, 2016):
     v.update({"revenue_usd_b": rev_n, "diluted_shares_m": sh_n,
               "carried_from": {str(c): prev["carried_from"].get(str(c), prev["sources"][0]) for c in carried},
               "normalization": ("GAAP diluted EPS, each year from the latest filing that reports it, but where a filing prints a year "
-                                "excluding only one-offs (the ACN rule): the releases' non-GAAP measures (2006, Q1 2007, and from "
-                                "Q2 2014) remove share-based compensation and intangible amortization, which recur (the AVGO, PFE, V "
-                                "and AMGN rule); " + ADJ_NOTE + (f"; FY05 kept at $2.51 with its $22.2M one-time deferred tax benefit "
-                                "(the mirror test not met), FY04 with its $1.1M Goleta charges; FY2004-FY2005 taxed at little or "
-                                "nothing, fully taxed from 2006, as published" if 2005 in keep else "") +
+                                "excluding only one-offs (the ACN rule): the releases' non-GAAP measures (" +
+                                ("2006 and Q1 2007" if y == 2013 else "2006, Q1 2007, and from Q2 2014") +
+                                ") remove share-based compensation" + (", which recurs" if y == 2013 else
+                                " and intangible amortization, which recur") + " (the AVGO, PFE, V and AMGN rule); " + ADJ_NOTE + (f"; FY05 kept at $2.51 with its $22.2M one-time deferred tax benefit "
+                                "(the mirror test not met)" + (", FY04 with its $1.1M Goleta charges; FY2004-FY2005" if 2004 in keep else
+                                "; FY2005") + " taxed at little or nothing, fully taxed from 2006, as published" if 2005 in keep else "") +
                                 "".join(f"; {oo[k]}" for k in sorted(oo) if k <= y) + cf +
                                 ("; the ten fiscal years to the latest one (FY04 and the FY03 loss note leave with this 10-K)"
                                  if y == 2014 else "")),
@@ -371,7 +372,7 @@ for q, acc in REL.items():
            "opm_bp": round((m - m0) * 100, 1), "ptm": t, "ptm_bp": round((t - t0) * 100, 1), "eps_q": raw["eps_q"],
            "eps_q_prior": raw["eps_q_prior"], "eps_pct": pct(raw["eps_q"], raw["eps_q_prior"]),
            "diluted_shares_m": raw["dil_sh_m"], "rows": [rr, gr, orr, pr, er, sr, ir, syr], "next_print": NEXT[q],
-           "note": ("GAAP figures as the release reports them" + (" (it publishes no figure excluding a one-off)" if q == "Q4 2013" else
+           "note": ("GAAP figures as the release reports them" + (" (it publishes no figure excluding a one-off)" if q in ("Q4 2013", "Q1 2014") else
                     " (its non-GAAP figures also remove share-based compensation and intangible amortization, which recur)") +
                     ", the year-ago quarter from its own column; instruments and accessories and systems from the statement of "
                     "income's product lines (USD millions)")}
@@ -501,8 +502,8 @@ f["splits"].append({"effective": "2017-10-06", "ratio": 3.0, "source": SID[SPLIT
                                        "will begin on a split-adjusted basis on October 6, 2017."),
                     "approved": {"source": SID[SPLITVOTE], "published": pub(SPLITVOTE)[0],
                                  "quote": quote(path(SPLITVOTE, "8-K*.rows.txt"), "Proposal No. 1 was approved.")},
-                    "note": ("per-share facts published before 2017-10-06 are divided by 3 and share counts multiplied by 3 from that date "
-                             "(build_unp's on_basis); the Q3 2017 release's figures are already split-adjusted")})
+                    "note": ("per-share facts published before the effective date are divided by 3 and share counts multiplied by 3 from "
+                             "it (build_unp's on_basis)")})
 
 # ── the listing: Nasdaq: ISRG on every date (each release) ──
 for q, acc in REL.items():

@@ -548,7 +548,7 @@
     "published": "2017-09-26",
     "quote": "Proposal No. 1 was approved."
    },
-   "note": "per-share facts published before 2017-10-06 are divided by 3 and share counts multiplied by 3 from that date (build_unp's on_basis); the Q3 2017 release's figures are already split-adjusted"
+   "note": "per-share facts published before the effective date are divided by 3 and share counts multiplied by 3 from it (build_unp's on_basis)"
   }
  ],
  "listings": [
@@ -1258,7 +1258,7 @@
     "2007": "IS30",
     "2008": "IS35"
    },
-   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, but where a filing prints a year excluding only one-offs (the ACN rule): the releases' non-GAAP measures (2006, Q1 2007, and from Q2 2014) remove share-based compensation and intangible amortization, which recur (the AVGO, PFE, V and AMGN rule); FY12 $14.84 and FY13 $15.88 are the company's figures excluding only the one-time tax benefits (IS46, the Q4 2013 release, the first filing that prints a year excluding only one-offs: the ACN rule; GAAP $15.98 and $16.73); FY05 kept at $2.51 with its $22.2M one-time deferred tax benefit (the mirror test not met), FY04 with its $1.1M Goleta charges; FY2004-FY2005 taxed at little or nothing, fully taxed from 2006, as published; 2004, 2005, 2006, 2007, 2008 carried from the latest earlier vintage (IS35, the FY12 10-K's own figures, or the figures it carried)",
+   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, but where a filing prints a year excluding only one-offs (the ACN rule): the releases' non-GAAP measures (2006 and Q1 2007) remove share-based compensation, which recurs (the AVGO, PFE, V and AMGN rule); FY12 $14.84 and FY13 $15.88 are the company's figures excluding only the one-time tax benefits (IS46, the Q4 2013 release, the first filing that prints a year excluding only one-offs: the ACN rule; GAAP $15.98 and $16.73); FY05 kept at $2.51 with its $22.2M one-time deferred tax benefit (the mirror test not met), FY04 with its $1.1M Goleta charges; FY2004-FY2005 taxed at little or nothing, fully taxed from 2006, as published; 2004, 2005, 2006, 2007, 2008 carried from the latest earlier vintage (IS35, the FY12 10-K's own figures, or the figures it carried)",
    "fy_label": "FY13",
    "prev_fy_op_margin": 37.64,
    "prev_fy_op_margin_note": "FY13 income from operations on revenue, as reported",
@@ -1365,7 +1365,7 @@
     "2008": "IS35",
     "2009": "IS47"
    },
-   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, but where a filing prints a year excluding only one-offs (the ACN rule): the releases' non-GAAP measures (2006, Q1 2007, and from Q2 2014) remove share-based compensation and intangible amortization, which recur (the AVGO, PFE, V and AMGN rule); FY12 $14.84 and FY13 $15.88 are the company's figures excluding only the one-time tax benefits (IS46, the Q4 2013 release, the first filing that prints a year excluding only one-offs: the ACN rule; GAAP $15.98 and $16.73); FY05 kept at $2.51 with its $22.2M one-time deferred tax benefit (the mirror test not met), FY04 with its $1.1M Goleta charges; FY2004-FY2005 taxed at little or nothing, fully taxed from 2006, as published; FY14 kept at GAAP $11.11 with its $82.4M of product liability litigation charges and the Q4 release's $20M of income tax reserve releases (each under half of the year's $418.8M; the company's non-GAAP EPS also removes share-based compensation and intangible amortization, which recur); 2005, 2006, 2007, 2008, 2009 carried from the latest earlier vintage (IS47, the FY13 10-K's own figures, or the figures it carried); the ten fiscal years to the latest one (FY04 and the FY03 loss note leave with this 10-K)",
+   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, but where a filing prints a year excluding only one-offs (the ACN rule): the releases' non-GAAP measures (2006, Q1 2007, and from Q2 2014) remove share-based compensation and intangible amortization, which recur (the AVGO, PFE, V and AMGN rule); FY12 $14.84 and FY13 $15.88 are the company's figures excluding only the one-time tax benefits (IS46, the Q4 2013 release, the first filing that prints a year excluding only one-offs: the ACN rule; GAAP $15.98 and $16.73); FY05 kept at $2.51 with its $22.2M one-time deferred tax benefit (the mirror test not met); FY2005 taxed at little or nothing, fully taxed from 2006, as published; FY14 kept at GAAP $11.11 with its $82.4M of product liability litigation charges and the Q4 release's $20M of income tax reserve releases (each under half of the year's $418.8M; the company's non-GAAP EPS also removes share-based compensation and intangible amortization, which recur); 2005, 2006, 2007, 2008, 2009 carried from the latest earlier vintage (IS47, the FY13 10-K's own figures, or the figures it carried); the ten fiscal years to the latest one (FY04 and the FY03 loss note leave with this 10-K)",
    "fy_label": "FY14",
    "prev_fy_op_margin": 25.56,
    "prev_fy_op_margin_note": "FY14 income from operations on revenue, as reported",
@@ -3276,7 +3276,7 @@
     "Systems | 106.0 | 204.6 | 255.9"
    ],
    "next_print": "Q2 2014 print",
-   "note": "GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation and intangible amortization, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); the release: 'Revenue reflects a reduction of first quarter of 2014 system revenue by approximately $24 million as well as instrument and accessory revenue by $2 million associated with a customer trade-out program for the newly launched da Vinci® Xi™ Surgical System.' (a deferral of revenue, as reported: the 2009 Si reading); and 'First quarter 2014 net income, including the $67 million litigation accrual and reflecting the $26 million revenue deferral associated with the da Vinci Xi customer trade-out program, was $44 million, or $1.13 per diluted share,' (EPS as reported); the release reports revenue consistent with the preliminary 8-K (IS48)"
+   "note": "GAAP figures as the release reports them (it publishes no figure excluding a one-off), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); the release: 'Revenue reflects a reduction of first quarter of 2014 system revenue by approximately $24 million as well as instrument and accessory revenue by $2 million associated with a customer trade-out program for the newly launched da Vinci® Xi™ Surgical System.' (a deferral of revenue, as reported: the 2009 Si reading); and 'First quarter 2014 net income, including the $67 million litigation accrual and reflecting the $26 million revenue deferral associated with the da Vinci Xi customer trade-out program, was $44 million, or $1.13 per diluted share,' (EPS as reported); the release reports revenue consistent with the preliminary 8-K (IS48)"
   },
   {
    "quarter": "Q2 2014",
