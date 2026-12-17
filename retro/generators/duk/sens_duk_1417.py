@@ -79,7 +79,8 @@ V["a five-year P/E window"] = (facts0, engine0, variant_module(
 f = copy.deepcopy(facts0)
 for g in f["guides"]:
     g.pop("measure_note", None)
-f["basis_statements"] += [{"fy": 2017, "published": "2017-02-16", "source": "X", "quote": "", "note": "sensitivity: display only"}]
+g17 = next(g for g in f["guides"] if g["fy"] == 2017)
+f["basis_statements"] += [{"fy": 2017, "published": g17["published"], "source": g17["source"], "quote": "", "note": "sensitivity: display only"}]
 V["the 2016-2017 ranges display only (the measure change unused)"] = (f, engine0, B)
 # every 2014-2017 range used as published (no basis statement from 2014), the history GAAP
 f = copy.deepcopy(facts0)
@@ -130,7 +131,7 @@ for lab, vals in (("BEAR", ("-8.0", "-6.0", "-14.0", "-24.0", "-920.0")), ("XBUL
         blk = blk.replace(k, vals[4])
         es.append(e[:i0] + blk + e[i1:])
     V[f"every data signal at its {lab} value"] = (facts0, tuple(es), B)
-for name, (f, e, m) in V.items():
+for name, (f, e, m) in list(V.items())[int(os.environ.get("SENS_SKIP", "0")):]:
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)
     print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)

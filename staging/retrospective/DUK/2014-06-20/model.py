@@ -150,8 +150,8 @@ SEG_SHORT       = 'Franchise segment EBIT'
 # signals' lines (Duke's own: U.S. Franchised Electric and Gas segment EBIT and Duke Energy Carolinas'
 # GWh sales), their rule-T thresholds (the recast 8-K's Spectra-free 2004-2006), the margin (pre-tax),
 # the segment bridge (its business segments) and the report wording differ.
-# duk2 (DUK 2014-2017): the wording copy, identical in every number; the franchise segment's name comes from SEG_NAME and
-# SEG_SHORT above (Regulated Utilities from Q4 2013, Electric plus Gas Utilities and Infrastructure from Q4 2016).
+# duk2: the wording copy, identical in every number; the franchise segment's name comes from SEG_NAME and SEG_SHORT above (the
+# segment names of the latest print's own release).
 # ═════════════════════════════════════════════════════════════════════════════
 import math
 
