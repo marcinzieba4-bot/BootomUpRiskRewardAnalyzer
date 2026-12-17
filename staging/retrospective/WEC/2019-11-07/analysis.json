@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WEC",
+ "company": "WEC Energy Group, Inc.",
+ "as_of": "2019-11-07",
+ "price_date": "2019-11-07",
+ "price": 88.87,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and gas utility signals with Wisconsin Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a diversified holding company with natural gas and electric utility operations (serving customers in Wisconsin, Illinois, Michigan, and Minnesota), an approximately 60% equity ownership interest in American Transmission Company LLC (ATC) (a for-profit electric transmission company regulated by the FERC and certain state regulatory commissions), and non-utility energy infrastructure operations through We Power (which owns generation assets in Wisconsin), Bluewater (which owns underground natural gas storage facilities in Michigan), and a 90% ownership interest in Bishop Hill III (a wind generating facility in Illinois).' 'Our electric utility sales are impacted by seasonal factors and varying weather conditions.' 'As a result, our overall results may fluctuate substantially on a seasonal basis.' (the FY2018 10-K's own words; it does not use the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', and the FY18 vintage's 10-K contains no 'offshore'; read on that 10-K: CLOUD (live from 2012-10-30): out of scope: its scope names on-premise IT, hardware and data-center outsourcing, and the FY2018 10-K's cloud words are an accounting standard's title, 'In August 2018, the FASB issued ASU 2018-15, Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'; ECOMMERCE (live from 2015-01-01): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2018 10-K contains no e-commerce words; STREAMING (live from 2015-08-04): out of scope: its scope names linear TV and pay-TV, and the FY2018 10-K contains no streaming words; ENERGY_TRANSITION (live from 2015-12-12): out of scope: its scope names oil, gas and coal reserves and refining, and the FY2018 10-K names no reserves, mine or refinery of the company's own (it buys the coal and natural gas its plants and customers use; its wind and storage investments hold none); its risk factor 'We may face significant costs to comply with the regulation of greenhouse gas emissions.' is a cost of its own generating fleet (text only; the PCG, EIX and AWK reading)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a diversified holding company with natural gas and electric utility operations (serving customers in Wisconsin, Illinois, Michigan, and Minnesota), an approximately 60% equity ownership interest in American Transmission Company LLC (ATC) (a for-profit electric transmission company regulated by the FERC and certain state regulatory commissions), and non-utility energy infrastructure operations through We Power (which owns generation assets in Wisconsin), Bluewater (which owns underground natural gas storage facilities in Michigan), and a 90% ownership interest in Bishop Hill III (a wind generating facility in Illinois).' 'Our electric utility sales are impacted by seasonal factors and varying weather conditions.' 'As a result, our overall results may fluctuate substantially on a seasonal basis.' (the FY2018 10-K's own words; it does not use the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', and the FY18 vintage's 10-K contains no 'offshore'; read on that 10-K: CLOUD (live from 2012-10-30): out of scope: its scope names on-premise IT, hardware and data-center outsourcing, and the FY2018 10-K's cloud words are an accounting standard's title, 'In August 2018, the FASB issued ASU 2018-15, Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'; ECOMMERCE (live from 2015-01-01): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2018 10-K contains no e-commerce words; STREAMING (live from 2015-08-04): out of scope: its scope names linear TV and pay-TV, and the FY2018 10-K contains no streaming words; ENERGY_TRANSITION (live from 2015-12-12): out of scope: its scope names oil, gas and coal reserves and refining, and the FY2018 10-K names no reserves, mine or refinery of the company's own (it buys the coal and natural gas its plants and customers use; its wind and storage investments hold none); its risk factor 'We may face significant costs to comply with the regulation of greenhouse gas emissions.' is a cost of its own generating fleet (text only; the PCG, EIX and AWK reading)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +68% to EPP floor; model-vs-market gap -2.02; conservative 2yr -27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 52.8,
+  "epp_gap_pct": 68.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.95,
+  "sca": -0.1,
+  "adj_composite": 1.75,
+  "market_composite": 3.77,
+  "adj_gap": -2.02,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.49,
+    "pe": 13.8,
+    "price": 48,
+    "desc": "EPS -0.4%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.15,
+    "pe": 17.8,
+    "price": 56,
+    "desc": "EPS -5.4%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.15,
+    "pe": 19.8,
+    "price": 82,
+    "desc": "EPS +8.6%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.96,
+    "pe": 21.5,
+    "price": 107,
+    "desc": "EPS +18.7%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 268.23,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -2.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -2.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.3,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 68.3,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "WEC (retrospective, 2019-11-07) ✕ AVOID — Ratio B infx (46.0% downside to Bear $48 / +-7.7% upside to Bull $82) | Adj composite 1.75 vs market 3.77: gap -2.02 [OVERVALUED] | +68% above the EPP floor $53 (15x FY19E $3.52) | Conservative 2-yr case: -27.2% total (-13.6%/yr) | At 25.2x FY19E the 15% hurdle price $118 sits above the BULL case; electric MWh sales -5.5% and operating margin +91.0bp in Q3 2019, forward revenues -2.2% (no FY19 revenue guide, Q3 2019 revenue growth (the release's income statement)); no live theme in the registry covers an electric and gas utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "WE122",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 14:41 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000128/0000107815-19-000128.txt",
+   "supports": "history vintage FY2018 (selected data, income statement, cash flows); the Q4 2018 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE35",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-28 11:15 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781512000039/0000107815-12-000039.txt",
+   "supports": "history vintage FY2011 (selected data, income statement, cash flows); the Q4 2011 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE36",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-27 15:53 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781513000055/0000107815-13-000055.txt",
+   "supports": "history vintage FY2012 (selected data, income statement, cash flows); the Q4 2012 quarter's electric MWh (the year's electric utility table less the nine months); the 'why'"
+  },
+  {
+   "id": "WE78",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 12:33 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781514000041/0000107815-14-000041.txt",
+   "supports": "history vintage FY2013 (selected data, income statement, cash flows); the Q4 2013 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading; the dividend rate the 10-K first states"
+  },
+  {
+   "id": "WE79",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-27 09:45 ET, during the session",
+   "title": "Wisconsin Energy Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781515000040/0000107815-15-000040.txt",
+   "supports": "history vintage FY2014 (selected data, income statement, cash flows); the Q4 2014 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading; the dividend rate the 10-K first states"
+  },
+  {
+   "id": "WE80",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 15:14 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781516000248/0000107815-16-000248.txt",
+   "supports": "history vintage FY2015 (selected data, income statement, cash flows); the Q4 2015 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading; the dividend rate the 10-K first states"
+  },
+  {
+   "id": "WE81",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 13:22 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781517000104/0000107815-17-000104.txt",
+   "supports": "history vintage FY2016 (selected data, income statement, cash flows); the Q4 2016 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading; the dividend rate the 10-K first states"
+  },
+  {
+   "id": "WE86",
+   "published": "2015-02-11",
+   "filed": "accepted 2015-02-11 07:29 ET, before the open",
+   "title": "Wisconsin Energy Q4 2014 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781515000025/0000107815-15-000025.txt",
+   "supports": "the Q4 2014 print"
+  },
+  {
+   "id": "WE94",
+   "published": "2017-02-01",
+   "filed": "accepted 2017-02-01 07:28 ET, before the open",
+   "title": "WEC Energy Group Q4 2016 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781517000075/0000107815-17-000075.txt",
+   "supports": "the Q4 2016 print"
+  },
+  {
+   "id": "WE121",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-28 12:23 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781518000134/0000107815-18-000134.txt",
+   "supports": "history vintage FY2017 (selected data, income statement, cash flows); the Q4 2017 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE125",
+   "published": "2018-01-31",
+   "filed": "accepted 2018-01-31 07:29 ET, before the open",
+   "title": "WEC Energy Group Q4 2017 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781518000107/0000107815-18-000107.txt",
+   "supports": "the Q4 2017 print"
+  },
+  {
+   "id": "WE129",
+   "published": "2019-02-12",
+   "filed": "accepted 2019-02-12 07:28 ET, before the open",
+   "title": "WEC Energy Group Q4 2018 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000104/0000107815-19-000104.txt",
+   "supports": "the Q4 2018 print"
+  },
+  {
+   "id": "WE130",
+   "published": "2019-04-25",
+   "filed": "accepted 2019-04-25 07:28 ET, before the open",
+   "title": "WEC Energy Group Q1 2019 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000172/0000107815-19-000172.txt",
+   "supports": "the Q1 2019 print"
+  },
+  {
+   "id": "WE131",
+   "published": "2019-08-05",
+   "filed": "accepted 2019-08-05 07:28 ET, before the open",
+   "title": "WEC Energy Group Q2 2019 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000235/0000107815-19-000235.txt",
+   "supports": "the Q2 2019 print"
+  },
+  {
+   "id": "WE132",
+   "published": "2019-11-06",
+   "filed": "accepted 2019-11-06 07:30 ET, before the open",
+   "title": "WEC Energy Group Q3 2019 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000299/0000107815-19-000299.txt",
+   "supports": "the Q3 2019 print"
+  },
+  {
+   "id": "WE145",
+   "published": "2019-08-06",
+   "filed": "accepted 2019-08-05 17:51 ET, after the close: counts from 2019-08-06",
+   "title": "WEC Energy Group, Inc. Q2 2019 10-Q (electric sales: MWh)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000240/0000107815-19-000240.txt",
+   "supports": "the Q2 2019 quarter's electric MWh sales"
+  },
+  {
+   "id": "WE146",
+   "published": "2019-11-07",
+   "filed": "accepted 2019-11-06 17:46 ET, after the close: counts from 2019-11-07",
+   "title": "WEC Energy Group, Inc. Q3 2019 10-Q (electric sales: MWh)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000304/0000107815-19-000304.txt",
+   "supports": "the Q3 2019 quarter's electric MWh sales; the first nine months of 2019 (the Q4 2019 quarter's MWh)"
+  },
+  {
+   "id": "WE156",
+   "published": "2019-02-13",
+   "filed": "accepted 2019-02-12 16:20 ET, after the close: counts from 2019-02-13",
+   "title": "WEC Energy Group, Inc. investor presentation 8-K of 2019-02-12 (Item 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000107/0000107815-19-000107.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "WE8",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 18:36 ET, after the close: counts from 2007-02-28",
+   "title": "Wisconsin Energy Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/0001193125-07-041253.txt",
+   "supports": "history vintage FY2006; rule T: revenue, MWh and the margins of 2003-2006 (selected data, Item 1's electric operating data and the income statement); the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-11-07",
+   "title": "Yahoo Finance daily prices, WEC Energy Group, Inc. common stock (NYSE: WEC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WEC/history",
+   "supports": "close $88.87 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-11-09"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}
