@@ -1477,7 +1477,7 @@
    "eps_excluded": {
     "2003": "FY2003 excluded: diluted EPS from continuing operations $-0.44, a loss on the Spectra-free basis (DK2; no filing prints a figure excluding its one-offs on that basis), so it takes the years before it and the history and the P/E window start with FY2004 (the MU and NEM rule; 2002's $0.87 goes with it)"
    },
-   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: to 2015 it also removes the mark-to-market of economic hedges, a recurring mark, and from Q3 2014 adds back the operating results of the Midwest Generation business, a discontinued operation; from 2016 it removes special items only but adds back the International Disposal Group's operating results, a discontinued operation from the Q4 2016 release",
+   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: it also removes the mark-to-market of economic hedges, a recurring mark",
    "revenue_usd_b": {
     "2004": 6.357,
     "2005": 6.906,
@@ -1656,7 +1656,7 @@
     "2014": "2015-03-02"
    },
    "eps_excluded": {},
-   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: to 2015 it also removes the mark-to-market of economic hedges, a recurring mark, and from Q3 2014 adds back the operating results of the Midwest Generation business, a discontinued operation; from 2016 it removes special items only but adds back the International Disposal Group's operating results, a discontinued operation from the Q4 2016 release; the FY2014 10-K restates 2010-2014 from continuing operations without the nonregulated Midwest generation business ('Operating results reflect reclassifications due to the impact of discontinued operations'), the years before as first published (a seam)",
+   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: it also removes the mark-to-market of economic hedges, a recurring mark, and from the Q3 2014 release adds back the operating results of the Midwest Generation business, a discontinued operation; the FY2014 10-K restates 2010-2014 from continuing operations without the nonregulated Midwest generation business ('Operating results reflect reclassifications due to the impact of discontinued operations'), the years before as first published (a seam)",
    "revenue_usd_b": {
     "2005": 6.906,
     "2006": 10.607,
@@ -1835,7 +1835,7 @@
     "2015": "2016-02-26"
    },
    "eps_excluded": {},
-   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: to 2015 it also removes the mark-to-market of economic hedges, a recurring mark, and from Q3 2014 adds back the operating results of the Midwest Generation business, a discontinued operation; from 2016 it removes special items only but adds back the International Disposal Group's operating results, a discontinued operation from the Q4 2016 release",
+   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: it also removes the mark-to-market of economic hedges, a recurring mark, and from the Q3 2014 release adds back the operating results of the Midwest Generation business, a discontinued operation",
    "revenue_usd_b": {
     "2006": 10.607,
     "2007": 12.72,
@@ -2014,7 +2014,7 @@
     "2016": "2017-02-27"
    },
    "eps_excluded": {},
-   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: to 2015 it also removes the mark-to-market of economic hedges, a recurring mark, and from Q3 2014 adds back the operating results of the Midwest Generation business, a discontinued operation; from 2016 it removes special items only but adds back the International Disposal Group's operating results, a discontinued operation from the Q4 2016 release; the FY2016 10-K restates 2012-2016 without International Energy ('Prior year data has been recast to reflect the classification of the International Disposal Group as discontinued operations.'), the years before as published earlier (a seam)",
+   "normalization": "EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); the company's adjusted measure is unused: it also removes the mark-to-market of economic hedges, a recurring mark, and from the Q3 2014 release adds back the operating results of the Midwest Generation business, a discontinued operation; from the Q1 2016 release it removes special items only, but the Q4 2016 release adds back the International Disposal Group's operating results, a discontinued operation; the FY2016 10-K restates 2012-2016 without International Energy ('Prior year data has been recast to reflect the classification of the International Disposal Group as discontinued operations.'), the years before as published earlier (a seam)",
    "revenue_usd_b": {
     "2007": 12.72,
     "2008": 13.207,
@@ -4384,7 +4384,7 @@
    "eps_lo": 4.45,
    "eps_hi": 4.6,
    "display": "'The company has set its 2014 adjusted diluted EPS guidance range at $4.45 to $4.60'",
-   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded; from Q3 2014 the Midwest Generation business's operating results added back)"
+   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded)"
   },
   {
    "fy": 2014,
@@ -4394,7 +4394,7 @@
    "eps_lo": 4.5,
    "eps_hi": 4.65,
    "display": "'Company increases its 2014 adjusted earnings guidance range from $4.45 to $4.60 per share to $4.50 to $4.65 per share'",
-   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded; from Q3 2014 the Midwest Generation business's operating results added back)"
+   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded)"
   },
   {
    "fy": 2015,
@@ -4404,7 +4404,7 @@
    "eps_lo": 4.55,
    "eps_hi": 4.75,
    "display": "'The company has set its 2015 adjusted diluted EPS guidance range at $4.55 to $4.75'",
-   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded; from Q3 2014 the Midwest Generation business's operating results added back)"
+   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded, the Midwest Generation business's operating results added back)"
   },
   {
    "fy": 2015,
@@ -4414,7 +4414,7 @@
    "eps_lo": 4.55,
    "eps_hi": 4.65,
    "display": "'Company narrows its 2015 adjusted diluted earnings guidance range from $4.55 to $4.75 per share to $4.55 to $4.65 per share'",
-   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded; from Q3 2014 the Midwest Generation business's operating results added back)"
+   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded, the Midwest Generation business's operating results added back)"
   },
   {
    "fy": 2016,
@@ -4424,7 +4424,7 @@
    "eps_lo": 4.5,
    "eps_hi": 4.7,
    "display": "'The company has established its 2016 adjusted diluted EPS guidance range at $4.50 to $4.70.'",
-   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded; from Q3 2014 the Midwest Generation business's operating results added back)"
+   "basis": "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded, the Midwest Generation business's operating results added back)"
   },
   {
    "fy": 2016,
@@ -4435,8 +4435,19 @@
    "eps_hi": 4.7,
    "display": "'Based upon results through the first quarter, the company remains on track to achieve its 2016 adjusted diluted earnings guidance range of $4.50 to $4.70 per share.'",
    "basis": "adjusted diluted EPS (special items excluded)",
-   "measure_note": "from the Q1 2016 release the company's measure is 'adjusted for the dollar and per-share impact of special items' and the guidance note reads 'management is unable to project all special items for future periods': the economic hedges' marks no longer enter it (the Midwest Generation business sold on 2015-04-02), and every special item the 2016 reconciliations list (the Piedmont costs to achieve, cost savings initiatives, the International and Commercial Renewables impairments) is a one-off, International Energy then in continuing operations; so the reaffirmed range is usable (the ACN rule)",
-   "words": "the Q3 2016 release: 'Company trending toward the high end of its original 2016 adjusted diluted earnings guidance range of $4.50 to $4.70 per share, excluding costs associated with Hurricane Matthew' (words: the range stands)"
+   "measure_note": "from the Q1 2016 release the company's measure is 'adjusted for the dollar and per-share impact of special items' and the guidance note reads 'management is unable to project all special items for future periods': the economic hedges' marks no longer enter it (the Midwest Generation business sold on 2015-04-02), and every special item the release's reconciliation lists (costs to achieve mergers, cost savings initiatives) is a one-off, International Energy then in continuing operations; so the reaffirmed range is usable (the ACN rule)"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-11-04",
+   "source": "DK57",
+   "doc": "the Q3 2016 release",
+   "eps_lo": 4.5,
+   "eps_hi": 4.7,
+   "display": "'Company trending toward the high end of its original 2016 adjusted diluted earnings guidance range of $4.50 to $4.70 per share, excluding costs associated with Hurricane Matthew'",
+   "basis": "adjusted diluted EPS (special items excluded)",
+   "measure_note": "the Q3 2016 release's measure is 'adjusted for the dollar and per-share impact of special items' (the reaffirmed 2016 range on the same basis as the Q1 2016 release's)",
+   "words": "'trending toward the high end' and the Hurricane Matthew exclusion are words: the original range stands"
   },
   {
    "fy": 2017,

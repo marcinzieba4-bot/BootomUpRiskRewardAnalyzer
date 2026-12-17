@@ -589,10 +589,11 @@ for fy in (2013, 2014, 2015, 2016):
            + (f"; '{Q_PIEDMONT}' ({acc}); '{Q_INTL}' ({acc})" if fy == 2016 else ""))
     norm_note = ("EPS: GAAP diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest "
                  "filing that reports it, the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); "
-                 "the company's adjusted measure is unused: to 2015 it also removes the mark-to-market of economic hedges, a recurring mark, "
-                 "and from Q3 2014 adds back the operating results of the Midwest Generation business, a discontinued operation; from 2016 it "
-                 "removes special items only but adds back the International Disposal Group's operating results, a discontinued operation from "
-                 "the Q4 2016 release")
+                 "the company's adjusted measure is unused: it also removes the mark-to-market of economic hedges, a recurring mark"
+                 + ("" if fy == 2013 else ", and from the Q3 2014 release adds back the operating results of the Midwest Generation business, "
+                    "a discontinued operation")
+                 + ("" if fy < 2016 else "; from the Q1 2016 release it removes special items only, but the Q4 2016 release adds back the "
+                    "International Disposal Group's operating results, a discontinued operation"))
     if fy == 2014:
         norm_note += (f"; the FY2014 10-K restates 2010-2014 from continuing operations without the nonregulated Midwest generation business "
                       f"('{Q_RECAST[2014]}'), the years before as first published (a seam)")
@@ -691,26 +692,30 @@ Q_NOT_SI = {k: quote(REL_P[k], "management is unable to project all special item
 Q_MW14 = quote(REL_P[(2013, 4)], "The earnings guidance range assumptions for 2014 include a full-year of earnings contributions from the Midwest generation fleet, which management has begun a process to exit.")
 Q_MW15 = quote(REL_P[(2014, 4)], "The earnings guidance range assumptions for 2015 include a half-year of earnings contributions from the nonregulated Midwest generation business, which management has entered into an agreement to sell.")
 Q_HM = quote(REL_P[(2016, 3)], "Company trending toward the high end of its original 2016 adjusted diluted earnings guidance range of $4.50 to $4.70 per share, excluding costs associated with Hurricane Matthew")
-BASIS_OLD = "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded; from Q3 2014 the Midwest Generation business's operating results added back)"
+BASIS_MTM = "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded)"
+BASIS_OLD = "adjusted diluted EPS (special items and the mark-to-market of economic hedges excluded, the Midwest Generation business's operating results added back)"
 BASIS_SI = "adjusted diluted EPS (special items excluded)"
 MEAS_NOTE = {
     (2016, 1): (f"from the Q1 2016 release the company's measure is '{MEAS[(2016, 1)][1]}' and the guidance note reads '{Q_NOT_SI[(2016, 1)]}': "
                 "the economic hedges' marks no longer enter it (the Midwest Generation business sold on 2015-04-02), and every special item the "
-                "2016 reconciliations list (the Piedmont costs to achieve, cost savings initiatives, the International and Commercial Renewables "
-                "impairments) is a one-off, International Energy then in continuing operations; so the reaffirmed range is usable (the ACN rule)"),
+                "release's reconciliation lists (costs to achieve mergers, cost savings initiatives) is a one-off, International Energy then in "
+                "continuing operations; so the reaffirmed range is usable (the ACN rule)"),
     (2016, 4): (f"the Q4 2016 release's measure is '{MEAS[(2016, 4)][1]}' and its guidance note '{Q_NOT_SI[(2016, 4)]}': with International "
                 "Energy sold in December 2016 no discontinued business remains to add back in 2017, and every special item the 2017 "
                 "reconciliations list is a one-off, so the 2017 range is usable (the ACN rule)"),
+    (2016, 3): (f"the Q3 2016 release's measure is '{MEAS[(2016, 3)][1]}' (the reaffirmed 2016 range on the same basis as the Q1 2016 "
+                "release's)"),
     (2017, 3): (f"the Q3 2017 release's measure is '{MEAS[(2017, 3)][1]}' and its guidance note '{Q_NOT_SI[(2017, 3)]}' (the 2017 range on "
                 "the same basis)"),
 }
 GUIDE_LIST = [
-    (2014, (2013, 4), 4.45, 4.60, Q_G[(2014, "a")], BASIS_OLD, None),
-    (2014, (2014, 2), 4.50, 4.65, Q_G[(2014, "b")], BASIS_OLD, None),
+    (2014, (2013, 4), 4.45, 4.60, Q_G[(2014, "a")], BASIS_MTM, None),
+    (2014, (2014, 2), 4.50, 4.65, Q_G[(2014, "b")], BASIS_MTM, None),
     (2015, (2014, 4), 4.55, 4.75, Q_G[(2015, "a")], BASIS_OLD, None),
     (2015, (2015, 3), 4.55, 4.65, Q_G[(2015, "b")], BASIS_OLD, None),
     (2016, (2015, 4), 4.50, 4.70, Q_G[(2016, "a")], BASIS_OLD, None),
     (2016, (2016, 1), 4.50, 4.70, Q_G[(2016, "b")], BASIS_SI, (2016, 1)),
+    (2016, (2016, 3), 4.50, 4.70, Q_HM, BASIS_SI, (2016, 3)),
     (2017, (2016, 4), 4.50, 4.70, Q_G[(2017, "a")], BASIS_SI, (2016, 4)),
     (2017, (2017, 3), 4.50, 4.60, Q_G[(2017, "b")], BASIS_SI, (2017, 3)),
 ]
@@ -720,8 +725,8 @@ for fy, k, lo, hi, q_, basis, mk in GUIDE_LIST:
          "eps_lo": lo, "eps_hi": hi, "display": f"'{q_}'", "basis": basis}
     if mk:
         g["measure_note"] = MEAS_NOTE[mk]
-    if (fy, k) == (2016, (2016, 1)):
-        g["words"] = f"the Q3 2016 release: '{Q_HM}' (words: the range stands)"
+    if (fy, k) == (2016, (2016, 3)):
+        g["words"] = "'trending toward the high end' and the Hurricane Matthew exclusion are words: the original range stands"
     GUIDES.append(g)
 BASIS_STATEMENTS = []
 for fy, k, extra in ((2014, (2013, 4), Q_MW14), (2015, (2014, 4), Q_MW15), (2016, (2015, 4), None)):

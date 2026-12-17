@@ -573,7 +573,7 @@ SEG_SHORT       = {R("Franchise segment EBIT")}
 """ if latest.get("seg_label") else "")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + (engine[1] if latest.get("seg_label") else engine[0]))
+        fh.write(head + (engine if isinstance(engine, str) else engine[1] if latest.get("seg_label") else engine[0]))
     return tag, latest["quarter"], stage
 
 
