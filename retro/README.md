@@ -66141,6 +66141,13 @@ Controls and checks (before any outcome):
   dividends), every one changing the first weekly date on or after its publication; none changes an earlier date.
 - **Regression:** the shared code is untouched but for `build_sre.py` (the GAAP guide after a basis statement, the EV and CRYPTO theme
   order) and `firewall.py`'s SRE plant; the 522 2008-2017 SRE models rebuild byte-identically and no other ticker's model changes.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 28 cutoffs (2018-01-11, 2018-02-27 and 2018-02-28 (the Q4 2017 print and the FY2017 10-K), 2018-05-08, 2018-08-07, 2018-10-19 and
+  2018-10-20 (the 8-K of 2018-10-18), 2018-11-08, 2019-02-27 and 2019-02-28, 2019-05-08, 2019-08-02 and 2019-08-03 (the Friday print),
+  2019-11-01 and 2019-11-02 (the Friday print), 2020-01-02 (after EV's live date), 2020-02-28, 2020-05-05, 2020-08-06, 2020-10-22 (after
+  CRYPTO's), 2020-11-06, 2021-02-26 and 2021-02-27, 2021-05-06 (the basis statement), 2021-08-06, 2021-11-05 and 2021-11-06 (the Friday
+  print) and 2022-01-01: 523 to 731 dates each, the 2008-2017 dates included), 0 files changed and no planted text; the price caches parse
+  after the runs. The SRE plant now adds a later GAAP-basis guide for every year and the later vintage's EV and CRYPTO reads.
 
 Seen in the build (method behaviour, not tuned). **RICH 137, CHEAP 68, FAIR 4 of 209 dates** (the offline classifier and `retro_tool run`
 agree); legacy tiers AVOID 121, BUY 74, ACCUMULATE 11, WATCHLIST 3.

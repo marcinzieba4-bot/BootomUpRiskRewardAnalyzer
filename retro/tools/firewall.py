@@ -62,6 +62,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 EIX          # the EIX series, 2022-2026 too (retro/README.md, "EIX 2022-2026")
     python3 retro/tools/firewall.py 2009-01-01 PCG          # the PCG series (PG&E Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 SRE          # the SRE series (Sempra Energy) in staging/retrospective
+    python3 retro/tools/firewall.py 2022-01-01 SRE          # its 2018-2021 dates (cutoffs at each print, vintage, guide 8-K, basis statement and live theme)
     python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WMB          # the WMB series, 2014-2017 too (retro/README.md, "WMB 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
