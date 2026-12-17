@@ -4227,7 +4227,7 @@
    "fcf_label": "FY23",
    "fcf_b": -0.71,
    "fcf_note": "net cash from operating activities $3,220M less plant and equipment expenditures $3,872M utility and $62M non-utility",
-   "cash_return_text": "dividends on common stock $752M and repurchases of common stock $-0M in 2023 (the statement of cash flows)",
+   "cash_return_text": "dividends on common stock $752M and repurchases of common stock $0M in 2023 (the statement of cash flows)",
    "dividend_annual": 3.88,
    "dividend_note": "$3.88 a share declared in 2023 (the FY23 10-K's statement of changes in equity: 'Dividends declared on common stock ($3.88 per Common Share)')",
    "groups": [
@@ -4406,7 +4406,7 @@
    "fcf_label": "FY24",
    "fcf_b": -0.82,
    "fcf_note": "net cash from operating activities $3,643M less plant and equipment expenditures $4,399M utility and $68M non-utility",
-   "cash_return_text": "dividends on common stock $810M and repurchases of common stock $-0M in 2024 (the statement of cash flows)",
+   "cash_return_text": "dividends on common stock $810M and repurchases of common stock $0M in 2024 (the statement of cash flows)",
    "dividend_annual": 4.15,
    "dividend_note": "$4.15 a share declared in 2024 (the FY24 10-K's statement of changes in equity: 'Dividends declared on common stock ($4.15 per Common Share)')",
    "groups": [
@@ -4585,7 +4585,7 @@
    "fcf_label": "FY25",
    "fcf_b": -1.02,
    "fcf_note": "net cash from operating activities $3,409M less plant and equipment expenditures $4,343M utility and $86M non-utility",
-   "cash_return_text": "dividends on common stock $871M and repurchases of common stock $-0M in 2025 (the statement of cash flows)",
+   "cash_return_text": "dividends on common stock $871M and repurchases of common stock $0M in 2025 (the statement of cash flows)",
    "dividend_annual": 4.44,
    "dividend_note": "$4.44 a share declared in 2025 (the FY25 10-K's statement of changes in equity: 'Dividends declared on common stock ($4.44 per Common Share)')",
    "groups": [

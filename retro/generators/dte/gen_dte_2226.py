@@ -695,7 +695,7 @@ def vintage(fy):
          "cash_b": round(cash[0] / 1000, 3), "cash_note": "cash, cash equivalents and restricted cash (DTE Energy's consolidated statement of cash flows)",
          "fcf_label": f"FY{fy % 100:02d}", "fcf_b": round((ocf[0] + cu[0] + cn[0]) / 1000, 2),
          "fcf_note": f"net cash from operating activities ${ocf[0]:,.0f}M less {capex}",
-         "cash_return_text": (f"dividends on common stock ${-dvp[0]:,.0f}M and repurchases of common stock ${-rp[0]:,.0f}M in {fy} "
+         "cash_return_text": (f"dividends on common stock ${-dvp[0] + 0.0:,.0f}M and repurchases of common stock ${-rp[0] + 0.0:,.0f}M in {fy} "
                               "(the statement of cash flows)"),
          "dividend_annual": s["div"],
          "dividend_note": f"${s['div']:.2f} a share declared in {fy} (the FY{fy % 100:02d} 10-K's statement of changes in equity: '{s['div_q']}')",
