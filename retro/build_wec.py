@@ -36,6 +36,12 @@ name, a split or distribution and any other live theme until an encoding is deci
 'shares_published') for the split; the Item 7.01 investor presentations' consolidated ranges are EPS guides like the releases' and the
 text 8-Ks'; a dividend an 8-K declares ('declared') is the rate in force from its date, before the 10-K's year that follows it; CLOUD,
 live from 2012-10-30, is read as out of scope (scoped to on-premise IT; the vintage's 10-K contains neither 'cloud' nor 'offshore').
+(WEC 2014-2017, retro/README.md "WEC 2014-2017") A Q4 print may restate the year before it ('fy_actual.restates': the Q4 2016 release's
+2015 excluding only the acquisition costs); a guide whose stated basis leaves out a business the company owns gives no field from the
+filing that makes it so ('guide_basis_ends': the stand-alone FY2015 range from the Integrys close); the name WEC Energy Group, Inc. applies
+from its 8-K until a vintage carries it ('company_names', the D and SPGI encoding); the pending Integrys acquisition is text until its
+close ('pending_deals', the D encoding); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on the vintage's own 10-K
+('theme_reads', the D, AEP and ETR encoding), all out of scope; a vintage may carry its own key-trigger text ('key_tail').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open, none on a Friday.
@@ -78,6 +84,9 @@ RAW_KEYS = {"rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "pti_m", "pti_prior_m"
             "eps_gaap_q_prior", "dil_sh_m", "dps_q"}
 MWH_KEYS = {"published", "source", "mwh_k", "mwh_prior_k", "mwh_pct", "note", "rows"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note"}
+FYA_OPTIONAL = {"restates"}         # (WEC 2014-2017) the year before, restated by the Q4 release ({year: {eps_normalized, note}})
+# (WEC 2014-2017) the live themes a vintage reads on its own 10-K's words ('theme_reads'), all out of scope for WEC on these dates
+READ_THEMES = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 
 
@@ -138,7 +147,7 @@ def check_print(p):
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     assert m["mwh_pct"] == g1(m["mwh_prior_k"], m["mwh_k"]), (p["quarter"], "mwh_pct")
     if "fy_actual" in p:
-        assert p["q"] == 4 and set(p["fy_actual"]) == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and set(p["fy_actual"]) - FYA_OPTIONAL == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
 
 
 def shares_lit(x):
@@ -211,7 +220,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
         assert set(g) == GUIDE_KEYS and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
-    assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
+    # (WEC 2014-2017) a name changed since the vintage applies from its publication until a vintage carries it (the D and SPGI encoding)
+    renames = [n for n in facts["company_names"] if n["published"] <= as_of]
+    assert all(set(n) == {"published", "name", "source", "note"} for n in renames), "a company name field with no encoding yet"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = copy.deepcopy(vintages[-1])
@@ -233,6 +244,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      diluted_shares_m=keep({**h["diluted_shares_m"], y: a["diluted_shares_m"]}),
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}', prev_fy_sales_growth=a["sales_growth"],
                      sources=h["sources"] + [p["source"]], extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            # (WEC 2014-2017) the year before, restated by the same release (the Q4 2016 release's 2015 excluding only acquisition costs)
+            for ry, rr in a.get("restates", {}).items():
+                assert ry in h["eps_normalized"] and set(rr) == {"eps_normalized", "note"}, (as_of, p["quarter"], "a restatement")
+                h["eps_normalized"] = {**h["eps_normalized"], ry: rr["eps_normalized"]}
+                h["normalization"] = f'{h["normalization"]}; {rr["note"]}'
     for p in prints:                                   # a Q4 print in scope has its year in the history (its own or the 10-K's)
         assert p["q"] != 4 or p["fy"] in reported(h), (as_of, p["quarter"], "a Q4 print ahead of its 10-K needs full-year actuals")
     events = [e for e in facts["events"] if e["published"] <= as_of]
@@ -263,6 +279,14 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── current-FY EPS: the latest EPS range for the year (midpoint), else the last full year's EPS ──
     egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    # (WEC 2014-2017) a guide whose stated basis leaves out a business the company owns gives no field from the filing that makes it
+    # so (the stand-alone FY2015 range from the Integrys close; the D 2008 basis rule); the last full year's EPS stands
+    ends = [b for b in facts.get("guide_basis_ends", []) if b["published"] <= as_of and b["fy"] == cur_fy]
+    shown = []
+    if ends:
+        assert all(set(b) == {"fy", "published", "source", "note"} for b in ends), "a guide basis field with no encoding yet"
+        shown = [g for g in egs if g["published"] < ends[-1]["published"]]
+        egs = [g for g in egs if g["published"] >= ends[-1]["published"]]
     if egs:
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
@@ -276,12 +300,19 @@ def build(as_of, facts, raw, spx, engine, out):
         how = None
         eps_label = f"{fy_e}: no EPS guide for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
         guide_ids = []
+        if shown:
+            eps_label = (f"{fy_e}: the {shown[-1]['doc']}'s range ${money(shown[-1]['eps_guide'][0])}-{money(shown[-1]['eps_guide'][1])} "
+                         f"gives no field from {ends[-1]['published']} ({ends[-1]['source']}), FY{last_fy % 100:02d}'s ${money(eps_now)} "
+                         "stands")
+            guide_ids = [shown[-1]["source"], ends[-1]["source"]]
     fwd = [sales_pct] * 2
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth "
                                         + "(the release's income statement)",
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); "
                   + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ({facts['eps_guide_basis']})" if eg else
+                     f"no EPS range for the year gives a field: the {shown[-1]['doc']}'s '{shown[-1]['quote']}' is display only, as "
+                     f"{ends[-1]['note']} ({ends[-1]['source']})" if shown else
                      "no EPS guide for the year in any filing public on this date"))
     margin_guided = False
     fy_margin_base = h["prev_fy_op_margin"]
@@ -331,25 +362,40 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (WEC 2010-2013) CLOUD, live from 2012-10-30, is scoped to on-premise IT: out of scope for an electric and gas utility, and the
     # vintage's 10-K contains neither 'cloud' nor 'offshore' (asserted by the generator: 'cloud_words'); a later theme needs its reading
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for WEC first", live)
+    # (WEC 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on the vintage's own
+    # 10-K ('theme_reads', asserted by the generator: no e-commerce or streaming words, no reserves, mine or refinery of its own)
+    later = [k for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")]
+    assert [k for _, k, _ in live][:2] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and set(later) <= READ_THEMES, \
+        (as_of, "a live theme needs its scope reading for WEC first", live)
     assert len(live) == 1 or h.get("cloud_words") == 0, (as_of, "CLOUD is live: the vintage's 10-K words must be read first")
+    assert not later or set(k for _, k, _ in live if k != "OFFSHORE") <= set(h.get("theme_reads", {})), \
+        (as_of, "the vintage needs its own reading of every live theme")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and gas utility holding company on this date; none has dated evidence"
     if len(live) > 1:
         theme_summary = ("no live theme in the registry covers an electric and gas utility holding company on this date; none has dated "
                          "evidence")
-    key_tail = ("the utility energy segment carries nearly all of the revenues and earnings;\n"
-                "  We Power's leases the rest; the bear needs the regulated utilities to give way.")
+    key_tail = h.get("key_tail", "the utility energy segment carries nearly all of the revenues and earnings;\n"
+                                 "  We Power's leases the rest; the bear needs the regulated utilities to give way.")
     why = h["why"] + (f"; no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to "
                       f"'{live[0][2]}'), so the watch list is empty" if len(live) == 1 else
                       "; no live disruption theme's scope names an electric and gas utility ("
                       + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
                       + f"), and the {h['fy_label']} vintage's 10-K contains neither 'cloud' nor 'offshore', so the watch list is empty")
+    if later:          # (WEC 2014-2017) every live theme with its registered scope and the vintage's own reading of its 10-K's words
+        reads = h["theme_reads"]
+        why = h["why"] + ("; no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from "
+                          f"{live[0][0]}) is scoped to '{live[0][2]}', and the {h['fy_label']} vintage's 10-K contains no 'offshore'; read on "
+                          "that 10-K: " + "; ".join(f"{k} (live from {d}): {reads[k]}" for d, k, _ in live if k != "OFFSHORE")
+                          + "), so the watch list is empty")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no EPS guide for the year in any filing public on this date: Wisconsin Energy guides EPS, not "
             "revenue or a margin")
+    if shown and not eg:     # (WEC 2014-2017) the stand-alone FY2015 range after the Integrys close
+        cat3 = (f"(3) The {fy_now} outlook — the {shown[-1]['doc']}'s stand-alone range gives no field once Integrys is the company's; "
+                "WEC Energy Group guides EPS, not revenue or a margin")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -361,8 +407,21 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
+    name_ids = []
+    if renames and renames[-1]["published"] > h["published"]:     # (WEC 2014-2017) the new name before a vintage carries it
+        company, name_ids = renames[-1]["name"], [renames[-1]["source"]]
+    deal_text, deal_ids = "", []
+    # (WEC 2014-2017) the Integrys acquisition: text while pending ('pending_deals'); its close ('deal_closings') until a vintage has it
+    for d_ in [d_ for d_ in facts.get("pending_deals", []) if d_["published"] <= as_of]:
+        assert set(d_) == {"published", "source", "note"}, "a pending deal field with no encoding yet"
+        closes = [c for c in facts.get("deal_closings", []) if c["deal"] == d_["source"] and c["published"] <= as_of]
+        assert all(set(c) == {"published", "source", "deal", "note"} for c in closes), "a deal closing field with no encoding yet"
+        if not closes:
+            deal_text, deal_ids = f"; {d_['note']}", [d_["source"]]
+        elif h["published"] < closes[-1]["published"]:
+            deal_text, deal_ids = f"; {closes[-1]['note']}", [closes[-1]["source"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [pv["source"], pv["mwh"]["source"]] + ([mw["source"]] if mw_public else [])
-           + guide_ids + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]])
+           + guide_ids + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]] + name_ids + deal_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -380,7 +439,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     rw = latest["raw"]
-    activity = (f"Activity: {latest['sales_note']}; {mwh_note}; EPS {latest['eps_note']}{basis_note(latest['published'])}")
+    activity = (f"Activity: {latest['sales_note']}; {mwh_note}; EPS {latest['eps_note']}{basis_note(latest['published'])}{deal_text}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     franchise_q = (f"{latest['quarter'].split()[0]} electric MWh sales " + (f"{mwh_pct:+.1f}%" if mwh_pct is not None else "n/r")
