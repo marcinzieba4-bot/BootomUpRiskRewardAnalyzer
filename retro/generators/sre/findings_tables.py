@@ -4,6 +4,7 @@ class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-y
 
     python3 retro/generators/sre/findings_tables.py 2008,2009
     python3 retro/generators/sre/findings_tables.py 2010,2011,2012,2013
+    python3 retro/generators/sre/findings_tables.py 2014,2015,2016,2017
     python3 retro/generators/sre/findings_tables.py 2018,2019,2020,2021
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
@@ -34,7 +35,7 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     gg = re.search(r"(FY\d{4}E): GAAP EPS guide, the (.+?)'s GAAP EPS range (\$[\d.]+ to \$[\d.]+)", eps)   # (PCG 2018-2021)
     u = re.search(r"(FY\d{4}E): no EPS guide on a usable basis .*?, (FY\d\d)'s \$([\d.]+)", eps)   # (SRE 2010-2013) the basis statement
     src = (f"the {g.group(2)}'s ${g.group(3)}" if g else f"the {gg.group(2)}'s GAAP {gg.group(3)}" if gg
-           else f"last full year, {n.group(2)}" if n else f"last full year, {u.group(2)} (the 2010 range display only)")
+           else f"last full year, {n.group(2)}" if n else f"last full year, {u.group(2)} (the {u.group(1)[2:6]} range display only)")
     fyl = (g or gg or n or u).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)

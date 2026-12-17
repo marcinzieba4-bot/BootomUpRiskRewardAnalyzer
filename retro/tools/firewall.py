@@ -4399,7 +4399,9 @@ try:
                  shares_sources={**v["shares_sources"], "2099": last["source"]}, eps_rows={**v["eps_rows"], "2099": "PLANTED"},
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
                  # (SRE 2010-2013) the later vintage's cloud reading and recast note
-                 theme_quotes={"CLOUD_absent": "PLANTED"}, vintage_note="PLANTED")
+                 theme_quotes={"CLOUD_absent": "PLANTED"}, vintage_note="PLANTED",
+                 # (SRE 2014-2017) the later vintage's reading of each theme live from 2015
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
         for y in sorted({g["fy"] for g in f["eps_guides"] + f["guide_words"] + f["segment_ranges"] if g["published"] < cutoff}
                         | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
