@@ -67207,7 +67207,10 @@ Controls and checks (before any outcome):
   latest print in force shows a token of its own in 209 of 209 models.
 - **Forward references:** 0 in the 53 dated facts' own words. **Self-text scan:** 0 misses of 1,209 tokens over 53 facts (87 dated
   filings), with `--allow 2002`.
-- **Firewall** (run after the set-up, build, validation outputs and this section were committed, serially): RESULT_PENDING
+- **Firewall** (run after the set-up, build, validation outputs and this section were committed, serially): it passes at all 23 cutoffs (the first week after the first built date,
+  2018-01-08; every print, vintage, guide, listing, live-theme (EV 2020-01-01, CRYPTO 2020-10-21) and separation date of the range,
+  2018-02-07 to 2021-11-03; and 2022-01-01: 523 to 731 dates each), 0 files changed and no planted text. From this range the plant
+  also gives the later vintage EV and CRYPTO readings, a later pending deal's note and a planted print whose ComEd deliveries are n/r.
 
 Seen in the build (method behaviour, not tuned). The window holds about ten years of days (2008-2011 out by 2021, FY2016's days out)
 against GAAP EPS of $1.42-4.10; its median runs 14.1x (January 2018), 11.8-12.7x on FY17's $3.97, 13.1-15.3x in 2019 and 15.0-17.8x in
