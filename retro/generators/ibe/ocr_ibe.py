@@ -17,7 +17,8 @@ import subprocess
 import sys
 import tempfile
 
-PAGES = {"9036": [100, 217], "9638": [102, 203], "10329": [120, 232], "10978": [248, 372]}   # P&L and the EPS note
+PAGES = {"9036": [100, 217], "9638": [102, 203], "10329": [120, 232], "10978": [248, 372],
+         "11721": [232, 365]}   # P&L and the EPS note (FY2009 from the 2010-2013 batch; FY2010 on have a text layer)
 NOTICES = ["84170", "97663"]                                                                     # scanned relevant-fact notices
 
 

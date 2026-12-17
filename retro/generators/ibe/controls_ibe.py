@@ -9,7 +9,10 @@ build_ibe.py checks every print's derived quarter against its year-to-date figur
 10% (the quarter and the rates re-derived; a later print that subtracts it keeps its own copy of the earlier figures), each Q4 print's
 full-year EPS is raised €0.01, each vintage's last-year EPS and revenue are raised, each EPS guide's growth is raised 5 points (a
 bound becomes a point), each dividend is set to €0.99, each multi-year target's quote, each pending deal's and closing's note and the
-split's note are changed, and the listing's exchange is set to CTRL.
+split's note are changed, and the listing's exchange is set to CTRL. From the 2010-2013 batch: a net profit growth range is moved
+up 5 points at both ends, and each capital note and CLOUD reading is changed to CTRL.
+
+    python3 retro/generators/ibe/controls_ibe.py --from 2009-12-31 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
 """
 import argparse
 import contextlib
@@ -61,6 +64,9 @@ def bump_print(p):
 
 
 def bump_guide(g):
+    if g["kind"] == "np_growth_range":   # (IBE 2010-2013) both ends +5 points
+        g.update(low_pct=g["low_pct"] + 5.0, high_pct=g["high_pct"] + 5.0)
+        return
     g["growth_pct"] = g.get("growth_pct", 25.0) + 5.0
     g["kind"] = "growth_point"
 
@@ -88,6 +94,10 @@ for i, d in enumerate(facts0["dividends"]):
         cs.append((f"dividend of {d['published']}, €0.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=0.99)))
 for k, fld in (("multi_year_targets", "quote"), ("pending_deals", "note"), ("deal_closings", "note"), ("splits", "note")):
     for i, x in enumerate(facts0[k]):
+        if inside(x):
+            cs.append((f"{k} of {x['published']}, {fld} CTRL", x["published"], lambda f, i=i, k=k, fld=fld: f[k][i].update({fld: "CTRL"})))
+for k, fld in (("capital_notes", "note"), ("theme_reads", "reading")):   # (IBE 2010-2013)
+    for i, x in enumerate(facts0.get(k, [])):
         if inside(x):
             cs.append((f"{k} of {x['published']}, {fld} CTRL", x["published"], lambda f, i=i, k=k, fld=fld: f[k][i].update({fld: "CTRL"})))
 for i, x in enumerate(facts0["listings"]):
