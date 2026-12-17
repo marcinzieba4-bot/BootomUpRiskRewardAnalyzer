@@ -166,6 +166,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
     python3 retro/tools/firewall.py 2018-01-01 DUK          # the DUK series, 2014-2017 too (retro/README.md, "DUK 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 DUK          # the DUK series, 2018-2021 too (retro/README.md, "DUK 2018-2021")
+    python3 retro/tools/firewall.py 2026-12-12 DUK          # the DUK series, 2022-2026 too (retro/README.md, "DUK 2022-2026")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -4165,6 +4166,10 @@ try:
         # planted; a later guide for each year above names a planted EPS kind
         last.update(usfeg_note="PLANTED", eps_gaap_note="PLANTED")
         v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")
+        # (DUK 2022-2026) the vintage's GENAI and GLP1 readings planted; the planted print's full year restates the year before it (the
+        # Q4 2022 encoding) with a planted figure as well as every year of the vintage
+        v["theme_reads"].update(GENAI="PLANTED", GLP1="PLANTED")
+        last["fy_actual"]["restates"]["eps"][str(fy0 - 1)] = 0.01
         for y in yrs:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.07, "eps_hi": 0.08,
                                 "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED", "measure_note": "PLANTED",
