@@ -3641,6 +3641,21 @@ touching either directory.
   own, the Marcellus reserves its shippers'; `theme_reads`, text only), the watch list empty; no anachronism added; RICH 145, FAIR 43, CHEAP
   20 of 208 dates; the signals at BEAR move 63 classes, a five-year window 49, GAAP throughout 46, the ranges as fields all year 39, the
   mark read as a one-off 19; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "DTE 2014-2017").
+  From 2018 (a full-data batch, `gen_dte_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates,
+  2018-01-05 to 2021-12-31, none refused; the FY2017-FY2020 10-Ks are four more vintages (no year restated); from the Q4 2017 release the
+  releases print no consolidated statements, so a print's reported EPS and Electric segment earnings come from the release and its revenue,
+  operating income and diluted shares from the 10-Q accepted the same day during the session, a Q4 from the same-day 10-K less the Q3 10-Q's
+  nine months (`figures_source`, new in `build_dte.py`); GAAP every year as decided in 2014 (FY17 $6.32 with the TCJA benefit, FY18 $6.17,
+  FY19 $6.31, FY20 $7.08; each kept by the one-off tests, the mark left in), as every release still lists the recurring mark-to-market
+  adjustment; each year's operating range a field only to its Q1 release (FY18E $5.78, FY19E $6.15, FY20E $6.61, FY21E $7.07 on 10-12
+  dates each), then the last full year's GAAP EPS; the Q2 2020 words keep the range, no 8-K changes one; the DT Midstream spin-off (one for
+  two, 2021-07-01, Yahoo's 1175:1000 factor) is a `distributions` record from the 8-K of 2021-06-04 (new in `build_dte.py`), prices as traded,
+  the history keeping DT Midstream to the last date (the 8-K/A's pro forma unused), the Q3 2021 EPS from continuing operations; dividends
+  from the Q1 10-Qs and the Q3 releases' stated rates ($0.88 to $1.09, then $0.885 after the spin); DURABLE; EV and CRYPTO join the themes,
+  all out of scope on each 10-K's words (the cloud an accounting standard's title), the watch list empty; RICH 151, CHEAP 40, FAIR 18 of 209
+  dates (CHEAP on 36 of 2021, on Q1-Q2 2021's +25% revenue and the ex-spin price against FY20's EPS with DT Midstream); a five-year window
+  moves 49 classes, the mark as a one-off 35, the signals at BEAR 31, the spin-off as a split 16; built in a new session without opening the
+  2008-2017 outcomes or findings (retro/README.md, "DTE 2018-2021").
   DUK (Duke Energy Corporation, NYSE: DUK, CIK 1326160), the eighty-fourth ticker, sits in `staging/retrospective/DUK` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D 2008-2009 machinery
   (`build_duk.py`, `duk_engine.py.tmpl`, `retro/generators/duk/`) with the WMB `distributions` encoding; the registrant (formerly Duke

@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTE  ·  DTE Energy Company  ·  $129.01  ·  RETROSPECTIVE as of 2020-01-03
+  Signal: ✕ AVOID   Ratio B: 13.19x   Adj gap: -1.87  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2020-01-03; latest print Q3 2019 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility (DTE El  $     4.7  $   4.7  $   5.3      +0.0      +0.6
+    +3.8% revenues in FY18
+  Gas Utility, non-utility  $     7.8  $   7.8  $   8.9      +0.0      +1.1
+    +18.8% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.5  $  12.5  $  14.2      +0.0      +1.7
+  FY2019E = FY18 $14.21B × (1 − 12.1%: no Q4 2019 revenue guide, Q3 2019 revenue as reported, applied to the year (no FY19 revenue guide)); split pro rata to FY18 operating revenues: the Electric segment (MD&A) and the rest of the consolidated total
+  Q3 2019 (Oct 28): total revenues $3.12B -12.1%; Electric Utility reported earnings +0.7%; Detroit Edison electric sales -3.3%;
+  operating margin 14.43% (+234.3bp); EPS $1.73 vs $1.84 (as reported)
+  the release's segment net income: DTE Electric +0.7% ($305M to $307M reported); DTE Electric's total electric sales -3.3% (13,831 to 13,372 GWh; the release prints no sales analysis: the Q3 2019 10-Q's 'Total DTE Electric Sales and Deliveries' (accepted the same day, during the session), the line the releases' sales analysis's TOTAL SALES was); operating revenues -12.1% ($3,550M to $3,119M); operating income $429M to $450M (operating revenues, operating income and diluted shares from the Q3 2019 10-Q (accepted the same day, during the session; the release prints no consolidated statements)); EPS: diluted EPS $1.73 vs $1.84 (operating $1.91 vs $2.13, which also excludes 'certain mark-to-market adjustments')
+  FY19: operating EPS guidance $6.06-6.40 (Q3 2019 release, 2019-10-28, display only): DTE Energy increased its 2019 operating EPS guidance range from $6.02 - $6.38 to $6.06 - $6.40. — basis: operating EPS; the Q1 2019 release, the first to reconcile 2019's results, lists 'Certain adjustments resulting from derivatives being marked-to-market without revaluing the underlying non-derivative contracts and assets' among the items its operating earnings exclude (a recurring mark: the Energy Trading accounting timing of mark to market, listed in every release since the Q4 2013 one), so the 2019 operating range leaves a recurring item out and is not the company's figure excluding only one-offs (the D, AEP and PEG reading); no reported (GAAP) range is published ('Reconciliations to the comparable reported earnings guidance are not provided'); no revenue or margin guide in numbers (BASE takes Q3 2019 revenue growth)
+
+  FY2019E EPS check:  $12.5B × 8.6% pre-tax × (1−8.1%) ÷ 0.184B  =  $5.35  (FY2019E: no EPS guide on a usable basis (the Q3 2019 release's operating range leaves a recurring mark-to-market adjustment out), FY18's $6.17 stands)
+  FY2021E BEAR check: $12.5B × 8.6% ÷ 0.188B  =  $5.23  (scenario $3.89)
+  FY2021E BULL check: $14.2B × 9.0% ÷ 0.188B  =  $6.22  (scenario $7.09)
+  Every 1pp of pre-tax margin ≈ $0.62 EPS ≈ $11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility earnings          -98.0%  ≥-40.0%   ≥17.0%   ≥85.0%     +0.7%  ◦ BASE  ██░░
+  Electric sales (GWh)                -2.0%   ≥-2.0%   ≥-1.0%    ≥4.0%     -3.3%  ⚠ BEAR  █░░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥8.0%   ≥28.0%    -12.1%  ⚠ BEAR  █░░░
+  EPS growth                         -72.0%  ≥-37.0%   ≥-2.0%   ≥76.0%     -6.0%  ◦ BASE  ██░░
+  Operating margin change           -860.0bp  ≥-590.0bp  ≥-310.0bp  ≥330.0bp  +234.3bp  ▲ BULL  ███░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.57 / 4.00  (back-solved from $129 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.70  →  Gap -1.87  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +12.7%, the Electric Utility segment's net income +9.6% ($664M), DTE Electric's electric sales and deliveries +2.9% (48,523 GWh); Q3 2019 operating margin 14.4% (+234.3bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.9x FY19E vs a 16.9x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q4 2019 revenue guide, Q3 2019 revenue as reported -12.1% vs a 6.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY18 year-end cash $0.018B, FY18 free cash flow $-0.03B (net cash from operating activities $2,680M less plant and equipment expenditures $2,439M utility and $274M non-utility), dividend $4.05 a year, dividends on common stock $620M and repurchases of common stock $-0M in 2018 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric Utility earnings            +0.7%    -98.0%  -98.7%  Rate cases, weather, storms and the M…
+  Electric sales (GWh)                 -3.3%     -2.0%   +1.3%  Load loss in the auto industry, weath…
+  Revenue growth                      -12.1%     -8.0%   +4.1%  Commodity prices, fuel recovery and d…
+  EPS growth                           -6.0%    -72.0%  -66.0%  Costs, disallowances and lost sales o…
+  Operating margin change           +234.3bp  -860.0bp  -1094.3bp  Fuel, O&M and interest outrun revenue
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$63  (model)  /  $50 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: the Electric Utility segment's reported earnings went from -18.4% (Q2 2019) to +0.7% (Q3 2019);
+  the bear case needs a regulatory, weather and load-loss squeeze that the operating margin (+234.3bp now)
+  and Detroit Edison's electric sales (-3.3% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.17  (FY2019E: no EPS guide on a usable basis (the Q3 2019 release's operating range leaves a recurring mark-to-market adjustment out), FY18's $6.17 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2010 11.5x, 2011 11.7x, 2012 13.4x, 2013 16.1x, 2014 12.8x, 2015 18.2x, 2016 16.2x, 2017 15.4x, 2018 15.3x, 2019 17.5x, 2020 20.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $93/share
+  Current $129 vs Updated EPP $93:  +39%  moderate distance to floor
+  Bear $50 vs Updated EPP $93:  -46%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric Utility earnings                  -40.0      -40.7   BASE floor (vs +1 now)
+  Electric sales (GWh)                        -2.0       +1.3   BASE floor (vs -3 now)
+  Revenue growth                               0.0      +12.1   BASE floor (vs -12 now)
+  EPS growth                                 -37.0      -31.0   BASE floor (vs -6 now)
+  Operating margin change                   -590.0     -824.3   BASE floor (vs +234 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.17 × (1+0.0%)² = $6.17
+  At 16x P/E (conservative):  $99/share
+  + Cumul. dividends (2yr):  +$8.34/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $99  (▼30 from $129)
+  Conservative total return:  -17% over 2yr  = -9%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (20.9x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2021E EPS of $7.54,
+  i.e. 10.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $107.83  –  $134.37  (at 80th pct of range)
+  Annual dividend:      $4.05/share  (yield 3.1%)
+  Realized vol (1yr):   13% annualized
+  Beta vs broad market: 0.24
+  1-sigma range (1yr):  $112  –  $146  ($129 ± 13%)
+  2-sigma range (1yr):  $95  –  $163
+  ────────────────────────────────────────────────────────────
+  Bear $50 requires:  ~4.7σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.2 beta: the stock is +18% off its January
+  low while the Electric Utility segment's reported earnings went from -18.4% (Q2 2019) to +0.7% (Q3 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.89  12.9x  $     50    29.4%      1.9%   +27.5pp  EPS -20.6%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        4.65  16.9x  $     79    52.7%      6.7%   +46.0pp  EPS +-13.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        7.09  19.0x  $    135    15.1%     23.4%    -8.3pp  EPS +7.2%/yr (FY09-FY18 CAGR); P/E holds its 75th pct
+  XBULL       9.63  20.2x  $    195     2.9%     68.0%   -65.1pp  EPS +24.9%/yr (best 2-yr run FY09-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $82  /  Market EV: $170  /  Current: $129
+  Conservative EV (2yr, ④): $99 + $8.34 divs = $107 total value
+  Downside (→ Bear $50): 61.2%   Upside (→ Bull $135): 4.6%   Ratio B 13.19x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $129 the market needs $171 in two years —
+  above the BULL case. That is a market composite of 3.57 against a model
+  read of 1.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      13.19x     +39%    -1.87  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.29x     +39%    -1.62  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +39%    -2.07  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.71x     +39%    -1.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         40.21x     +39%    -1.98  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            13.19x     +39%    -1.57  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                13.19x     +16%    -1.87  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   13.19x     +39%    -1.64  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (February) — the next read on the Electric Utility segment's earnings (+0.7% now); no revenue guide in numbers to read it against
+  (2) Operating margin — +234.3bp in Q3 2019: fuel, purchased power and gas, O&M, depreciation and asset gains or losses against revenue
+  (3) The FY19 operating EPS guidance ($6.06-6.40, Q3 2019 release) — display only: it leaves a recurring mark-to-market adjustment out, so FY18's $6.17 anchors the multiple
+  (4) DTE Electric's electric sales — -3.3% in Q3 2019 (13,831 to 13,372 GWh): the Michigan economy and the auto industry, weather and Electric Choice
+  (5) Capital return at 21x — dividends on common stock $620M and repurchases of common stock $-0M in 2018 (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $93  |  ADD below ~$67  |  TRIM above $135
+════════════════════════════════════════════════════════════════════════
+

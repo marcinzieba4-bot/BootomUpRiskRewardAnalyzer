@@ -7,8 +7,8 @@ the same weekly dates and the same market statistics, with DTE's own signals (re
 date the builder
   1. selects only the history vintage, prints, guides and dividends whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, as traded (Yahoo's one factor, 1175:1000 on 2021-07-01,
-     the DT Midstream spin-off, follows every built date and is undone, so the close is the price as traded; the builder refuses a
-     date on or after a factor it has not encoded),
+     the DT Midstream spin-off, is the 'distributions' record: before that date it is undone, so the close is the price as traded, and
+     from it its factor is undone for the days before it; the builder refuses a date on or after a factor it has not encoded),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The company is DTE Energy Company, NYSE: DTE, on every date of the range, the holding company of Detroit Edison (an electric
@@ -38,6 +38,11 @@ recurring mark) from the Q4 2013 release, so 2013 on are GAAP diluted EPS and ea
 first reconciliation, its Q1 release (a dated 'basis_statements' record with 'what'; the D 2014-2017 computed rule); from the Q3 2015
 release the electric sales come from the same-day 10-Q ('gwh_source'); from ECOMMERCE's 2015-01-01 each vintage carries its own 10-K's
 reading of every live theme ('theme_reads', the D and ETR encoding), none in scope for DTE, so the watch list stays empty.
+
+From 2018 (retro/README.md, "DTE 2018-2021"): the releases print no consolidated statements, so a print's revenue, operating income and
+diluted shares come from the 10-Q accepted the same day ('figures_source'; a Q4 from the same-day 10-K less the Q3 10-Q's nine months);
+EV and CRYPTO join the themes each vintage reads on its own 10-K; the DT Midstream spin-off (2021-07-01) is a 'distributions' record,
+prices as traded, the history keeping DT Midstream until a filing restates it.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came after the close (counted from the next trading day; the Q2 2007
@@ -76,8 +81,8 @@ RULE_T_KEYS = {"elec": (1, False), "gwh": (1, False), "revenue": (1, False), "ep
                "margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 # (DTE 2014-2017) the live themes a vintage reads on its own 10-K's words ('theme_reads', from the FY2013 vintage)
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
-ENCODED_FACTORS = set()             # Yahoo split factors encoded as splits or distributions: none yet (2021-07-01 follows every built date)
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # EV and CRYPTO: DTE 2018-2021
+ENCODED_FACTORS = {"2021-07-01"}    # Yahoo factors encoded as distributions: the DT Midstream spin-off (DTE 2018-2021)
 
 
 def fiscal_year_end(n):
@@ -139,14 +144,25 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     ydate = lambda v: dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
     yahoo = {ydate(v): v["numerator"] / v["denominator"] for v in chart.get("events", {}).get("splits", {}).values()}
-    # no split or distribution is encoded: every factor in the price data must follow AS_OF (on_basis then restates nothing, and
-    # split_factor undoes the later factor, so the close is the price as traded and the window is on the AS_OF share basis)
-    assert not [x for x in facts["splits"] + facts.get("distributions", []) if x["published"] <= as_of or x["effective"] <= as_of], \
-        (as_of, "the DTE builder has no split or distribution encoding yet")
-    assert not [d for d in yahoo if d <= as_of and d not in ENCODED_FACTORS], (as_of, "a factor of the price data on or before AS_OF "
-                                                                                      "that the DTE builder has not encoded")
+    # no split is encoded: every split record must follow AS_OF (on_basis then restates nothing); a factor of the price data on or before
+    # AS_OF must be an encoded distribution (split_factor undoes the later factors, so the close is the price as traded)
+    assert not [x for x in facts["splits"] if x["published"] <= as_of or x["effective"] <= as_of], \
+        (as_of, "the DTE builder has no split encoding yet")
+    dists = facts.get("distributions", [])
+    assert {x["effective"] for x in dists if x["effective"] <= as_of} <= ENCODED_FACTORS, (as_of, "a distribution with no encoding")
+    assert not [d for d in yahoo if d <= as_of and d not in {x["effective"] for x in dists}], \
+        (as_of, "a factor of the price data on or before AS_OF that the DTE builder has not encoded")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
+    # (DTE 2018-2021) a distribution (the DT Midstream spin-off, one DT Midstream share for every two DTE shares) is not a split: Yahoo books
+    # it as a 1175:1000 split on 2021-07-01, so from that date its factor is undone for the days before it and every price stays as traded
+    # (the SO, OKE, HON, WMB and IBM 'distributions' rule; the drop stays in the series); per-share facts are not restated, and the history
+    # keeps DT Midstream until a filing restates it
+    dist_now = [x for x in dists if x["effective"] <= as_of]
+    for x in dist_now:
+        assert x["kind"] == "spin-off" and round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "Yahoo's factor")
+        assert facts["sources"][x["source"]]["published"] <= x["effective"], (x["effective"], "a distribution before its filing")
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
@@ -356,6 +372,8 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [p["gwh_source"] for p in prints if p.get("gwh_source")]
            + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else [])
+           + [p["figures_source"] for p in prints if p.get("figures_source")]
+           + [x[k] for x in dist_now for k in ("source", "completed_source") if x.get(k) and facts["sources"][x[k]]["published"] <= as_of]
            + [lst[-1]["source"]] + split_ids + ([g["source"]] if g else []) + ([shown[-1]["source"], shown[-1]["unused_source"]] if shown else []))
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "accession"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": f"Yahoo Finance daily prices, {listed} and S&P 500, truncated at AS_OF",
@@ -369,11 +387,16 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = (f"the release's segment net income: {seg} {latest['elec_pct']:+.1f}% (${rw['elec_prior_m']:,.0f}M "
                f"to ${rw['elec_m']:,.0f}M reported); {uname}'s total electric sales {latest['gwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to "
                f"{rw['gwh']:,.0f} GWh" + ("" if latest.get("gwh_source") else ", the sales analysis") + (f"; {latest['gwh_note']}" if latest.get("gwh_note") else "") + f"); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
-               f"${rw['rev_m']:,.0f}M); operating income ${rw['oi_prior_m']:,.0f}M to ${rw['oi_m']:,.0f}M; EPS: {latest['eps_note']}")
+               f"${rw['rev_m']:,.0f}M); operating income ${rw['oi_prior_m']:,.0f}M to ${rw['oi_m']:,.0f}M"
+               + (f" ({latest['figures_note']})" if latest.get("figures_note") else "") + f"; EPS: {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     dil_note = f"the release's weighted-average diluted shares ({latest['quarter']}; display only)"
     window_note = (f"; FY{lead} excluded (the AAPL FY2002 test), so the window starts {pe_start}" if lead else "")
+    dist_text = "".join(f"; (distribution) {x['note']}" + (f"; {x['completed_note']}" if x.get("completed_note") and
+                        facts["sources"][x["completed_source"]]["published"] <= as_of else "") for x in dist_now)
+    if dist_now:
+        window_note += "; the days before " + ", ".join(x["effective"] for x in dist_now) + " priced as traded, with the distributed business"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -422,7 +445,7 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(dict.fromkeys(h["sources"]))}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{("; " + "; ".join(excluded.values())) if excluded else ""}{("; " + h["split_note"]) if h.get("split_note") else ""}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{("; " + "; ".join(excluded.values())) if excluded else ""}{("; " + h["split_note"]) if h.get("split_note") else ""}{dist_text}
 REVENUE_HIST  = {R(rev)}   # DTE Energy operating revenues, USD bn
 SHARES_HIST   = {R({y: round(v, 1) for y, v in shares.items()})}   # diluted, millions ({h["shares_note"]})
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}

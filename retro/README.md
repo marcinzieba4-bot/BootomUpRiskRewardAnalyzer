@@ -64544,6 +64544,163 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
 
+### DTE 2018-2021: 209 weekly dates, 2018-01-05 to 2021-12-31
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for DTE, 2018-2021. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at 9e33af4a0e (the coordinating session's merge of DTE 2014-2017, 88 tickers), and nothing else was merged
+in. Built in a new session without opening DTE's 2008-2017 outcomes, `SERIES.md` or `FINDINGS.md`; AEP's, D's, PCG's, SO's, NEE's, ETR's,
+EIX's, KMI's, WMB's and IBM's sections and builders were read for method encodings only, and no fact, outcome or finding of another ticker
+enters a DTE model (DUK, EXC, PEG, SRE and WEC, built at the same time, are separate). The range starts on the Monday after the last built
+week (2018-01-01), so its first date is 2018-01-05; none is refused. A full-data batch: on 2026-12-17 `www.sec.gov` and `data.sec.gov`
+served `edgar.py`'s generic client name; Yahoo answered without a 429.
+
+```bash
+python3 retro/tools/edgar.py index 936340 DIR
+python3 retro/tools/edgar.py fetch 936340 DIR --from 2017-12-01 --to 2022-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 936340 DIR --from 2017-10-25 --to 2017-10-25 --forms 10-Q     # the Q3 2017 10-Q (Q4 2017's nine months)
+python3 -I retro/generators/dte/gen_dte_1821.py --filings DIR     # appends to retro/facts/DTE.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_dte_1821.json    # 424/424
+python3 retro/build_dte.py --weekly 2008-01-01 2013-12-31          # the regression: with the next line, the 522 earlier models byte for byte
+python3 retro/build_dte.py --weekly 2014-01-06 2017-12-31
+python3 retro/build_dte.py --weekly 2018-01-01 2021-12-31          # 209 dates
+python3 retro/generators/dte/controls_dte_1821.py; python3 retro/generators/dte/sens_dte_1821.py SCRATCH
+python3 retro/tools/firewall.py 2022-01-01 DTE                     # and the cutoffs listed below
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (exhibit 99.1:
+the three- and twelve-month segment net income and segment diluted EPS tables with their adjustment keys, the guidance and dividend
+sentences; the Q3 2020 release's tables, which the HTML converter writes one table to a line, by regular expression on its own text); the
+FY2017-FY2020 10-Ks (Item 6's five years, the consolidated statements of operations and cash flows, the MD&A Electric segment table and
+electric sales table, Item 1's overview, the seasonality sentence, the greenhouse gas risk factor, the gathering systems' outlook sentence;
+each asserted free of "cyclical", "e-commerce", "streaming", "electric vehicle", "crypto", "bitcoin", "blockchain", "proved reserves", "coal
+reserves", a mine or a refinery of its own, and holding at most one "cloud", the title of ASU No. 2018-15); the twelve 10-Qs of Q1 2018 to
+Q3 2021 and the Q3 2017 10-Q (their statements of operations, the MD&A's electric sales table and the statement of changes in equity's
+dividend rows); every Item 7.01 8-K of December 2017 to December 2021 by its guidance sentence (each reaffirms the range in force or, from
+2021, states it only in its slides); the DT Midstream 8-Ks (2021-02-19, 2021-06-04 and its 8-K/A, 2021-07-01, the 8-K/A of 2021-07-07).
+Every other 8-K (DTE Gas's statements furnished under Item 2.02, the rate case notices, officers and compensation, credit agreements, notes
+and equity units, the Haynesville and Stonewall acquisitions' notices, the debt tender) was read by its items and first paragraph: none
+states a number for a year the models use. **Not read:** the 10-Qs beyond the parts named, the proxy statements, the presentations' slides
+beyond their text layers (and the 2021 slides beyond their guidance figures), the DT Midstream information statement beyond the
+distribution's terms, and the calls. Sources `DT81`-`DT114`. Decided on 2026-12-17, before any 2018-2021 model was built or any outcome
+computed:
+
+- **The releases print no consolidated statements from the Q4 2017 one.** Exhibit 99.1 keeps the segment net income and segment diluted EPS
+  tables ("as noted on the Consolidated Statements of Operations" refers to the 10-Q), so a print's reported EPS, operating EPS (display)
+  and Electric segment earnings come from the release, and its operating revenues, operating income and diluted shares from the 10-Q
+  accepted the same day during the session (each asserted; the release's reported EPS equals the 10-Q's on every Q1-Q3 print), a Q4 from
+  the 10-K accepted the same day: the year less the Q3 10-Q's nine months, the diluted shares the year's (the statement prints no quarter;
+  display only). Each print names that filing (`figures_source`, `figures_note`, new in `build_dte.py`, in SOURCES and the volumes line).
+  The electric sales stay the 10-Q's and 10-K's "Total DTE Electric Sales and Deliveries", as from Q3 2015. Every release came before the
+  open (06:39-07:46 ET) and every 10-Q and 10-K during the session of its release's day, so the weekly date is the release day on a Friday
+  (Q4 2017, Q4 2020) and the next trading day otherwise; no Q4 print carries its year (`fy_note`).
+- **EPS: GAAP diluted EPS, as decided in 2014.** Every release of the range still lists "Certain adjustments resulting from derivatives
+  being marked-to-market without revaluing the underlying non-derivative contracts and assets" among the items its operating earnings
+  exclude, a recurring mark, so the operating figure is not the company's EPS excluding only one-offs: **2017 $6.32**, **2018 $6.17**,
+  **2019 $6.31**, **2020 $7.08** (each from the latest 10-K, Item 6's one diluted EPS row; the operating $5.59, $6.30, $6.30, $7.19
+  unused). Each passes the AAPL FY2002 test and its mirror on its Q4 release's listed one-offs, the mark left in (`fy_test`; from 2018 the
+  tables give pre-tax adjustments and income taxes, summed): 2017 $79M of net benefits (the Tax Cuts and Jobs Act remeasurement, the 10-K's
+  "$105 million net income tax benefit related to the enactment of the TCJA", net of the PSCR disallowance, billing system costs and an
+  impairment) against $1,055M without them; 2018 $21M, 2019 $16M and 2020 $19M of net charges (the CARES Act carryback and the DT Midstream
+  transaction costs among 2020's). 2008-2012 keep the company's operating EPS as the earlier vintages hold them (the seam with 2013's GAAP
+  figure, as published). No year of 2013-2020 is restated by any 10-K of the range (asserted).
+- **Guides: each year's operating range is a field only until that year's first reconciliation, its Q1 release** (the 2014-2017 rule; dated
+  `basis_statements` from the Q1 2018, 2019, 2020 and 2021 releases), then display only, and the last full year's GAAP EPS stands. So FY18E
+  $5.78 (2018-02-16 to 2018-04-20, 10 dates), FY19E $6.15 (2019-02-08 to 2019-04-18, 11), FY20E $6.61 (2020-02-06 to 2020-04-24, 12) and
+  FY21E $7.07 (2021-02-19 to 2021-04-23, 10) are guide midpoints; the January dates and every date from each Q1 release take FY16's $4.83
+  (the January 2018 dates: FY2017's range was already display only), FY17's $6.32, FY18's $6.17, FY19's $6.31 and FY20's $7.08. Every range
+  of the releases is encoded (FY2018 $5.57-5.99 to $6.12-6.48, FY2019 $5.97-6.33 to $6.06-6.40, FY2020 $6.47-6.75 and $6.90-7.10, FY2021
+  $6.88-7.26, then $5.62-5.92 and $5.70-5.98 for DTE without DT Midstream, with `words`); the Q2 2020 release restates the range in words
+  only ("confidence in achieving our 2020 earnings guidance"), so the Q1 2020 range stands; no 8-K of the range changes a current range
+  (the 8-K of 2020-03-24 reaffirms it; the 2021 slides' post-spin $5.36-5.66 of the 8-K of 2021-06-08 is display only once the Q1 2021
+  release has listed the mark); the Q3 releases' early outlooks and the 8-K of 2021-01-14's 2021 range are never current (quoted in the
+  generator, not encoded). No revenue or margin guide in numbers, so BASE is the latest quarter's operating revenue growth plus the buyback
+  (Energy Trading's gross revenue in it, as published: -16.1% on Q4 2019, +25.0% on Q1 and Q2 2021) and there is no margin step.
+- **The DT Midstream spin-off is a `distributions` record** (new in `build_dte.py`, the SO, OKE, HON, WMB and IBM rule): "each DTE Energy
+  shareholder of record as of the Record Date will receive a distribution of one share of DT Midstream Common Stock for every two shares"
+  (the 8-K of 2021-06-04, accepted 13:29 ET during the session, the first filing that states the terms; record date 2021-06-18,
+  distribution effective 12:01 a.m. on 2021-07-01; completed by the 8-K of 2021-07-01). Yahoo books it as a 1175:1000 split on 2021-07-01;
+  from that date its factor is undone for the days before it, so every price is as traded and the window's days before it carry DT
+  Midstream. Per-share facts are not restated, and the history keeps DT Midstream until a filing restates it: none by the last built date
+  (the 8-K/A of 2021-07-07's unaudited pro forma statements are unused, the pro forma rule), so from 2021-07-01 an ex-DT Midstream price
+  meets FY20's $7.08 with it (the price falls from $131.27 on 2021-06-25 to $111.74 on 2021-07-02). The Q2 2021 print still has DT Midstream
+  in continuing operations; the Q3 2021 print's EPS is from continuing operations ($0.30 vs $1.92, the year-ago quarter as that 10-Q
+  restates it), its revenue and operating income the 10-Q's continuing columns, as published. The builder still refuses a date on or after
+  any factor it has not encoded, and a split.
+- **Dividends** (the releases print no dividend row from the Q4 2017 one): the regular quarterly rate each filing first states: the Q1
+  10-Qs' quarter, one declaration each ($0.88 as the Q1 2018 statement rounds it; $0.945, $1.01 and $1.09 from the 2019-2021 statements of
+  changes in equity, as printed) and the Q3 releases' new rates ($1.0125 from 2019-10-28, $1.085 from 2020-10-27, $0.885 from 2021-10-27,
+  "a 7% increase from the previous quarterly dividend of $0.825", the post-spin rate no earlier filing states); on each 10-K's day the
+  vintage's annual figure ($3.36, $3.60, $3.85, $4.12) wins by the builder's latest-date rule, so $1.085 a quarter stands from the spin-off
+  to 2021-10-27 (the dividend without the Q1 rates moves no class).
+- **Themes.** EV (2020-01-01) and CRYPTO (2020-10-21) go live in the range; every vintage carries its own 10-K's reading of every live theme
+  (`theme_reads`, now with EV and CRYPTO; READ_THEMES extended), printed with each live theme's scope. EV: no FY2017-FY2020 10-K contains
+  "electric vehicle"; an electric utility would serve electric vehicles as load and has no ICE powertrain, parts or fuel retail business of
+  its own, so out of scope (the AEP, D and EIX reading). CRYPTO: no 10-K names crypto, bitcoin or blockchain. CLOUD: the FY2018-FY2020
+  10-Ks' one "cloud" is ASU No. 2018-15's title, an accounting standard. ECOMMERCE and STREAMING: no words. ENERGY_TRANSITION: out of scope
+  as before (no reserves or refinery of DTE's own); the greenhouse gas sentence is quoted, and the reserves the 10-Ks name are the gathering
+  systems' producers' ("the quality of the natural gas reserves in the Marcellus/Utica and Haynesville shale regions", from the FY2019
+  10-K). The watch list stays empty. DURABLE, risk 2: no FY2017-FY2020 10-K contains "cyclical".
+- **Acquisitions and names.** Blue Union and LEAP (the Haynesville gathering assets, completed 2019-12-04) and the Stonewall stake are in the
+  figures as published (the FY2019-FY2020 vintages' business line names them); the equity units and 2019-2020 share issuance reach BASE
+  through the diluted shares. No company name, listing or split change (NYSE: DTE throughout). The anachronism list is unchanged; DT
+  Midstream's entry (first seen 2021-02-19) now notes that these models name it from 2021-07-02.
+- **Builder changes** (none alters an earlier model; the 522 earlier models rebuild byte for byte): the `distributions` branch (prices as
+  traded, the record's note in the EPS history comment, the window note, its sources), `figures_source`/`figures_note`, EV and CRYPTO in
+  READ_THEMES; the firewall plants a print's figures source, EV and CRYPTO readings and a later distribution.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates**, no error and no warning (a first build had one error, 2021-07-02, from the distribution
+  note's mention of the 8-K/A of 2021-07-07; the note was cut before any outcome). Run through `retro_tool.cmd_run` in one process with the
+  per-run index rebuild deferred, then `retro_tool.py index` once (731 DTE entries).
+- **Verbatim:** 424 of 424 strings in their own filings. **Regression:** the 522 models of 2008-2017 rebuild byte for byte.
+- **Controls** (`controls_dte_1821.py`, in memory, on the models of 2017-10-06 to 2021-12-31): 66 controls (each print's Electric segment earnings and electric sales, each vintage's
+  last-year EPS and revenue, each guide's lower bound, each basis statement's year, each dividend): none changes a model dated before its
+  publication, every one changes the first weekly date on or after it, none inert.
+- **Leak scan:** 0 hits in 63,360 (model, later token) pairs (8,737 later tokens dropped as already carried); the latest print in force
+  shows a token of its own in 209 of 209 models. **Forward references:** 0 in 80 dated facts. **Self-text:** 1 miss of 948 tokens over 80
+  facts (145 dated filings), with "MD&A" and "Ks" allowed: "$1,055M", the Q4 2017 one-off test's own arithmetic ($1,134M less $79M), not a
+  filing's figure (a first draft's "LEAP Haynesville" was reworded before any outcome).
+- **Firewall:** it passes at all 22 cutoffs (2018-01-08; every print and vintage date, 2020-01-01 and 2020-10-21 (EV's
+  and CRYPTO's live dates), 2021-06-04 and 2021-07-01 (the distribution's filing and effective dates), and 2022-01-01: 523 to 731 dates
+  each), 0 files changed and no planted text (the plant adds EV and CRYPTO readings, a figures source and a later distribution); run after
+  the build and validation outputs were committed and pushed, serially, after the controls had finished, before any outcome; the price cache
+  parses after.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 151, CHEAP 40, FAIR 18.** 2018: RICH 36, FAIR 16; 2019: RICH 52; 2020: RICH 47, CHEAP 4, FAIR 2; 2021: CHEAP 36, RICH 16.
+  Legacy tiers: AVOID 147, BUY 29, WATCHLIST 24, ACCUMULATE 9.
+- The window's median P/E rises from 15.0x to 17.4x. On the guide midpoints DTE trades at 17-20x; on the last full year's GAAP EPS at
+  16.6-20.3x through 2020. The four CHEAP dates of 2020 are 2020-03-13 to 2020-04-03 (the March 2020 drop, 14.6x on FY20E's $6.61); the 36
+  of 2021 run from the Q1 2021 print (2021-04-28) to the last date, on BASE's +25.0% from Q1 and Q2 2021's revenue growth (Energy Trading's
+  gross revenue) and, from 2021-07-02, the ex-DT Midstream price against FY20's $7.08 with it.
+
+How far each call moves the classes (`sens_dte_1821.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- a five-year P/E window: 49 classes (RICH to FAIR 29, FAIR to CHEAP 17, RICH to CHEAP 3) and 67 tiers, all to 2021-02-26;
+- the mark-to-market adjustment read as a one-off (operating EPS 2013-2020, every range a field all year): 35 classes (FAIR to RICH 13,
+  CHEAP to FAIR 11) and 70 tiers, **the batch's own largest call**, carried from 2014;
+- every data signal at its BEAR value: 31 classes (FAIR to RICH 18, CHEAP to RICH 13); at XBULL: 23 (RICH to FAIR 13, FAIR to CHEAP 9);
+  no tier either way: the frozen 2008 signals and thresholds;
+- every 2018-2021 operating range a field all year (no basis statement): 26 classes (CHEAP to FAIR 19) and 38 tiers;
+- the DT Midstream spin-off read as a split (Yahoo's adjusted prices for the days before it): 16 classes (CHEAP to FAIR, 2021-08-06 to
+  2021-12-31) and 27 tiers, the batch's encoding call;
+- GAAP EPS for every history year (the operating 2008-2012 unused too): 3 classes and 5 tiers, all in 2018;
+- the dividend without the Q1 10-Qs' rates: 0.
+
+Judgement calls that could carry hindsight:
+- the "certain mark-to-market adjustments" still read as recurring, so every year from 2013 is GAAP and each operating range a field only
+  to its year's Q1 release, decided in 2014 and carried by a builder who knows how DTE's earnings ran after 2021;
+- the DT Midstream spin-off as a distribution with the history keeping DT Midstream to the last date (no filing restates FY2020 by then),
+  so the 2021 CHEAP dates after 2021-07-01 compare an ex-spin price with pre-spin EPS (a split reading moves 16 of them);
+- the statement figures from the same-day 10-Qs and 10-Ks, the Q4 diluted shares the year's, and the electric sales from the 10-Qs (the
+  release printing neither), rather than n/r;
+- the dividend rates read from the Q1 10-Qs' rounded figures and the Q3 releases' sentences, and the vintage's annual figure on each
+  10-K's day (no class moves);
+- EV, CRYPTO, CLOUD and ENERGY_TRANSITION out of scope on DTE's own words, DURABLE, the watch list empty;
+- the frozen 2008 signals and their 1997-2006 thresholds, the synthetic-fuel and operating-EPS decisions of 2008-2013 carried; and the
+  parts of the filings not read (above).
+
+The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
+
 ## DUK (Duke Energy Corporation): the eighty-fourth ticker, in staging, 2008-2009
 
 The DUK series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

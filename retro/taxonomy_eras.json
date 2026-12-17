@@ -4925,7 +4925,7 @@
     "term": "DT Midstream",
     "first_seen": "2021-02-19",
     "approx": true,
-    "note": "the gas pipeline and storage business DTE Energy spun off in 2021 (DTE 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 936340 (2021-02-19); a search of 2001-01-01 to 2021-02-18 finds none; an upper bound, so approx; no model of any ticker contains it"
+    "note": "the gas pipeline and storage business DTE Energy spun off in 2021 (DTE 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 936340 (2021-02-19); a search of 2001-01-01 to 2021-02-18 finds none; an upper bound, so approx; the DTE 2018-2021 models contain it from 2021-07-02 (the spin-off's distribution record and the 2021 guides' words), after this date"
    },
    {
     "term": "DTE Vantage",
