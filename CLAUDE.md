@@ -3933,6 +3933,24 @@ touching either directory.
   with the 10-Ks' natural gas words quoted (text only); no anachronism added; RICH 137, CHEAP 68, FAIR 4 of 209 dates; the signals at BEAR
   move 58 classes, no EPS guide 23; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
   "SRE 2018-2021").
+  From 2022 (a full-data batch, `gen_sre_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; SRE's last range):
+  258 dates, 2022-01-07 to 2026-12-11 (the last-date rule), none refused; the two-for-one split effective 2023-08-22 (Yahoo's date) is the
+  `splits` record of the Q2 2023 release (new in `build_sre.py`: per-share facts published before it divided by 2 and share counts
+  multiplied by 2, each by its own publication date, a vintage's year by its source's; prices as traded); Sempra from the 8-K of 2023-05-16
+  (`company_names`, new); the FY2021-FY2025 10-Ks reserve Item 6, so three statement years per vintage, the rest carried; GAAP diluted EPS
+  for every year from 2021, as every release's adjusted measure still leaves out the recurring foreign currency, inflation and derivative
+  marks (the 2021 reading), 2011-2020 keeping the company's adjusted figures (2020 $8.03, not the Q4 2021 release's revised $8.00); FY2021
+  ($4.01) excluded as distorted by the AAPL FY2002 test ($1,292 million of listed after-tax one-offs, the Aliso Canyon litigation above all,
+  against $1,254 million; "10-yr ex-FY21"; kept, 52 classes), FY22 $6.62 (then $3.31), FY23 $4.79, FY24 $4.42 and FY25 $2.75 kept; each year's
+  unlabelled range used as published until its first basis statement (each Q1 release; for 2026 the 8-K of 2025-12-19), then the GAAP ranges
+  with their one-offs in (FY2025 to $2.38-2.78, FY2026 $7.41-8.41 with the sale gains), FY25's $2.75 standing for FY2026E on 10 dates; no
+  revenue or margin guide (BASE the latest quarter's revenue growth plus the buyback); the utilities revenue line Table A's natural gas plus
+  electric rows, the California utilities' earnings Table D's "Sempra California" from the Q4 2023 release; the ADIA and KKR minority sales of
+  SI Partners and the Ecogas sale as published; dividends $1.145 to $0.6575 a quarter from the Q4 releases; DURABLE; GENAI (AI as Sempra's
+  own tool and a cyber risk, data centers as load) and GLP1 out of scope with the other themes (`theme_reads`, text only); "Port Arthur LNG
+  Phase 2" joins the anachronism list; CHEAP 147, RICH 103, FAIR 8 of 258 dates; the signals at BEAR move 114 classes, no EPS guide 77,
+  FY2021 kept 52, a five-year window 47, the marks as one-offs 45; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "SRE 2022-2026").
   EXC (Exelon Corporation, NYSE: EXC, CIK 1109357), the eighty-fifth ticker, sits in `staging/retrospective/EXC` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the AEP
   machinery (`build_exc.py`, `exc_engine.py.tmpl`, `retro/generators/exc/`) for the holding company of Exelon Generation, ComEd and PECO;
