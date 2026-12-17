@@ -614,7 +614,7 @@ for pr in PRINTS:
     a = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_normalized": yadj, "eps_basis": "adjusted",
          "normalization_note": (f"FY{fy % 100:02d} adjusted EPS ${yadj:.2f} from the Q4 {fy} release ({pr['source']}; reported ${yrep:.2f}): "
                                 "the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted "
-                                "figure is the year's EPS (the ACN rule, as 2006-2007 were read in 2008); the 10-K replaces the reported "
+                                "figure is the year's EPS (the ACN rule, the series' reading of 2006-2007); the 10-K replaces the reported "
                                 "figures, not this one"),
          "restates": {}, "revenue_usd_b": round(rv[0] / 1000, 3), "diluted_shares_m": SH[(fy, 4)][2], "margin": round(m, 2),
          "margin_note": f"FY{fy % 100:02d} pre-tax margin {m:.2f}%: income before income taxes ${pt[0]:,.0f}M on operating revenues "
@@ -713,7 +713,8 @@ for fy in (2017, 2018, 2019, 2020):
     cf, ue = CF[fy], UT[fy]
     why = (f"'{Q_BIZ[fy]}' ({acc}); no sentence of the FY{fy} 10-K calls a business of Duke's cyclical (asserted); the greenhouse gas words: "
            f"'{Q_GHG[fy]}' ({acc})" + (f"; '{Q_ACP}' ({acc})" if fy == 2020 else ""))
-    norm_note = ("EPS: diluted EPS from continuing operations attributable (from 2019 available) to Duke's common stockholders, each year from "
+    norm_note = ("EPS: diluted EPS from continuing operations " + ("attributable" if fy < 2019 else "attributable (available, after the "
+                 "preferred dividends, from 2019)") + " to Duke's common stockholders, each year from "
                  "the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from "
                  "the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57"
                  + "".join(f", FY{y % 100} ${ADJ_FY[y]:.2f}" for y in range(2018, fy + 1))
@@ -857,7 +858,7 @@ NO_CHANGE = [
     ("0001104659-19-013779", "a securities issuance (Item 8.01): financing"),
     ("0001104659-19-016553", "a credit agreement amendment (Item 1.01): financing"),
     ("0001104659-19-018587", "the Series A preferred stock designated and issued (Items 3.03, 5.03, 8.01): preferred dividends reach EPS as published"),
-    ("0001326160-19-000105", "the NC DEQ coal ash closure determination (Item 8.01): regulatory text"),
+    ("0001326160-19-000105", "the coal ash closure determination of the North Carolina Department of Environmental Quality (Item 8.01): regulatory text"),
     ("0001104659-19-029970", "a term credit agreement (Item 1.01): financing"),
     ("0001104659-19-034442", "a securities issuance (Item 8.01): financing"),
     ("0001104659-19-038988", "Duke Energy Indiana's rate case filing (Item 8.01): regulatory text"),
@@ -871,7 +872,7 @@ NO_CHANGE = [
     ("0001104659-20-034834", "a credit agreement amendment (Item 1.01): financing"),
     ("0001104659-20-035742", "a 364-day term loan (Items 1.01, 8.01): financing"),
     ("0001326160-20-000105", "Duke Energy Carolinas' partial rate case settlement (Item 8.01): regulatory text"),
-    ("0001104659-20-039243", "the COVID-19 operations update (Item 7.01): no number, the Q1 2020 release's date announced"),
+    ("0001104659-20-039243", "the COVID-19 operations update (Item 7.01): no number, only the date of the first-quarter results announcement"),
     ("0001104659-20-058885", "the SEC order's filing relief for the Q1 2020 10-Q (Items 7.01, 8.01): no number"),
     ("0001104659-20-062141", "a securities issuance (Item 8.01): financing"),
     ("0001104659-20-069021", "Duke Energy Progress's partial rate case settlement (Item 8.01): regulatory text"),

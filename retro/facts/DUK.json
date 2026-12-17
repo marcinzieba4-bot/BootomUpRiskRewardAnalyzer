@@ -2401,7 +2401,7 @@
     "2017": "2018-02-20"
    },
    "eps_excluded": {},
-   "normalization": "EPS: diluted EPS from continuing operations attributable (from 2019 available) to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37) shown here only",
+   "normalization": "EPS: diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37) shown here only",
    "revenue_usd_b": {
     "2008": 13.207,
     "2009": 12.731,
@@ -2583,7 +2583,7 @@
     "2018": "2019-02-14"
    },
    "eps_excluded": {},
-   "normalization": "EPS: diluted EPS from continuing operations attributable (from 2019 available) to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57, FY18 $4.72), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37, FY18 $3.73) shown here only",
+   "normalization": "EPS: diluted EPS from continuing operations attributable to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57, FY18 $4.72), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37, FY18 $3.73) shown here only",
    "revenue_usd_b": {
     "2009": 12.731,
     "2010": 12.22,
@@ -2766,7 +2766,7 @@
     "2019": "2020-02-13"
    },
    "eps_excluded": {},
-   "normalization": "EPS: diluted EPS from continuing operations attributable (from 2019 available) to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57, FY18 $4.72, FY19 $5.06), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37, FY18 $3.73, FY19 $5.07) shown here only",
+   "normalization": "EPS: diluted EPS from continuing operations attributable (available, after the preferred dividends, from 2019) to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57, FY18 $4.72, FY19 $5.06), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37, FY18 $3.73, FY19 $5.07) shown here only",
    "revenue_usd_b": {
     "2010": 12.22,
     "2011": 12.412,
@@ -2950,7 +2950,7 @@
     "2020": "2021-02-11"
    },
    "eps_excluded": {},
-   "normalization": "EPS: diluted EPS from continuing operations attributable (from 2019 available) to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57, FY18 $4.72, FY19 $5.06, FY20 $5.12), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37, FY18 $3.73, FY19 $5.07, FY20 $1.71) shown here only; the FY2020 10-K has no selected financial data ('This is not applicable for any of the Duke Energy Registrants.'), so 2018-2020 come from its statement of operations and the years before are carried; from 2020 the company's EPS is basic (basic and diluted equal for 2018-2020 in the statement)",
+   "normalization": "EPS: diluted EPS from continuing operations attributable (available, after the preferred dividends, from 2019) to Duke's common stockholders, each year from the latest filing that reports it, GAAP to 2016 and the company's ongoing figures for 2006 and 2007 as decided in 2008 (x3 from the 2012 reverse split); from 2017 each year is the company's adjusted EPS from its Q4 release (FY17 $4.57, FY18 $4.72, FY19 $5.06, FY20 $5.12), as the measure removes special items only and every special item of the year is a listed one-off (the ACN rule, the 2008 reading of 2006-2007); the 10-K's GAAP continuing figures (FY17 $4.37, FY18 $3.73, FY19 $5.07, FY20 $1.71) shown here only; the FY2020 10-K has no selected financial data ('This is not applicable for any of the Duke Energy Registrants.'), so 2018-2020 come from its statement of operations and the years before are carried; from 2020 the company's EPS is basic (basic and diluted equal for 2018-2020 in the statement)",
    "revenue_usd_b": {
     "2011": 12.412,
     "2012": 16.363,
@@ -5244,7 +5244,7 @@
     "fy_label": "FY17",
     "eps_normalized": 4.57,
     "eps_basis": "adjusted",
-    "normalization_note": "FY17 adjusted EPS $4.57 from the Q4 2017 release (DK65; reported $4.36): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, as 2006-2007 were read in 2008); the 10-K replaces the reported figures, not this one",
+    "normalization_note": "FY17 adjusted EPS $4.57 from the Q4 2017 release (DK65; reported $4.36): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, the series' reading of 2006-2007); the 10-K replaces the reported figures, not this one",
     "restates": {},
     "revenue_usd_b": 23.565,
     "diluted_shares_m": 700.0,
@@ -5452,7 +5452,7 @@
     "fy_label": "FY18",
     "eps_normalized": 4.72,
     "eps_basis": "adjusted",
-    "normalization_note": "FY18 adjusted EPS $4.72 from the Q4 2018 release (DK71; reported $3.76): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, as 2006-2007 were read in 2008); the 10-K replaces the reported figures, not this one",
+    "normalization_note": "FY18 adjusted EPS $4.72 from the Q4 2018 release (DK71; reported $3.76): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, the series' reading of 2006-2007); the 10-K replaces the reported figures, not this one",
     "restates": {},
     "revenue_usd_b": 24.521,
     "diluted_shares_m": 708.0,
@@ -5660,7 +5660,7 @@
     "fy_label": "FY19",
     "eps_normalized": 5.06,
     "eps_basis": "adjusted",
-    "normalization_note": "FY19 adjusted EPS $5.06 from the Q4 2019 release (DK77; reported $5.06): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, as 2006-2007 were read in 2008); the 10-K replaces the reported figures, not this one",
+    "normalization_note": "FY19 adjusted EPS $5.06 from the Q4 2019 release (DK77; reported $5.06): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, the series' reading of 2006-2007); the 10-K replaces the reported figures, not this one",
     "restates": {},
     "revenue_usd_b": 25.079,
     "diluted_shares_m": 729.0,
@@ -5868,7 +5868,7 @@
     "fy_label": "FY20",
     "eps_normalized": 5.12,
     "eps_basis": "adjusted",
-    "normalization_note": "FY20 adjusted EPS $5.12 from the Q4 2020 release (DK85; reported $1.72): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, as 2006-2007 were read in 2008); the 10-K replaces the reported figures, not this one",
+    "normalization_note": "FY20 adjusted EPS $5.12 from the Q4 2020 release (DK85; reported $1.72): the company's measure removes special items only, each a listed one-off (the year notes), so the adjusted figure is the year's EPS (the ACN rule, the series' reading of 2006-2007); the 10-K replaces the reported figures, not this one",
     "restates": {},
     "revenue_usd_b": 23.868,
     "diluted_shares_m": 738.0,
@@ -7232,7 +7232,7 @@
   {
    "published": "2019-04-02",
    "accession": "0001326160-19-000105",
-   "note": "the NC DEQ coal ash closure determination (Item 8.01): regulatory text"
+   "note": "the coal ash closure determination of the North Carolina Department of Environmental Quality (Item 8.01): regulatory text"
   },
   {
    "published": "2019-05-16",
@@ -7302,7 +7302,7 @@
   {
    "published": "2020-03-27",
    "accession": "0001104659-20-039243",
-   "note": "the COVID-19 operations update (Item 7.01): no number, the Q1 2020 release's date announced"
+   "note": "the COVID-19 operations update (Item 7.01): no number, only the date of the first-quarter results announcement"
   },
   {
    "published": "2020-05-11",
