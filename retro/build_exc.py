@@ -85,11 +85,13 @@ RULE_T_YEARS = ["2002", "2003", "2004", "2005", "2006"]   # the combined company
 FIRST_PER_SHARE = "2004-05-06"     # the 2-for-1 split: every per-share fact a model reads as a level is published on or after it
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "opm",
               "opm_bp", "nuc_pct", "dlv_pct", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "sales_note", "nuc_note",
-              "dlv_note", "eps_note", "next_print", "source_title", "fy_actual"}
+              "dlv_note", "eps_note", "next_print", "source_title", "fy_actual",
+              "shares_note", "shares_later"}   # (EXC 2014-2017) a release with no share count (Q1 2016): the 10-Q's from its own date
 RAW_KEYS = {"rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "nuc_gwh", "nuc_prior_gwh", "comed_gwh", "comed_prior_gwh", "peco_gwh",
             "peco_prior_gwh", "eps_q", "eps_q_prior", "eps_adj_q", "eps_adj_q_prior", "dil_sh_m"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note",
             "rows"}
+FYA_OPTIONAL = {"excluded"}   # (EXC 2014-2017) a year excluded as distorted (the AAPL FY2002 test): the latest year, then a gap
 GUIDE_KEYS = {"fy", "published", "source", "doc", "basis", "eps_guide", "quote", "adjusted_shown", "adjusted_quote"}
 
 
@@ -148,7 +150,11 @@ def check_print(p):
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
-        assert p["q"] == 4 and set(p["fy_actual"]) == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and FYA_KEYS <= set(p["fy_actual"]) <= FYA_KEYS | FYA_OPTIONAL and p["fy_actual"]["fy"] == p["fy"], \
+            (p["quarter"], "fy_actual")
+    if "shares_later" in p:
+        assert set(p["shares_later"]) == {"published", "source", "dil_sh_m", "note", "row"} and p["shares_later"]["published"] > \
+            p["published"] and "shares_note" in p, (p["quarter"], "shares_later")
 
 
 def shares_lit(x):
@@ -215,7 +221,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] not in reported(h):
             y = str(a["fy"])
             keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
+            ex = {y: a["excluded"]} if "excluded" in a else {}      # (EXC 2014-2017) a distorted year: in place, then a gap
             h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], y: a["eps_normalized"]}),
+                     eps_excluded=keep({**h.get("eps_excluded", {}), **ex}),
                      eps_gaap=keep({**h["eps_gaap"], y: a["eps_gaap"]}),
                      revenue_usd_b=keep({**h["revenue_usd_b"], y: a["revenue_usd_b"]}),
                      diluted_shares_m=keep({**h["diluted_shares_m"], y: a["diluted_shares_m"]}),
@@ -232,13 +240,23 @@ def build(as_of, facts, raw, spx, engine, out):
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
     prev_seg = (public[i - 1]["nuc_pct"], public[i - 1]["quarter"])
-    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
+    # (EXC 2014-2017) a year excluded as distorted stays in place in the reported years (the latest year, then a gap): it leaves the EPS
+    # history and its own days leave the P/E window (the NKE FY2018, MU, NEM, D and AEP rule); its revenue and shares stay
+    excluded = {int(k): t for k, t in h.get("eps_excluded", {}).items()}
+    assert all(str(y) in h["eps_normalized"] for y in excluded), (as_of, "an excluded year stays in place in the reported years")
+    gaps = set(excluded)
+    eps_hist = {int(k): v for k, v in h["eps_normalized"].items() if int(k) not in gaps}
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     nq = latest["q"]
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
     sales_b, sales_pct, opm, opm_bp = latest["sales_b"], latest["sales_pct"], latest["opm"], latest["opm_bp"]
+    dil_sh, dil_note = latest["diluted_shares_m"], "the release's diluted share count for the quarter, bn"
+    if "shares_note" in latest:                   # (EXC 2014-2017) the Q1 2016 release prints none: carried, then the 10-Q's
+        sl = latest["shares_later"]
+        dil_sh, dil_note = ((sl["dil_sh_m"], f"{sl['note']}, from {sl['published']}, bn") if sl["published"] <= as_of else
+                            (dil_sh, latest["shares_note"] + ", bn"))
 
     # ── current-FY EPS: the latest GAAP EPS range for the year (midpoint), else the last full year's GAAP EPS; the adjusted (non-GAAP)
     # operating ranges remove recurring items and are display only ──
@@ -261,6 +279,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         how = None
         eps_label = f"{fy_e}: no GAAP EPS guide for the year in scope, FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands"
+        later_ex = sorted(y for y in gaps if y > last_fy)
+        if later_ex:                               # (EXC 2014-2017) the year after the standing one is excluded as distorted
+            eps_label += f" ({', '.join(f'FY{y % 100:02d}' for y in later_ex)} excluded as distorted, the AAPL FY2002 test)"
         guide_ids = []
     if not gaap and adj:
         ag = adj[-1]
@@ -298,11 +319,12 @@ def build(as_of, facts, raw, spx, engine, out):
     beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
-    window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
+    window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"] and fiscal_year(d) not in gaps]
     assert window[0] >= FIRST_PER_SHARE, (as_of, "the window's days are after the 2004 split")
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
     window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label += "".join(f" ex-FY{y % 100:02d}" for y in sorted(gaps) if window[0][:4] <= str(y) <= as_of[:4])
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -318,8 +340,13 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (EXC 2010-2013) CLOUD, live from 2012-10-30, is scoped to on-premise IT: read as out of scope, as no Exelon 10-K of FY2009-FY2012
     # contains the word cloud (the vintage's 'theme_note'); any later theme needs its reading first
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for EXC first", live)
+    later_live = [k for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")]
+    assert [k for _, k, _ in live][:2] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live)
     assert len(live) == 1 or h.get("theme_note"), (as_of, "the vintage needs its reading of the live themes' words")
+    # (EXC 2014-2017) a theme live after CLOUD is read on the vintage's own words ('theme_reads'); the builder refuses one without, and
+    # refuses any theme past ENERGY_TRANSITION until its reading is decided
+    assert not later_live or (set(later_live) <= set(h.get("theme_reads", {}))
+                              and set(later_live) <= {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}), (as_of, "a live theme needs its reading", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for a utility holding company on this date; none has dated evidence"
@@ -330,6 +357,32 @@ def build(as_of, facts, raw, spx, engine, out):
                       "; no disruption theme in the registry covers a utility holding company on this date: "
                       + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
                       + f"; {h['theme_note']}, so the watch list is empty")
+    if h.get("theme_reads"):
+        # (EXC 2014-2017) each live theme's reading on the vintage's own 10-K; ENERGY_TRANSITION, scoped to oil, gas and coal reserves and
+        # refining, is in scope while the vintage says Generation holds its Upstream natural gas and oil properties (the FY2014 and FY2015
+        # 10-Ks), with the 10-K's climate policy words: on the watch list, company-acknowledged, no market read, no factor pair, text only
+        # (the SO, NEE, D and AEP encoding); the FY2016 10-K says they were sold, so out of scope
+        rd = h["theme_reads"]
+        k10 = vintages[-1]["fy_label"].replace("FY", "FY20")    # the 10-K in force (a Q4 print's extension relabels the history)
+        why = h["why"] + "; the live themes read on the " + k10 + " 10-K's own words: " + "; ".join(
+            f"{k} (live from {d}): {rd[k]}" for d, k, _ in live)
+        if "ENERGY_TRANSITION" in later_live and h.get("reserves_quote"):
+            assert rd["ENERGY_TRANSITION"].startswith("in scope") and h.get("transition_quote"), (as_of, "the watch list's own words")
+            val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
+            stage = "transition"
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Exelon's own {k10} 10-K says '{h['reserves_quote']}' and, of climate "
+                                 f"policy, '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. "
+                                 "Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing "
+                                 "decarbonisation of Generation's Upstream gas and oil reserves specifically.")}]
+            sig_name = "Energy transition: Generation's Upstream gas and oil reserves"
+            trigger = "Decarbonisation strands the Upstream reserves (a small part of Generation)"
+            theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+            why += "; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for Exelon"
+        elif "ENERGY_TRANSITION" in later_live:
+            why += "; no live theme is in scope, so the watch list is empty"
+        else:
+            why += "; no live theme's scope names a utility holding company, so the watch list is empty"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers")
@@ -346,7 +399,8 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     split_ids = [x["source"] for x in facts["splits"] if x["published"] <= as_of]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]] + split_ids)
+           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]] + split_ids
+           + ([latest["shares_later"]["source"]] if latest.get("shares_later", {}).get("published", "9") <= as_of else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -420,7 +474,7 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(dict.fromkeys(h["sources"]))}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{("; " + "; ".join(f"FY{y % 100:02d} {t}" for y, t in sorted(excluded.items()))) if excluded else ""}
 EPS_FIRST_EXCLUDED = {R(first_excl)}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # operating revenues, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {h["shares_note"]}
@@ -445,7 +499,7 @@ MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step;
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
-SHARES_DIL_B    = {shares_lit(round(latest["diluted_shares_m"] / 1000, 4))}   # the release's diluted share count for the quarter, bn
+SHARES_DIL_B    = {shares_lit(round(dil_sh / 1000, 4))}   # {dil_note}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}

@@ -6,7 +6,8 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/exc/controls_exc.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
 
 build_exc.py checks every print against its raw figures, so a print's control raises its nuclear supply 10% and its revenues 10% (the
-rates re-derived), each Q4 print's full-year GAAP EPS is raised $0.01, each vintage's last-year EPS and revenue are raised, each EPS
+rates re-derived), each Q4 print's full-year GAAP EPS is raised $0.01, a share count published after its print (the Q1 2016 10-Q's) is
+raised by 100 million, each vintage's last-year EPS and revenue are raised, each EPS
 guide (GAAP or adjusted) is raised by $0.10, each dividend is set to $0.99 a quarter and the listing's exchange is set to CTRL.
 """
 import argparse
@@ -65,6 +66,9 @@ for i, p in enumerate(facts0["prints"]):
     if inside(p) and "fy_actual" in p:
         cs.append((f"{p['quarter']} full-year actuals, EPS +0.01", p["published"],
                    lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
+    if inside(p) and "shares_later" in p:    # (EXC 2014-2017) the Q1 2016 share count from the 10-Q's own date
+        cs.append((f"{p['quarter']} share count from the 10-Q, +100 million", p["shares_later"]["published"],
+                   lambda f, i=i: f["prints"][i]["shares_later"].update(dil_sh_m=f["prints"][i]["shares_later"]["dil_sh_m"] + 100)))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])     # (WMB 2010-2013) an excluded latest year leaves the last kept year as the one altered
