@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  XEL  ·  Xcel Energy Inc.  ·  $28.41  ·  RETROSPECTIVE as of 2012-06-29
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.77  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2012-06-29; latest print Q1 2012 (Apr 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric utility          $     8.0  $   8.0  $   8.8      +0.0      +0.8
+    +3.7% revenues in FY11
+  Natural gas utility       $     1.7  $   1.7  $   1.8      +0.0      +0.1
+    +1.6% revenues in FY11
+  Nonregulated and other    $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    -0.4% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.8  $   9.8  $  10.7      +0.0      +0.9
+  FY2012E = FY11 $10.65B × (1 − 8.5%: no FY12 revenue guide, Q1 2012 revenue growth (the release's income statement), applied to the year (no FY12 revenue guide)); split pro rata to FY11 operating revenues by line (the statement of income)
+  Q1 2012 (Apr 26): revenues $2.58B -8.5%; retail electric sales -2.0%;
+  operating margin 14.75% (-40.0bp), continuing net margin 7.13% (-9.0bp); EPS $0.38 vs $0.42
+  Activity: operating revenues $2,578.1M vs $2,816.5M, operating income $380.2M vs $426.7M, income from continuing operations $183.8M vs $203.5M (the release's income statement); total retail electric sales -2.0% (actual, the release's sales growth table); EPS $0.38 vs $0.42 diluted, on net income (the release prints GAAP only, with no item in either quarter; discontinued operations are under half a cent)
+  FY12: no revenue or margin guide in numbers (BASE takes Q1 2012 revenue growth); EPS $1.80 from the Q4 2011 release: 'Xcel Energy expects 2012 ongoing earnings will be in the lower half of the guidance range of $1.75 to $1.85 per share.' (diluted EPS as the filing states the range, used as published unless a filing public on the date has made its basis one that leaves out a business's own recurring results)
+
+  FY2012E EPS check:  $9.8B × 12.3% pre-tax × (1−35.8%) ÷ 0.488B  =  $1.59  (FY2012E: EPS guide, the Q4 2011 release's EPS range $1.75-1.85, midpoint = $1.80)
+  FY2014E BEAR check: $9.8B × 12.3% ÷ 0.513B  =  $1.51  (scenario $1.40)
+  FY2014E BULL check: $10.7B × 12.7% ÷ 0.513B  =  $1.70  (scenario $1.88)
+  Every 1pp of pre-tax margin ≈ $0.13 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Retail electric sales growth        -1.0%    ≥0.0%    ≥1.0%    ≥6.0%     -2.0%  ⚠ BEAR  █░░░
+  Revenue growth                     -44.0%  ≥-19.0%    ≥6.0%   ≥19.0%     -8.5%  ◦ BASE  ██░░
+  Operating margin change           -2180.0bp  ≥-1140.0bp  ≥-100.0bp  ≥1000.0bp   -40.0bp  ▲ BULL  ███░
+  Continuing net margin change      -410.0bp  ≥-240.0bp  ≥-80.0bp  ≥240.0bp    -9.0bp  ▲ BULL  ███░
+  EPS growth (continuing)            -54.0%  ≥-29.0%   ≥-5.0%   ≥75.0%     -9.5%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $28 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.00  →  Gap -1.77  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenues +3.3%; Q1 retail electric sales -2.0%, operating margin 14.75% (-40bp), continuing net margin 7.13% (-9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.8x FY12E vs a 14.0x 10-yr median (87th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY12 revenue guide, Q1 2012 revenue growth (the release's income statement) -8.5% vs a 6.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY11 free cash flow $0.20B (consolidated), dividend $1.04 a year, dividends paid $474,760K in 2011 ($1.03 a share declared)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Retail electric sales growth         -2.0%     -1.0%   +1.0%  Weather and the economy shrink retail…
+  Revenue growth                       -8.5%    -44.0%  -35.5%  Fuel pass-through, prices and volumes…
+  Operating margin change            -40.0bp  -2180.0bp  -2140.0bp  Costs and charges outrun revenues
+  Continuing net margin change        -9.0bp  -410.0bp  -401.0bp  Financing costs, taxes and other inco…
+  EPS growth (continuing)              -9.5%    -54.0%  -44.5%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$18  (model)  /  $16 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: retail electric sales growth went from -0.3% (Q4 2011) to -2.0% (Q1 2012);
+  the bear case needs the operating margin (-40.0bp now) and revenues
+  (-8.5% now) to give way as well. the regulated electric and natural gas utilities carry nearly all of the revenues and earnings;
+  the bear needs rate cases, sales or costs to turn against them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.80  (FY2012E: EPS guide, the Q4 2011 release's EPS range $1.75-1.85, midpoint = $1.80)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2002 4.0x, 2003 8.4x, 2004 12.4x, 2005 13.8x, 2006 13.3x, 2007 14.7x, 2008 11.2x, 2009 10.8x, 2010 12.4x, 2011 12.7x, 2012 14.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $22/share
+  Current $28 vs Updated EPP $22:  +32%  moderate distance to floor
+  Bear $16 vs Updated EPP $22:  -26%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Retail electric sales growth                 0.0       +2.0   BASE floor (vs -2 now)
+  Revenue growth                             -19.0      -10.5   BASE floor (vs -8 now)
+  Operating margin change                  -1140.0    -1100.0   BASE floor (vs -40 now)
+  Continuing net margin change              -240.0     -231.0   BASE floor (vs -9 now)
+  EPS growth (continuing)                    -29.0      -19.5   BASE floor (vs -10 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.80 × (1+0.0%)² = $1.80
+  At 14x P/E (conservative):  $25/share
+  + Cumul. dividends (2yr):  +$2.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $25  (▼3 from $28)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (15.8x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2014E EPS of $1.88,
+  i.e. 2.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $21.20  –  $29.12  (at 91th pct of range)
+  Annual dividend:      $1.04/share  (yield 3.7%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  $23  –  $33  ($28 ± 18%)
+  2-sigma range (1yr):  $18  –  $38
+  ────────────────────────────────────────────────────────────
+  Bear $16 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  An electric and natural gas utility holding company (rate-regulated utilities in eight states) with a 0.5 beta: the stock is +30% off its August
+  low while retail electric sales growth went from -0.3% (Q4 2011) to -2.0% (Q1 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.40  11.4x  $     16    16.3%      1.2%   +15.0pp  EPS -11.9%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        1.42  14.0x  $     20    56.8%      4.3%   +52.5pp  EPS -11.1%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        1.88  15.0x  $     28    22.7%     15.0%    +7.7pp  EPS +2.1%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.06  16.2x  $     33     4.3%     79.5%   -75.2pp  EPS +7.1%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $22  /  Market EV: $31  /  Current: $28
+  Conservative EV (2yr, ④): $25 + $2.14 divs = $27 total value
+  Downside (→ Bear $16): 43.7%   Upside (→ Bull $28): -1.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $28 the market needs $38 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +32%    -1.77  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.55x     +32%    -1.77  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +32%    -1.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         21.03x     +32%    -1.75  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +32%    -1.77  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +32%    -1.47  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx      +5%    -1.77  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +32%    -1.77  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July or early August) — the next read on retail electric sales (-2.0% now) and revenues (-8.5% now)
+  (2) Margins — operating -40.0bp, continuing net -9.0bp in Q1 2012: rate cases, riders, fuel and purchased gas recovery
+  (3) The FY12 outlook — EPS $1.80 (the Q4 2011 release's EPS range $1.75-1.85, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY11 net cash provided by operating activities $2,405,522K less utility capital/construction expenditures $2,205,567K
+  (5) Capital return at 16x — dividends paid $474,760K in 2011 ($1.03 a share declared): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $22  |  ADD below ~$17  |  TRIM above $28
+════════════════════════════════════════════════════════════════════════
+

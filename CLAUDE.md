@@ -4103,7 +4103,7 @@ touching either directory.
   changes at 14 cutoffs; the branch `claude/isrg-valuation-analysis-QebH9`, any ISRG profile in `data/business_profiles.json`,
   `scripts/quality_classify.py`, `reports/*.json` and `reports/*.md`, any root signal model and the GLP1 theme's `hindsight_note` naming
   ISRG are 2026 analyses or hindsight labels, never inputs; the XEL, IBE and ENEL batches are separate (retro/README.md, "ISRG").
-  XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2009-12-31 so far),
+  XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
   machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern
   States Power and New Century Energies (a pooling, earlier years restated), its consolidated figures and per-share data read, the
@@ -4125,7 +4125,21 @@ touching either directory.
   "Steel for Fuel", "Rush Creek", "Marshall Fire" and "Smokehouse Creek" join the anachronism list; CHEAP 55, RICH 33, FAIR 17 of 105
   dates; the signals at BEAR move 55 classes, no EPS guide 34, a five-year window 34; any XEL profile in `data/business_profiles.json`,
   `scripts/quality_classify.py`, `reports/*.json` and any root signal model is a 2026 analysis, never an input; the IBE, ENEL and ISRG
-  batches are separate (retro/README.md, "XEL").
+  batches are separate (retro/README.md, "XEL"). From 2010 (a full-data batch, `gen_xel_1013.py` appending to the 2008-2009 sheet, every
+  earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four
+  more vintages (no year restated), each Q4 print's year extending the history until its 10-K (4-5 dates each); EPS at the company's
+  ongoing figure where every item of the year's reconciliation is a one-off, as decided in 2008: 2009 $1.50 (the COLI program's legal
+  costs; GAAP $1.49), 2010 $1.62 (the COLI settlement, the PSRI IRS adjustment and the Medicare Part D write-off; GAAP $1.61), 2011 GAAP
+  $1.72 (no item), 2012 $1.82 (the prescription drug tax benefit restoring the 2010 write-off; GAAP $1.85), FY2008's ongoing $1.45 kept;
+  the prints at the release's ongoing EPS where it reconciles both quarters (the 2013 SPS FERC refund of prior periods a one-off), GAAP
+  where no item is listed; current-FY EPS the 'ongoing earnings guidance' midpoint, each range used as published (FY2010 $1.55-1.65 to
+  FY2013 $1.85-1.95; FY2014 $1.90-2.05 never current), no range narrowed in numbers, the "upper half", "lower half" and "lower end" words
+  keeping the range (3 classes the other way); still no revenue or margin guide (BASE the latest quarter's revenue growth plus the
+  buyback); dividends $0.24 to $0.28 a quarter from the releases; BEAR from -26.7% to -4.8%/yr as 2000-2004 leave the history; DURABLE
+  (no FY2009-FY2012 10-K says cyclical); CLOUD (live 2012-10-30) out of scope, the 10-Ks' only "cloud" the place name St. Cloud, Minnesota
+  (`cloud_reading`, quoted, text only), no "offshore"; nothing added to the anachronism list; RICH 165, FAIR 38, CHEAP 6 of 209 dates (RICH
+  on every date from 2011-01-28); the signals at BEAR or XBULL move 44 classes each, no EPS guide 31, the 2008 NRG reading 25, GAAP for
+  2009-2012 0 (6 tiers); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "XEL 2010-2013").
   IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2009-12-30),
   the second ticker without SEC filings: www.iberdrola.com answered 403 to curl and the headless browser on 2026-12-17, so every fact comes
   from the CNMV's register of Iberdrola's filings (NIF A-48010615): relevant-fact notices with their registration date and time (results

@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "XEL",
+ "company": "Xcel Energy Inc.",
+ "as_of": "2013-05-17",
+ "price_date": "2013-05-17",
+ "price": 30.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and gas utility signals with Xcel Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Xcel Energy Inc. is a public utility holding company. In 2012, Xcel Energy’s continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2012 10-K's own words; no FY2006-FY2012 10-K uses the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), and the FY2012 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota (twice: 'In December 2011, the Monticello, Minn. to St. Cloud, Minn. portion of the Monticello, Minn. to Fargo, N.D. project'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Xcel Energy Inc. is a public utility holding company. In 2012, Xcel Energy’s continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2012 10-K's own words; no FY2006-FY2012 10-K uses the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), and the FY2012 10-K contains no 'offshore', and its only 'cloud' words are the place name St. Cloud, Minnesota (twice: 'In December 2011, the Monticello, Minn. to St. Cloud, Minn. portion of the Monticello, Minn. to Fargo, N.D. project'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.65x; +33% to EPP floor; model-vs-market gap -0.99; conservative 2yr +2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.65,
+  "ratio_b_fmt": "3.65x",
+  "epp": 22.8,
+  "epp_gap_pct": 33.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.85,
+  "sca": 0.092,
+  "adj_composite": 2.942,
+  "market_composite": 3.93,
+  "adj_gap": -0.99,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 2.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.72,
+    "pe": 12.4,
+    "price": 21,
+    "desc": "EPS -4.8%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.14,
+    "pe": 14.3,
+    "price": 31,
+    "desc": "EPS +6.2%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.14,
+    "pe": 15.2,
+    "price": 33,
+    "desc": "EPS +6.2%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.18,
+    "pe": 16.2,
+    "price": 35,
+    "desc": "EPS +7.1%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.65,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.62,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 16.24,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.35,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.96,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.65,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.65,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.65,
+   "epp_gap_pct": 33.4,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "XEL (retrospective, 2013-05-17) ✕ AVOID — Ratio B 3.65x (31.0% downside to Bear $21 / +8.5% upside to Bull $33) | Adj composite 2.94 vs market 3.93: gap -0.99 [OVERVALUED] | +33% above the EPP floor $23 (12x FY13E $1.90) | Conservative 2-yr case: +2.3% total (+1.1%/yr) | At 16.0x FY13E the 15% hurdle price $40 sits above the BULL case; retail electric sales +1.4% and operating margin +159.0bp in Q1 2013, forward revenues +7.9% (no FY13 revenue guide, Q1 2013 revenue growth (the release's income statement)); no live theme in the registry covers an electric and gas utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "XE45",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:14 ET, after the close: counts from 2013-02-25",
+   "title": "Xcel Energy Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036113008903/0001140361-13-008903.txt",
+   "supports": "history vintage FY2012 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE9",
+   "published": "2008-02-21",
+   "filed": "accepted 2008-02-20 17:28 ET, after the close: counts from 2008-02-21",
+   "title": "Xcel Energy Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000104746908001516/0001047469-08-001516.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "XE10",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 17:14 ET, after the close: counts from 2009-03-02",
+   "title": "Xcel Energy Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000104746909002013/0001047469-09-002013.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "XE12",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:30 ET, before the open",
+   "title": "Xcel Energy 2008 year end earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465909004826/0001104659-09-004826.txt",
+   "supports": "the Q4 2008 print; FY2008's ongoing EPS ($1.45)"
+  },
+  {
+   "id": "XE26",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 06:59 ET, before the open",
+   "title": "Xcel Energy Q4 2009 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465910003411/0001104659-10-003411.txt",
+   "supports": "the Q4 2009 print"
+  },
+  {
+   "id": "XE30",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-27 07:00 ET, before the open",
+   "title": "Xcel Energy Q4 2010 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036111004327/0001140361-11-004327.txt",
+   "supports": "the Q4 2010 print"
+  },
+  {
+   "id": "XE34",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-02 07:08 ET, before the open",
+   "title": "Xcel Energy Q4 2011 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036112004868/0001140361-12-004868.txt",
+   "supports": "the Q4 2011 print"
+  },
+  {
+   "id": "XE38",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-31 07:00 ET, before the open",
+   "title": "Xcel Energy Q4 2012 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036113003829/0001140361-13-003829.txt",
+   "supports": "the Q4 2012 print"
+  },
+  {
+   "id": "XE42",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:23 ET, after the close: counts from 2010-03-01",
+   "title": "Xcel Energy Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000104746910001536/0001047469-10-001536.txt",
+   "supports": "history vintage FY2009 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE43",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 07:53 ET, before the open",
+   "title": "Xcel Energy Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036111012444/0001140361-11-012444.txt",
+   "supports": "history vintage FY2010 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE44",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-24 16:42 ET, after the close: counts from 2012-02-27",
+   "title": "Xcel Energy Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036112010717/0001140361-12-010717.txt",
+   "supports": "history vintage FY2011 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE39",
+   "published": "2013-05-02",
+   "filed": "accepted 2013-05-02 07:00 ET, before the open",
+   "title": "Xcel Energy Q1 2013 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036113018280/0001140361-13-018280.txt",
+   "supports": "the Q1 2013 print"
+  },
+  {
+   "id": "XE7",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 06:37 ET, before the open",
+   "title": "Xcel Energy Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465907013272/0001104659-07-013272.txt",
+   "supports": "rule T: retail electric sales of 2005 and 2006 (Item 1: 2004-2006); the FY2006 vintage's words (Items 1, 1A and 5: the 8-K/A of 2007-12-13 restates only Items 6-8)"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-05-17",
+   "title": "Yahoo Finance daily prices, Xcel Energy Inc. common stock (NYSE: XEL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/XEL/history",
+   "supports": "close $30.42 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2003-05-19"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

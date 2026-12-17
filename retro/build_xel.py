@@ -28,17 +28,22 @@ The method r2 inputs map as follows (retro/README.md, "XEL"; decided before any 
   - guided margin step: none (no margin guide); the signals are total retail electric sales growth (the release's sales growth table),
     revenue, the operating margin and continuing net margin changes and EPS;
   - dividend: the latest release's cash dividends declared per common share for the quarter, x4, else the vintage's year.
-The kind is DURABLE: no FY2006-FY2008 10-K uses the word cyclical. No disruption theme in taxonomy_eras.json is live for a utility in
-2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a split or distribution and any other live
-theme until an encoding is decided.
+The kind is DURABLE: no FY2006-FY2012 10-K uses the word cyclical. No disruption theme in taxonomy_eras.json is live for a utility in
+2008-2009 (OFFSHORE is scoped to IT services); CLOUD, live from 2012-10-30, is scoped to on-premise IT and read on the vintage's 10-K
+('cloud_reading': no 'offshore', every 'cloud' the city of St. Cloud), so the builder refuses events, a change of name, a split or
+distribution and any later live theme until an encoding is decided.
+(XEL 2010-2013) The FY2009-FY2012 10-Ks are four more vintages; 2009, 2010 and 2012 are the company's ongoing EPS from the Q4 releases
+(every reconciling item a one-off: the COLI program's legal costs, settlement and IRS adjustments, the Medicare Part D write-off and its
+2012 restoration), 2011 GAAP (no item); a print's EPS is the release's ongoing figure where it reconciles both quarters, else GAAP.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open, none on a Friday.
+is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open, none on a Friday.
 
 Output goes to staging/retrospective/XEL until the series is added to the archive (--out archive/retrospective/XEL).
 
 Usage
   python3 retro/build_xel.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_xel.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_xel.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/XEL/<AS_OF>
 """
@@ -312,14 +317,25 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry is live for a utility on these dates ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for XEL first", live)
+    # (XEL 2010-2013) CLOUD, live from 2012-10-30, is scoped to on-premise IT: out of scope for an electric and gas utility holding
+    # company, and the vintage's 10-K is read for its words ('cloud_reading', asserted by the generator: no 'offshore', and every 'cloud'
+    # is the city of St. Cloud, Minnesota); any later theme needs its reading first
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for XEL first",
+                                                                            live)
+    assert len(live) == 1 or "cloud_reading" in h, (as_of, "CLOUD is live: the vintage's 10-K words must be read first")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and gas utility holding company on this date; none has dated evidence"
+    if len(live) > 1:
+        theme_summary = ("no live theme in the registry covers an electric and gas utility holding company on this date; none has dated "
+                         "evidence")
     key_tail = ("the regulated electric and natural gas utilities carry nearly all of the revenues and earnings;\n"
                 "  the bear needs rate cases, sales or costs to turn against them.")
     why = h["why"] + (f"; no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to "
-                      f"'{live[0][2]}'), so the watch list is empty")
+                      f"'{live[0][2]}'), so the watch list is empty" if len(live) == 1 else
+                      "; no live disruption theme's scope names an electric and gas utility ("
+                      + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
+                      + f"), and {h['cloud_reading']}, so the watch list is empty")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no usable EPS guide for the year in any filing public on this date: Xcel Energy guides EPS, not "
