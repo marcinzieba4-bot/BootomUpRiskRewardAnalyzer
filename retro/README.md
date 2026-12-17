@@ -67502,6 +67502,8 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read: a number guided only on a call or at an unfiled conference would be missed, though every
   release and every 8-K's text was read.
 
+The hindsight results are in `staging/retrospective/SRE/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
+
 ## EXC (Exelon Corporation): the eighty-fifth ticker, in staging, 2008-2009
 
 The EXC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
