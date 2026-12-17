@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SRE",
+ "company": "Sempra Energy",
+ "as_of": "2019-03-22",
+ "price_date": "2019-03-22",
+ "price": 126.07,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Sempra Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a Fortune 500 energy-services holding company.' 'Sempra Energy’s cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries and entities that are accounted for as equity method investments, such as Oncor Holdings, and the ability to utilize the cash flows from those subsidiaries and equity method investments.' (the FY2018 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2018 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule); no disruption theme in the registry is live for a utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names utilities; CLOUD: no Sempra Energy 10-K or annual report of FY2009-FY2018 contains the word cloud; ECOMMERCE: the FY2018 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2018 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: Sempra Energy holds no oil, gas or coal reserves and no refinery (the FY2018 10-K names none: its businesses deliver, store, transport, liquefy and generate with natural gas and renewables), so the scope's stranded reserves and refining do not reach it; the 10-K's 'The electric and natural gas industries are subject to increasingly stringent air quality and GHG standards' are regulation risks of its utilities, not a reserve it holds), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a Fortune 500 energy-services holding company.' 'Sempra Energy’s cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries and entities that are accounted for as equity method investments, such as Oncor Holdings, and the ability to utilize the cash flows from those subsidiaries and equity method investments.' (the FY2018 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2018 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule); no disruption theme in the registry is live for a utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names utilities; CLOUD: no Sempra Energy 10-K or annual report of FY2009-FY2018 contains the word cloud; ECOMMERCE: the FY2018 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2018 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: Sempra Energy holds no oil, gas or coal reserves and no refinery (the FY2018 10-K names none: its businesses deliver, store, transport, liquefy and generate with natural gas and renewables), so the scope's stranded reserves and refining do not reach it; the 10-K's 'The electric and natural gas industries are subject to increasingly stringent air quality and GHG standards' are regulation risks of its utilities, not a reserve it holds), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.13x; +24% to EPP floor; model-vs-market gap -0.77; conservative 2yr +7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.13,
+  "ratio_b_fmt": "5.13x",
+  "epp": 102.0,
+  "epp_gap_pct": 23.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.084,
+  "adj_composite": 2.584,
+  "market_composite": 3.35,
+  "adj_gap": -0.77,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 7.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.4,
+    "pe": 11.9,
+    "price": 29,
+    "desc": "EPS -36.7%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.96,
+    "pe": 19.3,
+    "price": 134,
+    "desc": "EPS +7.7%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.96,
+    "pe": 20.8,
+    "price": 145,
+    "desc": "EPS +7.7%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.13,
+    "pe": 21.6,
+    "price": 197,
+    "desc": "EPS +23.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.72,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.5,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 12.49,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.23,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 7.04,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SRE (retrospective, 2019-03-22) ✕ AVOID — Ratio B 5.13x (77.0% downside to Bear $29 / +15.0% upside to Bull $145) | Adj composite 2.58 vs market 3.35: gap -0.77 [OVERVALUED] | +24% above the EPP floor $102 (17x FY19E $6.00) | Conservative 2-yr case: +7.4% total (+3.7%/yr) | At 21.0x FY19E the 15% hurdle price $167 sits above the BULL case; Utilities earnings +17.4% and utilities revenues +7.5% in Q4 2018, forward revenues +8.7% (no FY19 revenue guide in numbers, Q4 2018 revenue as reported); no theme in the registry is live for a utility holding company on this date (each live theme's scope names other businesses, and the 10-K's words give none a reading for Sempra Energy); none has dated evidence.",
+ "sources": [
+  {
+   "id": "SE37",
+   "published": "2012-05-14",
+   "filed": "accepted 2012-05-11 17:10 ET, after the close: counts from 2012-05-14",
+   "title": "Sempra Energy 8-K of 2012-05-11 (exhibits 99.1-99.6: the FY2011 10-K's Items 1, 2, 6, 7, 8 and 15 updated for the 2012 segments, the deferral method for investment tax credits and ASU 2011-05)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652112000042/0000086521-12-000042.txt",
+   "supports": "history vintage FY2011 (recast)"
+  },
+  {
+   "id": "SE40",
+   "published": "2013-02-26",
+   "filed": "accepted 2013-02-26 11:53 ET, during the session",
+   "title": "Sempra Energy Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652113000009/0000086521-13-000009.txt",
+   "supports": "the Q4 2012 print and its EPS guidance"
+  },
+  {
+   "id": "SE41",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 17:20 ET, after the close: counts from 2013-02-27",
+   "title": "Sempra Energy FY2012 10-K (combined with its subsidiary registrants; annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652113000014/0000086521-13-000014.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "SE45",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 11:57 ET, during the session",
+   "title": "Sempra Energy Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652114000007/0000086521-14-000007.txt",
+   "supports": "the Q4 2013 print and its EPS guidance"
+  },
+  {
+   "id": "SE46",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-27 16:21 ET, after the close: counts from 2014-02-28",
+   "title": "Sempra Energy FY2013 10-K (combined with its subsidiary registrants; annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652114000011/0000086521-14-000011.txt",
+   "supports": "history vintage FY2013; the 'why'"
+  },
+  {
+   "id": "SE50",
+   "published": "2015-02-26",
+   "filed": "accepted 2015-02-26 11:49 ET, during the session",
+   "title": "Sempra Energy Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652115000006/0000086521-15-000006.txt",
+   "supports": "the Q4 2014 print and its EPS guidance"
+  },
+  {
+   "id": "SE51",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-26 16:15 ET, after the close: counts from 2015-02-27",
+   "title": "Sempra Energy FY2014 10-K (combined with its subsidiary registrants; annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652115000011/0000086521-15-000011.txt",
+   "supports": "history vintage FY2014; the 'why'"
+  },
+  {
+   "id": "SE55",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 11:06 ET, during the session",
+   "title": "Sempra Energy Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652116000086/0000086521-16-000086.txt",
+   "supports": "the Q4 2015 print and its EPS guidance"
+  },
+  {
+   "id": "SE56",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 13:38 ET, during the session",
+   "title": "Sempra Energy FY2015 10-K (combined with its subsidiary registrants; annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652116000091/0000086521-16-000091.txt",
+   "supports": "history vintage FY2015; the 'why'"
+  },
+  {
+   "id": "SE60",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 11:37 ET, during the session",
+   "title": "Sempra Energy Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652117000014/0000086521-17-000014.txt",
+   "supports": "the Q4 2016 print and its EPS guidance"
+  },
+  {
+   "id": "SE61",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 15:12 ET, during the session",
+   "title": "Sempra Energy FY2016 10-K (combined with its subsidiary registrants; annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652117000017/0000086521-17-000017.txt",
+   "supports": "history vintage FY2016; the 'why'"
+  },
+  {
+   "id": "SE65",
+   "published": "2018-02-27",
+   "filed": "accepted 2018-02-27 11:28 ET, during the session",
+   "title": "Sempra Energy Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652118000015/0000086521-18-000015.txt",
+   "supports": "the Q4 2017 print and its EPS guidance"
+  },
+  {
+   "id": "SE66",
+   "published": "2018-02-27",
+   "filed": "accepted 2018-02-27 15:55 ET, during the session",
+   "title": "Sempra Energy FY2017 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652118000019/0000086521-18-000019.txt",
+   "supports": "history vintage FY2017; the 'why'"
+  },
+  {
+   "id": "SE71",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 11:06 ET, during the session",
+   "title": "Sempra Energy Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652119000007/0000086521-19-000007.txt",
+   "supports": "the Q4 2018 print and its EPS guidance"
+  },
+  {
+   "id": "SE72",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-26 16:50 ET, after the close: counts from 2019-02-27",
+   "title": "Sempra Energy FY2018 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652119000014/0000086521-19-000014.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "SE70",
+   "published": "2018-11-07",
+   "filed": "accepted 2018-11-07 11:26 ET, during the session",
+   "title": "Sempra Energy Q3 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652118000084/0000086521-18-000084.txt",
+   "supports": "the Q3 2018 print and its EPS guidance"
+  },
+  {
+   "id": "SE9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-22 18:07 ET, after the close: counts from 2007-02-23",
+   "title": "Sempra Energy FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652107000014/0000086521-07-000014.txt",
+   "supports": "history vintage FY2006; rule T: revenues of 2003-2006 (the five-year summary, 2002-2006), the pre-tax margin of 2005-2006, the utilities' net income of 2005-2006; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-03-22",
+   "title": "Yahoo Finance daily prices, Sempra Energy common stock (NYSE: SRE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SRE/history",
+   "supports": "close $126.07 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-03-23"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}
