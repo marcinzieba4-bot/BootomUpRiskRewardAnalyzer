@@ -3712,7 +3712,25 @@ touching either directory.
   cyclical" sentence read as the 2008 one), CLOUD out of scope from 2012-10-30, no 10-K containing "cloud" (`theme_note`, text only); no
   anachronism added; CHEAP 140, RICH 58, FAIR 11 of 209 dates; every signal at BEAR moves 109 classes, the Spectra window reading 99, a
   five-year window 77, the Progress quarters at 0% 38, the adjusted measure 30; built in a new session without opening the 2008-2009
-  outcomes or findings (retro/README.md, "DUK 2010-2013").
+  outcomes or findings (retro/README.md, "DUK 2010-2013"). From 2014 (a full-data batch, `gen_duk_1417.py` appending to the 2008-2013
+  sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks
+  are four more vintages (Item 6's revenue, continuing EPS and dividends, the statement of operations' last three years of pre-tax income
+  and shares, the rest carried), the FY2014 10-K restating 2010-2014 without the Midwest generation business and the FY2016 10-K 2012-2016
+  without International Energy (seams), each Q4 release's restated two earlier years from its date (`fy_actual.restates`); GAAP diluted EPS
+  from continuing operations every new year (FY13 $3.74, FY14 $3.46, FY15 $4.02, FY16 $3.71), as the adjusted measure removes the economic
+  hedges' marks to 2015 and adds back the discontinued Midwest generation business (from Q3 2014) and the International Disposal Group (Q4
+  2016), never only one-offs; no year near the one-off tests; the 2014, 2015 and February 2016 adjusted ranges display only (their guidance
+  notes name the mark-to-market adjustments), so the last full year's EPS stands, and from the Q1 2016 release, whose measure removes
+  special items only, the reaffirmed 2016 range and the 2017 ranges are usable (`measure_note`, new in `build_duk.py`: FY16E $4.60 from
+  2016-05-03, FY17E $4.60 then $4.55); the franchise signal reads Regulated Utilities (the renamed USFE&G) from Q4 2013 and Electric plus Gas
+  Utilities and Infrastructure from Q4 2016 (`seg_label`, through `duk2_engine.py.tmpl`, the wording copy), Piedmont (2016-10-03) as
+  published; the Q4 2016 quarter's revenue the year less the nine months less International Energy's (the FY2016 10-K's $5,577M, asserted);
+  Carolinas GWh from the operating statistics from Q4 2015; dividends from the Q3 10-Qs once the releases drop them ($0.795 to $0.89);
+  DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (no reserves or refinery; coal bought from
+  mining operators; `theme_reads`, text only); "International Disposal Group" joins the anachronism list; RICH 153, FAIR 37, CHEAP 18 of 208
+  dates; a five-year window moves 65 classes, the signals at BEAR 55, the adjusted EPS throughout 52, every range used as published 40, the
+  Spectra distribution as a split 38, the 2016-2017 ranges display only 17; built in a new session without opening the 2008-2013 outcomes or
+  findings (retro/README.md, "DUK 2014-2017").
   PEG (Public Service Enterprise Group Incorporated, NYSE: PEG, CIK 788784), the eighty-sixth ticker, sits in `staging/retrospective/PEG` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the AEP machinery (`build_peg.py`,
   `peg_engine.py.tmpl`, `retro/generators/peg/`); the 10-K and 10-Q are combined filings with PSE&G, PSEG Power and PSEG Energy Holdings, so

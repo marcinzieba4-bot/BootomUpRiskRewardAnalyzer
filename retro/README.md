@@ -65227,6 +65227,208 @@ Judgement calls that could carry hindsight:
   wire date that week's model would be 2010-02-10 instead of 2010-02-12; untested);
 - the parts of the filings listed above as not read.
 
+### DUK 2014-2017: the FY2013-FY2016 vintages, the measure that adds back discontinued businesses, the 2016-2017 ranges on special items only, Piedmont and the realigned segments
+
+208 weekly dates, 2014-01-10 to 2017-12-29 (51, 52, 53, 52; 2014-01-03 shares ISO week 2014-W01 with the last built date, 2013-12-31),
+added to the 314 of 2008-2013 at the owner's request ("find newest code. do retrospective analysis for DUK, 2014-2017. same rules as
+before"), built on the coordinating session's branch `claude/peaceful-goodall-nfkhoa` (bc3b8ff935, 88 tickers) with nothing else merged in.
+The method is still r2, the engine's rules and rule-T thresholds are unchanged, and the batch was built in a new session without opening
+the earlier DUK outcomes or findings (`staging/retrospective/DUK/FINDINGS.md`, `SERIES.md` and the 2008-2013 `outcome.json` files were not
+read; none is an input). Only AEP's, D's, PCG's, VMC's, MNST's, SO's, OKE's, HON's, IBM's, NEE's, ETR's and EIX's sections were read, for
+method encodings; DTE, EXC, PEG, SRE and WEC, built in other sessions at the same time, are separate. The 314 earlier models rebuild
+byte-identical after the builder changes below. The 2008-2013 sheet was not regenerated from its filings; `gen_duk_1417.py` reads the
+committed sheet and asserts every earlier fact unchanged.
+
+```bash
+python3 retro/tools/edgar.py index 1326160 DIR
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2014-01-01 --to 2017-12-31 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2013-01-01 --to 2013-12-31 --acc 0001193125-13-428929   # the Q3 2013 release (DK40)
+python3 -I retro/generators/duk/gen_duk_1417.py --filings DIR --facts-in <the 2008-2013 sheet>   # -> retro/facts/DUK.json
+python3 -I retro/tools/verbatim.py DIR/checklist_duk_1417.json                                  # 341/341
+python3 retro/build_duk.py --weekly 2008-01-01 2013-12-31 --out SCRATCH                          # regression: 314 byte-identical
+python3 retro/build_duk.py --weekly 2014-01-06 2017-12-31                                        # 208 dates, 2014-01-10 .. 2017-12-29
+for d in staging/retrospective/DUK/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/duk/controls_duk_1417.py                                                # 68 controls, 0 change an earlier date
+python3 retro/generators/duk/sens_duk_1417.py SCRATCH                                            # the calls below
+for c in 2014-02-18 2014-02-28 2014-05-07 2014-11-10 2015-02-18 2015-03-02 2015-11-06 2016-02-18 2016-05-03 \
+         2016-11-04 2017-02-16 2017-02-27 2017-11-03 2018-01-01; do python3 retro/tools/firewall.py $c DUK; done
+```
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `edgar.py`'s generic client name
+(no contact address); Yahoo answered without a 429. Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription, cut at 2017-12-31 (nothing accepted later was opened; the Q4 2017
+release and the FY2017 10-K were never fetched): the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item 2.02, exhibit 99.1: the
+headline bullets and every guidance sentence, the special items and the reconciliations of reported to adjusted diluted EPS, the non-GAAP
+paragraph that defines the measure, the quarterly highlights' EPS, shares and franchise segment block, the electric operating statistics'
+Duke Energy Carolinas row from Q4 2015, the condensed consolidated statement of operations and, in the Q4 releases, the adjusted effective
+tax rate tables); the FY2013-FY2016 10-Ks (Item 6, the statements of operations and cash flows, the segment note, Item 7's franchise segment
+tables, Items 1, 1A and 5, each searched for "cyclical", "cloud", "e-commerce", "streaming" and any reserves or refining of Duke's own);
+the dividend rows of the twelve 10-Qs of 2014-2017 (only the Q1 and Q2 2014 sentences, the Q3 2014 table and the Q3 2015 to Q3 2017 tables
+state a rate); the 10-K/A of 2016-04-06 (Item 5 and Item 12 equity compensation data only); and every other 8-K of 2014-2017 by its items
+and first paragraph (the Midwest generation sale's agreement of 2014-08-22, which reaffirms the 2014 range in force, and completion; the
+Piedmont merger agreement of 2015-10-26 and completion of 2016-10-03; the International Energy sale agreements and completions of 2016; the
+segment recast of 2016-04-01; the statistical supplements; rate cases, ash management, debt and equity offerings, officers: `no_change_8k`).
+**Not read:** the 10-Qs beyond the dividend row, the subsidiary registrants' sections of the combined filings, the proxy statements, the
+earnings calls and the presentations the releases point to (not filed). The fact sheet is extended by a script
+(`retro/generators/duk/gen_duk_1417.py`, appending to the 2008-2013 sheet and asserting every earlier fact unchanged): each figure is read
+from its own row by label, every rate is computed, every quoted sentence is asserted present in its own filing, and the 341 new strings were
+checked with `verbatim.py` (341/341). The new source ids are `DK41`-`DK64`, in publication order. Decided on 2026-12-16 and 2026-12-17,
+before any 2014-2017 outcome was computed:
+
+- **EPS, the same rule: GAAP diluted EPS from continuing operations every new year** (FY13 $3.74, then $3.63 and $3.21; FY14 $3.46, then
+  $3.58; FY15 $4.02, then $3.80; FY16 $3.71), each year from the latest filing that reports it, as the company's adjusted measure never
+  removes only one-offs in the range. Its non-GAAP paragraph, read in every release (`measure`, asserted quarter by quarter):
+  - to Q2 2014 "adjusted for the dollar and per share impact of special items and mark-to-market impacts of economic hedges in the
+    Commercial Power segment", a recurring mark (the 2008 reading);
+  - from Q3 2014 to Q4 2015 the same marks, "including the operating results of the Disposal Group classified as discontinued operations
+    for GAAP purposes": the measure adds back the nonregulated Midwest generation business's own operating results, a discontinued
+    operation from the Q3 2014 release (sold 2015-04-02), which is a business's own recurring results, not a one-off (the ETR 2004/2006 and
+    D 2008 readings, in the other direction);
+  - from Q1 2016 "adjusted for the dollar and per-share impact of special items" only; but from the Q4 2016 release the International
+    Disposal Group's operating results, a discontinued operation from that release, are "included in adjusted earnings" (so FY2016's
+    adjusted $4.69 is not continuing EPS less one-offs). So the adjusted figures stay unused, the 2006-2007 ongoing figures keep their
+    2008 reading, and no figure is derived.
+  No year meets the AAPL FY2002 test or its mirror on its Q4 release's year table, the economic hedges and discontinued operations left
+  out (`one_off_tests`): 2013 $0.60 of net charges (Crystal River 3, the Progress costs to achieve) against $3.74; 2014 $0.92 (the $0.53
+  International tax adjustment, costs to achieve, a litigation reserve, impairments) against $3.46; 2015 $0.32 against $4.02; 2016 $0.63
+  (the Piedmont costs to achieve, cost savings initiatives, the Commercial Renewables impairment) against $3.71. Q1 2014's reported EPS
+  from continuing operations is a loss ($(0.13), the Midwest generation impairment before the business was discontinued) and stands as
+  published; Q1 2015's growth is measured against the $1.05 that release shows for it.
+- **History vintages and the restated years.** Four vintages (the FY2013-FY2016 10-Ks). Item 6 now prints revenue, continuing EPS and
+  dividends for five years and no pre-tax income or shares, so each vintage takes pre-tax income, tax and diluted shares for its last three
+  years from its statement of operations and carries the rest from the latest earlier vintage (`carried_from`, `eps_published`,
+  `shares_published`), the ten fiscal years to the latest one. The FY2014 10-K restates 2010-2014 without the Midwest generation business
+  and the FY2016 10-K restates 2012-2016 without International Energy ("Prior year data has been recast to reflect the classification of
+  the International Disposal Group as discontinued operations."), the earlier years as first published (two seams, as published). A Q4
+  release's year extends the history until its 10-K, with the two earlier years it restates (`fy_actual.restates`: the Q4 2014 release's
+  FY12-FY13 $2.77 and $3.63, the Q4 2016 release's FY14-FY15 $3.58 and $3.80; no class either way). FY2003's exclusion (decided in 2008)
+  is carried while FY2004 is in the history and leaves with it (the FY2014 10-K), so from 2015-03-06 the window is ten full years.
+- **Guides: display only while the measure removes the marks or adds back a discontinued business, usable once it removes only special
+  items.** Every guide is an adjusted diluted EPS range, none GAAP. The 2014 range ($4.45-4.60, then $4.50-4.65), the 2015 range
+  ($4.55-4.75, then $4.55-4.65) and the 2016 range as set on 2016-02-18 ($4.50-4.70) were given on releases whose guidance note says
+  "management is unable to project all special items or mark-to-market adjustments for future periods", the 2014 and 2015 ranges also
+  counting the Midwest generation business: each has a `basis_statements` record dated by its first filing, so FY13's $3.74 stands through
+  2014, FY14's $3.46 through 2015 and FY15's $4.02 to 2016-04-29 (the rollover rule, the 2008 encoding). From the Q1 2016 release the
+  measure removes special items only and the guidance note reads "management is unable to project all special items for future periods";
+  that release reaffirms the 2016 range, every special item its reconciliation lists (costs to achieve mergers, cost savings initiatives)
+  is a one-off and International Energy was then in continuing operations, so the reaffirmed range is usable from 2016-05-03 (decided here:
+  a guide record with `measure_note`, new in `build_duk.py`, which a basis statement of the year no longer overrides; the Q3 2016 release's
+  "trending toward the high end ... excluding costs associated with Hurricane Matthew" is words, the range standing). The 2017 range
+  ($4.50-4.70 from the Q4 2016 release, $4.50-4.60 from the Q3 2017 release) is on the same measure with no discontinued business left to
+  add back (International Energy sold in December 2016), so it is usable from 2017-02-16 (FY17E $4.60, then $4.55). The guidance notes'
+  4 to 6 percent long-term growth words give no field; no revenue or margin guide in numbers, so BASE is the latest quarter's operating
+  revenue growth plus the buyback term, as before.
+- **The franchise segment, renamed and realigned.** The Q4 2013 release: "Regulated Utilities (formerly known as U.S. Franchised Electric
+  and Gas) recognized fourth-quarter 2013 adjusted segment income of $607 million"; the FY2016 10-K: "Due to the Piedmont acquisition and
+  the sale of International Energy in the fourth quarter of 2016, Duke Energy's segment structure has been realigned". The frozen USFE&G
+  EBIT signal (the old definition) reads Regulated Utilities' operating income plus other income and expenses from the Q4 2013 release,
+  and Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure from the Q4 2016 release (the D `gen_parts` and HON
+  successor-segment readings; the FY2015 Regulated Utilities EBIT, $5,637M, equals the two successors' sum in the FY2016 10-K, asserted),
+  each print against the year-ago columns its release shows (`seg_label` on each print and vintage, `segment_note`). Piedmont (completed
+  2016-10-03) is in Gas Utilities and Infrastructure as published (Q4 2016 +9.1%, Q1 2017 +13.6%), pro forma unused. Because the engine
+  names the signal, the prints with a `seg_label` run on `duk2_engine.py.tmpl`, the wording copy (every number identical; SEG_NAME and
+  SEG_SHORT in the model). Duke Energy Carolinas' GWh sales come from the highlights to Q3 2015 and from the electric operating statistics'
+  "Total Consolidated Electric Sales - Duke Energy Carolinas" from Q4 2015 (the same series: its Q4 2014 column equals the earlier
+  highlights' figure).
+- **The prints.** Operating revenues, pre-tax income from continuing operations and net income from each release's statement of
+  operations; a Q4 quarter is the year less the Q3 release's nine months (Q4 2013's from the Q3 2013 release, DK40), its pre-tax income
+  from the release's adjusted effective tax rate tables from Q4 2014 (equal to the subtraction in 2014 and 2015, asserted). Q4 2016: the
+  Q3 2016 release still carries International Energy in continuing operations, so its nine-month operating revenues are taken out of the
+  nine months (the Q3 release's segment block), which gives $5,577M, the FY2016 10-K's own quarterly figure (asserted; the year-ago $5,075M
+  too), and pre-tax income is the tax table's $512M. Q4 2014 and Q4 2016 carry their year's EPS restatements as above.
+- **Release timing.** Every earnings 8-K came before the open; the Q1 2015 (2015-05-01), Q3 2016 (2016-11-04) and Q3 2017 (2017-11-03)
+  releases came on a Friday, so those weeks are dated the release day; the others' weeks are dated the first trading day after. The
+  FY2013 10-K was accepted during the session of Friday 2014-02-28 (dated that day, as the FY2010 10-K was); FY2014 (2015-02-27 19:04 ET),
+  FY2015 (2016-02-25 17:07 ET) and FY2016 (2017-02-24 16:22 ET) after the close. Each Q4 print extends the history until its 10-K (1, 2, 1 and
+  2 dates).
+- **Dividends.** From the Q3 2014 release the releases print no dividend, so after the releases' $0.78 (Q4 2013 to Q2 2014, one
+  declaration each: from 2014 the raise comes in July, asserted) each rate comes from the first filing that states it: the Q3 2014 10-Q's
+  table ($0.795, from 2014-11-10) and the Q3 2015, Q3 2016 and Q3 2017 10-Qs' tables ($0.825, $0.855, $0.89; the TMO and SPGI first-filing
+  rule). No split, distribution, listing change or name change in the range; the builder still asserts Yahoo's four factors.
+- **Durability: DURABLE, risk 2.** No FY2013-FY2016 10-K contains "cyclical" (asserted). Label only.
+- **Themes read on Duke's own filings.** ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) go live in the
+  range; each vintage carries its own 10-K's reading of every live theme (`theme_reads`, the D and ETR encoding, new in `build_duk.py`).
+  No FY2013-FY2016 10-K contains "cloud", "e-commerce", "ecommerce", "online retail" or "streaming" (asserted). ENERGY_TRANSITION, scoped to
+  stranded oil, gas and coal reserves and refining, is read as out of scope: no 10-K names proved, coal, natural gas or oil reserves of
+  Duke's own or a refinery (asserted), and its fuel is bought ("Large amounts of coal are purchased under long-term contracts with mining
+  operators who mine both underground and at the surface."), the ETR, EIX and PCG reading; the coal fleet's exposure to greenhouse gas rules
+  stays in the "why". The watch list stays empty.
+- **Anachronism list:** "International Disposal Group" (first in EDGAR full-text search on 2016-11-04, the Q3 2016 10-Q; a search to
+  2016-11-03 returns none) joins `taxonomy_eras.json`; it first appears in a DUK model on 2017-02-17. "Gas Utilities and Infrastructure" and
+  "Commercial Renewables" are in other filers' filings before Duke's (2-3 hits each), so they were not added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates**, the only warnings being 37 on 2017 dates for "2021" inside the Q4 2016 release's own quoted
+  sentence ("extended its long-term adjusted diluted EPS growth rate of 4 to 6 percent to 2021", a forecast). A first validation pass
+  flagged "2016" in the 2014 models: the duk2 engine's comment named the Q4 2016 realignment; the comment was reworded, the models rebuilt
+  and the run repeated before any outcome.
+- **Forward references:** a first draft carried 12 (the vintages' and guides' notes named later releases' measures: "from Q3 2014", "from
+  the Q4 2016 release"), caught by `forward_refs.py` and fixed by writing each note with what its own date knew: 0 in the 88 dated facts.
+  **Self-text scan:** a first draft's Q1 2016 measure note named "Commercial Renewables" (a segment name first used in the Q3 2016 release),
+  caught and fixed: 0 misses of 825 tokens over 88 facts (116 dated filings; the source-id prefix "DK" and "EBIT" allowed as method words).
+- **Controls** (`controls_duk_1417.py`, in memory, 2013-12-31 and the 208 dates): raising each print's franchise EBIT (the rate re-derived),
+  each Q4 print's full-year revenue, each vintage's last-year revenue, its CLOUD note and each of its theme readings, each guide's low end
+  and each guide's measure note, moving each basis statement off its year, setting each dividend to $0.99 and the listing's exchange to CTRL
+  change no model dated before its publication: 68 controls, 59 changing the first weekly date on or after it; 5 inert as encoded (the FY13
+  vintage's STREAMING and ENERGY_TRANSITION readings, in force only before those themes go live; the FY14-FY16 CLOUD notes, superseded by
+  `theme_reads` once three themes are live), and the FY13 CLOUD and ECOMMERCE readings and FY14 STREAMING and ENERGY_TRANSITION readings
+  change from each theme's first live date.
+- **Leak scan:** 0 hits in 65,699 (model, later token) pairs; the latest print in force shows a token of its own in 208 of 208 models.
+- **Regression:** the 314 models of 2008-2013 rebuild byte-identical; the shared code is untouched but for the firewall tool's DUK plant and
+  `taxonomy_eras.json`'s one term.
+- **Firewall** (run after the set-up, build and validation outputs were committed, serially): 0 files changed and no planted text at all 14 cutoffs above (320 to 522 dates each). The plant (the 2008-2013 one,
+  extended): the planted print names a planted franchise segment (the duk2 engine), the planted vintage carries planted theme readings and
+  segment label, and a later guide for each year guided before the cutoff, the cutoff's year and the next carries a planted measure note
+  (usable whatever the basis statements say), on top of the earlier plants (absurd print, full-year actuals restating every year, an 8-K
+  revision, a later vintage, later basis statements, a 1-for-3 split, dividend, listing, distribution, successor issuer, company name, prices
+  from the cutoff times 10).
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 153, FAIR 37, CHEAP 18; AVOID 146, WATCHLIST 43, BUY 13, ACCUMULATE 6.** FAIR on the 6 dates to 2014-02-14 (22.4-23.7x
+  FY12's $3.01 against a 20.7x ten-year median), CHEAP from the Q4 2013 print to 2014-06-20 (18.5-19.8x FY13's $3.74, the median 18.5x),
+  FAIR to 2014-09-26 (19.1-20.0x), then RICH on every date from 2014-10-03 to 2016-10-28: 20.1-23.7x FY13's $3.74, 19.3-23.0x FY14's $3.46
+  (from the Q4 2014 print), 18.4-20.2x FY15's $4.02 (from the Q4 2015 print) and, from 2016-05-04, 16.6-18.8x the usable FY16E $4.60
+  against medians of 18.0-19.0x; FAIR from the Q3 2016 print to 2017-02-24 (16.0-17.8x $4.60, FY16E then FY17E), RICH from 2017-03-03 to
+  the last date (17.5-19.5x FY17E $4.60, then $4.55, the median 19.0-19.2x).
+- **The window:** ten full years on every date; its days before 2007-01-03 are still priced with Spectra (the 2008 `distributions` call),
+  with the 10th percentile at 15.0-15.8x and the median at 17.9-20.7x; those days leave the window on 2017-01-03.
+- **BEAR:** 2012's -21.4% ($3.83 to $3.01) to the Q4 2014 print; on its 2 dates before the FY2014 10-K, the release's restated 2012
+  ($2.77, without the Midwest generation business) beside the vintage's unrestated 2011 ($3.83) gives -27.7% (a seam of the `restates`
+  encoding; 0 classes without it); from the FY2014 10-K, 2012's fall on restated years is -17.1% ($3.34 to $2.77), so 2009's -18.8%
+  ($3.03 to $2.46) is the worst; from the FY2016 10-K (2017-02-27) 2012's -33.2% on the years restated without International Energy ($3.34
+  to $2.23, the seam between a carried 2011 and a restated 2012).
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_duk_1417.py`; no outcome consulted):
+- a five-year P/E window: 65 classes (FAIR to RICH 20, CHEAP to RICH 18, FAIR to CHEAP 17, RICH to CHEAP 8, RICH to FAIR 2) and 89 tiers;
+- every data signal at its BEAR value: 55 classes (FAIR to RICH 37, CHEAP to RICH 18); at its XBULL value: 21;
+- the company's adjusted EPS from 2013 as the history, the Q4 years and the prints, with every range used (the measure read as removing only
+  one-offs): 52 classes and 119 tiers: **the batch's largest encoding call**;
+- every 2014-2017 range used as published on the GAAP history (no basis statement from 2014): 40 classes (RICH to CHEAP 17, FAIR to CHEAP
+  14, RICH to FAIR 9), all from 2014-06-27 to 2016-04-22;
+- the Spectra distribution read as a split, or the P/E window from 2007-01-03 only: 38 classes each (FAIR to RICH 20, CHEAP to RICH 18),
+  all in 2014 (the 2008 call, carried);
+- the 2016 and 2017 ranges display only (the Q1 2016 measure change unused): 17 classes (FAIR to RICH), 2016-11-04 to 2017-02-24;
+- the 2016 range used from 2016-02-18 (no basis statement for 2016): 5 classes (RICH to FAIR), 2016-02-19 to 2016-04-22;
+- the Q4 releases' restated earlier years unused, and the franchise signal from Q4 2016 scored at BASE (n/r): 0 classes each.
+
+Judgement calls that could carry hindsight:
+- the reading of Duke's adjusted measure as never removing only one-offs in 2014-2016 (the economic hedges' marks, then the discontinued
+  Midwest generation business and International Disposal Group added back), which keeps GAAP continuing EPS as the history (52 classes the
+  other way);
+- the date the guides become usable: the 2014-2015 and February 2016 ranges display only on their notes' "mark-to-market adjustments", the
+  reaffirmed 2016 range usable from 2016-05-03 and the 2017 ranges from 2017-02-16 on the special-items-only measure (40 classes if every
+  range were used, 17 if none of 2016-2017 were, 5 for the February-April 2016 weeks); decided by a builder who knows how 2016-2017 went;
+- the 2008 `distributions` reading of the Spectra spin-off, which still prices the window's 2004-2006 days with the gas businesses (38
+  classes, all in 2014);
+- the franchise signal carried through the rename and the Q4 2016 realignment (Electric plus Gas Utilities and Infrastructure, Piedmont as
+  published; 0 classes at BASE), and DURABLE with an empty watch list;
+- the Q4 2016 quarter's revenue derived by taking International Energy's nine months out of the Q3 release's nine months (the FY2016
+  10-K's own figure, asserted);
+- the parts of the filings listed above as not read: a number guided only on a call or in a presentation would be missed, though every
+  release and every 8-K's text was read.
+
 ## PEG (Public Service Enterprise Group Incorporated): the eighty-sixth ticker, in staging, 2008-2009
 
 The PEG series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
