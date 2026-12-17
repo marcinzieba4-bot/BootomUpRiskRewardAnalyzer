@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EXC  ·  Exelon Corporation  ·  $38.39  ·  RETROSPECTIVE as of 2018-01-12
+  Signal: ✕ AVOID   Ratio B: 21.36x   Adj gap: -0.92  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2018-01-12; latest print Q3 2017 (Nov 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  ComEd                     $     5.1  $   5.1  $   5.7      +0.0      +0.6
+    +7.1% revenues in FY16
+  PECO                      $     2.9  $   2.9  $   3.3      +0.0      +0.4
+    -1.3% revenues in FY16
+  Generation, BGE, PHI and  $    22.5  $  22.5  $  25.2      +0.0      +2.7
+    +7.4% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    30.5  $  30.5  $  34.2      +0.0      +3.7
+  FY2017E = FY16 $31.36B × (1 − 2.6%: no FY17 revenue guide, Q3 2017 revenue growth (the release's statements), applied to the year (no FY17 revenue guide)); split pro rata to FY16 operating revenues by registrant (the selected data: ComEd's and PECO's own, the rest of Exelon's total)
+  Q3 2017 (Nov 2): revenues $8.77B -2.6%; nuclear output +6.8%, retail deliveries -7.1%;
+  operating margin 16.82% (+275.0bp); GAAP EPS $0.85 vs $0.53
+  Activity: operating revenues $8,769M vs $9,002M, operating income $1,475M vs $1,267M (the release's consolidating statements of operations; Pepco Holdings (PHI) from 2016-03-24 as published ('PHI includes the consolidated results of Potomac Electric Power Company, Delmarva Power & Light Company and Atlantic City Electric Company.')); Generation's nuclear supply 47,747 vs 44,709 GWh ('Total Nuclear Generation'; CENG's units at their total output, fully consolidated); ComEd's and PECO's total retail electric deliveries 34,271 vs 36,876 GWh (ComEd 24,026 vs 25,720, PECO 10,245 vs 11,156; BGE's and PHI's are not in the signal); EPS GAAP $0.85 vs $0.53 diluted (adjusted (non-GAAP) operating $0.85 vs $0.91)
+  FY17: no revenue or margin guide in numbers (BASE takes Q3 2017 revenue growth); no GAAP EPS guide for the year; the Q3 2017 release's adjusted (non-GAAP) operating range $2.55-2.75, 'Narrowing guidance range for full year 2017 Adjusted (non-GAAP) Operating Earnings from $2.50 - $2.80 per share to $2.55 - $2.75 per share', is display only: it removes recurring items and no filing gives a GAAP range for the year (the GAAP EPS range is the field; the adjusted (non-GAAP) operating outlook excludes 'mark-to-market adjustments from economic hedging activities', which recur, so it is display only; 'Both Exelon’s operating earnings and GAAP earnings guidance are based on the assumption of normal weather.' (each release from the Q2 2007 release))
+
+  FY2017E EPS check:  $30.5B × 6.3% pre-tax × (1−38.3%) ÷ 0.965B  =  $1.24  (FY2017E: no GAAP EPS guide for the year in scope, FY15's GAAP $2.54 stands (FY16 excluded as distorted, the AAPL FY2002 test))
+  FY2019E BEAR check: $30.5B × 6.3% ÷ 1.033B  =  $1.16  (scenario $0.36)
+  FY2019E BULL check: $34.2B × 6.7% ÷ 1.033B  =  $1.38  (scenario $2.26)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nuclear output growth               -3.0%   ≥-1.0%    ≥1.0%   ≥16.0%     +6.8%  ▲ BULL  ███░
+  Retail deliveries growth            -5.0%   ≥-2.0%    ≥2.0%    ≥5.0%     -7.1%  ⚠ BEAR  █░░░
+  Revenue growth                     -15.0%   ≥-7.0%    ≥2.0%    ≥9.0%     -2.6%  ◦ BASE  ██░░
+  Operating margin change           -1380.0bp  ≥-740.0bp  ≥-100.0bp  ≥890.0bp  +275.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                 -116.0%  ≥-50.0%   ≥16.0%  ≥105.0%    +60.4%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.20 / 4.00  (back-solved from $38 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.28  →  Gap -0.92  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenues +6.5%; Q3 nuclear output +6.8%, retail deliveries -7.1%, operating margin 16.82% (+275bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.1x FY17E vs a 14.1x 10-yr ex-FY16 median (61st percentile of its own range)  (-0.18 × 25%  =  -0.045)
+    -  Growth vs own history: no FY17 revenue guide, Q3 2017 revenue growth (the release's statements) -2.6% vs a 6.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY16 free cash flow $(0.11)B (consolidated), dividend $1.31 a year, dividends paid on common stock $1,166M in 2016 ($1.26 a share); no treasury stock purchased  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nuclear output growth                +6.8%     -3.0%   -9.8%  Refueling and unplanned outages cut o…
+  Retail deliveries growth             -7.1%     -5.0%   +2.1%  Weather and industrial demand fall
+  Revenue growth                       -2.6%    -15.0%  -12.4%  Power prices and volumes fall
+  Operating margin change           +275.0bp  -1380.0bp  -1655.0bp  Costs, charges and hedge marks outrun…
+  EPS growth (GAAP)                   +60.4%   -116.0%  -176.4%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$13  (model)  /  $4 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: Generation's nuclear output growth went from +3.8% (Q2 2017) to +6.8% (Q3 2017);
+  the bear case needs retail deliveries (-7.1% now) and revenues
+  (-2.6% now) to give way as well. Generation's nuclear fleet carries most of the earnings; ComEd
+  and PECO the rest; the bear needs power prices and the fleet to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.54  (FY2017E: no GAAP EPS guide for the year in scope, FY15's GAAP $2.54 stands (FY16 excluded as distorted, the AAPL FY2002 test))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2008 11.0x, 2009 9.8x, 2010 9.7x, 2011 10.6x, 2012 20.1x, 2013 13.5x, 2014 14.2x, 2015 10.0x, 2017 13.2x, 2018 14.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $30/share
+  Current $38 vs Updated EPP $30:  +26%  moderate distance to floor
+  Bear $4 vs Updated EPP $30:  -87%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nuclear output growth                       -1.0       -7.8   BASE floor (vs +7 now)
+  Retail deliveries growth                    -2.0       +5.1   BASE floor (vs -7 now)
+  Revenue growth                              -7.0       -4.4   BASE floor (vs -3 now)
+  Operating margin change                   -740.0    -1015.0   BASE floor (vs +275 now)
+  EPS growth (GAAP)                          -50.0     -110.4   BASE floor (vs +60 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.54 × (1+0.0%)² = $2.54
+  At 14x P/E (conservative):  $36/share
+  + Cumul. dividends (2yr):  +$2.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $36  (▼3 from $38)
+  Conservative total return:  -0% over 2yr  = -0%/yr
+
+  At 15.1x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2019E EPS of $2.55,
+  i.e. 0.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $33.30  –  $42.67  (at 54th pct of range)
+  Annual dividend:      $1.31/share  (yield 3.4%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.11
+  1-sigma range (1yr):  $33  –  $44  ($38 ± 14%)
+  2-sigma range (1yr):  $28  –  $49
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~6.4σ price move  (unusual — requires fundamental break)
+  A utility services holding company (merchant nuclear generation with regulated electric and gas delivery) with a 0.1 beta: the stock is +15% off its May
+  low while Generation's nuclear output growth went from +3.8% (Q2 2017) to +6.8% (Q3 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.36  11.0x  $      4    12.9%      3.7%    +9.2pp  EPS -62.1%/yr (worst year FY07-FY15, capped at 0%); P/E to its 10th pct
+  BASE        2.24  14.1x  $     32    45.2%     12.9%   +32.3pp  EPS -6.0%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        2.26  17.9x  $     40    35.2%     45.1%    -9.9pp  EPS -5.6%/yr (FY07-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.36  21.9x  $     74     6.6%     38.2%   -31.6pp  EPS +15.1%/yr (best 2-yr run FY07-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $34  /  Market EV: $51  /  Current: $38
+  Conservative EV (2yr, ④): $36 + $2.70 divs = $38 total value
+  Downside (→ Bear $4): 89.6%   Upside (→ Bull $40): 4.2%   Ratio B 21.36x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $38 the market needs $51 in two years —
+  above the BULL case. That is a market composite of 3.20 against a model
+  read of 2.28: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      21.36x     +26%    -0.92  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.24x     +26%    -0.45  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +26%    -1.32  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          9.53x     +26%    -0.86  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         56.38x     +26%    -0.99  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            21.36x     +26%    -0.62  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                21.36x      +1%    -0.92  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   21.36x     +26%    -0.77  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (late January or February) — the next read on nuclear output (+6.8% now) and retail deliveries (-7.1% now)
+  (2) Margins — operating +275.0bp in Q3 2017: power prices, hedges and their marks, rate cases and charges
+  (3) The FY17 outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers
+  (4) Free cash flow — FY16 net cash flows provided by operating activities $8,445M less capital expenditures $8,553M (nuclear fuel, the utilities' delivery systems and generation)
+  (5) Capital return at 15x — dividends paid on common stock $1,166M in 2016 ($1.26 a share); no treasury stock purchased: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $30  |  ADD below ~$27  |  TRIM above $40
+════════════════════════════════════════════════════════════════════════
+
