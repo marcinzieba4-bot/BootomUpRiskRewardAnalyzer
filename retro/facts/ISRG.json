@@ -2693,7 +2693,7 @@
     "Systems | 1,693.4 | 1,178.9 | 1,346.1",
     "Services | 916.2 | 723.8 | 724.2"
    ],
-   "glp1_note": "the FY2021 10-K names weight loss only as a COVID-era reason for bariatric procedures ('These procedures have been an increased area of focus in 2021 and 2020 and may also have benefited from certain patients prioritizing weight loss as obesity is a significant COVID-19 risk factor.') and no weight-loss or GLP-1 drug (asserted)"
+   "glp1_note": "the FY2021 10-K names weight loss only as a COVID-era reason for bariatric procedures ('These procedures have been an increased area of focus in 2021 and 2020 and may also have benefited from certain patients prioritizing weight loss as obesity is a significant COVID-19 risk factor.') and names no drug for weight loss (asserted)"
   },
   {
    "published": "2023-02-13",
@@ -2824,7 +2824,7 @@
     "Systems | 1,680.1 | 1,693.4 | 1,178.9",
     "Services | 1,024.2 | 916.2 | 723.8"
    ],
-   "glp1_note": "the FY2022 10-K names weight loss only as a COVID-era reason for bariatric procedures ('These procedures have been an increased area of focus and may also have benefited from certain patients prioritizing weight loss, as obesity is a significant COVID-19 risk factor.') and no weight-loss or GLP-1 drug (asserted)"
+   "glp1_note": "the FY2022 10-K names weight loss only as a COVID-era reason for bariatric procedures ('These procedures have been an increased area of focus and may also have benefited from certain patients prioritizing weight loss, as obesity is a significant COVID-19 risk factor.') and names no drug for weight loss (asserted)"
   },
   {
    "published": "2024-02-01",
@@ -6675,7 +6675,7 @@
     "Systems | 469.9 | 415.2 | 366.8"
    ],
    "next_print": "Q1 2022 print",
-   "note": "GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation, intangible amortization, expensed IP and the excess tax benefits, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); EPS attributable to Intuitive Surgical, Inc.; the release reports revenue consistent with the preliminary 8-K (IS104)",
+   "note": "GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation, intangible asset charges and the excess tax benefits, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); EPS attributable to Intuitive Surgical, Inc.; the release reports revenue consistent with the preliminary 8-K (IS104)",
    "fy_actual": {
     "fy": 2021,
     "fy_label": "FY21",

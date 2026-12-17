@@ -343,7 +343,7 @@ for y in TENK:
         glp1_ack = None
         assert "weight loss drug" not in low and not re.search(r"drugs?[^.]{0,80}weight loss|weight loss[^.]{0,80}drugs?", low), y
         glp1_note = (f"the FY{y} 10-K names weight loss only as a COVID-era reason for bariatric procedures ('{quote(p, WL_COVID[y])}') "
-                     f"and no weight-loss or GLP-1 drug (asserted)")
+                     f"and names no drug for weight loss (asserted)")
     oo = {2021: ("FY21 kept at GAAP $4.66 with the $30.0M Intuitive Foundation contribution, an $11.1M discrete tax expense, $14.7M of "
                  "gains on strategic investments and a $66.4M one-time tax benefit (each under half of the year's $1,704.6M)"),
           2022: "FY22 kept at GAAP $3.65 with $21.0M of losses on strategic investments (under half of the year's $1,322.3M)",
@@ -429,8 +429,9 @@ for q, acc in REL.items():
            "opm_bp": round((m - m0) * 100, 1), "ptm": t, "ptm_bp": round((t - t0) * 100, 1), "eps_q": raw["eps_q"],
            "eps_q_prior": raw["eps_q_prior"], "eps_pct": pct(raw["eps_q"], raw["eps_q_prior"]),
            "diluted_shares_m": raw["dil_sh_m"], "rows": [rr, gr, orr, pr, er, sr, ir, syr], "next_print": NEXT[q],
-           "note": ("GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation, intangible "
-                    "amortization, expensed IP and the excess tax benefits, which recur), the year-ago quarter from its own column; "
+           "note": ("GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation, "
+                    + ("intangible asset charges" if q == "Q4 2021" else "intangible amortization, expensed IP") +
+                    " and the excess tax benefits, which recur), the year-ago quarter from its own column; "
                     "instruments and accessories and systems from the statement of income's product lines (USD millions); EPS "
                     "attributable to Intuitive Surgical, Inc.")}
     if (fy, qq) >= (2026, 2):
