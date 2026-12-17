@@ -5006,6 +5006,12 @@
     "note": "Sempra Energy's later infrastructure business name (SRE 2008-2009): first in EDGAR full-text search on 2017-02-28 (0000086521-17-000014); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
    },
    {
+    "term": "Sempra LNG & Midstream",
+    "first_seen": "2017-02-28",
+    "approx": false,
+    "note": "Sempra Energy's later LNG and midstream segment (SRE 2014-2017): first in EDGAR full-text search on 2017-02-28 (0000086521-17-000014); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
+   },
+   {
     "term": "Future Energy Jobs Act",
     "first_seen": "2017-02-08",
     "approx": true,

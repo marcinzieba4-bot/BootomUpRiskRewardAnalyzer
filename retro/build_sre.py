@@ -39,6 +39,13 @@ in the quotes), and the 2010 range from the Q3 2010 release, stated 'excluding S
 ('basis_statements', the D 2008 encoding); the prints' EPS (and the California utilities' earnings) at the company's adjusted figures
 where a release states both quarters'; CLOUD (live 2012-10-30) out of scope, the watch list empty.
 
+From 2014 (retro/README.md, "SRE 2014-2017"): the same EPS rule (2013 $4.18, 2014 $4.71, 2016 $5.05 and 2015 $5.17 at the company's
+adjusted EPS), except FY2015 at GAAP $5.37 in the FY2015 vintage, as the Q4 2015 release's adjusted $5.21 also leaves out the LNG
+liquefaction development expenses, business development costs that recur (the VMC reading); the 2015 ranges, stated without those
+expenses, are display only from the Q4 2014 release ('basis_statements'), so FY14's $4.71 stands for FY2015E; the prints' EPS as reported
+where a quarter's adjusted figure leaves them out (the 2015 quarters and Q1 2016); SDG&E's and SoCalGas's adjusted earnings where the
+release prints either; ECOMMERCE, STREAMING and ENERGY_TRANSITION (from 2015) read on each vintage 10-K's words, all out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted during the session; the two released on a Friday
 (2008-05-02, 2009-07-31) date their own week and meet that day's close (the SCHW rule).
@@ -48,6 +55,7 @@ Output goes to staging/retrospective/SRE until the series is added to the archiv
 Usage
   python3 retro/build_sre.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_sre.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_sre.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_sre.py 2008-05-02
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SRE/<AS_OF>
 """
@@ -313,14 +321,25 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a utility holding company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for SRE first", live)
+    # (SRE 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION join from 2015, each read on the vintage 10-K's own words (theme_reads)
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 6)], (as_of, "a live theme needs its scope reading for SRE first", live)
+    assert len(live) <= 2 or all(k in h.get("theme_reads", {}) for _, k, _ in live if k != "OFFSHORE"), \
+        (as_of, "a theme live from 2015 needs the vintage's reading")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for a utility holding company on this date; none has dated evidence"
     key_tail = ("SDG&E's and SoCalGas's rate-regulated earnings carry about half of it;\n"
                 "  the bear needs the rate cases and the global businesses to give way.")
     why = h["why"]
-    if len(live) > 1:   # (SRE 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, EIX and PCG
+    if "theme_reads" in h:   # (SRE 2014-2017) each live theme with its registered scope and the vintage 10-K's own words on it (the PCG wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        reads = "; ".join(f"{k}: {h['theme_reads'][k]}" for _, k, _ in live if k in h["theme_reads"])
+        why += (f"; no disruption theme in the registry is live for a utility holding company on this date (of the live themes, {scopes}: "
+                f"none names utilities; {reads}), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for a utility holding company on this date (each live theme's scope names other "
+                         "businesses, and the 10-K's words give none a reading for Sempra Energy); none has dated evidence")
+    elif len(live) > 1:   # (SRE 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, EIX and PCG
         # wording); no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud (the generator asserts it)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no disruption theme in the registry is live for a utility holding company on this date (of the live themes, {scopes}: "
