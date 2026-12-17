@@ -4103,5 +4103,28 @@ touching either directory.
   changes at 14 cutoffs; the branch `claude/isrg-valuation-analysis-QebH9`, any ISRG profile in `data/business_profiles.json`,
   `scripts/quality_classify.py`, `reports/*.json` and `reports/*.md`, any root signal model and the GLP1 theme's `hindsight_note` naming
   ISRG are 2026 analyses or hindsight labels, never inputs; the XEL, IBE and ENEL batches are separate (retro/README.md, "ISRG").
+  XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
+  machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern
+  States Power and New Century Energies (a pooling, earlier years restated), its consolidated figures and per-share data read, the
+  subsidiaries' own filings and securities never used; prices as traded (Yahoo's one factor, the 1998-06-02 split, precedes every
+  per-share fact read, asserted; the builder refuses any other). EPS is diluted EPS from continuing operations, each year from the latest
+  filing that reports it: NRG Energy (its $3.5 billion 2002 loss, its 2003 Chapter 11 case and Xcel's exit) is in discontinued operations
+  from the FY2003 10-K, so no year of the history holds NRG's losses and none is a loss (2002 $1.43; at its GAAP net $(5.77), a loss
+  taking the years before it, 25 classes and 81 tiers move: the series' largest EPS call), 1997-1998 keeping NRG as first published (a
+  seam that sets BEAR at -29.3%/yr, then 2000's -26.7%); the releases' ongoing EPS also leaves out PSR Investments' recurring COLI
+  earnings, so 2006 and 2007 are GAAP ($1.35, $1.35) and 2008 the ongoing $1.45 (its only reconciling item the COLI settlement true-up);
+  no year meets the one-off tests (1997's and 2000's merger charges, 2007's COLI settlement under half); the 8-K/A of 2007-12-13
+  restating the FY2006 10-K (PSRI back in continuing operations after the Item 4.02 8-K of 2007-12-05) is the FY2006 vintage, and the Q2
+  and Q3 2007 prints take their 10-Q/As' figures from 2007-12-14 (`restated`); each Q4 print's year extends the history until its 10-K;
+  current-FY EPS the latest range's midpoint (FY2008 $1.45-1.55, then $1.45-1.50; FY2009 $1.45-1.55), the FY2007 range display only from
+  the 4.02 8-K as its basis left out PSRI (`display_only_from`, the D encoding), so FY06's $1.35 stands in January 2008; no revenue or
+  margin guide, so BASE is the latest quarter's revenue growth plus the buyback (dilution, -3.1% to -3.8%/yr); signals total retail
+  electric sales growth (the release's table), revenue, the operating and continuing net margins and EPS, rule T over 1997-2006 (retail
+  sales from 1999); dividends from each release's rate ($0.23 to $0.25 a quarter); DURABLE (no 10-K says cyclical), no live theme;
+  "Steel for Fuel", "Rush Creek", "Marshall Fire" and "Smokehouse Creek" join the anachronism list; CHEAP 55, RICH 33, FAIR 17 of 105
+  dates; the signals at BEAR move 55 classes, no EPS guide 34, a five-year window 34; any XEL profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py`, `reports/*.json` and any root signal model is a 2026 analysis, never an input; the IBE, ENEL and ISRG
+  batches are separate (retro/README.md, "XEL").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

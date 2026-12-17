@@ -5088,6 +5088,30 @@
     "first_seen": "2024-01-31",
     "approx": true,
     "note": "Intuitive Surgical's fifth-generation da Vinci system (ISRG); the earliest file date in EDGAR full-text search results for filings under CIK 1035267 (from 2001; 37 hits, up to 100 returned, so the earliest may be missed); an upper bound, so approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Steel for Fuel",
+    "first_seen": "2016-10-27",
+    "approx": true,
+    "note": "Xcel Energy's wind investment strategy of its later filings (XEL 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 72903 (from 2001; 33 hits to 2026-12-11, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Rush Creek",
+    "first_seen": "2016-08-03",
+    "approx": true,
+    "note": "the Rush Creek wind project of Xcel Energy's later filings (XEL 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 72903 (from 2001; 41 hits to 2026-12-11, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Marshall Fire",
+    "first_seen": "2022-02-23",
+    "approx": true,
+    "note": "the Boulder County wildfire of December 2021 named in Xcel Energy's later filings (XEL 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 72903 (from 2001; 37 hits to 2026-12-11, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Smokehouse Creek",
+    "first_seen": "2024-02-29",
+    "approx": true,
+    "note": "the Texas Panhandle wildfire of February 2024 named in Xcel Energy's later filings (XEL 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 72903 (from 2001; 27 hits to 2026-12-11, all returned); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
