@@ -69758,6 +69758,183 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
 
+### ISRG 2018-2021: four more vintages, GAAP every year, ASC 606 restated, four quarter estimates, a withdrawal, the 2021 split, 209 dates
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for ISRG, 2018-2021. same rules as before"); the code is
+the branch `claude/peaceful-feynman-bldrsl` at 1b58c2bea9 (94 tickers), as the coordinating session named it; nothing else was merged
+in. The batch was built in a new session without opening ISRG's 2008-2017 outcome.json files, SERIES.md or FINDINGS.md before its own
+models were built and committed; XEL, IBE and ENEL (built at the same time in other sessions) were not touched. 209 weekly dates,
+2018-01-05 to 2021-12-31 (from the Monday after the last built week, 2017-12-29), none refused.
+
+```bash
+python3 retro/tools/edgar.py index 1035267 <dir>
+python3 retro/tools/edgar.py fetch 1035267 <dir> --from 2017-12-01 --to 2022-01-10 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 1035267 <dir> --from 2005-01-01 --to 2017-12-01 --forms 10-K      # for the self-text scan
+python3 -I retro/generators/isrg/gen_isrg_1821.py --filings <dir> --facts-in <the 2008-2017 sheet>    # -> retro/facts/ISRG.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_isrg_1821.json                                     # 268/268
+python3 retro/build_isrg.py --weekly 2008-01-01 2017-12-31 --out <scratch>                           # the regression: 522 of 522 byte for byte
+python3 retro/build_isrg.py --weekly 2018-01-01 2021-12-31                                           # 209 dates
+for d in staging/retrospective/ISRG/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/isrg/controls_isrg.py --from 2018-01-01 --to 2021-12-31 --start 2008-01-01 --end 2021-12-31
+python3 retro/generators/isrg/sens_isrg_1821.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c ISRG; done
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item 2.02, exhibit 99.1: the text, the footnotes and
+the unaudited quarterly and twelve-month statements of income); the four January preliminary-results 8-Ks (2018-01-10, 2019-01-09,
+2020-01-09, 2021-01-13, with their exhibits 99.2 of revenue and shipment data) and the 8-K of 2020-04-08 (preliminary first quarter 2020
+procedures and shipments, and the withdrawal); Items 1, 1A, 5, 6 and 7 and the statements of income and cash flows of the FY2017-FY2020
+10-Ks; the 8-Ks of 2018-06-12 (the securities class action settlement in principle, $42.5 million), 2018-10-31 (the China quota for
+surgical robots), 2019-02-01 (the repurchase authorization), 2020-03-16 (COVID-19 disruption, no number), 2021-08-05 and 2021-09-23 (the
+three-for-one split); and every other 8-K of 2018-2021 by its items and exhibits (officers and directors, the annual meetings, bylaws
+and the certificate of incorporation, the 2020 COVID-19 support release): none states a guided number. **Not read:** the 10-Qs (the
+releases carry every figure the models use), the proxy statements, the conference calls and website material the releases point to
+(never filed), and the January 2022 preliminary 8-K and Q4 2021 release (after the range). The FY2004-FY2016 10-Ks were fetched only so
+the self-text scan sees the carried years' sources. Every figure is read from its labelled row of a named table of its own filing; every
+quote is asserted verbatim (268/268). The new source ids are `IS76`-`IS103`, in order of publication. Decided before any 2018-2021
+model was built:
+
+- **Builder additions** (each moves no 2008-2017 model, asserted by the regression): a year-ago loss quarter's EPS growth on its absolute
+  value (the CAT rule; no earlier print has one); a withdrawal guide (`withdrawn`, display only: the builder refuses it with any field);
+  the reading of the EV and CRYPTO themes (`later_theme_note`, appended to the "why" from EV's 2020-01-01); the live-theme lists with EV
+  and CRYPTO. The engine and its rule-T thresholds are the 2008-2009 ones, frozen (rule T over 1997-2006).
+- **The listing and name:** Intuitive Surgical, Inc., Nasdaq: ISRG on every date. From the Q4 2018 release the releases say "Intuitive
+  Surgical, Inc. (“Intuitive” ...)", from 2020 "Intuitive (the “Company”) (Nasdaq: ISRG)", a brand: every filing is made by Intuitive
+  Surgical, Inc., the name on each 10-K's cover (asserted), so the models keep it (no `company_names` record). No dividend ("We have
+  never declared or paid any cash dividends on our common stock.", each 10-K) and no distribution.
+- **The three-for-one split of 2021** effective on Yahoo's date, 2021-10-05, the date the 8-K of 2021-08-05 names ("trading is expected
+  to begin on a split-adjusted basis on October 5, 2021"; approved by the stockholders, the 8-K of 2021-09-23, public 2021-09-24), is the
+  fact sheet's third `splits` record (ratio 3.0): from that date every per-share figure published before it is divided by 3 and every
+  share count multiplied by 3 (`on_basis`), and Yahoo's close is the price as traded (x3 before 2021-10-05). Yahoo records no later
+  factor, so the builder's refusal of an unencoded factor now covers nothing. The Q3 2021 release's figures are already split-adjusted
+  ("All share and per-share information have been retroactively adjusted to reflect a three-for-one stock split.").
+- **Release timing.** Every earnings 8-K of the range was accepted after the 16:00 close (16:00-16:17 ET) but Q3 2021's (2021-10-19
+  14:51 ET, during the session, which keeps its day; the weekly date is the first trading day after it, 2021-10-20), so each print counts
+  from the next trading day: Q4 2017 from 2018-01-26 to Q2 2021 from 2021-07-21; Q1 2019 (Thursday 2019-04-18, before Good Friday) from
+  2019-04-22, the week's model on 2019-04-23. The January 8-Ks of 2018, 2019 and 2021 and the 8-Ks of 2019-02-01, 2020-04-08 and
+  2021-08-05 came before the open (counting that day), the 8-K of 2020-01-09 after the close (from 2020-01-10). The FY2017 (2018-02-02
+  17:18 ET), FY2018 (2019-02-04 17:27), FY2019 (2020-02-07 17:18) and FY2020 (2021-02-09 21:47) 10-Ks count from 2018-02-05, 2019-02-05,
+  2020-02-10 and 2021-02-10.
+- **Four more history vintages** (the FY2017-FY2020 10-Ks), each year from the latest filing that reports it: Item 6's five years
+  (revenue, diluted EPS and shares), the earlier years carried from the latest earlier vintage with their source named (`carried_from`),
+  the ten fiscal years to the latest one. The FY2017 10-K prints 2013-2017 after the 2017 split; a year carried from before it keeps its
+  own publication date (`eps_published`, `shares_published`: FY2012 and FY2013's company figures from the Q4 2013 release's 2014-01-24,
+  FY2008-FY2011 from the FY2016 10-K's 2017-02-06), so `on_basis` restates it by 3 (and by 9 after 2021-10-05). **ASC 606:** the FY2018
+  10-K restates FY2016 and FY2017 by the full retrospective method ($6.26 and $5.77 against $6.24 and $5.67; revenue $2,706.5M and
+  $3,138.2M), FY2015 and earlier as first published (its own footnote: "Does not reflect the impact of the adoption of ASC Topic 606
+  ..."), a seam as published; the Q4 2018 release's twelve-month statement first prints FY2017 at $5.77, so from that print (2019-01-25)
+  FY17 is $5.77 (`restates`, the 2014-2017 encoding; revenue keeps the FY2017 10-K's $3,128.9M on the two dates before the FY2018 10-K).
+  The Q1-Q4 2018 prints compare with year-ago quarters as each release restates them (their notes name the earlier print's revenue).
+  Each Q4 print's twelve-month statement extends the history from its date until the 10-K (`fy_actual`, 2 or 3 dates each).
+- **EPS: GAAP diluted EPS every year** (attributable to Intuitive Surgical, Inc. from FY2018, the Intuitive-Fosun joint venture's
+  noncontrolling interest out): FY17 $5.67, then $5.77; FY18 $9.49; FY19 $11.54; FY20 $8.82 (before the 2021 split), FY2012 and FY2013
+  keeping the company's figures as decided in 2014-2017. The releases' non-GAAP measures still remove share-based compensation, intangible
+  asset charges and the excess tax benefits of share-based compensation, which recur, and no filing prints a year's EPS excluding only
+  its one-offs: the releases give each listed item's per-share effect in a footnote, never a year without them (the META, AMGN and SYK
+  reading). The one-off tests on each Q4 release's listed twelve-month items (`one_off_tests`; the excess tax benefits and intangible
+  charges left out as recurring) keep every year: 2017's $317.8 million Tax Act charge and $17.5 million of litigation charges against
+  its $660.0 million net income, its $60.6 million of certain one-time tax benefits under half of the year without them; 2018's $45.2
+  million of litigation charges, $25.2 million Foundation contribution and $0.5 million Tax Act true-up, and $7.1 million of benefits,
+  against $1,127.9 million; 2019's $5.0 million contribution and $51.3 million Swiss tax reform benefit against $1,379.3 million; 2020's
+  $80.0 million COVID-19 Customer Relief Program, $25.0 million contribution and $36.8 million discrete tax expense, and $66.4 million of
+  unrealized gains on strategic investments, against $1,060.6 million. BEAR stays 2013-2014's -30.1%/yr (FY13's $15.88 to FY14's $11.11)
+  on every date.
+- **The prints stay as reported** (GAAP): Q4 2017's loss ($(0.35), the Tax Act's $2.83 a share; its diluted share count as printed,
+  the anti-dilutive shares left out), so Q4 2018's EPS growth is measured on the year-ago loss's absolute value (+975%, display only: EPS
+  is no signal); Q3 2019's Swiss tax benefit; the Q2-Q3 2020 Customer Relief Program's service fee credits ($59 million and $23 million
+  of revenue, a reduction of revenue as reported: the 2009 Si and 2014 Xi reading), the Q2-Q3 2021 prints against those year-ago
+  quarters as reported. Each print's note quotes the release.
+- **Current-FY EPS: the last full year's EPS** (the rollover rule): no filing of 2018-2021 gives an EPS or revenue guide for a year; the
+  outlook is given on the calls and the website. So FY16's $18.73 ($6.243 after the 2017 split) stands for FY2017E in January 2018, FY17's
+  $5.67 for FY2018E, FY18's $9.49 for FY2019E, FY19's $11.54 for FY2020E and FY20's $8.82 for FY2021E ($2.94 after 2021-10-05).
+- **Forward revenue growth.** The four January preliminary-results 8-Ks state the revenue of the quarter just ended and are read as that
+  quarter's guide (the TMO and AMD rule, as in 2009-2017): Q4 2017 "an increase of approximately 18%", Q4 2018 "approximately 17%", Q4
+  2019 "22%", Q4 2020 "4%", each from its date to the print. Their full-year revenue for the year just ended is not a guide (the year has
+  ended and the next quarter is the one guided). The 8-K of 2020-04-08 states no revenue for the first quarter (procedures and shipments
+  only), so it is no quarter guide. Otherwise BASE is the latest quarter's revenue growth as reported: -22.5% (Q2 2020) to +71.8% (Q2
+  2021, against Q2 2020).
+- **Procedure growth estimates: display only** (the 2014-2017 reading): 2018 "approximately 11% to 15%", 2019 "13% to 17%", 2020 "13% to
+  16%" (the January 8-Ks); none for 2021. **The withdrawal:** the 8-K of 2020-04-08 ("The Company is withdrawing its full year 2020
+  financial and procedure guidance.") withdraws the 2020 procedure estimate, the only filed part (the financial guidance was given on the
+  call); from that date the guide line names the estimate as withdrawn (`withdrawn`, display only; no field changes).
+- **No margin guide, no dividend,** and the 8-K of 2019-02-01's increase of the repurchase authorization to $2.0 billion is text from
+  its date (`buyback_programs`), the repurchases reaching BASE only through the diluted share count.
+- **Signals and thresholds** as in 2008-2009 (instruments and accessories, systems and revenue growth, the GAAP operating and gross
+  margin changes; rule T over 1997-2006, frozen), each print against the year-ago column of its own release (USD millions).
+- **Durability: DURABLE, risk 2:** no FY2017-FY2020 10-K contains the word "cyclical" (asserted). The "why" quotes each 10-K's first
+  business sentence ("Intuitive designs, manufactures, and markets da Vinci Surgical Systems ..." in FY2017; "Intuitive is committed to
+  advancing patient care in surgery and other acute medical interventions." from FY2018) and its economic risk factor. The live themes are
+  read on each vintage 10-K's words: no FY2017-FY2020 10-K names e-commerce, online retail, streaming, oil, gas, refining, greenhouse gas,
+  electric vehicles, cryptocurrency, blockchain or digital currency (asserted); "climate" is the political climate, and in the FY2020 10-K
+  also the global economic climate and "global climate change could result in certain types of natural disasters occurring more
+  frequently or with more intense effects" (a physical risk to its California facilities, not the ENERGY_TRANSITION scope); "cloud" is an
+  accounting standard's title in the FY2018-FY2019 10-Ks (ASU No. 2018-15) and, in the FY2020 10-K, Intuitive's own systems'
+  connectivity ("The vast majority of our systems are connected to the Intuitive cloud to enable proactive monitoring and provide software
+  updates."), no public cloud displacing a product it sells. **EV** (live 2020-01-01) and **CRYPTO** (2020-10-21) join the reading from
+  their live dates (`later_theme_note`); every theme is scoped to other industries, so the watch list stays empty.
+- **Anachronism list:** nothing added. The names first filed in the range (SynchroSeal, SimNow, the Customer Relief Program, the
+  Intuitive cloud, Orpheus Medical, Schölly's robotic endoscope business) appear in no model before their filing (checked), and the later
+  product names were listed by the 2008-2009 batch.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2017 models rebuild byte for byte from the extended sheet and builder (522 of 522); the generator asserts every
+  2008-2017 fact unchanged.
+- **`retro_tool run` passes on all 209 dates, with no warning** (`analysis.json` warnings empty on every date). The runs were made with
+  `cmd_run` in one process and the index written once at the end (the same outputs as 209 separate runs).
+- **Controls** (`controls_isrg.py --from 2018-01-01 --to 2021-12-31`, over all 731 dates, in memory): each 2018-2021 print's revenue
+  +10% with its fields re-derived, each Q4 print's full-year EPS and revenue, the Q4 2018 print's restatement of FY2017, each vintage's
+  last-year EPS and revenue, each quarter estimate and procedure growth estimate +5 points, the withdrawal's text and the repurchase text:
+  34 controls, all 34 change dates on or after their publication, none inert, none changes an earlier date (2008-2017 included).
+- **Leak scan** (`--from 2018-01-01`, 209 models): 228 hits in 72,976 (model, later token) pairs, all benign: the carried diluted share
+  counts restated by 3 (2008's 39.9 and 2011's 40.2 million become 119.7 and 120.6 million, the same figures as later quarters' share
+  counts; 2013's 120.3, 2014's 113.1 and 2016's 117.9 million, which each later 10-K reprints), the builder's own wording "FY17 income
+  from operations on revenue, as reported" on the dates the Q4 2017 print extends the history, and a 52-week low of $247.50 equal to a
+  later quarter's systems revenue in USD millions; positive control 209 of 209. **Forward references:** 0 in 59 facts. **Self-text
+  scan** (`--from 2018-01-01 --allow IS Ks MD&A USD`): 0 misses in 449 tokens.
+- **Firewall:** see below.
+
+Seen in the build (method behaviour, not tuned). The window holds Intuitive Surgical's own 2008-2021 multiples on its last full year's
+GAAP EPS, a median of 34-42x:
+- **RICH 206, FAIR 2, CHEAP 1 of 209 dates;** legacy tier AVOID 203, WATCHLIST 3, ACCUMULATE 2, BUY 1; the eight robustness variants
+  agree on 191.
+- **FY17E $6.243** (2018-01-05 to 2018-01-19, 3 dates) and **FY18E $5.67** (2018-01-26 to 2019-01-18, 52 dates): RICH on all at 61-101x
+  (the 93rd-100th percentile), FY2017's GAAP EPS with the Tax Act charge pricing 2018.
+- **FY19E $9.49** (2019-01-25 to 2020-01-17, 52 dates): RICH on all at 49-63x (83rd-98th percentile).
+- **FY20E $11.54** (2020-01-24 to 2021-01-15, 52 dates): RICH on 49; FAIR on 2020-03-13 and 2020-04-03 (40-41x) and CHEAP on 2020-03-20
+  (34x, the 41st percentile against a 35.8x median); the forward revenue input falls to -22.5% (Q2 2020) and -4.5% (Q3 2020).
+- **FY21E $8.82, then $2.94 after the split** (2021-01-22 to 2021-12-31, 50 dates): RICH on all at 80-124x, FY2020's COVID-year EPS
+  pricing 2021 while the forward input runs +17.5% to +71.8%.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_isrg_1821.py`; no outcome consulted):
+- **a five-year P/E window:** 9 classes (6 RICH to FAIR, 2 FAIR to CHEAP, 1 RICH to CHEAP), 48 tiers, 2020-01-31 to 2021-10-15;
+- **every data signal at its XBULL value:** 8 classes (5 RICH to FAIR, 2 FAIR to CHEAP, 1 RICH to CHEAP); **at its BEAR value:** 2 (FAIR
+  to RICH);
+- **the procedure growth estimates read as the year's revenue guide** (the 2014-2017 call; the 2020 one until its withdrawal): 2 classes,
+  4 tiers;
+- **FY2017 without the Tax Act charge and its one-time tax benefits** (derived +$2.21 a share, never published: the batch's EPS call): 1
+  class, 3 tiers; **GAAP FY2012-FY2013** (the 2014-2017 call): 1 class;
+- **the ASC 606 restatement unused**, **the quarter estimates unused**, **the Customer Relief Program's credits added back** (Q2-Q3 2020
+  and their year-ago columns) and **no net buyback term:** no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the frozen rule-T bands (over 1997-2006, start-up years in) and the signal choice, made by the 2008-2009 builder who knows these years
+  (at XBULL 8 classes move);
+- FY2017 kept at GAAP with the Tax Act charge (under the one-off tests; a derived year moves 1 class, 3 tiers), and FY2018-FY2020 at
+  GAAP, as no filing prints a year excluding only its one-offs;
+- the ASC 606 restatement taken from the FY2018 10-K and the Q4 2018 release (no class either way);
+- the Customer Relief Program's service fee credits left in the 2020 prints as revenue reductions (no class either way);
+- the four January quarter estimates read as guides (no class either way), the procedure growth estimates display only (2 classes as
+  revenue guides), and the 8-K of 2020-04-08 read as withdrawing the one filed 2020 estimate;
+- "Intuitive" in the 2020-2021 releases read as a brand, not a change of name (the registrant's name on every filing);
+- DURABLE rather than CYCLICAL (label only), as no 10-K calls the business cyclical, though 2020's procedures and system placements fell
+  with COVID-19's deferral of elective surgery;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
+
 ## XEL (Xcel Energy Inc.): the ninety-second ticker, in staging, 2008-2009
 
 The XEL series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

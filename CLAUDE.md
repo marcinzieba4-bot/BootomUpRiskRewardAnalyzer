@@ -4132,7 +4132,21 @@ touching either directory.
   10-K's cloud an accounting standard); no anachronism added; RICH 184, CHEAP 16, FAIR 8 of 208 dates; the signals at XBULL move 139
   classes, a five-year window 24, the procedure estimates as revenue guides 19, FY2004-FY2005 out 15, GAAP throughout 12; verbatim 264/264, controls 39/39
   (0 earlier), forward references 0, self-text 0 misses, firewall 0 changes at 37 cutoffs; built in a new session without opening the
-  2008-2013 outcomes or findings (retro/README.md, "ISRG 2014-2017").
+  2008-2013 outcomes or findings (retro/README.md, "ISRG 2014-2017"). From 2018 (a full-data batch, `gen_isrg_1821.py` appending
+  to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused; the FY2017-FY2020
+  10-Ks are four more vintages, a year carried from before the 2017 split keeping its own publication date (`eps_published`,
+  `shares_published`, so `on_basis` restates it); the FY2018 10-K restates FY2016-FY2017 for ASC 606 (FY17 $5.77 from the Q4 2018
+  release's twelve-month statement, its `restates`), FY2015 and earlier as first published (a seam); GAAP EPS every year (FY17 $5.67 with
+  the Tax Act's $317.8 million, FY18 $9.49, FY19 $11.54, FY20 $8.82; each year's listed items under the one-off tests, the releases giving
+  per-share effects only), FY2012-FY2013 keeping the company's figures; no EPS or revenue guide for a year, so the last full year's EPS
+  stands; the four January preliminary 8-Ks' revenue for the quarter just ended are that quarter's guide, the procedure growth estimates
+  display only, and the 8-K of 2020-04-08 withdraws the 2020 one (`withdrawn`, display only, new in `build_isrg.py`); Q4 2017's loss
+  makes Q4 2018's EPS growth the CAT rule's (display only); the Q2-Q3 2020 Customer Relief Program credits stay in revenue as reported;
+  the three-for-one split effective 2021-10-05 is the third `splits` record; the 2020-2021 releases' "Intuitive" read as a brand (the
+  registrant's name unchanged); DURABLE, EV and CRYPTO read on the 10-Ks' words and out of scope (`later_theme_note`, text only), the
+  FY2020 10-K's "Intuitive cloud" its own systems' connectivity; no anachronism added; RICH 206, FAIR 2, CHEAP 1 of 209 dates (FAIR and
+  CHEAP only in March-April 2020); a five-year window moves 9 classes, the signals at XBULL 8, FY2017 without the Tax Act 1; built in a
+  new session without opening the 2008-2017 outcomes or findings (retro/README.md, "ISRG 2018-2021").
   XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
   machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern
