@@ -165,6 +165,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-12 DTE          # DTE 2022-2026: also planted GENAI and GLP1 readings, a cash note and a later pending deal
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
     python3 retro/tools/firewall.py 2018-01-01 DUK          # the DUK series, 2014-2017 too (retro/README.md, "DUK 2014-2017")
+    python3 retro/tools/firewall.py 2022-01-01 DUK          # the DUK series, 2018-2021 too (retro/README.md, "DUK 2018-2021")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -4160,6 +4161,14 @@ try:
         for y in yrs:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.05, "eps_hi": 0.06,
                                 "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED", "measure_note": "PLANTED"})
+        # (DUK 2018-2021) the planted print carries the adjusted-EPS fields and a negative-EBIT note; the vintage's EV and CRYPTO readings
+        # planted; a later guide for each year above names a planted EPS kind
+        last.update(usfeg_note="PLANTED", eps_gaap_note="PLANTED")
+        v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")
+        for y in yrs:
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.07, "eps_hi": 0.08,
+                                "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED", "measure_note": "PLANTED",
+                                "eps_kind": "PLANTED"})
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
                            # display-only outlook for every year (NEM 2008-2009); the generic plant's guide carries fields the builder
                            # refuses, so it is made display-only

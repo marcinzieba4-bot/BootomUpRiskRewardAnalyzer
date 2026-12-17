@@ -39,6 +39,11 @@ facts published before it x3 on dates from it, each by its own date; prices as t
 Friday 2010-02-12, dates its own week; a year-ago loss measures EPS growth on its absolute value; from CLOUD's 2012-10-30 every live theme's
 scope is quoted with the vintage's own reading ('theme_note').
 
+From 2018 (retro/README.md, "DUK 2018-2021"): the company's measure removes special items only and every special item of 2017-2020 is a
+listed one-off, so each year from 2017 is its adjusted EPS (the ACN rule, as 2006-2007) and each print from Q1 2018 carries adjusted EPS
+(op_measure 'special items'); every guide is usable, its 'eps_kind' naming basic EPS from 2020; a negative year-ago franchise EBIT
+(Q2 2020, the Atlantic Coast Pipeline charges) measures growth on its absolute value; EV and CRYPTO are read on the vintage's own words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open; the Q1 2008 (2008-05-02) and Q3 2009 (2009-10-30)
 releases came on a Friday, so those weeks are dated the release day and the print meets that day's close.
@@ -83,7 +88,7 @@ FIRST_FACT = "2002-01-01"
 # it is multiplied by 3 and every share count divided by 3, each by its own filing's date (the shared on_basis rule of build_unp.py, here
 # for DUK's own fields); before it Yahoo's series is put on the as-traded basis by its factor
 SPLIT_KEYS = {"effective", "ratio", "per_share_multiplier", "published", "source", "approved", "approved_source", "note"}
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # EV and CRYPTO from DUK 2018-2021
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "usfeg_pct", "usfeg_m", "gwh_pct", "carried_note", "raw"}
@@ -125,6 +130,12 @@ def rule_t(rt):
     return out
 
 
+def growth(prior, now):
+    """(DUK 2018-2021) a growth rate against the year-ago figure; a negative year-ago figure is measured on its absolute value (the CAT
+    and SPGI rule, as the EPS growth): the franchise EBIT of Q2 2020, after the Atlantic Coast Pipeline charges."""
+    return round(round((now / prior - 1) * 100, 2), 1) if prior > 0 else round(round((now - prior) / abs(prior) * 100, 2), 1)
+
+
 def eps_growth(prior, now):
     """EPS growth against the year-ago quarter; a year-ago loss is measured on its absolute value (the CAT and SPGI rule)."""
     return round(round((now / prior - 1) * 100, 2), 1) if prior > 0 else round(round((now - prior) / abs(prior) * 100, 2), 1)
@@ -137,15 +148,17 @@ def check_print(p):
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
     m, m0 = r["pt_m"] / r["rev_m"] * 100, r["pt_prior_m"] / r["rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
-            "usfeg_pct": pct(r["usfeg_prior_m"], r["usfeg_m"]), "gwh_pct": pct(r["gwh_prior"], r["gwh"]),
+            "usfeg_pct": growth(r["usfeg_prior_m"], r["usfeg_m"]), "gwh_pct": pct(r["gwh_prior"], r["gwh"]),
             "margin": round(m, 2), "margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100, 1),
             "eps_pct": eps_growth(p["eps_q_prior"], p["eps_q"])}
     assert p["eps_q_prior"] != 0, (p["quarter"], "a year-ago EPS of zero needs its encoding first")
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
-    basis = {"ongoing": "ongoing", "adjusted": "as-reported"}[p["op_measure"]]
+    # (DUK 2018-2021) 'special items': from Q1 2018 the company's measure removes special items only, each a listed one-off, so the
+    # print carries its adjusted EPS (the 2007 reading of the ongoing figures)
+    basis = {"ongoing": "ongoing", "adjusted": "as-reported", "special items": "adjusted"}[p["op_measure"]]
     assert p["eps_basis"] == basis, (p["quarter"], "EPS basis")
-    assert (p["eps_q"], p["eps_q_prior"]) == ((p["eps_op"], p["eps_op_prior"]) if basis == "ongoing" else
+    assert (p["eps_q"], p["eps_q_prior"]) == ((p["eps_op"], p["eps_op_prior"]) if basis in ("ongoing", "adjusted") else
                                               (p["eps_gaap"], p["eps_gaap_prior"])), (p["quarter"], "EPS figures")
     if p.get("fy_actual"):
         assert set(p["fy_actual"]) == FY_ACTUAL_KEYS, (p["quarter"], set(p["fy_actual"]) ^ FY_ACTUAL_KEYS)
@@ -249,7 +262,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) - {"words", "measure_note"} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
+        assert set(g) - {"words", "measure_note", "eps_kind"} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
         assert 0 < g["eps_lo"] <= g["eps_hi"], (g["doc"], "a guide must be a positive range or point")
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
@@ -323,8 +336,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if g and usable:
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
         rng = f"${money(g['eps_lo'])}-{money(g['eps_hi'])}"
-        eps_label = f"{fy_e} adjusted diluted EPS guidance range {rng}, midpoint ${money(eps_now)} ({g['doc']}, {g['published']})"
-        guide_text = (f"{fy_now}: adjusted diluted EPS guidance range {rng}, midpoint ${money(eps_now)} ({g['doc']}, {g['published']}): "
+        ek = g.get("eps_kind", "adjusted diluted EPS")      # (DUK 2018-2021) the guide's own EPS: basic from 2020
+        eps_label = f"{fy_e} {ek} guidance range {rng}, midpoint ${money(eps_now)} ({g['doc']}, {g['published']})"
+        guide_text = (f"{fy_now}: {ek} guidance range {rng}, midpoint ${money(eps_now)} ({g['doc']}, {g['published']}): "
                       f"{g['display']} — basis: {g['basis']}; {g['measure_note']}" + (f"; {g['words']}" if g.get("words") else "") + tail)
     elif g:
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
@@ -474,7 +488,8 @@ def build(as_of, facts, raw, spx, engine, out):
                f"(${rw['usfeg_prior_m']:,.0f}M to ${rw['usfeg_m']:,.0f}M), Duke Energy Carolinas GWh sales {latest['gwh_pct']:+.1f}% "
                f"({rw['gwh_prior']:,.0f} to {rw['gwh']:,.0f}); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
                f"${rw['rev_m']:,.0f}M); pre-tax income from continuing operations ${rw['pt_prior_m']:,.0f}M to ${rw['pt_m']:,.0f}M, net income "
-               f"${rw['ni_prior_m']:,.0f}M to ${rw['ni_m']:,.0f}M; EPS: {latest['eps_note']}")
+               f"${rw['ni_prior_m']:,.0f}M to ${rw['ni_m']:,.0f}M; EPS: {latest['eps_note']}"
+               + (f"; {latest['usfeg_note']}" if latest.get("usfeg_note") else ""))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     dil_note = f"the release's weighted-average diluted shares ({latest['quarter']}; display only)"
