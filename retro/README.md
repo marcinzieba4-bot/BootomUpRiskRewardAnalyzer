@@ -64138,7 +64138,14 @@ Controls and checks (before any outcome):
   before its publication; all 52 change the first weekly date on or after it or a later one.
 - **Regression:** the 314 models of 2008-2013 rebuild byte for byte; the shared code is untouched but for the firewall tool's WEC entries;
   no other ticker's model changes.
-- **Firewall** (run serially after the set-up, build and validation outputs were committed): FIREWALL_RESULT
+- **Firewall** (run serially after the set-up, build and validation outputs were committed): it passes at all 24 cutoffs (the first week
+  after the first built date, 2014-01-11; every print, vintage, guide, dividend, merger, name and basis date that opens a new reading:
+  2014-01-24, 2014-02-06, 2014-02-10, 2014-02-27, 2014-04-30, 2014-05-09, 2014-06-23, 2015-02-11, 2015-02-27, 2015-06-03, 2015-06-29,
+  2015-07-31, 2015-11-04, 2015-11-07, 2016-02-04, 2016-02-16, 2016-02-26, 2016-12-06, 2017-02-01, 2017-02-15, 2017-02-28, 2017-07-26;
+  and 2018-01-01: 315 to 522 dates each, the 2008-2013 models included), 0 files changed and no planted text; the price caches parse
+  afterwards. The plant adds to the 2008-2013 one the later vintage's theme readings and key-trigger text, a restatement of every history
+  year on the planted full-year actuals, a later name, a later pending deal and closings of every deal, and a later end of every guided
+  year's guide basis.
 
 Seen in the build (method behaviour, not tuned). The window keeps the median at 15.3-16.1x and the EPP floor at 13x, while the current-FY
 P/E runs 16.4x to 22.5x (the 76th to 100th percentile):
