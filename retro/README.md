@@ -64832,7 +64832,11 @@ Controls and checks (before any outcome):
   shows a token of its own in 258 of 258 models. **Forward references:** 0 in 100 dated facts. **Self-text:** 1 miss of 1,246 tokens over 100
   facts (144 dated filings), with "MD&A", "Ks", "GLP" (the theme's name in "GLP-1") and "TOTAL SALES" (the 2008-2015 releases' sales
   analysis label, named as the line's history) allowed: "$1,539M", the Q4 2025 one-off test's own arithmetic ($1,462M plus $77M).
-- **Firewall:** run after this section was committed (results in the next commit).
+- **Firewall:** it passes at all 24 cutoffs (2022-01-08, the first week after the first built date; every print and vintage date,
+  2022-11-30 and 2023-08-08 (GENAI's and GLP1's live dates), 2026-11-05 (the pending sale's filing) and 2026-12-12: 732 to 989 dates
+  each), 0 files changed and no planted text (the plant adds GENAI and GLP1 readings, a cash note and a later pending deal); run after the
+  build, validation outputs and this section were committed and pushed, serially, after the controls had finished, before any outcome;
+  the price caches parse after.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: FAIR 97, CHEAP 90, RICH 71.** 2022: CHEAP 35, RICH 13, FAIR 4; 2023: RICH 32, FAIR 14, CHEAP 6; 2024: FAIR 39, CHEAP 8, RICH 5;
