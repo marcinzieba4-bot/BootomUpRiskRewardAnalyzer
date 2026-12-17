@@ -68613,6 +68613,151 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/EXC/FINDINGS.md`: hypotheses, never inputs.
 
+### EXC 2022-2026: the Constellation distribution, the FY2021 10-K as the Q4 2021 print, the recast without Generation, GAAP to 2023 and the company's adjusted EPS from 2024
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for EXC, 2022-2026. same rules as before"), from the
+coordinating session's branch `claude/peaceful-goodall-nfkhoa` (c3eedc8020, 88 tickers); nothing else was merged in. The last range of the
+series. Built in a new session without opening the 2008-2021 outcomes, SERIES.md or FINDINGS.md before this range's models were built and
+committed. AEP, D, PCG, ETR, NEE, SO, EIX, BKR, VMC, DTE and IBM were read for method encodings only; CEG (Constellation Energy
+Corporation, CIK 1868275) is a separate ticker, and nothing of its facts, README section, models, outcomes or findings enters an EXC model:
+Exelon's own filings name it, and only those are read (the information statement Exelon furnished on 2022-01-28 is CEG's document, not
+read); the DUK and WEC batches built at the same time are separate.
+
+```bash
+python3 retro/tools/edgar.py index 1109357 DIR
+python3 retro/tools/edgar.py fetch 1109357 DIR --from 2021-11-03 --to 2021-11-03 --forms 8-K                     # the Q3 2021 release
+python3 retro/tools/edgar.py fetch 1109357 DIR --from 2021-12-01 --to 2026-12-16 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/exc/gen_exc_2226.py --filings DIR --facts-in <the 2008-2021 sheet>   # -> retro/facts/EXC.json
+python3 -I retro/tools/verbatim.py DIR/checklist_exc_2226.json                                  # 850/850
+python3 retro/build_exc.py --weekly 2008-01-01 2009-12-31   # ... and the 2010, 2014 and 2018 ranges: 731 models byte for byte
+python3 retro/build_exc.py --weekly 2022-01-03 2026-12-11   # 258 dates, 2022-01-07 .. 2026-12-11
+for d in staging/retrospective/EXC/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/exc/controls_exc.py --from 2022-01-01 --to 2026-12-11 --start 2021-10-01 --end 2026-12-11
+python3 retro/generators/exc/sens_exc_2226.py SCRATCH
+python3 retro/tools/firewall.py <cutoff> EXC                # the cutoffs below, one at a time
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name (no contact address);
+Yahoo answered without a 429. Nothing here is reduced.
+
+Read, by the session's model directly: the nineteen earnings releases of Q1 2022 to Q3 2026 (8-K Items 2.02, exhibit 99.1: the headline
+bullets and guidance, the consolidating statements of operations, the reconciliation of GAAP net income to adjusted (non-GAAP) operating
+earnings by business unit with its per-share column, ComEd's and PECO's statistics, the dividend sentence); the Q3 2021 release's nine
+months (for the Q4 2021 print); the FY2021-FY2025 10-Ks (Exelon's statements of operations and cash flows, ComEd's and PECO's statements
+of operations, the MD&A reconciliation of GAAP to adjusted operating earnings, Items 1 and 5, the 'Source of Electric Supply' table of
+the FY2021 10-K and each 10-K's words on the live themes); the 8-K of 2022-06-30 and its exhibit 99.1 (the recast statements); the
+diluted share counts of the fifteen 10-Qs; and every 8-K of December 2021 to December 2026 by its items and first paragraph (the
+distribution 8-Ks of 2022-01-06 and 2022-02-02, the investor event of 2022-01-10, the slides of 2022-02-25, 2023-02-17 and 2023-06-05,
+the financing, regulatory, litigation, officer and meeting 8-Ks). **Not read:** the 10-Qs beyond their share counts, the subsidiary
+registrants' sections beyond ComEd's and PECO's revenues, the earnings slides (exhibit 99.2) beyond a search for a GAAP range, the
+webcasts, CEG's information statement and the offering documents. Source ids `EX91`-`EX133`; each date from EDGAR's acceptance time.
+Decided on 2026-12-17, before any 2022-2026 model was built or any outcome computed:
+
+- **The company and its listing.** Exelon Corporation, Nasdaq: EXC on every date (each 10-K: "Exelon’s common stock is listed on the
+  Nasdaq (trading symbol: EXC).").
+- **The distribution of Constellation (Generation).** The 8-K of 2022-01-06 (accepted after the close, so from 2022-01-07) states the
+  terms ("each Exelon shareholder of record as of the Record Date will receive a distribution of one share of Constellation common stock
+  for every three shares of Exelon common stock", effective 12:01 a.m. on 2022-02-01); the 8-K of 2022-02-02 the completion. Yahoo books
+  it as a 1402:1000 split on 2022-02-02, the first day Exelon trades without Constellation: a `distributions` record (the SO, OKE, HON,
+  WMB, IBM and DTE rule, new in `build_exc.py`), its factor undone for the days before it, so prices stay as traded and the window's days
+  before 2022-02-02 carry Generation. From the distribution the models print the utilities' business and kind, quote the distribution's
+  terms and completion, drop the 2021 pending-separation note, and run on `exc2_engine.py.tmpl`, a wording copy of the EXC engine (the
+  nuclear signal stays in place, frozen, n/r; the text names the distribution and the latest print's EPS basis; rules, weights and
+  thresholds unchanged). Per-share facts are not restated.
+- **No Q4 2021 earnings release was filed.** The FY2021 10-K (accepted 2022-02-25 15:02 ET, during the session of a Friday, so it dates
+  its own week: the SCHW and LYB rule, now in `build_exc.py`) is both the FY2021 vintage, with Generation, and the Q4 2021 print (the UPS
+  Q3 2007 and VMC reading): the quarter is the year less the Q3 2021 release's nine months (operating revenues $36,347M less $26,715M,
+  operating income $2,723M less $2,104M, GAAP EPS $1.74 less $1.34, the 'Source of Electric Supply' nuclear 174,987 GWh less 131,889),
+  against the Q4 2020 release's quarter; ComEd's deliveries are not tabulated for the year (decoupled), so the deliveries signal is n/r on
+  that print; the shares are the year's 980 million.
+- **The history keeps Generation until a filing restates it.** The 8-K of 2022-06-30 (accepted after the close, so from 2022-07-01)
+  recasts the FY2021 10-K's statements with Generation in discontinued operations, a vintage of its own (the MSFT recast rule): 2019-2021
+  from continuing operations ($1.52, $1.13, $1.65), 2018 and earlier carried with Generation (a seam as published, the DTE and IBM
+  reading; it sets BEAR at FY2017-FY2018's -48.0%/yr, and the revenue history steps from $36.0B to $16.7B). The FY2022-FY2025 10-Ks reserve
+  Item 6 ("Not Applicable" in the FY2021 10-K), so each vintage takes its statement of operations' three years, the rest carried
+  (`carried_from`), the ten fiscal years to the latest one.
+- **EPS: GAAP while the company's measure removes a recurring item, its adjusted EPS once it removes only one-offs.** Every 2022-2023
+  reconciliation still lists "Mark-to-Market Impact of Economic Hedging Activities" (a recurring mark, the 2008 reading), so FY2021
+  ($1.74 with Generation, then $1.65 continuing), FY2022 ($2.08) and FY2023 ($2.34) are GAAP from continuing operations, each faced with
+  the AAPL FY2002 test and its mirror on its 10-K's listed lines (all kept; FY2021 with Generation the closest: $1.74 against $3.37
+  without its $1.63 of listed one-offs, the plant retirements and impairments above all, 52%). From 2024 no reconciliation lists a
+  recurring line (every 2024-2026 current-year column asserted: the asset retirement obligation update, the FERC audit liability, the
+  cost management charge, environmental costs, regulatory matters and income tax items, all read as listed one-offs as in 2018-2021), so
+  FY2024 ($2.50, GAAP $2.45) and FY2025 ($2.77, GAAP $2.73) are the company's adjusted figures excluding only one-offs (the ACN rule, the
+  ETR 2023 and SBUX 2023 readings). A print's EPS signal is the adjusted figure where both quarters' adjustments are listed one-offs (from
+  Q1 2025, `eps_basis`), GAAP otherwise.
+- **Current-FY EPS.** The 2022 and 2023 adjusted ranges ($2.18-2.32 from the investor event of 2022-01-10, $2.21-2.29; $2.30-2.42, $2.32-2.40)
+  remove the recurring mark, so they are display only and the last full year's GAAP EPS stands (FY20's $2.01 in January 2022, FY21's $1.74,
+  then $1.65, for FY2022E, FY22's $2.08 for FY2023E); the slides' 2023 words on what the projection excludes add nothing. From the Q4 2023
+  release each year's range is introduced with "There are no adjustments between <year> projected GAAP earnings and Adjusted (non-GAAP)
+  operating earnings currently." and the year's measure excludes only one-offs, so the 2024-2026 ranges are the field (`adjusted_oneoff`,
+  new): FY24E $2.45, FY25E $2.69, FY26E $2.86, then $2.88 from the Q3 2026 release. Reaffirmations add nothing.
+- **No revenue or margin guide in numbers**, so BASE is the latest quarter's revenue growth plus the buyback, from each release's
+  consolidating statements (the Exelon column, continuing operations, the year-ago quarter as the release shows it).
+- **Signals and rule T** as frozen in 2008. Generation's nuclear output is n/r on every print from Q1 2022 (scored at BASE); ComEd's and
+  PECO's deliveries from each release's statistics (the row labelled 'Total rate-regulated electric revenues' or 'Total electric revenues',
+  its first two cells GWh, checked against its four customer classes). The releases print no share count, so each print's diluted shares
+  are the same day's 10-Q's (a Q4's the 10-K's year), from that filing's date (`shares_later`, now allowed on the release's own date).
+- **Dividends**: $0.3375 a quarter (the FY2021 10-K), then $0.36, $0.38, $0.40 and $0.42 from the Q4 releases that first state each.
+- **Durability: DURABLE, risk 2.** No FY2021-FY2025 10-K uses the word cyclical (asserted). The "why" quotes each 10-K's holding-company
+  sentence.
+- **Themes, each read on the vintage's own 10-K** (`theme_reads`; the recast reads on the FY2021 10-K), all out of scope, the watch list
+  empty: OFFSHORE, ECOMMERCE, STREAMING and CRYPTO (no such words, asserted), CLOUD (Exelon's own software costs, and in the FY2025 10-K
+  data processing facilities as load), ENERGY_TRANSITION (no reserves or refining), EV (vehicle electrification as load and policy a
+  utility supports), and, new for EXC, **GENAI** (the FY2021-FY2022 10-Ks name no AI; from the FY2023 10-K "the rapid evolution and
+  increased adoption of artificial intelligence technologies may intensify the Registrants' cybersecurity risks", and from the FY2024 10-K
+  AI data processing facilities as load) and **GLP1** (no words).
+- **Adds nothing:** the investor-event and slide 8-Ks beyond the 2022 range, the financing, convertible note, equity distribution
+  agreement, regulatory (ComEd's rate plans, PECO's withdrawn rate cases), SEC settlement, derivative-litigation, officer and meeting
+  8-Ks, the 8-K/As.
+- **Anachronism list:** nothing added ("Constellation Energy Corporation" and "Constellation Energy Generation" are on it from the CEG
+  batch, dated before every model that names them).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates with no warning** (it caught two first-draft forward references, in the distribution's note
+  and in the recast vintage's normalization text; both fixed before any outcome).
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte with the extended sheet and builder.
+- **Controls** (in memory, 272 dates of 2021-10-01 to 2026-12-11): 58, none changes a model dated before its publication; 57 change the
+  first weekly date on or after it; 1 is inert (the Q4 2022 release's $0.36 dividend, restated by the FY2022 10-K before the first
+  weekly date reads it).
+- **Leak scan:** 6 hits in 106,483 (model, later token) pairs, all the distribution record's own post-separation business and kind
+  wording (2022-02-04 to 2022-02-18), which the later vintages repeat; the latest print in force shows a token of its own in 258 of 258.
+- **Forward references:** 0 in 102 dated facts. **Self-text scan:** 25 misses of 1,649 tokens, all explained: the carried 2017-2020 test
+  wording from filings outside this download, two derived Q4 2021 figures, a source title and the GLP-1 theme's name.
+- **Firewall:** passes at all 25 cutoffs (the first built date's week, 2022-01-07 to 2022-01-11; every print, vintage, guide, dividend, live-theme (GENAI 2022-11-30, GLP1 2023-08-08) and distribution date of the range, 2022-02-02 to 2026-10-30; and 2026-12-12: 731 to 989 dates each), 0 files changed and no planted text. From this range the plant also gives the later vintage GENAI and GLP1 readings, a later distribution with planted business and kind texts, a later dated guide-basis text, later `adjusted_oneoff` ranges and a planted print whose nuclear supply is n/r and whose EPS is on the adjusted basis.
+
+Seen in the build (method behaviour, not tuned). The window's median is 17.8x to 20.7x; after the recast it holds days priced with
+Constellation against continuing-operations EPS for 2019-2021, which lifts it:
+- **Totals: CHEAP 125, FAIR 75, RICH 58 of 258.** 2022: RICH 52. 2023: FAIR 34, CHEAP 12, RICH 6. 2024: CHEAP 52. 2025: FAIR 29, CHEAP 23.
+  2026: CHEAP 38, FAIR 12. Tiers: BUY 79, ACCUMULATE 76, WATCHLIST 45, AVOID 58.
+- **2022** (FY20's $2.01, FY21's $1.74, then $1.65): 20.7-28.2x, the 69th-99th percentile: RICH on all.
+- **FY2023E on FY22's $2.08**: FAIR, CHEAP from late September 2023.
+- **2024-2026 on the adjusted guides** ($2.45, $2.69, $2.86, $2.88): 14.7-17.0x against an 18-20x median: CHEAP or FAIR.
+- **BEAR** is FY2017-FY2018's -48.0%/yr on every date from 2022-02-25 (FY2011-FY2012's -62.1%/yr before).
+
+How far each call moves the classes (`sens_exc_2226.py`, offline classifier, no outcome consulted):
+- the distribution read as a split (Yahoo's adjusted prices for the window's days before it): 179 classes (CHEAP to FAIR 85, FAIR to
+  RICH 75, CHEAP to RICH 19) and 200 tiers: **the batch's largest call**;
+- a five-year P/E window: 102 classes; the history and window from 2019 once Generation leaves it: 100 classes (FAIR to CHEAP 75);
+- the company's adjusted EPS throughout (2019-2023 and the 2022-2023 ranges): 58 classes and 132 tiers; the 2022-2023 adjusted ranges as
+  the field on the GAAP history: 46;
+- every data signal at its BEAR value: 72 classes; at its XBULL value: 42;
+- GAAP throughout (2024-2025 GAAP, the 2024-2026 ranges display only): 14 classes and 46 tiers; the 2024-2026 ranges display only: 7;
+- the continuing-operations history from the FY2021 10-K's date: 4; FY2021 with Generation excluded: none.
+
+Judgement calls that could carry hindsight:
+- the distribution's prices as traded with the recast's continuing EPS for 2019-2021 in one window (the DTE and IBM precedent; read as a
+  split, 179 classes), and the seam at 2018/2019 that sets BEAR;
+- GAAP to 2023 and the company's adjusted EPS and ranges from 2024, the switch decided on the reconciliations' own lines (GAAP
+  throughout: 14 classes; adjusted throughout: 58), by a builder who knows how Exelon's earnings ran after 2023;
+- the FY2021 10-K as the Q4 2021 print (the year less the nine months) and its year kept with Generation until the recast (52% of the
+  year without its listed items, the closest test; excluded, no class);
+- the nuclear signal kept, n/r, rather than re-weighted, and DURABLE with every live theme out of scope (GENAI as a cybersecurity risk and
+  load);
+- the parts of the filings listed as not read: a number guided only on a call or in the slides would be missed.
+
+The hindsight results are in `staging/retrospective/EXC/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

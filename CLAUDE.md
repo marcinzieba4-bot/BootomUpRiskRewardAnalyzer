@@ -4023,6 +4023,24 @@ touching either directory.
   CRYPTO join the themes read on each 10-K's words, all out of scope (EV as load), the watch list empty; no anachronism added; RICH 168,
   CHEAP 25 (23 of them on FY17's $3.97 in 2018), FAIR 16 of 209 dates; FY2016 kept moves 47 classes, FY2017 excluded 45 (at a derived
   $2.67, 40: the batch's deciding call), the adjusted figures 40-42, the signals at BEAR 33; built in a new session without opening the
-  2008-2017 outcomes or findings (retro/README.md, "EXC 2018-2021").
+  2008-2017 outcomes or findings (retro/README.md, "EXC 2018-2021"). From 2022 (a full-data batch, `gen_exc_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged; EXC's last range): 258 dates, 2022-01-07 to 2026-12-11 (the last-date rule), none
+  refused; the Constellation distribution (one share for every three, 2022-02-01; the 8-K of 2022-01-06 states the terms, from
+  2022-01-07) is a `distributions` record for Yahoo's 1402:1000 factor of 2022-02-02 (new in `build_exc.py`, the SO, OKE, HON, WMB, IBM and
+  DTE rule), prices as traded, the models from it on `exc2_engine.py.tmpl` (a wording copy: the frozen nuclear signal n/r on every print
+  from Q1 2022, scored at BASE); no Q4 2021 release was filed, so the FY2021 10-K (Friday 2022-02-25, during the session, dating its own
+  week) is the FY2021 vintage with Generation and the Q4 2021 print (the year less the Q3 2021 release's nine months, ComEd's deliveries
+  n/r); the 8-K of 2022-06-30 recasting 2019-2021 without Generation is a vintage of its own (2018 and earlier with Generation, a seam
+  that sets BEAR at FY2017-FY2018's -48.0%/yr); GAAP EPS from continuing operations while a year's reconciliation lists the recurring
+  hedge marks (FY21 $1.74, then $1.65; FY22 $2.08; FY23 $2.34; FY2021 with Generation kept at 52% of the year without its listed items,
+  the closest test), the company's adjusted EPS for FY2024 ($2.50) and FY2025 ($2.77), whose reconciliations list only one-offs (the
+  ACN rule); the 2022-2023 adjusted ranges display only (the last full year's GAAP EPS stands), the 2024-2026 ranges the field
+  (`adjusted_oneoff`, each introduced with "There are no adjustments between <year> projected GAAP earnings and Adjusted (non-GAAP)
+  operating earnings currently."); a print's EPS adjusted where both quarters list only one-offs (from Q1 2025); diluted shares from the
+  same day's 10-Q; no revenue or margin guide in numbers; dividends $0.3375 to $0.42 a quarter; DURABLE; GENAI (a cybersecurity risk and
+  data-center load) and GLP1 out of scope with the other live themes on each 10-K's words (text only); nothing added to the anachronism
+  list; CHEAP 125, FAIR 75, RICH 58 of 258 dates (RICH on all of 2022, CHEAP on all of 2024); the distribution read as a split moves 179
+  classes, the batch's largest call, a five-year window 102, the history from 2019 100, adjusted EPS throughout 58; built in a new
+  session without opening the 2008-2021 outcomes or findings (retro/README.md, "EXC 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
