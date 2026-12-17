@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_isrg.py's check that every print matches its raw figures
 refuses; here each print's revenue is raised 10% with every derived field re-derived, a Q4 print's full-year revenue and EPS are
 raised, each vintage's last-year EPS and revenue are raised, each guide's revenue growth (and each next-quarter estimate) is raised by
-5 points, and each repurchase program's text is replaced.
+5 points, each procedure growth estimate by 5 points, each Q4 print's restatement of an earlier year by 0.01, and each repurchase
+program's text is replaced.
 """
 import argparse
 import contextlib
@@ -75,6 +76,10 @@ for i, p in enumerate(facts0["prints"]):
         if "fy_actual" in p:
             cs.append((f"{p['quarter']} full-year actuals, EPS +0.01 and revenue +0.5", p["published"],
                        lambda f, i=i: bump_fy(f["prints"][i]["fy_actual"])))
+            for y0 in p["fy_actual"].get("restates", {}):    # (ISRG 2014-2017) an earlier year the release prints anew
+                cs.append((f"{p['quarter']} restatement of FY{y0}, +0.01", p["published"],
+                           lambda f, i=i, y0=y0: f["prints"][i]["fy_actual"]["restates"].update(
+                               {y0: f["prints"][i]["fy_actual"]["restates"][y0] + 0.01})))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])
@@ -87,6 +92,9 @@ for i, g in enumerate(facts0["guides"]):
     if "rev_growth" in g:
         cs.append((f"FY{g['fy']} rev_growth of {g['published']} ({g['doc']}), +5", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_growth=[x + 5 for x in f["guides"][i]["rev_growth"]])))
+    if "procedure_growth" in g:                           # (ISRG 2014-2017) display only
+        cs.append((f"FY{g['fy']} procedure_growth of {g['published']} ({g['doc']}), +5", g["published"],
+                   lambda f, i=i: f["guides"][i].update(procedure_growth=[x + 5 for x in f["guides"][i]["procedure_growth"]])))
     for j, qg in enumerate(g.get("q_rev_guide", [])):
         cs.append((f"{qg['quarter']} q_rev_guide of {g['published']} ({g['doc']}), +5", g["published"],
                    lambda f, i=i, j=j: f["guides"][i]["q_rev_guide"][j].update(pct=[x + 5 for x in f["guides"][i]["q_rev_guide"][j]["pct"]])))
