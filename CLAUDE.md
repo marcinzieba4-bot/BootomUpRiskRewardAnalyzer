@@ -4080,5 +4080,28 @@ touching either directory.
   per Class A equivalent before 2010-01-21 and 1,500 thereafter. It retains GAAP investment marks and skips
   FY2017 and FY2022 for EPS. MRSH reports show MMC until the ticker change in January 2026. Its P/E history
   starts in FY2006 after the Putnam recast. The three FINDINGS.md files and outcomes are hindsight only.
+  ISRG (Intuitive Surgical, Inc., Nasdaq: ISRG, CIK 1035267), the ninety-fifth ticker, sits in `staging/retrospective/ISRG` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-17): the TMO machinery (`build_isrg.py`,
+  `isrg_engine.py.tmpl`, `retro/generators/isrg/`); Yahoo's 1-for-2 reverse split of 2003-07-01 is the `splits` record (every per-share
+  figure a model reads published after it), and its three-for-one factors of 2017-10-06 and 2021-10-05 follow every date and are undone
+  (x9, prices as traded), the builder refusing a date on or after a factor without a record; EPS is GAAP diluted (the 2006 and Q1 2007
+  non-GAAP measures remove stock-based compensation, which recurs: the AVGO, PFE, V and AMGN rule; no filing publishes a year excluding only
+  one-offs); every year to 2003 is a loss (1999 $(7.61) to 2003 $(0.41)), so the last loss year takes the years before it (the MU FY2003
+  rule) and the history and the P/E window start with FY2004 (2004-01-01; 4-6 years); FY2004 ($0.67) and FY2005 ($2.51, with the $22.2
+  million one-time deferred tax benefit, under the mirror test) are kept at GAAP though both were taxed at little or nothing and 2006
+  fully, so BEAR is 2006's -24.7% on every date (the batch's largest call: those years out move 58 classes); no EPS guide in any filing
+  (the outlook is given on the calls), so the last full year's EPS stands (FY06 $1.89, FY07 $3.70, FY08 $5.12); BASE is the 8-K of
+  2009-01-07's preliminary Q4 2008 revenue (+22%, an estimate for the quarter just ended read as its guide: the TMO and AMD rule), then
+  its "approximately 15%" 2009 revenue expectation, else the latest quarter's revenue growth as reported, plus the net buyback
+  (dilution); no margin guide, no dividend, the $300 million repurchase authorization of 2009-03-05 text only; the Si upgrade revenue
+  deferral of Q1 2009 left in the prints as reported (no class either way); signals instruments and accessories, systems and total
+  revenue growth and the GAAP operating and gross margin changes, rule T over the 1999-2006 filings as published (start-up years and
+  the 2003 Computer Motion merger in); DURABLE (no 10-K contains "cyclical"), no live theme; da Vinci Si, Xi, SP and X, SureForm, Ion
+  endoluminal and da Vinci 5 join the anachronism list; RICH 48, FAIR 25, CHEAP 32 of 105 dates (CHEAP from 2008-11-14 to 2009-07-17 but
+  for 5 FAIR, RICH on 21 of the 24 from the Q2 2009 print); the signals at XBULL move 50 classes, at BEAR 25, rule T from 2002 11;
+  verbatim 171/171, controls 18/18 (0 earlier, 0 inert), leak scan 6 benign hits, forward references 0, self-text 0 misses, firewall 0
+  changes at 14 cutoffs; the branch `claude/isrg-valuation-analysis-QebH9`, any ISRG profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py`, `reports/*.json` and `reports/*.md`, any root signal model and the GLP1 theme's `hindsight_note` naming
+  ISRG are 2026 analyses or hindsight labels, never inputs; the XEL, IBE and ENEL batches are separate (retro/README.md, "ISRG").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
