@@ -86,10 +86,9 @@ V = {}
 #    at little or nothing): not the latest year, so it takes the years before it and the history and the window start with FY2006
 f = copy.deepcopy(facts0)
 for v in f["history_vintages"]:
-    for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
-        v[k] = {y: x for y, x in v[k].items() if int(y) >= 2006}
-    v["pe_window_start"] = "2006-01-01"
-V["FY2004-FY2005 out (history and window from FY2006)"] = (f, engine0, B)
+    v["eps_normalized"] = {y: x for y, x in v["eps_normalized"].items() if int(y) >= 2006}   # revenue and shares kept (the
+    v["pe_window_start"] = "2006-01-01"                                                          # engine's median needs two years)
+V["FY2004-FY2005 EPS out (EPS history and window from FY2006)"] = (f, engine0, B)
 # 2. the 8-K of 2009-01-07 unused (its Q4 2008 estimate and its 2009 'approximately 15%'): BASE the latest quarter's growth
 f = copy.deepcopy(facts0)
 f["guides"] = []
