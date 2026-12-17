@@ -345,7 +345,7 @@ def vintage(fy, prev):
     rv, oi, pt, tax = st["rv"], st["oi"], st["pt"], st["tax"]
     other, other_prev = rev[0] - g_ut, rev[1] - g_ut_prev
     tests = {y: t for y, t in prev.get("one_off_tests", {}).items() if y in keep}
-    tests.update({k: v for k, v in TESTS.items() if k in keep and k in sel})
+    tests.update({k: (TESTS_EARLY.get(k, v) if fy < 2016 else v) for k, v in TESTS.items() if k in keep and k in sel})
     first_kept = int(keep[0])
     v = {"published": pubd(sid),
          "sources": [sid] + sorted({s_ for y in keep for s_ in (es[y], rs_[y], ss_[y]) if s_ != sid}, key=lambda x: int(x[2:])),
@@ -360,11 +360,12 @@ def vintage(fy, prev):
          "diluted_shares_m": dict(sorted(sh_.items())), "shares_sources": dict(sorted(ss_.items())),
          "shares_published": dict(sorted(spub.items())),
          "shares_note": ("weighted average diluted shares, millions (each year from the latest income statement or selected data that prints "
-                         "it; the years before 2011 as the pre-split statements print them, doubled by the builder for the 2011 split; the "
-                         "Integrys acquisition's shares from June 29, 2015, as published)"),
+                         "it; the years before 2011 as the pre-split statements print them, doubled by the builder for the 2011 split"
+                         + ("; the Integrys acquisition's shares from June 29, 2015, as published)" if fy >= 2015 else ")")),
          "normalization": ("diluted EPS from continuing operations, each year from the latest filing that reports it; the company's adjusted "
-                           "EPS for 2004-2006 (the 2008 decision) and, from its release, for 2014 (without the Integrys acquisition costs, "
-                           "$2.65 against GAAP $2.59)" + ("" if fy < 2016 else ", 2015 ($2.64 against GAAP $2.34) and 2016 ($2.97 against "
+                           "EPS for 2004-2006 (the 2008 decision)" + ("" if fy < 2014 else " and, from its release, for 2014 (without the "
+                                                                     "Integrys acquisition costs, $2.65 against GAAP $2.59)")
+                           + ("" if fy < 2016 else ", 2015 ($2.64 against GAAP $2.34) and 2016 ($2.97 against "
                                                          "GAAP $2.96) (without the acquisition costs, the Q4 2016 release)")
                            + ": the ACN rule; no year's listed one-offs come near the one-off tests"
                            + ("" if fy < 2015 else f"; 2011 at ${eg['2011']:.2f} on net income attributed to common shareholders, as the "
@@ -579,6 +580,10 @@ TESTS = {"2013": ("no item listed as a one-off: the Q4 2013 release prints only 
                   f"excluding only them, $2.64 ('{qa16}'; the ACN rule); the Q4 2015 release's '{q15leg}' also leaves out Integrys's own "
                   "results, so it is not used"),
          "2016": f"the acquisition costs, a listed one-off ($0.01 a share): the company's $2.97 ('{qa16}'; the ACN rule)"}
+# the 2015 test as the FY2015 vintage states it (the later release's figure is not yet published)
+TESTS_EARLY = {"2015": ("the Integrys acquisition costs, a listed one-off ($0.39 a share after tax by the Q4 2015 release's legacy table), "
+                        f"under half the year: kept at GAAP $2.34, as no filing yet prints the year excluding only them; the release's "
+                        f"'{q15leg}' also leaves out Integrys's own results, so it is not used")}
 for pr in PRINTS:
     if pr["q"] != 4:
         continue
@@ -678,11 +683,12 @@ pcl = path("0001104659-15-048374", "8-K__*.rows.txt")
 qcl = quote(pcl, "On June 29, 2015, Wisconsin Energy Corporation (n/k/a WEC Energy Group, Inc.), a Wisconsin corporation (“Parent”), "
             "completed the previously announced mergers")
 qnm = quote(pcl, "to change the name of Parent from “Wisconsin Energy Corporation” to “WEC Energy Group, Inc.”")
-f["pending_deals"] = [{"published": S[MA]["published"], "closed": S[CL]["published"], "source": MA, "close_source": CL,
+f["pending_deals"] = [{"published": S[MA]["published"], "source": MA,
                        "note": (f"'{qma} ...' ({MA}): each Integrys share to receive '$18.58 in cash' and '1.128' shares of common stock "
-                                "(the 8-K's words); pending on AS_OF, so text only (no figure is pro forma)"),
-                       "close_note": (f"'{qcl}' ({CL}): Integrys is in the figures from June 29, 2015, as published (its revenues, "
-                                      "earnings and the shares issued for it)")}]
+                                "(the 8-K's words); pending on AS_OF, so text only (no figure is pro forma)")}]
+f["deal_closings"] = [{"published": S[CL]["published"], "source": CL, "deal": MA,
+                       "note": (f"'{qcl}' ({CL}): Integrys is in the figures from June 29, 2015, as published (its revenues, "
+                                "earnings and the shares issued for it)")}]
 f["company_names"] = [{"published": S[CL]["published"], "name": "WEC Energy Group, Inc.", "source": CL,
                        "note": f"'{qnm}' (the 8-K of 2015-06-29, {CL}); NYSE: WEC unchanged"}]
 # the FY2015 guide's own 'stand alone' basis leaves out Integrys's results once Integrys is the company's (the D 2008 basis rule): from
@@ -738,7 +744,7 @@ for k, v in old["sources"].items():
     assert f["sources"][k] == v, k
 for k in ("guides", "events", "listings", "rule_t", "splits", "distributions", "price_basis"):
     assert f[k] == old[k], k
-assert not old["company_names"] and "pending_deals" not in old and "guide_basis_ends" not in old
+assert not old["company_names"] and "pending_deals" not in old and "guide_basis_ends" not in old and "deal_closings" not in old
 out = A.out or os.path.join(REPO, "retro", "facts", "WEC.json")
 with open(out, "w", encoding="utf-8") as fh:
     json.dump(f, fh, ensure_ascii=False, indent=1)

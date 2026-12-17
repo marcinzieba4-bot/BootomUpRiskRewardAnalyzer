@@ -411,12 +411,15 @@ def build(as_of, facts, raw, spx, engine, out):
     if renames and renames[-1]["published"] > h["published"]:     # (WEC 2014-2017) the new name before a vintage carries it
         company, name_ids = renames[-1]["name"], [renames[-1]["source"]]
     deal_text, deal_ids = "", []
-    for d_ in facts.get("pending_deals", []):     # (WEC 2014-2017) the Integrys acquisition: text while pending; its close until a vintage has it
-        assert set(d_) == {"published", "closed", "source", "close_source", "note", "close_note"}, "a pending deal field with no encoding yet"
-        if d_["published"] <= as_of < d_["closed"]:
+    # (WEC 2014-2017) the Integrys acquisition: text while pending ('pending_deals'); its close ('deal_closings') until a vintage has it
+    for d_ in [d_ for d_ in facts.get("pending_deals", []) if d_["published"] <= as_of]:
+        assert set(d_) == {"published", "source", "note"}, "a pending deal field with no encoding yet"
+        closes = [c for c in facts.get("deal_closings", []) if c["deal"] == d_["source"] and c["published"] <= as_of]
+        assert all(set(c) == {"published", "source", "deal", "note"} for c in closes), "a deal closing field with no encoding yet"
+        if not closes:
             deal_text, deal_ids = f"; {d_['note']}", [d_["source"]]
-        elif d_["closed"] <= as_of and h["published"] < d_["closed"]:
-            deal_text, deal_ids = f"; {d_['close_note']}", [d_["close_source"]]
+        elif h["published"] < closes[-1]["published"]:
+            deal_text, deal_ids = f"; {closes[-1]['note']}", [closes[-1]["source"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [pv["source"], pv["mwh"]["source"]] + ([mw["source"]] if mw_public else [])
            + guide_ids + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]] + name_ids + deal_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]

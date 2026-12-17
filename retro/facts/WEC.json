@@ -2287,8 +2287,8 @@
     "2012": "2014-02-27",
     "2013": "2014-02-27"
    },
-   "shares_note": "weighted average diluted shares, millions (each year from the latest income statement or selected data that prints it; the years before 2011 as the pre-split statements print them, doubled by the builder for the 2011 split; the Integrys acquisition's shares from June 29, 2015, as published)",
-   "normalization": "diluted EPS from continuing operations, each year from the latest filing that reports it; the company's adjusted EPS for 2004-2006 (the 2008 decision) and, from its release, for 2014 (without the Integrys acquisition costs, $2.65 against GAAP $2.59): the ACN rule; no year's listed one-offs come near the one-off tests; per-share figures published before the 2-for-1 split effective 2011-03-02 are restated by the builder",
+   "shares_note": "weighted average diluted shares, millions (each year from the latest income statement or selected data that prints it; the years before 2011 as the pre-split statements print them, doubled by the builder for the 2011 split)",
+   "normalization": "diluted EPS from continuing operations, each year from the latest filing that reports it; the company's adjusted EPS for 2004-2006 (the 2008 decision): the ACN rule; no year's listed one-offs come near the one-off tests; per-share figures published before the 2-for-1 split effective 2011-03-02 are restated by the builder",
    "pe_window_start": "1990-01-01",
    "prev_fy_op_margin": 23.9,
    "prev_fy_op_margin_note": "FY13 operating income $1,080.1M / operating revenues $4,519.0M (the income statement)",
@@ -2492,7 +2492,7 @@
     "2013": "2015-02-27",
     "2014": "2015-02-27"
    },
-   "shares_note": "weighted average diluted shares, millions (each year from the latest income statement or selected data that prints it; the years before 2011 as the pre-split statements print them, doubled by the builder for the 2011 split; the Integrys acquisition's shares from June 29, 2015, as published)",
+   "shares_note": "weighted average diluted shares, millions (each year from the latest income statement or selected data that prints it; the years before 2011 as the pre-split statements print them, doubled by the builder for the 2011 split)",
    "normalization": "diluted EPS from continuing operations, each year from the latest filing that reports it; the company's adjusted EPS for 2004-2006 (the 2008 decision) and, from its release, for 2014 (without the Integrys acquisition costs, $2.65 against GAAP $2.59): the ACN rule; no year's listed one-offs come near the one-off tests; per-share figures published before the 2-for-1 split effective 2011-03-02 are restated by the builder",
    "pe_window_start": "1990-01-01",
    "prev_fy_op_margin": 22.25,
@@ -2635,7 +2635,7 @@
     "2012": "no item listed as a one-off: the Q4 release prints only GAAP figures and the selected data carries no note for the year: kept at GAAP",
     "2013": "no item listed as a one-off: the Q4 2013 release prints only GAAP figures (its $48.0 million Treasury Grant is a line of the income statement, not called a one-off, and no figure without it is printed): kept at GAAP",
     "2014": "the Integrys acquisition costs, a listed one-off ($0.06 a share) far under half the year: the company's $2.65 ('Costs related to the acquisition of Integrys Energy reduced 2014 earnings by 6 cents a share. Excluding the effect of this item, adjusted earnings for the year 2014 were $2.65 a share.', the Q4 2014 release; the ACN rule)",
-    "2015": "the Integrys acquisition costs, a listed one-off ($0.39 a share after tax by the Q4 2015 release's legacy table, $0.30 by the Q4 2016 release's consolidated one), under half the year: GAAP $2.34 until the Q4 2016 release prints the year excluding only them, $2.64 ('WEC Energy Group's adjusted earnings per share, which exclude acquisition costs, increased 33 cents per share, from $2.64 for the full-year 2015 to $2.97 for the full-year 2016.'; the ACN rule); the Q4 2015 release's 'Wisconsin Energy’s stand-alone earnings for the full year 2015, excluding Integrys earnings and acquisition costs, increased to $2.73 a share.' also leaves out Integrys's own results, so it is not used"
+    "2015": "the Integrys acquisition costs, a listed one-off ($0.39 a share after tax by the Q4 2015 release's legacy table), under half the year: kept at GAAP $2.34, as no filing yet prints the year excluding only them; the release's 'Wisconsin Energy’s stand-alone earnings for the full year 2015, excluding Integrys earnings and acquisition costs, increased to $2.73 a share.' also leaves out Integrys's own results, so it is not used"
    },
    "revenue_usd_b": {
     "2006": 3.9644,
@@ -6594,11 +6594,16 @@
  "pending_deals": [
   {
    "published": "2014-06-23",
-   "closed": "2015-06-29",
    "source": "WE115",
-   "close_source": "WE116",
-   "note": "'On June 22, 2014, Wisconsin Energy Corporation, a Wisconsin corporation (“Parent”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Integrys Energy Group, Inc., a Wisconsin corporation (the “Company”) ...' (WE115): each Integrys share to receive '$18.58 in cash' and '1.128' shares of common stock (the 8-K's words); pending on AS_OF, so text only (no figure is pro forma)",
-   "close_note": "'On June 29, 2015, Wisconsin Energy Corporation (n/k/a WEC Energy Group, Inc.), a Wisconsin corporation (“Parent”), completed the previously announced mergers' (WE116): Integrys is in the figures from June 29, 2015, as published (its revenues, earnings and the shares issued for it)"
+   "note": "'On June 22, 2014, Wisconsin Energy Corporation, a Wisconsin corporation (“Parent”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Integrys Energy Group, Inc., a Wisconsin corporation (the “Company”) ...' (WE115): each Integrys share to receive '$18.58 in cash' and '1.128' shares of common stock (the 8-K's words); pending on AS_OF, so text only (no figure is pro forma)"
+  }
+ ],
+ "deal_closings": [
+  {
+   "published": "2015-06-29",
+   "source": "WE116",
+   "deal": "WE115",
+   "note": "'On June 29, 2015, Wisconsin Energy Corporation (n/k/a WEC Energy Group, Inc.), a Wisconsin corporation (“Parent”), completed the previously announced mergers' (WE116): Integrys is in the figures from June 29, 2015, as published (its revenues, earnings and the shares issued for it)"
   }
  ],
  "guide_basis_ends": [

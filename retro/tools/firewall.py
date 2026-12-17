@@ -3896,8 +3896,9 @@ try:
         v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, key_tail="PLANTED")
         last["fy_actual"]["restates"] = {y: {"eps_normalized": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"], "note": "PLANTED"})
-        f.setdefault("pending_deals", []).append({"published": later, "closed": later, "source": last["source"],
-                                                  "close_source": last["source"], "note": "PLANTED", "close_note": "PLANTED"})
+        f.setdefault("pending_deals", []).append({"published": later, "source": "PLANTED", "note": "PLANTED"})
+        for d_ in f.get("pending_deals", []):
+            f.setdefault("deal_closings", []).append({"published": later, "source": last["source"], "deal": d_["source"], "note": "PLANTED"})
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4])}):
             f.setdefault("guide_basis_ends", []).append({"fy": y, "published": later, "source": last["source"], "note": "PLANTED"})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
