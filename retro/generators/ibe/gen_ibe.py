@@ -783,7 +783,7 @@ def main(dirn):
     dividends += [
         {"year": 2010, "annual": 0.326, "published": sources["IB29"]["published"], "source": "IB29",
          "note": ("2010: a proposed remuneration 'de al menos 0,326 Eur/acción' (0,146 already paid through the purchase of the rights of "
-                  "the December 2010 scrip issue, plus at least 0,18: 0,03 in cash and at least 0,15 through a scrip issue)")},
+                  "the scrip issue 'ya realizado', plus at least 0,18: 0,03 in cash and at least 0,15 through a scrip issue)")},
         {"year": 2011, "annual": 0.326, "published": sources["IB38"]["published"], "source": "IB38",
          "note": ("2011: a proposed remuneration 'de al menos 0,326 Eur/acción' (0,146 paid in January 2012 through the scrip issue, plus "
                   "at least 0,18: 0,03 in cash and at least 0,15 through a scrip issue)")},
@@ -839,7 +839,7 @@ def main(dirn):
          "note": "the Investor Day 2010's 2010-2012 targets (recurring net profit, multi-year): display only (the ACN and MA rule)"},
         {"published": sources["IB43"]["published"], "source": "IB43",
          "quote": "en 2014 ... Reducción deuda neta en 6.000 MM Eur; Mantenimiento de EBITDA y Beneficio Neto (vs. 2011); Media anual de ~0,3 Eur/acción",
-         "note": "the Investor Day 2012's 2014 targets and 2012-2014 dividend policy (multi-year): display only (the ACN and MA rule)"},
+         "note": "the Investor Day 2012's 'Perspectivas 2012-2014': the plan's targets for its last year and its dividend policy (multi-year): display only (the ACN and MA rule)"},
     ]
     pending = [{"published": sources["IB10"]["published"], "source": "IB10",
                 "note": ("the agreed acquisition of Energy East Corporation ('…que opera en los Estados de New York, Maine, Connecticut, "
@@ -848,10 +848,10 @@ def main(dirn):
     need(dirn, "136620", "principalmente en municipios del Estado de Sao Paulo.")
     need(dirn, "142886", "tenido lugar el 27 de abril de 2011, de acuerdo con los términos del Contrato.")
     pending.append({"published": sources["IB31"]["published"], "source": "IB31",
-                    "note": ("the agreed acquisition of 99.68% of Elektro Electricidade e Serviços, S.A., an electricity distributor 'principalmente "
+                    "note": ("the agreed acquisition of 99.68% of Elektro (ELEKTRO ELECTRICIDADE E SERVIÇOS, S.A.), an electricity distributor 'principalmente "
                              "en municipios del Estado de Sao Paulo', is subject to its conditions: text, in no figure until it closes")})
     closings_later = [{"published": sources["IB32"]["published"], "source": "IB32", "deal": "IB31",
-                 "note": "the Elektro acquisition closed on 27 April 2011 (US$2,400M): in the group's figures as published from its completion"}]
+                 "note": "the Elektro acquisition closed on 27 April 2011 ('(2.400) millones de dólares estadounidenses'): in the group's figures as published from its completion"}]
     # capital: the free-allocation (scrip) share issues from June 2010, the share issue to Qatar Holding, the Iberdrola Renovables
     # merger and the capital reduction of 2013: text; their shares reach BASE through the share counts (dilution)
     need(dirn, "127184", "En el día de hoy ha finalizado el periodo de negociación de los derechos de")
