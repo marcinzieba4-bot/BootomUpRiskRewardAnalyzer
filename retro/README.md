@@ -64574,7 +64574,7 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 65,699 (model, later token) pairs; the latest print in force shows a token of its own in 208 of 208 models.
 - **Regression:** the 314 models of 2008-2013 rebuild byte-identical; the shared code is untouched but for the firewall tool's DUK plant and
   `taxonomy_eras.json`'s one term.
-- **Firewall** (run after the set-up, build and validation outputs were committed, serially): FIREWALL_RESULT. The plant (the 2008-2013 one,
+- **Firewall** (run after the set-up, build and validation outputs were committed, serially): 0 files changed and no planted text at all 14 cutoffs above (320 to 522 dates each). The plant (the 2008-2013 one,
   extended): the planted print names a planted franchise segment (the duk2 engine), the planted vintage carries planted theme readings and
   segment label, and a later guide for each year guided before the cutoff, the cutoff's year and the next carries a planted measure note
   (usable whatever the basis statements say), on top of the earlier plants (absurd print, full-year actuals restating every year, an 8-K
