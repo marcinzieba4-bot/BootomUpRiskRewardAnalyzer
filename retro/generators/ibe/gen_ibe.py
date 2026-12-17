@@ -1564,13 +1564,13 @@ def main(dirn):
     multi_year_later += [
         {"published": sources["IB92"]["published"], "source": "IB92",
          "quote": "Perspectivas 2018-2022: El Beneficio Neto en 2022 alcanzará entre 3.500 y 3.700 M EUR",
-         "note": "the Perspectivas 2018-2022's 2022 net profit target (multi-year): display only (the ACN and MA rule)"},
+         "note": "the Perspectivas 2018-2022's net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"},
         {"published": sources["IB102"]["published"], "source": "IB102",
          "quote": "Actualización Perspectivas 2018-2022: Beneficio Neto a 2022 de entre 3.700 y 3.900 M EUR",
-         "note": "the updated 2022 net profit target (multi-year): display only (the ACN and MA rule)"},
+         "note": "the updated net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"},
         {"published": sources["IB124"]["published"], "source": "IB124",
          "quote": "Perspectivas 2020-2025: Beneficio Neto 2022e 4.000 – 4.200 M Eur (incluye la estimación de Iberdrola para PNM Resources)",
-         "note": "the Perspectivas 2020-2025's 2022 net profit estimate, with the pending PNM Resources merger (multi-year): display only (the ACN and MA rule)"},
+         "note": "the Perspectivas 2020-2025's net profit estimate for the plan's third year, with the pending PNM Resources merger (multi-year): display only (the ACN and MA rule)"},
     ]
     pending = [{"published": sources["IB10"]["published"], "source": "IB10",
                 "note": ("the agreed acquisition of Energy East Corporation ('…que opera en los Estados de New York, Maine, Connecticut, "
@@ -1607,8 +1607,8 @@ def main(dirn):
     need(dirn, "OIR5107", "sociedad controlada al 81,5 % por Iberdrola, S.A. (“Iberdrola”) ha anunciado la suscripción con PNM Resources, Inc. (“PNM”)")
     pending += [
         {"published": sources["IB121"]["published"], "source": "IB121",
-         "note": ("the offer of Iberdrola Renewables Australia for 100% of Infigen Energy Limited and Infigen Energy RE Limited (an "
-                  "Australian renewables group) is subject to its conditions: text, in no figure until it closes")},
+         "note": ("the offer of Iberdrola Renewables Australia for 100% of Infigen Energy Limited and Infigen Energy RE Limited is "
+                  "subject to its conditions: text, in no figure until it closes")},
         {"published": sources["IB123"]["published"], "source": "IB123",
          "note": ("Avangrid, Inc. (81.5% held by Iberdrola) has agreed to merge with PNM Resources, Inc. (NYSE), subject to its "
                   "conditions and regulatory approvals: text, in no figure until it closes")},
