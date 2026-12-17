@@ -200,3 +200,113 @@ drawdown -16.6 -14.8
 1y range 5.8 39.8 excess 2y -16.2 17.7
 drawdown -16.6 -16.6
 landing {'BASE': 163, 'BULL': 46}
+
+# PEG 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 208 models were built, validated, firewalled, committed and pushed
+(retro/README.md, "PEG 2014-2017"). These are hypotheses for the live model, to be tested on other tickers and periods; none may feed
+`retro/facts/PEG.json`, `retro/build_peg.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are separate").
+Tables: `python3 retro/generators/peg/findings_tables.py 2014,2015,2016,2017`.
+
+## What happened, in one paragraph
+
+The stock rose from $31.78 (January 2014) to $53.07 (2017) while GAAP EPS went $2.45, $2.99, $3.30, then $1.75 on the Hudson and Mercer
+retirements. Two-year total returns were positive on every date (+5.6% to +51.4%, median +25.9%); 74 of 208 cleared the 15%/yr hurdle and
+113 beat SPY, with the strongest run from the 2017 dates (median +37.9%, 39 of 52 cleared the hurdle, 47 beat SPY). Calls held on 97 of
+208 dates (19 of 51 in 2014, 40 of 53 in 2015, 33 of 52 in 2016, 5 of 52 in 2017). The scenario landings at two years were BASE 28, BULL
+135 and XBULL 45, never BEAR; the worst two-year drawdown was -16.6%.
+
+## Observations (hypotheses)
+
+1. **RICH on FY16's GAAP $1.75 failed** (45 dates, 5 held; +18.6% to +51.4%, 40 beat SPY): at 24-30x a year depressed by the coal-plant
+   retirement charges, against a 12.6x median, the price looked extreme. The derived $2.71 without the listed charges moved no class (still
+   16-19x against 12.6x), so the miss is not the one-off reading alone: the window's median itself sat on 2008-2013's low multiples.
+2. **The window median lagged a re-rating.** Through 2014-2017 the stock moved from 13x to 15-18x the last full year's EPS while the
+   ten-year median stayed 12.5-13.4x; RICH held on 70 of 164 dates overall, but in 2014 only 10 of 34 (none of the RICH dates lost money,
+   +7.0% at worst) and in 2017 5 of 45. Hypothesis: as PSE&G's regulated share of earnings rose (the 10-Ks say so), PSEG's own history
+   understated the multiple its new mix earned; a peer or sector anchor might have read it differently. Not a reason to change a rule.
+3. **RICH in 2015-2016 held by lagging** (55 of 78; 16 beat SPY): BASE was negative on 2015-2016's falling revenue (-8.9% to -17.9% in
+   every 2016 print), and the stock returned +11% to +35% while SPY did better.
+4. **CHEAP failed** (12 dates, 4 held; +12.2% to +34.2%): the 10 of early 2015 rested on Q4 2014's +19.6% revenue and +377.6% Power
+   earnings (MTM gains), and returned +12-21%, clearing the hurdle on none.
+5. **FAIR held** (23 of 32; median +28.6%).
+6. **The batch's own calls** were decided before any outcome and are not re-scored: FY2016 kept at GAAP (0 classes at the derived figure),
+   no guide used (22 classes), GAAP throughout (32), ENERGY_TRANSITION out of scope (untested). Which dates they touch was not matched to
+   the outcomes, and none is a reason to change a rule.
+7. **The BEAR case** (-9.8%/yr, then FY2016's -47.0%/yr) was never approached: no two-year landing below BASE.
+8. Profile drift: today's profile reads PSEG as a regulated utility plus nuclear (DURABLE, risk 1); on these dates the filings gave
+   DURABLE, risk 2 and no live theme in scope. Nothing of it enters a model.
+
+## Tables
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier WATCHLIST (2014-01-10 to 2014-01-17) | 2 | +34.2% | +30.1% to +34.2% | 1 | 2 | +28.7% | 2 |
+| class FAIR, legacy tier WATCHLIST (2014-01-24 to 2014-07-25) | 15 | +28.4% | +19.7% to +35.3% | 3 | 15 | +10.6% | 7 |
+| class RICH, legacy tier AVOID (2014-02-14 to 2014-12-26) | 34 | +23.0% | +7.0% to +39.7% | 4 | 24 | +11.4% | 10 |
+| FY13E $2.51 (last full year, FY12) (2014-01-10 to 2014-02-14) | 6 | +33.0% | +29.5% to +35.3% | 3 | 6 | +23.7% | 2 |
+| FY14E $2.45 (last full year, FY13) (2014-02-21 to 2014-12-26) | 45 | +24.1% | +7.0% to +39.7% | 5 | 35 | +10.5% | 17 |
+| latest print Q3 2013 (2014-01-10 to 2014-02-14) | 6 | +33.0% | +29.5% to +35.3% | 3 | 6 | +23.7% | 2 |
+| latest print Q4 2013 (2014-02-21 to 2014-04-25) | 10 | +30.0% | +20.1% to +33.4% | 2 | 10 | +11.3% | 0 |
+| latest print Q1 2014 (2014-05-02 to 2014-07-25) | 13 | +27.3% | +18.1% to +34.0% | 1 | 13 | +10.0% | 7 |
+| latest print Q2 2014 (2014-07-31 to 2014-10-24) | 13 | +23.0% | +11.2% to +39.7% | 2 | 11 | +15.2% | 2 |
+| latest print Q3 2014 (2014-10-31 to 2014-12-26) | 9 | +9.6% | +7.0% to +13.3% | 0 | 1 | +4.4% | 8 |
+3y (51 dates with one): 1 of 51 cleared, 24 beat SPY; range +20.2% to +54.5%
+1y range -7.2 41.7 excess 2y -3.9 27.5
+drawdown -16.6 -16.4
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 27 | +14.9% | +5.6% to +41.8% | 2 | 4 | +3.8% | 23 |
+| class CHEAP, legacy tier ACCUMULATE (2015-02-20 to 2015-04-24) | 5 | +14.1% | +12.2% to +16.0% | 0 | 0 | +4.3% | 0 |
+| class CHEAP, legacy tier BUY (2015-03-06 to 2015-04-17) | 5 | +17.7% | +15.1% to +20.9% | 0 | 2 | +6.8% | 2 |
+| class FAIR, legacy tier WATCHLIST (2015-06-05 to 2015-12-24) | 16 | +28.8% | +15.9% to +50.6% | 7 | 7 | +13.6% | 15 |
+| FY14E $2.45 (last full year, FY13) (2015-01-02 to 2015-02-13) | 7 | +12.4% | +5.6% to +19.3% | 0 | 1 | +3.6% | 6 |
+| FY15E $2.99 (last full year, FY14) (2015-02-20 to 2015-12-31) | 46 | +19.2% | +8.3% to +50.6% | 9 | 12 | +6.8% | 34 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-13) | 7 | +12.4% | +5.6% to +19.3% | 0 | 1 | +3.6% | 6 |
+| latest print Q4 2014 (2015-02-20 to 2015-04-24) | 10 | +16.0% | +12.2% to +20.9% | 0 | 2 | +6.0% | 2 |
+| latest print Q1 2015 (2015-05-01 to 2015-07-24) | 13 | +12.3% | +8.3% to +19.9% | 0 | 0 | +5.3% | 13 |
+| latest print Q2 2015 (2015-07-31 to 2015-10-23) | 13 | +20.4% | +14.7% to +28.8% | 0 | 0 | +3.9% | 13 |
+| latest print Q3 2015 (2015-10-30 to 2015-12-31) | 10 | +41.0% | +28.0% to +50.6% | 9 | 10 | +17.5% | 6 |
+3y (53 dates with one): 3 of 53 cleared, 21 beat SPY; range +25.1% to +64.6%
+1y range -5.8 21.7 excess 2y -16.2 15.1
+drawdown -16.4 -16.4
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2016-01-08 to 2016-01-08) | 1 | +38.4% | +38.4% to +38.4% | 1 | 0 | +20.1% | 1 |
+| class RICH, legacy tier AVOID (2016-01-15 to 2016-12-30) | 35 | +22.5% | +11.4% to +35.0% | 3 | 3 | +8.1% | 30 |
+| class RICH, legacy tier WATCHLIST (2016-02-19 to 2016-12-09) | 15 | +37.5% | +22.9% to +44.0% | 13 | 8 | +24.1% | 2 |
+| class RICH, legacy tier ACCUMULATE (2016-11-11 to 2016-11-11) | 1 | +44.7% | +44.7% to +44.7% | 1 | 1 | +29.8% | 0 |
+| FY15E $2.99 (last full year, FY14) (2016-01-08 to 2016-02-12) | 6 | +33.9% | +21.6% to +38.4% | 3 | 0 | +16.2% | 4 |
+| FY16E $3.3 (last full year, FY15) (2016-02-19 to 2016-12-30) | 46 | +25.0% | +11.4% to +44.7% | 15 | 12 | +10.8% | 29 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-12) | 6 | +33.9% | +21.6% to +38.4% | 3 | 0 | +16.2% | 4 |
+| latest print Q4 2015 (2016-02-19 to 2016-04-22) | 10 | +15.4% | +11.4% to +26.1% | 0 | 0 | +5.1% | 10 |
+| latest print Q1 2016 (2016-04-29 to 2016-07-22) | 13 | +22.5% | +17.6% to +28.8% | 0 | 0 | +6.7% | 13 |
+| latest print Q2 2016 (2016-07-29 to 2016-10-28) | 14 | +34.2% | +19.3% to +42.5% | 8 | 3 | +19.5% | 6 |
+| latest print Q3 2016 (2016-11-01 to 2016-12-30) | 9 | +37.5% | +25.0% to +44.7% | 7 | 9 | +24.1% | 0 |
+3y (52 dates with one): 15 of 52 cleared, 25 beat SPY; range +34.7% to +67.2%
+1y range -5.1 32.8 excess 2y -28.3 17.4
+drawdown -16.4 -12.6
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +37.9% | +18.6% to +51.4% | 39 | 47 | +20.2% | 5 |
+| FY16E $3.3 (last full year, FY15) (2017-01-06 to 2017-02-17) | 7 | +30.4% | +24.2% to +37.6% | 3 | 7 | +18.6% | 0 |
+| FY17E $1.75 (last full year, FY16) (2017-02-24 to 2017-12-29) | 45 | +39.0% | +18.6% to +51.4% | 36 | 40 | +20.7% | 5 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-17) | 7 | +30.4% | +24.2% to +37.6% | 3 | 7 | +18.6% | 0 |
+| latest print Q4 2016 (2017-02-24 to 2017-04-21) | 9 | +40.3% | +33.3% to +42.0% | 9 | 9 | +18.3% | 0 |
+| latest print Q1 2017 (2017-04-28 to 2017-07-21) | 13 | +45.2% | +38.0% to +51.4% | 13 | 13 | +24.0% | 0 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-27) | 14 | +37.7% | +31.2% to +41.9% | 13 | 14 | +22.1% | 0 |
+| latest print Q3 2017 (2017-11-01 to 2017-12-29) | 9 | +22.1% | +18.6% to +34.6% | 1 | 4 | +13.5% | 5 |
+3y (52 dates with one): 1 of 52 cleared, 5 beat SPY; range +2.4% to +52.9%
+1y range 3.2 30.7 excess 2y -4.2 24.8
+drawdown -12.6 -11.5
+landing {'BASE': 28, 'BULL': 135, 'XBULL': 45}
