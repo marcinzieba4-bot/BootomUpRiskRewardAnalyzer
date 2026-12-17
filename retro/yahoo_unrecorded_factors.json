@@ -1,0 +1,8 @@
+{
+ "_doc": "Price-adjustment factors Yahoo's chart series applies to a symbol's history without recording an event (retro/README.md, \"ENEL\"). retro_tool.chart() adds each as a split event (numerator/denominator: how many of the later shares one earlier share became, the split_factor convention), so fetch_prices(as_traded=True), outcomes and the builders see the price as traded. Each entry names the fact sheet record that encodes it; the builder asserts the two agree. Added 2026-12-17 for ENEL (the 2009 rights offering); no other symbol is affected.",
+ "ENEL.MI": [
+  {"date": "2009-06-01", "timestamp": 1243839600, "numerator": 158.84, "denominator": 136.74,
+   "what": "Enel's 2009 rights offering (13 new shares for 25 at EUR 2.48; first ex-rights day 2009-06-01): Yahoo scales every close and dividend before 2009-06-01 by 136.74/158.84 = 0.860866 (the theoretical ex-rights price over the last cum-rights close, EUR 4.18) and records no event",
+   "fact": "retro/facts/ENEL.json splits[0]"}
+ ]
+}

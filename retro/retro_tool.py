@@ -159,7 +159,18 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return json.load(fh)["chart"]["result"][0]
+        res = json.load(fh)["chart"]["result"][0]
+    # a factor Yahoo applies to the history without recording an event (retro/yahoo_unrecorded_factors.json; ENEL's 2009 rights
+    # offering) becomes a split event here, so every consumer sees the price as traded (retro/README.md, "ENEL")
+    unrec = os.path.join(os.path.dirname(os.path.abspath(__file__)), "yahoo_unrecorded_factors.json")
+    if os.path.exists(unrec):
+        with open(unrec, encoding="utf-8") as fh:
+            extra = json.load(fh).get(symbol, [])
+        for e in extra:
+            res.setdefault("events", {}).setdefault("splits", {})[str(e["timestamp"])] = {
+                "date": e["timestamp"], "numerator": e["numerator"], "denominator": e["denominator"],
+                "splitRatio": f"{e['numerator']}:{e['denominator']}", "unrecorded": True}
+    return res
 
 
 def split_factor(d, date):
