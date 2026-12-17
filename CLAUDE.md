@@ -4115,7 +4115,24 @@ touching either directory.
   word cloud (`cloud_note`, the TMO and SYK wording); no anachronism added; FAIR 155, CHEAP 46 (44 of them from 2013-03-08), RICH 8 of 209
   dates; the signals at BEAR move 149 classes, at XBULL 101, a five-year window 39, FY2004-FY2005 out 37, FY2012 without its tax benefits
   14; verbatim 253/253, controls 30/30 (0 earlier changes), leak scan 29 benign hits, forward references 0, self-text 0 misses, firewall 0
-  changes at 29 cutoffs; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ISRG 2010-2013").
+  changes at 29 cutoffs; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ISRG 2010-2013"). From 2014 (a full-data batch, `gen_isrg_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged):
+  208 dates, 2014-01-10 to 2017-12-29, none refused; the FY2013-FY2016 10-Ks are four more vintages, each the ten fiscal years to the
+  latest one, and a Q4 print's year drops the first (FY2004 and the FY2003 loss note leave with the Q4 2014 print; the HON, UPS, WM and
+  TMO rule, new in `build_isrg.py`); FY2012 and FY2013 at the Q4 2013 release's $14.84 and $15.88 excluding only the one-time tax benefits
+  (the first ISRG filing that prints a year excluding only one-offs: the ACN rule, FY2012 restated from that release's date, `restates`;
+  GAAP $15.98 and $16.73), GAAP from FY2014 (FY14 $11.11 with the litigation charges, FY15 $15.54, FY16 $18.73; the non-GAAP measures
+  from Q2 2014 also remove share-based compensation and intangible amortization, which recur), every year kept by the one-off tests, so
+  BEAR is 2013-2014's -30.0%/yr from the Q4 2014 print; no EPS or revenue guide for a year in any filing (the filed Q1 2014 transcript:
+  "we will not be providing a revenue forecast"), so the last full year's EPS stands, and the five preliminary-results 8-Ks' revenue for
+  the quarter just ended are that quarter's guide (the TMO and AMD rule), BASE the latest quarter's growth otherwise; the year's
+  procedure growth estimates (2014-2017) display only (a volume component, `procedure_growth`); the prints as reported (the Q1 2014 Xi
+  trade-out deferral and litigation accrual, the tax benefits, the 2017 excess tax benefits); the three-for-one split effective 2017-10-06
+  (Yahoo's date) is the second `splits` record (`on_basis`, prices as traded); repurchases text only, no dividend; DURABLE; ECOMMERCE,
+  STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (`theme_note`, text only), CLOUD still out of scope (the FY2015
+  10-K's cloud an accounting standard); no anachronism added; RICH 184, CHEAP 16, FAIR 8 of 208 dates; the signals at XBULL move 139
+  classes, a five-year window 24, the procedure estimates as revenue guides 19, FY2004-FY2005 out 15, GAAP throughout 12; verbatim 264/264, controls 39/39
+  (0 earlier), forward references 0, self-text 0 misses, firewall 0 changes at 37 cutoffs; built in a new session without opening the
+  2008-2013 outcomes or findings (retro/README.md, "ISRG 2014-2017").
   XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
   machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern
