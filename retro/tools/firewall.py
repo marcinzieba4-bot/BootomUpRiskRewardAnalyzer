@@ -892,8 +892,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      opm=-2475.0, opm_bp=-249975.0, nm=-2475.0, nm_bp=-249975.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
                      diluted_shares_m=0.001, rse_pct=-99.0, sales_note="PLANTED", rse_note="PLANTED", eps_note="PLANTED",
                      next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
-                     raw=dict(rev_k=4.0, rev_prior_k=400.0, oi_k=-99.0, oi_prior_k=99.0, pti_k=-99.0, pti_prior_k=99.0, ic_k=-99.0,
-                              ic_prior_k=99.0, eps_q=0.01, eps_q_prior=9.99, dil_sh_k=1.0, dps_q=9.99)),   # (XEL 2008-2009)
+                     raw=dict(rev_k=4000.0, rev_prior_k=400000.0, oi_k=-99000.0, oi_prior_k=99000.0, pti_k=-99000.0, pti_prior_k=99000.0,
+                              ic_k=-99000.0, ic_prior_k=99000.0, eps_q=0.01, eps_q_prior=9.99, dil_sh_k=1.0, dps_q=9.99)),   # (XEL 2008-2009)
          "AEP": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      util_pct=-60.0, kwh_pct=-60.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0,
                      sales_note="PLANTED", util_note="PLANTED", kwh_note="PLANTED", eps_note="PLANTED", next_print="PLANTED",
