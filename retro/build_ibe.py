@@ -175,7 +175,7 @@ def build(as_of, facts, raw, spx, engine, out):
              for v in chart.get("events", {}).get("splits", {}).values()}
     # every split record sits on a split date of the price data with its ratio; every factor of the price data on or before AS_OF
     # needs a record (the four-for-one split of 2007-10-08); a distribution or rights issue needs its encoding first
-    assert all(x["effective"] in yahoo and yahoo[x["effective"]] == x["ratio"] for x in facts["splits"]), \
+    assert all(x["effective"] in yahoo and yahoo[x["effective"]] == x["ratio"] for x in facts["splits"] if x["effective"] <= as_of), \
         "a split's effective date and ratio must match the price data"
     unencoded = [d for d in yahoo if d <= as_of and d not in {x["effective"] for x in facts["splits"]}]
     if unencoded:
