@@ -630,7 +630,7 @@ def vintage(fy, sid, p, kind):
     sep = fy == 2021 and kind == "10-K"
     v = {"published": NEW_SOURCES[sid]["published"], "sources": [sid] + sorted(set(carried_from.values()), key=lambda x: int(x[2:])),
          "company": "Exelon Corporation", "exchange": "NASDAQ", "symbol": "EXC",
-         "business_line": OLD_BUSINESS if sep else BUSINESS,
+         "business_line": BUSINESS,     # the company on the vintage's date (every new vintage follows the 2022-02-01 distribution)
          "fy_label": f"FY{fy % 100:02d}", "fiscal_year_ends": {str(y): f"{y}-12-31" for y in range(first, fy + 1)},
          "eps_normalized": dict(sorted(eps_n.items())), "eps_gaap": dict(sorted(eps_n.items())),
          "eps_first_excluded": {},
@@ -667,7 +667,7 @@ def vintage(fy, sid, p, kind):
                           + ("continuing " if not sep else "") + "total)"),
          "margin_signal_name": "EPS growth (GAAP)" if fy < 2025 else "EPS growth (GAAP, adjusted where both quarters list only one-offs)",
          "kind": "DURABLE",
-         "kind_text": OLD_KIND if sep else KIND_TEXT,
+         "kind_text": KIND_TEXT,
          "why": why,
          "theme_note": f"the 10-K's cloud words are Exelon's own software costs ('{CLOUD_SW}')",
          "theme_reads": reads,

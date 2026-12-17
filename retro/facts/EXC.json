@@ -2853,7 +2853,7 @@
    "company": "Exelon Corporation",
    "exchange": "NASDAQ",
    "symbol": "EXC",
-   "business_line": "a utility services holding company: Exelon Generation (the nation's largest nuclear fleet, CENG's units consolidated, with fossil, hydro and renewable units and Constellation's wholesale and retail supply), ComEd (electric delivery in northern Illinois), PECO (electric and gas delivery in southeastern Pennsylvania), BGE (electric and gas delivery in central Maryland) and PHI (Pepco, DPL and ACE: electric and gas delivery in the District of Columbia, Maryland, Delaware and New Jersey)",
+   "business_line": "a utility services holding company: ComEd (electric delivery in northern Illinois), PECO (electric and gas delivery in southeastern Pennsylvania), BGE (electric and gas delivery in central Maryland) and PHI (Pepco, DPL and ACE: electric and gas delivery in the District of Columbia, Maryland, Delaware and New Jersey); Generation was distributed as Constellation Energy Corporation on 2022-02-01",
    "fy_label": "FY21",
    "fiscal_year_ends": {
     "2012": "2012-12-31",
@@ -2961,7 +2961,7 @@
    "groups_basis": "FY21 operating revenues by registrant (ComEd's and PECO's own statements of operations, the rest of Exelon's total)",
    "margin_signal_name": "EPS growth (GAAP)",
    "kind": "DURABLE",
-   "kind_text": "A utility services holding company (merchant nuclear generation with regulated electric and gas delivery)",
+   "kind_text": "A utility services holding company (regulated electric and gas transmission and distribution)",
    "why": "'As of December 31, 2021, Exelon was a utility services holding company engaged in the generation, delivery, and marketing of energy through Generation and the energy distribution and transmission businesses through ComEd, PECO, BGE, Pepco, DPL, and ACE.' 'Generation’s integrated business operations include physical delivery and marketing of power and natural gas.' (the FY2021 10-K's own words; no Exelon 10-K of FY2006-FY2021 uses the word cyclical, so DURABLE, the MU rule)",
    "theme_note": "the 10-K's cloud words are Exelon's own software costs ('Similar costs incurred for cloud-based solutions treated as')",
    "theme_reads": {
