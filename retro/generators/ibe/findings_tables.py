@@ -28,9 +28,11 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
     g = re.search(r"(FY\d{4}E): EPS guide, the (.+?)'s '", eps)
+    npg = re.search(r"(FY\d{4}E): net profit guide, the (.+?)'s '", eps)          # (IBE 2010-2013) the net profit range
     n = re.search(r"(FY\d{4}E): .*?(FY\d\d)'s €([\d.]+) stands", eps)
-    src = f"the {g.group(2)}'s ~25% growth" if g else f"last full year, {n.group(2)}"
-    fyl = (g or n).group(1)
+    src = (f"the {g.group(2)}'s ~25% growth" if g else f"the {npg.group(2)}'s net profit range" if npg
+           else f"last full year, {n.group(2)}")
+    fyl = (g or npg or n).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
