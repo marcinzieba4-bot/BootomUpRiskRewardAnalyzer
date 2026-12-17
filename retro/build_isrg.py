@@ -57,6 +57,18 @@ growth estimates display only, and the 8-K of 2020-04-08 withdraws the 2020 one 
 effective 2021-10-05 is the third split record; from EV's 2020-01-01 and CRYPTO's 2020-10-21 the 'why' adds the vintage's reading of
 its 10-K's words for them (later_theme_note).
 
+From 2022 (retro/README.md, "ISRG 2022-2026"): five more vintages (the FY2021-FY2025 10-Ks reserve Item 6, so each takes its statement
+of income's three years and carries the rest); GAAP every year (FY21 $4.66 to FY25 $7.87, each kept by the one-off tests); still no EPS
+or revenue guide for a year, so the last full year's EPS stands; the January preliminary revenue estimates stay the quarter's guide and
+the procedure growth estimates display only, and from the Q4 2024 release each release files the year's outlook: the procedure growth
+estimate and non-GAAP gross margin and operating expense growth outlooks ('cost_outlook', components: display only, no field); the
+acquisition of the da Vinci and Ion distribution businesses is text ('deals': pending from the Q4 2024 release's 8-K, completed from the
+8-K of 2026-03-02); from GENAI's 2022-11-30 the 'why' adds the vintage's reading of its 10-K's AI words (genai_note: out of scope), and
+from GLP1's 2023-08-08 GLP1 is read as in scope (its scope names diabetes devices; the 10-Ks name bariatric surgery for morbid obesity
+and its secondary effects, such as diabetes) and joins the watch list, company-acknowledged with no market read, from the first 10-K
+that names weight loss drugs reducing da Vinci bariatric procedures (glp1_acknowledged, the FY2023 10-K; the PEP and SBUX GLP1 rule:
+text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted after the close except Q1 2009's (06:37 ET).
 
@@ -67,6 +79,7 @@ Usage
   python3 retro/build_isrg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_isrg.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_isrg.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_isrg.py --weekly 2022-01-03 2026-12-11
   python3 retro/build_isrg.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ISRG/<AS_OF>
 """
@@ -96,7 +109,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "sys_pct", "gm", "gm_bp", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows",
               "next_print", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "rev_growth", "rev_basis", "q_rev_guide", "call_note", "procedure_growth",
-              "revenue_words", "withdrawn"}
+              "revenue_words", "withdrawn",
+              "cost_outlook", "procedure_words"}   # (ISRG 2022-2026) display only, beside a procedure growth estimate
 LATER_FACTORS = {"2017-10-06": 3.0, "2021-10-05": 3.0}   # Yahoo's split factors after the 2003 reverse split
 
 
@@ -184,6 +198,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert set(qg) == {"quarter", "pct", "basis"} and qg["pct"][0] <= qg["pct"][1], (g["doc"], qg)
         assert "procedure_growth" not in g or not ({"rev_growth", "q_rev_guide"} & set(g)), (g["doc"], "display only: a guide of its own")
         assert "withdrawn" not in g or set(g) == {"fy", "published", "source", "doc", "quote", "withdrawn"}, (g["doc"], "a withdrawal alone")
+        assert not ({"cost_outlook", "procedure_words"} & set(g)) or "procedure_growth" in g, (g["doc"], "display only, with procedures")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert not [d for d in facts["dividends"] if d["published"] <= as_of], "a dividend needs its encoding first"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
@@ -279,18 +294,25 @@ def build(as_of, facts, raw, spx, engine, out):
     gw = next((g for g in reversed(guides) if "withdrawn" in g), None)          # (ISRG 2018-2021) a withdrawal of the year's estimate
     guides = [g for g in guides if "rev_growth" in g]   # (ISRG 2010-2013) a guide for a past quarter of the year is not the year's outlook
     proc_bit = ([f"da Vinci procedures {pct_range(*gp['procedure_growth'])} ({gp['doc']}: '{gp['quote']}'"
-                 + (f" '{gp['revenue_words']}'" if gp.get("revenue_words") else "") + "; a volume component, display only: the XOM "
+                 + (f" '{gp['revenue_words']}'" if gp.get("revenue_words") else "")
+                 + (f" '{gp['procedure_words']}'" if gp.get("procedure_words") else "") + "; a volume component, display only: the XOM "
                  "production and NEM ounces rule)"] if gp else [])
+    if gp and gp.get("cost_outlook"):   # (ISRG 2022-2026) the release's non-GAAP cost outlooks: components, no field
+        proc_bit.append("non-GAAP outlooks " + " ".join(f"'{c}'" for c in gp["cost_outlook"]) + " (a gross margin and an expense "
+                        "growth, non-GAAP: components, no operating margin or revenue guide, so no field)")
     if gw and gp and gw["published"] >= gp["published"]:
         proc_bit = [f"the da Vinci procedure growth estimate {pct_range(*gp['procedure_growth'])} ({gp['doc']}) withdrawn ({gw['doc']}: "
                     f"'{gw['quote']}'; {gw['withdrawn']})"]
     if guides or gnq:
         bits = ([f"revenue {pct_range(*gr['rev_growth'])} over {gr['rev_basis']} ('{gr['quote']}')"] if gr else
-                ["no revenue guide for the year in numbers"]) + ["no EPS or margin guide in any filing"] + \
+                ["no revenue guide for the year in numbers"]) + [("no EPS or operating margin guide in any filing" if gp and
+                                                                  gp.get("cost_outlook") else "no EPS or margin guide in any filing")] + \
                ([f"the next quarter ({nq}): revenue {pct_range(*gnq[1]['pct'])} ({gnq[0]['doc']}: '{gnq[0]['quote']}')"] if gnq else []) \
                + proc_bit
         docs = list(dict.fromkeys([g["doc"] for g in guides] + ([gnq[0]["doc"]] if gnq else []) + ([gp["doc"]] if gp else [])))
         guide_text = f"{fy_now} guide ({', '.join(docs)}): " + "; ".join(bits)
+    elif gp and gp.get("cost_outlook"):   # (ISRG 2022-2026) the release's filed outlook: procedures and non-GAAP cost components
+        guide_text = (f"{fy_now} outlook ({gp['doc']}): no revenue, EPS or operating margin guide in any filing; " + "; ".join(proc_bit))
     elif gp:
         guide_text = (f"{fy_now}: no revenue, EPS or margin guide in any filing (the releases give the outlook on the conference call "
                       f"and the website, never filed); " + proc_bit[0])
@@ -304,6 +326,12 @@ def build(as_of, facts, raw, spx, engine, out):
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     bps = [b for b in facts.get("buyback_programs", []) if b["published"] <= as_of]
     cash_return = h["cash_return_text"] if not bps else f"the 8-K of {bps[-1]['published']}: '{bps[-1]['text']}'"
+    if bps and bps[-1]["source"] in h["sources"]:      # (ISRG 2022-2026) a repurchase authorization stated in the vintage 10-K
+        cash_return = f"the {h['fy_label'][:2]}20{h['fy_label'][2:]} 10-K ({bps[-1]['published']}): '{bps[-1]['text']}'"
+    deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]   # (ISRG 2022-2026) text only
+    assert all(x["status"] in ("pending", "completed") for x in deals)
+    deal_text = (f"; {'pending' if deals[-1]['status'] == 'pending' else 'completed, in the figures as published'}: "
+                 f"'{deals[-1]['text']}' ({deals[-1]['source']})" if deals else "")
     bp_ids = [b["source"] for b in bps[-1:]]
 
     # ── market statistics, prices truncated at AS_OF ──
@@ -341,7 +369,10 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, "a live theme needs its scope reading for ISRG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers surgical robotics"
@@ -349,6 +380,7 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Capital sales of systems beside recurring instruments, accessories\n"
                 "  and service on the installed base; the bear needs procedures to slow as well.")
     why = h["why"]
+    later_live, live = live[7:], live[:7]   # (ISRG 2022-2026) GENAI and GLP1 are read below; the earlier wording keeps the seven
     if len(live) > 1:   # (ISRG 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the TMO and SYK wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no disruption theme in the registry is live for a medical device company on this date (of the live themes, "
@@ -363,8 +395,37 @@ def build(as_of, facts, raw, spx, engine, out):
                          + ", ".join(k for _, k, _ in live) + " are scoped to other industries)")
     if len(live) > 5:   # (ISRG 2018-2021) from EV's 2020-01-01 (and CRYPTO's 2020-10-21): the vintage's reading of its 10-K for them
         why += f"; {h['later_theme_note']}"
+    if later_live:      # (ISRG 2022-2026) from GENAI's 2022-11-30: scoped to software and services, out of scope on the 10-K's AI words
+        lf, k, sc = later_live[0]
+        assert k == "GENAI" and h.get("genai_note"), (as_of, "GENAI needs the vintage's reading")
+        why += f"; GENAI (live from {lf}) is scoped to '{sc}', no medical device: out of scope; {h['genai_note']}"
+        theme_summary = ("no theme in the registry is live for a medical device company on this date ("
+                         + ", ".join(k for _, k, _ in live + later_live[:1]) + " are scoped to other industries)")
+    if len(later_live) > 1:   # (ISRG 2022-2026) from GLP1's 2023-08-08: in scope (its scope names diabetes devices; the 10-Ks name
+        lf, k, sc = later_live[1]   # bariatric surgery for morbid obesity and diabetes), on the watch list once a 10-K acknowledges it
+        assert k == "GLP1" and (h.get("glp1_note") or h.get("glp1_acknowledged")), (as_of, "GLP1 needs the vintage's reading")
+        scope_txt = (f"GLP1 (live from {lf}) is scoped to '{sc}': read as in scope, as the da Vinci is used in bariatric surgery, which the "
+                     f"10-Ks describe as treating morbid obesity and its secondary effects, such as diabetes")
+        if h.get("glp1_acknowledged"):
+            e = h["glp1_acknowledged"]
+            pe_now = close / eps_now
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Intuitive's own {e['doc']} says '{e['risk_quote']}' The stock trades at {pe_now:.1f}x "
+                                 f"{fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (GLP1) only if dated evidence shows the market "
+                                 "pricing fewer bariatric procedures into Intuitive's own multiple.")}]
+            stage = "glp1"
+            why += (f"; {scope_txt} ('{e['scope_quote']}', the {e['doc']}); the {e['doc']} names its effect on Intuitive's own "
+                    f"procedures, so GLP1 is on the watch list, company-acknowledged with no market read (the PEP and SBUX GLP1 rule; "
+                    f"text only)")
+            theme_summary += "; GLP1 is on the watch list, company-acknowledged (weight loss drugs and bariatric procedures), no market read"
+        else:
+            why += f"; {scope_txt}; {h['glp1_note']}, so GLP1 stays off the watch list (the PEP GLP1 rule)"
+            theme_summary += "; GLP1 is in scope but no 10-K yet names weight loss drugs, so the watch list is empty"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — revenue {pct_range(*gr['rev_growth'])} ({gr['doc']}); no EPS or margin guide filed" if gr else
+            f"(3) The {fy_now} outlook — procedures {pct_range(*gp['procedure_growth'])} and non-GAAP cost outlooks ({gp['doc']}); no "
+            f"revenue, EPS or operating margin guide filed" if gp and gp.get("cost_outlook") else
             f"(3) The {fy_now} outlook — none filed (given on the conference call)")
     cat4 = (f"(4) {nq} revenue {pct_range(*gnq[1]['pct'])} ({gnq[0]['doc']}), the quarter just ended" if gnq else
             f"(4) {fy_now} revenue growth {pct_range(*gr['rev_growth'])} as stated ({gr['doc']}, against {gr['rev_basis']})" if gr else
@@ -384,7 +445,7 @@ def build(as_of, facts, raw, spx, engine, out):
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids + bp_ids
-           + [listing[-1]["source"]])
+           + [listing[-1]["source"]] + [x["source"] for x in deals[-1:]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -483,7 +544,7 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}% as reported, instruments and accessories {h['prev_fy_ia_growth']:+.1f}%, systems {h['prev_fy_sys_growth']:+.1f}%; {franchise_q}")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less {h.get('capex_label', 'property and equipment').lower().replace('purchase of ', '')} ${h['capex_b']:.3f}B), no dividend, {cash_return}")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less {h.get('capex_label', 'property and equipment').lower().replace('purchase of ', '').replace('purchases of ', '')} ${h['capex_b']:.3f}B), no dividend, {cash_return}{deal_text}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(cash_return)}
 THEME_FACTORS   = {R(factors)}
