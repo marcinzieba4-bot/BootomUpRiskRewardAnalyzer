@@ -133,6 +133,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 WEC          # WEC 2010-2013 (the 2011 split, the investor presentations' ranges, the declared dividends; retro/README.md, "WEC 2010-2013")
     python3 retro/tools/firewall.py 2010-01-01 PEG          # the PEG series (Public Service Enterprise Group Incorporated) in staging/retrospective (retro/README.md, "PEG")
     python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
+    python3 retro/tools/firewall.py 2018-01-01 PEG          # PEG 2014-2017: the plant unchanged (the later vintage's five theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2014-2017" lists
     python3 retro/tools/firewall.py 2010-01-01 EXC          # the EXC series (Exelon Corporation) in staging/retrospective (retro/README.md, "EXC")
     python3 retro/tools/firewall.py 2014-01-01 EXC          # EXC 2010-2013: also a later vintage's theme reading (CLOUD live), and the cutoffs retro/README.md, "EXC 2010-2013" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)

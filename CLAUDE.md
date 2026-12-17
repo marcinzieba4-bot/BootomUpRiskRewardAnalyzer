@@ -3703,7 +3703,23 @@ touching either directory.
   note; dividends $0.3425 to $0.36 a quarter from the 10-Qs; DURABLE; CLOUD (live 2012-10-30) read on each vintage's own 10-K and out of scope
   (no FY2009-FY2012 10-K contains the word cloud; `theme_reads`), OFFSHORE as before (the 10-Ks' offshore wind quoted); no anachronism added;
   CHEAP 102, FAIR 55, RICH 52 of 209 dates; the signals at BEAR move 150 classes, 2008 at GAAP 79, GAAP throughout 68, the guides as fields
-  48; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PEG 2010-2013").
+  48; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PEG 2010-2013"). From 2014 (a full-data batch, `gen_peg_1417.py`
+  appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused, no Yahoo
+  factor; the FY2013-FY2016 10-Ks are four more vintages (share counts in whole millions from the FY2014 10-K, the rounded figures
+  replacing the exact ones; dividends declared per share from the selected data); GAAP diluted EPS every year (FY13 $2.45, FY14 $2.99,
+  FY15 $3.30, FY16 $1.75), each kept by the AAPL FY2002 test and its mirror applied as the method words them on its Q4 release's listed
+  items other than the NDT and MTM lines (FY2016's Hudson/Mercer early retirement and NRG REMA lease charges, $816 million pre-tax as the
+  release gives them, against $887 million of income: the batch's closest call, a derived $2.71 moving no class), 2003-2008 keeping the
+  company's operating figures; every operating guide still on the NDT/MTM basis (no field), so the last full year's EPS stands on every
+  date; each Q4 print's year extends the history until its 10-K (one date each); the subsidiary table becomes "Results by Subsidiary" in
+  Q2 2016 and is gone from Q3 2016, when the shares and per-share figures come from the operating earnings reconciliation; releases during
+  the session to Q4 2015, before the open from Q1 2016, the Friday releases dating their own week; dividends $0.37 to $0.43 a quarter
+  from the 10-Qs; DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION join OFFSHORE and CLOUD, each read on the vintage's own 10-K and
+  out of scope (no reserves, mine or refinery of PSEG's own; the climate risk factor heading quoted, text only; the FY2013-FY2014 10-Ks'
+  offshore words third parties' wind projects); nothing added to the anachronism list; RICH 164, FAIR 32, CHEAP 12 of 208 dates (RICH on
+  every date from 2016-01-15, on FY15's $3.30 against falling revenue, then on FY16's $1.75 at 24-30x); the signals at BEAR move 44
+  classes, GAAP throughout 32, a five-year window 31, the guides as fields 22; built in a new session without opening the 2008-2013
+  outcomes or findings (retro/README.md, "PEG 2014-2017").
   SRE (Sempra Energy, NYSE: SRE, CIK 1032208), the eighty-seventh ticker, sits in `staging/retrospective/SRE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the PCG
   machinery (`build_sre.py`, `sre_engine.py.tmpl`, `retro/generators/sre/`) for the holding company of San Diego Gas & Electric and

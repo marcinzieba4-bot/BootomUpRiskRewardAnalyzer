@@ -38,6 +38,11 @@ operating basis of the Q1 2009 release on also removes the NDT fund's and MTM re
 prints' EPS and subsidiary signals stay GAAP; the releases' consolidating statements are read by their own header columns; a release
 accepted after the previous day's close or during a Friday's session dates its own week's model; CLOUD (live from 2012-10-30) is read on
 each vintage's own 10-K ('theme_reads': no FY2009-FY2012 10-K uses the word cloud) and is out of scope.
+(PEG 2014-2017) The FY2013-FY2016 10-Ks are four more vintages, GAAP every year, each kept by the one-off tests on its Q4 release's listed
+items (FY2016's early retirement of Hudson and Mercer and lease charges under the year's income even pre-tax); share counts in whole
+millions from the FY2014 10-K; dividends declared per share from the selected data; every operating guide still on the NDT/MTM basis
+(no field); the releases' subsidiary table gone from Q3 2016, the shares and per-share figures from the reconciliation; ECOMMERCE,
+STREAMING and ENERGY_TRANSITION, live from 2015, are read on each vintage's own 10-K ('theme_reads') and are out of scope.
 The kind is DURABLE: no PSEG 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 energy holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -52,6 +57,7 @@ Output goes to staging/retrospective/PEG until the series is added to the archiv
 Usage
   python3 retro/build_peg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_peg.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_peg.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_peg.py 2008-02-05
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PEG/<AS_OF>
 """
@@ -350,9 +356,11 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry is live for an energy holding company on these dates ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    # (PEG 2010-2013) CLOUD, live from 2012-10-30, is read on the vintage's own 10-K ('theme_reads'); any other live theme is refused
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for PEG first", live)
-    assert len(live) == 1 or set(h.get("theme_reads", {})) >= {"OFFSHORE", "CLOUD"}, (as_of, "CLOUD needs the vintage's reading")
+    # (PEG 2010-2013) CLOUD, live from 2012-10-30, is read on the vintage's own 10-K ('theme_reads'); (PEG 2014-2017) so are ECOMMERCE
+    # (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12); any other live theme is refused
+    READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k, _ in live] == READ[:len(live)], (as_of, "a live theme needs its scope reading for PEG first", live)
+    assert len(live) == 1 or set(h.get("theme_reads", {})) >= {k for _, k, _ in live}, (as_of, "a live theme needs the vintage's reading")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an energy holding company on this date; none has dated evidence"
