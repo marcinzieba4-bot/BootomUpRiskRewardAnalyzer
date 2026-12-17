@@ -3697,7 +3697,22 @@ touching either directory.
   both quarters' (`eps_adj`, `util_adj_m`, new); the first revenue row "Utilities" from Q2 2011 (a seam, as published); dividends $0.39, then
   $0.48, $0.60 and $0.63 from the Q4 releases; DURABLE, CLOUD out of scope (no 10-K or annual report names the cloud, `theme_quotes`, text
   only); no anachronism added; RICH 192, FAIR 16, CHEAP 1 of 209 dates; a five-year window moves 59 classes, no EPS guide 41, the signals at
-  XBULL 35, GAAP throughout 28; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "SRE 2010-2013").
+  XBULL 35, GAAP throughout 28; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "SRE 2010-2013"). From 2014 (a full-data batch,
+  `gen_sre_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none
+  refused, no Yahoo factor before 2023; the FY2013-FY2016 10-Ks are four more vintages (no restatement but 2015's below); the company's
+  adjusted EPS where a filing prints the year excluding only listed one-offs, as decided in 2010-2013 (2013 $4.18 without the SONGS loss and
+  the 2012 rate case's retroactive benefit, 2014 $4.71, 2016 $5.05; GAAP $4.01, $4.63, $5.46), but FY2015 at GAAP $5.37 in its own vintage,
+  as the Q4 2015 release's adjusted $5.21 also leaves out the LNG liquefaction development expenses, read as business development costs
+  that recur (the VMC reading; the batch's deciding call), until the Q4 2016 release revises 2015 to $5.17 with them in (the company keeps
+  them in adjusted earnings from 2016); the 2015 ranges, stated without those expenses, are display only from the Q4 2014 release
+  (`basis_statements`), so FY14's $4.71 stands for FY2015E, and the 2015 quarters' and Q1 2016's EPS is as reported; the ranges excluding
+  listed one-offs otherwise (FY2014 $4.25-4.55, FY2016 $4.80-5.20 then $4.60-5.00, FY2017 $4.85-5.25 then $5.00-5.30), words keeping the
+  range; SDG&E's and SoCalGas's adjusted earnings where a release prints either; three Friday prints date their own week; dividends $0.66
+  to $0.8225 a quarter from the Q4 releases' annualized rates; the Oncor merger (agreed 2017-08-21) pending, text only; ECOMMERCE, STREAMING
+  and ENERGY_TRANSITION read on each 10-K's words (`theme_reads`, new in `build_sre.py`), all out of scope (no reserves or refinery);
+  "Sempra LNG & Midstream" joins the anachronism list; RICH and AVOID on all 208 dates (18.6-26.2x the year's EPS against a window median of
+  12.5-18.2x), and only a five-year window moves a class (5); built in a new session without opening the 2008-2013 outcomes or findings
+  (retro/README.md, "SRE 2014-2017").
   EXC (Exelon Corporation, NYSE: EXC, CIK 1109357), the eighty-fifth ticker, sits in `staging/retrospective/EXC` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the AEP
   machinery (`build_exc.py`, `exc_engine.py.tmpl`, `retro/generators/exc/`) for the holding company of Exelon Generation, ComEd and PECO;
