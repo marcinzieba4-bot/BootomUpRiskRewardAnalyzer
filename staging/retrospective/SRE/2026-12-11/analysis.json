@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SRE",
+ "company": "Sempra",
+ "as_of": "2026-12-11",
+ "price_date": "2026-12-11",
+ "price": 76.66,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Sempra Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a holding company whose principal businesses are regulated utilities in California and Texas.' 'Sempra’s ability to pay dividends and meet its obligations largely depends on the performance of its subsidiaries and entities accounted for as equity method investments.' (the FY2025 10-K's own words; no Sempra Energy or Sempra 10-K or annual report of FY2006-FY2025 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule); no disruption theme in the registry is live for a utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names utilities; CLOUD: the FY2025 10-K's only cloud words, 'Certain of our key externally hosted systems depend on global cloud service providers as well as their respective vendors', are its own systems' vendors, not a business of Sempra's that the cloud displaces; ECOMMERCE: the FY2025 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2025 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: Sempra holds no oil, gas or coal reserves and no refinery (the FY2025 10-K names none: its businesses deliver, store, transport, liquefy and generate with natural gas and renewables), so the scope's stranded reserves and refining do not reach it; the 10-K's 'The natural gas and electric industries are subject to increasingly stringent air quality and GHG emissions standards.' and 'including a desire by some to reduce or eliminate reliance on natural gas as an energy source.' are regulation risks of its utilities, not a reserve it holds; EV: the FY2025 10-K's 'electric vehicle' describes electric vehicle infrastructure its electric utility invests in (an electric utility, not an ICE powertrain, parts or fuel retail business: the EIX, AEP and D reading), so out of scope; CRYPTO: the FY2025 10-K does not contain the words crypto, bitcoin, blockchain or digital currency, and the scope names payments networks, banks, exchanges and remittance, not utilities; GENAI: the FY2025 10-K's artificial intelligence words ('Adversaries increasingly use artificial intelligence to develop new hacking tools, exploit vulnerabilities, obscure malicious activities and increase the difficulty of detecting threats.') are a technology Sempra adopts and a cyber risk, and its 'Data center development in Oncor’s service territory is expected to drive increasing electric demand' makes data centers load its Texas utility serves; no generative AI substitutes a utility's or an LNG exporter's product, and the scope names software seats, IT services, professional information, search and content, not utilities (the EIX, AEP, D and PCG reading); GLP1: the FY2025 10-K does not contain the words GLP-1, obesity or weight loss, and the scope names snacks, beverages and medical devices, not utilities), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a holding company whose principal businesses are regulated utilities in California and Texas.' 'Sempra’s ability to pay dividends and meet its obligations largely depends on the performance of its subsidiaries and entities accounted for as equity method investments.' (the FY2025 10-K's own words; no Sempra Energy or Sempra 10-K or annual report of FY2006-FY2025 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule); no disruption theme in the registry is live for a utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names utilities; CLOUD: the FY2025 10-K's only cloud words, 'Certain of our key externally hosted systems depend on global cloud service providers as well as their respective vendors', are its own systems' vendors, not a business of Sempra's that the cloud displaces; ECOMMERCE: the FY2025 10-K does not contain the words e-commerce or streaming; STREAMING: the FY2025 10-K does not contain the words e-commerce or streaming; ENERGY_TRANSITION: Sempra holds no oil, gas or coal reserves and no refinery (the FY2025 10-K names none: its businesses deliver, store, transport, liquefy and generate with natural gas and renewables), so the scope's stranded reserves and refining do not reach it; the 10-K's 'The natural gas and electric industries are subject to increasingly stringent air quality and GHG emissions standards.' and 'including a desire by some to reduce or eliminate reliance on natural gas as an energy source.' are regulation risks of its utilities, not a reserve it holds; EV: the FY2025 10-K's 'electric vehicle' describes electric vehicle infrastructure its electric utility invests in (an electric utility, not an ICE powertrain, parts or fuel retail business: the EIX, AEP and D reading), so out of scope; CRYPTO: the FY2025 10-K does not contain the words crypto, bitcoin, blockchain or digital currency, and the scope names payments networks, banks, exchanges and remittance, not utilities; GENAI: the FY2025 10-K's artificial intelligence words ('Adversaries increasingly use artificial intelligence to develop new hacking tools, exploit vulnerabilities, obscure malicious activities and increase the difficulty of detecting threats.') are a technology Sempra adopts and a cyber risk, and its 'Data center development in Oncor’s service territory is expected to drive increasing electric demand' makes data centers load its Texas utility serves; no generative AI substitutes a utility's or an LNG exporter's product, and the scope names software seats, IT services, professional information, search and content, not utilities (the EIX, AEP, D and PCG reading); GLP1: the FY2025 10-K does not contain the words GLP-1, obesity or weight loss, and the scope names snacks, beverages and medical devices, not utilities), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.41x; -39% to EPP floor; model-vs-market gap +1.18; conservative 2yr +103%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.41,
+  "ratio_b_fmt": "0.41x",
+  "epp": 126.56,
+  "epp_gap_pct": -39.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.4,
+  "sca": 0.15,
+  "adj_composite": 2.75,
+  "market_composite": 1.57,
+  "adj_gap": 1.18,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 103.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.06,
+    "pe": 12.1,
+    "price": 37,
+    "desc": "EPS -37.8%/yr (worst year FY16-FY25 ex-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.66,
+    "pe": 19.5,
+    "price": 149,
+    "desc": "EPS -1.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY21 median"
+   },
+   "BULL": {
+    "eps": 8.06,
+    "pe": 21.5,
+    "price": 173,
+    "desc": "EPS +1.0%/yr (FY16-FY25 ex-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.4,
+    "pe": 25.9,
+    "price": 295,
+    "desc": "EPS +20.1%/yr (best 2-yr run FY16-FY25 ex-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.41,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.53,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.38,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": -49.0,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.41,
+   "epp_gap_pct": -39.4,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 103.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SRE (retrospective, 2026-12-11) ◉ BUY — Ratio B 0.41x (51.7% downside to Bear $37 / +125.7% upside to Bull $173) | Adj composite 2.75 vs market 1.57: gap +1.18 [UNDERVALUED] | -39% above the EPP floor $127 (16x FY26E $7.91) | Conservative 2-yr case: +103.1% total (+51.6%/yr) | At 9.7x FY26E the 15% hurdle price $101 sits at or below the BASE case; Utilities earnings -39.7% and utilities revenues +4.4% in Q3 2026, forward revenues +1.3% (no FY26 revenue guide in numbers, Q3 2026 revenue as reported); no theme in the registry is live for a utility holding company on this date (each live theme's scope names other businesses, and the 10-K's words give none a reading for Sempra Energy); none has dated evidence.",
+ "sources": [
+  {
+   "id": "SE65",
+   "published": "2018-02-27",
+   "filed": "accepted 2018-02-27 11:28 ET, during the session",
+   "title": "Sempra Energy Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652118000015/0000086521-18-000015.txt",
+   "supports": "the Q4 2017 print and its EPS guidance"
+  },
+  {
+   "id": "SE71",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 11:06 ET, during the session",
+   "title": "Sempra Energy Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652119000007/0000086521-19-000007.txt",
+   "supports": "the Q4 2018 print and its EPS guidance"
+  },
+  {
+   "id": "SE72",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-26 16:50 ET, after the close: counts from 2019-02-27",
+   "title": "Sempra Energy FY2018 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652119000014/0000086521-19-000014.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "SE76",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-27 10:33 ET, during the session",
+   "title": "Sempra Energy Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220820000004/0001032208-20-000004.txt",
+   "supports": "the Q4 2019 print and its EPS guidance"
+  },
+  {
+   "id": "SE77",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-27 15:32 ET, during the session",
+   "title": "Sempra Energy FY2019 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220820000006/0001032208-20-000006.txt",
+   "supports": "history vintage FY2019; the 'why'"
+  },
+  {
+   "id": "SE81",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 11:00 ET, during the session",
+   "title": "Sempra Energy Q4 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220821000004/0001032208-21-000004.txt",
+   "supports": "the Q4 2020 print and its EPS guidance"
+  },
+  {
+   "id": "SE82",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-25 17:00 ET, after the close: counts from 2021-02-26",
+   "title": "Sempra Energy FY2020 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220821000007/0001032208-21-000007.txt",
+   "supports": "history vintage FY2020; the 'why'"
+  },
+  {
+   "id": "SE87",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-25 15:44 ET, during the session",
+   "title": "Sempra Energy FY2021 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220822000007/0001032208-22-000007.txt",
+   "supports": "history vintage FY2021; the 'why'"
+  },
+  {
+   "id": "SE92",
+   "published": "2023-02-28",
+   "filed": "accepted 2023-02-28 14:43 ET, during the session",
+   "title": "Sempra Energy FY2022 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220823000008/0001032208-23-000008.txt",
+   "supports": "history vintage FY2022; the 'why'"
+  },
+  {
+   "id": "SE98",
+   "published": "2024-02-27",
+   "filed": "accepted 2024-02-27 15:59 ET, during the session",
+   "title": "Sempra FY2023 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220824000007/0001032208-24-000007.txt",
+   "supports": "history vintage FY2023; the 'why'"
+  },
+  {
+   "id": "SE103",
+   "published": "2025-02-26",
+   "filed": "accepted 2025-02-25 16:57 ET, after the close: counts from 2025-02-26",
+   "title": "Sempra FY2024 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220825000012/0001032208-25-000012.txt",
+   "supports": "history vintage FY2024; the 'why'"
+  },
+  {
+   "id": "SE109",
+   "published": "2026-02-27",
+   "filed": "accepted 2026-02-26 17:11 ET, after the close: counts from 2026-02-27",
+   "title": "Sempra FY2025 10-K (combined with its subsidiary registrants)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/0001032208-26-000010.txt",
+   "supports": "history vintage FY2025; the 'why'"
+  },
+  {
+   "id": "SE108",
+   "published": "2026-02-26",
+   "filed": "accepted 2026-02-26 10:57 ET, during the session",
+   "title": "Sempra Q4 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000008/0001032208-26-000008.txt",
+   "supports": "the Q4 2025 print and its EPS guidance"
+  },
+  {
+   "id": "SE110",
+   "published": "2026-05-07",
+   "filed": "accepted 2026-05-07 10:56 ET, during the session",
+   "title": "Sempra Q1 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000027/0001032208-26-000027.txt",
+   "supports": "the Q1 2026 print and its EPS guidance"
+  },
+  {
+   "id": "SE111",
+   "published": "2026-08-06",
+   "filed": "accepted 2026-08-06 10:50 ET, during the session",
+   "title": "Sempra Q2 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000043/0001032208-26-000043.txt",
+   "supports": "the Q2 2026 print and its EPS guidance"
+  },
+  {
+   "id": "SE112",
+   "published": "2026-11-05",
+   "filed": "accepted 2026-11-05 10:53 ET, during the session",
+   "title": "Sempra Q3 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000051/0001032208-26-000051.txt",
+   "supports": "the Q3 2026 print and its EPS guidance"
+  },
+  {
+   "id": "SE107",
+   "published": "2025-12-22",
+   "filed": "accepted 2025-12-19 17:22 ET, after the close: counts from 2025-12-22",
+   "title": "Sempra 8-K of 2025-12-19 (Item 7.01: reconciliations of the adjusted EPS guidance ranges, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220825000070/0001032208-25-000070.txt",
+   "supports": "the year's GAAP EPS guidance range; the next year's adjusted range's basis"
+  },
+  {
+   "id": "SE9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-22 18:07 ET, after the close: counts from 2007-02-23",
+   "title": "Sempra Energy FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1032208/000008652107000014/0000086521-07-000014.txt",
+   "supports": "history vintage FY2006; rule T: revenues of 2003-2006 (the five-year summary, 2002-2006), the pre-tax margin of 2005-2006, the utilities' net income of 2005-2006; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-12-11",
+   "title": "Yahoo Finance daily prices, Sempra common stock (NYSE: SRE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SRE/history",
+   "supports": "close $76.66 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY21 P/E distribution from 2016-12-12"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

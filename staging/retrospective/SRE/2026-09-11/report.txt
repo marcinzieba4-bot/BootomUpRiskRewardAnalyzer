@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SRE  ·  Sempra  ·  $83.34  ·  RETROSPECTIVE as of 2026-09-11
+  Signal: ◐ WATCHLIST   Ratio B: 1.57x   Adj gap: +0.49  [MODESTLY UNDERVALUED]
+  Point-in-time: 18 sources, latest published 2026-09-11; latest print Q2 2026 (Aug 6)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utilities (natural gas a  $    11.9  $  11.9  $  13.1      +0.0      +1.2
+    +3.8% revenues in FY25
+  Energy-related businesse  $     1.8  $   1.8  $   2.0      +0.0      +0.2
+    +4.7% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.7  $  13.7  $  15.1      +0.0      +1.4
+  FY2026E = FY25 $13.70B × (1 − 0.1%: no FY26 revenue guide in numbers, Q2 2026 revenue as reported, applied to the year (no FY26 revenue guide)); split pro rata to FY25 revenues by line (the statement of operations)
+  Q2 2026 (Aug 6): revenues $3.00B -0.1%; Utilities earnings +14.7%, utilities revenues +0.8%;
+  pre-tax margin 16.92% (+699.0bp); diluted EPS $1.21 vs $0.71
+  Activity: total revenues $2,997M vs $3,000M a year earlier; Sempra California (San Diego Gas & Electric plus Southern California Gas, one segment from the Q4 2023 release) $297M vs $259M; Utilities revenues, Table A's natural gas and electric rows: $1,364M and $1,158M vs $1,470M and $1,031M; income before income taxes $507M (16.92% of revenues) vs $298M (9.93%); the release's statement of operations prints no dividend row; EPS diluted $1.21 vs $0.71 (as reported: the release's adjusted $1.16 vs $0.89 also leaves out the foreign currency and inflation effects and the unrealized derivative marks, which recur); the Q1 2022 release: 'This non-GAAP financial measure also excludes the impact from foreign currency and inflation effects and associated undesignated derivatives and unrealized gains and losses on commodity derivatives, which we expect to occur in future periods, and which can vary significantly from one period to the next.'
+  FY26: no revenue or margin guide in numbers (BASE takes Q2 2026 revenue growth as reported); EPS $5.285 from the Q2 2026 release: 'Sempra is updating its full-year 2026 GAAP earnings-per-common share (EPS) guidance range to $5.02 to $5.55, reflecting actual results through the second quarter' (GAAP: the adjusted range also leaves out the recurring marks); the year's adjusted range is display only from the 8-K of 2025-12-19: 'These non-GAAP financial measures also exclude the impact from foreign currency and inflation on our monetary positions in Mexico and net unrealized gains and losses on commodity and interest rate derivatives, which we expect to occur in future periods, and which can vary significantly from one period to the next.' (SE107): the adjusted range leaves out marks the company expects in future periods, recurring items (the 2021 reading), so it is not the company's figure excluding only one-offs; a GAAP range of the year, where published, is the guide
+
+  FY2026E EPS check:  $13.7B × 8.5% pre-tax × (1−60.0%) ÷ 0.656B  =  $0.71  (FY2026E: EPS guide (GAAP, diluted), the Q2 2026 release's EPS guidance $5.02-5.55, midpoint = $5.285)
+  FY2028E BEAR check: $13.7B × 8.5% ÷ 0.694B  =  $0.67  (scenario $2.05)
+  FY2028E BULL check: $15.1B × 8.9% ÷ 0.694B  =  $0.78  (scenario $5.39)
+  Every 1pp of pre-tax margin ≈ $0.08 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utilities earnings growth          -46.0%  ≥-19.0%    ≥8.0%   ≥31.0%    +14.7%  ▲ BULL  ███░
+  Utilities revenue growth           -58.0%  ≥-25.0%    ≥9.0%   ≥28.0%     +0.8%  ◦ BASE  ██░░
+  Revenue growth                     -57.0%  ≥-22.0%   ≥14.0%   ≥30.0%     -0.1%  ◦ BASE  ██░░
+  Pre-tax margin change             -1060.0bp  ≥-570.0bp  ≥-80.0bp  ≥850.0bp  +699.0bp  ▲ BULL  ███░
+  EPS growth (continuing operations)   -79.0%  ≥-32.0%   ≥15.0%   ≥34.0%    +70.4%  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   2.51 / 4.00  (back-solved from $83 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 3.00  →  Gap +0.49  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenues +3.9%; Q2 Sempra Utilities earnings +14.7%, pre-tax margin 16.92% (+699bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.8x FY26E vs a 19.8x 10-yr ex-FY21 median (14th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY26 revenue guide in numbers, Q2 2026 revenue as reported -0.1% vs a 7.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY25 free cash flow $(6.05)B (consolidated), dividend $2.63 a year, common dividends paid $1,603M in 2025; repurchases of common stock $58M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utilities earnings growth           +14.7%    -46.0%  -60.7%  Rate cases and cost recovery go again…
+  Utilities revenue growth             +0.8%    -58.0%  -58.8%  Utility rates, loads and gas and powe…
+  Revenue growth                       -0.1%    -57.0%  -56.9%  Commodity prices, volumes and the glo…
+  Pre-tax margin change             +699.0bp  -1060.0bp  -1759.0bp  Costs, charges and write-downs outrun…
+  EPS growth (continuing operations)    +70.4%    -79.0%  -149.4%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$52  (model)  /  $32 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: Utilities earnings growth went from -0.6% (Q1 2026) to +14.7% (Q2 2026);
+  the bear case needs the utilities' revenues (+0.8% now) and revenues
+  (-0.1% now) to give way as well. SDG&E's and SoCalGas's rate-regulated earnings carry about half of it;
+  the bear needs the rate cases and the global businesses to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.29  (FY2026E: EPS guide (GAAP, diluted), the Q2 2026 release's EPS guidance $5.02-5.55, midpoint = $5.285)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2016 18.8x, 2017 18.6x, 2018 18.1x, 2019 15.7x, 2020 11.0x, 2022 19.9x, 2023 13.6x, 2024 15.0x, 2025 23.2x, 2026 15.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $85/share
+  Current $83 vs Updated EPP $85:  -1%  ✓ BELOW panic floor — deep-value zone
+  Bear $32 vs Updated EPP $85:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utilities earnings growth                  -19.0      -33.7   BASE floor (vs +15 now)
+  Utilities revenue growth                   -25.0      -25.8   BASE floor (vs +1 now)
+  Revenue growth                             -22.0      -21.9   BASE floor (vs -0 now)
+  Pre-tax margin change                     -570.0    -1269.0   BASE floor (vs +699 now)
+  EPS growth (continuing operations)           -32.0     -102.4   BASE floor (vs +70 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.29 × (1+0.0%)² = $5.29
+  At 19x P/E (conservative):  $100/share
+  + Cumul. dividends (2yr):  +$5.42/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $100  (▲17 from $83)
+  Conservative total return:  +27% over 2yr  = +13%/yr
+
+  At 15.8x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2028E EPS of $4.10,
+  i.e. -11.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $79.59  –  $101.04  (at 17th pct of range)
+  Annual dividend:      $2.63/share  (yield 3.2%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.11
+  1-sigma range (1yr):  $66  –  $101  ($83 ± 21%)
+  2-sigma range (1yr):  $49  –  $118
+  ────────────────────────────────────────────────────────────
+  Bear $32 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A California utility holding company with energy infrastructure and commodities businesses with a 0.1 beta: the stock is +2% off its August
+  low while Utilities earnings growth went from -0.6% (Q1 2026) to +14.7% (Q2 2026).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.05  15.4x  $     32     6.7%      9.1%    -2.4pp  EPS -37.8%/yr (worst year FY16-FY25 ex-FY21, capped at 0%); P/E to its 10th pct
+  BASE        4.97  19.8x  $     98    23.5%     31.7%    -8.3pp  EPS -3.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr ex-FY21 median
+  BULL        5.39  21.5x  $    116    58.7%     49.8%    +8.9pp  EPS +1.0%/yr (FY16-FY25 ex-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.62  25.9x  $    197    11.1%      9.4%    +1.7pp  EPS +20.1%/yr (best 2-yr run FY16-FY25 ex-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $115  /  Market EV: $110  /  Current: $83
+  Conservative EV (2yr, ④): $100 + $5.42 divs = $106 total value
+  Downside (→ Bear $32): 61.6%   Upside (→ Bull $116): 39.2%   Ratio B 1.57x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $83 the market needs $110 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.51 against a model
+  read of 3.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.57x      -1%    +0.49  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.87x      -1%    +0.88  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.21x      -1%    +0.09  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.41x      -1%    +0.57  UNDERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.83x      -1%    +0.39  MODESTLY UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.57x      -1%    +0.79  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.57x     -17%    +0.49  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.57x      -1%    +0.74  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (early November) — the next read on the utilities' earnings (+14.7% now) and revenues (+0.8% now)
+  (2) Margins — pre-tax +699.0bp in Q2 2026: rate cases, commodity markets, the global businesses and charges
+  (3) The FY26 outlook — EPS $5.285 (the Q2 2026 release's EPS guidance $5.02-5.55, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY25 net cash provided by operating activities $4,565M less expenditures for property, plant and equipment $10,612M (consolidated)
+  (5) Capital return at 16x — common dividends paid $1,603M in 2025; repurchases of common stock $58M (the statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $85  |  ADD below ~$83  |  TRIM above $116
+════════════════════════════════════════════════════════════════════════
+
