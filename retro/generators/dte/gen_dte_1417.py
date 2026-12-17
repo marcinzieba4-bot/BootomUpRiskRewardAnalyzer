@@ -627,7 +627,7 @@ for acc, qtr, *_ in REL:
 # range in force or gives the next year's early outlook: read, not encoded)
 GUIDE_8K = [("0000936340-14-000124", "8-K of 2014-12-09 (Item 7.01)", 2014, [4.42, 4.62],
              "In the meetings and the presentation, DTE Energy increased its 2014 operating earnings guidance range from $4.28-$4.42 to "
-             "$4.42-$4.62 per share and provides an early outlook for its 2015 operating earnings per share guidance of $4.43-$4.67 per share."),
+             "$4.42-$4.62 per share"),                 # cut before the next year's early outlook (the NEE 2022-2026 quotation rule)
             ("0000936340-15-000156", "8-K of 2015-09-28 (Item 7.01)", 2015, [4.65, 4.91],
              "In the meetings and the presentation, DTE Energy increased its 2015 operating earnings per share guidance to $4.65-$4.91 per share "
              "from $4.54-$4.90 per share."),
