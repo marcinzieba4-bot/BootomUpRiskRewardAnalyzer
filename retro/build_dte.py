@@ -149,7 +149,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert not [x for x in facts["splits"] if x["published"] <= as_of or x["effective"] <= as_of], \
         (as_of, "the DTE builder has no split encoding yet")
     dists = facts.get("distributions", [])
-    assert {x["effective"] for x in dists} <= ENCODED_FACTORS, "a distribution the builder has no encoding for"
+    assert {x["effective"] for x in dists if x["effective"] <= as_of} <= ENCODED_FACTORS, (as_of, "a distribution with no encoding")
     assert not [d for d in yahoo if d <= as_of and d not in {x["effective"] for x in dists}], \
         (as_of, "a factor of the price data on or before AS_OF that the DTE builder has not encoded")
     fx = retro_tool.split_factor(chart, as_of)

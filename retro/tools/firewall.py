@@ -155,6 +155,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 DTE          # the DTE series (DTE Energy Company) in staging/retrospective (retro/README.md, "DTE")
     python3 retro/tools/firewall.py 2014-01-01 DTE          # DTE 2010-2013: also a planted CLOUD reading, utility and segment names and a sales note
     python3 retro/tools/firewall.py 2018-01-01 DTE          # DTE 2014-2017: also planted theme readings, a sales source and a basis statement's 'what'
+    python3 retro/tools/firewall.py 2022-01-01 DTE          # DTE 2018-2021: also planted EV and CRYPTO readings, a figures source and a later distribution
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
@@ -4057,6 +4058,11 @@ try:
         # (DTE 2014-2017) the vintage's reading of every theme, the print's electric sales source and the basis statement's 'what'
         v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         last.update(gwh_source=last["source"], gwh_note="PLANTED", fy_note="PLANTED", fy_test="PLANTED")
+        # (DTE 2018-2021) the vintage's EV and CRYPTO readings, the print's statement-figures source and note, and a later distribution
+        v["theme_reads"].update({"EV": "PLANTED", "CRYPTO": "PLANTED"})
+        last.update(figures_source=last["source"], figures_note="PLANTED")
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "spin-off",
+                                                  "note": "PLANTED", "completed_source": last["source"], "completed_note": "PLANTED"})
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):
