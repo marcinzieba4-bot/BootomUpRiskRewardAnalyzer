@@ -67285,6 +67285,223 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SRE/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
 
+### SRE 2022-2026: GAAP for every year from 2021 (the adjusted measure keeps leaving out recurring marks), FY2021 excluded as distorted, each year's range as published until its basis statement, the 2023 split, the name Sempra, GENAI and GLP1 reads
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for SRE, 2022-2026. same rules as before"); the code is the
+coordinating session's branch `claude/peaceful-goodall-nfkhoa` (3daeab1f99, "Merge SRE 2018-2021"); nothing else was merged in. This is
+SRE's last range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/SRE/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); any SRE profile in `data/business_profiles.json`, `reports/*.json`, `scripts/quality_classify.py` and
+any signal model at the repository root are 2026 analyses and were not opened. The DUK, EXC and WEC batches built in parallel sessions are
+separate; PCG, EIX, AEP, D, KMI, WMB, WEC, MNST and NFLX were read for method encodings only. Every judgement call below was decided before any
+2022-2026 outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py index 1032208 <dir>
+python3 retro/tools/edgar.py fetch 1032208 <dir> --from 2021-10-01 --to 2026-12-11 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/sre/gen_sre_2226.py --filings <dir> --facts-in <scratch>/SRE0821.json   # -> retro/facts/SRE.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_sre_2226.json                                   # 342/342
+python3 retro/build_sre.py --weekly 2008-01-01 2009-12-31                                          # the 105 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2010-01-04 2013-12-31                                          # the 209 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2014-01-06 2017-12-31                                          # the 208 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2018-01-01 2021-12-31                                          # the 209 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2022-01-03 2026-12-11                                          # 258 dates, 2022-01-07 .. 2026-12-11
+for d in staging/retrospective/SRE/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/sre/controls_sre.py --from 2022-01-01 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11
+python3 retro/generators/sre/sens_sre_2226.py <scratch>
+python3 retro/tools/firewall.py 2026-12-12 SRE      # and the cutoffs listed below
+```
+
+`<scratch>/SRE0821.json` is the 2008-2021 sheet (`gen_sre_1821.py`'s output, or `git show 3daeab1f99:retro/facts/SRE.json`). The `run`
+step was run serially, in one process that skips `cmd_run`'s index refresh after each folder and rebuilds `staging/retrospective/index.json`
+once at the end (the same checks and outputs; the per-folder refresh scans every series and took about 25 seconds a date); the index parses.
+The self-text scan also needs the eight filings of 2014-2021 whose rows the vintages carry (`edgar.py fetch` on each one's date) and
+`--allow GLP` (the GLP1 reading's own "GLP-1").
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `retro/tools/edgar.py`'s generic client
+name ("BottomUpRetro research-bot", no contact address); nothing here is reduced. Yahoo's SRE series answered without a refusal and still
+records one factor, the 2023-08-22 two-for-one split, now inside the range and encoded below.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K exhibit
+99.1: the statements of operations (Table A), the reconciliations of GAAP to adjusted earnings and of the adjusted to the GAAP EPS guidance
+ranges (Table A continued), the segment earnings (Table D), the guidance paragraphs, the split announcement and the dividend sentences); the
+FY2021-FY2025 10-Ks (Item 6 reserved in each: the statements of operations and cash flows, the holding company sentence, the Item 5
+listing sentence, the first risk factor, the greenhouse gas, natural gas and electric vehicle sentences, and a scan of each 10-K for
+cyclical, cloud, e-commerce, streaming, proved reserves, refinery, crypto, bitcoin, blockchain, digital currency, artificial intelligence,
+generative, data center, GLP-1, obesity and weight loss); the 8-K of 2023-05-16 (Items 5.03 and 5.07: the change of legal name); the 8-K of
+2025-12-19 (Item 7.01: the 2025 GAAP range and the 2026 adjusted range's basis, exhibit 99.1); and every other 8-K of October 2021 to
+December 2026 by its items and text (the IEnova minority sale completion, the ADIA purchase agreement of 2021-12-21 and its completion of
+2022-06-01, the Aliso Canyon settlement 8-K of 2022-10-12, the credit facility, the Port Arthur LNG EPC contract and final notice to proceed
+8-Ks, the 2024 General Rate Case decision 8-K of 2024-12-23, the 8-K of 2025-03-31 on the planned Ecogas and SI Partners sales, the Texas
+unified tracker 8-K of 2025-06-23 (an Item 7.01 return-on-equity effect at Oncor, no EPS figure), the California wildfire legislation 8-K
+of 2025-09-19, the SI Partners sale agreement 8-K of 2025-09-23 (an estimated tax charge, no EPS figure), the Track 2 and cost of capital
+proposed decisions 8-K of 2025-11-17, the SoCalGas Eaton litigation statement of 2026-01-21, the Oncor settlement and final order 8-Ks of
+2026-01-29 and 2026-04-17, the SDG&E TO6 settlement 8-K of 2026-03-26 ("expected to fall within its previously announced 2026 and 2027 EPS
+guidance ranges": words, no figure), the 2028 rate case applications 8-K of 2026-06-16, the SI Partners sale completion of 2026-11-12, the
+note offerings, officer, severance and annual meeting 8-Ks): none but the 8-K of 2025-12-19 states an EPS figure for a year. **Not read:**
+the 10-Qs, the exhibits 99.2 beyond their titles, the call transcripts, the investor-conference materials and the proxy statements. The fact
+sheet is generated by `gen_sre_2226.py`, appending to the 2008-2021 sheet with every earlier fact asserted unchanged: each figure is read
+from its own labelled row of a named table, every rate, margin and change computed, every quotation asserted in its own filing; the 342
+strings were checked with `verbatim.py` (342/342). Sources `SE86`-`SE112`. Decided on 2026-12-17, before any 2022-2026 outcome:
+
+- **The company and its listing.** NYSE: SRE on every date (the 10-Ks: "Our common stock is traded on the NYSE under the trading symbol
+  SRE ..."; the Mexican Stock Exchange listing is display text). **The legal name is Sempra from 2023-05-17** (`company_names`, the D and
+  WEC encoding, new in `build_sre.py`): the 8-K of 2023-05-16 (accepted 17:20 ET, counting from the next trading day) reports the 2023
+  annual meeting's approval of an amendment "to change the Company’s legal name" and the bylaws' "change of the Company’s legal name to
+  Sempra"; its cover names the registrant SEMPRA, former name SEMPRA ENERGY. The name applies from that date until a vintage carries it
+  (the FY2023 10-K on). The releases' "Sempra" before it is the brand, as decided in 2018-2021. The ADIA purchase of 10% of SI Partners
+  (2022-06-01), the Port Arthur LNG phase one, the Ecogas sale (completed in Q3 2026) and the sale of 45% of SI Partners to KKR's partners
+  (agreed 2025-09-22, completed 2026-11-12, after which Sempra holds 25% under the equity method) are in the figures as published, each
+  text until it closed; pro forma figures are unused.
+- **The split.** The Q2 2023 release (2023-08-03) announced "a two-for-one stock split in the form of a 100% stock dividend ... The company
+  expects its common stock to begin trading at the split-adjusted price on August 22, 2023.", Yahoo's split date: the `splits` record
+  (the WEC, MNST and NFLX encoding, new in `build_sre.py`). From 2023-08-22 every per-share fact published before it is divided by 2 and
+  every share count multiplied by 2, each by its own publication date (a vintage's year by its source's date, so the FY2022 vintage's 2022
+  $6.62 reads $3.31 and the carried 2014-2020 adjusted figures halve; a print's EPS and shares; a guide's range, its quote annotated; a
+  dividend rate), and prices are as traded (Yahoo's close times the factors after AS_OF: x2 before 2023-08-22, x1 from it). The Q3 2023
+  release and the FY2023 10-K are on the post-split basis as published. The builder still refuses a date on or after any factor of the
+  price data that no record encodes, and checks a record in force against the price data's date and ratio.
+- **Release timing.** Every earnings 8-K of the range was accepted during the session (10:42-11:19 ET). Two came on a Friday (Q4 2021 on
+  2022-02-25, Q3 2023 on 2023-11-03): each dates its own week and meets that day's close (the SCHW rule, as in the earlier ranges). Each 10-K
+  was public by the first weekly date after its Q4 release (FY2021 2022-02-25 15:44 ET, FY2022 2023-02-28 14:43 ET and FY2023 2024-02-27 15:59
+  ET during the session; FY2024 2025-02-25 16:57 ET and FY2025 2026-02-26 17:11 ET after the close, counting from the next trading day, the
+  week's model date), so, as before, **no Q4 print extends a vintage**. The 8-K of 2025-12-19 (17:22 ET, a Friday) counts from 2025-12-22.
+- **EPS: GAAP diluted EPS from continuing operations for every year from 2021** (the batch's deciding call, the 2021 reading carried on).
+  Every release of the range defines its adjusted earnings and adjusted EPS guidance to "also exclude the impact from foreign currency and
+  inflation ... and unrealized gains and losses on commodity derivatives [from 2025: commodity and interest rate derivatives], which we expect
+  to occur in future periods": recurring marks (the D, NEE, AEP and WMB reading decided for SRE in 2021), so the adjusted figures are not the
+  years excluding only one-offs. The 2011-2020 years keep the company's adjusted EPS as decided (2020 $8.03 and 2019 $6.78 from the Q4 2020
+  release; the Q4 2021 release's revised 2020 figure, $8.00, also leaves out the marks, so it is unused: the MMM 2022 and MA 2019 reading of a
+  methodology change, a seam as published). Each GAAP year faces the AAPL FY2002 test and its mirror on the after-tax items its Q4 release
+  lists other than the marks (`one_off_tests`, the items read row by row and asserted):
+  - **FY2021 ($4.01) is excluded as distorted**: the Aliso Canyon litigation ($1,148 million), the early debt redemptions ($122 million) and
+    the deferred tax asset's utilization ($72 million) less the RBS Sempra Commodities benefit ($50 million), $1,292 million of listed
+    one-offs, exceed the year's $1,254 million of earnings attributable to common shares, and no figure excluding only them is published
+    (the adjusted $8.43 also leaves out $91 million of marks). It is excluded as the latest year in the FY2021 vintage and is a gap after
+    (`eps_excluded`, "10-yr ex-FY21": its days leave every P/E window; EPS growth is measured only between years in the history). Kept at
+    GAAP it moves 52 classes (below), the batch's largest EPS call but one.
+  - FY2022 $6.62 (then $3.31 post-split; $319 million of items against $2,094 million), FY2023 $4.79 ($4 million net), FY2024 $4.42 ($418
+    million net) and FY2025 $2.75 (the Track 2 regulatory disallowances, the held-for-sale tax items of the SI Partners and Ecogas sales and
+    the TCJA tax credit allowance, $1,047 million against $1,796 million) are kept.
+  - **The vintages,** each the ten fiscal years to the latest one, Item 6 being reserved: the statement of operations' three years, the
+    earlier years carried from the latest earlier vintage: FY2021 (2022-02-25, 2012-2021), FY2022 (2023-02-28), FY2023 (2024-02-27; 2021-2023
+    on the post-split basis), FY2024 (2025-02-26) and FY2025 (2026-02-27, 2016-2025). Revenues and diluted shares from each statement,
+    the 2021 figures kept with the excluded year. **BEAR** is FY2012-FY2013's -3.9%/yr in the FY2021 vintage, FY2015-FY2016's -2.3%/yr in the FY2022 and
+    FY2023 vintages, FY2023-FY2024's -7.7%/yr in the FY2024 vintage and FY2024-FY2025's -37.8%/yr from the FY2025 10-K.
+- **Current-FY EPS: the midpoint of the latest earnings-per-share range for the year; a year's range is used as published until a filing
+  states the year's basis (`basis_statements`, the 2021 encoding), then the GAAP ranges the same filings publish are the guides (`basis:
+  GAAP`).** Every next-year range of the range is first given unlabelled ("full-year 2023 EPS guidance range of $8.60 to $9.20") and is first
+  described as adjusted, with the recurring marks left out, in the year's Q1 release (for 2026, in the 8-K of 2025-12-19), as the 2021 range
+  was in 2021; read mechanically as then:
+  - FY2021E GAAP $3.31 (the 2018-2021 batch's Q3 2021 range) on the 7 dates to 2022-02-18;
+  - FY2022E $8.40 (the Q4 2021 release's reaffirmed $8.10-8.70, first given in the Q2 2021 release) to the Q1 2022 release, then GAAP
+    $7.11-7.71, $6.90-7.50 and $7.07-7.37;
+  - FY2023E $8.90 (the Q4 2022 release's $8.60-9.20), then GAAP $8.76-9.36, $8.78-9.38 ($4.39-4.69 post-split) and $4.44-4.74 (the Q3 2023
+    release, "at or above the high-end" of the adjusted $4.30-4.60 in the quote);
+  - FY2024E $4.75 (the Q4 2023 release's narrowed $4.60-4.90), then GAAP $4.52-4.82, $4.74-5.04 and $4.86-5.16;
+  - FY2025E $4.50 (the Q4 2024 release's revised $4.30-4.70), then GAAP $4.25-4.65, $4.05-4.45, $3.05-3.45 (the held-for-sale tax items in)
+    and $2.38-2.78 from the 8-K of 2025-12-19 (the estimated Track 2 charge in), each one-off in as published (the 2021 Q3 rule: no range
+    excluding only them is published);
+  - FY2026E: the 2026 adjusted range is display only (the 8-K of 2025-12-19 states its basis; the Q4 2025 release reaffirms it "not
+    reconcilable to full-year 2026 GAAP EPS guidance range"), no GAAP range until the Q1 2026 release, so FY25's $2.75 stands on the 10
+    dates of 2026-02-27 to 2026-05-01 (the rollover rule), then GAAP $4.87-5.37, $5.02-5.55 and $7.41-8.41 (the Q3 2026 release, with the
+    Ecogas gain and the expected SI Partners gain in, as published).
+  - The 2027 range of the Q4 2025 release ($5.10-5.70) is never a current year: quoted in the generator, not encoded.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's total revenue growth as reported plus the buyback, as before
+  (-44.5% on Q1 2024's gas-price fall to +71.7% on Q1 2023's; the share issuance reads as dilution through the diluted counts).
+- **Prints.** As before (the pre-tax margin, the quarter's own columns, EPS as reported), with:
+  - **the EPS signal as reported on every print** (the 2021 rule: each release's adjusted EPS also leaves out the recurring marks; the
+    adjusted figures and the release's own basis sentence in each note);
+  - **the utilities revenue line read as Table A's natural gas plus electric rows** from the Q4 2021 release, which drops the "Utilities"
+    total (the same line as rule T's gas plus electric, asserted to add up with energy-related to total revenues);
+  - **the California utilities' earnings on Table D's "Sempra California" row from the Q4 2023 release** (SDG&E plus SoCalGas reported as one
+    segment, its year-ago column equal to the earlier rows' sum: $494 million for Q4 2022), SDG&E plus SoCalGas before;
+  - Q3 2022's year-ago quarter is the Aliso Canyon loss ($(2.03), EPS growth over its absolute value, the CAT rule).
+- **Dividends:** the Q4 releases' declared quarterly dividends, $1.145, $1.19, then $0.62, $0.645 and $0.6575 (the 2023 rate halved from the
+  split, $0.595); no other release prints a dividend row.
+- **Durability: DURABLE, risk 2,** as before: no FY2021-FY2025 10-K uses the word cyclical (asserted). The "why" quotes each vintage's
+  holding company sentence ("We are a California-based holding company with energy infrastructure investments in North America.", FY2025:
+  "We are a holding company whose principal businesses are regulated utilities in California and Texas.") and its first risk factor.
+- **Live themes** (`theme_reads`): **GENAI (live 2022-11-30) and GLP1 (live 2023-08-08) join** (the builder's theme order extended), all
+  nine read on each vintage 10-K's words and out of scope, the watch list empty: GENAI, no FY2021-FY2023 10-K contains artificial
+  intelligence or generative, and the FY2024 and FY2025 10-Ks' artificial intelligence words are a technology Sempra adopts and a cyber risk,
+  the FY2025 10-K's data centers load its Texas utility serves (the EIX, AEP, D and PCG reading); GLP1, no 10-K contains GLP-1, obesity or
+  weight loss; CLOUD, the FY2025 10-K's one cloud sentence is its own systems' vendors; EV, each 10-K's electric vehicle infrastructure is
+  an investment of its electric utility; ENERGY_TRANSITION, no reserves or refinery (the GHG and natural gas words quoted as its utilities'
+  regulation risks); ECOMMERCE, STREAMING and CRYPTO, no words.
+- **Anachronism list:** "Port Arthur LNG Phase 2" (2022-11-03, EDGAR full-text search: 22 hits, all returned; none from 2001-01-01 to the
+  day before) joins `taxonomy_eras.json`; no model of any ticker contains it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates, with no warning.** A first draft's vintage note named the 2025 interest rate marks in every
+  vintage, the source title of the 8-K of 2025-12-19 named the next year in a 2025 model, and some guide quotes carried the next year's
+  range (calendar-year warnings); each was reworded or cut before any commit.
+- **Verbatim** 342/342; **forward references** 0 in the 85 dated facts of 2022-2026 (a first draft quoted the Q1 2022 release in the Q4
+  2021 print's note; it now quotes the Q4 2021 release's own sentence); **self-text** 0 misses of 1,243 tokens over 85 facts (with `--allow
+  GLP`; a first draft's computed utilities revenue sums and a derived $2,843 million were reworded to the rows' own figures); **leak scan**
+  0 hits in 102,788 (model, later token) pairs, after dropping the 20,338 later tokens an earlier fact or the engine already carries; the
+  latest print's own token is in each of the 258 models.
+- **Controls** (`controls_sre.py --from 2022-01-01 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11`, in memory): each print's revenues
+  +10% with every derived field re-derived, each vintage's last-year EPS and revenue, each EPS guide +$0.10, each basis statement's quote
+  planted, each dividend $0.99 and the change of name set to CTRL NAME (new in `controls_sre.py`): 57 controls (20 prints, 5 vintages, 21
+  guides, 5 basis statements, 5 dividends, 1 name), every one changing dates on or after its publication (the 2026 basis statement first on
+  2026-02-27, when 2026 becomes the current year); none changes an earlier date.
+- **Regression:** the shared code is untouched but for `build_sre.py` (the split, the name, the GENAI and GLP1 order, check_print before any
+  restatement), `controls_sre.py` (the name control), `firewall.py`'s SRE plant and `taxonomy_eras.json`'s one term; the 731 2008-2021 SRE
+  models rebuild byte-identically and no other ticker's model changes.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 29 cutoffs
+  (2022-01-15, 2022-02-25 and 2022-02-26 (the Friday Q4 2021 print and the FY2021 10-K), 2022-05-06, 2022-08-05, 2022-11-04, 2022-12-01
+  (after GENAI's live date), 2023-03-01, 2023-05-05, 2023-05-17 (the name), 2023-08-04, 2023-08-09 (after GLP1's), 2023-08-22 (the split),
+  2023-11-03 and 2023-11-04 (the Friday print), 2024-02-28, 2024-05-08, 2024-08-07, 2024-11-07, 2025-02-26, 2025-05-09, 2025-08-08,
+  2025-11-06, 2025-12-22 (the 8-K of 2025-12-19), 2026-02-27, 2026-05-08, 2026-08-07, 2026-11-06 and 2026-12-12: 733 to 989 dates each,
+  the 2008-2021 dates included), 0 files changed and no planted text; the price caches parse after the runs. The SRE plant now adds the
+  later vintage's GENAI and GLP1 readings and a later change of company name.
+
+Seen in the build (method behaviour, not tuned). **RICH 103, CHEAP 147, FAIR 8 of 258 dates** (the offline classifier and `retro_tool run`
+agree); legacy tiers BUY 148, AVOID 54, ACCUMULATE 30, WATCHLIST 26.
+- **The window holds Sempra's own 2012-2026 multiples less 2021's days:** the median 19.5-20.5x throughout, as the post-split prices meet
+  the halved EPS.
+- **FY21E GAAP $3.31** (2022-01-07 to 2022-02-18, 7 dates): $132-139, 40-42x: RICH, on the GAAP range with the Aliso Canyon charge.
+- **FY22E $8.40, then GAAP $7.41, $7.20, $7.22** (2022-02-25 to 2023-02-24, 53 dates): CHEAP on the 10 of the range as published (16.8x),
+  RICH 9 and CHEAP 4 on $7.41 (21-22x, the 95th percentile), then CHEAP 23, FAIR 7.
+- **FY23E $8.90, then GAAP $9.06, $9.08, $4.54, $4.59** (2023-03-01 to 2024-02-23, 52 dates): CHEAP 48, RICH 4 (March 2023), at 15-17x
+  against a 20.4-20.5x median.
+- **FY24E $4.75, then GAAP $4.67, $4.89, $5.01** (2024-02-28 to 2025-02-21, 52 dates): CHEAP 23, RICH 28 (the 13 dates after Q1 2024's
+  -44.5% revenue, and 15 from 2024-11-07 at 17.9x and up), FAIR 1.
+- **FY25E $4.50, then GAAP $4.45, $4.25, $3.25, $2.58** (2025-02-26 to 2026-02-20, 52 dates): CHEAP 21, then RICH 31 (2 in July 2025 and
+  every date from 2025-08-08, at 19-34x as the GAAP ranges take in the held-for-sale tax items and the Track 2 charge).
+- **FY26E: FY25's $2.75, then GAAP $5.12, $5.285, $7.91** (2026-02-27 to 2026-12-11, 42 dates): RICH 24 (35x on $2.75, then 17.9x), CHEAP 18
+  (the 15.9x of Q2 2026 and the 9.7-9.9x of the Q3 2026 range with the sale gains).
+
+How far each call moves the classes (the 258 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_sre_2226.py`; no outcome consulted):
+- **every data signal at its BEAR value:** 114 classes (CHEAP to RICH 103, FAIR to RICH 8, CHEAP to FAIR 3); **at XBULL:** 57 (RICH to CHEAP 39,
+  RICH to FAIR 12, FAIR to CHEAP 6): the largest;
+- **no EPS guide used from 2022** (the last full year's EPS): 77 classes (CHEAP to RICH 55) and 112 tiers;
+- **FY2021 kept at GAAP** ($4.01, then $2.01): 52 classes (CHEAP to RICH 21, CHEAP to FAIR 17, FAIR to RICH 7, RICH to CHEAP 6, RICH to FAIR 1) and
+  176 tiers, 2022-03-18 to 2026-10-30: the batch's deciding EPS call;
+- **a five-year P/E window:** 47 classes and 39 tiers;
+- **the marks read as one-offs** (the company's adjusted EPS for 2021-2025, the adjusted ranges as the guides, the prints at the adjusted
+  EPS): 45 classes (CHEAP to RICH 15, RICH to CHEAP 11, RICH to FAIR 9, FAIR to CHEAP 7, CHEAP to FAIR 2, FAIR to RICH 1) and 106 tiers;
+- **2019-2020 at GAAP from continuing operations** ($6.13, $6.58) in the 2021-2025 vintages: 12 classes (FAIR to CHEAP 7, RICH to CHEAP 5) and 40
+  tiers;
+- **each year's range display only from its first filing** (no unlabelled range used as published): 5 classes (CHEAP to RICH, all in March
+  2023) and 13 tiers.
+
+Judgement calls that could carry hindsight:
+- GAAP for every year from 2021, the company's adjusted measure read as leaving out recurring marks (the 2021 reading carried on; 45 classes
+  the other way), decided by a builder who knows the company kept excluding them;
+- FY2021 excluded as distorted on a $38 million margin of the AAPL FY2002 test ($1,292 million of one-offs against $1,254 million; kept, 52
+  classes), the Aliso Canyon litigation, the debt redemptions and the deferred tax asset's utilization read as one-offs;
+- 2019-2020 kept at the company's pre-2021 adjusted figures (12 classes at GAAP);
+- each year's unlabelled range used as published until its basis statement (the 2021 reading; 5 classes), and the GAAP ranges with their
+  one-offs in after it (the held-for-sale tax items, the Track 2 charge and the 2026 sale gains: no range excluding only them is published);
+- the "Sempra California" row read as the frozen SDG&E plus SoCalGas line, and Table A's natural gas plus electric rows as the utilities
+  revenue line;
+- DURABLE, risk 2, and every live theme out of scope (GENAI as a technology Sempra adopts and data-center load; ENERGY_TRANSITION on "no
+  reserves or refinery" for a gas utility and LNG holding company);
+- the parts of the filings listed as not read: a number guided only on a call or at an unfiled conference would be missed, though every
+  release and every 8-K's text was read.
+
 ## EXC (Exelon Corporation): the eighty-fifth ticker, in staging, 2008-2009
 
 The EXC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
