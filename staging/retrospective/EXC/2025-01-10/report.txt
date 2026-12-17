@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EXC  ·  Exelon Corporation  ·  $37.30  ·  RETROSPECTIVE as of 2025-01-10
+  Signal: ◎ ACCUMULATE   Ratio B: 0.80x   Adj gap: +0.62  [UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2025-01-10; latest print Q3 2024 (Oct 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  ComEd                     $     8.1  $   8.1  $   7.7      +0.0      -0.4
+    +36.2% revenues in FY23
+  PECO                      $     4.0  $   4.0  $   3.8      +0.0      -0.2
+    -0.2% revenues in FY23
+  BGE, PHI and other        $    10.3  $  10.3  $   9.8      +0.0      -0.5
+    +6.1% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    22.4  $  22.4  $  21.3      +0.0      -1.1
+  FY2024E = FY23 $21.73B × (1 + 2.9%: no FY24 revenue guide, Q3 2024 revenue growth (the release's statements), applied to the year (no FY24 revenue guide)); split pro rata to FY23 operating revenues by registrant (ComEd's and PECO's own statements of operations, the rest of Exelon's continuing total)
+  Q3 2024 (Oct 30): revenues $6.15B +2.9%; nuclear output n/r, retail deliveries +0.4%;
+  operating margin 19.43% (+65.0bp); GAAP EPS $0.70 vs $0.70
+  Activity: operating revenues $6,154M vs $5,980M, operating income $1,196M vs $1,123M (the release's consolidating statements of operations: continuing operations, the utilities and the holding company, the year-ago quarter as the release shows it); no Generation statistics: Generation (Constellation) was distributed on 2022-02-01 and is a discontinued operation, so the nuclear signal is n/r and scores BASE; ComEd's and PECO's total retail electric deliveries 33,590 vs 33,455 GWh (ComEd 23,391 vs 23,269, PECO 10,199 vs 10,186; the rows the releases label 'Total rate-regulated electric revenues', their first two cells the deliveries in GWh, each the sum of its four customer classes; BGE's and PHI's are not in the signal); EPS GAAP $0.70 vs $0.70 diluted (GAAP net income; adjusted (non-GAAP) operating $0.71 vs $0.67, which removes Mark-to-market impact of economic hedging activities, a recurring mark)
+  FY24: no revenue or margin guide in numbers (BASE takes Q3 2024 revenue growth); EPS $2.45 (adjusted, one-offs only) from the Q4 2023 release: 'Exelon introduced a guidance range for 2024 Adjusted (non-GAAP) Operating Earnings of $2.40-$2.50 per share.' (every range is the company's adjusted (non-GAAP) operating EPS; for 2022 and 2023 the measure still removed the recurring mark-to-market of economic hedging, so those ranges were display only; from the Q4 2023 release each year's range is introduced with 'There are no adjustments between <year> projected GAAP earnings and Adjusted (non-GAAP) operating earnings currently.' and the year's reconciliations list only one-offs, so the range is the company's figure excluding only one-offs (the ACN rule): the field); 'There are no adjustments between 2024 projected GAAP Earnings and Adjusted (non-GAAP) Operating Earnings currently.'
+
+  FY2024E EPS check:  $22.4B × 12.4% pre-tax × (1−13.8%) ÷ 1.004B  =  $2.39  (FY2024E: EPS guide, the Q4 2023 release's adjusted (non-GAAP) operating EPS range $2.40-2.50, which excludes only listed one-offs, midpoint = $2.45)
+  FY2026E BEAR check: $22.4B × 12.4% ÷ 1.036B  =  $2.32  (scenario $0.66)
+  FY2026E BULL check: $21.3B × 12.8% ÷ 1.036B  =  $2.27  (scenario $2.57)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nuclear output growth               -3.0%   ≥-1.0%    ≥1.0%   ≥16.0%       n/r  ◦ BASE  ██░░
+  Retail deliveries growth            -5.0%   ≥-2.0%    ≥2.0%    ≥5.0%     +0.4%  ◦ BASE  ██░░
+  Revenue growth                     -15.0%   ≥-7.0%    ≥2.0%    ≥9.0%     +2.9%  ▲ BULL  ███░
+  Operating margin change           -1380.0bp  ≥-740.0bp  ≥-100.0bp  ≥890.0bp   +65.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                 -116.0%  ≥-50.0%   ≥16.0%  ≥105.0%     +0.0%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.02 / 4.00  (back-solved from $37 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.20  →  Adj composite 2.64  →  Gap +0.62  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues +13.9%; Q3 nuclear output n/r, retail deliveries +0.4%, operating margin 19.43% (+65bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.2x FY24E vs a 19.2x 10-yr ex-FY16 median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
+    -  Growth vs own history: no FY24 revenue guide, Q3 2024 revenue growth (the release's statements) +2.9% vs a 7.0% 9-yr median  (-0.41 × 20%  =  -0.082)
+    +  FY23 free cash flow $(2.71)B (consolidated), dividend $1.52 a year, dividends paid on common stock $1,433M in 2023; no treasury stock purchased  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nuclear output growth                  n/r     -3.0%     n/r  Generation distributed 2022-02-01: n/r
+  Retail deliveries growth             +0.4%     -5.0%   -5.4%  Weather and industrial demand fall
+  Revenue growth                       +2.9%    -15.0%  -17.9%  Power prices and volumes fall
+  Operating margin change            +65.0bp  -1380.0bp  -1445.0bp  Costs, charges and hedge marks outrun…
+  EPS growth (GAAP)                    +0.0%   -116.0%  -116.0%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$21  (model)  /  $7 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: ComEd's and PECO's retail deliveries +0.4% in Q3 2024; Generation's nuclear output n/r (Q2 2024) to n/r (Q3 2024), the fleet distributed on 2022-02-01;
+  the bear case needs retail deliveries (+0.4% now) and revenues
+  (+2.9% now) to give way as well. ComEd, PECO, BGE and PHI's rate base carries the earnings since the
+  2022-02-01 distribution; the bear needs rate cases and costs to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.45  (FY2024E: EPS guide, the Q4 2023 release's adjusted (non-GAAP) operating EPS range $2.40-2.50, which excludes only listed one-offs, midpoint = $2.45)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2015 10.0x, 2017 8.4x, 2018 17.4x, 2019 28.8x, 2020 26.5x, 2021 23.4x, 2022 17.1x, 2023 14.7x, 2024 13.7x, 2025 15.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $39/share
+  Current $37 vs Updated EPP $39:  -5%  ✓ BELOW panic floor — deep-value zone
+  Bear $7 vs Updated EPP $39:  -82%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nuclear output growth                       -1.0        n/r   BASE floor (not reported now)
+  Retail deliveries growth                    -2.0       -2.4   BASE floor (vs +0 now)
+  Revenue growth                              -7.0       -9.9   BASE floor (vs +3 now)
+  Operating margin change                   -740.0     -805.0   BASE floor (vs +65 now)
+  EPS growth (GAAP)                          -50.0      -50.0   BASE floor (vs +0 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.45 × (1+0.0%)² = $2.45
+  At 19x P/E (conservative):  $47/share
+  + Cumul. dividends (2yr):  +$3.13/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $47  (▲9 from $37)
+  Conservative total return:  +33% over 2yr  = +17%/yr
+
+  At 15.2x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2026E EPS of $1.80,
+  i.e. -14.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $33.35  –  $41.19  (at 50th pct of range)
+  Annual dividend:      $1.52/share  (yield 4.1%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.03
+  1-sigma range (1yr):  $31  –  $44  ($37 ± 18%)
+  2-sigma range (1yr):  $24  –  $51
+  ────────────────────────────────────────────────────────────
+  Bear $7 requires:  ~4.6σ price move  (unusual — requires fundamental break)
+  A utility services holding company (regulated electric and gas transmission and distribution) with a 0.0 beta: the stock is +11% off its February
+  low while ComEd's and PECO's retail deliveries +0.4% in Q3 2024; Generation's nuclear output n/r (Q2 2024) to n/r (Q3 2024), the fleet distributed on 2022-02-01.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.66  10.3x  $      7    12.9%     17.4%    -4.4pp  EPS -48.0%/yr (worst year FY14-FY23 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.52  19.2x  $     48    45.2%     60.6%   -15.4pp  EPS +1.3%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        2.57  29.3x  $     75    35.2%     18.6%   +16.6pp  EPS +2.5%/yr (FY14-FY23 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.51  32.8x  $    148     6.6%      3.5%    +3.1pp  EPS +35.7%/yr (best 2-yr run FY14-FY23 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $59  /  Market EV: $49  /  Current: $37
+  Conservative EV (2yr, ④): $47 + $3.13 divs = $50 total value
+  Downside (→ Bear $7): 81.2%   Upside (→ Bull $75): 101.1%   Ratio B 0.80x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $37 the market needs $49 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.02 against a model
+  read of 2.64: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.80x      -5%    +0.62  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.58x      -5%    +1.04  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.68x      -5%    +0.12  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.74x      -5%    +0.69  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.85x      -5%    +0.58  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.80x      -5%    +0.92  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.80x     -20%    +0.62  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.80x      -5%    +0.77  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (February) — the next read on retail deliveries (+0.4% now); nuclear output n/r (Generation distributed 2022-02-01)
+  (2) Margins — operating +65.0bp in Q3 2024: rate cases, regulatory recoveries, costs and charges
+  (3) The FY24 outlook — GAAP EPS $2.45 (the Q4 2023 release's adjusted (non-GAAP) operating EPS range $2.40-2.50, which excludes only listed one-offs, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY23 net cash flows provided by operating activities $4,703M less capital expenditures $7,408M (the utilities' delivery systems)
+  (5) Capital return at 15x — dividends paid on common stock $1,433M in 2023; no treasury stock purchased: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $39  |  ADD below ~$41  |  TRIM above $75
+════════════════════════════════════════════════════════════════════════
+

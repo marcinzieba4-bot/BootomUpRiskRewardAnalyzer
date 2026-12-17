@@ -52,6 +52,15 @@ every date (the adjusted ranges display only); ComEd's deliveries are not report
 the deliveries signal is n/r there and scores BASE (the engine is None-tolerant); Nasdaq from 2019-09-25 (the 8-K of 2019-09-13); EV and
 CRYPTO read on each 10-K's words, out of scope; the planned separation of Generation (the 8-K of 2021-02-24) is text only while pending.
 
+2022-2026 (retro/README.md, "EXC 2022-2026"): the Constellation distribution (one share for every three, 2022-02-01; Yahoo's 1402:1000
+factor of 2022-02-02) is a 'distributions' record, prices as traded, the exc2 engine (a wording copy) from it; the FY2021 10-K (no Q4 2021
+release) is the FY2021 vintage, with Generation, and the Q4 2021 print (the year less the nine months); the 8-K of 2022-06-30 recasts
+2019-2021 without Generation (a vintage of its own); the releases from Q1 2022 print continuing operations, so the nuclear signal is n/r
+(the diluted shares from the same day's 10-Q, a Q4's from the 10-K); GAAP EPS from continuing operations while a year's reconciliation
+lists the recurring hedge marks (2021-2023), the company's adjusted EPS for 2024-2025 (one-offs only) and the 2024-2026 adjusted ranges
+as the guide ('adjusted_oneoff'); a print's EPS is the adjusted figure where both quarters list only one-offs (from Q1 2025); GENAI and
+GLP1 read on each 10-K's words, out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open; the four released on a Friday
 (2007-10-26, 2008-10-24, 2009-07-24, 2009-10-23) date their own week (the ACN Good Friday and AVGO rule).
@@ -63,6 +72,7 @@ Usage
   python3 retro/build_exc.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_exc.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_exc.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_exc.py --weekly 2022-01-03 2026-12-11
   python3 retro/build_exc.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EXC/<AS_OF>
 """
@@ -85,6 +95,8 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "EXC.json")
 ENGINE = os.path.join(HERE, "templates", "exc_engine.py.tmpl")
+ENGINE2 = os.path.join(HERE, "templates", "exc2_engine.py.tmpl")   # (EXC 2022-2026) the wording copy after the 2022-02-01 distribution
+ENCODED_DISTRIBUTIONS = {"2022-02-02"}   # (EXC 2022-2026) Yahoo's 1402:1000 factor: the Constellation distribution
 OUT = os.path.join(ROOT, "staging", "retrospective", "EXC")
 SYMBOL = "EXC"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -96,13 +108,15 @@ FIRST_PER_SHARE = "2004-05-06"     # the 2-for-1 split: every per-share fact a m
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "opm",
               "opm_bp", "nuc_pct", "dlv_pct", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "sales_note", "nuc_note",
               "dlv_note", "eps_note", "next_print", "source_title", "fy_actual",
-              "shares_note", "shares_later"}   # (EXC 2014-2017) a release with no share count (Q1 2016): the 10-Q's from its own date
+              "shares_note", "shares_later",   # (EXC 2014-2017) a release with no share count (Q1 2016): the 10-Q's from its own date
+              "eps_basis"}   # (EXC 2022-2026) 'adjusted': both quarters' adjustments are listed one-offs, so the company's figures
 RAW_KEYS = {"rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "nuc_gwh", "nuc_prior_gwh", "comed_gwh", "comed_prior_gwh", "peco_gwh",
             "peco_prior_gwh", "eps_q", "eps_q_prior", "eps_adj_q", "eps_adj_q_prior", "dil_sh_m"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note",
             "rows"}
 FYA_OPTIONAL = {"excluded"}   # (EXC 2014-2017) a year excluded as distorted (the AAPL FY2002 test): the latest year, then a gap
-GUIDE_KEYS = {"fy", "published", "source", "doc", "basis", "eps_guide", "quote", "adjusted_shown", "adjusted_quote"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "basis", "eps_guide", "quote", "adjusted_shown", "adjusted_quote",
+              "gaap_quote"}   # (EXC 2022-2026) basis 'adjusted_oneoff': the company's range excluding only one-offs, the field
 
 
 def fiscal_year_end(n):
@@ -153,19 +167,25 @@ def check_print(p):
     assert set(r) == RAW_KEYS, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g1(r["rev_prior_m"], r["rev_m"]), "opm": mg(r["oi_m"], r["rev_m"]),
             "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
-            "nuc_pct": g1(r["nuc_prior_gwh"], r["nuc_gwh"]),
+            "nuc_pct": (None if r["nuc_gwh"] is None else       # (EXC 2022-2026) Generation distributed: n/r
+                        g1(r["nuc_prior_gwh"], r["nuc_gwh"])),
             "dlv_pct": (None if r["comed_gwh"] is None else       # (EXC 2018-2021) ComEd's deliveries not reported: n/r
                         g1(r["comed_prior_gwh"] + r["peco_prior_gwh"], r["comed_gwh"] + r["peco_gwh"])),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g1(r["eps_q_prior"], r["eps_q"]),
+            **({"eps_q": r["eps_adj_q"], "eps_q_prior": r["eps_adj_q_prior"], "eps_pct": g1(r["eps_adj_q_prior"], r["eps_adj_q"])}
+               if p.get("eps_basis") == "adjusted" else {}),
             "diluted_shares_m": r["dil_sh_m"]}
     assert (r["comed_gwh"] is None) == (r["comed_prior_gwh"] is None), (p["quarter"], "ComEd's deliveries, both quarters or neither")
+    assert (r["nuc_gwh"] is None) == (r["nuc_prior_gwh"] is None), (p["quarter"], "nuclear supply, both quarters or neither")
+    assert p.get("eps_basis") in (None, "adjusted"), (p["quarter"], "eps_basis")
     for k, v in want.items():
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
         assert p["q"] == 4 and FYA_KEYS <= set(p["fy_actual"]) <= FYA_KEYS | FYA_OPTIONAL and p["fy_actual"]["fy"] == p["fy"], \
             (p["quarter"], "fy_actual")
     if "shares_later" in p:
-        assert set(p["shares_later"]) == {"published", "source", "dil_sh_m", "note", "row"} and p["shares_later"]["published"] > \
+        # (EXC 2022-2026) the same day's 10-Q (accepted during the session) counts from the release's own date
+        assert set(p["shares_later"]) == {"published", "source", "dil_sh_m", "note", "row"} and p["shares_later"]["published"] >= \
             p["published"] and "shares_note" in p, (p["quarter"], "shares_later")
 
 
@@ -183,6 +203,12 @@ def num_lit(x, as_of):
     return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
 
 
+def basis_2226(facts, as_of):
+    """(EXC 2022-2026) the guides' basis in the words public on AS_OF (the latest dated entry); before the FY2021 10-K, the 2008 text."""
+    t = [x["text"] for x in facts["eps_guide_basis_2226"] if x["published"] <= as_of]
+    return t[-1] if t else facts["eps_guide_basis"]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -194,12 +220,27 @@ def build(as_of, facts, raw, spx, engine, out):
     # needs one; the factors after AS_OF are undone (the close times them is the price as traded)
     encoded = {x["effective"]: x["ratio"] for x in facts["splits"] if x["published"] <= as_of}
     assert all(yahoo.get(d) == r_ for d, r_ in encoded.items()), "a split record must match the price data's date and ratio"
-    if [d for d in yahoo if d <= as_of and d not in encoded]:
+    dists = [x for x in facts.get("distributions", []) if x["effective"] <= as_of]
+    assert {x["effective"] for x in dists} <= ENCODED_DISTRIBUTIONS, (as_of, "a distribution with no encoding")
+    if [d for d in yahoo if d <= as_of and d not in encoded and d not in {x["effective"] for x in dists}]:
         sys.exit(f"{as_of}: Yahoo's factor of {min(d for d in yahoo if d <= as_of and d not in encoded)} needs its encoding first")
-    assert not [x for x in facts.get("distributions", []) if min(x.get("published", "9"), x.get("effective", "9")) <= as_of], \
-        (as_of, "a distribution needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: as traded on AS_OF's basis
+    # (EXC 2022-2026) a distribution (Constellation, one share for every three Exelon shares) is not a split: Yahoo books it as a 1402:1000
+    # split on 2022-02-02, so from that date its factor is undone for the days before it and every price stays as traded (the SO, OKE,
+    # HON, WMB, IBM and DTE 'distributions' rule); per-share facts are not restated, and the history keeps Generation until a filing
+    # restates it
+    for x in dists:
+        assert x["kind"] == "spin-off" and round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "Yahoo's factor")
+        assert facts["sources"][x["source"]]["published"] <= x["effective"], (x["effective"], "a distribution before its filing")
+        assert facts["sources"][x["completed_source"]]["published"] <= x["effective"], (x["effective"], "its completion")
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
+    if dists:
+        global _ENGINE2
+        if "_ENGINE2" not in globals():
+            with open(ENGINE2, encoding="utf-8") as fh:
+                _ENGINE2 = fh.read()
+        engine = _ENGINE2
     facts = copy.deepcopy(facts)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -208,7 +249,7 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) <= GUIDE_KEYS and g["basis"] in ("GAAP", "adjusted") and 0 < g["eps_guide"][0] <= g["eps_guide"][1], \
+        assert set(g) <= GUIDE_KEYS and g["basis"] in ("GAAP", "adjusted", "adjusted_oneoff") and 0 < g["eps_guide"][0] <= g["eps_guide"][1], \
             (g["doc"], "a guide field with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
@@ -265,7 +306,9 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
     sales_b, sales_pct, opm, opm_bp = latest["sales_b"], latest["sales_pct"], latest["opm"], latest["opm_bp"]
     dil_sh, dil_note = latest["diluted_shares_m"], "the release's diluted share count for the quarter, bn"
-    if "shares_note" in latest:                   # (EXC 2014-2017) the Q1 2016 release prints none: carried, then the 10-Q's
+    if "shares_note" in latest and "shares_later" not in latest:   # (EXC 2022-2026) the Q4 2021 print: the 10-K's year
+        dil_note = latest["shares_note"] + ", bn"
+    elif "shares_note" in latest:                 # (EXC 2014-2017) the Q1 2016 release prints none: carried, then the 10-Q's
         sl = latest["shares_later"]
         dil_sh, dil_note = ((sl["dil_sh_m"], f"{sl['note']}, from {sl['published']}, bn") if sl["published"] <= as_of else
                             (dil_sh, latest["shares_note"] + ", bn"))
@@ -273,15 +316,19 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: the latest GAAP EPS range for the year (midpoint), else the last full year's GAAP EPS; the adjusted (non-GAAP)
     # operating ranges remove recurring items and are display only ──
     gs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    gaap = [g for g in gs if g["basis"] == "GAAP"]
+    # (EXC 2022-2026) 'adjusted_oneoff': the company's adjusted (non-GAAP) operating range for a year whose measure excludes only listed
+    # one-offs (2024-2026, each introduced with 'no adjustments between projected GAAP earnings and' it): the field, the ACN rule
+    gaap = [g for g in gs if g["basis"] in ("GAAP", "adjusted_oneoff")]
     adj = [g for g in gs if g["basis"] == "adjusted"]
     shown = ""
     if gaap:
         eg = gaap[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        how = f"the {eg['doc']}'s GAAP EPS range ${money(lo)}-{money(hi)}, midpoint"
-        eps_label = f"{fy_e}: GAAP EPS guide, {how} = ${money(eps_now)}"
+        how = (f"the {eg['doc']}'s GAAP EPS range ${money(lo)}-{money(hi)}, midpoint" if eg["basis"] == "GAAP" else
+               f"the {eg['doc']}'s adjusted (non-GAAP) operating EPS range ${money(lo)}-{money(hi)}, which excludes only listed one-offs, "
+               "midpoint")
+        eps_label = f"{fy_e}: {'GAAP ' if eg['basis'] == 'GAAP' else ''}EPS guide, {how} = ${money(eps_now)}"
         guide_ids = [eg["source"]]
         if "adjusted_shown" in eg:
             shown = (f"; its adjusted (non-GAAP) operating range ${money(eg['adjusted_shown'][0])}-{money(eg['adjusted_shown'][1])} "
@@ -291,6 +338,8 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         how = None
         eps_label = f"{fy_e}: no GAAP EPS guide for the year in scope, FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands"
+        if last_fy >= 2024:                        # (EXC 2022-2026) a year at the company's adjusted figure (the ACN rule)
+            eps_label = eps_label.replace("'s GAAP $", "'s $")
         later_ex = sorted(y for y in gaps if y > last_fy)
         if later_ex:                               # (EXC 2014-2017) the year after the standing one is excluded as distorted
             eps_label += f" ({', '.join(f'FY{y % 100:02d}' for y in later_ex)} excluded as distorted, the AAPL FY2002 test)"
@@ -305,7 +354,13 @@ def build(as_of, facts, raw, spx, engine, out):
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); "
                   + (f"GAAP EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else "no GAAP EPS guide for the year")
-                  + shown + f" ({facts['eps_guide_basis']})")
+                  + shown + f" ({facts['eps_guide_basis'] if as_of < '2022-01-01' else basis_2226(facts, as_of)})")
+    if eg and eg["basis"] == "adjusted_oneoff":    # (EXC 2022-2026)
+        guide_text = guide_text.replace(f"GAAP EPS ${money(eps_now)} from", f"EPS ${money(eps_now)} (adjusted, one-offs only) from")
+        if eg.get("gaap_quote"):
+            guide_text += f"; '{eg['gaap_quote']}'"
+    elif eg is None and adj and adj[-1]["basis"] == "adjusted_oneoff":
+        raise AssertionError((as_of, "an adjusted_oneoff guide outside the field"))
     margin_guided = False
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -358,8 +413,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # (EXC 2014-2017) a theme live after CLOUD is read on the vintage's own words ('theme_reads'); the builder refuses one without, and
     # refuses any theme past ENERGY_TRANSITION until its reading is decided
     # (EXC 2018-2021) EV (live 2020-01-01) and CRYPTO (live 2020-10-21) are read the same way, each out of scope on the 10-Ks' words
+    # (EXC 2022-2026) GENAI (live 2022-11-30) and GLP1 (live 2023-08-08) are read the same way, each out of scope on the 10-Ks' words
     assert not later_live or (set(later_live) <= set(h.get("theme_reads", {}))
-                              and set(later_live) <= {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}), \
+                              and set(later_live) <= {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}), \
         (as_of, "a live theme needs its reading", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
@@ -398,11 +454,19 @@ def build(as_of, facts, raw, spx, engine, out):
         else:
             why += "; no live theme's scope names a utility holding company, so the watch list is empty"
     # (EXC 2018-2021) a separation announced and not completed by AS_OF is text only, in no figure (the pending-deal rule)
-    pending = [x for x in facts.get("pending_deals", []) if x["published"] <= as_of]
+    # (EXC 2022-2026) the separation, once distributed, is the distribution record's text (its business and kind replace the vintage's
+    # until a vintage published after the distribution)
+    pending = [x for x in facts.get("pending_deals", []) if x["published"] <= as_of and not dists]
     assert all(set(x) == {"published", "source", "kind", "note"} and x["kind"] == "separation" for x in pending), (as_of, "pending_deals")
     assert not [x for x in facts.get("pending_deals", []) if x.get("completed", "9") <= as_of], (as_of, "a completed deal needs its encoding")
     for x in pending:
         why += "; " + x["note"]
+    for x in dists:
+        why += f"; (distribution) {x['note']}; {x['completed_note']}"
+        if h["published"] < x["effective"]:
+            h["business_line"], h["kind_text"] = x["business_line_after"], x["kind_text_after"]
+        key_tail = ("ComEd, PECO, BGE and PHI's rate base carries the earnings since the\n"
+                    "  2022-02-01 distribution; the bear needs rate cases and costs to give way.")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers")
@@ -413,8 +477,11 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        # (EXC 2022-2026) a filing accepted during the session (the FY2021 10-K on Friday 2022-02-25) is public before that day's close
+        # and dates its own week (the SCHW and LYB rule)
+        assert "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF after the close")
+        tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
+               f"(day of the {same_day[-1]['quarter']} print, public during the session)")
 
     company = h["company"]
     split_ids = [x["source"] for x in facts["splits"] if x["published"] <= as_of]
@@ -440,12 +507,17 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     dlv_txt = "n/r" if latest["dlv_pct"] is None else f"{latest['dlv_pct']:+.1f}%"   # (EXC 2018-2021) n/r: ComEd's not reported
-    franchise_q = (f"{latest['quarter'].split()[0]} nuclear output {latest['nuc_pct']:+.1f}%, retail deliveries {dlv_txt}, "
+    nuc_txt = "n/r" if latest["nuc_pct"] is None else f"{latest['nuc_pct']:+.1f}%"   # (EXC 2022-2026) n/r: Generation distributed
+    franchise_q = (f"{latest['quarter'].split()[0]} nuclear output {nuc_txt}, retail deliveries {dlv_txt}, "
                    f"operating margin {opm:.2f}% ({opm_bp:+.0f}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     split_note = "; ".join(f"the {x['ratio']:g}-for-1 split effective {x['effective']} precedes the window (every per-share fact read "
                            "is from a later filing)" for x in facts["splits"] if x["published"] <= as_of)
     R = repr
+    # (EXC 2022-2026) the exc2 engine's EPS label for the latest print (GAAP, or the company's adjusted figure where both quarters'
+    # adjustments are listed one-offs)
+    eps_q_line = ("" if not dists else
+                  f"EPS_Q_LABEL   = {R('adjusted (non-GAAP) operating EPS' if latest.get('eps_basis') == 'adjusted' else 'GAAP EPS')}\n")
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -507,7 +579,7 @@ CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
 KIND_TEXT     = {R(h["kind_text"])}
-
+{eps_q_line}
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
 LATEST          = {"{" + ", ".join(f"{k!r}: {num_lit(v, as_of)}" for k, v in LATEST.items()) + "}"}
 PREV_SEG        = {R(prev_seg)}   # the previous print's nuclear output growth
