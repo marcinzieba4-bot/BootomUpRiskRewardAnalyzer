@@ -113,7 +113,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2018-2021: the dollar revenue guides, the CLOUD, EV and CRYPTO readings planted too)
     python3 retro/tools/firewall.py 2026-11-28 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2022-2026: the GENAI and GLP1 readings and a later GLP1 watch planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
-    python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE")
+    python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE"; to 2014-01-01: "IBE 2010-2013")
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
     python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
@@ -1950,6 +1950,14 @@ if TICKER == "IBE":   # (retro/README.md, "IBE") the model test (no gate: every 
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "kind": "PLANTED"})
         f["listings"].append({"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
+        # (IBE 2010-2013) a later net profit growth range for every guided year, the cutoff's and the next, a later capital note
+        # and a later CLOUD reading
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "kind": "np_growth_range",
+                                    "low_pct": -99.0, "high_pct": -99.0, "base_np_m": 0.01, "base_source": last["source"],
+                                    "shares_m": 1.0, "shares_source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        f.setdefault("capital_notes", []).append({"published": later, "source": last["source"], "note": "PLANTED capital reduction"})
+        f.setdefault("theme_reads", []).append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()

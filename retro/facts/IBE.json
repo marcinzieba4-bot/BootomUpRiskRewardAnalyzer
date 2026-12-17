@@ -212,6 +212,312 @@
    "file": "29805.txt",
    "supports": "the 9M 2009 figures (the Q3 2009 print); the re-sent version (29813, 14:48) changes a segment figure only",
    "registered": "2009-10-21 09:02"
+  },
+  "IB22": {
+   "published": "2010-02-24",
+   "release_time": "registered with the CNMV 2010-02-24 08:24 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2009: informe trimestral (relevant fact 121112)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Lt7uaLRm7YPwaTcsvyd%2fVrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "121112.txt",
+   "supports": "the FY2009 income statement (the Q4 2009 print) and its EPS of 0,54 on the year-end share count",
+   "registered": "2010-02-24 08:24"
+  },
+  "IB23": {
+   "published": "2010-02-24",
+   "release_time": "registered with the CNMV 2010-02-24 10:30 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Investor Day 2010 Londres, presentación 1 (relevant fact 121127)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=UUDOUENYMfvaFBlR%2bjreH7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "121127.txt",
+   "supports": "the 2010-2012 targets (multi-year, display only)",
+   "registered": "2010-02-24 10:30"
+  },
+  "IB24": {
+   "published": "2010-03-01",
+   "release_time": "the CNMV register's publication date 2010-02-26 (the date of the last substitution; no time stated), the PDF's creation 2010-02-26 11:25 UTC and its modification 2010-02-26 12:47 UTC: counted from the next IBE.MC trading day after the latest, 2010-02-26",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2009 (audited annual accounts, CNMV register no. 11721)",
+   "url": "https://www.cnmv.es/AUDITA/2009/11721.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "11721.txt",
+   "supports": "the FY2009 history vintage: 2008 and 2009 (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  "IB25": {
+   "published": "2010-04-28",
+   "release_time": "registered with the CNMV 2010-04-28 08:19 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2010: informe trimestral (interim financial information, CNMV nreg 2010050459; relevant fact 124151)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=bH5fXLAaRkNLPjZDcRs182C19oOrcPlePw%2feuhfxf%2f31xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2010050459_1.txt",
+   "supports": "the Q1 2010 income statement (the Q1 2010 print)",
+   "registered": "2010-04-28 08:19"
+  },
+  "IB26": {
+   "published": "2010-07-21",
+   "release_time": "registered with the CNMV 2010-07-21 11:08 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, resultados primer semestre 2010: informe trimestral (relevant fact 128152)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=WJ1A5%2bastI0DCQtd194q5Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "128152.txt",
+   "supports": "the H1 2010 income statement (the Q2 2010 print)",
+   "registered": "2010-07-21 11:08"
+  },
+  "IB27": {
+   "published": "2010-10-20",
+   "release_time": "registered with the CNMV 2010-10-20 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2010: informe trimestral (interim financial information, CNMV nreg 2010130854; relevant fact 131768)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=9Yu7Tyuy1%2b%2btyISNqM4PmmE%2bUx2c9GqiAd9TjF6%2ffYj1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2010130854_1.txt",
+   "supports": "the 9M 2010 income statement (the Q3 2010 print)",
+   "registered": "2010-10-20 08:16"
+  },
+  "IB28": {
+   "published": "2011-02-24",
+   "release_time": "registered with the CNMV 2011-02-24 08:38 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2010: informe trimestral (relevant fact 138747)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=xnVx6uj75NqE%2b3AuUg6wXbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "138747.txt",
+   "supports": "the FY2010 income statement (the Q4 2010 print) and its EPS of 0,52 on the year-end share count",
+   "registered": "2011-02-24 08:38"
+  },
+  "IB29": {
+   "published": "2011-02-24",
+   "release_time": "registered with the CNMV 2011-02-24 09:29 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados 2010 (relevant fact 138763)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=1OWvkbeX5AyMGw4sOcM%2bDbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "138763.txt",
+   "supports": "the proposed shareholder remuneration for 2010: at least 0,326 euros a share",
+   "registered": "2011-02-24 09:29"
+  },
+  "IB30": {
+   "published": "2011-02-28",
+   "release_time": "the CNMV register's publication date 2011-02-25 (the date of the last substitution; no time stated), the PDF's creation 2011-02-24 12:17 UTC and its modification 2011-02-25 09:21 UTC: counted from the next IBE.MC trading day after the latest, 2011-02-25",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2010 (audited annual accounts, CNMV register no. 12511)",
+   "url": "https://www.cnmv.es/AUDITA/2010/12511.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "12511.txt",
+   "supports": "the FY2010 history vintage: 2009 (restated) and 2010 (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  "IB31": {
+   "published": "2011-01-20",
+   "release_time": "registered with the CNMV 2011-01-19 22:42 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, adquisición del 99,68% de Elektro Electricidade e Serviços, S.A. (relevant fact 136620)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=L46vmROO7tALZ6udlWiuQ7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "136620.txt",
+   "supports": "the agreed acquisition of Elektro, pending its conditions",
+   "registered": "2011-01-19 22:42"
+  },
+  "IB32": {
+   "published": "2011-04-28",
+   "release_time": "registered with the CNMV 2011-04-28 08:09 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, cierre de la compraventa de Elektro Electricidade e Serviços, S.A. (relevant fact 142886)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=QXV6IJwcGszLhUdGnasFrbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "142886.txt",
+   "supports": "the completion of the Elektro acquisition on 27 April 2011",
+   "registered": "2011-04-28 08:09"
+  },
+  "IB33": {
+   "published": "2011-05-05",
+   "release_time": "registered with the CNMV 2011-05-05 08:34 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2011: informe trimestral (interim financial information, CNMV nreg 2011066265; relevant fact 143359)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=W3txAGsOzRCvMf55m%2fJ8leKc%2bxcQKbn1LJSRBFEZrsL1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2011066265_1.txt",
+   "supports": "the Q1 2011 income statement (the Q1 2011 print)",
+   "registered": "2011-05-05 08:34"
+  },
+  "IB34": {
+   "published": "2011-07-21",
+   "release_time": "registered with the CNMV 2011-07-21 08:29 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2011: informe trimestral (relevant fact 147996)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=nJ8I10gdbGKDZ6erdQmPp7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "147996.txt",
+   "supports": "the H1 2011 income statement (the Q2 2011 print)",
+   "registered": "2011-07-21 08:29"
+  },
+  "IB35": {
+   "published": "2011-07-11",
+   "release_time": "registered with the CNMV 2011-07-08 17:54 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, inscripción de la fusión entre Iberdrola, S.A. e Iberdrola Renovables, S.A. (relevant fact 147260)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=kcTc1T4Wo%2bb8yML2SXwNgbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "147260.txt",
+   "supports": "the merger of Iberdrola Renovables into Iberdrola, its shares exchanged for Iberdrola shares",
+   "registered": "2011-07-08 17:54"
+  },
+  "IB36": {
+   "published": "2011-10-27",
+   "release_time": "registered with the CNMV 2011-10-27 08:21 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2011: informe trimestral (interim financial information, CNMV nreg 2011135049; relevant fact 152390)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=vdtOFf7jB8W2DD8mZ0Pzvac8Q5uyhQS95NpIfSWHbEr1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2011135049_1.txt",
+   "supports": "the 9M 2011 income statement (the Q3 2011 print)",
+   "registered": "2011-10-27 08:21"
+  },
+  "IB37": {
+   "published": "2012-02-23",
+   "release_time": "registered with the CNMV 2012-02-23 08:24 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2011: informe trimestral (relevant fact 158607)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yi6OAlXLC3qj5oe3b%2fGKfbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "158607.txt",
+   "supports": "the FY2011 income statement (the Q4 2011 print) and its EPS of 0,48 on the year-end share count",
+   "registered": "2012-02-23 08:24"
+  },
+  "IB38": {
+   "published": "2012-02-23",
+   "release_time": "registered with the CNMV 2012-02-23 09:07 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados 2011 (relevant fact 158612)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Baq9wN8qL2LvgJPOdNMQXLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "158612.txt",
+   "supports": "the proposed shareholder remuneration for 2011: at least 0,326 euros a share",
+   "registered": "2012-02-23 09:07"
+  },
+  "IB39": {
+   "published": "2012-02-24",
+   "release_time": "the CNMV register's publication date 2012-02-23 (the date of the last substitution; no time stated), the PDF's creation 2012-02-22 21:33 UTC and its modification 2012-02-22 21:33 UTC: counted from the next IBE.MC trading day after the latest, 2012-02-23",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2011 (audited annual accounts, CNMV register no. 13305)",
+   "url": "https://www.cnmv.es/AUDITA/2011/13305.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "13305.txt",
+   "supports": "the FY2011 history vintage: 2010 (EPS restated for the bonus issues) and 2011; the CLOUD reading"
+  },
+  "IB40": {
+   "published": "2012-05-10",
+   "release_time": "registered with the CNMV 2012-05-10 08:08 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2012: informe trimestral (interim financial information, CNMV nreg 2012068746; relevant fact 163621)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=5zuw7q8mq1%2fRBtcOiDC3bC8qYQ0WbKUdpu8h2OulgqL1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2012068746_1.txt",
+   "supports": "the Q1 2012 income statement (the Q1 2012 print)",
+   "registered": "2012-05-10 08:08"
+  },
+  "IB41": {
+   "published": "2012-07-25",
+   "release_time": "registered with the CNMV 2012-07-25 08:39 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2012: informe trimestral (relevant fact 170681)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=LUzBAcnilLZ1BZi0eix7z7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "170681.txt",
+   "supports": "the H1 2012 income statement (the Q2 2012 print)",
+   "registered": "2012-07-25 08:39"
+  },
+  "IB42": {
+   "published": "2012-10-24",
+   "release_time": "registered with the CNMV 2012-10-24 08:20 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2012: informe trimestral (interim financial information, CNMV nreg 2012145319; relevant fact 175574)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=r97EsFvHhJasatnR6FfTk9h2fMTinqoESTCmBy50NXz1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2012145319_1.txt",
+   "supports": "the 9M 2012 income statement (the Q3 2012 print)",
+   "registered": "2012-10-24 08:20"
+  },
+  "IB43": {
+   "published": "2012-10-24",
+   "release_time": "registered with the CNMV 2012-10-24 10:21 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2012 - 1: Perspectivas 2012-2014 (relevant fact 175583)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Gc8dBRJMxAHGL8qGE2K28bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "175583.txt",
+   "supports": "the 2014 targets and the 2012-2014 dividend policy (multi-year, display only)",
+   "registered": "2012-10-24 10:21"
+  },
+  "IB44": {
+   "published": "2013-02-14",
+   "release_time": "registered with the CNMV 2013-02-14 08:38 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2012: informe trimestral (relevant fact 182219)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=YuxC2oCog1iectbyoUjES7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "182219.txt",
+   "supports": "the FY2012 income statement (the Q4 2012 print) and its EPS of 0,46 on the year-end share count",
+   "registered": "2013-02-14 08:38"
+  },
+  "IB45": {
+   "published": "2013-02-14",
+   "release_time": "registered with the CNMV 2013-02-14 09:16 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados 2012 (relevant fact 182223)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=c1IBsyYv3NkyktYttl5L3bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "182223.txt",
+   "supports": "the shareholder remuneration charged to 2012 (0,143 + 0,03 + at least 0,127) and the capital reduction of up to 2,4%",
+   "registered": "2013-02-14 09:16"
+  },
+  "IB46": {
+   "published": "2013-03-06",
+   "release_time": "the CNMV register's publication date 2013-02-15 (the date of the last substitution; no time stated), the PDF's creation 2013-02-13 13:55 UTC and its modification 2013-03-05 12:42 UTC: counted from the next IBE.MC trading day after the latest, 2013-03-05",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2012 (audited annual accounts, CNMV register no. 14096)",
+   "url": "https://www.cnmv.es/AUDITA/2012/14096.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "14096.txt",
+   "supports": "the FY2012 history vintage: 2011 (EPS restated for the bonus issues) and 2012; the CLOUD reading"
+  },
+  "IB47": {
+   "published": "2013-04-24",
+   "release_time": "registered with the CNMV 2013-04-24 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2013: informe trimestral (interim financial information, CNMV nreg 2013053411; relevant fact 185613)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=4EwkXZCoBWWuXMCgMbQD2ICDs%2b90ZxgHyqnjolcDScf1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2013053411_1.txt",
+   "supports": "the Q1 2013 income statement (the Q1 2013 print) and its share count at 31 March 2013",
+   "registered": "2013-04-24 08:16"
+  },
+  "IB48": {
+   "published": "2013-04-24",
+   "release_time": "registered with the CNMV 2013-04-24 09:06 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados primer trimestre 2013 (relevant fact 185617)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fnhd6IRrFfwBtqVMnGuWwLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "185617.txt",
+   "supports": "'Perspectivas 2012-2014': EBITDA and net profit 2013 between 0% and -5% vs. 2012 (the FY2013 guide)",
+   "registered": "2013-04-24 09:06"
+  },
+  "IB49": {
+   "published": "2013-07-24",
+   "release_time": "registered with the CNMV 2013-07-24 08:33 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2013: informe trimestral (relevant fact 190972)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=esQPVnVwTUKOm0iYE62m%2b7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "190972.txt",
+   "supports": "the H1 2013 income statement (the Q2 2013 print)",
+   "registered": "2013-07-24 08:33"
+  },
+  "IB50": {
+   "published": "2013-10-23",
+   "release_time": "registered with the CNMV 2013-10-23 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2013: informe trimestral (interim financial information, CNMV nreg 2013139789; relevant fact 194276)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=OOsFjpALCL8z1cj4%2f6BHlPzSlfLxQJqAjc8ewFtP1Ov1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2013139789_1.txt",
+   "supports": "the 9M 2013 income statement (the Q3 2013 print)",
+   "registered": "2013-10-23 08:16"
+  },
+  "IB51": {
+   "published": "2010-06-29",
+   "release_time": "registered with the CNMV 2010-06-28 18:09 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, primera ejecución del aumento de capital liberado (relevant fact 127184)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2fXxKERQmq2TfPNzXDJqy8Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "127184.txt",
+   "supports": "the first free-allocation (scrip) capital increase, executed in June 2010",
+   "registered": "2010-06-28 18:09"
+  },
+  "IB52": {
+   "published": "2011-03-14",
+   "release_time": "registered with the CNMV 2011-03-14 08:41 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, acuerdo con Qatar Holding LLC y aumento de capital (relevant fact 140127)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2b4nO2mFS%2f3pDzxkmFGP12rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "140127.txt",
+   "supports": "the share issue to Qatar Holding Luxembourg II (6,16% of the enlarged capital)",
+   "registered": "2011-03-14 08:41"
   }
  },
  "history_vintages": [
@@ -404,6 +710,374 @@
      "Iberdrola Group",
      25.196,
      44.2
+    ]
+   ]
+  },
+  {
+   "published": "2010-03-01",
+   "source": "IB24",
+   "sources": [
+    "IB1",
+    "IB2",
+    "IB3",
+    "IB4",
+    "IB24"
+   ],
+   "fy_label": "FY09",
+   "eps_normalized": {
+    "2004": 1.328,
+    "2005": 1.534,
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.556
+   },
+   "eps_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2010-03-01"
+   },
+   "eps_source": {
+    "2004": "IB1",
+    "2005": "IB2",
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB24"
+   },
+   "revenue_eur_b": {
+    "2004": 8.724713,
+    "2005": 11.738228,
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 24.558941
+   },
+   "diluted_shares_m": {
+    "2004": 900.120211,
+    "2005": 900.988052,
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5075.953467
+   },
+   "shares_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2010-03-01"
+   },
+   "net_profit_m": {
+    "2004": 1195.628,
+    "2005": 1382.049,
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the Spanish-GAAP accounts of 1997-2004 print no EPS, so the history starts with 2004, the first year the IFRS accounts print",
+   "prev_fy_op_margin": 18.36,
+   "check_pretax_margin": 14.89,
+   "tax_rate": 0.1965,
+   "prev_fy_sales_growth": -2.5,
+   "groups": [
+    [
+     "Iberdrola Group",
+     24.559,
+     -2.5
+    ]
+   ]
+  },
+  {
+   "published": "2011-02-28",
+   "source": "IB30",
+   "sources": [
+    "IB1",
+    "IB2",
+    "IB3",
+    "IB4",
+    "IB24",
+    "IB30"
+   ],
+   "fy_label": "FY10",
+   "eps_normalized": {
+    "2004": 1.328,
+    "2005": 1.534,
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.527
+   },
+   "eps_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2011-02-28"
+   },
+   "eps_source": {
+    "2004": "IB1",
+    "2005": "IB2",
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB30"
+   },
+   "revenue_eur_b": {
+    "2004": 8.724713,
+    "2005": 11.738228,
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034
+   },
+   "diluted_shares_m": {
+    "2004": 900.120211,
+    "2005": 900.988052,
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5444.744282
+   },
+   "shares_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2011-02-28"
+   },
+   "net_profit_m": {
+    "2004": 1195.628,
+    "2005": 1382.049,
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the Spanish-GAAP accounts of 1997-2004 print no EPS, so the history starts with 2004, the first year the IFRS accounts print",
+   "prev_fy_op_margin": 15.87,
+   "check_pretax_margin": 12.62,
+   "tax_rate": 0.2341,
+   "prev_fy_sales_growth": 17.5,
+   "groups": [
+    [
+     "Iberdrola Group",
+     30.431,
+     17.5
+    ]
+   ]
+  },
+  {
+   "published": "2012-02-24",
+   "source": "IB39",
+   "sources": [
+    "IB1",
+    "IB2",
+    "IB3",
+    "IB4",
+    "IB24",
+    "IB30",
+    "IB39"
+   ],
+   "fy_label": "FY11",
+   "eps_normalized": {
+    "2004": 1.328,
+    "2005": 1.534,
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.513,
+    "2011": 0.482
+   },
+   "eps_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2012-02-24"
+   },
+   "eps_source": {
+    "2004": "IB1",
+    "2005": "IB2",
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB39",
+    "2011": "IB39"
+   },
+   "revenue_eur_b": {
+    "2004": 8.724713,
+    "2005": 11.738228,
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034,
+    "2011": 31.648035
+   },
+   "diluted_shares_m": {
+    "2004": 900.120211,
+    "2005": 900.988052,
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5595.413282,
+    "2011": 5815.889432
+   },
+   "shares_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2012-02-24"
+   },
+   "net_profit_m": {
+    "2004": 1195.628,
+    "2005": 1382.049,
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924,
+    "2011": 2804.545
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the Spanish-GAAP accounts of 1997-2004 print no EPS, so the history starts with 2004, the first year the IFRS accounts print",
+   "prev_fy_op_margin": 14.23,
+   "check_pretax_margin": 10.92,
+   "tax_rate": 0.159,
+   "prev_fy_sales_growth": 4.0,
+   "groups": [
+    [
+     "Iberdrola Group",
+     31.648,
+     4.0
+    ]
+   ]
+  },
+  {
+   "published": "2013-03-06",
+   "source": "IB46",
+   "sources": [
+    "IB1",
+    "IB2",
+    "IB3",
+    "IB4",
+    "IB24",
+    "IB30",
+    "IB39",
+    "IB46"
+   ],
+   "fy_label": "FY12",
+   "eps_normalized": {
+    "2004": 1.328,
+    "2005": 1.534,
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.513,
+    "2011": 0.458,
+    "2012": 0.459
+   },
+   "eps_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2013-03-06"
+   },
+   "eps_source": {
+    "2004": "IB1",
+    "2005": "IB2",
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB39",
+    "2011": "IB46",
+    "2012": "IB46"
+   },
+   "revenue_eur_b": {
+    "2004": 8.724713,
+    "2005": 11.738228,
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034,
+    "2011": 31.648035,
+    "2012": 34.201193
+   },
+   "diluted_shares_m": {
+    "2004": 900.120211,
+    "2005": 900.988052,
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5595.413282,
+    "2011": 6123.281437,
+    "2012": 6186.924665
+   },
+   "shares_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2013-03-06"
+   },
+   "net_profit_m": {
+    "2004": 1195.628,
+    "2005": 1382.049,
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924,
+    "2011": 2804.545,
+    "2012": 2840.685
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the Spanish-GAAP accounts of 1997-2004 print no EPS, so the history starts with 2004, the first year the IFRS accounts print",
+   "prev_fy_op_margin": 12.8,
+   "check_pretax_margin": 8.99,
+   "tax_rate": 0.0672,
+   "prev_fy_sales_growth": 8.1,
+   "groups": [
+    [
+     "Iberdrola Group",
+     34.201,
+     8.1
     ]
    ]
   }
@@ -1216,6 +1890,1214 @@
    "ptm_bp": -202.1,
    "np_pct": 0.1,
    "next_print": "the FY2009 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-24",
+   "source": "IB22",
+   "release": "2010-02-24",
+   "release_time": "registered with the CNMV 2010-02-24 08:24 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2009 (twelve months)",
+    "source": "IB22",
+    "rev": [
+     24558.9,
+     25196.2
+    ],
+    "gm": [
+     10788.0,
+     10000.6
+    ],
+    "ebit": [
+     4509.2,
+     4261.5
+    ],
+    "pbt": [
+     3657.5,
+     3864.0
+    ],
+    "np": [
+     2824.3,
+     2860.6
+    ]
+   },
+   "derived": "Q4 2009 is FY2009 (twelve months) (IB22) less 9M 2009 (nine months) (IB21), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 4773.2,
+    "rev_prior_m": 7388.2,
+    "gm_m": 2845.6,
+    "gm_prior_m": 2612.6,
+    "ebit_m": 1239.5,
+    "ebit_prior_m": 944.9,
+    "pbt_m": 996.9,
+    "pbt_prior_m": 668.8,
+    "np_m": 795.3,
+    "np_prior_m": 379.3
+   },
+   "ytd_prev": {
+    "period": "9M 2009 (nine months)",
+    "source": "IB21",
+    "rev": [
+     19785.7,
+     17808.0
+    ],
+    "gm": [
+     7942.4,
+     7388.0
+    ],
+    "ebit": [
+     3269.7,
+     3316.6
+    ],
+    "pbt": [
+     2660.6,
+     3195.2
+    ],
+    "np": [
+     2029.0,
+     2481.3
+    ]
+   },
+   "sales_b": 4.7732,
+   "sales_pct": -35.4,
+   "gm_pct": 8.9,
+   "opm": 25.97,
+   "opm_bp": 1317.9,
+   "ptm": 20.89,
+   "ptm_bp": 1183.3,
+   "np_pct": 109.7,
+   "next_print": "the Q1 2010 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 0.54,
+    "revenue_eur_b": 24.5589,
+    "diluted_shares_m": 5252.323716,
+    "sales_growth": -2.5,
+    "net_profit_m": 2824.3,
+    "normalization_note": "FY2009 EPS €0.54 from the Q4 2009 report (IB22), 'Beneficio por acción (5.252.323.716 acc. a 31/12/09)': net profit over the year-end share count, as the report prints it, until the FY2009 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-28",
+   "source": "IB25",
+   "release": "2010-04-28",
+   "release_time": "registered with the CNMV 2010-04-28 08:19 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2010 (three months)",
+    "source": "IB25",
+    "rev": [
+     7687.9,
+     7642.5
+    ],
+    "gm": [
+     3224.5,
+     2953.0
+    ],
+    "ebit": [
+     1535.9,
+     1424.8
+    ],
+    "pbt": [
+     1310.4,
+     1144.5
+    ],
+    "np": [
+     921.7,
+     792.9
+    ]
+   },
+   "derived": "Q1 2010 is the document's three months",
+   "raw": {
+    "rev_m": 7687.9,
+    "rev_prior_m": 7642.5,
+    "gm_m": 3224.5,
+    "gm_prior_m": 2953.0,
+    "ebit_m": 1535.9,
+    "ebit_prior_m": 1424.8,
+    "pbt_m": 1310.4,
+    "pbt_prior_m": 1144.5,
+    "np_m": 921.7,
+    "np_prior_m": 792.9
+   },
+   "sales_b": 7.6879,
+   "sales_pct": 0.6,
+   "gm_pct": 9.2,
+   "opm": 19.98,
+   "opm_bp": 133.5,
+   "ptm": 17.04,
+   "ptm_bp": 207.0,
+   "np_pct": 16.2,
+   "next_print": "the H1 2010 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-21",
+   "source": "IB26",
+   "release": "2010-07-21",
+   "release_time": "registered with the CNMV 2010-07-21 11:08 (Madrid), during the session: public by that day's close",
+   "ytd": {
+    "period": "H1 2010 (six months)",
+    "source": "IB26",
+    "rev": [
+     15318.5,
+     13109.0
+    ],
+    "gm": [
+     5935.0,
+     5451.3
+    ],
+    "ebit": [
+     2498.1,
+     2337.8
+    ],
+    "pbt": [
+     1906.7,
+     1980.8
+    ],
+    "np": [
+     1467.2,
+     1506.4
+    ]
+   },
+   "derived": "Q2 2010 is H1 2010 (six months) (IB26) less Q1 2010 (three months) (IB25), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7630.6,
+    "rev_prior_m": 5466.5,
+    "gm_m": 2710.5,
+    "gm_prior_m": 2498.3,
+    "ebit_m": 962.2,
+    "ebit_prior_m": 913.0,
+    "pbt_m": 596.3,
+    "pbt_prior_m": 836.3,
+    "np_m": 545.5,
+    "np_prior_m": 713.5
+   },
+   "ytd_prev": {
+    "period": "Q1 2010 (three months)",
+    "source": "IB25",
+    "rev": [
+     7687.9,
+     7642.5
+    ],
+    "gm": [
+     3224.5,
+     2953.0
+    ],
+    "ebit": [
+     1535.9,
+     1424.8
+    ],
+    "pbt": [
+     1310.4,
+     1144.5
+    ],
+    "np": [
+     921.7,
+     792.9
+    ]
+   },
+   "sales_b": 7.6306,
+   "sales_pct": 39.6,
+   "gm_pct": 8.5,
+   "opm": 12.61,
+   "opm_bp": -409.2,
+   "ptm": 7.81,
+   "ptm_bp": -748.4,
+   "np_pct": -23.5,
+   "next_print": "the 9M 2010 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-20",
+   "source": "IB27",
+   "release": "2010-10-20",
+   "release_time": "registered with the CNMV 2010-10-20 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2010 (nine months)",
+    "source": "IB27",
+    "rev": [
+     22978.5,
+     19785.7
+    ],
+    "gm": [
+     8674.5,
+     7942.4
+    ],
+    "ebit": [
+     3568.4,
+     3269.7
+    ],
+    "pbt": [
+     2681.9,
+     2660.6
+    ],
+    "np": [
+     2069.6,
+     2029.0
+    ]
+   },
+   "derived": "Q3 2010 is 9M 2010 (nine months) (IB27) less H1 2010 (six months) (IB26), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7660.0,
+    "rev_prior_m": 6676.7,
+    "gm_m": 2739.5,
+    "gm_prior_m": 2491.1,
+    "ebit_m": 1070.3,
+    "ebit_prior_m": 931.9,
+    "pbt_m": 775.2,
+    "pbt_prior_m": 679.8,
+    "np_m": 602.4,
+    "np_prior_m": 522.6
+   },
+   "ytd_prev": {
+    "period": "H1 2010 (six months)",
+    "source": "IB26",
+    "rev": [
+     15318.5,
+     13109.0
+    ],
+    "gm": [
+     5935.0,
+     5451.3
+    ],
+    "ebit": [
+     2498.1,
+     2337.8
+    ],
+    "pbt": [
+     1906.7,
+     1980.8
+    ],
+    "np": [
+     1467.2,
+     1506.4
+    ]
+   },
+   "sales_b": 7.66,
+   "sales_pct": 14.7,
+   "gm_pct": 10.0,
+   "opm": 13.97,
+   "opm_bp": 1.5,
+   "ptm": 10.12,
+   "ptm_bp": -6.2,
+   "np_pct": 15.3,
+   "next_print": "the FY2010 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-24",
+   "source": "IB28",
+   "release": "2011-02-24",
+   "release_time": "registered with the CNMV 2011-02-24 08:38 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2010 (twelve months)",
+    "source": "IB28",
+    "rev": [
+     30431.0,
+     25891.9
+    ],
+    "gm": [
+     11645.2,
+     10788.0
+    ],
+    "ebit": [
+     4829.7,
+     4509.2
+    ],
+    "pbt": [
+     3841.0,
+     3657.5
+    ],
+    "np": [
+     2870.9,
+     2824.3
+    ]
+   },
+   "derived": "Q4 2010 is FY2010 (twelve months) (IB28) less 9M 2010 (nine months) (IB27), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7452.5,
+    "rev_prior_m": 6106.2,
+    "gm_m": 2970.7,
+    "gm_prior_m": 2845.6,
+    "ebit_m": 1261.3,
+    "ebit_prior_m": 1239.5,
+    "pbt_m": 1159.1,
+    "pbt_prior_m": 996.9,
+    "np_m": 801.3,
+    "np_prior_m": 795.3
+   },
+   "ytd_prev": {
+    "period": "9M 2010 (nine months)",
+    "source": "IB27",
+    "rev": [
+     22978.5,
+     19785.7
+    ],
+    "gm": [
+     8674.5,
+     7942.4
+    ],
+    "ebit": [
+     3568.4,
+     3269.7
+    ],
+    "pbt": [
+     2681.9,
+     2660.6
+    ],
+    "np": [
+     2069.6,
+     2029.0
+    ]
+   },
+   "sales_b": 7.4525,
+   "sales_pct": 22.0,
+   "gm_pct": 4.4,
+   "opm": 16.92,
+   "opm_bp": -337.5,
+   "ptm": 15.55,
+   "ptm_bp": -77.3,
+   "np_pct": 0.8,
+   "next_print": "the Q1 2011 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 0.52,
+    "revenue_eur_b": 30.431,
+    "diluted_shares_m": 5483.843,
+    "sales_growth": 17.5,
+    "net_profit_m": 2870.9,
+    "normalization_note": "FY2010 EPS €0.52 from the Q4 2010 report (IB28), 'Beneficio por acción (5.483.843.000 acc a 31/12/10 y 5.252.323.716 acc. a 31/12/09)': net profit over the year-end share count, as the report prints it, until the FY2010 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-05-05",
+   "source": "IB33",
+   "release": "2011-05-05",
+   "release_time": "registered with the CNMV 2011-05-05 08:34 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2011 (three months)",
+    "source": "IB33",
+    "rev": [
+     8483.7,
+     7687.9
+    ],
+    "gm": [
+     3255.7,
+     3224.5
+    ],
+    "ebit": [
+     1602.9,
+     1535.9
+    ],
+    "pbt": [
+     1404.7,
+     1310.5
+    ],
+    "np": [
+     1014.8,
+     921.7
+    ]
+   },
+   "derived": "Q1 2011 is the document's three months",
+   "raw": {
+    "rev_m": 8483.7,
+    "rev_prior_m": 7687.9,
+    "gm_m": 3255.7,
+    "gm_prior_m": 3224.5,
+    "ebit_m": 1602.9,
+    "ebit_prior_m": 1535.9,
+    "pbt_m": 1404.7,
+    "pbt_prior_m": 1310.5,
+    "np_m": 1014.8,
+    "np_prior_m": 921.7
+   },
+   "sales_b": 8.4837,
+   "sales_pct": 10.4,
+   "gm_pct": 1.0,
+   "opm": 18.89,
+   "opm_bp": -108.4,
+   "ptm": 16.56,
+   "ptm_bp": -48.9,
+   "np_pct": 10.1,
+   "next_print": "the H1 2011 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-21",
+   "source": "IB34",
+   "release": "2011-07-21",
+   "release_time": "registered with the CNMV 2011-07-21 08:29 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2011 (six months)",
+    "source": "IB34",
+    "rev": [
+     15550.1,
+     15318.5
+    ],
+    "gm": [
+     6113.6,
+     5934.9
+    ],
+    "ebit": [
+     2626.7,
+     2498.1
+    ],
+    "pbt": [
+     2142.0,
+     1906.7
+    ],
+    "np": [
+     1563.6,
+     1467.2
+    ]
+   },
+   "derived": "Q2 2011 is H1 2011 (six months) (IB34) less Q1 2011 (three months) (IB33), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7066.4,
+    "rev_prior_m": 7630.6,
+    "gm_m": 2857.9,
+    "gm_prior_m": 2710.4,
+    "ebit_m": 1023.8,
+    "ebit_prior_m": 962.2,
+    "pbt_m": 737.3,
+    "pbt_prior_m": 596.2,
+    "np_m": 548.8,
+    "np_prior_m": 545.5
+   },
+   "ytd_prev": {
+    "period": "Q1 2011 (three months)",
+    "source": "IB33",
+    "rev": [
+     8483.7,
+     7687.9
+    ],
+    "gm": [
+     3255.7,
+     3224.5
+    ],
+    "ebit": [
+     1602.9,
+     1535.9
+    ],
+    "pbt": [
+     1404.7,
+     1310.5
+    ],
+    "np": [
+     1014.8,
+     921.7
+    ]
+   },
+   "sales_b": 7.0664,
+   "sales_pct": -7.4,
+   "gm_pct": 5.4,
+   "opm": 14.49,
+   "opm_bp": 187.9,
+   "ptm": 10.43,
+   "ptm_bp": 262.1,
+   "np_pct": 0.6,
+   "next_print": "the 9M 2011 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-27",
+   "source": "IB36",
+   "release": "2011-10-27",
+   "release_time": "registered with the CNMV 2011-10-27 08:21 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2011 (nine months)",
+    "source": "IB36",
+    "rev": [
+     23368.2,
+     22978.5
+    ],
+    "gm": [
+     8827.5,
+     8674.5
+    ],
+    "ebit": [
+     3515.1,
+     3568.4
+    ],
+    "pbt": [
+     2787.9,
+     2681.9
+    ],
+    "np": [
+     2142.9,
+     2069.6
+    ]
+   },
+   "derived": "Q3 2011 is 9M 2011 (nine months) (IB36) less H1 2011 (six months) (IB34), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7818.1,
+    "rev_prior_m": 7660.0,
+    "gm_m": 2713.9,
+    "gm_prior_m": 2739.6,
+    "ebit_m": 888.4,
+    "ebit_prior_m": 1070.3,
+    "pbt_m": 645.9,
+    "pbt_prior_m": 775.2,
+    "np_m": 579.3,
+    "np_prior_m": 602.4
+   },
+   "ytd_prev": {
+    "period": "H1 2011 (six months)",
+    "source": "IB34",
+    "rev": [
+     15550.1,
+     15318.5
+    ],
+    "gm": [
+     6113.6,
+     5934.9
+    ],
+    "ebit": [
+     2626.7,
+     2498.1
+    ],
+    "pbt": [
+     2142.0,
+     1906.7
+    ],
+    "np": [
+     1563.6,
+     1467.2
+    ]
+   },
+   "sales_b": 7.8181,
+   "sales_pct": 2.1,
+   "gm_pct": -0.9,
+   "opm": 11.36,
+   "opm_bp": -260.9,
+   "ptm": 8.26,
+   "ptm_bp": -185.9,
+   "np_pct": -3.8,
+   "next_print": "the FY2011 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-23",
+   "source": "IB37",
+   "release": "2012-02-23",
+   "release_time": "registered with the CNMV 2012-02-23 08:24 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2011 (twelve months)",
+    "source": "IB37",
+    "rev": [
+     31648.0,
+     30431.0
+    ],
+    "gm": [
+     12025.8,
+     11645.2
+    ],
+    "ebit": [
+     4505.1,
+     4829.7
+    ],
+    "pbt": [
+     3454.4,
+     3841.0
+    ],
+    "np": [
+     2804.5,
+     2870.9
+    ]
+   },
+   "derived": "Q4 2011 is FY2011 (twelve months) (IB37) less 9M 2011 (nine months) (IB36), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 8279.8,
+    "rev_prior_m": 7452.5,
+    "gm_m": 3198.3,
+    "gm_prior_m": 2970.7,
+    "ebit_m": 990.0,
+    "ebit_prior_m": 1261.3,
+    "pbt_m": 666.5,
+    "pbt_prior_m": 1159.1,
+    "np_m": 661.6,
+    "np_prior_m": 801.3
+   },
+   "ytd_prev": {
+    "period": "9M 2011 (nine months)",
+    "source": "IB36",
+    "rev": [
+     23368.2,
+     22978.5
+    ],
+    "gm": [
+     8827.5,
+     8674.5
+    ],
+    "ebit": [
+     3515.1,
+     3568.4
+    ],
+    "pbt": [
+     2787.9,
+     2681.9
+    ],
+    "np": [
+     2142.9,
+     2069.6
+    ]
+   },
+   "sales_b": 8.2798,
+   "sales_pct": 11.1,
+   "gm_pct": 7.7,
+   "opm": 11.96,
+   "opm_bp": -496.8,
+   "ptm": 8.05,
+   "ptm_bp": -750.3,
+   "np_pct": -17.4,
+   "next_print": "the Q1 2012 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 0.48,
+    "revenue_eur_b": 31.648,
+    "diluted_shares_m": 5882.49,
+    "sales_growth": 4.0,
+    "net_profit_m": 2804.5,
+    "normalization_note": "FY2011 EPS €0.48 from the Q4 2011 report (IB37), 'Beneficio por acción (5.882.490.000 acc. a 31/12/11 y 5.483.843.000 acc. a 31/12/10)': net profit over the year-end share count, as the report prints it, until the FY2011 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-05-10",
+   "source": "IB40",
+   "release": "2012-05-10",
+   "release_time": "registered with the CNMV 2012-05-10 08:08 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2012 (three months)",
+    "source": "IB40",
+    "rev": [
+     9331.0,
+     8483.7
+    ],
+    "gm": [
+     3388.4,
+     3255.7
+    ],
+    "ebit": [
+     1623.7,
+     1602.9
+    ],
+    "pbt": [
+     1308.2,
+     1404.7
+    ],
+    "np": [
+     1022.3,
+     1014.8
+    ]
+   },
+   "derived": "Q1 2012 is the document's three months",
+   "raw": {
+    "rev_m": 9331.0,
+    "rev_prior_m": 8483.7,
+    "gm_m": 3388.4,
+    "gm_prior_m": 3255.7,
+    "ebit_m": 1623.7,
+    "ebit_prior_m": 1602.9,
+    "pbt_m": 1308.2,
+    "pbt_prior_m": 1404.7,
+    "np_m": 1022.3,
+    "np_prior_m": 1014.8
+   },
+   "sales_b": 9.331,
+   "sales_pct": 10.0,
+   "gm_pct": 4.1,
+   "opm": 17.4,
+   "opm_bp": -149.3,
+   "ptm": 14.02,
+   "ptm_bp": -253.8,
+   "np_pct": 0.7,
+   "next_print": "the H1 2012 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-25",
+   "source": "IB41",
+   "release": "2012-07-25",
+   "release_time": "registered with the CNMV 2012-07-25 08:39 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2012 (six months)",
+    "source": "IB41",
+    "rev": [
+     16992.6,
+     15550.1
+    ],
+    "gm": [
+     6309.2,
+     6113.6
+    ],
+    "ebit": [
+     2539.9,
+     2626.7
+    ],
+    "pbt": [
+     1805.0,
+     2142.0
+    ],
+    "np": [
+     1800.5,
+     1563.6
+    ]
+   },
+   "derived": "Q2 2012 is H1 2012 (six months) (IB41) less Q1 2012 (three months) (IB40), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7661.6,
+    "rev_prior_m": 7066.4,
+    "gm_m": 2920.8,
+    "gm_prior_m": 2857.9,
+    "ebit_m": 916.2,
+    "ebit_prior_m": 1023.8,
+    "pbt_m": 496.8,
+    "pbt_prior_m": 737.3,
+    "np_m": 778.2,
+    "np_prior_m": 548.8
+   },
+   "ytd_prev": {
+    "period": "Q1 2012 (three months)",
+    "source": "IB40",
+    "rev": [
+     9331.0,
+     8483.7
+    ],
+    "gm": [
+     3388.4,
+     3255.7
+    ],
+    "ebit": [
+     1623.7,
+     1602.9
+    ],
+    "pbt": [
+     1308.2,
+     1404.7
+    ],
+    "np": [
+     1022.3,
+     1014.8
+    ]
+   },
+   "sales_b": 7.6616,
+   "sales_pct": 8.4,
+   "gm_pct": 2.2,
+   "opm": 11.96,
+   "opm_bp": -253.0,
+   "ptm": 6.48,
+   "ptm_bp": -395.0,
+   "np_pct": 41.8,
+   "next_print": "the 9M 2012 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-10-24",
+   "source": "IB42",
+   "release": "2012-10-24",
+   "release_time": "registered with the CNMV 2012-10-24 08:20 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2012 (nine months)",
+    "source": "IB42",
+    "rev": [
+     25235.6,
+     23368.2
+    ],
+    "gm": [
+     9291.6,
+     8827.5
+    ],
+    "ebit": [
+     3430.5,
+     3515.1
+    ],
+    "pbt": [
+     2470.4,
+     2787.9
+    ],
+    "np": [
+     2400.7,
+     2142.9
+    ]
+   },
+   "derived": "Q3 2012 is 9M 2012 (nine months) (IB42) less H1 2012 (six months) (IB41), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 8243.0,
+    "rev_prior_m": 7818.1,
+    "gm_m": 2982.4,
+    "gm_prior_m": 2713.9,
+    "ebit_m": 890.6,
+    "ebit_prior_m": 888.4,
+    "pbt_m": 665.4,
+    "pbt_prior_m": 645.9,
+    "np_m": 600.2,
+    "np_prior_m": 579.3
+   },
+   "ytd_prev": {
+    "period": "H1 2012 (six months)",
+    "source": "IB41",
+    "rev": [
+     16992.6,
+     15550.1
+    ],
+    "gm": [
+     6309.2,
+     6113.6
+    ],
+    "ebit": [
+     2539.9,
+     2626.7
+    ],
+    "pbt": [
+     1805.0,
+     2142.0
+    ],
+    "np": [
+     1800.5,
+     1563.6
+    ]
+   },
+   "sales_b": 8.243,
+   "sales_pct": 5.4,
+   "gm_pct": 9.9,
+   "opm": 10.8,
+   "opm_bp": -55.9,
+   "ptm": 8.07,
+   "ptm_bp": -18.9,
+   "np_pct": 3.6,
+   "next_print": "the FY2012 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-02-14",
+   "source": "IB44",
+   "release": "2013-02-14",
+   "release_time": "registered with the CNMV 2013-02-14 08:38 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2012 (twelve months)",
+    "source": "IB44",
+    "rev": [
+     34201.2,
+     31648.0
+    ],
+    "gm": [
+     12578.1,
+     12025.8
+    ],
+    "ebit": [
+     4376.9,
+     4505.1
+    ],
+    "pbt": [
+     3075.1,
+     3454.4
+    ],
+    "np": [
+     2840.7,
+     2804.5
+    ]
+   },
+   "derived": "Q4 2012 is FY2012 (twelve months) (IB44) less 9M 2012 (nine months) (IB42), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 8965.6,
+    "rev_prior_m": 8279.8,
+    "gm_m": 3286.5,
+    "gm_prior_m": 3198.3,
+    "ebit_m": 946.4,
+    "ebit_prior_m": 990.0,
+    "pbt_m": 604.7,
+    "pbt_prior_m": 666.5,
+    "np_m": 440.0,
+    "np_prior_m": 661.6
+   },
+   "ytd_prev": {
+    "period": "9M 2012 (nine months)",
+    "source": "IB42",
+    "rev": [
+     25235.6,
+     23368.2
+    ],
+    "gm": [
+     9291.6,
+     8827.5
+    ],
+    "ebit": [
+     3430.5,
+     3515.1
+    ],
+    "pbt": [
+     2470.4,
+     2787.9
+    ],
+    "np": [
+     2400.7,
+     2142.9
+    ]
+   },
+   "sales_b": 8.9656,
+   "sales_pct": 8.3,
+   "gm_pct": 2.8,
+   "opm": 10.56,
+   "opm_bp": -140.1,
+   "ptm": 6.74,
+   "ptm_bp": -130.5,
+   "np_pct": -33.5,
+   "next_print": "the Q1 2013 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 0.46,
+    "revenue_eur_b": 34.2012,
+    "diluted_shares_m": 6138.893,
+    "sales_growth": 8.1,
+    "net_profit_m": 2840.7,
+    "normalization_note": "FY2012 EPS €0.46 from the Q4 2012 report (IB44), 'Beneficio por acción (6.138.893.000 acc. a 31/12/12 y 5.882.490.000 acc. a 31/12/2011)': net profit over the year-end share count, as the report prints it, until the FY2012 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-24",
+   "source": "IB47",
+   "release": "2013-04-24",
+   "release_time": "registered with the CNMV 2013-04-24 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2013 (three months)",
+    "source": "IB47",
+    "rev": [
+     9221.9,
+     9331.0
+    ],
+    "gm": [
+     3573.1,
+     3388.4
+    ],
+    "ebit": [
+     1513.4,
+     1623.7
+    ],
+    "pbt": [
+     1243.8,
+     1308.2
+    ],
+    "np": [
+     878.6,
+     1022.3
+    ]
+   },
+   "derived": "Q1 2013 is the document's three months",
+   "raw": {
+    "rev_m": 9221.9,
+    "rev_prior_m": 9331.0,
+    "gm_m": 3573.1,
+    "gm_prior_m": 3388.4,
+    "ebit_m": 1513.4,
+    "ebit_prior_m": 1623.7,
+    "pbt_m": 1243.8,
+    "pbt_prior_m": 1308.2,
+    "np_m": 878.6,
+    "np_prior_m": 1022.3
+   },
+   "sales_b": 9.2219,
+   "sales_pct": -1.2,
+   "gm_pct": 5.5,
+   "opm": 16.41,
+   "opm_bp": -99.0,
+   "ptm": 13.49,
+   "ptm_bp": -53.2,
+   "np_pct": -14.1,
+   "next_print": "the H1 2013 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-24",
+   "source": "IB49",
+   "release": "2013-07-24",
+   "release_time": "registered with the CNMV 2013-07-24 08:33 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2013 (six months)",
+    "source": "IB49",
+    "rev": [
+     16836.2,
+     16992.6
+    ],
+    "gm": [
+     6676.4,
+     6309.2
+    ],
+    "ebit": [
+     881.7,
+     2539.9
+    ],
+    "pbt": [
+     288.3,
+     1750.5
+    ],
+    "np": [
+     1728.0,
+     1763.1
+    ]
+   },
+   "derived": "Q2 2013 is H1 2013 (six months) (IB49) less Q1 2013 (three months) (IB47), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7614.3,
+    "rev_prior_m": 7661.6,
+    "gm_m": 3103.3,
+    "gm_prior_m": 2920.8,
+    "ebit_m": -631.7,
+    "ebit_prior_m": 916.2,
+    "pbt_m": -955.5,
+    "pbt_prior_m": 442.3,
+    "np_m": 849.4,
+    "np_prior_m": 740.8
+   },
+   "ytd_prev": {
+    "period": "Q1 2013 (three months)",
+    "source": "IB47",
+    "rev": [
+     9221.9,
+     9331.0
+    ],
+    "gm": [
+     3573.1,
+     3388.4
+    ],
+    "ebit": [
+     1513.4,
+     1623.7
+    ],
+    "pbt": [
+     1243.8,
+     1308.2
+    ],
+    "np": [
+     878.6,
+     1022.3
+    ]
+   },
+   "sales_b": 7.6143,
+   "sales_pct": -0.6,
+   "gm_pct": 6.2,
+   "opm": -8.3,
+   "opm_bp": -2025.5,
+   "ptm": -12.55,
+   "ptm_bp": -1832.2,
+   "np_pct": 14.7,
+   "next_print": "the 9M 2013 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-23",
+   "source": "IB50",
+   "release": "2013-10-23",
+   "release_time": "registered with the CNMV 2013-10-23 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2013 (nine months)",
+    "source": "IB50",
+    "rev": [
+     24216.8,
+     25235.6
+    ],
+    "gm": [
+     9459.2,
+     9291.6
+    ],
+    "ebit": [
+     1634.8,
+     3430.5
+    ],
+    "pbt": [
+     751.3,
+     2388.6
+    ],
+    "np": [
+     2274.8,
+     2344.5
+    ]
+   },
+   "derived": "Q3 2013 is 9M 2013 (nine months) (IB50) less H1 2013 (six months) (IB49), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7380.6,
+    "rev_prior_m": 8243.0,
+    "gm_m": 2782.8,
+    "gm_prior_m": 2982.4,
+    "ebit_m": 753.1,
+    "ebit_prior_m": 890.6,
+    "pbt_m": 463.0,
+    "pbt_prior_m": 638.1,
+    "np_m": 546.8,
+    "np_prior_m": 581.4
+   },
+   "ytd_prev": {
+    "period": "H1 2013 (six months)",
+    "source": "IB49",
+    "rev": [
+     16836.2,
+     16992.6
+    ],
+    "gm": [
+     6676.4,
+     6309.2
+    ],
+    "ebit": [
+     881.7,
+     2539.9
+    ],
+    "pbt": [
+     288.3,
+     1750.5
+    ],
+    "np": [
+     1728.0,
+     1763.1
+    ]
+   },
+   "sales_b": 7.3806,
+   "sales_pct": -10.5,
+   "gm_pct": -6.7,
+   "opm": 10.2,
+   "opm_bp": -60.1,
+   "ptm": 6.27,
+   "ptm_bp": -146.8,
+   "np_pct": -6.0,
+   "next_print": "the FY2013 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
   }
  ],
  "eps_guides": [
@@ -1237,6 +3119,21 @@
    "kind": "bound",
    "quote": "reafirmar crecimiento de BPA 2008 por encima del 27%",
    "note": "a one-sided bound ('por encima del 27%'): no field (the UNH, AXP, SYK and BMW 'at least' rule), so the ~25% point no longer stands"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-24",
+   "source": "IB48",
+   "doc": "Q1 2013 presentation",
+   "kind": "np_growth_range",
+   "low_pct": -5.0,
+   "high_pct": 0.0,
+   "base_np_m": 2840.7,
+   "base_source": "IB44",
+   "shares_m": 6281.184,
+   "shares_source": "IB47",
+   "quote": "EBITDA y Beneficio Neto: Entre 0% y ‐5% vs. 2012",
+   "note": "the 'Perspectivas 2012-2014' table's 2013 column for EBITDA and net profit, a range: its midpoint on FY2012's net profit (€2,840.7M, IB44) over the 6,281.184M shares of the Q1 2013 report (IB47)"
   }
  ],
  "multi_year_targets": [
@@ -1245,6 +3142,18 @@
    "source": "IB10",
    "quote": "Crecimiento medio anual del 11% del Beneficio por Acción; El Beneficio Neto superará los 3.500 MM Eur en 2010",
    "note": "the Strategic Plan 2008-2010's targets: multi-year objectives, display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2010-02-24",
+   "source": "IB23",
+   "quote": "2010-12: Growth at low risk with increasing financial strength; EBITDA and Recurring Net Profit to grow +5-9% p.a. on average",
+   "note": "the Investor Day 2010's 2010-2012 targets (recurring net profit, multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2012-10-24",
+   "source": "IB43",
+   "quote": "en 2014 ... Reducción deuda neta en 6.000 MM Eur; Mantenimiento de EBITDA y Beneficio Neto (vs. 2011); Media anual de ~0,3 Eur/acción",
+   "note": "the Investor Day 2012's 'Perspectivas 2012-2014': the plan's targets for its last year and its dividend policy (multi-year): display only (the ACN and MA rule)"
   }
  ],
  "guides": [],
@@ -1269,6 +3178,27 @@
    "published": "2009-02-17",
    "source": "IB18",
    "note": "2008: the proposed total of 0,327 euros a share (0,143 interim paid 2 January 2009), the attendance premium excluded"
+  },
+  {
+   "year": 2010,
+   "annual": 0.326,
+   "published": "2011-02-24",
+   "source": "IB29",
+   "note": "2010: a proposed remuneration 'de al menos 0,326 Eur/acción' (0,146 already paid through the purchase of the rights of the scrip issue 'ya realizado', plus at least 0,18: 0,03 in cash and at least 0,15 through a scrip issue)"
+  },
+  {
+   "year": 2011,
+   "annual": 0.326,
+   "published": "2012-02-23",
+   "source": "IB38",
+   "note": "2011: a proposed remuneration 'de al menos 0,326 Eur/acción' (0,146 paid in January 2012 through the scrip issue, plus at least 0,18: 0,03 in cash and at least 0,15 through a scrip issue)"
+  },
+  {
+   "year": 2012,
+   "annual": 0.3,
+   "published": "2013-02-14",
+   "source": "IB45",
+   "note": "2012: 0,143 in January 2013 through the scrip issue, plus 0,03 in cash and at least 0,127 through a scrip issue in July 2013 ('0,305 Eur/acción (aprox.)' with the 0,005 attendance premium, excluded here)"
   }
  ],
  "splits": [
@@ -1297,6 +3227,11 @@
    "published": "2007-10-24",
    "source": "IB10",
    "note": "the agreed acquisition of Energy East Corporation ('…que opera en los Estados de New York, Maine, Connecticut, Massachussets y New Hampshire', the plan's slide) is pending regulatory approvals: text, in no figure until it closes"
+  },
+  {
+   "published": "2011-01-20",
+   "source": "IB31",
+   "note": "the agreed acquisition of 99.68% of Elektro (ELEKTRO ELECTRICIDADE E SERVIÇOS, S.A.), an electricity distributor 'principalmente en municipios del Estado de Sao Paulo', is subject to its conditions: text, in no figure until it closes"
   }
  ],
  "deal_closings": [
@@ -1305,6 +3240,48 @@
    "source": "IB16",
    "deal": "IB10",
    "note": "Energy East Corporation joined the group on 16 September 2008 (US$4,560M for its shares): in the group's figures as published from its completion"
+  },
+  {
+   "published": "2011-04-28",
+   "source": "IB32",
+   "deal": "IB31",
+   "note": "the Elektro acquisition closed on 27 April 2011 ('(2.400) millones de dólares estadounidenses'): in the group's figures as published from its completion"
+  }
+ ],
+ "capital_notes": [
+  {
+   "published": "2010-06-29",
+   "source": "IB51",
+   "note": "from June 2010 part of the dividend is paid through free-allocation (scrip) share issues, the rights saleable to Iberdrola at a fixed price"
+  },
+  {
+   "published": "2011-03-14",
+   "source": "IB52",
+   "note": "the March 2011 share issue to Qatar Holding (6.16% of the enlarged capital)"
+  },
+  {
+   "published": "2011-07-11",
+   "source": "IB35",
+   "note": "the July 2011 merger of Iberdrola Renovables into Iberdrola, its minority shares exchanged for new Iberdrola shares"
+  },
+  {
+   "published": "2013-02-14",
+   "source": "IB45",
+   "note": "a proposed capital reduction of up to 2.4% through repurchased shares (2013)"
+  }
+ ],
+ "theme_reads": [
+  {
+   "theme": "CLOUD",
+   "published": "2012-02-24",
+   "source": "IB39",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2011 accounts name no cloud computing or 'nube' (their one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2013-03-06",
+   "source": "IB46",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2012 accounts name no cloud computing or 'nube' (their one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
   }
  ],
  "rule_t": {

@@ -70118,6 +70118,111 @@ not tuned.
 2009 also carry XBRL on the register's interim-information pages); CLOUD (2012-10-30) and the later themes must be read on Iberdrola's own
 words. The relevant-fact register ends on 2020-02-08 (the 'otra información relevante' and 'información privilegiada' registers follow).
 
+### IBE 2010-2013: the results reports and interim reports of the CNMV's registers, four more accounts, a net profit range, the scrip issues, CLOUD read
+
+The owner asked for 2010-2013, "same rules as before"; built in a new session from the newest branch (`claude/peaceful-feynman-bldrsl`,
+cf7a246072) without opening IBE's 2008-2009 `outcome.json` files, `SERIES.md` or `FINDINGS.md` before this range's models were built,
+validated and committed. **209 dates, 2010-01-08 to 2013-12-31, none refused**; every 2008-2009 fact is asserted unchanged and the 105
+earlier models rebuild byte for byte. The machinery is extended, not replaced (`gen_ibe.py`, `build_ibe.py`, `ocr_ibe.py`,
+`controls_ibe.py`, the new `sens_ibe_1013.py`); nothing of XEL, ENEL or ISRG, of another ticker or of the 2026 analyses was read.
+
+```bash
+# DIR: the 2008-2009 documents plus the 2010-2013 ones (URLs in the fact sheet's sources); hr_urls.json maps each relevant fact's and
+# interim report's register number to its CNMV document link
+python3 -I retro/tools/pdf2text.py DIR                                    # every text PDF (the FY2010-FY2012 accounts have a text layer)
+python3 -I retro/generators/ibe/ocr_ibe.py DIR                            # the scans (FY2009 accounts: pages 232 and 365, new)
+python3 -I retro/generators/ibe/gen_ibe.py DIR && (cd DIR && python3 -I retro/tools/verbatim.py checklist.json)   # 292/292
+python3 retro/build_ibe.py --weekly 2010-01-01 2013-12-31                # 209 built
+for d in staging/retrospective/IBE/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/ibe/controls_ibe.py --from 2009-12-31 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/ibe/sens_ibe_1013.py SCRATCH
+for c in 2010-02-24 ... 2014-01-01; do python3 retro/tools/firewall.py $c IBE; done   # 26 cutoffs, one at a time
+```
+
+**Sources.** The same two CNMV registers, read with the headless browser (www.iberdrola.com still refused): the relevant-fact listing
+(pages 25-120 read, 336 notices of 2009-10 to 2014-02) and the accounts listing, plus a third, the **interim financial information
+register** (`www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615`), whose Q1 and Q3 entries carry the 'Informe trimestral'
+(the full quarterly report, with the consolidated income statement in IFRS format) that the Q1 and Q3 presentations lack; each is also
+registered as a relevant fact of category 'Información financiera intermedia', whose registration time dates it (every one before the
+open). H1 and FY come from the 'Resultados ... Informe trimestral' notices, as in 2008-2009. Every print was registered before the open
+but H1 2010's (11:08, during the session). The FY2009 accounts are a scan (OCR: one misreading, 2.324.335 for 2.824.335, corrected by
+the statement's own arithmetic, `OCR_FIX`); FY2010-FY2012 have a text layer.
+
+**Encodings (decided before any outcome).**
+
+- **Dating the accounts.** The register's date, the PDF's creation and, new, its modification date: the latest of the three (every
+  2006-2009 PDF's modification precedes its creation, so no earlier date moves). It matters once: the FY2012 accounts (register
+  2013-02-15, created 2013-02-13, modified 2013-03-05) count from 2013-03-06; from 2013-02-18 moves no class.
+- **The quarter** is still the period less the one before, each column as its own document prints it. Two seams follow, as
+  published: the FY2009 report's revenue (24.558,9) less the 9M 2009 report's (19.785,7) makes Q4 2009 -35.4% against Q4 2008; and
+  the FY2010 report's 2009 column is the restated 25.891,9 ('Reexpresado'), so Q4 2010 grows +22.0% against a year-ago quarter that
+  holds the restatement. From the H1 2013 report the year-ago columns of profit before tax and net profit are restated, so Q2 2013's
+  year-ago quarter mixes the restated H1 2012 with the Q1 2013 report's unrestated Q1 2012. Each Q4 print's year enters the history
+  from the report's EPS on the year-end share count (FY09 €0.54, FY10 €0.52, FY11 €0.48, FY12 €0.46) until the accounts (the Q4 2008
+  encoding).
+- **EPS and the history**: IFRS EPS from the accounts, each year from the latest accounts that report it: 2009 €0.556 (FY2009
+  accounts), then €0.532; 2010 €0.527, then €0.513; 2011 €0.482, then €0.458; 2012 €0.459. Each restatement is IAS 33's for the later
+  free-allocation (scrip) share issues ('se ha ajustado ... de forma retroactiva'), while the years before keep their first-published
+  figures and Yahoo's prices carry no factor for the scrip issues (it books the rights' cash as dividends): a seam of 2-5% a year,
+  recorded. No year is near the one-off tests (the accounts list no one-off; the 2013 impairments and tax revaluation fall in FY2013,
+  outside the range). The FY2010 accounts restate 2009's revenue and procurements (the gross margin and every line below unchanged),
+  `RESTATED` in the generator.
+- **Guides.** 2010-2012 are guided in words ('Perspectivas 2010', 'Reafirmando las perspectivas para el año 2011') and multi-year
+  targets: the Investor Day 2010's 'EBITDA and Recurring Net Profit to grow +5-9% p.a. on average' (2010-2012, recurring net profit) and
+  the Investor Day 2012's 'Perspectivas 2012-2014' (the plan's last-year targets and a ~0,3 €/share dividend), display only (the ACN and
+  MA rule), so the last full year's EPS stands (the rollover rule). The one current-year figure is the Q1 2013 presentation's
+  'Perspectivas 2012-2014' table (2013-04-24, the first filing that prints it): EBITDA and net profit 2013 'Entre 0% y ‐5% vs. 2012', a
+  net profit growth range (new kind `np_growth_range`): its midpoint (-2.5%) on FY2012's net profit (€2,840.7M) over the 6,281.184M
+  shares of that day's Q1 2013 report (the KMI and OKE 'net income over the latest print's shares' rule; decided here), €0.4409, standing
+  to the last date (no later filing changes it). No revenue or margin guide, so BASE is still the latest quarter's revenue growth plus
+  the net share change, with no guided margin step.
+- **Shareholder remuneration**: the year's total as its results presentation states it, cash plus the price Iberdrola guarantees for
+  the scrip rights (the attendance premium excluded): 2010 and 2011 'al menos 0,326 Eur/acción' (0,146 already paid plus at least 0,18),
+  2012 €0.300 (0,143 + 0,03 + at least 0,127; '0,305 Eur/acción (aprox.)' with the premium). The FY2009 report gives words only
+  ('Mantenimiento del Dividendo por Acción'), so 2008's €0.327 stands to 2011-02-24.
+- **Capital and deals** (text; their shares reach BASE through the share counts): the scrip issues from June 2010, the March 2011 share
+  issue to Qatar Holding, the July 2011 merger of Iberdrola Renovables (already consolidated) and the proposed 2013 capital reduction of up
+  to 2,4% (`capital_notes`, new); the Elektro acquisition (agreed 2011-01-19 after the close, from 2011-01-20) is text until its close
+  (2011-04-28), then in the figures as published. The divestitures of 2010-2013 are in the figures as published.
+- **Themes and kind.** CLOUD (live 2012-10-30) is read on Iberdrola's own words (`theme_reads`, new): the FY2011 and FY2012 accounts name
+  no cloud computing or 'nube' (their one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group), and an
+  electricity utility outsources no data centres: out of scope, the watch list empty. DURABLE: no document read contains 'cíclic'.
+- **No Yahoo factor** in 2010-2013 (the scrip issues are not factors), so prices are as traded; the name and listing are unchanged. No
+  anachronism added (the scrip system's name is in no model).
+
+**Results.** CHEAP 174, RICH 30, FAIR 5 of 209 dates; BUY on all 209. The stock traded at 8.5-11.6x the standing EPS in 2010, 8.7-12.1x
+in 2011, 5.9-9.4x in 2012 and 7.8-10.7x in 2013 against a window median (from 2004) of 12.5-13.7x. RICH and FAIR come where the
+latest quarter's signals fall under rule T's high bands (set by two strong IFRS years, 2005-2006): 2011-05-06 to 2011-08-04 (RICH 6,
+FAIR 3, after Q1 2011's +1.0% gross margin) and from 2013-05-10 (FAIR 2, RICH 24 from 2013-07-25, after Q2 2013's impairments, EBIT
+-2,026bp and the pre-tax margin -1,832bp).
+
+How far each call moves the classes (`sens_ibe_1013.py`, classified offline before any outcome): every data signal at BEAR 64 (CHEAP to
+RICH 49), at XBULL 35 (every RICH and FAIR to CHEAP); a five-year P/E window 16 (29 tiers); no net share change in BASE 13; the FY2013
+range unused 5, on FY12's EPS instead of net profit over shares 3; the year-to-date figures for the derived quarters 2; EPS as first
+published (no IAS 33 restatement), the FY2012 accounts from 2013-02-18, BASE on Q4 2009 and Q4 2010 at the year's growth, and the
+remuneration at its cash part 0 each.
+
+**Validation.** Verbatim 292/292; `retro_tool run` on all 209 (point-in-time checks passed; 63 false calendar-year warnings: the
+'Perspectivas 2012-2014' text's '2014'); controls: 38, 37 change only dates on or after their publication, 1 inert (the Q4 2011 report's
+year, as the FY2011 accounts are public on the same weekly date), 0 change an earlier date; scans: `leak_scan` 0 hits (positive control
+314/314), `forward_refs` 0 (one first-draft forward reference, '2014' in the Investor Day 2012 note, reworded before any outcome),
+`selftext` 0 misses over 52 sources (three first-draft misses, an English rendering of Elektro's name, 'December' and '$2,400M' for
+words the notices print otherwise, replaced by the documents' own words before any outcome).
+
+**Firewall.** The IBE block also plants, from the cutoff, a net profit growth range for every guided year, a capital note and a CLOUD
+reading. Run serially on 2026-12-17 at 26 cutoffs (each fact date of the range and 2014-01-01): 0 files changed and 0 models contain
+planted text at every one (112 to 314 models before each); `IBE.MC.json` and `_GSPC.json` parse after the runs.
+
+**Judgement calls that could carry hindsight.** The session knew what came after (Spain's 2012-2013 regulatory reforms, the 2013
+impairments, the share's later path). Made by the existing rules before any outcome: the net profit range over the latest print's share
+count; counting the scrip rights' guaranteed price as dividend; leaving the FY2009 'mantenimiento' words without a field; the accounts'
+modification date; the IAS 33 restatement seam and the two revenue seams, as published; the interim-information register as the Q1 and
+Q3 source; CLOUD read as out of scope. The signals' high rule-T bands (two IFRS years, frozen in 2008) carry most of the RICH dates.
+
+**Extending to 2014 and later.** The FY2013 accounts (14868, 2014-02-21) and the Q4 2013 report (2014-02-19) come next; the Investor Day
+2014 ('Pilares Estratégicos 2014-2016', 2014-02-19) holds the next outlook; the 2013 impairments and tax revaluation (FY2013) face the
+one-off tests; ECOMMERCE, STREAMING and ENERGY_TRANSITION go live in 2015.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

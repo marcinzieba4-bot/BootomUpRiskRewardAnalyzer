@@ -1,0 +1,351 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBE",
+ "company": "Iberdrola, S.A.",
+ "as_of": "2013-08-23",
+ "price_date": "2013-08-23",
+ "price": 4.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electricity utility signals with Iberdrola's rule-T thresholds, from the filings Iberdrola registered with the CNMV",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas. The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words; no disruption theme in the registry is live for an electricity utility on this date: OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', and CLOUD (live 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', read as out of scope: an electricity utility, no data-center outsourcing; the FY2012 accounts name no cloud computing or 'nube' (their one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group) (IB46); so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas. The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words; no disruption theme in the registry is live for an electricity utility on this date: OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', and CLOUD (live 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', read as out of scope: an electricity utility, no data-center outsourcing; the FY2012 accounts name no cloud computing or 'nube' (their one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group) (IB46); so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.43x; +7% to EPP floor; model-vs-market gap -0.77; conservative 2yr +39%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.43,
+  "ratio_b_fmt": "0.43x",
+  "epp": 3.97,
+  "epp_gap_pct": 7.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.35,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 2.27,
+  "adj_gap": -0.77,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 38.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.35,
+    "pe": 9.0,
+    "price": 3.15,
+    "desc": "EPS -10.7%/yr (worst year FY04-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.38,
+    "pe": 12.6,
+    "price": 4.79,
+    "desc": "EPS -7.1%/yr (Q2 revenue + margin + buyback); P/E at its 9.6-yr median"
+   },
+   "BULL": {
+    "eps": 0.48,
+    "pe": 14.3,
+    "price": 6.86,
+    "desc": "EPS +4.1%/yr (FY04-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.61,
+    "pe": 17.8,
+    "price": 10.86,
+    "desc": "EPS +17.8%/yr (best 2-yr run FY04-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.5,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -19.5,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "IBE (retrospective, 2013-08-23) ◉ BUY — Ratio B 0.43x (26.1% downside to Bear €3.15 / +61.0% upside to Bull €6.86) | Adj composite 1.50 vs market 2.27: gap -0.77 [OVERVALUED] | +7% above the EPP floor €3.97 (9x FY13E €0.44) | Conservative 2-yr case: +38.7% total (+19.4%/yr) | At 9.7x FY13E the 15% hurdle price €5.63 sits between the BASE and BULL cases; gross margin +6.2% and EBIT margin -2025.5bp in Q2 2013, forward revenues -0.6% (no FY13 revenue guide in numbers, Q2 2013 revenue growth (derived quarter)); no theme in the registry is live for an electricity utility on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "IB1",
+   "published": "2006-03-01",
+   "release_time": "the CNMV register's publication date 2006-02-24 (the date of the last substitution; no time stated) and the scanned PDF's creation 2006-02-28 11:15 UTC: counted from the next IBE.MC trading day after 2006-02-28",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2005 (audited annual accounts, CNMV register no. 9036)",
+   "url": "https://www.cnmv.es/AUDITA/2005/9036.pdf",
+   "supports": "2004 and 2005 under IFRS: revenue, procurements, the gross margin, operating profit, profit before tax, net profit attributable, EPS (basic and diluted) and the average shares (note 44); rule T's 2005 change"
+  },
+  {
+   "id": "IB2",
+   "published": "2007-03-02",
+   "release_time": "the CNMV register's publication date 2007-03-01 (the date of the last substitution; no time stated) and the scanned PDF's creation 2007-03-01 16:38 UTC: counted from the next IBE.MC trading day after 2007-03-01",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2006 (audited annual accounts, CNMV register no. 9638)",
+   "url": "https://www.cnmv.es/AUDITA/2006/9638.pdf",
+   "supports": "the FY2006 history vintage: 2005 and 2006 revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS and average shares (note 48); rule T's 2006 change"
+  },
+  {
+   "id": "IB3",
+   "published": "2008-03-17",
+   "release_time": "the CNMV register's publication date 2008-03-14 (the date of the last substitution; no time stated) and the scanned PDF's creation 2008-03-14 10:20 UTC: counted from the next IBE.MC trading day after 2008-03-14",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2007 (audited annual accounts, CNMV register no. 10329)",
+   "url": "https://www.cnmv.es/AUDITA/2007/10329.pdf",
+   "supports": "the FY2007 history vintage: 2006 and 2007 on the split basis (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  {
+   "id": "IB4",
+   "published": "2009-02-23",
+   "release_time": "the CNMV register's publication date 2009-02-19 (the date of the last substitution; no time stated) and the scanned PDF's creation 2009-02-20 10:49 UTC: counted from the next IBE.MC trading day after 2009-02-20",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2008 (audited annual accounts, CNMV register no. 10978)",
+   "url": "https://www.cnmv.es/AUDITA/2008/10978.pdf",
+   "supports": "the FY2008 history vintage: 2007 and 2008 (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  {
+   "id": "IB24",
+   "published": "2010-03-01",
+   "release_time": "the CNMV register's publication date 2010-02-26 (the date of the last substitution; no time stated), the PDF's creation 2010-02-26 11:25 UTC and its modification 2010-02-26 12:47 UTC: counted from the next IBE.MC trading day after the latest, 2010-02-26",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2009 (audited annual accounts, CNMV register no. 11721)",
+   "url": "https://www.cnmv.es/AUDITA/2009/11721.pdf",
+   "supports": "the FY2009 history vintage: 2008 and 2009 (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  {
+   "id": "IB30",
+   "published": "2011-02-28",
+   "release_time": "the CNMV register's publication date 2011-02-25 (the date of the last substitution; no time stated), the PDF's creation 2011-02-24 12:17 UTC and its modification 2011-02-25 09:21 UTC: counted from the next IBE.MC trading day after the latest, 2011-02-25",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2010 (audited annual accounts, CNMV register no. 12511)",
+   "url": "https://www.cnmv.es/AUDITA/2010/12511.pdf",
+   "supports": "the FY2010 history vintage: 2009 (restated) and 2010 (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  {
+   "id": "IB39",
+   "published": "2012-02-24",
+   "release_time": "the CNMV register's publication date 2012-02-23 (the date of the last substitution; no time stated), the PDF's creation 2012-02-22 21:33 UTC and its modification 2012-02-22 21:33 UTC: counted from the next IBE.MC trading day after the latest, 2012-02-23",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2011 (audited annual accounts, CNMV register no. 13305)",
+   "url": "https://www.cnmv.es/AUDITA/2011/13305.pdf",
+   "supports": "the FY2011 history vintage: 2010 (EPS restated for the bonus issues) and 2011; the CLOUD reading"
+  },
+  {
+   "id": "IB46",
+   "published": "2013-03-06",
+   "release_time": "the CNMV register's publication date 2013-02-15 (the date of the last substitution; no time stated), the PDF's creation 2013-02-13 13:55 UTC and its modification 2013-03-05 12:42 UTC: counted from the next IBE.MC trading day after the latest, 2013-03-05",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2012 (audited annual accounts, CNMV register no. 14096)",
+   "url": "https://www.cnmv.es/AUDITA/2012/14096.pdf",
+   "supports": "the FY2012 history vintage: 2011 (EPS restated for the bonus issues) and 2012; the CLOUD reading"
+  },
+  {
+   "id": "IB44",
+   "published": "2013-02-14",
+   "release_time": "registered with the CNMV 2013-02-14 08:38 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2012: informe trimestral (relevant fact 182219)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=YuxC2oCog1iectbyoUjES7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the FY2012 income statement (the Q4 2012 print) and its EPS of 0,46 on the year-end share count",
+   "registered": "2013-02-14 08:38"
+  },
+  {
+   "id": "IB47",
+   "published": "2013-04-24",
+   "release_time": "registered with the CNMV 2013-04-24 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2013: informe trimestral (interim financial information, CNMV nreg 2013053411; relevant fact 185613)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=4EwkXZCoBWWuXMCgMbQD2ICDs%2b90ZxgHyqnjolcDScf1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the Q1 2013 income statement (the Q1 2013 print) and its share count at 31 March 2013",
+   "registered": "2013-04-24 08:16"
+  },
+  {
+   "id": "IB49",
+   "published": "2013-07-24",
+   "release_time": "registered with the CNMV 2013-07-24 08:33 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2013: informe trimestral (relevant fact 190972)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=esQPVnVwTUKOm0iYE62m%2b7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the H1 2013 income statement (the Q2 2013 print)",
+   "registered": "2013-07-24 08:33"
+  },
+  {
+   "id": "IB42",
+   "published": "2012-10-24",
+   "release_time": "registered with the CNMV 2012-10-24 08:20 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2012: informe trimestral (interim financial information, CNMV nreg 2012145319; relevant fact 175574)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=r97EsFvHhJasatnR6FfTk9h2fMTinqoESTCmBy50NXz1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the 9M 2012 income statement (the Q3 2012 print)",
+   "registered": "2012-10-24 08:20"
+  },
+  {
+   "id": "IB48",
+   "published": "2013-04-24",
+   "release_time": "registered with the CNMV 2013-04-24 09:06 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados primer trimestre 2013 (relevant fact 185617)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fnhd6IRrFfwBtqVMnGuWwLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "'Perspectivas 2012-2014': EBITDA and net profit 2013 between 0% and -5% vs. 2012 (the FY2013 guide)",
+   "registered": "2013-04-24 09:06"
+  },
+  {
+   "id": "IB10",
+   "published": "2007-10-24",
+   "release_time": "registered with the CNMV 2007-10-24 10:13 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación Plan Estratégico 2008-2010 (relevant fact 85187)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gYVHOvYjNY60f%2f2b%2fevb73oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the 2010 targets (multi-year, display only) and the pending Energy East acquisition",
+   "registered": "2007-10-24 10:13"
+  },
+  {
+   "id": "IB23",
+   "published": "2010-02-24",
+   "release_time": "registered with the CNMV 2010-02-24 10:30 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Investor Day 2010 Londres, presentación 1 (relevant fact 121127)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=UUDOUENYMfvaFBlR%2bjreH7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the 2010-2012 targets (multi-year, display only)",
+   "registered": "2010-02-24 10:30"
+  },
+  {
+   "id": "IB43",
+   "published": "2012-10-24",
+   "release_time": "registered with the CNMV 2012-10-24 10:21 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2012 - 1: Perspectivas 2012-2014 (relevant fact 175583)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Gc8dBRJMxAHGL8qGE2K28bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the 2014 targets and the 2012-2014 dividend policy (multi-year, display only)",
+   "registered": "2012-10-24 10:21"
+  },
+  {
+   "id": "IB45",
+   "published": "2013-02-14",
+   "release_time": "registered with the CNMV 2013-02-14 09:16 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados 2012 (relevant fact 182223)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=c1IBsyYv3NkyktYttl5L3bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the shareholder remuneration charged to 2012 (0,143 + 0,03 + at least 0,127) and the capital reduction of up to 2,4%",
+   "registered": "2013-02-14 09:16"
+  },
+  {
+   "id": "IB8",
+   "published": "2007-09-25",
+   "release_time": "registered with the CNMV 2007-09-25 14:42 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, acuerdos del Consejo: ejecución de la reducción del nominal mediante desdoblamiento (relevant fact 84170)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=1N7QojsmBH4NiHNGh3eYznoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the four-for-one split, effective 8 October 2007",
+   "registered": "2007-09-25 14:42"
+  },
+  {
+   "id": "IB51",
+   "published": "2010-06-29",
+   "release_time": "registered with the CNMV 2010-06-28 18:09 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, primera ejecución del aumento de capital liberado (relevant fact 127184)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2fXxKERQmq2TfPNzXDJqy8Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the first free-allocation (scrip) capital increase, executed in June 2010",
+   "registered": "2010-06-28 18:09"
+  },
+  {
+   "id": "IB52",
+   "published": "2011-03-14",
+   "release_time": "registered with the CNMV 2011-03-14 08:41 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, acuerdo con Qatar Holding LLC y aumento de capital (relevant fact 140127)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2b4nO2mFS%2f3pDzxkmFGP12rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the share issue to Qatar Holding Luxembourg II (6,16% of the enlarged capital)",
+   "registered": "2011-03-14 08:41"
+  },
+  {
+   "id": "IB35",
+   "published": "2011-07-11",
+   "release_time": "registered with the CNMV 2011-07-08 17:54 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, inscripción de la fusión entre Iberdrola, S.A. e Iberdrola Renovables, S.A. (relevant fact 147260)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=kcTc1T4Wo%2bb8yML2SXwNgbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the merger of Iberdrola Renovables into Iberdrola, its shares exchanged for Iberdrola shares",
+   "registered": "2011-07-08 17:54"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-08-23",
+   "title": "Yahoo Finance daily prices, Iberdrola, S.A. (Mercado Continuo: IBE, IBE.MC, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBE.MC/history",
+   "supports": "close €4.26 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 9.6-yr P/E distribution from 2004-01-01"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2014 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-17"
+}
