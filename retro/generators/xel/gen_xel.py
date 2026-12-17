@@ -602,17 +602,17 @@ facts = {
     "prints": PRINTS,
     "guides": [],
     "eps_guides": G,
-    "eps_guide_basis": ("diluted EPS as the company guides it: 2007 and 2008 'earnings from continuing operations' as then reported, 2009 "
-                        "'earnings guidance'; the year-end releases measure 2007-2009 against the ranges on the ongoing basis, which "
-                        "for 2008 and 2009 leaves out only the COLI settlement true-ups and legal costs (one-offs)"),
+    "eps_guide_basis": ("diluted EPS as the filing states the range, used as published unless a filing public on the date has made its "
+                        "basis one that leaves out a business's own recurring results"),
     "dividends": DIV,
     "events": [],
     "company_names": [],
     "listings": [{"symbol": "XEL", "exchange": "NYSE", "published": SOURCES[F2006]["published"], "effective": SOURCES[F2006]["published"],
                   "source": F2006, "note": LISTING[2006] + " (the FY2006 10-K's Item 5)"}],
     "rule_t": {},
-    "price_basis": ("Yahoo XEL; no split or distribution after 1998 (the 1998-06-02 two-for-one split falls inside the first dates' "
-                    "P/E window, and every per-share fact read was published after it, so the close and the EPS are on one basis)"),
+    "price_basis": ("Yahoo XEL, as traded: the 1998-06-02 two-for-one split falls inside the first dates' P/E window, and every "
+                    "per-share fact read was published after it, so the close and the EPS are on one basis; the builder refuses any other "
+                    "factor until it is encoded"),
     "splits": [],
     "distributions": [],
 }

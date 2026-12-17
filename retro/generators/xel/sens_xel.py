@@ -55,7 +55,16 @@ def diff(a, b):
     return len(ch), sum(a[d][1] != b[d][1] for d in dates), mv, (ch[0], ch[-1]) if ch else None
 
 
+base = classify_all(facts0, engine0, "main")
+cnt, tiers = {}, {}
+for d in dates:
+    cnt[base[d][0]] = cnt.get(base[d][0], 0) + 1
+    tiers[base[d][1]] = tiers.get(base[d][1], 0) + 1
+print("main:", cnt, tiers)
+json.dump(base, open(os.path.join(OUT, "main_xel.json"), "w"), indent=0)
 V = {}
+
+
 def hist(f, fn):
     for v in f["history_vintages"]:
         fn(v)
