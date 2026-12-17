@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DTE",
+ "company": "DTE Energy Company",
+ "as_of": "2014-11-21",
+ "price_date": "2014-11-21",
+ "price": 80.65,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on DTE's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'DTE Energy is a diversified energy company with 2013 operating revenues of approximately $9.7 billion and approximately $26 billion in assets.' 'Given the seasonal nature of our business, revenues and net income are concentrated in the first and fourth quarters of the calendar year.' (the FY2013 10-K's own words; no DTE 10-K of FY2006-FY2013 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; read on the vintage's own 10-K: CLOUD: no DTE Energy 10-K of FY2013 contains the word 'cloud' (the 10-K's own reading: no cloud product or exposure is named)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'DTE Energy is a diversified energy company with 2013 operating revenues of approximately $9.7 billion and approximately $26 billion in assets.' 'Given the seasonal nature of our business, revenues and net income are concentrated in the first and fourth quarters of the calendar year.' (the FY2013 10-K's own words; no DTE 10-K of FY2006-FY2013 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; read on the vintage's own 10-K: CLOUD: no DTE Energy 10-K of FY2013 contains the word 'cloud' (the 10-K's own reading: no cloud product or exposure is named)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 29.37x; +65% to EPP floor; model-vs-market gap -1.07; conservative 2yr -19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 29.37,
+  "ratio_b_fmt": "29.37x",
+  "epp": 48.88,
+  "epp_gap_pct": 65.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.95,
+  "sca": 0.096,
+  "adj_composite": 1.946,
+  "market_composite": 3.02,
+  "adj_gap": -1.07,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -18.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.42,
+    "pe": 11.9,
+    "price": 41,
+    "desc": "EPS -4.6%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.43,
+    "pe": 14.9,
+    "price": 66,
+    "desc": "EPS +8.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.59,
+    "pe": 17.9,
+    "price": 82,
+    "desc": "EPS +10.5%/yr (FY04-FY13 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.1,
+    "pe": 27.8,
+    "price": 197,
+    "desc": "EPS +37.4%/yr (best 2-yr run FY04-FY13); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 29.37,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 8.89,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 29.37,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 29.37,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 29.37,
+   "epp_gap_pct": 65.0,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DTE (retrospective, 2014-11-21) ✕ AVOID — Ratio B 29.37x (49.2% downside to Bear $41 / +1.7% upside to Bull $82) | Adj composite 1.95 vs market 3.02: gap -1.07 [OVERVALUED] | +65% above the EPP floor $49 (13x FY14E $3.76) | Conservative 2-yr case: -18.8% total (-9.4%/yr) | At 21.4x FY14E the 15% hurdle price $107 sits above the BULL case; Electric Utility reported earnings -24.6% in Q3 2014, forward revenues +8.7% (no Q4 2014 revenue guide, Q3 2014 revenue as reported); no disruption theme is live for an electric and gas utility on this date.",
+ "sources": [
+  {
+   "id": "DT51",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 15:54 ET, during the session",
+   "title": "DTE Energy FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634014000014/0000936340-14-000014.txt",
+   "supports": "history vintage FY2013; the 'why' and the reading of every live theme"
+  },
+  {
+   "id": "DT8",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 17:20 ET, after the close: counts from 2007-03-02",
+   "title": "DTE Energy FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012407001240/0000950124-07-001240.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 revenue, 2005-2006 operating margin, Electric Utility net income and electric sales; the 'why'"
+  },
+  {
+   "id": "DT9",
+   "published": "2008-03-10",
+   "filed": "accepted 2008-03-07 16:47 ET, after the close: counts from 2008-03-10",
+   "title": "DTE Energy FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012408001093/0000950124-08-001093.txt",
+   "supports": "history vintage FY2007 (synthetic fuel in discontinued operations from this 10-K); the 'why'"
+  },
+  {
+   "id": "DT10",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 16:38 ET, after the close: counts from 2009-03-02",
+   "title": "DTE Energy FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095015209001957/0000950152-09-001957.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "DT13",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-21 17:31 ET, after the close: counts from 2008-02-22",
+   "title": "DTE Energy Q4 2007 earnings release (8-K Item 2.02, exhibit 99.1, supplement 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012408000750/0000950124-08-000750.txt",
+   "supports": "the Q4 2007 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT17",
+   "published": "2009-02-24",
+   "filed": "accepted 2009-02-23 17:11 ET, after the close: counts from 2009-02-24",
+   "title": "DTE Energy Q4 2008 earnings release (8-K Item 2.02, exhibit 99.1, supplement 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095015209001665/0000950152-09-001665.txt",
+   "supports": "the Q4 2008 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT29",
+   "published": "2010-02-24",
+   "filed": "accepted 2010-02-23 17:23 ET, after the close: counts from 2010-02-24",
+   "title": "DTE Energy FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012310015829/0000950123-10-015829.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "DT30",
+   "published": "2011-02-22",
+   "filed": "accepted 2011-02-18 17:12 ET, after the close: counts from 2011-02-22",
+   "title": "DTE Energy FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012311015771/0000950123-11-015771.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "DT31",
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-16 17:18 ET, after the close: counts from 2012-02-17",
+   "title": "DTE Energy FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634012000004/0000936340-12-000004.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "DT32",
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-20 17:30 ET, after the close: counts from 2013-02-21",
+   "title": "DTE Energy FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634013000028/0000936340-13-000028.txt",
+   "supports": "history vintage FY2012 (the Unconventional Gas Production business a discontinued operation, 2008-2012 restated); the 'why'"
+  },
+  {
+   "id": "DT33",
+   "published": "2010-02-23",
+   "filed": "accepted 2010-02-22 17:05 ET, after the close: counts from 2010-02-23",
+   "title": "DTE Energy Q4 2009 earnings release (8-K Item 2.02, exhibit 99.1; supplemental financial information, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012310015225/0000950123-10-015225.txt",
+   "supports": "the Q4 2009 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT37",
+   "published": "2011-02-09",
+   "filed": "accepted 2011-02-09 07:02 ET, before the open",
+   "title": "DTE Energy Q4 2010 earnings release (8-K Item 2.02, exhibit 99.1; supplemental financial information, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012311010649/0000950123-11-010649.txt",
+   "supports": "the Q4 2010 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT41",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 07:00 ET, before the open",
+   "title": "DTE Energy Q4 2011 earnings release (8-K Item 2.02, exhibit 99.1; supplemental financial information, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012312002639/0000950123-12-002639.txt",
+   "supports": "the Q4 2011 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT45",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-20 07:00 ET, before the open",
+   "title": "DTE Energy Q4 2012 earnings release (8-K Item 2.02, exhibit 99.1; supplemental financial information, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634013000026/0000936340-13-000026.txt",
+   "supports": "the Q4 2012 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT55",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 07:05 ET, before the open",
+   "title": "DTE Energy Q4 2013 earnings release (8-K Item 2.02, exhibit 99.1; the sales analysis, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634014000012/0000936340-14-000012.txt",
+   "supports": "the Q4 2013 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT56",
+   "published": "2014-04-25",
+   "filed": "accepted 2014-04-25 07:05 ET, before the open",
+   "title": "DTE Energy Q1 2014 earnings release (8-K Item 2.02, exhibit 99.1; the sales analysis, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634014000042/0000936340-14-000042.txt",
+   "supports": "the Q1 2014 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT57",
+   "published": "2014-07-25",
+   "filed": "accepted 2014-07-25 07:05 ET, before the open",
+   "title": "DTE Energy Q2 2014 earnings release (8-K Item 2.02, exhibit 99.1; the sales analysis, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634014000080/0000936340-14-000080.txt",
+   "supports": "the Q2 2014 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT58",
+   "published": "2014-10-24",
+   "filed": "accepted 2014-10-24 07:03 ET, before the open",
+   "title": "DTE Energy Q3 2014 earnings release (8-K Item 2.02, exhibit 99.1; the sales analysis, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634014000104/0000936340-14-000104.txt",
+   "supports": "the Q3 2014 print and its operating EPS guidance"
+  },
+  {
+   "id": "DT11",
+   "published": "2007-08-14",
+   "filed": "accepted 2007-08-14 06:04 ET, before the open",
+   "title": "DTE Energy Q2 2007 earnings release (8-K Item 2.02, exhibit 99.1, supplement 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/936340/000095012407004240/0000950124-07-004240.txt",
+   "supports": "the Q2 2007 print and its operating EPS guidance"
+  },
+  {
+   "id": "W0",
+   "published": "2014-11-21",
+   "title": "Yahoo Finance daily prices, DTE and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DTE/history",
+   "supports": "close $80.65 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}
