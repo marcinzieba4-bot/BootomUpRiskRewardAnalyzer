@@ -64254,6 +64254,142 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
 
+### DTE 2010-2013: 209 weekly dates, 2010-01-08 to 2013-12-31
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for DTE, 2010-2013. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at e6505357d4 (the coordinating session's merge of DTE and DUK 2008-2009), and nothing else was merged in.
+Built in a new session without opening DTE's 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`; AEP's, D's and PCG's sections and the D
+2010-2013 builder changes were read for method encodings only, and no fact, outcome or finding of another ticker enters a DTE model. A
+full-data batch: on 2026-12-16 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name; Yahoo answered without a 429.
+
+```bash
+python3 retro/tools/edgar.py fetch 936340 DIR --from 2010-03-16 --to 2014-03-15 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # with the 2008-2009 fetches
+python3 -I retro/generators/dte/gen_dte_1013.py --filings DIR     # appends to retro/facts/DTE.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_dte_1013.json    # 435/435
+python3 retro/build_dte.py --weekly 2008-01-01 2009-12-31          # the regression: the 105 earlier models byte for byte
+python3 retro/build_dte.py --weekly 2010-01-04 2013-12-31          # 209 dates
+python3 retro/generators/dte/controls_dte_1013.py; python3 retro/generators/dte/sens_dte_1013.py SCRATCH
+python3 retro/tools/firewall.py 2014-01-01 DTE                     # and the cutoffs listed below
+```
+
+With the 2008-2009 downloads in the same folder, `gen_dte.py` then `gen_dte_1013.py --facts-in` regenerate `retro/facts/DTE.json` byte for
+byte (checked). Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013
+(exhibit 99.1: the consolidated statement of operations, the three- and twelve-month segment net income and segment diluted EPS tables with
+their adjustment keys, the guidance sentences; exhibit 99.2 in the same 8-K from the Q4 2009 release on: the sales analysis); the
+FY2009-FY2012 10-Ks (Item 6's five years, the consolidated statements of operations and cash flows, the MD&A Electric Utility table and
+electric sales table, Item 1's overview, the seasonality sentence; each asserted free of "cyclical", and the FY2011-FY2012 10-Ks of
+"cloud"); the guidance 8-Ks (Item 7.01: every investor-meeting 8-K's guidance sentence; the first that gives or changes a range is a source)
+and the 8-K of 2010-01-12 (the Detroit Edison rate order summary, which confirms the 2009 range). Every other 8-K of 2010-2013 was read by
+its items and first paragraph: MichCon's (DTE Gas's) quarterly and annual statements furnished under Item 2.02, the 8-K of 2012-04-10
+(the first-quarter call date, a weather estimate and an affirmation of the 2012 range), the Item 2.06 8-K of 2012-11-19 (the western
+Barnett and Marble Falls sale, its expected after-tax loss), officers, credit agreements and notes, the 8-K of 2013-01-02 (the utilities'
+new names): none states a number for a year the models use. The Q3 2010 release was filed twice 14 seconds apart (identical; the first,
+0000950123-10-097786, is the source). **Not read:** the 10-Qs (the releases print the statements), the proxy statements, the presentations'
+slide images beyond their text layers and the calls. Sources `DT29`-`DT50`. Decided on 2026-12-16, before any 2010-2013 outcome was
+computed:
+
+- **EPS: the company's operating EPS for every new year, each from the latest release that prints it.** DTE's operating earnings are
+  reported earnings less "non-recurring items and discontinued operations" ("Operating earnings exclude certain non-recurring items and
+  discontinued operations.", the Q4 2009 release; the 2008-2009 definition's "timing-related items" no longer appear). Every adjustment the
+  sixteen releases list was read from their keys, and each is a one-off (the ACN rule as applied in 2008): the Antrim hedge and Crete
+  residuals, the Chrysler and General Motors bad debt reserves (their bankruptcies), the gain on the MichCon gathering and treating assets
+  and its goodwill, the Detroit Thermal settlement, the deferral of the Performance Excellence Process costs to achieve ordered in the June
+  2010 rate case (the program's costs read as in 2008), the Fermi 1 asset retirement obligation, the income tax adjustment on the enactment
+  of the Michigan Corporate Income Tax (May 2011, $0.50), the coke oven gas settlement, the coal transloading terminal loss, the petroleum
+  coke impairment, a 2013 asset impairment, and discontinued operations (the Unconventional Gas Production business from the Q4 2012
+  release). No item is a recurring mark or a business's own results kept in continuing operations, so no year needs a basis statement
+  and every operating range is usable. The years: **2009 $3.30** (GAAP $3.24), **2010 $3.60** (GAAP $3.74), **2011 $3.73** in the Q4 2011
+  release, restated to **$3.75** by the Q4 2012 release (GAAP $4.18, then $4.20 from continuing operations), **2012 $3.94** (GAAP continuing
+  $3.88). Two restatements from the release that first prints them (`fy_actual.restates`, the 2008-2009 encoding): FY2008 to **$2.89**
+  ("compared with 2008 operating earnings of $471 million, or $2.89 per diluted share.", the Q4 2009 release; $2.90 before, the
+  participating-securities restatement), and FY2011 to $3.75 with its revenue to $8,858 million (the Q4 2012 release, without the
+  unconventional gas business). 2009 and 2010 keep the operating figures as last printed, with the unconventional gas business, while the
+  FY2012 10-K restates their GAAP figures and revenue without it ($3.27, $3.78): a seam, as published. 2003-2005 stay GAAP from the latest
+  10-K that reports each (2005 $1.54 from the FY2009 10-K, $1.55 before; 2003 $1.63, 2004 $1.53), as decided in 2008.
+  - The histories: FY2009 vintage 2000-2009 $3.27, 2.06, 3.62, 1.63, 1.53, 1.54, 2.89, 2.82, 2.89, 3.30; FY2010 2001-2010 the same to 2009
+    and $3.60; FY2011 2002-2011 ... $3.60, $3.73; FY2012 2003-2012 ... $3.60, $3.75, $3.94. Revenue from Item 6 (2008-2012 without the
+    unconventional gas business in the FY2012 vintage, 2003-2007 with it: a seam), shares from the statements.
+- **Release timing.** The Q4 2009, Q1 2010 and Q2 2010 releases came after the close (counted from the next trading day, the weekly date
+  the day after that); from the Q3 2010 release (2010-10-29, 07:01 ET) every release came before the open, so the weekly date is the next
+  trading day, or the release day itself when it is a Friday (Q3 2010, Q3 2011, Q1 2012, Q2 2012, Q1 2013, Q2 2013, Q3 2013: "day of the
+  print, public before the open"). The 10-Ks: FY2009 2010-02-23 17:23 ET (2010-02-24), FY2010 2011-02-18 17:12 ET (2011-02-22), FY2011
+  2012-02-16 17:18 ET (2012-02-17), FY2012 2013-02-20 17:30 ET (2013-02-21). Only the Q4 2010 print extends the history before its 10-K
+  (`fy_actual`, 2011-02-10 and 2011-02-18); the other Q4 dates already hold the 10-K.
+- **Guides: the latest operating EPS range for the current year, every one usable** (no GAAP equivalent: "Reconciliations to the comparable
+  2010 reported earnings guidance are not provided because it is not possible to provide a reliable forecast of specific line items."; no
+  revenue or margin guide in numbers, so BASE stays the latest quarter's operating revenue growth plus the buyback and there is no margin
+  step): FY2009 $3.20-3.40 confirmed by the 8-K of 2010-01-12; FY2010 $3.35-3.75 (Q4 2009 release), $3.45-3.80 (Q1 and Q2 2010), $3.50-3.70
+  (Q3 2010); FY2011 $3.40-3.70 (Q4 2010, Q1, Q2 2011), $3.50-3.70 (Q3 2011); FY2012 $3.65-3.95 (Q4 2011, Q1, Q2 2012), $3.80-4.00 (Q3 2012);
+  FY2013 $3.85-4.15 (Q4 2012 release, "previously communicated"; the Q1 2013 release gives no range, asserted, so it stands), $3.90-4.20
+  from the analyst day 8-K of 2013-05-01 (before the open) and the Q2 2013 release, $3.95-4.15 (Q3 2013). The investor-meeting 8-Ks between
+  releases reaffirm the range in force (read, not encoded: no value changes). The November EEI 8-Ks' and the analyst day's "early outlook"
+  for the following year (2011 $3.40-3.80, 2012 $3.60-3.90, 2013 $3.85-4.15, 2014 $4.12-4.42) are never the current year before that
+  year's Q4 release gives its own range (the builder's current year is the year after the latest reported one), so they are read, quoted in
+  the generator and not encoded; the 8-K of 2010-12-17 (the 2011 outlook's tax credit assumption) likewise. The 8-K of 2010-01-12's 2010
+  outlook in dollars ($545-610 million) is never current either.
+- **The prints' EPS signal:** diluted EPS as reported, from continuing operations where the statement has the row (Q1 2013's statement
+  has none: net income attributable to DTE Energy, operating earnings "also" the same), as decided in 2008; each print's note gives the
+  operating figures.
+- **Signals and names.** The frozen 2008 signals and rule-T thresholds, unchanged: the Electric segment's reported earnings (the release's
+  segment net income table, reported column), the electric utility's total electric sales (the sales analysis, "TOTAL SALES" with Choice),
+  revenue, EPS and the operating margin. From the Q4 2012 release the segment and the utility are "DTE Electric" (The Detroit Edison Company
+  renamed DTE Electric Company on 2013-01-01), so those prints and the FY2012 vintage carry `segment_label`/`utility_name` and the models
+  print the name each date had (Detroit Edison before). From the Q1 2012 release the sales analysis's year-ago total excludes a wholesale
+  contract terminated in December 2011 ("2011 Excludes 518 GWh related to a wholesale contract terminated Dec. 2011"), used as the release
+  shows it (`gwh_note`). The 2012 supplements print the electric and gas tables side by side (read by the first two cells).
+- **Dividends:** each release's "Dividends Declared per Common Share" for the quarter ($0.53, $0.56 from the Q3 2010 release, $0.59 from
+  Q2 2011, $0.62 from Q3 2012, $0.66 from Q2 2013); each 10-K's annual rate in its vintage.
+- **Themes.** CLOUD is live from 2012-10-30: the "why" then quotes every live theme's scope, none naming an electric or gas utility, and
+  the vintage's own reading (no FY2011 or FY2012 10-K contains the word "cloud", asserted; `theme_note`, the D and ETR encoding); the watch
+  list stays empty. DURABLE, risk 2: no FY2009-FY2012 10-K contains "cyclical" (asserted); the "why" quotes each 10-K's overview sentence
+  and "Given the seasonal nature of our business, revenues and net income are concentrated in the first and fourth quarters of the calendar
+  year." (the FY2007-FY2008 weather sentence no longer appears).
+- **No split, distribution, name change of the registrant or listing change** in the range (Yahoo's one factor, 2021-07-01, still follows
+  every date and is undone); the builder still refuses an unencoded one, and a theme beyond OFFSHORE and CLOUD.
+- **Builder changes** (none alters an earlier model): the CLOUD branch of the theme reading, the utility and segment names from the print
+  or vintage, the sales note; the firewall plants them too.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates** (no error, no warning).
+- **Verbatim:** 435 of 435 strings in their own filings. **Regression:** the 105 models of 2008-2009 rebuild byte for byte with the
+  extended builder and sheet.
+- **Controls** (`controls_dte_1013.py`, in memory, on the models of 2009-10-02 to 2013-12-31): 65 controls (each print's Electric segment earnings, each Q4 print's full-year EPS and revenue, each vintage's last-year EPS and revenue, each guide's lower bound, each dividend): none changes a model dated before its publication; 56 change the first weekly date on or after it and 9 are inert: the Q4 2009, Q4 2011 and Q4 2012 full years (their 10-Ks are public by the first weekly date after each release) and the dividends of those three releases (the same-week 10-K's annual rate, published later, is the one read; equal in each case).
+- **Leak scan:** 0 hits in 60,559 (model, later token) pairs; the latest print in force shows a token of its own in 209 of 209 models.
+- **Forward references:** 0 in 75 dated facts. **Self-text:** 0 misses of 662 tokens over 75 facts (277 dated filings), with "MD&A" and
+  "Ks" allowed. Its first run found two: the FY2009 and FY2010 vintages' notes named 2011's Michigan Corporate Income Tax item (a list of
+  every year's adjustments); each vintage now names only the items of the years it holds, fixed before any outcome (text only).
+- **Firewall:** it passes at all 25 cutoffs (2010-01-13 and 2010-01-15, around the first built dates; every print, vintage and changed-guide date of the range, CLOUD's 2012-10-30, and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text. Besides the 2008-2009 plants, the planted print carries a segment label, a utility name and a sales note, and the planted vintage a CLOUD reading and a utility name; run after the build and validation outputs were committed and pushed, before any outcome.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 101, FAIR 86, RICH 22.** 2010: CHEAP 48, FAIR 4; 2011: CHEAP 32, FAIR 20; 2012: FAIR 36, RICH 16; 2013: FAIR 26, CHEAP 21,
+  RICH 6. Legacy tiers: ACCUMULATE 85, WATCHLIST 72, BUY 45, AVOID 7.
+- CHEAP on nearly every date from 2010-01-22 to 2011-04-21 (the guide midpoints at 10-12x against a window median lifted by 2003-2005's low
+  restated EPS), then FAIR or CHEAP through 2011, FAIR and RICH in 2012 as the price rises against the FY2012 range, CHEAP again on the
+  FY2012 10-K's dates of February-April 2013, FAIR and RICH from mid-2013.
+
+How far each call moves the classes (`sens_dte_1013.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- 2003-2005 with synthetic fuel (the FY2006 10-K's $2.83, $2.68, $3.28 kept in every later vintage; the 2008-2009 deciding call, carried):
+  184 classes (FAIR to RICH 86, CHEAP to RICH 50, CHEAP to FAIR 48) and 202 tiers: still the series' largest call, as those three years'
+  low restated EPS hold the window's median up;
+- a five-year P/E window: 187 classes and 202 tiers (it drops the same years);
+- every data signal at its BEAR value: 133 classes; at XBULL: 64; no tier either way;
+- GAAP EPS for every year (the operating 2006-2012 unused): 44 classes and 43 tiers;
+- no EPS guide (the last full year's EPS on every date): 37 classes and 64 tiers;
+- the restatements unused (FY2008 at $2.90, FY2011 at $3.73) and the operating quarterly EPS for the EPS signal: 0 classes each.
+
+Judgement calls that could carry hindsight:
+- every 2009-2013 adjustment read as a one-off, so every year is at the company's operating EPS and every operating range is usable (the
+  Michigan Corporate Income Tax enactment, the Performance Excellence Process deferral and the bankruptcy reserves above all), decided by a
+  builder who knows how DTE's earnings ran after 2013 (44 classes for GAAP throughout);
+- 2009-2010 at their last printed operating figures with the unconventional gas business while the FY2012 vintage's revenue and GAAP
+  figures exclude it (a seam, as published);
+- the synthetic-fuel seam of 2003-2005 decided in 2008, which still moves most classes, and the frozen signals and their 1997-2006
+  thresholds (133 classes at BEAR);
+- the early outlooks for the following year left unencoded (inert by the builder's current-year rule);
+- DURABLE, risk 2, no theme on the watch list; and the parts of the filings not read (above).
+
+The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
+
 ## DUK (Duke Energy Corporation): the eighty-fourth ticker, in staging, 2008-2009
 
 The DUK series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

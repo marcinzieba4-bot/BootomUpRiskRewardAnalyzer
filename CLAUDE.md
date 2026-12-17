@@ -3610,6 +3610,22 @@ touching either directory.
   verbatim 209/209, controls 45/45 (5 inert), leak scan 0, self-text 0 misses, firewall 0 changes at 14 cutoffs; the root `dtegy_signal_model.py`
   is Deutsche Telekom (Xetra: DTE), and any DTE profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
   `reports/*.json` is a 2026 analysis, never an input; the D, DUK, EXC, PEG, SRE and WEC batches are separate (retro/README.md, "DTE").
+  From 2010 (a full-data batch, `gen_dte_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates,
+  2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (the ten fiscal years to the
+  latest one; the FY2012 10-K restates 2008-2012 without the unconventional gas business, sold in 2012 and discontinued from the Q4 2012
+  release); every adjustment the sixteen releases list is read as a one-off (the Chrysler and GM bad debt reserves, the Detroit Thermal
+  settlement, the Performance Excellence Process deferral, the Fermi 1 asset retirement obligation, the Michigan Corporate Income Tax
+  enactment, the coke oven gas, coal terminal and petroleum coke items, discontinued operations), so every year is the company's
+  operating EPS (2009 $3.30, 2010 $3.60, 2011 $3.73, then $3.75 restated by the Q4 2012 release, 2012 $3.94; FY2008 restated to $2.89 by the
+  Q4 2009 release, `restates`) and every operating range is a usable guide (FY2010 $3.35-3.75 to $3.50-3.70, FY2011 $3.40-3.70 to
+  $3.50-3.70, FY2012 $3.65-3.95 to $3.80-4.00, FY2013 $3.85-4.15 to $3.95-4.15, the analyst day 8-K of 2013-05-01 included); 2009-2010 keep
+  their operating figures with the unconventional gas business (a seam); the November early outlooks for the next year are never current,
+  unencoded; releases before the open from Q3 2010 (seven Friday prints date their own day), only the Q4 2010 print extends the history before
+  its 10-K; DTE Electric from the Q4 2012 release (`segment_label`, `utility_name`), the 2012 sales analyses' year-ago total without the
+  terminated wholesale contract (`gwh_note`); dividends $0.53 to $0.66 a quarter; DURABLE, CLOUD out of scope (no FY2011-FY2012 10-K contains
+  "cloud", `theme_note`); CHEAP 101, FAIR 86, RICH 22 of 209 dates; the 2003-2005 synthetic-fuel seam decided in 2008 moves 184 classes, a
+  five-year window 187, the signals at BEAR 133, GAAP throughout 44; built in a new session without opening the 2008-2009 outcomes or
+  findings (retro/README.md, "DTE 2010-2013").
   DUK (Duke Energy Corporation, NYSE: DUK, CIK 1326160), the eighty-fourth ticker, sits in `staging/retrospective/DUK` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D 2008-2009 machinery
   (`build_duk.py`, `duk_engine.py.tmpl`, `retro/generators/duk/`) with the WMB `distributions` encoding; the registrant (formerly Duke
