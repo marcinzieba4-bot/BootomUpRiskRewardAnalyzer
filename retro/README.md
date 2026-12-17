@@ -70223,6 +70223,134 @@ Q3 source; CLOUD read as out of scope. The signals' high rule-T bands (two IFRS 
 2014 ('Pilares Estratégicos 2014-2016', 2014-02-19) holds the next outlook; the 2013 impairments and tax revaluation (FY2013) face the
 one-off tests; ECOMMERCE, STREAMING and ENERGY_TRANSITION go live in 2015.
 
+### IBE 2014-2017: the FY2013-FY2016 accounts, sixteen more prints, a net profit point and a growth point, UIL and Neoenergia, every 2015 theme read
+
+The owner asked for 2014-2017, "same rules as before"; built in a new session from the newest branch (`claude/peaceful-feynman-bldrsl`,
+be27aaebd5) without opening IBE's earlier `outcome.json` files, `SERIES.md` or `FINDINGS.md` before this range's models were built,
+validated and committed. **208 dates, 2014-01-10 to 2017-12-29, none refused** (the range starts on the Monday after 2013-12-31's ISO
+week, which already holds 2014-01-03: the ETR reading); every 2008-2013 fact is asserted unchanged and the 314 earlier models rebuild byte
+for byte. The machinery is extended, not replaced (`gen_ibe.py`, `build_ibe.py`, `controls_ibe.py`, `firewall.py`'s IBE block, the new
+`sens_ibe_1417.py`); nothing of XEL, ENEL or ISRG, of another ticker or of the 2026 analyses was read.
+
+```bash
+# DIR: the 2008-2013 documents plus the 2014-2017 ones (URLs in the fact sheet's sources; hr_urls.json maps register numbers and
+# IFI<nreg>_<n> files to the register's links); the Q3 2017 interim document is a ZIP: its Spanish PDF is IFI2017122234_1.pdf
+python3 -I retro/tools/pdf2text.py DIR && python3 -I retro/generators/ibe/ocr_ibe.py DIR      # tesseract 5.3.4 (installed in the session)
+python3 -I retro/generators/ibe/gen_ibe.py DIR && (cd DIR && python3 -I retro/tools/verbatim.py checklist.json)   # 471/471
+python3 retro/build_ibe.py --weekly 2008-01-01 2013-12-31                # regression: 314 models, byte for byte
+python3 retro/build_ibe.py --weekly 2014-01-06 2017-12-31                # 208 built
+# retro_tool run on each new date (cmd_run's per-date rewrite of index.json deferred, then one `retro_tool.py index`)
+python3 retro/generators/ibe/controls_ibe.py --from 2013-12-31 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+python3 retro/generators/ibe/sens_ibe_1417.py SCRATCH
+for c in 2014-02-19 ... 2018-01-01; do python3 retro/tools/firewall.py $c IBE; done   # 25 cutoffs, one at a time
+```
+
+**Sources.** The same CNMV registers, read with the headless browser (www.iberdrola.com was not tried again): the relevant-fact listing
+(pages 0-70, 710 notices of 2009-07 to 2020-02, 287 of them of 2013-12-15 to 2018-03-01 downloaded), the accounts listing and the
+interim financial information register. Q1 and Q3 come from the interim register's 'Informe trimestral' (from 2014 the relevant-fact
+entry of category 'Información financiera intermedia' links to that register's page, and its registration time dates the print; the Q3
+2017 document is a ZIP holding the Spanish and English reports, the Spanish one read), H1 and FY from the 'Resultados ... informe
+trimestral' notices; every print was registered before the open. From FY2013 each accounts PDF holds the parent company's individual
+accounts and then the consolidated accounts; the consolidated statement of income ('Estados consolidados del resultado') and the EPS note
+are read. The accounts register also lists, as 'Información adicional', Iberdrola's answers to CNMV information requests on the FY2013
+(2014-12-18) and FY2016 (2017-07-21) accounts: scans whose first pages were read (answers to the regulator's questions, no figure
+restated), not used. Every document is a text PDF; the FY2013 results report's text layer splits the capitals of some statement labels,
+so its revenue, EBIT and net profit come from its key-figures table and its gross margin and BAI needles keep the converted text.
+
+**Encodings (decided before any outcome).**
+
+- **Dating** is unchanged: the accounts from the next trading day after the latest of the register's date, the PDF's creation and its
+  modification (FY2013 from 2014-02-24, FY2014 2015-02-23, FY2015 2016-02-29, FY2016 2017-02-27); a notice from its registration time.
+  The buyback notices, registered after the close, count from the next trading day.
+- **The quarter** is still the period less the one before, each column as its own document prints it, so three restatements are seams
+  as published: the FY2013 report restates 2012 for the revised IAS 19 (net profit 2.765,1); the 2014 reports restate 2013 for IFRS 11
+  (joint ventures equity-accounted: 9M 2013 revenue 22.901,0 against the 9M 2013 report's 24.216,8); the 2015 reports restate 2014 for
+  IFRIC 21 (levies booked when due: Q1 2014 EBIT 1.275,6 and net profit 847,0 against the Q1 2014 report's 1.438,3 and 952,6). A rate the
+  document computes from unrounded figures may differ by more than 0.15 when it is large (H1 2014's BAI +797,8% on 2.155,1 against 240,0),
+  so the generator's stated-growth check now also allows 0.05% of the rate (no earlier figure moves).
+- **EPS and the history**: IFRS EPS from the consolidated accounts, each year from the latest accounts that report it: 2013 €0.405
+  (FY2013 accounts), then €0.396; 2014 €0.366, then €0.359; 2015 €0.381, then €0.368; 2016 €0.421; 2012 becomes €0.430 in the FY2013
+  accounts (IAS 19 and the scrip issues). Each restatement is IAS 33's for the later scrip issues (and 2012's also IAS 19's), the years
+  before as first published (the seam of 2010-2013). Each Q4 report's EPS on the year-end share count (FY13 €0.41, FY14 €0.36, FY15 €0.38,
+  FY16 €0.43; the FY2016 report's label lists the two counts in the other order, and 2.705,0 over 6.362.079.000 is its 0,43) extends the
+  history until the accounts. New for IBE: the history holds the ten fiscal years to the latest one (the rule of step 4 of "Adding
+  dates"): 2004 leaves with the FY2014 accounts, 2005 with FY2015's, 2006 with FY2016's, and a Q4 report's year beyond ten drops the
+  earliest (`build_ibe.py`, the HON, UPS, WM and TMO rule; no earlier date holds more than ten years, so none changes).
+- **The one-off tests.** The reports print a 'Beneficio Neto Recurrente' (recurring net profit) beside the reported one, as in 2010-2013,
+  but no per-share figure without the non-recurring items, so IFRS EPS stands (the earlier batches' reading). FY2013's listed
+  non-recurring items (the FY2013 presentation's table: 'Actualización Balance +1.535' (the Spanish balance-sheet revaluation's tax
+  benefit), 'Saneamientos (Netos) -1.174' (impairments), 'Impuestos y Otros No Rec. +49', 'Resultados No Recurrentes -13', 'Total No
+  Recurrentes +397') net to +397 against the 2.174,4 without them (18%): kept by the AAPL FY2002 test and its mirror on the lines summed
+  (the NEM, EIX, AMD, TMO and ETR 2022 reading; read gross, the benefits +1.584 would exceed the 987,8 without them and meet the mirror:
+  not run, disclosed, the batch's EPS call). 2014-2016's reported less recurring net profit (+213,6, +160,2, +173,3) are far from either
+  test.
+- **Guides** (net profit, never EPS, as in 2013): the Investor Day 2014's 'Perspectivas 2014-2016' (2014-02-19, during the session)
+  gives '2014e ... B. Neto ≈2.300' MM Eur (IFRS 11 applied), a point (new kind `np_point`): over the 6,239.975M year-end shares of that
+  morning's Q4 2013 report (the 2013 range's 'net profit over the latest print's shares' reading), €0.3686, from 2014-02-19 to the Q4 2014
+  print; its 'CAGR en torno al 4% desde 2014' is multi-year (display only). 2015 is guided in words ('Beneficio Neto Recurrente Superior'),
+  so FY14's EPS stands. The Investor Day 2016's 2015-2018 and 2015-2020 growth (>5%, ~6% for 'EBITDA y BDI') is multi-year; the Q1 2016
+  presentation's 'Previsión 2016' gives 'Cumpliendo las perspectivas de crecimiento de resultados: ~5%' (results being EBITDA and net
+  profit, as the Investor Day names them together), read as a net profit growth point (new kind `np_growth_point`): +5% on FY2015's
+  2.421,6 over the Q1 2016 report's 6,397.197M shares, €0.3975, from 2016-04-27; the H1 2016 presentation's 'Beneficio Neto crecerá a una
+  tasa superior a la del EBITDA' (~5%) is a one-sided bound, which ends it (the 2008 reading), so FY15's €0.381 stands from 2016-07-20.
+  2017 is guided in words ('mid single-digit'), so FY16's EPS stands; the 2017 update of the 2016-2020 outlook is multi-year. No revenue
+  or margin guide in numbers, so BASE is still the latest quarter's revenue growth plus the net share change, with no guided margin step.
+  Avangrid's own EPS and net profit outlooks in the 2016 presentations are a listed subsidiary's, not used.
+- **Shareholder remuneration** charged to the year, as its results presentation states it (cash plus the price guaranteed for the scrip
+  rights, the attendance premium excluded): 2013 €0.27 ('0,27 Eur/acción (aprox.)'), 2014 €0.27, 2015 €0.28, 2016 €0.31.
+- **Capital** (text; the shares reach BASE through the share counts): each year's buyback programme for a capital reduction (0,662%,
+  0,199%, 0,131%, 0,48% of the share capital), offsetting the scrip issues.
+- **Deals.** The UIL Holdings merger into a subsidiary of Iberdrola USA, Inc. (agreed 2015-02-26 before the open) is text until the notice
+  of its completion (2015-12-17, closed the day before; Iberdrola 81.5%), then in the figures as published; Elektro's incorporation into
+  Neoenergia (agreed 2017-06-08, completed 2017-08-24, notice 2017-08-25; Iberdrola Energía 52,45%, so Neoenergia is consolidated) the
+  same. The completion notice's 'en torno a 480 millones de euros' non-recurring gain falls in FY2017, outside the range (the next
+  batch's one-off test). The 2014 divestitures (EDP, Bahía de Bizkaia, NNB) are in the figures as published.
+- **Themes and kind.** Every live theme is read on the latest accounts' own words (`theme_reads`; the builder now accepts the 2015
+  themes in their live order and quotes each reading): CLOUD out of scope (the one 'Cloud' is Flying Cloud Power Partners, a US wind
+  company of the group; the FY2016 accounts add 'big data y cloud' in the description of Stem, a storage start-up the group invested in);
+  ECOMMERCE (live 2015-01-01, first read on the FY2013 accounts) out of scope, no accounts containing 'comercio electrónico' or e-commerce
+  (the FY2016 accounts' one 'Amazon' is the buyer under a US wind farm's power purchase agreement); STREAMING (2015-08-04) out of scope, no
+  'streaming' or 'televisión'; ENERGY_TRANSITION (2015-12-12) out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery,
+  and the accounts name coal and gas among the commodities it buys as fuel ('materias primas (gas natural, carbón, ...)'; the FY2015 and
+  FY2016 accounts record the Longannet coal plant's closure). The watch list stays empty. DURABLE: no 2014-2017 document read contains
+  'cíclic'.
+- **No Yahoo factor** in 2014-2017 (the scrip issues are not factors), so prices are as traded; the name and listing are unchanged. No
+  anachronism added.
+
+**Results.** RICH on all 208 dates (AVOID 202, BUY 5 and ACCUMULATE 1 in January-February 2014); robustness RICH on all 208. The stock
+traded at 10.3-16.1x the standing EPS in 2014, 14.9-18.2x in 2015, 13.6-17.6x in 2016 and 14.5-17.1x in 2017, against a window median
+(from 2004, then ten years) of 12.5-13.0x; in January-February 2014, below the median at 10.3-10.8x, the class rests on BASE (Q3 2013's
+-10.5% revenue), and from then the price sits above the multiple the window and BASE support (BASE -12.2% to +7.9%/yr: the revenue fell
+in 2014 and 2016 as the gross margin grew).
+
+How far each call moves the classes (`sens_ibe_1417.py`, classified offline before any outcome): every data signal at XBULL 6 (RICH to
+CHEAP, 2014-01-10 to 2014-02-14), at BEAR 0; FY2013 excluded (the mirror test read gross) 0 classes, 2 tiers; 2013-2016 at the recurring
+net profit 0; the 2014 net profit point unused 0 classes, 8 tiers; the 2016 ~5% unused or the H1 2016 bound unread 0; the history not cut
+to ten years 0; no net share change in BASE 0; a five-year P/E window 0 classes, 6 tiers.
+
+**Validation.** Verbatim 471/471; `retro_tool run` on all 208 (point-in-time checks passed; 45 false calendar-year warnings from
+2017-02-23: the updated outlook's 2020 EBITDA target in the guide text; `cmd_run`'s per-date rewrite of the shared `index.json` was
+deferred to one `retro_tool.py index` at the end, as it took most of each run); controls: 56, every one changes only dates on or after
+its publication (0 earlier, 0 inert); scans: `leak_scan` 0 hits on 2014-2017 (positive control 208/208; over the whole series two
+coincidences in 2008-2009 models, a close of €10.37 and a 52-week high of €10.66 matching later margin figures), `forward_refs` 0,
+`selftext` 0 misses over 89 sources (four first-draft misses, 'TV' in the streaming readings and 'December' in the UIL closing note,
+replaced by the documents' own words before any outcome).
+
+**Firewall.** The IBE block also plants, from the cutoff, a net profit point and a net profit growth point for every guided year and a reading of each 2015 theme (ECOMMERCE, STREAMING, ENERGY_TRANSITION). Run serially on 2026-12-17 at 25 cutoffs (each fact date of the range and 2018-01-01): 0 files changed and 0 models contain planted text at every one (320 to 522 models before each); `IBE.MC.json` and `_GSPC.json` parse after the runs.
+
+**Judgement calls that could carry hindsight.** The session knew what came after (Spain's 2013-2014 regulatory reforms settling, the
+UIL and Neoenergia transactions, the share's later rise). Made by the existing rules before any outcome: FY2013 kept on the net sum of
+its listed non-recurring items (gross, the mirror test would exclude it: 0 classes); the Investor Day 2014's '≈2.300' as a net profit
+point and the Q1 2016 '~5%' as a net profit growth point (results read as EBITDA and net profit), each over the latest print's shares;
+the H1 2016 'superior' as a bound that ends the point; the words of 2015 and 2017 left without a field; the ten-year cut of the history;
+the remuneration counting the scrip rights' guaranteed price; every 2015 theme read as out of scope. The classes rest on the window's
+median and BASE, which no tested call moves but the signals at XBULL.
+
+**Extending to 2018 and later.** The FY2017 accounts (17334, register 2018-02-23) and the Q4 2017 report (261772, 2018-02-21) come next,
+with the 'Perspectivas 2018-2022' (2018-02-21); Elektro's ~€480M gain in Neoenergia faces the one-off tests in FY2017, and the relevant-fact
+register ends on 2020-02-08 (the 'otra información relevante' and 'información privilegiada' registers follow). EV and CRYPTO go live in
+2020.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

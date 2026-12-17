@@ -35,6 +35,9 @@ The method r2 inputs map as follows (decided before any IBE model was built or s
     excluded).
 The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical. The one live theme in 2008-2009,
 OFFSHORE, is scoped to IT services; the builder refuses any other live theme, event or change of name until an encoding is decided.
+From 2014 (retro/README.md, "IBE 2014-2017"): net profit guides as a point ('np_point') or a growth point ('np_growth_point'), each
+over the latest print's shares; the history cut to the ten fiscal years to the latest one when a Q4 report's year extends it; every
+live theme (CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION) read on Iberdrola's own filings ('theme_reads') before a date is built.
 
 Weekly dates (--weekly START END): one per ISO week on IBE.MC's own trading days, the week's last trading day, except in a week with
 a results print, where it is the first trading day after its 'published' date.
