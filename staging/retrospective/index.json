@@ -1065768,7 +1065768,20 @@
    "cons_return_2yr": -37.4,
    "path": "staging/retrospective/ISRG/2022-01-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -35.6,
+    "tr_1y": -16.6,
+    "tr_2y": -0.6,
+    "tr_3y": 64.0,
+    "excess_6m": -19.7,
+    "excess_1y": -1.2,
+    "excess_2y": -3.7,
+    "excess_3y": 33.4,
+    "avg_m12_m24": -10.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065787,7 +1065800,20 @@
    "cons_return_2yr": -46.9,
    "path": "staging/retrospective/ISRG/2022-01-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.6,
+    "tr_1y": -15.9,
+    "tr_2y": 18.2,
+    "tr_3y": 75.1,
+    "excess_6m": -15.6,
+    "excess_1y": -3.0,
+    "excess_2y": 12.8,
+    "excess_3y": 45.5,
+    "avg_m12_m24": -4.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065806,7 +1065832,20 @@
    "cons_return_2yr": -4.3,
    "path": "staging/retrospective/ISRG/2022-01-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -16.6,
+    "tr_1y": -4.7,
+    "tr_2y": 39.1,
+    "tr_3y": 124.1,
+    "excess_6m": -8.3,
+    "excess_1y": 3.4,
+    "excess_2y": 26.0,
+    "excess_3y": 81.9,
+    "avg_m12_m24": 9.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065825,7 +1065864,20 @@
    "cons_return_2yr": -5.1,
    "path": "staging/retrospective/ISRG/2022-01-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -15.2,
+    "tr_1y": -9.0,
+    "tr_2y": 37.9,
+    "tr_3y": 111.2,
+    "excess_6m": -7.7,
+    "excess_1y": -2.2,
+    "excess_2y": 24.7,
+    "excess_3y": 69.9,
+    "avg_m12_m24": 9.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065844,7 +1065896,20 @@
    "cons_return_2yr": -9.7,
    "path": "staging/retrospective/ISRG/2022-02-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -15.1,
+    "tr_1y": -10.9,
+    "tr_2y": 34.3,
+    "tr_3y": 102.9,
+    "excess_6m": -8.1,
+    "excess_1y": -4.2,
+    "excess_2y": 21.3,
+    "excess_3y": 64.3,
+    "avg_m12_m24": 4.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065863,7 +1065928,20 @@
    "cons_return_2yr": -8.9,
    "path": "staging/retrospective/ISRG/2022-02-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -16.6,
+    "tr_1y": -13.4,
+    "tr_2y": 37.1,
+    "tr_3y": 108.9,
+    "excess_6m": -12.7,
+    "excess_1y": -7.5,
+    "excess_2y": 20.4,
+    "excess_3y": 67.0,
+    "avg_m12_m24": 6.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065882,7 +1065960,20 @@
    "cons_return_2yr": -8.1,
    "path": "staging/retrospective/ISRG/2022-02-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.2,
+    "tr_1y": -14.9,
+    "tr_2y": 34.8,
+    "tr_3y": 114.0,
+    "excess_6m": -17.4,
+    "excess_1y": -10.2,
+    "excess_2y": 16.8,
+    "excess_3y": 68.6,
+    "avg_m12_m24": 8.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065901,7 +1065992,20 @@
    "cons_return_2yr": -12.1,
    "path": "staging/retrospective/ISRG/2022-02-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -23.3,
+    "tr_1y": -21.3,
+    "tr_2y": 32.8,
+    "tr_3y": 95.5,
+    "excess_6m": -19.8,
+    "excess_1y": -13.3,
+    "excess_2y": 13.8,
+    "excess_3y": 55.2,
+    "avg_m12_m24": 4.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065920,7 +1066024,20 @@
    "cons_return_2yr": -14.6,
    "path": "staging/retrospective/ISRG/2022-03-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.6,
+    "tr_1y": -22.3,
+    "tr_2y": 32.5,
+    "tr_3y": 84.6,
+    "excess_6m": -24.1,
+    "excess_1y": -17.3,
+    "excess_2y": 11.0,
+    "excess_3y": 46.5,
+    "avg_m12_m24": 2.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065939,7 +1066056,20 @@
    "cons_return_2yr": -3.5,
    "path": "staging/retrospective/ISRG/2022-03-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.1,
+    "tr_1y": -17.9,
+    "tr_2y": 38.4,
+    "tr_3y": 80.4,
+    "excess_6m": -16.6,
+    "excess_1y": -11.3,
+    "excess_2y": 13.6,
+    "excess_3y": 43.3,
+    "avg_m12_m24": 14.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065958,7 +1066088,20 @@
    "cons_return_2yr": -8.9,
    "path": "staging/retrospective/ISRG/2022-03-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -28.9,
+    "tr_1y": -18.0,
+    "tr_2y": 35.3,
+    "tr_3y": 66.8,
+    "excess_6m": -16.3,
+    "excess_1y": -7.2,
+    "excess_2y": 17.0,
+    "excess_3y": 36.4,
+    "avg_m12_m24": 9.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065977,7 +1066120,20 @@
    "cons_return_2yr": -7.9,
    "path": "staging/retrospective/ISRG/2022-03-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.6,
+    "tr_1y": -10.6,
+    "tr_2y": 36.5,
+    "tr_3y": 81.2,
+    "excess_6m": -15.6,
+    "excess_1y": 0.5,
+    "excess_2y": 18.8,
+    "excess_3y": 49.6,
+    "avg_m12_m24": 11.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1065996,7 +1066152,20 @@
    "cons_return_2yr": -13.5,
    "path": "staging/retrospective/ISRG/2022-04-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.7,
+    "tr_1y": -16.4,
+    "tr_2y": 29.2,
+    "tr_3y": 62.5,
+    "excess_6m": -18.2,
+    "excess_1y": -8.2,
+    "excess_2y": 11.0,
+    "excess_3y": 34.1,
+    "avg_m12_m24": 5.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066015,7 +1066184,20 @@
    "cons_return_2yr": -8.9,
    "path": "staging/retrospective/ISRG/2022-04-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.9,
+    "tr_1y": -11.4,
+    "tr_2y": 33.5,
+    "tr_3y": 57.9,
+    "excess_6m": -16.7,
+    "excess_1y": -4.2,
+    "excess_2y": 14.6,
+    "excess_3y": 42.4,
+    "avg_m12_m24": 12.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066034,7 +1066216,20 @@
    "cons_return_2yr": -5.5,
    "path": "staging/retrospective/ISRG/2022-04-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.6,
+    "tr_1y": -4.5,
+    "tr_2y": 37.6,
+    "tr_3y": 75.2,
+    "excess_6m": -17.0,
+    "excess_1y": -0.2,
+    "excess_2y": 17.9,
+    "excess_3y": 47.4,
+    "avg_m12_m24": 17.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066053,7 +1066248,20 @@
    "cons_return_2yr": 1.8,
    "path": "staging/retrospective/ISRG/2022-04-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.4,
+    "tr_1y": 19.0,
+    "tr_2y": 46.2,
+    "tr_3y": 89.7,
+    "excess_6m": -2.0,
+    "excess_1y": 20.7,
+    "excess_2y": 25.8,
+    "excess_3y": 61.2,
+    "avg_m12_m24": 30.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066072,7 +1066280,20 @@
    "cons_return_2yr": 7.3,
    "path": "staging/retrospective/ISRG/2022-04-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.0,
+    "tr_1y": 25.9,
+    "tr_2y": 56.3,
+    "tr_3y": 115.2,
+    "excess_6m": 6.8,
+    "excess_1y": 23.4,
+    "excess_2y": 29.3,
+    "excess_3y": 75.7,
+    "avg_m12_m24": 38.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066091,7 +1066312,20 @@
    "cons_return_2yr": 14.2,
    "path": "staging/retrospective/ISRG/2022-05-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.5,
+    "tr_1y": 35.6,
+    "tr_2y": 70.4,
+    "tr_3y": 135.9,
+    "excess_6m": 14.3,
+    "excess_1y": 33.7,
+    "excess_2y": 41.6,
+    "excess_3y": 95.1,
+    "avg_m12_m24": 47.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066110,7 +1066344,20 @@
    "cons_return_2yr": 14.8,
    "path": "staging/retrospective/ISRG/2022-05-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.5,
+    "tr_1y": 36.5,
+    "tr_2y": 70.3,
+    "tr_3y": 152.1,
+    "excess_6m": 18.5,
+    "excess_1y": 32.4,
+    "excess_2y": 37.3,
+    "excess_3y": 101.0,
+    "avg_m12_m24": 49.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066129,7 +1066376,20 @@
    "cons_return_2yr": 17.3,
    "path": "staging/retrospective/ISRG/2022-05-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.6,
+    "tr_1y": 43.2,
+    "tr_2y": 82.6,
+    "tr_3y": 154.3,
+    "excess_6m": 17.2,
+    "excess_1y": 34.1,
+    "excess_2y": 43.2,
+    "excess_3y": 96.9,
+    "avg_m12_m24": 53.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066148,7 +1066408,20 @@
    "cons_return_2yr": 14.7,
    "path": "staging/retrospective/ISRG/2022-05-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.7,
+    "tr_1y": 33.9,
+    "tr_2y": 76.7,
+    "tr_3y": 140.1,
+    "excess_6m": 18.0,
+    "excess_1y": 31.2,
+    "excess_2y": 46.0,
+    "excess_3y": 92.8,
+    "avg_m12_m24": 47.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066167,7 +1066440,20 @@
    "cons_return_2yr": 20.7,
    "path": "staging/retrospective/ISRG/2022-06-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.0,
+    "tr_1y": 43.3,
+    "tr_2y": 85.4,
+    "tr_3y": 153.4,
+    "excess_6m": 25.1,
+    "excess_1y": 37.5,
+    "excess_2y": 53.7,
+    "excess_3y": 103.2,
+    "avg_m12_m24": 55.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066186,7 +1066472,20 @@
    "cons_return_2yr": 28.1,
    "path": "staging/retrospective/ISRG/2022-06-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.8,
+    "tr_1y": 52.4,
+    "tr_2y": 103.8,
+    "tr_3y": 158.0,
+    "excess_6m": 30.1,
+    "excess_1y": 40.4,
+    "excess_2y": 63.0,
+    "excess_3y": 98.1,
+    "avg_m12_m24": 66.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066205,7 +1066504,20 @@
    "cons_return_2yr": 36.8,
    "path": "staging/retrospective/ISRG/2022-06-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.8,
+    "tr_1y": 71.5,
+    "tr_2y": 123.9,
+    "tr_3y": 166.6,
+    "excess_6m": 32.1,
+    "excess_1y": 49.6,
+    "excess_2y": 71.2,
+    "excess_3y": 98.2,
+    "avg_m12_m24": 78.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066224,7 +1066536,20 @@
    "cons_return_2yr": 25.4,
    "path": "staging/retrospective/ISRG/2022-06-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.3,
+    "tr_1y": 56.1,
+    "tr_2y": 104.6,
+    "tr_3y": 149.5,
+    "excess_6m": 26.2,
+    "excess_1y": 43.4,
+    "excess_2y": 62.1,
+    "excess_3y": 88.7,
+    "avg_m12_m24": 64.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066243,7 +1066568,20 @@
    "cons_return_2yr": 27.5,
    "path": "staging/retrospective/ISRG/2022-07-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.7,
+    "tr_1y": 65.9,
+    "tr_2y": 111.7,
+    "tr_3y": 161.0,
+    "excess_6m": 27.6,
+    "excess_1y": 47.9,
+    "excess_2y": 65.1,
+    "excess_3y": 93.6,
+    "avg_m12_m24": 68.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066262,7 +1066600,20 @@
    "cons_return_2yr": 25.9,
    "path": "staging/retrospective/ISRG/2022-07-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.5,
+    "tr_1y": 58.7,
+    "tr_2y": 112.9,
+    "tr_3y": 152.5,
+    "excess_6m": 28.8,
+    "excess_1y": 44.1,
+    "excess_2y": 66.6,
+    "excess_3y": 87.6,
+    "avg_m12_m24": 66.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066281,7 +1066632,20 @@
    "cons_return_2yr": 24.6,
    "path": "staging/retrospective/ISRG/2022-07-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.7,
+    "tr_1y": 67.8,
+    "tr_2y": 107.3,
+    "tr_3y": 142.9,
+    "excess_6m": 18.4,
+    "excess_1y": 49.5,
+    "excess_2y": 58.0,
+    "excess_3y": 76.0,
+    "avg_m12_m24": 66.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066300,7 +1066664,20 @@
    "cons_return_2yr": 0.9,
    "path": "staging/retrospective/ISRG/2022-07-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.2,
+    "tr_1y": 58.9,
+    "tr_2y": 117.7,
+    "tr_3y": 141.2,
+    "excess_6m": 20.1,
+    "excess_1y": 42.8,
+    "excess_2y": 73.9,
+    "excess_3y": 76.8,
+    "avg_m12_m24": 66.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066319,7 +1066696,20 @@
    "cons_return_2yr": -7.1,
    "path": "staging/retrospective/ISRG/2022-07-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.4,
+    "tr_1y": 41.9,
+    "tr_2y": 92.8,
+    "tr_3y": 115.9,
+    "excess_6m": 8.1,
+    "excess_1y": 29.4,
+    "excess_2y": 57.3,
+    "excess_3y": 56.7,
+    "avg_m12_m24": 54.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066338,7 +1066728,20 @@
    "cons_return_2yr": -11.0,
    "path": "staging/retrospective/ISRG/2022-08-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.0,
+    "tr_1y": 28.7,
+    "tr_2y": 82.3,
+    "tr_3y": 98.5,
+    "excess_6m": 5.4,
+    "excess_1y": 19.1,
+    "excess_2y": 53.9,
+    "excess_3y": 41.6,
+    "avg_m12_m24": 48.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066357,7 +1066760,20 @@
    "cons_return_2yr": -10.3,
    "path": "staging/retrospective/ISRG/2022-08-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.9,
+    "tr_1y": 27.7,
+    "tr_2y": 95.3,
+    "tr_3y": 100.6,
+    "excess_6m": 6.6,
+    "excess_1y": 21.9,
+    "excess_2y": 67.3,
+    "excess_3y": 45.3,
+    "avg_m12_m24": 51.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066376,7 +1066792,20 @@
    "cons_return_2yr": -4.9,
    "path": "staging/retrospective/ISRG/2022-08-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.3,
+    "tr_1y": 27.2,
+    "tr_2y": 114.5,
+    "tr_3y": 113.2,
+    "excess_6m": 9.0,
+    "excess_1y": 22.3,
+    "excess_2y": 78.8,
+    "excess_3y": 56.8,
+    "avg_m12_m24": 61.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066395,7 +1066824,20 @@
    "cons_return_2yr": 1.3,
    "path": "staging/retrospective/ISRG/2022-08-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.5,
+    "tr_1y": 41.0,
+    "tr_2y": 127.0,
+    "tr_3y": 124.7,
+    "excess_6m": 10.8,
+    "excess_1y": 30.8,
+    "excess_2y": 85.3,
+    "excess_3y": 60.4,
+    "avg_m12_m24": 74.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066414,7 +1066856,20 @@
    "cons_return_2yr": 5.0,
    "path": "staging/retrospective/ISRG/2022-09-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.4,
+    "tr_1y": 52.4,
+    "tr_2y": 141.9,
+    "tr_3y": 130.3,
+    "excess_6m": 10.1,
+    "excess_1y": 35.7,
+    "excess_2y": 94.8,
+    "excess_3y": 61.8,
+    "avg_m12_m24": 82.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066433,7 +1066888,20 @@
    "cons_return_2yr": -3.4,
    "path": "staging/retrospective/ISRG/2022-09-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.3,
+    "tr_1y": 34.7,
+    "tr_2y": 116.6,
+    "tr_3y": 111.3,
+    "excess_6m": 6.1,
+    "excess_1y": 23.6,
+    "excess_2y": 78.9,
+    "excess_3y": 46.3,
+    "avg_m12_m24": 68.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066452,7 +1066920,20 @@
    "cons_return_2yr": 3.7,
    "path": "staging/retrospective/ISRG/2022-09-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.6,
+    "tr_1y": 43.3,
+    "tr_2y": 138.2,
+    "tr_3y": 110.6,
+    "excess_6m": 13.4,
+    "excess_1y": 26.6,
+    "excess_2y": 89.2,
+    "excess_3y": 34.5,
+    "avg_m12_m24": 83.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066471,7 +1066952,20 @@
    "cons_return_2yr": 12.2,
    "path": "staging/retrospective/ISRG/2022-09-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.3,
+    "tr_1y": 51.3,
+    "tr_2y": 156.7,
+    "tr_3y": 135.0,
+    "excess_6m": 20.6,
+    "excess_1y": 32.5,
+    "excess_2y": 98.2,
+    "excess_3y": 49.1,
+    "avg_m12_m24": 100.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066490,7 +1066984,20 @@
    "cons_return_2yr": 14.1,
    "path": "staging/retrospective/ISRG/2022-09-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.1,
+    "tr_1y": 55.9,
+    "tr_2y": 162.1,
+    "tr_3y": 138.6,
+    "excess_6m": 20.1,
+    "excess_1y": 34.4,
+    "excess_2y": 97.7,
+    "excess_3y": 46.3,
+    "avg_m12_m24": 105.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066509,7 +1067016,20 @@
    "cons_return_2yr": 13.3,
    "path": "staging/retrospective/ISRG/2022-10-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.2,
+    "tr_1y": 56.7,
+    "tr_2y": 149.8,
+    "tr_3y": 133.7,
+    "excess_6m": 22.5,
+    "excess_1y": 36.5,
+    "excess_2y": 89.5,
+    "excess_3y": 43.5,
+    "avg_m12_m24": 106.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066528,7 +1067048,20 @@
    "cons_return_2yr": 16.8,
    "path": "staging/retrospective/ISRG/2022-10-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.9,
+    "tr_1y": 49.2,
+    "tr_2y": 166.4,
+    "tr_3y": 138.4,
+    "excess_6m": 29.6,
+    "excess_1y": 26.7,
+    "excess_2y": 99.2,
+    "excess_3y": 47.4,
+    "avg_m12_m24": 114.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066547,7 +1067080,20 @@
    "cons_return_2yr": 15.2,
    "path": "staging/retrospective/ISRG/2022-10-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.3,
+    "tr_1y": 25.9,
+    "tr_2y": 145.8,
+    "tr_3y": 116.3,
+    "excess_6m": 26.7,
+    "excess_1y": 8.9,
+    "excess_2y": 82.1,
+    "excess_3y": 26.9,
+    "avg_m12_m24": 87.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066566,7 +1067112,20 @@
    "cons_return_2yr": 0.0,
    "path": "staging/retrospective/ISRG/2022-10-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.4,
+    "tr_1y": 6.1,
+    "tr_2y": 109.2,
+    "tr_3y": 123.4,
+    "excess_6m": 15.6,
+    "excess_1y": -1.2,
+    "excess_2y": 56.5,
+    "excess_3y": 41.4,
+    "avg_m12_m24": 64.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066585,7 +1067144,20 @@
    "cons_return_2yr": 1.9,
    "path": "staging/retrospective/ISRG/2022-11-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.6,
+    "tr_1y": 16.3,
+    "tr_2y": 111.8,
+    "tr_3y": 124.9,
+    "excess_6m": 18.1,
+    "excess_1y": -1.0,
+    "excess_2y": 56.8,
+    "excess_3y": 40.0,
+    "avg_m12_m24": 70.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066604,7 +1067176,20 @@
    "cons_return_2yr": -7.9,
    "path": "staging/retrospective/ISRG/2022-11-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.5,
+    "tr_1y": 4.7,
+    "tr_2y": 102.1,
+    "tr_3y": 115.8,
+    "excess_6m": 10.2,
+    "excess_1y": -7.5,
+    "excess_2y": 48.5,
+    "excess_3y": 39.2,
+    "avg_m12_m24": 55.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066623,7 +1067208,20 @@
    "cons_return_2yr": -6.8,
    "path": "staging/retrospective/ISRG/2022-11-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.1,
+    "tr_1y": 16.5,
+    "tr_2y": 102.8,
+    "tr_3y": 108.6,
+    "excess_6m": 12.4,
+    "excess_1y": 1.0,
+    "excess_2y": 50.9,
+    "excess_3y": 36.7,
+    "avg_m12_m24": 59.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066642,7 +1067240,20 @@
    "cons_return_2yr": -7.9,
    "path": "staging/retrospective/ISRG/2022-11-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.6,
+    "tr_1y": 19.9,
+    "tr_2y": 102.4,
+    "tr_3y": 118.3,
+    "excess_6m": 10.7,
+    "excess_1y": 5.2,
+    "excess_2y": 50.5,
+    "excess_3y": 45.4,
+    "avg_m12_m24": 58.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066661,7 +1067272,20 @@
    "cons_return_2yr": -8.3,
    "path": "staging/retrospective/ISRG/2022-12-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.7,
+    "tr_1y": 15.8,
+    "tr_2y": 99.4,
+    "tr_3y": 108.5,
+    "excess_6m": 8.7,
+    "excess_1y": 1.4,
+    "excess_2y": 47.7,
+    "excess_3y": 35.9,
+    "avg_m12_m24": 56.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066680,7 +1067304,20 @@
    "cons_return_2yr": -7.7,
    "path": "staging/retrospective/ISRG/2022-12-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.6,
+    "tr_1y": 14.7,
+    "tr_2y": 99.1,
+    "tr_3y": 106.3,
+    "excess_6m": 5.4,
+    "excess_1y": -4.0,
+    "excess_2y": 41.9,
+    "excess_3y": 27.3,
+    "avg_m12_m24": 58.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066699,7 +1067336,20 @@
    "cons_return_2yr": -5.7,
    "path": "staging/retrospective/ISRG/2022-12-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.4,
+    "tr_1y": 22.5,
+    "tr_2y": 104.8,
+    "tr_3y": 109.5,
+    "excess_6m": 9.0,
+    "excess_1y": -1.6,
+    "excess_2y": 43.4,
+    "excess_3y": 27.4,
+    "avg_m12_m24": 64.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066718,7 +1067368,20 @@
    "cons_return_2yr": -4.9,
    "path": "staging/retrospective/ISRG/2022-12-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.6,
+    "tr_1y": 28.0,
+    "tr_2y": 100.7,
+    "tr_3y": 119.8,
+    "excess_6m": 10.6,
+    "excess_1y": 2.6,
+    "excess_2y": 41.8,
+    "excess_3y": 34.7,
+    "avg_m12_m24": 66.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066737,7 +1067400,20 @@
    "cons_return_2yr": -5.9,
    "path": "staging/retrospective/ISRG/2022-12-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.9,
+    "tr_1y": 27.1,
+    "tr_2y": 98.6,
+    "tr_3y": 115.8,
+    "excess_6m": 12.1,
+    "excess_1y": 1.1,
+    "excess_2y": 41.2,
+    "excess_3y": 30.7,
+    "avg_m12_m24": 66.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066756,7 +1067432,20 @@
    "cons_return_2yr": -7.6,
    "path": "staging/retrospective/ISRG/2023-01-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.1,
+    "tr_1y": 19.3,
+    "tr_2y": 100.6,
+    "tr_3y": 119.3,
+    "excess_6m": 8.0,
+    "excess_1y": -3.0,
+    "excess_2y": 43.6,
+    "excess_3y": 35.6,
+    "avg_m12_m24": 64.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066775,7 +1067464,20 @@
    "cons_return_2yr": -10.5,
    "path": "staging/retrospective/ISRG/2023-01-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.0,
+    "tr_1y": 40.5,
+    "tr_2y": 108.5,
+    "tr_3y": 117.0,
+    "excess_6m": 20.4,
+    "excess_1y": 19.2,
+    "excess_2y": 59.1,
+    "excess_3y": 37.6,
+    "avg_m12_m24": 73.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066794,7 +1067496,20 @@
    "cons_return_2yr": -9.7,
    "path": "staging/retrospective/ISRG/2023-01-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.4,
+    "tr_1y": 46.0,
+    "tr_2y": 130.8,
+    "tr_3y": 105.4,
+    "excess_6m": 20.4,
+    "excess_1y": 22.4,
+    "excess_2y": 76.4,
+    "excess_3y": 29.0,
+    "avg_m12_m24": 75.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066813,7 +1067528,20 @@
    "cons_return_2yr": -26.6,
    "path": "staging/retrospective/ISRG/2023-01-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.5,
+    "tr_1y": 49.6,
+    "tr_2y": 133.1,
+    "tr_3y": 111.1,
+    "excess_6m": 18.1,
+    "excess_1y": 27.5,
+    "excess_2y": 79.5,
+    "excess_3y": 34.7,
+    "avg_m12_m24": 81.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066832,7 +1067560,20 @@
    "cons_return_2yr": -27.8,
    "path": "staging/retrospective/ISRG/2023-02-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.2,
+    "tr_1y": 50.7,
+    "tr_2y": 127.2,
+    "tr_3y": 88.0,
+    "excess_6m": 12.6,
+    "excess_1y": 29.2,
+    "excess_2y": 78.9,
+    "excess_3y": 15.7,
+    "avg_m12_m24": 80.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066851,7 +1067592,20 @@
    "cons_return_2yr": -25.0,
    "path": "staging/retrospective/ISRG/2023-02-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.2,
+    "tr_1y": 58.3,
+    "tr_2y": 142.9,
+    "tr_3y": 101.9,
+    "excess_6m": 14.2,
+    "excess_1y": 33.8,
+    "excess_2y": 91.3,
+    "excess_3y": 27.1,
+    "avg_m12_m24": 89.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066870,7 +1067624,20 @@
    "cons_return_2yr": -23.0,
    "path": "staging/retrospective/ISRG/2023-02-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.4,
+    "tr_1y": 58.5,
+    "tr_2y": 149.3,
+    "tr_3y": 106.5,
+    "excess_6m": 13.5,
+    "excess_1y": 34.2,
+    "excess_2y": 96.2,
+    "excess_3y": 33.7,
+    "avg_m12_m24": 95.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066889,7 +1067656,20 @@
    "cons_return_2yr": -20.4,
    "path": "staging/retrospective/ISRG/2023-02-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.6,
+    "tr_1y": 68.7,
+    "tr_2y": 155.8,
+    "tr_3y": 113.8,
+    "excess_6m": 12.6,
+    "excess_1y": 38.9,
+    "excess_2y": 101.7,
+    "excess_3y": 35.1,
+    "avg_m12_m24": 104.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066908,7 +1067688,20 @@
    "cons_return_2yr": -21.7,
    "path": "staging/retrospective/ISRG/2023-03-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.2,
+    "tr_1y": 69.4,
+    "tr_2y": 141.4,
+    "tr_3y": 111.8,
+    "excess_6m": 19.8,
+    "excess_1y": 40.9,
+    "excess_2y": 93.6,
+    "excess_3y": 38.3,
+    "avg_m12_m24": 102.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066927,7 +1067720,20 @@
    "cons_return_2yr": -18.2,
    "path": "staging/retrospective/ISRG/2023-03-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.7,
+    "tr_1y": 74.3,
+    "tr_2y": 114.7,
+    "tr_3y": 116.2,
+    "excess_6m": 16.4,
+    "excess_1y": 40.0,
+    "excess_2y": 65.9,
+    "excess_3y": 35.3,
+    "avg_m12_m24": 112.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066946,7 +1067752,20 @@
    "cons_return_2yr": -22.7,
    "path": "staging/retrospective/ISRG/2023-03-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.3,
+    "tr_1y": 66.6,
+    "tr_2y": 105.6,
+    "tr_3y": 103.0,
+    "excess_6m": 9.8,
+    "excess_1y": 34.2,
+    "excess_2y": 57.0,
+    "excess_3y": 26.0,
+    "avg_m12_m24": 101.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066965,7 +1067784,20 @@
    "cons_return_2yr": -26.7,
    "path": "staging/retrospective/ISRG/2023-03-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.4,
+    "tr_1y": 53.7,
+    "tr_2y": 98.3,
+    "tr_3y": 84.0,
+    "excess_6m": 2.8,
+    "excess_1y": 20.3,
+    "excess_2y": 49.8,
+    "excess_3y": 13.6,
+    "avg_m12_m24": 87.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1066984,7 +1067816,20 @@
    "cons_return_2yr": -26.4,
    "path": "staging/retrospective/ISRG/2023-03-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.4,
+    "tr_1y": 56.2,
+    "tr_2y": 92.5,
+    "tr_3y": 77.2,
+    "excess_6m": 9.2,
+    "excess_1y": 26.8,
+    "excess_2y": 53.4,
+    "excess_3y": 17.7,
+    "avg_m12_m24": 89.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067003,7 +1067848,20 @@
    "cons_return_2yr": -26.8,
    "path": "staging/retrospective/ISRG/2023-04-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.1,
+    "tr_1y": 51.2,
+    "tr_2y": 75.8,
+    "tr_3y": 76.2,
+    "excess_6m": 9.3,
+    "excess_1y": 22.8,
+    "excess_2y": 48.9,
+    "excess_3y": 9.9,
+    "avg_m12_m24": 89.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067022,7 +1067880,20 @@
    "cons_return_2yr": -29.6,
    "path": "staging/retrospective/ISRG/2023-04-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.3,
+    "tr_1y": 44.1,
+    "tr_2y": 83.6,
+    "tr_3y": 75.0,
+    "excess_6m": -3.1,
+    "excess_1y": 18.6,
+    "excess_2y": 49.5,
+    "excess_3y": 1.4,
+    "avg_m12_m24": 82.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067041,7 +1067912,20 @@
    "cons_return_2yr": -27.7,
    "path": "staging/retrospective/ISRG/2023-04-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.3,
+    "tr_1y": 23.2,
+    "tr_2y": 62.3,
+    "tr_3y": 56.6,
+    "excess_6m": -13.3,
+    "excess_1y": 1.3,
+    "excess_2y": 31.1,
+    "excess_3y": -20.7,
+    "avg_m12_m24": 64.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067060,7 +1067944,20 @@
    "cons_return_2yr": -28.6,
    "path": "staging/retrospective/ISRG/2023-04-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -14.0,
+    "tr_1y": 24.6,
+    "tr_2y": 70.6,
+    "tr_3y": 54.9,
+    "excess_6m": -13.5,
+    "excess_1y": 0.8,
+    "excess_2y": 34.9,
+    "excess_3y": -21.3,
+    "avg_m12_m24": 63.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067079,7 +1067976,20 @@
    "cons_return_2yr": -29.5,
    "path": "staging/retrospective/ISRG/2023-05-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.6,
+    "tr_1y": 25.1,
+    "tr_2y": 74.4,
+    "tr_3y": 48.1,
+    "excess_6m": -14.8,
+    "excess_1y": -0.5,
+    "excess_2y": 34.5,
+    "excess_3y": -32.5,
+    "avg_m12_m24": 62.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067098,7 +1068008,20 @@
    "cons_return_2yr": -29.6,
    "path": "staging/retrospective/ISRG/2023-05-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.1,
+    "tr_1y": 26.7,
+    "tr_2y": 83.9,
+    "tr_3y": 41.5,
+    "excess_6m": -16.9,
+    "excess_1y": -1.5,
+    "excess_2y": 38.9,
+    "excess_3y": -43.0,
+    "avg_m12_m24": 63.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067117,7 +1068040,20 @@
    "cons_return_2yr": -31.4,
    "path": "staging/retrospective/ISRG/2023-05-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.7,
+    "tr_1y": 27.2,
+    "tr_2y": 79.1,
+    "tr_3y": 40.8,
+    "excess_6m": -11.1,
+    "excess_1y": -0.9,
+    "excess_2y": 33.7,
+    "excess_3y": -39.5,
+    "avg_m12_m24": 60.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067136,7 +1068072,20 @@
    "cons_return_2yr": -29.9,
    "path": "staging/retrospective/ISRG/2023-05-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.6,
+    "tr_1y": 31.9,
+    "tr_2y": 75.8,
+    "tr_3y": 42.3,
+    "excess_6m": -5.5,
+    "excess_1y": 4.3,
+    "excess_2y": 34.6,
+    "excess_3y": -41.5,
+    "avg_m12_m24": 64.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067155,7 +1068104,20 @@
    "cons_return_2yr": -29.6,
    "path": "staging/retrospective/ISRG/2023-06-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.0,
+    "tr_1y": 28.8,
+    "tr_2y": 77.2,
+    "tr_3y": 28.9,
+    "excess_6m": -7.1,
+    "excess_1y": 4.0,
+    "excess_2y": 35.5,
+    "excess_3y": -53.6,
+    "avg_m12_m24": 62.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067174,7 +1068136,20 @@
    "cons_return_2yr": -29.8,
    "path": "staging/retrospective/ISRG/2023-06-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.7,
+    "tr_1y": 33.5,
+    "tr_2y": 68.2,
+    "tr_3y": 36.4,
+    "excess_6m": -8.5,
+    "excess_1y": 7.7,
+    "excess_2y": 25.5,
+    "excess_3y": -40.0,
+    "avg_m12_m24": 63.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067193,7 +1068168,20 @@
    "cons_return_2yr": -33.3,
    "path": "staging/retrospective/ISRG/2023-06-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.5,
+    "tr_1y": 29.3,
+    "tr_2y": 57.6,
+    "tr_3y": 26.6,
+    "excess_6m": -9.1,
+    "excess_1y": 4.6,
+    "excess_2y": 17.7,
+    "excess_3y": -48.6,
+    "avg_m12_m24": 55.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067212,7 +1068200,20 @@
    "cons_return_2yr": -32.9,
    "path": "staging/retrospective/ISRG/2023-06-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.8,
+    "tr_1y": 32.2,
+    "tr_2y": 57.4,
+    "tr_3y": 23.2,
+    "excess_6m": -7.4,
+    "excess_1y": 4.9,
+    "excess_2y": 15.6,
+    "excess_3y": -51.1,
+    "avg_m12_m24": 56.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067231,7 +1068232,20 @@
    "cons_return_2yr": -35.8,
    "path": "staging/retrospective/ISRG/2023-06-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.3,
+    "tr_1y": 30.1,
+    "tr_2y": 58.9,
+    "tr_3y": 16.3,
+    "excess_6m": -9.4,
+    "excess_1y": 5.8,
+    "excess_2y": 16.4,
+    "excess_3y": -57.0,
+    "avg_m12_m24": 50.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067250,7 +1068264,20 @@
    "cons_return_2yr": -33.7,
    "path": "staging/retrospective/ISRG/2023-07-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.7,
+    "tr_1y": 33.9,
+    "tr_2y": 61.4,
+    "tr_3y": 29.0,
+    "excess_6m": -10.1,
+    "excess_1y": 5.9,
+    "excess_2y": 16.7,
+    "excess_3y": -46.4,
+    "avg_m12_m24": 55.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067269,7 +1068296,20 @@
    "cons_return_2yr": -38.0,
    "path": "staging/retrospective/ISRG/2023-07-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.7,
+    "tr_1y": 25.5,
+    "tr_2y": 45.9,
+    "tr_3y": 7.2,
+    "excess_6m": -4.1,
+    "excess_1y": -0.7,
+    "excess_2y": 3.7,
+    "excess_3y": -64.9,
+    "avg_m12_m24": 46.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067288,7 +1068328,20 @@
    "cons_return_2yr": -33.1,
    "path": "staging/retrospective/ISRG/2023-07-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.3,
+    "tr_1y": 35.2,
+    "tr_2y": 53.3,
+    "tr_3y": 4.0,
+    "excess_6m": 3.9,
+    "excess_1y": 12.2,
+    "excess_2y": 11.2,
+    "excess_3y": -66.3,
+    "avg_m12_m24": 54.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067307,7 +1068360,20 @@
    "cons_return_2yr": -31.0,
    "path": "staging/retrospective/ISRG/2023-07-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.8,
+    "tr_1y": 35.1,
+    "tr_2y": 51.3,
+    "tr_3y": 10.8,
+    "excess_6m": 7.3,
+    "excess_1y": 14.5,
+    "excess_2y": 8.8,
+    "excess_3y": -56.1,
+    "avg_m12_m24": 59.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067326,7 +1068392,20 @@
    "cons_return_2yr": -27.2,
    "path": "staging/retrospective/ISRG/2023-08-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.1,
+    "tr_1y": 45.4,
+    "tr_2y": 56.3,
+    "tr_3y": 19.1,
+    "excess_6m": 12.7,
+    "excess_1y": 24.6,
+    "excess_2y": 11.9,
+    "excess_3y": -58.4,
+    "avg_m12_m24": 68.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067345,7 +1068424,20 @@
    "cons_return_2yr": -26.1,
    "path": "staging/retrospective/ISRG/2023-08-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.5,
+    "tr_1y": 52.2,
+    "tr_2y": 55.0,
+    "tr_3y": 31.8,
+    "excess_6m": 14.3,
+    "excess_1y": 31.1,
+    "excess_2y": 9.1,
+    "excess_3y": -46.0,
+    "avg_m12_m24": 71.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067364,7 +1068456,20 @@
    "cons_return_2yr": -19.6,
    "path": "staging/retrospective/ISRG/2023-08-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.4,
+    "tr_1y": 67.5,
+    "tr_2y": 68.3,
+    "tr_3y": 36.8,
+    "excess_6m": 17.2,
+    "excess_1y": 38.9,
+    "excess_2y": 17.7,
+    "excess_3y": -44.0,
+    "avg_m12_m24": 82.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067383,7 +1068488,20 @@
    "cons_return_2yr": -22.8,
    "path": "staging/retrospective/ISRG/2023-08-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.0,
+    "tr_1y": 63.5,
+    "tr_2y": 57.4,
+    "tr_3y": 25.0,
+    "excess_6m": 14.8,
+    "excess_1y": 34.2,
+    "excess_2y": 8.2,
+    "excess_3y": -54.0,
+    "avg_m12_m24": 75.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067402,7 +1068520,20 @@
    "cons_return_2yr": -26.0,
    "path": "staging/retrospective/ISRG/2023-09-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.2,
+    "tr_1y": 58.7,
+    "tr_2y": 52.5,
+    "tr_3y": 19.0,
+    "excess_6m": 13.7,
+    "excess_1y": 32.3,
+    "excess_2y": 6.4,
+    "excess_3y": -54.7,
+    "avg_m12_m24": 68.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067421,7 +1068552,20 @@
    "cons_return_2yr": -22.9,
    "path": "staging/retrospective/ISRG/2023-09-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.4,
+    "tr_1y": 58.2,
+    "tr_2y": 57.6,
+    "tr_3y": 17.4,
+    "excess_6m": 15.8,
+    "excess_1y": 35.4,
+    "excess_2y": 8.8,
+    "excess_3y": -59.3,
+    "avg_m12_m24": 74.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067440,7 +1068584,20 @@
    "cons_return_2yr": -22.2,
    "path": "staging/retrospective/ISRG/2023-09-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.1,
+    "tr_1y": 65.8,
+    "tr_2y": 46.8,
+    "tr_3y": 27.6,
+    "excess_6m": 18.3,
+    "excess_1y": 37.8,
+    "excess_2y": -5.0,
+    "excess_3y": -47.7,
+    "avg_m12_m24": 76.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067459,7 +1068616,20 @@
    "cons_return_2yr": -20.2,
    "path": "staging/retrospective/ISRG/2023-09-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.7,
+    "tr_1y": 68.7,
+    "tr_2y": 54.3,
+    "tr_3y": 39.5,
+    "excess_6m": 14.8,
+    "excess_1y": 35.1,
+    "excess_2y": -4.0,
+    "excess_3y": -45.2,
+    "avg_m12_m24": 80.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067478,7 +1068648,20 @@
    "cons_return_2yr": -21.4,
    "path": "staging/retrospective/ISRG/2023-09-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.5,
+    "tr_1y": 63.9,
+    "tr_2y": 50.3,
+    "tr_3y": 41.0,
+    "excess_6m": 13.4,
+    "excess_1y": 28.6,
+    "excess_2y": -8.3,
+    "excess_3y": -42.9,
+    "avg_m12_m24": 77.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067497,7 +1068680,20 @@
    "cons_return_2yr": -20.7,
    "path": "staging/retrospective/ISRG/2023-10-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.4,
+    "tr_1y": 63.0,
+    "tr_2y": 52.1,
+    "tr_3y": 36.9,
+    "excess_6m": 9.8,
+    "excess_1y": 28.0,
+    "excess_2y": -7.6,
+    "excess_3y": -49.6,
+    "avg_m12_m24": 75.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067516,7 +1068712,20 @@
    "cons_return_2yr": -14.1,
    "path": "staging/retrospective/ISRG/2023-10-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.9,
+    "tr_1y": 77.5,
+    "tr_2y": 59.5,
+    "tr_3y": 54.5,
+    "excess_6m": 21.7,
+    "excess_1y": 41.5,
+    "excess_2y": 2.6,
+    "excess_3y": -30.8,
+    "avg_m12_m24": 89.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067535,7 +1068744,20 @@
    "cons_return_2yr": -17.3,
    "path": "staging/retrospective/ISRG/2023-10-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.3,
+    "tr_1y": 95.3,
+    "tr_2y": 71.8,
+    "tr_3y": 64.1,
+    "excess_6m": 18.9,
+    "excess_1y": 54.8,
+    "excess_2y": 9.0,
+    "excess_3y": -23.7,
+    "avg_m12_m24": 93.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067554,7 +1068776,20 @@
    "cons_return_2yr": -14.8,
    "path": "staging/retrospective/ISRG/2023-10-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 44.9,
+    "tr_1y": 97.4,
+    "tr_2y": 112.9,
+    "tr_3y": 72.2,
+    "excess_6m": 20.3,
+    "excess_1y": 54.7,
+    "excess_2y": 42.5,
+    "excess_3y": -20.6,
+    "avg_m12_m24": 99.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067573,7 +1068808,20 @@
    "cons_return_2yr": -20.8,
    "path": "staging/retrospective/ISRG/2023-11-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.9,
+    "tr_1y": 81.8,
+    "tr_2y": 95.4,
+    "tr_3y": 58.2,
+    "excess_6m": 18.5,
+    "excess_1y": 48.8,
+    "excess_2y": 34.9,
+    "excess_3y": -20.3,
+    "avg_m12_m24": 85.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067592,7 +1068840,20 @@
    "cons_return_2yr": -20.5,
    "path": "staging/retrospective/ISRG/2023-11-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.4,
+    "tr_1y": 93.3,
+    "tr_2y": 107.6,
+    "tr_3y": 62.2,
+    "excess_6m": 20.4,
+    "excess_1y": 56.0,
+    "excess_2y": 49.8,
+    "excess_3y": -13.0,
+    "avg_m12_m24": 86.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067611,7 +1068872,20 @@
    "cons_return_2yr": -27.7,
    "path": "staging/retrospective/ISRG/2023-11-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.6,
+    "tr_1y": 72.8,
+    "tr_2y": 79.1,
+    "tr_3y": 41.0,
+    "excess_6m": 12.4,
+    "excess_1y": 41.3,
+    "excess_2y": 28.3,
+    "excess_3y": -26.3,
+    "avg_m12_m24": 69.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067630,7 +1068904,20 @@
    "cons_return_2yr": -29.2,
    "path": "staging/retrospective/ISRG/2023-11-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.3,
+    "tr_1y": 72.3,
+    "tr_2y": 78.8,
+    "tr_3y": 36.6,
+    "excess_6m": 10.3,
+    "excess_1y": 39.9,
+    "excess_2y": 28.8,
+    "excess_3y": -26.0,
+    "avg_m12_m24": 63.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067649,7 +1068936,20 @@
    "cons_return_2yr": -28.6,
    "path": "staging/retrospective/ISRG/2023-12-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.6,
+    "tr_1y": 72.0,
+    "tr_2y": 80.0,
+    "tr_3y": 32.1,
+    "excess_6m": 11.9,
+    "excess_1y": 39.2,
+    "excess_2y": 28.7,
+    "excess_3y": -33.6,
+    "avg_m12_m24": 64.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067668,7 +1068968,20 @@
    "cons_return_2yr": -27.5,
    "path": "staging/retrospective/ISRG/2023-12-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.5,
+    "tr_1y": 77.3,
+    "tr_2y": 82.6,
+    "tr_3y": 36.3,
+    "excess_6m": 17.7,
+    "excess_1y": 43.7,
+    "excess_2y": 31.0,
+    "excess_3y": -25.8,
+    "avg_m12_m24": 67.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067687,7 +1069000,20 @@
    "cons_return_2yr": -30.6,
    "path": "staging/retrospective/ISRG/2023-12-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.3,
+    "tr_1y": 66.4,
+    "tr_2y": 72.5,
+    "tr_3y": 23.9,
+    "excess_6m": 15.3,
+    "excess_1y": 36.5,
+    "excess_2y": 24.8,
+    "excess_3y": -27.1,
+    "avg_m12_m24": 60.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067706,7 +1069032,18 @@
    "cons_return_2yr": -33.1,
    "path": "staging/retrospective/ISRG/2023-12-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.6,
+    "tr_1y": 56.0,
+    "tr_2y": 72.4,
+    "excess_6m": 13.0,
+    "excess_1y": 29.7,
+    "excess_2y": 24.8,
+    "avg_m12_m24": 54.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067725,7 +1069062,18 @@
    "cons_return_2yr": -33.3,
    "path": "staging/retrospective/ISRG/2023-12-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.9,
+    "tr_1y": 58.5,
+    "tr_2y": 70.6,
+    "excess_6m": 16.7,
+    "excess_1y": 31.9,
+    "excess_2y": 22.8,
+    "avg_m12_m24": 54.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067744,7 +1069092,18 @@
    "cons_return_2yr": -30.2,
    "path": "staging/retrospective/ISRG/2024-01-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.6,
+    "tr_1y": 66.0,
+    "tr_2y": 75.6,
+    "excess_6m": 18.4,
+    "excess_1y": 38.0,
+    "excess_2y": 25.6,
+    "avg_m12_m24": 61.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067763,7 +1069122,18 @@
    "cons_return_2yr": -32.4,
    "path": "staging/retrospective/ISRG/2024-01-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.1,
+    "tr_1y": 50.5,
+    "tr_2y": 57.5,
+    "excess_6m": 3.9,
+    "excess_1y": 27.3,
+    "excess_2y": 8.6,
+    "avg_m12_m24": 43.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067782,7 +1069152,18 @@
    "cons_return_2yr": -34.4,
    "path": "staging/retrospective/ISRG/2024-01-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.4,
+    "tr_1y": 58.1,
+    "tr_2y": 42.7,
+    "excess_6m": 6.9,
+    "excess_1y": 32.8,
+    "excess_2y": -3.6,
+    "avg_m12_m24": 39.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067801,7 +1069182,18 @@
    "cons_return_2yr": -12.9,
    "path": "staging/retrospective/ISRG/2024-01-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.5,
+    "tr_1y": 55.8,
+    "tr_2y": 39.7,
+    "excess_6m": 5.5,
+    "excess_1y": 29.7,
+    "excess_2y": -4.4,
+    "avg_m12_m24": 39.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067820,7 +1069212,18 @@
    "cons_return_2yr": -14.9,
    "path": "staging/retrospective/ISRG/2024-02-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.2,
+    "tr_1y": 49.0,
+    "tr_2y": 29.4,
+    "excess_6m": 8.7,
+    "excess_1y": 25.8,
+    "excess_2y": -14.1,
+    "avg_m12_m24": 35.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067839,7 +1069242,18 @@
    "cons_return_2yr": -14.2,
    "path": "staging/retrospective/ISRG/2024-02-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.4,
+    "tr_1y": 50.2,
+    "tr_2y": 26.9,
+    "excess_6m": 12.4,
+    "excess_1y": 28.9,
+    "excess_2y": -14.4,
+    "avg_m12_m24": 33.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067858,7 +1069272,18 @@
    "cons_return_2yr": -12.1,
    "path": "staging/retrospective/ISRG/2024-02-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.5,
+    "tr_1y": 57.3,
+    "tr_2y": 28.3,
+    "excess_6m": 14.9,
+    "excess_1y": 33.8,
+    "excess_2y": -11.0,
+    "avg_m12_m24": 36.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067877,7 +1069302,18 @@
    "cons_return_2yr": -14.6,
    "path": "staging/retrospective/ISRG/2024-02-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.8,
+    "tr_1y": 51.8,
+    "tr_2y": 26.3,
+    "excess_6m": 13.5,
+    "excess_1y": 32.3,
+    "excess_2y": -10.9,
+    "avg_m12_m24": 31.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067896,7 +1069332,18 @@
    "cons_return_2yr": -16.3,
    "path": "staging/retrospective/ISRG/2024-03-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.8,
+    "tr_1y": 44.0,
+    "tr_2y": 26.5,
+    "excess_6m": 13.2,
+    "excess_1y": 26.8,
+    "excess_2y": -10.0,
+    "avg_m12_m24": 28.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067915,7 +1069362,18 @@
    "cons_return_2yr": -15.0,
    "path": "staging/retrospective/ISRG/2024-03-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.4,
+    "tr_1y": 32.3,
+    "tr_2y": 25.1,
+    "excess_6m": 14.2,
+    "excess_1y": 18.3,
+    "excess_2y": -9.1,
+    "avg_m12_m24": 30.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067934,7 +1069392,18 @@
    "cons_return_2yr": -16.0,
    "path": "staging/retrospective/ISRG/2024-03-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.6,
+    "tr_1y": 22.2,
+    "tr_2y": 19.1,
+    "excess_6m": 13.0,
+    "excess_1y": 10.8,
+    "excess_2y": -13.3,
+    "avg_m12_m24": 29.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067953,7 +1069422,18 @@
    "cons_return_2yr": -15.5,
    "path": "staging/retrospective/ISRG/2024-03-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.4,
+    "tr_1y": 25.0,
+    "tr_2y": 21.3,
+    "excess_6m": 13.7,
+    "excess_1y": 15.4,
+    "excess_2y": -5.9,
+    "avg_m12_m24": 29.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067972,7 +1069452,18 @@
    "cons_return_2yr": -16.6,
    "path": "staging/retrospective/ISRG/2024-03-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.1,
+    "tr_1y": 23.2,
+    "tr_2y": 13.4,
+    "excess_6m": 10.1,
+    "excess_1y": 15.6,
+    "excess_2y": -10.6,
+    "avg_m12_m24": 27.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1067991,7 +1069482,18 @@
    "cons_return_2yr": -14.3,
    "path": "staging/retrospective/ISRG/2024-04-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.1,
+    "tr_1y": 16.3,
+    "tr_2y": 16.4,
+    "excess_6m": 12.9,
+    "excess_1y": 17.4,
+    "excess_2y": -12.9,
+    "avg_m12_m24": 31.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068010,7 +1069512,18 @@
    "cons_return_2yr": -13.5,
    "path": "staging/retrospective/ISRG/2024-04-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.0,
+    "tr_1y": 28.3,
+    "tr_2y": 17.1,
+    "excess_6m": 11.8,
+    "excess_1y": 22.4,
+    "excess_2y": -18.7,
+    "avg_m12_m24": 32.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068029,7 +1069542,18 @@
    "cons_return_2yr": -16.9,
    "path": "staging/retrospective/ISRG/2024-04-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.3,
+    "tr_1y": 31.8,
+    "tr_2y": 28.1,
+    "excess_6m": 23.5,
+    "excess_1y": 24.0,
+    "excess_2y": -18.3,
+    "avg_m12_m24": 38.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068048,7 +1069572,18 @@
    "cons_return_2yr": -18.9,
    "path": "staging/retrospective/ISRG/2024-04-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.2,
+    "tr_1y": 37.1,
+    "tr_2y": 28.5,
+    "excess_6m": 21.6,
+    "excess_1y": 27.4,
+    "excess_2y": -14.9,
+    "avg_m12_m24": 35.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068067,7 +1069602,18 @@
    "cons_return_2yr": -20.2,
    "path": "staging/retrospective/ISRG/2024-05-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.8,
+    "tr_1y": 38.8,
+    "tr_2y": 20.0,
+    "excess_6m": 20.4,
+    "excess_1y": 26.6,
+    "excess_2y": -23.8,
+    "avg_m12_m24": 33.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068086,7 +1069632,18 @@
    "cons_return_2yr": -19.7,
    "path": "staging/retrospective/ISRG/2024-05-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.7,
+    "tr_1y": 38.7,
+    "tr_2y": 16.4,
+    "excess_6m": 23.2,
+    "excess_1y": 29.0,
+    "excess_2y": -28.0,
+    "avg_m12_m24": 30.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068105,7 +1069662,18 @@
    "cons_return_2yr": -22.2,
    "path": "staging/retrospective/ISRG/2024-05-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.3,
+    "tr_1y": 41.3,
+    "tr_2y": 5.6,
+    "excess_6m": 21.0,
+    "excess_1y": 27.7,
+    "excess_2y": -36.8,
+    "avg_m12_m24": 26.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068124,7 +1069692,18 @@
    "cons_return_2yr": -23.3,
    "path": "staging/retrospective/ISRG/2024-05-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.3,
+    "tr_1y": 33.3,
+    "tr_2y": 8.2,
+    "excess_6m": 22.2,
+    "excess_1y": 22.5,
+    "excess_2y": -35.4,
+    "avg_m12_m24": 23.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068143,7 +1069722,18 @@
    "cons_return_2yr": -22.8,
    "path": "staging/retrospective/ISRG/2024-05-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.8,
+    "tr_1y": 37.4,
+    "tr_2y": 5.6,
+    "excess_6m": 19.9,
+    "excess_1y": 24.2,
+    "excess_2y": -40.6,
+    "avg_m12_m24": 24.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068162,7 +1069752,18 @@
    "cons_return_2yr": -25.7,
    "path": "staging/retrospective/ISRG/2024-06-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.8,
+    "tr_1y": 33.4,
+    "tr_2y": 1.1,
+    "excess_6m": 17.3,
+    "excess_1y": 19.9,
+    "excess_2y": -39.8,
+    "avg_m12_m24": 18.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068181,7 +1069782,18 @@
    "cons_return_2yr": -27.1,
    "path": "staging/retrospective/ISRG/2024-06-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.7,
+    "tr_1y": 20.3,
+    "tr_2y": -3.5,
+    "excess_6m": 14.8,
+    "excess_1y": 9.0,
+    "excess_2y": -42.8,
+    "avg_m12_m24": 16.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068200,7 +1069812,18 @@
    "cons_return_2yr": -28.3,
    "path": "staging/retrospective/ISRG/2024-06-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.2,
+    "tr_1y": 17.8,
+    "tr_2y": -6.0,
+    "excess_6m": 12.0,
+    "excess_1y": 7.3,
+    "excess_2y": -45.8,
+    "avg_m12_m24": 13.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068219,7 +1069842,18 @@
    "cons_return_2yr": -30.2,
    "path": "staging/retrospective/ISRG/2024-06-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.2,
+    "tr_1y": 20.0,
+    "tr_2y": -9.0,
+    "excess_6m": 10.2,
+    "excess_1y": 5.7,
+    "excess_2y": -45.7,
+    "avg_m12_m24": 10.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068238,7 +1069872,18 @@
    "cons_return_2yr": -30.1,
    "path": "staging/retrospective/ISRG/2024-07-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.6,
+    "tr_1y": 22.7,
+    "tr_2y": -4.0,
+    "excess_6m": 13.2,
+    "excess_1y": 8.7,
+    "excess_2y": -40.9,
+    "avg_m12_m24": 9.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068257,7 +1069902,18 @@
    "cons_return_2yr": -30.1,
    "path": "staging/retrospective/ISRG/2024-07-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.3,
+    "tr_1y": 15.3,
+    "tr_2y": -8.4,
+    "excess_6m": 18.9,
+    "excess_1y": 2.6,
+    "excess_2y": -45.9,
+    "avg_m12_m24": 9.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068276,7 +1069932,18 @@
    "cons_return_2yr": -26.6,
    "path": "staging/retrospective/ISRG/2024-07-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.2,
+    "tr_1y": 14.0,
+    "tr_2y": -24.1,
+    "excess_6m": 20.7,
+    "excess_1y": -1.6,
+    "excess_2y": -62.2,
+    "avg_m12_m24": 6.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068295,7 +1069962,18 @@
    "cons_return_2yr": -24.3,
    "path": "staging/retrospective/ISRG/2024-07-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.3,
+    "tr_1y": 12.4,
+    "tr_2y": -23.5,
+    "excess_6m": 20.0,
+    "excess_1y": -6.0,
+    "excess_2y": -61.9,
+    "avg_m12_m24": 8.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068314,7 +1069992,18 @@
    "cons_return_2yr": -25.7,
    "path": "staging/retrospective/ISRG/2024-08-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.2,
+    "tr_1y": 7.4,
+    "tr_2y": -21.4,
+    "excess_6m": 13.5,
+    "excess_1y": -10.6,
+    "excess_2y": -64.4,
+    "avg_m12_m24": 6.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068333,7 +1070022,18 @@
    "cons_return_2yr": -27.9,
    "path": "staging/retrospective/ISRG/2024-08-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.8,
+    "tr_1y": 1.4,
+    "tr_2y": -18.3,
+    "excess_6m": 12.4,
+    "excess_1y": -19.5,
+    "excess_2y": -66.1,
+    "avg_m12_m24": 2.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068352,7 +1070052,18 @@
    "cons_return_2yr": -30.3,
    "path": "staging/retrospective/ISRG/2024-08-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.3,
+    "tr_1y": 0.3,
+    "tr_2y": -17.6,
+    "excess_6m": 13.7,
+    "excess_1y": -17.1,
+    "excess_2y": -60.3,
+    "avg_m12_m24": -1.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068371,7 +1070082,18 @@
    "cons_return_2yr": -31.4,
    "path": "staging/retrospective/ISRG/2024-08-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.6,
+    "tr_1y": -2.1,
+    "tr_2y": -22.1,
+    "excess_6m": 14.2,
+    "excess_1y": -18.2,
+    "excess_2y": -61.0,
+    "avg_m12_m24": -3.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068390,7 +1070112,18 @@
    "cons_return_2yr": -32.2,
    "path": "staging/retrospective/ISRG/2024-08-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.3,
+    "tr_1y": -3.9,
+    "tr_2y": -24.4,
+    "excess_6m": 10.3,
+    "excess_1y": -19.6,
+    "excess_2y": -63.5,
+    "avg_m12_m24": -4.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068409,7 +1070142,18 @@
    "cons_return_2yr": -29.2,
    "path": "staging/retrospective/ISRG/2024-09-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.1,
+    "tr_1y": -1.1,
+    "tr_2y": -22.3,
+    "excess_6m": 7.5,
+    "excess_1y": -22.2,
+    "excess_2y": -67.5,
+    "avg_m12_m24": -0.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068428,7 +1070172,18 @@
    "cons_return_2yr": -31.8,
    "path": "staging/retrospective/ISRG/2024-09-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.7,
+    "tr_1y": -8.2,
+    "tr_2y": -24.6,
+    "excess_6m": -1.4,
+    "excess_1y": -26.5,
+    "excess_2y": -63.2,
+    "avg_m12_m24": -4.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068447,7 +1070202,18 @@
    "cons_return_2yr": -31.3,
    "path": "staging/retrospective/ISRG/2024-09-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": -9.8,
+    "tr_2y": -19.1,
+    "excess_6m": 1.3,
+    "excess_1y": -27.8,
+    "excess_2y": -55.8,
+    "avg_m12_m24": -4.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068466,7 +1070232,18 @@
    "cons_return_2yr": -30.3,
    "path": "staging/retrospective/ISRG/2024-09-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.0,
+    "tr_1y": -7.9,
+    "tr_2y": -15.4,
+    "excess_6m": 6.1,
+    "excess_1y": -25.0,
+    "excess_2y": -53.0,
+    "avg_m12_m24": -3.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068485,7 +1070262,18 @@
    "cons_return_2yr": -29.4,
    "path": "staging/retrospective/ISRG/2024-10-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.3,
+    "tr_1y": -6.1,
+    "tr_2y": -18.7,
+    "excess_6m": 4.9,
+    "excess_1y": -24.2,
+    "excess_2y": -55.6,
+    "avg_m12_m24": -3.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068504,7 +1070292,18 @@
    "cons_return_2yr": -29.8,
    "path": "staging/retrospective/ISRG/2024-10-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.8,
+    "tr_1y": -11.4,
+    "tr_2y": -12.5,
+    "excess_6m": 9.1,
+    "excess_1y": -25.3,
+    "excess_2y": -49.4,
+    "avg_m12_m24": -4.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068523,7 +1070322,18 @@
    "cons_return_2yr": -31.9,
    "path": "staging/retrospective/ISRG/2024-10-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.4,
+    "tr_1y": -14.4,
+    "tr_2y": -18.1,
+    "excess_6m": 2.0,
+    "excess_1y": -29.3,
+    "excess_2y": -51.2,
+    "avg_m12_m24": -11.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068542,7 +1070352,18 @@
    "cons_return_2yr": -30.6,
    "path": "staging/retrospective/ISRG/2024-10-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.6,
+    "tr_1y": 6.9,
+    "tr_2y": -11.5,
+    "excess_6m": 4.9,
+    "excess_1y": -11.3,
+    "excess_2y": -45.3,
+    "avg_m12_m24": -9.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068561,7 +1070382,18 @@
    "cons_return_2yr": -29.9,
    "path": "staging/retrospective/ISRG/2024-11-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.1,
+    "tr_1y": 5.5,
+    "tr_2y": -14.7,
+    "excess_6m": 3.7,
+    "excess_1y": -15.2,
+    "excess_2y": -49.6,
+    "avg_m12_m24": -9.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068580,7 +1070412,18 @@
    "cons_return_2yr": -33.8,
    "path": "staging/retrospective/ISRG/2024-11-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.3,
+    "tr_1y": 4.4,
+    "tr_2y": -15.6,
+    "excess_6m": 5.2,
+    "excess_1y": -9.0,
+    "excess_2y": -41.0,
+    "avg_m12_m24": -14.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068599,7 +1070442,18 @@
    "cons_return_2yr": -32.7,
    "path": "staging/retrospective/ISRG/2024-11-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.2,
+    "tr_1y": 4.2,
+    "tr_2y": -15.9,
+    "excess_6m": 4.8,
+    "excess_1y": -11.8,
+    "excess_2y": -47.2,
+    "avg_m12_m24": -13.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068618,7 +1070472,18 @@
    "cons_return_2yr": -35.2,
    "path": "staging/retrospective/ISRG/2024-11-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.9,
+    "tr_1y": 2.5,
+    "tr_2y": -27.2,
+    "excess_6m": 0.5,
+    "excess_1y": -9.4,
+    "excess_2y": -45.5,
+    "avg_m12_m24": -17.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068637,7 +1070502,18 @@
    "cons_return_2yr": -34.5,
    "path": "staging/retrospective/ISRG/2024-11-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.5,
+    "tr_1y": 5.8,
+    "tr_2y": -20.6,
+    "excess_6m": 4.0,
+    "excess_1y": -8.8,
+    "excess_2y": -44.0,
+    "avg_m12_m24": -16.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068656,7 +1070532,18 @@
    "cons_return_2yr": -35.5,
    "path": "staging/retrospective/ISRG/2024-12-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": 4.5,
+    "tr_2y": -23.4,
+    "excess_6m": 2.0,
+    "excess_1y": -9.5,
+    "excess_2y": -45.6,
+    "avg_m12_m24": -18.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068675,7 +1070562,18 @@
    "cons_return_2yr": -34.2,
    "path": "staging/retrospective/ISRG/2024-12-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.1,
+    "tr_1y": 0.5,
+    "tr_2y": -25.4,
+    "excess_6m": -4.5,
+    "excess_1y": -13.5,
+    "excess_2y": -44.6,
+    "avg_m12_m24": -17.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068694,7 +1070592,16 @@
    "cons_return_2yr": -32.3,
    "path": "staging/retrospective/ISRG/2024-12-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.9,
+    "tr_1y": 9.2,
+    "excess_6m": -4.0,
+    "excess_1y": -7.2,
+    "avg_m12_m24": -15.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068713,7 +1070620,16 @@
    "cons_return_2yr": -33.6,
    "path": "staging/retrospective/ISRG/2024-12-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.2,
+    "tr_1y": 8.0,
+    "excess_6m": -4.1,
+    "excess_1y": -9.2,
+    "avg_m12_m24": -17.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068732,7 +1070648,16 @@
    "cons_return_2yr": -33.7,
    "path": "staging/retrospective/ISRG/2025-01-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.7,
+    "tr_1y": 5.0,
+    "excess_6m": -4.5,
+    "excess_1y": -11.7,
+    "avg_m12_m24": -18.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068751,7 +1070676,16 @@
    "cons_return_2yr": -35.2,
    "path": "staging/retrospective/ISRG/2025-01-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.9,
+    "tr_1y": 7.1,
+    "excess_6m": -12.3,
+    "excess_1y": -13.7,
+    "avg_m12_m24": -20.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068770,7 +1070704,16 @@
    "cons_return_2yr": -30.0,
    "path": "staging/retrospective/ISRG/2025-01-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.9,
+    "tr_1y": -9.7,
+    "excess_6m": -18.6,
+    "excess_1y": -26.7,
+    "avg_m12_m24": -27.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068789,7 +1070732,16 @@
    "cons_return_2yr": -9.2,
    "path": "staging/retrospective/ISRG/2025-01-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -16.3,
+    "tr_1y": -10.3,
+    "excess_6m": -21.3,
+    "excess_1y": -24.8,
+    "avg_m12_m24": -26.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068808,7 +1070760,16 @@
    "cons_return_2yr": -7.3,
    "path": "staging/retrospective/ISRG/2025-01-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.5,
+    "tr_1y": -11.8,
+    "excess_6m": -18.5,
+    "excess_1y": -28.0,
+    "avg_m12_m24": -25.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068827,7 +1070788,16 @@
    "cons_return_2yr": -9.0,
    "path": "staging/retrospective/ISRG/2025-02-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.4,
+    "tr_1y": -16.3,
+    "excess_6m": -25.2,
+    "excess_1y": -32.4,
+    "avg_m12_m24": -26.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068846,7 +1070816,16 @@
    "cons_return_2yr": -11.0,
    "path": "staging/retrospective/ISRG/2025-02-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.9,
+    "tr_1y": -18.4,
+    "excess_6m": -26.2,
+    "excess_1y": -31.4,
+    "avg_m12_m24": -28.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068865,7 +1070844,16 @@
    "cons_return_2yr": -10.4,
    "path": "staging/retrospective/ISRG/2025-02-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -20.6,
+    "tr_1y": -14.8,
+    "excess_6m": -27.1,
+    "excess_1y": -31.0,
+    "avg_m12_m24": -28.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068884,7 +1070872,16 @@
    "cons_return_2yr": -7.5,
    "path": "staging/retrospective/ISRG/2025-02-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.3,
+    "tr_1y": -12.2,
+    "excess_6m": -27.1,
+    "excess_1y": -28.8,
+    "avg_m12_m24": -26.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068903,7 +1070900,16 @@
    "cons_return_2yr": 2.3,
    "path": "staging/retrospective/ISRG/2025-03-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.9,
+    "tr_1y": -5.4,
+    "excess_6m": -22.9,
+    "excess_1y": -23.4,
+    "avg_m12_m24": -19.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068922,7 +1070928,16 @@
    "cons_return_2yr": 9.5,
    "path": "staging/retrospective/ISRG/2025-03-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.2,
+    "tr_1y": -2.5,
+    "excess_6m": -24.6,
+    "excess_1y": -21.5,
+    "avg_m12_m24": -13.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068941,7 +1070956,16 @@
    "cons_return_2yr": 7.7,
    "path": "staging/retrospective/ISRG/2025-03-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.9,
+    "tr_1y": -2.9,
+    "excess_6m": -29.2,
+    "excess_1y": -19.3,
+    "avg_m12_m24": -15.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068960,7 +1070984,16 @@
    "cons_return_2yr": 7.8,
    "path": "staging/retrospective/ISRG/2025-03-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.3,
+    "tr_1y": -8.0,
+    "excess_6m": -30.1,
+    "excess_1y": -23.4,
+    "avg_m12_m24": -15.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068979,7 +1071012,16 @@
    "cons_return_2yr": 17.4,
    "path": "staging/retrospective/ISRG/2025-04-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.2,
+    "tr_1y": 0.1,
+    "excess_6m": -33.0,
+    "excess_1y": -31.1,
+    "avg_m12_m24": -8.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1068998,7 +1071040,16 @@
    "cons_return_2yr": 9.4,
    "path": "staging/retrospective/ISRG/2025-04-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.0,
+    "tr_1y": -8.7,
+    "excess_6m": -35.9,
+    "excess_1y": -37.3,
+    "avg_m12_m24": -16.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069017,7 +1071068,16 @@
    "cons_return_2yr": 11.8,
    "path": "staging/retrospective/ISRG/2025-04-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.6,
+    "tr_1y": -2.8,
+    "excess_6m": -34.5,
+    "excess_1y": -39.1,
+    "avg_m12_m24": -14.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069036,7 +1071096,16 @@
    "cons_return_2yr": -3.9,
    "path": "staging/retrospective/ISRG/2025-04-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.6,
+    "tr_1y": -5.1,
+    "excess_6m": -17.0,
+    "excess_1y": -37.0,
+    "avg_m12_m24": -19.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069055,7 +1071124,16 @@
    "cons_return_2yr": -7.8,
    "path": "staging/retrospective/ISRG/2025-05-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.9,
+    "tr_1y": -13.5,
+    "excess_6m": -20.1,
+    "excess_1y": -42.0,
+    "avg_m12_m24": -23.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069074,7 +1071152,16 @@
    "cons_return_2yr": -9.0,
    "path": "staging/retrospective/ISRG/2025-05-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.4,
+    "tr_1y": -16.1,
+    "excess_6m": -15.2,
+    "excess_1y": -48.1,
+    "avg_m12_m24": -24.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069093,7 +1071180,16 @@
    "cons_return_2yr": -13.4,
    "path": "staging/retrospective/ISRG/2025-05-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.5,
+    "tr_1y": -25.3,
+    "excess_6m": -16.2,
+    "excess_1y": -50.9,
+    "avg_m12_m24": -28.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069112,7 +1071208,16 @@
    "cons_return_2yr": -9.5,
    "path": "staging/retrospective/ISRG/2025-05-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": -18.8,
+    "excess_6m": -10.3,
+    "excess_1y": -48.8,
+    "avg_m12_m24": -25.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069131,7 +1071236,16 @@
    "cons_return_2yr": -11.6,
    "path": "staging/retrospective/ISRG/2025-05-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": -23.1,
+    "excess_6m": -12.7,
+    "excess_1y": -52.7,
+    "avg_m12_m24": -26.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069150,7 +1071264,16 @@
    "cons_return_2yr": -12.3,
    "path": "staging/retrospective/ISRG/2025-06-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.3,
+    "tr_1y": -24.2,
+    "excess_6m": -11.8,
+    "excess_1y": -48.6,
+    "avg_m12_m24": -27.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069169,7 +1071292,16 @@
    "cons_return_2yr": -4.7,
    "path": "staging/retrospective/ISRG/2025-06-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.9,
+    "tr_1y": -19.7,
+    "excess_6m": -8.9,
+    "excess_1y": -45.2,
+    "avg_m12_m24": -21.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069188,7 +1071320,16 @@
    "cons_return_2yr": -4.1,
    "path": "staging/retrospective/ISRG/2025-06-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.4,
+    "tr_1y": -20.1,
+    "excess_6m": -2.8,
+    "excess_1y": -47.1,
+    "avg_m12_m24": -20.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069207,7 +1071348,16 @@
    "cons_return_2yr": -6.9,
    "path": "staging/retrospective/ISRG/2025-06-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.3,
+    "tr_1y": -24.2,
+    "excess_6m": -4.6,
+    "excess_1y": -43.9,
+    "avg_m12_m24": -24.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069226,7 +1071376,16 @@
    "cons_return_2yr": -8.7,
    "path": "staging/retrospective/ISRG/2025-07-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.2,
+    "tr_1y": -21.8,
+    "excess_6m": -6.6,
+    "excess_1y": -42.1,
+    "avg_m12_m24": -26.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069245,7 +1071404,16 @@
    "cons_return_2yr": -2.9,
    "path": "staging/retrospective/ISRG/2025-07-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.5,
+    "tr_1y": -20.6,
+    "excess_6m": 2.6,
+    "excess_1y": -42.8,
+    "avg_m12_m24": -21.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069264,7 +1071432,16 @@
    "cons_return_2yr": -4.2,
    "path": "staging/retrospective/ISRG/2025-07-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.2,
+    "tr_1y": -33.4,
+    "excess_6m": -7.7,
+    "excess_1y": -53.0,
+    "avg_m12_m24": -22.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069283,7 +1071460,16 @@
    "cons_return_2yr": 5.6,
    "path": "staging/retrospective/ISRG/2025-07-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.2,
+    "tr_1y": -30.9,
+    "excess_6m": -2.0,
+    "excess_1y": -48.6,
+    "avg_m12_m24": -17.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069302,7 +1071488,16 @@
    "cons_return_2yr": 6.8,
    "path": "staging/retrospective/ISRG/2025-08-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.4,
+    "tr_1y": -26.9,
+    "excess_6m": -7.5,
+    "excess_1y": -48.2,
+    "avg_m12_m24": -15.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069321,7 +1071516,16 @@
    "cons_return_2yr": 9.8,
    "path": "staging/retrospective/ISRG/2025-08-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": -19.4,
+    "excess_6m": -5.1,
+    "excess_1y": -42.0,
+    "avg_m12_m24": -12.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069340,7 +1071544,16 @@
    "cons_return_2yr": 7.4,
    "path": "staging/retrospective/ISRG/2025-08-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": -17.9,
+    "excess_6m": -5.4,
+    "excess_1y": -39.7,
+    "avg_m12_m24": -14.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069359,7 +1071572,16 @@
    "cons_return_2yr": 8.4,
    "path": "staging/retrospective/ISRG/2025-08-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.9,
+    "tr_1y": -20.4,
+    "excess_6m": -1.6,
+    "excess_1y": -40.3,
+    "avg_m12_m24": -13.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069378,7 +1071600,16 @@
    "cons_return_2yr": 9.0,
    "path": "staging/retrospective/ISRG/2025-08-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.4,
+    "tr_1y": -21.3,
+    "excess_6m": -0.6,
+    "excess_1y": -41.7,
+    "avg_m12_m24": -12.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069397,7 +1071628,16 @@
    "cons_return_2yr": 10.5,
    "path": "staging/retrospective/ISRG/2025-09-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.4,
+    "tr_1y": -21.5,
+    "excess_6m": 0.5,
+    "excess_1y": -41.6,
+    "avg_m12_m24": -10.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069416,7 +1071656,16 @@
    "cons_return_2yr": 14.7,
    "path": "staging/retrospective/ISRG/2025-09-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.6,
+    "tr_1y": -17.9,
+    "excess_6m": 4.7,
+    "excess_1y": -35.3,
+    "avg_m12_m24": -6.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069435,7 +1071684,16 @@
    "cons_return_2yr": 17.6,
    "path": "staging/retrospective/ISRG/2025-09-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.4,
+    "tr_1y": -10.3,
+    "excess_6m": 9.7,
+    "excess_1y": -26.3,
+    "avg_m12_m24": -3.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069454,7 +1071712,16 @@
    "cons_return_2yr": 17.0,
    "path": "staging/retrospective/ISRG/2025-09-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.2,
+    "tr_1y": -8.1,
+    "excess_6m": 8.2,
+    "excess_1y": -25.8,
+    "avg_m12_m24": -3.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069473,7 +1071740,16 @@
    "cons_return_2yr": 16.1,
    "path": "staging/retrospective/ISRG/2025-10-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.1,
+    "tr_1y": -13.4,
+    "excess_6m": 1.4,
+    "excess_1y": -29.5,
+    "avg_m12_m24": -5.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069492,7 +1071768,16 @@
    "cons_return_2yr": 22.2,
    "path": "staging/retrospective/ISRG/2025-10-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.9,
+    "tr_1y": -1.3,
+    "excess_6m": 0.3,
+    "excess_1y": -21.7,
+    "avg_m12_m24": 0.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069511,7 +1071796,16 @@
    "cons_return_2yr": 17.7,
    "path": "staging/retrospective/ISRG/2025-10-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": -4.4,
+    "excess_6m": -2.3,
+    "excess_1y": -20.4,
+    "avg_m12_m24": -3.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069530,7 +1071824,16 @@
    "cons_return_2yr": -2.3,
    "path": "staging/retrospective/ISRG/2025-10-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.1,
+    "tr_1y": -18.0,
+    "excess_6m": -19.2,
+    "excess_1y": -32.2,
+    "avg_m12_m24": -22.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069549,7 +1071852,16 @@
    "cons_return_2yr": 0.8,
    "path": "staging/retrospective/ISRG/2025-10-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -14.4,
+    "tr_1y": -19.1,
+    "excess_6m": -20.3,
+    "excess_1y": -31.1,
+    "avg_m12_m24": -19.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069568,7 +1071880,16 @@
    "cons_return_2yr": -3.9,
    "path": "staging/retrospective/ISRG/2025-11-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.0,
+    "tr_1y": -19.1,
+    "excess_6m": -28.6,
+    "excess_1y": -29.9,
+    "avg_m12_m24": -24.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069587,7 +1071908,16 @@
    "cons_return_2yr": -2.0,
    "path": "staging/retrospective/ISRG/2025-11-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -22.1,
+    "tr_1y": -19.3,
+    "excess_6m": -34.0,
+    "excess_1y": -32.7,
+    "avg_m12_m24": -24.1,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069606,7 +1071936,16 @@
    "cons_return_2yr": -4.1,
    "path": "staging/retrospective/ISRG/2025-11-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.7,
+    "tr_1y": -28.9,
+    "excess_6m": -35.0,
+    "excess_1y": -34.8,
+    "avg_m12_m24": -25.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069625,7 +1071964,16 @@
    "cons_return_2yr": -6.1,
    "path": "staging/retrospective/ISRG/2025-11-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.1,
+    "tr_1y": -25.0,
+    "excess_6m": -37.1,
+    "excess_1y": -32.7,
+    "avg_m12_m24": -27.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069644,7 +1071992,16 @@
    "cons_return_2yr": -6.4,
    "path": "staging/retrospective/ISRG/2025-12-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.6,
+    "tr_1y": -26.7,
+    "excess_6m": -34.8,
+    "excess_1y": -34.0,
+    "avg_m12_m24": -28.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069663,7 +1072020,16 @@
    "cons_return_2yr": -0.7,
    "path": "staging/retrospective/ISRG/2025-12-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -24.2,
+    "tr_1y": -25.8,
+    "excess_6m": -33.6,
+    "excess_1y": -30.3,
+    "avg_m12_m24": -24.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069682,7 +1072048,14 @@
    "cons_return_2yr": -6.0,
    "path": "staging/retrospective/ISRG/2025-12-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -28.9,
+    "excess_6m": -39.2,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069701,7 +1072074,14 @@
    "cons_return_2yr": -6.8,
    "path": "staging/retrospective/ISRG/2025-12-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.0,
+    "excess_6m": -36.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069720,7 +1072100,14 @@
    "cons_return_2yr": -4.2,
    "path": "staging/retrospective/ISRG/2026-01-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -24.2,
+    "excess_6m": -33.8,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069739,7 +1072126,14 @@
    "cons_return_2yr": -8.2,
    "path": "staging/retrospective/ISRG/2026-01-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -29.8,
+    "excess_6m": -38.6,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069758,7 +1072152,14 @@
    "cons_return_2yr": -4.2,
    "path": "staging/retrospective/ISRG/2026-01-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -24.8,
+    "excess_6m": -33.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069777,7 +1072178,14 @@
    "cons_return_2yr": 18.3,
    "path": "staging/retrospective/ISRG/2026-01-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.6,
+    "excess_6m": -44.3,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069796,7 +1072204,14 @@
    "cons_return_2yr": 22.9,
    "path": "staging/retrospective/ISRG/2026-01-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.0,
+    "excess_6m": -37.7,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069815,7 +1072230,14 @@
    "cons_return_2yr": 27.0,
    "path": "staging/retrospective/ISRG/2026-02-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -23.4,
+    "excess_6m": -35.3,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069834,7 +1072256,14 @@
    "cons_return_2yr": 27.6,
    "path": "staging/retrospective/ISRG/2026-02-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.4,
+    "excess_6m": -32.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069853,7 +1072282,14 @@
    "cons_return_2yr": 23.0,
    "path": "staging/retrospective/ISRG/2026-02-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -25.7,
+    "excess_6m": -36.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069872,7 +1072308,14 @@
    "cons_return_2yr": 23.1,
    "path": "staging/retrospective/ISRG/2026-02-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -27.1,
+    "excess_6m": -40.0,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069891,7 +1072334,14 @@
    "cons_return_2yr": 28.6,
    "path": "staging/retrospective/ISRG/2026-03-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -25.2,
+    "excess_6m": -40.3,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069910,7 +1072360,14 @@
    "cons_return_2yr": 33.5,
    "path": "staging/retrospective/ISRG/2026-03-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.8,
+    "excess_6m": -37.8,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069929,7 +1072386,14 @@
    "cons_return_2yr": 31.9,
    "path": "staging/retrospective/ISRG/2026-03-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.7,
+    "excess_6m": -35.7,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069948,7 +1072412,14 @@
    "cons_return_2yr": 39.3,
    "path": "staging/retrospective/ISRG/2026-03-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.5,
+    "excess_6m": -32.7,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069967,7 +1072438,14 @@
    "cons_return_2yr": 39.5,
    "path": "staging/retrospective/ISRG/2026-04-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.3,
+    "excess_6m": -31.2,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1069986,7 +1072464,14 @@
    "cons_return_2yr": 39.9,
    "path": "staging/retrospective/ISRG/2026-04-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.9,
+    "excess_6m": -21.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070005,7 +1072490,14 @@
    "cons_return_2yr": 34.4,
    "path": "staging/retrospective/ISRG/2026-04-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.1,
+    "excess_6m": -17.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070024,7 +1072516,14 @@
    "cons_return_2yr": 41.3,
    "path": "staging/retrospective/ISRG/2026-04-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.5,
+    "excess_6m": -13.3,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070043,7 +1072542,14 @@
    "cons_return_2yr": 47.8,
    "path": "staging/retrospective/ISRG/2026-05-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.6,
+    "excess_6m": -11.0,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070062,7 +1072568,14 @@
    "cons_return_2yr": 50.4,
    "path": "staging/retrospective/ISRG/2026-05-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.6,
+    "excess_6m": 0.4,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070081,7 +1072594,14 @@
    "cons_return_2yr": 60.7,
    "path": "staging/retrospective/ISRG/2026-05-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.3,
+    "excess_6m": 2.8,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070100,7 +1072620,14 @@
    "cons_return_2yr": 54.5,
    "path": "staging/retrospective/ISRG/2026-05-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.9,
+    "excess_6m": -1.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070119,7 +1072646,14 @@
    "cons_return_2yr": 59.4,
    "path": "staging/retrospective/ISRG/2026-05-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.3,
+    "excess_6m": 4.5,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070138,7 +1072672,14 @@
    "cons_return_2yr": 60.3,
    "path": "staging/retrospective/ISRG/2026-06-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.1,
+    "excess_6m": 0.7,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070157,7 +1072698,14 @@
    "cons_return_2yr": 64.6,
    "path": "staging/retrospective/ISRG/2026-06-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.0,
+    "excess_6m": 2.4,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070176,7 +1072724,12 @@
    "cons_return_2yr": 66.4,
    "path": "staging/retrospective/ISRG/2026-06-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070195,7 +1072748,12 @@
    "cons_return_2yr": 67.2,
    "path": "staging/retrospective/ISRG/2026-06-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070214,7 +1072772,12 @@
    "cons_return_2yr": 58.8,
    "path": "staging/retrospective/ISRG/2026-07-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070233,7 +1072796,12 @@
    "cons_return_2yr": 66.4,
    "path": "staging/retrospective/ISRG/2026-07-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070252,7 +1072820,12 @@
    "cons_return_2yr": 81.6,
    "path": "staging/retrospective/ISRG/2026-07-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070271,7 +1072844,12 @@
    "cons_return_2yr": 85.8,
    "path": "staging/retrospective/ISRG/2026-07-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070290,7 +1072868,12 @@
    "cons_return_2yr": 77.5,
    "path": "staging/retrospective/ISRG/2026-07-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070309,7 +1072892,12 @@
    "cons_return_2yr": 65.6,
    "path": "staging/retrospective/ISRG/2026-08-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070328,7 +1072916,12 @@
    "cons_return_2yr": 59.0,
    "path": "staging/retrospective/ISRG/2026-08-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070347,7 +1072940,12 @@
    "cons_return_2yr": 65.6,
    "path": "staging/retrospective/ISRG/2026-08-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070366,7 +1072964,12 @@
    "cons_return_2yr": 68.3,
    "path": "staging/retrospective/ISRG/2026-08-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070385,7 +1072988,12 @@
    "cons_return_2yr": 71.0,
    "path": "staging/retrospective/ISRG/2026-09-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070404,7 +1073012,12 @@
    "cons_return_2yr": 69.9,
    "path": "staging/retrospective/ISRG/2026-09-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070423,7 +1073036,12 @@
    "cons_return_2yr": 59.5,
    "path": "staging/retrospective/ISRG/2026-09-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070442,7 +1073060,12 @@
    "cons_return_2yr": 54.8,
    "path": "staging/retrospective/ISRG/2026-09-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070461,7 +1073084,12 @@
    "cons_return_2yr": 60.0,
    "path": "staging/retrospective/ISRG/2026-10-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070480,7 +1073108,12 @@
    "cons_return_2yr": 47.9,
    "path": "staging/retrospective/ISRG/2026-10-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070499,7 +1073132,12 @@
    "cons_return_2yr": 47.0,
    "path": "staging/retrospective/ISRG/2026-10-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070518,7 +1073156,12 @@
    "cons_return_2yr": 49.2,
    "path": "staging/retrospective/ISRG/2026-10-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070537,7 +1073180,12 @@
    "cons_return_2yr": 53.3,
    "path": "staging/retrospective/ISRG/2026-10-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070556,7 +1073204,12 @@
    "cons_return_2yr": 46.2,
    "path": "staging/retrospective/ISRG/2026-11-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070575,7 +1073228,12 @@
    "cons_return_2yr": 49.3,
    "path": "staging/retrospective/ISRG/2026-11-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070594,7 +1073252,12 @@
    "cons_return_2yr": 65.9,
    "path": "staging/retrospective/ISRG/2026-11-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070613,7 +1073276,12 @@
    "cons_return_2yr": 53.9,
    "path": "staging/retrospective/ISRG/2026-11-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070632,7 +1073300,12 @@
    "cons_return_2yr": 57.1,
    "path": "staging/retrospective/ISRG/2026-12-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "ISRG",
@@ -1070651,7 +1073324,12 @@
    "cons_return_2yr": 64.5,
    "path": "staging/retrospective/ISRG/2026-12-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "JPM",
