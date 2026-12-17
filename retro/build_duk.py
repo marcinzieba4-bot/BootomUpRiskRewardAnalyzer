@@ -44,6 +44,10 @@ listed one-off, so each year from 2017 is its adjusted EPS (the ACN rule, as 200
 (op_measure 'special items'); every guide is usable, its 'eps_kind' naming basic EPS from 2020; a negative year-ago franchise EBIT
 (Q2 2020, the Atlantic Coast Pipeline charges) measures growth on its absolute value; EV and CRYPTO are read on the vintage's own words.
 
+From 2022 (retro/README.md, "DUK 2022-2026"): the same measure and readings; a Q4 print's full year 'restates' the previous year where its
+release prints it on a new basis (the Q4 2022 release's FY2021 without the Commercial Renewables business, discontinued operations); a print
+filed after the previous session's close and dated a Friday meets that Friday's close; GENAI and GLP1 are read on the vintage's own words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open; the Q1 2008 (2008-05-02) and Q3 2009 (2009-10-30)
 releases came on a Friday, so those weeks are dated the release day and the print meets that day's close.
@@ -88,7 +92,7 @@ FIRST_FACT = "2002-01-01"
 # it is multiplied by 3 and every share count divided by 3, each by its own filing's date (the shared on_basis rule of build_unp.py, here
 # for DUK's own fields); before it Yahoo's series is put on the as-traded basis by its factor
 SPLIT_KEYS = {"effective", "ratio", "per_share_multiplier", "published", "source", "approved", "approved_source", "note"}
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # EV and CRYPTO from DUK 2018-2021
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}   # EV and CRYPTO from DUK 2018-2021, GENAI and GLP1 from DUK 2022-2026
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "usfeg_pct", "usfeg_m", "gwh_pct", "carried_note", "raw"}
@@ -462,10 +466,15 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert rt in ("before the open", "during the session"), (as_of, same_day[-1]["quarter"], "released on AS_OF after the close")
+        # (DUK 2022-2026) a print accepted after the previous session's close is dated the next trading day ('published'), so it is
+        # public before that day's open: a Friday one (Q3 2022, Q3 2025) dates its own week and meets that day's close (the AVGO, CRM,
+        # SCHW and NEM rule)
+        prev_evening = rt == "after the close" and same_day[-1]["filed"][:10] < as_of
+        assert rt in ("before the open", "during the session") or prev_evening, (as_of, same_day[-1]["quarter"], "released on AS_OF after the close")
         # (DUK 2010-2013) the Q4 2009 8-K was accepted during the session of Friday 2010-02-12: it dates its own week and meets that
         # day's close (the UNP Good Friday, SCHW and LYB rule)
         tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if rt == "before the open" else
+               f"(day of the {same_day[-1]['quarter']} print, filed the previous evening)" if prev_evening else
                f"(day of the {same_day[-1]['quarter']} print, accepted during the session)")
 
     company = h["company"]

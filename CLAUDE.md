@@ -3790,7 +3790,22 @@ touching either directory.
   as load an electric utility serves, the cloud words Duke's own IT, no crypto words, no reserves of its own; `theme_reads`, text only); no
   anachronism added; RICH 164, FAIR 33, CHEAP 12 of 209 dates; the signals at XBULL move 86 classes, at BEAR 45, GAAP throughout from 2017 41,
   a five-year window 33, every guide display only 28; built in a new session without opening the 2008-2017 outcomes or findings
-  (retro/README.md, "DUK 2018-2021").
+  (retro/README.md, "DUK 2018-2021"). From 2022 (a full-data batch, `gen_duk_2226.py` appending to the 2008-2021 sheet, every earlier fact
+  asserted unchanged; DUK's last range): 258 dates, 2022-01-07 to 2026-12-11 (the last date of the other utilities' 2022-2026 ranges), none
+  refused, no Yahoo factor; the FY2021-FY2025 10-Ks are five more vintages (Item 6 "not applicable", so three statement years each, the rest
+  carried); the company's adjusted EPS every year as decided in 2018-2021 (FY21 $5.24, FY22 $5.27, FY23 $5.56, FY24 $5.90, FY25 $6.31; GAAP
+  continuing $4.93, $4.74, $5.35, $5.70, $6.31), as the measure still removes special items only and every special item is a listed one-off
+  (2024's Hurricane Helene captive deductible the closest, $0.02); Commercial Renewables is discontinued from the Q4 2022 release, which
+  prints FY2021 at $4.99 without it, so that print's full year `restates` FY2021 and the later vintages carry $4.99, FY2017-FY2020 keeping the
+  business (a seam that sets BEAR at 2021's -2.5%/yr from 2023-02-10); the prints at adjusted EPS; every adjusted range usable (FY2022
+  $5.30-5.60, then $5.20-5.30 excluding the business being sold, read by the UPS and OKE pending-deal rule; FY2023 $5.55-5.75 to FY2026
+  $6.70-6.80; "lower half" and "near the top end" words); no revenue or margin guide (BASE the latest quarter's revenue growth plus the
+  buyback); eighteen releases filed the evening before their date, the Q3 2022 and Q3 2025 ones dated a Friday and meeting its close (new in
+  `build_duk.py`); dividends $1.005 to $1.085 a quarter from the Q3 10-Qs; GIC's and Brookfield's minority interests and the Tennessee gas sale
+  as published; DURABLE; GENAI (AI a technology Duke adopts and data-center load) and GLP1 (no words) out of scope with the other live themes
+  on each 10-K's words (`theme_reads`, text only); no anachronism added; RICH 159, CHEAP 90, FAIR 9 of 258 dates; the signals at XBULL move
+  139 classes, GAAP throughout 97, at BEAR 81, a five-year window 44, every guide display only 43, FY2021 unrestated 9, the Q3 2022 range
+  unused 7; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "DUK 2022-2026").
   PEG (Public Service Enterprise Group Incorporated, NYSE: PEG, CIK 788784), the eighty-sixth ticker, sits in `staging/retrospective/PEG` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the AEP machinery (`build_peg.py`,
   `peg_engine.py.tmpl`, `retro/generators/peg/`); the 10-K and 10-Q are combined filings with PSE&G, PSEG Power and PSEG Energy Holdings, so

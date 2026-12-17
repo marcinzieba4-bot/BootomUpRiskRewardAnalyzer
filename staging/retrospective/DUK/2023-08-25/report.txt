@@ -1,0 +1,150 @@
+
+════════════════════════════════════════════════════════════════════════
+  DUK  ·  Duke Energy Corporation  ·  $90.58  ·  RETROSPECTIVE as of 2023-08-25
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: -1.00  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2023-08-25; latest print Q2 2023 (2023-08-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utilities and I  $    26.0  $  26.0  $  27.9      +0.0      +1.9
+    +15.2% revenues in FY22
+  Gas Utilities and Infras  $     2.8  $   2.8  $   2.9      +0.0      +0.1
+    +35.9% revenues in FY22
+  Other and eliminations    $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +3.5% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    28.8  $  28.8  $  30.8      +0.0      +2.0
+  FY2023E = FY22 $28.77B × (1 + 0.2%: no Q3 2023 revenue guide, Q2 2023 revenue as reported, applied to the year (no FY23 revenue guide)); split pro rata to FY22 unaffiliated revenues by segment (DK98's segment note; Other and eliminations the rest of the total)
+  Q2 2023 (2023-08-08): total revenues $6.58B +0.2%; Franchise segment EBIT -2.4%; Duke Energy Carolinas GWh sales -6.3%;
+  pre-tax margin 13.23% (-219.2bp); EPS $0.91 vs $1.09 (adjusted)
+  the release's quarterly highlights: the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) -2.4% ($1,598M to $1,559M), Duke Energy Carolinas GWh sales -6.3% (22,022 to 20,638); operating revenues +0.2% ($6,564M to $6,578M); pre-tax income from continuing operations $1,012M to $870M, net income $907M to $-220M; EPS: adjusted EPS $0.91 vs $1.09 (the release's earnings variances table, the year-ago quarter as the release shows it; reported $-0.32 vs $1.14): the company's measure ('Adjusted earnings and adjusted EPS represent income (loss) from continuing operations available to Duke Energy Corporation common stockholders in dollar and per share amounts, adjusted for the dollar and per share impact of special items.') removes special items only, each a listed one-off, so the adjusted figure is the quarterly EPS signal (the series' reading of the company's earlier ongoing figures)
+  FY23: adjusted EPS (basic) guidance range $5.55-5.75, midpoint $5.65 (the Q3 2022 release, 2022-11-04): '2023 guidance range of $5.55 to $5.75, with a midpoint of $5.65' — basis: adjusted EPS, basic (special items excluded); the Q3 2022 release's measure is 'Adjusted earnings and adjusted EPS represent income (loss) from continuing operations available to Duke Energy Corporation common stockholders in dollar and per share amounts, adjusted for the dollar and per share impact of special items.': it removes special items only, each a listed one-off in the reconciliations of the year, so the range is usable (the ACN rule, the special-items reading carried); both ranges leave out the Commercial Renewables business the release puts up for sale ('Updated 2022 adjusted EPS guidance range and introduced 2023 adjusted EPS guidance range, both excluding Commercial Renewables'; '78 driven by strong volumes in Electric Utilities and Infrastructure ▪Completed strategic review of Commercial Renewables business and initiated sale process; segment will be presented as discontinued operations in Q4 ▪Updated 2022 adjusted EPS guidance range and introduced 2023 adjusted EPS guidance range, both excluding Commercial Renewables •2022 guidance range of $5.'): the pending-deal rule (UPS, OKE), the business being a discontinued operation, outside the measure, from the next release; no revenue or margin guide in numbers (BASE takes Q2 2023 revenue growth)
+
+  FY2023E EPS check:  $28.8B × 14.2% pre-tax × (1−7.4%) ÷ 0.771B  =  $4.90  (FY2023E adjusted EPS (basic) guidance range $5.55-5.75, midpoint $5.65 (the Q3 2022 release, 2022-11-04))
+  FY2025E BEAR check: $28.8B × 14.2% ÷ 0.786B  =  $4.81  (scenario $5.37)
+  FY2025E BULL check: $30.8B × 14.6% ÷ 0.786B  =  $5.29  (scenario $6.31)
+  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Franchise segment EBIT              -8.0%    ≥2.0%   ≥12.0%   ≥21.0%     -2.4%  ⚠ BEAR  █░░░
+  Carolinas GWh sales                 -6.0%   ≥-3.0%    ≥0.0%    ≥3.0%     -6.3%  ⚠ BEAR  █░░░
+  Revenue growth                     -14.0%    ≥9.0%   ≥32.0%   ≥55.0%     +0.2%  ⚠ BEAR  █░░░
+  EPS growth                         -24.0%   ≥-1.0%   ≥21.0%   ≥44.0%    -16.5%  ⚠ BEAR  █░░░
+  Pre-tax margin                    -920.0bp  ≥-430.0bp  ≥70.0bp  ≥560.0bp  -219.2bp  ◦ BASE  ██░░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   2.48 / 4.00  (back-solved from $91 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj +0.00  →  Adj composite 1.48  →  Gap -1.00  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +16.8%, Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure EBIT +5.0% ($6,701M), Duke Energy Carolinas GWh sales +3.5%; Q2 2023 pre-tax margin 13.2% (-219.2bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.0x FY23E vs a 19.0x 10-yr median (4th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q3 2023 revenue guide, Q2 2023 revenue as reported +0.2% vs a 3.6% 9-yr median  (-0.34 × 20%  =  -0.068)
+    +  FY22 year-end cash $0.603B, FY22 free cash flow $-5.44B (net cash provided by operating activities $5,927M less capital expenditures $11,367M (DK98)), dividend $4.02 a year, dividends paid $3,179M in 2022, no share repurchases (DK98 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Franchise segment EBIT               -2.4%     -8.0%   -5.6%  Weather, rate cases and O&M cut the r…
+  Carolinas GWh sales                  -6.3%     -6.0%   +0.3%  Weather and industrial demand cut the…
+  Revenue growth                       +0.2%    -14.0%  -14.2%  Fuel recovery, volumes and wholesale …
+  EPS growth                          -16.5%    -24.0%   -7.5%  Costs, marks and lower volumes outrun…
+  Pre-tax margin                    -219.2bp  -920.0bp  -700.8bp  Fuel, O&M, interest and the marks out…
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$96  (model)  /  $89 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) went from +26.0% (Q1 2023) to -2.4% (Q2 2023);
+  the bear case needs a volume and cost squeeze that the pre-tax margin (-219.2bp now)
+  and the Carolinas volumes (-6.3% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.65  (FY2023E adjusted EPS (basic) guidance range $5.55-5.75, midpoint $5.65 (the Q3 2022 release, 2022-11-04))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2013 20.2x, 2014 18.8x, 2015 17.3x, 2016 19.1x, 2017 16.7x, 2018 15.3x, 2019 16.5x, 2020 12.5x, 2021 17.2x, 2022 16.3x, 2023 15.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $90/share
+  Current $91 vs Updated EPP $90:  +0%  moderate distance to floor
+  Bear $89 vs Updated EPP $90:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Franchise segment EBIT                       2.0       +4.4   BASE floor (vs -2 now)
+  Carolinas GWh sales                         -3.0       +3.3   BASE floor (vs -6 now)
+  Revenue growth                               9.0       +8.8   BASE floor (vs +0 now)
+  EPS growth                                  -1.0      +15.5   BASE floor (vs -16 now)
+  Pre-tax margin                            -430.0     -210.8   BASE floor (vs -219 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.65 × (1+0.0%)² = $5.65
+  At 19x P/E (conservative):  $107/share
+  + Cumul. dividends (2yr):  +$8.28/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $107  (▲17 from $91)
+  Conservative total return:  +28% over 2yr  = +14%/yr
+
+  At 16.0x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2025E EPS of $4.33,
+  i.e. -12.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $83.76  –  $111.26  (at 25th pct of range)
+  Annual dividend:      $4.02/share  (yield 4.4%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.61
+  1-sigma range (1yr):  $71  –  $110  ($91 ± 21%)
+  2-sigma range (1yr):  $52  –  $129
+  ────────────────────────────────────────────────────────────
+  Bear $89 requires:  ~0.1σ price move  (within normal vol range)
+  A utility holding company with a 0.6 beta: the stock is +5% off its October
+  low while the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) went from +26.0% (Q1 2023) to -2.4% (Q2 2023).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.37  16.5x  $     89    68.8%      9.6%   +59.2pp  EPS -2.5%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        5.56  19.0x  $    106    23.3%     33.6%   -10.3pp  EPS +-0.8%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        6.31  20.4x  $    129     6.7%     47.7%   -41.1pp  EPS +5.7%/yr (FY13-FY22 CAGR); P/E holds its 75th pct
+  XBULL       7.19  21.5x  $    155     1.3%      9.0%    -7.8pp  EPS +12.8%/yr (best 2-yr run FY13-FY22); P/E at its 90th pct
+
+  Proxy EV (2yr): $96  /  Market EV: $120  /  Current: $91
+  Conservative EV (2yr, ④): $107 + $8.28 divs = $116 total value
+  Downside (→ Bear $89): 1.7%   Upside (→ Bull $129): 42.4%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $91 the market needs $120 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.48 against a model
+  read of 1.48: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x      +0%    -1.00  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.10x      +0%    -0.70  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.16x      +0%    -1.43  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.01x      +0%    -0.87  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.13x      +0%    -1.17  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x      +0%    -0.70  OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -16%    -0.80  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x      +0%    -0.57  OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2023 print (early November) — the next read on the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) (-2.4% now); no revenue guide in numbers to read it against
+  (2) Pre-tax margin — -219.2bp in Q2 2023: fuel and purchased power, O&M, impairments, interest and depreciation against revenue
+  (3) The FY23 adjusted EPS guidance range ($5.55-5.75, the Q3 2022 release) — on a measure that removes only special items: its midpoint $5.65 anchors the multiple
+  (4) The franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) — -2.4% in Q2 2023 ($1,598M to $1,559M): weather, rate cases, the Carolinas and Midwest volumes and O&M
+  (5) Capital return at 16x — dividends paid $3,179M in 2022, no share repurchases (DK98 cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $90  |  ADD below ~$90  |  TRIM above $129
+════════════════════════════════════════════════════════════════════════
+

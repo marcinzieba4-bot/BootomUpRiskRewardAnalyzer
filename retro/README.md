@@ -66161,6 +66161,192 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed above as not read: a number guided only on a call or in a presentation would be missed, though every
   release and every 8-K's text was read.
 
+### DUK 2022-2026: the FY2021-FY2025 vintages, the special-items-only measure carried, Commercial Renewables discontinued (FY2021 restated), GENAI and GLP1 read on the filings
+
+258 weekly dates, 2022-01-07 to 2026-12-11 (52, 52, 52, 52, 50; none refused), added to the 731 of 2008-2021 at the owner's request ("find
+newest code. do retrospective analysis for DUK, 2022-2026. same rules as before"), built on the coordinating session's branch
+`claude/peaceful-goodall-nfkhoa` (cd06ec16e7, 88 tickers) with nothing else merged in. This is DUK's last range (989 dates in all). The
+last date is 2026-12-11, the last date of the other utilities' 2022-2026 ranges, kept although the batch was built on 2026-12-17. The
+method is still r2, the engines' rules and rule-T thresholds are unchanged, and the batch was built in a new session without opening the
+earlier DUK outcomes or findings (`staging/retrospective/DUK/FINDINGS.md`, `SERIES.md` and the 2008-2021 `outcome.json` files were not read
+before this range's models, validation outputs, README section and firewall result were committed; none is an input). Only AEP's, D's,
+PCG's, VMC's, MNST's, SO's, OKE's, HON's, IBM's, NEE's, ETR's and EIX's sections were read, for method encodings (and UPS's and OKE's
+pending-deal rule, named below); DTE, EXC, PEG, SRE and WEC, built in other sessions at the same time, are separate. The 730 earlier
+models rebuild byte-identical after the builder changes below (2014-01-03, never built, is still the one date a 2008-2021 rebuild adds in
+place of 2013-12-31). The 2008-2021 sheet was not regenerated from its filings; `gen_duk_2226.py` reads the committed sheet and asserts
+every earlier fact unchanged.
+
+```bash
+python3 retro/tools/edgar.py index 1326160 DIR
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2022-01-01 --to 2026-12-11 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2021-01-01 --to 2021-12-31 --acc 0001326160-21-000228   # the Q3 2021 release (DK90)
+python3 -I retro/generators/duk/gen_duk_2226.py --filings DIR --facts-in <the 2008-2021 sheet>   # -> retro/facts/DUK.json
+python3 -I retro/tools/verbatim.py DIR/checklist_duk_2226.json                                  # 707/707
+python3 retro/build_duk.py --weekly 2008-01-01 2021-12-31 --out SCRATCH                          # regression: 730 byte-identical
+python3 retro/build_duk.py --weekly 2022-01-03 2026-12-11                                        # 258 dates, 2022-01-07 .. 2026-12-11
+for d in staging/retrospective/DUK/202{2,3,4,5,6}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/retro_tool.py --archive staging/retrospective index                               # once, serially
+python3 retro/generators/duk/controls_duk_2226.py                                                # 104 controls, 0 change an earlier date
+python3 retro/generators/duk/sens_duk_2226.py SCRATCH                                            # the calls below
+for c in 2022-02-10 2022-02-24 2022-05-09 2022-11-04 2023-02-09 2023-02-27 2023-11-02 2024-02-08 2024-02-23 2024-11-07 2025-02-13 \
+         2025-02-27 2025-11-07 2026-02-10 2026-02-26 2026-11-05 2026-12-12; do python3 retro/tools/firewall.py $c DUK; done
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name (no contact address); the
+Yahoo price cache in `retro/.cache` answered without a 429 (the run's close check passed on every date). Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription, cut at 2026-12-11 (nothing accepted later was opened): the twenty
+earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02, exhibit 99.1: the headline bullets and every guidance sentence, the reconciliations
+of reported to adjusted EPS with their special items, their footnotes and the non-GAAP paragraph that defines the measure, the earnings
+variances tables, the shares, the consolidated and the (condensed) consolidating statements of operations, the electric operating
+statistics' Duke Energy Carolinas rows); the FY2021-FY2025 10-Ks (Item 6, the statements of operations and cash flows, the EPS note, the
+segment note, Item 7's franchise segment tables, Items 1, 1A and 5, each searched for "cyclical", "cloud", "e-commerce", "streaming",
+"electric vehicle", crypto words, "artificial intelligence", "generative", GLP-1, obesity and weight-loss words and any reserves or refining
+of Duke's own); the dividend rows of the Q3 10-Qs of 2022-2026; the exhibits of the Item 7.01 8-Ks of 2022-10-04 (the Energy Transition
+update), 2023-06-12 (the solar and wind sale, the 2023 range reaffirmed), 2025-07-29 and 2025-08-05 (the Tennessee and Florida
+transactions, the 2025 range reaffirmed) for every EPS figure; and every other 8-K of 2022-2026 by its items and first paragraph (rate
+cases, settlements and orders, the Carbon Plan, debt, equity and convertible offerings, the GIC and Brookfield closings, the Tennessee sale,
+officers, by-laws, votes: 72 in `no_change_8k`, the generator asserting the list equals EDGAR's 8-Ks without Item 2.02). No 10-K/A or 10-Q/A
+was filed in the range (asserted). **Not read:** the 10-Qs beyond the dividend row, the subsidiary registrants' sections of the combined
+filings, the proxy statements, the earnings calls and the presentations the releases point to (not filed). The fact sheet is extended by a
+script (`retro/generators/duk/gen_duk_2226.py`, appending to the 2008-2021 sheet and asserting every earlier fact unchanged): each figure is
+read from its own row by label, every rate is computed, every quoted sentence is asserted present in its own filing, and the 707 new strings
+were checked with `verbatim.py` (707/707). The new source ids are `DK91`-`DK120`, in publication order. Decided on 2026-12-17, before any
+2022-2026 outcome was computed:
+
+- **EPS: the company's adjusted EPS for every year, as decided in 2018-2021** (FY21 $5.24, FY22 $5.27, FY23 $5.56, FY24 $5.90, FY25 $6.31,
+  each from its Q4 release; GAAP continuing $4.93, $4.74, $5.35, $5.70, $6.31 in each year's own 10-K). Every release defines the measure as
+  before ("Adjusted earnings and adjusted EPS represent income (loss) from continuing operations available to Duke Energy Corporation common
+  stockholders in dollar and (basic) per share amounts, adjusted for the dollar and per share impact of special items", asserted in all
+  twenty), and every special item the Q4 releases list is a listed one-off (`one_off_tests`): 2021 the workplace and workforce realignment,
+  regulatory settlements and the gas pipeline exit (net $0.31); 2022 regulatory matters and litigation and the realignment ($0.37); 2023
+  regulatory matters and organizational optimization ($0.21); 2024 regulatory matters, the new customer system's "nonrecurring customer
+  billing adjustments", the Series B preferred redemption, the noncore asset sales and impairments and the "insurance deductible for
+  Hurricane Helene property losses" ($0.19; the captive deductible is the closest reading, $0.02, a named storm's event while ordinary storm
+  costs stay in the adjusted results the releases explain); 2025 none ("There is no difference between 2025 GAAP reported and adjusted
+  EPS."). Discontinued operations are outside the measure as before (the line bridges net income only). No year is near the one-off tests.
+- **Commercial Renewables discontinued, FY2021 restated.** The Q3 2022 release (2022-11-04) puts the business up for sale ("segment will be
+  presented as discontinued operations in Q4") and the Q4 2022 release presents it so, printing FY2021's adjusted EPS as $4.99 without it
+  ($5.24 in the Q4 2021 release). The Q4 2022 print's full year therefore `restates` FY2021 from its date (2023-02-10, the builder's existing
+  field), and the FY2022-FY2025 vintages carry FY21 at $4.99 from that release. FY2017-FY2020 keep the figures with the business, as no
+  filing prints them without it (a seam, as published, which makes 2021's -2.5% BEAR from 2023-02-10). The 10-Ks' revenue of their three
+  statement years is without it from the FY2022 10-K (2020-2022), 2019 and earlier with it; the Q4 2022 release's year-ago quarter is its
+  own recast column (the generator's Q3-subtraction assertion is relaxed for that release only). The utility-scale solar and wind sale
+  (8-K of 2023-06-12, an impairment in discontinued operations) and the rest of the business's disposal are text only.
+- **The prints: adjusted EPS** (op_measure `special items`), the year-ago quarter as each release's earnings variances table shows it (a
+  quarter with no special item prints "Reported and Adjusted Earnings Per Share", read as both; "Reported Earnings (Loss) Per Share" for the
+  Q4 2022 and Q4 2023 quarters with the Commercial Renewables impairments in discontinued operations). Each print's reported EPS stays in its
+  note. The FY2022 10-K revised 2022's reported EPS ($3.33 in the Q4 2022 release, $3.17 in the 10-K, a further regulatory charge) but not its
+  adjusted EPS ($5.27 again in the Q4 2023 release): the Q4 2022 print keeps its release's figures, the 10-K's vintage its own.
+- **Guides: every range usable** (each a `measure_note` on the special-items-only measure, `eps_kind` "adjusted EPS (basic)"): FY2022
+  $5.30-5.60 (Q4 2021 release), then $5.20-5.30 (Q3 2022); FY2023 $5.55-5.75 (Q3 2022, in force from the Q4 2022 print), then $5.55-5.65
+  (Q3 2023); FY2024 $5.85-6.10 (Q4 2023; the Q3 2024 "trending to the lower half of the range" words keep it); FY2025 $6.17-6.42 (Q4 2024),
+  then $6.25-6.35 (Q3 2025); FY2026 $6.55-6.80 (Q4 2025), then $6.70-6.80 (Q3 2026, "near the top end" words). The Q3 2022 release's two
+  ranges are "both excluding Commercial Renewables", the business it was selling: read as usable by the pending-deal rule of UPS (Coyote) and
+  OKE (Medallion), the business being outside the measure from the next release (decided here; 7 classes the other way). Plain
+  reaffirmations, the 8-Ks' included, add nothing (the last numeric range stands); the releases' 5-7% long-term growth words give no field.
+  No revenue or margin guide in numbers, so BASE is the latest quarter's operating revenue growth plus the buyback term, as before (the ATM
+  and forward equity, the convertible notes and the preferred stock reach it through the share counts as published).
+- **History vintages.** Five (the FY2021-FY2025 10-Ks; Item 6 is "This is not applicable for any of the Duke Energy Registrants." in each, so
+  each vintage takes its statement of operations' three years and the dividend from its EPS note, the rest carried, `carried_from`), each
+  holding the ten fiscal years to the latest one (2011 leaves with the FY2021 10-K, 2016 is the first year from the FY2025 10-K). A Q4 print
+  extends the history until its 10-K (2, 3, 2, 2 and 2 dates).
+- **The prints' figures.** Operating revenues, pre-tax income and net income from each release's statements; the franchise segments
+  (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure, operating income plus total other income and expenses, the
+  frozen definition) from the (condensed) consolidating statements of operations, whose Commercial Renewables column is gone from the Q4
+  2022 release (asserted); a Q4 quarter from the consolidating table for the two fourth quarters (asserted equal to the year less the Q3
+  release's nine months, the Q3 2021 release (DK90) for Q4 2021); a Q4 release prints three year columns only, so its print's share count is
+  the year's (display only). Duke Energy Carolinas' GWh sales from the electric operating statistics, as before.
+- **Release timing.** Eighteen of the twenty earnings 8-Ks were accepted after the close (17:47-19:00 ET) the evening before the release's
+  date and count from the next trading day; Q1 2022 (2022-05-09) and Q2 2025 (2025-08-05) came before the open. The Q3 2022 and Q3 2025 8-Ks,
+  accepted on a Thursday evening, are dated the Friday, so those weeks are dated that Friday and the print meets its close: new in
+  `build_duk.py` (a print filed after the previous session's close and dated AS_OF is public before its open; the AVGO, CRM, SCHW and NEM
+  rule; no earlier date reaches it). The 10-Ks came during the session (FY2021, FY2023-FY2025) or before the open (FY2022), each dated its
+  day.
+- **Dividends**, the first filing that states each new rate: the Q3 10-Qs' tables ($1.005, $1.025, $1.045, $1.065, $1.085 a quarter). No
+  split, distribution, listing change or name change in the range; the builder still asserts Yahoo's four factors. GIC's second closing
+  (2022-12-22, Duke Energy Indiana) and Brookfield's first closing (2026-03-03, 9.2% of Florida Progress) are noncontrolling interests in the
+  figures as published; the sale of Piedmont's Tennessee business (agreed 2025-07-27, completed 2026-03-31) is text until it closes, then in
+  the figures as published (its gain a special item), the pro forma statements unused.
+- **Durability: DURABLE, risk 2.** No FY2021-FY2025 10-K contains "cyclical" (asserted). Label only.
+- **Themes read on Duke's own filings.** GENAI (2022-11-30) and GLP1 (2023-08-08) go live in the range and join `READ_THEMES`; each vintage
+  carries its own 10-K's reading of every live theme (`theme_reads`). GENAI: no "artificial intelligence" or "generative" in the FY2021-FY2023
+  10-Ks; the FY2024 10-K's are a technology change ("Advancements in technology, including artificial intelligence;") and demand ("data
+  centers and other investments from the expected artificial intelligence revolution"), the FY2025 10-K's a cyber risk ("AI, including
+  generative AI, may be used to facilitate ..."), Duke's own AI governance and data-center load: AI is a technology Duke adopts and load it
+  serves, and the theme's scope names no utility (the AEP, D and PCG reading). GLP1: no GLP-1, obesity or weight-loss words (asserted).
+  CLOUD: each 10-K's "cloud service providers" sentence (Duke's own IT) and the FY2025 10-K's customer campus ("Amazon's planned $10 billion
+  investment to launch a new high-tech cloud computing and AI innovation campus"): a service it buys and load it serves. EV: Duke's own
+  charging programs and its customers' plants and load. CRYPTO, ECOMMERCE and STREAMING: no words. ENERGY_TRANSITION: no reserves or
+  refinery of Duke's own (asserted), each 10-K's one "coal reserves" sentence the domestic market's. The watch list stays empty.
+- **Anachronism list:** nothing added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates**, the only warnings 14 forecast years inside quoted company sentences: "2025" on 2022-01-07
+  to 2022-02-04 (the Q3 2021 release's long-term growth sentence, the 2018-2021 case) and "2023" on 2022-11-04 to 2022-12-30 (the Q3 2022
+  release's "introduced 2023 adjusted EPS guidance range", quoted in the FY2022 range's measure note). The runs went in one process with the per-date index rebuild skipped, then one `retro_tool index`
+  (989 DUK entries; it parses). An earlier attempt had two run loops overlapping, which truncated `index.json`; it was restored from git
+  before any commit and rebuilt once.
+- **Forward references:** 0 in the 141 dated facts. **Self-text scan:** a first draft's notes carried two method years and "North Carolina
+  Carbon Plan" (the author's compound); reworded: 0 misses of 1,286 tokens over 141 facts (112 dated filings; "DK", "EBIT", "May" (the
+  next-print months) and "GLP" (the theme's name in the negative readings) allowed as method words).
+- **Controls** (`controls_duk_2226.py`, in memory, 2021-12-31 and the 258 dates): raising each print's franchise EBIT (the rate
+  re-derived by the builder's `growth`), each Q4 print's full-year revenue, the Q4 2022 print's FY2021 restatement (new), each vintage's
+  last-year revenue, each of its theme readings and its CLOUD note, each guide's low end, measure note and words, setting each dividend to
+  $0.99 and the listing's exchange to CTRL change no model dated before its publication: 104 controls, 94 changing the first weekly date on or
+  after it; 6 inert as encoded (the FY21 vintage's GLP1 reading, in force only before that theme goes live; the five CLOUD notes, superseded
+  by `theme_reads`); the FY21 GENAI and FY22 GLP1 readings change from each theme's first live date (2022-12-02, 2023-08-09) and the Q3 2022
+  release's FY2023 range (its low end and measure note) from the Q4 2022 print (2023-02-10), when FY2023 becomes the current year. A first
+  run stopped at its 68th control reading a price cache the firewall was rewriting at the same time (no failure before it); it was rerun
+  alone after the firewall.
+- **Leak scan:** 0 hits in 106,137 (model, later token) pairs; the latest print in force shows a token of its own in 258 of 258 models.
+- **Regression:** the 730 models of 2008-2021 rebuild byte-identical; the shared code is untouched but for the firewall tool's DUK plant.
+- **Firewall** (run after the set-up, build and validation outputs were committed, serially): 0 files changed and no planted text at all 17
+  cutoffs above (736 to 989 dates each), every price cache parsing afterwards. The plant (the 2008-2021 one, extended): the planted
+  vintage's GENAI and GLP1 readings are planted and the planted print's full year restates the year before it, on top of the earlier plants
+  (absurd print with adjusted-EPS fields, full-year actuals restating every year, an 8-K revision, a later vintage with planted texts,
+  figures and theme readings, later basis statements and guides with planted measure notes and EPS kinds, a 1-for-3 split, dividend,
+  listing, distribution, successor issuer, company name, prices from the cutoff times 10).
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 159, CHEAP 90, FAIR 9; BUY 146, ACCUMULATE 45, WATCHLIST 40, AVOID 27.** By year: 2022 CHEAP 30, RICH 19, FAIR 3; 2023
+  CHEAP 30, RICH 22 (BUY on all 52); 2024 CHEAP 29, RICH 20, FAIR 3; 2025 RICH 50, FAIR 2; 2026 RICH 48, CHEAP 1, FAIR 1. RICH on the 5 dates
+  of January 2022 (FY21E $5.22 against a 19.3x median); CHEAP on most dates from the Q4 2021 print to 2024-07-19 (15.6-18x the guides'
+  midpoints, $5.45 to $5.97, as the price falls from $105 to $88), with RICH spells as it recovers (2022-04-01 to 2022-07-29, 2022-12-23 to
+  2023-02-03 on the Q3 2022 range's $5.25, 2023-08-09 to 2023-10-27, 2023-12-08 to 2024-02-02); RICH on 30 dates from 2024-11-08 and on 76
+  of the 80 from 2025-06-27 (18.9-19.8x the FY2025 and FY2026 midpoints against an 18.3x median).
+- **The window:** ten full years on every date (from 2012-01-09 on the first date to 2016-12-12 on the last), none of its days priced with
+  Spectra; its median falls from 19.3x to 18.3x as the 2012-2016 days leave. Its 2017 on days are priced against the adjusted years and its
+  2012-2016 days against GAAP (the seam of 2018-2021).
+- **BEAR:** 2012's -33.2%/yr (the carried 2011 against the restated 2012) on the 5 dates of January 2022; from the Q4 2021 print (2022-02-11),
+  FY2011 leaving the ten years, 2016's -2.4%/yr ($3.80 to $3.71); from the Q4 2022 print (2023-02-10) 2021's -2.5%/yr ($5.12 with Commercial
+  Renewables to $4.99 without it, the seam above).
+
+How far each call moves the classes (the 258 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_duk_2226.py`; no outcome consulted):
+- every data signal at its XBULL value: 139 classes (RICH to CHEAP 67, RICH to FAIR 65, FAIR to CHEAP 7); at its BEAR value: 81 (CHEAP to RICH
+  72, FAIR to RICH 9);
+- GAAP throughout (the history from 2021, Q4 years and prints at GAAP from each filing, every guide display only, FY2020 kept at GAAP as the
+  builder cannot exclude a year inside the history): 97 classes and 231 tiers (CHEAP to RICH 70, CHEAP to FAIR 18, FAIR to RICH 9):
+  **the batch's largest encoding call**; the GAAP history alone (prints adjusted, guides used): 58 classes and 229 tiers;
+- a five-year P/E window: 44 classes;
+- every 2022-2026 guide display only (the adjusted history kept): 43 classes and 124 tiers;
+- the prints at reported EPS: 18 classes;
+- FY2021 kept at $5.24 (no Commercial Renewables restatement): 9 classes and 35 tiers, from 2023-12-01;
+- the Q3 2022 FY2022 range excluding Commercial Renewables unused ($5.30-5.60 standing): 7 classes (RICH to CHEAP 5, FAIR to CHEAP 2),
+  2022-12-09 to 2023-02-03;
+- the Spectra distribution's reading (decided in 2008): 0 by construction, no window day before 2007-01-03 remaining.
+
+Judgement calls that could carry hindsight:
+- the reading of Duke's measure as removing only one-offs, carried from 2017 (97 classes the other way at GAAP throughout, 58 for the history
+  alone), with 2024's captive storm deductible for Hurricane Helene the closest item ($0.02);
+- FY2021 restated to $4.99 from the Q4 2022 release while FY2017-FY2020 keep the business (the seam that sets BEAR from 2023-02-10; 9 classes);
+- the Q3 2022 ranges excluding the business being sold, read by the pending-deal rule (7 classes);
+- the frozen franchise EBIT and pre-tax margin signals as published, the Commercial Renewables column leaving the consolidating tables;
+- DURABLE with an empty watch list, GENAI read as a technology Duke adopts and load it serves, GLP1 absent;
+- the parts of the filings listed above as not read: a number guided only on a call or in a presentation would be missed, though every
+  release and every 8-K's text was read.
+
 ## PEG (Public Service Enterprise Group Incorporated): the eighty-sixth ticker, in staging, 2008-2009
 
 The PEG series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
