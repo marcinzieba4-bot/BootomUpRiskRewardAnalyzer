@@ -139,6 +139,9 @@ for lab, vals in (("BEAR", ("-7.0", "-27.0", "-1620.0", "-1210.0", "-72.0")), ("
 mod = variant_module('    window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]\n',
                      '    window = [d for d in days if d > minus_years(as_of, 5) and d >= h["pe_window_start"]]\n')
 V["a five-year P/E window"] = (facts0, engine0, mod)
+# 10. BASE at 0% on every print (the latest quarter's reported revenue growth carries the natural gas cost pass-through)
+mod = variant_module('    fwd = [sales_pct] * 2\n', '    fwd = [0.0] * 2\n')
+V["BASE at 0% on every print (no revenue growth read)"] = (facts0, engine0, mod)
 for name, (f, e, m) in V.items():
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)
