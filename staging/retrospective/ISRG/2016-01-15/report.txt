@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ISRG  ·  Intuitive Surgical, Inc.  ·  $557.25  ·  RETROSPECTIVE as of 2016-01-15
+  Signal: ✕ AVOID   Ratio B: 2.41x   Adj gap: -1.36  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2016-01-15; latest print Q3 2015 (2015-10-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Instruments and accessor  $     1.2  $   1.2  $   2.0      +0.0      +0.8
+    +3.6% revenues in 2014
+  Systems                   $     0.7  $   0.7  $   1.2      +0.0      +0.5
+    -24.2% revenues in 2014
+  Services                  $     0.5  $   0.5  $   0.8      +0.0      +0.3
+    +8.0% revenues in 2014
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     2.4  $   2.4  $   4.0      +0.0      +1.6
+  FY2015E = FY14 $2.13B × (1 + 12.1%: Q4 2015 revenue growth, applied to FY14 revenue (no currency guide)); split pro rata to 2014 revenue by product line (USD millions, the MD&A table)
+  Q3 2015 (2015-10-20): revenue $0.59B +7.2%; instruments and accessories +9.3%, systems +3.2%;
+  gross margin 67.12% (+157.0bp), operating 32.20% (+328.0bp), pre-tax 32.83% (+354.0bp); EPS $4.40 vs $3.35 (+31.3%), GAAP diluted
+  Activity: Q3 2015 revenue +7.2%, instruments and accessories +9.3%, systems +3.2%; GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation and intangible amortization, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); 'Third quarter 2015 GAAP and non-GAAP* net income benefited by approximately $29 million, or $0.77 per diluted share, relating to certain tax benefits recorded during the quarter.' (EPS as reported)
+  FY15 guide (8-K of 2016-01-13, 8-K of 2015-01-13): no revenue guide for the year in numbers; no EPS or margin guide in any filing; the next quarter (Q4 2015): revenue +12% (8-K of 2016-01-13: 'The Company expects revenue for the fourth quarter of 2015 of approximately $677 million, an increase of approximately 12% compared with $605 million for the fourth quarter of 2014.'); da Vinci procedures +7-10% (8-K of 2015-01-13: 'The Company expects 2015 procedure growth of approximately 7% to 10%.'; a volume component, display only: the XOM production and NEM ounces rule)
+
+  FY2015E EPS check:  $2.4B × 25.8% pre-tax × (1−23.7%) ÷ 0.038B  =  $12.41  (FY2015E: no EPS guide in any filing (the outlook is given on the earnings call), so FY14's GAAP $11.11 stands (the rollover rule))
+  FY2017E BEAR check: $2.4B × 25.8% ÷ 0.038B  =  $12.39  (scenario $5.44)
+  FY2017E BULL check: $4.0B × 26.2% ÷ 0.038B  =  $20.97  (scenario $15.46)
+  Every 1pp of pre-tax margin ≈ $0.48 EPS ≈ $18/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Instruments & accessories growth   +43.0%   ≥65.0%   ≥86.0%  ≥102.0%     +9.3%  ⚠ BEAR  █░░░
+  Systems revenue growth              -8.0%   ≥10.0%   ≥28.0%   ≥65.0%     +3.2%  ⚠ BEAR  █░░░
+  Revenue growth                      -9.0%   ≥27.0%   ≥64.0%  ≥161.0%     +7.2%  ⚠ BEAR  █░░░
+  Op. margin chg (GAAP)             -1800.0bp  ≥-140.0bp  ≥1510.0bp  ≥10810.0bp  +328.0bp  ◦ BASE  ██░░
+  Gross margin change (GAAP)        -760.0bp  ≥-100.0bp  ≥550.0bp  ≥2260.0bp  +157.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.61 / 4.00  (back-solved from $557 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.25  →  Gap -1.36  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue -5.9% as reported, instruments and accessories +3.6%, systems -24.2%; Q3 instruments and accessories +9.3%, operating margin 32.20% (+328bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 50.2x FY15E vs a 36.6x 10-yr median (80th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2015 revenue estimate +12% vs a 24.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY14 free cash flow $0.56B (operating cash flow $0.665B less property, plant and equipment, intellectual property $0.106B), no dividend, the 8-K of 2015-02-02: 'today announced that its Board of Directors has authorized the Company to repurchase up to $1.0 billion of the Company’s outstanding common stock.'  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Instruments & accessories growth     +9.3%    +43.0%  +33.7%  Procedure growth slows on the install…
+  Systems revenue growth               +3.2%     -8.0%  -11.2%  Hospitals defer capital purchases
+  Revenue growth                       +7.2%     -9.0%  -16.2%  Systems and recurring revenue slow to…
+  Op. margin chg (GAAP)             +328.0bp  -1800.0bp  -2128.0bp  Spending outgrows revenue
+  Gross margin change (GAAP)        +157.0bp  -760.0bp  -917.0bp  Price and mix squeeze the gross margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers surgi…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$268  (model)  /  $138 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Instruments and accessories growth went from +13.3% (Q2 2015) to +9.3% (Q3 2015);
+  the bear case needs systems (+3.2% now) and revenue
+  (+7.2% now) to give way as well. Capital sales of systems beside recurring instruments, accessories
+  and service on the installed base; the bear needs procedures to slow as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.11  (FY2015E: no EPS guide in any filing (the outlook is given on the earnings call), so FY14's GAAP $11.11 stands (the rollover rule))
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2006 46.6x, 2007 23.5x, 2008 21.8x, 2009 14.4x, 2010 26.1x, 2011 21.7x, 2012 29.6x, 2013 22.4x, 2014 31.7x, 2015 40.9x, 2016 48.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $289/share
+  Current $557 vs Updated EPP $289:  +93%  ⚠ far above floor — large drawdown room
+  Bear $138 vs Updated EPP $289:  -52%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Instruments & accessories growth            65.0      +55.7   BASE floor (vs +9 now)
+  Systems revenue growth                      10.0       +6.8   BASE floor (vs +3 now)
+  Revenue growth                              27.0      +19.8   BASE floor (vs +7 now)
+  Op. margin chg (GAAP)                     -140.0     -468.0   BASE floor (vs +328 now)
+  Gross margin change (GAAP)                -100.0     -257.0   BASE floor (vs +157 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.11 × (1+9.9%)² = $13.43
+  At 36x P/E (conservative):  $483/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $483  (▼74 from $557)
+  Conservative total return:  -13% over 2yr  = -7%/yr
+
+  9.9% EPS growth is what is left once the premium multiple (50.2x)
+  mean-reverts to 36x. Breakeven at 36x needs FY2017E EPS of $15.48,
+  i.e. 18.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $447.00  –  $572.01  (at 88th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.72
+  1-sigma range (1yr):  $434  –  $680  ($557 ± 22%)
+  2-sigma range (1yr):  $311  –  $804
+  ────────────────────────────────────────────────────────────
+  Bear $138 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  A surgical robotics company with a 0.7 beta: the stock is +23% off its October
+  low while Instruments and accessories growth went from +13.3% (Q2 2015) to +9.3% (Q3 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.44  25.4x  $    138    57.2%      7.4%   +49.8pp  EPS -30.0%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE       13.92  36.6x  $    509    31.9%     25.7%    +6.2pp  EPS +11.9%/yr (Q4 revenue estimate + margin + buyback); P/E at its 10-yr median
+  BULL       15.46  47.3x  $    731     9.1%     56.3%   -47.1pp  EPS +18.0%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      30.10  57.2x  $  1,722     1.7%     10.6%    -8.9pp  EPS +64.6%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $338  /  Market EV: $736  /  Current: $557
+  Conservative EV (2yr, ④): $483 + $0.00 divs = $483 total value
+  Downside (→ Bear $138): 75.2%   Upside (→ Bull $731): 31.2%   Ratio B 2.41x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $557 the market needs $737 in two years —
+  above the BULL case. That is a market composite of 2.61 against a model
+  read of 1.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.41x     +93%    -1.36  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.19x     +93%    -0.88  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    49.06x     +93%    -1.76  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.12x     +93%    -1.30  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.79x     +93%    -1.43  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.41x     +93%    -1.06  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.41x     +73%    -1.36  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.41x     +93%    -1.19  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2015 print — the next read on instruments and accessories (+9.3% now) and systems (+3.2% now)
+  (2) Margins — operating +328.0bp in Q3 2015 (GAAP): spending, stock-based compensation and mix
+  (3) The FY15 outlook — none filed (given on the conference call)
+  (4) Q4 2015 revenue +12% (8-K of 2016-01-13), the quarter just ended
+  (5) Capital return at 50x — the 8-K of 2015-02-02: 'today announced that its Board of Directors has authorized the Company to repurchase up to $1.0 billion of the Company’s outstanding common stock.': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $289  |  ADD below ~$433  |  TRIM above $731
+════════════════════════════════════════════════════════════════════════
+

@@ -435,7 +435,9 @@ revenue, instruments and accessories, systems, margins, EPS, notes and raw figur
 after the latest vintage before CUTOFF, a later vintage whose texts, figures, groups, window start and first excluded year are planted, a
 later fiscal-year revenue guide and next-quarter revenue estimate for every year guided before CUTOFF and for the cutoff's year and the
 next, a later repurchase program, and the generic dividend, listing, company name and split (in memory; ISRG 2008-2009); from
-ISRG 2010-2013 also the later vintage's cloud reading and capex label. Run
+ISRG 2010-2013 also the later vintage's cloud reading and capex label; from ISRG 2014-2017 also the later vintage's theme reading, a
+restatement of the latest year on the planted print, and a later procedure growth estimate for every guided year and the cutoff's
+year and the next. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -5167,7 +5169,8 @@ try:
         last["fy_actual"] = {"fy": max(int(y) for y in v0["eps_normalized"]) + 1, "fy_label": "FY99", "eps_normalized": 0.01,
                              "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "op_margin": -50.0, "pretax_margin": -50.0,
                              "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
-                             "ia_growth": -60.0, "sys_growth": -60.0, "normalization_note": "PLANTED", "rows": ["PLANTED"]}
+                             "ia_growth": -60.0, "sys_growth": -60.0, "normalization_note": "PLANTED", "rows": ["PLANTED"],
+                             "restates": {str(max(int(y) for y in v0["eps_normalized"])): 0.01}}   # (ISRG 2014-2017)
         v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
                  prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
                  prev_fy_sales_growth=-60.0, prev_fy_ia_growth=-60.0, prev_fy_sys_growth=-60.0, dividend_annual=9.99,
@@ -5175,13 +5178,17 @@ try:
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99",
                  eps_first_excluded={"2098": "PLANTED"},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 cloud_note="PLANTED", capex_label="PLANTED")   # the later vintage's cloud reading and capex label (ISRG 2010-2013)
+                 cloud_note="PLANTED", capex_label="PLANTED",   # the later vintage's cloud reading and capex label (ISRG 2010-2013)
+                 theme_note="PLANTED")                          # and its theme reading (ISRG 2014-2017)
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]          # the generic plant's guide carries fields ISRG's lack
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT,
                                 "q_rev_guide": [{"quarter": f"Q{k} {yy}", "pct": [-50, -40], "basis": "PLANTED"}
                                                 for yy in (y, y + 1) for k in (1, 2, 3, 4)]})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),   # (ISRG
+                                "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",                         # 2014-2017)
+                                "procedure_growth": [-50, -40], "revenue_words": "PLANTED"})
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff]   # the generic dividend (no ISRG encoding: refused if public)
         f["dividends"].append({"published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"})

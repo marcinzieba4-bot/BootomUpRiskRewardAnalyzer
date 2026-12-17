@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ISRG  ·  Intuitive Surgical, Inc.  ·  $435.19  ·  RETROSPECTIVE as of 2014-02-21
+  Signal: ◉ BUY   Ratio B: 0.21x   Adj gap: -0.44  [MODESTLY OVERVALUED]
+  Point-in-time: 7 sources, latest published 2014-02-21; latest print Q4 2013 (2014-01-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Instruments and accessor  $     1.0  $   1.0  $   1.8      +0.0      +0.8
+    +14.3% revenues in 2013
+  Systems                   $     0.8  $   0.8  $   1.5      +0.0      +0.7
+    -10.5% revenues in 2013
+  Services                  $     0.4  $   0.4  $   0.7      +0.0      +0.3
+    +16.0% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     2.2  $   2.2  $   4.0      +0.0      +1.8
+  FY2014E = FY13 $2.27B × (1 − 5.5%: no FY14 revenue guide, Q4 2013 revenue growth, applied to the year); split pro rata to 2013 revenue by product line (USD millions, the MD&A table)
+  Q4 2013 (2014-01-23): revenue $0.58B -5.4%; instruments and accessories +5.7%, systems -22.8%;
+  gross margin 69.07% (-280.0bp), operating 36.20% (-452.0bp), pre-tax 37.23% (-410.0bp); EPS $4.28 vs $4.25 (+0.7%), GAAP diluted
+  Activity: Q4 2013 revenue -5.4%, instruments and accessories +5.7%, systems -22.8%; GAAP figures as the release reports them (it publishes no figure excluding a one-off), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); the release reports revenue consistent with the preliminary 8-K (IS45)
+  FY14: no guide in any filing (the releases give the outlook on the conference call and the website, never filed)
+
+  FY2014E EPS check:  $2.2B × 38.5% pre-tax × (1−22.9%) ÷ 0.039B  =  $16.80  (FY2014E: no EPS guide in any filing (the outlook is given on the earnings call), so FY13's GAAP $15.88 stands (the rollover rule))
+  FY2016E BEAR check: $2.2B × 38.5% ÷ 0.040B  =  $16.30  (scenario $9.00)
+  FY2016E BULL check: $4.0B × 38.9% ÷ 0.040B  =  $29.95  (scenario $32.09)
+  Every 1pp of pre-tax margin ≈ $0.44 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Instruments & accessories growth   +43.0%   ≥65.0%   ≥86.0%  ≥102.0%     +5.7%  ⚠ BEAR  █░░░
+  Systems revenue growth              -8.0%   ≥10.0%   ≥28.0%   ≥65.0%    -22.8%  ⚠ BEAR  █░░░
+  Revenue growth                      -9.0%   ≥27.0%   ≥64.0%  ≥161.0%     -5.4%  ⚠ BEAR  █░░░
+  Op. margin chg (GAAP)             -1800.0bp  ≥-140.0bp  ≥1510.0bp  ≥10810.0bp  -452.0bp  ⚠ BEAR  █░░░
+  Gross margin change (GAAP)        -760.0bp  ≥-100.0bp  ≥550.0bp  ≥2260.0bp  -280.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   1.72 / 4.00  (back-solved from $435 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj +0.00  →  Adj composite 1.28  →  Gap -0.44  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenue +4.0% as reported, instruments and accessories +14.3%, systems -10.5%; Q4 instruments and accessories +5.7%, operating margin 36.20% (-452bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 27.4x FY14E vs a 34.0x 10-yr median (25th percentile of its own range)  (+0.42 × 25%  =  +0.105)
+    -  Growth vs own history: no FY14 revenue guide, Q4 2013 revenue growth -5.4% vs a 34.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $0.78B (operating cash flow $0.880B less property, plant and equipment, intellectual property and business $0.105B), no dividend, the 8-K of 2013-07-29: 'today announced that its Board of Directors has authorized the Company to repurchase an additional $779 million of the Company’s outstanding common stock. In connection with this share repurchase authorization, the Company entered into an accelerated share repurchase program (the “ASR Program”) with Goldman, Sachs & Co., (“Goldman”) pursuant to which Intuitive Surgical will repurchase $500 million of its common stock from Goldman.'  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Instruments & accessories growth     +5.7%    +43.0%  +37.3%  Procedure growth slows on the install…
+  Systems revenue growth              -22.8%     -8.0%  +14.8%  Hospitals defer capital purchases
+  Revenue growth                       -5.4%     -9.0%   -3.6%  Systems and recurring revenue slow to…
+  Op. margin chg (GAAP)             -452.0bp  -1800.0bp  -1348.0bp  Spending outgrows revenue
+  Gross margin change (GAAP)        -280.0bp  -760.0bp  -480.0bp  Price and mix squeeze the gross margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers surgi…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$365  (model)  /  $209 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: Instruments and accessories growth went from +9.7% (Q3 2013) to +5.7% (Q4 2013);
+  the bear case needs systems (-22.8% now) and revenue
+  (-5.4% now) to give way as well. Capital sales of systems beside recurring instruments, accessories
+  and service on the installed base; the bear needs procedures to slow as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $15.88  (FY2014E: no EPS guide in any filing (the outlook is given on the earnings call), so FY13's GAAP $15.88 stands (the rollover rule))
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2004 22.6x, 2005 14.4x, 2006 46.6x, 2007 23.5x, 2008 21.8x, 2009 14.4x, 2010 26.1x, 2011 21.7x, 2012 29.6x, 2013 22.4x, 2014 23.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $349/share
+  Current $435 vs Updated EPP $349:  +25%  moderate distance to floor
+  Bear $209 vs Updated EPP $349:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Instruments & accessories growth            65.0      +59.3   BASE floor (vs +6 now)
+  Systems revenue growth                      10.0      +32.8   BASE floor (vs -23 now)
+  Revenue growth                              27.0      +32.4   BASE floor (vs -5 now)
+  Op. margin chg (GAAP)                     -140.0     +312.0   BASE floor (vs -452 now)
+  Gross margin change (GAAP)                -100.0     +180.0   BASE floor (vs -280 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $15.88 × (1+0.0%)² = $15.88
+  At 34x P/E (conservative):  $540/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $540  (▲105 from $435)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 27.4x the multiple is already near its 34x median, so the conservative
+  case is a growth question: breakeven at 34x needs FY2016E EPS of $12.80,
+  i.e. -10.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $351.14  –  $579.43  (at 37th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $275  –  $595  ($435 ± 37%)
+  2-sigma range (1yr):  $115  –  $755
+  ────────────────────────────────────────────────────────────
+  Bear $209 requires:  ~1.4σ price move  (within normal vol range)
+  A surgical robotics company with a 0.6 beta: the stock is +22% off its December
+  low while Instruments and accessories growth went from +9.7% (Q3 2013) to +5.7% (Q4 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        9.00  23.2x  $    209    72.2%     35.2%   +37.0pp  EPS -24.7%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE       13.76  34.0x  $    468    20.7%     48.3%   -27.6pp  EPS -6.9%/yr (Q4 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL       32.09  46.6x  $  1,495     5.9%     13.8%    -7.9pp  EPS +42.2%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      44.80  57.6x  $  2,580     1.1%      2.6%    -1.5pp  EPS +68.0%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $365  /  Market EV: $574  /  Current: $435
+  Conservative EV (2yr, ④): $540 + $0.00 divs = $540 total value
+  Downside (→ Bear $209): 52.0%   Upside (→ Bull $1495): 243.5%   Ratio B 0.21x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $435 the market needs $576 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.72 against a model
+  read of 1.28: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.21x     +25%    -0.44  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.13x     +25%    -0.15  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.41x     +25%    -0.82  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.20x     +25%    -0.40  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.23x     +25%    -0.48  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.21x     +25%    -0.14  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.21x     +10%    -0.44  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.21x     +25%    -0.33  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2014 print — the next read on instruments and accessories (+5.7% now) and systems (-22.8% now)
+  (2) Margins — operating -452.0bp in Q4 2013 (GAAP): spending, stock-based compensation and mix
+  (3) The FY14 outlook — none filed (given on the conference call)
+  (4) A FY14 revenue guide in numbers — none filed
+  (5) Capital return at 27x — the 8-K of 2013-07-29: 'today announced that its Board of Directors has authorized the Company to repurchase an additional $779 million of the Company’s outstanding common stock. In connection with this share repurchase authorization, the Company entered into an accelerated share repurchase program (the “ASR Program”) with Goldman, Sachs & Co., (“Goldman”) pursuant to which Intuitive Surgical will repurchase $500 million of its common stock from Goldman.': management's own read of the multiple
+  ◉ BUY  |  EPP floor $349  |  ADD below ~$398  |  TRIM above $1,495
+════════════════════════════════════════════════════════════════════════
+

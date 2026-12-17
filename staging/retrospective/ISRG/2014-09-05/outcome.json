@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ISRG",
+ "as_of": "2014-09-05",
+ "computed": "2026-12-17",
+ "data_source": "Yahoo Finance daily closes + dividends (ISRG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-03-05",
+   "price": 499.52,
+   "dividends": 0,
+   "total_return_pct": 7.3,
+   "benchmark_total_return_pct": 5.7,
+   "excess_pct": 1.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2015-09-04",
+   "price": 508.4,
+   "dividends": 0,
+   "total_return_pct": 9.2,
+   "benchmark_total_return_pct": -2.2,
+   "excess_pct": 11.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2016-09-02",
+   "price": 688.37,
+   "dividends": 0,
+   "total_return_pct": 47.9,
+   "benchmark_total_return_pct": 12.8,
+   "excess_pct": 35.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2017-09-05",
+   "price": 1021.44,
+   "dividends": 0,
+   "total_return_pct": 119.5,
+   "benchmark_total_return_pct": 28.8,
+   "excess_pct": 90.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2016-07-20",
+   "price": 703.05
+  },
+  "low": {
+   "date": "2015-10-14",
+   "price": 454.86
+  },
+  "max_drawdown_pct": -18.4,
+  "return_to_avg_price_m12_m24_pct": 25.2
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Intuitive Surgical: robotic-surgery leader, razor/blade",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

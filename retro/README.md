@@ -69583,6 +69583,181 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
 
+### ISRG 2014-2017: four more vintages, FY2012-FY2013 at the company's figures, five quarter estimates, the 2017 split, 208 dates
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for ISRG, 2014-2017. same rules as before"); the code is
+the branch `claude/peaceful-feynman-bldrsl` at 91272c471c (94 tickers), as the coordinating session named it; nothing else was merged
+in. The batch was built in a new session without opening ISRG's 2008-2013 outcome.json files, SERIES.md or FINDINGS.md before its own
+models were built and committed; XEL, IBE and ENEL (built at the same time in other sessions) were not touched. 208 weekly dates,
+2014-01-10 to 2017-12-29 (from the Monday after the last built week: 2013-12-31 is the ISO week of 2014-01-03, the ETR and MA reading),
+none refused.
+
+```bash
+python3 retro/tools/edgar.py index 1035267 <dir>
+python3 retro/tools/edgar.py fetch 1035267 <dir> --from 2013-12-01 --to 2018-01-01 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 1035267 <dir> --acc 0001193125-06-055046 0001193125-07-032981 0001193125-08-031448 0001193125-09-021360
+python3 -I retro/generators/isrg/gen_isrg_1417.py --filings <dir> --facts-in <the 2008-2013 sheet>    # -> retro/facts/ISRG.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_isrg_1417.json                                     # 264/264
+python3 retro/build_isrg.py --weekly 2008-01-01 2013-12-31 --out <scratch>                           # the regression: 314 of 314 byte for byte
+python3 retro/build_isrg.py --weekly 2014-01-06 2017-12-31                                           # 208 dates
+for d in staging/retrospective/ISRG/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/isrg/controls_isrg.py --from 2014-01-01 --to 2017-12-31 --start 2008-01-01 --end 2017-12-31
+python3 retro/generators/isrg/sens_isrg_1417.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c ISRG; done
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item 2.02, exhibit 99.1: the text, the footnotes,
+the unaudited quarterly and twelve-month statements of income and, from Q2 2014, the non-GAAP reconciliations); the Q1 2014 8-K's
+exhibits 99.2 (trended statements) and 99.3 (the filed conference call transcript, for its outlook paragraphs); the five
+preliminary-results 8-Ks (2014-01-14, 2014-04-08, 2015-01-13, 2016-01-13, 2017-01-11); Items 1, 1A, 5, 6 and 7 and the statements of
+income and cash flows of the FY2013-FY2016 10-Ks; the repurchase 8-Ks (2014-05-02, 2015-02-02, 2016-12-13, 2017-12-07) and the
+Q4 2016 release's accelerated repurchase; the split 8-Ks (2017-08-11 and the special meeting's 2017-09-25); and every other 8-K of
+2014-2017 by its items and exhibits (auditor change, FDA clearance letter, officers and directors, annual meetings, bylaws, the
+indemnity agreement): none states a guided number. **Not read:** the 10-Qs (the releases carry every figure the models use), the proxy
+statements, the conference calls and website material the releases point to (never filed; the Q1 2014 transcript is the one filed),
+and the January 2018 preliminary 8-K and Q4 2017 release (after the range). Every figure is read from its labelled row of a named
+table of its own filing; every quote is asserted verbatim (264/264). The new source ids are `IS45`-`IS75`, in order of publication.
+Decided before any 2014-2017 model was built:
+
+- **Builder additions** (each moves no 2008-2013 model, asserted by the regression): the ten-year cut at a Q4 print (below); a Q4
+  print's `restates` of an earlier year from its date; display-only procedure growth guides; the 2017 split record (build_unp's shared
+  `on_basis`, whose split note is appended to the history's normalization text); and the theme reading of the later live themes. The
+  engine and its rule-T thresholds are the 2008-2009 ones, frozen (rule T over 1997-2006).
+- **The listing and name:** Intuitive Surgical, Inc., Nasdaq: ISRG on every date (each release: "Intuitive Surgical, Inc. (NASDAQ:
+  ISRG)"). No dividend ("We have never declared or paid any cash dividends on our common stock.", each 10-K) and no distribution.
+- **The three-for-one split** effective on Yahoo's date, 2017-10-06, the first split-adjusted trading day the 8-K of 2017-08-11 names
+  ("trading will begin on a split-adjusted basis on October 6, 2017"; approved by the stockholders, the 8-K of 2017-09-25), is the
+  fact sheet's second `splits` record (ratio 3.0): from that date every per-share figure published before it is divided by 3 and every
+  share count multiplied by 3 (`on_basis`, each by its own publication date), and Yahoo's close is the price as traded (x3 for the 2021
+  factor, x9 before 2017-10-06). The Q3 2017 release's figures are already split-adjusted (its own footnote). The builder still refuses
+  a date on or after the 2021-10-05 factor until a later range encodes it.
+- **Release timing.** Every earnings 8-K of the range was accepted after the 16:00 close (16:05-18:41 ET), so each print counts from
+  the next trading day; the weekly date follows the shared rule (the first trading day after the print's own date, or the week's last
+  day when that is a Friday): Q4 2013 from 2014-01-24 to Q3 2017 from 2017-10-20. The preliminary-results 8-Ks came before the open
+  (but 2014-04-08's, 19:33 ET, which counts from 2014-04-09); the FY2013 (2014-02-03 17:13 ET), FY2014 (2015-02-05 19:35), FY2015
+  (2016-02-02 17:22) and FY2016 (Friday 2017-02-03 18:05) 10-Ks count from 2014-02-04, 2015-02-06, 2016-02-03 and 2017-02-06.
+- **Four more history vintages** (the FY2013-FY2016 10-Ks), each year from the latest filing that reports it: Item 6's five years
+  (revenue, diluted EPS and shares), the earlier years carried from the latest earlier vintage with their source named
+  (`carried_from`), **the ten fiscal years to the latest one** (the HON, UPS, WM and TMO rule): FY2004 and the FY2003 loss note leave
+  with the Q4 2014 print (2015-01-23) and the FY2014 10-K, FY2005 with the Q4 2015 print, FY2006 with the Q4 2016 print; the P/E window
+  is the ten years to the date, so FY2004's days leave it with the calendar. No 10-K restates an earlier year (asserted). Each Q4 print's
+  twelve-month statement extends the history from its date until the 10-K (`fy_actual`, 2 dates each).
+- **EPS: GAAP diluted EPS, but FY2012 and FY2013 at the company's figures excluding only the one-time tax benefits** (the batch's EPS
+  call). The Q4 2013 release is the first ISRG filing that prints a year excluding only one-offs: "Excluding these one-time benefits,
+  net income and earnings per share for the years ended December 31, 2013 and 2012, would have been $637 million, or $15.88 per share
+  and $610 million, or $14.84 per share, respectively." (the benefits "associated with various items, including the expiration of the
+  statutes of limitations in multiple jurisdictions"). By the ACN rule (the company's figure excluding only one-offs where a filing
+  prints it; as MNST 2020 and AXP 2012 took a Q4 release's figure "in every vintage that holds the year"), FY13 is $15.88 from the Q4
+  2013 print and FY12 $14.84 from the same date (the print's `restates`), in every later vintage, against Item 6's GAAP $16.73 and
+  $15.98. The 2010-2013 batch kept FY2012 at GAAP because no such figure was then published (its derived $14.85 moved 14 classes there);
+  every date before 2014-01-24 is unchanged. From FY2014 GAAP: the releases' non-GAAP measures (from Q2 2014) also remove share-based
+  compensation and intangible amortization, which recur (the AVGO, PFE, V and AMGN rule; the releases' own words: "exclude amortization
+  of intangible assets and SBC, which are recurring expenses"), and no later filing prints a year excluding only one-offs. FY14 $11.11,
+  FY15 $15.54, FY16 $18.73. The one-off tests (`one_off_tests`) keep every year: 2014's $82.4 million of pre-tax product liability
+  litigation charges and the Q4 2014 release's $20 million of income tax reserve releases against $418.8 million of net income; 2015's
+  $13.2 million of litigation charges and $37.1 million of one-time tax benefits against $588.8 million; 2016's $12.1 million of net
+  litigation charges and $22.9 million of benefits (the $15.8 million one-time tax benefit and the $7.1 million excise tax refund)
+  against $735.9 million. So BEAR is 2013-2014's -30.0%/yr from the Q4 2014 print (2006's -24.7% before it; both on the frozen rule).
+- **The prints stay as reported** (GAAP): Q1 2014 with the $26 million da Vinci Xi trade-out deferral (revenue timing, the 2009 Si
+  reading) and the $67 million litigation accrual (revenue -24.0%, operating margin -2,891bp, EPS -75.2%); Q4 2014's tax reserve
+  releases; Q2 2015's, Q3 2015's, Q3 2016's and Q3 2017's discrete or one-time tax benefits; Q1-Q3 2017's excess tax benefits from share-
+  based compensation (ASU 2016-09, recurring with each vesting). Each print's note quotes the release.
+- **Current-FY EPS: the last full year's EPS** (the rollover rule): no filing of 2014-2017 gives an EPS or revenue guide for a year; the
+  outlook is given on the calls and the website, and the one filed transcript (Q1 2014) says "we will not be providing a revenue
+  forecast at this time". So FY12's $15.98 (then $14.84) stands to the Q4 2013 print, FY13's $15.88 for FY2014E, FY14's $11.11 for
+  FY2015E, FY15's $15.54 for FY2016E and FY16's $18.73 for FY2017E ($6.243 after the split).
+- **Forward revenue growth.** Five preliminary-results 8-Ks state the revenue of a quarter just ended in numbers and are read as that
+  quarter's guide (the TMO and AMD rule, as the 8-Ks of 2009-01-07 and 2013-07-08 were), each from its date to the print: Q4 2013
+  "down approximately 5%" (2014-01-17), Q1 2014 "down 24%" (GAAP, net of the Xi deferral as reported; "Excluding the impact of the
+  trade-out program, revenue would have been $491 million, a decrease of 20%": in the note; 2014-04-11 and 2014-04-17), Q4 2014 "up
+  approximately 5%", Q4 2015 and Q4 2016 "an increase of approximately 12%". Otherwise BASE is the latest quarter's revenue growth as
+  reported: -24.0% (Q1 2014) to +18.0% (Q3 2017).
+- **Procedure growth estimates: display only.** The January 8-Ks of 2015-2017 state the year's expected da Vinci procedure growth (2015
+  "approximately 7% to 10%", 2016 and 2017 "approximately 9% to 12%"), and the Q1 2014 transcript the 2014 estimate ("a range of between
+  2% and 8%"). Procedures are a volume driver of the instruments and accessories line, not revenue, so they are a component shown in the
+  guide line with no field (the XOM production and NEM ounces rule; `procedure_growth`, the builder refusing it beside a revenue field).
+- **No margin guide** (the transcript's gross margin words and expense growth are components), **no dividend**, and the repurchases are
+  text from their dates (`buyback_programs`: the $1 billion accelerated repurchase of 2014-05-02, the $1.0 billion authorization of
+  2015-02-02, the increase to $3.0 billion of 2016-12-13, the $2.0 billion accelerated repurchase in the Q4 2016 release, its completion
+  on 2017-12-07), reaching BASE only through the diluted share count (the decade rate of the history's shares, near flat).
+- **Signals and thresholds** as in 2008-2009 (instruments and accessories, systems and revenue growth, the GAAP operating and gross
+  margin changes; rule T over 1997-2006, frozen), each print against the year-ago column of its own release (USD millions).
+- **Durability: DURABLE, risk 2:** no FY2013-FY2016 10-K contains the word "cyclical" (asserted); the "why" quotes each 10-K's first
+  business sentence and its economic risk factor. **ECOMMERCE** (live 2015-01-01), **STREAMING** (2015-08-04) and **ENERGY_TRANSITION**
+  (2015-12-12) are read on each vintage 10-K's words (`theme_note`): no FY2013-FY2016 10-K names e-commerce, online retail, streaming,
+  oil, gas, refining or greenhouse gas (asserted), and its one "climate" is "changes in political climate"; from each live date the
+  "why" names the later themes as scoped to other industries, none to a medical device company. CLOUD stays out of scope: the FY2015
+  10-K's "cloud" is ASU No. 2015-05's title and a drape's "cloudy" appearance (`cloud_note`, quoted). The watch list stays empty.
+- **Anachronism list:** nothing added. The product names first filed in the range (da Vinci Xi, from the 8-K of 2014-04-08; da Vinci X,
+  2017-07-20, in no model) were listed by the 2008-2009 batch with their earliest EDGAR dates, and no model quotes a name before it.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2013 models rebuild byte for byte from the extended sheet and builder (314 of 314); the generator asserts
+  every 2008-2013 fact unchanged.
+- **`retro_tool run` passes on all 208 dates, with no warning** (the first full run; `analysis.json` warnings empty on every date).
+- **Controls** (`controls_isrg.py --from 2014-01-01 --to 2017-12-31`, over all 522 dates, in memory): each 2014-2017 print's revenue
+  +10% with its fields re-derived, each Q4 print's full-year EPS and revenue, the Q4 2013 print's restatement of FY2012, each vintage's
+  last-year EPS and revenue, each quarter estimate and each procedure growth estimate +5 points, and each repurchase text: 39 controls,
+  all 39 change dates on or after their publication, none inert, none changes an earlier date (2008-2013 included). The procedure
+  estimates change dates from the Q4 print that makes their year current (display only, by design).
+- **Leak scan** (all 522 models): 46 hits in 436,966 (model, later token) pairs, all benign: the builder's own wording "FYnn income from
+  operations on revenue, as reported" on the dates a Q4 print extends the history (the next vintage carries the same words; 8 of them
+  2014-2017's), and coincident figures in 2008-2010 models (the closes of $142.60 and $257.50 equal to Q2 2014's pre-tax income and Q2
+  2017's operating income in USD millions, and the 2008-2009 batch's own); positive control 522 of 522. **Forward references:** 0 in 67
+  facts (the first run caught the FY2013 vintage naming the non-GAAP measures "from Q2 2014" and the split note naming the Q3 2017
+  release; both reworded before the build). **Self-text scan** (`--from 2014-01-01 --allow IS Ks MD&A USD`): 0 misses in 406 tokens (its
+  first run flagged the carried 2004 note's "Goleta" and "2005" with only the 2013-2017 filings fetched, and the FY2014 vintage still
+  naming FY04 after FY2004 had left it; the note now leaves with the year, and with the FY2005-FY2008 10-Ks fetched, 0).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 37 cutoffs
+  (2014-01-10, every print, vintage, preliminary estimate, repurchase and split date of the range, the split's effective 2017-10-06,
+  ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04, ENERGY_TRANSITION's 2015-12-12 and 2018-01-01: 314 to 522 dates each), 0 files changed
+  and no planted text. The ISRG plants gain the later vintage's theme reading, a restatement of the latest year on the planted print,
+  and a later procedure growth estimate for every guided year. Both price caches (ISRG, ^GSPC) parse after the runs.
+
+Seen in the build (method behaviour, not tuned). The window holds Intuitive Surgical's own 2004-2017 multiples, a median of 33-37x;
+the EPS that prices each year is the last full year's (no guide):
+- **RICH 184, CHEAP 16, FAIR 8 of 208 dates;** legacy tier WATCHLIST 67, AVOID 69, BUY 60, ACCUMULATE 12; the eight robustness variants
+  agree on 112.
+- **FY13E $15.98** (2014-01-10, 2014-01-17): CHEAP at 26-27x against a 33x median, BASE the Q3 2013 -7.2% and the Q4 2013 estimate -5%.
+- **FY14E $15.88** (2014-01-24 to 2015-01-16, 52 dates): CHEAP 14, FAIR 6, RICH 32 at 22-34x against a 33-34x median, as the forward
+  revenue input runs from -5.4% (Q4 2013) and -24.0% (the Q1 2014 estimate and print) to -11.5% (Q2 2014) and +10.2% (Q3 2014): BASE
+  EPS negative through Q2 2014 holds the class at RICH from 2014-07-24 though the multiple sits at the median.
+- **FY15E $11.11** (2015-01-23 to 2016-01-15, 52 dates): RICH on all at 42-50x (FY2014's GAAP EPS with its litigation charges and the
+  lowest system sales; BEAR now -30.0%/yr).
+- **FY16E $15.54** (2016-01-22 to 2017-01-20, 53 dates): RICH 51, FAIR 2 (2016-02-05, 2016-02-12) at 34-47x.
+- **FY17E $18.73, then $6.243 after the split** (2017-01-26 to 2017-12-29, 49 dates): RICH on all at 37-64x, the forward input +11.9% to
+  +18.0%; instruments and accessories (+15.3% to +18.6%) below its 43% BEAR line, revenue (+11.9% to +18.0%) between BEAR and BASE,
+  systems from +2.3% to +25.8%, the operating margin changes (-142bp to -299bp) between BEAR and BASE, the gross margin changes (+183bp to -100bp) about BASE.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_isrg_1417.py`; no outcome consulted):
+- **every data signal at its XBULL value:** 139 classes (69 RICH to FAIR, 62 RICH and 8 FAIR to CHEAP), 2014-02-14 to 2017-04-13; **at
+  its BEAR value:** 2 (FAIR to RICH): the frozen rule-T bands stay the largest call;
+- **a five-year P/E window:** 24 classes (15 CHEAP and 8 FAIR to RICH, 1 CHEAP to FAIR), 63 tiers;
+- **the procedure growth estimates read as the year's revenue guide** (rather than display only): 19 classes, 2014-06-13 to 2016-02-05;
+- **FY2004-FY2005 out of the EPS history and the window** (the 2008-2009 call): 15 classes, 36 tiers, all in 2014;
+- **GAAP throughout** (FY2012 $15.98 and FY2013 $16.73, no restatement from the Q4 2013 release; the batch's EPS call): 12 classes, 14
+  tiers (6 FAIR to CHEAP, 4 RICH to FAIR, 2 FAIR to RICH), 2014-02-14 to 2016-02-12;
+- **FY2014 without its litigation charges** (derived $12.78, never published): 2 classes, 56 tiers; **the preliminary quarter estimates
+  unused:** 2 classes; **the Q1 2014 estimate excluding the Xi deferral (-20%)** and **no net buyback term:** no class.
+
+Judgement calls that could carry hindsight:
+- the frozen rule-T bands (over 1997-2006, start-up years in) and the signal choice, made by the 2008-2009 builder who knows these years:
+  at XBULL 139 classes move;
+- FY2012 and FY2013 at the company's figures excluding the "one-time" tax benefits from the Q4 2013 release (the ACN rule as written,
+  though statute-of-limitations reversals were booked in 2012 and 2013 alike), and GAAP from FY2014 (12 classes);
+- FY2014 kept at GAAP with its product liability litigation charges (under the one-off tests; a derived figure moves 2 classes, 56 tiers);
+- the procedure growth estimates read as a volume component, display only (19 classes as revenue guides), and the five preliminary
+  quarter estimates read as guides (2 classes);
+- the prints as reported, the Q1 2014 Xi trade-out deferral and litigation accrual included (no class either way for the estimate);
+- DURABLE rather than CYCLICAL (label only), as no 10-K calls the business cyclical;
+- keeping FY2004-FY2005 in the history while they remain in the ten years (the 2008-2009 call; 15 classes here);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
+
 ## XEL (Xcel Energy Inc.): the ninety-second ticker, in staging, 2008-2009
 
 The XEL series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
