@@ -65429,6 +65429,182 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed above as not read: a number guided only on a call or in a presentation would be missed, though every
   release and every 8-K's text was read.
 
+### DUK 2018-2021: the FY2017-FY2020 vintages, the special-items-only measure (adjusted EPS from 2017), the ACP and coal ash charges, basic EPS from 2020, EV and CRYPTO read on the filings
+
+209 weekly dates, 2018-01-05 to 2021-12-31 (52, 52, 53, 52; none refused), added to the 522 of 2008-2017 at the owner's request ("find newest
+code. do retrospective analysis for DUK, 2018-2021. same rules as before"), built on the coordinating session's branch
+`claude/peaceful-goodall-nfkhoa` (95676fbef0, 88 tickers) with nothing else merged in. The method is still r2, the engines' rules and
+rule-T thresholds are unchanged, and the batch was built in a new session without opening the earlier DUK outcomes or findings
+(`staging/retrospective/DUK/FINDINGS.md`, `SERIES.md` and the 2008-2017 `outcome.json` files were not read before this range's models,
+validation outputs, README section and firewall result were committed; none is an input). Only AEP's, D's, PCG's, VMC's, MNST's, SO's,
+OKE's, HON's, IBM's, NEE's, ETR's and EIX's sections were read, for method encodings; DTE, EXC, PEG, SRE and WEC, built in other sessions at
+the same time, are separate. The 521 earlier models rebuild byte-identical after the builder changes below (2014-01-03, never built, is the
+one date a 2008-2017 rebuild adds). The 2008-2017 sheet was not regenerated from its filings; `gen_duk_1821.py` reads the committed sheet
+and asserts every earlier fact unchanged.
+
+```bash
+python3 retro/tools/edgar.py index 1326160 DIR
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2018-01-01 --to 2021-12-31 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2017-01-01 --to 2017-12-31 --acc 0001326160-17-000172   # the Q3 2017 release (DK63)
+python3 -I retro/generators/duk/gen_duk_1821.py --filings DIR --facts-in <the 2008-2017 sheet>   # -> retro/facts/DUK.json
+python3 -I retro/tools/verbatim.py DIR/checklist_duk_1821.json                                  # 549/549
+python3 retro/build_duk.py --weekly 2008-01-01 2017-12-31 --out SCRATCH                          # regression: 521 byte-identical
+python3 retro/build_duk.py --weekly 2018-01-01 2021-12-31                                        # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/DUK/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/retro_tool.py --archive staging/retrospective index                               # once, serially
+python3 retro/generators/duk/controls_duk_1821.py                                                # 80 controls, 0 change an earlier date
+python3 retro/generators/duk/sens_duk_1821.py SCRATCH                                            # the calls below
+for c in 2018-02-20 2018-02-22 2018-05-10 2018-11-02 2019-02-14 2019-02-28 2019-11-08 2020-02-13 2020-02-20 \
+         2020-05-12 2020-07-06 2020-08-10 2020-11-05 2021-01-29 2021-02-11 2021-02-25 2021-11-04 2022-01-01; do python3 retro/tools/firewall.py $c DUK; done
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name (no contact address); the
+Yahoo price cache in `retro/.cache` was used as it stood (the run's close check passed on every date). Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription, cut at 2021-12-31 (nothing accepted later was opened; the Q4 2021
+release and the FY2021 10-K were never fetched): the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item 2.02, exhibit 99.1: the
+headline bullets and every guidance sentence, the reconciliations of reported to adjusted EPS with their special items and the non-GAAP
+paragraph that defines the measure, the earnings variances tables, the quarterly highlights' shares, the segment blocks (to Q1 2018) and the
+condensed consolidating statements of operations (from Q2 2018), the electric operating statistics' Duke Energy Carolinas rows and the
+condensed consolidated statement of operations); the FY2017-FY2020 10-Ks (Item 6, the statements of operations and cash flows, the segment
+note, Item 7's franchise segment tables, the FY2020 EPS note, Items 1, 1A and 5, each searched for "cyclical", "cloud", "e-commerce",
+"streaming", "electric vehicle", crypto words and any reserves or refining of Duke's own); the FY2017 10-K/A of 2018-02-22 (two
+typographical corrections in the auditor's report dates); the dividend rows of the Q2 and Q3 10-Qs of 2018-2021; the 8-Ks of 2020-07-06
+(Items 2.06, 8.01: the Atlantic Coast Pipeline cancelled) and 2021-01-28 (Items 1.01, 7.01: the GIC investment in Duke Energy Indiana and
+the 2021 guidance, with its exhibits 99.1 and 99.2) in full; the investor presentations of 2020-09-09 and 2021-06-11 (Item 7.01) for every
+guidance figure; and every other 8-K of 2018-2021 by its items and first paragraph (rate cases and settlements, the coal ash orders and
+settlement, debt, equity and preferred stock offerings, the GIC closing, officers, an investor's announcements: `no_change_8k`). **Not
+read:** the 10-Qs beyond the dividend row, the subsidiary registrants' sections of the combined filings, the proxy statements, the earnings
+calls and the presentations the releases point to (not filed). The fact sheet is extended by a script (`retro/generators/duk/gen_duk_1821.py`,
+appending to the 2008-2017 sheet and asserting every earlier fact unchanged): each figure is read from its own row by label, every rate is
+computed, every quoted sentence is asserted present in its own filing, and the 549 new strings were checked with `verbatim.py` (549/549). The
+new source ids are `DK65`-`DK90`, in publication order. Decided on 2026-12-17, before any 2018-2021 outcome was computed:
+
+- **EPS: the company's adjusted EPS for every year from 2017** (FY17 $4.57, FY18 $4.72, FY19 $5.06, FY20 $5.12, each from its Q4 release,
+  in every vintage that holds the year; GAAP continuing $4.37, $3.73, $5.07, $1.71). The rule is the series' own, decided in 2008: the
+  company's figure where every item its measure excludes is a one-off (the ACN rule; 2006 and 2007 were read so). From the Q1 2016 release
+  the measure is "adjusted for the dollar and per share impact of special items" and nothing else, and the Q4 2017 release's year adds back
+  no discontinued business (the International Disposal Group's results are added back in its 2016 column only, which is why 2016 stays at
+  GAAP $3.71 as decided in 2014-2017). Every special item the Q4 releases list for 2017-2020 is a listed one-off (`one_off_tests`, now
+  holding each year's items and both EPS figures): 2017 the Piedmont costs to achieve, regulatory settlements, Commercial Renewables
+  impairments and the Tax Act (net $0.20); 2018 the North Carolina rate case orders and the South Carolina Base Load Review Act repeal, the
+  Citrus County, Commercial Renewables goodwill and Constitution impairments, severance, the Beckjord sale and the costs to achieve (net
+  $0.99); 2019 an impairment reversal net of the remaining Constitution write-off ($(0.01)); 2020 the Atlantic Coast Pipeline cancellation
+  ($2.32), the coal ash and rate case settlements ($1.19) and the deferred 2018 severance reversed ($(0.10)). Read at GAAP instead, FY2020's
+  $3.41 of items would exceed half its $1.71 (the AAPL FY2002 test) and the year would be excluded; at the adjusted figure no test is needed.
+  The 2014-2017 batch had already read the 2016-2017 guides as usable on this measure; this batch carries the reading to the history.
+  The seam is plain: 2008-2016 GAAP (2006-2007 ongoing), 2017 on adjusted.
+- **The prints: adjusted EPS from Q1 2018** (op_measure `special items`, eps_basis `adjusted`, new in `build_duk.py`'s `check_print`), the
+  year-ago quarter as each release's earnings variances table shows it (a quarter with no special items prints its reported row only, its
+  adjusted equal; the Q1 2019, Q1 2020 and Q2 2020 reconciliations print one column, the tables both); this is the 2007 reading of the ongoing
+  figures. The Q4 2017 print stays on reported EPS from continuing operations ($1.00 vs $0.53), as its year-ago adjusted quarter adds back
+  the International Disposal Group's results (the 2016-2017 prints' reading). Each print's reported EPS stays in its note.
+- **Guides: every range usable** (each a `measure_note` on the special-items-only measure, the 2017 reading carried): 2018 $4.55-4.85
+  (Q4 2017 release), then $4.65-4.85 (Q3 2018); 2019 $4.80-5.20, then $4.95-5.15; 2020 $5.05-5.45 with its $5.25 target (Q4 2019 release),
+  reaffirmed by the 8-K of 2020-07-06 ("trending to the low end", words) and the Q2 2020 release ("lower half", words), then $5.05-5.20 (Q3
+  2020); 2021 $5.00-5.30 from the 8-K of 2021-01-28 (after the close, so 2021-01-29; its exhibit 99.2 states the measure: "basic EPS available
+  to Duke Energy Corporation common stockholders, adjusted for the per share impact of special items"), then $5.15-5.30 (Q3 2021). From 2020
+  the company's EPS is basic ("Beginning in 2020, Duke Energy will use adjusted basic EPS ...", the Q4 2019 release; basic and diluted equal
+  in 2018-2020), so the 2020-2021 guides carry `eps_kind` "adjusted EPS (basic)" (new, text only). The releases' 4-6% (then 5-7%) long-term
+  growth words give no field. No revenue or margin guide in numbers, so BASE is the latest quarter's operating revenue growth plus the
+  buyback term, as before (the 2018-2021 equity forwards, ATM issuance and preferred stock reach it through the share counts).
+- **History vintages.** Four (the FY2017-FY2020 10-Ks, no year's revenue restated). The FY2017-FY2019 10-Ks' Item 6 gives five years of
+  revenue, continuing EPS and dividends ("Basic and diluted" from FY2019); the FY2020 10-K's Item 6 is "This is not applicable for any of the
+  Duke Energy Registrants.", so its vintage takes 2018-2020 from the statement of operations and the dividend from its EPS note, the rest
+  carried (`carried_from`); each holds the ten fiscal years to the latest one. The 10-K/A of 2018-02-22 changes no figure (`no_change_8k`).
+  No Q4 release restates an earlier year (`restates` empty). A Q4 print extends the history until its 10-K (1, 2, 1 and 2 dates).
+- **The prints' figures.** Operating revenues, pre-tax income and net income from each release's statement of operations; from Q2 2018 the
+  franchise segments come from the condensed consolidating statements of operations, and a Q4 quarter's revenue and pre-tax income from the
+  consolidating table for the two fourth quarters (asserted equal to the year less the Q3 release's nine months), Q4 2017's from the
+  subtraction and the release's tax table as in 2014-2017. The frozen franchise EBIT signal stays Electric Utilities and Infrastructure plus
+  Gas Utilities and Infrastructure, operating income plus total other income and expenses, as published: the ACP charges ($2,078 million in
+  Gas Utilities' equity earnings) make Q2 2020's sum negative ($(681)M), so Q2 2021's growth is measured on its absolute value (+316.6%; the
+  CAT and SPGI rule, now `growth` in `build_duk.py` for this signal too, with the print's `usfeg_note`), and the Q4 2020 coal ash charge in
+  Electric Utilities makes that quarter -85.1%. Duke Energy Carolinas' GWh sales from the electric operating statistics ("Total
+  Consolidated Electric Sales" row, its dash varying by release). The Q4 2020 release's consolidating table is titled "Year Ended December
+  2020" (read as such).
+- **Release timing.** Fourteen earnings 8-Ks came before the open; the Q3 2018 (2018-11-02) and Q3 2019 (2019-11-08) releases came on a
+  Friday, so those weeks are dated the release day; the Q1 2020 (2020-05-11 18:19 ET) and Q3 2021 (2021-11-03 18:03 ET) releases came after
+  the close and count from the next trading day. The FY2017 10-K came after the close (2018-02-22), the FY2018-FY2020 10-Ks during the session
+  (dated their days).
+- **Dividends**, the first filing that states each new rate: the Q3 10-Qs' tables ($0.9275, $0.945, $0.965, $0.985 a quarter; the releases
+  print none). No split, distribution, listing change or name change in the range; the builder still asserts Yahoo's four factors. The GIC
+  investment (19.9% of Duke Energy Indiana, first closing 2021-09-08) is a noncontrolling interest in the figures as published; the Series A
+  (2019-03-29) and Series B (2019-09-12) preferred stock reach EPS as published ("available to" common stockholders from 2019).
+- **Durability: DURABLE, risk 2.** No FY2017-FY2020 10-K contains "cyclical" (asserted). Label only.
+- **Themes read on Duke's own filings.** EV (2020-01-01) and CRYPTO (2020-10-21) go live in the range and join `READ_THEMES`; each vintage
+  carries its own 10-K's reading of every live theme (`theme_reads`). CLOUD: the FY2018-FY2020 10-Ks' one sentence ("Our information
+  technology systems are dependent upon global communications and cloud service providers ...") is Duke's own IT, a service it buys; the
+  FY2017 10-K has no "cloud". EV: the FY2017, FY2019 and FY2020 10-Ks' electric vehicle words are Duke's own utility programs (a Florida
+  charging pilot, a Kentucky EV infrastructure pilot): electric vehicles are load an electric utility serves, not a business the theme
+  displaces (the AEP, D and PCG reading). CRYPTO: no crypto, bitcoin, blockchain or digital currency words (asserted). ECOMMERCE and STREAMING:
+  no words. ENERGY_TRANSITION: no reserves or refinery of Duke's own (asserted), its coal bought under contracts with mining operators; the
+  FY2020 10-K's one "coal reserves" sentence is the domestic market's ("There are adequate domestic coal reserves to serve Electric Utilities
+  and Infrastructure's coal generation needs through end of life."). The watch list stays empty.
+- **Anachronism list:** nothing added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates**, the only warnings being 9 on the dates from 2021-11-05 for "2025" inside the Q3 2021
+  release's own quoted sentence ("reaffirms long-term adjusted EPS growth rate of 5% to 7% through 2025", a forecast). The runs went three at
+  a time, so `index.json` was rebuilt afterwards with one `retro_tool index` (731 DUK entries; it parses).
+- **Forward references:** a first draft carried 2 (a vintage note naming the "available" wording of 2019 in the FY2017-FY2018 vintages, an
+  8-K note naming the coming Q1 2020 release), caught by `forward_refs.py` and fixed before validation: 0 in the 111 dated facts.
+  **Self-text scan:** a first draft's notes carried "NC DEQ" (an abbreviation of the author's) and a method year; reworded: 0 misses of 1,009
+  tokens over 111 facts (99 dated filings; the source-id prefix "DK" and "EBIT" allowed as method words).
+- **Controls** (`controls_duk_1821.py`, in memory, 2017-12-29 and the 209 dates): raising each print's franchise EBIT (the rate
+  re-derived by the builder's `growth`), each Q4 print's full-year revenue, each vintage's last-year revenue, each of its theme readings and
+  its CLOUD note, each guide's low end, measure note and words, setting each dividend to $0.99 and the listing's exchange to CTRL change no
+  model dated before its publication: 80 controls, 69 changing the first weekly date on or after it; 7 inert as encoded (the FY17 vintage's EV
+  and CRYPTO readings and the FY18 CRYPTO reading, in force only before those themes go live; the four CLOUD notes, superseded by
+  `theme_reads`); the FY18 EV and FY19 CRYPTO readings change from each theme's first live date (2020-01-03, 2020-10-23) and the 8-K of
+  2021-01-28's range (its low end and measure note) from the Q4 2020 print (2021-02-12), when FY2021 becomes the current year.
+- **Leak scan:** 123 hits in 62,579 (model, later token) pairs, every one the words "after the close" from earlier sources' filing times
+  (the 2010-2013 "during the session" case); the latest print in force shows a token of its own in 209 of 209 models.
+- **Regression:** the 521 models of 2008-2017 rebuild byte-identical; the shared code is untouched but for the firewall tool's DUK plant.
+- **Firewall** (run after the set-up, build and validation outputs were committed, serially): 0 files changed and no planted text at all 18
+  cutoffs above (529 to 731 dates each). The plant (the 2008-2017 one, extended): the planted print carries the adjusted-EPS fields and a
+  negative-EBIT note, the planted vintage's EV and CRYPTO readings are planted, and a later guide for each year guided before the cutoff, the
+  cutoff's year and the next names a planted EPS kind (usable on its planted measure note), on top of the earlier plants (absurd print,
+  full-year actuals restating every year, an 8-K revision, a later vintage with planted texts, figures and theme readings, later basis
+  statements and guides, a 1-for-3 split, dividend, listing, distribution, successor issuer, company name, prices from the cutoff times 10).
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 164, FAIR 33, CHEAP 12; AVOID 105, WATCHLIST 92, ACCUMULATE 11, BUY 1.** RICH on the 7 dates to 2018-02-16 (18.0x FY17E
+  $4.55 against a 19.2x ten-year median); CHEAP or FAIR on the 23 dates from the Q4 2017 print to 2018-07-27 (16.0-17.1x FY18E $4.70); RICH
+  on the 53 dates from 2018-08-03 to 2019-08-02 and on most dates to 2020-03-13 (FAIR on 2019-08-07 to 2019-08-23 and 2019-11-08 to
+  2020-01-10); CHEAP on 2020-03-20 to 2020-04-03 (13.0x FY20E $5.25 on 2020-03-20), 2020-05-01 to 2020-05-08 and 2020-06-26, FAIR on
+  2020-05-13 and 2020-07-02 to 2020-07-10; RICH on all 77 dates from 2020-07-17 to the last (15.6-20.3x the FY2020 and FY2021 guides'
+  midpoints against medians of 19.0-19.3x).
+- **The window:** ten full years on every date (from 2008-01-07 on the first date to 2012-01-03 on the last), none of its days priced with
+  Spectra; its median 19.0-19.3x. Its 2017-2021 days are priced against the adjusted years and its earlier days against GAAP (the seam above).
+- **BEAR:** 2012's -33.2%/yr (the carried 2011 $3.34 against the restated 2012 $2.23, the seam of the FY2016 10-K) on every date, as 2011
+  and 2012 stay in the ten years through the FY2020 vintage.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_duk_1821.py`; no outcome consulted):
+- every data signal at its XBULL value: 86 classes (RICH to FAIR 70, RICH to CHEAP 12, FAIR to CHEAP 4); at its BEAR value: 45 (FAIR to RICH
+  33, CHEAP to RICH 12);
+- GAAP throughout from 2017 (the history, Q4 years and prints at GAAP, every guide display only, FY2020 kept at $1.71 as the builder cannot
+  exclude a latest year): 41 classes and 78 tiers (FAIR to RICH 26, RICH to CHEAP 7, CHEAP to FAIR 4, FAIR to CHEAP 3, RICH to FAIR 1), all
+  from 2018-02-21 to 2020-07-31: **the batch's largest encoding call**;
+- the GAAP history from 2017 alone (prints adjusted, guides used): 36 classes;
+- a five-year P/E window: 33 classes;
+- every 2018-2021 guide display only (the adjusted history kept): 28 classes and 66 tiers;
+- the prints at reported EPS (the adjusted history and guides kept): 14 classes;
+- the franchise signal, or the margin signal, at BASE on the ACP and coal ash quarters (Q2 2020, Q4 2020, Q2 2021): 0 classes each;
+- the Spectra distribution's reading (decided in 2008): 0 by construction, no window day before 2007-01-03 remaining.
+
+Judgement calls that could carry hindsight:
+- the reading of Duke's measure as removing only one-offs from 2017, which makes the history adjusted from 2017 (and keeps FY2020 at $5.12
+  rather than excluding a GAAP $1.71), the prints adjusted from Q1 2018 and every guide usable: 41 classes the other way, 36 for the history
+  alone; decided by a builder who knows how 2018-2021 went, on the series' 2008 rule;
+- the seam between the GAAP 2008-2016 years and the adjusted 2017 on (the 2016 add-back of International Energy keeping 2016 at GAAP);
+- the frozen franchise EBIT and pre-tax margin signals left as published through the ACP and coal ash quarters, with the absolute-value
+  rule for Q2 2021's growth (0 classes either way);
+- the Q4 2017 print kept on reported EPS, and DURABLE with an empty watch list, EV and CRYPTO read as out of scope for an electric utility;
+- the parts of the filings listed above as not read: a number guided only on a call or in a presentation would be missed, though every
+  release and every 8-K's text was read.
+
 ## PEG (Public Service Enterprise Group Incorporated): the eighty-sixth ticker, in staging, 2008-2009
 
 The PEG series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

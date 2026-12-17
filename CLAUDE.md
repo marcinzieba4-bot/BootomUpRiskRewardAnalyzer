@@ -3730,7 +3730,21 @@ touching either directory.
   mining operators; `theme_reads`, text only); "International Disposal Group" joins the anachronism list; RICH 153, FAIR 37, CHEAP 18 of 208
   dates; a five-year window moves 65 classes, the signals at BEAR 55, the adjusted EPS throughout 52, every range used as published 40, the
   Spectra distribution as a split 38, the 2016-2017 ranges display only 17; built in a new session without opening the 2008-2013 outcomes or
-  findings (retro/README.md, "DUK 2014-2017").
+  findings (retro/README.md, "DUK 2014-2017"). From 2018 (a full-data batch, `gen_duk_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates,
+  2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (the FY2020 10-K's Item 6 "not
+  applicable", so 2018-2020 from its statement of operations, the rest carried; no year restated); the company's measure removes special
+  items only and every special item of 2017-2020 is a listed one-off (the Tax Act, impairments, rate case and coal ash settlements, severance,
+  the Atlantic Coast Pipeline cancellation), so each year from 2017 is its adjusted EPS from the Q4 release (FY17 $4.57, FY18 $4.72, FY19
+  $5.06, FY20 $5.12; GAAP $4.37, $3.73, $5.07, $1.71, which at GAAP the AAPL FY2002 test would exclude), the series' 2008 rule, 2016 staying
+  GAAP (its adjusted figure adds back International Energy; a seam); the prints carry adjusted EPS from Q1 2018 (op_measure 'special items',
+  new in `build_duk.py`), Q4 2017 reported; every guide usable (2018 $4.55-4.85 to 2021 $5.15-5.30, the 8-K of 2021-01-28's 2021 range
+  included; basic EPS from 2020, `eps_kind`); the franchise EBIT as published through the ACP and coal ash quarters, Q2 2021's growth on a
+  negative year-ago sum's absolute value (`growth`, the CAT rule); dividends $0.9275 to $0.985 from the Q3 10-Qs; the GIC interest in Duke
+  Energy Indiana and the preferred stock as published; DURABLE; EV and CRYPTO join the themes read on each 10-K's words, all out of scope (EV
+  as load an electric utility serves, the cloud words Duke's own IT, no crypto words, no reserves of its own; `theme_reads`, text only); no
+  anachronism added; RICH 164, FAIR 33, CHEAP 12 of 209 dates; the signals at XBULL move 86 classes, at BEAR 45, GAAP throughout from 2017 41,
+  a five-year window 33, every guide display only 28; built in a new session without opening the 2008-2017 outcomes or findings
+  (retro/README.md, "DUK 2018-2021").
   PEG (Public Service Enterprise Group Incorporated, NYSE: PEG, CIK 788784), the eighty-sixth ticker, sits in `staging/retrospective/PEG` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the AEP machinery (`build_peg.py`,
   `peg_engine.py.tmpl`, `retro/generators/peg/`); the 10-K and 10-Q are combined filings with PSE&G, PSEG Power and PSEG Energy Holdings, so
