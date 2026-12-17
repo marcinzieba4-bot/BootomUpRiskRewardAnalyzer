@@ -1,0 +1,330 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BRK.B",
+ "company": "Berkshire Hathaway Inc.",
+ "as_of": "2026-06-26",
+ "price_date": "2026-06-26",
+ "price": 498.66,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Berkshire rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Berkshire combines insurance and reinsurance with a diversified group of operating businesses.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Berkshire combines insurance and reinsurance with a diversified group of operating businesses.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.37x; +78% to EPP floor; model-vs-market gap +0.98; conservative 2yr -33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.37,
+  "ratio_b_fmt": "3.37x",
+  "epp": 279.38,
+  "epp_gap_pct": 78.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": 0.022,
+  "adj_composite": 2.272,
+  "market_composite": 1.29,
+  "adj_gap": 0.98,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": -32.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 8.89,
+    "pe": 6.3,
+    "price": 56.01,
+    "desc": "EPS -46.5%/yr (worst year FY16-FY25 ex-FY17 ex-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 34.81,
+    "pe": 10.9,
+    "price": 379.43,
+    "desc": "EPS +5.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 40.14,
+    "pe": 15.7,
+    "price": 630.2,
+    "desc": "EPS +13.7%/yr (FY16-FY25 ex-FY17 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 338.44,
+    "pe": 119.9,
+    "price": 40578.96,
+    "desc": "EPS +230.2%/yr (best 2-yr run FY16-FY25 ex-FY17 ex-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.37,
+   "epp_gap_pct": 78.5,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 78.5,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -32.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 78.5,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.93,
+   "epp_gap_pct": 78.5,
+   "adj_gap": 1.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.94,
+   "epp_gap_pct": 78.5,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.37,
+   "epp_gap_pct": 78.5,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.37,
+   "epp_gap_pct": 33.9,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.37,
+   "epp_gap_pct": 78.5,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BRK.B (retrospective, 2026-06-26) ✕ AVOID — Ratio B 3.37x (88.8% downside to Bear $56.01 / +26.4% upside to Bull $630.20) | Adj composite 2.27 vs market 1.29: gap +0.98 [UNDERVALUED] | +78% above the EPP floor $279.38 (9x FY26E $31.04) | Conservative 2-yr case: -32.8% total (-16.4%/yr) | At 16.1x FY26E the 15% hurdle price $659.48 sits above the BULL case; FY2025 GAAP earnings per Class B equivalent anchor the valuation. Revenue +4.4% YoY in Q1 FY2026, forward revenues +4.4% (Q1 FY2026 revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BRKH1998",
+   "url": "https://www.berkshirehathaway.com/1998ar/1998ar.pdf",
+   "published": "1999-03-30",
+   "title": "Berkshire Hathaway FY1998 annual report, earnings p. 23, MD&A p. 42 (10-K 0000950150-99-000379)",
+   "accepted_et": "1999-03-30T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH2000",
+   "url": "https://www.berkshirehathaway.com/2000ar/2000ar.pdf",
+   "published": "2001-03-30",
+   "title": "Berkshire Hathaway FY2000 annual report, earnings p. 25, MD&A p. 46, selected financial data p. 22 (10-K 0000950150-01-000114)",
+   "accepted_et": "2001-03-30T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH1999",
+   "url": "https://www.berkshirehathaway.com/1999ar/1999ar.pdf",
+   "published": "2000-03-29",
+   "title": "Berkshire Hathaway FY1999 annual report, earnings p. 23, MD&A p. 43 (10-K 0000950150-00-000239)",
+   "accepted_et": "2000-03-29T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH2001",
+   "url": "https://www.berkshirehathaway.com/2001ar/2001ar.pdf",
+   "published": "2002-04-01",
+   "title": "Berkshire Hathaway FY2001 annual report, earnings p. 23, MD&A p. 47, selected financial data p. 20 (10-K 0000950150-02-000303)",
+   "accepted_et": "2002-03-29T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH2002",
+   "url": "https://www.berkshirehathaway.com/2002ar/2002ar.pdf",
+   "published": "2003-03-28",
+   "title": "Berkshire Hathaway FY2002 annual report, earnings p. 28, MD&A p. 52, selected financial data p. 24 (10-K 0000950150-03-000377)",
+   "accepted_et": "2003-03-27T17:19:22-05:00"
+  },
+  {
+   "id": "BRKH2003",
+   "url": "https://www.berkshirehathaway.com/2003ar/2003ar.pdf",
+   "published": "2004-03-15",
+   "title": "Berkshire Hathaway FY2003 annual report, earnings p. 27, MD&A p. 52, selected financial data p. 24 (10-K 0000950150-04-000327)",
+   "accepted_et": "2004-03-12T17:23:17-05:00"
+  },
+  {
+   "id": "BRKH2004",
+   "url": "https://www.berkshirehathaway.com/2004ar/2004ar.pdf",
+   "published": "2005-03-15",
+   "title": "Berkshire Hathaway FY2004 annual report, earnings p. 30, MD&A p. 57, selected financial data p. 27 (10-K 0000950129-05-002423)",
+   "accepted_et": "2005-03-15T14:59:29-05:00"
+  },
+  {
+   "id": "BRKH2005",
+   "url": "https://www.berkshirehathaway.com/2005ar/2005ar.pdf",
+   "published": "2006-03-13",
+   "title": "Berkshire Hathaway FY2005 annual report, earnings p. 28, MD&A p. 56, selected financial data p. 55 (10-K 0000950129-06-002521)",
+   "accepted_et": "2006-03-10T19:21:39-05:00"
+  },
+  {
+   "id": "BRKH2006",
+   "url": "https://www.berkshirehathaway.com/2006ar/2006ar.pdf",
+   "published": "2007-03-02",
+   "title": "Berkshire Hathaway FY2006 annual report, earnings p. 28, MD&A p. 54, selected financial data p. 53 (10-K 0000950134-07-004573)",
+   "accepted_et": "2007-03-01T16:16:44-05:00"
+  },
+  {
+   "id": "BRK2018Q4",
+   "title": "Q4 FY2018 results (10-K 0001193125-19-048926)",
+   "url": "https://www.berkshirehathaway.com/2018ar/2018ar.pdf",
+   "published": "2019-02-25",
+   "accepted_et": "2019-02-25T06:20:28-05:00"
+  },
+  {
+   "id": "BRK2019Q4",
+   "title": "Q4 FY2019 results (10-K 0001564590-20-005874)",
+   "url": "https://www.berkshirehathaway.com/2019ar/2019ar.pdf",
+   "published": "2020-02-24",
+   "accepted_et": "2020-02-24T06:23:37-05:00"
+  },
+  {
+   "id": "BRK2020Q4",
+   "title": "Q4 FY2020 results (10-K 0001564590-21-009611)",
+   "url": "https://www.berkshirehathaway.com/2020ar/2020ar.pdf",
+   "published": "2021-03-01",
+   "accepted_et": "2021-03-01T06:22:33-05:00"
+  },
+  {
+   "id": "BRK2017Q4",
+   "title": "Q4 FY2017 results (10-K 0001193125-18-057033)",
+   "url": "https://www.berkshirehathaway.com/2017ar/2017ar.pdf",
+   "published": "2018-02-26",
+   "accepted_et": "2018-02-26T06:12:56-05:00"
+  },
+  {
+   "id": "BRK2021Q4",
+   "title": "Q4 FY2021 results (10-K 0001564590-22-007322)",
+   "url": "https://www.berkshirehathaway.com/2021ar/2021ar.pdf",
+   "published": "2022-02-28",
+   "accepted_et": "2022-02-28T06:04:52-05:00"
+  },
+  {
+   "id": "BRK2022Q4",
+   "title": "Q4 FY2022 results (10-K 0000950170-23-004451)",
+   "url": "https://www.berkshirehathaway.com/2022ar/2022ar.pdf",
+   "published": "2023-02-27",
+   "accepted_et": "2023-02-27T06:04:49-05:00"
+  },
+  {
+   "id": "BRK2023Q4",
+   "title": "Q4 FY2023 results (10-K 0000950170-24-019719)",
+   "url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+   "published": "2024-02-26",
+   "accepted_et": "2024-02-26T06:08:31-05:00"
+  },
+  {
+   "id": "BRK2024Q4",
+   "title": "Q4 FY2024 results (10-K 0000950170-25-025210)",
+   "url": "https://www.berkshirehathaway.com/2024ar/2024ar.pdf",
+   "published": "2025-02-24",
+   "accepted_et": "2025-02-24T06:03:00-05:00"
+  },
+  {
+   "id": "BRK2025Q4",
+   "title": "Q4 FY2025 results (10-K 0001193125-26-083899)",
+   "url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+   "published": "2026-03-02",
+   "accepted_et": "2026-03-02T06:02:28-05:00"
+  },
+  {
+   "id": "BRKR2025Q4",
+   "title": "Q4 FY2025 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+   "published": "2026-03-02"
+  },
+  {
+   "id": "BRK2025Q3",
+   "title": "Q3 FY2025 results (10-Q 0001193125-25-261548)",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf",
+   "published": "2025-11-03",
+   "accepted_et": "2025-11-03T06:03:48-05:00"
+  },
+  {
+   "id": "BRK2026Q1",
+   "title": "Q1 FY2026 results (10-Q 0001193125-26-202243)",
+   "url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+   "published": "2026-05-04",
+   "accepted_et": "2026-05-04T06:01:27-04:00"
+  },
+  {
+   "id": "BRKR2026Q1",
+   "title": "Q1 FY2026 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+   "published": "2026-05-04"
+  },
+  {
+   "id": "BRKS",
+   "published": "2010-01-21",
+   "title": "Berkshire Class B split and conversion ratio",
+   "url": "https://www.berkshirehathaway.com/news/jan2010.pdf"
+  },
+  {
+   "id": "BRKR2018Q1",
+   "title": "Q1 FY2018 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/may0518.pdf",
+   "published": "2018-05-07"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-06-26",
+   "title": "Daily BRK.B and S&P 500 prices through the as-of date",
+   "url": "https://finance.yahoo.com/quote/BRK-B/history"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

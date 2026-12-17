@@ -1,0 +1,372 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MS",
+ "company": "Morgan Stanley",
+ "as_of": "2013-08-16",
+ "price_date": "2013-08-16",
+ "price": 26.47,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2; Morgan Stanley rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "theme_watch": [],
+  "evidence": [
+   "K2006"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; +10929% to EPP floor; model-vs-market gap -0.71; conservative 2yr -97%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 0.24,
+  "epp_gap_pct": 10929.2,
+  "epp_adj": -0.3,
+  "proxy_composite": 3.2,
+  "sca": 0.1,
+  "adj_composite": 3.0,
+  "market_composite": 3.71,
+  "adj_gap": -0.71,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -96.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 11.1,
+    "price": 0.0,
+    "desc": "EPS -98.4%/yr (worst year FY03-FY12 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.03,
+    "pe": 17.1,
+    "price": 0.51,
+    "desc": "EPS +16.5%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 0.03,
+    "pe": 41.9,
+    "price": 1.26,
+    "desc": "EPS +16.5%/yr (FY03-FY12 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.05,
+    "pe": 903.5,
+    "price": 45.18,
+    "desc": "EPS +57.3%/yr (best 2-yr run FY03-FY12 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 41.36,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 8723.3,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 10929.2,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -96.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MS (retrospective, 2013-08-16) ✕ AVOID — Ratio B infx (100.0% downside to Bear $0.00 / -95.2% upside to Bull $1.26) | Adj composite 3.00 vs market 3.71: gap -0.71 [OVERVALUED] | +10929% above the EPP floor $0.24 (12x FY13E $0.02) | Conservative 2-yr case: -96.8% total (-48.4%/yr) | At 1323.5x FY13E the 15% hurdle price $35.01 sits above the BULL case; revenue +22.5% YoY in Q2 FY2013, forward revenues +22.5% (Q2 FY2013 net revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "K2006",
+   "published": "2007-02-13",
+   "title": "Morgan Stanley FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
+   "supports": "Business segments and market risks"
+  },
+  {
+   "id": "H97",
+   "published": "2002-02-15",
+   "title": "Morgan Stanley Dean Witter FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+   "supports": "Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2002-02-14",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H98",
+   "published": "2003-02-19",
+   "title": "Morgan Stanley FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt",
+   "supports": "Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2003-02-19",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H99",
+   "published": "2004-10-29",
+   "title": "Morgan Stanley October 2004 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2004-10-28",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H00",
+   "published": "2005-10-13",
+   "title": "Morgan Stanley October 2005 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.",
+   "filed": "2005-10-12",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+   "shares_filed": "2002-02-14"
+  },
+  {
+   "id": "H01",
+   "published": "2006-02-13",
+   "title": "Morgan Stanley FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt",
+   "supports": "Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.",
+   "filed": "2006-02-13",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "shares_filed": "2004-10-28"
+  },
+  {
+   "id": "H02_06",
+   "published": "2007-10-26",
+   "title": "Morgan Stanley October 2007 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.",
+   "filed": "2007-10-26",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "shares_filed": "2004-10-28"
+  },
+  {
+   "id": "K2007",
+   "published": "2008-01-29",
+   "accepted_et": "2008-01-28T20:55:31-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
+   "title": "Morgan Stanley FY2007 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+  },
+  {
+   "id": "K2008",
+   "published": "2009-01-29",
+   "accepted_et": "2009-01-28T21:54:54-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
+   "title": "Morgan Stanley FY2008 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+  },
+  {
+   "id": "AUG09",
+   "published": "2009-08-25",
+   "title": "Morgan Stanley 8-K MSCI disposal and two-class EPS",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509180548/0001193125-09-180548.txt",
+   "supports": "Exhibit 99.3 Selected Financial Data. Exhibit 99.1 diluted shares, tax and segment revenue.",
+   "filed": "2009-08-25",
+   "accepted_utc": "2009-08-24T23:06:59.000Z"
+  },
+  {
+   "id": "K2009",
+   "published": "2010-02-26",
+   "accepted_et": "2010-02-26T15:34:34-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
+   "title": "Morgan Stanley FY2009 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+  },
+  {
+   "id": "K2010",
+   "published": "2011-03-01",
+   "accepted_et": "2011-02-28T16:44:00-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
+   "title": "Morgan Stanley FY2010 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+  },
+  {
+   "id": "R2007Q4",
+   "published": "2007-12-19",
+   "accepted_et": "2007-12-19T07:31:01-05:00",
+   "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2011",
+   "published": "2012-02-28",
+   "accepted_et": "2012-02-27T16:49:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
+   "title": "Morgan Stanley FY2011 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+  },
+  {
+   "id": "R2008Q4",
+   "published": "2008-12-17",
+   "accepted_et": "2008-12-17T08:00:48-05:00",
+   "title": "Q4 FY2008 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308009902/0001157523-08-009902.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2012",
+   "published": "2013-02-27",
+   "accepted_et": "2013-02-26T17:13:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
+   "title": "Morgan Stanley FY2012 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
+  },
+  {
+   "id": "R2009Q4",
+   "published": "2010-01-20",
+   "accepted_et": "2010-01-20T08:01:19-05:00",
+   "title": "Q4 FY2009 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752310000201/0001157523-10-000201.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2010Q4",
+   "published": "2011-01-20",
+   "accepted_et": "2011-01-20T07:30:41-05:00",
+   "title": "Q4 FY2010 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752311000250/0001157523-11-000250.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2011Q4",
+   "published": "2012-01-19",
+   "accepted_et": "2012-01-19T07:15:49-05:00",
+   "title": "Q4 FY2011 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752312000193/0001157523-12-000193.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2012Q4",
+   "published": "2013-01-18",
+   "accepted_et": "2013-01-18T07:16:03-05:00",
+   "title": "Q4 FY2012 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313000173/0001157523-13-000173.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2013Q1",
+   "published": "2013-04-18",
+   "accepted_et": "2013-04-18T07:15:30-04:00",
+   "title": "Q1 FY2013 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313001842/0001157523-13-001842.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "Q1K2013",
+   "published": "2013-05-08",
+   "accepted_et": "2013-05-07T16:16:08-04:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513204446/0001193125-13-204446.txt",
+   "title": "Morgan Stanley Q1 FY2013 Form 10-Q",
+   "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+  },
+  {
+   "id": "R2013Q2",
+   "published": "2013-07-18",
+   "accepted_et": "2013-07-18T07:15:37-04:00",
+   "title": "Q2 FY2013 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313003385/0001157523-13-003385.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "Q2K2013",
+   "published": "2013-08-05",
+   "accepted_et": "2013-08-02T16:08:55-04:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513317186/0001193125-13-317186.txt",
+   "title": "Morgan Stanley Q2 FY2013 Form 10-Q",
+   "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-08-16",
+   "title": "Yahoo Finance daily MS and S&P 500 prices",
+   "url": "https://finance.yahoo.com/quote/MS/history",
+   "supports": "Prices and market statistics through this date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

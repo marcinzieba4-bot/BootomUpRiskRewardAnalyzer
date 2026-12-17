@@ -57,8 +57,13 @@ def main():
     ap.add_argument("--show", type=int, default=60)
     a = ap.parse_args()
     sheet = load_sheet(a.ticker)
+    # Class B uses brkb. Include numbered engine versions, but never let
+    # unrelated templates (e.g. MSFT when scanning MS) mask a later fact.
+    stem = a.ticker.lower().replace(".", "")
+    pattern = re.compile(re.escape(stem) + r"\d*_engine\.py\.tmpl")
     engine = "\n".join(open(p, encoding="utf-8").read()
-                       for p in glob.glob(os.path.join(RETRO, "templates", f"{a.ticker.lower()}*engine*.tmpl")))
+                       for p in glob.glob(os.path.join(RETRO, "templates", "*_engine.py.tmpl"))
+                       if pattern.fullmatch(os.path.basename(p)))
     if not engine:
         sys.exit(f"no engine template for {a.ticker} in retro/templates")
     facts = sorted(((p, lab, tokens(lab, f)) for p, lab, f in dated_facts(sheet)), key=lambda x: x[0])

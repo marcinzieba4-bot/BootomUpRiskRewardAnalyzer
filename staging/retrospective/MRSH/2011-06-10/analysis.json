@@ -1,0 +1,251 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRSH",
+ "company": "Marsh & McLennan Companies, Inc.",
+ "as_of": "2011-06-10",
+ "price_date": "2011-06-10",
+ "price": 29.61,
+ "methodology": "House v2, retro method r2. Reported segment revenue and operating margin.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K06",
+   "Q1-2011"
+  ],
+  "why": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth."
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.42x; -8% to EPP floor; model-vs-market gap +1.25; conservative 2yr +76%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.42,
+  "ratio_b_fmt": "0.42x",
+  "epp": 32.2,
+  "epp_gap_pct": -8.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.4,
+  "sca": 0.248,
+  "adj_composite": 2.848,
+  "market_composite": 1.6,
+  "adj_gap": 1.25,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 76.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.02,
+    "pe": 13.4,
+    "price": 13.67,
+    "desc": "EPS -20.5%/yr (worst year FY06-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.94,
+    "pe": 27.4,
+    "price": 53.16,
+    "desc": "EPS +9.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 5.4-yr median"
+   },
+   "BULL": {
+    "eps": 2.03,
+    "pe": 33.5,
+    "price": 68.0,
+    "desc": "EPS +12.4%/yr (FY06-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.7,
+    "pe": 38.0,
+    "price": 140.6,
+    "desc": "EPS +51.7%/yr (best 2-yr run FY06-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.41,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.38,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -20.0,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MMC (retrospective, 2011-06-10) ◉ BUY — Ratio B 0.42x (53.8% downside to Bear $13.67 / +129.7% upside to Bull $68.00) | Adj composite 2.85 vs market 1.60: gap +1.25 [UNDERVALUED] | -8% above the EPP floor $32.20 (20x FY11E $1.61) | Conservative 2-yr case: +76.5% total (+38.2%/yr) | At 18.4x FY11E the 15% hurdle price $39.16 sits at or below the BASE case; revenue +9.4% YoY in Q1 FY2011, forward revenues +9.4% (Q1 FY2011 revenue growth); no disruption theme has direct market evidence.",
+ "sources": [
+  {
+   "id": "K01",
+   "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
+   "published": "2002-03-29",
+   "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
+   "filing_date": "2002-03-29"
+  },
+  {
+   "id": "K02",
+   "title": "Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
+   "published": "2003-03-26",
+   "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
+   "filing_date": "2003-03-26"
+  },
+  {
+   "id": "K04",
+   "title": "Marsh & McLennan Companies FY2004 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
+   "filing_date": "2005-03-09"
+  },
+  {
+   "id": "K05",
+   "title": "Marsh & McLennan Companies FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
+   "filing_date": "2006-03-02"
+  },
+  {
+   "id": "K06",
+   "title": "Marsh & McLennan Companies FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
+   "filing_date": "2007-03-01"
+  },
+  {
+   "id": "K2010",
+   "title": "FY2010 Form 10-K, consolidated income statements",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 18:23 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312511047795/d10k.htm"
+  },
+  {
+   "id": "Q1-2011",
+   "title": "Q1 FY2011 results (Form 8-K)",
+   "published": "2011-05-04",
+   "filed": "accepted 2011-05-04 07:39 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000009/ex991q2011.htm"
+  },
+  {
+   "id": "Q3-2010",
+   "title": "Q3 FY2010 results (Form 8-K)",
+   "published": "2010-11-09",
+   "filed": "accepted 2010-11-09 07:26 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270910000049/ex993q2010.htm"
+  },
+  {
+   "id": "Q4-2010",
+   "title": "Q4 FY2010 results (Form 8-K)",
+   "published": "2011-02-15",
+   "filed": "accepted 2011-02-15 07:47 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000002/ex994q2010.htm"
+  },
+  {
+   "id": "R06",
+   "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
+   "published": "2007-06-12",
+   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "R09",
+   "title": "Marsh & McLennan Companies FY2009 Form 8-K revised financials, Kroll discontinued",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312510203651/0001193125-10-203651.txt",
+   "published": "2010-09-02",
+   "filed": "accepted 2010-09-02 12:19 ET (during market hours)"
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, MMC and S&P 500",
+   "published": "2011-06-10",
+   "url": "https://finance.yahoo.com/quote/MRSH/history/",
+   "supports": "Close, P/E history, range, volatility and beta through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}
