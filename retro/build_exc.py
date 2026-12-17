@@ -44,6 +44,14 @@ GAAP EPS stands on every date (the adjusted ranges display only); Constellation 
 2012-03-12 merger as published (a BGE column in the releases' consolidating statements; the deliveries signal stays ComEd and PECO);
 the dividend $0.31 a quarter from the Q1 2013 10-Q.
 
+2018-2021 (retro/README.md, "EXC 2018-2021"): four more vintages (the FY2017-FY2020 10-Ks, the ten fiscal years to the latest one; the
+FY2020 10-K has no Item 6, so its statement of operations' three years, the rest carried), GAAP every year (FY17 $3.97, FY18 $2.07, FY19
+$3.01, FY20 $2.01), each kept by the one-off tests on its Q4 release's listed items (from the Q4 2019 release read from the
+reconciliation by business unit), FY2016 still excluded; no filing gives a GAAP EPS range, so the last full year's GAAP EPS stands on
+every date (the adjusted ranges display only); ComEd's deliveries are not reported in the Q4 2018 to Q3 2019 releases (revenue only), so
+the deliveries signal is n/r there and scores BASE (the engine is None-tolerant); Nasdaq from 2019-09-25 (the 8-K of 2019-09-13); EV and
+CRYPTO read on each 10-K's words, out of scope; the planned separation of Generation (the 8-K of 2021-02-24) is text only while pending.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open; the four released on a Friday
 (2007-10-26, 2008-10-24, 2009-07-24, 2009-10-23) date their own week (the ACN Good Friday and AVGO rule).
@@ -53,6 +61,8 @@ Output goes to staging/retrospective/EXC until the series is added to the archiv
 Usage
   python3 retro/build_exc.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_exc.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_exc.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_exc.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_exc.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EXC/<AS_OF>
 """
@@ -144,11 +154,13 @@ def check_print(p):
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g1(r["rev_prior_m"], r["rev_m"]), "opm": mg(r["oi_m"], r["rev_m"]),
             "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "nuc_pct": g1(r["nuc_prior_gwh"], r["nuc_gwh"]),
-            "dlv_pct": g1(r["comed_prior_gwh"] + r["peco_prior_gwh"], r["comed_gwh"] + r["peco_gwh"]),
+            "dlv_pct": (None if r["comed_gwh"] is None else       # (EXC 2018-2021) ComEd's deliveries not reported: n/r
+                        g1(r["comed_prior_gwh"] + r["peco_prior_gwh"], r["comed_gwh"] + r["peco_gwh"])),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g1(r["eps_q_prior"], r["eps_q"]),
             "diluted_shares_m": r["dil_sh_m"]}
+    assert (r["comed_gwh"] is None) == (r["comed_prior_gwh"] is None), (p["quarter"], "ComEd's deliveries, both quarters or neither")
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
         assert p["q"] == 4 and FYA_KEYS <= set(p["fy_actual"]) <= FYA_KEYS | FYA_OPTIONAL and p["fy_actual"]["fy"] == p["fy"], \
             (p["quarter"], "fy_actual")
@@ -345,8 +357,10 @@ def build(as_of, facts, raw, spx, engine, out):
     assert len(live) == 1 or h.get("theme_note"), (as_of, "the vintage needs its reading of the live themes' words")
     # (EXC 2014-2017) a theme live after CLOUD is read on the vintage's own words ('theme_reads'); the builder refuses one without, and
     # refuses any theme past ENERGY_TRANSITION until its reading is decided
+    # (EXC 2018-2021) EV (live 2020-01-01) and CRYPTO (live 2020-10-21) are read the same way, each out of scope on the 10-Ks' words
     assert not later_live or (set(later_live) <= set(h.get("theme_reads", {}))
-                              and set(later_live) <= {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}), (as_of, "a live theme needs its reading", live)
+                              and set(later_live) <= {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}), \
+        (as_of, "a live theme needs its reading", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for a utility holding company on this date; none has dated evidence"
@@ -383,6 +397,12 @@ def build(as_of, facts, raw, spx, engine, out):
             why += "; no live theme is in scope, so the watch list is empty"
         else:
             why += "; no live theme's scope names a utility holding company, so the watch list is empty"
+    # (EXC 2018-2021) a separation announced and not completed by AS_OF is text only, in no figure (the pending-deal rule)
+    pending = [x for x in facts.get("pending_deals", []) if x["published"] <= as_of]
+    assert all(set(x) == {"published", "source", "kind", "note"} and x["kind"] == "separation" for x in pending), (as_of, "pending_deals")
+    assert not [x for x in facts.get("pending_deals", []) if x.get("completed", "9") <= as_of], (as_of, "a completed deal needs its encoding")
+    for x in pending:
+        why += "; " + x["note"]
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers")
@@ -399,7 +419,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     split_ids = [x["source"] for x in facts["splits"] if x["published"] <= as_of]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]] + split_ids
+           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]] + split_ids + [x["source"] for x in pending]
            + ([latest["shares_later"]["source"]] if latest.get("shares_later", {}).get("published", "9") <= as_of else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
@@ -419,7 +439,8 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = (f"Activity: {latest['sales_note']}; {latest['nuc_note']}; {latest['dlv_note']}; EPS {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
-    franchise_q = (f"{latest['quarter'].split()[0]} nuclear output {latest['nuc_pct']:+.1f}%, retail deliveries {latest['dlv_pct']:+.1f}%, "
+    dlv_txt = "n/r" if latest["dlv_pct"] is None else f"{latest['dlv_pct']:+.1f}%"   # (EXC 2018-2021) n/r: ComEd's not reported
+    franchise_q = (f"{latest['quarter'].split()[0]} nuclear output {latest['nuc_pct']:+.1f}%, retail deliveries {dlv_txt}, "
                    f"operating margin {opm:.2f}% ({opm_bp:+.0f}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     split_note = "; ".join(f"the {x['ratio']:g}-for-1 split effective {x['effective']} precedes the window (every per-share fact read "

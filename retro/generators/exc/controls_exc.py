@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 build_exc.py checks every print against its raw figures, so a print's control raises its nuclear supply 10% and its revenues 10% (the
 rates re-derived), each Q4 print's full-year GAAP EPS is raised $0.01, a share count published after its print (the Q1 2016 10-Q's) is
 raised by 100 million, each vintage's last-year EPS and revenue are raised, each EPS
-guide (GAAP or adjusted) is raised by $0.10, each dividend is set to $0.99 a quarter and the listing's exchange is set to CTRL.
+guide (GAAP or adjusted) is raised by $0.10, each dividend is set to $0.99 a quarter, the listing's exchange is set to CTRL and a
+pending deal's note to CTRL.
 """
 import argparse
 import contextlib
@@ -85,6 +86,10 @@ for i, d in enumerate(facts0["dividends"]):
 for i, x in enumerate(facts0["listings"]):
     if inside(x):
         cs.append((f"listing of {x['published']}, exchange CTRL", x["published"], lambda f, i=i: f["listings"][i].update(exchange="CTRL")))
+for i, x in enumerate(facts0.get("pending_deals", [])):    # (EXC 2018-2021) a pending separation's text
+    if inside(x):
+        cs.append((f"pending deal of {x['published']}, note CTRL", x["published"],
+                   lambda f, i=i: f["pending_deals"][i].update(note="CTRL")))
 try:
     base = build_all(facts0)
     bad = live = 0
