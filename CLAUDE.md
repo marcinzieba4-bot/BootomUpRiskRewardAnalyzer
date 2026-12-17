@@ -3595,7 +3595,20 @@ touching either directory.
   words and out of scope (no reserves, mine or refinery of its own; the GHG risk factor quoted, `theme_reads`, text only); no anachronism
   added; RICH 141, CHEAP 64, FAIR 3 of 208 dates; BASE at 0% on the Integrys quarters moves 51 classes (every CHEAP date of 2015-11-05 to
   2016-10-21), the signals at BEAR 53; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "WEC 2014-2017").
+  "WEC 2014-2017"). From 2018 (a full-data batch, `gen_wec_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (each
+  still prints its five-year selected data); EPS at the company's figure excluding only listed one-offs as decided in 2008: 2017 the Q4 2017
+  release's $3.14 without the Tax Cuts and Jobs Act's $0.65 deferred tax remeasurement benefit (GAAP $3.79; 11 classes, the batch's EPS
+  call), 2018 $3.34, 2019 $3.58 and 2020 $3.79 GAAP (no release lists a one-off), the Q4 2017 and Q4 2018 quarters at the reconciliation's
+  figures; BEAR 2015's -0.4%/yr on every date; the EPS ranges and points of every release (FY2018 $3.26-3.30, then $3.32; FY2019 $3.48-3.52
+  to $3.51-3.53; FY2020 $3.71-3.75, standing through COVID-19, then $3.74-3.76; FY2021 $3.99-4.03, first in the investor presentation of
+  2020-12-08, to $4.05-4.07), "top end of the range" words keeping the range; no revenue or margin guide, so BASE is the latest quarter's
+  revenue growth plus the buyback (Q1 2021's +27.6%, February 2021's gas costs, carries every CHEAP and FAIR date of 2021: 10 classes at 0%);
+  dividends $0.5525 to $0.6775 from the presentations' 'Annualized based on 1st quarter ... dividend', the 'planning to raise' sentences
+  intentions; DURABLE; EV and CRYPTO join the themes read on each 10-K's words, all out of scope, the cloud words quoted as an accounting
+  standard and the company's own hosted service contracts (`theme_reads`, `cloud_words`, text only); "ESG Progress Plan" joins the
+  anachronism list; RICH 197, CHEAP 8, FAIR 4 of 209 dates; the signals at XBULL move 17 classes, a five-year window 13; built in a new
+  session without opening the 2008-2017 outcomes or findings (retro/README.md, "WEC 2018-2021").
   DTE (DTE Energy Company, NYSE: DTE, CIK 936340), the eighty-third ticker, sits in `staging/retrospective/DTE` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D machinery (`build_dte.py`,
   `dte_engine.py.tmpl`, `retro/generators/dte/`) for the holding company of Detroit Edison (an electric utility) and MichCon (a gas utility)

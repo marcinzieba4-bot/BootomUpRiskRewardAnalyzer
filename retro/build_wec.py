@@ -42,6 +42,8 @@ filing that makes it so ('guide_basis_ends': the stand-alone FY2015 range from t
 from its 8-K until a vintage carries it ('company_names', the D and SPGI encoding); the pending Integrys acquisition is text until its
 close ('pending_deals', the D encoding); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on the vintage's own 10-K
 ('theme_reads', the D, AEP and ETR encoding), all out of scope; a vintage may carry its own key-trigger text ('key_tail').
+(WEC 2018-2021, retro/README.md "WEC 2018-2021") EV (2020-01-01) and CRYPTO (2020-10-21) are read on the vintage's own 10-K like the
+2015 themes, all out of scope; from the FY2018 10-K the vintage's cloud words are quoted in its CLOUD reading ('cloud_words' counts them).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open, none on a Friday.
@@ -87,6 +89,7 @@ FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "di
 FYA_OPTIONAL = {"restates"}         # (WEC 2014-2017) the year before, restated by the Q4 release ({year: {eps_normalized, note}})
 # (WEC 2014-2017) the live themes a vintage reads on its own 10-K's words ('theme_reads'), all out of scope for WEC on these dates
 READ_THEMES = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+READ_THEMES |= {"EV", "CRYPTO"}     # (WEC 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21), read on the vintage's own 10-K too
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 
 
@@ -367,7 +370,10 @@ def build(as_of, facts, raw, spx, engine, out):
     later = [k for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")]
     assert [k for _, k, _ in live][:2] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and set(later) <= READ_THEMES, \
         (as_of, "a live theme needs its scope reading for WEC first", live)
-    assert len(live) == 1 or h.get("cloud_words") == 0, (as_of, "CLOUD is live: the vintage's 10-K words must be read first")
+    # (WEC 2018-2021) from the FY2018 10-K the vintage's cloud words (an accounting standard's title, the company's own hosted service
+    # contracts) are read in its 'theme_reads' instead
+    assert len(live) == 1 or h.get("cloud_words") == 0 or "CLOUD" in h.get("theme_reads", {}), \
+        (as_of, "CLOUD is live: the vintage's 10-K words must be read first")
     assert not later or set(k for _, k, _ in live if k != "OFFSHORE") <= set(h.get("theme_reads", {})), \
         (as_of, "the vintage needs its own reading of every live theme")
     stage, watch, factors = "none", [], []
