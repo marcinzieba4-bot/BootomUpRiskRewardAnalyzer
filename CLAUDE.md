@@ -4247,7 +4247,7 @@ touching either directory.
   technology it adopts), DURABLE; no Yahoo factor, no anachronism added; RICH 157, FAIR 41, CHEAP 11 (every CHEAP and FAIR date on BASE:
   the +22-24% revenue quarters of 2017-2018 with Neoenergia, and Q2 2021 with the 2021 range); a five-year window moves 58 classes, the
   signals at XBULL 54 and at BEAR 51; verbatim 656/656, controls 61/61 (0 earlier), forward references 0, self-text 0 misses, leak scan 3
-  coincidences in byte-identical 2008-2009 models, firewall at 28 cutoffs (running); built in a new session without opening the 2008-2017 outcomes or
+  coincidences in byte-identical 2008-2009 models, firewall 0 changes at 28 cutoffs; built in a new session without opening the 2008-2017 outcomes or
   findings (retro/README.md, "IBE 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

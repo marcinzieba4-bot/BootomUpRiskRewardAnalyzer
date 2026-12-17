@@ -70649,7 +70649,8 @@ close of €10.09) (positive control 731/731), `forward_refs` 0 (three first-dra
 'Australian' in the Infigen note, removed before any outcome).
 
 **Firewall.** The IBE block also plants, from the cutoff, a net profit range in euros for every guided year and a reading of EV and
-CRYPTO. Run serially at 28 cutoffs (2018-01-01, each fact date of the range and 2022-01-01): running.
+CRYPTO. Run serially on 2026-12-17/18 at 28 cutoffs (2018-01-01, each fact date of the range and 2022-01-01): 0 files changed and 0
+models contain planted text at every one (522 to 731 models before each); `IBE.MC.json` and `_GSPC.json` parse after the runs.
 
 **Judgement calls that could carry hindsight.** The session knew what came after (the 2020-2021 rerating of renewables-heavy utilities,
 the PNM merger's failure, the share's later path). Made by the existing rules before any outcome: EPS from continuing operations once the
