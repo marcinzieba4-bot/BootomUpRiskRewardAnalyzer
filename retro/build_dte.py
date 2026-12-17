@@ -44,6 +44,11 @@ diluted shares come from the 10-Q accepted the same day ('figures_source'; a Q4 
 EV and CRYPTO join the themes each vintage reads on its own 10-K; the DT Midstream spin-off (2021-07-01) is a 'distributions' record,
 prices as traded, the history keeping DT Midstream until a filing restates it.
 
+From 2022 (retro/README.md, "DTE 2022-2026"): the 10-Ks print no five-year data, so each vintage takes its statement of operations'
+three years and carries the rest (the FY2021 10-K restates 2019-2021 from continuing operations, DT Midstream discontinued, 2018 and before
+keeping it, a seam as published); GENAI and GLP1 join the themes each vintage reads on its own 10-K; the pending DTE Vantage sale is text
+('pending_deals'), and the vintage's year-end cash is DTE Energy's consolidated cash, cash equivalents and restricted cash ('cash_note').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came after the close (counted from the next trading day; the Q2 2007
 release before the open); a release whose next trading day is a Friday dates its week on that day (the AVGO and NEM rule).
@@ -81,7 +86,8 @@ RULE_T_KEYS = {"elec": (1, False), "gwh": (1, False), "revenue": (1, False), "ep
                "margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 # (DTE 2014-2017) the live themes a vintage reads on its own 10-K's words ('theme_reads', from the FY2013 vintage)
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # EV and CRYPTO: DTE 2018-2021
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",   # EV and CRYPTO: DTE 2018-2021
+               "GENAI", "GLP1"}                                                                         # GENAI and GLP1: DTE 2022-2026
 ENCODED_FACTORS = {"2021-07-01"}    # Yahoo factors encoded as distributions: the DT Midstream spin-off (DTE 2018-2021)
 
 
@@ -271,6 +277,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no EPS guide in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
         guide_text = f"{fy_now}: no EPS, revenue or margin guide in numbers in scope (BASE takes {latest['quarter']} revenue growth)"
+    # (DTE 2022-2026) a pending deal is text until it closes ('pending_deals': the DTE Vantage sale, agreed 2026-11-01)
+    guide_text += "".join(f"; (pending) {d['note']}" for d in facts.get("pending_deals", [])
+                          if d["published"] <= as_of and not (d.get("closed") and d["closed"] <= as_of))
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short, fwd_period = (f"no {next_q} revenue guide, {latest['quarter']} revenue as reported",
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
@@ -473,7 +482,7 @@ GROUPS          = {R([tuple(g_) for g_ in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, the Electric Utility segment's net income {h['prev_fy_elec_pct']:+.1f}% (${h['prev_fy_elec_m']:,.0f}M), {h.get('utility_name', 'Detroit Edison')}'s electric sales and deliveries {h['prev_fy_gwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh); {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"{h['fy_label']} year-end cash ${h['cash_b']:.3f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+BALANCE_TEXT    = {R(f"{h['fy_label']} year-end cash ${h['cash_b']:.3f}B{(' (' + h['cash_note'] + ')') if h.get('cash_note') else ''}, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

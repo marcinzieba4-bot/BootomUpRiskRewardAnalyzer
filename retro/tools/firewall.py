@@ -157,6 +157,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 DTE          # DTE 2010-2013: also a planted CLOUD reading, utility and segment names and a sales note
     python3 retro/tools/firewall.py 2018-01-01 DTE          # DTE 2014-2017: also planted theme readings, a sales source and a basis statement's 'what'
     python3 retro/tools/firewall.py 2022-01-01 DTE          # DTE 2018-2021: also planted EV and CRYPTO readings, a figures source and a later distribution
+    python3 retro/tools/firewall.py 2026-12-12 DTE          # DTE 2022-2026: also planted GENAI and GLP1 readings, a cash note and a later pending deal
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
@@ -4062,6 +4063,11 @@ try:
         # (DTE 2018-2021) the vintage's EV and CRYPTO readings, the print's statement-figures source and note, and a later distribution
         v["theme_reads"].update({"EV": "PLANTED", "CRYPTO": "PLANTED"})
         last.update(figures_source=last["source"], figures_note="PLANTED")
+        # (DTE 2022-2026) the vintage's GENAI and GLP1 readings and cash note, and a later pending deal
+        v["theme_reads"].update({"GENAI": "PLANTED", "GLP1": "PLANTED"})
+        v["cash_note"] = "PLANTED"
+        f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "kind": "PLANTED", "closed": None,
+                                                  "note": "PLANTED"})
         f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "spin-off",
                                                   "note": "PLANTED", "completed_source": last["source"], "completed_note": "PLANTED"})
         for g in f["guides"]:
