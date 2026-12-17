@@ -4102,7 +4102,20 @@ touching either directory.
   verbatim 171/171, controls 18/18 (0 earlier, 0 inert), leak scan 6 benign hits, forward references 0, self-text 0 misses, firewall 0
   changes at 14 cutoffs; the branch `claude/isrg-valuation-analysis-QebH9`, any ISRG profile in `data/business_profiles.json`,
   `scripts/quality_classify.py`, `reports/*.json` and `reports/*.md`, any root signal model and the GLP1 theme's `hindsight_note` naming
-  ISRG are 2026 analyses or hindsight labels, never inputs; the XEL, IBE and ENEL batches are separate (retro/README.md, "ISRG").
+  ISRG are 2026 analyses or hindsight labels, never inputs; the XEL, IBE and ENEL batches are separate (retro/README.md, "ISRG") From 2010 (a full-data batch,
+  `gen_isrg_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (Item 6's five years, the years back to FY2004 carried with
+  their source, `carried_from`; millions and 0.1 million shares from the FY2010 10-K, the rounded figures replacing the exact ones; no
+  year restated); GAAP diluted EPS every year (FY09 $5.93, FY10 $9.47, FY11 $12.32, FY12 $15.98, the 2012 discrete tax benefits of $46.5
+  million under the mirror test; the Q3 2012 and Q3 2013 prints with their discrete tax benefits as reported); no EPS or revenue guide for
+  a year in any filing (the outlook on the calls), so the last full year's EPS stands and BASE is the latest quarter's revenue growth as
+  reported (+74.4% on Q1 2010 against the deferral-reduced Q1 2009, -7.2% on Q3 2013), but for the 8-K of 2013-07-08's preliminary Q2
+  2013 revenue (+7%, an estimate for the quarter just ended read as its guide, the TMO and AMD rule; one date); the five repurchase
+  authorizations and the 2013 accelerated repurchase text only; DURABLE; CLOUD (live 2012-10-30) out of scope, no 10-K containing the
+  word cloud (`cloud_note`, the TMO and SYK wording); no anachronism added; FAIR 155, CHEAP 46 (44 of them from 2013-03-08), RICH 8 of 209
+  dates; the signals at BEAR move 149 classes, at XBULL 101, a five-year window 39, FY2004-FY2005 out 37, FY2012 without its tax benefits
+  14; verbatim 253/253, controls 30/30 (0 earlier changes), leak scan 29 benign hits, forward references 0, self-text 0 misses, firewall 0
+  changes at 29 cutoffs; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ISRG 2010-2013").
   XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
   machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern

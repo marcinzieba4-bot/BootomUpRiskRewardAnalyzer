@@ -30,13 +30,22 @@ Surgical 10-K of FY2006-FY2008 calls its business cyclical (the MU, CAT and MMM 
 for a medical device company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live theme,
 until an encoding is decided.
 
+From 2010 (retro/README.md, "ISRG 2010-2013"): four more vintages (the FY2009-FY2012 10-Ks, Item 6's five years with the years back to
+FY2004 carried from the latest earlier vintage, 'carried_from'); GAAP diluted EPS every year (FY09 $5.93 to FY12 $15.98, the 2012
+discrete tax benefits under the mirror test); still no EPS or revenue guide for a year in any filing, so the last full year's EPS stands
+and BASE is the latest quarter's revenue growth as reported, but for the 8-K of 2013-07-08's preliminary second quarter revenue (an
+estimate for the quarter just ended, read as its guide on the date before the Q2 2013 print); the repurchase authorizations of 2010-2013
+and the 2013 accelerated repurchase are text; from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope (CLOUD and OFFSHORE are
+scoped to IT; no Intuitive Surgical 10-K contains the word 'cloud').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close except Q1 2009's (06:37 ET).
+is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted after the close except Q1 2009's (06:37 ET).
 
 Output goes to staging/retrospective/ISRG until the series is added to the archive (--out archive/retrospective/ISRG).
 
 Usage
   python3 retro/build_isrg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_isrg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_isrg.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ISRG/<AS_OF>
 """
@@ -226,6 +235,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"no {fy_now} revenue guide, {latest['quarter']} revenue growth, applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
+    guides = [g for g in guides if "rev_growth" in g]   # (ISRG 2010-2013) a guide for a past quarter of the year is not the year's outlook
     if guides or gnq:
         bits = ([f"revenue {pct_range(*gr['rev_growth'])} over {gr['rev_basis']} ('{gr['quote']}')"] if gr else
                 ["no revenue guide for the year in numbers"]) + ["no EPS or margin guide in any filing"] + \
@@ -274,13 +284,20 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a medical device company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for ISRG first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for ISRG first",
+                                                                              live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers surgical robotics"
     theme_summary = "no theme in the registry is live for a medical device company on this date; none has dated evidence"
     key_tail = ("Capital sales of systems beside recurring instruments, accessories\n"
                 "  and service on the installed base; the bear needs procedures to slow as well.")
     why = h["why"]
+    if len(live) > 1:   # (ISRG 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the TMO and SYK wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a medical device company on this date (of the live themes, "
+                f"{scopes}: none names a medical device company), so the watch list is empty; {h['cloud_note']}")
+        theme_summary = ("no theme in the registry is live for a medical device company on this date (CLOUD and OFFSHORE are scoped "
+                         "to IT)")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — revenue {pct_range(*gr['rev_growth'])} ({gr['doc']}); no EPS or margin guide filed" if gr else
             f"(3) The {fy_now} outlook — none filed (given on the conference call)")
@@ -401,7 +418,7 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}% as reported, instruments and accessories {h['prev_fy_ia_growth']:+.1f}%, systems {h['prev_fy_sys_growth']:+.1f}%; {franchise_q}")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less property and equipment ${h['capex_b']:.3f}B), no dividend, {cash_return}")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less {h.get('capex_label', 'property and equipment').lower().replace('purchase of ', '')} ${h['capex_b']:.3f}B), no dividend, {cash_return}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(cash_return)}
 THEME_FACTORS   = {R(factors)}

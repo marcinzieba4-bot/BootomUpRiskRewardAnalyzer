@@ -434,7 +434,8 @@ text, later adjusted_oneoff ranges and a print with its nuclear supply n/r and i
 revenue, instruments and accessories, systems, margins, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year
 after the latest vintage before CUTOFF, a later vintage whose texts, figures, groups, window start and first excluded year are planted, a
 later fiscal-year revenue guide and next-quarter revenue estimate for every year guided before CUTOFF and for the cutoff's year and the
-next, a later repurchase program, and the generic dividend, listing, company name and split (in memory; ISRG 2008-2009). Run
+next, a later repurchase program, and the generic dividend, listing, company name and split (in memory; ISRG 2008-2009); from
+ISRG 2010-2013 also the later vintage's cloud reading and capex label. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -5165,7 +5166,8 @@ try:
                  dividend_note="PLANTED", ocf_b=99.0, capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED",
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99",
                  eps_first_excluded={"2098": "PLANTED"},
-                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 cloud_note="PLANTED", capex_label="PLANTED")   # the later vintage's cloud reading and capex label (ISRG 2010-2013)
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]          # the generic plant's guide carries fields ISRG's lack
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
