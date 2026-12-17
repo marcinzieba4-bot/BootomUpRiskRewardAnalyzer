@@ -1242,8 +1242,8 @@ def main(dirn):
                  "note": "the Elektro acquisition closed on 27 April 2011 ('(2.400) millones de dólares estadounidenses'): in the group's figures as published from its completion"}]
     closings_later += [
         {"published": sources["IB69"]["published"], "source": "IB69", "deal": "IB65",
-         "note": ("the UIL Holdings merger closed on 16 December 2015 (Iberdrola holds 81.5% of the combined US company, UIL's former "
-                  "shareholders 18.5%): in the group's figures as published from its completion")},
+         "note": ("the UIL Holdings merger closed 'con fecha 16 de diciembre de 2015' (Iberdrola holds 81.5% of the combined US company, "
+                  "UIL's former shareholders 18.5%): in the group's figures as published from its completion")},
         {"published": sources["IB89"]["published"], "source": "IB89", "deal": "IB88",
          "note": ("Elektro's incorporation into Neoenergia was completed on 24 August 2017 (Iberdrola Energía 52,45%): in the group's "
                   "figures as published from its completion")},
@@ -1314,7 +1314,8 @@ def main(dirn):
         if k == "IB57":
             continue
         theme_reads.append({"theme": "STREAMING", "published": sources[k]["published"], "source": k,
-                            "reading": f"out of scope: no linear TV or pay-TV; the {fy_[k]} accounts contain no 'streaming' or 'televisión'"})
+                            "reading": (f"out of scope: an electricity utility, no television business; the {fy_[k]} accounts contain no "
+                                        "'streaming' or 'televisión'")})
         theme_reads.append({"theme": "ENERGY_TRANSITION", "published": sources[k]["published"], "source": k,
                             "reading": (f"out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the {fy_[k]} accounts "
                                         f"name coal and gas among the commodities it buys as fuel ('{fuel[k]}')"

@@ -5364,7 +5364,7 @@
    "published": "2015-12-17",
    "source": "IB69",
    "deal": "IB65",
-   "note": "the UIL Holdings merger closed on 16 December 2015 (Iberdrola holds 81.5% of the combined US company, UIL's former shareholders 18.5%): in the group's figures as published from its completion"
+   "note": "the UIL Holdings merger closed 'con fecha 16 de diciembre de 2015' (Iberdrola holds 81.5% of the combined US company, UIL's former shareholders 18.5%): in the group's figures as published from its completion"
   },
   {
    "published": "2017-08-25",
@@ -5456,7 +5456,7 @@
    "theme": "STREAMING",
    "published": "2015-02-23",
    "source": "IB64",
-   "reading": "out of scope: no linear TV or pay-TV; the FY2014 accounts contain no 'streaming' or 'televisión'"
+   "reading": "out of scope: an electricity utility, no television business; the FY2014 accounts contain no 'streaming' or 'televisión'"
   },
   {
    "theme": "ENERGY_TRANSITION",
@@ -5480,7 +5480,7 @@
    "theme": "STREAMING",
    "published": "2016-02-29",
    "source": "IB74",
-   "reading": "out of scope: no linear TV or pay-TV; the FY2015 accounts contain no 'streaming' or 'televisión'"
+   "reading": "out of scope: an electricity utility, no television business; the FY2015 accounts contain no 'streaming' or 'televisión'"
   },
   {
    "theme": "ENERGY_TRANSITION",
@@ -5504,7 +5504,7 @@
    "theme": "STREAMING",
    "published": "2017-02-27",
    "source": "IB84",
-   "reading": "out of scope: no linear TV or pay-TV; the FY2016 accounts contain no 'streaming' or 'televisión'"
+   "reading": "out of scope: an electricity utility, no television business; the FY2016 accounts contain no 'streaming' or 'televisión'"
   },
   {
    "theme": "ENERGY_TRANSITION",
