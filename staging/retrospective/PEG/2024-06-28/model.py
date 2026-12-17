@@ -104,7 +104,7 @@ SOURCES = [
         "id": "PG175",
         "published": "2023-12-20",
         "filed": "accepted 2023-12-19 16:30 ET, after the close: counts from 2023-12-20",
-        "title": "PSEG 8-K of 2023-12-19 (2024 guidance), exhibit 99",
+        "title": "PSEG 8-K of 2023-12-19 (guidance initiation), exhibit 99",
         "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312523298642/0001193125-23-298642.txt",
         "supports": "an operating EPS range (no field: the NDT/MTM basis)"
     },
@@ -183,11 +183,11 @@ KIND_TEXT     = 'An energy holding company (a rate-regulated New Jersey utility 
 # ── FACTS: latest print (PG148, published 2024-04-30) and FY24 outlook ──
 LATEST          = {'quarter': 'Q1 2024', 'release': 'Apr 30', 'sales_b': 2.76, 'sales_pct': -26.5, 'opm': 24.82, 'opm_bp': -1907.0, 'eps_q': 1.06, 'eps_q_prior': 2.58, 'eps_pct': -58.9, 'power_pct': -94.5, 'pseg_pct': 0.2, 'eps_basis': 'reported'}
 PREV_SEG        = (-41.5, 'Q4 2023')   # the previous print's PSEG Power earnings growth
-EPP_TODAY_EPS   = 5.13   # FY2024E: the 8-K of 2023-12-19 (2024 guidance)'s operating EPS guide also excludes recurring items, so it gives no field; FY23's GAAP $5.13 stands
-EPS_LABEL       = "FY2024E: the 8-K of 2023-12-19 (2024 guidance)'s operating EPS guide also excludes recurring items, so it gives no field; FY23's GAAP $5.13 stands"
+EPP_TODAY_EPS   = 5.13   # FY2024E: the 8-K of 2023-12-19 (guidance initiation)'s operating EPS guide also excludes recurring items, so it gives no field; FY23's GAAP $5.13 stands
+EPS_LABEL       = "FY2024E: the 8-K of 2023-12-19 (guidance initiation)'s operating EPS guide also excludes recurring items, so it gives no field; FY23's GAAP $5.13 stands"
 FWD_GUIDE       = (-26.5, -26.5)   # no revenue guide in numbers: the latest quarter's revenue growth
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = "no FY24 revenue guide, Q1 2024 revenue growth (the release's consolidating statement of operations)", 'Q1 2024', 'Q1 revenue'
-GUIDE_TEXT      = "FY24: no revenue or margin guide in numbers (BASE takes Q1 2024 revenue growth); the 8-K of 2023-12-19 (2024 guidance): 'Public Service Enterprise Group (NYSE: PEG) has initiated 2024 non-GAAP Operating Earnings guidance in the range of $3.60 to $3.70 per share.', but 'Non-GAAP Operating Earnings exclude the impact of gains (losses) associated with the Nuclear Decommissioning Trust (NDT), Mark-to-Market (MTM) accounting and material one-time items.' (the NDT fund's and MTM results recur, so a guide on that basis gives no field: the D rule; the last full year's GAAP EPS from continuing operations stands)"
+GUIDE_TEXT      = "FY24: no revenue or margin guide in numbers (BASE takes Q1 2024 revenue growth); the 8-K of 2023-12-19 (guidance initiation): 'Public Service Enterprise Group (NYSE: PEG) has initiated 2024 non-GAAP Operating Earnings guidance in the range of $3.60 to $3.70 per share.', but 'Non-GAAP Operating Earnings exclude the impact of gains (losses) associated with the Nuclear Decommissioning Trust (NDT), Mark-to-Market (MTM) accounting and material one-time items.' (the NDT fund's and MTM results recur, so a guide on that basis gives no field: the D rule; the last full year's GAAP EPS from continuing operations stands)"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 32.79
 FY_REVENUE_B    = 8.26

@@ -197,7 +197,7 @@ for sid, acc, q in TENQ:
 # the two Item 7.01 8-Ks of the range that state a year's operating EPS range before any release does (each Item 7.01 and 8.01 exhibit
 # of the range was scanned for an EPS range; the others repeat a release's range for the same year)
 G8K = [("PG174", "0001193125-22-283643", "8-K of 2022-11-14 (investor materials)", "EX-99__*.rows.txt"),
-       ("PG175", "0001193125-23-298642", "8-K of 2023-12-19 (2024 guidance)", "EX-99__*.rows.txt")]
+       ("PG175", "0001193125-23-298642", "8-K of 2023-12-19 (guidance initiation)", "EX-99__*.rows.txt")]
 for sid, acc, title, _ in G8K:
     src(sid, acc, f"PSEG {title}, exhibit 99", "an operating EPS range (no field: the NDT/MTM basis)")
 
