@@ -112,6 +112,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2018-2021: the dollar revenue guides, the CLOUD, EV and CRYPTO readings planted too)
     python3 retro/tools/firewall.py 2026-11-28 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2022-2026: the GENAI and GLP1 readings and a later GLP1 watch planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
+    python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE")
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
     python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
@@ -507,7 +508,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "DTE": "staging/retrospective/DTE",
           "DUK": "staging/retrospective/DUK",
           "PEG": "staging/retrospective/PEG",
-          "EXC": "staging/retrospective/EXC"}[TICKER]
+          "EXC": "staging/retrospective/EXC",
+          "IBE": "staging/retrospective/IBE"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -880,6 +882,10 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               mid_m=-99, mid_prior_m=99, eps_q=0.01, eps_q_prior=9.99, eps_gaap_q=0.01, eps_gaap_q_prior=9.99,
                               dil_sh_m=1.0, dividend_q=9.99),
                      eps_measure="PLANTED"),   # (WMB 2010-2013) the print's EPS measure
+         "IBE": dict(quarter="Q4 2099", fy=2099, q=4, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-99.0,
+                     gm_pct=-99.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, np_pct=-99.0, next_print="PLANTED",
+                     derived="PLANTED", raw={f"{k}{s_}": (1.0 if s_ == "_m" else 99.0) for k in ("rev", "gm", "ebit", "pbt", "np")
+                                              for s_ in ("_m", "_prior_m")}),   # (IBE 2008-2009)
          "WEC": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-99.0,
                      opm=-2475.0, opm_bp=-249975.0, ptm=-2475.0, ptm_bp=-249975.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
                      diluted_shares_m=1.0, sales_note="PLANTED", eps_note="PLANTED", next_print="PLANTED", source_title="PLANTED",
@@ -1866,6 +1872,85 @@ if TICKER == "BMW":   # the gate's test and the models' (the FANG encoding; retr
             shutil.copy(b, p)
         git("checkout", "--", OUTDIR)
     sys.exit(1 if gate_bad or mchanged or mplanted else 0)
+if TICKER == "IBE":   # (retro/README.md, "IBE") the model test (no gate: every weekly date of the range is built). On disk: a later print
+                      # with absurd derived-quarter figures and rates, absurd full-year actuals for the year after the latest vintage (or
+                      # Q4 print) before CUTOFF and a planted 'no EPS yet' note; a later vintage whose every figure and text is planted; a
+                      # later EPS growth point and a later bound for every year guided before CUTOFF, the cutoff's year and the next; a
+                      # later dividend, multi-year target, pending deal and closing, split, company name and event; and every IBE.MC and
+                      # S&P 500 price from CUTOFF on times ten. Every model before CUTOFF must rebuild byte for byte with no planted text.
+    CACHE = [os.path.join(ROOT, "retro", ".cache", n) for n in ("IBE.MC.json", "_GSPC.json")]
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        with open(FACTS, encoding="utf-8") as fh:
+            f = json.load(fh)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        last.pop("fy_eps_later", None)
+        last.update(published=later, source=last["source"], **copy.deepcopy(PLANT["IBE"]))
+        r_ = last["raw"]
+        last["ytd"] = {"period": "PLANTED", "source": last["source"], **{k: [r_[f"{k}_m"], r_[f"{k}_prior_m"]] for k in ("rev", "gm", "ebit", "pbt", "np")}}
+        last.pop("ytd_prev", None)
+        last["q"] = 1                       # a planted three months (no previous period), the absurd figures its own
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {p_["fy_actual"]["fy"] for p_ in f["prints"]
+                                                           if p_.get("fy_actual") and p_["published"] < cutoff}
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=max(rep_y) + 1, published=later)
+        q4["ytd_prev"] = {"period": "PLANTED", "source": last["source"], **{k: [0.0, 0.0] for k in ("rev", "gm", "ebit", "pbt", "np")}}
+        q4["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "diluted_shares_m": 1.0,
+                           "sales_growth": -60.0, "net_profit_m": 0.01, "normalization_note": "PLANTED"}
+        f["prints"] += [last, q4]
+        v = copy.deepcopy(v0)
+        v.update(published=later, source=last["source"], fy_label="FY99", eps_basis="PLANTED", prev_fy_op_margin=-50.0,
+                 check_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0, groups=[["PLANTED", 1, -99]],
+                 eps_normalized={y: 0.01 for y in v0["eps_normalized"]}, revenue_eur_b={y: 0.01 for y in v0["revenue_eur_b"]},
+                 diluted_shares_m={y: 1.0 for y in v0["diluted_shares_m"]}, eps_published={y: later for y in v0["eps_normalized"]},
+                 shares_published={y: later for y in v0["diluted_shares_m"]}, sources=[last["source"]])
+        f["history_vintages"].append(v)
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["eps_guides"] += [{"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "kind": "growth_point",
+                                 "growth_pct": -99.0, "quote": "PLANTED", "note": "PLANTED"},
+                                {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "kind": "bound",
+                                 "quote": "PLANTED", "note": "PLANTED"}]
+        f["dividends"].append({"year": 2099, "annual": 99.99, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["multi_year_targets"].append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        f["pending_deals"].append({"published": later, "source": last["source"], "note": "PLANTED"})
+        f["deal_closings"].append({"published": later, "source": last["source"], "deal": f["pending_deals"][0]["source"], "note": "PLANTED"})
+        f["splits"].append({"effective": later, "ratio": 9.0, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "kind": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if mchanged or mplanted else 0)
 if TICKER == "FANG":   # the gate's test (the CHTR encoding; retro/README.md, "FANG 2008-2009"): in memory, a later 10-K vintage with a
                        # positive GAAP year (a loss once the real facts already pass the dates after the plant, so that the control still
                        # sees it), a later listing and a later no-dividend statement; every weekly date before CUTOFF must keep its exact

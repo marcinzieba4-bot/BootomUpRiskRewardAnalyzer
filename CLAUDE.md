@@ -4080,5 +4080,29 @@ touching either directory.
   per Class A equivalent before 2010-01-21 and 1,500 thereafter. It retains GAAP investment marks and skips
   FY2017 and FY2022 for EPS. MRSH reports show MMC until the ticker change in January 2026. Its P/E history
   starts in FY2006 after the Putnam recast. The three FINDINGS.md files and outcomes are hindsight only.
+  IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2009-12-30),
+  the second ticker without SEC filings: www.iberdrola.com answered 403 to curl and the headless browser on 2026-12-17, so every fact comes
+  from the CNMV's register of Iberdrola's filings (NIF A-48010615): relevant-fact notices with their registration date and time (results
+  presentations and reports, the Strategic Plan 2008-2010, IBE-WATCH, the split and Energy East notices; curl reads the document links,
+  the listing pages need the headless browser) and the scanned audited accounts (`www.cnmv.es/AUDITA/...`), read by tesseract through
+  `retro/generators/ibe/ocr_ibe.py` (new) and checked against the statements' own arithmetic (one OCR digit corrected); the pre-2009 interim
+  reports' register links answer an error page (unreachable, unused). The BMW and WEC machinery (`build_ibe.py`, `ibe_engine.py.tmpl`,
+  `retro/generators/ibe/`); a notice counts from its registration time (after the 17:30 close, the next trading day), the accounts from the
+  next trading day after the later of the register's date and the PDF's creation; the four-for-one split of 2007-10-08 is the `splits`
+  record (prices as traded, 2004-2006 per-share facts ÷4). EPS is IFRS EPS from the accounts (basic, equal to diluted); the Spanish-GAAP
+  accounts of 1997-2004 print none, so the history and the P/E window start with 2004 (the BMW reading; BEAR the 0% cap); no year near the
+  one-off tests. Iberdrola reports cumulative periods, so a quarter is its period less the one before (each as its own document prints it).
+  The Q4 2007 presentation prints no EPS, so 2007 enters with the FY2007 accounts (2008-03-17; FY06's €0.461 stands on the four dates
+  between); the Q4 2008 report's €0.57 on year-end shares extends the history on one date. Guides: the Strategic Plan's 2010 targets are
+  multi-year (display only); the Energy East presentation's 'Confirming 2008 EPS growth: ~25%' (from 2008-09-12) is a point on FY07's
+  €0.525, the Q3 2008 'por encima del 27%' a bound (no field), no 2009 figure; no revenue or margin guide, so BASE is the latest quarter's
+  revenue growth plus the net share change (ScottishPower, consolidated from 2007-04-23, and Energy East, from 2008-09-16, in as published).
+  Signals revenue, gross margin ('Margen Bruto') and net profit growth and the EBIT and pre-tax margin changes, rule T on the IFRS 2005 and
+  2006 changes (two values, the bounds rule); dividends €0.26, €0.271, €0.327 a year (the attendance premium excluded); DURABLE, OFFSHORE
+  out of scope; outcomes stay vs SPY (the BMW question, for the owner); "Iberdrola Dividendo Flexible", "Avangrid", "Iberdrola Retribución
+  Flexible" and "East Anglia One" join the anachronism list; CHEAP 103, FAIR 1, RICH 1 of 105 dates, BUY on all; BASE at 0% on the
+  quarters against year-ago quarters without ScottishPower moves 28 classes, the signals at BEAR 25, every guide and EPS-date call 0; any
+  IBE profile in `data/business_profiles.json`, `reports/*`, `scripts/quality_classify.py` and any root signal model is a 2026 analysis,
+  never an input; the XEL, ENEL and ISRG batches are separate (retro/README.md, "IBE").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

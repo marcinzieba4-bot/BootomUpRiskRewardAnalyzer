@@ -490,11 +490,14 @@ def main(dirn):
     splits = [{"effective": "2007-10-08", "ratio": 4.0, "published": sources["IB8"]["published"], "source": "IB8",
                "note": "four new shares for each old share (nominal €3 to €0.75), effective 8 October 2007 (Yahoo's split date)"}]
     need(dirn, "85187", "inversión orgánica y adquisición de Energy East")
+    need(dirn, "85187", "…que opera en los Estados de New York, Maine,")
+    need(dirn, "85187", "Massachussets y New Hampshire")
     need(dirn, "97663", "se perfeccionó ayer, 16 de septiembre de 2008")
     pending = [{"published": sources["IB10"]["published"], "source": "IB10",
-                "note": "the agreed acquisition of Energy East Corporation (New York and New England networks) is pending regulatory approvals: text, in no figure until it closes"}]
+                "note": ("the agreed acquisition of Energy East Corporation ('…que opera en los Estados de New York, Maine, Connecticut, "
+                         "Massachussets y New Hampshire', the plan's slide) is pending regulatory approvals: text, in no figure until it closes")}]
     closings = [{"published": sources["IB16"]["published"], "source": "IB16", "deal": "IB10",
-                 "note": "Energy East Corporation joined the group on 16 September 2008 (US$4,560M for its shares): in the figures as published from the Q3 2008 print"}]
+                 "note": "Energy East Corporation joined the group on 16 September 2008 (US$4,560M for its shares): in the group's figures as published from its completion"}]
 
     # ── rule T: the annual changes the IFRS accounts public on 2008-01-04 report (2005 from IB1, 2006 from IB2) ──
     def rt_vals(k):
