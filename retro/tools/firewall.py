@@ -1893,7 +1893,7 @@ if TICKER == "IBE":   # (retro/README.md, "IBE") the model test (no gate: every 
             f = json.load(fh)
         last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
         last.pop("fy_eps_later", None)
-        last.update(published=later, source=last["source"], **copy.deepcopy(PLANT["IBE"]))
+        last.update(published=later, source=last["source"], **copy.deepcopy(PLANT))
         r_ = last["raw"]
         last["ytd"] = {"period": "PLANTED", "source": last["source"], **{k: [r_[f"{k}_m"], r_[f"{k}_prior_m"]] for k in ("rev", "gm", "ebit", "pbt", "np")}}
         last.pop("ytd_prev", None)

@@ -69361,6 +69361,15 @@ figures and rates, a later Q4 print with absurd full-year actuals, a later vinta
 and bound for every guided year, a later dividend, target, pending deal, closing, split, company name, event and listing, and every IBE.MC
 and S&P 500 price from the cutoff on times ten. Results are in "IBE: firewall" below.
 
+### IBE: firewall
+
+Run serially on 2026-12-17, one cutoff at a time, at 2008-01-01 and at each fact date of the range: 2008-02-20, 2008-03-14, 2008-04-10,
+2008-04-21, 2008-07-24, 2008-09-11, 2008-09-17, 2008-10-23, 2009-02-17, 2009-02-20, 2009-04-22, 2009-07-22, 2009-10-21 and 2010-01-01.
+2008-01-01 has no model before it (the test does not apply); at every other cutoff 0 files changed and 0 models contain planted text
+(7, 10, 14, 16, 29, 36, 37, 42, 59, 60, 68, 81, 94 and 105 models before each), and `IBE.MC.json` and `_GSPC.json` parse after the runs.
+A first run stopped on a KeyError in the new block (it indexed the ticker's planted print by name; `PLANT` already holds only the
+running ticker's entry) and changed nothing; fixed before the runs above.
+
 **Judgement calls that could carry hindsight.** The session knew what Iberdrola did after 2007 (the 2008-2009 crisis, the dividend scrip,
 the later acquisitions). Each call was made by the existing rules before any outcome: the CNMV register as the only source (the company's
 site refused); the derived quarters; the history from 2004 for want of earlier EPS (the window holds no year before 2004's multiples);
