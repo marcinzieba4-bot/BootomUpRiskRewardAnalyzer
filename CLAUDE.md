@@ -3749,7 +3749,21 @@ touching either directory.
   PSEG's own offshore wind interests and the FY2020 10-K's stranded natural gas assets quoted, `theme_reads`, text only); no anachronism
   added; RICH 208, CHEAP 1 (2020-03-20) of 209 dates, as BEAR is FY2016's -47.0%/yr and the window's median 12.6-14.5x; no tested call
   moves more than 3 classes (operating EPS throughout, FY2019 at a derived $3.99, a five-year window); built in a new session without
-  opening the 2008-2017 outcomes or findings (retro/README.md, "PEG 2018-2021").
+  opening the 2008-2017 outcomes or findings (retro/README.md, "PEG 2018-2021"). From 2022 (a full-data batch, `gen_peg_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged; PEG's last range): 258 dates, 2022-01-07 to 2026-12-11 (the last date of the other utilities'
+  2022-2026 ranges), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6, so three statement years per vintage, the rest
+  carried (no restatement); GAAP diluted EPS, as every release still defines operating earnings without the NDT fund's and MTM results:
+  FY2021 ($(1.29), the PSEG Fossil sale's $2.7 billion impairment) a loss, excluded as the latest year and then a gap, its days out of the
+  window ("10-yr ex-FY21"; `eps_excluded`, the Q4 print's `excluded`, new in `build_peg.py`), so FY20's $3.76 stands for FY2022E; FY22
+  $2.06, FY23 $5.13, FY24 $3.54 and FY25 $4.22 kept by the one-off tests (the MTM swings read as recurring; at operating EPS 36 classes);
+  every operating guide on the NDT/MTM basis (no field; used as fields, 87 classes, the batch's largest call); from the Q1 2022 release
+  the frozen PSEG Power signal reads the merchant column that holds PSEG Power, "Carbon-Free, Infrastructure & Other (CFIO)", then "PSEG
+  Power & Other" (each footnoted "Includes activities at PSEG Power, ..."; as n/r, 12 classes); Q1 2023's EPS growth over Q1 2022's $0.00
+  n/m (None, BASE); every release before the open; dividends $0.54 to $0.67 a quarter from the 10-Qs; DURABLE; GENAI (AI as a cyber risk and
+  PSEG's own tool, data centers as load) and GLP1 (no words) out of scope with the other seven themes on each 10-K's words (`theme_reads`,
+  text only; the FY2024-FY2025 10-Ks' one crypto word "Post-Quantum Cryptography"); no anachronism added; RICH 177, FAIR 62, CHEAP 19 of
+  258 dates; the signals at BEAR move 81 classes, a five-year window 79, FY2021 at the operating $3.65 36; built in a new session without
+  opening the 2008-2021 outcomes or findings (retro/README.md, "PEG 2022-2026").
   SRE (Sempra Energy, NYSE: SRE, CIK 1032208), the eighty-seventh ticker, sits in `staging/retrospective/SRE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the PCG
   machinery (`build_sre.py`, `sre_engine.py.tmpl`, `retro/generators/sre/`) for the holding company of San Diego Gas & Electric and
