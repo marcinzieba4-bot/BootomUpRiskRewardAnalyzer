@@ -135,6 +135,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 PEG          # PEG 2014-2017: the plant unchanged (the later vintage's five theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2014-2017" lists
     python3 retro/tools/firewall.py 2022-01-01 PEG          # PEG 2018-2021: the plant unchanged (the later vintage's seven theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2018-2021" lists
+    python3 retro/tools/firewall.py 2026-12-12 PEG          # PEG 2022-2026: also a planted excluded year on the later vintage and on the planted print's year, and the cutoffs retro/README.md, "PEG 2022-2026" lists
     python3 retro/tools/firewall.py 2010-01-01 EXC          # the EXC series (Exelon Corporation) in staging/retrospective (retro/README.md, "EXC")
     python3 retro/tools/firewall.py 2014-01-01 EXC          # EXC 2010-2013: also a later vintage's theme reading (CLOUD live), and the cutoffs retro/README.md, "EXC 2010-2013" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
@@ -3928,6 +3929,9 @@ try:
                  shares_published={y: later for y in list(v["diluted_shares_m"]) + ["2099"]}, eps_2002_note="PLANTED")
         if "theme_reads" in v:   # (PEG 2010-2013) each live theme's reading on the planted vintage's own words
             v["theme_reads"] = {k: "PLANTED" for k in v["theme_reads"]}
+        # (PEG 2022-2026) a planted excluded year on the later vintage, and the planted print's year excluded with a planted reason
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2097": "PLANTED"}
+        last["fy_actual"]["excluded"] = "PLANTED"
         for x in ("eps_basis_note", "one_off_test"):
             if x in v:
                 v[x] = "PLANTED"
