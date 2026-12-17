@@ -212,3 +212,333 @@ drawdown -35.7 -29.5
 drawdown -34.1 -17.6
 
 landing {'BEAR': 161, 'BASE': 29, 'BULL': 19}
+
+## 2014-2017 (208 dates): HINDSIGHT, hypotheses only
+
+**Everything below is hindsight.** It was written after the 208 models of 2014-01-10 to 2017-12-29 were built, validated, firewalled,
+committed and pushed (retro/README.md, "EXC 2014-2017"), and after the 2008-2013 findings above were first opened. These are hypotheses
+for the live model, to be tested on other tickers and periods; none may feed `retro/facts/EXC.json`, `retro/build_exc.py`, the engine
+or any rule of any ticker (CLAUDE.md, "Tickers are separate"). Tables: `python3 retro/generators/exc/findings_tables.py
+2014,2015,2016,2017` (2-year total returns from `outcome.json`; "call held" is `call_check_2y`).
+
+### What happened, in one paragraph
+
+The models stood on GAAP EPS of $1.42 (January 2014), $2.00, $1.88 and then FY15's $2.54 for both 2016 and 2017 (FY2016 excluded), and
+read RICH 123, FAIR 54 and CHEAP 31 of 208. Two-year total returns ran from -6.0% to +71.5%: the stock was a positive two-year holding from
+almost every date, so the RICH calls (median +20.2%, 27 of 123 cleared the 15%/yr hurdle, 44 beat SPY) and the FAIR calls (median +20.1%)
+held on 73 and 36 dates, and all 31 CHEAP calls held (median +43.2%, 27 cleared the hurdle, 31 beat SPY). Calls held on 140 of 208 (2014
+38, 2015 33, 2016 39, 2017 30). Scenario landings at two years: BASE 145, BULL 63, none at BEAR.
+
+### Observations (hypotheses)
+
+1. **The CHEAP calls of late 2016 and early 2017 were the series' best** (10 dates of October-December 2016 and 18 of January-May 2017:
+   +31% to +58%, every one clearing the hurdle and beating SPY). They sat at 11.8-13x FY15's $2.54 against a 13.9-15.3x median, with
+   BASE lifted by the PHI quarters' reported revenue growth. Hypothesis: the low end of the window priced the regulated mix PHI added
+   correctly as cheap; but the BASE that carried them was an acquisition's revenue read as growth (BASE at 0% on those quarters moves 44
+   classes), so the call was right with a growth input that was not organic.
+2. **The batch's deciding call scored well in hindsight, which is not evidence for it.** FY2016 excluded left FY15's $2.54 as the 2017
+   anchor; the 25 dates it moved (2017-02-09 to 2017-07-28, CHEAP 13 and FAIR 12; RICH had FY2016's $1.22 been kept) returned a median
+   +45.6%, 24 clearing the hurdle. The listed charges (the PHI merger commitments, the Clinton and Quad Cities retirement charges later made
+   moot by the December 2016 Illinois law) were genuinely non-repeating, as the AAPL FY2002 test assumes; this is one case.
+3. **RICH on dates below the window median was the series' weak spot.** RICH fell on 49 of the 100 dates of 2016-2017 at the 26th-69th
+   percentile of the stock's own window, because BEAR is FY2012's -62%/yr fall (the Constellation merger year) on every date and BULL the
+   near-zero ten-year CAGR; those RICH calls returned +13% to +49% over two years. Hypothesis: one deeply depressed year inside a ten-year
+   history drives Ratio B for the whole decade; a BEAR taken from a year that passed the AAPL test only narrowly (FY2012) deserves a check.
+4. **The signals at BEAR moved 83 classes, at XBULL 26**: the CENG consolidation (+20% to +26% nuclear growth against year-ago quarters
+   without it) and the PHI quarters again pushed growth signals up, the year-ago one-off effect noted in 2008-2013.
+5. **The adjusted (non-GAAP) EPS throughout would have moved 89 classes**, and the adjusted ranges on the GAAP history 82 (FAIR to CHEAP
+   36, RICH to CHEAP 26): with the stock rising from most dates, those moves toward CHEAP would mostly have held too. The GAAP reading is
+   the rule (the marks recur); in this range it was the conservative side.
+6. The ENERGY_TRANSITION watch entry (2015-12-12 to 2017-02-13, the Upstream properties) carried no class; the assets were sold for $37
+   million in December 2016, small against Generation.
+7. Profile drift: today's profile reads Exelon as DURABLE, risk 1, a pure-play regulated wires utility (the merchant fleet left in the
+   2022 Constellation separation); on these dates the filings gave the merchant fleet with its wires utilities, DURABLE, risk 2. Nothing of
+   it enters a model.
+
+### Tables (2014-2017)
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 38 | +9.4% | -6.0% to +26.7% | 0 | 13 | -4.9% | 25 |
+| class FAIR, legacy tier WATCHLIST (2014-05-01 to 2014-07-11) | 8 | +6.1% | +2.2% to +15.1% | 0 | 2 | -8.7% | 8 |
+| class FAIR, legacy tier AVOID (2014-05-30 to 2014-06-20) | 3 | +0.3% | -0.0% to +0.5% | 0 | 0 | -14.8% | 3 |
+| class CHEAP, legacy tier WATCHLIST (2014-07-18 to 2014-07-25) | 2 | +27.1% | +22.0% to +27.1% | 0 | 2 | +1.0% | 2 |
+| FY13E $1.42 (last full year, FY12) (2014-01-10 to 2014-01-31) | 4 | +10.5% | +7.9% to +11.5% | 0 | 2 | +16.4% | 2 |
+| FY14E $2.0 (last full year, FY13) (2014-02-07 to 2014-12-26) | 47 | +6.1% | -6.0% to +27.1% | 0 | 15 | -7.0% | 36 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-31) | 4 | +10.5% | +7.9% to +11.5% | 0 | 2 | +16.4% | 2 |
+| latest print Q4 2013 (2014-02-07 to 2014-04-25) | 12 | +12.5% | +1.1% to +22.1% | 0 | 7 | +1.6% | 5 |
+| latest print Q1 2014 (2014-05-01 to 2014-07-25) | 13 | +4.4% | -0.0% to +27.1% | 0 | 4 | -12.1% | 13 |
+| latest print Q2 2014 (2014-08-01 to 2014-10-24) | 13 | +9.4% | -1.6% to +26.7% | 0 | 4 | -4.0% | 9 |
+| latest print Q3 2014 (2014-10-30 to 2014-12-26) | 9 | -1.1% | -6.0% to +3.0% | 0 | 0 | -9.3% | 9 |
+3y (51 dates with one): 0 of 51 cleared, 5 beat SPY; range +3.2% to +45.7%
+1y range -25.2 42.0 excess 2y -17.5 13.3
+drawdown -34.1 -34.1
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 32 | +29.4% | +1.1% to +60.1% | 13 | 17 | +12.1% | 15 |
+| class FAIR, legacy tier WATCHLIST (2015-02-13 to 2015-12-18) | 20 | +17.4% | +7.9% to +71.5% | 3 | 6 | +4.4% | 17 |
+| class CHEAP, legacy tier WATCHLIST (2015-07-24 to 2015-07-24) | 1 | +28.6% | +28.6% to +28.6% | 0 | 1 | +13.1% | 1 |
+| FY14E $2.0 (last full year, FY13) (2015-01-02 to 2015-02-06) | 6 | +3.5% | +1.1% to +9.5% | 0 | 0 | -7.3% | 6 |
+| FY15E $1.88 (last full year, FY14) (2015-02-13 to 2015-12-31) | 47 | +22.8% | +7.9% to +71.5% | 16 | 24 | +7.9% | 27 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-06) | 6 | +3.5% | +1.1% to +9.5% | 0 | 0 | -7.3% | 6 |
+| latest print Q4 2014 (2015-02-13 to 2015-04-24) | 11 | +15.2% | +11.6% to +19.6% | 0 | 2 | +4.1% | 11 |
+| latest print Q1 2015 (2015-04-30 to 2015-07-24) | 13 | +16.9% | +7.9% to +28.6% | 0 | 2 | +4.1% | 13 |
+| latest print Q2 2015 (2015-07-30 to 2015-10-23) | 13 | +31.7% | +21.4% to +41.7% | 6 | 10 | +15.7% | 3 |
+| latest print Q3 2015 (2015-10-30 to 2015-12-31) | 10 | +56.9% | +49.9% to +71.5% | 10 | 10 | +34.2% | 0 |
+3y (53 dates with one): 18 of 53 cleared, 22 beat SPY; range +13.1% to +96.0%
+1y range -23.2 39.4 excess 2y -15.4 35.1
+drawdown -33.0 -20.0
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-09-23) | 31 | +24.2% | +14.2% to +49.2% | 8 | 3 | +10.4% | 23 |
+| class FAIR, legacy tier WATCHLIST (2016-02-04 to 2016-10-21) | 11 | +38.2% | +18.5% to +44.4% | 6 | 5 | +20.5% | 6 |
+| class CHEAP, legacy tier ACCUMULATE (2016-10-27 to 2016-12-30) | 9 | +40.9% | +33.6% to +53.1% | 9 | 9 | +22.4% | 9 |
+| class CHEAP, legacy tier BUY (2016-11-11 to 2016-11-11) | 1 | +58.0% | +58.0% to +58.0% | 1 | 1 | +36.2% | 1 |
+| FY15E $1.88 (last full year, FY14) (2016-01-08 to 2016-01-29) | 4 | +48.0% | +38.3% to +49.2% | 4 | 1 | +34.3% | 0 |
+| FY16E $2.54 (last full year, FY15) (2016-02-04 to 2016-12-30) | 48 | +28.3% | +14.2% to +58.0% | 20 | 17 | +15.4% | 39 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-29) | 4 | +48.0% | +38.3% to +49.2% | 4 | 1 | +34.3% | 0 |
+| latest print Q4 2015 (2016-02-04 to 2016-04-29) | 13 | +19.1% | +14.2% to +29.5% | 0 | 0 | +10.3% | 8 |
+| latest print Q1 2016 (2016-05-06 to 2016-08-05) | 14 | +24.2% | +19.5% to +28.3% | 0 | 0 | +9.7% | 14 |
+| latest print Q2 2016 (2016-08-10 to 2016-10-21) | 11 | +38.2% | +28.8% to +44.4% | 10 | 7 | +18.6% | 7 |
+| latest print Q3 2016 (2016-10-27 to 2016-12-30) | 10 | +42.3% | +33.6% to +58.0% | 10 | 10 | +24.5% | 10 |
+3y (52 dates with one): 29 of 52 cleared, 38 beat SPY; range +34.1% to +81.2%
+1y range -0.2 40.9 excess 2y -26.7 26.6
+drawdown -20.0 -15.1
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2017-01-06 to 2017-02-03) | 5 | +36.8% | +31.1% to +40.2% | 4 | 5 | +17.8% | 5 |
+| class CHEAP, legacy tier WATCHLIST (2017-02-09 to 2017-05-19) | 13 | +46.8% | +42.3% to +54.5% | 13 | 13 | +22.7% | 13 |
+| class FAIR, legacy tier WATCHLIST (2017-02-24 to 2017-07-28) | 12 | +43.7% | +26.5% to +46.1% | 11 | 11 | +25.1% | 2 |
+| class RICH, legacy tier AVOID (2017-08-03 to 2017-12-29) | 22 | +23.8% | +12.9% to +38.1% | 6 | 11 | +21.5% | 10 |
+| FY16E $2.54 (last full year, FY15) (2017-01-06 to 2017-02-03) | 5 | +36.8% | +31.1% to +40.2% | 4 | 5 | +17.8% | 5 |
+| FY17E $2.54 (last full year, FY15) (2017-02-09 to 2017-12-29) | 47 | +38.1% | +12.9% to +54.5% | 30 | 35 | +22.7% | 25 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-03) | 5 | +36.8% | +31.1% to +40.2% | 4 | 5 | +17.8% | 5 |
+| latest print Q4 2016 (2017-02-09 to 2017-04-28) | 12 | +46.3% | +38.4% to +53.6% | 12 | 12 | +21.7% | 10 |
+| latest print Q1 2017 (2017-05-04 to 2017-07-28) | 13 | +44.4% | +26.5% to +54.5% | 12 | 12 | +27.0% | 5 |
+| latest print Q2 2017 (2017-08-03 to 2017-10-27) | 13 | +28.2% | +19.9% to +38.1% | 6 | 11 | +23.4% | 1 |
+| latest print Q3 2017 (2017-11-03 to 2017-12-29) | 9 | +16.0% | +12.9% to +23.8% | 0 | 0 | +15.6% | 9 |
+3y (52 dates with one): 0 of 52 cleared, 3 beat SPY; range +5.2% to +50.6%
+1y range 5.3 24.9 excess 2y -9.9 27.1
+drawdown -15.1 -14.0
+landing {'BULL': 63, 'BASE': 145}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "reviewed": "2026-09-22", "risk": 1, "why": "Pure-play regulated wires utility; PJM capaci'}
+2014-01-10 27.17 FY13E $1.42 (last full year, FY12) Q3 2013 11.5 2.9 32.2 42.8 17.2 -34.1 False BULL
+2014-01-17 27.2 FY13E $1.42 (last full year, FY12) Q3 2013 10.1 3.4 32.2 45.7 16.4 -34.1 False BULL
+2014-01-24 28.27 FY13E $1.42 (last full year, FY12) Q3 2013 7.9 -3.1 32.2 37.5 11.4 -34.1 True BULL
+2014-01-31 29.0 FY13E $1.42 (last full year, FY12) Q3 2013 10.5 -2.7 32.2 33.7 8.0 -34.1 True BULL
+2014-02-07 29.44 FY14E $2.0 (last full year, FY13) Q4 2013 20.2 11.1 32.2 35.0 6.1 -34.1 False BASE
+2014-02-14 29.74 FY14E $2.0 (last full year, FY13) Q4 2013 10.8 5.0 32.2 31.5 4.8 -34.1 False BASE
+2014-02-21 30.42 FY14E $2.0 (last full year, FY13) Q4 2013 10.8 2.1 32.2 30.4 2.3 -34.1 False BASE
+2014-02-28 30.41 FY14E $2.0 (last full year, FY13) Q4 2013 12.5 3.5 32.2 33.1 2.2 -34.1 False BASE
+2014-03-07 29.82 FY14E $2.0 (last full year, FY13) Q4 2013 22.1 11.2 32.2 33.8 4.2 -34.1 False BASE
+2014-03-14 30.64 FY14E $2.0 (last full year, FY13) Q4 2013 21.2 7.2 32.2 28.6 1.6 -34.1 False BULL
+2014-03-21 32.55 FY14E $2.0 (last full year, FY13) Q4 2013 14.8 0.4 32.2 22.0 -4.3 -34.1 False BULL
+2014-03-28 33.29 FY14E $2.0 (last full year, FY13) Q4 2013 13.1 -1.0 32.2 18.4 -6.3 -34.1 True BULL
+2014-04-04 34.47 FY14E $2.0 (last full year, FY13) Q4 2013 10.2 -4.9 32.2 15.8 -9.4 -34.1 True BULL
+2014-04-11 35.16 FY14E $2.0 (last full year, FY13) Q4 2013 5.3 -11.7 32.2 13.5 -11.1 -34.1 True BULL
+2014-04-17 36.06 FY14E $2.0 (last full year, FY13) Q4 2013 2.2 -13.7 32.2 10.0 -13.3 -34.1 True BULL
+2014-04-25 36.26 FY14E $2.0 (last full year, FY13) Q4 2013 1.1 -15.3 32.2 7.1 -13.7 -34.1 True BULL
+2014-05-01 35.99 FY14E $2.0 (last full year, FY13) Q1 2014 4.4 -9.6 32.2 5.8 -13.0 -34.1 True BASE
+2014-05-09 36.2 FY14E $2.0 (last full year, FY13) Q1 2014 4.2 -9.7 32.2 3.2 -13.4 -34.1 True BASE
+2014-05-16 34.37 FY14E $2.0 (last full year, FY13) Q1 2014 8.3 -6.1 32.2 11.4 -8.7 -34.1 True BASE
+2014-05-23 34.15 FY14E $2.0 (last full year, FY13) Q1 2014 6.1 -6.1 32.2 14.6 -8.1 -34.1 True BASE
+2014-05-30 36.83 FY14E $2.0 (last full year, FY13) Q1 2014 -0.0 -13.4 32.2 8.2 -14.8 -34.1 True BASE
+2014-06-06 37.41 FY14E $2.0 (last full year, FY13) Q1 2014 0.3 -12.1 32.2 8.2 -16.1 -34.1 True BASE
+2014-06-13 35.72 FY14E $2.0 (last full year, FY13) Q1 2014 3.3 -8.4 32.2 12.9 -12.1 -34.1 True BASE
+2014-06-20 36.76 FY14E $2.0 (last full year, FY13) Q1 2014 0.5 -9.9 32.2 10.6 -14.5 -34.1 True BASE
+2014-06-27 36.29 FY14E $2.0 (last full year, FY13) Q1 2014 2.2 -4.1 32.2 11.7 -13.3 -34.1 True BASE
+2014-07-03 33.97 FY14E $2.0 (last full year, FY13) Q1 2014 14.5 4.4 32.2 16.6 -7.2 -34.1 True BASE
+2014-07-11 33.78 FY14E $2.0 (last full year, FY13) Q1 2014 15.1 2.3 32.2 16.9 -6.5 -34.1 True BASE
+2014-07-18 32.09 FY14E $2.0 (last full year, FY13) Q1 2014 22.0 8.3 32.2 27.6 -1.3 -34.1 True BASE
+2014-07-25 31.45 FY14E $2.0 (last full year, FY13) Q1 2014 27.1 13.3 32.2 29.7 1.0 -34.1 True BASE
+2014-08-01 31.54 FY14E $2.0 (last full year, FY13) Q2 2014 26.7 9.6 32.2 34.2 1.0 -34.1 False BULL
+2014-08-08 32.12 FY14E $2.0 (last full year, FY13) Q2 2014 20.2 3.0 32.2 30.7 -0.5 -34.1 False BULL
+2014-08-15 31.8 FY14E $2.0 (last full year, FY13) Q2 2014 16.7 0.5 32.2 30.9 0.7 -34.1 False BULL
+2014-08-22 32.39 FY14E $2.0 (last full year, FY13) Q2 2014 14.0 0.1 32.2 29.8 -1.1 -34.1 False BULL
+2014-08-29 33.42 FY14E $2.0 (last full year, FY13) Q2 2014 9.4 -3.6 32.2 25.7 -4.0 -34.1 True BULL
+2014-09-05 33.81 FY14E $2.0 (last full year, FY13) Q2 2014 8.2 -4.6 32.2 22.4 -4.9 -34.1 True BULL
+2014-09-12 32.86 FY14E $2.0 (last full year, FY13) Q2 2014 9.9 -2.9 32.2 26.8 -1.9 -34.1 True BASE
+2014-09-19 34.41 FY14E $2.0 (last full year, FY13) Q2 2014 6.5 -4.1 32.2 19.4 -6.2 -34.1 True BULL
+2014-09-26 33.7 FY14E $2.0 (last full year, FY13) Q2 2014 10.7 -1.8 32.2 21.6 -3.9 -34.1 True BULL
+2014-10-03 34.88 FY14E $2.0 (last full year, FY13) Q2 2014 1.1 -13.0 32.2 19.4 -6.9 -34.1 True BASE
+2014-10-10 34.83 FY14E $2.0 (last full year, FY13) Q2 2014 0.5 -17.5 32.2 20.9 -6.7 -34.1 True BASE
+2014-10-17 34.38 FY14E $2.0 (last full year, FY13) Q2 2014 2.5 -14.7 32.2 26.2 -5.4 -34.1 True BASE
+2014-10-24 35.73 FY14E $2.0 (last full year, FY13) Q2 2014 -1.6 -15.4 32.2 22.5 -8.8 -34.1 True BASE
+2014-10-30 36.7 FY14E $2.0 (last full year, FY13) Q3 2014 -2.7 -13.5 32.2 20.0 -11.0 -34.1 True BASE
+2014-11-07 37.77 FY14E $2.0 (last full year, FY13) Q3 2014 -4.9 -13.9 32.2 19.3 -13.2 -34.1 True BASE
+2014-11-14 35.41 FY14E $2.0 (last full year, FY13) Q3 2014 -6.0 -16.3 32.2 30.5 -7.3 -34.1 True BASE
+2014-11-21 36.25 FY14E $2.0 (last full year, FY13) Q3 2014 -3.5 -14.1 32.2 24.7 -9.3 -34.1 True BASE
+2014-11-28 36.17 FY14E $2.0 (last full year, FY13) Q3 2014 -0.8 -11.3 32.2 26.6 -8.8 -34.1 True BASE
+2014-12-05 35.59 FY14E $2.0 (last full year, FY13) Q3 2014 0.7 -9.7 32.2 26.6 -7.0 -34.1 True BASE
+2014-12-12 35.92 FY14E $2.0 (last full year, FY13) Q3 2014 3.0 -13.8 32.2 24.8 -7.5 -34.1 True BASE
+2014-12-19 37.61 FY14E $2.0 (last full year, FY13) Q3 2014 1.7 -11.7 32.2 15.5 -11.1 -34.1 True BASE
+2014-12-26 38.21 FY14E $2.0 (last full year, FY13) Q3 2014 -1.1 -13.5 32.2 11.6 -12.2 -34.1 True BASE
+2015-01-02 37.57 FY14E $2.0 (last full year, FY13) Q3 2014 1.1 -11.9 32.2 15.5 -10.4 -33.0 True BASE
+2015-01-09 36.49 FY14E $2.0 (last full year, FY13) Q3 2014 3.5 -11.6 32.2 15.0 -7.3 -33.0 True BASE
+2015-01-16 37.38 FY14E $2.0 (last full year, FY13) Q3 2014 1.5 -15.4 32.2 13.1 -9.1 -33.0 True BASE
+2015-01-23 37.37 FY14E $2.0 (last full year, FY13) Q3 2014 1.2 -13.4 32.2 13.3 -8.8 -31.9 True BASE
+2015-01-30 36.04 FY14E $2.0 (last full year, FY13) Q3 2014 4.2 -14.3 32.2 16.8 -5.0 -31.1 True BASE
+2015-02-06 35.0 FY14E $2.0 (last full year, FY13) Q3 2014 9.5 -6.2 32.2 15.1 -1.9 -27.3 True BASE
+2015-02-13 33.51 FY15E $1.88 (last full year, FY14) Q4 2014 12.3 -2.9 32.2 20.9 2.7 -26.9 True BASE
+2015-02-20 33.39 FY15E $1.88 (last full year, FY14) Q4 2014 14.1 -1.3 32.2 24.4 3.2 -26.9 True BASE
+2015-02-27 33.92 FY15E $1.88 (last full year, FY14) Q4 2014 15.2 -1.5 32.2 21.1 1.9 -26.9 True BASE
+2015-03-06 32.27 FY15E $1.88 (last full year, FY14) Q4 2014 19.6 0.8 32.2 27.1 7.3 -26.9 True BASE
+2015-03-13 32.39 FY15E $1.88 (last full year, FY14) Q4 2014 18.7 -1.0 32.2 27.5 7.0 -26.9 True BASE
+2015-03-20 33.2 FY15E $1.88 (last full year, FY14) Q4 2014 14.7 -2.0 32.2 27.0 4.5 -26.9 True BASE
+2015-03-27 32.43 FY15E $1.88 (last full year, FY14) Q4 2014 18.3 0.4 32.2 30.5 7.0 -26.9 True BASE
+2015-04-02 33.38 FY15E $1.88 (last full year, FY14) Q4 2014 15.3 -3.1 32.2 26.2 4.0 -26.9 True BASE
+2015-04-10 33.38 FY15E $1.88 (last full year, FY14) Q4 2014 14.8 -1.4 32.2 27.4 4.1 -26.9 True BASE
+2015-04-17 32.99 FY15E $1.88 (last full year, FY14) Q4 2014 16.5 -0.6 32.2 30.1 5.4 -26.9 True BASE
+2015-04-24 34.06 FY15E $1.88 (last full year, FY14) Q4 2014 11.6 -4.6 32.2 26.3 2.1 -26.9 True BASE
+2015-04-30 34.02 FY15E $1.88 (last full year, FY14) Q1 2015 9.2 -9.2 32.2 28.0 2.3 -26.9 True BASE
+2015-05-08 33.93 FY15E $1.88 (last full year, FY14) Q1 2015 8.4 -9.0 32.2 31.4 2.5 -26.5 True BASE
+2015-05-15 34.5 FY15E $1.88 (last full year, FY14) Q1 2015 7.9 -9.3 32.2 27.8 0.7 -26.5 True BASE
+2015-05-22 34.4 FY15E $1.88 (last full year, FY14) Q1 2015 10.7 -5.9 32.2 27.2 1.0 -26.0 True BASE
+2015-05-29 33.83 FY15E $1.88 (last full year, FY14) Q1 2015 13.4 -5.3 32.2 31.8 2.8 -25.7 True BASE
+2015-06-05 33.43 FY15E $1.88 (last full year, FY14) Q1 2015 17.2 -3.4 32.2 32.6 4.2 -25.7 True BASE
+2015-06-12 33.9 FY15E $1.88 (last full year, FY14) Q1 2015 15.1 -5.0 32.2 30.9 2.8 -25.7 True BASE
+2015-06-19 33.53 FY15E $1.88 (last full year, FY14) Q1 2015 17.4 -2.9 32.2 35.7 4.1 -25.5 True BASE
+2015-06-26 32.11 FY15E $1.88 (last full year, FY14) Q1 2015 23.8 3.6 32.2 43.0 8.8 -25.5 True BASE
+2015-07-02 32.05 FY15E $1.88 (last full year, FY14) Q1 2015 20.5 -0.5 32.2 46.0 9.1 -25.5 True BASE
+2015-07-10 32.75 FY15E $1.88 (last full year, FY14) Q1 2015 16.9 -4.2 32.2 40.6 6.7 -25.5 True BASE
+2015-07-17 33.49 FY15E $1.88 (last full year, FY14) Q1 2015 18.2 -1.6 32.2 36.8 4.4 -25.5 True BASE
+2015-07-24 30.91 FY15E $1.88 (last full year, FY14) Q1 2015 28.6 5.6 32.2 47.3 13.1 -25.5 True BASE
+2015-07-30 31.65 FY15E $1.88 (last full year, FY14) Q2 2015 29.4 8.0 32.2 44.3 10.5 -25.5 False BASE
+2015-08-07 32.44 FY15E $1.88 (last full year, FY14) Q2 2015 25.6 2.1 32.2 43.8 7.9 -25.5 False BASE
+2015-08-14 33.08 FY15E $1.88 (last full year, FY14) Q2 2015 21.4 -0.6 32.2 42.9 6.0 -25.5 True BASE
+2015-08-21 33.0 FY15E $1.88 (last full year, FY14) Q2 2015 22.8 -4.5 32.2 45.5 6.4 -22.8 True BASE
+2015-08-28 31.4 FY15E $1.88 (last full year, FY14) Q2 2015 30.0 2.8 32.2 50.7 12.1 -20.0 False BASE
+2015-09-04 29.72 FY15E $1.88 (last full year, FY14) Q2 2015 34.9 1.6 32.2 61.2 18.7 -20.0 False BASE
+2015-09-11 29.7 FY15E $1.88 (last full year, FY14) Q2 2015 38.1 6.9 32.2 62.0 19.0 -20.0 False BASE
+2015-09-18 30.91 FY15E $1.88 (last full year, FY14) Q2 2015 29.3 -3.2 32.2 55.7 14.6 -20.0 True BASE
+2015-09-25 29.5 FY15E $1.88 (last full year, FY14) Q2 2015 36.1 2.3 32.2 57.6 20.3 -20.0 False BASE
+2015-10-02 29.82 FY15E $1.88 (last full year, FY14) Q2 2015 36.5 2.4 32.2 60.7 19.2 -20.0 False BASE
+2015-10-09 30.82 FY15E $1.88 (last full year, FY14) Q2 2015 31.7 1.0 32.2 55.6 15.7 -20.0 False BASE
+2015-10-16 30.46 FY15E $1.88 (last full year, FY14) Q2 2015 38.6 8.5 32.2 55.6 17.5 -20.0 False BULL
+2015-10-23 29.86 FY15E $1.88 (last full year, FY14) Q2 2015 41.7 13.8 32.2 58.9 20.3 -20.0 False BULL
+2015-10-30 27.92 FY15E $1.88 (last full year, FY14) Q3 2015 53.3 25.4 32.2 73.0 29.2 -20.0 False BULL
+2015-11-06 28.09 FY15E $1.88 (last full year, FY14) Q3 2015 54.0 26.3 32.2 71.7 28.9 -20.0 False BULL
+2015-11-13 28.34 FY15E $1.88 (last full year, FY14) Q3 2015 56.5 24.4 32.2 74.7 28.4 -20.0 False BULL
+2015-11-20 28.0 FY15E $1.88 (last full year, FY14) Q3 2015 56.9 29.1 32.2 76.4 30.7 -20.0 False BULL
+2015-11-27 27.62 FY15E $1.88 (last full year, FY14) Q3 2015 60.1 31.6 32.2 79.2 33.0 -20.0 False BULL
+2015-12-04 26.71 FY15E $1.88 (last full year, FY14) Q3 2015 65.2 34.8 32.2 90.6 38.2 -20.0 False BULL
+2015-12-11 25.94 FY15E $1.88 (last full year, FY14) Q3 2015 71.5 35.1 32.2 96.0 42.9 -20.0 False BULL
+2015-12-18 26.9 FY15E $1.88 (last full year, FY14) Q3 2015 60.1 21.3 32.2 85.0 38.2 -20.0 False BULL
+2015-12-24 27.75 FY15E $1.88 (last full year, FY14) Q3 2015 49.9 15.3 32.2 72.2 34.2 -20.0 False BULL
+2015-12-31 27.77 FY15E $1.88 (last full year, FY14) Q3 2015 51.2 15.7 32.2 75.4 34.3 -20.0 False BULL
+2016-01-08 27.82 FY15E $1.88 (last full year, FY14) Q3 2015 48.0 0.4 32.2 77.4 34.3 -20.0 False BULL
+2016-01-15 27.46 FY15E $1.88 (last full year, FY14) Q3 2015 49.2 -3.8 32.2 81.2 36.3 -20.0 False BULL
+2016-01-22 28.03 FY15E $1.88 (last full year, FY14) Q3 2015 44.9 -8.3 32.2 79.1 33.6 -20.0 False BULL
+2016-01-29 29.57 FY15E $1.88 (last full year, FY14) Q3 2015 38.3 -13.4 32.2 69.6 26.9 -20.0 False BULL
+2016-02-04 32.25 FY16E $2.54 (last full year, FY15) Q4 2015 24.9 -23.7 32.2 59.1 16.5 -20.0 False BASE
+2016-02-12 30.46 FY16E $2.54 (last full year, FY15) Q4 2015 29.5 -17.7 32.2 69.3 23.4 -20.0 False BASE
+2016-02-19 31.24 FY16E $2.54 (last full year, FY15) Q4 2015 29.3 -17.8 32.2 67.0 20.5 -20.0 False BASE
+2016-02-26 31.73 FY16E $2.54 (last full year, FY15) Q4 2015 28.1 -19.2 32.2 65.7 18.7 -20.0 False BASE
+2016-03-04 33.36 FY16E $2.54 (last full year, FY15) Q4 2015 18.5 -20.4 32.2 57.3 12.9 -20.0 False BASE
+2016-03-11 34.73 FY16E $2.54 (last full year, FY15) Q4 2015 15.5 -26.7 32.2 52.9 8.6 -20.0 True BASE
+2016-03-18 34.84 FY16E $2.54 (last full year, FY15) Q4 2015 17.7 -21.1 32.2 54.1 8.3 -20.0 True BASE
+2016-03-24 35.31 FY16E $2.54 (last full year, FY15) Q4 2015 14.2 -17.5 32.2 53.7 7.0 -20.0 True BASE
+2016-04-01 35.66 FY16E $2.54 (last full year, FY15) Q4 2015 16.7 -15.0 32.2 51.0 6.1 -20.0 True BASE
+2016-04-08 34.7 FY16E $2.54 (last full year, FY15) Q4 2015 18.9 -12.7 32.2 54.6 9.2 -20.0 True BASE
+2016-04-15 34.37 FY16E $2.54 (last full year, FY15) Q4 2015 19.1 -13.0 32.2 57.7 10.3 -20.0 True BASE
+2016-04-22 34.09 FY16E $2.54 (last full year, FY15) Q4 2015 20.9 -11.2 32.2 56.9 11.4 -20.0 True BASE
+2016-04-29 35.09 FY16E $2.54 (last full year, FY15) Q4 2015 21.0 -12.7 32.2 54.1 8.5 -20.0 True BASE
+2016-05-06 35.68 FY16E $2.54 (last full year, FY15) Q1 2016 22.5 -11.4 32.2 49.7 7.1 -20.0 True BULL
+2016-05-13 34.94 FY16E $2.54 (last full year, FY15) Q1 2016 22.9 -15.0 32.2 53.2 9.7 -20.0 True BULL
+2016-05-20 34.27 FY16E $2.54 (last full year, FY15) Q1 2016 22.8 -13.8 32.2 54.6 12.1 -20.0 True BULL
+2016-05-27 34.33 FY16E $2.54 (last full year, FY15) Q1 2016 26.2 -7.8 32.2 56.2 12.2 -20.0 True BULL
+2016-06-03 34.96 FY16E $2.54 (last full year, FY15) Q1 2016 24.8 -9.8 32.2 50.4 10.4 -20.0 True BULL
+2016-06-10 34.6 FY16E $2.54 (last full year, FY15) Q1 2016 23.2 -13.7 32.2 55.0 11.8 -20.0 True BULL
+2016-06-17 34.65 FY16E $2.54 (last full year, FY15) Q1 2016 27.4 -11.5 32.2 57.3 11.8 -20.0 True BULL
+2016-06-24 34.39 FY16E $2.54 (last full year, FY15) Q1 2016 28.3 -11.5 32.2 57.6 13.0 -20.0 True BULL
+2016-07-01 36.41 FY16E $2.54 (last full year, FY15) Q1 2016 24.2 -9.5 32.2 43.1 7.0 -20.0 True BULL
+2016-07-08 36.11 FY16E $2.54 (last full year, FY15) Q1 2016 26.6 -7.4 32.2 46.3 8.2 -20.0 True BULL
+2016-07-15 36.49 FY16E $2.54 (last full year, FY15) Q1 2016 23.4 -10.6 32.2 45.1 7.4 -20.0 True BULL
+2016-07-22 37.41 FY16E $2.54 (last full year, FY15) Q1 2016 19.5 -13.7 32.2 37.2 5.0 -20.0 True BULL
+2016-07-29 37.28 FY16E $2.54 (last full year, FY15) Q1 2016 20.3 -13.7 32.2 34.4 5.6 -19.9 True BULL
+2016-08-05 36.14 FY16E $2.54 (last full year, FY15) Q1 2016 24.9 -9.5 32.2 34.1 9.2 -17.0 True BULL
+2016-08-10 35.53 FY16E $2.54 (last full year, FY15) Q2 2016 28.8 -5.7 32.2 38.6 11.3 -15.6 True BASE
+2016-08-19 34.37 FY16E $2.54 (last full year, FY15) Q2 2016 37.3 2.5 32.2 43.7 15.4 -15.1 False BASE
+2016-08-26 33.9 FY16E $2.54 (last full year, FY15) Q2 2016 37.7 1.0 32.2 46.8 17.4 -15.1 False BASE
+2016-09-02 34.07 FY16E $2.54 (last full year, FY15) Q2 2016 36.1 -1.2 32.2 50.7 17.1 -15.1 False BASE
+2016-09-09 33.4 FY16E $2.54 (last full year, FY15) Q2 2016 39.9 0.6 32.2 56.1 19.8 -15.1 True BASE
+2016-09-16 33.83 FY16E $2.54 (last full year, FY15) Q2 2016 38.2 -2.1 32.2 52.2 18.6 -15.1 True BASE
+2016-09-23 34.8 FY16E $2.54 (last full year, FY15) Q2 2016 33.1 -6.6 32.2 50.6 15.7 -15.1 False BASE
+2016-09-30 33.29 FY16E $2.54 (last full year, FY15) Q2 2016 39.2 0.2 32.2 57.4 21.3 -15.1 True BASE
+2016-10-07 32.18 FY16E $2.54 (last full year, FY15) Q2 2016 44.4 6.0 32.2 63.3 25.8 -15.1 True BASE
+2016-10-14 32.7 FY16E $2.54 (last full year, FY15) Q2 2016 39.4 5.3 32.2 56.6 24.1 -15.1 True BASE
+2016-10-21 32.5 FY16E $2.54 (last full year, FY15) Q2 2016 44.0 10.3 32.2 50.2 25.1 -15.1 True BASE
+2016-10-27 33.27 FY16E $2.54 (last full year, FY15) Q3 2016 39.1 10.1 32.2 50.3 22.4 -15.1 True BASE
+2016-11-04 32.69 FY16E $2.54 (last full year, FY15) Q3 2016 40.9 5.8 32.2 48.7 24.8 -15.1 True BASE
+2016-11-11 30.0 FY16E $2.54 (last full year, FY15) Q3 2016 58.0 25.1 32.2 59.3 36.2 -15.1 True BASE
+2016-11-18 31.73 FY16E $2.54 (last full year, FY15) Q3 2016 53.1 23.3 32.2 56.2 29.0 -15.1 True BASE
+2016-11-25 32.58 FY16E $2.54 (last full year, FY15) Q3 2016 45.9 22.7 32.2 48.3 25.9 -15.1 True BASE
+2016-12-02 33.01 FY16E $2.54 (last full year, FY15) Q3 2016 48.7 18.8 32.2 45.6 24.5 -15.1 True BASE
+2016-12-09 34.9 FY16E $2.54 (last full year, FY15) Q3 2016 42.3 21.6 32.2 40.6 18.0 -15.1 True BASE
+2016-12-16 35.72 FY16E $2.54 (last full year, FY15) Q3 2016 39.3 19.8 32.2 36.7 15.6 -15.1 True BASE
+2016-12-23 35.3 FY16E $2.54 (last full year, FY15) Q3 2016 37.6 26.6 32.2 39.8 17.3 -15.1 True BASE
+2016-12-30 35.49 FY16E $2.54 (last full year, FY15) Q3 2016 33.6 18.4 32.2 39.5 16.9 -15.1 True BASE
+2017-01-06 36.08 FY16E $2.54 (last full year, FY15) Q3 2016 31.1 15.7 32.2 38.0 15.3 -15.1 True BASE
+2017-01-13 35.44 FY16E $2.54 (last full year, FY15) Q3 2016 36.8 18.4 32.2 42.0 17.8 -15.1 True BASE
+2017-01-20 35.8 FY16E $2.54 (last full year, FY15) Q3 2016 36.2 14.3 32.2 43.9 16.9 -15.1 True BASE
+2017-01-27 35.08 FY16E $2.54 (last full year, FY15) Q3 2016 40.0 19.6 32.2 46.6 19.8 -15.1 True BASE
+2017-02-03 35.78 FY16E $2.54 (last full year, FY15) Q3 2016 40.2 18.1 32.2 46.3 17.9 -15.1 True BASE
+2017-02-09 34.85 FY17E $2.54 (last full year, FY15) Q4 2016 44.7 23.1 32.2 50.2 21.7 -15.1 True BASE
+2017-02-17 35.58 FY17E $2.54 (last full year, FY15) Q4 2016 42.3 20.1 32.2 50.6 19.8 -15.1 True BASE
+2017-02-24 37.18 FY17E $2.54 (last full year, FY15) Q4 2016 38.4 16.3 32.2 42.6 15.1 -15.1 False BASE
+2017-03-03 36.32 FY17E $2.54 (last full year, FY15) Q4 2016 41.2 19.4 32.2 33.2 18.4 -15.1 False BASE
+2017-03-10 35.97 FY17E $2.54 (last full year, FY15) Q4 2016 43.2 23.6 32.2 31.6 20.2 -15.1 True BASE
+2017-03-17 36.01 FY17E $2.54 (last full year, FY15) Q4 2016 46.4 23.5 32.2 11.6 20.7 -15.1 True BASE
+2017-03-24 36.12 FY17E $2.54 (last full year, FY15) Q4 2016 46.8 23.0 32.2 7.2 21.0 -15.1 True BASE
+2017-03-31 35.98 FY17E $2.54 (last full year, FY15) Q4 2016 46.9 22.8 32.2 15.1 22.1 -15.1 True BASE
+2017-04-07 35.97 FY17E $2.54 (last full year, FY15) Q4 2016 46.3 19.3 32.2 11.2 22.7 -15.1 True BASE
+2017-04-13 35.97 FY17E $2.54 (last full year, FY15) Q4 2016 45.8 16.6 32.2 16.6 23.3 -15.1 True BASE
+2017-04-21 35.03 FY17E $2.54 (last full year, FY15) Q4 2016 48.8 20.9 32.2 13.8 27.2 -15.1 True BASE
+2017-04-28 34.63 FY17E $2.54 (last full year, FY15) Q4 2016 53.6 26.1 32.2 21.4 29.3 -15.1 True BASE
+2017-05-04 34.05 FY17E $2.54 (last full year, FY15) Q1 2017 54.5 27.1 32.2 16.4 32.1 -15.1 True BASE
+2017-05-12 34.13 FY17E $2.54 (last full year, FY15) Q1 2017 51.6 26.8 32.2 19.3 32.3 -15.1 True BASE
+2017-05-19 35.06 FY17E $2.54 (last full year, FY15) Q1 2017 47.6 23.4 32.2 16.8 29.3 -15.1 True BASE
+2017-05-26 35.82 FY17E $2.54 (last full year, FY15) Q1 2017 46.1 24.9 32.2 16.8 27.0 -15.1 False BASE
+2017-06-02 36.6 FY17E $2.54 (last full year, FY15) Q1 2017 38.9 22.0 32.2 18.0 24.6 -15.1 False BASE
+2017-06-09 36.62 FY17E $2.54 (last full year, FY15) Q1 2017 43.9 21.6 32.2 22.2 25.1 -15.1 False BASE
+2017-06-16 37.08 FY17E $2.54 (last full year, FY15) Q1 2017 44.4 21.6 32.2 15.5 24.0 -15.1 False BASE
+2017-06-23 36.5 FY17E $2.54 (last full year, FY15) Q1 2017 45.6 20.5 32.2 13.7 26.5 -15.1 False BASE
+2017-06-30 36.07 FY17E $2.54 (last full year, FY15) Q1 2017 40.6 15.1 32.2 12.4 28.3 -15.1 False BASE
+2017-07-07 35.58 FY17E $2.54 (last full year, FY15) Q1 2017 46.0 18.5 32.2 15.9 30.4 -15.1 False BASE
+2017-07-14 36.06 FY17E $2.54 (last full year, FY15) Q1 2017 43.7 17.1 32.2 16.8 29.0 -15.1 False BASE
+2017-07-21 37.48 FY17E $2.54 (last full year, FY15) Q1 2017 34.3 9.7 32.2 14.7 24.5 -15.1 True BASE
+2017-07-28 38.4 FY17E $2.54 (last full year, FY15) Q1 2017 26.5 0.0 32.2 10.0 21.7 -15.1 True BASE
+2017-08-03 38.44 FY17E $2.54 (last full year, FY15) Q2 2017 23.6 0.9 32.2 9.9 21.7 -15.1 False BASE
+2017-08-11 37.5 FY17E $2.54 (last full year, FY15) Q2 2017 27.0 3.3 32.2 11.5 24.9 -15.1 False BASE
+2017-08-18 37.99 FY17E $2.54 (last full year, FY15) Q2 2017 26.2 2.9 32.2 8.9 23.4 -15.1 False BASE
+2017-08-25 38.3 FY17E $2.54 (last full year, FY15) Q2 2017 24.5 3.8 32.2 8.2 22.4 -15.1 False BASE
+2017-09-01 37.54 FY17E $2.54 (last full year, FY15) Q2 2017 33.3 11.2 32.2 8.3 25.0 -15.1 False BASE
+2017-09-08 38.17 FY17E $2.54 (last full year, FY15) Q2 2017 33.4 8.3 32.2 6.7 23.1 -15.1 False BULL
+2017-09-15 37.61 FY17E $2.54 (last full year, FY15) Q2 2017 33.1 8.6 32.2 7.6 25.2 -15.1 False BASE
+2017-09-22 37.12 FY17E $2.54 (last full year, FY15) Q2 2017 38.1 14.3 32.2 6.5 27.0 -15.1 False BULL
+2017-09-29 37.67 FY17E $2.54 (last full year, FY15) Q2 2017 36.4 14.6 32.2 5.2 25.5 -15.1 False BULL
+2017-10-06 38.15 FY17E $2.54 (last full year, FY15) Q2 2017 34.3 14.5 32.2 8.7 24.2 -15.1 False BULL
+2017-10-13 39.24 FY17E $2.54 (last full year, FY15) Q2 2017 28.2 7.9 32.2 15.4 20.9 -15.1 False BULL
+2017-10-20 39.58 FY17E $2.54 (last full year, FY15) Q2 2017 19.9 -0.0 32.2 18.0 20.0 -15.1 False BASE
+2017-10-27 40.25 FY17E $2.54 (last full year, FY15) Q2 2017 21.0 -0.1 32.2 12.9 18.1 -15.1 True BASE
+2017-11-03 40.94 FY17E $2.54 (last full year, FY15) Q3 2017 17.6 -4.9 32.2 14.3 16.2 -15.1 True BULL
+2017-11-10 41.3 FY17E $2.54 (last full year, FY15) Q3 2017 15.0 -8.7 32.2 14.5 15.2 -15.1 True BULL
+2017-11-17 41.26 FY17E $2.54 (last full year, FY15) Q3 2017 16.0 -9.0 32.2 15.0 15.2 -14.3 True BULL
+2017-11-24 41.63 FY17E $2.54 (last full year, FY15) Q3 2017 13.5 -9.9 32.2 13.2 14.2 -14.3 True BULL
+2017-12-01 41.83 FY17E $2.54 (last full year, FY15) Q3 2017 12.9 -9.9 32.2 9.0 13.6 -14.2 True BULL
+2017-12-08 41.05 FY17E $2.54 (last full year, FY15) Q3 2017 16.2 -6.4 32.2 11.3 15.6 -14.2 True BULL
+2017-12-15 40.74 FY17E $2.54 (last full year, FY15) Q3 2017 14.5 -8.0 32.2 15.6 16.4 -14.0 True BULL
+2017-12-22 39.01 FY17E $2.54 (last full year, FY15) Q3 2017 23.8 -0.1 32.2 18.2 21.5 -14.0 True BULL
+2017-12-29 39.41 FY17E $2.54 (last full year, FY15) Q3 2017 22.4 -2.6 32.2 17.2 20.3 -14.0 True BULL
+no 2-year horizon yet: 0 [] []

@@ -138,6 +138,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 PEG          # PEG 2018-2021: the plant unchanged (the later vintage's seven theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2018-2021" lists
     python3 retro/tools/firewall.py 2010-01-01 EXC          # the EXC series (Exelon Corporation) in staging/retrospective (retro/README.md, "EXC")
     python3 retro/tools/firewall.py 2014-01-01 EXC          # EXC 2010-2013: also a later vintage's theme reading (CLOUD live), and the cutoffs retro/README.md, "EXC 2010-2013" lists
+    python3 retro/tools/firewall.py 2018-01-01 EXC          # EXC 2014-2017: also later theme readings, watch-list words, an excluded year and a later share count, and the cutoffs retro/README.md, "EXC 2014-2017" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -3977,6 +3978,13 @@ try:
         # (EXC 2010-2013) the later encodings: the vintage's reading of the live themes' words (read once CLOUD is live) and its
         # carried years' sources
         v.update(theme_note="PLANTED", carried_from={"2097": "PLANTED"})
+        # (EXC 2014-2017) the later vintage also reads every live theme, plants the watch list's own words and a year excluded in place
+        # (its latest), and the planted print carries a share count from a later filing and a full year excluded as distorted
+        v.update(theme_reads={k: "in scope: PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 reserves_quote="PLANTED", transition_quote="PLANTED", eps_excluded={max(v["eps_normalized"], key=int): "PLANTED"})
+        last["fy_actual"]["excluded"] = "PLANTED"
+        last.update(shares_note="PLANTED", shares_later={"published": (dt.date.fromisoformat(last["published"]) + dt.timedelta(days=1)).isoformat(),
+                                                         "source": last["source"], "dil_sh_m": 1.0, "note": "PLANTED", "row": "PLANTED"})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "basis": "GAAP",

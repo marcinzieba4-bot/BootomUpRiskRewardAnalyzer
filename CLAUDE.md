@@ -3877,6 +3877,21 @@ touching either directory.
   CLOUD (live 2012-10-30) out of scope, no FY2009-FY2012 10-K containing the word cloud (`theme_note`, text only); nothing added to the
   anachronism list; CHEAP 163 (every date of 2010-2012), FAIR 14, RICH 32 (2013, on FY12's $1.42) of 209 dates; the adjusted EPS moves
   54 classes, the signals at BEAR 45, a five-year window 20; built in a new session without opening the 2008-2009 outcomes or findings
-  (retro/README.md, "EXC 2010-2013").
+  (retro/README.md, "EXC 2010-2013"). From 2014 (a full-data batch, `gen_exc_1417.py` appending to the 2008-2013 sheet, every earlier fact
+  asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more
+  vintages, the ten fiscal years to the latest one (2006 and the FY2005 note leave with the FY2016 10-K, whose 2014-2016 shares come from
+  its statement); GAAP diluted EPS as decided in 2008 (FY13 $2.00, FY14 $1.88, FY15 $2.54 kept by the one-off tests, the CENG
+  non-controlling interest line read as recurring and the PHI financing swaps as a one-off), and FY2016 ($1.22) excluded by the AAPL
+  FY2002 test (the PHI merger commitments, the Clinton and Quad Cities retirement charges, the like-kind exchange charge: $1.41 of listed
+  one-offs against $2.63), in place as the latest year and then a gap ("10-yr ex-FY16"; `eps_excluded`, `fy_actual.excluded`, new in
+  `build_exc.py`), so FY15's $2.54 stands for FY2017 (the batch's deciding call: kept, 25 classes); no GAAP range in any filing (the
+  slides' "GAAP to Operating Adjustments" page lists items only), so the last full year's GAAP EPS stands, the adjusted ranges display
+  only; CENG's units consolidated from 2014-04-01 (a nuclear-growth seam, 0 classes) and PHI from 2016-03-24 as published (BASE +6% to
+  +22% on the PHI quarters, 44 classes); the Q1 2016 release prints no share count, so the 10-Q's from its own date (`shares_later`,
+  new); dividends $0.31, then $0.318 from the Q1 2016 10-Q and $0.3275 from the FY2016 10-K; DURABLE; every live theme read on each
+  10-K's words (`theme_reads`, new for EXC), ENERGY_TRANSITION on the watch list from 2015-12-12 on the FY2014-FY2015 10-Ks' Upstream
+  natural gas and oil properties and climate words (company-acknowledged, text only), out of scope from the FY2016 10-K (sold December
+  2016); no anachronism added; RICH 123, FAIR 54, CHEAP 31 of 208 dates; the adjusted EPS moves 89 classes, the signals at BEAR 83;
+  built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "EXC 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
