@@ -3794,6 +3794,24 @@ touching either directory.
   "Sempra LNG & Midstream" joins the anachronism list; RICH and AVOID on all 208 dates (18.6-26.2x the year's EPS against a window median of
   12.5-18.2x), and only a five-year window moves a class (5); built in a new session without opening the 2008-2013 outcomes or findings
   (retro/README.md, "SRE 2014-2017").
+  From 2018 (a full-data batch, `gen_sre_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates,
+  2018-01-05 to 2021-12-31, none refused, no Yahoo factor before 2023; the FY2017-FY2020 10-Ks (integrated, no exhibit 13) are four more
+  vintages, the ten fiscal years to the latest one; the company's adjusted EPS every new year (2017 $5.42 without the TCJA and the wildfire
+  write-off, 2018 $5.57, 2019 $6.78, 2020 $8.03 without the South American gain; GAAP $1.01, $3.42, $7.29, $12.88), as every excluded item is
+  a listed one-off; Sempra Energy's adjusted earnings keep the South American businesses' results until their 2020 sale, though the FY2019
+  and FY2020 10-Ks present them as discontinued (the batch's deciding call: the continuing-operations basis moves 14 classes, GAAP
+  throughout 41); BEAR the recast 2010's -36.7%/yr, then 2013's -3.9%/yr from the FY2019 10-K; the adjusted ranges are the guides (FY2018
+  $5.30-5.80 to FY2021 $7.50-8.10; the Q2 2019 range's potential wildfire fund charge read as an assumption, no class), and from the Q1 2021
+  release, whose adjusted measures also leave out foreign currency, inflation and commodity derivative marks the company "expect[s] to occur
+  in future periods" (recurring), the 2021 adjusted ranges are display only (`basis_statements`) and the GAAP ranges the guides (`basis`
+  GAAP, new in `build_sre.py`, the PCG 2020, SYK and UNH rule): $7.42-8.02, $7.41-8.01, then $3.01-3.61 with the $1,132 million Aliso Canyon
+  charge (9 RICH dates at 37-40x; the marks as one-offs move 10 classes); the 2018-2020 prints' EPS at the adjusted figures, the 2021
+  prints' as reported; Oncor (2018-03-09), the 2018-2020 equity and preferred issues, the South American sale, the IEnova exchange offer and
+  the KKR minority sale as published; three Friday prints date their own week; dividends $0.895 to $1.10 a quarter from the Q4 releases;
+  DURABLE; EV and CRYPTO join the theme reads, out of scope (EV as load SDG&E serves; no crypto words), ENERGY_TRANSITION still out of scope
+  with the 10-Ks' natural gas words quoted (text only); no anachronism added; RICH 137, CHEAP 68, FAIR 4 of 209 dates; the signals at BEAR
+  move 58 classes, no EPS guide 23; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
+  "SRE 2018-2021").
   EXC (Exelon Corporation, NYSE: EXC, CIK 1109357), the eighty-fifth ticker, sits in `staging/retrospective/EXC` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the AEP
   machinery (`build_exc.py`, `exc_engine.py.tmpl`, `retro/generators/exc/`) for the holding company of Exelon Generation, ComEd and PECO;

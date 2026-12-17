@@ -65982,6 +65982,213 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SRE/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
 
+### SRE 2018-2021: the company's adjusted EPS kept (the South American businesses' results in it to their sale), the 2021 adjusted ranges unused as they leave out recurring marks (the GAAP ranges the guides), EV and CRYPTO reads
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for SRE, 2018-2021. same rules as before"); the code is the
+coordinating session's branch `claude/peaceful-goodall-nfkhoa` (11928dd560, "Merge SRE 2014-2017"); nothing else was merged in. Built in a
+new session without opening the 2008-2017 outcomes or findings (`staging/retrospective/SRE/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); any SRE profile in `data/business_profiles.json`, `reports/*.json`, `scripts/quality_classify.py` and any signal model at the
+repository root are 2026 analyses and were not opened. The D, DTE, DUK, EXC, PEG and WEC batches built in parallel sessions are separate;
+PCG, EIX, AEP, D, KMI and WMB were read for method encodings only. Every judgement call below was decided before any 2018-2021 outcome
+was computed.
+
+```bash
+python3 retro/tools/edgar.py index 1032208 <dir>
+python3 retro/tools/edgar.py fetch 1032208 <dir> --from 2017-10-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 1032208 <dir> --from 2017-02-28 --to 2017-02-28 --forms 8-K   # for selftext.py's carried rows
+python3 -I retro/generators/sre/gen_sre_1821.py --filings <dir> --facts-in <scratch>/SRE0817.json   # -> retro/facts/SRE.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_sre_1821.json                                   # 254/254
+python3 retro/build_sre.py --weekly 2008-01-01 2009-12-31                                          # the 105 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2010-01-04 2013-12-31                                          # the 209 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2014-01-06 2017-12-31                                          # the 208 earlier models, byte-identical
+python3 retro/build_sre.py --weekly 2018-01-01 2021-12-31                                          # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/SRE/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/sre/controls_sre.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/sre/sens_sre_1821.py <scratch>
+python3 retro/tools/firewall.py 2022-01-01 SRE      # and the cutoffs listed below
+```
+
+`<scratch>/SRE0817.json` is the 2008-2017 sheet (`gen_sre_1417.py`'s output, or `git show 11928dd560:retro/facts/SRE.json`). The `run`
+loop was run serially (it rewrites `staging/retrospective/index.json` each time; it parses afterwards).
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address); nothing here is reduced. Yahoo's SRE series answered without a refusal and
+still records only the 2023-08-22 two-for-one split, after every built date, so Yahoo's close times 2 is the price as traded and the
+builder's refusal of a later factor never fires.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K exhibit
+99.1: the statements of operations (Table A), the reconciliations of GAAP to adjusted earnings and of the adjusted to the GAAP EPS
+guidance ranges (Table A continued), the segment earnings (Table D), the guidance paragraphs and the dividend sentences); the
+FY2017-FY2020 10-Ks, from FY2017 integrated (no exhibit 13: Item 6's five-year summary, the statements of operations and cash flows, the
+holding company sentence, the Item 5 listing sentence, the first risk factor, the greenhouse gas, natural gas and electric vehicle
+sentences, and a scan of each 10-K for cyclical, cloud, e-commerce, streaming, proved reserves, refinery, crypto, bitcoin, blockchain and
+digital currency); the 8-K of 2018-10-18 (Item 7.01, the Oncor-InfraREIT release with the 2018 GAAP and adjusted ranges); and every other
+8-K of October 2017 to December 2021 by its items and text (the Oncor waiver, stipulation, final order and completion 8-Ks of
+2017-10-03 to 2018-03-09, the 8-K/As with Oncor's financial statements, the asset impairment 8-K of 2018-06-25 (Item 2.06), the Cameron
+LNG settlement, the SONGS and Aliso Canyon settlement 8-Ks, the Elliott cooperation agreement, the wildfire legislation 8-Ks of 2019-07-11
+and 2019-07-18, the 2019 rate case 8-K, the Peru and Chile sale agreements and completions, the Port Arthur LNG contract, the KKR
+minority sale agreement and completion, the IEnova exchange offer 8-Ks, the 2021-12-21 IEnova share purchase agreement, the preferred
+stock certificates, the note offerings, officer, bylaw and annual meeting 8-Ks): none but the 8-K of 2018-10-18 states an EPS figure for
+a year. **Not read:** the 10-Qs, the exhibits 99.2 (statement of operations data by segment) beyond their titles, the call transcripts,
+the investor-conference materials (not filed: the June 30, 2020 increase of the 2020 range is known only through the Q2 2020 release
+that cites it) and the proxy statements. The fact sheet is generated by `gen_sre_1821.py`, appending to the 2008-2017 sheet with every
+earlier fact asserted unchanged: each figure is read from its own labelled row of a named table, every rate, margin and change computed,
+every quotation asserted in its own filing; the 254 strings were checked with `verbatim.py` (254/254). Sources `SE65`-`SE85`. Decided on
+2026-12-17, before any 2018-2021 outcome:
+
+- **The company and its listing.** Sempra Energy, NYSE: SRE, on every date (the 10-Ks: "Our common stock is traded on the New York Stock
+  Exchange." to "... on the NYSE under the ticker symbol SRE."); no change of legal name (the 2021 releases say "Sempra", a brand: no 8-K
+  changes the name). Oncor (80.25%, from 2018-03-09, an equity method investment, Sempra Texas Utility), InfraREIT's Sharyland interest
+  (May 2019), the 2018 asset sales (U.S. solar, wind, the Gulf Coast storage assets) and their impairments, the South American
+  businesses (discontinued operations from the Q1 2019 release, Peru sold 2020-04-24, Chile 2020-06-24), Cameron LNG, the 2018 common,
+  forward and mandatory convertible preferred issues, the 2020 series C preferred, the 2021 IEnova exchange offer and the KKR minority sale
+  of Sempra Infrastructure Partners (2021-10-01) are in the figures as published, each text until it closed; pro forma figures are unused.
+- **Release timing.** Every earnings 8-K of the range was accepted during the session (10:33-11:28 ET). Three came on a Friday (Q2 2019 on
+  2019-08-02, Q3 2019 on 2019-11-01, Q3 2021 on 2021-11-05): each dates its own week and meets that day's close (the SCHW rule, as in the
+  earlier ranges). Each 10-K was public by the first weekly date after its Q4 release (FY2017 2018-02-27 15:55 ET and FY2019 2020-02-27
+  15:32 ET during the session; FY2018 2019-02-26 16:50 ET and FY2020 2021-02-25 17:00 ET after the close, counting from the next trading
+  day, the week's model date), so, as before, **no Q4 print extends a vintage**. The 8-K of 2018-10-18 (17:26 ET) counts from 2018-10-19.
+- **EPS: the company's adjusted EPS where a filing on the vintage's basis prints the year excluding only its listed one-offs (the ACN
+  rule, as decided in 2010-2013), GAAP otherwise** (the batch's deciding call). Every adjusted year of the range qualifies: 2017 $5.42
+  (without the TCJA's $870 million, the $208 million wildfire regulatory asset write-off, the TdM items, the Aliso Canyon litigation
+  reserves and the pipeline capacity recoveries; GAAP $1.01), 2018 $5.57 (without the Sempra Renewables gain, the storage, wind and RBS
+  Sempra Commodities impairments, the Aliso Canyon litigation and the TCJA adjustments; GAAP $3.42), 2019 $6.78 (without the renewables gain
+  and the tax items of holding the South American businesses for sale; GAAP $7.29) and 2020 $8.03 (without the $1,747 million gain on the
+  South American sale, the Aliso Canyon charges and the RBS Sempra Commodities losses; GAAP $12.88), each from the Q4 release that prints
+  it and, for the year before, from the next Q4 release. Sempra Energy's adjusted earnings start from earnings attributable to common
+  shares (after the preferred dividends), so they keep the South American businesses' results while they were held for sale, though the
+  FY2019 and FY2020 10-Ks present them as discontinued operations and restate 2015-2018 continuing EPS ($4.71, $4.65, $1.24, $2.84). Read:
+  the adjusted measure is the company's figure excluding only listed one-offs and removes no recurring item (it includes a business later
+  sold, it does not leave one out: the 2010 "excluding Sempra Commodities" reading the other way), so it stands in the FY2019 and FY2020
+  vintages; the continuing-operations basis instead moves 14 classes (below). The vintages, each the ten fiscal years to the latest one,
+  the years before Item 6's five carried from the latest earlier vintage: FY2017 (2018-02-27, 2008-2017), FY2018 (2019-02-27, 2009-2018),
+  FY2019 (2020-02-27, 2010-2019; revenues 2015-2019 from continuing operations as the 10-K restates them, 2014 and earlier with the South
+  American utilities, a seam as published) and FY2020 (2021-02-26, 2011-2020). 2010 stays GAAP $2.86 (as decided) until it leaves with the
+  FY2020 10-K. No year at GAAP is left in the range's vintages but 2010, so the one-off tests add nothing. **BEAR** is the recast's 2010
+  (-36.7%/yr) in the FY2017 and FY2018 vintages and 2013's -3.9%/yr (the adjusted $4.18 against 2012's $4.35) from the FY2019 10-K, once
+  2009 leaves the decade.
+- **Current-FY EPS: the midpoint of the latest earnings-per-share range for the year, the range excluding only listed one-offs where a
+  release gives one (the ACN rule), its GAAP range kept in the quote:** FY2017 $5.00-5.30 (the 2014-2017 batch's Q2 2017 range, "upper end"
+  words in Q3 2017) to the Q4 2017 print; FY2018 $5.30-5.80 (the Q4 2017 release's "earnings-per-share guidance range", first filed there;
+  adjusted in the 8-K of 2018-10-18 and the Q3 2018 release, GAAP $2.83-3.44 after the asset sales' impairments and gain); FY2019 $5.70-6.30
+  (the Q4 2018 release, reaffirmed in Q1 and Q2 2019), $6.00-6.50 from the Q3 2019 release (GAAP $6.50-7.00); FY2020 $6.70-7.50 (the Q4 2019
+  release, GAAP $12.78-14.26 with the estimated South American gain; Q1 2020, GAAP $11.88-13.02), $7.20-7.80 from the Q2 2020 release ("that
+  was increased to $7.20 to $7.80 on June 30, 2020", an unfiled increase that enters at this filing), the Q3 2020 "high end" words keeping
+  it (`guide_words`); FY2021 $7.50-8.10 (the Q4 2020 release, first given in the Q4 2019 release). No range of the range was withdrawn
+  (COVID-19 included: the Q1 2020 release reaffirms the 2020 range).
+  - **The Q2 2019 range's wildfire fund exclusion** ("any potential charge from San Diego Gas & Electric Company's (SDG&E) $322.5 million
+    initial contribution ... and annual contributions of $12.9 million in each of the next 10 years to the California wildfire fund ... We
+    are evaluating the accounting and tax treatment of the initial and annual contributions.") is read as an assumption about a charge
+    whose accounting was undetermined, which no actual figure of the year applies (the 2016 "adoption of new accounting standards"
+    reading), not a recurring item: the range itself is unchanged and used. As recurring it moves no class (below).
+  - **From the Q1 2021 release the 2021 adjusted ranges are display only** (`basis_statements`, the D 2008, SRE 2010 and SRE 2015
+    encoding) and **the GAAP ranges the same releases publish are the guides** (`basis: GAAP` on the guide, new in `build_sre.py`: a GAAP
+    range of the year stands once the adjusted range is voided, the PCG 2020, SYK and UNH rule): "This non-GAAP financial measure excludes
+    the impact from foreign currency and inflation and associated undesignated derivatives and unrealized gains and losses on commodity
+    derivatives, which we expect to occur in future periods, and which can vary significantly from one period to the next." These are
+    recurring marks (the D, NEE, AEP and WMB reading), so the adjusted measure is no longer the year excluding only one-offs. FY2021E is
+    GAAP $7.42-8.02 (Q1 2021; the release's footnote calls the Q4 2020 $7.50-8.10 the "prior GAAP EPS Guidance Range"), $7.41-8.01 (Q2
+    2021) and $3.01-3.61 from the Q3 2021 release, which includes the $1,132 million Aliso Canyon litigation charge and the fourth quarter's
+    tax and debt redemption charges: no range excluding only them is published (the adjusted $7.75-8.35 also leaves out the marks), so the
+    one-offs stay in as published (the ACN "a one-off without a company-published figure excluding it stays in" and LMT 2022 rule), and the
+    9 dates from 2021-11-05 sit at 37-40x FY21E $3.31 (the batch's sharpest call; the adjusted ranges as the guides move 10 classes, below).
+  - The later years' ranges (2019 and 2020 in the 8-K of 2018-10-18, 2021 in the Q4 2019 release, 2022 in the Q2 and Q3 2021 releases)
+    are never a current year in this range: quoted in the generator (asserted), not encoded.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's total revenue growth as reported plus the buyback, as before
+  (-4.1% to +14.3%/yr on the quarters, the 2018 equity issues and the IEnova exchange shares reading as dilution through the diluted
+  counts).
+- **Prints.** As before (Table A's first revenue row, "Utilities"; the pre-tax margin, from 2019 on continuing operations as each release
+  restates its year-ago column; Table D's SDG&E plus SoCalGas, labelled "SDG&E" and "SoCalGas" from 2019; Sempra Texas Utility outside the
+  frozen line), with:
+  - **the EPS signal at the company's adjusted EPS where a release states both quarters' figures excluding only listed one-offs** (Q4 2017
+    to Q4 2020); a quarter whose reconciliation lists no excluded item (Q4 2019, and Q4 2019 as the Q4 2020 print's year-ago quarter) at its
+    GAAP EPS, its adjusted earnings row equal to its GAAP earnings (asserted); Q3 2019's adjusted figure leaves out the first half's
+    retroactive 2019 rate case revenue recognized in the quarter, a prior period's earnings (the 2013 reading of the 2012 rate case);
+  - **as reported for Q1-Q3 2021,** whose adjusted figures leave out the recurring marks (the release's words in each note); Q2 2021's
+    year-ago EPS ($7.61) holds the gain on the South American sale in discontinued operations, as reported (Table A prints the total EPS
+    only), so its EPS signal is at -82.0%, and Q3 2021's ($(2.03), the Aliso Canyon charge) at -267.8%;
+  - **the California utilities' earnings as reported** on every print (no release of the range prints SDG&E's or SoCalGas's adjusted
+    earnings), Q3 2021's SoCalGas $(1,126) million with the Aliso Canyon charge;
+  - the EPS rows read from either layout (one "Diluted ... per common share" row to the Q4 2018 release, a "Diluted EPS:" block from Q1
+    2019), each Table A asserted to add up.
+- **Dividends:** the Q4 releases' raised rates ($3.58, $3.87 and $4.18 a year, then "a $1.10 per share quarterly dividend"), a quarter of
+  each ($0.895, $0.9675, $1.045, $1.10); the Q1 and Q2 2018 statement rows ($0.90, $0.89) are the stated rate's cents; from Q3 2018 no other
+  release prints a dividend row, so the Q4 rate stands.
+- **Durability: DURABLE, risk 2,** as before: no FY2017-FY2020 10-K uses the word cyclical (asserted). The "why" quotes each vintage's
+  holding company sentence ("We are a Fortune 500 energy-services holding company." to "We are a California-based holding company with
+  energy infrastructure investments in North America.") and its first risk factor ("Sempra Energy's cash flows, ability to pay dividends
+  and ability to meet its debt obligations largely depend on the performance of its subsidiaries and ...").
+- **Live themes** (`theme_reads`, as in 2014-2017): each "why" quotes every live theme's registered scope and the vintage's own words on it.
+  CLOUD, ECOMMERCE and STREAMING: no FY2017-FY2020 10-K contains cloud, e-commerce or streaming; ENERGY_TRANSITION: no reserves or refinery,
+  the 10-Ks' "The electric and natural gas industries are subject to increasingly stringent air quality and GHG standards" and, from the
+  FY2019 10-K, its words on California's push to "limit or eliminate reliance on natural gas" quoted as its utilities' regulation risks;
+  **EV (live 2020-01-01) and CRYPTO (live 2020-10-21) join** (the builder's theme order extended): EV out of scope, each 10-K naming electric
+  vehicles as load its electric utility serves (SDG&E's EV charging programs; from the FY2019 10-K "California's energy policy supports
+  increased electrification, particularly electrification of vehicles, which could result in significant increases in sales volumes": the
+  EIX, AEP and D reading), CRYPTO out of scope (no 10-K contains crypto, bitcoin, blockchain or digital currency; the scope names payments
+  networks, banks, exchanges and remittance). The watch list stays empty.
+- **Anachronism list:** nothing added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning.**
+- **Verbatim** 254/254; **forward references** 0 in the 63 dated facts of 2018-2021; **self-text** 0 misses of 889 tokens over 63 facts
+  (one first miss was the FY2016 vintage's carried 2015 row, whose filing, the Q4 2016 release, was then downloaded); **leak scan** 0 hits
+  in 70,100 (model, later token) pairs, after dropping the 14,300 later tokens an earlier fact or the engine already carries; the latest
+  print's own token is in each of the 209 models.
+- **Controls** (`controls_sre.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31`, in memory): each print's revenues
+  +10% with every derived field re-derived, each vintage's last-year EPS and revenue, each EPS guide +$0.10, the guide words and the basis
+  statement's quote planted, each dividend $0.99: 42 controls (16 prints, 4 vintages, 14 guides, 1 guide words, 1 basis statement, 6
+  dividends), every one changing the first weekly date on or after its publication; none changes an earlier date.
+- **Regression:** the shared code is untouched but for `build_sre.py` (the GAAP guide after a basis statement, the EV and CRYPTO theme
+  order) and `firewall.py`'s SRE plant; the 522 2008-2017 SRE models rebuild byte-identically and no other ticker's model changes.
+
+Seen in the build (method behaviour, not tuned). **RICH 137, CHEAP 68, FAIR 4 of 209 dates** (the offline classifier and `retro_tool run`
+agree); legacy tiers AVOID 121, BUY 74, ACCUMULATE 11, WATCHLIST 3.
+- **The window holds Sempra's own 2008-2021 multiples:** the median 18.2-19.3x in 2018, 19.2-19.9x in 2019 and 19.7-20.3x in 2020-2021, the
+  10th percentile rising from 11.3x to 15.4x as the 2008-2011 days leave.
+- **FY17E $5.15** (2018-01-05 to 2018-02-23, 8 dates): $105.53-109.57, 20.5-21.3x (71st-82nd percentile): RICH.
+- **FY18E $5.55** (2018-02-28 to 2019-02-22, 52 dates): $101.43-118.73, 18.3-21.4x (46th-87th percentile): RICH, as BEAR is the recast 2010's
+  -36.7%/yr and BASE the quarter's revenue growth.
+- **FY19E $6.00, then $6.25** (2019-02-27 to 2020-02-21, 52 dates): $120.33-160.96, 20.1-25.8x (62nd-100th percentile): RICH.
+- **FY20E $7.10, then $7.50** (2020-02-28 to 2021-02-19, 52 dates): $99.64-141.87, 14.0-20.0x (13th-54th percentile): CHEAP 33, RICH 16, FAIR 3
+  (RICH on the first 2 dates; CHEAP from 2020-03-13; RICH on 14 of the 15 dates from 2020-11-13, when Q3 2020's -4.1% revenue sets BASE).
+- **FY21E $7.80, then GAAP $7.72 and $7.71** (2021-02-26 to 2021-10-29, 36 dates): $115.98-142.24, 14.9-18.4x (14th-34th percentile): CHEAP 35,
+  FAIR 1.
+- **FY21E GAAP $3.31** (2021-11-05 to 2021-12-31, 9 dates): $121.68-132.28, 36.8-40.0x (92nd-96th percentile): RICH, on the GAAP range with the
+  Aliso Canyon charge.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_sre_1821.py`; no outcome consulted):
+- **every data signal at its BEAR value:** 58 classes (CHEAP to RICH 52, FAIR to RICH 4, CHEAP to FAIR 2); **at XBULL:** 20 (RICH to CHEAP 14,
+  FAIR to CHEAP 4, RICH to FAIR 2): the largest;
+- **GAAP throughout** (each new vintage's years at its 10-K's GAAP figures, FY2017 excluded by the AAPL FY2002 test, 2011-2012 at GAAP, the
+  GAAP ranges where a release gives one, the prints as reported): 41 classes (CHEAP to FAIR 22, RICH to CHEAP 16, FAIR to CHEAP 3) and 47
+  tiers, 2020-02-28 to 2021-10-22: the batch's deciding call;
+- **no EPS guide used** (the last full year's EPS): 23 classes and 45 tiers;
+- **the continuing-operations basis in the FY2019 and FY2020 vintages** (2015 on at GAAP from continuing operations, FY2017 excluded): 14
+  classes (RICH to CHEAP 8, RICH to FAIR 3, FAIR to CHEAP 3) and 11 tiers;
+- **the 2021 marks read as one-offs** (the adjusted 2021 ranges as the guides, the 2021 quarters at the adjusted EPS): 10 classes (RICH to
+  CHEAP 9, FAIR to CHEAP 1) and 10 tiers, all from 2021-06-11, the 9 RICH dates of FY21E $3.31 among them;
+- **a five-year P/E window:** 7 classes and 14 tiers;
+- **the Q2 2019 wildfire fund exclusion read as recurring** (FY18's $5.57 standing from the Q2 2019 release to the Q3 2019 release): none.
+
+Judgement calls that could carry hindsight:
+- the company's adjusted EPS kept in every vintage (the 2010-2013 ACN reading), with the South American businesses' results in 2018-2019
+  although the FY2019 and FY2020 10-Ks present them as discontinued (14 classes on the continuing-operations basis; 41 on GAAP throughout),
+  decided by a builder who knows how Sempra's earnings ran after 2021;
+- the 2021 foreign currency, inflation and commodity derivative marks read as recurring, so the 2021 GAAP ranges (with the Aliso Canyon
+  charge from the Q3 2021 release) are the guides and the 2021 quarters' EPS is as reported (10 classes), decided by a builder who knows the
+  company kept excluding those marks afterwards (the reading rests on the Q1 2021 release's own "which we expect to occur in future
+  periods");
+- the Q2 2019 wildfire fund exclusion read as an assumption (no class either way);
+- Q2 2021's EPS signal against a year-ago quarter with the South American gain, as reported (Table A prints no continuing-operations EPS);
+- DURABLE, risk 2, and every live theme out of scope (EV as load for an electric utility; ENERGY_TRANSITION on "no reserves or refinery"
+  for an LNG exporter and gas utility holding company, though the FY2019 and FY2020 10-Ks name California's push away from natural gas);
+- the parts of the filings listed as not read: a number guided only on a call or at an unfiled conference would be missed (the June 2020
+  increase of the 2020 range enters only at the Q2 2020 release), though every release and every 8-K's text was read.
+
+The hindsight results are in `staging/retrospective/SRE/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
+
 ## EXC (Exelon Corporation): the eighty-fifth ticker, in staging, 2008-2009
 
 The EXC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
