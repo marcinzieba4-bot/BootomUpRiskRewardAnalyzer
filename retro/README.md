@@ -65156,6 +65156,13 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for `build_sre.py` (the theme reads), `firewall.py`'s SRE plant and `taxonomy_eras.json`'s
   one term; the 314 2008-2013 SRE models rebuild byte-identically and no other ticker's model changes (the new term appears in no other
   model).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 25 cutoffs (2014-01-15, 2014-02-28 and 2014-03-01 (the Q4 2013 print and the FY2013 10-K), 2014-05-02 and 2014-05-03 (the Friday
+  print), 2014-08-08, 2014-11-05, 2015-01-02 (after ECOMMERCE's live date), 2015-02-27, 2015-02-28, 2015-05-06, 2015-08-05, 2015-11-04,
+  2015-12-14 (after ENERGY_TRANSITION's), 2016-02-26 and 2016-02-27 (the Friday print and the FY2015 10-K), 2016-05-05, 2016-08-05,
+  2016-11-03, 2017-03-01, 2017-05-10, 2017-08-04 and 2017-08-05 (the Friday print), 2017-10-31 and 2018-01-01: 315 to 522 dates each, the
+  2008-2013 dates included), 0 files changed and no planted text; the price caches parse after the runs. The SRE plant now adds a later
+  vintage's theme reads.
 
 Seen in the build (method behaviour, not tuned). **RICH and AVOID on all 208 dates** (the offline classifier and `retro_tool run` agree);
 robustness: all eight variants RICH on 207 dates, one FAIR on 1.
