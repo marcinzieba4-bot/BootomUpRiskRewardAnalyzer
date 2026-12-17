@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WEC  ·  WEC Energy Group, Inc.  ·  $91.21  ·  RETROSPECTIVE as of 2022-02-11
+  Signal: ◎ ACCUMULATE   Ratio B: 0.93x   Adj gap: -1.06  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2022-02-11; latest print Q4 2021 (Feb 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utility operations        $     9.4  $   9.4  $  10.9      +0.0      +1.5
+    -3.4% revenues in FY20
+  We Power, non-utility en  $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    -33.0% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.5  $   9.5  $  11.0      +0.0      +1.5
+  FY2022E = FY21 $8.32B × (1 + 13.9%: no FY22 revenue guide, Q4 2021 revenue growth (the release's income statement), applied to the year (no FY22 revenue guide)); split pro rata to FY20 total utility operating revenues (Item 1's regulated rates table) and the rest of operating revenues
+  Q4 2021 (Feb 3): revenues $2.20B +13.9%; electric MWh sales n/r;
+  operating margin 14.84% (-432.0bp), pre-tax margin 11.09% (-323.0bp); EPS $0.71 vs $0.76
+  Activity: operating revenues $2,201.9M vs $1,933.4M, operating income $326.8M vs $370.5M, pre-tax income $244.3M vs $276.8M (the release's income statement, each quarter as the release shows it); electric MWh sales n/r: the release gives no total and the quarter's 10-Q (or for a Q4 the 10-K) is not public yet; EPS $0.71 vs $0.76, diluted (net income attributed to common shareholders; no discontinued operations)
+  FY22: no revenue or margin guide in numbers (BASE takes Q4 2021 revenue growth); EPS $4.31 from the Q4 2021 release: 'The company reaffirmed its earnings guidance for 2022. Calendar year 2022 earnings are expected to be in a range of $4.29 to $4.33 per share.' (EPS from continuing operations, diluted, as the company states it ('earnings per share of common stock', 'earnings from continuing operations'); the guides are given in 8-Ks and releases, and no filing gives an adjusted range)
+
+  FY2022E EPS check:  $9.5B × 19.7% pre-tax × (1−15.9%) ÷ 0.316B  =  $4.99  (FY2022E: EPS guide, the Q4 2021 release's EPS range $4.29-4.33, midpoint = $4.31)
+  FY2024E BEAR check: $9.5B × 19.7% ÷ 0.338B  =  $4.67  (scenario $4.28)
+  FY2024E BULL check: $11.0B × 20.1% ÷ 0.338B  =  $5.51  (scenario $5.27)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric MWh sales growth           -7.0%   ≥-3.0%    ≥1.0%    ≥8.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -27.0%   ≥-9.0%   ≥10.0%   ≥48.0%    +13.9%  ▲ BULL  ███░
+  Operating margin change           -1620.0bp  ≥-770.0bp  ≥80.0bp  ≥410.0bp  -432.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1210.0bp  ≥-580.0bp  ≥60.0bp  ≥230.0bp  -323.0bp  ◦ BASE  ██░░
+  EPS growth (continuing)            -72.0%  ≥-29.0%   ≥14.0%  ≥206.0%     -6.6%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.42 / 4.00  (back-solved from $91 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.36  →  Gap -1.06  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenues +14.8%; Q4 electric MWh sales n/r, operating margin 14.84% (-432bp), pre-tax margin 11.09% (-323bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.2x FY22E vs a 19.6x 10-yr median (67th percentile of its own range)  (-0.28 × 25%  =  -0.070)
+    +  Growth vs own history: no FY22 revenue guide, Q4 2021 revenue growth (the release's income statement) +13.9% vs a 6.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $(0.04)B (consolidated), dividend $2.91 a year, dividends paid on common stock $798.0M in 2020 ($2.53 a share), purchase of common stock $99.2M  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric MWh sales growth              n/r     -7.0%     n/r  Weather, the economy and wholesale vo…
+  Revenue growth                      +13.9%    -27.0%  -40.9%  Fuel pass-through, prices and volumes…
+  Operating margin change           -432.0bp  -1620.0bp  -1188.0bp  Costs and charges outrun revenues
+  Pre-tax margin change             -323.0bp  -1210.0bp  -887.0bp  Financing costs and other income turn…
+  EPS growth (continuing)              -6.6%    -72.0%  -65.4%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$79  (model)  /  $69 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: electric MWh sales growth went from -2.9% (Q3 2021) to n/r (Q4 2021);
+  the bear case needs the operating margin (-432.0bp now) and revenues
+  (+13.9% now) to give way as well. the regulated utilities carry nearly all of the revenues and earnings;
+  ATC's equity earnings, We Power's leases and the wind and storage investments the rest; the bear needs the regulated utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.31  (FY2022E: EPS guide, the Q4 2021 release's EPS range $4.29-4.33, midpoint = $4.31)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2012 14.5x, 2013 14.8x, 2014 15.2x, 2015 17.0x, 2016 17.3x, 2017 18.2x, 2018 17.5x, 2019 18.9x, 2020 18.7x, 2021 19.6x, 2022 21.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $73/share
+  Current $91 vs Updated EPP $73:  +24%  moderate distance to floor
+  Bear $69 vs Updated EPP $73:  -6%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric MWh sales growth                   -3.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -9.0      -22.9   BASE floor (vs +14 now)
+  Operating margin change                   -770.0     -338.0   BASE floor (vs -432 now)
+  Pre-tax margin change                     -580.0     -257.0   BASE floor (vs -323 now)
+  EPS growth (continuing)                    -29.0      -22.4   BASE floor (vs -7 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.31 × (1+8.6%)² = $5.08
+  At 19x P/E (conservative):  $96/share
+  + Cumul. dividends (2yr):  +$5.99/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $96  (▲5 from $91)
+  Conservative total return:  +12% over 2yr  = +6%/yr
+
+  8.6% EPS growth is what is left once the premium multiple (21.2x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2024E EPS of $4.49,
+  i.e. 2.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $80.55  –  $99.86  (at 55th pct of range)
+  Annual dividend:      $2.91/share  (yield 3.2%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.21
+  1-sigma range (1yr):  $74  –  $108  ($91 ± 19%)
+  2-sigma range (1yr):  $57  –  $126
+  ────────────────────────────────────────────────────────────
+  Bear $69 requires:  ~1.3σ price move  (within normal vol range)
+  An electric and natural gas utility holding company (rate-regulated utilities in Wisconsin, Illinois, Michigan and Minnesota, and an equity interest in ATC) with a 0.2 beta: the stock is +13% off its February
+  low while electric MWh sales growth went from -2.9% (Q3 2021) to n/r (Q4 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.28  16.2x  $     69    14.7%      2.6%   +12.1pp  EPS -0.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        5.27  19.6x  $    103    51.3%      9.2%   +42.1pp  EPS +10.6%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.27  21.9x  $    115    28.6%     31.9%    -3.3pp  EPS +10.6%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.27  24.5x  $    129     5.4%     56.3%   -50.9pp  EPS +10.6%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $103  /  Market EV: $121  /  Current: $91
+  Conservative EV (2yr, ④): $96 + $5.99 divs = $102 total value
+  Downside (→ Bear $69): 24.4%   Upside (→ Bull $115): 26.1%   Ratio B 0.93x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $91 the market needs $121 in two years —
+  above the BULL case. That is a market composite of 3.42 against a model
+  read of 2.36: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.93x     +24%    -1.06  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.46x     +24%    -0.12  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.05x     +24%    -1.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.73x     +24%    -0.82  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          1.16x     +24%    -1.33  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             0.93x     +24%    -0.76  OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.93x      +6%    -1.06  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.93x     +24%    -0.27  MODESTLY OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (early May) — the next read on electric MWh sales (n/r now) and revenues (+13.9% now)
+  (2) Margins — operating -432.0bp, pre-tax -323.0bp in Q4 2021: rate cases, fuel recovery, the Point Beach bill credits
+  (3) The FY22 outlook — EPS $4.31 (the Q4 2021 release's EPS range $4.29-4.33, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY20 net cash provided by operating activities $2,196.0M less capital expenditures $2,238.8M
+  (5) Capital return at 21x — dividends paid on common stock $798.0M in 2020 ($2.53 a share), purchase of common stock $99.2M: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $73  |  ADD below ~$88  |  TRIM above $115
+════════════════════════════════════════════════════════════════════════
+
