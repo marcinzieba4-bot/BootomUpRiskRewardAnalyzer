@@ -3670,6 +3670,24 @@ touching either directory.
   dates (CHEAP on 36 of 2021, on Q1-Q2 2021's +25% revenue and the ex-spin price against FY20's EPS with DT Midstream); a five-year window
   moves 49 classes, the mark as a one-off 35, the signals at BEAR 31, the spin-off as a split 16; built in a new session without opening the
   2008-2017 outcomes or findings (retro/README.md, "DTE 2018-2021").
+  From 2022 (a full-data batch, `gen_dte_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; DTE's last
+  range, 989 dates in all): 258 dates, 2022-01-07 to 2026-12-11 (the last-date rule), none refused, no Yahoo factor after 2021; the
+  FY2021-FY2025 10-Ks print no selected data (Item 6 no longer required, then reserved), so each vintage takes its statement of operations'
+  three years and carries the rest; the FY2021 10-K restates 2019-2021 from continuing operations (DT Midstream discontinued: 2019 $5.15, 2020
+  $5.45, 2021 $4.10 against the FY2020 10-K's $6.31 and $7.08), 2018 and before keeping DT Midstream, a seam as published (the IBM Kyndryl
+  reading) that sets BEAR at 2021's -24.8%/yr (with DT Midstream instead, 114 classes move, the batch's largest call); GAAP diluted EPS from
+  continuing operations every year as decided in 2014 (FY22 $5.52, FY23 $6.76 with $231M of mark-to-market gains, FY24 $6.77, FY25 $7.03),
+  as every release still lists the recurring mark-to-market adjustment, each year kept by the one-off tests on its Q4 release's listed items
+  (2021's DT Midstream debt retirement premiums among them); each year's operating range a field only to its Q1 release (FY22E $5.90, FY23E
+  $6.25, FY24E $6.69, FY25E $7.16, FY26E $7.66), then the last full year's GAAP EPS; no revenue or margin guide in numbers, so BASE is the
+  latest quarter's revenue growth plus the buyback (Energy Trading's gross revenue in it: +63% in 2022, -45.5% on Q1 2023); the prints'
+  statement figures and electric sales from the same-day 10-Qs and 10-Ks, the segment rows parsed by their cells; dividends from the Q1
+  10-Qs and the Q4 presentations' annualized rates; the DTE Vantage sale (agreed 2026-11-01) pending on every later date, text only
+  (`pending_deals`, new in `build_dte.py`); GENAI and GLP1 out of scope on each 10-K's words (AI only among cybersecurity threats, data
+  centers and electric vehicles as load), the watch list empty, DURABLE; the FY2018-FY2020 vintages' year-end cash was found to be DTE
+  Electric's (display only, flagged, not changed); FAIR 97, CHEAP 90, RICH 71 of 258 dates; the signals at BEAR move 146 classes, the
+  mark-to-market as a one-off 98, a five-year window 83; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "DTE 2022-2026").
   DUK (Duke Energy Corporation, NYSE: DUK, CIK 1326160), the eighty-fourth ticker, sits in `staging/retrospective/DUK` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D 2008-2009 machinery
   (`build_duk.py`, `duk_engine.py.tmpl`, `retro/generators/duk/`) with the WMB `distributions` encoding; the registrant (formerly Duke
