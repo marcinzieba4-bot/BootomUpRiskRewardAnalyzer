@@ -151,6 +151,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 D            # D 2018-2021: also planted EV and CRYPTO readings, vintage segment names, an excluded year, successor segments and an EPS scope
     python3 retro/tools/firewall.py 2010-01-01 DTE          # the DTE series (DTE Energy Company) in staging/retrospective (retro/README.md, "DTE")
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
+    python3 retro/tools/firewall.py 2018-01-01 DUK          # the DUK series, 2014-2017 too (retro/README.md, "DUK 2014-2017")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -4093,6 +4094,14 @@ try:
                             "approved": later, "approved_source": last["source"], "note": "PLANTED"})
         v.update(theme_note="PLANTED", listing_quote="PLANTED", carried_from={y: "PLANTED" for y in v["eps_normalized"]},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
+        # (DUK 2014-2017) the planted print names a planted franchise segment (the duk2 wording engine); the vintage's own readings of
+        # every live theme and its segment label planted; a later guide for each year above on a measure that removes only special items
+        # ('measure_note', usable whatever the basis statements say)
+        last["seg_label"] = "PLANTED"
+        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, seg_label="PLANTED")
+        for y in yrs:
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.05, "eps_hi": 0.06,
+                                "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED", "measure_note": "PLANTED"})
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
                            # display-only outlook for every year (NEM 2008-2009); the generic plant's guide carries fields the builder
                            # refuses, so it is made display-only
