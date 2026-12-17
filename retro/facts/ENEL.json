@@ -765,7 +765,48 @@
    "note": "an interim dividend for 2009 of €0.10 a share was approved on 1 October 2009 (the 60% payout policy)"
   }
  ],
- "guides": [],
+ "guides": [
+  {
+   "published": "2008-02-01",
+   "source": "EN5",
+   "kind": "prelim_quarter_revenue",
+   "fy": 2007,
+   "q": 4,
+   "quarter": "Q4 2007",
+   "doc": "preliminary results release of 2008-01-31",
+   "quote": "Revenues amounted to 43.6 billion euros, up 13.2% compared to 38.5 billion euros in",
+   "fy_revenue_m": 43600.0,
+   "prior_fy_revenue_m": 38500.0,
+   "nine_m": 28760.0,
+   "nine_prior_m": 28621.0,
+   "nine_source": "EN3",
+   "est_m": 14840.0,
+   "est_prior_m": 9879.0,
+   "growth_pct": 50.2,
+   "words": "'EBITDA: over 10 billion euros (8 billion euros in 2006, +25%)' (a bound) and the CEO's 'We forecast a total dividend for 2007 not lower than 49 euro cents per share' (a bound): text, no field",
+   "note": "the release's 2007 revenues (rounded to EUR 0.1 billion) less the nine months' EUR 28,760 million (EN3): an estimate for the quarter just ended, read as its guide (the TMO, AMD and SBUX rule); the release is no print (no income statement or EPS)"
+  },
+  {
+   "published": "2009-02-04",
+   "source": "EN12",
+   "kind": "prelim_quarter_revenue",
+   "fy": 2008,
+   "q": 4,
+   "quarter": "Q4 2008",
+   "doc": "preliminary results release of 2009-02-03",
+   "quote": "Revenues were 61 billion euros, a 40% increase versus 43.7 billion euros in 2007.",
+   "fy_revenue_m": 61000.0,
+   "prior_fy_revenue_m": 43700.0,
+   "nine_m": 45302.0,
+   "nine_prior_m": 28760.0,
+   "nine_source": "EN10",
+   "est_m": 15698.0,
+   "est_prior_m": 14940.0,
+   "growth_pct": 5.1,
+   "words": "'EBITDA: over 14.2 billion euros (9.8 billion euros in 2007, +45%)' (a bound): text, no field",
+   "note": "the release's 2008 revenues (rounded to the billion) less the nine months' EUR 45,302 million (EN10): an estimate for the quarter just ended, read as its guide (the TMO, AMD and SBUX rule); the release is no print (no income statement or EPS)"
+  }
+ ],
  "events": [],
  "dividends": [],
  "splits": [
@@ -788,7 +829,20 @@
   }
  ],
  "distributions": [],
- "listings": [],
+ "listings": [
+  {
+   "published": "2007-06-29",
+   "source": "SE1",
+   "effective": "1999-11-02",
+   "exchange": "Borsa Italiana",
+   "symbol": "ENEL",
+   "quote": "Enel’s ordinary shares are quoted in euros on Mercato Telematico Azionario (“Telematico”), the Italian automated screen-based trading market managed by Borsa Italiana S.p",
+   "note": "the ordinary shares on Borsa Italiana's Mercato Telematico Azionario, in euros (Yahoo's ENEL.MI series from 1999-11-02); the NYSE ADSs (symbol EN, five shares each) were delisted in December 2007 and are never priced"
+  }
+ ],
+ "kind_reading": "no Enel document read for these dates calls its business cyclical (no 'cyclical' in the FY2006 20-F or in the 2007-2009 releases)",
+ "business_quote": "We are the principal electricity operator in Italy, with the leading position in the generation, distribution and sale of electricity.",
+ "adr_quote": "are listed on the New York Stock Exchange, where they are traded under the symbol “EN.”",
  "company_names": [],
  "calendars": [
   {

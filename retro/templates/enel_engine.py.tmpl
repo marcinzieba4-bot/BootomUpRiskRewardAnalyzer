@@ -3,8 +3,8 @@
 # ENGINE — identical in every retrospective; everything above is dated facts.
 # FROZEN RULES (retro method r2): scenario inputs are derived from the facts
 # above, never chosen by hand, so no later knowledge can enter through them.
-# ENEL (Enel S.p.A., ordinary shares, Borsa Italiana: ENEL, in euros) utility engine: a copy of bmw_engine.py.tmpl
-# (rules R1-R5, scoring, robustness, export and the window, excluded-year and short-history rules the same); the signals
+# ENEL (Enel S.p.A., ordinary shares, Borsa Italiana: ENEL, in euros) utility engine: a copy of ibe_engine.py.tmpl
+# (rules R1-R5, scoring, robustness, export and the short-history rules the same); the signals
 # (revenue, EBITDA and EBIT growth, the EBITDA margin and the pre-tax margin), their thresholds (rule T on Enel's FY2006
 # Form 20-F, IFRS-EU 2004-2006), the quarter's Group net income in place of its EPS, and the wording differ. Nothing of
 # another ticker's facts or thresholds is carried here (retro/README.md, "ENEL").
@@ -58,7 +58,7 @@ SCENARIO_CAGR = {
 SCENARIO_CAGR["BULL"]  = max(SCENARIO_CAGR["BULL"], SCENARIO_CAGR["BASE"])
 SCENARIO_CAGR["XBULL"] = max(SCENARIO_CAGR["XBULL"], SCENARIO_CAGR["BULL"])
 SCENARIO_EPS = {k: round(EPP_TODAY_EPS * (1 + g) ** 2, 2) for k, g in SCENARIO_CAGR.items()}
-# R2  scenario P/E = percentile band of the stock's own P/E over the window (up to 10 yr; from the listing, the listing rule)
+# R2  scenario P/E = percentile band of the stock's own P/E over the window (up to 10 yr; from the start of the history)
 SCENARIO_PE  = {"BEAR": PE_PCTL["p10"], "BASE": PE_PCTL["median"], "BULL": PE_PCTL["p75"], "XBULL": PE_PCTL["p90"]}
 SCENARIO_TXT = {
     "BEAR":  (f"EPS {SCENARIO_CAGR['BEAR']*100:+.1f}%/yr (worst year {_SPAN}, capped at 0%); P/E to its 10th pct" if EPS_YOY else
@@ -160,7 +160,7 @@ def market_implied_composite(target_ev, scenarios):
 
 def build_scenarios(eps_mult=1.0, pe=None):
     pe = pe or SCENARIO_PE
-    return {k: (round(SCENARIO_EPS[k] * eps_mult, 2), pe[k], int(round(SCENARIO_EPS[k] * eps_mult * pe[k])), SCENARIO_TXT[k])
+    return {k: (round(SCENARIO_EPS[k] * eps_mult, 2), pe[k], round(SCENARIO_EPS[k] * eps_mult * pe[k], 2), SCENARIO_TXT[k])
             for k in SCENARIO_EPS}
 
 def legacy_tier(rb):
@@ -297,7 +297,7 @@ print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.
       f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
 print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% ÷ {SHARES_FY25_B:.3f}B  =  {CUR}{eps_bull:.2f}"
       f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
-print(f"  Every 1pp of pre-tax margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.2f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.0f}/share at the median P/E")
+print(f"  Every 1pp of pre-tax margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.2f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<32}  {'BEAR':>7}  {'BASE':>7}  {'BULL':>7}  {'XBULL':>7}  {'NOW':>8}  Score")
@@ -310,7 +310,7 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     print(f"  {name_:<32}  {bv_s:>7}  {f'{op}{bf:.1f}{u}':>7}  {f'{op}{blf:.1f}{u}':>7}  {f'{op}{xf:.1f}{u}':>7}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
-print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (back-solved from {CUR}{CURRENT_PRICE:,.0f} + {REQUIRED_RETURN*100:.0f}% hurdle)")
+print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (back-solved from {CUR}{CURRENT_PRICE:,.2f} + {REQUIRED_RETURN*100:.0f}% hurdle)")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")
 
 print(f"\n  Structural factors:")
@@ -326,7 +326,7 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     trigger = narr[:40] if len(narr) <= 40 else narr[:37] + "…"
     print(f"  {name_:<32}  {_now(cv, u):>8}  {f'{bv:+.1f}{u}':>8}  {(_now(bv - cv, u) if cv is not None else 'n/r'):>6}  {trigger}")
 
-print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.0f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,} (defined)")
+print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,.2f} (defined)")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
 print(f"""
   KEY TRIGGER: {_pr_move};
@@ -339,9 +339,9 @@ print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median of calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
 print(f"  {'─'*60}")
-print(f"  UPDATED EPP:                     {CUR}{epp_updated:,.0f}/share")
-print(f"  Current {CUR}{CURRENT_PRICE:,.0f} vs Updated EPP {CUR}{epp_updated:,.0f}:  {epp_gap_pct:+.0f}%  {epp_label}")
-print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,} vs Updated EPP {CUR}{epp_updated:,.0f}:  {bear_vs_epp_pct:+.0f}%  "
+print(f"  UPDATED EPP:                     {CUR}{epp_updated:,.2f}/share")
+print(f"  Current {CUR}{CURRENT_PRICE:,.2f} vs Updated EPP {CUR}{epp_updated:,.2f}:  {epp_gap_pct:+.0f}%  {epp_label}")
+print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} vs Updated EPP {CUR}{epp_updated:,.2f}:  {bear_vs_epp_pct:+.0f}%  "
       f"{'← bear sits below the floor (multiple-driven)' if bear_vs_epp_pct < 0 else '✓ bear stays above the floor'}")
 print(f"  EPP-distance adjustment (v2):    {epp_adj:+.2f} on the composite")
 
@@ -353,10 +353,10 @@ for idx, sval, srat in CONS_SIGNALS:
     print(f"  {sig[0]:<32}  {sval:>14.1f}  {(f'{sval-sig[6]:+.1f}' if sig[6] is not None else 'n/r'):>9}   {srat[:34]}")
 
 print(f"\n  Conservative 2yr EPS:   {CUR}{EPP_TODAY_EPS:.2f} × (1+{CONS_EPS_CAGR*100:.1f}%)² = {CUR}{cons_eps_2yr:.2f}")
-print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.0f}/share")
+print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.2f}/share")
 print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
 print(f"  {'─'*60}")
-print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.0f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.0f} from {CUR}{CURRENT_PRICE:,.0f})")
+print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.2f} from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  Conservative total return:  {cons_total_ret:+.0f}% over 2yr  = {cons_annual_ret:+.0f}%/yr")
 _be_eps = (CURRENT_PRICE - cons_div_2yr) / CONS_EXIT_PE
 _be_g   = ((_be_eps / EPP_TODAY_EPS) ** 0.5 - 1) * 100
@@ -377,10 +377,10 @@ print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH
 print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
 print(f"  Realized vol (1yr):   {VOL_ANNUAL_PCT*100:.0f}% annualized")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")
-print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.0f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.0f}  ({CUR}{CURRENT_PRICE:,.0f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
-print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.0f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.0f}")
+print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
+print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
-print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,} requires:  ~{sigma_needed_bear:.1f}σ price move  {'(unusual — requires fundamental break)' if sigma_needed_bear > 1.5 else '(within normal vol range)'}")
+print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} requires:  ~{sigma_needed_bear:.1f}σ price move  {'(unusual — requires fundamental break)' if sigma_needed_bear > 1.5 else '(within normal vol range)'}")
 print(f"""  {KIND_TEXT} with a {VOL_BETA:.1f} beta: the stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
   low while {_pr_move}.
   {'The rally is in the multiple, not the numbers.' if CURRENT_PRICE / REF_LOW > 1.10 else 'Near the low: the multiple has de-rated alongside the numbers.'}""")
@@ -391,17 +391,17 @@ print(f"  {'Scenario':<8}  {'EPS':>6}  {'P/E':>5}  {'Price':>8}  {'Proxy%':>7}  
 for k in ["BEAR", "BASE", "BULL", "XBULL"]:
     sc = SCENARIOS[k]
     pp, mp = proxy_probs[k], mkt_probs[k]
-    print(f"  {k:<8}  {sc[0]:>6.2f}  {sc[1]:>4.1f}x  {CUR}{sc[2]:>7,}  {pp*100:>6.1f}%  {mp*100:>7.1f}%  {(pp-mp)*100:>+6.1f}pp  {sc[3]}")
+    print(f"  {k:<8}  {sc[0]:>6.2f}  {sc[1]:>4.1f}x  {CUR}{sc[2]:>7,.2f}  {pp*100:>6.1f}%  {mp*100:>7.1f}%  {(pp-mp)*100:>+6.1f}pp  {sc[3]}")
 
 _band = ("above the BULL case" if market_target_ev > SCENARIOS["BULL"][2] else
          "between the BASE and BULL cases" if market_target_ev > SCENARIOS["BASE"][2] else "at or below the BASE case")
 _read = ("the price asks for more than the numbers support" if adj_gap < -0.20 else
          "price and numbers roughly agree" if adj_gap <= 0.20 else "the numbers support more than the price asks")
-print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.0f}  /  Market EV: {CUR}{mkt_ev:,.0f}  /  Current: {CUR}{CURRENT_PRICE:,.0f}")
-print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.0f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.0f} total value")
+print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2f}  /  Current: {CUR}{CURRENT_PRICE:,.2f}")
+print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
 print(f"  Downside (→ Bear {CUR}{SCENARIOS['BEAR'][2]}): {ev['down']*100:.1f}%   Upside (→ Bull {CUR}{SCENARIOS['BULL'][2]}): {ev['up']*100:.1f}%   Ratio B {ratio_b:.2f}x  →  {signal_full}")
 print(f"""
-  To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.0f} the market needs {CUR}{market_target_ev:,.0f} in two years —
+  To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f} the market needs {CUR}{market_target_ev:,.2f} in two years —
   {_band}. That is a market composite of {mkt_composite:.2f} against a model
   read of {adj_composite:.2f}: {_read}.""")
 
@@ -438,7 +438,7 @@ print(f"  (2) EBITDA margin — {L['ebitda_margin_bp']:+.1f}bp in {L['quarter']}
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
 print(f"  (5) Capital return at {PE_NOW:.0f}x — {CAPITAL_RETURN}: management's own read of the multiple")
-print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.0f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.0f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,}")
+print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()
 
@@ -447,9 +447,9 @@ summary = (
     f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"€{SCENARIOS['BEAR'][2]} / +{ev['up']*100:.1f}% upside to Bull €{SCENARIOS['BULL'][2]}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% above the EPP floor €{epp_updated:,.0f} ({EPP_MIN_PE:.0f}x {FY_E_S} €{EPP_TODAY_EPS:.2f}) | "
+    f"{epp_gap_pct:+.0f}% above the EPP floor €{epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} €{EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price €{market_target_ev:,.0f} sits {_band}; "
+    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price €{market_target_ev:,.2f} sits {_band}; "
     + f"EBITDA {_now(L['ebitda_pct'], '%')} and EBIT {_now(L['ebit_pct'], '%')} in {L['quarter']}"
     + f", forward revenues {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}); {THEME_SUMMARY}."
 )
