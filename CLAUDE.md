@@ -4209,6 +4209,26 @@ touching either directory.
   CLOUD read on the accounts' words and out of scope (`theme_reads`: their one 'Cloud' is a US wind company), DURABLE; CHEAP 174, RICH 30,
   FAIR 5, BUY on all 209; the signals at BEAR move 64 classes, a five-year window 16, no share change in BASE 13, the FY2013 range unused
   5; verbatim 292/292, controls 38 (0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 26 cutoffs;
-  built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "IBE 2010-2013").
+  built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "IBE 2010-2013"). From 2014 (208 dates, 2014-01-10 to 2017-12-29, none refused; every
+  2008-2013 fact asserted unchanged, the 314 earlier models byte for byte): the same CNMV registers (results reports, the interim
+  register's Q1 and Q3 reports, the Q3 2017 one a ZIP whose Spanish PDF is read, presentations, the buyback and deal notices), and the
+  FY2013-FY2016 accounts, which now hold the individual and consolidated accounts (the consolidated statement read); EPS each year from
+  the latest accounts (2013 €0.405 then €0.396, 2014 €0.366 then €0.359, 2015 €0.381 then €0.368, 2016 €0.421; IAS 33 scrip and 2012's IAS
+  19 restatements, seams as published), each Q4 report's year-end-share EPS until the accounts, and new for IBE the ten fiscal years to the
+  latest one (2004 leaves with the FY2014 accounts; a Q4 report's year beyond ten drops the earliest, no earlier date changes); the IFRS 11
+  (2014 reports) and IFRIC 21 (2015 reports) restatements of the year-ago columns read as each document prints them; FY2013 kept by the
+  one-off tests on its listed non-recurring items summed (+397 against the recurring 2.174,4: the revaluation's +1.535 and the impairments'
+  -1.174; read gross, the mirror test would exclude it: 0 classes); the recurring net profit has no per-share figure, so IFRS EPS stands;
+  guides in net profit: the Investor Day 2014's 2014 'B. Neto ≈2.300' a point (new kind `np_point`, over the Q4 2013 report's year-end
+  shares, €0.3686) and the Q1 2016 presentation's '~5%' results growth a point on FY2015's net profit over the Q1 2016 report's shares (new
+  kind `np_growth_point`, €0.3975), ended by the H1 2016 bound ('superior a la del EBITDA'), 2015 and 2017 in words, multi-year targets
+  display only; remuneration €0.27, €0.27, €0.28, €0.31 for 2013-2016; the buyback programmes text; the UIL Holdings merger (agreed
+  2015-02-26, completed 2015-12-16) and Elektro's incorporation into Neoenergia (agreed 2017-06-08, completed 2017-08-24) text until they
+  close, then in the figures as published; CLOUD, ECOMMERCE (from the FY2013 accounts' reading), STREAMING and ENERGY_TRANSITION each read
+  on the accounts' words and out of scope (no reserves or refinery; coal and gas bought as fuel; Longannet closed), the watch list empty,
+  DURABLE; no Yahoo factor, no anachronism added; RICH on all 208 dates (10.3-18.2x the standing EPS against a 12.5-13.0x median), the
+  signals at XBULL moving 6 classes and no other tested call any; verbatim 471/471, controls 56 (0 earlier, 0 inert), leak scan 0, forward
+  references 0, self-text 0 misses, firewall 0 changes at 25 cutoffs; built in a new session without opening the 2008-2013 outcomes or findings
+  (retro/README.md, "IBE 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

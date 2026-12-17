@@ -11,6 +11,10 @@ full-year EPS is raised €0.01, each vintage's last-year EPS and revenue are ra
 bound becomes a point), each dividend is set to €0.99, each multi-year target's quote, each pending deal's and closing's note and the
 split's note are changed, and the listing's exchange is set to CTRL. From the 2010-2013 batch: a net profit growth range is moved
 up 5 points at both ends, and each capital note and CLOUD reading is changed to CTRL.
+From the 2014-2017 batch: a net profit point is raised €100M, a net profit growth point 5 points, and every theme reading (CLOUD,
+ECOMMERCE, STREAMING, ENERGY_TRANSITION) is changed to CTRL.
+
+    python3 retro/generators/ibe/controls_ibe.py --from 2013-12-31 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
 
     python3 retro/generators/ibe/controls_ibe.py --from 2009-12-31 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
 """
@@ -66,6 +70,12 @@ def bump_print(p):
 def bump_guide(g):
     if g["kind"] == "np_growth_range":   # (IBE 2010-2013) both ends +5 points
         g.update(low_pct=g["low_pct"] + 5.0, high_pct=g["high_pct"] + 5.0)
+        return
+    if g["kind"] == "np_point":          # (IBE 2014-2017) net profit +€100M
+        g["np_m"] += 100.0
+        return
+    if g["kind"] == "np_growth_point":   # (IBE 2014-2017) +5 points
+        g["growth_pct"] += 5.0
         return
     g["growth_pct"] = g.get("growth_pct", 25.0) + 5.0
     g["kind"] = "growth_point"
