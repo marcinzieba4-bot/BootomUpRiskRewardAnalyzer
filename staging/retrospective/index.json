@@ -643004,7 +643004,20 @@
    "cons_return_2yr": 14.5,
    "path": "staging/retrospective/DUK/2018-01-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.5,
+    "tr_1y": 8.6,
+    "tr_2y": 19.3,
+    "tr_3y": 23.2,
+    "excess_6m": -0.2,
+    "excess_1y": 14.4,
+    "excess_2y": -2.5,
+    "excess_3y": -18.6,
+    "avg_m12_m24": 9.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643023,7 +643036,20 @@
    "cons_return_2yr": 18.9,
    "path": "staging/retrospective/DUK/2018-01-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.3,
+    "tr_1y": 11.8,
+    "tr_2y": 24.0,
+    "tr_3y": 26.9,
+    "excess_6m": 2.9,
+    "excess_1y": 16.8,
+    "excess_2y": 2.9,
+    "excess_3y": -15.3,
+    "avg_m12_m24": 14.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643042,7 +643068,20 @@
    "cons_return_2yr": 22.1,
    "path": "staging/retrospective/DUK/2018-01-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.0,
+    "tr_1y": 16.2,
+    "tr_2y": 31.6,
+    "tr_3y": 32.2,
+    "excess_6m": 7.3,
+    "excess_1y": 19.3,
+    "excess_2y": 9.4,
+    "excess_3y": -8.7,
+    "avg_m12_m24": 17.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643061,7 +643100,20 @@
    "cons_return_2yr": 19.0,
    "path": "staging/retrospective/DUK/2018-01-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": 13.5,
+    "tr_2y": 31.5,
+    "tr_3y": 32.1,
+    "excess_6m": 5.5,
+    "excess_1y": 19.0,
+    "excess_2y": 13.0,
+    "excess_3y": -7.6,
+    "avg_m12_m24": 14.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643080,7 +643132,20 @@
    "cons_return_2yr": 22.5,
    "path": "staging/retrospective/DUK/2018-02-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.4,
+    "tr_1y": 19.5,
+    "tr_2y": 37.2,
+    "tr_3y": 36.3,
+    "excess_6m": 4.1,
+    "excess_1y": 19.6,
+    "excess_2y": 16.5,
+    "excess_3y": -8.2,
+    "avg_m12_m24": 18.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643099,7 +643164,20 @@
    "cons_return_2yr": 23.2,
    "path": "staging/retrospective/DUK/2018-02-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.5,
+    "tr_1y": 23.4,
+    "tr_2y": 36.2,
+    "tr_3y": 37.3,
+    "excess_6m": -1.4,
+    "excess_1y": 18.1,
+    "excess_2y": 5.1,
+    "excess_3y": -18.2,
+    "avg_m12_m24": 19.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643118,7 +643196,20 @@
    "cons_return_2yr": 22.3,
    "path": "staging/retrospective/DUK/2018-02-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.0,
+    "tr_1y": 18.9,
+    "tr_2y": 41.7,
+    "tr_3y": 29.9,
+    "excess_6m": 4.1,
+    "excess_1y": 15.5,
+    "excess_2y": 14.2,
+    "excess_3y": -19.7,
+    "avg_m12_m24": 18.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643137,7 +643228,20 @@
    "cons_return_2yr": 28.3,
    "path": "staging/retrospective/DUK/2018-02-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.3,
+    "tr_1y": 23.8,
+    "tr_2y": 45.8,
+    "tr_3y": 32.4,
+    "excess_6m": 3.4,
+    "excess_1y": 19.2,
+    "excess_2y": 18.4,
+    "excess_3y": -18.1,
+    "avg_m12_m24": 20.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643156,7 +643260,20 @@
    "cons_return_2yr": 28.2,
    "path": "staging/retrospective/DUK/2018-03-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.2,
+    "tr_1y": 23.7,
+    "tr_2y": 38.2,
+    "tr_3y": 30.7,
+    "excess_6m": 1.5,
+    "excess_1y": 17.6,
+    "excess_2y": 19.3,
+    "excess_3y": -19.0,
+    "avg_m12_m24": 21.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643175,7 +643292,20 @@
    "cons_return_2yr": 26.9,
    "path": "staging/retrospective/DUK/2018-03-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.7,
+    "tr_1y": 23.3,
+    "tr_2y": 34.0,
+    "tr_3y": 34.3,
+    "excess_6m": 6.7,
+    "excess_1y": 23.1,
+    "excess_2y": 31.8,
+    "excess_3y": -10.4,
+    "avg_m12_m24": 20.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643194,7 +643324,20 @@
    "cons_return_2yr": 24.5,
    "path": "staging/retrospective/DUK/2018-03-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.6,
+    "tr_1y": 21.6,
+    "tr_2y": 8.3,
+    "tr_3y": 34.4,
+    "excess_6m": 1.1,
+    "excess_1y": 17.1,
+    "excess_2y": 17.3,
+    "excess_3y": -15.6,
+    "avg_m12_m24": 17.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643213,7 +643356,20 @@
    "cons_return_2yr": 28.6,
    "path": "staging/retrospective/DUK/2018-03-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.6,
+    "tr_1y": 25.5,
+    "tr_2y": -4.8,
+    "tr_3y": 40.1,
+    "excess_6m": -5.5,
+    "excess_1y": 15.3,
+    "excess_2y": 4.6,
+    "excess_3y": -17.3,
+    "avg_m12_m24": 21.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643232,7 +643388,20 @@
    "cons_return_2yr": 24.7,
    "path": "staging/retrospective/DUK/2018-03-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.6,
+    "tr_1y": 20.9,
+    "tr_2y": 13.1,
+    "tr_3y": 40.5,
+    "excess_6m": -5.8,
+    "excess_1y": 11.6,
+    "excess_2y": 12.6,
+    "excess_3y": -16.2,
+    "avg_m12_m24": 17.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643251,7 +643420,20 @@
    "cons_return_2yr": 23.6,
    "path": "staging/retrospective/DUK/2018-04-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.5,
+    "tr_1y": 20.5,
+    "tr_2y": 13.5,
+    "tr_3y": 39.3,
+    "excess_6m": -5.3,
+    "excess_1y": 7.4,
+    "excess_2y": 7.2,
+    "excess_3y": -23.5,
+    "avg_m12_m24": 15.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643270,7 +643452,20 @@
    "cons_return_2yr": 26.0,
    "path": "staging/retrospective/DUK/2018-04-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.7,
+    "tr_1y": 22.8,
+    "tr_2y": 23.6,
+    "tr_3y": 43.2,
+    "excess_6m": 1.7,
+    "excess_1y": 11.4,
+    "excess_2y": 15.5,
+    "excess_3y": -18.8,
+    "avg_m12_m24": 18.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643289,7 +643484,20 @@
    "cons_return_2yr": 24.4,
    "path": "staging/retrospective/DUK/2018-04-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.9,
+    "tr_1y": 19.5,
+    "tr_2y": 21.1,
+    "tr_3y": 45.1,
+    "excess_6m": 4.3,
+    "excess_1y": 8.7,
+    "excess_2y": 11.4,
+    "excess_3y": -15.8,
+    "avg_m12_m24": 16.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643308,7 +643516,20 @@
    "cons_return_2yr": 20.0,
    "path": "staging/retrospective/DUK/2018-04-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.0,
+    "tr_1y": 16.8,
+    "tr_2y": 17.0,
+    "tr_3y": 36.5,
+    "excess_6m": 3.5,
+    "excess_1y": 4.7,
+    "excess_2y": 5.2,
+    "excess_3y": -26.4,
+    "avg_m12_m24": 12.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643327,7 +643548,20 @@
    "cons_return_2yr": 21.0,
    "path": "staging/retrospective/DUK/2018-05-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.7,
+    "tr_1y": 17.5,
+    "tr_2y": 12.8,
+    "tr_3y": 40.3,
+    "excess_6m": 2.5,
+    "excess_1y": 5.0,
+    "excess_2y": 2.0,
+    "excess_3y": -22.2,
+    "avg_m12_m24": 13.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643346,7 +643580,20 @@
    "cons_return_2yr": 24.0,
    "path": "staging/retrospective/DUK/2018-05-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.2,
+    "tr_1y": 17.7,
+    "tr_2y": 14.4,
+    "tr_3y": 47.5,
+    "excess_6m": 9.4,
+    "excess_1y": 10.1,
+    "excess_2y": 3.1,
+    "excess_3y": -10.4,
+    "avg_m12_m24": 15.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643365,7 +643612,20 @@
    "cons_return_2yr": 30.9,
    "path": "staging/retrospective/DUK/2018-05-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.0,
+    "tr_1y": 23.2,
+    "tr_2y": 25.2,
+    "tr_3y": 54.3,
+    "excess_6m": 18.1,
+    "excess_1y": 15.9,
+    "excess_2y": 12.4,
+    "excess_3y": -3.7,
+    "avg_m12_m24": 22.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643384,7 +643644,20 @@
    "cons_return_2yr": 27.5,
    "path": "staging/retrospective/DUK/2018-05-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.9,
+    "tr_1y": 22.0,
+    "tr_2y": 19.7,
+    "tr_3y": 48.6,
+    "excess_6m": 19.2,
+    "excess_1y": 16.2,
+    "excess_2y": 7.1,
+    "excess_3y": -11.2,
+    "avg_m12_m24": 18.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643403,7 +643676,20 @@
    "cons_return_2yr": 27.0,
    "path": "staging/retrospective/DUK/2018-06-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.9,
+    "tr_1y": 17.4,
+    "tr_2y": 24.8,
+    "tr_3y": 46.5,
+    "excess_6m": 17.2,
+    "excess_1y": 14.9,
+    "excess_2y": 9.1,
+    "excess_3y": -13.0,
+    "avg_m12_m24": 18.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643422,7 +643708,20 @@
    "cons_return_2yr": 32.2,
    "path": "staging/retrospective/DUK/2018-06-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.6,
+    "tr_1y": 24.1,
+    "tr_2y": 35.9,
+    "tr_3y": 53.1,
+    "excess_6m": 29.9,
+    "excess_1y": 18.8,
+    "excess_2y": 15.8,
+    "excess_3y": -4.7,
+    "avg_m12_m24": 23.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643441,7 +643740,20 @@
    "cons_return_2yr": 30.1,
    "path": "staging/retrospective/DUK/2018-06-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.6,
+    "tr_1y": 23.3,
+    "tr_2y": 27.1,
+    "tr_3y": 54.2,
+    "excess_6m": 30.2,
+    "excess_1y": 17.4,
+    "excess_2y": 12.8,
+    "excess_3y": -4.5,
+    "avg_m12_m24": 21.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643460,7 +643772,20 @@
    "cons_return_2yr": 24.8,
    "path": "staging/retrospective/DUK/2018-06-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.6,
+    "tr_1y": 20.4,
+    "tr_2y": 16.3,
+    "tr_3y": 44.3,
+    "excess_6m": 27.0,
+    "excess_1y": 11.4,
+    "excess_2y": -0.9,
+    "excess_3y": -15.8,
+    "avg_m12_m24": 16.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643479,7 +643804,20 @@
    "cons_return_2yr": 22.2,
    "path": "staging/retrospective/DUK/2018-06-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.2,
+    "tr_1y": 16.3,
+    "tr_2y": 11.0,
+    "tr_3y": 38.4,
+    "excess_6m": 18.9,
+    "excess_1y": 6.3,
+    "excess_2y": -5.4,
+    "excess_3y": -25.4,
+    "avg_m12_m24": 13.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643498,7 +643836,20 @@
    "cons_return_2yr": 18.4,
    "path": "staging/retrospective/DUK/2018-07-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.9,
+    "tr_1y": 14.4,
+    "tr_2y": 7.0,
+    "tr_3y": 36.2,
+    "excess_6m": 14.2,
+    "excess_1y": 4.1,
+    "excess_2y": -12.2,
+    "excess_3y": -27.0,
+    "avg_m12_m24": 9.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643517,7 +643868,20 @@
    "cons_return_2yr": 19.9,
    "path": "staging/retrospective/DUK/2018-07-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.3,
+    "tr_1y": 14.6,
+    "tr_2y": 10.3,
+    "tr_3y": 40.0,
+    "excess_6m": 13.6,
+    "excess_1y": 5.2,
+    "excess_2y": -6.3,
+    "excess_3y": -21.8,
+    "avg_m12_m24": 11.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643536,7 +643900,20 @@
    "cons_return_2yr": 19.8,
    "path": "staging/retrospective/DUK/2018-07-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.4,
+    "tr_1y": 14.3,
+    "tr_2y": 9.8,
+    "tr_3y": 42.7,
+    "excess_6m": 12.2,
+    "excess_1y": 6.1,
+    "excess_2y": -10.1,
+    "excess_3y": -17.4,
+    "avg_m12_m24": 10.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643555,7 +643932,20 @@
    "cons_return_2yr": 19.2,
    "path": "staging/retrospective/DUK/2018-07-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.2,
+    "tr_1y": 11.8,
+    "tr_2y": 9.5,
+    "tr_3y": 45.2,
+    "excess_6m": 12.7,
+    "excess_1y": 2.5,
+    "excess_2y": -9.3,
+    "excess_3y": -16.8,
+    "avg_m12_m24": 10.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643574,7 +643964,20 @@
    "cons_return_2yr": 18.5,
    "path": "staging/retrospective/DUK/2018-08-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.9,
+    "tr_1y": 12.6,
+    "tr_2y": 12.0,
+    "tr_3y": 44.6,
+    "excess_6m": 13.7,
+    "excess_1y": 7.5,
+    "excess_2y": -7.9,
+    "excess_3y": -16.8,
+    "avg_m12_m24": 9.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643593,7 +643996,20 @@
    "cons_return_2yr": 19.5,
    "path": "staging/retrospective/DUK/2018-08-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.9,
+    "tr_1y": 15.5,
+    "tr_2y": 14.0,
+    "tr_3y": 46.2,
+    "excess_6m": 17.4,
+    "excess_1y": 10.6,
+    "excess_2y": -8.4,
+    "excess_3y": -16.1,
+    "avg_m12_m24": 10.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643612,7 +644028,20 @@
    "cons_return_2yr": 17.4,
    "path": "staging/retrospective/DUK/2018-08-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.6,
+    "tr_1y": 13.6,
+    "tr_2y": 9.5,
+    "tr_3y": 44.8,
+    "excess_6m": 10.3,
+    "excess_1y": 10.4,
+    "excess_2y": -12.9,
+    "excess_3y": -16.9,
+    "avg_m12_m24": 8.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643631,7 +644060,20 @@
    "cons_return_2yr": 18.7,
    "path": "staging/retrospective/DUK/2018-08-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.7,
+    "tr_1y": 16.0,
+    "tr_2y": 9.3,
+    "tr_3y": 43.2,
+    "excess_6m": 14.7,
+    "excess_1y": 15.1,
+    "excess_2y": -13.8,
+    "excess_3y": -18.5,
+    "avg_m12_m24": 9.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643650,7 +644092,20 @@
    "cons_return_2yr": 18.9,
    "path": "staging/retrospective/DUK/2018-08-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.6,
+    "tr_1y": 18.7,
+    "tr_2y": 7.4,
+    "tr_3y": 43.0,
+    "excess_6m": 15.7,
+    "excess_1y": 16.1,
+    "excess_2y": -17.2,
+    "excess_3y": -18.5,
+    "avg_m12_m24": 9.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643669,7 +644124,20 @@
    "cons_return_2yr": 17.2,
    "path": "staging/retrospective/DUK/2018-09-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.9,
+    "tr_1y": 18.2,
+    "tr_2y": 7.3,
+    "tr_3y": 39.0,
+    "excess_6m": 14.3,
+    "excess_1y": 12.7,
+    "excess_2y": -15.7,
+    "excess_3y": -23.8,
+    "avg_m12_m24": 7.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643688,7 +644156,20 @@
    "cons_return_2yr": 18.3,
    "path": "staging/retrospective/DUK/2018-09-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.9,
+    "tr_1y": 19.5,
+    "tr_2y": 12.5,
+    "tr_3y": 38.3,
+    "excess_6m": 15.3,
+    "excess_1y": 14.1,
+    "excess_2y": -7.7,
+    "excess_3y": -20.1,
+    "avg_m12_m24": 7.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643707,7 +644188,20 @@
    "cons_return_2yr": 21.1,
    "path": "staging/retrospective/DUK/2018-09-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.0,
+    "tr_1y": 24.0,
+    "tr_2y": 12.9,
+    "tr_3y": 38.2,
+    "excess_6m": 16.5,
+    "excess_1y": 20.0,
+    "excess_2y": -2.9,
+    "excess_3y": -16.0,
+    "avg_m12_m24": 10.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643726,7 +644220,20 @@
    "cons_return_2yr": 20.8,
    "path": "staging/retrospective/DUK/2018-09-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.0,
+    "tr_1y": 25.0,
+    "tr_2y": 13.0,
+    "tr_3y": 35.5,
+    "excess_6m": 16.5,
+    "excess_1y": 21.5,
+    "excess_2y": -5.8,
+    "excess_3y": -19.4,
+    "avg_m12_m24": 9.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643745,7 +644252,20 @@
    "cons_return_2yr": 18.7,
    "path": "staging/retrospective/DUK/2018-10-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.5,
+    "tr_1y": 24.0,
+    "tr_2y": 22.0,
+    "tr_3y": 37.1,
+    "excess_6m": 12.3,
+    "excess_1y": 19.8,
+    "excess_2y": 0.0,
+    "excess_3y": -19.2,
+    "avg_m12_m24": 7.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -643764,7 +644284,20 @@
    "cons_return_2yr": 20.8,
    "path": "staging/retrospective/DUK/2018-10-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.4,
+    "tr_1y": 24.6,
+    "tr_2y": 25.8,
+    "tr_3y": 39.1,
+    "excess_6m": 9.3,
+    "excess_1y": 15.3,
+    "excess_2y": -5.9,
+    "excess_3y": -24.2,
+    "avg_m12_m24": 9.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643783,7 +644316,20 @@
    "cons_return_2yr": 16.8,
    "path": "staging/retrospective/DUK/2018-10-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.0,
+    "tr_1y": 19.7,
+    "tr_2y": 20.4,
+    "tr_3y": 36.0,
+    "excess_6m": 4.0,
+    "excess_1y": 9.9,
+    "excess_2y": -7.5,
+    "excess_3y": -33.2,
+    "avg_m12_m24": 5.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643802,7 +644348,20 @@
    "cons_return_2yr": 18.0,
    "path": "staging/retrospective/DUK/2018-10-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.6,
+    "tr_1y": 21.1,
+    "tr_2y": 23.0,
+    "tr_3y": 40.1,
+    "excess_6m": 1.0,
+    "excess_1y": 5.4,
+    "excess_2y": -9.1,
+    "excess_3y": -38.1,
+    "avg_m12_m24": 6.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643821,7 +644380,20 @@
    "cons_return_2yr": 18.5,
    "path": "staging/retrospective/DUK/2018-11-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.0,
+    "tr_1y": 18.8,
+    "tr_2y": 22.7,
+    "tr_3y": 37.9,
+    "excess_6m": 2.9,
+    "excess_1y": 4.2,
+    "excess_2y": -2.8,
+    "excess_3y": -38.2,
+    "avg_m12_m24": 5.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643840,7 +644412,20 @@
    "cons_return_2yr": 14.4,
    "path": "staging/retrospective/DUK/2018-11-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.6,
+    "tr_1y": 9.5,
+    "tr_2y": 20.3,
+    "tr_3y": 32.5,
+    "excess_6m": -0.5,
+    "excess_1y": -3.7,
+    "excess_2y": -11.4,
+    "excess_3y": -41.9,
+    "avg_m12_m24": 2.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643859,7 +644444,20 @@
    "cons_return_2yr": 12.9,
    "path": "staging/retrospective/DUK/2018-11-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.6,
+    "tr_1y": 6.5,
+    "tr_2y": 18.3,
+    "tr_3y": 27.5,
+    "excess_6m": -4.4,
+    "excess_1y": -9.4,
+    "excess_2y": -18.2,
+    "excess_3y": -50.1,
+    "avg_m12_m24": 0.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643878,7 +644476,20 @@
    "cons_return_2yr": 12.8,
    "path": "staging/retrospective/DUK/2018-11-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.6,
+    "tr_1y": 4.8,
+    "tr_2y": 16.3,
+    "tr_3y": 29.3,
+    "excess_6m": -3.6,
+    "excess_1y": -15.4,
+    "excess_2y": -23.7,
+    "excess_3y": -54.9,
+    "avg_m12_m24": 0.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643897,7 +644508,20 @@
    "cons_return_2yr": 10.5,
    "path": "staging/retrospective/DUK/2018-11-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.3,
+    "tr_1y": 3.8,
+    "tr_2y": 13.2,
+    "tr_3y": 22.5,
+    "excess_6m": -3.5,
+    "excess_1y": -12.2,
+    "excess_2y": -22.2,
+    "excess_3y": -48.9,
+    "avg_m12_m24": -1.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643916,7 +644540,20 @@
    "cons_return_2yr": 8.8,
    "path": "staging/retrospective/DUK/2018-12-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.2,
+    "tr_1y": 3.9,
+    "tr_2y": 10.5,
+    "tr_3y": 25.2,
+    "excess_6m": -11.4,
+    "excess_1y": -17.6,
+    "excess_2y": -33.8,
+    "excess_3y": -58.9,
+    "avg_m12_m24": -2.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643935,7 +644572,20 @@
    "cons_return_2yr": 7.9,
    "path": "staging/retrospective/DUK/2018-12-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.1,
+    "tr_1y": 3.4,
+    "tr_2y": 8.8,
+    "tr_3y": 25.9,
+    "excess_6m": -13.2,
+    "excess_1y": -20.5,
+    "excess_2y": -35.5,
+    "excess_3y": -58.5,
+    "avg_m12_m24": -3.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643954,7 +644604,20 @@
    "cons_return_2yr": 11.7,
    "path": "staging/retrospective/DUK/2018-12-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.2,
+    "tr_1y": 7.6,
+    "tr_2y": 10.3,
+    "tr_3y": 30.6,
+    "excess_6m": -19.0,
+    "excess_1y": -27.9,
+    "excess_2y": -47.3,
+    "excess_3y": -68.9,
+    "avg_m12_m24": 0.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643973,7 +644636,20 @@
    "cons_return_2yr": 13.7,
    "path": "staging/retrospective/DUK/2018-12-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.6,
+    "tr_1y": 10.0,
+    "tr_2y": 13.6,
+    "tr_3y": 34.7,
+    "excess_6m": -14.7,
+    "excess_1y": -22.6,
+    "excess_2y": -41.2,
+    "excess_3y": -64.6,
+    "avg_m12_m24": 1.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -643992,7 +644668,20 @@
    "cons_return_2yr": 14.7,
    "path": "staging/retrospective/DUK/2019-01-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.7,
+    "tr_1y": 10.3,
+    "tr_2y": 13.9,
+    "tr_3y": 34.6,
+    "excess_6m": -11.7,
+    "excess_1y": -19.7,
+    "excess_2y": -36.7,
+    "excess_3y": -61.4,
+    "avg_m12_m24": 2.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644011,7 +644700,20 @@
    "cons_return_2yr": 15.7,
    "path": "staging/retrospective/DUK/2019-01-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.9,
+    "tr_1y": 11.3,
+    "tr_2y": 14.5,
+    "tr_3y": 35.6,
+    "excess_6m": -8.7,
+    "excess_1y": -16.6,
+    "excess_2y": -36.1,
+    "excess_3y": -52.4,
+    "avg_m12_m24": 3.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644030,7 +644732,20 @@
    "cons_return_2yr": 14.4,
    "path": "staging/retrospective/DUK/2019-01-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.1,
+    "tr_1y": 13.9,
+    "tr_2y": 16.4,
+    "tr_3y": 32.4,
+    "excess_6m": -6.1,
+    "excess_1y": -12.8,
+    "excess_2y": -28.8,
+    "excess_3y": -45.3,
+    "avg_m12_m24": 2.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644049,7 +644764,20 @@
    "cons_return_2yr": 14.0,
    "path": "staging/retrospective/DUK/2019-01-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.9,
+    "tr_1y": 16.5,
+    "tr_2y": 17.0,
+    "tr_3y": 32.5,
+    "excess_6m": -11.0,
+    "excess_1y": -9.3,
+    "excess_2y": -31.8,
+    "excess_3y": -37.3,
+    "avg_m12_m24": 2.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644068,7 +644796,20 @@
    "cons_return_2yr": 11.5,
    "path": "staging/retrospective/DUK/2019-02-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.8,
+    "tr_1y": 15.5,
+    "tr_2y": 14.7,
+    "tr_3y": 30.9,
+    "excess_6m": -8.4,
+    "excess_1y": -5.7,
+    "excess_2y": -28.8,
+    "excess_3y": -43.1,
+    "avg_m12_m24": -0.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644087,7 +644828,20 @@
    "cons_return_2yr": 8.4,
    "path": "staging/retrospective/DUK/2019-02-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.0,
+    "tr_1y": 10.8,
+    "tr_2y": 12.0,
+    "tr_3y": 28.3,
+    "excess_6m": -8.6,
+    "excess_1y": -14.1,
+    "excess_2y": -36.5,
+    "excess_3y": -44.7,
+    "avg_m12_m24": -3.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644106,7 +644860,20 @@
    "cons_return_2yr": 17.3,
    "path": "staging/retrospective/DUK/2019-02-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.2,
+    "tr_1y": 20.0,
+    "tr_2y": 11.3,
+    "tr_3y": 25.5,
+    "excess_6m": 0.6,
+    "excess_1y": -3.7,
+    "excess_2y": -34.3,
+    "excess_3y": -41.5,
+    "avg_m12_m24": -0.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644125,7 +644892,20 @@
    "cons_return_2yr": 14.2,
    "path": "staging/retrospective/DUK/2019-02-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.7,
+    "tr_1y": 18.1,
+    "tr_2y": 6.7,
+    "tr_3y": 23.4,
+    "excess_6m": -2.0,
+    "excess_1y": -3.4,
+    "excess_2y": -36.0,
+    "excess_3y": -36.6,
+    "avg_m12_m24": -3.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644144,7 +644924,20 @@
    "cons_return_2yr": 14.6,
    "path": "staging/retrospective/DUK/2019-03-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.7,
+    "tr_1y": 6.6,
+    "tr_2y": 5.7,
+    "tr_3y": 24.4,
+    "excess_6m": 0.4,
+    "excess_1y": -1.0,
+    "excess_2y": -37.2,
+    "excess_3y": -35.0,
+    "avg_m12_m24": -2.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644163,7 +644956,20 @@
    "cons_return_2yr": 13.8,
    "path": "staging/retrospective/DUK/2019-03-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.0,
+    "tr_1y": 14.0,
+    "tr_2y": 8.5,
+    "tr_3y": 29.7,
+    "excess_6m": -3.5,
+    "excess_1y": 3.6,
+    "excess_2y": -34.7,
+    "excess_3y": -28.2,
+    "avg_m12_m24": -3.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644182,7 +644988,20 @@
    "cons_return_2yr": 13.2,
    "path": "staging/retrospective/DUK/2019-03-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.7,
+    "tr_1y": -1.2,
+    "tr_2y": 10.2,
+    "tr_3y": 30.4,
+    "excess_6m": -1.9,
+    "excess_1y": 1.5,
+    "excess_2y": -34.3,
+    "excess_3y": -26.7,
+    "avg_m12_m24": -4.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644201,7 +645020,20 @@
    "cons_return_2yr": 13.2,
    "path": "staging/retrospective/DUK/2019-03-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.1,
+    "tr_1y": -20.4,
+    "tr_2y": 11.1,
+    "tr_3y": 29.8,
+    "excess_6m": -0.7,
+    "excess_1y": -4.4,
+    "excess_2y": -33.6,
+    "excess_3y": -37.4,
+    "avg_m12_m24": -4.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644220,7 +645052,20 @@
    "cons_return_2yr": 14.0,
    "path": "staging/retrospective/DUK/2019-03-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.0,
+    "tr_1y": -6.7,
+    "tr_2y": 16.9,
+    "tr_3y": 36.1,
+    "excess_6m": 3.5,
+    "excess_1y": 1.5,
+    "excess_2y": -27.3,
+    "excess_3y": -33.4,
+    "avg_m12_m24": -2.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644239,7 +645084,20 @@
    "cons_return_2yr": 13.4,
    "path": "staging/retrospective/DUK/2019-04-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.4,
+    "tr_1y": -11.9,
+    "tr_2y": 15.5,
+    "tr_3y": 37.0,
+    "excess_6m": 6.4,
+    "excess_1y": 0.1,
+    "excess_2y": -29.3,
+    "excess_3y": -25.2,
+    "avg_m12_m24": -3.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644258,7 +645116,20 @@
    "cons_return_2yr": 13.5,
    "path": "staging/retrospective/DUK/2019-04-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.2,
+    "tr_1y": 4.0,
+    "tr_2y": 16.4,
+    "tr_3y": 40.3,
+    "excess_6m": 5.1,
+    "excess_1y": 6.1,
+    "excess_2y": -29.4,
+    "excess_3y": -16.6,
+    "avg_m12_m24": -2.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644277,7 +645148,20 @@
    "cons_return_2yr": 15.1,
    "path": "staging/retrospective/DUK/2019-04-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.1,
+    "tr_1y": 5.3,
+    "tr_2y": 21.5,
+    "tr_3y": 41.1,
+    "excess_6m": 5.4,
+    "excess_1y": 4.5,
+    "excess_2y": -26.3,
+    "excess_3y": -15.8,
+    "avg_m12_m24": -1.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644296,7 +645180,20 @@
    "cons_return_2yr": 13.6,
    "path": "staging/retrospective/DUK/2019-04-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.7,
+    "tr_1y": -1.0,
+    "tr_2y": 18.2,
+    "tr_3y": 38.4,
+    "excess_6m": 4.0,
+    "excess_1y": 0.6,
+    "excess_2y": -28.0,
+    "excess_3y": -9.2,
+    "avg_m12_m24": -1.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644315,7 +645212,20 @@
    "cons_return_2yr": 13.8,
    "path": "staging/retrospective/DUK/2019-05-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.8,
+    "tr_1y": -4.2,
+    "tr_2y": 20.1,
+    "tr_3y": 33.0,
+    "excess_6m": 1.7,
+    "excess_1y": -2.3,
+    "excess_2y": -26.0,
+    "excess_3y": -14.5,
+    "avg_m12_m24": -1.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644334,7 +645244,20 @@
    "cons_return_2yr": 16.7,
    "path": "staging/retrospective/DUK/2019-05-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.4,
+    "tr_1y": -2.8,
+    "tr_2y": 26.5,
+    "tr_3y": 36.9,
+    "excess_6m": -3.9,
+    "excess_1y": -6.3,
+    "excess_2y": -22.5,
+    "excess_3y": -7.6,
+    "avg_m12_m24": 1.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644353,7 +645276,20 @@
    "cons_return_2yr": 17.7,
    "path": "staging/retrospective/DUK/2019-05-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": -2.6,
+    "tr_2y": 26.3,
+    "tr_3y": 38.7,
+    "excess_6m": -6.3,
+    "excess_1y": -4.7,
+    "excess_2y": -23.1,
+    "excess_3y": -10.2,
+    "avg_m12_m24": 2.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644372,7 +645308,20 @@
    "cons_return_2yr": 15.6,
    "path": "staging/retrospective/DUK/2019-05-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.2,
+    "tr_1y": -2.0,
+    "tr_2y": 23.8,
+    "tr_3y": 40.3,
+    "excess_6m": -10.7,
+    "excess_1y": -8.6,
+    "excess_2y": -28.4,
+    "excess_3y": -5.1,
+    "avg_m12_m24": 1.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644391,7 +645340,20 @@
    "cons_return_2yr": 19.9,
    "path": "staging/retrospective/DUK/2019-05-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": 4.4,
+    "tr_2y": 26.0,
+    "tr_3y": 47.2,
+    "excess_6m": -10.0,
+    "excess_1y": -8.2,
+    "excess_2y": -30.7,
+    "excess_3y": -9.9,
+    "avg_m12_m24": 5.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644410,7 +645372,20 @@
    "cons_return_2yr": 17.9,
    "path": "staging/retrospective/DUK/2019-06-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.3,
+    "tr_1y": 7.2,
+    "tr_2y": 25.8,
+    "tr_3y": 42.4,
+    "excess_6m": -5.1,
+    "excess_1y": -5.9,
+    "excess_2y": -24.9,
+    "excess_3y": -8.1,
+    "avg_m12_m24": 4.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644429,7 +645404,20 @@
    "cons_return_2yr": 16.8,
    "path": "staging/retrospective/DUK/2019-06-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.7,
+    "tr_1y": 3.0,
+    "tr_2y": 25.4,
+    "tr_3y": 28.1,
+    "excess_6m": -6.0,
+    "excess_1y": -4.2,
+    "excess_2y": -25.6,
+    "excess_3y": -7.1,
+    "avg_m12_m24": 3.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644448,7 +645436,20 @@
    "cons_return_2yr": 14.6,
    "path": "staging/retrospective/DUK/2019-06-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.3,
+    "tr_1y": -4.1,
+    "tr_2y": 21.7,
+    "tr_3y": 23.7,
+    "excess_6m": -6.8,
+    "excess_1y": -11.0,
+    "excess_2y": -25.3,
+    "excess_3y": -9.7,
+    "avg_m12_m24": 1.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644467,7 +645468,20 @@
    "cons_return_2yr": 16.3,
    "path": "staging/retrospective/DUK/2019-06-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": -6.3,
+    "tr_2y": 22.0,
+    "tr_3y": 32.9,
+    "excess_6m": -6.0,
+    "excess_1y": -10.6,
+    "excess_2y": -27.8,
+    "excess_3y": -2.9,
+    "avg_m12_m24": 3.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644486,7 +645500,20 @@
    "cons_return_2yr": 14.5,
    "path": "staging/retrospective/DUK/2019-07-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.9,
+    "tr_1y": -4.5,
+    "tr_2y": 19.5,
+    "tr_3y": 31.5,
+    "excess_6m": -6.1,
+    "excess_1y": -11.1,
+    "excess_2y": -29.6,
+    "excess_3y": -2.3,
+    "avg_m12_m24": 2.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644505,7 +645532,20 @@
    "cons_return_2yr": 15.7,
    "path": "staging/retrospective/DUK/2019-07-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": -4.1,
+    "tr_2y": 23.1,
+    "tr_3y": 34.4,
+    "excess_6m": -5.2,
+    "excess_1y": -11.6,
+    "excess_2y": -26.1,
+    "excess_3y": 2.0,
+    "avg_m12_m24": 3.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644524,7 +645564,20 @@
    "cons_return_2yr": 16.0,
    "path": "staging/retrospective/DUK/2019-07-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.1,
+    "tr_1y": -2.6,
+    "tr_2y": 26.1,
+    "tr_3y": 32.4,
+    "excess_6m": -4.6,
+    "excess_1y": -12.8,
+    "excess_2y": -20.7,
+    "excess_3y": -5.4,
+    "avg_m12_m24": 4.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644543,7 +645596,20 @@
    "cons_return_2yr": 18.1,
    "path": "staging/retrospective/DUK/2019-07-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.0,
+    "tr_1y": -0.4,
+    "tr_2y": 29.1,
+    "tr_3y": 36.5,
+    "excess_6m": 3.1,
+    "excess_1y": -8.5,
+    "excess_2y": -20.6,
+    "excess_3y": 1.3,
+    "avg_m12_m24": 7.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644562,7 +645628,20 @@
    "cons_return_2yr": 16.5,
    "path": "staging/retrospective/DUK/2019-08-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.9,
+    "tr_1y": 0.5,
+    "tr_2y": 29.2,
+    "tr_3y": 37.5,
+    "excess_6m": 2.0,
+    "excess_1y": -13.1,
+    "excess_2y": -24.2,
+    "excess_3y": -7.8,
+    "avg_m12_m24": 6.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644581,7 +645660,20 @@
    "cons_return_2yr": 15.5,
    "path": "staging/retrospective/DUK/2019-08-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.5,
+    "tr_1y": 1.7,
+    "tr_2y": 29.0,
+    "tr_3y": 35.9,
+    "excess_6m": -5.9,
+    "excess_1y": -16.4,
+    "excess_2y": -28.6,
+    "excess_3y": -13.7,
+    "avg_m12_m24": 5.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644600,7 +645692,20 @@
    "cons_return_2yr": 14.3,
    "path": "staging/retrospective/DUK/2019-08-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.9,
+    "tr_1y": -4.3,
+    "tr_2y": 28.7,
+    "tr_3y": 37.9,
+    "excess_6m": -3.0,
+    "excess_1y": -22.9,
+    "excess_2y": -30.0,
+    "excess_3y": -16.9,
+    "avg_m12_m24": 5.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644619,7 +645724,20 @@
    "cons_return_2yr": 13.1,
    "path": "staging/retrospective/DUK/2019-08-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.0,
+    "tr_1y": -6.5,
+    "tr_2y": 25.1,
+    "tr_3y": 35.2,
+    "excess_6m": -3.1,
+    "excess_1y": -27.7,
+    "excess_2y": -35.9,
+    "excess_3y": -15.6,
+    "avg_m12_m24": 4.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644638,7 +645756,20 @@
    "cons_return_2yr": 10.7,
    "path": "staging/retrospective/DUK/2019-08-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.9,
+    "tr_1y": -10.0,
+    "tr_2y": 21.3,
+    "tr_3y": 28.7,
+    "excess_6m": -1.4,
+    "excess_1y": -31.8,
+    "excess_2y": -37.2,
+    "excess_3y": -13.4,
+    "avg_m12_m24": 2.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644657,7 +645788,20 @@
    "cons_return_2yr": 9.5,
    "path": "staging/retrospective/DUK/2019-09-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.7,
+    "tr_1y": -9.6,
+    "tr_2y": 20.9,
+    "tr_3y": 26.3,
+    "excess_6m": 6.9,
+    "excess_1y": -26.4,
+    "excess_2y": -34.9,
+    "excess_3y": -10.6,
+    "avg_m12_m24": 2.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644676,7 +645820,20 @@
    "cons_return_2yr": 9.3,
    "path": "staging/retrospective/DUK/2019-09-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.6,
+    "tr_1y": -7.5,
+    "tr_2y": 17.6,
+    "tr_3y": 27.6,
+    "excess_6m": 2.9,
+    "excess_1y": -20.4,
+    "excess_2y": -34.5,
+    "excess_3y": -8.7,
+    "avg_m12_m24": 2.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644695,7 +645852,20 @@
    "cons_return_2yr": 7.7,
    "path": "staging/retrospective/DUK/2019-09-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.2,
+    "tr_1y": -8.9,
+    "tr_2y": 12.6,
+    "tr_3y": 23.1,
+    "excess_6m": -3.9,
+    "excess_1y": -21.7,
+    "excess_2y": -36.7,
+    "excess_3y": -11.5,
+    "avg_m12_m24": 1.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644714,7 +645884,20 @@
    "cons_return_2yr": 6.6,
    "path": "staging/retrospective/DUK/2019-09-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -14.7,
+    "tr_1y": -10.4,
+    "tr_2y": 9.4,
+    "tr_3y": 14.2,
+    "excess_6m": -1.5,
+    "excess_1y": -23.6,
+    "excess_2y": -44.3,
+    "excess_3y": -14.7,
+    "avg_m12_m24": 0.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644733,7 +645916,20 @@
    "cons_return_2yr": 5.6,
    "path": "staging/retrospective/DUK/2019-10-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.8,
+    "tr_1y": -1.8,
+    "tr_2y": 11.6,
+    "tr_3y": 11.9,
+    "excess_6m": -5.1,
+    "excess_1y": -17.2,
+    "excess_2y": -37.9,
+    "excess_3y": -22.4,
+    "avg_m12_m24": -0.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644752,7 +645948,20 @@
    "cons_return_2yr": 7.0,
    "path": "staging/retrospective/DUK/2019-10-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.9,
+    "tr_1y": 1.2,
+    "tr_2y": 11.9,
+    "tr_3y": 5.4,
+    "excess_6m": 1.2,
+    "excess_1y": -17.8,
+    "excess_2y": -38.6,
+    "excess_3y": -21.2,
+    "avg_m12_m24": 1.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644771,7 +645980,20 @@
    "cons_return_2yr": 7.6,
    "path": "staging/retrospective/DUK/2019-10-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.5,
+    "tr_1y": 0.9,
+    "tr_2y": 12.8,
+    "tr_3y": 7.4,
+    "excess_6m": -0.7,
+    "excess_1y": -17.6,
+    "excess_2y": -41.1,
+    "excess_3y": -23.0,
+    "avg_m12_m24": 2.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644790,7 +646012,20 @@
    "cons_return_2yr": 7.6,
    "path": "staging/retrospective/DUK/2019-10-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.2,
+    "tr_1y": 1.2,
+    "tr_2y": 15.8,
+    "tr_3y": 6.8,
+    "excess_6m": -3.0,
+    "excess_1y": -15.3,
+    "excess_2y": -39.0,
+    "excess_3y": -26.7,
+    "avg_m12_m24": 2.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644809,7 +646044,20 @@
    "cons_return_2yr": 8.8,
    "path": "staging/retrospective/DUK/2019-11-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.4,
+    "tr_1y": 1.6,
+    "tr_2y": 16.5,
+    "tr_3y": 11.7,
+    "excess_6m": -3.8,
+    "excess_1y": -6.9,
+    "excess_2y": -37.4,
+    "excess_3y": -19.7,
+    "avg_m12_m24": 3.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -644828,7 +646076,20 @@
    "cons_return_2yr": 15.3,
    "path": "staging/retrospective/DUK/2019-11-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.0,
+    "tr_1y": 8.1,
+    "tr_2y": 21.3,
+    "tr_3y": 16.6,
+    "excess_6m": -2.6,
+    "excess_1y": -7.1,
+    "excess_2y": -34.2,
+    "excess_3y": -12.8,
+    "avg_m12_m24": 8.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644847,7 +646108,20 @@
    "cons_return_2yr": 17.1,
    "path": "staging/retrospective/DUK/2019-11-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.2,
+    "tr_1y": 11.5,
+    "tr_2y": 22.3,
+    "tr_3y": 21.7,
+    "excess_6m": 1.0,
+    "excess_1y": -5.1,
+    "excess_2y": -31.3,
+    "excess_3y": -11.7,
+    "avg_m12_m24": 10.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644866,7 +646140,20 @@
    "cons_return_2yr": 19.0,
    "path": "staging/retrospective/DUK/2019-11-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.3,
+    "tr_1y": 10.6,
+    "tr_2y": 23.9,
+    "tr_3y": 25.5,
+    "excess_6m": 1.7,
+    "excess_1y": -5.5,
+    "excess_2y": -30.1,
+    "excess_3y": -8.7,
+    "avg_m12_m24": 12.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644885,7 +646172,20 @@
    "cons_return_2yr": 17.7,
    "path": "staging/retrospective/DUK/2019-11-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.7,
+    "tr_1y": 11.6,
+    "tr_2y": 22.4,
+    "tr_3y": 24.4,
+    "excess_6m": 1.5,
+    "excess_1y": -5.9,
+    "excess_2y": -29.0,
+    "excess_3y": -7.0,
+    "avg_m12_m24": 11.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644904,7 +646204,20 @@
    "cons_return_2yr": 15.6,
    "path": "staging/retrospective/DUK/2019-12-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.8,
+    "tr_1y": 5.8,
+    "tr_2y": 21.4,
+    "tr_3y": 25.0,
+    "excess_6m": -0.6,
+    "excess_1y": -13.5,
+    "excess_2y": -28.0,
+    "excess_3y": -5.6,
+    "avg_m12_m24": 9.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644923,7 +646236,20 @@
    "cons_return_2yr": 15.1,
    "path": "staging/retrospective/DUK/2019-12-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.6,
+    "tr_1y": 5.8,
+    "tr_2y": 22.9,
+    "tr_3y": 27.4,
+    "excess_6m": 1.6,
+    "excess_1y": -11.4,
+    "excess_2y": -27.7,
+    "excess_3y": -4.8,
+    "avg_m12_m24": 9.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644942,7 +646268,20 @@
    "cons_return_2yr": 14.5,
    "path": "staging/retrospective/DUK/2019-12-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.3,
+    "tr_1y": 3.9,
+    "tr_2y": 22.9,
+    "tr_3y": 23.5,
+    "excess_6m": -4.4,
+    "excess_1y": -13.0,
+    "excess_2y": -22.5,
+    "excess_3y": -0.7,
+    "avg_m12_m24": 9.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644961,7 +646300,20 @@
    "cons_return_2yr": 14.0,
    "path": "staging/retrospective/DUK/2019-12-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.2,
+    "tr_1y": 2.8,
+    "tr_2y": 22.0,
+    "tr_3y": 26.8,
+    "excess_6m": -5.0,
+    "excess_1y": -13.3,
+    "excess_2y": -29.3,
+    "excess_3y": 3.2,
+    "avg_m12_m24": 8.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644980,7 +646332,20 @@
    "cons_return_2yr": 14.8,
    "path": "staging/retrospective/DUK/2020-01-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.4,
+    "tr_1y": 5.5,
+    "tr_2y": 23.0,
+    "tr_3y": 27.7,
+    "excess_6m": -5.1,
+    "excess_1y": -12.2,
+    "excess_2y": -28.7,
+    "excess_3y": 4.0,
+    "avg_m12_m24": 9.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -644999,7 +646364,20 @@
    "cons_return_2yr": 14.7,
    "path": "staging/retrospective/DUK/2020-01-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.0,
+    "tr_1y": 3.8,
+    "tr_2y": 24.1,
+    "tr_3y": 29.5,
+    "excess_6m": -6.4,
+    "excess_1y": -15.0,
+    "excess_2y": -22.3,
+    "excess_3y": 4.2,
+    "avg_m12_m24": 10.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645018,7 +646396,20 @@
    "cons_return_2yr": 10.7,
    "path": "staging/retrospective/DUK/2020-01-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.1,
+    "tr_1y": 2.4,
+    "tr_2y": 19.2,
+    "tr_3y": 23.7,
+    "excess_6m": -7.8,
+    "excess_1y": -12.5,
+    "excess_2y": -24.2,
+    "excess_3y": -1.5,
+    "avg_m12_m24": 6.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645037,7 +646428,20 @@
    "cons_return_2yr": 7.7,
    "path": "staging/retrospective/DUK/2020-01-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.0,
+    "tr_1y": -2.3,
+    "tr_2y": 14.6,
+    "tr_3y": 17.4,
+    "excess_6m": -10.5,
+    "excess_1y": -20.4,
+    "excess_2y": -22.7,
+    "excess_3y": -9.7,
+    "avg_m12_m24": 3.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645056,7 +646460,20 @@
    "cons_return_2yr": 6.3,
    "path": "staging/retrospective/DUK/2020-01-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.4,
+    "tr_1y": 0.2,
+    "tr_2y": 15.2,
+    "tr_3y": 16.1,
+    "excess_6m": -13.0,
+    "excess_1y": -16.6,
+    "excess_2y": -25.7,
+    "excess_3y": -13.9,
+    "avg_m12_m24": 2.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645075,7 +646492,20 @@
    "cons_return_2yr": 7.8,
    "path": "staging/retrospective/DUK/2020-02-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.1,
+    "tr_1y": 2.4,
+    "tr_2y": 16.4,
+    "tr_3y": 16.9,
+    "excess_6m": -9.6,
+    "excess_1y": -16.0,
+    "excess_2y": -21.7,
+    "excess_3y": -13.4,
+    "avg_m12_m24": 4.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645094,7 +646524,20 @@
    "cons_return_2yr": 6.2,
    "path": "staging/retrospective/DUK/2020-02-14",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.0,
+    "tr_1y": -7.5,
+    "tr_2y": 5.4,
+    "tr_3y": 8.8,
+    "excess_6m": -17.6,
+    "excess_1y": -25.5,
+    "excess_2y": -28.0,
+    "excess_3y": -18.6,
+    "avg_m12_m24": -0.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645113,7 +646556,20 @@
    "cons_return_2yr": 5.0,
    "path": "staging/retrospective/DUK/2020-02-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.1,
+    "tr_1y": -9.9,
+    "tr_2y": 5.0,
+    "tr_3y": 6.8,
+    "excess_6m": -21.7,
+    "excess_1y": -28.6,
+    "excess_2y": -28.6,
+    "excess_3y": -18.1,
+    "avg_m12_m24": -1.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645132,7 +646588,20 @@
    "cons_return_2yr": 17.3,
    "path": "staging/retrospective/DUK/2020-02-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.0,
+    "tr_1y": -2.5,
+    "tr_2y": 18.0,
+    "tr_3y": 15.6,
+    "excess_6m": -30.3,
+    "excess_1y": -32.8,
+    "excess_2y": -33.3,
+    "excess_3y": -24.1,
+    "avg_m12_m24": 10.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645151,7 +646620,20 @@
    "cons_return_2yr": 8.6,
    "path": "staging/retrospective/DUK/2020-03-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -16.3,
+    "tr_1y": -6.7,
+    "tr_2y": 14.1,
+    "tr_3y": 8.8,
+    "excess_6m": -32.4,
+    "excess_1y": -37.6,
+    "excess_2y": -35.0,
+    "excess_3y": -33.2,
+    "avg_m12_m24": 2.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645170,7 +646652,20 @@
    "cons_return_2yr": 25.4,
    "path": "staging/retrospective/DUK/2020-03-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.0,
+    "tr_1y": 11.0,
+    "tr_2y": 32.8,
+    "tr_3y": 23.5,
+    "excess_6m": -26.0,
+    "excess_1y": -37.4,
+    "excess_2y": -27.4,
+    "excess_3y": -26.2,
+    "avg_m12_m24": 18.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645189,7 +646684,20 @@
    "cons_return_2yr": 57.2,
    "path": "staging/retrospective/DUK/2020-03-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.1,
+    "tr_1y": 41.2,
+    "tr_2y": 64.9,
+    "tr_3y": 59.5,
+    "excess_6m": -21.6,
+    "excess_1y": -31.5,
+    "excess_2y": -34.3,
+    "excess_3y": -20.4,
+    "avg_m12_m24": 48.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645208,7 +646716,20 @@
    "cons_return_2yr": 34.1,
    "path": "staging/retrospective/DUK/2020-03-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": 24.3,
+    "tr_2y": 45.8,
+    "tr_3y": 32.7,
+    "excess_6m": -25.6,
+    "excess_1y": -34.2,
+    "excess_2y": -37.4,
+    "excess_3y": -30.7,
+    "avg_m12_m24": 27.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645227,7 +646748,20 @@
    "cons_return_2yr": 41.5,
    "path": "staging/retrospective/DUK/2020-04-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.0,
+    "tr_1y": 31.7,
+    "tr_2y": 58.6,
+    "tr_3y": 40.6,
+    "excess_6m": -12.6,
+    "excess_1y": -32.0,
+    "excess_2y": -28.5,
+    "excess_3y": -32.2,
+    "avg_m12_m24": 34.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645246,7 +646780,20 @@
    "cons_return_2yr": 19.1,
    "path": "staging/retrospective/DUK/2020-04-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.4,
+    "tr_1y": 12.3,
+    "tr_2y": 36.3,
+    "tr_3y": 23.5,
+    "excess_6m": -20.2,
+    "excess_1y": -37.7,
+    "excess_2y": -28.6,
+    "excess_3y": -30.0,
+    "avg_m12_m24": 13.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645265,7 +646812,20 @@
    "cons_return_2yr": 19.4,
    "path": "staging/retrospective/DUK/2020-04-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.6,
+    "tr_1y": 16.0,
+    "tr_2y": 36.1,
+    "tr_3y": 22.3,
+    "excess_6m": -17.5,
+    "excess_1y": -31.5,
+    "excess_2y": -20.6,
+    "excess_3y": -28.4,
+    "avg_m12_m24": 14.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645284,7 +646844,20 @@
    "cons_return_2yr": 25.5,
    "path": "staging/retrospective/DUK/2020-04-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.5,
+    "tr_1y": 21.0,
+    "tr_2y": 42.4,
+    "tr_3y": 29.1,
+    "excess_6m": -12.6,
+    "excess_1y": -28.2,
+    "excess_2y": -12.2,
+    "excess_3y": -23.0,
+    "avg_m12_m24": 20.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645303,7 +646876,20 @@
    "cons_return_2yr": 30.1,
    "path": "staging/retrospective/DUK/2020-05-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.8,
+    "tr_1y": 26.5,
+    "tr_2y": 42.7,
+    "tr_3y": 34.1,
+    "excess_6m": -2.7,
+    "excess_1y": -23.0,
+    "excess_2y": -7.0,
+    "excess_3y": -19.1,
+    "avg_m12_m24": 25.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645322,7 +646908,20 @@
    "cons_return_2yr": 31.5,
    "path": "staging/retrospective/DUK/2020-05-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.6,
+    "tr_1y": 28.0,
+    "tr_2y": 45.6,
+    "tr_3y": 35.3,
+    "excess_6m": -4.1,
+    "excess_1y": -18.2,
+    "excess_2y": 1.1,
+    "excess_3y": -11.9,
+    "avg_m12_m24": 26.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645341,7 +646940,20 @@
    "cons_return_2yr": 31.3,
    "path": "staging/retrospective/DUK/2020-05-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.5,
+    "tr_1y": 31.6,
+    "tr_2y": 44.2,
+    "tr_3y": 34.6,
+    "excess_6m": -8.6,
+    "excess_1y": -16.0,
+    "excess_2y": -2.5,
+    "excess_3y": -17.9,
+    "avg_m12_m24": 26.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645360,7 +646972,20 @@
    "cons_return_2yr": 29.2,
    "path": "staging/retrospective/DUK/2020-05-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.6,
+    "tr_1y": 28.2,
+    "tr_2y": 41.3,
+    "tr_3y": 24.7,
+    "excess_6m": -7.6,
+    "excess_1y": -14.1,
+    "excess_2y": 5.6,
+    "excess_3y": -23.1,
+    "avg_m12_m24": 24.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645379,7 +647004,20 @@
    "cons_return_2yr": 25.6,
    "path": "staging/retrospective/DUK/2020-05-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.7,
+    "tr_1y": 21.5,
+    "tr_2y": 42.7,
+    "tr_3y": 17.4,
+    "excess_6m": -7.7,
+    "excess_1y": -18.3,
+    "excess_2y": 2.5,
+    "excess_3y": -26.5,
+    "avg_m12_m24": 21.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645398,7 +647036,20 @@
    "cons_return_2yr": 20.2,
    "path": "staging/retrospective/DUK/2020-06-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.0,
+    "tr_1y": 17.7,
+    "tr_2y": 32.9,
+    "tr_3y": 14.0,
+    "excess_6m": -12.7,
+    "excess_1y": -16.4,
+    "excess_2y": 0.8,
+    "excess_3y": -25.4,
+    "avg_m12_m24": 16.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645417,7 +647068,20 @@
    "cons_return_2yr": 24.0,
    "path": "staging/retrospective/DUK/2020-06-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.8,
+    "tr_1y": 22.0,
+    "tr_2y": 33.2,
+    "tr_3y": 19.0,
+    "excess_6m": -13.5,
+    "excess_1y": -19.3,
+    "excess_2y": 1.4,
+    "excess_3y": -29.5,
+    "avg_m12_m24": 20.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645436,7 +647100,20 @@
    "cons_return_2yr": 31.0,
    "path": "staging/retrospective/DUK/2020-06-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.3,
+    "tr_1y": 26.0,
+    "tr_2y": 28.6,
+    "tr_3y": 26.7,
+    "excess_6m": -8.2,
+    "excess_1y": -10.2,
+    "excess_2y": 6.3,
+    "excess_3y": -21.6,
+    "avg_m12_m24": 27.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645455,7 +647132,20 @@
    "cons_return_2yr": 36.2,
    "path": "staging/retrospective/DUK/2020-06-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.1,
+    "tr_1y": 31.2,
+    "tr_2y": 42.3,
+    "tr_3y": 30.1,
+    "excess_6m": -7.9,
+    "excess_1y": -12.8,
+    "excess_2y": 8.5,
+    "excess_3y": -19.8,
+    "avg_m12_m24": 32.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645474,7 +647164,20 @@
    "cons_return_2yr": 31.4,
    "path": "staging/retrospective/DUK/2020-07-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.2,
+    "tr_1y": 26.3,
+    "tr_2y": 43.5,
+    "tr_3y": 24.1,
+    "excess_6m": -6.4,
+    "excess_1y": -14.4,
+    "excess_2y": 17.7,
+    "excess_3y": -23.7,
+    "avg_m12_m24": 27.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645493,7 +647196,20 @@
    "cons_return_2yr": 32.2,
    "path": "staging/retrospective/DUK/2020-07-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.1,
+    "tr_1y": 28.5,
+    "tr_2y": 39.8,
+    "tr_3y": 24.2,
+    "excess_6m": -7.9,
+    "excess_1y": -10.4,
+    "excess_2y": 13.8,
+    "excess_3y": -19.9,
+    "avg_m12_m24": 28.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645512,7 +647228,20 @@
    "cons_return_2yr": 30.5,
    "path": "staging/retrospective/DUK/2020-07-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.1,
+    "tr_1y": 31.8,
+    "tr_2y": 39.8,
+    "tr_3y": 25.7,
+    "excess_6m": -3.6,
+    "excess_1y": -4.0,
+    "excess_2y": 16.5,
+    "excess_3y": -20.0,
+    "avg_m12_m24": 27.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645531,7 +647260,20 @@
    "cons_return_2yr": 29.9,
    "path": "staging/retrospective/DUK/2020-07-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.4,
+    "tr_1y": 30.8,
+    "tr_2y": 36.2,
+    "tr_3y": 28.7,
+    "excess_6m": -8.8,
+    "excess_1y": -8.0,
+    "excess_2y": 9.5,
+    "excess_3y": -18.4,
+    "avg_m12_m24": 26.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645550,7 +647292,20 @@
    "cons_return_2yr": 26.9,
    "path": "staging/retrospective/DUK/2020-07-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.2,
+    "tr_1y": 28.6,
+    "tr_2y": 38.9,
+    "tr_3y": 24.1,
+    "excess_6m": -1.0,
+    "excess_1y": -7.4,
+    "excess_2y": 9.2,
+    "excess_3y": -21.4,
+    "avg_m12_m24": 23.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645569,7 +647324,20 @@
    "cons_return_2yr": 24.2,
    "path": "staging/retrospective/DUK/2020-08-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.6,
+    "tr_1y": 28.0,
+    "tr_2y": 35.0,
+    "tr_3y": 17.2,
+    "excess_6m": -5.1,
+    "excess_1y": -6.0,
+    "excess_2y": 8.0,
+    "excess_3y": -23.0,
+    "avg_m12_m24": 21.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645588,7 +647356,20 @@
    "cons_return_2yr": 28.5,
    "path": "staging/retrospective/DUK/2020-08-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.5,
+    "tr_1y": 32.7,
+    "tr_2y": 40.2,
+    "tr_3y": 26.3,
+    "excess_6m": -6.8,
+    "excess_1y": -2.4,
+    "excess_2y": 10.5,
+    "excess_3y": -13.1,
+    "avg_m12_m24": 25.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645607,7 +647388,20 @@
    "cons_return_2yr": 32.8,
    "path": "staging/retrospective/DUK/2020-08-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.6,
+    "tr_1y": 37.1,
+    "tr_2y": 49.5,
+    "tr_3y": 25.3,
+    "excess_6m": -4.2,
+    "excess_1y": 4.9,
+    "excess_2y": 21.7,
+    "excess_3y": -9.4,
+    "avg_m12_m24": 29.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645626,7 +647420,20 @@
    "cons_return_2yr": 34.9,
    "path": "staging/retrospective/DUK/2020-08-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.8,
+    "tr_1y": 36.2,
+    "tr_2y": 46.2,
+    "tr_3y": 27.8,
+    "excess_6m": 0.5,
+    "excess_1y": 6.2,
+    "excess_2y": 27.3,
+    "excess_3y": -3.6,
+    "avg_m12_m24": 32.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645645,7 +647452,20 @@
    "cons_return_2yr": 32.8,
    "path": "staging/retrospective/DUK/2020-09-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.2,
+    "tr_1y": 35.3,
+    "tr_2y": 41.8,
+    "tr_3y": 23.3,
+    "excess_6m": -1.7,
+    "excess_1y": 1.4,
+    "excess_2y": 24.0,
+    "excess_3y": -13.7,
+    "avg_m12_m24": 30.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645664,7 +647484,20 @@
    "cons_return_2yr": 29.5,
    "path": "staging/retrospective/DUK/2020-09-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.6,
+    "tr_1y": 29.0,
+    "tr_2y": 41.8,
+    "tr_3y": 24.8,
+    "excess_6m": -7.1,
+    "excess_1y": -6.0,
+    "excess_2y": 16.6,
+    "excess_3y": -14.8,
+    "avg_m12_m24": 27.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645683,7 +647516,20 @@
    "cons_return_2yr": 29.6,
    "path": "staging/retrospective/DUK/2020-09-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.6,
+    "tr_1y": 24.8,
+    "tr_2y": 37.4,
+    "tr_3y": 28.8,
+    "excess_6m": -5.2,
+    "excess_1y": -10.4,
+    "excess_2y": 17.2,
+    "excess_3y": -10.9,
+    "avg_m12_m24": 27.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645702,7 +647548,20 @@
    "cons_return_2yr": 30.4,
    "path": "staging/retrospective/DUK/2020-09-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.2,
+    "tr_1y": 24.1,
+    "tr_2y": 35.3,
+    "tr_3y": 27.5,
+    "excess_6m": -1.2,
+    "excess_1y": -12.7,
+    "excess_2y": 19.7,
+    "excess_3y": -9.5,
+    "avg_m12_m24": 28.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645721,7 +647580,20 @@
    "cons_return_2yr": 17.4,
    "path": "staging/retrospective/DUK/2020-10-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.2,
+    "tr_1y": 11.7,
+    "tr_2y": 10.1,
+    "tr_3y": 6.3,
+    "excess_6m": -13.6,
+    "excess_1y": -20.0,
+    "excess_2y": -0.4,
+    "excess_3y": -27.2,
+    "avg_m12_m24": 15.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645740,7 +647612,20 @@
    "cons_return_2yr": 15.3,
    "path": "staging/retrospective/DUK/2020-10-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.6,
+    "tr_1y": 11.9,
+    "tr_2y": 3.9,
+    "tr_3y": 7.3,
+    "excess_6m": -12.8,
+    "excess_1y": -16.0,
+    "excess_2y": -4.1,
+    "excess_3y": -22.6,
+    "avg_m12_m24": 13.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645759,7 +647644,20 @@
    "cons_return_2yr": 16.4,
    "path": "staging/retrospective/DUK/2020-10-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.1,
+    "tr_1y": 12.8,
+    "tr_2y": 2.5,
+    "tr_3y": 9.7,
+    "excess_6m": -9.9,
+    "excess_1y": -17.2,
+    "excess_2y": -3.9,
+    "excess_3y": -21.1,
+    "avg_m12_m24": 14.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645778,7 +647676,20 @@
    "cons_return_2yr": 15.9,
    "path": "staging/retrospective/DUK/2020-10-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.7,
+    "tr_1y": 16.0,
+    "tr_2y": 3.8,
+    "tr_3y": 5.9,
+    "excess_6m": -11.6,
+    "excess_1y": -16.6,
+    "excess_2y": -7.9,
+    "excess_3y": -21.0,
+    "avg_m12_m24": 13.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645797,7 +647708,20 @@
    "cons_return_2yr": 16.7,
    "path": "staging/retrospective/DUK/2020-10-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.4,
+    "tr_1y": 15.0,
+    "tr_2y": 10.6,
+    "tr_3y": 8.3,
+    "excess_6m": -17.3,
+    "excess_1y": -27.4,
+    "excess_2y": -12.2,
+    "excess_3y": -24.6,
+    "avg_m12_m24": 13.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645816,7 +647740,20 @@
    "cons_return_2yr": 12.6,
    "path": "staging/retrospective/DUK/2020-11-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.7,
+    "tr_1y": 13.0,
+    "tr_2y": 8.6,
+    "tr_3y": 8.7,
+    "excess_6m": -10.8,
+    "excess_1y": -22.5,
+    "excess_2y": -2.3,
+    "excess_3y": -20.9,
+    "avg_m12_m24": 11.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645835,7 +647772,20 @@
    "cons_return_2yr": 10.8,
    "path": "staging/retrospective/DUK/2020-11-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.5,
+    "tr_1y": 9.3,
+    "tr_2y": 7.4,
+    "tr_3y": 3.1,
+    "excess_6m": -4.9,
+    "excess_1y": -22.8,
+    "excess_2y": -7.2,
+    "excess_3y": -24.9,
+    "avg_m12_m24": 10.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645854,7 +647804,20 @@
    "cons_return_2yr": 13.7,
    "path": "staging/retrospective/DUK/2020-11-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.6,
+    "tr_1y": 10.5,
+    "tr_2y": 13.1,
+    "tr_3y": 9.4,
+    "excess_6m": -5.1,
+    "excess_1y": -23.0,
+    "excess_2y": -1.7,
+    "excess_3y": -23.6,
+    "avg_m12_m24": 12.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645873,7 +647836,20 @@
    "cons_return_2yr": 11.2,
    "path": "staging/retrospective/DUK/2020-11-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.8,
+    "tr_1y": 9.1,
+    "tr_2y": 13.6,
+    "tr_3y": 8.7,
+    "excess_6m": -8.3,
+    "excess_1y": -18.7,
+    "excess_2y": -0.2,
+    "excess_3y": -21.3,
+    "avg_m12_m24": 10.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -645892,7 +647868,20 @@
    "cons_return_2yr": 15.4,
    "path": "staging/retrospective/DUK/2020-12-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.5,
+    "tr_1y": 13.9,
+    "tr_2y": 17.8,
+    "tr_3y": 14.8,
+    "excess_6m": -1.6,
+    "excess_1y": -10.3,
+    "excess_2y": 4.6,
+    "excess_3y": -13.6,
+    "avg_m12_m24": 14.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645911,7 +647900,20 @@
    "cons_return_2yr": 15.0,
    "path": "staging/retrospective/DUK/2020-12-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.5,
+    "tr_1y": 15.2,
+    "tr_2y": 18.2,
+    "tr_3y": 17.2,
+    "excess_6m": -3.2,
+    "excess_1y": -14.9,
+    "excess_2y": 7.6,
+    "excess_3y": -13.9,
+    "avg_m12_m24": 14.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645930,7 +647932,20 @@
    "cons_return_2yr": 16.5,
    "path": "staging/retrospective/DUK/2020-12-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.4,
+    "tr_1y": 18.4,
+    "tr_2y": 19.8,
+    "tr_3y": 20.8,
+    "excess_6m": -0.7,
+    "excess_1y": -7.7,
+    "excess_2y": 12.7,
+    "excess_3y": -12.1,
+    "avg_m12_m24": 15.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645949,7 +647964,20 @@
    "cons_return_2yr": 17.4,
    "path": "staging/retrospective/DUK/2020-12-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.6,
+    "tr_1y": 19.2,
+    "tr_2y": 23.6,
+    "tr_3y": 21.3,
+    "excess_6m": -3.3,
+    "excess_1y": -9.9,
+    "excess_2y": 16.6,
+    "excess_3y": -12.1,
+    "avg_m12_m24": 16.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645968,7 +647996,20 @@
    "cons_return_2yr": 14.9,
    "path": "staging/retrospective/DUK/2020-12-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.9,
+    "tr_1y": 18.7,
+    "tr_2y": 21.1,
+    "tr_3y": 19.0,
+    "excess_6m": -5.3,
+    "excess_1y": -10.2,
+    "excess_2y": 15.6,
+    "excess_3y": -13.1,
+    "avg_m12_m24": 13.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -645987,7 +648028,20 @@
    "cons_return_2yr": 16.9,
    "path": "staging/retrospective/DUK/2021-01-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.8,
+    "tr_1y": 20.4,
+    "tr_2y": 25.6,
+    "tr_3y": 23.6,
+    "excess_6m": 0.1,
+    "excess_1y": -3.4,
+    "excess_2y": 20.6,
+    "excess_3y": -5.7,
+    "avg_m12_m24": 15.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646006,7 +648060,20 @@
    "cons_return_2yr": 14.2,
    "path": "staging/retrospective/DUK/2021-01-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.9,
+    "tr_1y": 17.2,
+    "tr_2y": 22.5,
+    "tr_3y": 19.9,
+    "excess_6m": -1.5,
+    "excess_1y": -8.0,
+    "excess_2y": 13.3,
+    "excess_3y": -12.0,
+    "avg_m12_m24": 13.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646025,7 +648092,20 @@
    "cons_return_2yr": 16.5,
    "path": "staging/retrospective/DUK/2021-01-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.1,
+    "tr_1y": 18.4,
+    "tr_2y": 21.5,
+    "tr_3y": 18.5,
+    "excess_6m": 1.7,
+    "excess_1y": 2.5,
+    "excess_2y": 15.0,
+    "excess_3y": -12.6,
+    "avg_m12_m24": 15.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646044,7 +648124,20 @@
    "cons_return_2yr": 11.9,
    "path": "staging/retrospective/DUK/2021-01-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.5,
+    "tr_1y": 15.6,
+    "tr_2y": 16.4,
+    "tr_3y": 14.6,
+    "excess_6m": -5.3,
+    "excess_1y": -5.4,
+    "excess_2y": 3.6,
+    "excess_3y": -23.2,
+    "avg_m12_m24": 11.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646063,7 +648156,20 @@
    "cons_return_2yr": 11.1,
    "path": "staging/retrospective/DUK/2021-02-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.0,
+    "tr_1y": 14.2,
+    "tr_2y": 14.5,
+    "tr_3y": 13.1,
+    "excess_6m": 1.3,
+    "excess_1y": -3.1,
+    "excess_2y": 5.0,
+    "excess_3y": -18.7,
+    "avg_m12_m24": 10.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646082,7 +648188,20 @@
    "cons_return_2yr": 17.8,
    "path": "staging/retrospective/DUK/2021-02-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.8,
+    "tr_1y": 14.3,
+    "tr_2y": 18.0,
+    "tr_3y": 15.4,
+    "excess_6m": 5.8,
+    "excess_1y": 0.7,
+    "excess_2y": 11.1,
+    "excess_3y": -17.0,
+    "avg_m12_m24": 16.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646101,7 +648220,20 @@
    "cons_return_2yr": 19.6,
    "path": "staging/retrospective/DUK/2021-02-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.1,
+    "tr_1y": 17.3,
+    "tr_2y": 21.5,
+    "tr_3y": 17.5,
+    "excess_6m": 9.6,
+    "excess_1y": 4.5,
+    "excess_2y": 14.0,
+    "excess_3y": -15.4,
+    "avg_m12_m24": 17.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646120,7 +648252,20 @@
    "cons_return_2yr": 23.6,
    "path": "staging/retrospective/DUK/2021-02-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.8,
+    "tr_1y": 21.7,
+    "tr_2y": 22.5,
+    "tr_3y": 19.9,
+    "excess_6m": 6.8,
+    "excess_1y": 5.1,
+    "excess_2y": 15.1,
+    "excess_3y": -18.0,
+    "avg_m12_m24": 21.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646139,7 +648284,20 @@
    "cons_return_2yr": 19.5,
    "path": "staging/retrospective/DUK/2021-03-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.6,
+    "tr_1y": 23.3,
+    "tr_2y": 16.7,
+    "tr_3y": 18.3,
+    "excess_6m": 2.8,
+    "excess_1y": 9.2,
+    "excess_2y": 8.2,
+    "excess_3y": -18.8,
+    "avg_m12_m24": 17.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646158,7 +648316,20 @@
    "cons_return_2yr": 15.8,
    "path": "staging/retrospective/DUK/2021-03-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.0,
+    "tr_1y": 20.4,
+    "tr_2y": 10.2,
+    "tr_3y": 17.1,
+    "excess_6m": 1.3,
+    "excess_1y": 12.4,
+    "excess_2y": 9.2,
+    "excess_3y": -18.8,
+    "avg_m12_m24": 13.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646177,7 +648348,20 @@
    "cons_return_2yr": 14.1,
    "path": "staging/retrospective/DUK/2021-03-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.6,
+    "tr_1y": 17.5,
+    "tr_2y": 12.5,
+    "tr_3y": 15.6,
+    "excess_6m": -4.5,
+    "excess_1y": 1.9,
+    "excess_2y": 9.2,
+    "excess_3y": -21.7,
+    "avg_m12_m24": 11.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646196,7 +648380,20 @@
    "cons_return_2yr": 10.4,
    "path": "staging/retrospective/DUK/2021-03-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.8,
+    "tr_1y": 18.0,
+    "tr_2y": 6.7,
+    "tr_3y": 10.3,
+    "excess_6m": -8.0,
+    "excess_1y": 2.2,
+    "excess_2y": 3.7,
+    "excess_3y": -25.5,
+    "avg_m12_m24": 7.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646215,7 +648412,20 @@
    "cons_return_2yr": 9.9,
    "path": "staging/retrospective/DUK/2021-04-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.3,
+    "tr_1y": 21.3,
+    "tr_2y": 8.4,
+    "tr_3y": 12.2,
+    "excess_6m": -4.8,
+    "excess_1y": 6.7,
+    "excess_2y": 3.2,
+    "excess_3y": -22.8,
+    "avg_m12_m24": 7.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646234,7 +648444,20 @@
    "cons_return_2yr": 8.5,
    "path": "staging/retrospective/DUK/2021-04-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.1,
+    "tr_1y": 22.3,
+    "tr_2y": 10.4,
+    "tr_3y": 12.1,
+    "excess_6m": -2.0,
+    "excess_1y": 12.1,
+    "excess_2y": 8.0,
+    "excess_3y": -18.7,
+    "avg_m12_m24": 5.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646253,7 +648476,20 @@
    "cons_return_2yr": 5.1,
    "path": "staging/retrospective/DUK/2021-04-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.6,
+    "tr_1y": 18.0,
+    "tr_2y": 4.9,
+    "tr_3y": 4.2,
+    "excess_6m": -5.9,
+    "excess_1y": 11.7,
+    "excess_2y": 3.1,
+    "excess_3y": -21.1,
+    "avg_m12_m24": 1.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646272,7 +648508,20 @@
    "cons_return_2yr": 6.0,
    "path": "staging/retrospective/DUK/2021-04-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.9,
+    "tr_1y": 18.4,
+    "tr_2y": 6.4,
+    "tr_3y": 10.4,
+    "excess_6m": -3.5,
+    "excess_1y": 14.8,
+    "excess_2y": 4.6,
+    "excess_3y": -15.5,
+    "avg_m12_m24": 2.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646291,7 +648540,20 @@
    "cons_return_2yr": 5.1,
    "path": "staging/retrospective/DUK/2021-04-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.2,
+    "tr_1y": 13.3,
+    "tr_2y": 6.1,
+    "tr_3y": 9.5,
+    "excess_6m": -7.5,
+    "excess_1y": 13.2,
+    "excess_2y": 3.5,
+    "excess_3y": -15.3,
+    "avg_m12_m24": 1.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646310,7 +648572,20 @@
    "cons_return_2yr": 4.9,
    "path": "staging/retrospective/DUK/2021-05-07",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.7,
+    "tr_1y": 14.3,
+    "tr_2y": 6.4,
+    "tr_3y": 13.3,
+    "excess_6m": -8.9,
+    "excess_1y": 15.4,
+    "excess_2y": 5.7,
+    "excess_3y": -13.7,
+    "avg_m12_m24": 0.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646329,7 +648604,20 @@
    "cons_return_2yr": 2.1,
    "path": "staging/retrospective/DUK/2021-05-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.4,
+    "tr_1y": 9.8,
+    "tr_2y": 2.5,
+    "tr_3y": 10.7,
+    "excess_6m": -13.1,
+    "excess_1y": 13.6,
+    "excess_2y": 0.1,
+    "excess_3y": -19.7,
+    "avg_m12_m24": -2.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646348,7 +648636,20 @@
    "cons_return_2yr": 2.9,
    "path": "staging/retrospective/DUK/2021-05-21",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.4,
+    "tr_1y": 10.6,
+    "tr_2y": -2.3,
+    "tr_3y": 13.2,
+    "excess_6m": -16.1,
+    "excess_1y": 15.3,
+    "excess_2y": -6.2,
+    "excess_3y": -19.4,
+    "avg_m12_m24": -1.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646367,7 +648668,20 @@
    "cons_return_2yr": 5.6,
    "path": "staging/retrospective/DUK/2021-05-28",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.0,
+    "tr_1y": 18.1,
+    "tr_2y": -3.6,
+    "tr_3y": 13.0,
+    "excess_6m": -8.9,
+    "excess_1y": 17.8,
+    "excess_2y": -6.5,
+    "excess_3y": -17.7,
+    "avg_m12_m24": 0.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646386,7 +648700,20 @@
    "cons_return_2yr": 4.3,
    "path": "staging/retrospective/DUK/2021-06-04",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.4,
+    "tr_1y": 13.4,
+    "tr_2y": -3.8,
+    "tr_3y": 15.0,
+    "excess_6m": -7.6,
+    "excess_1y": 14.9,
+    "excess_2y": -7.9,
+    "excess_3y": -14.6,
+    "avg_m12_m24": -1.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646405,7 +648732,20 @@
    "cons_return_2yr": 3.8,
    "path": "staging/retrospective/DUK/2021-06-11",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.5,
+    "tr_1y": 9.6,
+    "tr_2y": -2.4,
+    "tr_3y": 12.3,
+    "excess_6m": -10.1,
+    "excess_1y": 16.4,
+    "excess_2y": -6.6,
+    "excess_3y": -18.8,
+    "avg_m12_m24": -2.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646424,7 +648764,20 @@
    "cons_return_2yr": 6.2,
    "path": "staging/retrospective/DUK/2021-06-18",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.4,
+    "tr_1y": 2.2,
+    "tr_2y": 0.5,
+    "tr_3y": 12.5,
+    "excess_6m": -6.1,
+    "excess_1y": 12.5,
+    "excess_2y": -8.4,
+    "excess_3y": -23.9,
+    "avg_m12_m24": 0.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646443,7 +648796,20 @@
    "cons_return_2yr": 6.1,
    "path": "staging/retrospective/DUK/2021-06-25",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": 8.8,
+    "tr_2y": -2.0,
+    "tr_3y": 12.6,
+    "excess_6m": -5.8,
+    "excess_1y": 15.9,
+    "excess_2y": -6.5,
+    "excess_3y": -19.7,
+    "avg_m12_m24": -0.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646462,7 +648828,20 @@
    "cons_return_2yr": 6.3,
    "path": "staging/retrospective/DUK/2021-07-02",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.4,
+    "tr_1y": 14.1,
+    "tr_2y": -1.8,
+    "tr_3y": 12.4,
+    "excess_6m": -2.8,
+    "excess_1y": 24.8,
+    "excess_2y": -6.9,
+    "excess_3y": -18.6,
+    "avg_m12_m24": -0.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646481,7 +648860,20 @@
    "cons_return_2yr": 5.1,
    "path": "staging/retrospective/DUK/2021-07-09",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.8,
+    "tr_1y": 9.1,
+    "tr_2y": -2.9,
+    "tr_3y": 12.3,
+    "excess_6m": -2.0,
+    "excess_1y": 18.5,
+    "excess_2y": -6.5,
+    "excess_3y": -19.8,
+    "avg_m12_m24": -1.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646500,7 +648892,20 @@
    "cons_return_2yr": 1.0,
    "path": "staging/retrospective/DUK/2021-07-16",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": 6.3,
+    "tr_2y": -3.6,
+    "tr_3y": 13.2,
+    "excess_6m": -7.3,
+    "excess_1y": 15.6,
+    "excess_2y": -10.7,
+    "excess_3y": -22.2,
+    "avg_m12_m24": -5.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646519,7 +648924,20 @@
    "cons_return_2yr": 1.3,
    "path": "staging/retrospective/DUK/2021-07-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.5,
+    "tr_1y": 4.3,
+    "tr_2y": -1.7,
+    "tr_3y": 14.1,
+    "excess_6m": 0.2,
+    "excess_1y": 13.1,
+    "excess_2y": -7.3,
+    "excess_3y": -16.2,
+    "avg_m12_m24": -5.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646538,7 +648956,20 @@
    "cons_return_2yr": 0.7,
    "path": "staging/retrospective/DUK/2021-07-30",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.5,
+    "tr_1y": 8.3,
+    "tr_2y": -3.6,
+    "tr_3y": 16.0,
+    "excess_6m": 0.0,
+    "excess_1y": 13.0,
+    "excess_2y": -10.7,
+    "excess_3y": -12.0,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646557,7 +648988,20 @@
    "cons_return_2yr": -1.1,
    "path": "staging/retrospective/DUK/2021-08-06",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.7,
+    "tr_1y": 5.7,
+    "tr_2y": -8.9,
+    "tr_3y": 16.8,
+    "excess_6m": -2.8,
+    "excess_1y": 10.9,
+    "excess_2y": -12.7,
+    "excess_3y": -5.5,
+    "avg_m12_m24": -8.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646576,7 +649020,20 @@
    "cons_return_2yr": -0.2,
    "path": "staging/retrospective/DUK/2021-08-13",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.0,
+    "tr_1y": 7.7,
+    "tr_2y": -4.9,
+    "tr_3y": 17.7,
+    "excess_6m": -4.4,
+    "excess_1y": 10.6,
+    "excess_2y": -7.7,
+    "excess_3y": -8.2,
+    "avg_m12_m24": -8.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646595,7 +649052,20 @@
    "cons_return_2yr": -1.3,
    "path": "staging/retrospective/DUK/2021-08-20",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.1,
+    "tr_1y": 9.3,
+    "tr_2y": -7.5,
+    "tr_3y": 16.1,
+    "excess_6m": -3.7,
+    "excess_1y": 12.8,
+    "excess_2y": -8.7,
+    "excess_3y": -14.3,
+    "avg_m12_m24": -9.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646614,7 +649084,20 @@
    "cons_return_2yr": 1.1,
    "path": "staging/retrospective/DUK/2021-08-27",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.4,
+    "tr_1y": 7.7,
+    "tr_2y": -5.8,
+    "tr_3y": 18.5,
+    "excess_6m": -0.3,
+    "excess_1y": 16.3,
+    "excess_2y": -6.3,
+    "excess_3y": -10.5,
+    "avg_m12_m24": -7.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646633,7 +649116,20 @@
    "cons_return_2yr": 0.1,
    "path": "staging/retrospective/DUK/2021-09-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.0,
+    "tr_1y": 5.0,
+    "tr_2y": -9.2,
+    "tr_3y": 21.0,
+    "excess_6m": 2.1,
+    "excess_1y": 17.1,
+    "excess_2y": -11.6,
+    "excess_3y": -5.1,
+    "avg_m12_m24": -9.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646652,7 +649148,20 @@
    "cons_return_2yr": 2.5,
    "path": "staging/retrospective/DUK/2021-09-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.8,
+    "tr_1y": 10.3,
+    "tr_2y": -4.1,
+    "tr_3y": 25.0,
+    "excess_6m": 8.6,
+    "excess_1y": 17.7,
+    "excess_2y": -6.9,
+    "excess_3y": -2.5,
+    "avg_m12_m24": -7.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646671,7 +649180,20 @@
    "cons_return_2yr": 6.2,
    "path": "staging/retrospective/DUK/2021-09-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.8,
+    "tr_1y": 10.4,
+    "tr_2y": 3.5,
+    "tr_3y": 29.3,
+    "excess_6m": 8.5,
+    "excess_1y": 21.7,
+    "excess_2y": 0.2,
+    "excess_3y": -2.4,
+    "avg_m12_m24": -4.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646690,7 +649212,20 @@
    "cons_return_2yr": 7.5,
    "path": "staging/retrospective/DUK/2021-09-24",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.2,
+    "tr_1y": 9.4,
+    "tr_2y": 2.9,
+    "tr_3y": 30.1,
+    "excess_6m": 9.0,
+    "excess_1y": 25.1,
+    "excess_2y": 3.1,
+    "excess_3y": -3.0,
+    "avg_m12_m24": -3.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646709,7 +649244,20 @@
    "cons_return_2yr": 7.5,
    "path": "staging/retrospective/DUK/2021-10-01",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.6,
+    "tr_1y": -1.5,
+    "tr_2y": -2.2,
+    "tr_3y": 30.3,
+    "excess_6m": 11.6,
+    "excess_1y": 14.8,
+    "excess_2y": -3.6,
+    "excess_3y": -5.1,
+    "avg_m12_m24": -3.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646728,7 +649276,20 @@
    "cons_return_2yr": 5.2,
    "path": "staging/retrospective/DUK/2021-10-08",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.7,
+    "tr_1y": -7.5,
+    "tr_2y": -5.6,
+    "tr_3y": 22.1,
+    "excess_6m": 13.8,
+    "excess_1y": 8.3,
+    "excess_2y": -6.6,
+    "excess_3y": -13.3,
+    "avg_m12_m24": -5.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646747,7 +649308,20 @@
    "cons_return_2yr": 5.4,
    "path": "staging/retrospective/DUK/2021-10-15",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.4,
+    "tr_1y": -9.5,
+    "tr_2y": -3.7,
+    "tr_3y": 28.8,
+    "excess_6m": 17.6,
+    "excess_1y": 8.9,
+    "excess_2y": -3.3,
+    "excess_3y": -5.7,
+    "avg_m12_m24": -5.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646766,7 +649340,20 @@
    "cons_return_2yr": 1.9,
    "path": "staging/retrospective/DUK/2021-10-22",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.0,
+    "tr_1y": -10.9,
+    "tr_2y": -8.4,
+    "tr_3y": 27.2,
+    "excess_6m": 17.3,
+    "excess_1y": 5.1,
+    "excess_2y": -4.2,
+    "excess_3y": -5.9,
+    "avg_m12_m24": -8.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646785,7 +649372,20 @@
    "cons_return_2yr": 3.7,
    "path": "staging/retrospective/DUK/2021-10-29",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.9,
+    "tr_1y": -4.0,
+    "tr_2y": -6.4,
+    "tr_3y": 24.0,
+    "excess_6m": 19.6,
+    "excess_1y": 10.0,
+    "excess_2y": 1.5,
+    "excess_3y": -6.9,
+    "avg_m12_m24": -6.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646804,7 +649404,20 @@
    "cons_return_2yr": 5.5,
    "path": "staging/retrospective/DUK/2021-11-05",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.2,
+    "tr_1y": -4.0,
+    "tr_2y": -3.3,
+    "tr_3y": 24.1,
+    "excess_6m": 21.2,
+    "excess_1y": 14.3,
+    "excess_2y": 1.2,
+    "excess_3y": -3.2,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646823,7 +649436,20 @@
    "cons_return_2yr": 7.4,
    "path": "staging/retrospective/DUK/2021-11-12",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.0,
+    "tr_1y": -1.7,
+    "tr_2y": -4.6,
+    "tr_3y": 23.2,
+    "excess_6m": 26.3,
+    "excess_1y": 11.7,
+    "excess_2y": -1.6,
+    "excess_3y": -8.8,
+    "avg_m12_m24": -5.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646842,7 +649468,20 @@
    "cons_return_2yr": 9.0,
    "path": "staging/retrospective/DUK/2021-11-19",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.7,
+    "tr_1y": 2.4,
+    "tr_2y": -0.4,
+    "tr_3y": 27.8,
+    "excess_6m": 29.0,
+    "excess_1y": 16.6,
+    "excess_2y": 0.8,
+    "excess_3y": -2.3,
+    "avg_m12_m24": -3.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646861,7 +649500,20 @@
    "cons_return_2yr": 8.1,
    "path": "staging/retrospective/DUK/2021-11-26",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.0,
+    "tr_1y": 4.4,
+    "tr_2y": -0.5,
+    "tr_3y": 30.2,
+    "excess_6m": 27.1,
+    "excess_1y": 15.3,
+    "excess_2y": -2.5,
+    "excess_3y": -5.0,
+    "avg_m12_m24": -4.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646880,7 +649532,20 @@
    "cons_return_2yr": 7.4,
    "path": "staging/retrospective/DUK/2021-12-03",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.3,
+    "tr_1y": 3.6,
+    "tr_2y": 0.8,
+    "tr_3y": 26.0,
+    "excess_6m": 22.1,
+    "excess_1y": 12.5,
+    "excess_2y": -3.2,
+    "excess_3y": -11.6,
+    "avg_m12_m24": -5.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646899,7 +649564,20 @@
    "cons_return_2yr": 5.7,
    "path": "staging/retrospective/DUK/2021-12-10",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.1,
+    "tr_1y": 2.8,
+    "tr_2y": 0.9,
+    "tr_3y": 21.5,
+    "excess_6m": 24.7,
+    "excess_1y": 17.9,
+    "excess_2y": 0.5,
+    "excess_3y": -10.8,
+    "avg_m12_m24": -7.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "DUK",
@@ -646918,7 +649596,20 @@
    "cons_return_2yr": 4.1,
    "path": "staging/retrospective/DUK/2021-12-17",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.2,
+    "tr_1y": 1.2,
+    "tr_2y": 1.6,
+    "tr_3y": 16.5,
+    "excess_6m": 16.6,
+    "excess_1y": 16.5,
+    "excess_2y": -3.3,
+    "excess_3y": -18.8,
+    "avg_m12_m24": -8.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646937,7 +649628,20 @@
    "cons_return_2yr": 4.2,
    "path": "staging/retrospective/DUK/2021-12-23",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.3,
+    "tr_1y": 3.9,
+    "tr_2y": 1.9,
+    "tr_3y": 17.3,
+    "excess_6m": 21.4,
+    "excess_1y": 21.2,
+    "excess_2y": -1.5,
+    "excess_3y": -13.4,
+    "avg_m12_m24": -8.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "DUK",
@@ -646956,7 +649660,20 @@
    "cons_return_2yr": 2.3,
    "path": "staging/retrospective/DUK/2021-12-31",
    "generated": "2026-12-17",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": 2.0,
+    "tr_2y": 0.2,
+    "tr_3y": 14.3,
+    "excess_6m": 24.0,
+    "excess_1y": 20.1,
+    "excess_2y": -2.6,
+    "excess_3y": -13.8,
+    "avg_m12_m24": -10.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "EIX",
