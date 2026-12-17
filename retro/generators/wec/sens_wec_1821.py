@@ -129,6 +129,9 @@ V["a five-year P/E window"] = (facts0, engine0, mod)
 mod = variant_module('    window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]\n',
                      '    window = [d for d in days if d > minus_years(as_of, 5) and d >= h["pe_window_start"]]\n')
 V["a five-year P/E window"] = (facts0, engine0, mod)
+# 9. BASE at 0% on Q1 2021 (whose +27.6% reported revenue growth carries February 2021's natural gas costs, passed through to customers)
+mod = variant_module('    fwd = [sales_pct] * 2\n', '    fwd = [0.0 if latest["quarter"] == "Q1 2021" else sales_pct] * 2\n')
+V["BASE at 0% on Q1 2021 (its +27.6% reported revenue growth)"] = (facts0, engine0, mod)
 for name, (f, e, m) in V.items():
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)
