@@ -3581,7 +3581,21 @@ touching either directory.
   2010-02-03 and the 0% cap from 2012-02-03; DURABLE; CLOUD (live 2012-10-30) out of scope, no FY2009-FY2012 10-K containing cloud or offshore
   (`cloud_words`, text only); no anachronism added; RICH 88, FAIR 75, CHEAP 46 of 209 dates (RICH on all 49 of FY13E); the signals at BEAR
   move 121 classes, no EPS guide 111, a five-year window 62; built in a new session without opening the 2008-2009 outcomes or findings
-  (retro/README.md, "WEC 2010-2013").
+  (retro/README.md, "WEC 2010-2013"). From 2014 (a full-data batch, `gen_wec_1417.py` appending to the 2008-2013 sheet, every earlier fact
+  asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages;
+  WEC Energy Group, Inc. from the closing 8-K of 2015-06-29 (`company_names`), NYSE: WEC throughout; the Integrys acquisition (agreed
+  2014-06-22) text while pending (`pending_deals`, `deal_closings`), then in the figures as published (its revenues, shares and WPS's MWh);
+  EPS at the company's figure excluding only listed one-offs as decided in 2008 (2013 GAAP $2.51; 2014 $2.65 without the Integrys
+  acquisition costs; 2015 GAAP $2.34, then $2.64 from the Q4 2016 release that first prints it, `fy_actual.restates`; 2016 $2.97), the
+  stand-alone and legacy figures refused as leaving out Integrys's own results; the presentations' and releases' EPS ranges as before
+  (FY2014 $2.53-2.63, $2.58-2.64; FY2016 $2.88-2.94; FY2017 $3.06-3.12), the stand-alone FY2015 $2.67-2.77 used to the close and given no
+  field from it (`guide_basis_ends`, the D 2008 basis rule), so FY14's $2.65 stands; no revenue or margin guide, so BASE is the latest
+  quarter's revenue growth plus the buyback (+51% to +64% on the four Integrys quarters); dividends $0.39 to $0.52 from the filing that first
+  states each rate (presentations and the FY2014 10-K included); DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's
+  words and out of scope (no reserves, mine or refinery of its own; the GHG risk factor quoted, `theme_reads`, text only); no anachronism
+  added; RICH 141, CHEAP 64, FAIR 3 of 208 dates; BASE at 0% on the Integrys quarters moves 51 classes (every CHEAP date of 2015-11-05 to
+  2016-10-21), the signals at BEAR 53; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "WEC 2014-2017").
   DTE (DTE Energy Company, NYSE: DTE, CIK 936340), the eighty-third ticker, sits in `staging/retrospective/DTE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D machinery (`build_dte.py`,
   `dte_engine.py.tmpl`, `retro/generators/dte/`) for the holding company of Detroit Edison (an electric utility) and MichCon (a gas utility)
