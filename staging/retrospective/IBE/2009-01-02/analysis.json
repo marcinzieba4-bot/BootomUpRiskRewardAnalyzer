@@ -1,0 +1,282 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBE",
+ "company": "Iberdrola, S.A.",
+ "as_of": "2009-01-02",
+ "price_date": "2009-01-02",
+ "price": 6.59,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electricity utility signals with Iberdrola's rule-T thresholds, from the filings Iberdrola registered with the CNMV",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas. The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words; no disruption theme in the registry is live for an electricity utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas. The kind is DURABLE: no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words; no disruption theme in the registry is live for an electricity utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.01x; +5% to EPP floor; model-vs-market gap +0.88; conservative 2yr +56%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.01,
+  "ratio_b_fmt": "0.01x",
+  "epp": 6.3,
+  "epp_gap_pct": 4.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.25,
+  "sca": 0.15,
+  "adj_composite": 2.4,
+  "market_composite": 1.52,
+  "adj_gap": 0.88,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 56.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.53,
+    "pe": 12.3,
+    "price": 6.52,
+    "desc": "EPS +0.0%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.72,
+    "pe": 14.4,
+    "price": 10.37,
+    "desc": "EPS +17.2%/yr (Q3 revenue + margin + buyback); P/E at its 5.0-yr median"
+   },
+   "BULL": {
+    "eps": 0.72,
+    "pe": 17.8,
+    "price": 12.82,
+    "desc": "EPS +17.2%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.73,
+    "pe": 19.6,
+    "price": 14.31,
+    "desc": "EPS +17.8%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 1.13,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 0.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 0.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -16.3,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 4.6,
+   "adj_gap": 1.09,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 56.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "IBE (retrospective, 2009-01-02) ◉ BUY — Ratio B 0.01x (1.1% downside to Bear €6.52 / +94.5% upside to Bull €12.82) | Adj composite 2.40 vs market 1.52: gap +0.88 [UNDERVALUED] | +5% above the EPP floor €6.30 (12x FY08E €0.53) | Conservative 2-yr case: +56.4% total (+28.2%/yr) | At 12.6x FY08E the 15% hurdle price €8.72 sits at or below the BASE case; gross margin +15.7% and EBIT margin -129.3bp in Q3 2008, forward revenues +24.2% (no FY08 revenue guide in numbers, Q3 2008 revenue growth (derived quarter)); no theme in the registry is live for an electricity utility on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "IB1",
+   "published": "2006-03-01",
+   "release_time": "the CNMV register's publication date 2006-02-24 (the date of the last substitution; no time stated) and the scanned PDF's creation 2006-02-28 11:15 UTC: counted from the next IBE.MC trading day after 2006-02-28",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2005 (audited annual accounts, CNMV register no. 9036)",
+   "url": "https://www.cnmv.es/AUDITA/2005/9036.pdf",
+   "supports": "2004 and 2005 under IFRS: revenue, procurements, the gross margin, operating profit, profit before tax, net profit attributable, EPS (basic and diluted) and the average shares (note 44); rule T's 2005 change"
+  },
+  {
+   "id": "IB2",
+   "published": "2007-03-02",
+   "release_time": "the CNMV register's publication date 2007-03-01 (the date of the last substitution; no time stated) and the scanned PDF's creation 2007-03-01 16:38 UTC: counted from the next IBE.MC trading day after 2007-03-01",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2006 (audited annual accounts, CNMV register no. 9638)",
+   "url": "https://www.cnmv.es/AUDITA/2006/9638.pdf",
+   "supports": "the FY2006 history vintage: 2005 and 2006 revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS and average shares (note 48); rule T's 2006 change"
+  },
+  {
+   "id": "IB3",
+   "published": "2008-03-17",
+   "release_time": "the CNMV register's publication date 2008-03-14 (the date of the last substitution; no time stated) and the scanned PDF's creation 2008-03-14 10:20 UTC: counted from the next IBE.MC trading day after 2008-03-14",
+   "title": "Iberdrola, S.A. y sociedades dependientes, cuentas anuales consolidadas 2007 (audited annual accounts, CNMV register no. 10329)",
+   "url": "https://www.cnmv.es/AUDITA/2007/10329.pdf",
+   "supports": "the FY2007 history vintage: 2006 and 2007 on the split basis (revenue, gross margin, operating profit, profit before tax, tax, net profit, EPS, average shares)"
+  },
+  {
+   "id": "IB11",
+   "published": "2008-02-20",
+   "release_time": "registered with the CNMV 2008-02-20 09:30 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación resultados 2007 (relevant fact 89519)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=d8uBltqwfGXpHa%2f4EJAFs3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the FY2007 figures (the Q4 2007 print, the year less the nine months); no EPS figure for 2007",
+   "registered": "2008-02-20 09:30"
+  },
+  {
+   "id": "IB13",
+   "published": "2008-04-21",
+   "release_time": "registered with the CNMV 2008-04-21 08:31 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación resultados primer trimestre 2008 (relevant fact 92193)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=OyEfOcT7AeAwKqfxYB6gnnoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the Q1 2008 figures (the Q1 2008 print)",
+   "registered": "2008-04-21 08:31"
+  },
+  {
+   "id": "IB14",
+   "published": "2008-07-24",
+   "release_time": "registered with the CNMV 2008-07-24 09:12 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, informe trimestral de resultados primer semestre 2008 (relevant fact 26860)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=M6DS4UuSZZjzNri9mvir53oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the H1 2008 income statement (the Q2 2008 print)",
+   "registered": "2008-07-24 09:12"
+  },
+  {
+   "id": "IB17",
+   "published": "2008-10-23",
+   "release_time": "registered with the CNMV 2008-10-23 08:54 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación resultados tercer trimestre 2008 (relevant fact 99237)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=FSi2WgLlK3uVQyaH9Jbv3HoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the 9M 2008 figures (the Q3 2008 print); 'crecimiento de BPA 2008 por encima del 27%' (a bound)",
+   "registered": "2008-10-23 08:54"
+  },
+  {
+   "id": "IB9",
+   "published": "2007-10-24",
+   "release_time": "registered with the CNMV 2007-10-24 08:14 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación sobre los resultados del tercer trimestre 2007 (relevant fact 85176)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=7Jqq3LzlevcuIeKVTbB4mXoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the 9M 2007 figures (the Q3 2007 print)",
+   "registered": "2007-10-24 08:14"
+  },
+  {
+   "id": "IB15",
+   "published": "2008-09-12",
+   "release_time": "registered with the CNMV 2008-09-11 17:30 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, operación de adquisición de la empresa norteamericana Energy East: presentation (relevant fact 27216)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=tGJUg8NuyCKjBccsGnzDQHoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "'Confirming 2008 EPS growth: ~25%' (the FY2008 EPS guide)",
+   "registered": "2008-09-11 17:30"
+  },
+  {
+   "id": "IB10",
+   "published": "2007-10-24",
+   "release_time": "registered with the CNMV 2007-10-24 10:13 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación Plan Estratégico 2008-2010 (relevant fact 85187)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gYVHOvYjNY60f%2f2b%2fevb73oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the 2010 targets (multi-year, display only) and the pending Energy East acquisition",
+   "registered": "2007-10-24 10:13"
+  },
+  {
+   "id": "IB12",
+   "published": "2008-04-10",
+   "release_time": "registered with the CNMV 2008-04-10 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, IBE-WATCH abril 2008: balance energético del primer trimestre 2008 (relevant fact 26038)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=i%2bjzj2XcTPzPur0aK3oHIXoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the 2007 dividend: 0,115 a cuenta and 0,156 complementario",
+   "registered": "2008-04-10 08:16"
+  },
+  {
+   "id": "IB16",
+   "published": "2008-09-17",
+   "release_time": "registered with the CNMV 2008-09-17 07:45 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, integración de Energy East Corporation en el Grupo Iberdrola (relevant fact 97663)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=ZBJZd8pCb2eXHkdQBdIRLHoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the completion of the Energy East acquisition on 16 September 2008",
+   "registered": "2008-09-17 07:45"
+  },
+  {
+   "id": "IB8",
+   "published": "2007-09-25",
+   "release_time": "registered with the CNMV 2007-09-25 14:42 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, acuerdos del Consejo: ejecución de la reducción del nominal mediante desdoblamiento (relevant fact 84170)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=1N7QojsmBH4NiHNGh3eYznoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE",
+   "supports": "the four-for-one split, effective 8 October 2007",
+   "registered": "2007-09-25 14:42"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-01-02",
+   "title": "Yahoo Finance daily prices, Iberdrola, S.A. (Mercado Continuo: IBE, IBE.MC, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBE.MC/history",
+   "supports": "close €6.59 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 5.0-yr P/E distribution from 2004-01-01"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2010 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-17"
+}

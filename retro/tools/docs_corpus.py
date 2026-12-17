@@ -7,7 +7,8 @@ with the report's text inside, and an allrows.json that dates each folder by its
     python3 -I retro/tools/docs_corpus.py BMW <dir-with-converted-txt> <out-dir>
     python3 -I retro/tools/selftext.py BMW --filings <out-dir>
 
-A source is matched to <basename of its url, .pdf replaced by .txt> in the input folder; a source with no such file is reported.
+A source is matched to <basename of its url, .pdf replaced by .txt> in the input folder, or to its own 'file' where the fact sheet
+gives one (IBE: the CNMV's document links carry no file name); a source with no such file is reported.
 """
 import json
 import os
@@ -22,7 +23,7 @@ sheet = load_sheet(ticker)
 os.makedirs(out, exist_ok=True)
 rows, missing = [], []
 for n, (sid, s) in enumerate(sorted(sheet["sources"].items(), key=lambda x: x[1]["published"]), start=1):
-    name = os.path.basename(s["url"])[:-4] + ".txt"
+    name = s.get("file") or os.path.basename(s["url"])[:-4] + ".txt"
     p = os.path.join(src, name)
     if not os.path.exists(p):
         missing.append((sid, name))
