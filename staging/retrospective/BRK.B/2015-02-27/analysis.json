@@ -1,0 +1,317 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BRK.B",
+ "company": "Berkshire Hathaway Inc.",
+ "as_of": "2015-02-27",
+ "price_date": "2015-02-27",
+ "price": 147.41,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Berkshire rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Berkshire combines insurance and reinsurance with a diversified group of operating businesses.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Berkshire combines insurance and reinsurance with a diversified group of operating businesses.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.79x; +44% to EPP floor; model-vs-market gap -0.51; conservative 2yr -8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.79,
+  "ratio_b_fmt": "4.79x",
+  "epp": 102.7,
+  "epp_gap_pct": 43.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": -0.037,
+  "adj_composite": 2.213,
+  "market_composite": 2.72,
+  "adj_gap": -0.51,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -7.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.12,
+    "pe": 12.7,
+    "price": 14.22,
+    "desc": "EPS -62.3%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.43,
+    "pe": 15.2,
+    "price": 143.34,
+    "desc": "EPS +9.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.68,
+    "pe": 18.1,
+    "price": 175.21,
+    "desc": "EPS +10.7%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 19.43,
+    "pe": 24.4,
+    "price": 474.09,
+    "desc": "EPS +56.8%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.79,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 43.5,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.01,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.92,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.79,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.79,
+   "epp_gap_pct": 16.6,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.79,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BRK.B (retrospective, 2015-02-27) ✕ AVOID — Ratio B 4.79x (90.4% downside to Bear $14.22 / +18.9% upside to Bull $175.21) | Adj composite 2.21 vs market 2.72: gap -0.51 [OVERVALUED] | +44% above the EPP floor $102.70 (13x FY14E $7.90) | Conservative 2-yr case: -7.5% total (-3.8%/yr) | At 18.7x FY14E the 15% hurdle price $194.95 sits above the BULL case; FY2013 GAAP earnings per Class B equivalent anchor the valuation. Revenue +10.0% YoY in Q3 FY2014, forward revenues +10% (Q3 FY2014 revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BRKH1998",
+   "url": "https://www.berkshirehathaway.com/1998ar/1998ar.pdf",
+   "published": "1999-03-30",
+   "title": "Berkshire Hathaway FY1998 annual report, earnings p. 23, MD&A p. 42 (10-K 0000950150-99-000379)",
+   "accepted_et": "1999-03-30T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH2000",
+   "url": "https://www.berkshirehathaway.com/2000ar/2000ar.pdf",
+   "published": "2001-03-30",
+   "title": "Berkshire Hathaway FY2000 annual report, earnings p. 25, MD&A p. 46, selected financial data p. 22 (10-K 0000950150-01-000114)",
+   "accepted_et": "2001-03-30T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH1999",
+   "url": "https://www.berkshirehathaway.com/1999ar/1999ar.pdf",
+   "published": "2000-03-29",
+   "title": "Berkshire Hathaway FY1999 annual report, earnings p. 23, MD&A p. 43 (10-K 0000950150-00-000239)",
+   "accepted_et": "2000-03-29T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH2001",
+   "url": "https://www.berkshirehathaway.com/2001ar/2001ar.pdf",
+   "published": "2002-04-01",
+   "title": "Berkshire Hathaway FY2001 annual report, earnings p. 23, MD&A p. 47, selected financial data p. 20 (10-K 0000950150-02-000303)",
+   "accepted_et": "2002-03-29T00:00:00-05:00"
+  },
+  {
+   "id": "BRKH2002",
+   "url": "https://www.berkshirehathaway.com/2002ar/2002ar.pdf",
+   "published": "2003-03-28",
+   "title": "Berkshire Hathaway FY2002 annual report, earnings p. 28, MD&A p. 52, selected financial data p. 24 (10-K 0000950150-03-000377)",
+   "accepted_et": "2003-03-27T17:19:22-05:00"
+  },
+  {
+   "id": "BRKH2003",
+   "url": "https://www.berkshirehathaway.com/2003ar/2003ar.pdf",
+   "published": "2004-03-15",
+   "title": "Berkshire Hathaway FY2003 annual report, earnings p. 27, MD&A p. 52, selected financial data p. 24 (10-K 0000950150-04-000327)",
+   "accepted_et": "2004-03-12T17:23:17-05:00"
+  },
+  {
+   "id": "BRKH2004",
+   "url": "https://www.berkshirehathaway.com/2004ar/2004ar.pdf",
+   "published": "2005-03-15",
+   "title": "Berkshire Hathaway FY2004 annual report, earnings p. 30, MD&A p. 57, selected financial data p. 27 (10-K 0000950129-05-002423)",
+   "accepted_et": "2005-03-15T14:59:29-05:00"
+  },
+  {
+   "id": "BRKH2005",
+   "url": "https://www.berkshirehathaway.com/2005ar/2005ar.pdf",
+   "published": "2006-03-13",
+   "title": "Berkshire Hathaway FY2005 annual report, earnings p. 28, MD&A p. 56, selected financial data p. 55 (10-K 0000950129-06-002521)",
+   "accepted_et": "2006-03-10T19:21:39-05:00"
+  },
+  {
+   "id": "BRKH2006",
+   "url": "https://www.berkshirehathaway.com/2006ar/2006ar.pdf",
+   "published": "2007-03-02",
+   "title": "Berkshire Hathaway FY2006 annual report, earnings p. 28, MD&A p. 54, selected financial data p. 53 (10-K 0000950134-07-004573)",
+   "accepted_et": "2007-03-01T16:16:44-05:00"
+  },
+  {
+   "id": "BRK2006Q4",
+   "title": "Q4 FY2006 results (10-K 0000950134-07-004573)",
+   "url": "https://www.berkshirehathaway.com/2006ar/2006ar.pdf",
+   "published": "2007-03-02",
+   "accepted_et": "2007-03-01T16:16:44-05:00"
+  },
+  {
+   "id": "BRK2007Q4",
+   "title": "Q4 FY2007 results (10-K 0000950134-08-003848)",
+   "url": "https://www.berkshirehathaway.com/2007ar/2007ar.pdf",
+   "published": "2008-03-03",
+   "accepted_et": "2008-02-29T16:41:22-05:00"
+  },
+  {
+   "id": "BRK2008Q4",
+   "title": "Q4 FY2008 results (10-K 0001193125-09-042055)",
+   "url": "https://www.berkshirehathaway.com/2008ar/2008ar.pdf",
+   "published": "2009-03-02",
+   "accepted_et": "2009-03-02T11:43:28-05:00"
+  },
+  {
+   "id": "BRK2009Q4",
+   "title": "Q4 FY2009 results (10-K 0001193125-10-043450)",
+   "url": "https://www.berkshirehathaway.com/2009ar/2009ar.pdf",
+   "published": "2010-03-01",
+   "accepted_et": "2010-03-01T06:02:07-05:00"
+  },
+  {
+   "id": "BRK2010Q4",
+   "title": "Q4 FY2010 results (10-K 0001193125-11-048914)",
+   "url": "https://www.berkshirehathaway.com/2010ar/2010ar.pdf",
+   "published": "2011-02-28",
+   "accepted_et": "2011-02-28T10:20:14-05:00"
+  },
+  {
+   "id": "BRK2011Q4",
+   "title": "Q4 FY2011 results (10-K 0001193125-12-079022)",
+   "url": "https://www.berkshirehathaway.com/2011ar/2011ar.pdf",
+   "published": "2012-02-27",
+   "accepted_et": "2012-02-27T06:02:29-05:00"
+  },
+  {
+   "id": "BRK2012Q4",
+   "title": "Q4 FY2012 results (10-K 0001193125-13-087679)",
+   "url": "https://www.berkshirehathaway.com/2012ar/2012ar.pdf",
+   "published": "2013-03-04",
+   "accepted_et": "2013-03-01T16:10:21-05:00"
+  },
+  {
+   "id": "BRK2013Q4",
+   "title": "Q4 FY2013 results (10-K 0001193125-14-078778)",
+   "url": "https://www.berkshirehathaway.com/2013ar/2013ar.pdf",
+   "published": "2014-03-03",
+   "accepted_et": "2014-03-03T06:08:50-05:00"
+  },
+  {
+   "id": "BRK2014Q2",
+   "title": "Q2 FY2014 results (10-Q 0001193125-14-291724)",
+   "url": "https://www.berkshirehathaway.com/qtrly/2ndqtr14.pdf",
+   "published": "2014-08-04",
+   "accepted_et": "2014-08-01T17:01:16-04:00"
+  },
+  {
+   "id": "BRKR2014Q2",
+   "title": "Q2 FY2014 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/aug0114.pdf",
+   "published": "2014-08-04"
+  },
+  {
+   "id": "BRK2014Q3",
+   "title": "Q3 FY2014 results (10-Q 0001193125-14-403605)",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr14.pdf",
+   "published": "2014-11-10",
+   "accepted_et": "2014-11-07T17:01:47-05:00"
+  },
+  {
+   "id": "BRKR2014Q3",
+   "title": "Q3 FY2014 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/nov0714.pdf",
+   "published": "2014-11-10"
+  },
+  {
+   "id": "BRKS",
+   "published": "2010-01-21",
+   "title": "Berkshire Class B split and conversion ratio",
+   "url": "https://www.berkshirehathaway.com/news/jan2010.pdf"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-02-27",
+   "title": "Daily BRK.B and S&P 500 prices through the as-of date",
+   "url": "https://finance.yahoo.com/quote/BRK-B/history"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}
