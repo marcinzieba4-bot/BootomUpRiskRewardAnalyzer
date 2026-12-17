@@ -33,6 +33,12 @@ electric and gas utility in 2008-2009 (OFFSHORE is scoped to IT services), so th
 change of company name, a split or distribution it has no record for and any live theme beyond OFFSHORE until DTE's reading is decided
 on its own words.
 
+From 2014 (retro/README.md, "DTE 2014-2017"): the company's operating earnings also exclude 'certain mark-to-market adjustments' (a
+recurring mark) from the Q4 2013 release, so 2013 on are GAAP diluted EPS and each year's operating range is a field only until that year's
+first reconciliation, its Q1 release (a dated 'basis_statements' record with 'what'; the D 2014-2017 computed rule); from the Q3 2015
+release the electric sales come from the same-day 10-Q ('gwh_source'); from ECOMMERCE's 2015-01-01 each vintage carries its own 10-K's
+reading of every live theme ('theme_reads', the D and ETR encoding), none in scope for DTE, so the watch list stays empty.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came after the close (counted from the next trading day; the Q2 2007
 release before the open); a release whose next trading day is a Friday dates its week on that day (the AVGO and NEM rule).
@@ -69,6 +75,8 @@ ENGINE_THRESHOLDS = {"elec": (-98, -40, 17, 85), "gwh": (-2, -2, -1, 4), "revenu
 RULE_T_KEYS = {"elec": (1, False), "gwh": (1, False), "revenue": (1, False), "eps": (1, False),
                "margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
+# (DTE 2014-2017) the live themes a vintage reads on its own 10-K's words ('theme_reads', from the FY2013 vintage)
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 ENCODED_FACTORS = set()             # Yahoo split factors encoded as splits or distributions: none yet (2021-07-01 follows every built date)
 
 
@@ -194,6 +202,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_elec_pct=a["elec_pct"], prev_fy_gwh_pct=a["gwh_pct"],
                      prev_fy_elec_m=a["elec_m"], prev_fy_gwh=a["gwh"],
                      sources=h["sources"] + [p["source"]], extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    for p in prints:                               # (DTE 2014-2017) a Q4 print without its year: the 10-K vintage must already hold it
+        assert p["q"] != 4 or p.get("fy_actual") or p["fy"] in reported(h), (as_of, p["quarter"], "a Q4 print without its year or its 10-K")
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, "the previous quarter must be in the fact sheet"
@@ -221,7 +231,8 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_g = allg[-1] if allg else None
     stated = [b for b in facts.get("basis_statements", []) if b["published"] <= as_of and b["fy"] == cur_fy]
     guides = [latest_g] if latest_g is not None and not stated else []
-    shown = [dict(latest_g, unused=stated[0]["note"], unused_source=stated[0]["source"])] if latest_g is not None and stated else []
+    shown = ([dict(latest_g, unused=stated[0]["note"], unused_source=stated[0]["source"],
+                   what=stated[0].get("what", "synthetic fuel's own results"))] if latest_g is not None and stated else [])
     if guides:
         g = guides[-1]
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
@@ -234,7 +245,7 @@ def build(as_of, facts, raw, spx, engine, out):
     elif shown:
         g, gs = None, shown[-1]
         eps_now = eps_hist[last_fy]
-        eps_label = (f"{fy_e}: no EPS guide on a usable basis (the {gs['doc']}'s operating range leaves synthetic fuel's own results "
+        eps_label = (f"{fy_e}: no EPS guide on a usable basis (the {gs['doc']}'s operating range leaves {gs['what']} "
                      f"out), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
         guide_text = (f"{fy_now}: operating EPS guidance ${money(gs['eps_lo'])}-{money(gs['eps_hi'])} ({gs['doc']}, {gs['published']}, "
                       f"display only): {gs['display']} — basis: {gs['basis']}; {gs['unused']}" + (f"; {gs['words']}" if gs.get("words") else "")
@@ -297,6 +308,15 @@ def build(as_of, facts, raw, spx, engine, out):
     if [k for _, k, _ in live] == ["OFFSHORE"]:
         why = h["why"] + ("; no disruption theme in the registry is live for an electric and gas utility on this date (OFFSHORE is "
                           "scoped to '" + live[0][2] + "'), so the watch list is empty")
+    elif h.get("theme_reads") and set(k for _, k, _ in live) <= READ_THEMES:
+        # (DTE 2014-2017) from the FY2013 vintage every live theme with its registered scope and the vintage's own reading of its 10-K's
+        # words for each (the D and ETR 2014-2017 wording); none names DTE (no reserves or refinery of its own), so the watch list stays empty
+        reads = h["theme_reads"]
+        assert all(k in reads for _, k, _ in live if k != "OFFSHORE"), (as_of, "the vintage needs its own reading of every live theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(live))
+        readings = "; ".join(f"{k}: {reads[k]}" for _, k, _ in live if k != "OFFSHORE")
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, "
+                          f"{scopes}; read on the vintage's own 10-K: {readings}), so the watch list is empty")
     elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:
         # (DTE 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the D, NEE and ETR 2010-2013 wording), and
         # the vintage's own reading of its 10-K
@@ -305,12 +325,12 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, "
                           f"{scopes}: none names an electric or gas utility, and {h['theme_note']}), so the watch list is empty")
     else:
-        sys.exit(f"{as_of}: a theme beyond OFFSHORE and CLOUD is live ({[k for _, k, _ in live]}); decide its reading on DTE's own words "
-                 "first")
+        sys.exit(f"{as_of}: a theme outside {sorted(READ_THEMES)} is live ({[k for _, k, _ in live]}) or the vintage has no reading of it; "
+                 "decide its reading on DTE's own words first")
     kind, pit_risk = "DURABLE", 2
     if not g and shown:
         cat3 = (f"(3) The {fy_now} operating EPS guidance (${money(shown[-1]['eps_lo'])}-{money(shown[-1]['eps_hi'])}, {shown[-1]['doc']}) — "
-                f"display only: it leaves synthetic fuel's own results out, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple")
+                f"display only: it leaves {shown[-1]['what']} out, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple")
     elif g:
         cat3 = (f"(3) The {fy_now} operating EPS guidance (${money(g['eps_lo'])}-{money(g['eps_hi'])}, {g['doc']}) — midpoint "
                 f"${money(eps_now)} anchors the multiple")
@@ -334,7 +354,8 @@ def build(as_of, facts, raw, spx, engine, out):
                f"(first trading day after the {same_day[-1]['quarter']} release, made after the previous close)")
 
     company = h["company"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else [])
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [p["gwh_source"] for p in prints if p.get("gwh_source")]
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else [])
            + [lst[-1]["source"]] + split_ids + ([g["source"]] if g else []) + ([shown[-1]["source"], shown[-1]["unused_source"]] if shown else []))
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "accession"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": f"Yahoo Finance daily prices, {listed} and S&P 500, truncated at AS_OF",
@@ -347,7 +368,7 @@ def build(as_of, facts, raw, spx, engine, out):
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
     volumes = (f"the release's segment net income: {seg} {latest['elec_pct']:+.1f}% (${rw['elec_prior_m']:,.0f}M "
                f"to ${rw['elec_m']:,.0f}M reported); {uname}'s total electric sales {latest['gwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to "
-               f"{rw['gwh']:,.0f} GWh, the sales analysis" + (f"; {latest['gwh_note']}" if latest.get("gwh_note") else "") + f"); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
+               f"{rw['gwh']:,.0f} GWh" + ("" if latest.get("gwh_source") else ", the sales analysis") + (f"; {latest['gwh_note']}" if latest.get("gwh_note") else "") + f"); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
                f"${rw['rev_m']:,.0f}M); operating income ${rw['oi_prior_m']:,.0f}M to ${rw['oi_m']:,.0f}M; EPS: {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"

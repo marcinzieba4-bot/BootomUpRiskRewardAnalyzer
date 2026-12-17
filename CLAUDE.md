@@ -3626,6 +3626,21 @@ touching either directory.
   "cloud", `theme_note`); CHEAP 101, FAIR 86, RICH 22 of 209 dates; the 2003-2005 synthetic-fuel seam decided in 2008 moves 184 classes, a
   five-year window 187, the signals at BEAR 133, GAAP throughout 44; built in a new session without opening the 2008-2009 outcomes or
   findings (retro/README.md, "DTE 2010-2013").
+  From 2014 (a full-data batch, `gen_dte_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates,
+  2014-01-10 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages (no year restated), each accepted
+  during the session of its Q4 release's day, so no Q4 print carries its year; from the Q4 2013 release the company's operating earnings
+  also exclude "certain mark-to-market adjustments" (the Energy Trading accounting timing of mark to market, a recurring mark: the D, AEP
+  and PEG reading), so 2013 on are GAAP diluted EPS (FY13 $3.76, FY14 $5.10, FY15 $4.05, FY16 $4.83; each kept by the one-off tests on its
+  listed items, the Shenango closure among them), 2006-2012 keeping the operating figures (a seam), and each year's operating range is a
+  field only to its Q1 release (`basis_statements` with `what`, the D computed rule: FY14E $4.30, FY15E $4.60, FY16E $4.925, FY17E $5.305 on
+  10-11 dates each), then the last full year's GAAP EPS; the three 8-Ks that change a range (2014-12-09, its quote cut before the next
+  year's early outlook; 2015-09-28; 2016-09-26) encoded, early outlooks never current; from Q3 2015 the releases drop the sales analysis,
+  so the electric sales come from the same-day 10-Q's "Total DTE Electric Sales and Deliveries" (the Q4s from the same-day 10-K less the
+  nine months; `gwh_source`); dividends $0.66 to $0.825 from the releases; the Appalachia gathering acquisition (2016-10-01) as published;
+  DURABLE; CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (no reserves or refinery of its
+  own, the Marcellus reserves its shippers'; `theme_reads`, text only), the watch list empty; no anachronism added; RICH 145, FAIR 43, CHEAP
+  20 of 208 dates; the signals at BEAR move 63 classes, a five-year window 49, GAAP throughout 46, the ranges as fields all year 39, the
+  mark read as a one-off 19; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "DTE 2014-2017").
   DUK (Duke Energy Corporation, NYSE: DUK, CIK 1326160), the eighty-fourth ticker, sits in `staging/retrospective/DUK` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the D 2008-2009 machinery
   (`build_duk.py`, `duk_engine.py.tmpl`, `retro/generators/duk/`) with the WMB `distributions` encoding; the registrant (formerly Duke

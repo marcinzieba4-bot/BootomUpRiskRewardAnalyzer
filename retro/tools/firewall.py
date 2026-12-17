@@ -154,6 +154,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 D            # D 2018-2021: also planted EV and CRYPTO readings, vintage segment names, an excluded year, successor segments and an EPS scope
     python3 retro/tools/firewall.py 2010-01-01 DTE          # the DTE series (DTE Energy Company) in staging/retrospective (retro/README.md, "DTE")
     python3 retro/tools/firewall.py 2014-01-01 DTE          # DTE 2010-2013: also a planted CLOUD reading, utility and segment names and a sales note
+    python3 retro/tools/firewall.py 2018-01-01 DTE          # DTE 2014-2017: also planted theme readings, a sales source and a basis statement's 'what'
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
@@ -4053,6 +4054,9 @@ try:
                  prev_fy_sales_growth=-60.0, cash_b=99.0, fcf_b=99.0, margin_signal_name="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
         v.update(theme_note="PLANTED", utility_name="PLANTED")     # (DTE 2010-2013) the vintage's CLOUD reading and the utility's name
+        # (DTE 2014-2017) the vintage's reading of every theme, the print's electric sales source and the basis statement's 'what'
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        last.update(gwh_source=last["source"], gwh_note="PLANTED", fy_note="PLANTED", fy_test="PLANTED")
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):
@@ -4061,7 +4065,8 @@ try:
         for y in yrs:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.03, "eps_hi": 0.04,
                                 "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED"})
-            f.setdefault("basis_statements", []).append({"fy": y, "published": later, "source": last["source"], "note": "PLANTED"})
+            f.setdefault("basis_statements", []).append({"fy": y, "published": later, "source": last["source"], "note": "PLANTED",
+                                                         "what": "PLANTED"})      # (DTE 2014-2017) the basis statement's 'what'
         for x in f.get("listings", []):
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"

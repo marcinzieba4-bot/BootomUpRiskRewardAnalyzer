@@ -64390,6 +64390,160 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
 
+### DTE 2014-2017: 208 weekly dates, 2014-01-10 to 2017-12-29
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for DTE, 2014-2017. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at 797545f71b (the coordinating session's merge of DTE 2010-2013, 88 tickers), and nothing else was merged
+in. Built in a new session without opening DTE's 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md`; AEP's, D's, PCG's, ETR's and EIX's
+sections and the D 2014-2017 builder were read for method encodings only, and no fact, outcome or finding of another ticker enters a DTE
+model (DUK, EXC, PEG, SRE and WEC, built at the same time, are separate). The range starts on the Monday after the last built week
+(2014-01-06; 2014-01-03 belongs to 2013-12-31's ISO week), so its first date is 2014-01-10; none is refused. A full-data batch: on
+2026-12-17 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name; Yahoo answered without a 429.
+
+```bash
+python3 retro/tools/edgar.py index 936340 DIR
+python3 retro/tools/edgar.py fetch 936340 DIR --from 2013-12-01 --to 2018-01-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 936340 DIR --from 2015-07-01 --to 2017-12-31 --forms 10-Q
+python3 -I retro/generators/dte/gen_dte_1417.py --filings DIR     # appends to retro/facts/DTE.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_dte_1417.json    # 443/443
+python3 retro/build_dte.py --weekly 2008-01-01 2013-12-31          # the regression: the 314 earlier models byte for byte
+python3 retro/build_dte.py --weekly 2014-01-06 2017-12-31          # 208 dates
+python3 retro/generators/dte/controls_dte_1417.py; python3 retro/generators/dte/sens_dte_1417.py SCRATCH
+python3 retro/tools/firewall.py 2018-01-01 DTE                     # and the cutoffs listed below
+```
+
+Unlike the 2010-2013 generator, `gen_dte_1417.py` needs only the 2013-2017 downloads: each vintage's years before its own five-year
+data are carried from the latest earlier vintage of the input sheet (which already holds each from the latest filing that reports it),
+and the FY2013 10-K's 2009-2012 are asserted equal to the FY2012 vintage's. Read, by the session's model directly with no delegated
+transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (exhibit 99.1: the consolidated statement of operations, the three- and
+twelve-month segment net income and segment diluted EPS tables with their adjustment keys, the guidance sentences; exhibit 99.2: the sales
+analysis to Q2 2015, then the earnings presentation's text layer); the FY2013-FY2016 10-Ks (Item 6's five years, the consolidated statements
+of operations and cash flows, the MD&A Electric segment table and electric sales table, Item 1's overview, the seasonality sentence, the
+greenhouse gas risk factor; each asserted free of "cyclical", "cloud", "e-commerce", "streaming", "proved reserves", "coal reserves", a
+mine or a refinery of its own); the eight 10-Qs of Q2 2015 to Q3 2017 (only their MD&A electric sales table); and every Item 7.01 8-K of
+December 2013 to January 2018 by its guidance sentence (the investor-meeting 8-Ks: three change the current year's range, the rest
+reaffirm it or give the next year's early outlook). Every other 8-K (DTE Gas's and DTE Electric's statements furnished under Item 2.02,
+officers and compensation, credit agreements and notes, the 2016 equity units and the Appalachia gathering acquisition's 8.01 notices)
+was read by its items and first paragraph: none states a number for a year the models use. **Not read:** the 10-Qs beyond their electric
+sales table, the proxy statements, the presentations' slide images beyond their text layers and the calls. Sources `DT51`-`DT80`.
+Decided on 2026-12-17, before any 2014-2017 model was built or any outcome computed:
+
+- **The operating measure from the Q4 2013 release removes a recurring mark.** From that release (2014-02-14) DTE's operating earnings
+  "exclude non-recurring items, certain mark-to-market adjustments and discontinued operations" ("Operating earnings for 2013 and 2012
+  exclude non-recurring items, certain mark-to-market adjustments and discontinued operations."), and every release of the range lists
+  the item: "Energy Trading accounting timing of mark to market adjustment" (2013-2014), "Certain mark to market adjustments" (2015-2016),
+  then "Certain adjustments resulting from derivatives being marked-to-market without revaluing the underlying non-derivative contracts
+  and assets" (2016-2017), each year's twelve-month amount $55M, $(102)M, $47M and $70M after tax (asserted on its Energy Trading row and
+  letter). An accounting-timing mark recurs with every quarter's trading book (the D trusts', AEP's and PEG's NDT and economic-hedging
+  readings; the 2008-2009 batch's reading of synthetic fuel's oil-hedge marks), so the operating figure is no longer the company's EPS
+  excluding only one-offs.
+  - **History: GAAP diluted EPS from 2013** (each from the latest 10-K, which prints it the same day as the Q4 release): **2013 $3.76**,
+    **2014 $5.10**, **2015 $4.05**, **2016 $4.83** (the operating $4.09, $4.60, $4.82, $5.28 unused). Each passes the AAPL FY2002 test and
+    its mirror on its listed one-offs, the marks left in as recurring (`fy_test` on each Q4 print): 2013 the $4M impairment, 2014 the New
+    York state tax law change and an impairment ($13M), 2015 the PSCR and tree trimming disallowances, a contract termination, the
+    Shenango coke battery closure and the pipeline refund ($89M net against $816M), 2016 the AGS and SGG transaction costs ($10M). 2006-2012
+    keep the company's operating EPS as the earlier vintages hold them (every item those years exclude a one-off, as decided in 2008 and
+    2010): a seam between 2012's operating $3.94 and 2013's GAAP $3.76, as published (the AEP 2014 and PEG 2009 encoding). 2004-2005
+    stay GAAP without synthetic fuel (the FY2013 and FY2014 vintages). Revenue from Item 6 (no year restated in the range), shares from
+    the statements.
+  - The histories: FY2013 vintage 2004-2013 $1.53, 1.54, 2.89, 2.82, 2.89, 3.30, 3.60, 3.75, 3.94, 3.76; FY2014 2005-2014 ... $5.10; FY2015
+    2006-2015 ... $4.05; FY2016 2007-2016 ... $4.83.
+  - **Guides: each year's operating range is a field only until that year's first reconciliation, its Q1 release** (the D 2014-2017
+    computed rule; dated `basis_statements` records with `what`, from the Q1 2014, Q1 2015, Q1 2016 and Q1 2017 releases, each quoting the
+    mark-to-market key line it lists), then display only, and the last full year's GAAP EPS stands (the rollover rule; no reported range is
+    published: "Reconciliations to the comparable 2013 reported earnings guidance are not provided because it is not possible to provide a
+    reliable forecast of specific line items."). So FY14E $4.30 (2014-02-14 to 2014-04-17, 10 dates), FY15E $4.60 (2015-02-13 to
+    2015-04-17, 10), FY16E $4.925 (2016-02-11 to 2016-04-22, 11) and FY17E $5.305 (2017-02-10 to 2017-04-21, 11) are guide midpoints; the
+    January dates and every date from each Q1 release take FY13's $3.76, FY14's $5.10, FY15's $4.05 and FY16's $4.83. The January 2014
+    dates keep FY13E's $4.05 midpoint (the Q3 2013 range; no 2013 statement exists before the Q4 2013 release, on which date 2013 joins
+    the history). Every range of the releases is encoded (FY2014 $4.20-4.40 to $4.28-4.42, FY2015 $4.48-4.72 to $4.65-4.91, FY2016
+    $4.80-5.05 to $5.09-5.35, FY2017 $5.15-5.46 to $5.38-5.69) with the three 8-Ks that change one (2014-12-09, $4.42-4.62, its quote cut
+    before the next year's early outlook, the NEE 2022-2026 quotation rule; 2015-09-28, $4.65-4.91; 2016-09-26 after the close, so
+    2016-09-27, $5.09-5.35); the September and November early outlooks for the following year are never current (read, quoted in the
+    generator, not encoded). No revenue or margin guide in numbers, so BASE is the latest quarter's operating revenue growth plus the
+    buyback (Energy Trading's gross revenue in it, as published: +56.2% on Q1 2014, -24.1% on Q1 2015) and there is no margin step.
+- **Release timing.** Every release came before the open (06:00-07:06 ET), so the weekly date is the release day on a Friday (Q4 2013 to
+  Q3 2015: "day of the print, public before the open") and the next trading day otherwise. Each 10-K was accepted during the session of its
+  Q4 release's day (2014-02-14 15:54, 2015-02-13 15:27, 2016-02-10 15:39, 2017-02-09 14:04 ET), so no Q4 print carries its year
+  (`fy_note`; the builder now asserts that a Q4 print without `fy_actual` has its 10-K in force), and each Q4 release's prior year equals the
+  history in force (asserted; 2012 at the operating $3.94 beside the release's GAAP $3.88).
+- **The electric sales signal from Q3 2015.** From the Q3 2015 release the 8-K carries the earnings presentation instead of the sales
+  analysis, and the presentation gives only weather-normalized sales year to date. The frozen line, total electric sales with Electric
+  Choice, is the 10-Q's "Total DTE Electric Sales and Deliveries" (the Q2 2015 10-Q's 11,428 and 23,245 GWh equal the sales analysis's
+  11,427 and 23,245; the FY2013 10-K's 48,379 equals its year to date), so Q3 2015 to Q3 2017 read it from the 10-Q accepted the same day
+  during the session (asserted), and the Q4 2015 and Q4 2016 prints from the same-day 10-K's year less the Q3 10-Q's nine months
+  (`gwh_source`, `gwh_note`; the model's SOURCES carry the 10-Q or 10-K).
+- **Prints.** The EPS signal stays diluted EPS as reported (from continuing operations where the statement has the row), each print's
+  note giving the operating figure "which also excludes 'certain mark-to-market adjustments'". From the Q4 2015 release the statement
+  prints utility and non-utility operating revenues and an unlabelled total (read as the sum, asserted), and from the FY2015 10-K likewise.
+  The Shenango closure's impairment is in the Q4 2015 operating margin (-1,222bp, at BEAR on its 11 dates), as published. Dividends from
+  each release's "Dividends Declared per Common Share" ($0.66, $0.69 from Q3 2014, $0.73 from Q3 2015, $0.77 from Q3 2016, $0.83 as the Q4
+  2016 release rounds $0.825, $0.825 from Q1 2017).
+- **Themes.** ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) go live in the range: from the FY2013
+  vintage each carries its own 10-K's reading of every live theme (`theme_reads`, the D and ETR encoding), printed with each live theme's
+  scope. CLOUD, ECOMMERCE and STREAMING: no FY2013-FY2016 10-K contains the words. ENERGY_TRANSITION: out of scope, as DTE holds no oil,
+  gas or coal reserves of its own and no refinery (its unconventional gas production business was sold in 2012; no 10-K names proved or
+  coal reserves or a mine of its own; the ETR, EIX and TRGP reading, not SO's or AEP's lignite mines or D's Wexpro); the greenhouse gas
+  sentence on DTE Electric's fossil-fueled generation is quoted, and from the FY2015 10-K the reserves it names are its pipeline shippers'
+  ("the quality of the natural gas reserves in the Marcellus region soundly positions Bluestone Pipeline and Susquehanna gathering system
+  for future growth", the KMI and OKE reading). The watch list stays empty. DURABLE, risk 2: no FY2013-FY2016 10-K contains "cyclical".
+- **No split, distribution, name change or listing change** in the range (Yahoo's one factor, 2021-07-01, still follows every date). The
+  Appalachia Gathering System and Stonewall Gas Gathering (completed 2016-10-01) are in the figures as published, their equity units and
+  common shares reaching BASE through the diluted shares; the NEXUS pipeline is text. No anachronism added.
+- **Builder changes** (none alters an earlier model): the `theme_reads` branch with its READ_THEMES, the basis statement's `what` (the 2007
+  record keeps its synthetic-fuel wording), the print's `gwh_source` in SOURCES and the volumes line, and the Q4-print assertion; the
+  firewall plants them too (theme readings, a sales source, a basis statement's `what`).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates**, no error and no warning (a first build had three calendar-year warnings, 2014-12-12 to
+  2014-12-26, from the 8-K of 2014-12-09's quoted 2015 early outlook; the quote was cut, text only, before any outcome). It was run through
+  `retro_tool.cmd_run` in one process with the per-run index rebuild deferred, then `retro_tool.py index` once (522 DTE entries).
+- **Verbatim:** 443 of 443 strings in their own filings. **Regression:** the 314 models of 2008-2013 rebuild byte for byte.
+- **Controls** (`controls_dte_1417.py`, in memory, on the models of 2013-10-04 to 2017-12-29): 79 controls (each print's Electric segment
+  earnings and electric sales, each vintage's last-year EPS and revenue, each guide's lower bound, each basis statement's year, each
+  dividend): none changes a model dated before its publication, every one changes the first weekly date on or after it, none inert.
+- **Leak scan:** 0 hits in 61,725 (model, later token) pairs (8,670 later tokens dropped as already carried); the latest print in force
+  shows a token of its own in 208 of 208 models. **Forward references:** 0 in 89 dated facts. **Self-text:** 0 misses of 854 tokens over 89
+  facts (153 dated filings), with "MD&A" and "Ks" allowed.
+- **Firewall:** it passes at all 25 cutoffs (2014-01-13; 2014-02-14, 2014-02-18, every print and vintage date, the three changed-guide
+  8-Ks, ECOMMERCE's, STREAMING's and ENERGY_TRANSITION's live dates, and 2018-01-01: 315 to 522 dates each), 0 files changed and no planted
+  text; run after the build and validation outputs were committed and pushed, serially, before any outcome; the price cache parses after.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 145, FAIR 43, CHEAP 20.** 2014: FAIR 24, RICH 14, CHEAP 13; 2015: RICH 32, FAIR 15, CHEAP 6; 2016: RICH 47, FAIR 4,
+  CHEAP 1; 2017: RICH 52. Legacy tiers: AVOID 119, ACCUMULATE 35, WATCHLIST 28, BUY 26.
+- The window's median P/E is 14.6-15.0x throughout. On the guide midpoints (42 dates) DTE trades at 16.2-19.6x; on the last full year's
+  GAAP EPS at 19.7-24.3x (FY13's $3.76 in 2014, FY15's $4.05 in 2016) or 14.5-17.0x (FY14's $5.10, swelled by the Energy Trading marks,
+  from 2015-04-24). The 13 CHEAP dates of 2014 (2014-04-25 to 2014-07-18) rest on BASE's +56.1%/yr from Q1 2014's +56.2% revenue
+  (Energy Trading's gross revenue), three of March 2015 on Q4 2014's +21.5%, and four of November 2015 to January 2016 on FY14's $5.10 at
+  BASE 0%; RICH on every date from 2016-02-11.
+
+How far each call moves the classes (`sens_dte_1417.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- every data signal at its BEAR value: 63 classes (FAIR to RICH 43, CHEAP to FAIR 13, CHEAP to RICH 7); at XBULL: 55 (FAIR to CHEAP 23,
+  RICH to CHEAP 20, RICH to FAIR 12); no tier either way: the largest call, the frozen 2008 signals and thresholds;
+- a five-year P/E window: 49 classes (RICH to FAIR 25, FAIR to RICH 14, FAIR to CHEAP 10) and 70 tiers;
+- GAAP EPS for every history year (the operating 2006-2012 unused too): 46 classes (FAIR to RICH 34) and 76 tiers; 2004-2005 with synthetic
+  fuel (the 2008-2009 deciding call, in the FY2013-FY2014 vintages): 45 classes (FAIR to RICH 38) and 76 tiers, both to 2016-02-05;
+- every 2014-2017 operating range a field all year (no basis statement): 39 classes (RICH to FAIR 21, FAIR to CHEAP 10) and 73 tiers;
+- the mark-to-market adjustment read as a one-off (operating EPS 2013-2016 and every range a field): 19 classes (FAIR to CHEAP 10) and 82
+  tiers, **the batch's own deciding call** by tiers;
+- no 2014-2017 range a field (display only from each year's first range, the AEP reading): 16 classes (FAIR to RICH 9, FAIR to CHEAP 7)
+  and 18 tiers, all in 2014-02-14 to 2015-04-17.
+
+Judgement calls that could carry hindsight:
+- the "certain mark-to-market adjustments" read as recurring, so 2013 on are GAAP and each operating range a field only to its year's Q1
+  release, decided by a builder who knows how DTE's earnings and Energy Trading's marks ran after 2017;
+- the Q1-release cut-off for the ranges (the D rule) rather than display-only from the release that first lists the mark (the AEP
+  reading), and the seam between 2012's operating figure and 2013's GAAP one;
+- the electric sales from the 10-Qs and 10-Ks from Q3 2015 (the same line as the releases' sales analysis, checked on Q2 2015 and FY2013),
+  rather than n/r;
+- ENERGY_TRANSITION out of scope on DTE's own words (no reserves of its own, the Marcellus reserves its shippers'), while its 10-Ks name
+  fossil-fueled generation exposed to greenhouse gas rules; DURABLE, risk 2, the watch list empty;
+- the frozen 2008 signals and their 1997-2006 thresholds, and the synthetic-fuel and operating-EPS decisions of 2008-2013 carried; and the
+  parts of the filings not read (above).
+
+The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
+
 ## DUK (Duke Energy Corporation): the eighty-fourth ticker, in staging, 2008-2009
 
 The DUK series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
