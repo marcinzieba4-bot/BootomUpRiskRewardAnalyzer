@@ -1,0 +1,7928 @@
+{
+  "_doc": "Marsh & McLennan Companies, Inc. CIK 62709. Dollars and diluted shares in millions. Sources use the EDGAR acceptance rule. See retro/generators/mrsh/README.md.",
+  "sources": {
+    "K01": {
+      "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
+      "published": "2002-03-29",
+      "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
+      "filing_date": "2002-03-29"
+    },
+    "K02": {
+      "title": "Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
+      "published": "2003-03-26",
+      "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
+      "filing_date": "2003-03-26"
+    },
+    "K04": {
+      "title": "Marsh & McLennan Companies FY2004 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
+      "published": "2005-03-09",
+      "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
+      "filing_date": "2005-03-09"
+    },
+    "K05": {
+      "title": "Marsh & McLennan Companies FY2005 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
+      "published": "2006-03-02",
+      "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
+      "filing_date": "2006-03-02"
+    },
+    "K06": {
+      "title": "Marsh & McLennan Companies FY2006 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
+      "published": "2007-03-02",
+      "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
+      "filing_date": "2007-03-01"
+    },
+    "R06": {
+      "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
+      "published": "2007-06-12",
+      "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day"
+    },
+    "R07": {
+      "title": "Marsh & McLennan Companies FY2007 Form 8-K revised financials, Investment income and segment presentation",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312508191004/0001193125-08-191004.txt",
+      "published": "2008-09-05",
+      "filed": "accepted 2008-09-05 15:08 ET (during market hours)"
+    },
+    "R08": {
+      "title": "Marsh & McLennan Companies FY2008 Form 8-K revised financials, Kroll Government Services discontinued and accounting changes",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312509183826/0001193125-09-183826.txt",
+      "published": "2009-08-28",
+      "filed": "accepted 2009-08-28 15:18 ET (during market hours)"
+    },
+    "R09": {
+      "title": "Marsh & McLennan Companies FY2009 Form 8-K revised financials, Kroll discontinued",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312510203651/0001193125-10-203651.txt",
+      "published": "2010-09-02",
+      "filed": "accepted 2010-09-02 12:19 ET (during market hours)"
+    },
+    "R12": {
+      "title": "Marsh & McLennan Companies FY2012 Form 8-K revised financials, Corporate Benefits and Association segment transfer",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000019/0000062709-13-000019.txt",
+      "published": "2013-05-13",
+      "filed": "accepted 2013-05-10 17:22 ET (after the close), so dated the next trading day"
+    },
+    "R17": {
+      "title": "Marsh & McLennan Companies FY2017 Form 8-K revised financials, ASC 715 pension cost presentation",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000020/0000062709-18-000020.txt",
+      "published": "2018-05-09",
+      "filed": "accepted 2018-05-09 15:46 ET (during market hours)"
+    },
+    "Q1-2007": {
+      "title": "Q1 FY2007 results (Form 8-K)",
+      "published": "2007-05-08",
+      "filed": "accepted 2007-05-08 09:32 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000083/ex99schs1q-07a.htm"
+    },
+    "Q2-2007": {
+      "title": "Q2 FY2007 results (Form 8-K)",
+      "published": "2007-08-07",
+      "filed": "accepted 2007-08-07 08:00 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000154/ex99-2q07.htm"
+    },
+    "Q3-2007": {
+      "title": "Q3 FY2007 results (Form 8-K)",
+      "published": "2007-11-08",
+      "filed": "accepted 2007-11-08 07:47 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000199/ex99schs3q-07.htm"
+    },
+    "Q4-2007": {
+      "title": "Q4 FY2007 results (Form 8-K)",
+      "published": "2008-02-12",
+      "filed": "accepted 2008-02-12 07:52 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000018/ex99schs4q-07.htm"
+    },
+    "K2007": {
+      "title": "FY2007 Form 10-K, consolidated income statements",
+      "published": "2008-02-29",
+      "filed": "accepted 2008-02-29 13:55 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312508043337/d10k.htm"
+    },
+    "Q1-2008": {
+      "title": "Q1 FY2008 results (Form 8-K)",
+      "published": "2008-05-07",
+      "filed": "accepted 2008-05-07 07:30 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000096/ex99schs1q-08.htm"
+    },
+    "Q2-2008": {
+      "title": "Q2 FY2008 results (Form 8-K)",
+      "published": "2008-08-06",
+      "filed": "accepted 2008-08-06 08:14 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000166/ex99schs2q-08.htm"
+    },
+    "Q3-2008": {
+      "title": "Q3 FY2008 results (Form 8-K)",
+      "published": "2008-11-05",
+      "filed": "accepted 2008-11-05 08:10 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000194/ex99schs3q-08.htm"
+    },
+    "Q4-2008": {
+      "title": "Q4 FY2008 results (Form 8-K)",
+      "published": "2009-02-11",
+      "filed": "accepted 2009-02-11 07:55 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270909000005/ex99schs4q-08.htm"
+    },
+    "K2008": {
+      "title": "FY2008 Form 10-K, consolidated income statements",
+      "published": "2009-02-27",
+      "filed": "accepted 2009-02-27 15:33 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312509040859/d10k.htm"
+    },
+    "Q1-2009": {
+      "title": "Q1 FY2009 results (Form 8-K)",
+      "published": "2009-05-06",
+      "filed": "accepted 2009-05-06 08:31 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270909000014/ex99schs1q-09.htm"
+    },
+    "Q2-2009": {
+      "title": "Q2 FY2009 results (Form 8-K)",
+      "published": "2009-08-05",
+      "filed": "accepted 2009-08-05 07:58 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270909000024/ex99schs2q-09.htm"
+    },
+    "Q3-2009": {
+      "title": "Q3 FY2009 results (Form 8-K)",
+      "published": "2009-11-04",
+      "filed": "accepted 2009-11-04 08:05 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270909000046/ex99schs3q-09.htm"
+    },
+    "Q4-2009": {
+      "title": "Q4 FY2009 results (Form 8-K)",
+      "published": "2010-02-10",
+      "filed": "accepted 2010-02-10 07:46 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270910000005/ex99schs4q-09.htm"
+    },
+    "K2009": {
+      "title": "FY2009 Form 10-K, consolidated income statements",
+      "published": "2010-02-26",
+      "filed": "accepted 2010-02-26 15:34 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312510042765/d10k.htm"
+    },
+    "Q1-2010": {
+      "title": "Q1 FY2010 results (Form 8-K)",
+      "published": "2010-05-04",
+      "filed": "accepted 2010-05-04 08:03 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270910000016/ex991q2010.htm"
+    },
+    "Q2-2010": {
+      "title": "Q2 FY2010 results (Form 8-K)",
+      "published": "2010-08-03",
+      "filed": "accepted 2010-08-03 07:42 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270910000041/ex992q2010.htm"
+    },
+    "Q3-2010": {
+      "title": "Q3 FY2010 results (Form 8-K)",
+      "published": "2010-11-09",
+      "filed": "accepted 2010-11-09 07:26 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270910000049/ex993q2010.htm"
+    },
+    "Q4-2010": {
+      "title": "Q4 FY2010 results (Form 8-K)",
+      "published": "2011-02-15",
+      "filed": "accepted 2011-02-15 07:47 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000002/ex994q2010.htm"
+    },
+    "K2010": {
+      "title": "FY2010 Form 10-K, consolidated income statements",
+      "published": "2011-02-28",
+      "filed": "accepted 2011-02-25 18:23 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312511047795/d10k.htm"
+    },
+    "Q1-2011": {
+      "title": "Q1 FY2011 results (Form 8-K)",
+      "published": "2011-05-04",
+      "filed": "accepted 2011-05-04 07:39 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000009/ex991q2011.htm"
+    },
+    "Q2-2011": {
+      "title": "Q2 FY2011 results (Form 8-K)",
+      "published": "2011-08-03",
+      "filed": "accepted 2011-08-03 07:30 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000022/ex992q2011.htm"
+    },
+    "D11": {
+      "title": "Q2 FY2011 Form 10-Q, dividend payable",
+      "published": "2011-08-05",
+      "filed": "accepted 2011-08-05 15:20 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312511212186/d10q.htm"
+    },
+    "Q3-2011": {
+      "title": "Q3 FY2011 results (Form 8-K)",
+      "published": "2011-11-02",
+      "filed": "accepted 2011-11-02 07:29 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000030/ex993q2011.htm"
+    },
+    "Q4-2011": {
+      "title": "Q4 FY2011 results (Form 8-K)",
+      "published": "2012-02-14",
+      "filed": "accepted 2012-02-14 07:30 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000011/mmc4qtrnewsreleaseex991.htm"
+    },
+    "K2011": {
+      "title": "FY2011 Form 10-K, consolidated income statements",
+      "published": "2012-02-29",
+      "filed": "accepted 2012-02-28 16:38 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000016/mmc-1231201110k.htm"
+    },
+    "Q1-2012": {
+      "title": "Q1 FY2012 results (Form 8-K)",
+      "published": "2012-05-01",
+      "filed": "accepted 2012-05-01 07:25 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000029/mmc1q12newsreleaseex991.htm"
+    },
+    "Q2-2012": {
+      "title": "Q2 FY2012 results (Form 8-K)",
+      "published": "2012-08-07",
+      "filed": "accepted 2012-08-07 07:20 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000044/mmc2q12newsreleaseex991.htm"
+    },
+    "Q3-2012": {
+      "title": "Q3 FY2012 results (Form 8-K)",
+      "published": "2012-11-06",
+      "filed": "accepted 2012-11-06 07:27 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000062/mmc3q12newsreleaseex9914.htm"
+    },
+    "Q4-2012": {
+      "title": "Q4 FY2012 results (Form 8-K)",
+      "published": "2013-02-12",
+      "filed": "accepted 2013-02-12 07:18 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000002/mmc4q12newsreleaseex991.htm"
+    },
+    "K2012": {
+      "title": "FY2012 Form 10-K, consolidated income statements",
+      "published": "2013-02-27",
+      "filed": "accepted 2013-02-27 14:38 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000004/mmc-1231201210k.htm"
+    },
+    "Q1-2013": {
+      "title": "Q1 FY2013 results (Form 8-K)",
+      "published": "2013-05-02",
+      "filed": "accepted 2013-05-02 07:33 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000011/a1q13ex991newsrelease.htm"
+    },
+    "Q2-2013": {
+      "title": "Q2 FY2013 results (Form 8-K)",
+      "published": "2013-08-07",
+      "filed": "accepted 2013-08-07 07:31 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000030/a2q13ex991newsrelease.htm"
+    },
+    "Q3-2013": {
+      "title": "Q3 FY2013 results (Form 8-K)",
+      "published": "2013-11-06",
+      "filed": "accepted 2013-11-06 07:26 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000035/a3q13ex991newsrelease.htm"
+    },
+    "Q4-2013": {
+      "title": "Q4 FY2013 results (Form 8-K)",
+      "published": "2014-02-11",
+      "filed": "accepted 2014-02-11 07:25 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000005/mmc4q13newsreleaseex991.htm"
+    },
+    "K2013": {
+      "title": "FY2013 Form 10-K, consolidated income statements",
+      "published": "2014-02-27",
+      "filed": "accepted 2014-02-27 15:12 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000008/mmc-1231201310k.htm"
+    },
+    "Q1-2014": {
+      "title": "Q1 FY2014 results (Form 8-K)",
+      "published": "2014-05-02",
+      "filed": "accepted 2014-05-02 07:50 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000011/a1q14ex991newsrelease.htm"
+    },
+    "Q2-2014": {
+      "title": "Q2 FY2014 results (Form 8-K)",
+      "published": "2014-07-29",
+      "filed": "accepted 2014-07-29 07:33 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000030/a2q14ex991newsrelease.htm"
+    },
+    "Q3-2014": {
+      "title": "Q3 FY2014 results (Form 8-K)",
+      "published": "2014-10-28",
+      "filed": "accepted 2014-10-28 07:21 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000035/a3q14ex991newsrelease.htm"
+    },
+    "Q4-2014": {
+      "title": "Q4 FY2014 results (Form 8-K)",
+      "published": "2015-02-06",
+      "filed": "accepted 2015-02-06 07:19 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000003/mmc4q14newsreleaseex991.htm"
+    },
+    "K2014": {
+      "title": "FY2014 Form 10-K, consolidated income statements",
+      "published": "2015-02-26",
+      "filed": "accepted 2015-02-26 15:14 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000005/mmc-1231201410k.htm"
+    },
+    "Q1-2015": {
+      "title": "Q1 FY2015 results (Form 8-K)",
+      "published": "2015-04-30",
+      "filed": "accepted 2015-04-30 07:32 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000162828015003076/a1q15ex991newsrelease.htm"
+    },
+    "Q2-2015": {
+      "title": "Q2 FY2015 results (Form 8-K)",
+      "published": "2015-07-28",
+      "filed": "accepted 2015-07-28 07:37 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000021/a2q15ex991newsrelease.htm"
+    },
+    "Q3-2015": {
+      "title": "Q3 FY2015 results (Form 8-K)",
+      "published": "2015-10-27",
+      "filed": "accepted 2015-10-27 07:32 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000030/a3q15ex991newsrelease.htm"
+    },
+    "Q4-2015": {
+      "title": "Q4 FY2015 results (Form 8-K)",
+      "published": "2016-02-04",
+      "filed": "accepted 2016-02-04 07:20 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000037/a4q15ex991newsrelease.htm"
+    },
+    "K2015": {
+      "title": "FY2015 Form 10-K, consolidated income statements",
+      "published": "2016-02-24",
+      "filed": "accepted 2016-02-24 15:51 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000040/mmc1231201510k.htm"
+    },
+    "Q1-2016": {
+      "title": "Q1 FY2016 results (Form 8-K)",
+      "published": "2016-04-28",
+      "filed": "accepted 2016-04-28 07:19 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000048/a1q16ex991newsrelease.htm"
+    },
+    "Q2-2016": {
+      "title": "Q2 FY2016 results (Form 8-K)",
+      "published": "2016-07-28",
+      "filed": "accepted 2016-07-28 07:19 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000066/a2q16ex991newsrelease.htm"
+    },
+    "Q3-2016": {
+      "title": "Q3 FY2016 results (Form 8-K)",
+      "published": "2016-10-25",
+      "filed": "accepted 2016-10-25 07:38 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000080/a3q16ex991newsrelease.htm"
+    },
+    "Q4-2016": {
+      "title": "Q4 FY2016 results (Form 8-K)",
+      "published": "2017-02-02",
+      "filed": "accepted 2017-02-02 07:28 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm"
+    },
+    "K2016": {
+      "title": "FY2016 Form 10-K, consolidated income statements",
+      "published": "2017-02-24",
+      "filed": "accepted 2017-02-24 14:08 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000008/mmc1231201610k.htm"
+    },
+    "Q1-2017": {
+      "title": "Q1 FY2017 results (Form 8-K)",
+      "published": "2017-04-27",
+      "filed": "accepted 2017-04-27 07:27 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000013/a1q17ex991newsrelease.htm"
+    },
+    "Q2-2017": {
+      "title": "Q2 FY2017 results (Form 8-K)",
+      "published": "2017-07-27",
+      "filed": "accepted 2017-07-27 07:22 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000027/a2q17ex991newsrelease.htm"
+    },
+    "Q3-2017": {
+      "title": "Q3 FY2017 results (Form 8-K)",
+      "published": "2017-10-26",
+      "filed": "accepted 2017-10-26 07:32 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000032/a3q17ex991newsrelease.htm"
+    },
+    "Q4-2017": {
+      "title": "Q4 FY2017 results (Form 8-K)",
+      "published": "2018-02-01",
+      "filed": "accepted 2018-02-01 07:36 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm"
+    },
+    "K2017": {
+      "title": "FY2017 Form 10-K, consolidated income statements",
+      "published": "2018-02-23",
+      "filed": "accepted 2018-02-22 16:18 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000007/mmc1231201710k.htm"
+    },
+    "Q1-2018": {
+      "title": "Q1 FY2018 results (Form 8-K)",
+      "published": "2018-04-26",
+      "filed": "accepted 2018-04-26 07:21 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000014/mmc1q18ex991newsrelease.htm"
+    },
+    "Q2-2018": {
+      "title": "Q2 FY2018 results (Form 8-K)",
+      "published": "2018-07-26",
+      "filed": "accepted 2018-07-26 07:25 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000029/mmc2q18ex991newsrelease.htm"
+    },
+    "Q3-2018": {
+      "title": "Q3 FY2018 results (Form 8-K)",
+      "published": "2018-10-25",
+      "filed": "accepted 2018-10-25 07:29 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000037/mmc3q18ex991newsrelease.htm"
+    },
+    "Q4-2018": {
+      "title": "Q4 FY2018 results (Form 8-K)",
+      "published": "2019-01-31",
+      "filed": "accepted 2019-01-31 07:46 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000008/a4q18ex991newsrelease.htm"
+    },
+    "K2018": {
+      "title": "FY2018 Form 10-K, consolidated income statements",
+      "published": "2019-02-22",
+      "filed": "accepted 2019-02-21 16:24 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm"
+    },
+    "Q1-2019": {
+      "title": "Q1 FY2019 results (Form 8-K)",
+      "published": "2019-04-25",
+      "filed": "accepted 2019-04-25 07:22 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000013/mmc1q19ex991newsrelease.htm"
+    },
+    "Q2-2019": {
+      "title": "Q2 FY2019 results (Form 8-K)",
+      "published": "2019-07-30",
+      "filed": "accepted 2019-07-30 07:18 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000033/mmc2q19ex991newsrelease.htm"
+    },
+    "Q3-2019": {
+      "title": "Q3 FY2019 results (Form 8-K)",
+      "published": "2019-10-29",
+      "filed": "accepted 2019-10-29 07:27 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000041/mmc3q19ex991newsrelease.htm"
+    },
+    "Q4-2019": {
+      "title": "Q4 FY2019 results (Form 8-K)",
+      "published": "2020-01-30",
+      "filed": "accepted 2020-01-30 07:33 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000004/a4q19ex991newsrelease.htm"
+    },
+    "K2019": {
+      "title": "FY2019 Form 10-K, consolidated income statements",
+      "published": "2020-02-21",
+      "filed": "accepted 2020-02-20 16:43 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000010/mmc1231201910k.htm"
+    },
+    "Q1-2020": {
+      "title": "Q1 FY2020 results (Form 8-K)",
+      "published": "2020-04-30",
+      "filed": "accepted 2020-04-30 07:55 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000020/mmc1q20ex991newsrelease.htm"
+    },
+    "Q2-2020": {
+      "title": "Q2 FY2020 results (Form 8-K)",
+      "published": "2020-07-30",
+      "filed": "accepted 2020-07-30 07:24 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000039/mmc2q20ex991newsrelease.htm"
+    },
+    "Q3-2020": {
+      "title": "Q3 FY2020 results (Form 8-K)",
+      "published": "2020-10-29",
+      "filed": "accepted 2020-10-29 07:08 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000050/mmc3q20ex991newsrelease.htm"
+    },
+    "Q4-2020": {
+      "title": "Q4 FY2020 results (Form 8-K)",
+      "published": "2021-01-28",
+      "filed": "accepted 2021-01-28 07:11 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000003/a4q20ex991newsrelease.htm"
+    },
+    "K2020": {
+      "title": "FY2020 Form 10-K, consolidated income statements",
+      "published": "2021-02-18",
+      "filed": "accepted 2021-02-17 17:07 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000008/mmc-20201231.htm"
+    },
+    "Q1-2021": {
+      "title": "Q1 FY2021 results (Form 8-K)",
+      "published": "2021-04-27",
+      "filed": "accepted 2021-04-27 07:03 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000012/mmc1q2021ex991newsrelease.htm"
+    },
+    "Q2-2021": {
+      "title": "Q2 FY2021 results (Form 8-K)",
+      "published": "2021-07-22",
+      "filed": "accepted 2021-07-22 07:06 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000035/mmc2q2021ex991newsrelease.htm"
+    },
+    "Q3-2021": {
+      "title": "Q3 FY2021 results (Form 8-K)",
+      "published": "2021-10-21",
+      "filed": "accepted 2021-10-21 07:02 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000044/mmc3q2021ex991newsrelease.htm"
+    },
+    "Q4-2021": {
+      "title": "Q4 FY2021 results (Form 8-K)",
+      "published": "2022-01-27",
+      "filed": "accepted 2022-01-27 07:08 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000003/a4q21ex991newsrelease.htm"
+    },
+    "K2021": {
+      "title": "FY2021 Form 10-K, consolidated income statements",
+      "published": "2022-02-17",
+      "filed": "accepted 2022-02-16 16:46 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000009/mmc-20211231.htm"
+    },
+    "Q1-2022": {
+      "title": "Q1 FY2022 results (Form 8-K)",
+      "published": "2022-04-21",
+      "filed": "accepted 2022-04-21 07:13 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000020/mmc1q2022ex991newsrelease.htm"
+    },
+    "Q2-2022": {
+      "title": "Q2 FY2022 results (Form 8-K)",
+      "published": "2022-07-21",
+      "filed": "accepted 2022-07-21 07:04 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000061/mmc2q2022ex991newsrelease.htm"
+    },
+    "Q3-2022": {
+      "title": "Q3 FY2022 results (Form 8-K)",
+      "published": "2022-10-20",
+      "filed": "accepted 2022-10-20 07:03 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000078/mmc3q2022ex991newsrelease.htm"
+    },
+    "Q4-2022": {
+      "title": "Q4 FY2022 results (Form 8-K)",
+      "published": "2023-01-26",
+      "filed": "accepted 2023-01-26 07:13 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270923000006/mmc4q2022ex991newsrelease.htm"
+    },
+    "K2022": {
+      "title": "FY2022 Form 10-K, consolidated income statements",
+      "published": "2023-02-14",
+      "filed": "accepted 2023-02-13 17:03 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270923000014/mmc-20221231.htm"
+    },
+    "Q1-2023": {
+      "title": "Q1 FY2023 results (Form 8-K)",
+      "published": "2023-04-20",
+      "filed": "accepted 2023-04-20 07:06 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270923000033/mmc1q2023ex991newsrelease.htm"
+    },
+    "Q2-2023": {
+      "title": "Q2 FY2023 results (Form 8-K)",
+      "published": "2023-07-20",
+      "filed": "accepted 2023-07-20 07:06 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270923000072/mmc2q2023ex991newsrelease.htm"
+    },
+    "Q3-2023": {
+      "title": "Q3 FY2023 results (Form 8-K)",
+      "published": "2023-10-19",
+      "filed": "accepted 2023-10-19 07:02 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270923000093/mmc3q2023ex991newsrelease.htm"
+    },
+    "Q4-2023": {
+      "title": "Q4 FY2023 results (Form 8-K)",
+      "published": "2024-01-25",
+      "filed": "accepted 2024-01-25 07:06 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270924000005/mmc4q2023ex991newsrelease.htm"
+    },
+    "K2023": {
+      "title": "FY2023 Form 10-K, consolidated income statements",
+      "published": "2024-02-13",
+      "filed": "accepted 2024-02-12 17:08 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270924000016/mmc-20231231.htm"
+    },
+    "Q1-2024": {
+      "title": "Q1 FY2024 results (Form 8-K)",
+      "published": "2024-04-18",
+      "filed": "accepted 2024-04-18 07:04 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270924000032/mmc1q2024ex991newsrelease.htm"
+    },
+    "Q2-2024": {
+      "title": "Q2 FY2024 results (Form 8-K)",
+      "published": "2024-07-18",
+      "filed": "accepted 2024-07-18 07:03 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270924000068/mmc2q2024ex991newsrelease.htm"
+    },
+    "Q3-2024": {
+      "title": "Q3 FY2024 results (Form 8-K)",
+      "published": "2024-10-17",
+      "filed": "accepted 2024-10-17 06:42 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270924000089/mmc3q2024ex991newsrelease.htm"
+    },
+    "Q4-2024": {
+      "title": "Q4 FY2024 results (Form 8-K)",
+      "published": "2025-01-30",
+      "filed": "accepted 2025-01-30 07:03 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000006/mmc4q2024ex991newsrelease.htm"
+    },
+    "K2024": {
+      "title": "FY2024 Form 10-K, consolidated income statements",
+      "published": "2025-02-11",
+      "filed": "accepted 2025-02-10 16:05 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000015/mmc-20241231.htm"
+    },
+    "Q1-2025": {
+      "title": "Q1 FY2025 results (Form 8-K)",
+      "published": "2025-04-17",
+      "filed": "accepted 2025-04-17 07:07 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000024/mmc1q2025ex991newsrelease.htm"
+    },
+    "Q2-2025": {
+      "title": "Q2 FY2025 results (Form 8-K)",
+      "published": "2025-07-17",
+      "filed": "accepted 2025-07-17 06:34 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000067/mmc2q2025ex991newsrelease.htm"
+    },
+    "Q3-2025": {
+      "title": "Q3 FY2025 results (Form 8-K)",
+      "published": "2025-10-16",
+      "filed": "accepted 2025-10-16 06:33 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000123/mmc3q2025ex991newsrelease.htm"
+    },
+    "L26": {
+      "title": "Form 8-K, exchange and trading symbol",
+      "published": "2026-01-15",
+      "filed": "accepted 2026-01-14 16:04 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000008/a8-kamendedbylaws11426.htm"
+    },
+    "Q4-2025": {
+      "title": "Q4 FY2025 results (Form 8-K)",
+      "published": "2026-01-29",
+      "filed": "accepted 2026-01-29 07:03 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000014/mmc4q2025ex991newsrelease.htm"
+    },
+    "K2025": {
+      "title": "FY2025 Form 10-K, consolidated income statements",
+      "published": "2026-02-10",
+      "filed": "accepted 2026-02-09 16:02 ET (after the close), so dated the next trading day",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm"
+    },
+    "Q1-2026": {
+      "title": "Q1 FY2026 results (Form 8-K)",
+      "published": "2026-04-16",
+      "filed": "accepted 2026-04-16 07:02 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000096/mmc1q2026ex991newsrelease.htm"
+    },
+    "Q2-2026": {
+      "title": "Q2 FY2026 results (Form 8-K)",
+      "published": "2026-07-21",
+      "filed": "accepted 2026-07-21 07:02 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000193/mmc2q2026ex991newsrelease.htm"
+    },
+    "Q3-2026": {
+      "title": "Q3 FY2026 results (Form 8-K)",
+      "published": "2026-10-15",
+      "filed": "accepted 2026-10-15 08:05 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000256/mmc3q2026ex991newsrelease.htm"
+    }
+  },
+  "rule_t": {
+    "published": "2007-06-12",
+    "years": {
+      "1997": {
+        "revenue": 6009,
+        "op": 798,
+        "pretax": 715,
+        "tax": 281,
+        "net": 434,
+        "eps": 0.865,
+        "shares": 502,
+        "dividend": 0.63,
+        "risk": 2789,
+        "consulting": 1338,
+        "source": "K01"
+      },
+      "1998": {
+        "revenue": 7305,
+        "op": 1420,
+        "pretax": 1305,
+        "tax": 509,
+        "net": 796,
+        "eps": 1.49,
+        "shares": 527,
+        "dividend": 0.73,
+        "risk": 3351,
+        "consulting": 1658,
+        "source": "K02"
+      },
+      "1999": {
+        "revenue": 9293,
+        "op": 1467,
+        "pretax": 1255,
+        "tax": 524,
+        "net": 726,
+        "eps": 1.31,
+        "shares": 543,
+        "dividend": 0.85,
+        "risk": 4523,
+        "consulting": 2086,
+        "source": "K02"
+      },
+      "2000": {
+        "revenue": 10263,
+        "op": 2179,
+        "pretax": 1955,
+        "tax": 753,
+        "net": 1181,
+        "eps": 2.05,
+        "shares": 569,
+        "dividend": 0.95,
+        "risk": 4780,
+        "consulting": 2286,
+        "source": "K04"
+      },
+      "2001": {
+        "revenue": 9593,
+        "op": 1739,
+        "pretax": 1566,
+        "tax": 591,
+        "net": 974,
+        "eps": 1.67,
+        "shares": 572,
+        "dividend": 1.03,
+        "source": "K05",
+        "risk": 5152,
+        "consulting": 2308,
+        "segment_source": "K04"
+      },
+      "2002": {
+        "revenue": 10106,
+        "op": 2236,
+        "pretax": 2095,
+        "tax": 731,
+        "net": 1365,
+        "eps": 2.42,
+        "shares": 557,
+        "dividend": 1.09,
+        "source": "K06",
+        "risk": 5910,
+        "consulting": 2364,
+        "segment_source": "K04"
+      },
+      "2003": {
+        "revenue": 11200,
+        "op": 2448,
+        "pretax": 2287,
+        "tax": 751,
+        "net": 1540,
+        "eps": 2.77,
+        "shares": 548,
+        "dividend": 1.18,
+        "source": "K06",
+        "risk": 6133,
+        "consulting": 3290,
+        "segment_source": "K05"
+      },
+      "2004": {
+        "revenue": 11727,
+        "op": 597,
+        "pretax": 399,
+        "tax": 239,
+        "net": 176,
+        "eps": 0.29,
+        "shares": 535,
+        "dividend": 1.3,
+        "risk": 6205,
+        "consulting": 3637,
+        "source": "K06"
+      },
+      "2005": {
+        "revenue": 11578,
+        "op": 853,
+        "pretax": 568,
+        "tax": 191,
+        "net": 404,
+        "eps": 0.67,
+        "shares": 543,
+        "dividend": 0.68,
+        "risk": 5592,
+        "consulting": 3802,
+        "source": "K06"
+      },
+      "2006": {
+        "revenue": 11921,
+        "op": 1458,
+        "pretax": 1219,
+        "tax": 388,
+        "net": 990,
+        "eps": 1.45,
+        "shares": 557,
+        "dividend": 0.68,
+        "risk": 5463,
+        "consulting": 4225,
+        "source": "K06"
+      }
+    },
+    "continuing": {
+      "2006": {
+        "source": "R06",
+        "revenue": 10547,
+        "op": 1155,
+        "pretax": 912,
+        "tax": 272,
+        "eps": 1.14,
+        "shares": 557,
+        "risk": 5463,
+        "consulting": 4225
+      },
+      "2005": {
+        "source": "R06",
+        "revenue": 10082,
+        "op": 590,
+        "pretax": 302,
+        "tax": 95,
+        "eps": 0.37,
+        "shares": 543
+      },
+      "2004": {
+        "source": "R06",
+        "revenue": 10026,
+        "op": 482,
+        "pretax": 283,
+        "tax": 100,
+        "eps": 0.33,
+        "shares": 535
+      },
+      "2003": {
+        "source": "R06",
+        "revenue": 9253,
+        "op": 1933,
+        "pretax": 1771,
+        "tax": 555,
+        "eps": 2.21,
+        "shares": 548
+      },
+      "2002": {
+        "source": "R06",
+        "revenue": 7994,
+        "op": 1663,
+        "pretax": 1520,
+        "tax": 518,
+        "eps": 1.79,
+        "shares": 557
+      }
+    }
+  },
+  "exclusions": {
+    "source": "R06",
+    "published": "2007-06-12",
+    "rows": [
+      "Regulatory and Other Settlements | — | 30 | 618 | — | —",
+      "Income From Continuing Operations | 632 | 201 | 175 | 1,208 | 995 | 1%",
+      "Includes net restructuring costs of $87 million, $317 million and $322 million in 2006, 2005 and 2004, respectively."
+    ],
+    "years": [
+      2004,
+      2005
+    ],
+    "pe_window_start": "2006-01-01"
+  },
+  "prints": [
+    {
+      "source": "Q1-2007",
+      "published": "2007-05-08",
+      "quarter": "Q1 FY2007",
+      "fy": 2007,
+      "q": 1,
+      "eps_q": 0.41,
+      "current": {
+        "revenue": 2812,
+        "op": 387,
+        "pretax": 335,
+        "tax": 106,
+        "shares": 562,
+        "risk": 1483,
+        "consulting": 1129
+      },
+      "prior": {
+        "revenue": 2674,
+        "op": 337,
+        "pretax": 274,
+        "tax": 73,
+        "eps": 0.36,
+        "shares": 555,
+        "risk": 1473,
+        "consulting": 1001
+      }
+    },
+    {
+      "source": "Q2-2007",
+      "published": "2007-08-07",
+      "quarter": "Q2 FY2007",
+      "fy": 2007,
+      "q": 2,
+      "eps_q": 0.25,
+      "current": {
+        "revenue": 2819,
+        "op": 273,
+        "pretax": 213,
+        "tax": 70,
+        "shares": 558,
+        "risk": 1373,
+        "consulting": 1218
+      },
+      "prior": {
+        "revenue": 2634,
+        "op": 263,
+        "pretax": 197,
+        "tax": 64,
+        "eps": 0.24,
+        "shares": 555,
+        "risk": 1348,
+        "consulting": 1048
+      }
+    },
+    {
+      "source": "Q3-2007",
+      "published": "2007-11-08",
+      "quarter": "Q3 FY2007",
+      "fy": 2007,
+      "q": 3,
+      "eps_q": 0.15,
+      "current": {
+        "revenue": 2794,
+        "op": 194,
+        "pretax": 159,
+        "tax": 75,
+        "shares": 540,
+        "risk": 1339,
+        "consulting": 1218
+      },
+      "prior": {
+        "revenue": 2532,
+        "op": 244,
+        "pretax": 184,
+        "tax": 48,
+        "eps": 0.24,
+        "shares": 554,
+        "risk": 1268,
+        "consulting": 1066
+      }
+    },
+    {
+      "source": "Q4-2007",
+      "published": "2008-02-12",
+      "quarter": "Q4 FY2007",
+      "fy": 2007,
+      "q": 4,
+      "eps_q": 0.17,
+      "current": {
+        "revenue": 2925,
+        "op": 165,
+        "pretax": 140,
+        "tax": 44,
+        "shares": 525,
+        "risk": 1370,
+        "consulting": 1319
+      },
+      "prior": {
+        "revenue": 2707,
+        "op": 311,
+        "pretax": 257,
+        "tax": 87,
+        "eps": 0.3,
+        "shares": 561,
+        "risk": 1374,
+        "consulting": 1110
+      },
+      "actual": {
+        "revenue": 11350,
+        "op": 1019,
+        "pretax": 847,
+        "tax": 295,
+        "eps": 0.99,
+        "shares": 546,
+        "risk": 5565,
+        "consulting": 4884
+      },
+      "comparative": {
+        "revenue": 10547,
+        "op": 1155,
+        "pretax": 912,
+        "tax": 272,
+        "eps": 1.14,
+        "shares": 557,
+        "risk": 5463,
+        "consulting": 4225
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2008",
+      "published": "2008-05-07",
+      "quarter": "Q1 FY2008",
+      "fy": 2008,
+      "q": 1,
+      "eps_q": -0.41,
+      "current": {
+        "revenue": 3047,
+        "op": -80,
+        "pretax": -118,
+        "tax": 94,
+        "shares": 519,
+        "risk": 1506,
+        "consulting": 1295
+      },
+      "prior": {
+        "revenue": 2812,
+        "op": 387,
+        "pretax": 335,
+        "tax": 106,
+        "eps": 0.41,
+        "shares": 562,
+        "risk": 1483,
+        "consulting": 1129
+      }
+    },
+    {
+      "source": "Q2-2008",
+      "published": "2008-08-06",
+      "quarter": "Q2 FY2008",
+      "fy": 2008,
+      "q": 2,
+      "eps_q": 0.11,
+      "current": {
+        "revenue": 3048,
+        "op": 182,
+        "pretax": 123,
+        "tax": 66,
+        "shares": 518,
+        "risk": 1415,
+        "consulting": 1374
+      },
+      "prior": {
+        "revenue": 2785,
+        "op": 239,
+        "pretax": 213,
+        "tax": 70,
+        "eps": 0.25,
+        "shares": 558,
+        "risk": 1341,
+        "consulting": 1218
+      }
+    },
+    {
+      "source": "Q3-2008",
+      "published": "2008-11-05",
+      "quarter": "Q3 FY2008",
+      "fy": 2008,
+      "q": 3,
+      "eps_q": 0.03,
+      "current": {
+        "revenue": 2838,
+        "op": 70,
+        "pretax": 3,
+        "tax": -18,
+        "shares": 523,
+        "risk": 1275,
+        "consulting": 1328
+      },
+      "prior": {
+        "revenue": 2716,
+        "op": 116,
+        "pretax": 159,
+        "tax": 75,
+        "eps": 0.15,
+        "shares": 540,
+        "risk": 1263,
+        "consulting": 1218
+      }
+    },
+    {
+      "source": "Q4-2008",
+      "published": "2009-02-11",
+      "quarter": "Q4 FY2008",
+      "fy": 2008,
+      "q": 4,
+      "eps_q": 0.14,
+      "current": {
+        "revenue": 2662,
+        "op": 99,
+        "pretax": 71,
+        "tax": -5,
+        "shares": 521,
+        "risk": 1276,
+        "consulting": 1199
+      },
+      "prior": {
+        "revenue": 2915,
+        "op": 155,
+        "pretax": 140,
+        "tax": 44,
+        "eps": 0.17,
+        "shares": 525,
+        "risk": 1362,
+        "consulting": 1319
+      },
+      "actual": {
+        "revenue": 11587,
+        "op": 263,
+        "pretax": 79,
+        "tax": 137,
+        "eps": -0.13,
+        "shares": 514,
+        "risk": 5466,
+        "consulting": 5196
+      },
+      "comparative": {
+        "revenue": 11177,
+        "op": 846,
+        "pretax": 847,
+        "tax": 295,
+        "eps": 0.99,
+        "shares": 546,
+        "risk": 5400,
+        "consulting": 4884
+      },
+      "normalized": {
+        "2008": 1.45,
+        "2007": 1.18
+      }
+    },
+    {
+      "source": "Q1-2009",
+      "published": "2009-05-06",
+      "quarter": "Q1 FY2009",
+      "fy": 2009,
+      "q": 1,
+      "eps_q": 0.34,
+      "current": {
+        "revenue": 2629,
+        "op": 331,
+        "pretax": 266,
+        "tax": 82,
+        "shares": 515,
+        "risk": 1372,
+        "consulting": 1083
+      },
+      "prior": {
+        "revenue": 3039,
+        "op": -88,
+        "pretax": -118,
+        "tax": 94,
+        "eps": -0.41,
+        "shares": 519,
+        "risk": 1500,
+        "consulting": 1295
+      }
+    },
+    {
+      "source": "Q2-2009",
+      "published": "2009-08-05",
+      "quarter": "Q2 FY2009",
+      "fy": 2009,
+      "q": 2,
+      "eps_q": -0.32,
+      "current": {
+        "revenue": 2629,
+        "op": -21,
+        "pretax": -113,
+        "tax": 49,
+        "shares": 522,
+        "risk": 1343,
+        "consulting": 1143
+      },
+      "prior": {
+        "revenue": 3033,
+        "op": 180,
+        "pretax": 121,
+        "tax": 66,
+        "eps": 0.1,
+        "shares": 512,
+        "risk": 1415,
+        "consulting": 1374
+      }
+    },
+    {
+      "source": "Q3-2009",
+      "published": "2009-11-04",
+      "quarter": "Q3 FY2009",
+      "fy": 2009,
+      "q": 3,
+      "eps_q": 0.4,
+      "current": {
+        "revenue": 2523,
+        "op": 216,
+        "pretax": 181,
+        "tax": -40,
+        "shares": 526,
+        "risk": 1226,
+        "consulting": 1144
+      },
+      "prior": {
+        "revenue": 2819,
+        "op": 64,
+        "pretax": -3,
+        "tax": -20,
+        "eps": 0.03,
+        "shares": 516,
+        "risk": 1275,
+        "consulting": 1328
+      }
+    },
+    {
+      "source": "Q4-2009",
+      "published": "2010-02-10",
+      "quarter": "Q4 FY2009",
+      "fy": 2009,
+      "q": 4,
+      "eps_q": 0.03,
+      "current": {
+        "revenue": 2732,
+        "op": 15,
+        "pretax": -19,
+        "tax": -38,
+        "shares": 531,
+        "risk": 1343,
+        "consulting": 1239
+      },
+      "prior": {
+        "revenue": 2642,
+        "op": 94,
+        "pretax": 66,
+        "tax": -6,
+        "eps": 0.13,
+        "shares": 514,
+        "risk": 1276,
+        "consulting": 1199
+      },
+      "actual": {
+        "revenue": 10493,
+        "op": 534,
+        "pretax": 308,
+        "tax": 51,
+        "eps": 0.45,
+        "shares": 524,
+        "risk": 5284,
+        "consulting": 4609
+      },
+      "comparative": {
+        "revenue": 11518,
+        "op": 248,
+        "pretax": 64,
+        "tax": 133,
+        "eps": -0.15,
+        "shares": 514,
+        "risk": 5466,
+        "consulting": 5196
+      },
+      "normalized": {
+        "2009": 1.58,
+        "2008": 1.4
+      }
+    },
+    {
+      "source": "Q1-2010",
+      "published": "2010-05-04",
+      "quarter": "Q1 FY2010",
+      "fy": 2010,
+      "q": 1,
+      "eps_q": 0.49,
+      "current": {
+        "revenue": 2795,
+        "op": 439,
+        "pretax": 391,
+        "tax": 117,
+        "shares": 536,
+        "risk": 1492,
+        "consulting": 1155
+      },
+      "prior": {
+        "revenue": 2609,
+        "op": 324,
+        "pretax": 259,
+        "tax": 80,
+        "eps": 0.33,
+        "shares": 515,
+        "risk": 1372,
+        "consulting": 1083
+      }
+    },
+    {
+      "source": "Q2-2010",
+      "published": "2010-08-03",
+      "quarter": "Q2 FY2010",
+      "fy": 2010,
+      "q": 2,
+      "eps_q": -0.06,
+      "current": {
+        "revenue": 2606,
+        "op": -50,
+        "pretax": -89,
+        "tax": -60,
+        "shares": 545,
+        "risk": 1459,
+        "consulting": 1168
+      },
+      "prior": {
+        "revenue": 2470,
+        "op": 294,
+        "pretax": 201,
+        "tax": 44,
+        "eps": 0.28,
+        "shares": 523,
+        "risk": 1343,
+        "consulting": 1143
+      }
+    },
+    {
+      "source": "Q3-2010",
+      "published": "2010-11-09",
+      "quarter": "Q3 FY2010",
+      "fy": 2010,
+      "q": 3,
+      "eps_q": 0.22,
+      "current": {
+        "revenue": 2524,
+        "op": 239,
+        "pretax": 183,
+        "tax": 55,
+        "shares": 548,
+        "risk": 1327,
+        "consulting": 1203
+      },
+      "prior": {
+        "revenue": 2354,
+        "op": 195,
+        "pretax": 161,
+        "tax": -46,
+        "eps": 0.38,
+        "shares": 526,
+        "risk": 1226,
+        "consulting": 1144
+      }
+    },
+    {
+      "source": "Q4-2010",
+      "published": "2011-02-15",
+      "quarter": "Q4 FY2010",
+      "fy": 2010,
+      "q": 4,
+      "eps_q": 0.34,
+      "current": {
+        "revenue": 2785,
+        "op": 325,
+        "pretax": 298,
+        "tax": 106,
+        "shares": 549,
+        "risk": 1486,
+        "consulting": 1309
+      },
+      "prior": {
+        "revenue": 2564,
+        "op": -28,
+        "pretax": -62,
+        "tax": -57,
+        "eps": -0.01,
+        "shares": 531,
+        "risk": 1343,
+        "consulting": 1239
+      },
+      "actual": {
+        "revenue": 10550,
+        "op": 939,
+        "pretax": 769,
+        "tax": 204,
+        "eps": 1.0,
+        "shares": 544,
+        "risk": 5764,
+        "consulting": 4835
+      },
+      "comparative": {
+        "revenue": 9831,
+        "op": 778,
+        "pretax": 552,
+        "tax": 21,
+        "eps": 0.96,
+        "shares": 524,
+        "risk": 5284,
+        "consulting": 4609
+      },
+      "normalized": {
+        "2010": 1.61,
+        "2009": 1.56
+      }
+    },
+    {
+      "source": "Q1-2011",
+      "published": "2011-05-04",
+      "quarter": "Q1 FY2011",
+      "fy": 2011,
+      "q": 1,
+      "eps_q": 0.56,
+      "current": {
+        "revenue": 2884,
+        "op": 472,
+        "pretax": 447,
+        "tax": 128,
+        "shares": 552,
+        "risk": 1634,
+        "consulting": 1261
+      },
+      "prior": {
+        "revenue": 2635,
+        "op": 425,
+        "pretax": 377,
+        "tax": 103,
+        "eps": 0.49,
+        "shares": 536,
+        "risk": 1492,
+        "consulting": 1155
+      }
+    },
+    {
+      "source": "Q2-2011",
+      "published": "2011-08-03",
+      "quarter": "Q2 FY2011",
+      "fy": 2011,
+      "q": 2,
+      "eps_q": 0.5,
+      "current": {
+        "revenue": 2928,
+        "op": 465,
+        "pretax": 415,
+        "tax": 129,
+        "shares": 555,
+        "risk": 1620,
+        "consulting": 1319
+      },
+      "prior": {
+        "revenue": 2606,
+        "op": -50,
+        "pretax": -89,
+        "tax": -60,
+        "eps": -0.06,
+        "shares": 545,
+        "risk": 1459,
+        "consulting": 1168
+      }
+    },
+    {
+      "source": "Q3-2011",
+      "published": "2011-11-02",
+      "quarter": "Q3 FY2011",
+      "fy": 2011,
+      "q": 3,
+      "eps_q": 0.23,
+      "current": {
+        "revenue": 2806,
+        "op": 310,
+        "pretax": 198,
+        "tax": 65,
+        "shares": 549,
+        "risk": 1475,
+        "consulting": 1339
+      },
+      "prior": {
+        "revenue": 2524,
+        "op": 239,
+        "pretax": 183,
+        "tax": 55,
+        "eps": 0.22,
+        "shares": 548,
+        "risk": 1327,
+        "consulting": 1203
+      }
+    },
+    {
+      "source": "Q4-2011",
+      "published": "2012-02-14",
+      "quarter": "Q4 FY2011",
+      "fy": 2011,
+      "q": 4,
+      "eps_q": 0.44,
+      "current": {
+        "revenue": 2908,
+        "op": 391,
+        "pretax": 344,
+        "tax": 100,
+        "shares": 548,
+        "risk": 1572,
+        "consulting": 1346
+      },
+      "prior": {
+        "revenue": 2785,
+        "op": 325,
+        "pretax": 298,
+        "tax": 106,
+        "eps": 0.34,
+        "shares": 549,
+        "risk": 1486,
+        "consulting": 1309
+      },
+      "actual": {
+        "revenue": 11526,
+        "op": 1638,
+        "pretax": 1404,
+        "tax": 422,
+        "eps": 1.73,
+        "shares": 551,
+        "risk": 6301,
+        "consulting": 5265
+      },
+      "comparative": {
+        "revenue": 10550,
+        "op": 939,
+        "pretax": 769,
+        "tax": 204,
+        "eps": 1.0,
+        "shares": 544,
+        "risk": 5764,
+        "consulting": 4835
+      },
+      "normalized": {
+        "2011": 1.77,
+        "2010": 1.61
+      }
+    },
+    {
+      "source": "Q1-2012",
+      "published": "2012-05-01",
+      "quarter": "Q1 FY2012",
+      "fy": 2012,
+      "q": 1,
+      "eps_q": 0.63,
+      "current": {
+        "revenue": 3051,
+        "op": 527,
+        "pretax": 507,
+        "tax": 153,
+        "shares": 551,
+        "risk": 1747,
+        "consulting": 1313
+      },
+      "prior": {
+        "revenue": 2884,
+        "op": 472,
+        "pretax": 447,
+        "tax": 128,
+        "eps": 0.56,
+        "shares": 552,
+        "risk": 1634,
+        "consulting": 1261
+      }
+    },
+    {
+      "source": "Q2-2012",
+      "published": "2012-08-07",
+      "quarter": "Q2 FY2012",
+      "fy": 2012,
+      "q": 2,
+      "eps_q": 0.6,
+      "current": {
+        "revenue": 3026,
+        "op": 518,
+        "pretax": 483,
+        "tax": 144,
+        "shares": 553,
+        "risk": 1698,
+        "consulting": 1341
+      },
+      "prior": {
+        "revenue": 2928,
+        "op": 465,
+        "pretax": 415,
+        "tax": 129,
+        "eps": 0.5,
+        "shares": 555,
+        "risk": 1620,
+        "consulting": 1319
+      }
+    },
+    {
+      "source": "Q3-2012",
+      "published": "2012-11-06",
+      "quarter": "Q3 FY2012",
+      "fy": 2012,
+      "q": 3,
+      "eps_q": 0.43,
+      "current": {
+        "revenue": 2845,
+        "op": 378,
+        "pretax": 336,
+        "tax": 90,
+        "shares": 552,
+        "risk": 1510,
+        "consulting": 1346
+      },
+      "prior": {
+        "revenue": 2806,
+        "op": 310,
+        "pretax": 198,
+        "tax": 65,
+        "eps": 0.23,
+        "shares": 549,
+        "risk": 1475,
+        "consulting": 1339
+      }
+    },
+    {
+      "source": "Q4-2012",
+      "published": "2013-02-12",
+      "quarter": "Q4 FY2012",
+      "fy": 2012,
+      "q": 4,
+      "eps_q": 0.47,
+      "current": {
+        "revenue": 3002,
+        "op": 406,
+        "pretax": 370,
+        "tax": 105,
+        "shares": 554,
+        "risk": 1626,
+        "consulting": 1382
+      },
+      "prior": {
+        "revenue": 2908,
+        "op": 391,
+        "pretax": 344,
+        "tax": 100,
+        "eps": 0.44,
+        "shares": 548,
+        "risk": 1572,
+        "consulting": 1346
+      },
+      "actual": {
+        "revenue": 11924,
+        "op": 1829,
+        "pretax": 1696,
+        "tax": 492,
+        "eps": 2.13,
+        "shares": 552,
+        "risk": 6581,
+        "consulting": 5382
+      },
+      "comparative": {
+        "revenue": 11526,
+        "op": 1638,
+        "pretax": 1404,
+        "tax": 422,
+        "eps": 1.73,
+        "shares": 551,
+        "risk": 6301,
+        "consulting": 5265
+      },
+      "normalized": {
+        "2012": 2.15,
+        "2011": 1.77
+      }
+    },
+    {
+      "source": "Q1-2013",
+      "published": "2013-05-02",
+      "quarter": "Q1 FY2013",
+      "fy": 2013,
+      "q": 1,
+      "eps_q": 0.72,
+      "current": {
+        "revenue": 3126,
+        "op": 607,
+        "pretax": 588,
+        "tax": 176,
+        "shares": 557,
+        "risk": 1771,
+        "consulting": 1362
+      },
+      "prior": {
+        "revenue": 3051,
+        "op": 527,
+        "pretax": 507,
+        "tax": 153,
+        "eps": 0.63,
+        "shares": 551,
+        "risk": 1689,
+        "consulting": 1371
+      }
+    },
+    {
+      "source": "Q2-2013",
+      "published": "2013-08-07",
+      "quarter": "Q2 FY2013",
+      "fy": 2013,
+      "q": 2,
+      "eps_q": 0.7,
+      "current": {
+        "revenue": 3088,
+        "op": 577,
+        "pretax": 564,
+        "tax": 164,
+        "shares": 559,
+        "risk": 1688,
+        "consulting": 1410
+      },
+      "prior": {
+        "revenue": 3026,
+        "op": 518,
+        "pretax": 483,
+        "tax": 144,
+        "eps": 0.6,
+        "shares": 553,
+        "risk": 1641,
+        "consulting": 1398
+      }
+    },
+    {
+      "source": "Q3-2013",
+      "published": "2013-11-06",
+      "quarter": "Q3 FY2013",
+      "fy": 2013,
+      "q": 3,
+      "eps_q": 0.45,
+      "current": {
+        "revenue": 2932,
+        "op": 404,
+        "pretax": 383,
+        "tax": 123,
+        "shares": 558,
+        "risk": 1504,
+        "consulting": 1437
+      },
+      "prior": {
+        "revenue": 2845,
+        "op": 378,
+        "pretax": 336,
+        "tax": 90,
+        "eps": 0.43,
+        "shares": 552,
+        "risk": 1451,
+        "consulting": 1405
+      }
+    },
+    {
+      "source": "Q4-2013",
+      "published": "2014-02-11",
+      "quarter": "Q4 FY2013",
+      "fy": 2013,
+      "q": 4,
+      "eps_q": 0.54,
+      "current": {
+        "revenue": 3115,
+        "op": 489,
+        "pretax": 438,
+        "tax": 131,
+        "shares": 557,
+        "risk": 1633,
+        "consulting": 1492
+      },
+      "prior": {
+        "revenue": 3002,
+        "op": 406,
+        "pretax": 370,
+        "tax": 105,
+        "eps": 0.47,
+        "shares": 554,
+        "risk": 1569,
+        "consulting": 1439
+      },
+      "actual": {
+        "revenue": 12261,
+        "op": 2077,
+        "pretax": 1973,
+        "tax": 594,
+        "eps": 2.42,
+        "shares": 558,
+        "risk": 6596,
+        "consulting": 5701
+      },
+      "comparative": {
+        "revenue": 11924,
+        "op": 1829,
+        "pretax": 1696,
+        "tax": 492,
+        "eps": 2.13,
+        "shares": 552,
+        "risk": 6350,
+        "consulting": 5613
+      },
+      "normalized": {
+        "2013": 2.48,
+        "2012": 2.15
+      }
+    },
+    {
+      "source": "Q1-2014",
+      "published": "2014-05-02",
+      "quarter": "Q1 FY2014",
+      "fy": 2014,
+      "q": 1,
+      "eps_q": 0.8,
+      "current": {
+        "revenue": 3264,
+        "op": 673,
+        "pretax": 649,
+        "tax": 192,
+        "shares": 556,
+        "risk": 1839,
+        "consulting": 1432
+      },
+      "prior": {
+        "revenue": 3126,
+        "op": 607,
+        "pretax": 588,
+        "tax": 176,
+        "eps": 0.72,
+        "shares": 557,
+        "risk": 1771,
+        "consulting": 1362
+      }
+    },
+    {
+      "source": "Q2-2014",
+      "published": "2014-07-29",
+      "quarter": "Q2 FY2014",
+      "fy": 2014,
+      "q": 2,
+      "eps_q": 0.78,
+      "current": {
+        "revenue": 3300,
+        "op": 647,
+        "pretax": 608,
+        "tax": 168,
+        "shares": 556,
+        "risk": 1791,
+        "consulting": 1520
+      },
+      "prior": {
+        "revenue": 3088,
+        "op": 577,
+        "pretax": 564,
+        "tax": 164,
+        "eps": 0.7,
+        "shares": 559,
+        "risk": 1688,
+        "consulting": 1410
+      }
+    },
+    {
+      "source": "Q3-2014",
+      "published": "2014-10-28",
+      "quarter": "Q3 FY2014",
+      "fy": 2014,
+      "q": 3,
+      "eps_q": 0.54,
+      "current": {
+        "revenue": 3141,
+        "op": 445,
+        "pretax": 432,
+        "tax": 127,
+        "shares": 551,
+        "risk": 1610,
+        "consulting": 1541
+      },
+      "prior": {
+        "revenue": 2932,
+        "op": 404,
+        "pretax": 383,
+        "tax": 123,
+        "eps": 0.45,
+        "shares": 558,
+        "risk": 1504,
+        "consulting": 1437
+      }
+    },
+    {
+      "source": "Q4-2014",
+      "published": "2015-02-06",
+      "quarter": "Q4 FY2014",
+      "fy": 2014,
+      "q": 4,
+      "eps_q": 0.48,
+      "current": {
+        "revenue": 3246,
+        "op": 536,
+        "pretax": 368,
+        "tax": 99,
+        "shares": 548,
+        "risk": 1691,
+        "consulting": 1566
+      },
+      "prior": {
+        "revenue": 3115,
+        "op": 489,
+        "pretax": 438,
+        "tax": 131,
+        "eps": 0.54,
+        "shares": 557,
+        "risk": 1633,
+        "consulting": 1492
+      },
+      "actual": {
+        "revenue": 12951,
+        "op": 2301,
+        "pretax": 2057,
+        "tax": 586,
+        "eps": 2.61,
+        "shares": 553,
+        "risk": 6931,
+        "consulting": 6059
+      },
+      "comparative": {
+        "revenue": 12261,
+        "op": 2077,
+        "pretax": 1973,
+        "tax": 594,
+        "eps": 2.42,
+        "shares": 558,
+        "risk": 6596,
+        "consulting": 5701
+      },
+      "normalized": {
+        "2014": 2.82,
+        "2013": 2.48
+      }
+    },
+    {
+      "source": "Q1-2015",
+      "published": "2015-04-30",
+      "quarter": "Q1 FY2015",
+      "fy": 2015,
+      "q": 1,
+      "eps_q": 0.89,
+      "current": {
+        "revenue": 3215,
+        "op": 735,
+        "pretax": 704,
+        "tax": 206,
+        "shares": 545,
+        "risk": 1803,
+        "consulting": 1421
+      },
+      "prior": {
+        "revenue": 3264,
+        "op": 673,
+        "pretax": 649,
+        "tax": 192,
+        "eps": 0.8,
+        "shares": 556,
+        "risk": 1839,
+        "consulting": 1432
+      }
+    },
+    {
+      "source": "Q2-2015",
+      "published": "2015-07-28",
+      "quarter": "Q2 FY2015",
+      "fy": 2015,
+      "q": 2,
+      "eps_q": 0.77,
+      "current": {
+        "revenue": 3225,
+        "op": 629,
+        "pretax": 595,
+        "tax": 166,
+        "shares": 541,
+        "risk": 1750,
+        "consulting": 1487
+      },
+      "prior": {
+        "revenue": 3300,
+        "op": 647,
+        "pretax": 608,
+        "tax": 168,
+        "eps": 0.78,
+        "shares": 556,
+        "risk": 1791,
+        "consulting": 1520
+      }
+    },
+    {
+      "source": "Q3-2015",
+      "published": "2015-10-27",
+      "quarter": "Q3 FY2015",
+      "fy": 2015,
+      "q": 3,
+      "eps_q": 0.6,
+      "current": {
+        "revenue": 3115,
+        "op": 461,
+        "pretax": 457,
+        "tax": 128,
+        "shares": 533,
+        "risk": 1584,
+        "consulting": 1540
+      },
+      "prior": {
+        "revenue": 3141,
+        "op": 445,
+        "pretax": 432,
+        "tax": 127,
+        "eps": 0.54,
+        "shares": 551,
+        "risk": 1610,
+        "consulting": 1541
+      }
+    },
+    {
+      "source": "Q4-2015",
+      "published": "2016-02-04",
+      "quarter": "Q4 FY2015",
+      "fy": 2015,
+      "q": 4,
+      "eps_q": 0.71,
+      "current": {
+        "revenue": 3338,
+        "op": 594,
+        "pretax": 551,
+        "tax": 171,
+        "shares": 527,
+        "risk": 1732,
+        "consulting": 1616
+      },
+      "prior": {
+        "revenue": 3246,
+        "op": 536,
+        "pretax": 368,
+        "tax": 99,
+        "eps": 0.48,
+        "shares": 548,
+        "risk": 1691,
+        "consulting": 1566
+      },
+      "actual": {
+        "revenue": 12893,
+        "op": 2419,
+        "pretax": 2307,
+        "tax": 671,
+        "eps": 2.98,
+        "shares": 536,
+        "risk": 6869,
+        "consulting": 6064
+      },
+      "comparative": {
+        "revenue": 12951,
+        "op": 2301,
+        "pretax": 2057,
+        "tax": 586,
+        "eps": 2.61,
+        "shares": 553,
+        "risk": 6931,
+        "consulting": 6059
+      },
+      "normalized": {
+        "2015": 3.05,
+        "2014": 2.82
+      }
+    },
+    {
+      "source": "Q1-2016",
+      "published": "2016-04-28",
+      "quarter": "Q1 FY2016",
+      "fy": 2016,
+      "q": 1,
+      "eps_q": 0.91,
+      "current": {
+        "revenue": 3336,
+        "op": 733,
+        "pretax": 686,
+        "tax": 196,
+        "shares": 526,
+        "risk": 1868,
+        "consulting": 1478
+      },
+      "prior": {
+        "revenue": 3215,
+        "op": 735,
+        "pretax": 704,
+        "tax": 206,
+        "eps": 0.89,
+        "shares": 545,
+        "risk": 1803,
+        "consulting": 1421
+      }
+    },
+    {
+      "source": "Q2-2016",
+      "published": "2016-07-28",
+      "quarter": "Q2 FY2016",
+      "fy": 2016,
+      "q": 2,
+      "eps_q": 0.9,
+      "current": {
+        "revenue": 3376,
+        "op": 726,
+        "pretax": 681,
+        "tax": 201,
+        "shares": 525,
+        "risk": 1850,
+        "consulting": 1539
+      },
+      "prior": {
+        "revenue": 3225,
+        "op": 629,
+        "pretax": 595,
+        "tax": 166,
+        "eps": 0.77,
+        "shares": 541,
+        "risk": 1750,
+        "consulting": 1487
+      }
+    },
+    {
+      "source": "Q3-2016",
+      "published": "2016-10-25",
+      "quarter": "Q3 FY2016",
+      "fy": 2016,
+      "q": 3,
+      "eps_q": 0.73,
+      "current": {
+        "revenue": 3135,
+        "op": 572,
+        "pretax": 525,
+        "tax": 141,
+        "shares": 523,
+        "risk": 1632,
+        "consulting": 1513
+      },
+      "prior": {
+        "revenue": 3115,
+        "op": 461,
+        "pretax": 457,
+        "tax": 128,
+        "eps": 0.6,
+        "shares": 533,
+        "risk": 1584,
+        "consulting": 1540
+      }
+    },
+    {
+      "source": "Q4-2016",
+      "published": "2017-02-02",
+      "quarter": "Q4 FY2016",
+      "fy": 2016,
+      "q": 4,
+      "eps_q": 0.84,
+      "current": {
+        "revenue": 3364,
+        "op": 633,
+        "pretax": 588,
+        "tax": 147,
+        "shares": 521,
+        "risk": 1793,
+        "consulting": 1582
+      },
+      "prior": {
+        "revenue": 3338,
+        "op": 594,
+        "pretax": 551,
+        "tax": 171,
+        "eps": 0.71,
+        "shares": 527,
+        "risk": 1732,
+        "consulting": 1616
+      },
+      "actual": {
+        "revenue": 13211,
+        "op": 2664,
+        "pretax": 2480,
+        "tax": 685,
+        "eps": 3.38,
+        "shares": 524,
+        "risk": 7143,
+        "consulting": 6112
+      },
+      "comparative": {
+        "revenue": 12893,
+        "op": 2419,
+        "pretax": 2307,
+        "tax": 671,
+        "eps": 2.98,
+        "shares": 536,
+        "risk": 6869,
+        "consulting": 6064
+      },
+      "normalized": {
+        "2016": 3.42,
+        "2015": 3.05
+      }
+    },
+    {
+      "source": "Q1-2017",
+      "published": "2017-04-27",
+      "quarter": "Q1 FY2017",
+      "fy": 2017,
+      "q": 1,
+      "eps_q": 1.09,
+      "current": {
+        "revenue": 3503,
+        "op": 809,
+        "pretax": 753,
+        "tax": 175,
+        "shares": 522,
+        "risk": 1989,
+        "consulting": 1526
+      },
+      "prior": {
+        "revenue": 3336,
+        "op": 733,
+        "pretax": 686,
+        "tax": 196,
+        "eps": 0.91,
+        "shares": 526,
+        "risk": 1868,
+        "consulting": 1478
+      }
+    },
+    {
+      "source": "Q2-2017",
+      "published": "2017-07-27",
+      "quarter": "Q2 FY2017",
+      "fy": 2017,
+      "q": 2,
+      "eps_q": 0.96,
+      "current": {
+        "revenue": 3495,
+        "op": 764,
+        "pretax": 711,
+        "tax": 204,
+        "shares": 520,
+        "risk": 1916,
+        "consulting": 1592
+      },
+      "prior": {
+        "revenue": 3376,
+        "op": 726,
+        "pretax": 681,
+        "tax": 201,
+        "eps": 0.9,
+        "shares": 525,
+        "risk": 1850,
+        "consulting": 1539
+      }
+    },
+    {
+      "source": "Q3-2017",
+      "published": "2017-10-26",
+      "quarter": "Q3 FY2017",
+      "fy": 2017,
+      "q": 3,
+      "eps_q": 0.76,
+      "current": {
+        "revenue": 3341,
+        "op": 597,
+        "pretax": 537,
+        "tax": 140,
+        "shares": 519,
+        "risk": 1763,
+        "consulting": 1587
+      },
+      "prior": {
+        "revenue": 3135,
+        "op": 572,
+        "pretax": 525,
+        "tax": 141,
+        "eps": 0.73,
+        "shares": 523,
+        "risk": 1632,
+        "consulting": 1513
+      }
+    },
+    {
+      "source": "Q4-2017",
+      "published": "2018-02-01",
+      "quarter": "Q4 FY2017",
+      "fy": 2017,
+      "q": 4,
+      "eps_q": 0.05,
+      "current": {
+        "revenue": 3685,
+        "op": 686,
+        "pretax": 642,
+        "tax": 614,
+        "shares": 517,
+        "risk": 1962,
+        "consulting": 1739
+      },
+      "prior": {
+        "revenue": 3364,
+        "op": 633,
+        "pretax": 588,
+        "tax": 147,
+        "eps": 0.84,
+        "shares": 521,
+        "risk": 1793,
+        "consulting": 1582
+      },
+      "actual": {
+        "revenue": 14024,
+        "op": 2856,
+        "pretax": 2643,
+        "tax": 1133,
+        "eps": 2.87,
+        "shares": 519,
+        "risk": 7630,
+        "consulting": 6444
+      },
+      "comparative": {
+        "revenue": 13211,
+        "op": 2664,
+        "pretax": 2480,
+        "tax": 685,
+        "eps": 3.38,
+        "shares": 524,
+        "risk": 7143,
+        "consulting": 6112
+      },
+      "normalized": {
+        "2017": 3.92,
+        "2016": 3.42
+      }
+    },
+    {
+      "source": "Q1-2018",
+      "published": "2018-04-26",
+      "quarter": "Q1 FY2018",
+      "fy": 2018,
+      "q": 1,
+      "eps_q": 1.34,
+      "current": {
+        "revenue": 4000,
+        "op": 908,
+        "pretax": 916,
+        "tax": 220,
+        "shares": 514,
+        "risk": 2344,
+        "consulting": 1668
+      },
+      "prior": {
+        "revenue": 3503,
+        "op": 749,
+        "pretax": 753,
+        "tax": 175,
+        "eps": 1.09,
+        "shares": 522,
+        "risk": 1989,
+        "consulting": 1526
+      }
+    },
+    {
+      "source": "Q2-2018",
+      "published": "2018-07-26",
+      "quarter": "Q2 FY2018",
+      "fy": 2018,
+      "q": 2,
+      "eps_q": 1.04,
+      "current": {
+        "revenue": 3734,
+        "op": 691,
+        "pretax": 719,
+        "tax": 183,
+        "shares": 512,
+        "risk": 2096,
+        "consulting": 1650
+      },
+      "prior": {
+        "revenue": 3495,
+        "op": 701,
+        "pretax": 711,
+        "tax": 204,
+        "eps": 0.96,
+        "shares": 520,
+        "risk": 1916,
+        "consulting": 1592
+      }
+    },
+    {
+      "source": "Q3-2018",
+      "published": "2018-10-25",
+      "quarter": "Q3 FY2018",
+      "fy": 2018,
+      "q": 3,
+      "eps_q": 0.54,
+      "current": {
+        "revenue": 3504,
+        "op": 541,
+        "pretax": 385,
+        "tax": 106,
+        "shares": 510,
+        "risk": 1863,
+        "consulting": 1656
+      },
+      "prior": {
+        "revenue": 3341,
+        "op": 535,
+        "pretax": 537,
+        "tax": 140,
+        "eps": 0.76,
+        "shares": 519,
+        "risk": 1763,
+        "consulting": 1587
+      }
+    },
+    {
+      "source": "Q4-2018",
+      "published": "2019-01-31",
+      "quarter": "Q4 FY2018",
+      "fy": 2018,
+      "q": 4,
+      "eps_q": 0.3,
+      "current": {
+        "revenue": 3712,
+        "op": 621,
+        "pretax": 224,
+        "tax": 65,
+        "shares": 509,
+        "risk": 1925,
+        "consulting": 1805
+      },
+      "prior": {
+        "revenue": 3685,
+        "op": 670,
+        "pretax": 642,
+        "tax": 614,
+        "eps": 0.05,
+        "shares": 517,
+        "risk": 1962,
+        "consulting": 1739
+      },
+      "actual": {
+        "revenue": 14950,
+        "op": 2761,
+        "pretax": 2244,
+        "tax": 574,
+        "eps": 3.23,
+        "shares": 511,
+        "risk": 8228,
+        "consulting": 6779
+      },
+      "comparative": {
+        "revenue": 14024,
+        "op": 2655,
+        "pretax": 2643,
+        "tax": 1133,
+        "eps": 2.87,
+        "shares": 519,
+        "risk": 7630,
+        "consulting": 6444
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2019",
+      "published": "2019-04-25",
+      "quarter": "Q1 FY2019",
+      "fy": 2019,
+      "q": 1,
+      "eps_q": 1.4,
+      "current": {
+        "revenue": 4071,
+        "op": 938,
+        "pretax": 944,
+        "tax": 217,
+        "shares": 511,
+        "risk": 2423,
+        "consulting": 1673
+      },
+      "prior": {
+        "revenue": 4000,
+        "op": 908,
+        "pretax": 916,
+        "tax": 220,
+        "eps": 1.34,
+        "shares": 514,
+        "risk": 2344,
+        "consulting": 1668
+      }
+    },
+    {
+      "source": "Q2-2019",
+      "published": "2019-07-30",
+      "quarter": "Q2 FY2019",
+      "fy": 2019,
+      "q": 2,
+      "eps_q": 0.65,
+      "current": {
+        "revenue": 4349,
+        "op": 680,
+        "pretax": 550,
+        "tax": 206,
+        "shares": 512,
+        "risk": 2574,
+        "consulting": 1800
+      },
+      "prior": {
+        "revenue": 3734,
+        "op": 691,
+        "pretax": 719,
+        "tax": 183,
+        "eps": 1.04,
+        "shares": 512,
+        "risk": 2096,
+        "consulting": 1650
+      }
+    },
+    {
+      "source": "Q3-2019",
+      "published": "2019-10-29",
+      "quarter": "Q3 FY2019",
+      "fy": 2019,
+      "q": 3,
+      "eps_q": 0.59,
+      "current": {
+        "revenue": 3968,
+        "op": 467,
+        "pretax": 414,
+        "tax": 108,
+        "shares": 511,
+        "risk": 2206,
+        "consulting": 1785
+      },
+      "prior": {
+        "revenue": 3504,
+        "op": 541,
+        "pretax": 385,
+        "tax": 106,
+        "eps": 0.54,
+        "shares": 510,
+        "risk": 1863,
+        "consulting": 1656
+      }
+    },
+    {
+      "source": "Q4-2019",
+      "published": "2020-01-30",
+      "quarter": "Q4 FY2019",
+      "fy": 2019,
+      "q": 4,
+      "eps_q": 0.76,
+      "current": {
+        "revenue": 4264,
+        "op": 592,
+        "pretax": 531,
+        "tax": 135,
+        "shares": 510,
+        "risk": 2396,
+        "consulting": 1885
+      },
+      "prior": {
+        "revenue": 3712,
+        "op": 621,
+        "pretax": 224,
+        "tax": 65,
+        "eps": 0.3,
+        "shares": 509,
+        "risk": 1925,
+        "consulting": 1805
+      },
+      "actual": {
+        "revenue": 16652,
+        "op": 2677,
+        "pretax": 2439,
+        "tax": 666,
+        "eps": 3.41,
+        "shares": 511,
+        "risk": 9599,
+        "consulting": 7143
+      },
+      "comparative": {
+        "revenue": 14950,
+        "op": 2761,
+        "pretax": 2244,
+        "tax": 574,
+        "eps": 3.23,
+        "shares": 511,
+        "risk": 8228,
+        "consulting": 6779
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2020",
+      "published": "2020-04-30",
+      "quarter": "Q1 FY2020",
+      "fy": 2020,
+      "q": 1,
+      "eps_q": 1.48,
+      "current": {
+        "revenue": 4651,
+        "op": 1070,
+        "pretax": 1007,
+        "tax": 240,
+        "shares": 510,
+        "risk": 2911,
+        "consulting": 1762
+      },
+      "prior": {
+        "revenue": 4071,
+        "op": 938,
+        "pretax": 944,
+        "tax": 217,
+        "eps": 1.4,
+        "shares": 511,
+        "risk": 2423,
+        "consulting": 1673
+      }
+    },
+    {
+      "source": "Q2-2020",
+      "published": "2020-07-30",
+      "quarter": "Q2 FY2020",
+      "fy": 2020,
+      "q": 2,
+      "eps_q": 1.12,
+      "current": {
+        "revenue": 4189,
+        "op": 885,
+        "pretax": 787,
+        "tax": 207,
+        "shares": 511,
+        "risk": 2603,
+        "consulting": 1616
+      },
+      "prior": {
+        "revenue": 4349,
+        "op": 680,
+        "pretax": 550,
+        "tax": 206,
+        "eps": 0.65,
+        "shares": 512,
+        "risk": 2574,
+        "consulting": 1800
+      }
+    },
+    {
+      "source": "Q3-2020",
+      "published": "2020-10-29",
+      "quarter": "Q3 FY2020",
+      "fy": 2020,
+      "q": 3,
+      "eps_q": 0.62,
+      "current": {
+        "revenue": 3968,
+        "op": 540,
+        "pretax": 459,
+        "tax": 139,
+        "shares": 512,
+        "risk": 2291,
+        "consulting": 1696
+      },
+      "prior": {
+        "revenue": 3968,
+        "op": 467,
+        "pretax": 414,
+        "tax": 108,
+        "eps": 0.59,
+        "shares": 511,
+        "risk": 2206,
+        "consulting": 1785
+      }
+    },
+    {
+      "source": "Q4-2020",
+      "published": "2021-01-28",
+      "quarter": "Q4 FY2020",
+      "fy": 2020,
+      "q": 4,
+      "eps_q": 0.73,
+      "current": {
+        "revenue": 4416,
+        "op": 571,
+        "pretax": 540,
+        "tax": 161,
+        "shares": 513,
+        "risk": 2532,
+        "consulting": 1902
+      },
+      "prior": {
+        "revenue": 4264,
+        "op": 592,
+        "pretax": 531,
+        "tax": 135,
+        "eps": 0.76,
+        "shares": 510,
+        "risk": 2396,
+        "consulting": 1885
+      },
+      "actual": {
+        "revenue": 17224,
+        "op": 3066,
+        "pretax": 2793,
+        "tax": 747,
+        "eps": 3.94,
+        "shares": 512,
+        "risk": 10337,
+        "consulting": 6976
+      },
+      "comparative": {
+        "revenue": 16652,
+        "op": 2677,
+        "pretax": 2439,
+        "tax": 666,
+        "eps": 3.41,
+        "shares": 511,
+        "risk": 9599,
+        "consulting": 7143
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2021",
+      "published": "2021-04-27",
+      "quarter": "Q1 FY2021",
+      "fy": 2021,
+      "q": 1,
+      "eps_q": 1.91,
+      "current": {
+        "revenue": 5083,
+        "op": 1358,
+        "pretax": 1322,
+        "tax": 324,
+        "shares": 514,
+        "risk": 3225,
+        "consulting": 1873
+      },
+      "prior": {
+        "revenue": 4651,
+        "op": 1070,
+        "pretax": 1007,
+        "tax": 240,
+        "eps": 1.48,
+        "shares": 510,
+        "risk": 2911,
+        "consulting": 1762
+      }
+    },
+    {
+      "source": "Q2-2021",
+      "published": "2021-07-22",
+      "quarter": "Q2 FY2021",
+      "fy": 2021,
+      "q": 2,
+      "eps_q": 1.6,
+      "current": {
+        "revenue": 5017,
+        "op": 1228,
+        "pretax": 1209,
+        "tax": 382,
+        "shares": 513,
+        "risk": 3141,
+        "consulting": 1892
+      },
+      "prior": {
+        "revenue": 4189,
+        "op": 885,
+        "pretax": 787,
+        "tax": 207,
+        "eps": 1.12,
+        "shares": 511,
+        "risk": 2603,
+        "consulting": 1616
+      }
+    },
+    {
+      "source": "Q3-2021",
+      "published": "2021-10-21",
+      "quarter": "Q3 FY2021",
+      "fy": 2021,
+      "q": 3,
+      "eps_q": 1.05,
+      "current": {
+        "revenue": 4583,
+        "op": 740,
+        "pretax": 716,
+        "tax": 174,
+        "shares": 513,
+        "risk": 2670,
+        "consulting": 1925
+      },
+      "prior": {
+        "revenue": 3968,
+        "op": 540,
+        "pretax": 459,
+        "tax": 139,
+        "eps": 0.62,
+        "shares": 512,
+        "risk": 2291,
+        "consulting": 1696
+      }
+    },
+    {
+      "source": "Q4-2021",
+      "published": "2022-01-27",
+      "quarter": "Q4 FY2021",
+      "fy": 2021,
+      "q": 4,
+      "eps_q": 1.57,
+      "current": {
+        "revenue": 5137,
+        "op": 986,
+        "pretax": 961,
+        "tax": 154,
+        "shares": 511,
+        "risk": 3049,
+        "consulting": 2099
+      },
+      "prior": {
+        "revenue": 4416,
+        "op": 571,
+        "pretax": 540,
+        "tax": 161,
+        "eps": 0.73,
+        "shares": 513,
+        "risk": 2532,
+        "consulting": 1902
+      },
+      "actual": {
+        "revenue": 19820,
+        "op": 4312,
+        "pretax": 4208,
+        "tax": 1034,
+        "eps": 6.13,
+        "shares": 513,
+        "risk": 12085,
+        "consulting": 7789
+      },
+      "comparative": {
+        "revenue": 17224,
+        "op": 3066,
+        "pretax": 2793,
+        "tax": 747,
+        "eps": 3.94,
+        "shares": 512,
+        "risk": 10337,
+        "consulting": 6976
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2022",
+      "published": "2022-04-21",
+      "quarter": "Q1 FY2022",
+      "fy": 2022,
+      "q": 1,
+      "eps_q": 2.1,
+      "current": {
+        "revenue": 5549,
+        "op": 1445,
+        "pretax": 1424,
+        "tax": 338,
+        "shares": 509,
+        "risk": 3549,
+        "consulting": 2010
+      },
+      "prior": {
+        "revenue": 5083,
+        "op": 1358,
+        "pretax": 1322,
+        "tax": 324,
+        "eps": 1.91,
+        "shares": 514,
+        "risk": 3225,
+        "consulting": 1873
+      }
+    },
+    {
+      "source": "Q2-2022",
+      "published": "2022-07-21",
+      "quarter": "Q2 FY2022",
+      "fy": 2022,
+      "q": 2,
+      "eps_q": 1.91,
+      "current": {
+        "revenue": 5379,
+        "op": 1364,
+        "pretax": 1312,
+        "tax": 334,
+        "shares": 506,
+        "risk": 3313,
+        "consulting": 2084
+      },
+      "prior": {
+        "revenue": 5017,
+        "op": 1228,
+        "pretax": 1209,
+        "tax": 382,
+        "eps": 1.6,
+        "shares": 513,
+        "risk": 3141,
+        "consulting": 1892
+      }
+    },
+    {
+      "source": "Q3-2022",
+      "published": "2022-10-20",
+      "quarter": "Q3 FY2022",
+      "fy": 2022,
+      "q": 3,
+      "eps_q": 1.08,
+      "current": {
+        "revenue": 4770,
+        "op": 791,
+        "pretax": 733,
+        "tax": 181,
+        "shares": 503,
+        "risk": 2838,
+        "consulting": 1951
+      },
+      "prior": {
+        "revenue": 4583,
+        "op": 740,
+        "pretax": 716,
+        "tax": 174,
+        "eps": 1.05,
+        "shares": 513,
+        "risk": 2670,
+        "consulting": 1925
+      }
+    },
+    {
+      "source": "Q4-2022",
+      "published": "2023-01-26",
+      "quarter": "Q4 FY2022",
+      "fy": 2022,
+      "q": 4,
+      "eps_q": 0.93,
+      "current": {
+        "revenue": 5022,
+        "op": 680,
+        "pretax": 613,
+        "tax": 142,
+        "shares": 501,
+        "risk": 2945,
+        "consulting": 2094
+      },
+      "prior": {
+        "revenue": 5137,
+        "op": 986,
+        "pretax": 961,
+        "tax": 154,
+        "eps": 1.57,
+        "shares": 511,
+        "risk": 3049,
+        "consulting": 2099
+      },
+      "actual": {
+        "revenue": 20720,
+        "op": 4280,
+        "pretax": 4082,
+        "tax": 995,
+        "eps": 6.04,
+        "shares": 505,
+        "risk": 12645,
+        "consulting": 8139
+      },
+      "comparative": {
+        "revenue": 19820,
+        "op": 4312,
+        "pretax": 4208,
+        "tax": 1034,
+        "eps": 6.13,
+        "shares": 513,
+        "risk": 12085,
+        "consulting": 7789
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2023",
+      "published": "2023-04-20",
+      "quarter": "Q1 FY2023",
+      "fy": 2023,
+      "q": 1,
+      "eps_q": 2.47,
+      "current": {
+        "revenue": 5924,
+        "op": 1726,
+        "pretax": 1664,
+        "tax": 412,
+        "shares": 500,
+        "risk": 3906,
+        "consulting": 2031
+      },
+      "prior": {
+        "revenue": 5549,
+        "op": 1445,
+        "pretax": 1424,
+        "tax": 338,
+        "eps": 2.1,
+        "shares": 509,
+        "risk": 3549,
+        "consulting": 2010
+      }
+    },
+    {
+      "source": "Q2-2023",
+      "published": "2023-07-20",
+      "quarter": "Q2 FY2023",
+      "fy": 2023,
+      "q": 2,
+      "eps_q": 2.07,
+      "current": {
+        "revenue": 5876,
+        "op": 1457,
+        "pretax": 1384,
+        "tax": 337,
+        "shares": 499,
+        "risk": 3722,
+        "consulting": 2172
+      },
+      "prior": {
+        "revenue": 5379,
+        "op": 1364,
+        "pretax": 1312,
+        "tax": 334,
+        "eps": 1.91,
+        "shares": 506,
+        "risk": 3313,
+        "consulting": 2084
+      }
+    },
+    {
+      "source": "Q3-2023",
+      "published": "2023-10-19",
+      "quarter": "Q3 FY2023",
+      "fy": 2023,
+      "q": 3,
+      "eps_q": 1.47,
+      "current": {
+        "revenue": 5382,
+        "op": 996,
+        "pretax": 930,
+        "tax": 192,
+        "shares": 499,
+        "risk": 3190,
+        "consulting": 2206
+      },
+      "prior": {
+        "revenue": 4770,
+        "op": 791,
+        "pretax": 733,
+        "tax": 181,
+        "eps": 1.08,
+        "shares": 503,
+        "risk": 2838,
+        "consulting": 1951
+      }
+    },
+    {
+      "source": "Q4-2023",
+      "published": "2024-01-25",
+      "quarter": "Q4 FY2023",
+      "fy": 2023,
+      "q": 4,
+      "eps_q": 1.52,
+      "current": {
+        "revenue": 5554,
+        "op": 1103,
+        "pretax": 1048,
+        "tax": 283,
+        "shares": 498,
+        "risk": 3271,
+        "consulting": 2300
+      },
+      "prior": {
+        "revenue": 5022,
+        "op": 680,
+        "pretax": 613,
+        "tax": 142,
+        "eps": 0.93,
+        "shares": 501,
+        "risk": 2945,
+        "consulting": 2094
+      },
+      "actual": {
+        "revenue": 22736,
+        "op": 5282,
+        "pretax": 5026,
+        "tax": 1224,
+        "eps": 7.53,
+        "shares": 499,
+        "risk": 14089,
+        "consulting": 8709
+      },
+      "comparative": {
+        "revenue": 20720,
+        "op": 4280,
+        "pretax": 4082,
+        "tax": 995,
+        "eps": 6.04,
+        "shares": 505,
+        "risk": 12645,
+        "consulting": 8139
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2024",
+      "published": "2024-04-18",
+      "quarter": "Q1 FY2024",
+      "fy": 2024,
+      "q": 1,
+      "eps_q": 2.82,
+      "current": {
+        "revenue": 6473,
+        "op": 1925,
+        "pretax": 1871,
+        "tax": 447,
+        "shares": 497,
+        "risk": 4273,
+        "consulting": 2214
+      },
+      "prior": {
+        "revenue": 5924,
+        "op": 1726,
+        "pretax": 1664,
+        "tax": 412,
+        "eps": 2.47,
+        "shares": 500,
+        "risk": 3906,
+        "consulting": 2031
+      }
+    },
+    {
+      "source": "Q2-2024",
+      "published": "2024-07-18",
+      "quarter": "Q2 FY2024",
+      "fy": 2024,
+      "q": 2,
+      "eps_q": 2.27,
+      "current": {
+        "revenue": 6221,
+        "op": 1642,
+        "pretax": 1565,
+        "tax": 425,
+        "shares": 496,
+        "risk": 4022,
+        "consulting": 2216
+      },
+      "prior": {
+        "revenue": 5876,
+        "op": 1457,
+        "pretax": 1384,
+        "tax": 337,
+        "eps": 2.07,
+        "shares": 499,
+        "risk": 3722,
+        "consulting": 2172
+      }
+    },
+    {
+      "source": "Q3-2024",
+      "published": "2024-10-17",
+      "quarter": "Q3 FY2024",
+      "fy": 2024,
+      "q": 3,
+      "eps_q": 1.51,
+      "current": {
+        "revenue": 5697,
+        "op": 1108,
+        "pretax": 1035,
+        "tax": 283,
+        "shares": 496,
+        "risk": 3453,
+        "consulting": 2262
+      },
+      "prior": {
+        "revenue": 5382,
+        "op": 996,
+        "pretax": 930,
+        "tax": 192,
+        "eps": 1.47,
+        "shares": 499,
+        "risk": 3190,
+        "consulting": 2206
+      }
+    },
+    {
+      "source": "Q4-2024",
+      "published": "2025-01-30",
+      "quarter": "Q4 FY2024",
+      "fy": 2024,
+      "q": 4,
+      "eps_q": 1.59,
+      "current": {
+        "revenue": 6067,
+        "op": 1142,
+        "pretax": 1009,
+        "tax": 208,
+        "shares": 496,
+        "risk": 3647,
+        "consulting": 2441
+      },
+      "prior": {
+        "revenue": 5554,
+        "op": 1103,
+        "pretax": 1048,
+        "tax": 283,
+        "eps": 1.52,
+        "shares": 498,
+        "risk": 3271,
+        "consulting": 2300
+      },
+      "actual": {
+        "revenue": 24458,
+        "op": 5817,
+        "pretax": 5480,
+        "tax": 1363,
+        "eps": 8.18,
+        "shares": 496,
+        "risk": 15395,
+        "consulting": 9133
+      },
+      "comparative": {
+        "revenue": 22736,
+        "op": 5282,
+        "pretax": 5026,
+        "tax": 1224,
+        "eps": 7.53,
+        "shares": 499,
+        "risk": 14089,
+        "consulting": 8709
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2025",
+      "published": "2025-04-17",
+      "quarter": "Q1 FY2025",
+      "fy": 2025,
+      "q": 1,
+      "eps_q": 2.79,
+      "current": {
+        "revenue": 7061,
+        "op": 2005,
+        "pretax": 1827,
+        "tax": 415,
+        "shares": 495,
+        "risk": 4762,
+        "consulting": 2314
+      },
+      "prior": {
+        "revenue": 6473,
+        "op": 1925,
+        "pretax": 1871,
+        "tax": 447,
+        "eps": 2.82,
+        "shares": 497,
+        "risk": 4273,
+        "consulting": 2214
+      }
+    },
+    {
+      "source": "Q2-2025",
+      "published": "2025-07-17",
+      "quarter": "Q2 FY2025",
+      "fy": 2025,
+      "q": 2,
+      "eps_q": 2.45,
+      "current": {
+        "revenue": 6974,
+        "op": 1829,
+        "pretax": 1646,
+        "tax": 415,
+        "shares": 495,
+        "risk": 4625,
+        "consulting": 2371
+      },
+      "prior": {
+        "revenue": 6221,
+        "op": 1642,
+        "pretax": 1565,
+        "tax": 425,
+        "eps": 2.27,
+        "shares": 496,
+        "risk": 4022,
+        "consulting": 2216
+      }
+    },
+    {
+      "source": "Q3-2025",
+      "published": "2025-10-16",
+      "quarter": "Q3 FY2025",
+      "fy": 2025,
+      "q": 3,
+      "eps_q": 1.51,
+      "current": {
+        "revenue": 6351,
+        "op": 1170,
+        "pretax": 1010,
+        "tax": 253,
+        "shares": 494,
+        "risk": 3907,
+        "consulting": 2465
+      },
+      "prior": {
+        "revenue": 5697,
+        "op": 1108,
+        "pretax": 1035,
+        "tax": 283,
+        "eps": 1.51,
+        "shares": 496,
+        "risk": 3453,
+        "consulting": 2262
+      }
+    },
+    {
+      "source": "Q4-2025",
+      "published": "2026-01-29",
+      "quarter": "Q4 FY2025",
+      "fy": 2025,
+      "q": 4,
+      "eps_q": 1.68,
+      "current": {
+        "revenue": 6595,
+        "op": 1219,
+        "pretax": 1056,
+        "tax": 222,
+        "shares": 490,
+        "risk": 3971,
+        "consulting": 2644
+      },
+      "prior": {
+        "revenue": 6067,
+        "op": 1142,
+        "pretax": 1009,
+        "tax": 208,
+        "eps": 1.59,
+        "shares": 496,
+        "risk": 3647,
+        "consulting": 2441
+      },
+      "actual": {
+        "revenue": 26981,
+        "op": 6223,
+        "pretax": 5539,
+        "tax": 1305,
+        "eps": 8.43,
+        "shares": 494,
+        "risk": 17265,
+        "consulting": 9794
+      },
+      "comparative": {
+        "revenue": 24458,
+        "op": 5817,
+        "pretax": 5480,
+        "tax": 1363,
+        "eps": 8.18,
+        "shares": 496,
+        "risk": 15395,
+        "consulting": 9133
+      },
+      "normalized": {}
+    },
+    {
+      "source": "Q1-2026",
+      "published": "2026-04-16",
+      "quarter": "Q1 FY2026",
+      "fy": 2026,
+      "q": 1,
+      "eps_q": 2.36,
+      "current": {
+        "revenue": 7597,
+        "op": 1754,
+        "pretax": 1581,
+        "tax": 395,
+        "shares": 486,
+        "risk": 5051,
+        "consulting": 2558
+      },
+      "prior": {
+        "revenue": 7061,
+        "op": 2005,
+        "pretax": 1827,
+        "tax": 415,
+        "eps": 2.79,
+        "shares": 495,
+        "risk": 4762,
+        "consulting": 2314
+      }
+    },
+    {
+      "source": "Q2-2026",
+      "published": "2026-07-21",
+      "quarter": "Q2 FY2026",
+      "fy": 2026,
+      "q": 2,
+      "eps_q": 2.63,
+      "current": {
+        "revenue": 7404,
+        "op": 1899,
+        "pretax": 1702,
+        "tax": 411,
+        "shares": 482,
+        "risk": 4823,
+        "consulting": 2602
+      },
+      "prior": {
+        "revenue": 6974,
+        "op": 1829,
+        "pretax": 1646,
+        "tax": 415,
+        "eps": 2.45,
+        "shares": 495,
+        "risk": 4625,
+        "consulting": 2371
+      }
+    },
+    {
+      "source": "Q3-2026",
+      "published": "2026-10-15",
+      "quarter": "Q3 FY2026",
+      "fy": 2026,
+      "q": 3,
+      "eps_q": 1.69,
+      "current": {
+        "revenue": 6863,
+        "op": 1215,
+        "pretax": 1033,
+        "tax": 221,
+        "shares": 479,
+        "risk": 4200,
+        "consulting": 2685
+      },
+      "prior": {
+        "revenue": 6351,
+        "op": 1170,
+        "pretax": 1010,
+        "tax": 253,
+        "eps": 1.51,
+        "shares": 494,
+        "risk": 3907,
+        "consulting": 2465
+      }
+    }
+  ],
+  "history_vintages": [
+    {
+      "fy_label": "FY2006",
+      "year": 2006,
+      "published": "2007-06-12",
+      "source": "R06",
+      "years": {
+        "2006": {
+          "source": "R06",
+          "revenue": 10547,
+          "op": 1155,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557,
+          "risk": 5463,
+          "consulting": 4225
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14
+      },
+      "eps_sources": {},
+      "watch": null
+    },
+    {
+      "fy_label": "FY2007",
+      "year": 2007,
+      "published": "2008-02-12",
+      "source": "Q4-2007",
+      "years": {
+        "2006": {
+          "revenue": 10547,
+          "op": 1155,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557,
+          "risk": 5463,
+          "consulting": 4225,
+          "source": "Q4-2007"
+        },
+        "2007": {
+          "revenue": 11350,
+          "op": 1019,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "risk": 5565,
+          "consulting": 4884,
+          "source": "Q4-2007"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 0.99
+      },
+      "eps_sources": {},
+      "watch": null
+    },
+    {
+      "fy_label": "FY2007",
+      "year": 2007,
+      "published": "2008-02-29",
+      "source": "K2007",
+      "years": {
+        "2006": {
+          "revenue": 10547,
+          "op": 1155,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557,
+          "source": "K2007"
+        },
+        "2007": {
+          "revenue": 11350,
+          "op": 1019,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "source": "K2007",
+          "risk": 5565,
+          "consulting": 4884,
+          "segment_source": "Q4-2007"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 0.99
+      },
+      "eps_sources": {},
+      "watch": null
+    },
+    {
+      "fy_label": "FY2007",
+      "year": 2007,
+      "published": "2008-09-05",
+      "source": "R07",
+      "years": {
+        "2006": {
+          "source": "R07",
+          "revenue": 10340,
+          "op": 948,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557
+        },
+        "2007": {
+          "source": "R07",
+          "revenue": 11177,
+          "op": 846,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "risk": 5400,
+          "consulting": 4884
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 0.99
+      },
+      "eps_sources": {},
+      "watch": null
+    },
+    {
+      "fy_label": "FY2008",
+      "year": 2008,
+      "published": "2009-02-11",
+      "source": "Q4-2008",
+      "years": {
+        "2006": {
+          "source": "R07",
+          "revenue": 10340,
+          "op": 948,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557
+        },
+        "2007": {
+          "revenue": 11177,
+          "op": 846,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "risk": 5400,
+          "consulting": 4884,
+          "source": "Q4-2008"
+        },
+        "2008": {
+          "revenue": 11587,
+          "op": 263,
+          "pretax": 79,
+          "tax": 137,
+          "eps": -0.13,
+          "shares": 514,
+          "risk": 5466,
+          "consulting": 5196,
+          "source": "Q4-2008"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 1.18,
+        "2008": 1.45
+      },
+      "eps_sources": {
+        "2007": "Q4-2008",
+        "2008": "Q4-2008"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2008",
+      "year": 2008,
+      "published": "2009-02-27",
+      "source": "K2008",
+      "years": {
+        "2006": {
+          "revenue": 10340,
+          "op": 948,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557,
+          "source": "K2008"
+        },
+        "2007": {
+          "revenue": 11177,
+          "op": 846,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "source": "K2008"
+        },
+        "2008": {
+          "revenue": 11587,
+          "op": 263,
+          "pretax": 79,
+          "tax": 137,
+          "eps": -0.13,
+          "shares": 514,
+          "source": "K2008",
+          "risk": 5466,
+          "consulting": 5196,
+          "segment_source": "Q4-2008"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 1.18,
+        "2008": 1.45
+      },
+      "eps_sources": {
+        "2007": "Q4-2008",
+        "2008": "Q4-2008"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2008",
+      "year": 2008,
+      "published": "2009-05-06",
+      "source": "Q1-2009",
+      "years": {
+        "2006": {
+          "revenue": 10340,
+          "op": 948,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557,
+          "source": "K2008"
+        },
+        "2007": {
+          "revenue": 11177,
+          "op": 846,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "source": "K2008"
+        },
+        "2008": {
+          "revenue": 11587,
+          "op": 263,
+          "pretax": 79,
+          "tax": 137,
+          "eps": -0.13,
+          "shares": 514,
+          "source": "K2008",
+          "risk": 5466,
+          "consulting": 5196,
+          "segment_source": "Q4-2008"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 1.18,
+        "2008": 1.42
+      },
+      "eps_sources": {
+        "2007": "Q4-2008",
+        "2008": "Q1-2009"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2008",
+      "year": 2008,
+      "published": "2009-08-05",
+      "source": "Q2-2009",
+      "years": {
+        "2006": {
+          "revenue": 10340,
+          "op": 948,
+          "pretax": 912,
+          "tax": 272,
+          "eps": 1.14,
+          "shares": 557,
+          "source": "K2008"
+        },
+        "2007": {
+          "revenue": 11177,
+          "op": 846,
+          "pretax": 847,
+          "tax": 295,
+          "eps": 0.99,
+          "shares": 546,
+          "source": "K2008"
+        },
+        "2008": {
+          "revenue": 11587,
+          "op": 263,
+          "pretax": 79,
+          "tax": 137,
+          "eps": -0.13,
+          "shares": 514,
+          "source": "K2008",
+          "risk": 5466,
+          "consulting": 5196,
+          "segment_source": "Q4-2008"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.14,
+        "2007": 1.18,
+        "2008": 1.4
+      },
+      "eps_sources": {
+        "2007": "Q4-2008",
+        "2008": "Q2-2009"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2008",
+      "year": 2008,
+      "published": "2009-08-28",
+      "source": "R08",
+      "years": {
+        "2006": {
+          "source": "R08",
+          "revenue": 10293,
+          "op": 940,
+          "pretax": 904,
+          "tax": 269,
+          "eps": 1.11,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R08",
+          "revenue": 11135,
+          "op": 854,
+          "pretax": 855,
+          "tax": 298,
+          "eps": 0.98,
+          "shares": 542
+        },
+        "2008": {
+          "source": "R08",
+          "revenue": 11518,
+          "op": 248,
+          "pretax": 64,
+          "tax": 133,
+          "eps": -0.15,
+          "shares": 514,
+          "risk": 5466,
+          "consulting": 5196
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.11,
+        "2007": 0.98,
+        "2008": 1.4
+      },
+      "eps_sources": {
+        "2008": "Q2-2009"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2009",
+      "year": 2009,
+      "published": "2010-02-10",
+      "source": "Q4-2009",
+      "years": {
+        "2006": {
+          "source": "R08",
+          "revenue": 10293,
+          "op": 940,
+          "pretax": 904,
+          "tax": 269,
+          "eps": 1.11,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R08",
+          "revenue": 11135,
+          "op": 854,
+          "pretax": 855,
+          "tax": 298,
+          "eps": 0.98,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 11518,
+          "op": 248,
+          "pretax": 64,
+          "tax": 133,
+          "eps": -0.15,
+          "shares": 514,
+          "risk": 5466,
+          "consulting": 5196,
+          "source": "Q4-2009"
+        },
+        "2009": {
+          "revenue": 10493,
+          "op": 534,
+          "pretax": 308,
+          "tax": 51,
+          "eps": 0.45,
+          "shares": 524,
+          "risk": 5284,
+          "consulting": 4609,
+          "source": "Q4-2009"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.11,
+        "2007": 0.98,
+        "2008": 1.4,
+        "2009": 1.58
+      },
+      "eps_sources": {
+        "2008": "Q4-2009",
+        "2009": "Q4-2009"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2009",
+      "year": 2009,
+      "published": "2010-02-26",
+      "source": "K2009",
+      "years": {
+        "2006": {
+          "source": "R08",
+          "revenue": 10293,
+          "op": 940,
+          "pretax": 904,
+          "tax": 269,
+          "eps": 1.11,
+          "shares": 553
+        },
+        "2007": {
+          "revenue": 11135,
+          "op": 854,
+          "pretax": 855,
+          "tax": 298,
+          "eps": 0.98,
+          "shares": 542,
+          "source": "K2009"
+        },
+        "2008": {
+          "revenue": 11518,
+          "op": 248,
+          "pretax": 64,
+          "tax": 133,
+          "eps": -0.15,
+          "shares": 514,
+          "source": "K2009"
+        },
+        "2009": {
+          "revenue": 10493,
+          "op": 509,
+          "pretax": 283,
+          "tax": 41,
+          "eps": 0.43,
+          "shares": 524,
+          "source": "K2009",
+          "risk": 5284,
+          "consulting": 4609,
+          "segment_source": "Q4-2009"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.11,
+        "2007": 0.98,
+        "2008": 1.4,
+        "2009": 1.58
+      },
+      "eps_sources": {
+        "2008": "Q4-2009",
+        "2009": "Q4-2009"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2009",
+      "year": 2009,
+      "published": "2010-09-02",
+      "source": "R09",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "source": "R09",
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515
+        },
+        "2009": {
+          "source": "R09",
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "risk": 5284,
+          "consulting": 4609
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 0.96
+      },
+      "eps_sources": {},
+      "watch": null
+    },
+    {
+      "fy_label": "FY2010",
+      "year": 2010,
+      "published": "2011-02-15",
+      "source": "Q4-2010",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "source": "R09",
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "risk": 5284,
+          "consulting": 4609,
+          "source": "Q4-2010"
+        },
+        "2010": {
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544,
+          "risk": 5764,
+          "consulting": 4835,
+          "source": "Q4-2010"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2010"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2010",
+      "year": 2010,
+      "published": "2011-02-28",
+      "source": "K2010",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2010"
+        },
+        "2010": {
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544,
+          "source": "K2010",
+          "risk": 5764,
+          "consulting": 4835,
+          "segment_source": "Q4-2010"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2010"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2011",
+      "year": 2011,
+      "published": "2012-02-14",
+      "source": "Q4-2011",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2010"
+        },
+        "2010": {
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544,
+          "risk": 5764,
+          "consulting": 4835,
+          "source": "Q4-2011"
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "risk": 6301,
+          "consulting": 5265,
+          "source": "Q4-2011"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2011"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2011",
+      "year": 2011,
+      "published": "2012-02-29",
+      "source": "K2011",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544,
+          "source": "K2011"
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2011",
+          "risk": 6301,
+          "consulting": 5265,
+          "segment_source": "Q4-2011"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2011"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2012",
+      "year": 2012,
+      "published": "2013-02-12",
+      "source": "Q4-2012",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544,
+          "source": "K2011"
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "risk": 6301,
+          "consulting": 5265,
+          "source": "Q4-2012"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "risk": 6581,
+          "consulting": 5382,
+          "source": "Q4-2012"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2012"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2012",
+      "year": 2012,
+      "published": "2013-02-27",
+      "source": "K2012",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544,
+          "source": "K2012"
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2012"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2012",
+          "risk": 6581,
+          "consulting": 5382,
+          "segment_source": "Q4-2012"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2012"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2012",
+      "year": 2012,
+      "published": "2013-05-13",
+      "source": "R12",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "source": "R12",
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551
+        },
+        "2012": {
+          "source": "R12",
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "risk": 6350,
+          "consulting": 5613
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2012"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2013",
+      "year": 2013,
+      "published": "2014-02-11",
+      "source": "Q4-2013",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "source": "R12",
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "risk": 6350,
+          "consulting": 5613,
+          "source": "Q4-2013"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "risk": 6596,
+          "consulting": 5701,
+          "source": "Q4-2013"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2013"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2013",
+      "year": 2013,
+      "published": "2014-02-27",
+      "source": "K2013",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2013"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2013",
+          "risk": 6596,
+          "consulting": 5701,
+          "segment_source": "Q4-2013"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2013"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2014",
+      "year": 2014,
+      "published": "2015-02-06",
+      "source": "Q4-2014",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2013"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "risk": 6596,
+          "consulting": 5701,
+          "source": "Q4-2014"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "risk": 6931,
+          "consulting": 6059,
+          "source": "Q4-2014"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2014"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2014",
+      "year": 2014,
+      "published": "2015-02-26",
+      "source": "K2014",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2014"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "source": "K2014",
+          "risk": 6931,
+          "consulting": 6059,
+          "segment_source": "Q4-2014"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2014"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2015",
+      "year": 2015,
+      "published": "2016-02-04",
+      "source": "Q4-2015",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2014"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "risk": 6931,
+          "consulting": 6059,
+          "source": "Q4-2015"
+        },
+        "2015": {
+          "revenue": 12893,
+          "op": 2419,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536,
+          "risk": 6869,
+          "consulting": 6064,
+          "source": "Q4-2015"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2015"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2015",
+      "year": 2015,
+      "published": "2016-02-24",
+      "source": "K2015",
+      "years": {
+        "2006": {
+          "source": "R09",
+          "revenue": 9589,
+          "op": 835,
+          "pretax": 799,
+          "tax": 219,
+          "eps": 1.01,
+          "shares": 553
+        },
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2015"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "source": "K2015"
+        },
+        "2015": {
+          "revenue": 12893,
+          "op": 2419,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536,
+          "source": "K2015",
+          "risk": 6869,
+          "consulting": 6064,
+          "segment_source": "Q4-2015"
+        }
+      },
+      "eps_normalized": {
+        "2006": 1.01,
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2015"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2016",
+      "year": 2016,
+      "published": "2017-02-02",
+      "source": "Q4-2016",
+      "years": {
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2015"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "source": "K2015"
+        },
+        "2015": {
+          "revenue": 12893,
+          "op": 2419,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536,
+          "risk": 6869,
+          "consulting": 6064,
+          "source": "Q4-2016"
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2664,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "risk": 7143,
+          "consulting": 6112,
+          "source": "Q4-2016"
+        }
+      },
+      "eps_normalized": {
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2016"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2016",
+      "year": 2016,
+      "published": "2017-02-24",
+      "source": "K2016",
+      "years": {
+        "2007": {
+          "source": "R09",
+          "revenue": 10370,
+          "op": 757,
+          "pretax": 759,
+          "tax": 257,
+          "eps": 0.88,
+          "shares": 542
+        },
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2015"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "source": "K2016"
+        },
+        "2015": {
+          "revenue": 12893,
+          "op": 2419,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536,
+          "source": "K2016"
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2664,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2016",
+          "risk": 7143,
+          "consulting": 6112,
+          "segment_source": "Q4-2016"
+        }
+      },
+      "eps_normalized": {
+        "2007": 0.88,
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2016"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2017",
+      "year": 2017,
+      "published": "2018-02-01",
+      "source": "Q4-2017",
+      "years": {
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2015"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "source": "K2016"
+        },
+        "2015": {
+          "revenue": 12893,
+          "op": 2419,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536,
+          "source": "K2016"
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2664,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "risk": 7143,
+          "consulting": 6112,
+          "source": "Q4-2017"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2856,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "risk": 7630,
+          "consulting": 6444,
+          "source": "Q4-2017"
+        }
+      },
+      "eps_normalized": {
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2017",
+      "year": 2017,
+      "published": "2018-02-23",
+      "source": "K2017",
+      "years": {
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "revenue": 12261,
+          "op": 2077,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558,
+          "source": "K2015"
+        },
+        "2014": {
+          "revenue": 12951,
+          "op": 2301,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553,
+          "source": "K2016"
+        },
+        "2015": {
+          "revenue": 12893,
+          "op": 2419,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2664,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2017"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2856,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2017",
+          "risk": 7630,
+          "consulting": 6444,
+          "segment_source": "Q4-2017"
+        }
+      },
+      "eps_normalized": {
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2017",
+      "year": 2017,
+      "published": "2018-05-09",
+      "source": "R17",
+      "years": {
+        "2008": {
+          "revenue": 10730,
+          "op": 679,
+          "pretax": 494,
+          "tax": 113,
+          "eps": 0.7,
+          "shares": 515,
+          "source": "K2010"
+        },
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "source": "R17",
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524
+        },
+        "2017": {
+          "source": "R17",
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "risk": 7630,
+          "consulting": 6444
+        }
+      },
+      "eps_normalized": {
+        "2008": 0.7,
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2018",
+      "year": 2018,
+      "published": "2019-01-31",
+      "source": "Q4-2018",
+      "years": {
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "source": "R17",
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "risk": 7630,
+          "consulting": 6444,
+          "source": "Q4-2018"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "risk": 8228,
+          "consulting": 6779,
+          "source": "Q4-2018"
+        }
+      },
+      "eps_normalized": {
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2018",
+      "year": 2018,
+      "published": "2019-02-22",
+      "source": "K2018",
+      "years": {
+        "2009": {
+          "revenue": 9831,
+          "op": 778,
+          "pretax": 552,
+          "tax": 21,
+          "eps": 0.96,
+          "shares": 524,
+          "source": "K2011"
+        },
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2018"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2018",
+          "risk": 8228,
+          "consulting": 6779,
+          "segment_source": "Q4-2018"
+        }
+      },
+      "eps_normalized": {
+        "2009": 1.56,
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23
+      },
+      "eps_sources": {
+        "2009": "Q4-2010",
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2019",
+      "year": 2019,
+      "published": "2020-01-30",
+      "source": "Q4-2019",
+      "years": {
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2018"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "risk": 8228,
+          "consulting": 6779,
+          "source": "Q4-2019"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "risk": 9599,
+          "consulting": 7143,
+          "source": "Q4-2019"
+        }
+      },
+      "eps_normalized": {
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41
+      },
+      "eps_sources": {
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2019",
+      "year": 2019,
+      "published": "2020-02-21",
+      "source": "K2019",
+      "years": {
+        "2010": {
+          "source": "R12",
+          "revenue": 10550,
+          "op": 939,
+          "pretax": 769,
+          "tax": 204,
+          "eps": 1.0,
+          "shares": 544
+        },
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2019"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2019",
+          "risk": 9599,
+          "consulting": 7143,
+          "segment_source": "Q4-2019"
+        }
+      },
+      "eps_normalized": {
+        "2010": 1.61,
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41
+      },
+      "eps_sources": {
+        "2010": "Q4-2011",
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2020",
+      "year": 2020,
+      "published": "2021-01-28",
+      "source": "Q4-2020",
+      "years": {
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2019"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "risk": 9599,
+          "consulting": 7143,
+          "source": "Q4-2020"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "risk": 10337,
+          "consulting": 6976,
+          "source": "Q4-2020"
+        }
+      },
+      "eps_normalized": {
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94
+      },
+      "eps_sources": {
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2020",
+      "year": 2020,
+      "published": "2021-02-18",
+      "source": "K2020",
+      "years": {
+        "2011": {
+          "revenue": 11526,
+          "op": 1638,
+          "pretax": 1404,
+          "tax": 422,
+          "eps": 1.73,
+          "shares": 551,
+          "source": "K2013"
+        },
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2020",
+          "risk": 10337,
+          "consulting": 6976,
+          "segment_source": "Q4-2020"
+        }
+      },
+      "eps_normalized": {
+        "2011": 1.77,
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94
+      },
+      "eps_sources": {
+        "2011": "Q4-2012",
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2021",
+      "year": 2021,
+      "published": "2022-01-27",
+      "source": "Q4-2021",
+      "years": {
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "risk": 10337,
+          "consulting": 6976,
+          "source": "Q4-2021"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "risk": 12085,
+          "consulting": 7789,
+          "source": "Q4-2021"
+        }
+      },
+      "eps_normalized": {
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13
+      },
+      "eps_sources": {
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2021",
+      "year": 2021,
+      "published": "2022-02-17",
+      "source": "K2021",
+      "years": {
+        "2012": {
+          "revenue": 11924,
+          "op": 1829,
+          "pretax": 1696,
+          "tax": 492,
+          "eps": 2.13,
+          "shares": 552,
+          "source": "K2014"
+        },
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2021"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2021",
+          "risk": 12085,
+          "consulting": 7789,
+          "segment_source": "Q4-2021"
+        }
+      },
+      "eps_normalized": {
+        "2012": 2.15,
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13
+      },
+      "eps_sources": {
+        "2012": "Q4-2013",
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2022",
+      "year": 2022,
+      "published": "2023-01-26",
+      "source": "Q4-2022",
+      "years": {
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2021"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "risk": 12085,
+          "consulting": 7789,
+          "source": "Q4-2022"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "risk": 12645,
+          "consulting": 8139,
+          "source": "Q4-2022"
+        }
+      },
+      "eps_normalized": {
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04
+      },
+      "eps_sources": {
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2022",
+      "year": 2022,
+      "published": "2023-02-14",
+      "source": "K2022",
+      "years": {
+        "2013": {
+          "source": "R17",
+          "revenue": 12261,
+          "op": 2053,
+          "pretax": 1973,
+          "tax": 594,
+          "eps": 2.42,
+          "shares": 558
+        },
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2022"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "source": "K2022",
+          "risk": 12645,
+          "consulting": 8139,
+          "segment_source": "Q4-2022"
+        }
+      },
+      "eps_normalized": {
+        "2013": 2.48,
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04
+      },
+      "eps_sources": {
+        "2013": "Q4-2014",
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2023",
+      "year": 2023,
+      "published": "2024-01-25",
+      "source": "Q4-2023",
+      "years": {
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2022"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "risk": 12645,
+          "consulting": 8139,
+          "source": "Q4-2023"
+        },
+        "2023": {
+          "revenue": 22736,
+          "op": 5282,
+          "pretax": 5026,
+          "tax": 1224,
+          "eps": 7.53,
+          "shares": 499,
+          "risk": 14089,
+          "consulting": 8709,
+          "source": "Q4-2023"
+        }
+      },
+      "eps_normalized": {
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04,
+        "2023": 7.53
+      },
+      "eps_sources": {
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": null
+    },
+    {
+      "fy_label": "FY2023",
+      "year": 2023,
+      "published": "2024-02-13",
+      "source": "K2023",
+      "years": {
+        "2014": {
+          "source": "R17",
+          "revenue": 12951,
+          "op": 2124,
+          "pretax": 2057,
+          "tax": 586,
+          "eps": 2.61,
+          "shares": 553
+        },
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "source": "K2023"
+        },
+        "2023": {
+          "revenue": 22736,
+          "op": 5282,
+          "pretax": 5026,
+          "tax": 1224,
+          "eps": 7.53,
+          "shares": 499,
+          "source": "K2023",
+          "risk": 14089,
+          "consulting": 8709,
+          "segment_source": "Q4-2023"
+        }
+      },
+      "eps_normalized": {
+        "2014": 2.82,
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04,
+        "2023": 7.53
+      },
+      "eps_sources": {
+        "2014": "Q4-2015",
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": "K2023"
+    },
+    {
+      "fy_label": "FY2024",
+      "year": 2024,
+      "published": "2025-01-30",
+      "source": "Q4-2024",
+      "years": {
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "source": "K2023"
+        },
+        "2023": {
+          "revenue": 22736,
+          "op": 5282,
+          "pretax": 5026,
+          "tax": 1224,
+          "eps": 7.53,
+          "shares": 499,
+          "risk": 14089,
+          "consulting": 8709,
+          "source": "Q4-2024"
+        },
+        "2024": {
+          "revenue": 24458,
+          "op": 5817,
+          "pretax": 5480,
+          "tax": 1363,
+          "eps": 8.18,
+          "shares": 496,
+          "risk": 15395,
+          "consulting": 9133,
+          "source": "Q4-2024"
+        }
+      },
+      "eps_normalized": {
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04,
+        "2023": 7.53,
+        "2024": 8.18
+      },
+      "eps_sources": {
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": "K2023"
+    },
+    {
+      "fy_label": "FY2024",
+      "year": 2024,
+      "published": "2025-02-11",
+      "source": "K2024",
+      "years": {
+        "2015": {
+          "source": "R17",
+          "revenue": 12893,
+          "op": 2184,
+          "pretax": 2307,
+          "tax": 671,
+          "eps": 2.98,
+          "shares": 536
+        },
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "source": "K2024"
+        },
+        "2023": {
+          "revenue": 22736,
+          "op": 5282,
+          "pretax": 5026,
+          "tax": 1224,
+          "eps": 7.53,
+          "shares": 499,
+          "source": "K2024"
+        },
+        "2024": {
+          "revenue": 24458,
+          "op": 5817,
+          "pretax": 5480,
+          "tax": 1363,
+          "eps": 8.18,
+          "shares": 496,
+          "source": "K2024",
+          "risk": 15395,
+          "consulting": 9133,
+          "segment_source": "Q4-2024"
+        }
+      },
+      "eps_normalized": {
+        "2015": 3.05,
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04,
+        "2023": 7.53,
+        "2024": 8.18
+      },
+      "eps_sources": {
+        "2015": "Q4-2016",
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": "K2024"
+    },
+    {
+      "fy_label": "FY2025",
+      "year": 2025,
+      "published": "2026-01-29",
+      "source": "Q4-2025",
+      "years": {
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "source": "K2024"
+        },
+        "2023": {
+          "revenue": 22736,
+          "op": 5282,
+          "pretax": 5026,
+          "tax": 1224,
+          "eps": 7.53,
+          "shares": 499,
+          "source": "K2024"
+        },
+        "2024": {
+          "revenue": 24458,
+          "op": 5817,
+          "pretax": 5480,
+          "tax": 1363,
+          "eps": 8.18,
+          "shares": 496,
+          "risk": 15395,
+          "consulting": 9133,
+          "source": "Q4-2025"
+        },
+        "2025": {
+          "revenue": 26981,
+          "op": 6223,
+          "pretax": 5539,
+          "tax": 1305,
+          "eps": 8.43,
+          "shares": 494,
+          "risk": 17265,
+          "consulting": 9794,
+          "source": "Q4-2025"
+        }
+      },
+      "eps_normalized": {
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04,
+        "2023": 7.53,
+        "2024": 8.18,
+        "2025": 8.43
+      },
+      "eps_sources": {
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": "K2024"
+    },
+    {
+      "fy_label": "FY2025",
+      "year": 2025,
+      "published": "2026-02-10",
+      "source": "K2025",
+      "years": {
+        "2016": {
+          "revenue": 13211,
+          "op": 2431,
+          "pretax": 2480,
+          "tax": 685,
+          "eps": 3.38,
+          "shares": 524,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 14024,
+          "op": 2655,
+          "pretax": 2643,
+          "tax": 1133,
+          "eps": 2.87,
+          "shares": 519,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 14950,
+          "op": 2761,
+          "pretax": 2244,
+          "tax": 574,
+          "eps": 3.23,
+          "shares": 511,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 16652,
+          "op": 2677,
+          "pretax": 2439,
+          "tax": 666,
+          "eps": 3.41,
+          "shares": 511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 17224,
+          "op": 3066,
+          "pretax": 2793,
+          "tax": 747,
+          "eps": 3.94,
+          "shares": 512,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 19820,
+          "op": 4312,
+          "pretax": 4208,
+          "tax": 1034,
+          "eps": 6.13,
+          "shares": 513,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 20720,
+          "op": 4280,
+          "pretax": 4082,
+          "tax": 995,
+          "eps": 6.04,
+          "shares": 505,
+          "source": "K2024"
+        },
+        "2023": {
+          "revenue": 22736,
+          "op": 5282,
+          "pretax": 5026,
+          "tax": 1224,
+          "eps": 7.53,
+          "shares": 499,
+          "source": "K2025"
+        },
+        "2024": {
+          "revenue": 24458,
+          "op": 5817,
+          "pretax": 5480,
+          "tax": 1363,
+          "eps": 8.18,
+          "shares": 496,
+          "source": "K2025"
+        },
+        "2025": {
+          "revenue": 26981,
+          "op": 6223,
+          "pretax": 5539,
+          "tax": 1305,
+          "eps": 8.43,
+          "shares": 494,
+          "source": "K2025",
+          "risk": 17265,
+          "consulting": 9794,
+          "segment_source": "Q4-2025"
+        }
+      },
+      "eps_normalized": {
+        "2016": 3.42,
+        "2017": 3.92,
+        "2018": 3.23,
+        "2019": 3.41,
+        "2020": 3.94,
+        "2021": 6.13,
+        "2022": 6.04,
+        "2023": 7.53,
+        "2024": 8.18,
+        "2025": 8.43
+      },
+      "eps_sources": {
+        "2016": "Q4-2017",
+        "2017": "Q4-2017"
+      },
+      "watch": "K2025"
+    }
+  ],
+  "dividends": [
+    {
+      "source": "Q1-2007",
+      "published": "2007-05-08",
+      "quarterly": 0.19,
+      "quote": "quarterly dividend by 12 percent, from $.17 to $.19"
+    },
+    {
+      "source": "Q4-2007",
+      "published": "2008-02-12",
+      "quarterly": 0.2,
+      "quote": "quarterly dividend by 5 percent, from $.19 per share to $.20"
+    },
+    {
+      "source": "Q3-2010",
+      "published": "2010-11-09",
+      "quarterly": 0.21,
+      "quote": "quarterly dividend 5 percent to $.21"
+    },
+    {
+      "source": "D11",
+      "published": "2011-08-05",
+      "quarterly": 0.22,
+      "quotes": [
+        "Dividends declared – (per share amounts: $0.64 in 2011",
+        "paid dividends on its common shares of $235 million ($0.42 per share)"
+      ]
+    },
+    {
+      "source": "Q2-2012",
+      "published": "2012-08-07",
+      "quarterly": 0.23,
+      "quote": "quarterly dividend 5% to $.23"
+    },
+    {
+      "source": "Q2-2013",
+      "published": "2013-08-07",
+      "quarterly": 0.25,
+      "quote": "quarterly dividend increased 9% to $.25"
+    },
+    {
+      "source": "Q2-2014",
+      "published": "2014-07-29",
+      "quarterly": 0.28,
+      "quote": "quarterly dividend 12% to $.28"
+    },
+    {
+      "source": "Q2-2015",
+      "published": "2015-07-28",
+      "quarterly": 0.31,
+      "quote": "quarterly dividend 11%, to $.31"
+    },
+    {
+      "source": "Q2-2016",
+      "published": "2016-07-28",
+      "quarterly": 0.34,
+      "quote": "quarterly dividend 10%, to $.34"
+    },
+    {
+      "source": "Q2-2017",
+      "published": "2017-07-27",
+      "quarterly": 0.375,
+      "quote": "quarterly dividend 10%, to $0.375"
+    },
+    {
+      "source": "Q2-2018",
+      "published": "2018-07-26",
+      "quarterly": 0.415,
+      "quote": "quarterly dividend 11%, to $0.415"
+    },
+    {
+      "source": "Q2-2019",
+      "published": "2019-07-30",
+      "quarterly": 0.455,
+      "quote": "quarterly dividend 10%, to $0.455"
+    },
+    {
+      "source": "Q2-2020",
+      "published": "2020-07-30",
+      "quarterly": 0.465,
+      "quote": "quarterly dividend to $0.465"
+    },
+    {
+      "source": "Q2-2021",
+      "published": "2021-07-22",
+      "quarterly": 0.535,
+      "quote": "quarterly dividend 15% to $0.535"
+    },
+    {
+      "source": "Q2-2022",
+      "published": "2022-07-21",
+      "quarterly": 0.59,
+      "quote": "quarterly dividend 10% to $0.590"
+    },
+    {
+      "source": "Q2-2023",
+      "published": "2023-07-20",
+      "quarterly": 0.71,
+      "quote": "quarterly dividend 20% to $0.710"
+    },
+    {
+      "source": "Q2-2024",
+      "published": "2024-07-18",
+      "quarterly": 0.815,
+      "quote": "quarterly dividend 15% to $0.815"
+    },
+    {
+      "source": "Q2-2025",
+      "published": "2025-07-17",
+      "quarterly": 0.9,
+      "quote": "quarterly dividend 10% to $0.900"
+    },
+    {
+      "source": "Q2-2026",
+      "published": "2026-07-21",
+      "quarterly": 0.99,
+      "quote": "quarterly dividend by 10% to $0.990"
+    }
+  ],
+  "listings": [
+    {
+      "source": "L26",
+      "published": "2026-01-15",
+      "effective": "2026-01-14",
+      "exchange": "NYSE",
+      "symbol": "MRSH",
+      "quote": "Common Stock, par value $1.00 per share | MRSH | New York Stock Exchange"
+    }
+  ]
+}

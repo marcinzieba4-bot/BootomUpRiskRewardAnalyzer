@@ -1,0 +1,335 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRSH",
+ "company": "Marsh & McLennan Companies, Inc.",
+ "as_of": "2020-01-17",
+ "price_date": "2020-01-17",
+ "price": 114.15,
+ "methodology": "House v2, retro method r2. Reported segment revenue and operating margin.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K06",
+   "Q3-2019"
+  ],
+  "why": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth."
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth.. durable franchise (obsolescence risk 2/5); price rich; +136% to EPP floor; model-vs-market gap -1.63; conservative 2yr -33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 48.45,
+  "epp_gap_pct": 135.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.4,
+  "sca": 0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.93,
+  "adj_gap": -1.63,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -33.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.19,
+    "pe": 14.9,
+    "price": 32.63,
+    "desc": "EPS -17.6%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.16,
+    "pe": 18.2,
+    "price": 75.71,
+    "desc": "EPS +13.5%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.16,
+    "pe": 20.2,
+    "price": 84.03,
+    "desc": "EPS +13.5%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.53,
+    "pe": 27.1,
+    "price": 122.76,
+    "desc": "EPS +18.4%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 96.3,
+   "adj_gap": -1.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.6,
+   "adj_gap": -1.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MMC (retrospective, 2020-01-17) ✕ AVOID — Ratio B infx (71.4% downside to Bear $32.63 / -26.4% upside to Bull $84.03) | Adj composite 2.30 vs market 3.93: gap -1.63 [OVERVALUED] | +136% above the EPP floor $48.45 (15x FY19E $3.23) | Conservative 2-yr case: -33.4% total (-16.7%/yr) | At 35.3x FY19E the 15% hurdle price $150.96 sits above the BULL case; revenue +13.2% YoY in Q3 FY2019, forward revenues +13.2% (Q3 FY2019 revenue growth); no disruption theme has direct market evidence.",
+ "sources": [
+  {
+   "id": "K01",
+   "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
+   "published": "2002-03-29",
+   "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
+   "filing_date": "2002-03-29"
+  },
+  {
+   "id": "K02",
+   "title": "Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
+   "published": "2003-03-26",
+   "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
+   "filing_date": "2003-03-26"
+  },
+  {
+   "id": "K04",
+   "title": "Marsh & McLennan Companies FY2004 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
+   "filing_date": "2005-03-09"
+  },
+  {
+   "id": "K05",
+   "title": "Marsh & McLennan Companies FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
+   "filing_date": "2006-03-02"
+  },
+  {
+   "id": "K06",
+   "title": "Marsh & McLennan Companies FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
+   "filing_date": "2007-03-01"
+  },
+  {
+   "id": "K2011",
+   "title": "FY2011 Form 10-K, consolidated income statements",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-28 16:38 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000016/mmc-1231201110k.htm"
+  },
+  {
+   "id": "K2013",
+   "title": "FY2013 Form 10-K, consolidated income statements",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 15:12 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000008/mmc-1231201310k.htm"
+  },
+  {
+   "id": "K2014",
+   "title": "FY2014 Form 10-K, consolidated income statements",
+   "published": "2015-02-26",
+   "filed": "accepted 2015-02-26 15:14 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000005/mmc-1231201410k.htm"
+  },
+  {
+   "id": "K2018",
+   "title": "FY2018 Form 10-K, consolidated income statements",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 16:24 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm"
+  },
+  {
+   "id": "Q2-2019",
+   "title": "Q2 FY2019 results (Form 8-K)",
+   "published": "2019-07-30",
+   "filed": "accepted 2019-07-30 07:18 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000033/mmc2q19ex991newsrelease.htm"
+  },
+  {
+   "id": "Q3-2019",
+   "title": "Q3 FY2019 results (Form 8-K)",
+   "published": "2019-10-29",
+   "filed": "accepted 2019-10-29 07:27 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000041/mmc3q19ex991newsrelease.htm"
+  },
+  {
+   "id": "Q4-2010",
+   "title": "Q4 FY2010 results (Form 8-K)",
+   "published": "2011-02-15",
+   "filed": "accepted 2011-02-15 07:47 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000002/ex994q2010.htm"
+  },
+  {
+   "id": "Q4-2011",
+   "title": "Q4 FY2011 results (Form 8-K)",
+   "published": "2012-02-14",
+   "filed": "accepted 2012-02-14 07:30 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000011/mmc4qtrnewsreleaseex991.htm"
+  },
+  {
+   "id": "Q4-2012",
+   "title": "Q4 FY2012 results (Form 8-K)",
+   "published": "2013-02-12",
+   "filed": "accepted 2013-02-12 07:18 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000002/mmc4q12newsreleaseex991.htm"
+  },
+  {
+   "id": "Q4-2013",
+   "title": "Q4 FY2013 results (Form 8-K)",
+   "published": "2014-02-11",
+   "filed": "accepted 2014-02-11 07:25 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000005/mmc4q13newsreleaseex991.htm"
+  },
+  {
+   "id": "Q4-2014",
+   "title": "Q4 FY2014 results (Form 8-K)",
+   "published": "2015-02-06",
+   "filed": "accepted 2015-02-06 07:19 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000003/mmc4q14newsreleaseex991.htm"
+  },
+  {
+   "id": "Q4-2015",
+   "title": "Q4 FY2015 results (Form 8-K)",
+   "published": "2016-02-04",
+   "filed": "accepted 2016-02-04 07:20 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000037/a4q15ex991newsrelease.htm"
+  },
+  {
+   "id": "Q4-2016",
+   "title": "Q4 FY2016 results (Form 8-K)",
+   "published": "2017-02-02",
+   "filed": "accepted 2017-02-02 07:28 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm"
+  },
+  {
+   "id": "Q4-2017",
+   "title": "Q4 FY2017 results (Form 8-K)",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-02-01 07:36 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm"
+  },
+  {
+   "id": "Q4-2018",
+   "title": "Q4 FY2018 results (Form 8-K)",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-31 07:46 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000008/a4q18ex991newsrelease.htm"
+  },
+  {
+   "id": "R06",
+   "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
+   "published": "2007-06-12",
+   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "R12",
+   "title": "Marsh & McLennan Companies FY2012 Form 8-K revised financials, Corporate Benefits and Association segment transfer",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000019/0000062709-13-000019.txt",
+   "published": "2013-05-13",
+   "filed": "accepted 2013-05-10 17:22 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "R17",
+   "title": "Marsh & McLennan Companies FY2017 Form 8-K revised financials, ASC 715 pension cost presentation",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000020/0000062709-18-000020.txt",
+   "published": "2018-05-09",
+   "filed": "accepted 2018-05-09 15:46 ET (during market hours)"
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, MMC and S&P 500",
+   "published": "2020-01-17",
+   "url": "https://finance.yahoo.com/quote/MRSH/history/",
+   "supports": "Close, P/E history, range, volatility and beta through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

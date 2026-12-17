@@ -1,0 +1,146 @@
+
+════════════════════════════════════════════════════════════════════════
+  NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $24.00  ·  RETROSPECTIVE as of 2009-10-02
+  Signal: ◉ BUY   Ratio B: 0.33x   Adj gap: -0.15  [FAIRLY VALUED]
+  Point-in-time: 11 sources, latest published 2009-10-02; latest print Q2 FY2009 (2009-08-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Risk and Insurance Services   $  4.74  $ 4.74  $ 5.30    +0.00    +0.56
+    share of FY2008 revenue
+  Consulting                    $  4.50  $ 4.50  $ 5.04    +0.00    +0.54
+    share of FY2008 revenue
+  Other and eliminations        $  0.74  $ 0.74  $ 0.83    +0.00    +0.09
+    share of FY2008 revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  9.98  $ 9.98  $11.17    +0.00    +1.19
+  FY2009E = FY08 $11.518B × (1 − 13.3%: reported quarterly revenue growth); split pro rata to FY2008 segment revenue
+  Q2 FY2009 (2009-08-05): revenue $2.629B -13.3% YoY (+0.0% QoQ). Risk and Insurance Services $1.343B -5.1%. Consulting $1.143B -16.8%.
+  Operating expenses -7.1%. Operating margin -0.80% (-673.4bp); EPS $(0.32) vs $0.10
+  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
+
+  Operating EPS cross-check omitted. The reported effective tax rate is 207.8%.
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -21.0%    ≥-7.0%     ≥8.0%    ≥27.0%    -13.3%  ⚠ BEAR  █░░░
+  Risk and Insurance Services growth    -25.0%   ≥-10.0%     ≥6.0%    ≥35.0%     -5.1%  ◦ BASE  ██░░
+  Expense growth less revenue          +45.0pp   ≤22.0pp   ≤-1.0pp   ≤-9.0pp    +6.2pp  ◦ BASE  ██░░
+  Consulting revenue growth              -9.0%     ≥1.0%    ≥11.0%    ≥39.0%    -16.8%  ⚠ BEAR  █░░░
+  Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  -673.4bp  ◦ BASE  ██░░
+  Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.14 / 4.00  (back-solved from $24.00 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.20  →  Adj composite 1.99  →  Gap -0.15  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.1x FY09E vs a 23.6x 3.7-yr median (22nd percentile of its own range)  (+0.47 × 25%  =  +0.117)
+    -  Growth vs own history: Q2 FY2009 revenue growth -13.3% vs a 5.8% 2-yr median  (-0.50 × 20%  =  -0.100)
+    +  Operating margin of -0.8% before financing costs.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -13.3%    -21.0%   -7.7%  Clients cut spending on risk and advice
+  Risk and Insurance Services growth     -5.1%    -25.0%  -19.9%  Falling premium volume cuts commissions
+  Expense growth less revenue           +6.2pp   +45.0pp  +38.8pp  Operating expenses do not fall with r…
+  Consulting revenue growth             -16.8%     -9.0%   +7.8%  Lower demand weakens project revenue
+  Operating margin change             -673.4bp  -3320.0bp  -2646.6bp  Operating expenses outrun revenue
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20.53  (model)  /  $15.91 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from -13.5% (Q1 FY2009) to -13.3% YoY (Q2 FY2009), +0.0% on the quarter before.
+  Watch Risk and Insurance Services (-5.1% YoY now)
+  and Consulting (-16.8% YoY). A simultaneous slowdown puts pressure on margins.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.40  (FY2008 issuer-adjusted diluted EPS from continuing operations carried forward)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2006 22.3x, 2007 24.7x, 2008 15.2x, 2009 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25.20/share
+  Current $24.00 vs Updated EPP $25.20:  -5%  ✓ BELOW panic floor — deep-value zone
+  Bear $15.91 vs Updated EPP $25.20:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0       +6.3   BASE floor (vs -13 now)
+  Risk and Insurance Services growth           -10.0       -4.9   BASE floor (vs -5 now)
+  Expense growth less revenue                   22.0      +15.8   BASE floor (vs +6 now)
+  Consulting revenue growth                      1.0      +17.8   BASE floor (vs -17 now)
+  Operating margin change                    -1610.0     -936.6   BASE floor (vs -673 now)
+  Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.40 × (1+0.0%)² = $1.40
+  At 23x P/E (conservative):  $32.20/share
+  + Cumul. dividends (2yr):  +$1.65/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $32.20  (▲8.20 from $24.00)
+  Conservative total return:  +41% over 2yr  = +21%/yr
+
+  At 17.1x the multiple is near or below its 23x median, so the conservative
+  case is a growth question: breakeven at 23x needs FY2011E EPS of $0.97,
+  i.e. -16.7%/yr in earnings growth.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $17.18  –  $31.52  (at 48th pct of range)
+  Annual dividend:      $0.80/share  (yield 3.3%)
+  Realized vol:         49% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.80
+  1-sigma range (1yr):  $12.19  –  $35.81  ($24.00 ± 49%)
+  2-sigma range (1yr):  $0.38  –  $47.62
+  ────────────────────────────────────────────────────────────
+  Bear $15.91 requires:  ~0.7σ price move  (within normal vol range)
+  The stock is 35% above its 52-week closing low in March.
+  Over the last two reports, revenue went from -13.5% (Q1 FY2009) to -13.3% YoY (Q2 FY2009), +0.0% on the quarter before.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.09   14.6x  $  15.91    40.7%     15.7%   +25.0pp  EPS -11.7%/yr (worst year FY06-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.14   23.6x  $  26.90    44.2%     54.7%   -10.4pp  EPS -9.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 3.7-yr median
+  BULL        1.77   27.3x  $  48.32    12.7%     25.0%   -12.3pp  EPS +12.3%/yr (FY06-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.77   30.4x  $  53.81     2.4%      4.7%    -2.3pp  EPS +12.3%/yr (best 2-yr run FY06-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $25.79  /  Market EV: $31.80  /  Current: $24.00
+  Conservative EV (2yr, ④): $32.20 + $1.65 divs = $33.85 total value
+  Downside (→ Bear $15.91): 33.7%   Upside (→ Bull $48.32): 101.3%   Ratio B 0.33x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $24.00 the market needs $31.74 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.14 against a model
+  read of 1.99: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.33x      -5%    -0.15  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.15x      -5%    +0.21  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.49x      -5%    -0.44  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.29x      -5%    -0.09  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.37x      -5%    -0.20  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.33x      -5%    +0.15  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.33x     -18%    -0.15  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.33x      -5%    +0.06  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings release — revenue against the Q2 FY2009 revenue growth: -13.3% YoY
+  (2) Risk and Insurance Services — compare with $1.343B in Q2 FY2009 (-5.1% YoY)
+  (3) Consulting demand against -16.8% revenue growth.
+  (4) Cost discipline against a +6.2pp expense growth gap.
+  (5) Capital at 17x — Quarterly dividend of $0.200 per share, annualized at $0.80.
+  ◉ BUY  |  EPP floor $25.20  |  ADD below ~$22.86  |  TRIM above $48.32
+════════════════════════════════════════════════════════════════════════
+
