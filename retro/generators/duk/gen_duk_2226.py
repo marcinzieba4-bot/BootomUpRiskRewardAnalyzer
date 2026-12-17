@@ -536,7 +536,7 @@ for (fy, q), acc in RELEASES:
         eq, eqp, basis, opm = adj, adjp, "adjusted", "special items"
         note = (f"adjusted EPS ${adj:.2f} vs ${adjp:.2f} (the release's earnings variances table, the year-ago quarter as the release shows it; "
                 f"reported ${rep:.2f} vs ${repp:.2f}): the company's measure ('{MEAS_SENT[(fy, q)]}') removes special items only, each a listed "
-                "one-off, so the adjusted figure is the quarterly EPS signal (the 2007 reading of the ongoing figures)")
+                "one-off, so the adjusted figure is the quarterly EPS signal (the series' reading of the company's earlier ongoing figures)")
     pr = {"quarter": f"Q{q} {fy}", "fy": fy, "q": q, "published": day, "filed": filed, "release_time": when, "release": day,
           "source": acc,
           "raw": {"rev_m": rev, "rev_prior_m": revp, "usfeg_m": seg[0], "usfeg_prior_m": seg[1], "gwh": g[0], "gwh_prior": g[1],
@@ -783,7 +783,7 @@ BASIS_SI_B = "adjusted EPS, basic (special items excluded)"
 
 def mnote(k, doc):
     return (f"{doc}'s measure is '{MEAS_SENT[k]}': it removes special items only, each a listed one-off in the reconciliations of the year, "
-            "so the range is usable (the ACN rule; the 2017 reading carried)")
+            "so the range is usable (the ACN rule, the special-items reading carried)")
 
 
 EXCR_NOTE = (f"; both ranges leave out the Commercial Renewables business the release puts up for sale ('{Q_EXCR}'; '{Q_CRDISC}'): "
@@ -827,7 +827,7 @@ NO_CHANGE = [
     ("0001104659-22-035700", "a credit agreement amendment (Item 1.01): financing"),
     ("0001104659-22-036199", "a 364-day term loan (Item 8.01): financing"),
     ("0001326160-22-000213", "the annual meeting's votes (Item 5.07): no number"),
-    ("0001104659-22-061283", "the proposed North Carolina Carbon Plan (Item 7.01): regulatory text"),
+    ("0001104659-22-061283", "the proposed Carbon Plan filed with the North Carolina Utilities Commission (Item 7.01): regulatory text"),
     ("0001104659-22-071324", "a securities issuance (Item 8.01): financing"),
     ("0001104659-22-084711", "an officer's departure (Item 5.02): no number"),
     ("0001104659-22-089094", "a securities issuance (Item 8.01): financing"),
@@ -838,7 +838,7 @@ NO_CHANGE = [
     ("0001104659-22-124536", "an officer's retirement (Item 5.02): no number"),
     ("0001104659-22-125405", "a securities issuance (Item 8.01): financing"),
     ("0001104659-22-129992", "the second closing of GIC's minority investment in Duke Energy Indiana (Item 2.01): a noncontrolling interest, in the figures as published"),
-    ("0001104659-23-000086", "the North Carolina Carbon Plan order (Item 8.01): regulatory text"),
+    ("0001104659-23-000086", "the North Carolina Utilities Commission's order on the Carbon Plan (Item 8.01): regulatory text"),
     ("0001104659-23-004955", "Duke Energy Carolinas' North Carolina rate case filing (Item 7.01): regulatory text"),
     ("0001326160-23-000101", "an officer's transition (Item 5.02 amendment): no number"),
     ("0001104659-23-040516", "credit agreement amendments (Item 8.01): financing"),

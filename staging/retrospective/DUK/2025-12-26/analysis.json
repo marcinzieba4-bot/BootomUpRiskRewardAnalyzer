@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DUK",
+ "company": "Duke Energy Corporation",
+ "as_of": "2025-12-26",
+ "price_date": "2025-12-26",
+ "price": 117.18,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on Duke's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Nature of Operations and Basis of Consolidation Duke Energy is an energy company headquartered in Charlotte, North Carolina, subject to regulation by the FERC and other regulatory agencies listed below.' (DK110); no sentence of the FY2024 10-K calls a business of Duke's cyclical (asserted); the greenhouse gas words: 'The \"Other Matters\" section of Item 7 Management's Discussion and Analysis includes more information on certain environmental regulations and a discussion of Global Climate Change including the potential impact of current and future legislation related to GHG emissions on the Duke Energy Registrants' operations.' (DK110); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an electric utility; the vintage's readings: CLOUD: the FY2024 10-K's cloud words are Duke's own information technology ('Our information technology systems are dependent upon global communications and cloud service providers, as well as their respective vendors, many of whom have at some point experienced significant system failures and outages in the past and may experience such failures and outages in the future.'): a service it buys and load it serves, not a business the theme displaces; ECOMMERCE: the FY2024 10-K does not contain 'e-commerce', 'ecommerce' or 'online retail' (asserted); STREAMING: the FY2024 10-K does not contain the word 'streaming' (asserted); ENERGY_TRANSITION: Duke holds no oil, gas or coal reserves and no refinery (the FY2024 10-K names no proved, natural gas or oil reserves of its own and no refining, asserted; its one 'coal reserves' sentence is the domestic market's: 'There are adequate domestic coal reserves to serve EU&I's coal generation needs through end of life.'): its fuel is bought ('Large amounts of coal are purchased under long-term contracts with mining operators who mine both underground and at the surface.'), so the theme's stranded reserves and refining do not describe it (the ETR, EIX and PCG reading); its coal-fired fleet's exposure to greenhouse gas rules stays in the 'why'; EV: the FY2024 10-K's electric vehicle words are Duke's own utility programs and its customers' load ('On November 6, 2023, the AGO filed a Notice of Cross Appeal of the NCUC’s determination regarding the exclusion of electric vehicle revenue from the residential decoupling mechanism.'): electric vehicles are load an electric utility serves, not a business the theme displaces (the AEP, D and PCG reading); CRYPTO: the FY2024 10-K contains no crypto, bitcoin, blockchain or digital currency words (asserted), and the theme's scope names no utility; GENAI: the FY2024 10-K's artificial intelligence words are a technology change and a cyber risk Duke names ('Advancements in technology, including artificial intelligence;'; 'While 2024 presented unprecedented challenges as it relates to a historic storm season, we are now in the early stages of the approval and planned construction of significant new generation investments and anticipate growing energy demands in the coming decades from continued migration into our attractive service territories, onshoring of domestic industries, electrification, and data centers and other investments from the expected artificial intelligence revolution.'): the theme's scope names no utility, and AI is a technology Duke adopts and load it serves (the AEP, D and PCG reading); GLP1: the FY2024 10-K contains no GLP-1, obesity or weight-loss words (asserted), and the theme's scope names no utility), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Nature of Operations and Basis of Consolidation Duke Energy is an energy company headquartered in Charlotte, North Carolina, subject to regulation by the FERC and other regulatory agencies listed below.' (DK110); no sentence of the FY2024 10-K calls a business of Duke's cyclical (asserted); the greenhouse gas words: 'The \"Other Matters\" section of Item 7 Management's Discussion and Analysis includes more information on certain environmental regulations and a discussion of Global Climate Change including the potential impact of current and future legislation related to GHG emissions on the Duke Energy Registrants' operations.' (DK110); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an electric utility; the vintage's readings: CLOUD: the FY2024 10-K's cloud words are Duke's own information technology ('Our information technology systems are dependent upon global communications and cloud service providers, as well as their respective vendors, many of whom have at some point experienced significant system failures and outages in the past and may experience such failures and outages in the future.'): a service it buys and load it serves, not a business the theme displaces; ECOMMERCE: the FY2024 10-K does not contain 'e-commerce', 'ecommerce' or 'online retail' (asserted); STREAMING: the FY2024 10-K does not contain the word 'streaming' (asserted); ENERGY_TRANSITION: Duke holds no oil, gas or coal reserves and no refinery (the FY2024 10-K names no proved, natural gas or oil reserves of its own and no refining, asserted; its one 'coal reserves' sentence is the domestic market's: 'There are adequate domestic coal reserves to serve EU&I's coal generation needs through end of life.'): its fuel is bought ('Large amounts of coal are purchased under long-term contracts with mining operators who mine both underground and at the surface.'), so the theme's stranded reserves and refining do not describe it (the ETR, EIX and PCG reading); its coal-fired fleet's exposure to greenhouse gas rules stays in the 'why'; EV: the FY2024 10-K's electric vehicle words are Duke's own utility programs and its customers' load ('On November 6, 2023, the AGO filed a Notice of Cross Appeal of the NCUC’s determination regarding the exclusion of electric vehicle revenue from the residential decoupling mechanism.'): electric vehicles are load an electric utility serves, not a business the theme displaces (the AEP, D and PCG reading); CRYPTO: the FY2024 10-K contains no crypto, bitcoin, blockchain or digital currency words (asserted), and the theme's scope names no utility; GENAI: the FY2024 10-K's artificial intelligence words are a technology change and a cyber risk Duke names ('Advancements in technology, including artificial intelligence;'; 'While 2024 presented unprecedented challenges as it relates to a historic storm season, we are now in the early stages of the approval and planned construction of significant new generation investments and anticipate growing energy demands in the coming decades from continued migration into our attractive service territories, onshoring of domestic industries, electrification, and data centers and other investments from the expected artificial intelligence revolution.'): the theme's scope names no utility, and AI is a technology Duke adopts and load it serves (the AEP, D and PCG reading); GLP1: the FY2024 10-K contains no GLP-1, obesity or weight-loss words (asserted), and the theme's scope names no utility), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.02x; +16% to EPP floor; model-vs-market gap -1.19; conservative 2yr +7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.02,
+  "ratio_b_fmt": "1.02x",
+  "epp": 100.8,
+  "epp_gap_pct": 16.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.2,
+  "sca": 0.129,
+  "adj_composite": 2.329,
+  "market_composite": 3.52,
+  "adj_gap": -1.19,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 7.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.98,
+    "pe": 16.2,
+    "price": 97,
+    "desc": "EPS -2.5%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.76,
+    "pe": 18.4,
+    "price": 124,
+    "desc": "EPS +3.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.95,
+    "pe": 19.7,
+    "price": 137,
+    "desc": "EPS +5.0%/yr (FY15-FY24 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.02,
+    "pe": 20.9,
+    "price": 168,
+    "desc": "EPS +12.8%/yr (best 2-yr run FY15-FY24); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -1.44,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.47,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": -2.1,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 16.3,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 7.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DUK (retrospective, 2025-12-26) ◎ ACCUMULATE — Ratio B 1.02x (17.2% downside to Bear $97 / +16.9% upside to Bull $137) | Adj composite 2.33 vs market 3.52: gap -1.19 [OVERVALUED] | +16% above the EPP floor $101 (16x FY25E $6.30) | Conservative 2-yr case: +7.4% total (+3.7%/yr) | At 18.6x FY25E the 15% hurdle price $155 sits above the BULL case; the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) +10.6% in Q3 2025, forward revenues +4.8% (no Q4 2025 revenue guide, Q3 2025 revenue as reported); no disruption theme is live for an electric utility on this date.",
+ "sources": [
+  {
+   "id": "DK110",
+   "published": "2025-02-27",
+   "filed": "2025-02-27 12:18 ET (during the session)",
+   "title": "Duke Energy Corporation FY2024 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000072/duk-20241231",
+   "supports": "Item 6 'not applicable', so the statement of operations' three years (revenue, continuing EPS, pre-tax income, tax, diluted shares) and the EPS note's dividends; the statement of cash flows, the segment note, Item 7's franchise segment tables, Items 1, 1A and 5"
+  },
+  {
+   "id": "DK109",
+   "published": "2025-02-13",
+   "filed": "2025-02-12 17:55 ET (after the close)",
+   "title": "Duke Energy Q4 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000040/er-20241231xearningsreleas",
+   "supports": "Q4 2024 reported and adjusted EPS (the earnings variances table), the reconciliation of reported to adjusted EPS and its special items, shares, the franchise segments' operating income and total other income and expenses (the condensed consolidating statements of operations), Duke Energy Carolinas' GWh sales, the consolidated statement of operations and every guidance sentence, the full year"
+  },
+  {
+   "id": "DK111",
+   "published": "2025-05-06",
+   "filed": "2025-05-05 18:08 ET (after the close)",
+   "title": "Duke Energy Q1 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000148/er-20250331xearningsreleas",
+   "supports": "Q1 2025 reported and adjusted EPS (the earnings variances table), the reconciliation of reported to adjusted EPS and its special items, shares, the franchise segments' operating income and total other income and expenses (the condensed consolidating statements of operations), Duke Energy Carolinas' GWh sales, the consolidated statement of operations and every guidance sentence"
+  },
+  {
+   "id": "DK112",
+   "published": "2025-08-05",
+   "filed": "2025-08-05 06:58 ET (before the open)",
+   "title": "Duke Energy Q2 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000165/er-20250630xearningsreleas",
+   "supports": "Q2 2025 reported and adjusted EPS (the earnings variances table), the reconciliation of reported to adjusted EPS and its special items, shares, the franchise segments' operating income and total other income and expenses (the condensed consolidating statements of operations), Duke Energy Carolinas' GWh sales, the consolidated statement of operations and every guidance sentence"
+  },
+  {
+   "id": "DK113",
+   "published": "2025-11-07",
+   "filed": "2025-11-06 17:48 ET (after the close)",
+   "title": "Duke Energy Q3 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000190/er-20250930xearningsreleas",
+   "supports": "Q3 2025 reported and adjusted EPS (the earnings variances table), the reconciliation of reported to adjusted EPS and its special items, shares, the franchise segments' operating income and total other income and expenses (the condensed consolidating statements of operations), Duke Energy Carolinas' GWh sales, the consolidated statement of operations and every guidance sentence"
+  },
+  {
+   "id": "DK114",
+   "published": "2025-11-07",
+   "filed": "2025-11-07 12:13 ET (during the session)",
+   "title": "Duke Energy Q3 2025 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000192/duk-20250930",
+   "supports": "the dividends declared per common share for the three months ended September 30, 2025 (the first filing that states the rate)"
+  },
+  {
+   "id": "DK4",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 17:26 ET (after the close)",
+   "title": "Duke Energy Corporation FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312507044568/d10k",
+   "supports": "the April 2006 merger structure (Duke Energy Holding Corp. as the parent, one share for each Old Duke Energy share), the listing"
+  },
+  {
+   "id": "DK16",
+   "published": "2006-12-11",
+   "filed": "2006-12-11 15:13 ET (during the session)",
+   "title": "Duke Energy 8-K of 2006-12-11 (Item 8.01): the Spectra Energy distribution approved",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465906080687/a06-25402_18k",
+   "supports": "the distribution of one-half share of Spectra Energy common stock for each Duke Energy share, record date 2006-12-18"
+  },
+  {
+   "id": "DK33",
+   "published": "2012-07-05",
+   "filed": "2012-07-03 17:07 ET (after the close)",
+   "title": "Duke Energy 8-K of 2012-07-03 (Items 2.01, 5.03, 7.01, 8.01; exhibit 99.2): the Progress Energy merger completed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312512293901/d376342dex992",
+   "supports": "the merger's completion, the 1-for-3 reverse stock split effected immediately before it, the combined 2012 guidance range"
+  },
+  {
+   "id": "W0",
+   "published": "2025-12-26",
+   "title": "Yahoo Finance daily prices, DUK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DUK/history",
+   "supports": "close $117.18 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution (days before 2007-01-03 as traded, with Spectra Energy)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

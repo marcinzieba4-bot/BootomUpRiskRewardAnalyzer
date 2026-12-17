@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  DUK  ·  Duke Energy Corporation  ·  $108.73  ·  RETROSPECTIVE as of 2022-08-26
+  Signal: ◉ BUY   Ratio B: 0.59x   Adj gap: +0.04  [FAIRLY VALUED]
+  Point-in-time: 9 sources, latest published 2022-08-26; latest print Q2 2022 (2022-08-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utilities and I  $    26.2  $  26.2  $  28.8      +0.0      +2.6
+    +4.1% revenues in FY21
+  Gas Utilities and Infras  $     2.3  $   2.3  $   2.6      +0.0      +0.3
+    +22.3% revenues in FY21
+  Commercial Renewables     $     0.6  $   0.6  $   0.6      +0.0      +0.0
+    -5.2% revenues in FY21
+  Other and eliminations    $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +11.5% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    29.1  $  29.1  $  32.0      +0.0      +2.9
+  FY2022E = FY21 $25.10B × (1 + 16.1%: no Q3 2022 revenue guide, Q2 2022 revenue as reported, applied to the year (no FY22 revenue guide)); split pro rata to FY21 unaffiliated revenues by segment (DK92's segment note; Other and eliminations the rest of the total)
+  Q2 2022 (2022-08-04): total revenues $6.68B +16.1%; Franchise segment EBIT +8.3%; Duke Energy Carolinas GWh sales +8.2%;
+  pre-tax margin 14.32% (+156.8bp); EPS $1.14 vs $1.15 (adjusted)
+  the release's quarterly highlights: the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) +8.3% ($1,475M to $1,598M), Duke Energy Carolinas GWh sales +8.2% (20,362 to 22,022); operating revenues +16.1% ($5,758M to $6,685M); pre-tax income from continuing operations $734M to $957M, net income $765M to $907M; EPS: adjusted EPS $1.14 vs $1.15 (the release's earnings variances table, the year-ago quarter as the release shows it; reported $1.14 vs $0.96): the company's measure ('Adjusted earnings and adjusted EPS represent income (loss) from continuing operations available to Duke Energy Corporation common stockholders in dollar and per share amounts, adjusted for the dollar and per share impact of special items.') removes special items only, each a listed one-off, so the adjusted figure is the quarterly EPS signal (the series' reading of the company's earlier ongoing figures)
+  FY22: adjusted EPS (basic) guidance range $5.30-5.60, midpoint $5.45 (the Q4 2021 release, 2022-02-10): 'Established 2022 adjusted EPS guidance range of $5.30 to $5.60' — basis: adjusted EPS, basic (special items excluded); the Q4 2021 release's measure is 'Adjusted earnings and adjusted EPS represent income (loss) from continuing operations available to Duke Energy Corporation common stockholders in dollar and per share amounts, adjusted for the dollar and per share impact of special items.': it removes special items only, each a listed one-off in the reconciliations of the year, so the range is usable (the ACN rule, the special-items reading carried); its guidance note: 'Due to the forward-looking nature of any forecasted adjusted earnings guidance, information to reconcile this non-GAAP financial measure to the most directly comparable GAAP financial measure is not available at this time, as management is unable to project all special items for future periods (such as legal settlements, the impact of regulatory orders or asset impairments).'; no revenue or margin guide in numbers (BASE takes Q2 2022 revenue growth)
+
+  FY2022E EPS check:  $29.1B × 15.0% pre-tax × (1−5.1%) ÷ 0.770B  =  $5.38  (FY2022E adjusted EPS (basic) guidance range $5.30-5.60, midpoint $5.45 (the Q4 2021 release, 2022-02-10))
+  FY2024E BEAR check: $29.1B × 15.0% ÷ 0.820B  =  $5.05  (scenario $5.19)
+  FY2024E BULL check: $32.0B × 15.4% ÷ 0.820B  =  $5.71  (scenario $6.95)
+  Every 1pp of pre-tax margin ≈ $0.36 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Franchise segment EBIT              -8.0%    ≥2.0%   ≥12.0%   ≥21.0%     +8.3%  ◦ BASE  ██░░
+  Carolinas GWh sales                 -6.0%   ≥-3.0%    ≥0.0%    ≥3.0%     +8.2%  ★ XBULL  ████
+  Revenue growth                     -14.0%    ≥9.0%   ≥32.0%   ≥55.0%    +16.1%  ◦ BASE  ██░░
+  EPS growth                         -24.0%   ≥-1.0%   ≥21.0%   ≥44.0%     -0.9%  ◦ BASE  ██░░
+  Pre-tax margin                    -920.0bp  ≥-430.0bp  ≥70.0bp  ≥560.0bp  +156.8bp  ▲ BULL  ███░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   2.68 / 4.00  (back-solved from $109 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 2.72  →  Gap +0.04  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +5.2%, Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure EBIT +31.0% ($6,375M), Duke Energy Carolinas GWh sales +3.8%; Q2 2022 pre-tax margin 14.3% (+156.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.0x FY22E vs a 19.2x 10-yr median (63rd percentile of its own range)  (-0.22 × 25%  =  -0.055)
+    +  Growth vs own history: no Q3 2022 revenue guide, Q2 2022 revenue as reported +16.1% vs a 3.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 year-end cash $0.520B, FY21 free cash flow $-1.43B (net cash provided by operating activities $8,290M less capital expenditures $9,715M (DK92)), dividend $3.94 a year, dividends paid $3,114M in 2021, no share repurchases (DK92 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Franchise segment EBIT               +8.3%     -8.0%  -16.3%  Weather, rate cases and O&M cut the r…
+  Carolinas GWh sales                  +8.2%     -6.0%  -14.2%  Weather and industrial demand cut the…
+  Revenue growth                      +16.1%    -14.0%  -30.1%  Fuel recovery, volumes and wholesale …
+  EPS growth                           -0.9%    -24.0%  -23.1%  Costs, marks and lower volumes outrun…
+  Pre-tax margin                    +156.8bp  -920.0bp  -1076.8bp  Fuel, O&M, interest and the marks out…
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$102  (model)  /  $88 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) went from -9.2% (Q1 2022) to +8.3% (Q2 2022);
+  the bear case needs a volume and cost squeeze that the pre-tax margin (+156.8bp now)
+  and the Carolinas volumes (+8.2% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.45  (FY2022E adjusted EPS (basic) guidance range $5.30-5.60, midpoint $5.45 (the Q4 2021 release, 2022-02-10))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2012 26.8x, 2013 20.2x, 2014 18.8x, 2015 17.3x, 2016 19.1x, 2017 16.7x, 2018 15.3x, 2019 16.5x, 2020 12.5x, 2021 16.3x, 2022 17.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $93/share
+  Current $109 vs Updated EPP $93:  +17%  moderate distance to floor
+  Bear $88 vs Updated EPP $93:  -5%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Franchise segment EBIT                       2.0       -6.3   BASE floor (vs +8 now)
+  Carolinas GWh sales                         -3.0      -11.2   BASE floor (vs +8 now)
+  Revenue growth                               9.0       -7.1   BASE floor (vs +16 now)
+  EPS growth                                  -1.0       -0.1   BASE floor (vs -1 now)
+  Pre-tax margin                            -430.0     -586.8   BASE floor (vs +157 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.45 × (1+10.9%)² = $6.71
+  At 19x P/E (conservative):  $127/share
+  + Cumul. dividends (2yr):  +$8.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $127  (▲19 from $109)
+  Conservative total return:  +25% over 2yr  = +12%/yr
+
+  At 20.0x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2024E EPS of $5.30,
+  i.e. -1.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $95.48  –  $116.33  (at 64th pct of range)
+  Annual dividend:      $3.94/share  (yield 3.6%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.25
+  1-sigma range (1yr):  $89  –  $128  ($109 ± 18%)
+  2-sigma range (1yr):  $69  –  $148
+  ────────────────────────────────────────────────────────────
+  Bear $88 requires:  ~1.1σ price move  (within normal vol range)
+  A utility holding company with a 0.2 beta: the stock is +13% off its December
+  low while the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) went from -9.2% (Q1 2022) to +8.3% (Q2 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.19  16.9x  $     88     8.4%      6.3%    +2.1pp  EPS -2.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        6.95  19.2x  $    133    29.3%     21.9%    +7.4pp  EPS +12.9%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        6.95  20.7x  $    144    52.4%     60.4%    -8.0pp  EPS +12.9%/yr (FY12-FY21 CAGR); P/E holds its 75th pct
+  XBULL       8.75  22.2x  $    194     9.9%     11.4%    -1.5pp  EPS +26.7%/yr (best 2-yr run FY12-FY21); P/E at its 90th pct
+
+  Proxy EV (2yr): $141  /  Market EV: $144  /  Current: $109
+  Conservative EV (2yr, ④): $127 + $8.12 divs = $136 total value
+  Downside (→ Bear $88): 19.1%   Upside (→ Bull $144): 32.4%   Ratio B 0.59x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $109 the market needs $144 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.68 against a model
+  read of 2.72: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.59x     +17%    +0.04  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.37x     +17%    +0.58  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.02x     +17%    -0.36  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.48x     +17%    +0.22  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.76x     +17%    -0.16  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.59x     +17%    +0.34  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.59x      -0%    +0.24  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.59x     +17%    +0.58  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print (early November) — the next read on the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) (+8.3% now); no revenue guide in numbers to read it against
+  (2) Pre-tax margin — +156.8bp in Q2 2022: fuel and purchased power, O&M, impairments, interest and depreciation against revenue
+  (3) The FY22 adjusted EPS guidance range ($5.30-5.60, the Q4 2021 release) — on a measure that removes only special items: its midpoint $5.45 anchors the multiple
+  (4) The franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) — +8.3% in Q2 2022 ($1,475M to $1,598M): weather, rate cases, the Carolinas and Midwest volumes and O&M
+  (5) Capital return at 20x — dividends paid $3,114M in 2021, no share repurchases (DK92 cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $93  |  ADD below ~$113  |  TRIM above $144
+════════════════════════════════════════════════════════════════════════
+
