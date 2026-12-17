@@ -3734,7 +3734,22 @@ touching either directory.
   offshore words third parties' wind projects); nothing added to the anachronism list; RICH 164, FAIR 32, CHEAP 12 of 208 dates (RICH on
   every date from 2016-01-15, on FY15's $3.30 against falling revenue, then on FY16's $1.75 at 24-30x); the signals at BEAR move 44
   classes, GAAP throughout 32, a five-year window 31, the guides as fields 22; built in a new session without opening the 2008-2013
-  outcomes or findings (retro/README.md, "PEG 2014-2017").
+  outcomes or findings (retro/README.md, "PEG 2014-2017"). From 2018 (a full-data batch, `gen_peg_1821.py` appending to the 2008-2017
+  sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks
+  are four more vintages (the FY2020 10-K omits Item 6, so three statement years, the rest carried; 2016-2017 revenues restated for the
+  revenue recognition standard, as published); GAAP every year (FY17 $3.10 with the $745 million Tax Reform benefit, FY18 $2.83, FY19 $3.33
+  with the Keystone and Conemaugh loss, FY20 $3.76), each kept by the one-off tests on its Q4 release's listed items, now run at their most
+  adverse bounds as the items are pre-tax beside an after-tax Tax Reform line (FY2017: charges at most $307 million against $1,574 million,
+  benefits at most $745 million against $829 million), 2003-2008 keeping the company's operating figures; every operating guide still on the
+  NDT/MTM basis (no field; the 8-K of 2021-08-13's Fossil-sale update and the 2021-09-27 investor conference's FY2022 range "exclusive of
+  results from Fossil" included), so the last full year's GAAP EPS stands on every date; the Q4 2017 and Q4 2020 prints extend the history
+  one Friday each; every release before the open but Q3 2021's; dividends from the 10-Qs, the statement of stockholders' equity's from Q1
+  2019 ($0.45 to $0.51 a quarter); PSEG Fossil (sale pending), Solar Source and Keystone/Conemaugh as published; DURABLE; EV and CRYPTO
+  join the live themes, all seven read on each 10-K's words and out of scope (PSE&G's own EV charging program, its "Energy Cloud" meters,
+  PSEG's own offshore wind interests and the FY2020 10-K's stranded natural gas assets quoted, `theme_reads`, text only); no anachronism
+  added; RICH 208, CHEAP 1 (2020-03-20) of 209 dates, as BEAR is FY2016's -47.0%/yr and the window's median 12.6-14.5x; no tested call
+  moves more than 3 classes (operating EPS throughout, FY2019 at a derived $3.99, a five-year window); built in a new session without
+  opening the 2008-2017 outcomes or findings (retro/README.md, "PEG 2018-2021").
   SRE (Sempra Energy, NYSE: SRE, CIK 1032208), the eighty-seventh ticker, sits in `staging/retrospective/SRE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the PCG
   machinery (`build_sre.py`, `sre_engine.py.tmpl`, `retro/generators/sre/`) for the holding company of San Diego Gas & Electric and
