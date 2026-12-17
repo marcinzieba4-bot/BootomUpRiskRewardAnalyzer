@@ -518,6 +518,372 @@
    "file": "140127.txt",
    "supports": "the share issue to Qatar Holding Luxembourg II (6,16% of the enlarged capital)",
    "registered": "2011-03-14 08:41"
+  },
+  "IB53": {
+   "published": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-19 08:21 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2013: informe trimestral (relevant fact 200599)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=G3a7yfdq3jnMxFpMIKpZ77ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "200599.txt",
+   "supports": "the FY2013 key figures and income statement (the Q4 2013 print) and its EPS of 0,41 on the year-end share count",
+   "registered": "2014-02-19 08:21"
+  },
+  "IB54": {
+   "published": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-19 08:32 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación de resultados 2013 (relevant fact 200603)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2byIgSRlENN5IE8F4hwQiarojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "200603.txt",
+   "supports": "the shareholder remuneration charged to 2013 (0,27 Eur/acción approx.) and the 2013 non-recurring items",
+   "registered": "2014-02-19 08:32"
+  },
+  "IB55": {
+   "published": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-19 09:55 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2014 - 1: Pilares Estratégicos 2014-2016 (relevant fact 200606)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=HoOKZ6h6Vj8LHeGho1qlfLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "200606.txt",
+   "supports": "'Perspectivas 2014-2016': the 2014 estimate of net profit (≈2.300 MM Eur, the FY2014 guide) and the 2014-2016 growth (multi-year, display only)",
+   "registered": "2014-02-19 09:55"
+  },
+  "IB56": {
+   "published": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-18 17:50 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 200588)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=s1txyFSkztWr0Qf0vLqPA7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "200588.txt",
+   "supports": "a buyback programme of up to 0,662% of the share capital, for its redemption",
+   "registered": "2014-02-18 17:50"
+  },
+  "IB57": {
+   "published": "2014-02-24",
+   "release_time": "the CNMV register's publication date 2014-02-21 (the date of the last substitution; no time stated), the PDF's creation 2014-02-19 09:44 UTC and its modification 2014-02-21 09:12 UTC: counted from the next IBE.MC trading day after the latest, 2014-02-21",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2013 (audited annual accounts, CNMV register no. 14868)",
+   "url": "https://www.cnmv.es/AUDITA/2013/14868.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "14868.txt",
+   "supports": "the FY2013 history vintage: 2012 (restated) and 2013 from the consolidated statements; the theme readings"
+  },
+  "IB58": {
+   "published": "2014-04-30",
+   "release_time": "registered with the CNMV 2014-04-30 08:18 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2014: informe trimestral (interim financial information, CNMV nreg 2014057400; relevant fact 204438)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=h8lETmrCryt%2fLXusGZVr71QZwsNOuVNU9conZaB4x3j1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2014057400_1.txt",
+   "supports": "the Q1 2014 income statement (the Q1 2014 print)",
+   "registered": "2014-04-30 08:18"
+  },
+  "IB59": {
+   "published": "2014-07-23",
+   "release_time": "registered with the CNMV 2014-07-23 08:40 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2014: informe trimestral (relevant fact 208833)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=3bPcV%2fvCO%2f6BORm8%2fJJibrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "208833.txt",
+   "supports": "the H1 2014 income statement (the Q2 2014 print)",
+   "registered": "2014-07-23 08:40"
+  },
+  "IB60": {
+   "published": "2014-10-22",
+   "release_time": "registered with the CNMV 2014-10-22 08:21 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2014: informe trimestral (interim financial information, CNMV nreg 2014125531; relevant fact 212523)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=L11RyoJfcQN%2b6Ed1zJ4ccj4sKLTQYql8GgcooC6uv5r1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2014125531_1.txt",
+   "supports": "the 9M 2014 income statement (the Q3 2014 print)",
+   "registered": "2014-10-22 08:21"
+  },
+  "IB61": {
+   "published": "2015-02-18",
+   "release_time": "registered with the CNMV 2015-02-18 08:21 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2014: informe trimestral (relevant fact 218706)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=C7vAtDiFcmuzRWgn5rJB%2brojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "218706.txt",
+   "supports": "the FY2014 income statement (the Q4 2014 print) and its EPS of 0,36 on the year-end share count",
+   "registered": "2015-02-18 08:21"
+  },
+  "IB62": {
+   "published": "2015-02-18",
+   "release_time": "registered with the CNMV 2015-02-18 09:03 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados 2014 (relevant fact 218707)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=weUfyroL2QPk992nHJ7F07ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "218707.txt",
+   "supports": "the shareholder remuneration for 2014 (0,27 Eur por acción, proposed)",
+   "registered": "2015-02-18 09:03"
+  },
+  "IB63": {
+   "published": "2015-02-18",
+   "release_time": "registered with the CNMV 2015-02-17 17:49 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 218696)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=R%2b%2fG4BFwcYlSH8KJAHoEkLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "218696.txt",
+   "supports": "a buyback programme of up to 0,199% of the share capital, for its redemption",
+   "registered": "2015-02-17 17:49"
+  },
+  "IB64": {
+   "published": "2015-02-23",
+   "release_time": "the CNMV register's publication date 2015-02-20 (the date of the last substitution; no time stated), the PDF's creation 2015-02-19 08:30 UTC and its modification 2015-02-19 12:58 UTC: counted from the next IBE.MC trading day after the latest, 2015-02-20",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2014 (audited annual accounts, CNMV register no. 15538)",
+   "url": "https://www.cnmv.es/AUDITA/2014/15538.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "15538.txt",
+   "supports": "the FY2014 history vintage: 2013 (restated) and 2014 from the consolidated statements; the theme readings"
+  },
+  "IB65": {
+   "published": "2015-02-26",
+   "release_time": "registered with the CNMV 2015-02-26 06:58 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, integración de UIL Holdings Corporation en el grupo Iberdrola (relevant fact 219086)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=glzsUIHk%2bbkzGv9TWdVGpLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "219086.txt",
+   "supports": "the agreed merger of UIL Holdings Corporation into a subsidiary of Iberdrola USA, Inc., pending its conditions",
+   "registered": "2015-02-26 06:58"
+  },
+  "IB66": {
+   "published": "2015-04-29",
+   "release_time": "registered with the CNMV 2015-04-29 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2015: informe trimestral (interim financial information, CNMV nreg 2015051385; relevant fact 222041)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=Pu7sRrdQ%2fOJYmgHl7hGyvuPumAu95LrhDWaNGayPvw71xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2015051385_1.txt",
+   "supports": "the Q1 2015 income statement (the Q1 2015 print)",
+   "registered": "2015-04-29 08:15"
+  },
+  "IB67": {
+   "published": "2015-07-22",
+   "release_time": "registered with the CNMV 2015-07-22 08:17 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2015: informe trimestral (relevant fact 226484)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=k2jNIZJsjWHvDXgo%2bXRTT7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "226484.txt",
+   "supports": "the H1 2015 income statement (the Q2 2015 print)",
+   "registered": "2015-07-22 08:17"
+  },
+  "IB68": {
+   "published": "2015-10-21",
+   "release_time": "registered with the CNMV 2015-10-21 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2015: informe trimestral (interim financial information, CNMV nreg 2015117892; relevant fact 229892)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=B1uAKASHHuTnMnuMKJFH4HOGPgld3SxSw6Ct8YeMSzv1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2015117892_1.txt",
+   "supports": "the 9M 2015 income statement (the Q3 2015 print)",
+   "registered": "2015-10-21 08:16"
+  },
+  "IB69": {
+   "published": "2015-12-17",
+   "release_time": "registered with the CNMV 2015-12-17 07:43 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, consumación de la integración de UIL Holdings Corporation en el grupo Iberdrola (relevant fact 232510)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=nFFSjhy%2fhFXt8B%2bN7N%2bt3bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "232510.txt",
+   "supports": "the completion of the UIL Holdings merger on 16 December 2015 (81,5% held by Iberdrola)",
+   "registered": "2015-12-17 07:43"
+  },
+  "IB70": {
+   "published": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-24 08:04 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2015: informe trimestral (relevant fact 235204)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fEc7GS32BlQ1BxjxaWPeTLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "235204.txt",
+   "supports": "the FY2015 income statement (the Q4 2015 print) and its EPS of 0,38 on the year-end share count",
+   "registered": "2016-02-24 08:04"
+  },
+  "IB71": {
+   "published": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-24 08:07 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación de resultados 2015 (relevant fact 235205)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=OpniIk4psAAzFNAXDthqY7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "235205.txt",
+   "supports": "the shareholder remuneration proposed for 2015 (0,28 Eur/acción)",
+   "registered": "2016-02-24 08:07"
+  },
+  "IB72": {
+   "published": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-24 10:00 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Día del Inversor 2016 - 1: 2016-20 Pilares Estratégicos (relevant fact 235219)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=x%2b6HoOdet%2fTY03HSG2lkY7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "235219.txt",
+   "supports": "'Perspectivas 2016-2020': the 2015-2018 and 2015-2020 growth of EBITDA and net profit (multi-year, display only)",
+   "registered": "2016-02-24 10:00"
+  },
+  "IB73": {
+   "published": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-23 17:46 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 235168)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=8xeNyZyL8n4zJFsugN%2bshrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "235168.txt",
+   "supports": "a buyback programme of up to 0,131% of the share capital, for its redemption",
+   "registered": "2016-02-23 17:46"
+  },
+  "IB74": {
+   "published": "2016-02-29",
+   "release_time": "the CNMV register's publication date 2016-02-26 (the date of the last substitution; no time stated), the PDF's creation 2016-02-23 13:45 UTC and its modification 2016-02-25 08:30 UTC: counted from the next IBE.MC trading day after the latest, 2016-02-26",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2015 (audited annual accounts, CNMV register no. 16209)",
+   "url": "https://www.cnmv.es/AUDITA/2015/16209.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "16209.txt",
+   "supports": "the FY2015 history vintage: 2014 (EPS restated) and 2015 from the consolidated statements; the theme readings"
+  },
+  "IB75": {
+   "published": "2016-04-27",
+   "release_time": "registered with the CNMV 2016-04-27 08:23 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2016: informe trimestral (interim financial information, CNMV nreg 2016047704; relevant fact 237851)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gC8PMkgX89wtdCaZrtVL05L2lO6vaSpSGaWCeRN3yz31xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2016047704_1.txt",
+   "supports": "the Q1 2016 income statement (the Q1 2016 print) and its share count at 31 March 2016",
+   "registered": "2016-04-27 08:23"
+  },
+  "IB76": {
+   "published": "2016-04-27",
+   "release_time": "registered with the CNMV 2016-04-27 09:04 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados primer trimestre 2016 (relevant fact 237852)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=aB%2fDWJ3M8i2KmsWAjEdSDbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "237852.txt",
+   "supports": "'Previsión 2016': the results growth of ~5% (the FY2016 guide)",
+   "registered": "2016-04-27 09:04"
+  },
+  "IB77": {
+   "published": "2016-07-20",
+   "release_time": "registered with the CNMV 2016-07-20 08:18 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre 2016: informe trimestral (relevant fact 240966)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=vGLc%2beJykcrcTVUnwo5VtLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "240966.txt",
+   "supports": "the H1 2016 income statement (the Q2 2016 print)",
+   "registered": "2016-07-20 08:18"
+  },
+  "IB78": {
+   "published": "2016-07-20",
+   "release_time": "registered with the CNMV 2016-07-20 09:01 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, presentación de resultados primer semestre 2016 (relevant fact 240971)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=J1ueh9R4YUVQ9vNREs6lYLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "240971.txt",
+   "supports": "'Previsión 2016': net profit to grow faster than EBITDA (~5%), a one-sided bound",
+   "registered": "2016-07-20 09:01"
+  },
+  "IB79": {
+   "published": "2016-10-26",
+   "release_time": "registered with the CNMV 2016-10-26 08:03 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2016: informe trimestral (interim financial information, CNMV nreg 2016117580; relevant fact 244027)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=704znuziduJDb1bshrMvRqteZzJAx%2b%2fYhDvCikdhxp%2f1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2016117580_1.txt",
+   "supports": "the 9M 2016 income statement (the Q3 2016 print)",
+   "registered": "2016-10-26 08:03"
+  },
+  "IB80": {
+   "published": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-22 08:18 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados 2016: informe trimestral (relevant fact 248348)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2b8LLQE7tX7r2PgicWeoZnrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "248348.txt",
+   "supports": "the FY2016 income statement (the Q4 2016 print) and its EPS of 0,43 on the year-end share count",
+   "registered": "2017-02-22 08:18"
+  },
+  "IB81": {
+   "published": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-22 08:57 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, presentación de resultados 2016 (relevant fact 248360)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=C%2fp5obCYB7FdeLXj9GYqJ7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "248360.txt",
+   "supports": "the shareholder remuneration proposed for 2016 (0,31 Eur/acción)",
+   "registered": "2017-02-22 08:57"
+  },
+  "IB82": {
+   "published": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-22 10:56 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, actualización Perspectivas 2016/2020 - 1: Visión Estratégica (relevant fact 248367)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=99EiqCSHC3WIHhbuOSkBP7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "248367.txt",
+   "supports": "the updated 2015-2020 growth of EBITDA and net profit (multi-year, display only)",
+   "registered": "2017-02-22 10:56"
+  },
+  "IB83": {
+   "published": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-21 17:42 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, programa de recompra de acciones (relevant fact 248327)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=RFoLi7QGGxNCS7SIyAJiubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "248327.txt",
+   "supports": "a buyback programme of up to 0,48% of the share capital, for its redemption",
+   "registered": "2017-02-21 17:42"
+  },
+  "IB84": {
+   "published": "2017-02-27",
+   "release_time": "the CNMV register's publication date 2017-02-24 (the date of the last substitution; no time stated), the PDF's creation 2017-02-24 08:42 UTC and its modification 2017-02-24 10:46 UTC: counted from the next IBE.MC trading day after the latest, 2017-02-24",
+   "title": "Iberdrola, S.A., cuentas anuales individuales y consolidadas 2016 (audited annual accounts, CNMV register no. 16782)",
+   "url": "https://www.cnmv.es/AUDITA/2016/16782.pdf",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "16782.txt",
+   "supports": "the FY2016 history vintage: 2015 (EPS restated) and 2016 from the consolidated statements; the theme readings"
+  },
+  "IB85": {
+   "published": "2017-04-26",
+   "release_time": "registered with the CNMV 2017-04-26 08:19 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer trimestre 2017: informe trimestral (interim financial information, CNMV nreg 2017047615; relevant fact 251122)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=YNwnmXwzuYNWTqOg3n9XilLdKTxzda3ZGlMXfLZkYDL1xVx9TYwe6nqlQTLZolJy",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2017047615_1.txt",
+   "supports": "the Q1 2017 income statement (the Q1 2017 print)",
+   "registered": "2017-04-26 08:19"
+  },
+  "IB86": {
+   "published": "2017-07-20",
+   "release_time": "registered with the CNMV 2017-07-20 08:14 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados primer semestre de 2017: informe trimestral (relevant fact 254727)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=%2fQ6YDofDyE%2foVddlZEZ7I7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "254727.txt",
+   "supports": "the H1 2017 income statement (the Q2 2017 print)",
+   "registered": "2017-07-20 08:14"
+  },
+  "IB87": {
+   "published": "2017-11-07",
+   "release_time": "registered with the CNMV 2017-11-07 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, resultados nueve meses 2017: informe trimestral (interim financial information, CNMV nreg 2017122234, a ZIP holding the Spanish and English reports: the Spanish one is read; relevant fact 258282)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=gRcqTKBGlku1A%2fh3kcIql0PV7MirvGZVyOKY%2boFwxAJUEAeRxZR3srt1mVLkRHmQ",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615",
+   "file": "IFI2017122234_1.txt",
+   "supports": "the 9M 2017 income statement (the Q3 2017 print)",
+   "registered": "2017-11-07 08:16"
+  },
+  "IB88": {
+   "published": "2017-06-08",
+   "release_time": "registered with the CNMV 2017-06-08 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, el grupo Neoenergia incorpora la actividad y los negocios de Elektro Holding, S.A. (relevant fact 253046)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=fsZcOcT%2fVZ4jyccP1ySsSbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "253046.txt",
+   "supports": "the agreed incorporation of Elektro into Neoenergia (Iberdrola Energía to hold 52,45%), pending its conditions",
+   "registered": "2017-06-08 08:15"
+  },
+  "IB89": {
+   "published": "2017-08-25",
+   "release_time": "registered with the CNMV 2017-08-25 07:35 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, consumación de la incorporación por Neoenergia, S.A. de la actividad y los negocios de Elektro Holding, S.A. (relevant fact 255938)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=QM8UxFDpSKW1GofdVKVh6bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "listed_on": "https://www.cnmv.es/portal/hr/resultadobusquedahr.aspx?division=3&nif=A-48010615",
+   "file": "255938.txt",
+   "supports": "the completion of Elektro's incorporation into Neoenergia on 24 August 2017 (Iberdrola Energía 52,45%)",
+   "registered": "2017-08-25 07:35"
   }
  },
  "history_vintages": [
@@ -1078,6 +1444,454 @@
      "Iberdrola Group",
      34.201,
      8.1
+    ]
+   ]
+  },
+  {
+   "published": "2014-02-24",
+   "source": "IB57",
+   "sources": [
+    "IB1",
+    "IB2",
+    "IB3",
+    "IB4",
+    "IB24",
+    "IB30",
+    "IB39",
+    "IB46",
+    "IB57"
+   ],
+   "fy_label": "FY13",
+   "eps_normalized": {
+    "2004": 1.328,
+    "2005": 1.534,
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.513,
+    "2011": 0.458,
+    "2012": 0.43,
+    "2013": 0.405
+   },
+   "eps_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2014-02-24"
+   },
+   "eps_source": {
+    "2004": "IB1",
+    "2005": "IB2",
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB39",
+    "2011": "IB46",
+    "2012": "IB57",
+    "2013": "IB57"
+   },
+   "revenue_eur_b": {
+    "2004": 8.724713,
+    "2005": 11.738228,
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034,
+    "2011": 31.648035,
+    "2012": 34.201193,
+    "2013": 32.807922
+   },
+   "diluted_shares_m": {
+    "2004": 900.120211,
+    "2005": 900.988052,
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5595.413282,
+    "2011": 6123.281437,
+    "2012": 6430.935246,
+    "2013": 6345.033154
+   },
+   "shares_published": {
+    "2004": "2006-03-01",
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2014-02-24"
+   },
+   "net_profit_m": {
+    "2004": 1195.628,
+    "2005": 1382.049,
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924,
+    "2011": 2804.545,
+    "2012": 2765.093,
+    "2013": 2571.804
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the Spanish-GAAP accounts of 1997-2004 print no EPS, so the history starts with 2004, the first year the IFRS accounts print",
+   "prev_fy_op_margin": 7.42,
+   "check_pretax_margin": 3.63,
+   "tax_rate": -1.1963,
+   "prev_fy_sales_growth": -4.1,
+   "groups": [
+    [
+     "Iberdrola Group",
+     32.808,
+     -4.1
+    ]
+   ]
+  },
+  {
+   "published": "2015-02-23",
+   "source": "IB64",
+   "sources": [
+    "IB2",
+    "IB3",
+    "IB4",
+    "IB24",
+    "IB30",
+    "IB39",
+    "IB46",
+    "IB57",
+    "IB64"
+   ],
+   "fy_label": "FY14",
+   "eps_normalized": {
+    "2005": 1.534,
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.513,
+    "2011": 0.458,
+    "2012": 0.43,
+    "2013": 0.396,
+    "2014": 0.366
+   },
+   "eps_published": {
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2015-02-23"
+   },
+   "eps_source": {
+    "2005": "IB2",
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB39",
+    "2011": "IB46",
+    "2012": "IB57",
+    "2013": "IB64",
+    "2014": "IB64"
+   },
+   "revenue_eur_b": {
+    "2005": 11.738228,
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034,
+    "2011": 31.648035,
+    "2012": 34.201193,
+    "2013": 31.077112,
+    "2014": 30.03227
+   },
+   "diluted_shares_m": {
+    "2005": 900.988052,
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5595.413282,
+    "2011": 6123.281437,
+    "2012": 6430.935246,
+    "2013": 6493.436268,
+    "2014": 6356.640674
+   },
+   "shares_published": {
+    "2005": "2007-03-02",
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2015-02-23"
+   },
+   "net_profit_m": {
+    "2005": 1382.049,
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924,
+    "2011": 2804.545,
+    "2012": 2765.093,
+    "2013": 2571.804,
+    "2014": 2326.516
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 13.12,
+   "check_pretax_margin": 10.66,
+   "tax_rate": 0.2614,
+   "prev_fy_sales_growth": -3.4,
+   "groups": [
+    [
+     "Iberdrola Group",
+     30.032,
+     -3.4
+    ]
+   ]
+  },
+  {
+   "published": "2016-02-29",
+   "source": "IB74",
+   "sources": [
+    "IB3",
+    "IB4",
+    "IB24",
+    "IB30",
+    "IB39",
+    "IB46",
+    "IB57",
+    "IB64",
+    "IB74"
+   ],
+   "fy_label": "FY15",
+   "eps_normalized": {
+    "2006": 0.461,
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.513,
+    "2011": 0.458,
+    "2012": 0.43,
+    "2013": 0.396,
+    "2014": 0.359,
+    "2015": 0.381
+   },
+   "eps_published": {
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2016-02-29"
+   },
+   "eps_source": {
+    "2006": "IB3",
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB39",
+    "2011": "IB46",
+    "2012": "IB57",
+    "2013": "IB64",
+    "2014": "IB74",
+    "2015": "IB74"
+   },
+   "revenue_eur_b": {
+    "2006": 11.017408,
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034,
+    "2011": 31.648035,
+    "2012": 34.201193,
+    "2013": 31.077112,
+    "2014": 30.03227,
+    "2015": 31.418693
+   },
+   "diluted_shares_m": {
+    "2006": 3604.735106,
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5595.413282,
+    "2011": 6123.281437,
+    "2012": 6430.935246,
+    "2013": 6493.436268,
+    "2014": 6487.244422,
+    "2015": 6351.224068
+   },
+   "shares_published": {
+    "2006": "2008-03-17",
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2016-02-29"
+   },
+   "net_profit_m": {
+    "2006": 1660.256,
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924,
+    "2011": 2804.545,
+    "2012": 2765.093,
+    "2013": 2571.804,
+    "2014": 2326.516,
+    "2015": 2421.578
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 12.19,
+   "check_pretax_margin": 9.51,
+   "tax_rate": 0.1765,
+   "prev_fy_sales_growth": 4.6,
+   "groups": [
+    [
+     "Iberdrola Group",
+     31.419,
+     4.6
+    ]
+   ]
+  },
+  {
+   "published": "2017-02-27",
+   "source": "IB84",
+   "sources": [
+    "IB4",
+    "IB24",
+    "IB30",
+    "IB39",
+    "IB46",
+    "IB57",
+    "IB64",
+    "IB74",
+    "IB84"
+   ],
+   "fy_label": "FY16",
+   "eps_normalized": {
+    "2007": 0.525,
+    "2008": 0.584,
+    "2009": 0.532,
+    "2010": 0.513,
+    "2011": 0.458,
+    "2012": 0.43,
+    "2013": 0.396,
+    "2014": 0.359,
+    "2015": 0.368,
+    "2016": 0.421
+   },
+   "eps_published": {
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2017-02-27"
+   },
+   "eps_source": {
+    "2007": "IB4",
+    "2008": "IB24",
+    "2009": "IB30",
+    "2010": "IB39",
+    "2011": "IB46",
+    "2012": "IB57",
+    "2013": "IB64",
+    "2014": "IB74",
+    "2015": "IB84",
+    "2016": "IB84"
+   },
+   "revenue_eur_b": {
+    "2007": 17.468037,
+    "2008": 25.196172,
+    "2009": 25.891938,
+    "2010": 30.431034,
+    "2011": 31.648035,
+    "2012": 34.201193,
+    "2013": 31.077112,
+    "2014": 30.03227,
+    "2015": 31.418693,
+    "2016": 29.215382
+   },
+   "diluted_shares_m": {
+    "2007": 4482.841867,
+    "2008": 4894.890845,
+    "2009": 5307.691548,
+    "2010": 5595.413282,
+    "2011": 6123.281437,
+    "2012": 6430.935246,
+    "2013": 6493.436268,
+    "2014": 6487.244422,
+    "2015": 6577.621456,
+    "2016": 6427.568701
+   },
+   "shares_published": {
+    "2007": "2009-02-23",
+    "2008": "2010-03-01",
+    "2009": "2011-02-28",
+    "2010": "2012-02-24",
+    "2011": "2013-03-06",
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2017-02-27"
+   },
+   "net_profit_m": {
+    "2007": 2353.736,
+    "2008": 2860.606,
+    "2009": 2824.335,
+    "2010": 2870.924,
+    "2011": 2804.545,
+    "2012": 2765.093,
+    "2013": 2571.804,
+    "2014": 2326.516,
+    "2015": 2421.578,
+    "2016": 2704.983
+   },
+   "eps_basis": "IFRS earnings per share (basic and diluted: the notes state they coincide), each year from the latest accounts that report it; the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 15.59,
+   "check_pretax_margin": 12.83,
+   "tax_rate": 0.2414,
+   "prev_fy_sales_growth": -7.0,
+   "groups": [
+    [
+     "Iberdrola Group",
+     29.215,
+     -7.0
     ]
    ]
   }
@@ -3098,6 +3912,1214 @@
    "ptm_bp": -146.8,
    "np_pct": -6.0,
    "next_print": "the FY2013 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-19",
+   "source": "IB53",
+   "release": "2014-02-19",
+   "release_time": "registered with the CNMV 2014-02-19 08:21 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2013 (twelve months)",
+    "source": "IB53",
+    "rev": [
+     32807.9,
+     34201.2
+    ],
+    "gm": [
+     12576.7,
+     12578.1
+    ],
+    "ebit": [
+     2434.7,
+     4376.9
+    ],
+    "pbt": [
+     1190.0,
+     2965.1
+    ],
+    "np": [
+     2571.8,
+     2765.1
+    ]
+   },
+   "derived": "Q4 2013 is FY2013 (twelve months) (IB53) less 9M 2013 (nine months) (IB50), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 8591.1,
+    "rev_prior_m": 8965.6,
+    "gm_m": 3117.5,
+    "gm_prior_m": 3286.5,
+    "ebit_m": 799.9,
+    "ebit_prior_m": 946.4,
+    "pbt_m": 438.7,
+    "pbt_prior_m": 576.5,
+    "np_m": 297.0,
+    "np_prior_m": 420.6
+   },
+   "ytd_prev": {
+    "period": "9M 2013 (nine months)",
+    "source": "IB50",
+    "rev": [
+     24216.8,
+     25235.6
+    ],
+    "gm": [
+     9459.2,
+     9291.6
+    ],
+    "ebit": [
+     1634.8,
+     3430.5
+    ],
+    "pbt": [
+     751.3,
+     2388.6
+    ],
+    "np": [
+     2274.8,
+     2344.5
+    ]
+   },
+   "sales_b": 8.5911,
+   "sales_pct": -4.2,
+   "gm_pct": -5.1,
+   "opm": 9.31,
+   "opm_bp": -124.5,
+   "ptm": 5.11,
+   "ptm_bp": -132.4,
+   "np_pct": -29.4,
+   "next_print": "the Q1 2014 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 0.41,
+    "revenue_eur_b": 32.8079,
+    "diluted_shares_m": 6239.975,
+    "sales_growth": -4.1,
+    "net_profit_m": 2571.8,
+    "normalization_note": "FY2013 EPS €0.41 from the Q4 2013 report (IB53), 'Beneficio por acción (6.239.975.000 acc. a 31/12/13 y 6.138.893.000 acc. a 31/12/2012)': net profit over the year-end share count, as the report prints it, until the FY2013 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-30",
+   "source": "IB58",
+   "release": "2014-04-30",
+   "release_time": "registered with the CNMV 2014-04-30 08:18 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2014 (three months)",
+    "source": "IB58",
+    "rev": [
+     8325.0,
+     8743.3
+    ],
+    "gm": [
+     3386.3,
+     3353.0
+    ],
+    "ebit": [
+     1438.3,
+     1414.3
+    ],
+    "pbt": [
+     1323.6,
+     1218.7
+    ],
+    "np": [
+     952.6,
+     878.6
+    ]
+   },
+   "derived": "Q1 2014 is the document's three months",
+   "raw": {
+    "rev_m": 8325.0,
+    "rev_prior_m": 8743.3,
+    "gm_m": 3386.3,
+    "gm_prior_m": 3353.0,
+    "ebit_m": 1438.3,
+    "ebit_prior_m": 1414.3,
+    "pbt_m": 1323.6,
+    "pbt_prior_m": 1218.7,
+    "np_m": 952.6,
+    "np_prior_m": 878.6
+   },
+   "sales_b": 8.325,
+   "sales_pct": -4.8,
+   "gm_pct": 1.0,
+   "opm": 17.28,
+   "opm_bp": 110.1,
+   "ptm": 15.9,
+   "ptm_bp": 196.0,
+   "np_pct": 8.4,
+   "next_print": "the H1 2014 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-23",
+   "source": "IB59",
+   "release": "2014-07-23",
+   "release_time": "registered with the CNMV 2014-07-23 08:40 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2014 (six months)",
+    "source": "IB59",
+    "rev": [
+     15185.4,
+     15893.7
+    ],
+    "gm": [
+     6170.8,
+     6218.0
+    ],
+    "ebit": [
+     2359.1,
+     672.9
+    ],
+    "pbt": [
+     2155.1,
+     240.0
+    ],
+    "np": [
+     1503.1,
+     1728.0
+    ]
+   },
+   "derived": "Q2 2014 is H1 2014 (six months) (IB59) less Q1 2014 (three months) (IB58), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 6860.4,
+    "rev_prior_m": 7150.4,
+    "gm_m": 2784.5,
+    "gm_prior_m": 2865.0,
+    "ebit_m": 920.8,
+    "ebit_prior_m": -741.4,
+    "pbt_m": 831.5,
+    "pbt_prior_m": -978.7,
+    "np_m": 550.5,
+    "np_prior_m": 849.4
+   },
+   "ytd_prev": {
+    "period": "Q1 2014 (three months)",
+    "source": "IB58",
+    "rev": [
+     8325.0,
+     8743.3
+    ],
+    "gm": [
+     3386.3,
+     3353.0
+    ],
+    "ebit": [
+     1438.3,
+     1414.3
+    ],
+    "pbt": [
+     1323.6,
+     1218.7
+    ],
+    "np": [
+     952.6,
+     878.6
+    ]
+   },
+   "sales_b": 6.8604,
+   "sales_pct": -4.1,
+   "gm_pct": -2.8,
+   "opm": 13.42,
+   "opm_bp": 2379.1,
+   "ptm": 12.12,
+   "ptm_bp": 2580.8,
+   "np_pct": -35.2,
+   "next_print": "the 9M 2014 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-22",
+   "source": "IB60",
+   "release": "2014-10-22",
+   "release_time": "registered with the CNMV 2014-10-22 08:21 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2014 (nine months)",
+    "source": "IB60",
+    "rev": [
+     22196.8,
+     22901.0
+    ],
+    "gm": [
+     8874.2,
+     8832.9
+    ],
+    "ebit": [
+     3073.9,
+     1376.3
+    ],
+    "pbt": [
+     2604.7,
+     687.7
+    ],
+    "np": [
+     1831.3,
+     2274.8
+    ]
+   },
+   "derived": "Q3 2014 is 9M 2014 (nine months) (IB60) less H1 2014 (six months) (IB59), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7011.4,
+    "rev_prior_m": 7007.3,
+    "gm_m": 2703.4,
+    "gm_prior_m": 2614.9,
+    "ebit_m": 714.8,
+    "ebit_prior_m": 703.4,
+    "pbt_m": 449.6,
+    "pbt_prior_m": 447.7,
+    "np_m": 328.2,
+    "np_prior_m": 546.8
+   },
+   "ytd_prev": {
+    "period": "H1 2014 (six months)",
+    "source": "IB59",
+    "rev": [
+     15185.4,
+     15893.7
+    ],
+    "gm": [
+     6170.8,
+     6218.0
+    ],
+    "ebit": [
+     2359.1,
+     672.9
+    ],
+    "pbt": [
+     2155.1,
+     240.0
+    ],
+    "np": [
+     1503.1,
+     1728.0
+    ]
+   },
+   "sales_b": 7.0114,
+   "sales_pct": 0.1,
+   "gm_pct": 3.4,
+   "opm": 10.19,
+   "opm_bp": 15.7,
+   "ptm": 6.41,
+   "ptm_bp": 2.3,
+   "np_pct": -40.0,
+   "next_print": "the FY2014 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-18",
+   "source": "IB61",
+   "release": "2015-02-18",
+   "release_time": "registered with the CNMV 2015-02-18 08:21 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2014 (twelve months)",
+    "source": "IB61",
+    "rev": [
+     30032.3,
+     31077.1
+    ],
+    "gm": [
+     12179.5,
+     11781.9
+    ],
+    "ebit": [
+     3940.9,
+     2219.5
+    ],
+    "pbt": [
+     3201.8,
+     1136.1
+    ],
+    "np": [
+     2326.5,
+     2571.8
+    ]
+   },
+   "derived": "Q4 2014 is FY2014 (twelve months) (IB61) less 9M 2014 (nine months) (IB60), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7835.5,
+    "rev_prior_m": 8176.1,
+    "gm_m": 3305.3,
+    "gm_prior_m": 2949.0,
+    "ebit_m": 867.0,
+    "ebit_prior_m": 843.2,
+    "pbt_m": 597.1,
+    "pbt_prior_m": 448.4,
+    "np_m": 495.2,
+    "np_prior_m": 297.0
+   },
+   "ytd_prev": {
+    "period": "9M 2014 (nine months)",
+    "source": "IB60",
+    "rev": [
+     22196.8,
+     22901.0
+    ],
+    "gm": [
+     8874.2,
+     8832.9
+    ],
+    "ebit": [
+     3073.9,
+     1376.3
+    ],
+    "pbt": [
+     2604.7,
+     687.7
+    ],
+    "np": [
+     1831.3,
+     2274.8
+    ]
+   },
+   "sales_b": 7.8355,
+   "sales_pct": -4.2,
+   "gm_pct": 12.1,
+   "opm": 11.07,
+   "opm_bp": 75.2,
+   "ptm": 7.62,
+   "ptm_bp": 213.6,
+   "np_pct": 66.7,
+   "next_print": "the Q1 2015 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 0.36,
+    "revenue_eur_b": 30.0323,
+    "diluted_shares_m": 6388.483,
+    "sales_growth": -3.4,
+    "net_profit_m": 2326.5,
+    "normalization_note": "FY2014 EPS €0.36 from the Q4 2014 report (IB61), 'Beneficio por acción (6.388.483.000 acc. a 31/12/14 y 6.239.975.000 acc. a 31/12/2013)': net profit over the year-end share count, as the report prints it, until the FY2014 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-29",
+   "source": "IB66",
+   "release": "2015-04-29",
+   "release_time": "registered with the CNMV 2015-04-29 08:15 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2015 (three months)",
+    "source": "IB66",
+    "rev": [
+     8780.7,
+     8325.0
+    ],
+    "gm": [
+     3613.7,
+     3383.3
+    ],
+    "ebit": [
+     1343.8,
+     1275.6
+    ],
+    "pbt": [
+     1139.1,
+     1159.7
+    ],
+    "np": [
+     840.8,
+     847.0
+    ]
+   },
+   "derived": "Q1 2015 is the document's three months",
+   "raw": {
+    "rev_m": 8780.7,
+    "rev_prior_m": 8325.0,
+    "gm_m": 3613.7,
+    "gm_prior_m": 3383.3,
+    "ebit_m": 1343.8,
+    "ebit_prior_m": 1275.6,
+    "pbt_m": 1139.1,
+    "pbt_prior_m": 1159.7,
+    "np_m": 840.8,
+    "np_prior_m": 847.0
+   },
+   "sales_b": 8.7807,
+   "sales_pct": 5.5,
+   "gm_pct": 6.8,
+   "opm": 15.3,
+   "opm_bp": -1.9,
+   "ptm": 12.97,
+   "ptm_bp": -95.8,
+   "np_pct": -0.7,
+   "next_print": "the H1 2015 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-22",
+   "source": "IB67",
+   "release": "2015-07-22",
+   "release_time": "registered with the CNMV 2015-07-22 08:17 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2015 (six months)",
+    "source": "IB67",
+    "rev": [
+     16125.6,
+     15185.4
+    ],
+    "gm": [
+     6634.0,
+     6168.9
+    ],
+    "ebit": [
+     2168.1,
+     2203.6
+    ],
+    "pbt": [
+     1755.7,
+     1997.2
+    ],
+    "np": [
+     1505.9,
+     1402.1
+    ]
+   },
+   "derived": "Q2 2015 is H1 2015 (six months) (IB67) less Q1 2015 (three months) (IB66), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7344.9,
+    "rev_prior_m": 6860.4,
+    "gm_m": 3020.3,
+    "gm_prior_m": 2785.6,
+    "ebit_m": 824.3,
+    "ebit_prior_m": 928.0,
+    "pbt_m": 616.6,
+    "pbt_prior_m": 837.5,
+    "np_m": 665.1,
+    "np_prior_m": 555.1
+   },
+   "ytd_prev": {
+    "period": "Q1 2015 (three months)",
+    "source": "IB66",
+    "rev": [
+     8780.7,
+     8325.0
+    ],
+    "gm": [
+     3613.7,
+     3383.3
+    ],
+    "ebit": [
+     1343.8,
+     1275.6
+    ],
+    "pbt": [
+     1139.1,
+     1159.7
+    ],
+    "np": [
+     840.8,
+     847.0
+    ]
+   },
+   "sales_b": 7.3449,
+   "sales_pct": 7.1,
+   "gm_pct": 8.4,
+   "opm": 11.22,
+   "opm_bp": -230.4,
+   "ptm": 8.39,
+   "ptm_bp": -381.3,
+   "np_pct": 19.8,
+   "next_print": "the 9M 2015 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-21",
+   "source": "IB68",
+   "release": "2015-10-21",
+   "release_time": "registered with the CNMV 2015-10-21 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2015 (nine months)",
+    "source": "IB68",
+    "rev": [
+     23689.6,
+     22196.8
+    ],
+    "gm": [
+     9523.9,
+     8873.1
+    ],
+    "ebit": [
+     3027.7,
+     2995.4
+    ],
+    "pbt": [
+     2374.9,
+     2525.0
+    ],
+    "np": [
+     1919.7,
+     1780.4
+    ]
+   },
+   "derived": "Q3 2015 is 9M 2015 (nine months) (IB68) less H1 2015 (six months) (IB67), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7564.0,
+    "rev_prior_m": 7011.4,
+    "gm_m": 2889.9,
+    "gm_prior_m": 2704.2,
+    "ebit_m": 859.6,
+    "ebit_prior_m": 791.8,
+    "pbt_m": 619.2,
+    "pbt_prior_m": 527.8,
+    "np_m": 413.8,
+    "np_prior_m": 378.3
+   },
+   "ytd_prev": {
+    "period": "H1 2015 (six months)",
+    "source": "IB67",
+    "rev": [
+     16125.6,
+     15185.4
+    ],
+    "gm": [
+     6634.0,
+     6168.9
+    ],
+    "ebit": [
+     2168.1,
+     2203.6
+    ],
+    "pbt": [
+     1755.7,
+     1997.2
+    ],
+    "np": [
+     1505.9,
+     1402.1
+    ]
+   },
+   "sales_b": 7.564,
+   "sales_pct": 7.9,
+   "gm_pct": 6.9,
+   "opm": 11.36,
+   "opm_bp": 7.1,
+   "ptm": 8.19,
+   "ptm_bp": 65.8,
+   "np_pct": 9.4,
+   "next_print": "the FY2015 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-24",
+   "source": "IB70",
+   "release": "2016-02-24",
+   "release_time": "registered with the CNMV 2016-02-24 08:04 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2015 (twelve months)",
+    "source": "IB70",
+    "rev": [
+     31418.7,
+     30032.3
+    ],
+    "gm": [
+     12842.7,
+     12179.5
+    ],
+    "ebit": [
+     3829.3,
+     3940.9
+    ],
+    "pbt": [
+     2986.6,
+     3201.8
+    ],
+    "np": [
+     2421.6,
+     2326.5
+    ]
+   },
+   "derived": "Q4 2015 is FY2015 (twelve months) (IB70) less 9M 2015 (nine months) (IB68), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7729.1,
+    "rev_prior_m": 7835.5,
+    "gm_m": 3318.8,
+    "gm_prior_m": 3306.4,
+    "ebit_m": 801.6,
+    "ebit_prior_m": 945.5,
+    "pbt_m": 611.7,
+    "pbt_prior_m": 676.8,
+    "np_m": 501.9,
+    "np_prior_m": 546.1
+   },
+   "ytd_prev": {
+    "period": "9M 2015 (nine months)",
+    "source": "IB68",
+    "rev": [
+     23689.6,
+     22196.8
+    ],
+    "gm": [
+     9523.9,
+     8873.1
+    ],
+    "ebit": [
+     3027.7,
+     2995.4
+    ],
+    "pbt": [
+     2374.9,
+     2525.0
+    ],
+    "np": [
+     1919.7,
+     1780.4
+    ]
+   },
+   "sales_b": 7.7291,
+   "sales_pct": -1.4,
+   "gm_pct": 0.4,
+   "opm": 10.37,
+   "opm_bp": -169.6,
+   "ptm": 7.91,
+   "ptm_bp": -72.3,
+   "np_pct": -8.1,
+   "next_print": "the Q1 2016 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 0.38,
+    "revenue_eur_b": 31.4187,
+    "diluted_shares_m": 6336.87,
+    "sales_growth": 4.6,
+    "net_profit_m": 2421.6,
+    "normalization_note": "FY2015 EPS €0.38 from the Q4 2015 report (IB70), 'Beneficio por acción (6.336.870.000 acc. a 31/12/15 y 6.388.483.000 acc. a 31/12/14)': net profit over the year-end share count, as the report prints it, until the FY2015 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-27",
+   "source": "IB75",
+   "release": "2016-04-27",
+   "release_time": "registered with the CNMV 2016-04-27 08:23 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2016 (three months)",
+    "source": "IB75",
+    "rev": [
+     8184.8,
+     8780.7
+    ],
+    "gm": [
+     3649.9,
+     3613.7
+    ],
+    "ebit": [
+     1249.5,
+     1343.8
+    ],
+    "pbt": [
+     1148.5,
+     1139.1
+    ],
+    "np": [
+     868.7,
+     840.8
+    ]
+   },
+   "derived": "Q1 2016 is the document's three months",
+   "raw": {
+    "rev_m": 8184.8,
+    "rev_prior_m": 8780.7,
+    "gm_m": 3649.9,
+    "gm_prior_m": 3613.7,
+    "ebit_m": 1249.5,
+    "ebit_prior_m": 1343.8,
+    "pbt_m": 1148.5,
+    "pbt_prior_m": 1139.1,
+    "np_m": 868.7,
+    "np_prior_m": 840.8
+   },
+   "sales_b": 8.1848,
+   "sales_pct": -6.8,
+   "gm_pct": 1.0,
+   "opm": 15.27,
+   "opm_bp": -3.8,
+   "ptm": 14.03,
+   "ptm_bp": 105.9,
+   "np_pct": 3.3,
+   "next_print": "the H1 2016 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-20",
+   "source": "IB77",
+   "release": "2016-07-20",
+   "release_time": "registered with the CNMV 2016-07-20 08:18 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2016 (six months)",
+    "source": "IB77",
+    "rev": [
+     14898.0,
+     16125.6
+    ],
+    "gm": [
+     6776.3,
+     6634.0
+    ],
+    "ebit": [
+     2253.6,
+     2168.1
+    ],
+    "pbt": [
+     1971.0,
+     1755.7
+    ],
+    "np": [
+     1456.7,
+     1505.9
+    ]
+   },
+   "derived": "Q2 2016 is H1 2016 (six months) (IB77) less Q1 2016 (three months) (IB75), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 6713.2,
+    "rev_prior_m": 7344.9,
+    "gm_m": 3126.4,
+    "gm_prior_m": 3020.3,
+    "ebit_m": 1004.1,
+    "ebit_prior_m": 824.3,
+    "pbt_m": 822.5,
+    "pbt_prior_m": 616.6,
+    "np_m": 588.0,
+    "np_prior_m": 665.1
+   },
+   "ytd_prev": {
+    "period": "Q1 2016 (three months)",
+    "source": "IB75",
+    "rev": [
+     8184.8,
+     8780.7
+    ],
+    "gm": [
+     3649.9,
+     3613.7
+    ],
+    "ebit": [
+     1249.5,
+     1343.8
+    ],
+    "pbt": [
+     1148.5,
+     1139.1
+    ],
+    "np": [
+     868.7,
+     840.8
+    ]
+   },
+   "sales_b": 6.7132,
+   "sales_pct": -8.6,
+   "gm_pct": 3.5,
+   "opm": 14.96,
+   "opm_bp": 373.4,
+   "ptm": 12.25,
+   "ptm_bp": 385.7,
+   "np_pct": -11.6,
+   "next_print": "the 9M 2016 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-26",
+   "source": "IB79",
+   "release": "2016-10-26",
+   "release_time": "registered with the CNMV 2016-10-26 08:03 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2016 (nine months)",
+    "source": "IB79",
+    "rev": [
+     21537.7,
+     23689.6
+    ],
+    "gm": [
+     9740.5,
+     9523.9
+    ],
+    "ebit": [
+     3257.3,
+     3027.7
+    ],
+    "pbt": [
+     2763.9,
+     2374.9
+    ],
+    "np": [
+     2041.7,
+     1919.7
+    ]
+   },
+   "derived": "Q3 2016 is 9M 2016 (nine months) (IB79) less H1 2016 (six months) (IB77), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 6639.7,
+    "rev_prior_m": 7564.0,
+    "gm_m": 2964.2,
+    "gm_prior_m": 2889.9,
+    "ebit_m": 1003.7,
+    "ebit_prior_m": 859.6,
+    "pbt_m": 792.9,
+    "pbt_prior_m": 619.2,
+    "np_m": 585.0,
+    "np_prior_m": 413.8
+   },
+   "ytd_prev": {
+    "period": "H1 2016 (six months)",
+    "source": "IB77",
+    "rev": [
+     14898.0,
+     16125.6
+    ],
+    "gm": [
+     6776.3,
+     6634.0
+    ],
+    "ebit": [
+     2253.6,
+     2168.1
+    ],
+    "pbt": [
+     1971.0,
+     1755.7
+    ],
+    "np": [
+     1456.7,
+     1505.9
+    ]
+   },
+   "sales_b": 6.6397,
+   "sales_pct": -12.2,
+   "gm_pct": 2.6,
+   "opm": 15.12,
+   "opm_bp": 375.2,
+   "ptm": 11.94,
+   "ptm_bp": 375.6,
+   "np_pct": 41.4,
+   "next_print": "the FY2016 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-22",
+   "source": "IB80",
+   "release": "2017-02-22",
+   "release_time": "registered with the CNMV 2017-02-22 08:18 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2016 (twelve months)",
+    "source": "IB80",
+    "rev": [
+     29215.4,
+     31418.7
+    ],
+    "gm": [
+     12916.2,
+     12842.7
+    ],
+    "ebit": [
+     4554.0,
+     3829.3
+    ],
+    "pbt": [
+     3747.5,
+     2986.6
+    ],
+    "np": [
+     2705.0,
+     2421.6
+    ]
+   },
+   "derived": "Q4 2016 is FY2016 (twelve months) (IB80) less 9M 2016 (nine months) (IB79), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7677.7,
+    "rev_prior_m": 7729.1,
+    "gm_m": 3175.7,
+    "gm_prior_m": 3318.8,
+    "ebit_m": 1296.7,
+    "ebit_prior_m": 801.6,
+    "pbt_m": 983.6,
+    "pbt_prior_m": 611.7,
+    "np_m": 663.3,
+    "np_prior_m": 501.9
+   },
+   "ytd_prev": {
+    "period": "9M 2016 (nine months)",
+    "source": "IB79",
+    "rev": [
+     21537.7,
+     23689.6
+    ],
+    "gm": [
+     9740.5,
+     9523.9
+    ],
+    "ebit": [
+     3257.3,
+     3027.7
+    ],
+    "pbt": [
+     2763.9,
+     2374.9
+    ],
+    "np": [
+     2041.7,
+     1919.7
+    ]
+   },
+   "sales_b": 7.6777,
+   "sales_pct": -0.7,
+   "gm_pct": -4.3,
+   "opm": 16.89,
+   "opm_bp": 651.8,
+   "ptm": 12.81,
+   "ptm_bp": 489.7,
+   "np_pct": 32.2,
+   "next_print": "the Q1 2017 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 0.43,
+    "revenue_eur_b": 29.2154,
+    "diluted_shares_m": 6362.079,
+    "sales_growth": -7.0,
+    "net_profit_m": 2705.0,
+    "normalization_note": "FY2016 EPS €0.43 from the Q4 2016 report (IB80), 'Beneficio por acción (6.336.870.000 acc. a 31/12/15 y 6.362.079.000 acc. a 31/12/2016)': net profit over the year-end share count, as the report prints it, until the FY2016 accounts' weighted-average figure"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-26",
+   "source": "IB85",
+   "release": "2017-04-26",
+   "release_time": "registered with the CNMV 2017-04-26 08:19 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2017 (three months)",
+    "source": "IB85",
+    "rev": [
+     8289.5,
+     8184.8
+    ],
+    "gm": [
+     3566.4,
+     3649.9
+    ],
+    "ebit": [
+     1027.0,
+     1249.5
+    ],
+    "pbt": [
+     1105.3,
+     1148.5
+    ],
+    "np": [
+     827.6,
+     868.7
+    ]
+   },
+   "derived": "Q1 2017 is the document's three months",
+   "raw": {
+    "rev_m": 8289.5,
+    "rev_prior_m": 8184.8,
+    "gm_m": 3566.4,
+    "gm_prior_m": 3649.9,
+    "ebit_m": 1027.0,
+    "ebit_prior_m": 1249.5,
+    "pbt_m": 1105.3,
+    "pbt_prior_m": 1148.5,
+    "np_m": 827.6,
+    "np_prior_m": 868.7
+   },
+   "sales_b": 8.2895,
+   "sales_pct": 1.3,
+   "gm_pct": -2.3,
+   "opm": 12.39,
+   "opm_bp": -287.7,
+   "ptm": 13.33,
+   "ptm_bp": -69.8,
+   "np_pct": -4.7,
+   "next_print": "the H1 2017 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-20",
+   "source": "IB86",
+   "release": "2017-07-20",
+   "release_time": "registered with the CNMV 2017-07-20 08:14 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2017 (six months)",
+    "source": "IB86",
+    "rev": [
+     15168.8,
+     14898.0
+    ],
+    "gm": [
+     6851.0,
+     6776.3
+    ],
+    "ebit": [
+     2116.5,
+     2253.6
+    ],
+    "pbt": [
+     1989.7,
+     1971.0
+    ],
+    "np": [
+     1518.4,
+     1456.7
+    ]
+   },
+   "derived": "Q2 2017 is H1 2017 (six months) (IB86) less Q1 2017 (three months) (IB85), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 6879.3,
+    "rev_prior_m": 6713.2,
+    "gm_m": 3284.6,
+    "gm_prior_m": 3126.4,
+    "ebit_m": 1089.5,
+    "ebit_prior_m": 1004.1,
+    "pbt_m": 884.4,
+    "pbt_prior_m": 822.5,
+    "np_m": 690.8,
+    "np_prior_m": 588.0
+   },
+   "ytd_prev": {
+    "period": "Q1 2017 (three months)",
+    "source": "IB85",
+    "rev": [
+     8289.5,
+     8184.8
+    ],
+    "gm": [
+     3566.4,
+     3649.9
+    ],
+    "ebit": [
+     1027.0,
+     1249.5
+    ],
+    "pbt": [
+     1105.3,
+     1148.5
+    ],
+    "np": [
+     827.6,
+     868.7
+    ]
+   },
+   "sales_b": 6.8793,
+   "sales_pct": 2.5,
+   "gm_pct": 5.1,
+   "opm": 15.84,
+   "opm_bp": 88.0,
+   "ptm": 12.86,
+   "ptm_bp": 60.4,
+   "np_pct": 17.5,
+   "next_print": "the 9M 2017 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-11-07",
+   "source": "IB87",
+   "release": "2017-11-07",
+   "release_time": "registered with the CNMV 2017-11-07 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2017 (nine months)",
+    "source": "IB87",
+    "rev": [
+     22284.7,
+     21537.7
+    ],
+    "gm": [
+     9760.4,
+     9740.5
+    ],
+    "ebit": [
+     2953.7,
+     3257.3
+    ],
+    "pbt": [
+     3083.1,
+     2763.9
+    ],
+    "np": [
+     2416.6,
+     2041.7
+    ]
+   },
+   "derived": "Q3 2017 is 9M 2017 (nine months) (IB87) less H1 2017 (six months) (IB86), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 7115.9,
+    "rev_prior_m": 6639.7,
+    "gm_m": 2909.4,
+    "gm_prior_m": 2964.2,
+    "ebit_m": 837.2,
+    "ebit_prior_m": 1003.7,
+    "pbt_m": 1093.4,
+    "pbt_prior_m": 792.9,
+    "np_m": 898.2,
+    "np_prior_m": 585.0
+   },
+   "ytd_prev": {
+    "period": "H1 2017 (six months)",
+    "source": "IB86",
+    "rev": [
+     15168.8,
+     14898.0
+    ],
+    "gm": [
+     6851.0,
+     6776.3
+    ],
+    "ebit": [
+     2116.5,
+     2253.6
+    ],
+    "pbt": [
+     1989.7,
+     1971.0
+    ],
+    "np": [
+     1518.4,
+     1456.7
+    ]
+   },
+   "sales_b": 7.1159,
+   "sales_pct": 7.2,
+   "gm_pct": -1.8,
+   "opm": 11.77,
+   "opm_bp": -335.1,
+   "ptm": 15.37,
+   "ptm_bp": 342.4,
+   "np_pct": 53.5,
+   "next_print": "the FY2017 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
   }
  ],
  "eps_guides": [
@@ -3134,6 +5156,41 @@
    "shares_source": "IB47",
    "quote": "EBITDA y Beneficio Neto: Entre 0% y ‐5% vs. 2012",
    "note": "the 'Perspectivas 2012-2014' table's 2013 column for EBITDA and net profit, a range: its midpoint on FY2012's net profit (€2,840.7M, IB44) over the 6,281.184M shares of the Q1 2013 report (IB47)"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-19",
+   "source": "IB55",
+   "doc": "Investor Day 2014 presentation",
+   "kind": "np_point",
+   "np_m": 2300.0,
+   "shares_m": 6239.975,
+   "shares_source": "IB53",
+   "quote": "Perspectivas 2014-2016: 2014e B. Neto ≈2.300 MM Eur",
+   "note": "the 2014 estimate of net profit, '≈2.300' MM Eur (a point, the 'approximately' rule), over the 6,239.975M year-end shares of the Q4 2013 report (IB53), the latest print that day"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-27",
+   "source": "IB76",
+   "doc": "Q1 2016 presentation",
+   "kind": "np_growth_point",
+   "growth_pct": 5.0,
+   "base_np_m": 2421.6,
+   "base_source": "IB70",
+   "shares_m": 6397.197,
+   "shares_source": "IB75",
+   "quote": "Previsión 2016: Cumpliendo las perspectivas de crecimiento de resultados: ~5%",
+   "note": "'~5%' growth of results (EBITDA and net profit, as the Investor Day 2016 names them together), a point, on FY2015's net profit (€2,421.6M, IB70) over the 6,397.197M shares of the Q1 2016 report (IB75)"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-20",
+   "source": "IB78",
+   "doc": "H1 2016 presentation",
+   "kind": "bound",
+   "quote": "Beneficio Neto crecerá a una tasa superior a la del EBITDA (~5%)",
+   "note": "a one-sided bound (net profit to grow faster than EBITDA's ~5%): no field, so the ~5% point no longer stands"
   }
  ],
  "multi_year_targets": [
@@ -3154,6 +5211,24 @@
    "source": "IB43",
    "quote": "en 2014 ... Reducción deuda neta en 6.000 MM Eur; Mantenimiento de EBITDA y Beneficio Neto (vs. 2011); Media anual de ~0,3 Eur/acción",
    "note": "the Investor Day 2012's 'Perspectivas 2012-2014': the plan's targets for its last year and its dividend policy (multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2014-02-19",
+   "source": "IB55",
+   "quote": "Perspectivas 2014-2016: EBITDA y Beneficio Neto, CAGR en torno al 4% desde 2014",
+   "note": "the Investor Day 2014's 2014-2016 growth of EBITDA and net profit (multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2016-02-24",
+   "source": "IB72",
+   "quote": "Perspectivas 2016-2020: EBITDA y BDI, CAGR 2015-2018 >5%, 2018-2020 >6%, 2015-2020 ~6%",
+   "note": "the Investor Day 2016's 2015-2020 growth of EBITDA and net profit (multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2017-02-22",
+   "source": "IB82",
+   "quote": "Actualización perspectivas 2016-2020: EBITDA ~10Bn in 2020, CAGR 2015-2020 >6%",
+   "note": "the updated 2016-2020 outlook (multi-year): display only (the ACN and MA rule)"
   }
  ],
  "guides": [],
@@ -3199,6 +5274,34 @@
    "published": "2013-02-14",
    "source": "IB45",
    "note": "2012: 0,143 in January 2013 through the scrip issue, plus 0,03 in cash and at least 0,127 through a scrip issue in July 2013 ('0,305 Eur/acción (aprox.)' with the 0,005 attendance premium, excluded here)"
+  },
+  {
+   "year": 2013,
+   "annual": 0.27,
+   "published": "2014-02-19",
+   "source": "IB54",
+   "note": "2013: 'Propuesta JGA de remuneración al accionista de 0,27 Eur/acción (aprox.)' (0,126 in January 2014 through the scrip issue, plus 0,03 in cash and at least 0,114 through a scrip issue in July 2014; the 0,005 attendance premium excluded)"
+  },
+  {
+   "year": 2014,
+   "annual": 0.27,
+   "published": "2015-02-18",
+   "source": "IB62",
+   "note": "2014: 'Manteniendo remuneración al accionista de 0,27 Eur por acción' (proposed to the 2015 general meeting)"
+  },
+  {
+   "year": 2015,
+   "annual": 0.28,
+   "published": "2016-02-24",
+   "source": "IB71",
+   "note": "2015: 'Incremento del 4% hasta 0,28 Eur/acción' (0,127 in January 2016 through the scrip issue, plus 0,153 in July 2016: 0,03 in cash and at least 0,123 through a scrip issue)"
+  },
+  {
+   "year": 2016,
+   "annual": 0.31,
+   "published": "2017-02-22",
+   "source": "IB81",
+   "note": "2016: a proposed remuneration 'hasta 0,31€/acción' (0,135 paid in January 2017 through the scrip issue, plus 0,175: 0,03 in cash and at least 0,145 through a scrip issue in July 2017)"
   }
  ],
  "splits": [
@@ -3232,6 +5335,16 @@
    "published": "2011-01-20",
    "source": "IB31",
    "note": "the agreed acquisition of 99.68% of Elektro (ELEKTRO ELECTRICIDADE E SERVIÇOS, S.A.), an electricity distributor 'principalmente en municipios del Estado de Sao Paulo', is subject to its conditions: text, in no figure until it closes"
+  },
+  {
+   "published": "2015-02-26",
+   "source": "IB65",
+   "note": "the agreed merger of UIL Holdings Corporation (regulated electricity and gas transmission and distribution 'en los estados de Connecticut y Massachusetts') into a subsidiary of Iberdrola USA, Inc., its shareholders to receive shares of the US company, is subject to its conditions: text, in no figure until it closes"
+  },
+  {
+   "published": "2017-06-08",
+   "source": "IB88",
+   "note": "the agreed incorporation of Elektro's businesses into Neoenergia, S.A. (Iberdrola Energía to hold 52,45%, from 39%), is subject to its conditions: text, in no figure until it closes"
   }
  ],
  "deal_closings": [
@@ -3246,6 +5359,18 @@
    "source": "IB32",
    "deal": "IB31",
    "note": "the Elektro acquisition closed on 27 April 2011 ('(2.400) millones de dólares estadounidenses'): in the group's figures as published from its completion"
+  },
+  {
+   "published": "2015-12-17",
+   "source": "IB69",
+   "deal": "IB65",
+   "note": "the UIL Holdings merger closed on 16 December 2015 (Iberdrola holds 81.5% of the combined US company, UIL's former shareholders 18.5%): in the group's figures as published from its completion"
+  },
+  {
+   "published": "2017-08-25",
+   "source": "IB89",
+   "deal": "IB88",
+   "note": "Elektro's incorporation into Neoenergia was completed on 24 August 2017 (Iberdrola Energía 52,45%): in the group's figures as published from its completion"
   }
  ],
  "capital_notes": [
@@ -3268,6 +5393,26 @@
    "published": "2013-02-14",
    "source": "IB45",
    "note": "a proposed capital reduction of up to 2.4% through repurchased shares (2013)"
+  },
+  {
+   "published": "2014-02-19",
+   "source": "IB56",
+   "note": "a buyback programme of up to 0.662% of the share capital for its redemption, a capital reduction (2014)"
+  },
+  {
+   "published": "2015-02-18",
+   "source": "IB63",
+   "note": "a buyback programme of up to 0.199% of the share capital for its redemption, a capital reduction (2015)"
+  },
+  {
+   "published": "2016-02-24",
+   "source": "IB73",
+   "note": "a buyback programme of up to 0.131% of the share capital for its redemption, a capital reduction (2016)"
+  },
+  {
+   "published": "2017-02-22",
+   "source": "IB83",
+   "note": "a buyback programme of up to 0.48% of the share capital for its redemption, a capital reduction (2017)"
   }
  ],
  "theme_reads": [
@@ -3282,6 +5427,90 @@
    "published": "2013-03-06",
    "source": "IB46",
    "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2012 accounts name no cloud computing or 'nube' (their one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2014-02-24",
+   "source": "IB57",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2013 accounts name no cloud computing or 'nube' (its one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2014-02-24",
+   "source": "IB57",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2013 accounts contain no 'comercio electrónico' or e-commerce"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2015-02-23",
+   "source": "IB64",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2014 accounts name no cloud computing or 'nube' (its one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2015-02-23",
+   "source": "IB64",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2014 accounts contain no 'comercio electrónico' or e-commerce"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2015-02-23",
+   "source": "IB64",
+   "reading": "out of scope: no linear TV or pay-TV; the FY2014 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2015-02-23",
+   "source": "IB64",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2014 accounts name coal and gas among the commodities it buys as fuel ('materias primas (gas natural, carbón, fuelóleo, gasóleo, derechos de emisión, etc.), cuyo precio está')"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2016-02-29",
+   "source": "IB74",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2015 accounts name no cloud computing or 'nube' (its one 'Cloud' is 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2016-02-29",
+   "source": "IB74",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2015 accounts contain no 'comercio electrónico' or e-commerce"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2016-02-29",
+   "source": "IB74",
+   "reading": "out of scope: no linear TV or pay-TV; the FY2015 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2016-02-29",
+   "source": "IB74",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2015 accounts name coal and gas among the commodities it buys as fuel ('materias primas (gas natural, carbón, fuelóleo, gasóleo, derechos de emisión, etc.), cuyo precio está'); the FY2015 accounts record the decision to close the Longannet coal plant ('cierre de nuestra planta de carbón de Longannet')"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2017-02-27",
+   "source": "IB84",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2016 accounts name no cloud computing or 'nube' (its 'cloud' words are 'big data y cloud' in the description of Stem, a distributed-storage start-up the group has invested in, and 'Flying Cloud Power Partners, LLC', a US wind company of the group)"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2017-02-27",
+   "source": "IB84",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2016 accounts contain no 'comercio electrónico' or e-commerce (their one 'Amazon' is the buyer under a US wind farm's power purchase agreement, 'con un PPA firmado con Amazon')"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2017-02-27",
+   "source": "IB84",
+   "reading": "out of scope: no linear TV or pay-TV; the FY2016 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2017-02-27",
+   "source": "IB84",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2016 accounts name coal and gas among the commodities it buys as fuel ('materias primas (gas natural, carbón, fuelóleo, gasóleo, derechos de emisión, etc.), cuyo precio está'); the FY2016 accounts record its closure ('se ha procedido al cierre de la central térmica de carbón de Longannet en Reino Unido')"
   }
  ],
  "rule_t": {

@@ -76,6 +76,9 @@ RAW_KEYS = {f"{k}{s}" for k in ("rev", "gm", "ebit", "pbt", "np") for s in ("_m"
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_eur_b", "diluted_shares_m", "sales_growth", "net_profit_m", "normalization_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "quote", "note"}
 NP_RANGE_KEYS = {"low_pct", "high_pct", "base_np_m", "base_source", "shares_m", "shares_source"}   # (IBE 2010-2013)
+NP_POINT_KEYS = {"np_m", "shares_m", "shares_source"}                                               # (IBE 2014-2017)
+NP_GROWTH_POINT_KEYS = {"growth_pct", "base_np_m", "base_source", "shares_m", "shares_source"}       # (IBE 2014-2017)
+THEME_ORDER = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]                  # by live date (IBE 2014-2017)
 
 
 def trading_days(symbol):
@@ -224,6 +227,16 @@ def build(as_of, facts, raw, spx, engine, out):
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]}): {a["normalization_note"]}')
         if p.get("fy_eps_later") and p["fy"] not in reported(h):
             eps_later = p
+    # (IBE 2014-2017) the history holds the ten fiscal years to the latest one: a Q4 report's year beyond ten drops the earliest (the
+    # HON, UPS, WM and TMO rule); no earlier date holds more than ten years, so none changes
+    while len(h["eps_normalized"]) > 10:
+        y0 = min(h["eps_normalized"], key=int)
+        for k_ in ("eps_normalized", "revenue_eur_b", "diluted_shares_m"):
+            h[k_] = {y: v for y, v in h[k_].items() if y != y0}
+        split_years = [y for y in split_years if y != y0]
+        h["extended"] += f" (FY{y0[2:]} leaves: the ten fiscal years to the latest one)"
+        split_note = (f"; {', '.join(split_years)} ÷{splits_in[0]['ratio']:g} for the four-for-one split effective {splits_in[0]['effective']} "
+                      f"({splits_in[0]['source']}; published before it)" if split_years else "")
     for p in prints:                                   # a Q4 print in scope has its year in the history, or says why not
         assert p["q"] != 4 or p["fy"] in reported(h) or p.get("fy_eps_later"), (as_of, p["quarter"], "a Q4 print needs its year's EPS")
     if not prints:
@@ -244,7 +257,9 @@ def build(as_of, facts, raw, spx, engine, out):
     egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in egs:
         assert ((set(g) - {"growth_pct"} == GUIDE_KEYS and g["kind"] in ("growth_point", "bound"))
-                or (set(g) - NP_RANGE_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_range")), (g["doc"], "a guide field with no encoding yet")
+                or (set(g) - NP_RANGE_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_range")
+                or (set(g) - NP_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_point")
+                or (set(g) - NP_GROWTH_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_point")), (g["doc"], "a guide field with no encoding yet")
     eg = egs[-1] if egs else None
     guide_ids = [x for g in egs for x in (g["source"], g.get("base_source"), g.get("shares_source")) if x]
     if eg and eg["kind"] == "np_growth_range":
@@ -257,6 +272,22 @@ def build(as_of, facts, raw, spx, engine, out):
                      f"= €{money(eps_now)}")
         how = (f"the {eg['doc']}'s net profit range ({eg['low_pct']:g}% to {eg['high_pct']:g}% vs. {cur_fy - 1}), its midpoint on "
                f"FY{(cur_fy - 1) % 100:02d}'s net profit over the latest print's shares")
+    elif eg and eg["kind"] == "np_point":
+        # a net profit point (IBE 2014-2017): over the share count of the latest print public on the guide's date (the
+        # np_growth_range reading)
+        eps_now = round(eg["np_m"] / eg["shares_m"], 4)
+        eps_label = (f"{fy_e}: net profit guide, the {eg['doc']}'s '{eg['quote']}': €{eg['np_m']:,.1f}M over {eg['shares_m']:,.3f}M "
+                     f"shares ({eg['shares_source']}) = €{money(eps_now)}")
+        how = f"the {eg['doc']}'s net profit point (€{eg['np_m']:,.0f}M) over the latest print's shares"
+    elif eg and eg["kind"] == "np_growth_point":
+        # a net profit growth point (IBE 2014-2017): on the last full year's net profit, over the share count of the latest print
+        # public on the guide's date
+        eps_now = round(eg["base_np_m"] * (1 + eg["growth_pct"] / 100) / eg["shares_m"], 4)
+        eps_label = (f"{fy_e}: net profit guide, the {eg['doc']}'s '{eg['quote']}': {eg['growth_pct']:+g}% on FY{(cur_fy - 1) % 100:02d}'s "
+                     f"net profit €{eg['base_np_m']:,.1f}M ({eg['base_source']}) over {eg['shares_m']:,.3f}M shares ({eg['shares_source']}) "
+                     f"= €{money(eps_now)}")
+        how = (f"the {eg['doc']}'s ~{eg['growth_pct']:g}% growth of results, on FY{(cur_fy - 1) % 100:02d}'s net profit over the latest "
+               "print's shares")
     elif eg and eg["kind"] == "growth_point":
         eps_now = round(eps_hist[last_fy] * (1 + eg["growth_pct"] / 100), 4)
         eps_label = (f"{fy_e}: EPS guide, the {eg['doc']}'s '{eg['quote']}' on FY{last_fy % 100:02d}'s €{money(eps_hist[last_fy])} "
@@ -321,7 +352,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── durability and themes: no disruption theme in the registry other than OFFSHORE is live in 2008-2009 ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its reading of Iberdrola's own filings first", live)
+    assert [k for _, k, _ in live] == THEME_ORDER[:len(live)], (as_of, "a live theme needs its reading of Iberdrola's own filings first", live)
     why = (f"{facts['business_quote']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for "
            f"an electricity utility on this date (OFFSHORE is scoped to '{live[0][2]}'), so the watch list is empty")
     theme_ids = []
@@ -332,6 +363,17 @@ def build(as_of, facts, raw, spx, engine, out):
                f"an electricity utility on this date: OFFSHORE is scoped to '{live[0][2]}', and CLOUD (live {live[1][0]}) to "
                f"'{live[1][2]}', read as {tr[-1]['reading']} ({tr[-1]['source']}); so the watch list is empty")
         theme_ids = [tr[-1]["source"]]
+    if len(live) > 2:   # (IBE 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION from their live dates: each live theme read on
+        # the latest accounts' own words
+        parts, theme_ids = [], []
+        for lf, k, scope in live[1:]:
+            tr = [t for t in facts["theme_reads"] if t["theme"] == k and t["published"] <= as_of]
+            assert tr, (as_of, k, "needs its reading of Iberdrola's own filings first")
+            parts.append(f"{k} (live {lf}) to '{scope}', read as {tr[-1]['reading']} ({tr[-1]['source']})")
+            theme_ids.append(tr[-1]["source"])
+        why = (f"{facts['business_quote']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for "
+               f"an electricity utility on this date: OFFSHORE is scoped to '{live[0][2]}'; " + "; ".join(parts)
+               + "; so the watch list is empty")
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electricity utility on this date; none has dated evidence"
     key_tail = ("Spain's networks and generation carry most of the gross margin;\n"
