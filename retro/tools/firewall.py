@@ -3896,8 +3896,8 @@ try:
                            # making every real guide display only; the generic plant's guide is one the builder refuses, so it is dropped;
                            # the planted listing names a symbol; a later split
         def _absurd_restated(p_, pub_, src_):
-            p_["restated"] = {"published": pub_, "source": src_, "raw": dict(PLANT["XEL"]["raw"]), "rows": {"PLANTED": "PLANTED"},
-                              **{k: PLANT["XEL"][k] for k in ("sales_b", "sales_pct", "opm", "opm_bp", "nm", "nm_bp", "eps_q",
+            p_["restated"] = {"published": pub_, "source": src_, "raw": dict(PLANT["raw"]), "rows": {"PLANTED": "PLANTED"},
+                              **{k: PLANT[k] for k in ("sales_b", "sales_pct", "opm", "opm_bp", "nm", "nm_bp", "eps_q",
                                                                "eps_q_prior", "eps_pct", "diluted_shares_m")},
                               "sales_note": "PLANTED", "eps_note": "PLANTED"}
         last.pop("restated", None)
