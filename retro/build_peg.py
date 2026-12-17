@@ -43,6 +43,11 @@ items (FY2016's early retirement of Hudson and Mercer and lease charges under th
 millions from the FY2014 10-K; dividends declared per share from the selected data; every operating guide still on the NDT/MTM basis
 (no field); the releases' subsidiary table gone from Q3 2016, the shares and per-share figures from the reconciliation; ECOMMERCE,
 STREAMING and ENERGY_TRANSITION, live from 2015, are read on each vintage's own 10-K ('theme_reads') and are out of scope.
+(PEG 2018-2021) The FY2017-FY2020 10-Ks are four more vintages, GAAP every year (FY2017 with the Tax Reform benefit, each year kept by
+the one-off tests on its Q4 release's listed items at their most adverse bounds); the FY2020 10-K omits Item 6, so its vintage takes the
+statement of operations' three years; every operating guide still on the NDT/MTM basis (no field); from the Q1 2019 10-Q the dividend is
+the statement of stockholders' equity's; EV (2020-01-01) and CRYPTO (2020-10-21) join the live themes read on each vintage's own 10-K
+('theme_reads'), out of scope with the other five.
 The kind is DURABLE: no PSEG 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 energy holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -58,6 +63,7 @@ Usage
   python3 retro/build_peg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_peg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_peg.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_peg.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_peg.py 2008-02-05
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PEG/<AS_OF>
 """
@@ -358,7 +364,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (PEG 2010-2013) CLOUD, live from 2012-10-30, is read on the vintage's own 10-K ('theme_reads'); (PEG 2014-2017) so are ECOMMERCE
     # (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12); any other live theme is refused
-    READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    # (PEG 2018-2021) and EV (2020-01-01) and CRYPTO (2020-10-21)
+    READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
     assert [k for _, k, _ in live] == READ[:len(live)], (as_of, "a live theme needs its scope reading for PEG first", live)
     assert len(live) == 1 or set(h.get("theme_reads", {})) >= {k for _, k, _ in live}, (as_of, "a live theme needs the vintage's reading")
     stage, watch, factors = "none", [], []
