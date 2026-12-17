@@ -349,6 +349,140 @@ IFI_DOCS = {"IB25": "IFI2010050459_1", "IB27": "IFI2010130854_1", "IB33": "IFI20
 IFI_DOCS.update({"IB95": "IFI2018048850_3", "IB98": "IFI2018119952_3", "IB104": "IFI2019047320_3", "IB106": "IFI2019119424_3",
                  "IB111": "IFI2020046569_3", "IB113": "IFI2020108092_3"})
 
+# ── 2022-2026 (retro/README.md, "IBE 2022-2026"): the same OIR and IP registers; every quarter from the OIR 'Resultados' notice
+#    (its 'Cuenta de Pérdidas y Ganancias'; from Q1 2026 continuing and discontinued operations, the reported net profit read);
+#    the presentations that carry a guide or the remuneration; the FY2021-FY2025 accounts, ESEF filings whose consolidated XHTML is
+#    read from the register's ZIP (retro/generators/ibe/esef_ibe.py), dated by the register's date and the ZIP's file timestamps;
+#    the Capital Markets Days, the buyback notices, the 2025 share issue and the deals' notices ──
+SRC.update({
+    "IB125": dict(file="OIR14208", reg="2022-02-23 08:36", nreg="OIR14208", title="Iberdrola, Resultados 12meses 2021 (other relevant information, CNMV register no. 14208)",
+                  url=None, listed_on=OIR_LIST, supports="the FY2021 income statement (the Q4 2021 print), its EPS of 0,584 on the year-end share count and the 2021 non-recurring items"),
+    "IB126": dict(file="OIR14209", reg="2022-02-23 08:38", nreg="OIR14209", title="Iberdrola, Presentación de resultados 12 meses ejercicio 2021 (other relevant information, CNMV register no. 14209)",
+                  url=None, listed_on=OIR_LIST, supports="the shareholder remuneration for 2021 (0,440 EUR/acción) and the 2022 net profit outlook of 4.000-4.200 M EUR (the FY2022 guide)"),
+    "IB127": dict(file="19237", accounts=("2022-02-25", "2022-02-25 11:28"), esef=True, title="Iberdrola, S.A., informe financiero anual 2021, consolidado (audited annual accounts in ESEF format, CNMV register no. 19237; the consolidated report's XHTML in the register's ZIP)",
+                  url="https://www.cnmv.es/webservices/verdocumento/ver?e=BSFMpT%2fRnpa4eOrsUT5TBOUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f", listed_on=IFA_LIST,
+                  supports="the FY2021 history vintage: 2020 (restated) and 2021 from the consolidated statements, in millions; the theme readings"),
+    "IB128": dict(file="OIR15789", reg="2022-04-27 08:16", nreg="OIR15789", title="Iberdrola, Resultados correspondiente al primer trimestre 2022 (other relevant information, CNMV register no. 15789)",
+                  url=None, listed_on=OIR_LIST, supports="the Q1 2022 income statement (the Q1 2022 print)"),
+    "IB129": dict(file="OIR17576", reg="2022-07-27 08:16", nreg="OIR17576", title="Iberdrola, Resultados correspondientes al primer semestre de 2022 (other relevant information, CNMV register no. 17576)",
+                  url=None, listed_on=OIR_LIST, supports="the H1 2022 income statement (the Q2 2022 print)"),
+    "IB130": dict(file="OIR18844", reg="2022-10-26 08:16", nreg="OIR18844", title="Iberdrola, Resultados correspondientes a los 9 meses de 2022 (other relevant information, CNMV register no. 18844)",
+                  url=None, listed_on=OIR_LIST, supports="the 9M 2022 income statement (the Q3 2022 print)"),
+    "IB131": dict(file="OIR20543", reg="2023-02-22 08:14", nreg="OIR20543", title="Iberdrola, Resultados correspondiente a los 12 meses de 2022 (other relevant information, CNMV register no. 20543)",
+                  url=None, listed_on=OIR_LIST, supports="the FY2022 income statement (the Q4 2022 print) and its EPS of 0,652 on the year-end share count"),
+    "IB132": dict(file="OIR20546", reg="2023-02-22 08:29", nreg="OIR20546", title="Iberdrola, Presentación de Resultados correspondiente a los 12 meses de 2022 (other relevant information, CNMV register no. 20546)",
+                  url=None, listed_on=OIR_LIST, supports="the shareholder remuneration for 2022 (0,49 EUR/acción); the 2023 outlook in words and a growth range excluding the levy on revenues in Spain"),
+    "IB133": dict(file="19646", accounts=("2023-02-28", "2023-02-27 10:44"), esef=True, title="Iberdrola, S.A., informe financiero anual 2022, consolidado (audited annual accounts in ESEF format, CNMV register no. 19646; the consolidated report's XHTML in the register's ZIP)",
+                  url="https://www.cnmv.es/webservices/verdocumento/ver?e=LlK3eRbKUecqgsjtLOYaMOUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f", listed_on=IFA_LIST,
+                  supports="the FY2022 history vintage: 2021 (EPS restated) and 2022 from the consolidated statements, in millions; the theme readings"),
+    "IB134": dict(file="OIR22107", reg="2023-04-26 08:16", nreg="OIR22107", title="Iberdrola, Resultados correspondientes al primer trimestre de 2023 (other relevant information, CNMV register no. 22107)",
+                  url=None, listed_on=OIR_LIST, supports="the Q1 2023 income statement (the Q1 2023 print)"),
+    "IB135": dict(file="OIR23857", reg="2023-07-27 08:15", nreg="OIR23857", title="Iberdrola, Resultados correspondiente al primer semestre de 2023 (other relevant information, CNMV register no. 23857)",
+                  url=None, listed_on=OIR_LIST, supports="the H1 2023 income statement (the Q2 2023 print)"),
+    "IB136": dict(file="OIR23859", reg="2023-07-27 08:29", nreg="OIR23859", title="Iberdrola, Presentación de Resultados correspondiente al primer semestre de 2023 (other relevant information, CNMV register no. 23859)",
+                  url=None, listed_on=OIR_LIST, supports="the revised 2023 outlook in words ('High Single Digit')"),
+    "IB137": dict(file="OIR25038", reg="2023-10-26 08:16", nreg="OIR25038", title="Iberdrola, Resultados correspondiente a los 9 meses de 2023 (other relevant information, CNMV register no. 25038)",
+                  url=None, listed_on=OIR_LIST, supports="the 9M 2023 income statement (the Q3 2023 print)"),
+    "IB138": dict(file="OIR25039", reg="2023-10-26 08:29", nreg="OIR25039", title="Iberdrola, Presentación de Resultados correspondiente a los 9 meses de 2023 (other relevant information, CNMV register no. 25039)",
+                  url=None, listed_on=OIR_LIST, supports="the revised 2023 outlook in words ('doble dígito')"),
+    "IB139": dict(file="OIR26682", reg="2024-02-22 08:15", nreg="OIR26682", title="Iberdrola, La Sociedad remite el anuncio de Presentación de Resultados correspondiente al ejercicio 2023 (other relevant information, CNMV register no. 26682)",
+                  url=None, listed_on=OIR_LIST, supports="the FY2023 income statement (the Q4 2023 print) and its EPS of 0,719 on the year-end share count; registered under the title of an announcement of the results presentation"),
+    "IB140": dict(file="OIR26684", reg="2024-02-22 08:30", nreg="OIR26684", title="Iberdrola, Presentación Resultados ejercicio 2023 (other relevant information, CNMV register no. 26684)",
+                  url=None, listed_on=OIR_LIST, supports="the shareholder remuneration for 2023 (0,55 Eur/acción) and the 2024 outlook, net profit growth of 5-7% (the FY2024 guide)"),
+    "IB141": dict(file="20050", accounts=("2024-02-23", "2024-02-23 11:40"), esef=True, title="Iberdrola, S.A., informe financiero anual 2023, consolidado (audited annual accounts in ESEF format, CNMV register no. 20050; the consolidated report's XHTML in the register's ZIP)",
+                  url="https://www.cnmv.es/webservices/verdocumento/ver?e=37OTJhLqWYrGyyd7FsGcguUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f", listed_on=IFA_LIST,
+                  supports="the FY2023 history vintage: 2022 (EPS restated) and 2023 from the consolidated statements, in millions; the theme readings"),
+    "IB142": dict(file="OIR28170", reg="2024-04-24 08:19", nreg="OIR28170", title="Iberdrola, La Sociedad remite los resultados correspondiente al primer trimestre de 2024 (other relevant information, CNMV register no. 28170)",
+                  url=None, listed_on=OIR_LIST, supports="the Q1 2024 income statement (the Q1 2024 print)"),
+    "IB143": dict(file="OIR28171", reg="2024-04-24 08:48", nreg="OIR28171", title="Iberdrola, La Sociedad remite la Presentación de Resultados correspondiente al primer trimestre de 2024 (other relevant information, CNMV register no. 28171)",
+                  url=None, listed_on=OIR_LIST, supports="the revised 2024 outlook in words ('high single digit', excluding asset-rotation gains)"),
+    "IB144": dict(file="OIR29838", reg="2024-07-24 08:16", nreg="OIR29838", title="Iberdrola, La Sociedad remite los resultados del primer semestre de 2024 (other relevant information, CNMV register no. 29838)",
+                  url=None, listed_on=OIR_LIST, supports="the H1 2024 income statement (the Q2 2024 print)"),
+    "IB145": dict(file="OIR29840", reg="2024-07-24 08:45", nreg="OIR29840", title="Iberdrola, La Sociedad remite la presentación de resultados del primer semestre de 2024 (other relevant information, CNMV register no. 29840)",
+                  url=None, listed_on=OIR_LIST, supports="the revised 2024 outlook in words ('crecimiento a doble dígito', excluding asset-rotation gains)"),
+    "IB146": dict(file="OIR30982", reg="2024-10-23 08:16", nreg="OIR30982", title="Iberdrola, Resultados correspondiente a los 9 meses de 2024 (other relevant information, CNMV register no. 30982)",
+                  url=None, listed_on=OIR_LIST, supports="the 9M 2024 income statement (the Q3 2024 print) and its share count at 30 September 2024"),
+    "IB147": dict(file="OIR30983", reg="2024-10-23 08:30", nreg="OIR30983", title="Iberdrola, Presentación de resultados correspondiente a los 9 meses de 2024 (other relevant information, CNMV register no. 30983)",
+                  url=None, listed_on=OIR_LIST, supports="the 2024 net profit outlook of ~5.500 M Eur excluding asset-rotation gains"),
+    "IB148": dict(file="OIR32900", reg="2025-02-27 08:17", nreg="OIR32900", title="Iberdrola, La compañía remite los resultados correspondiente al ejercicio 2024 (other relevant information, CNMV register no. 32900)",
+                  url=None, listed_on=OIR_LIST, supports="the FY2024 income statement (the Q4 2024 print), its EPS of 0,841 on the year-end share count, the 2024 adjusted items and the completed Avangrid merger"),
+    "IB149": dict(file="OIR32901", reg="2025-02-27 08:19", nreg="OIR32901", title="Iberdrola, La compañía remite la presentación de resultados correspondiente al ejercicio 2024 (other relevant information, CNMV register no. 32901)",
+                  url=None, listed_on=OIR_LIST, supports="the shareholder remuneration for 2024 (0,635 Eur/acción) and the 2025 outlook in words"),
+    "IB150": dict(file="20515", accounts=("2025-02-28", "2025-02-28 11:59"), esef=True, title="Iberdrola, S.A., informe financiero anual 2024, consolidado (audited annual accounts in ESEF format, CNMV register no. 20515; the consolidated report's XHTML in the register's ZIP)",
+                  url="https://www.cnmv.es/webservices/verdocumento/ver?e=InFm9XzpazEYwfhw8%2fCSseUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f", listed_on=IFA_LIST,
+                  supports="the FY2024 history vintage: 2023 (EPS restated) and 2024 from the consolidated statements, in millions; the theme readings"),
+    "IB151": dict(file="OIR34407", reg="2025-04-30 08:15", nreg="OIR34407", title="Iberdrola, Resultados correspondiente al primer trimestre de 2025 (other relevant information, CNMV register no. 34407)",
+                  url=None, listed_on=OIR_LIST, supports="the Q1 2025 income statement (the Q1 2025 print)"),
+    "IB152": dict(file="OIR35954", reg="2025-07-23 07:30", nreg="OIR35954", title="Iberdrola, La Compañía remite los resultados correspondiente al primer semestre de 2025 (other relevant information, CNMV register no. 35954)",
+                  url=None, listed_on=OIR_LIST, supports="the H1 2025 income statement (the Q2 2025 print)"),
+    "IB153": dict(file="OIR35959", reg="2025-07-23 07:44", nreg="OIR35959", title="Iberdrola, La Compañía remite la presentación de resultados correspondiente al primer semestre de 2025 (other relevant information, CNMV register no. 35959)",
+                  url=None, listed_on=OIR_LIST, supports="the 2025 outlook in words ('Double Digit Growth')"),
+    "IB154": dict(file="OIR37363", reg="2025-10-28 08:21", nreg="OIR37363", title="Iberdrola, Resultados correspondiente a los nueve meses de 2025 (other relevant information, CNMV register no. 37363)",
+                  url=None, listed_on=OIR_LIST, supports="the 9M 2025 income statement (the Q3 2025 print) and the completed purchase of Previ's Neoenergia stake"),
+    "IB155": dict(file="OIR37362", reg="2025-10-28 08:18", nreg="OIR37362", title="Iberdrola, Presentación de Resultados correspondiente a los nueve meses de 2025 (other relevant information, CNMV register no. 37362)",
+                  url=None, listed_on=OIR_LIST, supports="the 2025 adjusted net profit outlook (>6.200 M Eur, a bound, with the UK capital allowances adjusted)"),
+    "IB156": dict(file="OIR39086", reg="2026-02-25 08:15", nreg="OIR39086", title="Iberdrola, Presentación de resultados correspondiente al año 2025 (other relevant information, CNMV register no. 39086)",
+                  url=None, listed_on=OIR_LIST, supports="the FY2025 income statement (the Q4 2025 print), its EPS of 0,925 on the year-end share count and the 2025 adjusted items"),
+    "IB157": dict(file="OIR39089", reg="2026-02-25 08:29", nreg="OIR39089", title="Iberdrola, La Sociedad remite la presentación de resultados para el año 2025 (presentación) (other relevant information, CNMV register no. 39089)",
+                  url=None, listed_on=OIR_LIST, supports="the shareholder remuneration for 2025 (0,680 EUR/acción) and the 2026 adjusted net profit outlook (>6.600, a bound)"),
+    "IB158": dict(file="20934", accounts=("2026-02-27", "2026-02-27 15:15"), esef=True, title="Iberdrola, S.A., informe financiero anual 2025, consolidado (audited annual accounts in ESEF format, CNMV register no. 20934; the consolidated report's XHTML in the register's ZIP)",
+                  url="https://www.cnmv.es/webservices/verdocumento/ver?e=QoMIxzQb%2bN0EUHgZdcRm2yGw2QTM6ULZ9HZIRl%2fTkPmze5HLI2BThe6mgBjw3Gx%2f", listed_on=IFA_LIST,
+                  supports="the FY2025 history vintage: 2024 (restated, Mexico discontinued) and 2025 from the consolidated statements, in millions; the theme readings"),
+    "IB159": dict(file="OIR40512", reg="2026-04-29 08:15", nreg="OIR40512", title="Iberdrola, La Sociedad remite los resultados correspondiente al primer trimestre de 2026 (other relevant information, CNMV register no. 40512)",
+                  url=None, listed_on=OIR_LIST, supports="the Q1 2026 income statement (the Q1 2026 print; Mexico in discontinued operations)"),
+    "IB160": dict(file="OIR40513", reg="2026-04-29 08:17", nreg="OIR40513", title="Iberdrola, La Sociedad remite la presentación de resultados correspondiente al primer trimestre de 2026 (other relevant information, CNMV register no. 40513)",
+                  url=None, listed_on=OIR_LIST, supports="the 2026 adjusted net profit outlook (>8%, a bound)"),
+    "IB161": dict(file="OIR41998", reg="2026-07-22 08:17", nreg="OIR41998", title="Iberdrola, La compañía remite los Resultados correspondiente al primer semestre de 2026 (other relevant information, CNMV register no. 41998)",
+                  url=None, listed_on=OIR_LIST, supports="the H1 2026 income statement (the Q2 2026 print)"),
+    "IB162": dict(file="OIR41999", reg="2026-07-22 08:19", nreg="OIR41999", title="Iberdrola, Presentación de resultados correspondiente al primer semestre de 2026 (other relevant information, CNMV register no. 41999)",
+                  url=None, listed_on=OIR_LIST, supports="the 2026 adjusted net profit outlook reaffirmed (>8%)"),
+    "IB163": dict(file="OIR43241", reg="2026-10-21 08:19", nreg="OIR43241", title="Iberdrola, Resultados correspondiente a los nueve meses del ejercicio 2026 (other relevant information, CNMV register no. 43241)",
+                  url=None, listed_on=OIR_LIST, supports="the 9M 2026 income statement (the Q3 2026 print)"),
+    "IB164": dict(file="OIR43243", reg="2026-10-21 08:20", nreg="OIR43243", title="Iberdrola, Presentación de Resultados correspondiente a los nueve meses del ejercicio 2026 (other relevant information, CNMV register no. 43243)",
+                  url=None, listed_on=OIR_LIST, supports="the 2026 adjusted net profit outlook (>10%, a bound)"),
+    "IB165": dict(file="IP1651", reg="2022-11-09 09:00", nreg="IP1651", title="Iberdrola, Visión Estratégica (inside information, CNMV register no. 1651)",
+                  url=None, listed_on=IP_LIST, supports="the Perspectivas 2023-2025: 2025 net profit target (multi-year, display only)"),
+    "IB166": dict(file="IP2173", reg="2024-03-21 08:59", nreg="IP2173", title="Iberdrola, Visión Estratégica (inside information, CNMV register no. 2173)",
+                  url=None, listed_on=IP_LIST, supports="the Capital Markets Day 2024: 2026 net profit target (multi-year, display only)"),
+    "IB167": dict(file="IP2898", reg="2025-09-24 08:56", nreg="IP2898", title="Iberdrola, 1. Actualización del Plan Estratégico (inside information, CNMV register no. 2898)",
+                  url=None, listed_on=IP_LIST, supports="the Capital Markets Day 2025: 2028 adjusted net profit target (multi-year, display only)"),
+    "IB168": dict(file="OIR16203", reg="2022-05-10 17:38", nreg="OIR16203", title="Iberdrola, Lanzamiento del programa de recompra de acciones de Iberdrola, S.A. representativas de un máximo del 0,233 % del capital social para su amortización (other relevant information, CNMV register no. 16203)",
+                  url=None, listed_on=OIR_LIST, supports="a buyback programme of up to 0,233% of the share capital, for its redemption"),
+    "IB169": dict(file="OIR22261", reg="2023-04-28 13:43", nreg="OIR22261", title="Iberdrola, Lanzamiento del programa de recompra de acciones de Iberdrola, S.A. representativas de un máximo del 0,652 % del capital social para su amortización (other relevant information, CNMV register no. 22261)",
+                  url=None, listed_on=OIR_LIST, supports="a buyback programme of up to 0,652% of the share capital, for its redemption"),
+    "IB170": dict(file="OIR28173", reg="2024-04-24 08:53", nreg="OIR28173", title="Iberdrola, Lanzamiento del programa de recompra de acciones de “Iberdrola, S.A.” representativas de un máximo del 0,386 % del capital social para su amortización (other relevant information, CNMV register no. 28173)",
+                  url=None, listed_on=OIR_LIST, supports="a buyback programme of up to 0,386% of the share capital, for its redemption"),
+    "IB171": dict(file="OIR35075", reg="2025-05-30 17:48", nreg="OIR35075", title="Iberdrola, Lanzamiento del programa de recompra de acciones de “Iberdrola, S.A.” representativas de un máximo del 0,066 % del capital social para su amortización (other relevant information, CNMV register no. 35075)",
+                  url=None, listed_on=OIR_LIST, supports="a buyback programme of up to 0,066% of the share capital, for its redemption"),
+    "IB172": dict(file="OIR41149", reg="2026-05-29 14:57", nreg="OIR41149", title="Iberdrola, Lanzamiento del programa de recompra de acciones de “Iberdrola, S.A.” representativas de un máximo del 0,081 % del capital social para su amortización (other relevant information, CNMV register no. 41149)",
+                  url=None, listed_on=OIR_LIST, supports="a buyback programme of up to 0,081% of the share capital, for its redemption"),
+    "IB173": dict(file="IP2820", reg="2025-07-23 14:54", nreg="IP2820", title="Iberdrola, Fijación del precio y volumen definitivos del aumento de capital de “Iberdrola, S.A.” mediante una colocación acelerada por importe de 5.016.556.294,20 euros (inside information, CNMV register no. 2820)",
+                  url=None, listed_on=IP_LIST, supports="the price and size of the share issue by accelerated placement (5.016.556.294,20 euros), preemptive rights excluded"),
+    "IB174": dict(file="OIR26005", reg="2024-01-02 07:42", nreg="OIR26005", title="Iberdrola, Extinción del acuerdo de fusión de Avangrid, Inc. y PNM Resources, Inc (other relevant information, CNMV register no. 26005)",
+                  url=None, listed_on=OIR_LIST, supports="the termination of the Avangrid-PNM Resources merger agreement"),
+    "IB175": dict(file="IP1821", reg="2023-04-04 19:30", nreg="IP1821", title="Iberdrola, Acuerdo de intenciones para la venta de activos de generación con una capacidad instalada de 8.539 MW en México (inside information, CNMV register no. 1821)",
+                  url=None, listed_on=IP_LIST, supports="the letter of intent to sell generation assets of 8.539 MW in Mexico, pending"),
+    "IB176": dict(file="OIR26759", reg="2024-02-26 20:17", nreg="OIR26759", title="Iberdrola, Cierre de la venta de activos de generación de electricidad con una capacidad instalada de 8.539 MW en México (other relevant information, CNMV register no. 26759)",
+                  url=None, listed_on=OIR_LIST, supports="the completion of the sale of the 8.539 MW of generation assets in Mexico"),
+    "IB177": dict(file="IP2259", reg="2024-05-17 20:28", nreg="IP2259", title="Iberdrola, Anuncio del acuerdo de fusión para adquirir la totalidad de las acciones ordinarias de Avangrid que no sean propiedad de Iberdrola (inside information, CNMV register no. 2259)",
+                  url=None, listed_on=IP_LIST, supports="the merger agreement to acquire every Avangrid share not owned by Iberdrola, pending its conditions"),
+    "IB178": dict(file="IP2364", reg="2024-08-02 14:55", nreg="IP2364", title="Iberdrola, Acuerdo para la adquisición de una participación de aproximadamente el 88% de Electricity North West (inside information, CNMV register no. 2364)",
+                  url=None, listed_on=IP_LIST, supports="the agreement to acquire about 88% of Electricity North West, pending its conditions"),
+    "IB179": dict(file="OIR30974", reg="2024-10-22 17:38", nreg="OIR30974", title="Iberdrola, Cierre de la adquisición de una participación del 88% del capital social de 'Electricity North West Limited' (other relevant information, CNMV register no. 30974)",
+                  url=None, listed_on=OIR_LIST, supports="the completion of the acquisition of 88% of Electricity North West"),
+    "IB180": dict(file="IP2864", reg="2025-07-31 18:13", nreg="IP2864", title="Iberdrola, Acuerdo para la venta de Iberdrola México S.A. de C.V (inside information, CNMV register no. 2864)",
+                  url=None, listed_on=IP_LIST, supports="the agreement to sell Iberdrola México S.A. de C.V., pending its conditions"),
+    "IB181": dict(file="IP2884", reg="2025-09-11 06:59", nreg="IP2884", title="Iberdrola, Acuerdo para la adquisición a Previ de su participación del 30,29 % en “Neoenergia S.A.” (inside information, CNMV register no. 2884)",
+                  url=None, listed_on=IP_LIST, supports="the agreement to acquire Previ's 30,29% of Neoenergia, pending its conditions"),
+    "IB182": dict(file="OIR37838", reg="2025-11-24 12:48", nreg="OIR37838", title="Iberdrola, Formulación de oferta pública de adquisición de las acciones de “Neoenergia S.A.” no controladas por el Grupo Iberdrola para su potencial exclusión de negociación (other relevant information, CNMV register no. 37838)",
+                  url=None, listed_on=OIR_LIST, supports="the tender offer for the Neoenergia shares the group does not control, pending"),
+    "IB183": dict(file="OIR40182", reg="2026-04-09 23:21", nreg="OIR40182", title="Iberdrola, Publicación del resultado de la oferta pública de adquisición de las acciones de “Neoenergia S.A.” no controladas por el Grupo Iberdrola para su potencial exclusión de negociación (other relevant information, CNMV register no. 40182)",
+                  url=None, listed_on=OIR_LIST, supports="the result of the Neoenergia tender offer"),
+    "IB184": dict(file="OIR40437", reg="2026-04-24 20:29", nreg="OIR40437", title="Iberdrola, Cierre de la venta de “Iberdrola México S.A. de C.V.” a “COX Asset México, S.A. de C.V.” (other relevant information, CNMV register no. 40437)",
+                  url=None, listed_on=OIR_LIST, supports="the completion of the sale of Iberdrola México S.A. de C.V."),
+    "IB185": dict(file="IP3284", reg="2026-07-21 18:27", nreg="IP3284", title="Iberdrola, Acuerdo para la adquisición de una participación indirecta del 80 % en el capital social de “Caruna Oy” y “Caruna Espoo Oy” (inside information, CNMV register no. 3284)",
+                  url=None, listed_on=IP_LIST, supports="the agreement to acquire an indirect 80% of Caruna Oy and Caruna Espoo Oy, pending its conditions"),
+})
 
 def trading_days():
     closes, _ = retro_tool.fetch_prices("IBE.MC", as_traded=True)
@@ -797,6 +931,51 @@ YTD.update({
         (4781.1, 4018.1, "EBIT 4.781,1 4.018,1 19,0"), (4090.0, 3842.6, "BAI 4.090,0 3.842,6 6,4"),
         (2408.2, 2681.0, "BENEFICIO NETO 2.408,2 2.681,0 (10,2)")], (15.5, 6.3, 19.0, 6.4, -10.2)),
 })
+# 2022-2026 (retro/README.md, "IBE 2022-2026"): the same table; from the Q1 2026 report the statement splits continuing and
+# discontinued operations (Mexico, sold 2026-04-24) and the year-ago columns are restated without them; 'np' is the reported net
+# profit ('BENEFICIO NETO REPORTADO'), the total the earlier reports print as 'BENEFICIO NETO'
+YTD.update({
+    "12M21": _y("OIR14208", "FY2021 (twelve months)", "2021", [
+        (39113.5, 33145.1, "INGRESOS 39.113,5 33.145,1 18,0"), (17061.7, 16145.1, "MARGEN BRUTO 17.061,7 16.145,1 5,7"), (7342.8, 5564.3, "EBIT 7.342,8 5.564,3 32,0"), (6265.6, 5033.9, "BAI 6.265,6 5.033,9 24,5"), (3884.8, 3610.7, "BENEFICIO NETO 3.884,8 3.610,7 7,6")], (18.0, 5.7, 32.0, 24.5, 7.6)),
+    "1T22": _y("OIR15789", "Q1 2022 (three months)", "1T 2022", [
+        (12150.0, 10088.4, "INGRESOS 12.150,0 10.088,4 20,4"), (4685.4, 4604.1, "MARGEN BRUTO 4.685,4 4.604,1 1,8"), (1747.1, 1712.7, "EBIT 1.747,1 1.712,7 2,0"), (1563.4, 1443.4, "BAI 1.563,4 1.443,4 8,3"), (1058.3, 1025.2, "BENEFICIO NETO 1.058,3 1.025,2 3,2")], (20.4, 1.8, 2.0, 8.3, 3.2)),
+    "1S22": _y("OIR17576", "H1 2022 (six months)", "1S 2022", [
+        (24430.0, 18752.2, "INGRESOS 24.430,0 18.752,2 30,3"), (9868.8, 8506.0, "MARGEN BRUTO 9.868,8 8.506,0 16,0"), (3922.3, 3241.5, "EBIT 3.922,3 3.241,5 21,0"), (3167.4, 2768.0, "BENEFICIO ANTES IMPUESTOS 3.167,4 2.768,0 14,4"), (2075.0, 1531.3, "BENEFICIO NETO 2.075,0 1.531,3 35,5")], (30.3, 16.0, 21.0, 14.4, 35.5)),
+    "9M22": _y("OIR18844", "9M 2022 (nine months)", "9M 2022", [
+        (37903.3, 27999.8, "INGRESOS 37.903,3 27.999,8 35,4"), (14655.9, 12585.9, "MARGEN BRUTO 14.655,9 12.585,9 16,4"), (5663.4, 4781.1, "EBIT 5.663,4 4.781,1 18,5"), (4455.8, 4090.0, "BENEFICIO ANTES IMPUESTOS 4.455,8 4.090,0 8,9"), (3103.6, 2408.2, "BENEFICIO NETO 3.103,6 2.408,2 28,9")], (35.4, 16.4, 18.5, 8.9, 28.9)),
+    "12M22": _y("OIR20543", "FY2022 (twelve months)", "2022", [
+        (53949.4, 39113.5, "INGRESOS 53.949,4 39.113,5 37,9"), (20199.4, 17061.7, "MARGEN BRUTO 20.199,4 17.061,7 18,4"), (7983.9, 7342.8, "EBIT 7.983,9 7.342,8 8,7"), (6220.9, 6265.6, "BAI 6.220,9 6.265,6 (0,7)"), (4338.6, 3884.8, "BENEFICIO NETO 4.338,6 3.884,8 11,7")], (37.9, 18.4, 8.7, -0.7, 11.7)),
+    "1T23": _y("OIR22107", "Q1 2023 (three months)", "1T 2023", [
+        (15460.6, 12150.0, "INGRESOS 15.460,6 12.150,0 27,2"), (6708.5, 4685.4, "MARGEN BRUTO 6.708,5 4.685,4 43,2"), (2738.0, 1747.1, "EBIT 2.738,0 1.747,1 56,7"), (2231.3, 1563.4, "BAI 2.231,3 1.563,4 42,7"), (1485.4, 1058.3, "BENEFICIO NETO 1.485,4 1.058,3 40,4")], (27.2, 43.2, 56.7, 42.7, 40.4)),
+    "1S23": _y("OIR23857", "H1 2023 (six months)", "1S 2023", [
+        (26263.2, 24429.9, "INGRESOS 26.263,2 24.429,9 7,5"), (12123.6, 9868.8, "MARGEN BRUTO 12.123,6 9.868,8 22,8"), (4911.0, 3922.3, "EBIT 4.911,0 3.922,3 25,2"), (3777.7, 3167.4, "BAI 3.777,7 3.167,4 19,3"), (2520.7, 2075.0, "BENEFICIO NETO 2.520,7 2.075,0 21,5")], (7.5, 22.8, 25.2, 19.3, 21.5)),
+    "9M23": _y("OIR25038", "9M 2023 (nine months)", "9M 2023", [
+        (37193.0, 37903.3, "INGRESOS 37.193,0 37.903,3 (1,9)"), (17199.7, 14655.9, "MARGEN BRUTO 17.199,7 14.655,9 17,4"), (6812.9, 5663.4, "EBIT 6.812,9 5.663,4 20,3"), (5359.6, 4455.8, "BENEFICIO ANTES DE IMPUESTOS 5.359,6 4.455,8 20,3"), (3637.0, 3103.6, "BENEFICIO NETO 3.637,0 3.103,6 17,2")], (-1.9, 17.4, 20.3, 20.3, 17.2)),
+    "12M23": _y("OIR26682", "FY2023 (twelve months)", "2023", [
+        (49334.9, 53949.4, "INGRESOS 49.334,9 53.949,4 (8,6)"), (23301.5, 20199.4, "MARGEN BRUTO 23.301,5 20.199,4 15,4"), (8973.1, 7983.9, "EBIT 8.973,1 7.983,9 12,4"), (7004.2, 6220.9, "BAI 7.004,2 6.220,9 12,6"), (4802.8, 4338.6, "BENEFICIO NETO 4.802,8 4.338,6 10,7")], (-8.6, 15.4, 12.4, 12.6, 10.7)),
+    "1T24": _y("OIR28170", "Q1 2024 (three months)", "1T 2024", [
+        (12678.5, 15460.6, "INGRESOS 12.678,5 15.460,6 (18,0)"), (6831.7, 6708.5, "MARGEN BRUTO 6.831,7 6.708,5 1,8"), (4500.6, 2738.0, "EBIT 4.500,6 2.738,0 64,4"), (3981.3, 2231.3, "BAI 3.981,3 2.231,3 78,4"), (2759.7, 1485.4, "BENEFICIO NETO 2.759,7 1.485,4 85,8")], (-18.0, 1.8, 64.4, 78.4, 85.8)),
+    "1S24": _y("OIR29838", "H1 2024 (six months)", "1S 2024", [
+        (22637.0, 26263.2, "INGRESOS 22.637,0 26.263,2 (13,8)"), (12489.2, 12123.6, "MARGEN BRUTO 12.489,2 12.123,6 3,0"), (6859.2, 4911.0, "EBIT 6.859,2 4.911,0 39,7"), (6012.2, 3777.7, "BAI 6.012,2 3.777,7 59,2"), (4133.9, 2520.7, "BENEFICIO NETO 4.133,9 2.520,7 64,0")], (-13.8, 3.0, 39.7, 59.2, 64.0)),
+    "9M24": _y("OIR30982", "9M 2024 (nine months)", "9M 2024", [
+        (33116.8, 37193.0, "INGRESOS 33.116,8 37.193,0 (11,0)"), (18045.3, 17199.7, "MARGEN BRUTO 18.045,3 17.199,7 4,9"), (9071.3, 6812.9, "EBIT 9.071,3 6.812,9 33,1"), (7899.5, 5359.6, "BAI 7.899,5 5.359,6 47,4"), (5470.7, 3637.0, "BENEFICIO NETO 5.470,7 3.637,0 50,4")], (-11.0, 4.9, 33.1, 47.4, 50.4)),
+    "12M24": _y("OIR32900", "FY2024 (twelve months)", "2024", [
+        (44739.3, 49334.9, "INGRESOS 44.739,3 49.334,9 (9,3)"), (23876.1, 23301.5, "MARGEN BRUTO 23.876,1 23.301,5 2,5"), (9729.1, 8973.1, "EBIT 9.729,1 8.973,1 8,4"), (8098.1, 7004.2, "BAI 8.098,1 7.004,2 15,6"), (5611.9, 4802.8, "BENEFICIO NETO 5.611,9 4.802,8 16,8")], (-9.3, 2.5, 8.4, 15.6, 16.8)),
+    "1T25": _y("OIR34407", "Q1 2025 (three months)", "1T 2025", [
+        (12864.7, 12678.5, "INGRESOS 12.864,7 12.678,5 1,5"), (7201.7, 6831.7, "MARGEN BRUTO 7.201,7 6.831,7 5,4"), (3256.1, 4500.6, "EBIT 3.256,1 4.500,6 (27,7)"), (2783.9, 3981.3, "BAI 2.783,9 3.981,3 (30,1)"), (2004.4, 2759.7, "BENEFICIO NETO 2.004,4 2.759,7 (27,4)")], (1.5, 5.4, -27.7, -30.1, -27.4)),
+    "1S25": _y("OIR35954", "H1 2025 (six months)", "1S 2025", [
+        (22743.1, 22637.0, "INGRESOS 22.743,1 22.637,0 0,5"), (12692.6, 12489.2, "MARGEN BRUTO 12.692,6 12.489,2 1,6"), (5466.7, 6859.2, "EBIT 5.466,7 6.859,2 (20,3)"), (4842.3, 6012.2, "BAI 4.842,3 6.012,2 (19,5)"), (3562.2, 4133.9, "BENEFICIO NETO 3.562,2 4.133,9 (13,8)")], (0.5, 1.6, -20.3, -19.5, -13.8)),
+    "9M25": _y("OIR37363", "9M 2025 (nine months)", "9M 2025", [
+        (33863.2, 33116.8, "INGRESOS 33.863,2 33.116,8 2,3"), (18406.6, 18045.3, "MARGEN BRUTO 18.406,6 18.045,3 2,0"), (8166.5, 9071.3, "EBIT 8.166,5 9.071,3 (10,0)"), (6974.7, 7899.5, "BAI 6.974,7 7.899,5 (11,7)"), (5307.0, 5470.7, "BENEFICIO NETO 5.307,0 5.470,7 (3,0)")], (2.3, 2.0, -10.0, -11.7, -3.0)),
+    "12M25": _y("OIR39086", "FY2025 (twelve months)", "2025", [
+        (45546.8, 44739.3, "INGRESOS 45.546,8 44.739,3 1,8"), (24828.7, 23876.1, "MARGEN BRUTO 24.828,7 23.876,1 4,0"), (10276.4, 9729.1, "EBIT 10.276,4 9.729,1 5,6"), (8491.9, 8098.1, "BAI 8.491,9 8.098,1 4,9"), (6285.0, 5611.9, "BENEFICIO NETO 6.285,0 5.611,9 12,0")], (1.8, 4.0, 5.6, 4.9, 12.0)),
+    "1T26": _y("OIR40512", "Q1 2026 (three months)", "1T 2026", [
+        (12017.6, 12582.9, "INGRESOS 12.017,6 12.582,9 (4,5)"), (6429.3, 7022.0, "MARGEN BRUTO 6.429,3 7.022,0 (8,4)"), (2591.4, 3145.2, "EBIT 2.591,4 3.145,2 (17,6)"), (2126.6, 2677.9, "BAI 2.126,6 2.677,9 (20,6)"), (1711.3, 2004.3, "BENEFICIO NETO REPORTADO 1.711,3 2.004,3 (14,6)")], (-4.5, -8.4, -17.6, -20.6, -14.6)),
+    "1S26": _y("OIR41998", "H1 2026 (six months)", "1S 2026", [
+        (22469.1, 22100.5, "INGRESOS 22.469,1 22.100,5 1,7"), (12256.7, 12352.9, "MARGEN BRUTO 12.256,7 12.352,9 (0,8)"), (5225.6, 5261.0, "EBIT 5.225,6 5.261,0 (0,7)"), (4167.3, 4704.3, "BAI 4.167,3 4.704,3 (11,4)"), (4336.4, 3562.2, "Beneficio neto reportado 4.336,4 3.562,2 21,7")], (1.7, -0.8, -0.7, -11.4, 21.7)),
+    "9M26": _y("OIR43241", "9M 2026 (nine months)", "9M 2026", [
+        (34405.0, 32400.5, "INGRESOS 34.405,0 32.400,5 6,2"), (18031.3, 17823.9, "MARGEN BRUTO 18.031,3 17.823,9 1,2"), (7645.1, 7783.1, "EBIT 7.645,1 7.783,1 (1,8)"), (6022.5, 6685.8, "BAI 6.022,5 6.685,8 (9,9)"), (5816.1, 5307.0, "Beneficio neto reportado 5.816,1 5.307,0 9,6")], (6.2, 1.2, -1.8, -9.9, 9.6)),
+})
 KEYS = ("rev", "gm", "ebit", "pbt", "np")
 # (2018-2021) the Q1 2021 report's BAI row prints (50,7) beside 1.443,4 and 1.968,9 (-26,7%): the figures are what the quarter reads
 # (the row's own income statement arithmetic: EBIT, financial and other results), the printed rate is not used
@@ -863,6 +1042,29 @@ PRINTS = [
     ("Q1 2021", 2021, 1, "1T21", None, "IB117"),
     ("Q2 2021", 2021, 2, "1S21", "1T21", "IB118"),
     ("Q3 2021", 2021, 3, "9M21", "1S21", "IB119"),
+]
+# 2022-2026
+PRINTS += [
+    ("Q4 2021", 2021, 4, "12M21", "9M21", "IB125"),
+    ("Q1 2022", 2022, 1, "1T22", None, "IB128"),
+    ("Q2 2022", 2022, 2, "1S22", "1T22", "IB129"),
+    ("Q3 2022", 2022, 3, "9M22", "1S22", "IB130"),
+    ("Q4 2022", 2022, 4, "12M22", "9M22", "IB131"),
+    ("Q1 2023", 2023, 1, "1T23", None, "IB134"),
+    ("Q2 2023", 2023, 2, "1S23", "1T23", "IB135"),
+    ("Q3 2023", 2023, 3, "9M23", "1S23", "IB137"),
+    ("Q4 2023", 2023, 4, "12M23", "9M23", "IB139"),
+    ("Q1 2024", 2024, 1, "1T24", None, "IB142"),
+    ("Q2 2024", 2024, 2, "1S24", "1T24", "IB144"),
+    ("Q3 2024", 2024, 3, "9M24", "1S24", "IB146"),
+    ("Q4 2024", 2024, 4, "12M24", "9M24", "IB148"),
+    ("Q1 2025", 2025, 1, "1T25", None, "IB151"),
+    ("Q2 2025", 2025, 2, "1S25", "1T25", "IB152"),
+    ("Q3 2025", 2025, 3, "9M25", "1S25", "IB154"),
+    ("Q4 2025", 2025, 4, "12M25", "9M25", "IB156"),
+    ("Q1 2026", 2026, 1, "1T26", None, "IB159"),
+    ("Q2 2026", 2026, 2, "1S26", "1T26", "IB161"),
+    ("Q3 2026", 2026, 3, "9M26", "1S26", "IB163"),
 ]
 NEXT = {1: "the H1 {y} results (six months)", 2: "the 9M {y} results (nine months)", 3: "the FY{y} results (twelve months)",
         4: "the Q1 {y1} results (three months)"}
@@ -1065,6 +1267,75 @@ ANNUAL.update({
               "disc": ("Resultado neto procedente de actividades discontinuadas (millones de euros) (18) (18) (66) (66)", (-18000, -66000)),
               "coupons": ("Intereses devengados por las obligaciones perpetuas subordinadas (millones de euros) (74) (74) (60) (60)", (74000, 60000))},
 })
+# 2022-2026 (retro/README.md, "IBE 2022-2026"): the FY2021-FY2025 accounts (ESEF, millions, stored in thousands), the same
+# encoding as the FY2020 accounts; the FY2025 accounts restate 2024 with the Mexican business discontinued ('Reexpresado (Nota 2.c)')
+ANNUAL.update({
+    "IB127": {"years": (2021, 2020), "unit": "millions",
+             "rev": ("Importe neto de la cifra de negocios 37 39.114 33.145", (39114000, 33145000)),
+             "proc": ("Aprovisionamientos 38 (22.052) (17.000)", (22052000, 17000000)),
+             "gm": ("MARGEN BRUTO 17.062 16.145", (17062000, 16145000)),
+             "ebit": ("BENEFICIO DE EXPLOTACIÓN - EBIT 7.343 5.564", (7343000, 5564000)),
+             "pbt": ("BENEFICIO ANTES DE IMPUESTOS 6.301 5.053", (6301000, 5053000)),
+             "tax": ("Impuesto sobre sociedades 34 (1.914) (1.083)", (1914000, 1083000)),
+             "np": ("Beneficio neto ajustado procedente de actividades continuadas (millones de euros) 3.765 3.764 3.555 3.555", (3765000, 3555000)),
+             "eps": ("BENEFICIO BÁSICO POR ACCIÓN EN EUROS PROCEDENTE DE ACTIVIDADES CONTINUADAS 52 0,585 0,536", (0.585, 0.536)),
+             "shares": ("Número medio de acciones en circulación 6.439.532.098 6.452.373.306 6.634.667.371 6.645.771.623", (6439532098, 6634667371)),
+             "np_total": ("BENEFICIO NETO ATRIBUIDO A LA SOCIEDAD DOMINANTE 3.885 3.611", (3885000, 3611000)),
+             "disc": ("Resultado neto procedente de actividades discontinuadas (millones de euros) (35) (35) (18) (18)", (-35000, -18000)),
+             "coupons": ("Intereses devengados por las obligaciones perpetuas subordinadas (millones de euros) (Nota 21) (155) (155) (74) (74)", (155000, 74000))},
+    "IB133": {"years": (2022, 2021), "unit": "millions",
+             "rev": ("Importe neto de la cifra de negocios 37 53.949 39.114", (53949000, 39114000)),
+             "proc": ("Aprovisionamientos 38 (33.750) (22.052)", (33750000, 22052000)),
+             "gm": ("MARGEN BRUTO 20.199 17.062", (20199000, 17062000)),
+             "ebit": ("BENEFICIO DE EXPLOTACIÓN - EBIT 7.984 7.343", (7984000, 7343000)),
+             "pbt": ("BENEFICIO ANTES DE IMPUESTOS 6.292 6.301", (6292000, 6301000)),
+             "tax": ("Impuesto sobre sociedades 34 (1.161) (1.914)", (1161000, 1914000)),
+             "np": ("Beneficio neto ajustado procedente de actividades continuadas (millones de euros) 4.241 4.242 3.765 3.764", (4241000, 3765000)),
+             "eps": ("BENEFICIO BÁSICO POR ACCIÓN EN EUROS PROCEDENTE DE ACTIVIDADES CONTINUADAS 52 0,655 0,567", (0.655, 0.567)),
+             "shares": ("Número medio de acciones en circulación 6.472.869.744 6.487.178.318 6.645.896.098 6.658.737.306", (6472869744, 6645896098)),
+             "np_total": ("BENEFICIO NETO ATRIBUIDO A LA SOCIEDAD DOMINANTE 4.339 3.885", (4339000, 3885000)),
+             "disc": ("Resultado neto procedente de actividades discontinuadas (millones de euros) (71) (71) (35) (35)", (-71000, -35000)),
+             "coupons": ("Intereses devengados por las obligaciones perpetuas subordinadas (millones de euros) (Nota 21) (169) (169) (155) (155)", (169000, 155000))},
+    "IB141": {"years": (2023, 2022), "unit": "millions",
+             "rev": ("Importe neto de la cifra de negocios 38 49.335 53.949", (49335000, 53949000)),
+             "proc": ("Aprovisionamientos 39 (26.033) (33.750)", (26033000, 33750000)),
+             "gm": ("MARGEN BRUTO 23.302 20.199", (23302000, 20199000)),
+             "ebit": ("BENEFICIO DE EXPLOTACIÓN - EBIT 8.973 7.984", (8973000, 7984000)),
+             "pbt": ("BENEFICIO ANTES DE IMPUESTOS 7.025 6.292", (7025000, 6292000)),
+             "tax": ("Impuesto sobre sociedades 35 (1.610) (1.161)", (1610000, 1161000)),
+             "np": ("Beneficio neto ajustado procedente de actividades continuadas (millones de euros) 4.621 4.621 4.241 4.242", (4621000, 4241000)),
+             "eps": ("BENEFICIO BÁSICO POR ACCIÓN EN EUROS PROCEDENTE DE ACTIVIDADES CONTINUADAS 53 0,718 0,637", (0.718, 0.637)),
+             "shares": ("Número medio de acciones en circulación 6.431.576.450 6.448.090.485 6.657.792.549 6.672.101.123", (6431576450, 6657792549)),
+             "np_total": ("BENEFICIO NETO ATRIBUIDO A LA SOCIEDAD DOMINANTE 4.803 4.339", (4803000, 4339000)),
+             "disc": ("Resultado neto procedente de actividades discontinuadas (millones de euros) (21) (21) (71) (71)", (-21000, -71000)),
+             "coupons": ("Intereses devengados por las obligaciones perpetuas subordinadas (millones de euros) (Nota 22) (203) (203) (169) (169)", (203000, 169000))},
+    "IB150": {"years": (2024, 2023), "unit": "millions",
+             "rev": ("Importe neto de la cifra de negocios 38 44.739 49.335", (44739000, 49335000)),
+             "proc": ("Aprovisionamientos 39 (20.863) (26.033)", (20863000, 26033000)),
+             "gm": ("Margen bruto sin dato 23.876 23.302", (23876000, 23302000)),
+             "ebit": ("Beneficio de explotación - EBIT sin dato 9.729 8.973", (9729000, 8973000)),
+             "pbt": ("Beneficio antes de impuestos sin dato 8.117 7.025", (8117000, 7025000)),
+             "tax": ("Impuesto sobre sociedades 35 (2.150) (1.610)", (2150000, 1610000)),
+             "np": ("Beneficio neto ajustado procedente de actividades continuadas (millones de euros) 5.412 5.412 4.621 4.621", (5412000, 4621000)),
+             "eps": ("Beneficio básico por acción en euros procedente de actividades continuadas 53 0,840 0,697", (0.84, 0.697)),
+             "shares": ("Número medio de acciones en circulación 6.440.265.033 6.456.292.802 6.632.137.450 6.648.651.485", (6440265033, 6632137450)),
+             "np_total": ("Beneficio neto atribuido a la sociedad dominante sin dato 5.612 4.803", (5612000, 4803000)),
+             "disc": ("Resultado neto procedente de actividades discontinuadas (millones de euros) (19) (19) (21) (21)", (-19000, -21000)),
+             "coupons": ("Intereses devengados por las obligaciones perpetuas subordinadas (millones de euros) (Nota 22) (219) (219) (203) (203)", (219000, 203000))},
+    "IB158": {"years": (2025, 2024), "unit": "millions",
+             "rev": ("Importe neto de la cifra de negocios 38 44.076 42.988", (44076000, 42988000)),
+             "proc": ("Aprovisionamientos 39 (20.028) (19.777)", (20028000, 19777000)),
+             "gm": ("Margen bruto sin dato 24.048 23.211", (24048000, 23211000)),
+             "ebit": ("Beneficio de explotación - EBIT sin dato 9.755 7.639", (9755000, 7639000)),
+             "pbt": ("Beneficio antes de impuestos sin dato 8.097 5.812", (8097000, 5812000)),
+             "tax": ("Impuesto sobre sociedades 35 (1.671) (1.343)", (1671000, 1343000)),
+             "np": ("Beneficio neto ajustado procedente de actividades continuadas (millones de euros) 5.691 5.691 3.914 3.914", (5691000, 3914000)),
+             "eps": ("Beneficio básico por acción en euros procedente de actividades continuadas 53 0,845 0,59", (0.845, 0.59)),
+             "shares": ("Número medio de acciones en circulación 6.733.657.443 6.747.391.353 6.626.984.808 6.643.012.577", (6733657443, 6626984808)),
+             "np_total": ("Beneficio neto atribuido a la sociedad dominante sin dato 6.285 5.612", (6285000, 5612000)),
+             "disc": ("Beneficio neto procedente de actividades discontinuadas (millones de euros) 364 364 1.479 1.479", (364000, 1479000)),
+             "coupons": ("Intereses devengados por las obligaciones perpetuas subordinadas (millones de euros) (Nota 22) (230) (230) (219) (219)", (230000, 219000))},
+})
 # OCR readings the statement's own arithmetic corrects: (source, row, column) -> (value, why); the needle stays the OCR text
 OCR_FIX = {("IB3", "tax", 0): (702789, "the OCR reads (702.739); profit before tax 3.098.806 less the year's net profit 2.396.017 is 702.789, "
                                         "as the FY2008 accounts' 2007 column prints it"),
@@ -1086,7 +1357,13 @@ NETY = {"IB1": ("BENEFICIO NETO DEL EJERCICIO 1.404.560 1.207.839", (1404560, 12
         "IB94": ("BENEFICIO NETO DEL EJERCICIO PROCEDENTE DE OPERACIONES 3.422.977 2.943.505 CONTINUADAS", (3422977, 2943505)),
         "IB103": ("RESULTADO NETO DEL EJERCICIO PROCEDENTE DE 3.388.535 3.422.977 OPERACIONES CONTINUADAS", (3388535, 3422977)),
         "IB110": ("RESULTADO NETO DEL EJERCICIO PROCEDENTE DE 3.879.911 3.388.535 OPERACIONES CONTINUADAS", (3879911, 3388535)),
-        "IB116": ("RESULTADO NETO DEL EJERCICIO PROCEDENTE DE OPERACIONES CONTINUADAS 3.970 3.880", (3970000, 3880000))}
+        "IB116": ("RESULTADO NETO DEL EJERCICIO PROCEDENTE DE OPERACIONES CONTINUADAS 3.970 3.880", (3970000, 3880000)),
+        # 2022-2026: the same
+        "IB127": ("BENEFICIO NETO DEL EJERCICIO PROCEDENTE DE ACTIVIDADES CONTINUADAS 4.387 3.970", (4387000, 3970000)),
+        "IB133": ("BENEFICIO NETO DEL EJERCICIO PROCEDENTE DE ACTIVIDADES CONTINUADAS 5.131 4.387", (5131000, 4387000)),
+        "IB141": ("BENEFICIO NETO DEL EJERCICIO PROCEDENTE DE ACTIVIDADES CONTINUADAS 5.415 5.131", (5415000, 5131000)),
+        "IB150": ("Beneficio neto del ejercicio procedente de actividades continuadas sin dato 5.967 5.415", (5967000, 5415000)),
+        "IB158": ("Beneficio neto del ejercicio procedente de actividades continuadas 6.426 4.469", (6426000, 4469000))}
 # a year two accounts report differently, as published (each year is read from the latest accounts that report it): the FY2010
 # accounts restate 2009's revenue and procurements ('Reexpresado Nota 2.a y 2.c'); the gross margin and every line below it agree
 # (2014-2017) the FY2013 accounts restate 2012 for the revised IAS 19 ('Notas 2.a y 2.c'): profit before tax, tax and net profit;
@@ -1098,6 +1375,11 @@ RESTATED = {(2009, "IB24", "IB30"): ("rev", "proc"), (2012, "IB46", "IB57"): ("p
 # net profit compared is continuing; the FY2020 accounts print millions, so 2019 agrees with the FY2019 accounts to the rounding
 RESTATED[(2016, "IB84", "IB94")] = ("rev", "proc", "gm", "ebit", "pbt", "tax", "np")
 ROUNDED = {"IB116"}
+# (2022-2026) every accounts from FY2021 print millions; the FY2021 accounts restate 2020's EBIT (the new income statement format,
+# 'Reexpresado (Nota 2.c)'); the FY2025 accounts restate 2024 with the Mexican business discontinued: every line
+ROUNDED |= {"IB127", "IB133", "IB141", "IB150", "IB158"}
+RESTATED[(2020, "IB116", "IB127")] = ("ebit",)
+RESTATED[(2024, "IB150", "IB158")] = ("rev", "proc", "gm", "ebit", "pbt", "tax", "np")
 
 
 def annual(dirn):
@@ -1131,7 +1413,9 @@ def annual(dirn):
     for (s0, s1, y) in (("IB1", "IB2", 2005), ("IB2", "IB3", 2006), ("IB3", "IB4", 2007), ("IB4", "IB24", 2008), ("IB24", "IB30", 2009),
                         ("IB30", "IB39", 2010), ("IB39", "IB46", 2011), ("IB46", "IB57", 2012), ("IB57", "IB64", 2013),
                         ("IB64", "IB74", 2014), ("IB74", "IB84", 2015),
-                        ("IB84", "IB94", 2016), ("IB94", "IB103", 2017), ("IB103", "IB110", 2018), ("IB110", "IB116", 2019)):
+                        ("IB84", "IB94", 2016), ("IB94", "IB103", 2017), ("IB103", "IB110", 2018), ("IB110", "IB116", 2019),
+                        ("IB116", "IB127", 2020), ("IB127", "IB133", 2021), ("IB133", "IB141", 2022), ("IB141", "IB150", 2023),
+                        ("IB150", "IB158", 2024)):
         for k in ("rev", "gm", "ebit", "pbt", "np"):
             if k in RESTATED.get((y, s0, s1), ()):
                 assert out[s0][y][k] != out[s1][y][k], (y, k, s0, s1, "a recorded restatement")
@@ -1307,6 +1591,23 @@ def main(dirn):
     for v_ in (V17, V18, V19, V20):
         assert len(v_["eps_normalized"]) == 10, (v_["source"], "ten fiscal years")
     vintages += [V17, V18, V19, V20]
+    # 2022-2026 (retro/README.md, "IBE 2022-2026"): five more vintages, the consolidated statements of the FY2021-FY2025 accounts (ESEF),
+    # each year from the latest accounts that report it (2020's EPS as the FY2021 accounts restate it; 2021-2023 as the next accounts
+    # restate their EPS for the scrip issues under IAS 33; 2024 as the FY2025 accounts restate it with the Mexican business
+    # discontinued), EPS from continuing operations as from 2016; the ten fiscal years to the latest one
+    V21 = vint("IB127", [2020, 2021], [(2012, "IB57"), (2013, "IB64"), (2014, "IB74"), (2015, "IB84"), (2016, "IB94"), (2017, "IB103"),
+                                       (2018, "IB110"), (2019, "IB116")], basis=cont)
+    V22 = vint("IB133", [2021, 2022], [(2013, "IB64"), (2014, "IB74"), (2015, "IB84"), (2016, "IB94"), (2017, "IB103"), (2018, "IB110"),
+                                       (2019, "IB116"), (2020, "IB127")], basis=cont)
+    V23 = vint("IB141", [2022, 2023], [(2014, "IB74"), (2015, "IB84"), (2016, "IB94"), (2017, "IB103"), (2018, "IB110"), (2019, "IB116"),
+                                       (2020, "IB127"), (2021, "IB133")], basis=cont)
+    V24 = vint("IB150", [2023, 2024], [(2015, "IB84"), (2016, "IB94"), (2017, "IB103"), (2018, "IB110"), (2019, "IB116"), (2020, "IB127"),
+                                       (2021, "IB133"), (2022, "IB141")], basis=cont)
+    V25 = vint("IB158", [2024, 2025], [(2016, "IB94"), (2017, "IB103"), (2018, "IB110"), (2019, "IB116"), (2020, "IB127"), (2021, "IB133"),
+                                       (2022, "IB141"), (2023, "IB150")], basis=cont)
+    for v_ in (V21, V22, V23, V24, V25):
+        assert len(v_["eps_normalized"]) == 10, (v_["source"], "ten fiscal years")
+    vintages += [V21, V22, V23, V24, V25]
 
     # the Q4 reports of 2009-2012 print the year's EPS on the year-end share count, which extends the history until the accounts
     # (the Q4 2008 encoding)
@@ -1343,6 +1644,22 @@ def main(dirn):
         pq["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_normalized": eps_, "revenue_eur_b": round(y_["rev"][0][0] / 1000, 4),
                            "diluted_shares_m": shares_, "sales_growth": y_["pct"]["rev"], "net_profit_m": y_["np"][0][0],
                            "normalization_note": (f"FY{fy} EPS €{eps_:.2f} from the Q4 {fy} report ({sid}), '{lab}': net profit over the "
+                                                  f"year-end share count ({shares_:,.3f}M), as the report prints it, until the FY{fy} "
+                                                  "accounts' weighted-average figure from continuing operations")}
+    # 2022-2026: the Q4 reports of 2021-2025 print the year's EPS on the year-end share count, which extends the history until the
+    # accounts (the same encoding; each accounts came two or three trading days after the report)
+    for quarter, sid, fy, needle, eps_, shares_, ytdk in (
+            ("Q4 2021", "IB125", 2021, "Beneficio por acción € 0,584 0,552 (6.366.088.000 acc. a 31/12/2021 y 6.350.061.000 acc. a 31/12/2021)", 0.584, 6366.088, "12M21"),
+            ("Q4 2022", "IB131", 2022, "Beneficio por acción € 0,652 0,584 (6.362.094.000 acc. a 31/12/2022 y 6.366.088.000 acc. a 31/12/2021)", 0.652, 6362.094, "12M22"),
+            ("Q4 2023", "IB139", 2023, "Beneficio por acción € 0,719 0,652 (6.350.278.000 acc. a 31/12/2023 y 6.362.094.000 acc. a 31/12/2022)", 0.719, 6350.278, "12M23"),
+            ("Q4 2024", "IB148", 2024, "Beneficio por acción € 0,841 0,719 (6.364.251.000 acc. a 31/12/2024 y 6.350.278.000 acc. a 31/12/2023)", 0.841, 6364.251, "12M24"),
+            ("Q4 2025", "IB156", 2025, "Beneficio por acción € 0,925 0,841 (6.681.227.377 acc. a 31.12.2025 y 6.364.251.000 acc. a 31.12.2024)", 0.925, 6681.227377, "12M25")):
+        need(dirn, SRC[sid]["file"], needle, es(eps_, 3))
+        pq = [p for p in prints if p["quarter"] == quarter][0]
+        y_ = YTD[ytdk]
+        pq["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_normalized": eps_, "revenue_eur_b": round(y_["rev"][0][0] / 1000, 4),
+                           "diluted_shares_m": shares_, "sales_growth": y_["pct"]["rev"], "net_profit_m": y_["np"][0][0],
+                           "normalization_note": (f"FY{fy} EPS €{eps_:.3f} from the Q4 {fy} report ({sid}), '{needle}': net profit over the "
                                                   f"year-end share count ({shares_:,.3f}M), as the report prints it, until the FY{fy} "
                                                   "accounts' weighted-average figure from continuing operations")}
 
@@ -1436,6 +1753,29 @@ def main(dirn):
          "note": ("2020: 'Remuneración Total al Accionista 2020 0,42 EUR/acción' (0,168 paid in February 2021, plus a proposed "
                   "complementary 0,252 payable in July 2021)")},
     ]
+    # 2021-2025 (2022-2026 batch): the dividend charged to the year, as the year's results presentation states it
+    for f_, n_ in (("OIR14209", "Remuneración total del accionista en 2021"), ("OIR14209", "0,440 EUR/acción"),
+                   ("OIR14209", "Dividendo Complementario 0,270 EUR/acción"),
+                   ("OIR20546", "Remuneración total al accionista 2022"), ("OIR20546", "0,49 EUR/acción"),
+                   ("OIR20546", "Dividendo complementario 0,31 EUR/acción"),
+                   ("OIR26684", "en el dividendo de 2023"), ("OIR26684", "0,55 Eur/acción…"),
+                   ("OIR32901", "… aumentando el dividendo total en 2024 un 15% hasta los 0,635 Eur/acción"),
+                   ("OIR39089", "para obtener un dividendo total 2025 de 0,680 EUR/acción")):
+        need(dirn, f_, n_)
+    dividends += [
+        {"year": 2021, "annual": 0.44, "published": sources["IB126"]["published"], "source": "IB126",
+         "note": ("2021: 'Remuneración total del accionista en 2021 0,440 EUR/acción' (0,170 paid on 1 February 2022, plus a proposed "
+                  "complementary 0,270 payable in July 2022)")},
+        {"year": 2022, "annual": 0.49, "published": sources["IB132"]["published"], "source": "IB132",
+         "note": ("2022: 'Remuneración total al accionista 2022 0,49 EUR/acción' (0,18 paid on 31 January 2023, plus a proposed "
+                  "complementary 0,31 payable in July 2023)")},
+        {"year": 2023, "annual": 0.55, "published": sources["IB140"]["published"], "source": "IB140",
+         "note": "2023: a proposed 'aumento del 10,8% en el dividendo de 2023 hasta 0,55 Eur/acción' (interim and complementary)"},
+        {"year": 2024, "annual": 0.635, "published": sources["IB149"]["published"], "source": "IB149",
+         "note": "2024: 'aumentando el dividendo total en 2024 un 15% hasta los 0,635 Eur/acción' (interim and a proposed complementary 0,404)"},
+        {"year": 2025, "annual": 0.68, "published": sources["IB157"]["published"], "source": "IB157",
+         "note": "2025: 'un dividendo total 2025 de 0,680 EUR/acción' (interim and a proposed complementary 0,427)"},
+    ]
 
     eps_guides = [
         {"fy": 2008, "published": sources["IB15"]["published"], "source": "IB15", "doc": "Energy East presentation of 2008-09-11",
@@ -1514,6 +1854,74 @@ def main(dirn):
          "note": ("the 2021 net profit expected, a range in euros: its midpoint over the 6,350.061M year-end shares of the Q4 2020 report "
                   "(IB114), the latest print that day")},
     ]
+    # 2022-2026 (retro/README.md, "IBE 2022-2026"): the Q4 2021 presentation reaffirms 'perspectivas de beneficio neto para 2022 de
+    # 4.000 – 4.200 M EUR', a net profit range in euros for the current year (the 2021 encoding; the Perspectivas 2020-2025 had stated it
+    # with Iberdrola's estimate for the pending PNM Resources merger, used as published). Every later guide gives no field ('no_field',
+    # new, with its reason): words ('mid single-digit', 'high single digit', 'doble dígito'), one-sided bounds ('>6.200', '>8%'), or
+    # figures that leave out items that recur: the ~200 M EUR levy on revenues in Spain (charged in each year it is in force, 2023-2024),
+    # the gains on the asset rotation the group carries out every year ('plusvalías por rotación de activos', the VMC gains reading) and,
+    # from the Capital Markets Day 2025, the UK 'capital allowances' (a tax effect of each year's investment); the 2024 range of 5-7% (on
+    # the reported 2023 net profit) is a field until the Q1 2024 presentation revises it in words (the 2016 encoding: a later revision
+    # with no field ends the earlier figure)
+    for f_, n_ in (("OIR14209", "… PERMITEN REAFIRMAR PERSPECTIVAS DE BENEFICIO NETO PARA 2022 DE 4.000 – 4.200 M EUR"),
+                   ("OIR20546", "EL BENEFICIO NETO 2023 CRECE “MID SINGLE-DIGIT”"),
+                   ("OIR20546", "CRECIMIENTO DEL 8% - 10% EXCLUYENDO LA TASA SOBRE INGRESOS EN ESPAÑA"),
+                   ("OIR20546", "~200 M EUR de contribución fiscal"), ("OIR20546", "sobre ingresos (1,2% ventas en España)"),
+                   ("OIR23859", "Aumento en la previsión de Beneficio Neto 2023 a “High Single Digit”"),
+                   ("OIR25039", "PREVISIÓN DE 2023 A CRECIMIENTO DE DOBLE DÍGITO…"),
+                   ("OIR26684", "Perspectivas 2024 : CRECIMIENTO DEL 5-7% EN EL BENEFICIO NETO"),
+                   ("OIR26682", "Beneficio por acción € 0,719 0,652"),
+                   ("OIR28171", "MEJORANDO NUESTRA PREVISIÓN DE BENEFICIO NETO PARA 2024"),
+                   ("OIR28171", "a crecimiento “HIGH SINGLE DIGIT”1 (sin incluir plusvalías por rotación de activos)…"),
+                   ("OIR29840", "…LLEVAN A UN INCREMENTO DE LAS PREVISIONES PARA 2024"),
+                   ("OIR29840", "A “CRECIMIENTO A DOBLE DÍGITO”1 (excluyendo plusvalías por rotación de activos)"),
+                   ("OIR30983", "Excluyendo plusvalías por rotación de activos, Previsión de Beneficio Neto a 2024 de~5.500 M Eur"),
+                   ("OIR32901", "PERSPECTIVAS Bº NETO 2025: CRECIMIENTO “MID TO HIGH SINGLE DIGIT”"),
+                   ("OIR35959", "reafirmando el guidance de Beneficio Neto para 2025 de “Double Digit Growth\""),
+                   ("OIR37362", "Mejorando perspectivas para 2025 a “Crecimiento a Doble Dígito”…"), ("OIR37362", ">6.200"),
+                   ("OIR37362", "+ “Capital allowances” R. Unido"),
+                   ("OIR39089", "1.000 M EUR >6.600"), ("IP2898", "Cifras de Beneficio Neto 2024 y 2028e ajustadas por “Capital Allowance”"),
+                   ("OIR40513", "…impulsa una mejora del guidance a crecimiento >8% en el Beneficio Neto Ajustado"),
+                   ("OIR43243", "Mejora del Guidance para 2026…"), ("OIR43243", "Ajustado >10%")):
+        need(dirn, f_, n_)
+    nf = lambda fy, sid, doc, quote, why: {"fy": fy, "published": sources[sid]["published"], "source": sid, "doc": doc, "kind": "no_field",
+                                           "quote": quote, "note": why}
+    levy = ("'mid single-digit' is words; the 8%-10% leaves out the levy on revenues in Spain ('~200 M EUR de contribución fiscal sobre "
+            "ingresos (1,2% ventas en España)'), charged in each year it is in force, so a figure without it removes a recurring cost (no field)")
+    rot = "the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field"
+    adj = ("the adjusted net profit leaves out the asset-rotation gains and, from the Capital Markets Day 2025, the UK 'capital "
+           "allowances', which recur, and the figure is a one-sided bound: no field")
+    eps_guides += [
+        {"fy": 2022, "published": sources["IB126"]["published"], "source": "IB126", "doc": "FY2021 results presentation",
+         "kind": "np_range", "low_m": 4000.0, "high_m": 4200.0, "shares_m": 6366.088, "shares_source": "IB125",
+         "quote": "PERMITEN REAFIRMAR PERSPECTIVAS DE BENEFICIO NETO PARA 2022 DE 4.000 – 4.200 M EUR",
+         "note": ("the 2022 net profit outlook reaffirmed, a range in euros: its midpoint over the 6,366.088M year-end shares of the Q4 2021 "
+                  "report (IB125), the latest print that day")},
+        nf(2023, "IB132", "FY2022 results presentation",
+           "EL BENEFICIO NETO 2023 CRECE “MID SINGLE-DIGIT”; CRECIMIENTO DEL 8% - 10% EXCLUYENDO LA TASA SOBRE INGRESOS EN ESPAÑA", levy),
+        nf(2023, "IB136", "H1 2023 presentation", "Aumento en la previsión de Beneficio Neto 2023 a “High Single Digit”", "words: no field"),
+        nf(2023, "IB138", "9M 2023 presentation", "PREVISIÓN DE 2023 A CRECIMIENTO DE DOBLE DÍGITO", "words: no field"),
+        {"fy": 2024, "published": sources["IB140"]["published"], "source": "IB140", "doc": "FY2023 results presentation",
+         "kind": "np_growth_range", "low_pct": 5.0, "high_pct": 7.0, "base_np_m": YTD["12M23"]["np"][0][0], "base_source": "IB139",
+         "shares_m": 6350.278, "shares_source": "IB139", "quote": "Perspectivas 2024: CRECIMIENTO DEL 5-7% EN EL BENEFICIO NETO",
+         "note": ("the 2024 net profit growth range, on the reported 2023 net profit (€4,802.8M, IB139): its midpoint over the 6,350.278M "
+                  "year-end shares of the Q4 2023 report (IB139), the latest print that day")},
+        nf(2024, "IB143", "Q1 2024 presentation",
+           "MEJORANDO NUESTRA PREVISIÓN DE BENEFICIO NETO PARA 2024 a crecimiento “HIGH SINGLE DIGIT” (sin incluir plusvalías por rotación de activos)",
+           "words, which revise the 5-7% range and end it (the 2016 encoding); " + rot),
+        nf(2024, "IB145", "H1 2024 presentation",
+           "INCREMENTO DE LAS PREVISIONES PARA 2024 A “CRECIMIENTO A DOBLE DÍGITO” (excluyendo plusvalías por rotación de activos)", "words; " + rot),
+        nf(2024, "IB147", "9M 2024 presentation",
+           "Excluyendo plusvalías por rotación de activos, Previsión de Beneficio Neto a 2024 de ~5.500 M Eur", rot),
+        nf(2025, "IB149", "FY2024 results presentation",
+           "PERSPECTIVAS Bº NETO 2025: CRECIMIENTO “MID TO HIGH SINGLE DIGIT” excluyendo plusvalías por rotación de activos", "words; " + rot),
+        nf(2025, "IB153", "H1 2025 presentation", "reafirmando el guidance de Beneficio Neto para 2025 de “Double Digit Growth”", "words: no field"),
+        nf(2025, "IB155", "9M 2025 presentation",
+           "Mejorando perspectivas para 2025 a “Crecimiento a Doble Dígito”: >6.200 M Eur de Beneficio Neto Ajustado (+ “Capital allowances” R. Unido)", adj),
+        nf(2026, "IB157", "FY2025 results presentation", "Beneficio neto ajustado 2026 (Guidance): >6.600 M EUR", adj),
+        nf(2026, "IB160", "Q1 2026 presentation", "mejora del guidance a crecimiento >8% en el Beneficio Neto Ajustado", adj),
+        nf(2026, "IB164", "9M 2026 presentation", "Mejora del Guidance para 2026: crecimiento del Beneficio Neto Ajustado >10%", adj),
+    ]
     multi_year = {"published": sources["IB10"]["published"], "source": "IB10",
                   "quote": "Crecimiento medio anual del 11% del Beneficio por Acción; El Beneficio Neto superará los 3.500 MM Eur en 2010",
                   "note": "the Strategic Plan 2008-2010's targets: multi-year objectives, display only (the ACN and MA rule)"}
@@ -1572,6 +1980,21 @@ def main(dirn):
          "quote": "Perspectivas 2020-2025: Beneficio Neto 2022e 4.000 – 4.200 M Eur (incluye la estimación de Iberdrola para PNM Resources)",
          "note": "the Perspectivas 2020-2025's net profit estimate for the plan's third year, with the pending PNM Resources merger (multi-year): display only (the ACN and MA rule)"},
     ]
+    # 2022-2026: the Capital Markets Days' targets for the plans' last years (multi-year): display only
+    need(dirn, "IP1651", "BENEFICIO NETO DE 5.200–5.400 M EUR EN 2025, CRECIENDO 8%-10% ANUAL…")
+    need(dirn, "IP2173", "Beneficio Neto de 5.600-5.800 M Eur en 2026 (crecimiento “mid to high single digit”)…")
+    need(dirn, "IP2898", "en el Beneficio neto ajustado hasta alcanzar ~7.600 M Eur en 2028")
+    multi_year_later += [
+        {"published": sources["IB165"]["published"], "source": "IB165",
+         "quote": "Perspectivas 2023-2025: BENEFICIO NETO DE 5.200–5.400 M EUR EN 2025, CRECIENDO 8%-10% ANUAL",
+         "note": "the Perspectivas 2023-2025's net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"},
+        {"published": sources["IB166"]["published"], "source": "IB166",
+         "quote": "Capital Markets Day 2024: Beneficio Neto de 5.600-5.800 M Eur en 2026 (crecimiento “mid to high single digit”)",
+         "note": "the Capital Markets Day 2024's net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"},
+        {"published": sources["IB167"]["published"], "source": "IB167",
+         "quote": "Actualización del Plan Estratégico: Beneficio neto ajustado hasta alcanzar ~7.600 M Eur en 2028",
+         "note": "the Capital Markets Day 2025's adjusted net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"},
+    ]
     pending = [{"published": sources["IB10"]["published"], "source": "IB10",
                 "note": ("the agreed acquisition of Energy East Corporation ('…que opera en los Estados de New York, Maine, Connecticut, "
                          "Massachussets y New Hampshire', the plan's slide) is pending regulatory approvals: text, in no figure until it closes")}]
@@ -1613,6 +2036,46 @@ def main(dirn):
          "note": ("Avangrid, Inc. (81.5% held by Iberdrola) has agreed to merge with PNM Resources, Inc. (NYSE), subject to its "
                   "conditions and regulatory approvals: text, in no figure until it closes")},
     ]
+    # 2022-2026 (retro/README.md, "IBE 2022-2026"): the deals agreed from 2022, each text until a filing states it completed, then in
+    # the figures as published (the Avangrid and Neoenergia minority buy-outs included); the PNM merger ends with its termination
+    # (2024-01-02: 'deal_terminations', new)
+    for f_, n_ in (("IP1821", "una capacidad instalada total de 8.539 MW en México, de los que 8.436 MW corresponden a ciclos combinados de gas"),
+                   ("OIR26759", "se ha producido el cierre de la venta"),
+                   ("IP2259", "Iberdrola adquirirá todas las acciones ordinarias de Avangrid que no sean ya propiedad de Iberdrola"),
+                   ("OIR32900", "titular del 100 % del capital social de Avangrid,"),
+                   ("IP2364", "determinados contratos para la adquisición de un 88% del capital social de ENW Holding"),
+                   ("OIR30974", "se ha cerrado la adquisición por SPENHL del 88 % del capital social de North West Electricity Networks (Jersey) Limited"),
+                   ("IP2864", "un contrato de compraventa de su filial “Iberdrola México S.A. de C.V.”"),
+                   ("OIR40437", "se ha producido la consumación de la venta"),
+                   ("IP2884", "Al cierre de la Operación el Grupo Iberdrola será titular del 83,8% del capital social de Neoenergia"),
+                   ("OIR37838", "consumada el 31 de octubre de 2025"),
+                   ("OIR37838", "representativas de aproximadamente el 16,2 % de su capital social"),
+                   ("OIR40512", "liquidación de la subasta de la OPA sobre los"),
+                   ("IP3284", "para la adquisición −directa o indirecta− del 80 % del capital social de “Suomi Power Networks MidCo B.V.”"),
+                   ("OIR26005", "ha anunciado con esta fecha su decisión de resolver el contrato de fusión suscrito con PNM Resources, Inc.")):
+        need(dirn, f_, n_)
+    pending += [
+        {"published": sources["IB175"]["published"], "source": "IB175",
+         "note": ("the agreed sale of generation assets in Mexico with 'una capacidad instalada total de 8.539 MW' (combined-cycle gas plants and "
+                  "a wind farm) to a trust managed by Mexico Infrastructure Partners is subject to its conditions: text until it closes")},
+        {"published": sources["IB177"]["published"], "source": "IB177",
+         "note": ("Iberdrola's merger agreement to acquire every Avangrid share it does not own (US$35.75 a share in cash) is subject "
+                  "to its conditions: text until it closes")},
+        {"published": sources["IB178"]["published"], "source": "IB178",
+         "note": ("the agreed acquisition of about 88% of Electricity North West, a UK electricity distributor, is subject to its "
+                  "conditions: text until it closes")},
+        {"published": sources["IB180"]["published"], "source": "IB180",
+         "note": "the agreed sale of Iberdrola México S.A. de C.V. to COX ABG Group is subject to its conditions: text until it closes"},
+        {"published": sources["IB181"]["published"], "source": "IB181",
+         "note": ("the agreed purchase of Previ's 30.29% of Neoenergia (the group to hold 83.8%) is subject to its conditions: text until it "
+                  "closes")},
+        {"published": sources["IB182"]["published"], "source": "IB182",
+         "note": ("the tender offer for the Neoenergia shares the group does not control (about 16.2%), to delist them, is pending: text "
+                  "until it settles")},
+        {"published": sources["IB185"]["published"], "source": "IB185",
+         "note": ("the agreed acquisition of an indirect 80% of Caruna Oy and Caruna Espoo Oy, the main electricity distribution operator in Finland, "
+                  "is subject to its conditions: text until it closes")},
+    ]
     closings_later = [{"published": sources["IB32"]["published"], "source": "IB32", "deal": "IB31",
                  "note": "the Elektro acquisition closed on 27 April 2011 ('(2.400) millones de dólares estadounidenses'): in the group's figures as published from its completion"}]
     closings_later += [
@@ -1626,6 +2089,27 @@ def main(dirn):
          "note": ("Iberdrola Renewables Australia took control of Infigen ('se consuma la toma de control ... y su incorporación al "
                   "grupo', 2020-08-21): in the group's figures as published from then")},
     ]
+    closings_later += [
+        {"published": sources["IB176"]["published"], "source": "IB176", "deal": "IB175",
+         "note": "the sale of the 8,539 MW of generation assets in Mexico closed on 26 February 2024: in the group's figures as published from then"},
+        {"published": sources["IB148"]["published"], "source": "IB148", "deal": "IB177",
+         "note": ("the FY2024 report states the Avangrid merger completed, Iberdrola 'titular del 100 % del capital social de Avangrid': in "
+                  "the group's figures as published")},
+        {"published": sources["IB179"]["published"], "source": "IB179", "deal": "IB178",
+         "note": "the acquisition of 88% of Electricity North West closed on 22 October 2024: in the group's figures as published from then"},
+        {"published": sources["IB182"]["published"], "source": "IB182", "deal": "IB181",
+         "note": "the purchase of Previ's 30.29% of Neoenergia was 'consumada el 31 de octubre de 2025': in the group's figures as published"},
+        {"published": sources["IB159"]["published"], "source": "IB159", "deal": "IB182",
+         "note": ("the Neoenergia tender offer settled on 24 April 2026 with 98% acceptance (the Q1 2026 report): in the group's figures as "
+                  "published")},
+        {"published": sources["IB184"]["published"], "source": "IB184", "deal": "IB180",
+         "note": ("the sale of Iberdrola México S.A. de C.V. was completed on 24 April 2026 (from the Q1 2026 report a discontinued "
+                  "operation, the year-ago figures restated): in the group's figures as published")},
+    ]
+    deal_terminations = [
+        {"published": sources["IB174"]["published"], "source": "IB174", "deal": "IB123",
+         "note": ("Avangrid terminated its merger agreement with PNM Resources on 2 January 2024, the conditions not having been met in "
+                  "time: the deal ends, in no figure")}]
     # capital: the free-allocation (scrip) share issues from June 2010, the share issue to Qatar Holding, the Iberdrola Renovables
     # merger and the capital reduction of 2013: text; their shares reach BASE through the share counts (dilution)
     need(dirn, "127184", "En el día de hoy ha finalizado el periodo de negociación de los derechos de")
@@ -1660,6 +2144,21 @@ def main(dirn):
         {"published": sources[k]["published"], "source": k,
          "note": f"a buyback programme of up to {pct} of the share capital for its redemption, a capital reduction ({y})"}
         for k, pct, y in (("IB93", "1.543%", 2018), ("IB101", "2.07%", 2019), ("IB109", "1.733%", 2020), ("IB120", "0.234%", 2021))]
+    # 2022-2026: one buyback programme a year, and the July 2025 share issue by accelerated placement (no preemptive rights, so no
+    # price factor): text, the shares in BASE through the share counts
+    for f_, n_ in (("OIR16203", "0,233 %"), ("OIR22261", "0,652 %"), ("OIR28173", "0,386 %"), ("OIR35075", "0,066 %"), ("OIR41149", "0,081 %"),
+                   ("IP2820", "con exclusión del derecho de suscripción preferente"),
+                   ("IP2820", "se fija en 15,15 euros por Acción Nueva")):
+        need(dirn, f_, n_)
+    capital_notes += [
+        {"published": sources[k]["published"], "source": k,
+         "note": f"a buyback programme of up to {pct} of the share capital for its redemption, a capital reduction ({y})"}
+        for k, pct, y in (("IB168", "0.233%", 2022), ("IB169", "0.652%", 2023), ("IB170", "0.386%", 2024), ("IB171", "0.066%", 2025),
+                          ("IB172", "0.081%", 2026))]
+    capital_notes.append(
+        {"published": sources["IB173"]["published"], "source": "IB173",
+         "note": ("a share issue of €5,016.6M by accelerated placement at €15.15 a new share, 'con exclusión del derecho de suscripción "
+                  "preferente' (July 2025; no rights, so no price factor)")})
     # CLOUD (live 2012-10-30): read on Iberdrola's own words; the accounts and reports public on the live date name no cloud computing
     # or 'nube': the one 'Cloud' is a US wind subsidiary in the accounts' list of group companies
     need(dirn, "13305", "Flying Cloud Power Partners, LLC EE.UU. Energía 55,00 44,00 Ernst & Young G")
@@ -1768,6 +2267,65 @@ def main(dirn):
             theme_reads.append({"theme": "CRYPTO", "published": sources[k]["published"], "source": k,
                                 "reading": (f"out of scope: no payments, banking or exchange business; the {fy2[k]} accounts contain no "
                                             f"crypto words, their one 'blockchain' a technology the group adopts ('{bc[k]}')")})
+    # 2022-2026 (retro/README.md, "IBE 2022-2026"): every live theme read on each new accounts' own words; GENAI (live 2022-11-30)
+    # first on the FY2021 accounts (the latest on its live date), GLP1 (2023-08-08) first on the FY2022 accounts. All out of scope, as
+    # before; AI is a technology the group adopts (and a risk it governs), data centres are demand for its electricity; no accounts
+    # name GLP-1 drugs or obesity (the FY2022 accounts' 'GLP' is liquefied petroleum gas)
+    fuel3 = "materias primas (gas natural y otros combustibles) y derechos de emisión, cuyo precio está sometido"
+    cl3 = {"IB127": "adoptando tecnologías como inteligencia artificial (IA), internet de las cosas (IoT), la nube y Blockchain",
+           "IB133": "plataforma “en la nube” de gestión y visualización", "IB141": "desarrollando el producto Solar Cloud",
+           "IB150": "Servicios de computación en la nube y de centros de datos", "IB158": "análisis del efecto bloqueo mediante computación en la nube"}
+    ec3 = {"IB127": "Mercado Eletrônico, compañía dedicada al comercio electrónico B2B", "IB133": "compañía dedicada al comercio electrónico B2B"}
+    ev3 = {"IB127": "Programa de infraestructura de recarga de vehículo eléctrico de UI", "IB133": "Servicios de Recarga Vehículo Eléctrico (VE)",
+           "IB141": "optimiza la carga del vehículo eléctrico", "IB150": "nuevos usos: vehículo eléctrico, bomba de calor y centros de datos",
+           "IB158": "Smart Mobility: solución para recarga de vehículo eléctrico con energía 100 % renovable"}
+    bc3 = {"IB127": cl3["IB127"],
+           "IB133": "introduciendo nuevas tecnologías como blockchain, big data, internet de las cosas, realidad virtual, inteligencia artificial",
+           "IB141": "introduciendo nuevas tecnologías como blockchain, big data, internet de las cosas, realidad virtual, inteligencia artificial",
+           "IB150": "introduciendo nuevas tecnologías como blockchain, big data, internet de las cosas, realidad virtual, inteligencia artificial",
+           "IB158": "plataforma basada en tecnología blockchain para la comercialización de certificados de generación renovable"}
+    ai3 = {"IB127": cl3["IB127"], "IB133": "descarbonización de sectores como los centros de datos",
+           "IB141": "El uso de la inteligencia artificial generativa en IBERDROLA requiere por tanto de gobierno, supervisión y análisis",
+           "IB150": "facilitado por la adopción acelerada de tecnologías Cloud y del uso de IA Generativa",
+           "IB158": "el incremento en la demanda debido al avance de los centros de datos"}
+    coal3 = {"IB127": "Las últimas centrales de carbón fueron cerradas en el ejercicio 2020"}
+    glp = "En el sector de carburantes GLP Repsol y"
+    fy3 = {"IB127": "FY2021", "IB133": "FY2022", "IB141": "FY2023", "IB150": "FY2024", "IB158": "FY2025"}
+    for k in ("IB127", "IB133", "IB141", "IB150", "IB158"):
+        f_ = SRC[k]["file"]
+        for n_ in ["Flying Cloud Power Partners, LLC" if k != "IB150" else "Flying Cloud Power Partners,", fuel3, cl3[k], ev3[k], bc3[k], ai3[k]] + \
+                [x for x in (ec3.get(k), coal3.get(k), glp if k == "IB133" else None) if x]:
+            need(dirn, f_, n_)
+        theme_reads.append({"theme": "CLOUD", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: an electricity utility, no data-center outsourcing; the {fy3[k]} accounts' 'Cloud' and "
+                                        f"'nube' words are 'Flying Cloud Power Partners, LLC', a US wind company of the group, and '{cl3[k]}'")})
+        theme_reads.append({"theme": "ECOMMERCE", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: an electricity utility, no physical retail; the {fy3[k]} accounts contain no "
+                                        "e-commerce" + (f" but a director's former advisory board seat ('{ec3[k]}')" if k in ec3 else
+                                                        " and no 'comercio electrónico'"))})
+        theme_reads.append({"theme": "STREAMING", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: an electricity utility, no television business; the {fy3[k]} accounts contain no "
+                                        "'streaming' or 'televisión'")})
+        theme_reads.append({"theme": "ENERGY_TRANSITION", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the {fy3[k]} accounts "
+                                        f"name gas and other fuels among the commodities it buys ('{fuel3}')"
+                                        + (f"; '{coal3[k]}'" if k in coal3 else ""))})
+        theme_reads.append({"theme": "EV", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: battery-electric vehicles are load for an electricity utility and a charging "
+                                        f"business of its own, not a displaced powertrain, parts or fuel-retail business; the {fy3[k]} "
+                                        f"accounts: '{ev3[k]}'")})
+        theme_reads.append({"theme": "CRYPTO", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: no payments, banking or exchange business; the {fy3[k]} accounts contain no crypto "
+                                        f"words, their 'blockchain' a technology the group adopts ('{bc3[k]}')")})
+        theme_reads.append({"theme": "GENAI", "published": sources[k]["published"], "source": k,
+                            "reading": (f"out of scope: an electricity utility sells no software seats, IT services, BPO hours or "
+                                        f"information products; the {fy3[k]} accounts name artificial intelligence as a technology the "
+                                        f"group adopts and data centres as demand for its electricity ('{ai3[k]}')")})
+        if k != "IB127":
+            theme_reads.append({"theme": "GLP1", "published": sources[k]["published"], "source": k,
+                                "reading": (f"out of scope: an electricity utility sells no snacks, beverages or medical devices; the "
+                                            f"{fy3[k]} accounts name no GLP-1 drug or obesity" + (f" (their 'GLP' is liquefied petroleum gas, "
+                                            f"'{glp}')" if k == "IB133" else ""))})
     # the one-off tests' items (2018-2021): each Q4 report's listed non-recurring impacts, net (the FY2013 reading); far from either
     # test on the lines summed (retro/README.md, "IBE 2018-2021")
     need(dirn, "261772", "en Beneficio Neto de 1.445 M Eur. y 1.544 M Eur.")
@@ -1775,6 +2333,17 @@ def main(dirn):
     for n_ in ("Cesión fibra óptica: 151", "Venta contratos de gas: 67 M Eur", "Exención del Withholding tax en EE.UU: 123 M Eur",
                "Medidas de eficiencia: 38 M Eur", "Reino Unido: 86 M Eur"):
         need(dirn, "OIR315", n_)
+    # 2022-2026: the Q4 reports' listed items (retro/README.md, "IBE 2022-2026"); each year far from either test, on the lines summed and
+    # on the gross benefits alike: 2021's +800 (court rulings and regulatory measures in Spain), -455 (UK deferred taxes) and -166
+    # (efficiency and provisions) against an adjusted 3.705; 2022 and 2023 list no year item (2023's Mexico deferred tax, -140, a
+    # half-year one); 2024's asset-rotation gains (Mexico) and its adjustments and efficiencies, reported 5.611,9 against an adjusted
+    # 5.529,8; 2025's smart-meter gain (379) and the US cost recognition (389) against an adjusted 6.231,0
+    for f_, n_ in (("OIR14208", "Neto ajustado en 2021 se sitúa en 3.705,2 M Eur"), ("OIR14208", "España (+800 M Eur)."),
+                   ("OIR14208", "Reino Unido (-455 M Eur), de medidas de eficien-"), ("OIR14208", "cia y provisiones no recurrentes (-166 M Eur) y de"),
+                   ("OIR32900", "tado alcanza los 5.529,8 M Eur (+15,1%)."),
+                   ("OIR39086", "El Beneficio Neto Ajustado se sitúa en 6.231,0 M Eur"), ("OIR39086", "inteligentes en Reino Unido (379 M"),
+                   ("OIR39086", "pasados en EE.UU. sin impacto en caja (389 M Eur) e")):
+        need(dirn, f_, n_)
     closings = [{"published": sources["IB16"]["published"], "source": "IB16", "deal": "IB10",
                  "note": "Energy East Corporation joined the group on 16 September 2008 (US$4,560M for its shares): in the group's figures as published from its completion"}]
     closings += closings_later
@@ -1804,6 +2373,9 @@ def main(dirn):
                      "thresholds": dict(zip(("BEAR", "BASE", "BULL", "XBULL"), th)),
                      "note": "the IFRS years the accounts public on 2008-01-04 report (2004-2006, two annual changes: the bounds rule)"}
 
+    need(dirn, "20515", "nuevas herramientas de diseño MT con cargas cíclicas.")
+    need(dirn, "20515", "carácter cíclico y continuo")
+    need(dirn, "20934", "revisiones cíclicas")
     sheet = {
         "_doc": ("Iberdrola, S.A. (Mercado Continuo: IBE; Yahoo IBE.MC, euros): dated facts from the filings Iberdrola registered with the "
                  "CNMV, generated by retro/generators/ibe/gen_ibe.py (retro/README.md, 'IBE'). Never type a number here by hand."),
@@ -1813,10 +2385,17 @@ def main(dirn):
         "distributions": [], "events": [], "company_names": [],
         "listings": [{"published": "2000-01-03", "effective": "2000-01-03", "exchange": "Mercado Continuo", "symbol": "IBE",
                       "note": "Iberdrola's shares trade on the Spanish exchanges' Mercado Continuo (Yahoo's IBE.MC series starts on 2000-01-03)"}],
-        "pending_deals": pending, "deal_closings": closings, "capital_notes": capital_notes, "theme_reads": theme_reads, "rule_t": rule_t,
+        "pending_deals": pending, "deal_closings": closings, "deal_terminations": deal_terminations, "capital_notes": capital_notes, "theme_reads": theme_reads, "rule_t": rule_t,
         "kind_reading": ("no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts "
                          "contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words"),
         "business_quote": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas",
+        # (2022-2026) from the FY2024 accounts a 'cíclic' word appears, never for the business: 'cargas cíclicas' (cyclic loads in grid
+        # design tools) and the 'carácter cíclico' of a monitoring calendar, then 'revisiones cíclicas'
+        "kind_reading_later": {"published": sources["IB150"]["published"], "source": "IB150",
+                               "reading": ("no Iberdrola document read for these dates calls its business cyclical: the accounts' "
+                                           "'cíclico' words are cyclic loads in grid design tools ('cargas cíclicas') and the 'carácter "
+                                           "cíclico' of a monitoring calendar, not the business; the MU, MMM and AXP rule: a kind from the "
+                                           "company's own words")},
     }
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(sheet, fh, ensure_ascii=False, indent=1)
