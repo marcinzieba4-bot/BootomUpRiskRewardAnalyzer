@@ -62,6 +62,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 EIX          # the EIX series, 2022-2026 too (retro/README.md, "EIX 2022-2026")
     python3 retro/tools/firewall.py 2009-01-01 PCG          # the PCG series (PG&E Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 SRE          # the SRE series (Sempra Energy) in staging/retrospective
+    python3 retro/tools/firewall.py 2022-01-01 SRE          # its 2018-2021 dates (cutoffs at each print, vintage, guide 8-K, basis statement and live theme)
     python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WMB          # the WMB series, 2014-2017 too (retro/README.md, "WMB 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
@@ -4445,12 +4446,15 @@ try:
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
                  # (SRE 2010-2013) the later vintage's cloud reading and recast note
                  theme_quotes={"CLOUD_absent": "PLANTED"}, vintage_note="PLANTED",
-                 # (SRE 2014-2017) the later vintage's reading of each theme live from 2015
-                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+                 # (SRE 2014-2017) the later vintage's reading of each theme live from 2015; (SRE 2018-2021) EV and CRYPTO too
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})
         for y in sorted({g["fy"] for g in f["eps_guides"] + f["guide_words"] + f["segment_ranges"] if g["published"] < cutoff}
                         | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                     "quote": "PLANTED", "note": "PLANTED"})
+            # (SRE 2018-2021) a later GAAP range, the guide once a basis statement voids the year's adjusted range
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.03, 0.04],
+                                    "quote": "PLANTED", "note": "PLANTED", "basis": "GAAP"})
             # (SRE 2010-2013) a later statement that the year's range leaves a business's results out
             f.setdefault("basis_statements", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
                                                          "quote": "PLANTED", "what": "PLANTED", "note": "PLANTED"})
