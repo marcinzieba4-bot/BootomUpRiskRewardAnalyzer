@@ -1,0 +1,5354 @@
+{
+  "sources": {
+    "H97": {
+      "published": "2002-02-15",
+      "title": "Morgan Stanley Dean Witter FY2001 10-K405",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+      "supports": "Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+      "filed": "2002-02-14",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+      "shares_filed": "2000-02-25"
+    },
+    "H98": {
+      "published": "2003-02-19",
+      "title": "Morgan Stanley FY2002 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt",
+      "supports": "Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+      "filed": "2003-02-19",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+      "shares_filed": "2000-02-25"
+    },
+    "H99": {
+      "published": "2004-10-29",
+      "title": "Morgan Stanley October 2004 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+      "supports": "Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+      "filed": "2004-10-28",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+      "shares_filed": "2000-02-25"
+    },
+    "H00": {
+      "published": "2005-10-13",
+      "title": "Morgan Stanley October 2005 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt",
+      "supports": "Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.",
+      "filed": "2005-10-12",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+      "shares_filed": "2002-02-14"
+    },
+    "H01": {
+      "published": "2006-02-13",
+      "title": "Morgan Stanley FY2005 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt",
+      "supports": "Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.",
+      "filed": "2006-02-13",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+      "shares_filed": "2004-10-28"
+    },
+    "H02_06": {
+      "published": "2007-10-26",
+      "title": "Morgan Stanley October 2007 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt",
+      "supports": "Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.",
+      "filed": "2007-10-26",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+      "shares_filed": "2004-10-28"
+    },
+    "K2006": {
+      "published": "2007-02-13",
+      "title": "Morgan Stanley FY2006 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
+      "supports": "Business segments and market risks"
+    },
+    "R2007Q3": {
+      "published": "2007-09-19",
+      "accepted_et": "2007-09-19T07:31:05-04:00",
+      "title": "Q3 FY2007 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307009278/0001157523-07-009278.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2007Q4": {
+      "published": "2007-12-19",
+      "accepted_et": "2007-12-19T07:31:01-05:00",
+      "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2008Q1": {
+      "published": "2008-03-19",
+      "accepted_et": "2008-03-19T07:30:31-04:00",
+      "title": "Q1 FY2008 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308002338/0001157523-08-002338.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2008Q2": {
+      "published": "2008-06-18",
+      "accepted_et": "2008-06-18T08:00:42-04:00",
+      "title": "Q2 FY2008 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308005068/0001157523-08-005068.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2008Q3": {
+      "published": "2008-09-17",
+      "accepted_et": "2008-09-16T16:11:19-04:00",
+      "title": "Q3 FY2008 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308007429/0001157523-08-007429.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2008Q4": {
+      "published": "2008-12-17",
+      "accepted_et": "2008-12-17T08:00:48-05:00",
+      "title": "Q4 FY2008 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308009902/0001157523-08-009902.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2009Q1": {
+      "published": "2009-04-22",
+      "accepted_et": "2009-04-22T08:02:25-04:00",
+      "title": "Q1 FY2009 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752309002817/0001157523-09-002817.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2009Q2": {
+      "published": "2009-07-22",
+      "accepted_et": "2009-07-22T08:01:22-04:00",
+      "title": "Q2 FY2009 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752309004985/0001157523-09-004985.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2009Q3": {
+      "published": "2009-10-21",
+      "accepted_et": "2009-10-21T08:04:15-04:00",
+      "title": "Q3 FY2009 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752309007030/0001157523-09-007030.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2009Q4": {
+      "published": "2010-01-20",
+      "accepted_et": "2010-01-20T08:01:19-05:00",
+      "title": "Q4 FY2009 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752310000201/0001157523-10-000201.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2010Q1": {
+      "published": "2010-04-21",
+      "accepted_et": "2010-04-21T08:01:25-04:00",
+      "title": "Q1 FY2010 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752310002156/0001157523-10-002156.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2010Q2": {
+      "published": "2010-07-21",
+      "accepted_et": "2010-07-21T08:00:48-04:00",
+      "title": "Q2 FY2010 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752310004117/0001157523-10-004117.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2010Q3": {
+      "published": "2010-10-20",
+      "accepted_et": "2010-10-20T07:30:31-04:00",
+      "title": "Q3 FY2010 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752310005896/0001157523-10-005896.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2010Q4": {
+      "published": "2011-01-20",
+      "accepted_et": "2011-01-20T07:30:41-05:00",
+      "title": "Q4 FY2010 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752311000250/0001157523-11-000250.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2011Q1": {
+      "published": "2011-04-21",
+      "accepted_et": "2011-04-21T07:15:27-04:00",
+      "title": "Q1 FY2011 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752311002156/0001157523-11-002156.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2011Q2": {
+      "published": "2011-07-21",
+      "accepted_et": "2011-07-21T07:18:01-04:00",
+      "title": "Q2 FY2011 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752311004111/0001157523-11-004111.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2011Q3": {
+      "published": "2011-10-19",
+      "accepted_et": "2011-10-19T07:16:08-04:00",
+      "title": "Q3 FY2011 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752311005775/0001157523-11-005775.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2011Q4": {
+      "published": "2012-01-19",
+      "accepted_et": "2012-01-19T07:15:49-05:00",
+      "title": "Q4 FY2011 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752312000193/0001157523-12-000193.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2012Q1": {
+      "published": "2012-04-19",
+      "accepted_et": "2012-04-19T07:15:38-04:00",
+      "title": "Q1 FY2012 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752312001895/0001157523-12-001895.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2012Q2": {
+      "published": "2012-07-19",
+      "accepted_et": "2012-07-19T07:15:33-04:00",
+      "title": "Q2 FY2012 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752312003677/0001157523-12-003677.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2012Q3": {
+      "published": "2012-10-18",
+      "accepted_et": "2012-10-18T07:15:35-04:00",
+      "title": "Q3 FY2012 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752312005171/0001157523-12-005171.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2012Q4": {
+      "published": "2013-01-18",
+      "accepted_et": "2013-01-18T07:16:03-05:00",
+      "title": "Q4 FY2012 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313000173/0001157523-13-000173.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2013Q1": {
+      "published": "2013-04-18",
+      "accepted_et": "2013-04-18T07:15:30-04:00",
+      "title": "Q1 FY2013 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313001842/0001157523-13-001842.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2013Q2": {
+      "published": "2013-07-18",
+      "accepted_et": "2013-07-18T07:15:37-04:00",
+      "title": "Q2 FY2013 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313003385/0001157523-13-003385.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2013Q3": {
+      "published": "2013-10-18",
+      "accepted_et": "2013-10-18T07:15:40-04:00",
+      "title": "Q3 FY2013 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313004770/0001157523-13-004770.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2013Q4": {
+      "published": "2014-01-17",
+      "accepted_et": "2014-01-17T07:15:32-05:00",
+      "title": "Q4 FY2013 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752314000120/0001157523-14-000120.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2014Q1": {
+      "published": "2014-04-17",
+      "accepted_et": "2014-04-17T06:45:46-04:00",
+      "title": "Q1 FY2014 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752314001437/0001157523-14-001437.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2014Q2": {
+      "published": "2014-07-17",
+      "accepted_et": "2014-07-17T07:15:50-04:00",
+      "title": "Q2 FY2014 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752314002840/0001157523-14-002840.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2014Q3": {
+      "published": "2014-10-17",
+      "accepted_et": "2014-10-17T07:15:53-04:00",
+      "title": "Q3 FY2014 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752314003939/0001157523-14-003939.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2014Q4": {
+      "published": "2015-01-20",
+      "accepted_et": "2015-01-20T07:00:37-05:00",
+      "title": "Q4 FY2014 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752315000138/0001157523-15-000138.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2015Q1": {
+      "published": "2015-04-20",
+      "accepted_et": "2015-04-20T07:15:27-04:00",
+      "title": "Q1 FY2015 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752315001193/0001157523-15-001193.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2015Q2": {
+      "published": "2015-07-20",
+      "accepted_et": "2015-07-20T07:06:16-04:00",
+      "title": "Q2 FY2015 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752315002400/0001157523-15-002400.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2015Q3": {
+      "published": "2015-10-19",
+      "accepted_et": "2015-10-19T06:55:30-04:00",
+      "title": "Q3 FY2015 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752315003325/0001157523-15-003325.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2015Q4": {
+      "published": "2016-01-19",
+      "accepted_et": "2016-01-19T06:58:10-05:00",
+      "title": "Q4 FY2015 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752316004228/0001157523-16-004228.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2016Q1": {
+      "published": "2016-04-18",
+      "accepted_et": "2016-04-18T06:55:25-04:00",
+      "title": "Q1 FY2016 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752316005111/0001157523-16-005111.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2016Q2": {
+      "published": "2016-07-20",
+      "accepted_et": "2016-07-20T06:55:28-04:00",
+      "title": "Q2 FY2016 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752316006117/0001157523-16-006117.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2016Q3": {
+      "published": "2016-10-19",
+      "accepted_et": "2016-10-19T06:55:27-04:00",
+      "title": "Q3 FY2016 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752316006891/0001157523-16-006891.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2016Q4": {
+      "published": "2017-01-17",
+      "accepted_et": "2017-01-17T08:15:18-05:00",
+      "title": "Q4 FY2016 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752317000079/0001157523-17-000079.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2017Q1": {
+      "published": "2017-04-19",
+      "accepted_et": "2017-04-19T06:55:27-04:00",
+      "title": "Q1 FY2017 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752317001064/0001157523-17-001064.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2017Q2": {
+      "published": "2017-07-19",
+      "accepted_et": "2017-07-19T06:55:27-04:00",
+      "title": "Q2 FY2017 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752317001988/0001157523-17-001988.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2017Q3": {
+      "published": "2017-10-17",
+      "accepted_et": "2017-10-17T06:55:53-04:00",
+      "title": "Q3 FY2017 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752317002698/0001157523-17-002698.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2017Q4": {
+      "published": "2018-01-18",
+      "accepted_et": "2018-01-18T08:15:22-05:00",
+      "title": "Q4 FY2017 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318000071/0001157523-18-000071.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2018Q1": {
+      "published": "2018-04-18",
+      "accepted_et": "2018-04-18T07:17:48-04:00",
+      "title": "Q1 FY2018 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318000724/0001157523-18-000724.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2018Q2": {
+      "published": "2018-07-18",
+      "accepted_et": "2018-07-18T06:55:26-04:00",
+      "title": "Q2 FY2018 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318001439/0001157523-18-001439.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2018Q3": {
+      "published": "2018-10-16",
+      "accepted_et": "2018-10-16T06:55:28-04:00",
+      "title": "Q3 FY2018 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318002043/0001157523-18-002043.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2018Q4": {
+      "published": "2019-01-17",
+      "accepted_et": "2019-01-17T07:50:32-05:00",
+      "title": "Q4 FY2018 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752319000085/0001157523-19-000085.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2019Q1": {
+      "published": "2019-04-17",
+      "accepted_et": "2019-04-17T07:00:22-04:00",
+      "title": "Q1 FY2019 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752319000821/0001157523-19-000821.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2019Q2": {
+      "published": "2019-07-18",
+      "accepted_et": "2019-07-18T07:30:47-04:00",
+      "title": "Q2 FY2019 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752319001537/0001157523-19-001537.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2019Q3": {
+      "published": "2019-10-17",
+      "accepted_et": "2019-10-17T07:30:50-04:00",
+      "title": "Q3 FY2019 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752319002059/0001157523-19-002059.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2019Q4": {
+      "published": "2020-01-16",
+      "accepted_et": "2020-01-16T08:15:41-05:00",
+      "title": "Q4 FY2019 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752320000072/0001157523-20-000072.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2020Q1": {
+      "published": "2020-04-16",
+      "accepted_et": "2020-04-16T07:16:04-04:00",
+      "title": "Q1 FY2020 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752320000518/0001157523-20-000518.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2020Q2": {
+      "published": "2020-07-16",
+      "accepted_et": "2020-07-16T07:15:35-04:00",
+      "title": "Q2 FY2020 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752320000980/0001157523-20-000980.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2020Q3": {
+      "published": "2020-10-15",
+      "accepted_et": "2020-10-15T07:30:47-04:00",
+      "title": "Q3 FY2020 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752320001312/0001157523-20-001312.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2020Q4": {
+      "published": "2021-01-20",
+      "accepted_et": "2021-01-20T08:15:44-05:00",
+      "title": "Q4 FY2020 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752321000058/0001157523-21-000058.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2021Q1": {
+      "published": "2021-04-16",
+      "accepted_et": "2021-04-16T07:30:35-04:00",
+      "title": "Q1 FY2021 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752321000468/0001157523-21-000468.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2021Q2": {
+      "published": "2021-07-15",
+      "accepted_et": "2021-07-15T07:30:44-04:00",
+      "title": "Q2 FY2021 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752321000874/0001157523-21-000874.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2021Q3": {
+      "published": "2021-10-14",
+      "accepted_et": "2021-10-14T07:30:51-04:00",
+      "title": "Q3 FY2021 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752321001199/0001157523-21-001199.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2021Q4": {
+      "published": "2022-01-19",
+      "accepted_et": "2022-01-19T08:15:26-05:00",
+      "title": "Q4 FY2021 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752322000068/0001157523-22-000068.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2022Q1": {
+      "published": "2022-04-14",
+      "accepted_et": "2022-04-14T07:30:28-04:00",
+      "title": "Q1 FY2022 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752322000424/0001157523-22-000424.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2022Q2": {
+      "published": "2022-07-14",
+      "accepted_et": "2022-07-14T07:30:39-04:00",
+      "title": "Q2 FY2022 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752322000850/0001157523-22-000850.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2022Q3": {
+      "published": "2022-10-14",
+      "accepted_et": "2022-10-14T07:30:40-04:00",
+      "title": "Q3 FY2022 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752322001315/0001157523-22-001315.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2022Q4": {
+      "published": "2023-01-17",
+      "accepted_et": "2023-01-17T08:15:27-05:00",
+      "title": "Q4 FY2022 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752323000051/0001157523-23-000051.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2023Q1": {
+      "published": "2023-04-19",
+      "accepted_et": "2023-04-19T07:31:09-04:00",
+      "title": "Q1 FY2023 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752323000576/0001157523-23-000576.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2023Q2": {
+      "published": "2023-07-18",
+      "accepted_et": "2023-07-18T07:30:42-04:00",
+      "title": "Q2 FY2023 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752323001098/0001157523-23-001098.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2023Q3": {
+      "published": "2023-10-18",
+      "accepted_et": "2023-10-18T07:30:37-04:00",
+      "title": "Q3 FY2023 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752323001495/0001157523-23-001495.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2023Q4": {
+      "published": "2024-01-16",
+      "accepted_et": "2024-01-16T08:15:31-05:00",
+      "title": "Q4 FY2023 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752324000060/0001157523-24-000060.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2024Q1": {
+      "published": "2024-04-16",
+      "accepted_et": "2024-04-16T07:35:34-04:00",
+      "title": "Q1 FY2024 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000315/0000895421-24-000315.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2024Q2": {
+      "published": "2024-07-16",
+      "accepted_et": "2024-07-16T07:36:51-04:00",
+      "title": "Q2 FY2024 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000398/0000895421-24-000398.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2024Q3": {
+      "published": "2024-10-16",
+      "accepted_et": "2024-10-16T07:28:47-04:00",
+      "title": "Q3 FY2024 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000484/0000895421-24-000484.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2024Q4": {
+      "published": "2025-01-16",
+      "accepted_et": "2025-01-16T08:59:53-05:00",
+      "title": "Q4 FY2024 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000079/0000895421-25-000079.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2025Q1": {
+      "published": "2025-04-11",
+      "accepted_et": "2025-04-11T07:45:18-04:00",
+      "title": "Q1 FY2025 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000322/0000895421-25-000322.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2025Q2": {
+      "published": "2025-07-16",
+      "accepted_et": "2025-07-16T07:59:47-04:00",
+      "title": "Q2 FY2025 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000419/0000895421-25-000419.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2025Q3": {
+      "published": "2025-10-15",
+      "accepted_et": "2025-10-15T07:48:38-04:00",
+      "title": "Q3 FY2025 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000535/0000895421-25-000535.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2025Q4": {
+      "published": "2026-01-15",
+      "accepted_et": "2026-01-15T08:33:09-05:00",
+      "title": "Q4 FY2025 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/0000895421-26-000007.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2026Q1": {
+      "published": "2026-04-15",
+      "accepted_et": "2026-04-15T07:57:33-04:00",
+      "title": "Q1 FY2026 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000111/0000895421-26-000111.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2026Q2": {
+      "published": "2026-07-15",
+      "accepted_et": "2026-07-15T07:50:58-04:00",
+      "title": "Q2 FY2026 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000207/0000895421-26-000207.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "R2026Q3": {
+      "published": "2026-10-14",
+      "accepted_et": "2026-10-14T07:39:21-04:00",
+      "title": "Q3 FY2026 results (Morgan Stanley 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/0000895421-26-000288.txt",
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+    },
+    "K2007": {
+      "published": "2008-01-29",
+      "accepted_et": "2008-01-28T20:55:31-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
+      "title": "Morgan Stanley FY2007 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2008": {
+      "published": "2009-01-29",
+      "accepted_et": "2009-01-28T21:54:54-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
+      "title": "Morgan Stanley FY2008 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2009": {
+      "published": "2010-02-26",
+      "accepted_et": "2010-02-26T15:34:34-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
+      "title": "Morgan Stanley FY2009 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2010": {
+      "published": "2011-03-01",
+      "accepted_et": "2011-02-28T16:44:00-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
+      "title": "Morgan Stanley FY2010 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2011": {
+      "published": "2012-02-28",
+      "accepted_et": "2012-02-27T16:49:37-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
+      "title": "Morgan Stanley FY2011 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2012": {
+      "published": "2013-02-27",
+      "accepted_et": "2013-02-26T17:13:37-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
+      "title": "Morgan Stanley FY2012 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
+    },
+    "K2013": {
+      "published": "2014-02-26",
+      "accepted_et": "2014-02-25T16:34:54-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
+      "title": "Morgan Stanley FY2013 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2014": {
+      "published": "2015-03-02",
+      "accepted_et": "2015-03-02T09:16:58-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+      "title": "Morgan Stanley FY2014 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2015": {
+      "published": "2016-02-24",
+      "accepted_et": "2016-02-23T16:13:59-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
+      "title": "Morgan Stanley FY2015 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "K2016": {
+      "published": "2017-02-28",
+      "accepted_et": "2017-02-27T17:05:04-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
+      "title": "Morgan Stanley FY2016 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2017": {
+      "published": "2018-02-28",
+      "accepted_et": "2018-02-27T16:09:47-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
+      "title": "Morgan Stanley FY2017 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision"
+    },
+    "K2018": {
+      "published": "2019-02-27",
+      "accepted_et": "2019-02-26T16:12:52-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
+      "title": "Morgan Stanley FY2018 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2019": {
+      "published": "2020-02-28",
+      "accepted_et": "2020-02-27T16:34:27-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
+      "title": "Morgan Stanley FY2019 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2020": {
+      "published": "2021-03-01",
+      "accepted_et": "2021-02-26T16:23:40-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
+      "title": "Morgan Stanley FY2020 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2021": {
+      "published": "2022-02-25",
+      "accepted_et": "2022-02-24T16:06:17-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/0000895421-22-000400.txt",
+      "title": "Morgan Stanley FY2021 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2022": {
+      "published": "2023-02-27",
+      "accepted_et": "2023-02-24T16:05:43-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/0000895421-23-000284.txt",
+      "title": "Morgan Stanley FY2022 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2023": {
+      "published": "2024-02-23",
+      "accepted_et": "2024-02-22T16:08:52-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000300/0000895421-24-000300.txt",
+      "title": "Morgan Stanley FY2023 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2024": {
+      "published": "2025-02-24",
+      "accepted_et": "2025-02-21T16:25:14-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/0000895421-25-000304.txt",
+      "title": "Morgan Stanley FY2024 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "K2025": {
+      "published": "2026-02-20",
+      "accepted_et": "2026-02-19T16:42:18-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/0000895421-26-000086.txt",
+      "title": "Morgan Stanley FY2025 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "Q2K2010": {
+      "published": "2010-08-09",
+      "accepted_et": "2010-08-06T20:53:16-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510181853/0001193125-10-181853.txt",
+      "title": "Morgan Stanley Q2 FY2010 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q3K2010": {
+      "published": "2010-11-09",
+      "accepted_et": "2010-11-08T16:24:40-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510252125/0001193125-10-252125.txt",
+      "title": "Morgan Stanley Q3 FY2010 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q2K2012": {
+      "published": "2012-08-07",
+      "accepted_et": "2012-08-06T16:10:26-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512337734/0001193125-12-337734.txt",
+      "title": "Morgan Stanley Q2 FY2012 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q1K2013": {
+      "published": "2013-05-08",
+      "accepted_et": "2013-05-07T16:16:08-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513204446/0001193125-13-204446.txt",
+      "title": "Morgan Stanley Q1 FY2013 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q2K2013": {
+      "published": "2013-08-05",
+      "accepted_et": "2013-08-02T16:08:55-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513317186/0001193125-13-317186.txt",
+      "title": "Morgan Stanley Q2 FY2013 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q1K2014": {
+      "published": "2014-05-07",
+      "accepted_et": "2014-05-06T16:13:13-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514184868/0001193125-14-184868.txt",
+      "title": "Morgan Stanley Q1 FY2014 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q2K2014": {
+      "published": "2014-08-06",
+      "accepted_et": "2014-08-05T16:33:05-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514295874/0001193125-14-295874.txt",
+      "title": "Morgan Stanley Q2 FY2014 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q3K2014": {
+      "published": "2014-11-05",
+      "accepted_et": "2014-11-04T16:10:39-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514396227/0001193125-14-396227.txt",
+      "title": "Morgan Stanley Q3 FY2014 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q2K2015": {
+      "published": "2015-08-05",
+      "accepted_et": "2015-08-04T16:08:50-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515276529/0001193125-15-276529.txt",
+      "title": "Morgan Stanley Q2 FY2015 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q1K2016": {
+      "published": "2016-05-05",
+      "accepted_et": "2016-05-04T17:07:02-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516577875/0001193125-16-577875.txt",
+      "title": "Morgan Stanley Q1 FY2016 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q3K2016": {
+      "published": "2016-11-03",
+      "accepted_et": "2016-11-02T16:09:20-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516757027/0001193125-16-757027.txt",
+      "title": "Morgan Stanley Q3 FY2016 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q1K2017": {
+      "published": "2017-05-05",
+      "accepted_et": "2017-05-04T16:09:41-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517158668/0001193125-17-158668.txt",
+      "title": "Morgan Stanley Q1 FY2017 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q3K2017": {
+      "published": "2017-11-03",
+      "accepted_et": "2017-11-03T07:37:45-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517331902/0001193125-17-331902.txt",
+      "title": "Morgan Stanley Q3 FY2017 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q1K2018": {
+      "published": "2018-05-07",
+      "accepted_et": "2018-05-04T16:43:45-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518152899/0001193125-18-152899.txt",
+      "title": "Morgan Stanley Q1 FY2018 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "Q3K2026": {
+      "published": "2026-11-06",
+      "accepted_et": "2026-11-05T16:21:51-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/0000895421-26-000293.txt",
+      "title": "Morgan Stanley Q3 FY2026 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "AUG09": {
+      "published": "2009-08-25",
+      "title": "Morgan Stanley 8-K MSCI disposal and two-class EPS",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509180548/0001193125-09-180548.txt",
+      "supports": "Exhibit 99.3 Selected Financial Data. Exhibit 99.1 diluted shares, tax and segment revenue.",
+      "filed": "2009-08-25",
+      "accepted_utc": "2009-08-24T23:06:59.000Z"
+    },
+    "FHFA13": {
+      "published": "2014-02-05",
+      "title": "Morgan Stanley 8-K FHFA settlement",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000095010314000764/0000950103-14-000764.txt",
+      "supports": "Item 8.01. Incremental reserve and change to diluted continuing EPS in Q4 and FY2013.",
+      "filed": "2014-02-04",
+      "accepted_utc": "2014-02-04T21:25:27.000Z"
+    },
+    "DOJ14": {
+      "published": "2015-02-26",
+      "title": "Morgan Stanley 8-K DOJ settlement",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000095010315001485/0000950103-15-001485.txt",
+      "supports": "Item 2.02. Approximate increase in FY2014 reserves, exact change in annual continuing diluted EPS.",
+      "filed": "2015-02-25",
+      "accepted_utc": "2015-02-25T22:27:20.000Z"
+    },
+    "K14check": {
+      "published": "2015-03-02",
+      "title": "Morgan Stanley 10-K FY2014 financial statements",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+      "supports": "Item 6 and Note 24, exact reserve change and revised Q4. Basic share count from the release for the quarter with a loss.",
+      "filed": "2015-03-02",
+      "accepted_utc": "2015-03-02T14:16:58.000Z"
+    },
+    "NOV26": {
+      "published": "2026-11-23",
+      "title": "Morgan Stanley 8-K carried interest accounting",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000358/0000895421-26-000358.txt",
+      "supports": "Item 8.01 and Exhibit 99.1. Firm and Investment Management income statement recasts. No revised diluted share count or complete balance sheet.",
+      "filed": "2026-11-20",
+      "accepted_utc": "2026-11-20T21:01:02.000Z"
+    }
+  },
+  "calibration": [
+    {
+      "source": "H97",
+      "fiscal_end": "1997-11-30",
+      "net_revenue_m": 14509,
+      "operating_expenses_m": 10235,
+      "compensation_m": 6019,
+      "total_assets_m": 302287,
+      "shareholders_equity_m": 13956,
+      "pretax_income_m": 4274,
+      "diluted_eps": 2.08,
+      "diluted_eps_total": 2.08,
+      "diluted_shares_m": 1212.61295,
+      "published": "2002-02-15"
+    },
+    {
+      "source": "H98",
+      "fiscal_end": "1998-11-30",
+      "net_revenue_m": 16122,
+      "operating_expenses_m": 11402,
+      "compensation_m": 6609,
+      "total_assets_m": 317590,
+      "shareholders_equity_m": 14119,
+      "pretax_income_m": 5405,
+      "diluted_eps": 2.76,
+      "diluted_eps_total": 2.67,
+      "diluted_shares_m": 1212.58813,
+      "published": "2003-02-19"
+    },
+    {
+      "source": "H99",
+      "fiscal_end": "1999-11-30",
+      "net_revenue_m": 21681,
+      "operating_expenses_m": 13925,
+      "compensation_m": 8365,
+      "total_assets_m": 366967,
+      "shareholders_equity_m": 17014,
+      "pretax_income_m": 7756,
+      "diluted_eps": 4.1,
+      "diluted_eps_total": 4.1,
+      "diluted_shares_m": 1159.50067,
+      "published": "2004-10-29"
+    },
+    {
+      "source": "H00",
+      "fiscal_end": "2000-11-30",
+      "net_revenue_m": 26072,
+      "operating_expenses_m": 17576,
+      "compensation_m": 10882,
+      "total_assets_m": 421279,
+      "shareholders_equity_m": 19271,
+      "pretax_income_m": 8531,
+      "diluted_eps": 4.72,
+      "diluted_eps_total": 4.73,
+      "diluted_shares_m": 1145.011515,
+      "published": "2005-10-13"
+    },
+    {
+      "source": "H01",
+      "fiscal_end": "2001-11-30",
+      "net_revenue_m": 22008,
+      "operating_expenses_m": 16199,
+      "compensation_m": 9352,
+      "total_assets_m": 482628,
+      "shareholders_equity_m": 20716,
+      "pretax_income_m": 5809,
+      "diluted_eps": 3.23,
+      "diluted_eps_total": 3.11,
+      "diluted_shares_m": 1121.764086,
+      "published": "2006-02-13"
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2002-11-30",
+      "net_revenue_m": 15645,
+      "operating_expenses_m": 11976,
+      "compensation_m": 7249,
+      "total_assets_m": 529499,
+      "shareholders_equity_m": 21885,
+      "pretax_income_m": 3669,
+      "diluted_eps": 2.07,
+      "diluted_eps_total": 2.69,
+      "diluted_shares_m": 1109.637953,
+      "published": "2007-10-26"
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2003-11-30",
+      "net_revenue_m": 17621,
+      "operating_expenses_m": 12551,
+      "compensation_m": 7892,
+      "total_assets_m": 602843,
+      "shareholders_equity_m": 24867,
+      "pretax_income_m": 5070,
+      "diluted_eps": 3.04,
+      "diluted_eps_total": 3.45,
+      "diluted_shares_m": 1099.117972,
+      "published": "2007-10-26"
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2004-11-30",
+      "net_revenue_m": 20319,
+      "operating_expenses_m": 14802,
+      "compensation_m": 9320,
+      "total_assets_m": 747578,
+      "shareholders_equity_m": 28206,
+      "pretax_income_m": 5517,
+      "diluted_eps": 3.4,
+      "diluted_eps_total": 4.06,
+      "diluted_shares_m": 1105.18548,
+      "published": "2007-10-26"
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2005-11-30",
+      "net_revenue_m": 23525,
+      "operating_expenses_m": 17209,
+      "compensation_m": 10749,
+      "total_assets_m": 898835,
+      "shareholders_equity_m": 29182,
+      "pretax_income_m": 6316,
+      "diluted_eps": 4.19,
+      "diluted_eps_total": 4.57,
+      "diluted_shares_m": 1079.936315,
+      "published": "2007-10-26"
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2006-11-30",
+      "net_revenue_m": 29839,
+      "operating_expenses_m": 20736,
+      "compensation_m": 13986,
+      "total_assets_m": 1121192,
+      "shareholders_equity_m": 35364,
+      "pretax_income_m": 9103,
+      "diluted_eps": 5.99,
+      "diluted_eps_total": 7.07,
+      "diluted_shares_m": 1054.796062,
+      "published": "2007-10-26"
+    }
+  ],
+  "start": "2008-01-04",
+  "end": "2026-12-11",
+  "kind": "DURABLE",
+  "profile": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "guidance_note": "No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.",
+  "prints": [
+    {
+      "fy": 2007,
+      "q": 3,
+      "quarter": "Q3 FY2007",
+      "published": "2007-09-19",
+      "source": "R2007Q3",
+      "eps_q": 1.38,
+      "actual": {
+        "net_revenue_m": 7958,
+        "compensation_m": 3596,
+        "operating_expenses_m": 5693,
+        "pretax_income_m": 2265,
+        "tax_expense_m": 772,
+        "total_assets_m": 1185131,
+        "shareholders_equity_m": 40125,
+        "diluted_shares_m": 1057.495875
+      },
+      "year_ago": {
+        "net_revenue_m": 7064,
+        "compensation_m": 3085,
+        "operating_expenses_m": 4820,
+        "pretax_income_m": 2244,
+        "tax_expense_m": 676,
+        "diluted_eps": 1.5,
+        "total_assets_m": 1029354,
+        "shareholders_equity_m": 37956
+      },
+      "quarterly_dividend": 0.27,
+      "sequential_revenue_m": 10524
+    },
+    {
+      "fy": 2007,
+      "q": 4,
+      "quarter": "Q4 FY2007",
+      "published": "2007-12-19",
+      "source": "R2007Q4",
+      "eps_q": -3.61,
+      "actual": {
+        "net_revenue_m": -450,
+        "compensation_m": 3187,
+        "operating_expenses_m": 5354,
+        "pretax_income_m": -5804,
+        "tax_expense_m": -2198,
+        "total_assets_m": 1051678,
+        "shareholders_equity_m": 36145,
+        "diluted_shares_m": 999.553568
+      },
+      "year_ago": {
+        "net_revenue_m": 7849,
+        "compensation_m": 3304,
+        "operating_expenses_m": 5201,
+        "pretax_income_m": 2648,
+        "tax_expense_m": 601,
+        "diluted_eps": 1.87,
+        "total_assets_m": 1121192,
+        "shareholders_equity_m": 40248
+      },
+      "quarterly_dividend": 0.27,
+      "sequential_revenue_m": 7958
+    },
+    {
+      "fy": 2008,
+      "q": 1,
+      "quarter": "Q1 FY2008",
+      "published": "2008-03-19",
+      "source": "R2008Q1",
+      "eps_q": 1.45,
+      "actual": {
+        "net_revenue_m": 8322,
+        "compensation_m": 4071,
+        "operating_expenses_m": 6108,
+        "pretax_income_m": 2214,
+        "tax_expense_m": 665,
+        "total_assets_m": 1090896,
+        "shareholders_equity_m": 43901,
+        "diluted_shares_m": 1057.867487
+      },
+      "year_ago": {
+        "net_revenue_m": 9994,
+        "compensation_m": 4775,
+        "operating_expenses_m": 6538,
+        "pretax_income_m": 3456,
+        "tax_expense_m": 1116,
+        "diluted_eps": 2.17,
+        "total_assets_m": 1182061,
+        "shareholders_equity_m": 42839
+      },
+      "quarterly_dividend": 0.27,
+      "sequential_revenue_m": -450
+    },
+    {
+      "fy": 2008,
+      "q": 2,
+      "quarter": "Q2 FY2008",
+      "published": "2008-06-18",
+      "source": "R2008Q2",
+      "eps_q": 0.95,
+      "actual": {
+        "net_revenue_m": 6510,
+        "compensation_m": 2960,
+        "operating_expenses_m": 5064,
+        "pretax_income_m": 1446,
+        "tax_expense_m": 439,
+        "total_assets_m": 1031228,
+        "shareholders_equity_m": 34493,
+        "diluted_shares_m": 1067.184178
+      },
+      "year_ago": {
+        "net_revenue_m": 10524,
+        "compensation_m": 4994,
+        "operating_expenses_m": 7000,
+        "pretax_income_m": 3524,
+        "tax_expense_m": 1141,
+        "diluted_eps": 2.24,
+        "total_assets_m": 1199993,
+        "shareholders_equity_m": 39511
+      },
+      "quarterly_dividend": 0.27,
+      "sequential_revenue_m": 8322
+    },
+    {
+      "fy": 2008,
+      "q": 3,
+      "quarter": "Q3 FY2008",
+      "published": "2008-09-17",
+      "source": "R2008Q3",
+      "eps_q": 1.32,
+      "actual": {
+        "net_revenue_m": 8049,
+        "compensation_m": 3695,
+        "operating_expenses_m": 6101,
+        "pretax_income_m": 1948,
+        "tax_expense_m": 531,
+        "total_assets_m": 988821,
+        "shareholders_equity_m": 35765,
+        "diluted_shares_m": 1072.015729
+      },
+      "year_ago": {
+        "net_revenue_m": 7958,
+        "compensation_m": 3596,
+        "operating_expenses_m": 5693,
+        "pretax_income_m": 2265,
+        "tax_expense_m": 772,
+        "diluted_eps": 1.38,
+        "total_assets_m": 1185131,
+        "shareholders_equity_m": 35250
+      },
+      "quarterly_dividend": 0.27,
+      "sequential_revenue_m": 6510
+    },
+    {
+      "fy": 2008,
+      "q": 4,
+      "quarter": "Q4 FY2008",
+      "published": "2008-12-17",
+      "source": "R2008Q4",
+      "eps_q": -2.24,
+      "actual": {
+        "net_revenue_m": 1829,
+        "compensation_m": 1580,
+        "operating_expenses_m": 5179,
+        "pretax_income_m": -3350,
+        "tax_expense_m": -1155,
+        "total_assets_m": 657978,
+        "shareholders_equity_m": 50831,
+        "diluted_shares_m": 1011.232326
+      },
+      "year_ago": {
+        "net_revenue_m": -432,
+        "compensation_m": 3187,
+        "operating_expenses_m": 5354,
+        "pretax_income_m": -5786,
+        "tax_expense_m": -2198,
+        "diluted_eps": -3.61,
+        "total_assets_m": 1045409,
+        "shareholders_equity_m": 31269
+      },
+      "quarterly_dividend": 0.27,
+      "sequential_revenue_m": 8057,
+      "ytd_revenue_m": [
+        24739,
+        27979
+      ]
+    },
+    {
+      "fy": 2009,
+      "q": 1,
+      "quarter": "Q1 FY2009",
+      "published": "2009-04-22",
+      "source": "R2009Q1",
+      "eps_q": -0.57,
+      "actual": {
+        "net_revenue_m": 3042,
+        "compensation_m": 2082,
+        "operating_expenses_m": 3927,
+        "pretax_income_m": -885,
+        "tax_expense_m": -695,
+        "total_assets_m": 626264,
+        "shareholders_equity_m": 48760,
+        "diluted_shares_m": 1011.74121
+      },
+      "year_ago": {
+        "net_revenue_m": 7917,
+        "compensation_m": 3843,
+        "operating_expenses_m": 5879,
+        "pretax_income_m": 2038,
+        "tax_expense_m": 606,
+        "diluted_eps": 1.26,
+        "total_assets_m": 1131649,
+        "shareholders_equity_m": 33977
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": -12825
+    },
+    {
+      "fy": 2009,
+      "q": 2,
+      "quarter": "Q2 FY2009",
+      "published": "2009-07-22",
+      "source": "R2009Q2",
+      "eps_q": -1.37,
+      "actual": {
+        "net_revenue_m": 5411,
+        "compensation_m": 3875,
+        "operating_expenses_m": 6030,
+        "pretax_income_m": -619,
+        "tax_expense_m": -333,
+        "total_assets_m": 676957,
+        "shareholders_equity_m": 46586,
+        "diluted_shares_m": 1138.44449
+      },
+      "year_ago": {
+        "net_revenue_m": 6111,
+        "compensation_m": 3108,
+        "operating_expenses_m": 5225,
+        "pretax_income_m": 886,
+        "tax_expense_m": 192,
+        "diluted_eps": 0.61,
+        "total_assets_m": 1097770,
+        "shareholders_equity_m": 35253
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 2946
+    },
+    {
+      "fy": 2009,
+      "q": 3,
+      "quarter": "Q3 FY2009",
+      "published": "2009-10-21",
+      "source": "R2009Q3",
+      "eps_q": 0.38,
+      "actual": {
+        "net_revenue_m": 8675,
+        "compensation_m": 4961,
+        "operating_expenses_m": 7460,
+        "pretax_income_m": 1215,
+        "tax_expense_m": 422,
+        "total_assets_m": 769503,
+        "shareholders_equity_m": 46349,
+        "diluted_shares_m": 1300.070107
+      },
+      "year_ago": {
+        "net_revenue_m": 18011,
+        "compensation_m": 5059,
+        "operating_expenses_m": 7330,
+        "pretax_income_m": 10681,
+        "tax_expense_m": 2974,
+        "diluted_eps": 6.97,
+        "total_assets_m": 943026,
+        "shareholders_equity_m": 41592
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 5411
+    },
+    {
+      "fy": 2009,
+      "q": 4,
+      "quarter": "Q4 FY2009",
+      "published": "2010-01-20",
+      "source": "R2009Q4",
+      "eps_q": 0.14,
+      "actual": {
+        "net_revenue_m": 6842,
+        "compensation_m": 3757,
+        "operating_expenses_m": 6204,
+        "pretax_income_m": 638,
+        "tax_expense_m": 72,
+        "total_assets_m": 773420,
+        "shareholders_equity_m": 46688,
+        "diluted_shares_m": 1297.175714
+      },
+      "year_ago": {
+        "net_revenue_m": -13000,
+        "compensation_m": -715,
+        "operating_expenses_m": 2257,
+        "pretax_income_m": -15257,
+        "tax_expense_m": -4731,
+        "diluted_eps": -10.92,
+        "total_assets_m": 676764,
+        "shareholders_equity_m": 48753
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 8425,
+      "ytd_revenue_m": [
+        23358,
+        18236
+      ]
+    },
+    {
+      "fy": 2010,
+      "q": 1,
+      "quarter": "Q1 FY2010",
+      "published": "2010-04-21",
+      "source": "R2010Q1",
+      "eps_q": 1.03,
+      "actual": {
+        "net_revenue_m": 9078,
+        "compensation_m": 4418,
+        "operating_expenses_m": 6562,
+        "pretax_income_m": 2516,
+        "tax_expense_m": 436,
+        "total_assets_m": 819719,
+        "shareholders_equity_m": 48264,
+        "diluted_shares_m": 1626.207
+      },
+      "year_ago": {
+        "net_revenue_m": 2897,
+        "compensation_m": 1978,
+        "operating_expenses_m": 3527,
+        "pretax_income_m": -630,
+        "tax_expense_m": -595,
+        "diluted_eps": -0.41,
+        "total_assets_m": 626023,
+        "shareholders_equity_m": 48522
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 6844
+    },
+    {
+      "fy": 2010,
+      "q": 2,
+      "quarter": "Q2 FY2010",
+      "published": "2010-07-21",
+      "source": "R2010Q2",
+      "eps_q": 0.8,
+      "actual": {
+        "net_revenue_m": 7950,
+        "compensation_m": 3887,
+        "operating_expenses_m": 6272,
+        "pretax_income_m": 1678,
+        "tax_expense_m": 217,
+        "total_assets_m": 809456,
+        "shareholders_equity_m": 51012,
+        "diluted_shares_m": 1748.209
+      },
+      "year_ago": {
+        "net_revenue_m": 5197,
+        "compensation_m": 3803,
+        "operating_expenses_m": 5781,
+        "pretax_income_m": -584,
+        "tax_expense_m": -319,
+        "diluted_eps": -1.36,
+        "total_assets_m": 676957,
+        "shareholders_equity_m": 46586
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 9078,
+      "restated": [
+        {
+          "source": "Q2K2010",
+          "published": "2010-08-09",
+          "actual": {
+            "shareholders_equity_m": 51013.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2010,
+      "q": 3,
+      "quarter": "Q3 FY2010",
+      "published": "2010-10-20",
+      "source": "R2010Q3",
+      "eps_q": 0.05,
+      "actual": {
+        "net_revenue_m": 6779,
+        "compensation_m": 3686,
+        "operating_expenses_m": 5979,
+        "pretax_income_m": 800,
+        "tax_expense_m": -23,
+        "total_assets_m": 841398,
+        "shareholders_equity_m": 56876,
+        "diluted_shares_m": 1443.101
+      },
+      "year_ago": {
+        "net_revenue_m": 8468,
+        "compensation_m": 4896,
+        "operating_expenses_m": 6975,
+        "pretax_income_m": 1493,
+        "tax_expense_m": 521,
+        "diluted_eps": 0.5,
+        "total_assets_m": 769503,
+        "shareholders_equity_m": 46349
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 7953,
+      "restated": [
+        {
+          "source": "Q3K2010",
+          "published": "2010-11-09",
+          "actual": {
+            "total_assets_m": 841372.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2010,
+      "q": 4,
+      "quarter": "Q4 FY2010",
+      "published": "2011-01-20",
+      "source": "R2010Q4",
+      "eps_q": 0.43,
+      "actual": {
+        "net_revenue_m": 7807,
+        "compensation_m": 4061,
+        "operating_expenses_m": 6624,
+        "pretax_income_m": 1183,
+        "tax_expense_m": 86,
+        "total_assets_m": 807698,
+        "shareholders_equity_m": 57211,
+        "diluted_shares_m": 1448.0
+      },
+      "year_ago": {
+        "net_revenue_m": 6836,
+        "compensation_m": 3760,
+        "operating_expenses_m": 6183,
+        "pretax_income_m": 653,
+        "tax_expense_m": 40,
+        "diluted_eps": 0.18,
+        "total_assets_m": 771462,
+        "shareholders_equity_m": 46688
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 6780
+    },
+    {
+      "fy": 2011,
+      "q": 1,
+      "quarter": "Q1 FY2011",
+      "published": "2011-04-21",
+      "source": "R2011Q1",
+      "eps_q": 0.5,
+      "actual": {
+        "net_revenue_m": 7635,
+        "compensation_m": 4333,
+        "operating_expenses_m": 6763,
+        "pretax_income_m": 872,
+        "tax_expense_m": -256,
+        "total_assets_m": 836185,
+        "shareholders_equity_m": 58186,
+        "diluted_shares_m": 1472.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9072,
+        "compensation_m": 4416,
+        "operating_expenses_m": 6557,
+        "pretax_income_m": 2515,
+        "tax_expense_m": 436,
+        "diluted_eps": 1.03,
+        "total_assets_m": 819719,
+        "shareholders_equity_m": 48264
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 7807
+    },
+    {
+      "fy": 2011,
+      "q": 2,
+      "quarter": "Q2 FY2011",
+      "published": "2011-07-21",
+      "source": "R2011Q2",
+      "eps_q": -0.38,
+      "actual": {
+        "net_revenue_m": 9282,
+        "compensation_m": 4675,
+        "operating_expenses_m": 7338,
+        "pretax_income_m": 1944,
+        "tax_expense_m": 542,
+        "total_assets_m": 830747,
+        "shareholders_equity_m": 59707,
+        "diluted_shares_m": 1464.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7963,
+        "compensation_m": 3886,
+        "operating_expenses_m": 6260,
+        "pretax_income_m": 1703,
+        "tax_expense_m": 240,
+        "diluted_eps": 0.8,
+        "total_assets_m": 809456,
+        "shareholders_equity_m": 51012
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 7635
+    },
+    {
+      "fy": 2011,
+      "q": 3,
+      "quarter": "Q3 FY2011",
+      "published": "2011-10-19",
+      "source": "R2011Q3",
+      "eps_q": 1.14,
+      "actual": {
+        "net_revenue_m": 9892,
+        "compensation_m": 3685,
+        "operating_expenses_m": 6214,
+        "pretax_income_m": 3678,
+        "tax_expense_m": 1410,
+        "total_assets_m": 794939,
+        "shareholders_equity_m": 61828,
+        "diluted_shares_m": 1869.0
+      },
+      "year_ago": {
+        "net_revenue_m": 6780,
+        "compensation_m": 3685,
+        "operating_expenses_m": 5979,
+        "pretax_income_m": 801,
+        "tax_expense_m": -23,
+        "diluted_eps": 0.05,
+        "total_assets_m": 841372,
+        "shareholders_equity_m": 56876
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 9282
+    },
+    {
+      "fy": 2011,
+      "q": 4,
+      "quarter": "Q4 FY2011",
+      "published": "2012-01-19",
+      "source": "R2011Q4",
+      "eps_q": -0.14,
+      "actual": {
+        "net_revenue_m": 5709,
+        "compensation_m": 3808,
+        "operating_expenses_m": 6166,
+        "pretax_income_m": -457,
+        "tax_expense_m": -296,
+        "total_assets_m": 749898,
+        "shareholders_equity_m": 62049,
+        "diluted_shares_m": 1850.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7743,
+        "compensation_m": 4030,
+        "operating_expenses_m": 6552,
+        "pretax_income_m": 1191,
+        "tax_expense_m": 90,
+        "diluted_eps": 0.44,
+        "total_assets_m": 807698,
+        "shareholders_equity_m": 57211
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 9845
+    },
+    {
+      "fy": 2012,
+      "q": 1,
+      "quarter": "Q1 FY2012",
+      "published": "2012-04-19",
+      "source": "R2012Q1",
+      "eps_q": -0.05,
+      "actual": {
+        "net_revenue_m": 6935,
+        "compensation_m": 4431,
+        "operating_expenses_m": 6732,
+        "pretax_income_m": 203,
+        "tax_expense_m": 54,
+        "total_assets_m": 781030,
+        "shareholders_equity_m": 62324,
+        "diluted_shares_m": 1877.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7574,
+        "compensation_m": 4285,
+        "operating_expenses_m": 6673,
+        "pretax_income_m": 901,
+        "tax_expense_m": -244,
+        "diluted_eps": 0.51,
+        "total_assets_m": 836185,
+        "shareholders_equity_m": 58186
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 5678
+    },
+    {
+      "fy": 2012,
+      "q": 2,
+      "quarter": "Q2 FY2012",
+      "published": "2012-07-19",
+      "source": "R2012Q2",
+      "eps_q": 0.28,
+      "actual": {
+        "net_revenue_m": 6953,
+        "compensation_m": 3633,
+        "operating_expenses_m": 6013,
+        "pretax_income_m": 940,
+        "tax_expense_m": 226,
+        "total_assets_m": 753757,
+        "shareholders_equity_m": 62841,
+        "diluted_shares_m": 1912.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9207,
+        "compensation_m": 4622,
+        "operating_expenses_m": 7237,
+        "pretax_income_m": 1970,
+        "tax_expense_m": 538,
+        "diluted_eps": -0.36,
+        "total_assets_m": 830747,
+        "shareholders_equity_m": 59707
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 6935,
+      "restated": [
+        {
+          "source": "Q2K2012",
+          "published": "2012-08-07",
+          "actual": {
+            "total_assets_m": 748517.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2012,
+      "q": 3,
+      "quarter": "Q3 FY2012",
+      "published": "2012-10-18",
+      "source": "R2012Q3",
+      "eps_q": -0.55,
+      "actual": {
+        "net_revenue_m": 5289,
+        "compensation_m": 3929,
+        "operating_expenses_m": 6769,
+        "pretax_income_m": -1480,
+        "tax_expense_m": -524,
+        "total_assets_m": 764985,
+        "shareholders_equity_m": 61799,
+        "diluted_shares_m": 1889.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9810,
+        "compensation_m": 3638,
+        "operating_expenses_m": 6125,
+        "pretax_income_m": 3685,
+        "tax_expense_m": 1415,
+        "diluted_eps": 1.14,
+        "total_assets_m": 794939,
+        "shareholders_equity_m": 61828
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 6953
+    },
+    {
+      "fy": 2012,
+      "q": 4,
+      "quarter": "Q4 FY2012",
+      "published": "2013-01-18",
+      "source": "R2012Q4",
+      "eps_q": 0.28,
+      "actual": {
+        "net_revenue_m": 6966,
+        "compensation_m": 3633,
+        "operating_expenses_m": 6107,
+        "pretax_income_m": 859,
+        "tax_expense_m": 95,
+        "total_assets_m": 782373,
+        "shareholders_equity_m": 62022,
+        "diluted_shares_m": 1937.0
+      },
+      "year_ago": {
+        "net_revenue_m": 5675,
+        "compensation_m": 3792,
+        "operating_expenses_m": 6131,
+        "pretax_income_m": -456,
+        "tax_expense_m": -298,
+        "diluted_eps": -0.13,
+        "total_assets_m": 749898,
+        "shareholders_equity_m": 62049
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 5280,
+      "restated": [
+        {
+          "source": "K2012",
+          "published": "2013-02-27",
+          "actual": {
+            "tax_expense_m": 8
+          },
+          "eps_q": 0.33
+        }
+      ]
+    },
+    {
+      "fy": 2013,
+      "q": 1,
+      "quarter": "Q1 FY2013",
+      "published": "2013-04-18",
+      "source": "R2013Q1",
+      "eps_q": 0.5,
+      "actual": {
+        "net_revenue_m": 8158,
+        "compensation_m": 4216,
+        "operating_expenses_m": 6544,
+        "pretax_income_m": 1614,
+        "tax_expense_m": 342,
+        "total_assets_m": 801376,
+        "shareholders_equity_m": 62726,
+        "diluted_shares_m": 1940.0
+      },
+      "year_ago": {
+        "net_revenue_m": 6924,
+        "compensation_m": 4430,
+        "operating_expenses_m": 6722,
+        "pretax_income_m": 202,
+        "tax_expense_m": 54,
+        "diluted_eps": -0.05,
+        "total_assets_m": 781030,
+        "shareholders_equity_m": 62324
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 6966,
+      "restated": [
+        {
+          "source": "Q1K2013",
+          "published": "2013-05-08",
+          "actual": {
+            "total_assets_m": 801383.0,
+            "shareholders_equity_m": 62704.0,
+            "pretax_income_m": 1582.0,
+            "operating_expenses_m": 6576.0,
+            "tax_expense_m": 332.0
+          },
+          "eps_q": 0.49
+        }
+      ]
+    },
+    {
+      "fy": 2013,
+      "q": 2,
+      "quarter": "Q2 FY2013",
+      "published": "2013-07-18",
+      "source": "R2013Q2",
+      "eps_q": 0.43,
+      "actual": {
+        "net_revenue_m": 8503,
+        "compensation_m": 4105,
+        "operating_expenses_m": 6728,
+        "pretax_income_m": 1775,
+        "tax_expense_m": 555,
+        "total_assets_m": 805656,
+        "shareholders_equity_m": 63180,
+        "diluted_shares_m": 1951.0
+      },
+      "year_ago": {
+        "net_revenue_m": 6942,
+        "compensation_m": 3631,
+        "operating_expenses_m": 6005,
+        "pretax_income_m": 937,
+        "tax_expense_m": 224,
+        "diluted_eps": 0.28,
+        "total_assets_m": 748517,
+        "shareholders_equity_m": 62841
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 8158,
+      "restated": [
+        {
+          "source": "Q2K2013",
+          "published": "2013-08-05",
+          "actual": {
+            "total_assets_m": 802691.0,
+            "shareholders_equity_m": 63181.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2013,
+      "q": 3,
+      "quarter": "Q3 FY2013",
+      "published": "2013-10-18",
+      "source": "R2013Q3",
+      "eps_q": 0.44,
+      "actual": {
+        "net_revenue_m": 7932,
+        "compensation_m": 3968,
+        "operating_expenses_m": 6593,
+        "pretax_income_m": 1339,
+        "tax_expense_m": 339,
+        "total_assets_m": 832223,
+        "shareholders_equity_m": 65128,
+        "diluted_shares_m": 1965.0
+      },
+      "year_ago": {
+        "net_revenue_m": 5280,
+        "compensation_m": 3928,
+        "operating_expenses_m": 6763,
+        "pretax_income_m": -1483,
+        "tax_expense_m": -525,
+        "diluted_eps": -0.55,
+        "total_assets_m": 764985,
+        "shareholders_equity_m": 61799
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 8503
+    },
+    {
+      "fy": 2013,
+      "q": 4,
+      "quarter": "Q4 FY2013",
+      "published": "2014-01-17",
+      "source": "R2013Q4",
+      "eps_q": 0.07,
+      "actual": {
+        "net_revenue_m": 7830,
+        "compensation_m": 3993,
+        "operating_expenses_m": 7897,
+        "pretax_income_m": -67,
+        "tax_expense_m": -348,
+        "total_assets_m": 831889,
+        "shareholders_equity_m": 66018,
+        "diluted_shares_m": 1970.0
+      },
+      "year_ago": {
+        "net_revenue_m": 6963,
+        "compensation_m": 3631,
+        "operating_expenses_m": 6102,
+        "pretax_income_m": 861,
+        "tax_expense_m": 9,
+        "diluted_eps": 0.33,
+        "total_assets_m": 780960,
+        "shareholders_equity_m": 62109
+      },
+      "quarterly_dividend": 0.05,
+      "sequential_revenue_m": 7932,
+      "restated": [
+        {
+          "source": "FHFA13",
+          "published": "2014-02-05",
+          "actual": {
+            "net_revenue_m": 7830,
+            "operating_expenses_m": 8047,
+            "compensation_m": 3993,
+            "pretax_income_m": -217,
+            "tax_expense_m": -401
+          },
+          "eps_q": 0.02
+        },
+        {
+          "source": "K2013",
+          "published": "2014-02-26",
+          "actual": {
+            "total_assets_m": 832702,
+            "shareholders_equity_m": 65921
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2014,
+      "q": 1,
+      "quarter": "Q1 FY2014",
+      "published": "2014-04-17",
+      "source": "R2014Q1",
+      "eps_q": 0.72,
+      "actual": {
+        "net_revenue_m": 8929,
+        "compensation_m": 4305,
+        "operating_expenses_m": 6622,
+        "pretax_income_m": 2307,
+        "tax_expense_m": 762,
+        "total_assets_m": 834999,
+        "shareholders_equity_m": 67071,
+        "diluted_shares_m": 1969.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8150,
+        "compensation_m": 4214,
+        "operating_expenses_m": 6567,
+        "pretax_income_m": 1583,
+        "tax_expense_m": 333,
+        "diluted_eps": 0.49,
+        "total_assets_m": 801383,
+        "shareholders_equity_m": 62704
+      },
+      "quarterly_dividend": 0.1,
+      "sequential_revenue_m": 7825,
+      "restated": [
+        {
+          "source": "Q1K2014",
+          "published": "2014-05-07",
+          "actual": {
+            "total_assets_m": 831381.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2014,
+      "q": 2,
+      "quarter": "Q2 FY2014",
+      "published": "2014-07-17",
+      "source": "R2014Q2",
+      "eps_q": 0.94,
+      "actual": {
+        "net_revenue_m": 8608,
+        "compensation_m": 4200,
+        "operating_expenses_m": 6622,
+        "pretax_income_m": 1986,
+        "tax_expense_m": 32,
+        "total_assets_m": 826548,
+        "shareholders_equity_m": 70791,
+        "diluted_shares_m": 1969.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8515,
+        "compensation_m": 4103,
+        "operating_expenses_m": 6719,
+        "pretax_income_m": 1796,
+        "tax_expense_m": 574,
+        "diluted_eps": 0.43,
+        "total_assets_m": 802691,
+        "shareholders_equity_m": 63181
+      },
+      "quarterly_dividend": 0.1,
+      "sequential_revenue_m": 8947,
+      "restated": [
+        {
+          "source": "Q2K2014",
+          "published": "2014-08-06",
+          "actual": {
+            "total_assets_m": 826568.0,
+            "shareholders_equity_m": 70755.0,
+            "pretax_income_m": 1933.0,
+            "operating_expenses_m": 6675.0,
+            "tax_expense_m": 15.0
+          },
+          "eps_q": 0.92
+        }
+      ]
+    },
+    {
+      "fy": 2014,
+      "q": 3,
+      "quarter": "Q3 FY2014",
+      "published": "2014-10-17",
+      "source": "R2014Q3",
+      "eps_q": 0.84,
+      "actual": {
+        "net_revenue_m": 8907,
+        "compensation_m": 4215,
+        "operating_expenses_m": 6658,
+        "pretax_income_m": 2249,
+        "tax_expense_m": 472,
+        "total_assets_m": 813935,
+        "shareholders_equity_m": 72938,
+        "diluted_shares_m": 1971.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7950,
+        "compensation_m": 3965,
+        "operating_expenses_m": 6586,
+        "pretax_income_m": 1364,
+        "tax_expense_m": 363,
+        "diluted_eps": 0.44,
+        "total_assets_m": 832223,
+        "shareholders_equity_m": 65128
+      },
+      "quarterly_dividend": 0.1,
+      "sequential_revenue_m": 8608,
+      "restated": [
+        {
+          "source": "Q3K2014",
+          "published": "2014-11-05",
+          "actual": {
+            "total_assets_m": 814511.0,
+            "shareholders_equity_m": 72918.0,
+            "pretax_income_m": 2220.0,
+            "operating_expenses_m": 6687.0,
+            "tax_expense_m": 463.0
+          },
+          "year_ago": {
+            "pretax_income_m": 1365.0,
+            "operating_expenses_m": 6591.0,
+            "net_revenue_m": 7956.0
+          },
+          "eps_q": 0.83
+        }
+      ]
+    },
+    {
+      "fy": 2014,
+      "q": 4,
+      "quarter": "Q4 FY2014",
+      "published": "2015-01-20",
+      "source": "R2014Q4",
+      "eps_q": 0.47,
+      "actual": {
+        "net_revenue_m": 7764,
+        "compensation_m": 5104,
+        "operating_expenses_m": 7897,
+        "pretax_income_m": -133,
+        "tax_expense_m": -1225,
+        "total_assets_m": 807539,
+        "shareholders_equity_m": 73570,
+        "diluted_shares_m": 1972.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7845,
+        "compensation_m": 3993,
+        "operating_expenses_m": 8047,
+        "pretax_income_m": -202,
+        "tax_expense_m": -386,
+        "diluted_eps": 0.02,
+        "total_assets_m": 832702,
+        "shareholders_equity_m": 65921
+      },
+      "quarterly_dividend": 0.1,
+      "sequential_revenue_m": 8907,
+      "restated": [
+        {
+          "source": "K14check",
+          "published": "2015-03-02",
+          "actual": {
+            "net_revenue_m": 7764,
+            "operating_expenses_m": 10695,
+            "pretax_income_m": -2931,
+            "tax_expense_m": -1353,
+            "total_assets_m": 801510,
+            "shareholders_equity_m": 70900,
+            "diluted_shares_m": 1920
+          },
+          "eps_q": -0.91
+        }
+      ]
+    },
+    {
+      "fy": 2015,
+      "q": 1,
+      "quarter": "Q1 FY2015",
+      "published": "2015-04-20",
+      "source": "R2015Q1",
+      "eps_q": 1.18,
+      "actual": {
+        "net_revenue_m": 9907,
+        "compensation_m": 4524,
+        "operating_expenses_m": 7052,
+        "pretax_income_m": 2855,
+        "tax_expense_m": 387,
+        "total_assets_m": 829099,
+        "shareholders_equity_m": 74162,
+        "diluted_shares_m": 1963.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8996,
+        "compensation_m": 4306,
+        "operating_expenses_m": 6626,
+        "pretax_income_m": 2370,
+        "tax_expense_m": 785,
+        "diluted_eps": 0.74,
+        "total_assets_m": 831381,
+        "shareholders_equity_m": 67071
+      },
+      "quarterly_dividend": 0.15,
+      "sequential_revenue_m": 7764
+    },
+    {
+      "fy": 2015,
+      "q": 2,
+      "quarter": "Q2 FY2015",
+      "published": "2015-07-20",
+      "source": "R2015Q2",
+      "eps_q": 0.85,
+      "actual": {
+        "net_revenue_m": 9743,
+        "compensation_m": 4405,
+        "operating_expenses_m": 7016,
+        "pretax_income_m": 2727,
+        "tax_expense_m": 894,
+        "total_assets_m": 825253,
+        "shareholders_equity_m": 75038,
+        "diluted_shares_m": 1960.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8608,
+        "compensation_m": 4200,
+        "operating_expenses_m": 6676,
+        "pretax_income_m": 1932,
+        "tax_expense_m": 15,
+        "diluted_eps": 0.92,
+        "total_assets_m": 826568,
+        "shareholders_equity_m": 70755
+      },
+      "quarterly_dividend": 0.15,
+      "sequential_revenue_m": 9907,
+      "restated": [
+        {
+          "source": "Q2K2015",
+          "published": "2015-08-05",
+          "actual": {
+            "total_assets_m": 825755.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2015,
+      "q": 3,
+      "quarter": "Q3 FY2015",
+      "published": "2015-10-19",
+      "source": "R2015Q3",
+      "eps_q": 0.48,
+      "actual": {
+        "net_revenue_m": 7767,
+        "compensation_m": 3437,
+        "operating_expenses_m": 6293,
+        "pretax_income_m": 1474,
+        "tax_expense_m": 423,
+        "total_assets_m": 834113,
+        "shareholders_equity_m": 75287,
+        "diluted_shares_m": 1949.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8907,
+        "compensation_m": 4214,
+        "operating_expenses_m": 6687,
+        "pretax_income_m": 2220,
+        "tax_expense_m": 463,
+        "diluted_eps": 0.83,
+        "total_assets_m": 814511,
+        "shareholders_equity_m": 72918
+      },
+      "quarterly_dividend": 0.15,
+      "sequential_revenue_m": 9743
+    },
+    {
+      "fy": 2015,
+      "q": 4,
+      "quarter": "Q4 FY2015",
+      "published": "2016-01-19",
+      "source": "R2015Q4",
+      "eps_q": 0.39,
+      "actual": {
+        "net_revenue_m": 7738,
+        "compensation_m": 3650,
+        "operating_expenses_m": 6299,
+        "pretax_income_m": 1439,
+        "tax_expense_m": 496,
+        "total_assets_m": 787985,
+        "shareholders_equity_m": 75182,
+        "diluted_shares_m": 1939.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7764,
+        "compensation_m": 5104,
+        "operating_expenses_m": 10695,
+        "pretax_income_m": -2931,
+        "tax_expense_m": -1353,
+        "diluted_eps": -0.91,
+        "total_assets_m": 801510,
+        "shareholders_equity_m": 70900
+      },
+      "quarterly_dividend": 0.15,
+      "sequential_revenue_m": 7767
+    },
+    {
+      "fy": 2016,
+      "q": 1,
+      "quarter": "Q1 FY2016",
+      "published": "2016-04-18",
+      "source": "R2016Q1",
+      "eps_q": 0.55,
+      "actual": {
+        "net_revenue_m": 7792,
+        "compensation_m": 3683,
+        "operating_expenses_m": 6054,
+        "pretax_income_m": 1738,
+        "tax_expense_m": 578,
+        "total_assets_m": 807715,
+        "shareholders_equity_m": 76010,
+        "diluted_shares_m": 1915.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9907,
+        "compensation_m": 4524,
+        "operating_expenses_m": 7052,
+        "pretax_income_m": 2855,
+        "tax_expense_m": 387,
+        "diluted_eps": 1.18,
+        "total_assets_m": 829099,
+        "shareholders_equity_m": 74162
+      },
+      "quarterly_dividend": 0.15,
+      "sequential_revenue_m": 7738,
+      "restated": [
+        {
+          "source": "Q1K2016",
+          "published": "2016-05-05",
+          "actual": {
+            "total_assets_m": 807497.0
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2016,
+      "q": 2,
+      "quarter": "Q2 FY2016",
+      "published": "2016-07-20",
+      "source": "R2016Q2",
+      "eps_q": 0.75,
+      "actual": {
+        "net_revenue_m": 8909,
+        "compensation_m": 4015,
+        "operating_expenses_m": 6426,
+        "pretax_income_m": 2483,
+        "tax_expense_m": 833,
+        "total_assets_m": 828873,
+        "shareholders_equity_m": 77116,
+        "diluted_shares_m": 1899.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9743,
+        "compensation_m": 4405,
+        "operating_expenses_m": 7016,
+        "pretax_income_m": 2727,
+        "tax_expense_m": 894,
+        "diluted_eps": 0.85,
+        "total_assets_m": 825755,
+        "shareholders_equity_m": 75038
+      },
+      "quarterly_dividend": 0.2,
+      "sequential_revenue_m": 7792
+    },
+    {
+      "fy": 2016,
+      "q": 3,
+      "quarter": "Q3 FY2016",
+      "published": "2016-10-19",
+      "source": "R2016Q3",
+      "eps_q": 0.81,
+      "actual": {
+        "net_revenue_m": 8909,
+        "compensation_m": 4097,
+        "operating_expenses_m": 6528,
+        "pretax_income_m": 2381,
+        "tax_expense_m": 749,
+        "total_assets_m": 813891,
+        "shareholders_equity_m": 77149,
+        "diluted_shares_m": 1879.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7767,
+        "compensation_m": 3437,
+        "operating_expenses_m": 6293,
+        "pretax_income_m": 1474,
+        "tax_expense_m": 423,
+        "diluted_eps": 0.48,
+        "total_assets_m": 834113,
+        "shareholders_equity_m": 75287
+      },
+      "quarterly_dividend": 0.2,
+      "sequential_revenue_m": 8909,
+      "restated": [
+        {
+          "source": "Q3K2016",
+          "published": "2016-11-03",
+          "actual": {},
+          "eps_q": 0.8
+        }
+      ]
+    },
+    {
+      "fy": 2016,
+      "q": 4,
+      "quarter": "Q4 FY2016",
+      "published": "2017-01-17",
+      "source": "R2016Q4",
+      "eps_q": 0.81,
+      "actual": {
+        "net_revenue_m": 9021,
+        "compensation_m": 4083,
+        "operating_expenses_m": 6775,
+        "pretax_income_m": 2246,
+        "tax_expense_m": 566,
+        "total_assets_m": 811180,
+        "shareholders_equity_m": 76050,
+        "diluted_shares_m": 1853.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7738,
+        "compensation_m": 3650,
+        "operating_expenses_m": 6299,
+        "pretax_income_m": 1439,
+        "tax_expense_m": 496,
+        "diluted_eps": 0.39,
+        "total_assets_m": 787465,
+        "shareholders_equity_m": 75182
+      },
+      "quarterly_dividend": 0.2,
+      "sequential_revenue_m": 8909
+    },
+    {
+      "fy": 2017,
+      "q": 1,
+      "quarter": "Q1 FY2017",
+      "published": "2017-04-19",
+      "source": "R2017Q1",
+      "eps_q": 1.0,
+      "actual": {
+        "net_revenue_m": 9745,
+        "compensation_m": 4466,
+        "operating_expenses_m": 6937,
+        "pretax_income_m": 2808,
+        "tax_expense_m": 815,
+        "total_assets_m": 832391,
+        "shareholders_equity_m": 77924,
+        "diluted_shares_m": 1842.0
+      },
+      "year_ago": {
+        "net_revenue_m": 7792,
+        "compensation_m": 3683,
+        "operating_expenses_m": 6054,
+        "pretax_income_m": 1738,
+        "tax_expense_m": 578,
+        "diluted_eps": 0.55,
+        "total_assets_m": 807497,
+        "shareholders_equity_m": 76010
+      },
+      "quarterly_dividend": 0.2,
+      "sequential_revenue_m": 9021,
+      "restated": [
+        {
+          "source": "Q1K2017",
+          "published": "2017-05-05",
+          "actual": {},
+          "eps_q": 1.01
+        }
+      ]
+    },
+    {
+      "fy": 2017,
+      "q": 2,
+      "quarter": "Q2 FY2017",
+      "published": "2017-07-19",
+      "source": "R2017Q2",
+      "eps_q": 0.87,
+      "actual": {
+        "net_revenue_m": 9503,
+        "compensation_m": 4252,
+        "operating_expenses_m": 6861,
+        "pretax_income_m": 2642,
+        "tax_expense_m": 846,
+        "total_assets_m": 841016,
+        "shareholders_equity_m": 78826,
+        "diluted_shares_m": 1830.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8909,
+        "compensation_m": 4015,
+        "operating_expenses_m": 6426,
+        "pretax_income_m": 2483,
+        "tax_expense_m": 833,
+        "diluted_eps": 0.75,
+        "total_assets_m": 828873,
+        "shareholders_equity_m": 77116
+      },
+      "quarterly_dividend": 0.25,
+      "sequential_revenue_m": 9745
+    },
+    {
+      "fy": 2017,
+      "q": 3,
+      "quarter": "Q3 FY2017",
+      "published": "2017-10-17",
+      "source": "R2017Q3",
+      "eps_q": 0.93,
+      "actual": {
+        "net_revenue_m": 9197,
+        "compensation_m": 4169,
+        "operating_expenses_m": 6715,
+        "pretax_income_m": 2482,
+        "tax_expense_m": 697,
+        "total_assets_m": 853693,
+        "shareholders_equity_m": 78978,
+        "diluted_shares_m": 1818.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8909,
+        "compensation_m": 4097,
+        "operating_expenses_m": 6528,
+        "pretax_income_m": 2381,
+        "tax_expense_m": 749,
+        "diluted_eps": 0.81,
+        "total_assets_m": 813891,
+        "shareholders_equity_m": 77149
+      },
+      "quarterly_dividend": 0.25,
+      "sequential_revenue_m": 9503,
+      "restated": [
+        {
+          "source": "Q3K2017",
+          "published": "2017-11-03",
+          "year_ago": {
+            "diluted_eps": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "fy": 2017,
+      "q": 4,
+      "quarter": "Q4 FY2017",
+      "published": "2018-01-18",
+      "source": "R2017Q4",
+      "eps_q": 0.29,
+      "actual": {
+        "net_revenue_m": 9500,
+        "compensation_m": 4279,
+        "operating_expenses_m": 7029,
+        "pretax_income_m": 2471,
+        "tax_expense_m": 1767,
+        "total_assets_m": 851860,
+        "shareholders_equity_m": 77434,
+        "diluted_shares_m": 1796.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9021,
+        "compensation_m": 4083,
+        "operating_expenses_m": 6775,
+        "pretax_income_m": 2246,
+        "tax_expense_m": 566,
+        "diluted_eps": 0.81,
+        "total_assets_m": 814949,
+        "shareholders_equity_m": 76050
+      },
+      "quarterly_dividend": 0.25,
+      "sequential_revenue_m": 9197,
+      "restated": [
+        {
+          "source": "K2017",
+          "published": "2018-02-28",
+          "actual": {
+            "tax_expense_m": 1810
+          },
+          "eps_q": 0.26
+        }
+      ]
+    },
+    {
+      "fy": 2018,
+      "q": 1,
+      "quarter": "Q1 FY2018",
+      "published": "2018-04-18",
+      "source": "R2018Q1",
+      "eps_q": 1.45,
+      "actual": {
+        "net_revenue_m": 11077,
+        "compensation_m": 4914,
+        "operating_expenses_m": 7657,
+        "pretax_income_m": 3420,
+        "tax_expense_m": 714,
+        "total_assets_m": 859525,
+        "shareholders_equity_m": 78034,
+        "diluted_shares_m": 1771.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9745,
+        "compensation_m": 4466,
+        "operating_expenses_m": 6937,
+        "pretax_income_m": 2808,
+        "tax_expense_m": 815,
+        "diluted_eps": 1.0,
+        "total_assets_m": 832391,
+        "shareholders_equity_m": 77924
+      },
+      "quarterly_dividend": 0.25,
+      "sequential_revenue_m": 9500,
+      "restated": [
+        {
+          "source": "Q1K2018",
+          "published": "2018-05-07",
+          "actual": {
+            "total_assets_m": 858495.0
+          },
+          "year_ago": {
+            "diluted_eps": 1.01
+          },
+          "eps_q": 1.46
+        }
+      ]
+    },
+    {
+      "fy": 2018,
+      "q": 2,
+      "quarter": "Q2 FY2018",
+      "published": "2018-07-18",
+      "source": "R2018Q2",
+      "eps_q": 1.3,
+      "actual": {
+        "net_revenue_m": 10610,
+        "compensation_m": 4621,
+        "operating_expenses_m": 7501,
+        "pretax_income_m": 3109,
+        "tax_expense_m": 640,
+        "total_assets_m": 875875,
+        "shareholders_equity_m": 79109,
+        "diluted_shares_m": 1748.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9503,
+        "compensation_m": 4252,
+        "operating_expenses_m": 6861,
+        "pretax_income_m": 2642,
+        "tax_expense_m": 846,
+        "diluted_eps": 0.87,
+        "total_assets_m": 841016,
+        "shareholders_equity_m": 78826
+      },
+      "quarterly_dividend": 0.3,
+      "sequential_revenue_m": 11077
+    },
+    {
+      "fy": 2018,
+      "q": 3,
+      "quarter": "Q3 FY2018",
+      "published": "2018-10-16",
+      "source": "R2018Q3",
+      "eps_q": 1.17,
+      "actual": {
+        "net_revenue_m": 9872,
+        "compensation_m": 4310,
+        "operating_expenses_m": 7021,
+        "pretax_income_m": 2851,
+        "tax_expense_m": 696,
+        "total_assets_m": 865517,
+        "shareholders_equity_m": 78703,
+        "diluted_shares_m": 1727.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9197,
+        "compensation_m": 4169,
+        "operating_expenses_m": 6715,
+        "pretax_income_m": 2482,
+        "tax_expense_m": 697,
+        "diluted_eps": 0.93,
+        "total_assets_m": 853693,
+        "shareholders_equity_m": 78978
+      },
+      "quarterly_dividend": 0.3,
+      "sequential_revenue_m": 10610
+    },
+    {
+      "fy": 2018,
+      "q": 4,
+      "quarter": "Q4 FY2018",
+      "published": "2019-01-17",
+      "source": "R2018Q4",
+      "eps_q": 0.8,
+      "actual": {
+        "net_revenue_m": 8548,
+        "compensation_m": 3787,
+        "operating_expenses_m": 6691,
+        "pretax_income_m": 1857,
+        "tax_expense_m": 300,
+        "total_assets_m": 853531,
+        "shareholders_equity_m": 80246,
+        "diluted_shares_m": 1705.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9500,
+        "compensation_m": 4279,
+        "operating_expenses_m": 7029,
+        "pretax_income_m": 2471,
+        "tax_expense_m": 1810,
+        "diluted_eps": 0.26,
+        "total_assets_m": 851733,
+        "shareholders_equity_m": 77391
+      },
+      "quarterly_dividend": 0.3,
+      "sequential_revenue_m": 9872
+    },
+    {
+      "fy": 2019,
+      "q": 1,
+      "quarter": "Q1 FY2019",
+      "published": "2019-04-17",
+      "source": "R2019Q1",
+      "eps_q": 1.39,
+      "actual": {
+        "net_revenue_m": 10286,
+        "compensation_m": 4651,
+        "operating_expenses_m": 7331,
+        "pretax_income_m": 2955,
+        "tax_expense_m": 487,
+        "total_assets_m": 875964,
+        "shareholders_equity_m": 80724,
+        "diluted_shares_m": 1677.0
+      },
+      "year_ago": {
+        "net_revenue_m": 11077,
+        "compensation_m": 4914,
+        "operating_expenses_m": 7657,
+        "pretax_income_m": 3420,
+        "tax_expense_m": 714,
+        "diluted_eps": 1.45,
+        "total_assets_m": 858495,
+        "shareholders_equity_m": 78034
+      },
+      "quarterly_dividend": 0.3,
+      "sequential_revenue_m": 8548
+    },
+    {
+      "fy": 2019,
+      "q": 2,
+      "quarter": "Q2 FY2019",
+      "published": "2019-07-18",
+      "source": "R2019Q2",
+      "eps_q": 1.23,
+      "actual": {
+        "net_revenue_m": 10244,
+        "compensation_m": 4531,
+        "operating_expenses_m": 7341,
+        "pretax_income_m": 2903,
+        "tax_expense_m": 657,
+        "total_assets_m": 891959,
+        "shareholders_equity_m": 81724,
+        "diluted_shares_m": 1655.0
+      },
+      "year_ago": {
+        "net_revenue_m": 10610,
+        "compensation_m": 4621,
+        "operating_expenses_m": 7501,
+        "pretax_income_m": 3109,
+        "tax_expense_m": 640,
+        "diluted_eps": 1.3,
+        "total_assets_m": 875875,
+        "shareholders_equity_m": 79109
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 10286
+    },
+    {
+      "fy": 2019,
+      "q": 3,
+      "quarter": "Q3 FY2019",
+      "published": "2019-10-17",
+      "source": "R2019Q3",
+      "eps_q": 1.27,
+      "actual": {
+        "net_revenue_m": 10032,
+        "compensation_m": 4427,
+        "operating_expenses_m": 7322,
+        "pretax_income_m": 2710,
+        "tax_expense_m": 492,
+        "total_assets_m": 902604,
+        "shareholders_equity_m": 82382,
+        "diluted_shares_m": 1627.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9872,
+        "compensation_m": 4310,
+        "operating_expenses_m": 7021,
+        "pretax_income_m": 2851,
+        "tax_expense_m": 696,
+        "diluted_eps": 1.17,
+        "total_assets_m": 865517,
+        "shareholders_equity_m": 78703
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 10244
+    },
+    {
+      "fy": 2019,
+      "q": 4,
+      "quarter": "Q4 FY2019",
+      "published": "2020-01-16",
+      "source": "R2019Q4",
+      "eps_q": 1.3,
+      "actual": {
+        "net_revenue_m": 10857,
+        "compensation_m": 5228,
+        "operating_expenses_m": 8124,
+        "pretax_income_m": 2733,
+        "tax_expense_m": 428,
+        "total_assets_m": 895429,
+        "shareholders_equity_m": 81549,
+        "diluted_shares_m": 1602.0
+      },
+      "year_ago": {
+        "net_revenue_m": 8548,
+        "compensation_m": 3787,
+        "operating_expenses_m": 6691,
+        "pretax_income_m": 1857,
+        "tax_expense_m": 300,
+        "diluted_eps": 0.8,
+        "total_assets_m": 853531,
+        "shareholders_equity_m": 80246
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 10032
+    },
+    {
+      "fy": 2020,
+      "q": 1,
+      "quarter": "Q1 FY2020",
+      "published": "2020-04-16",
+      "source": "R2020Q1",
+      "eps_q": 1.01,
+      "actual": {
+        "net_revenue_m": 9487,
+        "compensation_m": 4283,
+        "operating_expenses_m": 7341,
+        "pretax_income_m": 2146,
+        "tax_expense_m": 366,
+        "total_assets_m": 947795,
+        "shareholders_equity_m": 85860,
+        "diluted_shares_m": 1573.0
+      },
+      "year_ago": {
+        "net_revenue_m": 10286,
+        "compensation_m": 4651,
+        "operating_expenses_m": 7331,
+        "pretax_income_m": 2955,
+        "tax_expense_m": 487,
+        "diluted_eps": 1.39,
+        "total_assets_m": 875964,
+        "shareholders_equity_m": 80724
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 10857
+    },
+    {
+      "fy": 2020,
+      "q": 2,
+      "quarter": "Q2 FY2020",
+      "published": "2020-07-16",
+      "source": "R2020Q2",
+      "eps_q": 1.96,
+      "actual": {
+        "net_revenue_m": 13414,
+        "compensation_m": 6035,
+        "operating_expenses_m": 9059,
+        "pretax_income_m": 4355,
+        "tax_expense_m": 1119,
+        "total_assets_m": 975363,
+        "shareholders_equity_m": 86645,
+        "diluted_shares_m": 1557.0
+      },
+      "year_ago": {
+        "net_revenue_m": 10244,
+        "compensation_m": 4531,
+        "operating_expenses_m": 7341,
+        "pretax_income_m": 2903,
+        "tax_expense_m": 657,
+        "diluted_eps": 1.23,
+        "total_assets_m": 891959,
+        "shareholders_equity_m": 81724
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 9487
+    },
+    {
+      "fy": 2020,
+      "q": 3,
+      "quarter": "Q3 FY2020",
+      "published": "2020-10-15",
+      "source": "R2020Q3",
+      "eps_q": 1.66,
+      "actual": {
+        "net_revenue_m": 11657,
+        "compensation_m": 5086,
+        "operating_expenses_m": 8170,
+        "pretax_income_m": 3487,
+        "tax_expense_m": 736,
+        "total_assets_m": 955940,
+        "shareholders_equity_m": 88394,
+        "diluted_shares_m": 1566.0
+      },
+      "year_ago": {
+        "net_revenue_m": 10032,
+        "compensation_m": 4427,
+        "operating_expenses_m": 7322,
+        "pretax_income_m": 2710,
+        "tax_expense_m": 492,
+        "diluted_eps": 1.27,
+        "total_assets_m": 902604,
+        "shareholders_equity_m": 82382
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 13414
+    },
+    {
+      "fy": 2020,
+      "q": 4,
+      "quarter": "Q4 FY2020",
+      "published": "2021-01-20",
+      "source": "R2020Q4",
+      "eps_q": 1.81,
+      "actual": {
+        "net_revenue_m": 13640,
+        "compensation_m": 5450,
+        "operating_expenses_m": 9210,
+        "pretax_income_m": 4430,
+        "tax_expense_m": 1018,
+        "total_assets_m": 1115862,
+        "shareholders_equity_m": 101781,
+        "diluted_shares_m": 1802.0
+      },
+      "year_ago": {
+        "net_revenue_m": 10857,
+        "compensation_m": 5228,
+        "operating_expenses_m": 8124,
+        "pretax_income_m": 2733,
+        "tax_expense_m": 428,
+        "diluted_eps": 1.3,
+        "total_assets_m": 895429,
+        "shareholders_equity_m": 81549
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 11657
+    },
+    {
+      "fy": 2021,
+      "q": 1,
+      "quarter": "Q1 FY2021",
+      "published": "2021-04-16",
+      "source": "R2021Q1",
+      "eps_q": 2.19,
+      "actual": {
+        "net_revenue_m": 15719,
+        "compensation_m": 6798,
+        "operating_expenses_m": 10473,
+        "pretax_income_m": 5344,
+        "tax_expense_m": 1176,
+        "credit_provision_m": -98,
+        "total_assets_m": 1158772,
+        "shareholders_equity_m": 106259,
+        "diluted_shares_m": 1818.0
+      },
+      "year_ago": {
+        "net_revenue_m": 9779,
+        "compensation_m": 4283,
+        "operating_expenses_m": 7226,
+        "pretax_income_m": 2146,
+        "tax_expense_m": 366,
+        "credit_provision_m": 407,
+        "diluted_eps": 1.01,
+        "total_assets_m": 947795,
+        "shareholders_equity_m": 85860
+      },
+      "quarterly_dividend": 0.35,
+      "sequential_revenue_m": 13597
+    },
+    {
+      "fy": 2021,
+      "q": 2,
+      "quarter": "Q2 FY2021",
+      "published": "2021-07-15",
+      "source": "R2021Q2",
+      "eps_q": 1.85,
+      "actual": {
+        "net_revenue_m": 14759,
+        "compensation_m": 6423,
+        "operating_expenses_m": 10120,
+        "pretax_income_m": 4566,
+        "tax_expense_m": 1054,
+        "credit_provision_m": 73,
+        "total_assets_m": 1161805,
+        "shareholders_equity_m": 106870,
+        "diluted_shares_m": 1841.0
+      },
+      "year_ago": {
+        "net_revenue_m": 13660,
+        "compensation_m": 6035,
+        "operating_expenses_m": 9066,
+        "pretax_income_m": 4355,
+        "tax_expense_m": 1119,
+        "credit_provision_m": 239,
+        "diluted_eps": 1.96,
+        "total_assets_m": 975363,
+        "shareholders_equity_m": 86645
+      },
+      "quarterly_dividend": 0.7,
+      "sequential_revenue_m": 15719
+    },
+    {
+      "fy": 2021,
+      "q": 3,
+      "quarter": "Q3 FY2021",
+      "published": "2021-10-14",
+      "source": "R2021Q3",
+      "eps_q": 1.98,
+      "actual": {
+        "net_revenue_m": 14753,
+        "compensation_m": 5920,
+        "operating_expenses_m": 9855,
+        "pretax_income_m": 4874,
+        "tax_expense_m": 1150,
+        "credit_provision_m": 24,
+        "total_assets_m": 1190476,
+        "shareholders_equity_m": 105903,
+        "diluted_shares_m": 1812.0
+      },
+      "year_ago": {
+        "net_revenue_m": 11721,
+        "compensation_m": 5086,
+        "operating_expenses_m": 8123,
+        "pretax_income_m": 3487,
+        "tax_expense_m": 736,
+        "credit_provision_m": 111,
+        "diluted_eps": 1.66,
+        "total_assets_m": 955940,
+        "shareholders_equity_m": 88394
+      },
+      "quarterly_dividend": 0.7,
+      "sequential_revenue_m": 14759
+    },
+    {
+      "fy": 2021,
+      "q": 4,
+      "quarter": "Q4 FY2021",
+      "published": "2022-01-19",
+      "source": "R2021Q4",
+      "eps_q": 2.01,
+      "actual": {
+        "net_revenue_m": 14524,
+        "compensation_m": 5487,
+        "operating_expenses_m": 9635,
+        "pretax_income_m": 4884,
+        "tax_expense_m": 1168,
+        "credit_provision_m": 5,
+        "total_assets_m": 1188140,
+        "shareholders_equity_m": 105441,
+        "diluted_shares_m": 1785.0
+      },
+      "year_ago": {
+        "net_revenue_m": 13597,
+        "compensation_m": 5450,
+        "operating_expenses_m": 9163,
+        "pretax_income_m": 4430,
+        "tax_expense_m": 1018,
+        "credit_provision_m": 4,
+        "diluted_eps": 1.81,
+        "total_assets_m": 1115862,
+        "shareholders_equity_m": 101781
+      },
+      "quarterly_dividend": 0.7,
+      "sequential_revenue_m": 14753
+    },
+    {
+      "fy": 2022,
+      "q": 1,
+      "quarter": "Q1 FY2022",
+      "published": "2022-04-14",
+      "source": "R2022Q1",
+      "eps_q": 2.02,
+      "actual": {
+        "net_revenue_m": 14801,
+        "compensation_m": 6274,
+        "operating_expenses_m": 10156,
+        "pretax_income_m": 4588,
+        "tax_expense_m": 873,
+        "credit_provision_m": 57,
+        "total_assets_m": 1222233,
+        "shareholders_equity_m": 102901,
+        "diluted_shares_m": 1755.0
+      },
+      "year_ago": {
+        "net_revenue_m": 15719,
+        "compensation_m": 6798,
+        "operating_expenses_m": 10473,
+        "pretax_income_m": 5344,
+        "tax_expense_m": 1176,
+        "credit_provision_m": -98,
+        "diluted_eps": 2.19,
+        "total_assets_m": 1158772,
+        "shareholders_equity_m": 106259
+      },
+      "quarterly_dividend": 0.7,
+      "sequential_revenue_m": 14524
+    },
+    {
+      "fy": 2022,
+      "q": 2,
+      "quarter": "Q2 FY2022",
+      "published": "2022-07-14",
+      "source": "R2022Q2",
+      "eps_q": 1.39,
+      "actual": {
+        "net_revenue_m": 13132,
+        "compensation_m": 5550,
+        "operating_expenses_m": 9712,
+        "pretax_income_m": 3319,
+        "tax_expense_m": 783,
+        "credit_provision_m": 101,
+        "total_assets_m": 1173776,
+        "shareholders_equity_m": 101596,
+        "diluted_shares_m": 1723.0
+      },
+      "year_ago": {
+        "net_revenue_m": 14759,
+        "compensation_m": 6423,
+        "operating_expenses_m": 10120,
+        "pretax_income_m": 4566,
+        "tax_expense_m": 1054,
+        "credit_provision_m": 73,
+        "diluted_eps": 1.85,
+        "total_assets_m": 1161805,
+        "shareholders_equity_m": 106870
+      },
+      "quarterly_dividend": 0.775,
+      "sequential_revenue_m": 14801
+    },
+    {
+      "fy": 2022,
+      "q": 3,
+      "quarter": "Q3 FY2022",
+      "published": "2022-10-14",
+      "source": "R2022Q3",
+      "eps_q": 1.47,
+      "actual": {
+        "net_revenue_m": 12986,
+        "compensation_m": 5614,
+        "operating_expenses_m": 9563,
+        "pretax_income_m": 3388,
+        "tax_expense_m": 726,
+        "credit_provision_m": 35,
+        "total_assets_m": 1160029,
+        "shareholders_equity_m": 101011,
+        "diluted_shares_m": 1697.0
+      },
+      "year_ago": {
+        "net_revenue_m": 14753,
+        "compensation_m": 5920,
+        "operating_expenses_m": 9855,
+        "pretax_income_m": 4874,
+        "tax_expense_m": 1150,
+        "credit_provision_m": 24,
+        "diluted_eps": 1.98,
+        "total_assets_m": 1190476,
+        "shareholders_equity_m": 105903
+      },
+      "quarterly_dividend": 0.775,
+      "sequential_revenue_m": 13132
+    },
+    {
+      "fy": 2022,
+      "q": 4,
+      "quarter": "Q4 FY2022",
+      "published": "2023-01-17",
+      "source": "R2022Q4",
+      "eps_q": 1.26,
+      "actual": {
+        "net_revenue_m": 12749,
+        "compensation_m": 5615,
+        "operating_expenses_m": 9868,
+        "pretax_income_m": 2794,
+        "tax_expense_m": 528,
+        "credit_provision_m": 87,
+        "total_assets_m": 1180231,
+        "shareholders_equity_m": 100141,
+        "diluted_shares_m": 1679.0
+      },
+      "year_ago": {
+        "net_revenue_m": 14524,
+        "compensation_m": 5487,
+        "operating_expenses_m": 9635,
+        "pretax_income_m": 4884,
+        "tax_expense_m": 1168,
+        "credit_provision_m": 5,
+        "diluted_eps": 2.01,
+        "total_assets_m": 1188140,
+        "shareholders_equity_m": 105441
+      },
+      "quarterly_dividend": 0.775,
+      "sequential_revenue_m": 12986
+    },
+    {
+      "fy": 2023,
+      "q": 1,
+      "quarter": "Q1 FY2023",
+      "published": "2023-04-19",
+      "source": "R2023Q1",
+      "eps_q": 1.7,
+      "actual": {
+        "net_revenue_m": 14517,
+        "compensation_m": 6410,
+        "operating_expenses_m": 10523,
+        "pretax_income_m": 3760,
+        "tax_expense_m": 727,
+        "credit_provision_m": 234,
+        "total_assets_m": 1199904,
+        "shareholders_equity_m": 100826,
+        "diluted_shares_m": 1663.0
+      },
+      "year_ago": {
+        "net_revenue_m": 14801,
+        "compensation_m": 6274,
+        "operating_expenses_m": 10156,
+        "pretax_income_m": 4588,
+        "tax_expense_m": 873,
+        "credit_provision_m": 57,
+        "diluted_eps": 2.02,
+        "total_assets_m": 1222233,
+        "shareholders_equity_m": 102901
+      },
+      "quarterly_dividend": 0.775,
+      "sequential_revenue_m": 12749
+    },
+    {
+      "fy": 2023,
+      "q": 2,
+      "quarter": "Q2 FY2023",
+      "published": "2023-07-18",
+      "source": "R2023Q2",
+      "eps_q": 1.24,
+      "actual": {
+        "net_revenue_m": 13457,
+        "compensation_m": 6262,
+        "operating_expenses_m": 10484,
+        "pretax_income_m": 2812,
+        "tax_expense_m": 591,
+        "credit_provision_m": 161,
+        "total_assets_m": 1164911,
+        "shareholders_equity_m": 100386,
+        "diluted_shares_m": 1651.0
+      },
+      "year_ago": {
+        "net_revenue_m": 13132,
+        "compensation_m": 5550,
+        "operating_expenses_m": 9712,
+        "pretax_income_m": 3319,
+        "tax_expense_m": 783,
+        "credit_provision_m": 101,
+        "diluted_eps": 1.39,
+        "total_assets_m": 1173776,
+        "shareholders_equity_m": 101596
+      },
+      "quarterly_dividend": 0.85,
+      "sequential_revenue_m": 14517
+    },
+    {
+      "fy": 2023,
+      "q": 3,
+      "quarter": "Q3 FY2023",
+      "published": "2023-10-18",
+      "source": "R2023Q3",
+      "eps_q": 1.38,
+      "actual": {
+        "net_revenue_m": 13273,
+        "compensation_m": 5935,
+        "operating_expenses_m": 9994,
+        "pretax_income_m": 3145,
+        "tax_expense_m": 710,
+        "credit_provision_m": 134,
+        "total_assets_m": 1169013,
+        "shareholders_equity_m": 99211,
+        "diluted_shares_m": 1643.0
+      },
+      "year_ago": {
+        "net_revenue_m": 12986,
+        "compensation_m": 5614,
+        "operating_expenses_m": 9563,
+        "pretax_income_m": 3388,
+        "tax_expense_m": 726,
+        "credit_provision_m": 35,
+        "diluted_eps": 1.47,
+        "total_assets_m": 1160029,
+        "shareholders_equity_m": 101011
+      },
+      "quarterly_dividend": 0.85,
+      "sequential_revenue_m": 13457
+    },
+    {
+      "fy": 2023,
+      "q": 4,
+      "quarter": "Q4 FY2023",
+      "published": "2024-01-16",
+      "source": "R2023Q4",
+      "eps_q": 0.85,
+      "actual": {
+        "net_revenue_m": 12896,
+        "compensation_m": 5951,
+        "operating_expenses_m": 10797,
+        "pretax_income_m": 2096,
+        "tax_expense_m": 555,
+        "credit_provision_m": 3,
+        "total_assets_m": 1193693,
+        "shareholders_equity_m": 99038,
+        "diluted_shares_m": 1627.0
+      },
+      "year_ago": {
+        "net_revenue_m": 12749,
+        "compensation_m": 5615,
+        "operating_expenses_m": 9868,
+        "pretax_income_m": 2794,
+        "tax_expense_m": 528,
+        "credit_provision_m": 87,
+        "diluted_eps": 1.26,
+        "total_assets_m": 1180231,
+        "shareholders_equity_m": 100141
+      },
+      "quarterly_dividend": 0.85,
+      "sequential_revenue_m": 13273
+    },
+    {
+      "fy": 2024,
+      "q": 1,
+      "quarter": "Q1 FY2024",
+      "published": "2024-04-16",
+      "source": "R2024Q1",
+      "eps_q": 2.02,
+      "actual": {
+        "net_revenue_m": 15136,
+        "compensation_m": 6696,
+        "operating_expenses_m": 10747,
+        "pretax_income_m": 4395,
+        "tax_expense_m": 933,
+        "credit_provision_m": -6,
+        "total_assets_m": 1228503,
+        "shareholders_equity_m": 99198,
+        "diluted_shares_m": 1616.0
+      },
+      "year_ago": {
+        "net_revenue_m": 14517,
+        "compensation_m": 6410,
+        "operating_expenses_m": 10523,
+        "pretax_income_m": 3760,
+        "tax_expense_m": 727,
+        "credit_provision_m": 234,
+        "diluted_eps": 1.7,
+        "total_assets_m": 1199904,
+        "shareholders_equity_m": 100826
+      },
+      "quarterly_dividend": 0.85,
+      "sequential_revenue_m": 12896
+    },
+    {
+      "fy": 2024,
+      "q": 2,
+      "quarter": "Q2 FY2024",
+      "published": "2024-07-16",
+      "source": "R2024Q2",
+      "eps_q": 1.82,
+      "actual": {
+        "net_revenue_m": 15019,
+        "compensation_m": 6460,
+        "operating_expenses_m": 10869,
+        "pretax_income_m": 4074,
+        "tax_expense_m": 957,
+        "credit_provision_m": 76,
+        "total_assets_m": 1212447,
+        "shareholders_equity_m": 100714,
+        "diluted_shares_m": 1611.0
+      },
+      "year_ago": {
+        "net_revenue_m": 13457,
+        "compensation_m": 6262,
+        "operating_expenses_m": 10484,
+        "pretax_income_m": 2812,
+        "tax_expense_m": 591,
+        "credit_provision_m": 161,
+        "diluted_eps": 1.24,
+        "total_assets_m": 1164911,
+        "shareholders_equity_m": 100386
+      },
+      "quarterly_dividend": 0.925,
+      "sequential_revenue_m": 15136
+    },
+    {
+      "fy": 2024,
+      "q": 3,
+      "quarter": "Q3 FY2024",
+      "published": "2024-10-16",
+      "source": "R2024Q3",
+      "eps_q": 1.88,
+      "actual": {
+        "net_revenue_m": 15383,
+        "compensation_m": 6733,
+        "operating_expenses_m": 11083,
+        "pretax_income_m": 4221,
+        "tax_expense_m": 995,
+        "credit_provision_m": 79,
+        "total_assets_m": 1258027,
+        "shareholders_equity_m": 103647,
+        "diluted_shares_m": 1609.0
+      },
+      "year_ago": {
+        "net_revenue_m": 13273,
+        "compensation_m": 5935,
+        "operating_expenses_m": 9994,
+        "pretax_income_m": 3145,
+        "tax_expense_m": 710,
+        "credit_provision_m": 134,
+        "diluted_eps": 1.38,
+        "total_assets_m": 1169013,
+        "shareholders_equity_m": 99211
+      },
+      "quarterly_dividend": 0.925,
+      "sequential_revenue_m": 15019
+    },
+    {
+      "fy": 2024,
+      "q": 4,
+      "quarter": "Q4 FY2024",
+      "published": "2025-01-16",
+      "source": "R2024Q4",
+      "eps_q": 2.22,
+      "actual": {
+        "net_revenue_m": 16223,
+        "compensation_m": 6289,
+        "operating_expenses_m": 11202,
+        "pretax_income_m": 4906,
+        "tax_expense_m": 1182,
+        "credit_provision_m": 115,
+        "total_assets_m": 1215071,
+        "shareholders_equity_m": 104511,
+        "diluted_shares_m": 1608.0
+      },
+      "year_ago": {
+        "net_revenue_m": 12896,
+        "compensation_m": 5951,
+        "operating_expenses_m": 10797,
+        "pretax_income_m": 2096,
+        "tax_expense_m": 555,
+        "credit_provision_m": 3,
+        "diluted_eps": 0.85,
+        "total_assets_m": 1193693,
+        "shareholders_equity_m": 99038
+      },
+      "quarterly_dividend": 0.925,
+      "sequential_revenue_m": 15383
+    },
+    {
+      "fy": 2025,
+      "q": 1,
+      "quarter": "Q1 FY2025",
+      "published": "2025-04-11",
+      "source": "R2025Q1",
+      "eps_q": 2.6,
+      "actual": {
+        "net_revenue_m": 17739,
+        "compensation_m": 7521,
+        "operating_expenses_m": 12060,
+        "pretax_income_m": 5544,
+        "tax_expense_m": 1173,
+        "credit_provision_m": 135,
+        "total_assets_m": 1300296,
+        "shareholders_equity_m": 106812,
+        "diluted_shares_m": 1600.0
+      },
+      "year_ago": {
+        "net_revenue_m": 15136,
+        "compensation_m": 6696,
+        "operating_expenses_m": 10747,
+        "pretax_income_m": 4395,
+        "tax_expense_m": 933,
+        "credit_provision_m": -6,
+        "diluted_eps": 2.02,
+        "total_assets_m": 1228503,
+        "shareholders_equity_m": 99198
+      },
+      "quarterly_dividend": 0.925,
+      "sequential_revenue_m": 16223
+    },
+    {
+      "fy": 2025,
+      "q": 2,
+      "quarter": "Q2 FY2025",
+      "published": "2025-07-16",
+      "source": "R2025Q2",
+      "eps_q": 2.13,
+      "actual": {
+        "net_revenue_m": 16792,
+        "compensation_m": 7190,
+        "operating_expenses_m": 11974,
+        "pretax_income_m": 4622,
+        "tax_expense_m": 1047,
+        "credit_provision_m": 196,
+        "total_assets_m": 1353870,
+        "shareholders_equity_m": 108184,
+        "diluted_shares_m": 1593.0
+      },
+      "year_ago": {
+        "net_revenue_m": 15019,
+        "compensation_m": 6460,
+        "operating_expenses_m": 10869,
+        "pretax_income_m": 4074,
+        "tax_expense_m": 957,
+        "credit_provision_m": 76,
+        "diluted_eps": 1.82,
+        "total_assets_m": 1212447,
+        "shareholders_equity_m": 100714
+      },
+      "quarterly_dividend": 1.0,
+      "sequential_revenue_m": 17739
+    },
+    {
+      "fy": 2025,
+      "q": 3,
+      "quarter": "Q3 FY2025",
+      "published": "2025-10-15",
+      "source": "R2025Q3",
+      "eps_q": 2.8,
+      "actual": {
+        "net_revenue_m": 18224,
+        "compensation_m": 7442,
+        "operating_expenses_m": 12196,
+        "pretax_income_m": 6028,
+        "tax_expense_m": 1373,
+        "credit_provision_m": 0,
+        "total_assets_m": 1364806,
+        "shareholders_equity_m": 109962,
+        "diluted_shares_m": 1590.0
+      },
+      "year_ago": {
+        "net_revenue_m": 15383,
+        "compensation_m": 6733,
+        "operating_expenses_m": 11083,
+        "pretax_income_m": 4221,
+        "tax_expense_m": 995,
+        "credit_provision_m": 79,
+        "diluted_eps": 1.88,
+        "total_assets_m": 1258027,
+        "shareholders_equity_m": 103647
+      },
+      "quarterly_dividend": 1.0,
+      "sequential_revenue_m": 16792
+    },
+    {
+      "fy": 2025,
+      "q": 4,
+      "quarter": "Q4 FY2025",
+      "published": "2026-01-15",
+      "source": "R2025Q4",
+      "eps_q": 2.68,
+      "actual": {
+        "net_revenue_m": 17890,
+        "compensation_m": 7063,
+        "operating_expenses_m": 12112,
+        "pretax_income_m": 5760,
+        "tax_expense_m": 1336,
+        "credit_provision_m": 18,
+        "total_assets_m": 1420270,
+        "shareholders_equity_m": 111632,
+        "diluted_shares_m": 1586.0
+      },
+      "year_ago": {
+        "net_revenue_m": 16223,
+        "compensation_m": 6289,
+        "operating_expenses_m": 11202,
+        "pretax_income_m": 4906,
+        "tax_expense_m": 1182,
+        "credit_provision_m": 115,
+        "diluted_eps": 2.22,
+        "total_assets_m": 1215071,
+        "shareholders_equity_m": 104511
+      },
+      "quarterly_dividend": 1.0,
+      "sequential_revenue_m": 18224
+    },
+    {
+      "fy": 2026,
+      "q": 1,
+      "quarter": "Q1 FY2026",
+      "published": "2026-04-15",
+      "source": "R2026Q1",
+      "eps_q": 3.43,
+      "actual": {
+        "net_revenue_m": 20580,
+        "compensation_m": 8542,
+        "operating_expenses_m": 13471,
+        "pretax_income_m": 7011,
+        "tax_expense_m": 1373,
+        "credit_provision_m": 98,
+        "total_assets_m": 1581418,
+        "shareholders_equity_m": 114286,
+        "diluted_shares_m": 1576.0
+      },
+      "year_ago": {
+        "net_revenue_m": 17739,
+        "compensation_m": 7521,
+        "operating_expenses_m": 12060,
+        "pretax_income_m": 5544,
+        "tax_expense_m": 1173,
+        "credit_provision_m": 135,
+        "diluted_eps": 2.6,
+        "total_assets_m": 1300296,
+        "shareholders_equity_m": 106812
+      },
+      "quarterly_dividend": 1.0,
+      "sequential_revenue_m": 17890
+    },
+    {
+      "fy": 2026,
+      "q": 2,
+      "quarter": "Q2 FY2026",
+      "published": "2026-07-15",
+      "source": "R2026Q2",
+      "eps_q": 3.46,
+      "actual": {
+        "net_revenue_m": 21348,
+        "compensation_m": 8187,
+        "operating_expenses_m": 13902,
+        "pretax_income_m": 7348,
+        "tax_expense_m": 1695,
+        "credit_provision_m": 98,
+        "total_assets_m": 1675057,
+        "shareholders_equity_m": 116329,
+        "diluted_shares_m": 1569.0
+      },
+      "year_ago": {
+        "net_revenue_m": 16792,
+        "compensation_m": 7190,
+        "operating_expenses_m": 11974,
+        "pretax_income_m": 4622,
+        "tax_expense_m": 1047,
+        "credit_provision_m": 196,
+        "diluted_eps": 2.13,
+        "total_assets_m": 1353870,
+        "shareholders_equity_m": 108184
+      },
+      "quarterly_dividend": 1.15,
+      "sequential_revenue_m": 20580,
+      "restated": [
+        {
+          "source": "NOV26",
+          "published": "2026-11-23",
+          "actual": {
+            "net_revenue_m": 21362,
+            "compensation_m": 8209,
+            "operating_expenses_m": 13923,
+            "pretax_income_m": 7341,
+            "net_income_m": 5647,
+            "common_income_m": 5430,
+            "investment_management_revenue_m": 1660,
+            "tax_expense_m": 1694,
+            "credit_provision_m": 98
+          },
+          "year_ago": {
+            "net_revenue_m": 16716,
+            "compensation_m": 7151,
+            "operating_expenses_m": 11934,
+            "pretax_income_m": 4586,
+            "net_income_m": 3547,
+            "diluted_eps": 2.11,
+            "common_income_m": 3364,
+            "investment_management_revenue_m": 1476,
+            "tax_expense_m": 1039,
+            "credit_provision_m": 196
+          },
+          "eps_q": 3.46
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "q": 3,
+      "quarter": "Q3 FY2026",
+      "published": "2026-10-14",
+      "source": "R2026Q3",
+      "eps_q": 3.03,
+      "actual": {
+        "net_revenue_m": 20338,
+        "compensation_m": 7997,
+        "operating_expenses_m": 13712,
+        "pretax_income_m": 6478,
+        "tax_expense_m": 1509,
+        "credit_provision_m": 148,
+        "total_assets_m": 1692273,
+        "shareholders_equity_m": 117109,
+        "diluted_shares_m": 1566.0
+      },
+      "year_ago": {
+        "net_revenue_m": 18224,
+        "compensation_m": 7442,
+        "operating_expenses_m": 12196,
+        "pretax_income_m": 6028,
+        "tax_expense_m": 1373,
+        "credit_provision_m": 0,
+        "diluted_eps": 2.8,
+        "total_assets_m": 1364806,
+        "shareholders_equity_m": 109962
+      },
+      "quarterly_dividend": 1.15,
+      "sequential_revenue_m": 21348,
+      "restated": [
+        {
+          "source": "Q3K2026",
+          "published": "2026-11-06",
+          "actual": {
+            "total_assets_m": 1692027.0
+          }
+        },
+        {
+          "source": "NOV26",
+          "published": "2026-11-23",
+          "actual": {
+            "net_revenue_m": 20639,
+            "compensation_m": 8193,
+            "operating_expenses_m": 13909,
+            "pretax_income_m": 6582,
+            "net_income_m": 5049,
+            "common_income_m": 4831,
+            "investment_management_revenue_m": 1760,
+            "tax_expense_m": 1533,
+            "credit_provision_m": 148
+          },
+          "year_ago": {
+            "net_revenue_m": 18163,
+            "compensation_m": 7410,
+            "operating_expenses_m": 12165,
+            "pretax_income_m": 5998,
+            "net_income_m": 4633,
+            "diluted_eps": 2.78,
+            "common_income_m": 4428,
+            "investment_management_revenue_m": 1590,
+            "tax_expense_m": 1365,
+            "credit_provision_m": 0
+          },
+          "sequential_revenue_m": 21362,
+          "eps_q": 3.08
+        }
+      ]
+    }
+  ],
+  "history_vintages": [
+    {
+      "published": "2007-12-19",
+      "source": "R2007Q4",
+      "fiscal_years": {
+        "2007": {
+          "net_revenue_m": 28026,
+          "compensation_m": 16552,
+          "operating_expenses_m": 24585,
+          "pretax_income_m": 3441,
+          "tax_expense_m": 831,
+          "diluted_eps": 2.37,
+          "fiscal_end": "2007-11-30",
+          "diluted_shares_m": 1054.240169,
+          "groups": [
+            [
+              "Institutional Securities",
+              16149
+            ],
+            [
+              "Global Wealth Management Group",
+              6625
+            ],
+            [
+              "Asset Management",
+              5493
+            ],
+            [
+              "Intersegment Eliminations",
+              -241
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -23.500710563713877,
+            "Global Wealth Management Group": 20.192307692307686,
+            "Asset Management": 59.079061685490885
+          }
+        }
+      }
+    },
+    {
+      "source": "K2007",
+      "published": "2008-01-29",
+      "fiscal_years": {
+        "2007": {
+          "net_revenue_m": 28026,
+          "operating_expenses_m": 24585,
+          "compensation_m": 16552,
+          "tax_expense_m": 831,
+          "pretax_income_m": 3441,
+          "diluted_eps": 2.37,
+          "diluted_eps_total": 2.98,
+          "diluted_shares_m": 1054.240169
+        },
+        "2006": {
+          "net_revenue_m": 29839,
+          "operating_expenses_m": 20736,
+          "compensation_m": 13986,
+          "tax_expense_m": 2728,
+          "pretax_income_m": 9103,
+          "diluted_eps": 5.99,
+          "diluted_eps_total": 7.07,
+          "diluted_shares_m": 1054.796062
+        },
+        "2005": {
+          "net_revenue_m": 23525,
+          "operating_expenses_m": 17209,
+          "compensation_m": 10749,
+          "tax_expense_m": 1473,
+          "pretax_income_m": 6316,
+          "diluted_eps": 4.19,
+          "diluted_eps_total": 4.57,
+          "diluted_shares_m": 1079.936315
+        },
+        "2004": {
+          "net_revenue_m": 20319,
+          "operating_expenses_m": 14802,
+          "compensation_m": 9320,
+          "tax_expense_m": 1384,
+          "pretax_income_m": 5517,
+          "diluted_eps": 3.4,
+          "diluted_eps_total": 4.06
+        },
+        "2003": {
+          "net_revenue_m": 17621,
+          "operating_expenses_m": 12551,
+          "compensation_m": 7892,
+          "tax_expense_m": 1305,
+          "pretax_income_m": 5070,
+          "diluted_eps": 3.04,
+          "diluted_eps_total": 3.45
+        }
+      }
+    },
+    {
+      "published": "2008-12-17",
+      "source": "R2008Q4",
+      "fiscal_years": {
+        "2008": {
+          "net_revenue_m": 24739,
+          "compensation_m": 12306,
+          "operating_expenses_m": 22452,
+          "pretax_income_m": 2287,
+          "tax_expense_m": 480,
+          "diluted_eps": 1.54,
+          "fiscal_end": "2008-11-30",
+          "diluted_shares_m": 1095.70488,
+          "groups": [
+            [
+              "Institutional Securities",
+              16622
+            ],
+            [
+              "Global Wealth Management Group",
+              7019
+            ],
+            [
+              "Asset Management",
+              1292
+            ],
+            [
+              "Intersegment Eliminations",
+              -194
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 3.2294124953421877,
+            "Global Wealth Management Group": 5.947169811320752,
+            "Asset Management": -76.47915528854907
+          }
+        }
+      }
+    },
+    {
+      "source": "K2008",
+      "published": "2009-01-29",
+      "fiscal_years": {
+        "2008": {
+          "net_revenue_m": 24739,
+          "operating_expenses_m": 22452,
+          "compensation_m": 12306,
+          "tax_expense_m": 480,
+          "pretax_income_m": 2287,
+          "diluted_eps": 1.54,
+          "diluted_eps_total": 1.45,
+          "diluted_shares_m": 1095.70488
+        },
+        "2007": {
+          "net_revenue_m": 27979,
+          "operating_expenses_m": 24585,
+          "compensation_m": 16552,
+          "tax_expense_m": 831,
+          "pretax_income_m": 3394,
+          "diluted_eps": 2.37,
+          "diluted_eps_total": 2.98,
+          "diluted_shares_m": 1054.240169
+        },
+        "2006": {
+          "net_revenue_m": 29799,
+          "operating_expenses_m": 20735,
+          "compensation_m": 13986,
+          "tax_expense_m": 2729,
+          "pretax_income_m": 9064,
+          "diluted_eps": 5.99,
+          "diluted_eps_total": 7.07,
+          "diluted_shares_m": 1054.796062
+        },
+        "2005": {
+          "net_revenue_m": 23214,
+          "operating_expenses_m": 17209,
+          "compensation_m": 10749,
+          "tax_expense_m": 1473,
+          "pretax_income_m": 6005,
+          "diluted_eps": 4.19,
+          "diluted_eps_total": 4.57
+        },
+        "2004": {
+          "net_revenue_m": 19991,
+          "operating_expenses_m": 14802,
+          "compensation_m": 9320,
+          "tax_expense_m": 1384,
+          "pretax_income_m": 5189,
+          "diluted_eps": 3.4,
+          "diluted_eps_total": 4.06
+        }
+      }
+    },
+    {
+      "source": "AUG09",
+      "published": "2009-08-25",
+      "fiscal_years": {
+        "2004": {
+          "fiscal_end": "2004-11-30",
+          "net_revenue_m": 19814,
+          "operating_expenses_m": 14662,
+          "compensation_m": 9239,
+          "pretax_income_m": 5152,
+          "diluted_eps": 3.35,
+          "diluted_eps_total": 4.02,
+          "total_assets_m": 747578,
+          "shareholders_equity_m": 28206
+        },
+        "2005": {
+          "fiscal_end": "2005-11-30",
+          "net_revenue_m": 22938,
+          "operating_expenses_m": 17015,
+          "compensation_m": 10638,
+          "pretax_income_m": 5923,
+          "diluted_eps": 4.08,
+          "diluted_eps_total": 4.5,
+          "total_assets_m": 898835,
+          "shareholders_equity_m": 29182
+        },
+        "2006": {
+          "fiscal_end": "2006-11-30",
+          "net_revenue_m": 29467,
+          "operating_expenses_m": 20517,
+          "compensation_m": 13865,
+          "pretax_income_m": 8950,
+          "diluted_eps": 5.73,
+          "diluted_eps_total": 6.85,
+          "diluted_shares_m": 1026.306679,
+          "total_assets_m": 1121192,
+          "shareholders_equity_m": 35364
+        },
+        "2007": {
+          "fiscal_end": "2007-11-30",
+          "net_revenue_m": 27607,
+          "operating_expenses_m": 24332,
+          "compensation_m": 16418,
+          "pretax_income_m": 3275,
+          "diluted_eps": 2.22,
+          "diluted_eps_total": 2.9,
+          "diluted_shares_m": 1024.836645,
+          "total_assets_m": 1045409,
+          "shareholders_equity_m": 31269
+        },
+        "2008": {
+          "fiscal_end": "2008-11-30",
+          "net_revenue_m": 22852,
+          "operating_expenses_m": 22065,
+          "compensation_m": 12134,
+          "pretax_income_m": 787,
+          "diluted_eps": 0.65,
+          "diluted_eps_total": 1.39,
+          "diluted_shares_m": 1073.496349,
+          "total_assets_m": 659035,
+          "shareholders_equity_m": 50831,
+          "tax_expense_m": -129,
+          "groups": [
+            [
+              "Institutional Securities",
+              14738
+            ],
+            [
+              "Global Wealth Management Group",
+              7019
+            ],
+            [
+              "Asset Management",
+              1289
+            ],
+            [
+              "Intersegment Eliminations",
+              -194
+            ]
+          ],
+          "group_growth": {}
+        }
+      }
+    },
+    {
+      "published": "2010-01-20",
+      "source": "R2009Q4",
+      "fiscal_years": {
+        "2009": {
+          "net_revenue_m": 23358,
+          "compensation_m": 14438,
+          "operating_expenses_m": 22501,
+          "pretax_income_m": 857,
+          "tax_expense_m": -336,
+          "diluted_eps": -0.93,
+          "fiscal_end": "2009-12-31",
+          "diluted_shares_m": 1185,
+          "groups": [
+            [
+              "Institutional Securities",
+              12777
+            ],
+            [
+              "Global Wealth Management Group",
+              9390
+            ],
+            [
+              "Asset Management",
+              1337
+            ],
+            [
+              "Intersegment Eliminations",
+              -146
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 15.305477844959835,
+            "Global Wealth Management Group": 36.34383621315522,
+            "Asset Management": 188.76889848812093
+          }
+        }
+      }
+    },
+    {
+      "source": "K2009",
+      "published": "2010-02-26",
+      "fiscal_years": {
+        "2009": {
+          "net_revenue_m": 23358,
+          "operating_expenses_m": 22501,
+          "compensation_m": 14438,
+          "tax_expense_m": -336,
+          "pretax_income_m": 857,
+          "diluted_eps": -0.93,
+          "diluted_eps_total": -0.77,
+          "diluted_shares_m": 1185.414871
+        },
+        "2008": {
+          "net_revenue_m": 22111,
+          "operating_expenses_m": 20974,
+          "compensation_m": 11887,
+          "tax_expense_m": -21,
+          "pretax_income_m": 1137,
+          "diluted_eps": 0.88,
+          "diluted_eps_total": 1.39,
+          "diluted_shares_m": 1073.496349
+        },
+        "2007": {
+          "net_revenue_m": 26478,
+          "operating_expenses_m": 23702,
+          "compensation_m": 16122,
+          "tax_expense_m": 576,
+          "pretax_income_m": 2776,
+          "diluted_eps": 1.94,
+          "diluted_eps_total": 2.9,
+          "diluted_shares_m": 1024.836645
+        },
+        "2006": {
+          "net_revenue_m": 28340,
+          "operating_expenses_m": 19946,
+          "compensation_m": 13593,
+          "tax_expense_m": 2469,
+          "pretax_income_m": 8394,
+          "diluted_eps": 5.42,
+          "diluted_eps_total": 6.85
+        },
+        "2005": {
+          "net_revenue_m": 21789,
+          "operating_expenses_m": 16449,
+          "compensation_m": 10378,
+          "tax_expense_m": 1227,
+          "pretax_income_m": 5340,
+          "diluted_eps": 3.75,
+          "diluted_eps_total": 4.5
+        }
+      }
+    },
+    {
+      "published": "2011-01-20",
+      "source": "R2010Q4",
+      "fiscal_years": {
+        "2010": {
+          "net_revenue_m": 31622,
+          "compensation_m": 16048,
+          "operating_expenses_m": 25420,
+          "pretax_income_m": 6202,
+          "tax_expense_m": 739,
+          "diluted_eps": 2.44,
+          "fiscal_end": "2010-12-31",
+          "diluted_shares_m": 1411.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              16366
+            ],
+            [
+              "Global Wealth Management Group",
+              12636
+            ],
+            [
+              "Asset Management",
+              2723
+            ],
+            [
+              "Intersegment Eliminations",
+              -103
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 27.332140356337042,
+            "Global Wealth Management Group": 34.56869009584664,
+            "Asset Management": 103.66492146596858
+          }
+        }
+      }
+    },
+    {
+      "source": "K2010",
+      "published": "2011-03-01",
+      "fiscal_years": {
+        "2010": {
+          "net_revenue_m": 31622,
+          "operating_expenses_m": 25420,
+          "compensation_m": 16048,
+          "tax_expense_m": 739,
+          "pretax_income_m": 6202,
+          "diluted_eps": 2.44,
+          "diluted_eps_total": 2.63,
+          "diluted_shares_m": 1411.268971
+        },
+        "2009": {
+          "net_revenue_m": 23434,
+          "operating_expenses_m": 22451,
+          "compensation_m": 14434,
+          "tax_expense_m": -341,
+          "pretax_income_m": 983,
+          "diluted_eps": -0.82,
+          "diluted_eps_total": -0.77,
+          "diluted_shares_m": 1185.414871
+        },
+        "2008": {
+          "net_revenue_m": 22140,
+          "operating_expenses_m": 20886,
+          "compensation_m": 11851,
+          "tax_expense_m": 16,
+          "pretax_income_m": 1254,
+          "diluted_eps": 0.95,
+          "diluted_eps_total": 1.39,
+          "diluted_shares_m": 1073.496349
+        },
+        "2007": {
+          "net_revenue_m": 26445,
+          "operating_expenses_m": 23684,
+          "compensation_m": 16111,
+          "tax_expense_m": 573,
+          "pretax_income_m": 2761,
+          "diluted_eps": 1.92,
+          "diluted_eps_total": 2.9
+        },
+        "2006": {
+          "net_revenue_m": 28340,
+          "operating_expenses_m": 19946,
+          "compensation_m": 13593,
+          "tax_expense_m": 2469,
+          "pretax_income_m": 8394,
+          "diluted_eps": 5.42,
+          "diluted_eps_total": 6.85
+        }
+      }
+    },
+    {
+      "published": "2012-01-19",
+      "source": "R2011Q4",
+      "fiscal_years": {
+        "2011": {
+          "net_revenue_m": 32403,
+          "compensation_m": 16403,
+          "operating_expenses_m": 26289,
+          "pretax_income_m": 6114,
+          "tax_expense_m": 1418,
+          "diluted_eps": 1.26,
+          "fiscal_end": "2011-12-31",
+          "diluted_shares_m": 1675.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              17208
+            ],
+            [
+              "Global Wealth Management Group",
+              13423
+            ],
+            [
+              "Asset Management",
+              1887
+            ],
+            [
+              "Intersegment Eliminations",
+              -115
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 6.425876677592934,
+            "Global Wealth Management Group": 6.22823678379234,
+            "Asset Management": -29.720670391061454
+          }
+        }
+      }
+    },
+    {
+      "source": "K2011",
+      "published": "2012-02-28",
+      "fiscal_years": {
+        "2011": {
+          "net_revenue_m": 32403,
+          "operating_expenses_m": 26289,
+          "compensation_m": 16403,
+          "tax_expense_m": 1418,
+          "pretax_income_m": 6114,
+          "diluted_eps": 1.26,
+          "diluted_eps_total": 1.23,
+          "diluted_shares_m": 1675.271669
+        },
+        "2010": {
+          "net_revenue_m": 31387,
+          "operating_expenses_m": 25156,
+          "compensation_m": 15923,
+          "tax_expense_m": 754,
+          "pretax_income_m": 6231,
+          "diluted_eps": 2.45,
+          "diluted_eps_total": 2.63,
+          "diluted_shares_m": 1411.268971
+        },
+        "2009": {
+          "net_revenue_m": 23280,
+          "operating_expenses_m": 22150,
+          "compensation_m": 14331,
+          "tax_expense_m": -297,
+          "pretax_income_m": 1130,
+          "diluted_eps": -0.73,
+          "diluted_eps_total": -0.77,
+          "diluted_shares_m": 1185.414871
+        },
+        "2008": {
+          "net_revenue_m": 22091,
+          "operating_expenses_m": 20664,
+          "compensation_m": 11759,
+          "tax_expense_m": 132,
+          "pretax_income_m": 1427,
+          "diluted_eps": 1.01,
+          "diluted_eps_total": 1.39,
+          "diluted_shares_m": 1073.496349
+        },
+        "2007": {
+          "net_revenue_m": 26460,
+          "operating_expenses_m": 23434,
+          "compensation_m": 15981,
+          "tax_expense_m": 719,
+          "pretax_income_m": 3026,
+          "diluted_eps": 2.03,
+          "diluted_eps_total": 2.9,
+          "diluted_shares_m": 1024.836645
+        }
+      }
+    },
+    {
+      "published": "2013-01-18",
+      "source": "R2012Q4",
+      "fiscal_years": {
+        "2012": {
+          "net_revenue_m": 26112,
+          "compensation_m": 15622,
+          "operating_expenses_m": 25597,
+          "pretax_income_m": 515,
+          "tax_expense_m": -152,
+          "diluted_eps": -0.03,
+          "fiscal_end": "2012-12-31",
+          "diluted_shares_m": 1886.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              10553
+            ],
+            [
+              "Global Wealth Management Group",
+              13516
+            ],
+            [
+              "Asset Management",
+              2219
+            ],
+            [
+              "Intersegment Eliminations",
+              -176
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -38.55604075691412,
+            "Global Wealth Management Group": 1.708179697494172,
+            "Asset Management": 17.594064652888175
+          }
+        }
+      }
+    },
+    {
+      "source": "K2012",
+      "published": "2013-02-27",
+      "fiscal_years": {
+        "2012": {
+          "net_revenue_m": 26112,
+          "operating_expenses_m": 25597,
+          "compensation_m": 15622,
+          "tax_expense_m": -239,
+          "pretax_income_m": 515,
+          "diluted_eps": 0.02,
+          "diluted_eps_total": -0.02,
+          "diluted_shares_m": 1918.81127,
+          "note": "FY2012 diluted EPS of $0.02 can generate extreme multiples and growth rates."
+        },
+        "2011": {
+          "net_revenue_m": 32236,
+          "operating_expenses_m": 26137,
+          "compensation_m": 16333,
+          "tax_expense_m": 1410,
+          "pretax_income_m": 6099,
+          "diluted_eps": 1.26,
+          "diluted_eps_total": 1.23,
+          "diluted_shares_m": 1675.271669
+        },
+        "2010": {
+          "net_revenue_m": 31230,
+          "operating_expenses_m": 25032,
+          "compensation_m": 15866,
+          "tax_expense_m": 743,
+          "pretax_income_m": 6198,
+          "diluted_eps": 2.45,
+          "diluted_eps_total": 2.63,
+          "diluted_shares_m": 1411.268971
+        },
+        "2009": {
+          "net_revenue_m": 23185,
+          "operating_expenses_m": 22057,
+          "compensation_m": 14295,
+          "tax_expense_m": -299,
+          "pretax_income_m": 1128,
+          "diluted_eps": -0.73,
+          "diluted_eps_total": -0.77,
+          "diluted_shares_m": 1185.414871
+        },
+        "2008": {
+          "net_revenue_m": 22070,
+          "operating_expenses_m": 20660,
+          "compensation_m": 11759,
+          "tax_expense_m": 128,
+          "pretax_income_m": 1410,
+          "diluted_eps": 0.99,
+          "diluted_eps_total": 1.39,
+          "diluted_shares_m": 1073.496349
+        }
+      }
+    },
+    {
+      "published": "2014-01-17",
+      "source": "R2013Q4",
+      "fiscal_years": {
+        "2013": {
+          "net_revenue_m": 32417,
+          "compensation_m": 16277,
+          "operating_expenses_m": 27785,
+          "pretax_income_m": 4632,
+          "tax_expense_m": 879,
+          "diluted_eps": 1.43,
+          "fiscal_end": "2013-12-31",
+          "diluted_shares_m": 1957.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              15443
+            ],
+            [
+              "Wealth Management",
+              14214
+            ],
+            [
+              "Investment Management",
+              2988
+            ],
+            [
+              "Intersegment Eliminations",
+              -228
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 40.072562358276656,
+            "Wealth Management": 9.053245358293704,
+            "Investment Management": 34.655250112663374
+          }
+        }
+      }
+    },
+    {
+      "source": "FHFA13",
+      "published": "2014-02-05",
+      "fiscal_years": {
+        "2013": {
+          "net_revenue_m": 32417,
+          "operating_expenses_m": 27935,
+          "compensation_m": 16277,
+          "pretax_income_m": 4482,
+          "diluted_eps": 1.38,
+          "tax_expense_m": 826
+        }
+      }
+    },
+    {
+      "source": "K2013",
+      "published": "2014-02-26",
+      "fiscal_years": {
+        "2013": {
+          "net_revenue_m": 32417,
+          "operating_expenses_m": 27935,
+          "compensation_m": 16277,
+          "tax_expense_m": 826,
+          "pretax_income_m": 4482,
+          "diluted_eps": 1.38,
+          "diluted_eps_total": 1.36,
+          "diluted_shares_m": 1956.519738
+        },
+        "2012": {
+          "net_revenue_m": 26102,
+          "operating_expenses_m": 25582,
+          "compensation_m": 15615,
+          "tax_expense_m": -237,
+          "pretax_income_m": 520,
+          "diluted_eps": 0.02,
+          "diluted_eps_total": -0.02,
+          "diluted_shares_m": 1918.81127
+        },
+        "2011": {
+          "net_revenue_m": 32227,
+          "operating_expenses_m": 26117,
+          "compensation_m": 16325,
+          "tax_expense_m": 1414,
+          "pretax_income_m": 6110,
+          "diluted_eps": 1.27,
+          "diluted_eps_total": 1.23,
+          "diluted_shares_m": 1675.271669
+        },
+        "2010": {
+          "net_revenue_m": 31221,
+          "operating_expenses_m": 25014,
+          "compensation_m": 15860,
+          "tax_expense_m": 743,
+          "pretax_income_m": 6207,
+          "diluted_eps": 2.45,
+          "diluted_eps_total": 2.63,
+          "diluted_shares_m": 1411.268971
+        },
+        "2009": {
+          "net_revenue_m": 23183,
+          "operating_expenses_m": 22040,
+          "compensation_m": 14287,
+          "tax_expense_m": -298,
+          "pretax_income_m": 1143,
+          "diluted_eps": -0.72,
+          "diluted_eps_total": -0.77,
+          "diluted_shares_m": 1185.414871
+        }
+      }
+    },
+    {
+      "published": "2015-01-20",
+      "source": "R2014Q4",
+      "fiscal_years": {
+        "2014": {
+          "net_revenue_m": 34275,
+          "compensation_m": 17824,
+          "operating_expenses_m": 27886,
+          "pretax_income_m": 6389,
+          "tax_expense_m": 38,
+          "diluted_eps": 2.96,
+          "fiscal_end": "2014-12-31",
+          "diluted_shares_m": 1971.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              16871
+            ],
+            [
+              "Wealth Management",
+              14888
+            ],
+            [
+              "Investment Management",
+              2712
+            ],
+            [
+              "Intersegment Eliminations",
+              -196
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 8.711901540047684,
+            "Wealth Management": 5.267623559357992,
+            "Investment Management": -11.343576332134687
+          }
+        }
+      }
+    },
+    {
+      "source": "DOJ14",
+      "published": "2015-02-26",
+      "fiscal_years": {
+        "2014": {
+          "diluted_eps": 1.61
+        }
+      }
+    },
+    {
+      "source": "K2014",
+      "published": "2015-03-02",
+      "fiscal_years": {
+        "2014": {
+          "net_revenue_m": 34275,
+          "operating_expenses_m": 30684,
+          "compensation_m": 17824,
+          "tax_expense_m": -90,
+          "pretax_income_m": 3591,
+          "diluted_eps": 1.61,
+          "diluted_eps_total": 1.6,
+          "diluted_shares_m": 1970.53556
+        },
+        "2013": {
+          "net_revenue_m": 32493,
+          "operating_expenses_m": 27935,
+          "compensation_m": 16277,
+          "tax_expense_m": 902,
+          "pretax_income_m": 4558,
+          "diluted_eps": 1.38,
+          "diluted_eps_total": 1.36,
+          "diluted_shares_m": 1956.519738
+        },
+        "2012": {
+          "net_revenue_m": 26178,
+          "operating_expenses_m": 25582,
+          "compensation_m": 15615,
+          "tax_expense_m": -161,
+          "pretax_income_m": 596,
+          "diluted_eps": 0.02,
+          "diluted_eps_total": -0.02,
+          "diluted_shares_m": 1918.81127
+        },
+        "2011": {
+          "net_revenue_m": 32304,
+          "operating_expenses_m": 26117,
+          "compensation_m": 16325,
+          "tax_expense_m": 1491,
+          "pretax_income_m": 6187,
+          "diluted_eps": 1.27,
+          "diluted_eps_total": 1.23,
+          "diluted_shares_m": 1675.271669
+        },
+        "2010": {
+          "net_revenue_m": 31301,
+          "operating_expenses_m": 25014,
+          "compensation_m": 15860,
+          "tax_expense_m": 823,
+          "pretax_income_m": 6287,
+          "diluted_eps": 2.45,
+          "diluted_eps_total": 2.63,
+          "diluted_shares_m": 1411.268971
+        }
+      }
+    },
+    {
+      "source": "K14check",
+      "published": "2015-03-02",
+      "fiscal_years": {
+        "2014": {
+          "fiscal_end": "2014-12-31",
+          "net_revenue_m": 34275,
+          "operating_expenses_m": 30684,
+          "compensation_m": 17824,
+          "pretax_income_m": 3591,
+          "diluted_eps": 1.61,
+          "diluted_eps_total": 1.6,
+          "diluted_shares_m": 1970.53556,
+          "total_assets_m": 801510,
+          "shareholders_equity_m": 70900
+        }
+      }
+    },
+    {
+      "published": "2016-01-19",
+      "source": "R2015Q4",
+      "fiscal_years": {
+        "2015": {
+          "net_revenue_m": 35155,
+          "compensation_m": 16016,
+          "operating_expenses_m": 26660,
+          "pretax_income_m": 8495,
+          "tax_expense_m": 2200,
+          "diluted_eps": 2.91,
+          "fiscal_end": "2015-12-31",
+          "diluted_shares_m": 1953.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              17953
+            ],
+            [
+              "Wealth Management",
+              15100
+            ],
+            [
+              "Investment Management",
+              2315
+            ],
+            [
+              "Intersegment Eliminations",
+              -213
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 6.413372058562028,
+            "Wealth Management": 1.4239656098871567,
+            "Investment Management": -14.638643067846612
+          }
+        }
+      }
+    },
+    {
+      "source": "K2015",
+      "published": "2016-02-24",
+      "fiscal_years": {
+        "2015": {
+          "net_revenue_m": 35155,
+          "operating_expenses_m": 26660,
+          "compensation_m": 16016,
+          "tax_expense_m": 2200,
+          "pretax_income_m": 8495,
+          "diluted_eps": 2.91,
+          "diluted_eps_total": 2.9,
+          "diluted_shares_m": 1952.815453
+        },
+        "2014": {
+          "net_revenue_m": 34275,
+          "operating_expenses_m": 30684,
+          "compensation_m": 17824,
+          "tax_expense_m": -90,
+          "pretax_income_m": 3591,
+          "diluted_eps": 1.61,
+          "diluted_eps_total": 1.6,
+          "diluted_shares_m": 1970.53556
+        },
+        "2013": {
+          "net_revenue_m": 32493,
+          "operating_expenses_m": 27935,
+          "compensation_m": 16277,
+          "tax_expense_m": 902,
+          "pretax_income_m": 4558,
+          "diluted_eps": 1.38,
+          "diluted_eps_total": 1.36,
+          "diluted_shares_m": 1956.519738
+        },
+        "2012": {
+          "net_revenue_m": 26178,
+          "operating_expenses_m": 25582,
+          "compensation_m": 15615,
+          "tax_expense_m": -161,
+          "pretax_income_m": 596,
+          "diluted_eps": 0.02,
+          "diluted_eps_total": -0.02,
+          "diluted_shares_m": 1918.81127
+        },
+        "2011": {
+          "net_revenue_m": 32304,
+          "operating_expenses_m": 26117,
+          "compensation_m": 16325,
+          "tax_expense_m": 1491,
+          "pretax_income_m": 6187,
+          "diluted_eps": 1.27,
+          "diluted_eps_total": 1.23,
+          "diluted_shares_m": 1675.271669
+        }
+      }
+    },
+    {
+      "published": "2017-01-17",
+      "source": "R2016Q4",
+      "fiscal_years": {
+        "2016": {
+          "net_revenue_m": 34631,
+          "compensation_m": 15878,
+          "operating_expenses_m": 25783,
+          "pretax_income_m": 8848,
+          "tax_expense_m": 2726,
+          "diluted_eps": 2.92,
+          "fiscal_end": "2016-12-31",
+          "diluted_shares_m": 1887.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              17459
+            ],
+            [
+              "Wealth Management",
+              15350
+            ],
+            [
+              "Investment Management",
+              2112
+            ],
+            [
+              "Intersegment Eliminations",
+              -290
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -2.7516292541636456,
+            "Wealth Management": 1.655629139072845,
+            "Investment Management": -8.768898488120946
+          }
+        }
+      }
+    },
+    {
+      "source": "K2016",
+      "published": "2017-02-28",
+      "fiscal_years": {
+        "2014": {
+          "net_revenue_m": 34275.0,
+          "diluted_eps": 1.61,
+          "diluted_shares_m": 1971.0,
+          "pretax_income_m": 3591.0,
+          "tax_expense_m": -90.0
+        },
+        "2015": {
+          "net_revenue_m": 35155.0,
+          "diluted_eps": 2.91,
+          "diluted_shares_m": 1953.0,
+          "pretax_income_m": 8495.0,
+          "tax_expense_m": 2200.0
+        },
+        "2016": {
+          "net_revenue_m": 34631.0,
+          "diluted_eps": 2.92,
+          "diluted_shares_m": 1887.0,
+          "pretax_income_m": 8848.0,
+          "tax_expense_m": 2726.0
+        }
+      }
+    },
+    {
+      "published": "2018-01-18",
+      "source": "R2017Q4",
+      "fiscal_years": {
+        "2017": {
+          "net_revenue_m": 37945,
+          "compensation_m": 17166,
+          "operating_expenses_m": 27542,
+          "pretax_income_m": 10403,
+          "tax_expense_m": 4125,
+          "diluted_eps": 3.09,
+          "fiscal_end": "2017-12-31",
+          "diluted_shares_m": 1821.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              18813
+            ],
+            [
+              "Wealth Management",
+              16836
+            ],
+            [
+              "Investment Management",
+              2586
+            ],
+            [
+              "Intersegment Eliminations",
+              -290
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 7.7553124463027645,
+            "Wealth Management": 9.680781758957657,
+            "Investment Management": 22.443181818181813
+          },
+          "adjusted_eps": 3.6,
+          "adjustment": "net discrete tax items"
+        }
+      }
+    },
+    {
+      "source": "K2017",
+      "published": "2018-02-28",
+      "fiscal_years": {
+        "2015": {
+          "net_revenue_m": 35155.0,
+          "diluted_eps": 2.91,
+          "diluted_shares_m": 1953.0,
+          "pretax_income_m": 8495.0,
+          "tax_expense_m": 2200.0
+        },
+        "2016": {
+          "net_revenue_m": 34631.0,
+          "diluted_eps": 2.92,
+          "diluted_shares_m": 1887.0,
+          "pretax_income_m": 8848.0,
+          "tax_expense_m": 2726.0
+        },
+        "2017": {
+          "net_revenue_m": 37945.0,
+          "diluted_eps": 3.08,
+          "diluted_shares_m": 1821.0,
+          "pretax_income_m": 10403.0,
+          "tax_expense_m": 4168.0
+        }
+      }
+    },
+    {
+      "published": "2019-01-17",
+      "source": "R2018Q4",
+      "fiscal_years": {
+        "2018": {
+          "net_revenue_m": 40107,
+          "compensation_m": 17632,
+          "operating_expenses_m": 28870,
+          "pretax_income_m": 11237,
+          "tax_expense_m": 2350,
+          "diluted_eps": 4.73,
+          "fiscal_end": "2018-12-31",
+          "diluted_shares_m": 1738.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              20582
+            ],
+            [
+              "Wealth Management",
+              17242
+            ],
+            [
+              "Investment Management",
+              2746
+            ],
+            [
+              "Intersegment Eliminations",
+              -463
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 9.40307234359219,
+            "Wealth Management": 2.411499168448561,
+            "Investment Management": 6.187161639597827
+          },
+          "adjusted_eps": 4.61,
+          "adjustment": "net discrete tax items"
+        }
+      }
+    },
+    {
+      "source": "K2018",
+      "published": "2019-02-27",
+      "fiscal_years": {
+        "2016": {
+          "net_revenue_m": 34631.0,
+          "diluted_eps": 2.92,
+          "diluted_shares_m": 1887.0,
+          "pretax_income_m": 8848.0,
+          "tax_expense_m": 2726.0
+        },
+        "2017": {
+          "net_revenue_m": 37945.0,
+          "diluted_eps": 3.08,
+          "diluted_shares_m": 1821.0,
+          "pretax_income_m": 10403.0,
+          "tax_expense_m": 4168.0
+        },
+        "2018": {
+          "net_revenue_m": 40107.0,
+          "diluted_eps": 4.73,
+          "diluted_shares_m": 1738.0,
+          "pretax_income_m": 11237.0,
+          "tax_expense_m": 2350.0
+        }
+      }
+    },
+    {
+      "published": "2020-01-16",
+      "source": "R2019Q4",
+      "fiscal_years": {
+        "2019": {
+          "net_revenue_m": 41419,
+          "compensation_m": 18837,
+          "operating_expenses_m": 30118,
+          "pretax_income_m": 11301,
+          "tax_expense_m": 2064,
+          "diluted_eps": 5.19,
+          "fiscal_end": "2019-12-31",
+          "diluted_shares_m": 1640.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              20386
+            ],
+            [
+              "Wealth Management",
+              17737
+            ],
+            [
+              "Investment Management",
+              3763
+            ],
+            [
+              "Intersegment Eliminations",
+              -467
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -0.9522884073462246,
+            "Wealth Management": 2.8708966477206888,
+            "Investment Management": 37.035688273852884
+          },
+          "adjusted_eps": 4.98,
+          "adjustment": "net discrete tax items"
+        }
+      }
+    },
+    {
+      "source": "K2019",
+      "published": "2020-02-28",
+      "fiscal_years": {
+        "2017": {
+          "net_revenue_m": 37945.0,
+          "diluted_eps": 3.08,
+          "diluted_shares_m": 1821.0,
+          "pretax_income_m": 10403.0,
+          "tax_expense_m": 4168.0
+        },
+        "2018": {
+          "net_revenue_m": 40107.0,
+          "diluted_eps": 4.73,
+          "diluted_shares_m": 1738.0,
+          "pretax_income_m": 11237.0,
+          "tax_expense_m": 2350.0
+        },
+        "2019": {
+          "net_revenue_m": 41419.0,
+          "diluted_eps": 5.19,
+          "diluted_shares_m": 1640.0,
+          "pretax_income_m": 11301.0,
+          "tax_expense_m": 2064.0
+        }
+      }
+    },
+    {
+      "published": "2021-01-20",
+      "source": "R2020Q4",
+      "fiscal_years": {
+        "2020": {
+          "net_revenue_m": 48198,
+          "compensation_m": 20854,
+          "operating_expenses_m": 33780,
+          "pretax_income_m": 14418,
+          "tax_expense_m": 3239,
+          "diluted_eps": 6.46,
+          "fiscal_end": "2020-12-31",
+          "diluted_shares_m": 1624.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              25948
+            ],
+            [
+              "Wealth Management",
+              19055
+            ],
+            [
+              "Investment Management",
+              3734
+            ],
+            [
+              "Intersegment Eliminations",
+              -539
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 27.28342980476799,
+            "Wealth Management": 7.430794384619732,
+            "Investment Management": -0.7706617060855736
+          },
+          "adjusted_eps": 6.58,
+          "adjustment": "integration expenses",
+          "integration_m": 231
+        }
+      }
+    },
+    {
+      "source": "K2020",
+      "published": "2021-03-01",
+      "fiscal_years": {
+        "2018": {
+          "net_revenue_m": 40107.0,
+          "diluted_eps": 4.73,
+          "diluted_shares_m": 1738.0,
+          "pretax_income_m": 11237.0,
+          "tax_expense_m": 2350.0
+        },
+        "2019": {
+          "net_revenue_m": 41419.0,
+          "diluted_eps": 5.19,
+          "diluted_shares_m": 1640.0,
+          "pretax_income_m": 11301.0,
+          "tax_expense_m": 2064.0
+        },
+        "2020": {
+          "net_revenue_m": 48198.0,
+          "diluted_eps": 6.46,
+          "diluted_shares_m": 1624.0,
+          "pretax_income_m": 14418.0,
+          "tax_expense_m": 3239.0
+        }
+      }
+    },
+    {
+      "published": "2022-01-19",
+      "source": "R2021Q4",
+      "fiscal_years": {
+        "2021": {
+          "net_revenue_m": 59755,
+          "compensation_m": 24628,
+          "operating_expenses_m": 40083,
+          "pretax_income_m": 19668,
+          "tax_expense_m": 4548,
+          "credit_provision_m": 4,
+          "diluted_eps": 8.03,
+          "fiscal_end": "2021-12-31",
+          "diluted_shares_m": 1814.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              29833
+            ],
+            [
+              "Wealth Management",
+              24243
+            ],
+            [
+              "Investment Management",
+              6220
+            ],
+            [
+              "Intersegment Eliminations",
+              -541
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 12.679407765523498,
+            "Wealth Management": 27.019805092738135,
+            "Investment Management": 66.57739689341189
+          },
+          "adjusted_eps": 8.22,
+          "adjustment": "integration expenses",
+          "integration_m": 456
+        }
+      }
+    },
+    {
+      "source": "K2021",
+      "published": "2022-02-25",
+      "fiscal_years": {
+        "2019": {
+          "net_revenue_m": 41538.0,
+          "diluted_eps": 5.19,
+          "diluted_shares_m": 1640.0,
+          "pretax_income_m": 11301.0,
+          "tax_expense_m": 2064.0
+        },
+        "2020": {
+          "net_revenue_m": 48757.0,
+          "diluted_eps": 6.46,
+          "diluted_shares_m": 1624.0,
+          "pretax_income_m": 14418.0,
+          "tax_expense_m": 3239.0
+        },
+        "2021": {
+          "net_revenue_m": 59755.0,
+          "diluted_eps": 8.03,
+          "diluted_shares_m": 1814.0,
+          "pretax_income_m": 19668.0,
+          "tax_expense_m": 4548.0
+        }
+      }
+    },
+    {
+      "published": "2023-01-17",
+      "source": "R2022Q4",
+      "fiscal_years": {
+        "2022": {
+          "net_revenue_m": 53668,
+          "compensation_m": 23053,
+          "operating_expenses_m": 39299,
+          "pretax_income_m": 14089,
+          "tax_expense_m": 2910,
+          "credit_provision_m": 280,
+          "diluted_eps": 6.15,
+          "fiscal_end": "2022-12-31",
+          "diluted_shares_m": 1713.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              24393
+            ],
+            [
+              "Wealth Management",
+              24417
+            ],
+            [
+              "Investment Management",
+              5375
+            ],
+            [
+              "Intersegment Eliminations",
+              -517
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -18.234840612744275,
+            "Wealth Management": 0.7177329538423427,
+            "Investment Management": -13.585209003215438
+          },
+          "adjusted_eps": 6.36,
+          "adjustment": "integration expenses",
+          "integration_m": 470
+        }
+      }
+    },
+    {
+      "source": "K2022",
+      "published": "2023-02-27",
+      "fiscal_years": {
+        "2020": {
+          "net_revenue_m": 48757.0,
+          "diluted_eps": 6.46,
+          "diluted_shares_m": 1624.0,
+          "pretax_income_m": 14418.0,
+          "tax_expense_m": 3239.0
+        },
+        "2021": {
+          "net_revenue_m": 59755.0,
+          "diluted_eps": 8.03,
+          "diluted_shares_m": 1814.0,
+          "pretax_income_m": 19668.0,
+          "tax_expense_m": 4548.0
+        },
+        "2022": {
+          "net_revenue_m": 53668.0,
+          "diluted_eps": 6.15,
+          "diluted_shares_m": 1713.0,
+          "pretax_income_m": 14089.0,
+          "tax_expense_m": 2910.0
+        }
+      }
+    },
+    {
+      "published": "2024-01-16",
+      "source": "R2023Q4",
+      "fiscal_years": {
+        "2023": {
+          "net_revenue_m": 54143,
+          "compensation_m": 24558,
+          "operating_expenses_m": 41798,
+          "pretax_income_m": 11813,
+          "tax_expense_m": 2583,
+          "credit_provision_m": 532,
+          "diluted_eps": 5.18,
+          "fiscal_end": "2023-12-31",
+          "diluted_shares_m": 1646.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              23060
+            ],
+            [
+              "Wealth Management",
+              26268
+            ],
+            [
+              "Investment Management",
+              5370
+            ],
+            [
+              "Intersegment Eliminations",
+              -555
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -5.464682490878525,
+            "Wealth Management": 7.580783880083541,
+            "Investment Management": -0.09302325581395099
+          }
+        }
+      }
+    },
+    {
+      "source": "K2023",
+      "published": "2024-02-23",
+      "fiscal_years": {
+        "2021": {
+          "net_revenue_m": 59755.0,
+          "diluted_eps": 8.03,
+          "diluted_shares_m": 1814.0,
+          "pretax_income_m": 19668.0,
+          "tax_expense_m": 4548.0
+        },
+        "2022": {
+          "net_revenue_m": 53668.0,
+          "diluted_eps": 6.15,
+          "diluted_shares_m": 1713.0,
+          "pretax_income_m": 14089.0,
+          "tax_expense_m": 2910.0
+        },
+        "2023": {
+          "net_revenue_m": 54143.0,
+          "diluted_eps": 5.18,
+          "diluted_shares_m": 1646.0,
+          "pretax_income_m": 11813.0,
+          "tax_expense_m": 2583.0
+        }
+      }
+    },
+    {
+      "published": "2025-01-16",
+      "source": "R2024Q4",
+      "fiscal_years": {
+        "2024": {
+          "net_revenue_m": 61761,
+          "compensation_m": 26178,
+          "operating_expenses_m": 43901,
+          "pretax_income_m": 17596,
+          "tax_expense_m": 4067,
+          "credit_provision_m": 264,
+          "diluted_eps": 7.95,
+          "fiscal_end": "2024-12-31",
+          "diluted_shares_m": 1611.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              28080
+            ],
+            [
+              "Wealth Management",
+              28420
+            ],
+            [
+              "Investment Management",
+              5861
+            ],
+            [
+              "Intersegment Eliminations",
+              -600
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 21.769297484822193,
+            "Wealth Management": 8.192477539211218,
+            "Investment Management": 9.143389199255125
+          }
+        }
+      }
+    },
+    {
+      "source": "K2024",
+      "published": "2025-02-24",
+      "fiscal_years": {
+        "2022": {
+          "net_revenue_m": 53668.0,
+          "diluted_eps": 6.15,
+          "diluted_shares_m": 1713.0,
+          "pretax_income_m": 14089.0,
+          "tax_expense_m": 2910.0
+        },
+        "2023": {
+          "net_revenue_m": 54143.0,
+          "diluted_eps": 5.18,
+          "diluted_shares_m": 1646.0,
+          "pretax_income_m": 11813.0,
+          "tax_expense_m": 2583.0
+        },
+        "2024": {
+          "net_revenue_m": 61761.0,
+          "diluted_eps": 7.95,
+          "diluted_shares_m": 1611.0,
+          "pretax_income_m": 17596.0,
+          "tax_expense_m": 4067.0
+        }
+      }
+    },
+    {
+      "published": "2026-01-15",
+      "source": "R2025Q4",
+      "fiscal_years": {
+        "2025": {
+          "net_revenue_m": 70645,
+          "compensation_m": 29216,
+          "operating_expenses_m": 48342,
+          "pretax_income_m": 21954,
+          "tax_expense_m": 4929,
+          "credit_provision_m": 349,
+          "diluted_eps": 10.21,
+          "fiscal_end": "2025-12-31",
+          "diluted_shares_m": 1592.0,
+          "groups": [
+            [
+              "Institutional Securities",
+              33080
+            ],
+            [
+              "Wealth Management",
+              31754
+            ],
+            [
+              "Investment Management",
+              6525
+            ],
+            [
+              "Intersegment Eliminations",
+              -714
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": 17.80626780626782,
+            "Wealth Management": 11.731175228712164,
+            "Investment Management": 11.329124722743567
+          }
+        }
+      }
+    },
+    {
+      "source": "K2025",
+      "published": "2026-02-20",
+      "fiscal_years": {
+        "2023": {
+          "net_revenue_m": 54143.0,
+          "diluted_eps": 5.18,
+          "diluted_shares_m": 1646.0,
+          "pretax_income_m": 11813.0,
+          "tax_expense_m": 2583.0
+        },
+        "2024": {
+          "net_revenue_m": 61761.0,
+          "diluted_eps": 7.95,
+          "diluted_shares_m": 1611.0,
+          "pretax_income_m": 17596.0,
+          "tax_expense_m": 4067.0
+        },
+        "2025": {
+          "net_revenue_m": 70645.0,
+          "diluted_eps": 10.21,
+          "diluted_shares_m": 1592.0,
+          "pretax_income_m": 21954.0,
+          "tax_expense_m": 4929.0
+        }
+      }
+    },
+    {
+      "source": "NOV26",
+      "published": "2026-11-23",
+      "fiscal_years": {
+        "2024": {
+          "net_revenue_m": 61768,
+          "compensation_m": 26176,
+          "operating_expenses_m": 43900,
+          "pretax_income_m": 17604,
+          "net_income_m": 13537,
+          "diluted_eps": 7.95,
+          "common_income_m": 12808,
+          "investment_management_revenue_m": 5868,
+          "tax_expense_m": 4067,
+          "credit_provision_m": 264
+        },
+        "2025": {
+          "net_revenue_m": 70383,
+          "compensation_m": 29080,
+          "operating_expenses_m": 48207,
+          "pretax_income_m": 21827,
+          "net_income_m": 16928,
+          "diluted_eps": 10.14,
+          "common_income_m": 16152,
+          "investment_management_revenue_m": 6263,
+          "tax_expense_m": 4899,
+          "credit_provision_m": 349
+        }
+      }
+    }
+  ]
+}

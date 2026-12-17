@@ -1,0 +1,901 @@
+[
+  {
+    "id": "K2007",
+    "source": {
+      "published": "2008-01-29",
+      "accepted_et": "2008-01-28T20:55:31-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
+      "title": "Morgan Stanley FY2007 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2007": {
+        "net_revenue_m": 28026,
+        "operating_expenses_m": 24585,
+        "compensation_m": 16552,
+        "tax_expense_m": 831,
+        "pretax_income_m": 3441,
+        "diluted_eps": 2.37,
+        "diluted_eps_total": 2.98,
+        "diluted_shares_m": 1054.240169
+      },
+      "2006": {
+        "net_revenue_m": 29839,
+        "operating_expenses_m": 20736,
+        "compensation_m": 13986,
+        "tax_expense_m": 2728,
+        "pretax_income_m": 9103,
+        "diluted_eps": 5.99,
+        "diluted_eps_total": 7.07,
+        "diluted_shares_m": 1054.796062
+      },
+      "2005": {
+        "net_revenue_m": 23525,
+        "operating_expenses_m": 17209,
+        "compensation_m": 10749,
+        "tax_expense_m": 1473,
+        "pretax_income_m": 6316,
+        "diluted_eps": 4.19,
+        "diluted_eps_total": 4.57,
+        "diluted_shares_m": 1079.936315
+      },
+      "2004": {
+        "net_revenue_m": 20319,
+        "operating_expenses_m": 14802,
+        "compensation_m": 9320,
+        "tax_expense_m": 1384,
+        "pretax_income_m": 5517,
+        "diluted_eps": 3.4,
+        "diluted_eps_total": 4.06
+      },
+      "2003": {
+        "net_revenue_m": 17621,
+        "operating_expenses_m": 12551,
+        "compensation_m": 7892,
+        "tax_expense_m": 1305,
+        "pretax_income_m": 5070,
+        "diluted_eps": 3.04,
+        "diluted_eps_total": 3.45
+      }
+    }
+  },
+  {
+    "id": "K2008",
+    "source": {
+      "published": "2009-01-29",
+      "accepted_et": "2009-01-28T21:54:54-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
+      "title": "Morgan Stanley FY2008 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2008": {
+        "net_revenue_m": 24739,
+        "operating_expenses_m": 22452,
+        "compensation_m": 12306,
+        "tax_expense_m": 480,
+        "pretax_income_m": 2287,
+        "diluted_eps": 1.54,
+        "diluted_eps_total": 1.45,
+        "diluted_shares_m": 1095.70488
+      },
+      "2007": {
+        "net_revenue_m": 27979,
+        "operating_expenses_m": 24585,
+        "compensation_m": 16552,
+        "tax_expense_m": 831,
+        "pretax_income_m": 3394,
+        "diluted_eps": 2.37,
+        "diluted_eps_total": 2.98,
+        "diluted_shares_m": 1054.240169
+      },
+      "2006": {
+        "net_revenue_m": 29799,
+        "operating_expenses_m": 20735,
+        "compensation_m": 13986,
+        "tax_expense_m": 2729,
+        "pretax_income_m": 9064,
+        "diluted_eps": 5.99,
+        "diluted_eps_total": 7.07,
+        "diluted_shares_m": 1054.796062
+      },
+      "2005": {
+        "net_revenue_m": 23214,
+        "operating_expenses_m": 17209,
+        "compensation_m": 10749,
+        "tax_expense_m": 1473,
+        "pretax_income_m": 6005,
+        "diluted_eps": 4.19,
+        "diluted_eps_total": 4.57
+      },
+      "2004": {
+        "net_revenue_m": 19991,
+        "operating_expenses_m": 14802,
+        "compensation_m": 9320,
+        "tax_expense_m": 1384,
+        "pretax_income_m": 5189,
+        "diluted_eps": 3.4,
+        "diluted_eps_total": 4.06
+      }
+    }
+  },
+  {
+    "id": "K2009",
+    "source": {
+      "published": "2010-02-26",
+      "accepted_et": "2010-02-26T15:34:34-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
+      "title": "Morgan Stanley FY2009 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2009": {
+        "net_revenue_m": 23358,
+        "operating_expenses_m": 22501,
+        "compensation_m": 14438,
+        "tax_expense_m": -336,
+        "pretax_income_m": 857,
+        "diluted_eps": -0.93,
+        "diluted_eps_total": -0.77,
+        "diluted_shares_m": 1185.414871
+      },
+      "2008": {
+        "net_revenue_m": 22111,
+        "operating_expenses_m": 20974,
+        "compensation_m": 11887,
+        "tax_expense_m": -21,
+        "pretax_income_m": 1137,
+        "diluted_eps": 0.88,
+        "diluted_eps_total": 1.39,
+        "diluted_shares_m": 1073.496349
+      },
+      "2007": {
+        "net_revenue_m": 26478,
+        "operating_expenses_m": 23702,
+        "compensation_m": 16122,
+        "tax_expense_m": 576,
+        "pretax_income_m": 2776,
+        "diluted_eps": 1.94,
+        "diluted_eps_total": 2.9,
+        "diluted_shares_m": 1024.836645
+      },
+      "2006": {
+        "net_revenue_m": 28340,
+        "operating_expenses_m": 19946,
+        "compensation_m": 13593,
+        "tax_expense_m": 2469,
+        "pretax_income_m": 8394,
+        "diluted_eps": 5.42,
+        "diluted_eps_total": 6.85
+      },
+      "2005": {
+        "net_revenue_m": 21789,
+        "operating_expenses_m": 16449,
+        "compensation_m": 10378,
+        "tax_expense_m": 1227,
+        "pretax_income_m": 5340,
+        "diluted_eps": 3.75,
+        "diluted_eps_total": 4.5
+      }
+    }
+  },
+  {
+    "id": "K2010",
+    "source": {
+      "published": "2011-03-01",
+      "accepted_et": "2011-02-28T16:44:00-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
+      "title": "Morgan Stanley FY2010 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2010": {
+        "net_revenue_m": 31622,
+        "operating_expenses_m": 25420,
+        "compensation_m": 16048,
+        "tax_expense_m": 739,
+        "pretax_income_m": 6202,
+        "diluted_eps": 2.44,
+        "diluted_eps_total": 2.63,
+        "diluted_shares_m": 1411.268971
+      },
+      "2009": {
+        "net_revenue_m": 23434,
+        "operating_expenses_m": 22451,
+        "compensation_m": 14434,
+        "tax_expense_m": -341,
+        "pretax_income_m": 983,
+        "diluted_eps": -0.82,
+        "diluted_eps_total": -0.77,
+        "diluted_shares_m": 1185.414871
+      },
+      "2008": {
+        "net_revenue_m": 22140,
+        "operating_expenses_m": 20886,
+        "compensation_m": 11851,
+        "tax_expense_m": 16,
+        "pretax_income_m": 1254,
+        "diluted_eps": 0.95,
+        "diluted_eps_total": 1.39,
+        "diluted_shares_m": 1073.496349
+      },
+      "2007": {
+        "net_revenue_m": 26445,
+        "operating_expenses_m": 23684,
+        "compensation_m": 16111,
+        "tax_expense_m": 573,
+        "pretax_income_m": 2761,
+        "diluted_eps": 1.92,
+        "diluted_eps_total": 2.9
+      },
+      "2006": {
+        "net_revenue_m": 28340,
+        "operating_expenses_m": 19946,
+        "compensation_m": 13593,
+        "tax_expense_m": 2469,
+        "pretax_income_m": 8394,
+        "diluted_eps": 5.42,
+        "diluted_eps_total": 6.85
+      }
+    }
+  },
+  {
+    "id": "K2011",
+    "source": {
+      "published": "2012-02-28",
+      "accepted_et": "2012-02-27T16:49:37-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
+      "title": "Morgan Stanley FY2011 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2011": {
+        "net_revenue_m": 32403,
+        "operating_expenses_m": 26289,
+        "compensation_m": 16403,
+        "tax_expense_m": 1418,
+        "pretax_income_m": 6114,
+        "diluted_eps": 1.26,
+        "diluted_eps_total": 1.23,
+        "diluted_shares_m": 1675.271669
+      },
+      "2010": {
+        "net_revenue_m": 31387,
+        "operating_expenses_m": 25156,
+        "compensation_m": 15923,
+        "tax_expense_m": 754,
+        "pretax_income_m": 6231,
+        "diluted_eps": 2.45,
+        "diluted_eps_total": 2.63,
+        "diluted_shares_m": 1411.268971
+      },
+      "2009": {
+        "net_revenue_m": 23280,
+        "operating_expenses_m": 22150,
+        "compensation_m": 14331,
+        "tax_expense_m": -297,
+        "pretax_income_m": 1130,
+        "diluted_eps": -0.73,
+        "diluted_eps_total": -0.77,
+        "diluted_shares_m": 1185.414871
+      },
+      "2008": {
+        "net_revenue_m": 22091,
+        "operating_expenses_m": 20664,
+        "compensation_m": 11759,
+        "tax_expense_m": 132,
+        "pretax_income_m": 1427,
+        "diluted_eps": 1.01,
+        "diluted_eps_total": 1.39,
+        "diluted_shares_m": 1073.496349
+      },
+      "2007": {
+        "net_revenue_m": 26460,
+        "operating_expenses_m": 23434,
+        "compensation_m": 15981,
+        "tax_expense_m": 719,
+        "pretax_income_m": 3026,
+        "diluted_eps": 2.03,
+        "diluted_eps_total": 2.9,
+        "diluted_shares_m": 1024.836645
+      }
+    }
+  },
+  {
+    "id": "K2012",
+    "source": {
+      "published": "2013-02-27",
+      "accepted_et": "2013-02-26T17:13:37-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
+      "title": "Morgan Stanley FY2012 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
+    },
+    "annual": {
+      "2012": {
+        "net_revenue_m": 26112,
+        "operating_expenses_m": 25597,
+        "compensation_m": 15622,
+        "tax_expense_m": -239,
+        "pretax_income_m": 515,
+        "diluted_eps": 0.02,
+        "diluted_eps_total": -0.02,
+        "diluted_shares_m": 1918.81127,
+        "note": "FY2012 diluted EPS of $0.02 can generate extreme multiples and growth rates."
+      },
+      "2011": {
+        "net_revenue_m": 32236,
+        "operating_expenses_m": 26137,
+        "compensation_m": 16333,
+        "tax_expense_m": 1410,
+        "pretax_income_m": 6099,
+        "diluted_eps": 1.26,
+        "diluted_eps_total": 1.23,
+        "diluted_shares_m": 1675.271669
+      },
+      "2010": {
+        "net_revenue_m": 31230,
+        "operating_expenses_m": 25032,
+        "compensation_m": 15866,
+        "tax_expense_m": 743,
+        "pretax_income_m": 6198,
+        "diluted_eps": 2.45,
+        "diluted_eps_total": 2.63,
+        "diluted_shares_m": 1411.268971
+      },
+      "2009": {
+        "net_revenue_m": 23185,
+        "operating_expenses_m": 22057,
+        "compensation_m": 14295,
+        "tax_expense_m": -299,
+        "pretax_income_m": 1128,
+        "diluted_eps": -0.73,
+        "diluted_eps_total": -0.77,
+        "diluted_shares_m": 1185.414871
+      },
+      "2008": {
+        "net_revenue_m": 22070,
+        "operating_expenses_m": 20660,
+        "compensation_m": 11759,
+        "tax_expense_m": 128,
+        "pretax_income_m": 1410,
+        "diluted_eps": 0.99,
+        "diluted_eps_total": 1.39,
+        "diluted_shares_m": 1073.496349
+      }
+    },
+    "fy": 2012,
+    "q": 4,
+    "actual": {
+      "diluted_eps": 0.33,
+      "tax_expense_m": 8
+    }
+  },
+  {
+    "id": "K2013",
+    "source": {
+      "published": "2014-02-26",
+      "accepted_et": "2014-02-25T16:34:54-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
+      "title": "Morgan Stanley FY2013 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2013": {
+        "net_revenue_m": 32417,
+        "operating_expenses_m": 27935,
+        "compensation_m": 16277,
+        "tax_expense_m": 826,
+        "pretax_income_m": 4482,
+        "diluted_eps": 1.38,
+        "diluted_eps_total": 1.36,
+        "diluted_shares_m": 1956.519738
+      },
+      "2012": {
+        "net_revenue_m": 26102,
+        "operating_expenses_m": 25582,
+        "compensation_m": 15615,
+        "tax_expense_m": -237,
+        "pretax_income_m": 520,
+        "diluted_eps": 0.02,
+        "diluted_eps_total": -0.02,
+        "diluted_shares_m": 1918.81127
+      },
+      "2011": {
+        "net_revenue_m": 32227,
+        "operating_expenses_m": 26117,
+        "compensation_m": 16325,
+        "tax_expense_m": 1414,
+        "pretax_income_m": 6110,
+        "diluted_eps": 1.27,
+        "diluted_eps_total": 1.23,
+        "diluted_shares_m": 1675.271669
+      },
+      "2010": {
+        "net_revenue_m": 31221,
+        "operating_expenses_m": 25014,
+        "compensation_m": 15860,
+        "tax_expense_m": 743,
+        "pretax_income_m": 6207,
+        "diluted_eps": 2.45,
+        "diluted_eps_total": 2.63,
+        "diluted_shares_m": 1411.268971
+      },
+      "2009": {
+        "net_revenue_m": 23183,
+        "operating_expenses_m": 22040,
+        "compensation_m": 14287,
+        "tax_expense_m": -298,
+        "pretax_income_m": 1143,
+        "diluted_eps": -0.72,
+        "diluted_eps_total": -0.77,
+        "diluted_shares_m": 1185.414871
+      }
+    },
+    "actual": {
+      "total_assets_m": 832702,
+      "shareholders_equity_m": 65921
+    },
+    "fy": 2013,
+    "q": 4
+  },
+  {
+    "id": "K2014",
+    "source": {
+      "published": "2015-03-02",
+      "accepted_et": "2015-03-02T09:16:58-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+      "title": "Morgan Stanley FY2014 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2014": {
+        "net_revenue_m": 34275,
+        "operating_expenses_m": 30684,
+        "compensation_m": 17824,
+        "tax_expense_m": -90,
+        "pretax_income_m": 3591,
+        "diluted_eps": 1.61,
+        "diluted_eps_total": 1.6,
+        "diluted_shares_m": 1970.53556
+      },
+      "2013": {
+        "net_revenue_m": 32493,
+        "operating_expenses_m": 27935,
+        "compensation_m": 16277,
+        "tax_expense_m": 902,
+        "pretax_income_m": 4558,
+        "diluted_eps": 1.38,
+        "diluted_eps_total": 1.36,
+        "diluted_shares_m": 1956.519738
+      },
+      "2012": {
+        "net_revenue_m": 26178,
+        "operating_expenses_m": 25582,
+        "compensation_m": 15615,
+        "tax_expense_m": -161,
+        "pretax_income_m": 596,
+        "diluted_eps": 0.02,
+        "diluted_eps_total": -0.02,
+        "diluted_shares_m": 1918.81127
+      },
+      "2011": {
+        "net_revenue_m": 32304,
+        "operating_expenses_m": 26117,
+        "compensation_m": 16325,
+        "tax_expense_m": 1491,
+        "pretax_income_m": 6187,
+        "diluted_eps": 1.27,
+        "diluted_eps_total": 1.23,
+        "diluted_shares_m": 1675.271669
+      },
+      "2010": {
+        "net_revenue_m": 31301,
+        "operating_expenses_m": 25014,
+        "compensation_m": 15860,
+        "tax_expense_m": 823,
+        "pretax_income_m": 6287,
+        "diluted_eps": 2.45,
+        "diluted_eps_total": 2.63,
+        "diluted_shares_m": 1411.268971
+      }
+    }
+  },
+  {
+    "id": "K2015",
+    "source": {
+      "published": "2016-02-24",
+      "accepted_et": "2016-02-23T16:13:59-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
+      "title": "Morgan Stanley FY2015 Form 10-K",
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+    },
+    "annual": {
+      "2015": {
+        "net_revenue_m": 35155,
+        "operating_expenses_m": 26660,
+        "compensation_m": 16016,
+        "tax_expense_m": 2200,
+        "pretax_income_m": 8495,
+        "diluted_eps": 2.91,
+        "diluted_eps_total": 2.9,
+        "diluted_shares_m": 1952.815453
+      },
+      "2014": {
+        "net_revenue_m": 34275,
+        "operating_expenses_m": 30684,
+        "compensation_m": 17824,
+        "tax_expense_m": -90,
+        "pretax_income_m": 3591,
+        "diluted_eps": 1.61,
+        "diluted_eps_total": 1.6,
+        "diluted_shares_m": 1970.53556
+      },
+      "2013": {
+        "net_revenue_m": 32493,
+        "operating_expenses_m": 27935,
+        "compensation_m": 16277,
+        "tax_expense_m": 902,
+        "pretax_income_m": 4558,
+        "diluted_eps": 1.38,
+        "diluted_eps_total": 1.36,
+        "diluted_shares_m": 1956.519738
+      },
+      "2012": {
+        "net_revenue_m": 26178,
+        "operating_expenses_m": 25582,
+        "compensation_m": 15615,
+        "tax_expense_m": -161,
+        "pretax_income_m": 596,
+        "diluted_eps": 0.02,
+        "diluted_eps_total": -0.02,
+        "diluted_shares_m": 1918.81127
+      },
+      "2011": {
+        "net_revenue_m": 32304,
+        "operating_expenses_m": 26117,
+        "compensation_m": 16325,
+        "tax_expense_m": 1491,
+        "pretax_income_m": 6187,
+        "diluted_eps": 1.27,
+        "diluted_eps_total": 1.23,
+        "diluted_shares_m": 1675.271669
+      }
+    }
+  },
+  {
+    "id": "K2016",
+    "source": {
+      "published": "2017-02-28",
+      "accepted_et": "2017-02-27T17:05:04-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
+      "title": "Morgan Stanley FY2016 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2014": {
+        "net_revenue_m": 34275.0,
+        "diluted_eps": 1.61,
+        "diluted_shares_m": 1971.0,
+        "pretax_income_m": 3591.0,
+        "tax_expense_m": -90.0
+      },
+      "2015": {
+        "net_revenue_m": 35155.0,
+        "diluted_eps": 2.91,
+        "diluted_shares_m": 1953.0,
+        "pretax_income_m": 8495.0,
+        "tax_expense_m": 2200.0
+      },
+      "2016": {
+        "net_revenue_m": 34631.0,
+        "diluted_eps": 2.92,
+        "diluted_shares_m": 1887.0,
+        "pretax_income_m": 8848.0,
+        "tax_expense_m": 2726.0
+      }
+    }
+  },
+  {
+    "id": "K2017",
+    "source": {
+      "published": "2018-02-28",
+      "accepted_et": "2018-02-27T16:09:47-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
+      "title": "Morgan Stanley FY2017 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision"
+    },
+    "annual": {
+      "2015": {
+        "net_revenue_m": 35155.0,
+        "diluted_eps": 2.91,
+        "diluted_shares_m": 1953.0,
+        "pretax_income_m": 8495.0,
+        "tax_expense_m": 2200.0
+      },
+      "2016": {
+        "net_revenue_m": 34631.0,
+        "diluted_eps": 2.92,
+        "diluted_shares_m": 1887.0,
+        "pretax_income_m": 8848.0,
+        "tax_expense_m": 2726.0
+      },
+      "2017": {
+        "net_revenue_m": 37945.0,
+        "diluted_eps": 3.08,
+        "diluted_shares_m": 1821.0,
+        "pretax_income_m": 10403.0,
+        "tax_expense_m": 4168.0
+      }
+    },
+    "fy": 2017,
+    "q": 4,
+    "actual": {
+      "diluted_eps": 0.26,
+      "tax_expense_m": 1810
+    }
+  },
+  {
+    "id": "K2018",
+    "source": {
+      "published": "2019-02-27",
+      "accepted_et": "2019-02-26T16:12:52-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
+      "title": "Morgan Stanley FY2018 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2016": {
+        "net_revenue_m": 34631.0,
+        "diluted_eps": 2.92,
+        "diluted_shares_m": 1887.0,
+        "pretax_income_m": 8848.0,
+        "tax_expense_m": 2726.0
+      },
+      "2017": {
+        "net_revenue_m": 37945.0,
+        "diluted_eps": 3.08,
+        "diluted_shares_m": 1821.0,
+        "pretax_income_m": 10403.0,
+        "tax_expense_m": 4168.0
+      },
+      "2018": {
+        "net_revenue_m": 40107.0,
+        "diluted_eps": 4.73,
+        "diluted_shares_m": 1738.0,
+        "pretax_income_m": 11237.0,
+        "tax_expense_m": 2350.0
+      }
+    }
+  },
+  {
+    "id": "K2019",
+    "source": {
+      "published": "2020-02-28",
+      "accepted_et": "2020-02-27T16:34:27-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
+      "title": "Morgan Stanley FY2019 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2017": {
+        "net_revenue_m": 37945.0,
+        "diluted_eps": 3.08,
+        "diluted_shares_m": 1821.0,
+        "pretax_income_m": 10403.0,
+        "tax_expense_m": 4168.0
+      },
+      "2018": {
+        "net_revenue_m": 40107.0,
+        "diluted_eps": 4.73,
+        "diluted_shares_m": 1738.0,
+        "pretax_income_m": 11237.0,
+        "tax_expense_m": 2350.0
+      },
+      "2019": {
+        "net_revenue_m": 41419.0,
+        "diluted_eps": 5.19,
+        "diluted_shares_m": 1640.0,
+        "pretax_income_m": 11301.0,
+        "tax_expense_m": 2064.0
+      }
+    }
+  },
+  {
+    "id": "K2020",
+    "source": {
+      "published": "2021-03-01",
+      "accepted_et": "2021-02-26T16:23:40-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
+      "title": "Morgan Stanley FY2020 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2018": {
+        "net_revenue_m": 40107.0,
+        "diluted_eps": 4.73,
+        "diluted_shares_m": 1738.0,
+        "pretax_income_m": 11237.0,
+        "tax_expense_m": 2350.0
+      },
+      "2019": {
+        "net_revenue_m": 41419.0,
+        "diluted_eps": 5.19,
+        "diluted_shares_m": 1640.0,
+        "pretax_income_m": 11301.0,
+        "tax_expense_m": 2064.0
+      },
+      "2020": {
+        "net_revenue_m": 48198.0,
+        "diluted_eps": 6.46,
+        "diluted_shares_m": 1624.0,
+        "pretax_income_m": 14418.0,
+        "tax_expense_m": 3239.0
+      }
+    }
+  },
+  {
+    "id": "K2021",
+    "source": {
+      "published": "2022-02-25",
+      "accepted_et": "2022-02-24T16:06:17-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/0000895421-22-000400.txt",
+      "title": "Morgan Stanley FY2021 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2019": {
+        "net_revenue_m": 41538.0,
+        "diluted_eps": 5.19,
+        "diluted_shares_m": 1640.0,
+        "pretax_income_m": 11301.0,
+        "tax_expense_m": 2064.0
+      },
+      "2020": {
+        "net_revenue_m": 48757.0,
+        "diluted_eps": 6.46,
+        "diluted_shares_m": 1624.0,
+        "pretax_income_m": 14418.0,
+        "tax_expense_m": 3239.0
+      },
+      "2021": {
+        "net_revenue_m": 59755.0,
+        "diluted_eps": 8.03,
+        "diluted_shares_m": 1814.0,
+        "pretax_income_m": 19668.0,
+        "tax_expense_m": 4548.0
+      }
+    }
+  },
+  {
+    "id": "K2022",
+    "source": {
+      "published": "2023-02-27",
+      "accepted_et": "2023-02-24T16:05:43-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/0000895421-23-000284.txt",
+      "title": "Morgan Stanley FY2022 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2020": {
+        "net_revenue_m": 48757.0,
+        "diluted_eps": 6.46,
+        "diluted_shares_m": 1624.0,
+        "pretax_income_m": 14418.0,
+        "tax_expense_m": 3239.0
+      },
+      "2021": {
+        "net_revenue_m": 59755.0,
+        "diluted_eps": 8.03,
+        "diluted_shares_m": 1814.0,
+        "pretax_income_m": 19668.0,
+        "tax_expense_m": 4548.0
+      },
+      "2022": {
+        "net_revenue_m": 53668.0,
+        "diluted_eps": 6.15,
+        "diluted_shares_m": 1713.0,
+        "pretax_income_m": 14089.0,
+        "tax_expense_m": 2910.0
+      }
+    }
+  },
+  {
+    "id": "K2023",
+    "source": {
+      "published": "2024-02-23",
+      "accepted_et": "2024-02-22T16:08:52-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000300/0000895421-24-000300.txt",
+      "title": "Morgan Stanley FY2023 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2021": {
+        "net_revenue_m": 59755.0,
+        "diluted_eps": 8.03,
+        "diluted_shares_m": 1814.0,
+        "pretax_income_m": 19668.0,
+        "tax_expense_m": 4548.0
+      },
+      "2022": {
+        "net_revenue_m": 53668.0,
+        "diluted_eps": 6.15,
+        "diluted_shares_m": 1713.0,
+        "pretax_income_m": 14089.0,
+        "tax_expense_m": 2910.0
+      },
+      "2023": {
+        "net_revenue_m": 54143.0,
+        "diluted_eps": 5.18,
+        "diluted_shares_m": 1646.0,
+        "pretax_income_m": 11813.0,
+        "tax_expense_m": 2583.0
+      }
+    }
+  },
+  {
+    "id": "K2024",
+    "source": {
+      "published": "2025-02-24",
+      "accepted_et": "2025-02-21T16:25:14-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/0000895421-25-000304.txt",
+      "title": "Morgan Stanley FY2024 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2022": {
+        "net_revenue_m": 53668.0,
+        "diluted_eps": 6.15,
+        "diluted_shares_m": 1713.0,
+        "pretax_income_m": 14089.0,
+        "tax_expense_m": 2910.0
+      },
+      "2023": {
+        "net_revenue_m": 54143.0,
+        "diluted_eps": 5.18,
+        "diluted_shares_m": 1646.0,
+        "pretax_income_m": 11813.0,
+        "tax_expense_m": 2583.0
+      },
+      "2024": {
+        "net_revenue_m": 61761.0,
+        "diluted_eps": 7.95,
+        "diluted_shares_m": 1611.0,
+        "pretax_income_m": 17596.0,
+        "tax_expense_m": 4067.0
+      }
+    }
+  },
+  {
+    "id": "K2025",
+    "source": {
+      "published": "2026-02-20",
+      "accepted_et": "2026-02-19T16:42:18-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/0000895421-26-000086.txt",
+      "title": "Morgan Stanley FY2025 Form 10-K",
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+    },
+    "annual": {
+      "2023": {
+        "net_revenue_m": 54143.0,
+        "diluted_eps": 5.18,
+        "diluted_shares_m": 1646.0,
+        "pretax_income_m": 11813.0,
+        "tax_expense_m": 2583.0
+      },
+      "2024": {
+        "net_revenue_m": 61761.0,
+        "diluted_eps": 7.95,
+        "diluted_shares_m": 1611.0,
+        "pretax_income_m": 17596.0,
+        "tax_expense_m": 4067.0
+      },
+      "2025": {
+        "net_revenue_m": 70645.0,
+        "diluted_eps": 10.21,
+        "diluted_shares_m": 1592.0,
+        "pretax_income_m": 21954.0,
+        "tax_expense_m": 4929.0
+      }
+    }
+  }
+]
