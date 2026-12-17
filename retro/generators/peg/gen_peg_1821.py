@@ -391,15 +391,18 @@ WORDS = {"cloud": r"\bcloud", "ev": r"electric vehicle|\bEVs?\b", "crypto": r"cr
          "ecom": r"e-commerce|ecommerce|\bonline\b", "stream": r"streaming", "offshore": r"offshor"}
 
 
-def sentence(p, pat):
-    """The sentence (or table cell) of a filing containing `pat`, asserted present word for word."""
+def sentence(p, pat, fy, most=300):
+    """The first sentence (or table cell) of a filing containing `pat` that names no year after `fy`, the filing's publication year, and
+    reads as one sentence of at most `most` characters (a target year such as the state's 2050 goal would read as a later year in the models), asserted present word for word."""
     t = text(p)[0]
-    m = re.search(pat, t)
-    assert m, (os.path.basename(p), pat)
-    i = max(t.rfind(c, 0, m.start()) for c in ".|•") + 1      # back to the sentence's (or cell's) start
-    j = min([x for x in (t.find(".", m.end()), t.find("|", m.end())) if x >= 0] or [len(t)])
-    j = j + 1 if j < len(t) and t[j] == "." else j
-    return quote(p, t[i:j].strip())
+    for m in re.finditer(pat, t):
+        i = max([t.rfind(". ", 0, m.start()) + 2] + [t.rfind(c, 0, m.start()) + 1 for c in "|•"])   # the sentence's (or cell's) start
+        j = min([x for x in (t.find(". ", m.end()), t.find("|", m.end())) if x >= 0] or [len(t)])
+        j = j + 1 if t.startswith(". ", j) else j
+        if all(int(y) <= fy for y in re.findall(r"\b(?:19|20)\d\d\b", t[i:j])) and len(t[i:j]) <= most and "Table of Contents" not in t[i:j] \
+                and "•" not in t[i:j]:          # a plain sentence: no later year, no page break or bulleted list run into it
+            return quote(p, t[i:j].strip())
+    raise AssertionError((os.path.basename(p), pat, "no sentence without a later year"))
 
 
 def vintage(sid, fy, fname, prev):
@@ -465,7 +468,7 @@ def vintage(sid, fy, fname, prev):
     offs = re.findall(r"offshor\w*( \w+)?", tl.replace("Garden State Offshore Energy LLC", "GSOE"), re.I)   # the offshore wind lease venture
     assert all(w.strip().lower() in ("wind",) for w in offs), (fy, set(offs))
     if offs:
-        oq = sentence(p, r"offshore wind")
+        oq = sentence(p, r"offshore wind", int(f['sources'][sid]['published'][:4]))
         off_read = (f"out of scope; every offshore word in the FY{fy} 10-K is offshore wind (power generation, not IT services delivery): "
                     f"'{oq}'")
     else:
@@ -476,7 +479,7 @@ def vintage(sid, fy, fname, prev):
     clw = re.findall(r"(\w+) cloud\b", tl, re.I)
     assert all(w.lower() in ("energy", "a") for w in clw), (fy, clw)
     if hits["cloud"]:
-        cq = sentence(p, r"Energy Cloud \(EC\)")
+        cq = sentence(p, r"Energy Cloud \(EC\)", int(f['sources'][sid]['published'][:4]), 600)
         cloud_read = (f"out of scope; the FY{fy} 10-K's cloud words are PSE&G's Energy Cloud program (smart meters on its own network)"
                       + (" and an accounting standard's title (implementation costs of a cloud computing arrangement)"
                          if re.search(r"Cloud Computing Arrangement", tl) else "") + f": '{cq}'")
@@ -485,7 +488,7 @@ def vintage(sid, fy, fname, prev):
     # EV (scoped to ICE powertrains, auto parts suppliers and fuel retail): the 10-Ks' electric vehicle words are PSE&G's EV
     # infrastructure investment program (a utility serving charging load), quoted
     if hits["ev"]:
-        eq = sentence(p, r"[Ee]lectric [Vv]ehicle")
+        eq = sentence(p, r"[Ee]lectric [Vv]ehicle", int(f['sources'][sid]['published'][:4]), 600)
         ev_read = (f"out of scope; PSEG makes no powertrain, part or motor fuel: the FY{fy} 10-K's electric vehicle words are PSE&G's "
                    f"own charging infrastructure investment (electric load a utility serves): '{eq}'")
     else:
