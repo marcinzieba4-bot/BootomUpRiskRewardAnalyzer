@@ -144,6 +144,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 EXC          # EXC 2010-2013: also a later vintage's theme reading (CLOUD live), and the cutoffs retro/README.md, "EXC 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 EXC          # EXC 2014-2017: also later theme readings, watch-list words, an excluded year and a later share count, and the cutoffs retro/README.md, "EXC 2014-2017" lists
     python3 retro/tools/firewall.py 2022-01-01 EXC          # EXC 2018-2021: also later EV and CRYPTO readings, a later pending deal and an n/r print, and the cutoffs retro/README.md, "EXC 2018-2021" lists
+    python3 retro/tools/firewall.py 2026-12-12 EXC          # EXC 2022-2026: also later GENAI and GLP1 readings, a later distribution, a later guide-basis text, adjusted_oneoff ranges and an n/r, adjusted-basis print, and the cutoffs retro/README.md, "EXC 2022-2026" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -422,7 +423,8 @@ texts, figures, window start and first excluded year are planted; a later GAAP r
 adjusted-only range for every year guided before CUTOFF and for the cutoff's year and the next; the generic dividend and listing (with
 a planted symbol), a later split and prices from the cutoff multiplied by 10; from EXC 2010-2013 also the later vintage's reading of
 the live themes' words; from EXC 2018-2021 also its EV and CRYPTO readings, a later pending deal's note and a later print whose
-ComEd deliveries are not reported. Run
+ComEd deliveries are not reported; from EXC 2022-2026 also its GENAI and GLP1 readings, a later distribution, a later guide-basis
+text, later adjusted_oneoff ranges and a print with its nuclear supply n/r and its EPS on the adjusted basis. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -4004,8 +4006,19 @@ try:
         f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "kind": "separation", "note": "PLANTED"})
         last["raw"].update(comed_gwh=None, comed_prior_gwh=None)
         last["dlv_pct"] = None
+        # (EXC 2022-2026) the later vintage also reads GENAI and GLP1; the planted print's nuclear supply n/r and its EPS on the adjusted
+        # basis; a later distribution with planted business and kind texts; a later dated guide-basis text; a later adjusted_oneoff range
+        v["theme_reads"].update(GENAI="in scope: PLANTED", GLP1="in scope: PLANTED")
+        last["raw"].update(nuc_gwh=None, nuc_prior_gwh=None)
+        last.update(nuc_pct=None, eps_basis="adjusted")
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "spin-off",
+                                                  "completed_source": last["source"], "note": "PLANTED", "completed_note": "PLANTED",
+                                                  "business_line_after": "PLANTED", "kind_text_after": "PLANTED"})
+        f.setdefault("eps_guide_basis_2226", []).append({"published": later, "source": last["source"], "text": "PLANTED"})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "basis": "adjusted_oneoff",
+                                    "eps_guide": [0.07, 0.08], "quote": "PLANTED", "gaap_quote": "PLANTED"})
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "basis": "GAAP",
                                     "eps_guide": [0.01, 0.02], "quote": "PLANTED", "adjusted_shown": [0.03, 0.04],
                                     "adjusted_quote": "PLANTED"})

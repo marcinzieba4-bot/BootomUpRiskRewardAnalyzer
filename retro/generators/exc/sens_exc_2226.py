@@ -139,6 +139,7 @@ vs = f["history_vintages"]
 i10k = next(i for i, v in enumerate(vs) if v["published"] == "2022-02-25")
 rec = copy.deepcopy(vs[i10k + 1])
 rec["published"] = "2022-02-25"
+rec["sources"] = ["EX91"] + rec["sources"][1:]      # dated as the 10-K (the recast's figures, the sensitivity's premise)
 vs[i10k] = rec
 V["the continuing-operations history from the FY2021 10-K's date"] = (f, E, B)
 # 7. the history and the P/E window from 2019 (the continuing-operations years only) from the recast
