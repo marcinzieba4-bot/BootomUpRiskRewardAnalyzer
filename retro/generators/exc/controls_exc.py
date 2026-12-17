@@ -9,7 +9,7 @@ build_exc.py checks every print against its raw figures, so a print's control ra
 rates re-derived), each Q4 print's full-year GAAP EPS is raised $0.01, a share count published after its print (the Q1 2016 10-Q's) is
 raised by 100 million, each vintage's last-year EPS and revenue are raised, each EPS
 guide (GAAP or adjusted) is raised by $0.10, each dividend is set to $0.99 a quarter, the listing's exchange is set to CTRL and a
-pending deal's note to CTRL.
+pending deal's note to CTRL, and (EXC 2022-2026) a distribution's note to CTRL.
 """
 import argparse
 import contextlib
@@ -52,9 +52,10 @@ def build_all(f):
 def bump_print(p):
     """The release's nuclear supply and operating revenues +10%, the rates re-derived (the release's own figures)."""
     r = p["raw"]
-    r["nuc_gwh"] = round(r["nuc_gwh"] * 1.1, 3)
+    if r["nuc_gwh"] is not None:     # (EXC 2022-2026) n/r after the distribution: revenues only
+        r["nuc_gwh"] = round(r["nuc_gwh"] * 1.1, 3)
     r["rev_m"] = round(r["rev_m"] * 1.1, 3)
-    p.update(nuc_pct=B.g1(r["nuc_prior_gwh"], r["nuc_gwh"]), sales_b=round(r["rev_m"] / 1000, 3),
+    p.update(nuc_pct=None if r["nuc_gwh"] is None else B.g1(r["nuc_prior_gwh"], r["nuc_gwh"]), sales_b=round(r["rev_m"] / 1000, 3),
              sales_pct=B.g1(r["rev_prior_m"], r["rev_m"]), opm=B.mg(r["oi_m"], r["rev_m"]),
              opm_bp=round((B.mg(r["oi_m"], r["rev_m"]) - B.mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1))
 
@@ -90,6 +91,10 @@ for i, x in enumerate(facts0.get("pending_deals", [])):    # (EXC 2018-2021) a p
     if inside(x):
         cs.append((f"pending deal of {x['published']}, note CTRL", x["published"],
                    lambda f, i=i: f["pending_deals"][i].update(note="CTRL")))
+for i, x in enumerate(facts0.get("distributions", [])):    # (EXC 2022-2026) the Constellation distribution's text
+    if a.frm <= facts0["sources"][x["source"]]["published"] <= a.to:
+        cs.append((f"distribution of {x['effective']}, note CTRL", x["effective"],
+                   lambda f, i=i: f["distributions"][i].update(note="CTRL")))
 try:
     base = build_all(facts0)
     bad = live = 0
