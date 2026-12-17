@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ISRG  ·  Intuitive Surgical, Inc.  ·  $978.63  ·  RETROSPECTIVE as of 2017-08-25
+  Signal: ✕ AVOID   Ratio B: 9.00x   Adj gap: -2.00  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2017-08-25; latest print Q2 2017 (2017-07-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Instruments and accessor  $     1.6  $   1.6  $   2.2      +0.0      +0.6
+    +16.5% revenues in 2016
+  Systems                   $     0.9  $   0.9  $   1.2      +0.0      +0.3
+    +9.7% revenues in 2016
+  Services                  $     0.6  $   0.6  $   0.8      +0.0      +0.2
+    +11.2% revenues in 2016
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     3.1  $   3.1  $   4.2      +0.0      +1.1
+  FY2017E = FY16 $2.70B × (1 + 12.8%: no FY17 revenue guide, Q2 2017 revenue growth, applied to the year); split pro rata to 2016 revenue by product line (USD millions, the MD&A table)
+  Q2 2017 (2017-07-20): revenue $0.76B +12.8%; instruments and accessories +17.2%, systems +6.8%;
+  gross margin 69.81% (-46.0bp), operating 34.05% (-257.0bp), pre-tax 35.39% (-243.0bp); EPS $5.77 vs $4.71 (+22.5%), GAAP diluted
+  Activity: Q2 2017 revenue +12.8%, instruments and accessories +17.2%, systems +6.8%; GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation and intangible amortization, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); 'Second quarter 2017 GAAP net income benefited from the adoption of a new accounting standard in first quarter of 2017, which required that $30.6 million, or $0.80 per share, of excess tax benefits related to employee share-based compensation awards be recorded as a component of income tax expense.' (EPS as reported)
+  FY17: no revenue, EPS or margin guide in any filing (the releases give the outlook on the conference call and the website, never filed); da Vinci procedures +9-12% (8-K of 2017-01-11: 'The Company expects total da Vinci procedures to grow approximately 9% to 12% in 2017.'; a volume component, display only: the XOM production and NEM ounces rule)
+
+  FY2017E EPS check:  $3.1B × 36.3% pre-tax × (1−25.0%) ÷ 0.038B  =  $21.97  (FY2017E: no EPS guide in any filing (the outlook is given on the earnings call), so FY16's GAAP $18.73 stands (the rollover rule))
+  FY2019E BEAR check: $3.1B × 36.3% ÷ 0.038B  =  $21.93  (scenario $9.17)
+  FY2019E BULL check: $4.2B × 36.7% ÷ 0.038B  =  $30.04  (scenario $26.86)
+  Every 1pp of pre-tax margin ≈ $0.61 EPS ≈ $21/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Instruments & accessories growth   +43.0%   ≥65.0%   ≥86.0%  ≥102.0%    +17.2%  ⚠ BEAR  █░░░
+  Systems revenue growth              -8.0%   ≥10.0%   ≥28.0%   ≥65.0%     +6.8%  ⚠ BEAR  █░░░
+  Revenue growth                      -9.0%   ≥27.0%   ≥64.0%  ≥161.0%    +12.8%  ⚠ BEAR  █░░░
+  Op. margin chg (GAAP)             -1800.0bp  ≥-140.0bp  ≥1510.0bp  ≥10810.0bp  -257.0bp  ⚠ BEAR  █░░░
+  Gross margin change (GAAP)        -760.0bp  ≥-100.0bp  ≥550.0bp  ≥2260.0bp   -46.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   3.10 / 4.00  (back-solved from $979 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.10  →  Gap -2.00  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenue +13.4% as reported, instruments and accessories +16.5%, systems +9.7%; Q2 instruments and accessories +17.2%, operating margin 34.05% (-257bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 52.2x FY17E vs a 34.3x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY17 revenue guide, Q2 2017 revenue growth +12.8% vs a 20.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY16 free cash flow $0.99B (operating cash flow $1.043B less property, plant and equipment, intellectual property $0.054B), no dividend, the 8-K of 2017-01-25: 'Intuitive Surgical has entered into an accelerated share repurchase program (the “ASR Program”) on January 24, 2017, with Goldman, Sachs & Co. (“Goldman”) pursuant to which Intuitive Surgical will repurchase $2.0 billion of its common stock from Goldman.'  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Instruments & accessories growth    +17.2%    +43.0%  +25.8%  Procedure growth slows on the install…
+  Systems revenue growth               +6.8%     -8.0%  -14.8%  Hospitals defer capital purchases
+  Revenue growth                      +12.8%     -9.0%  -21.8%  Systems and recurring revenue slow to…
+  Op. margin chg (GAAP)             -257.0bp  -1800.0bp  -1543.0bp  Spending outgrows revenue
+  Gross margin change (GAAP)         -46.0bp  -760.0bp  -714.0bp  Price and mix squeeze the gross margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers surgi…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$426  (model)  /  $237 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: Instruments and accessories growth went from +18.2% (Q1 2017) to +17.2% (Q2 2017);
+  the bear case needs systems (+6.8% now) and revenue
+  (+12.8% now) to give way as well. Capital sales of systems beside recurring instruments, accessories
+  and service on the installed base; the bear needs procedures to slow as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $18.73  (FY2017E: no EPS guide in any filing (the outlook is given on the earnings call), so FY16's GAAP $18.73 stands (the rollover rule))
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2007 55.7x, 2008 21.8x, 2009 14.4x, 2010 26.1x, 2011 21.7x, 2012 29.6x, 2013 22.4x, 2014 31.7x, 2015 29.3x, 2016 27.1x, 2017 33.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $506/share
+  Current $979 vs Updated EPP $506:  +94%  ⚠ far above floor — large drawdown room
+  Bear $237 vs Updated EPP $506:  -53%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Instruments & accessories growth            65.0      +47.8   BASE floor (vs +17 now)
+  Systems revenue growth                      10.0       +3.2   BASE floor (vs +7 now)
+  Revenue growth                              27.0      +14.2   BASE floor (vs +13 now)
+  Op. margin chg (GAAP)                     -140.0     +117.0   BASE floor (vs -257 now)
+  Gross margin change (GAAP)                -100.0      -54.0   BASE floor (vs -46 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $18.73 × (1+10.7%)² = $22.96
+  At 34x P/E (conservative):  $781/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $781  (▼198 from $979)
+  Conservative total return:  -20% over 2yr  = -10%/yr
+
+  10.7% EPS growth is what is left once the premium multiple (52.2x)
+  mean-reverts to 34x. Breakeven at 34x needs FY2019E EPS of $28.78,
+  i.e. 24.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $610.71  –  $998.00  (at 95th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.78
+  1-sigma range (1yr):  $788  –  $1,169  ($979 ± 20%)
+  2-sigma range (1yr):  $597  –  $1,360
+  ────────────────────────────────────────────────────────────
+  Bear $237 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  A surgical robotics company with a 0.8 beta: the stock is +58% off its December
+  low while Instruments and accessories growth went from +18.2% (Q1 2017) to +17.2% (Q2 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        9.17  25.8x  $    237    68.8%      4.2%   +64.6pp  EPS -30.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE       23.80  34.3x  $    816    23.3%     14.5%    +8.8pp  EPS +12.7%/yr (Q2 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL       26.86  39.5x  $  1,061     6.7%     50.6%   -44.0pp  EPS +19.7%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      38.91  52.6x  $  2,047     1.3%     30.7%   -29.4pp  EPS +44.1%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $450  /  Market EV: $1,294  /  Current: $979
+  Conservative EV (2yr, ④): $781 + $0.00 divs = $781 total value
+  Downside (→ Bear $237): 75.8%   Upside (→ Bull $1061): 8.4%   Ratio B 9.00x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $979 the market needs $1,294 in two years —
+  above the BULL case. That is a market composite of 3.10 against a model
+  read of 1.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       9.00x     +94%    -2.00  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.60x     +94%    -1.31  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +94%    -2.43  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.42x     +94%    -1.95  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         14.86x     +94%    -2.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             9.00x     +94%    -1.70  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 9.00x     +74%    -2.00  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    9.00x     +94%    -1.84  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2017 print — the next read on instruments and accessories (+17.2% now) and systems (+6.8% now)
+  (2) Margins — operating -257.0bp in Q2 2017 (GAAP): spending, stock-based compensation and mix
+  (3) The FY17 outlook — none filed (given on the conference call)
+  (4) A FY17 revenue guide in numbers — none filed
+  (5) Capital return at 52x — the 8-K of 2017-01-25: 'Intuitive Surgical has entered into an accelerated share repurchase program (the “ASR Program”) on January 24, 2017, with Goldman, Sachs & Co. (“Goldman”) pursuant to which Intuitive Surgical will repurchase $2.0 billion of its common stock from Goldman.': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $506  |  ADD below ~$694  |  TRIM above $1,061
+════════════════════════════════════════════════════════════════════════
+
