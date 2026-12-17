@@ -70076,7 +70076,11 @@ Controls and checks (before any outcome):
   258 of 258. **Forward references:** 0 in 85 facts. **Self-text scan** (`--from 2022-01-01 --allow IS Ks MD&A USD`): 0 misses in 723
   tokens (its first run caught "IP" in the Q4 2021 print's note, whose release names "intangible asset charges", and "GLP" in the
   FY2021-FY2022 GLP1 note; both reworded before any outcome).
-- **Firewall:** FIREWALL_LINE
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes
+  at all 37 cutoffs (2022-01-07, every print, vintage, preliminary estimate, repurchase and deal date of the range, GENAI's 2022-11-30,
+  GLP1's 2023-08-08 and 2026-12-12: 731 to 989 dates each), 0 files changed and no planted text. The ISRG plants gain the later
+  vintage's GENAI and GLP1 readings and GLP1 acknowledgement, the planted procedure estimates' cost outlooks and words, and a later
+  deal. Both price caches (ISRG, ^GSPC) parse after the runs.
 
 Seen in the build (method behaviour, not tuned). The window holds Intuitive Surgical's own 2012-2026 multiples on its last full year's
 GAAP EPS, a median rising from 42x to 59x as the low-multiple 2012-2016 years leave:
