@@ -48,6 +48,15 @@ estimates are display only (a volume component); the three-for-one split effecti
 (on_basis: per-share facts published before it divided by 3); from ECOMMERCE's 2015-01-01 the 'why' adds the vintage's reading of its
 10-K's words for the later themes (ECOMMERCE, STREAMING and ENERGY_TRANSITION: none names a medical device company).
 
+From 2018 (retro/README.md, "ISRG 2018-2021"): four more vintages (the FY2017-FY2020 10-Ks), each year carried from an earlier vintage
+keeping its own publication date (eps_published, shares_published), so on_basis restates it for the splits after it; FY2016-FY2017
+restated for ASC 606 from the FY2018 10-K (FY2017 from the Q4 2018 release's twelve-month statement, its 'restates'); GAAP every year
+(the releases' non-GAAP measures still remove recurring items); a year-ago loss quarter (Q4 2017) measures EPS growth on its absolute
+value (the CAT rule); the January preliminary revenue estimates for the quarter just ended stay that quarter's guide, the procedure
+growth estimates display only, and the 8-K of 2020-04-08 withdraws the 2020 one ('withdrawn', display only); the three-for-one split
+effective 2021-10-05 is the third split record; from EV's 2020-01-01 and CRYPTO's 2020-10-21 the 'why' adds the vintage's reading of
+its 10-K's words for them (later_theme_note).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted after the close except Q1 2009's (06:37 ET).
 
@@ -57,6 +66,7 @@ Usage
   python3 retro/build_isrg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_isrg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_isrg.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_isrg.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_isrg.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ISRG/<AS_OF>
 """
@@ -86,7 +96,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "sys_pct", "gm", "gm_bp", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows",
               "next_print", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "rev_growth", "rev_basis", "q_rev_guide", "call_note", "procedure_growth",
-              "revenue_words"}
+              "revenue_words", "withdrawn"}
 LATER_FACTORS = {"2017-10-06": 3.0, "2021-10-05": 3.0}   # Yahoo's split factors after the 2003 reverse split
 
 
@@ -139,7 +149,10 @@ def check_print(p):
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": gr(r["rev_m"], r["rev_prior_m"]), "ia_pct": gr(r["ia_m"], r["ia_prior_m"]),
             "sys_pct": gr(r["sys_m"], r["sys_prior_m"]), "gm": g, "gm_bp": round((g - g0) * 100, 1), "opm": m,
             "opm_bp": round((m - m0) * 100, 1), "ptm": t, "ptm_bp": round((t - t0) * 100, 1), "eps_q": r["eps_q"],
-            "eps_q_prior": r["eps_q_prior"], "eps_pct": gr(r["eps_q"], r["eps_q_prior"]), "diluted_shares_m": r["dil_sh_m"]}
+            "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"],
+            # (ISRG 2018-2021) a year-ago loss quarter: EPS growth on its absolute value (the CAT rule; no earlier print has one)
+            "eps_pct": gr(r["eps_q"], r["eps_q_prior"]) if r["eps_q_prior"] > 0 else
+            round((r["eps_q"] - r["eps_q_prior"]) / abs(r["eps_q_prior"]) * 100 + 0.0, 1)}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
@@ -170,6 +183,7 @@ def build(as_of, facts, raw, spx, engine, out):
         for qg in g.get("q_rev_guide", []):        # a quarter's revenue growth (an estimate for a quarter just ended: its guide)
             assert set(qg) == {"quarter", "pct", "basis"} and qg["pct"][0] <= qg["pct"][1], (g["doc"], qg)
         assert "procedure_growth" not in g or not ({"rev_growth", "q_rev_guide"} & set(g)), (g["doc"], "display only: a guide of its own")
+        assert "withdrawn" not in g or set(g) == {"fy", "published", "source", "doc", "quote", "withdrawn"}, (g["doc"], "a withdrawal alone")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert not [d for d in facts["dividends"] if d["published"] <= as_of], "a dividend needs its encoding first"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
@@ -262,10 +276,14 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     gp = next((g for g in reversed(guides) if "procedure_growth" in g), None)   # (ISRG 2014-2017) display only
+    gw = next((g for g in reversed(guides) if "withdrawn" in g), None)          # (ISRG 2018-2021) a withdrawal of the year's estimate
     guides = [g for g in guides if "rev_growth" in g]   # (ISRG 2010-2013) a guide for a past quarter of the year is not the year's outlook
     proc_bit = ([f"da Vinci procedures {pct_range(*gp['procedure_growth'])} ({gp['doc']}: '{gp['quote']}'"
                  + (f" '{gp['revenue_words']}'" if gp.get("revenue_words") else "") + "; a volume component, display only: the XOM "
                  "production and NEM ounces rule)"] if gp else [])
+    if gw and gp and gw["published"] >= gp["published"]:
+        proc_bit = [f"the da Vinci procedure growth estimate {pct_range(*gp['procedure_growth'])} ({gp['doc']}) withdrawn ({gw['doc']}: "
+                    f"'{gw['quote']}'; {gw['withdrawn']})"]
     if guides or gnq:
         bits = ([f"revenue {pct_range(*gr['rev_growth'])} over {gr['rev_basis']} ('{gr['quote']}')"] if gr else
                 ["no revenue guide for the year in numbers"]) + ["no EPS or margin guide in any filing"] + \
@@ -279,7 +297,8 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         guide_text = (f"{fy_now}: no guide in any filing (the releases give the outlook on the conference call and the website, "
                       f"never filed)")
-    guide_ids = [g["source"] for g in guides] + ([gnq[0]["source"]] if gnq else []) + ([gp["source"]] if gp else [])
+    guide_ids = ([g["source"] for g in guides] + ([gnq[0]["source"]] if gnq else []) + ([gp["source"]] if gp else [])
+                 + ([gw["source"]] if gw and gp and gw["published"] >= gp["published"] else []))
 
     # ── capital return: no dividend; the repurchase program from the filing that announces it (text only) ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
@@ -320,7 +339,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for ISRG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers surgical robotics"
@@ -340,6 +361,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 f"medical device company")
         theme_summary = ("no theme in the registry is live for a medical device company on this date ("
                          + ", ".join(k for _, k, _ in live) + " are scoped to other industries)")
+    if len(live) > 5:   # (ISRG 2018-2021) from EV's 2020-01-01 (and CRYPTO's 2020-10-21): the vintage's reading of its 10-K for them
+        why += f"; {h['later_theme_note']}"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — revenue {pct_range(*gr['rev_growth'])} ({gr['doc']}); no EPS or margin guide filed" if gr else
             f"(3) The {fy_now} outlook — none filed (given on the conference call)")
