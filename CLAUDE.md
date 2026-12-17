@@ -4264,6 +4264,25 @@ touching either directory.
   DURABLE; no Yahoo factor, no anachronism added; RICH on all 208 dates (10.3-18.2x the standing EPS against a 12.5-13.0x median), the
   signals at XBULL moving 6 classes and no other tested call any; verbatim 471/471, controls 56 (0 earlier, 0 inert), leak scan 0, forward
   references 0, self-text 0 misses, firewall 0 changes at 25 cutoffs; built in a new session without opening the 2008-2013 outcomes or findings
-  (retro/README.md, "IBE 2014-2017").
+  (retro/README.md, "IBE 2014-2017"). From 2018 (209 dates, 2018-01-05 to 2021-12-30, none refused; every 2008-2017 fact asserted unchanged, the 522 earlier
+  models byte for byte): the same CNMV registers to the relevant-fact register's end on 2020-02-08, then its successors, 'otra información
+  relevante' (OIR) and 'información privilegiada' (IP), each notice with its own register number and time; the Q1 and Q3 reports of
+  2018-2020 the interim register's Spanish document (`IFI<nreg>_3`); the FY2017-FY2019 accounts text PDFs and the FY2020 accounts the first
+  ESEF filing (the consolidated XHTML, tags stripped, dated by the register and the ZIP's timestamps: from 2021-03-01); new: EPS from
+  continuing operations (basic), as the accounts from FY2017 present the engineering and construction business apart and print no total
+  EPS (2016 €0.423 restated, 2017 €0.478 then €0.458, 2018 €0.475 then €0.455, 2019 €0.534 then €0.520 with the perpetual bonds' interest
+  deducted, 2020 €0.552; the years to 2015 as first published, a seam; 12 classes on the total), each Q4 report's year-end-share EPS for
+  the one date before the accounts; FY2017 kept by the one-off tests on its listed items' net (+1.544 and -1.445/-1.455; read gross, the
+  mirror test would exclude it: 12 classes); the Q1 2018 'cerca de 3.000 M€' a net profit point over the Q1 2018 report's shares
+  (€0.4660), 2019 and 2020 guided in words (the last full year's EPS stands), the Q4 2020 presentation's 2021 '3.700-3.800 M EUR' a net
+  profit range in euros (new kind `np_range`, its midpoint over the year-end shares, €0.5905); the Q1 2021 report's misprinted BAI rate
+  recorded (`MISPRINTED_RATE`); remuneration €0.32, €0.351, €0.40, €0.42; one buyback a year (text); Infigen text until control
+  (2020-08-21), Avangrid's PNM Resources merger pending on every later date, the lapsed 2018 Eletropaulo tender unencoded; EV and CRYPTO
+  join the themes read on each accounts' words (`THEME_ORDER`), all out of scope (EV as load and its own charging business, blockchain a
+  technology it adopts), DURABLE; no Yahoo factor, no anachronism added; RICH 157, FAIR 41, CHEAP 11 (every CHEAP and FAIR date on BASE:
+  the +22-24% revenue quarters of 2017-2018 with Neoenergia, and Q2 2021 with the 2021 range); a five-year window moves 58 classes, the
+  signals at XBULL 54 and at BEAR 51; verbatim 656/656, controls 61/61 (0 earlier), forward references 0, self-text 0 misses, leak scan 3
+  coincidences in byte-identical 2008-2009 models, firewall 0 changes at 28 cutoffs; built in a new session without opening the 2008-2017 outcomes or
+  findings (retro/README.md, "IBE 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

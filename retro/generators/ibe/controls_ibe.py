@@ -13,6 +13,9 @@ split's note are changed, and the listing's exchange is set to CTRL. From the 20
 up 5 points at both ends, and each capital note and CLOUD reading is changed to CTRL.
 From the 2014-2017 batch: a net profit point is raised €100M, a net profit growth point 5 points, and every theme reading (CLOUD,
 ECOMMERCE, STREAMING, ENERGY_TRANSITION) is changed to CTRL.
+From the 2018-2021 batch: a net profit range in euros is moved up €100M at both ends; the EV and CRYPTO readings are changed to CTRL.
+
+    python3 retro/generators/ibe/controls_ibe.py --from 2017-12-31 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
 
     python3 retro/generators/ibe/controls_ibe.py --from 2013-12-31 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
 
@@ -76,6 +79,9 @@ def bump_guide(g):
         return
     if g["kind"] == "np_growth_point":   # (IBE 2014-2017) +5 points
         g["growth_pct"] += 5.0
+        return
+    if g["kind"] == "np_range":          # (IBE 2018-2021) both ends +€100M
+        g.update(low_m=g["low_m"] + 100.0, high_m=g["high_m"] + 100.0)
         return
     g["growth_pct"] = g.get("growth_pct", 25.0) + 5.0
     g["kind"] = "growth_point"

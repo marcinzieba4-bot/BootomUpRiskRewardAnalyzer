@@ -70890,6 +70890,145 @@ with the 'Perspectivas 2018-2022' (2018-02-21); Elektro's ~€480M gain in Neoen
 register ends on 2020-02-08 (the 'otra información relevante' and 'información privilegiada' registers follow). EV and CRYPTO go live in
 2020.
 
+### IBE 2018-2021: the FY2017-FY2020 accounts, sixteen more prints, continuing operations, the CNMV's new registers, a net profit range, EV and CRYPTO read
+
+The owner asked for 2018-2021, "same rules as before"; built in a new session from the newest branch (`claude/peaceful-feynman-bldrsl`,
+1d4d91cad1) without opening IBE's earlier `outcome.json` files, `SERIES.md` or `FINDINGS.md` before this range's models were built,
+validated and committed. **209 dates, 2018-01-05 to 2021-12-30, none refused** (2021-12-31 is no IBE.MC trading day); every 2008-2017
+fact is asserted unchanged and the 522 earlier models rebuild byte for byte. The machinery is extended, not replaced (`gen_ibe.py`,
+`build_ibe.py`, `controls_ibe.py`, `firewall.py`'s IBE block, the new `sens_ibe_1821.py`); nothing of XEL, ENEL or ISRG, of another
+ticker or of the 2026 analyses was read.
+
+```bash
+# DIR: the 2008-2017 documents (re-downloaded from the fact sheet's URLs; the OCR re-run reproduced the sheet byte for byte) plus the
+# 2018-2021 ones; hr_urls.json maps register numbers, IFI<nreg>_<n>, OIR<n> and IP<n> files to the registers' links
+python3 -I retro/tools/pdf2text.py DIR && python3 -I retro/generators/ibe/ocr_ibe.py DIR      # tesseract 5.3.4 (installed in the session)
+# the FY2020 accounts: the ESEF consolidated XHTML, tags stripped to DIR/18803.txt (block tags as line breaks)
+python3 -I retro/generators/ibe/gen_ibe.py DIR && (cd DIR && python3 -I retro/tools/verbatim.py checklist.json)   # 656/656
+python3 retro/build_ibe.py --weekly 2008-01-01 2017-12-31                # regression: 522 models, byte for byte (2014-01-03, a week no
+                                                                         # earlier range built, removed)
+python3 retro/build_ibe.py --weekly 2018-01-01 2021-12-31                # 209 built
+# retro_tool run on each new date (cmd_run's per-date rewrite of index.json deferred, then one `retro_tool.py index`)
+python3 retro/generators/ibe/controls_ibe.py --from 2017-12-31 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/ibe/sens_ibe_1821.py SCRATCH
+for c in 2018-01-01 ... 2022-01-01; do python3 retro/tools/firewall.py $c IBE; done   # 28 cutoffs, one at a time
+```
+
+**Sources.** The same CNMV registers, read with the headless browser (www.iberdrola.com was not tried again): the relevant-fact listing
+(pages 0-13, the notices of 2017-12 to its end on 2020-02-08), the accounts listing and the interim financial information register, and,
+new, the two registers that replace the relevant-fact one from 2020-02-08: **'otra información relevante'** (OIR,
+`www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615`, pages 26-43, the notices of 2020-02 to 2022-02, each
+with its own register number and registration time; files `OIR<n>`) and **'información privilegiada'** (IP, `.../resultado-ip.aspx`, one
+2020 notice used, the Infigen offer; `IP<n>`). Q1 and Q3 of 2018-2020 come from the interim register's 'Resultados' reports (each entry's
+third document is the Spanish one, `IFI<nreg>_3`; the first is the cover form, the second the English report), dated by the relevant
+fact or, from 2020, the OIR 'Declaración Intermedia de Gestión' that registers them; H1 and FY of 2018-2020 and every 2021 quarter from
+the 'Resultados' notices. Every print was registered before the open but Q1 2018's (2018-04-24 17:38, after the close: it counts from
+2018-04-25; the builder's tag for an as-of date equal to such a 'published' day is new, and no weekly date falls on one). The FY2017-FY2019
+accounts are text PDFs (`/AUDITA/<year>/<nreg>.pdf`); the **FY2020 accounts are the first ESEF filing**: the register's entry links two
+inline-XBRL XHTML documents (the individual and the consolidated reports) and a ZIP; the consolidated XHTML is read, its tags stripped,
+and it counts from the next trading day after the later of the register's date (2021-02-26) and the ZIP's file timestamps (2021-02-26
+10:11), so from 2021-03-01 (the `esef` dating branch in `gen_ibe.py`). Each source cites its URL and listing page.
+
+**Encodings (decided before any outcome).**
+
+- **Dating** is unchanged: the accounts from the next trading day after the latest of the register's date, the PDF's creation and its
+  modification (FY2017 from 2018-02-26, FY2018 2019-02-25, FY2019 2020-03-02, FY2020 2021-03-01); a notice from its registration time
+  (the buyback notices, registered after the close, count from the next trading day).
+- **The quarter** is still the period less the one before, each column as its own document prints it ('Re-expresado', '(*)'); the
+  restated year-ago columns are seams as published: the Q4 2017 report's 2016 (restated with the engineering and construction business
+  discontinued: revenue 28.759,1 against the FY2016 report's 29.215,4), the 2018 reports' 2017 quarters, the 9M 2020 to Q3 2021 reports'
+  2019-2020 net profit (the perpetual bonds' interest moved out of minorities: 9M 2019 2.560,9 against the 9M 2019 report's 2.516,7) and
+  the 2021 reports' 2020 EBIT. The Q1 2021 report's BAI row prints '(50,7)' beside 1.443,4 and 1.968,9 (-26,7%): the figures stand and
+  the printed rate is recorded as a misprint (`MISPRINTED_RATE`; every other stated rate checks). The Q4 2017 derived quarter is a loss
+  before tax (EBIT €-241.1M, BAI €-1,310.3M: the year's impairments in the fourth quarter), as published.
+- **EPS and the history: from continuing operations** (new). From the FY2017 accounts the statement presents the engineering and
+  construction business as a discontinued operation and prints EPS from continuing operations and the discontinued per-share loss, never
+  a total; the history takes the **continuing basic EPS** of each latest accounts (the repository's 'from continuing operations where
+  reported' rule; decided here, the batch's EPS call): 2016 €0.423 (FY2017 accounts, restated), 2017 €0.478, then €0.458 (FY2018 accounts,
+  IAS 33 for the scrip issues), 2018 €0.475, then €0.455, 2019 €0.534, then €0.520 (FY2020 accounts: IAS 33 and, new in 2020, the
+  perpetual subordinated bonds' accrued interest deducted, 'Beneficio neto ajustado'), 2020 €0.552; the years to 2015 as first published
+  (no discontinued operation then), a seam. Basic as before; from FY2019 diluted differs by €0.001 (0,533, 0,551), not used. The
+  generator checks continuing plus discontinued (plus the bonds' interest) against the statement's attributable total, and the FY2020
+  accounts' millions against the FY2019 accounts' thousands to the rounding (`ROUNDED`). Each Q4 report's EPS on the year-end share count
+  (FY17 €0.44, FY18 €0.47, FY19 €0.54, FY20 €0.55: total net profit, as the report prints it) extends the history for the one weekly date
+  before the accounts (the earlier batches' encoding). The ten fiscal years to the latest one, as from 2014.
+- **The one-off tests.** No report gives a per-share figure without its listed items, so IFRS EPS stands. FY2017's 'impactos no
+  recurrentes ... con un impacto conjunto en Beneficio Neto de 1.445 M Eur. y 1.544 M Eur.' (negative and positive; the same report also
+  prints 1.455 for the negative ones: the US tax reform's +1.284, the provisions, the efficiency plans, the gas impairment) net to about
+  +€90-99M against €2,705-2,715M without them: kept on the lines summed (the FY2013 reading; read gross, the +1.544 would exceed half the
+  year without the net items and meet the mirror test: tested below, 12 classes). FY2019's listed items (fibre optic +151, gas contracts
+  +67, US withholding tax +123, efficiency -38, UK accelerated depreciation -86: net +217) and FY2018's and FY2020's are far from either
+  test.
+- **Guides** (net profit, as since 2013): the Q1 2018 presentation's 'cerca de 3.000 M€ a nivel de Beneficio Neto Reportado en 2018' is a
+  net profit point (the 'approximately' rule), over the Q1 2018 report's 6,438.374M shares, €0.4660, from 2018-04-25 (the H1 and 9M 2018
+  presentations repeat it: no new field); the Perspectivas 2018-2022 (2018-02-21) gives the plan's last year only. 2019 and 2020 are guided
+  in words ('mid single-digit', 'from mid to high single-digit', 'from high single-digit to low double digit', 'doble dígito' for 2019;
+  'high single-digit ... excluyendo plusvalías' for 2020, the March 2020 postponement of the Capital Markets Day and the COVID-19 updates
+  in words), so the last full year's EPS stands (the rollover rule). The Q4 2020 presentation's 'Beneficio Neto esperado de 3.700-3.800 M
+  EUR en 2021' is a net profit range in euros (new kind `np_range`): its midpoint over the Q4 2020 report's 6,350.061M year-end shares,
+  €0.5905, from 2021-02-24 to the last date (the Q1 2021 presentation repeats it; the later ones reaffirm it in words). The multi-year
+  targets (2022 net profit 3.500-3.700, then 3.700-3.900, then 4.000-4.200 with PNM Resources in the Perspectivas 2020-2025) are display
+  only. No revenue or margin guide in numbers, so BASE is still the latest quarter's revenue growth plus the net share change.
+- **Shareholder remuneration** charged to the year, as its results presentation states it (the scrip rights' guaranteed price counting
+  as dividend; 'Iberdrola Retribución Flexible' from 2018): 2017 €0.32, 2018 €0.351, 2019 €0.40, 2020 €0.42.
+- **Capital** (text; the shares reach BASE through the share counts): each year's buyback programme for a capital reduction (1,543%,
+  2,07%, 1,733%, 0,234% of the share capital).
+- **Deals.** The Infigen Energy offer (IP 286, 2020-06-17) is text until Iberdrola Renewables Australia took control (OIR 4102,
+  2020-08-21: 'se consuma la toma de control ... y su incorporación al grupo'), then in the figures as published; Avangrid's agreed merger
+  with PNM Resources (OIR 5107, 2020-10-21) is text on every later date (pending at the range's end; the New Mexico commission's rejection
+  of 2021-12-10 is not encoded, the deal staying pending). The 2018 Eletropaulo tender (Neoenergia's offer, which did not complete) is not
+  encoded as a pending deal, so it never shows (disclosed); the Siemens Gamesa stake sale (2020), the UK generation sale (2019), the
+  Neoenergia listing (2019) and the minority sales are in the figures as published.
+- **Themes and kind.** Every live theme is read on each new accounts' own words (`theme_reads`); EV (live 2020-01-01) first on the
+  FY2018 accounts (the latest on its live date) and CRYPTO (2020-10-21) first on the FY2019 accounts (`THEME_ORDER` gains both). All out of
+  scope, the watch list empty: CLOUD (the 'Cloud' words are Flying Cloud Power Partners, a US wind company of the group, a procurement tool
+  'en la nube' and the FY2020 'Iberdrola Energy Cloud', a virtual battery for its solar customers); ECOMMERCE (the FY2020 accounts' one
+  'comercio electrónico' is a director's former advisory board seat); STREAMING ('televisiones' is a documentary the group advised);
+  ENERGY_TRANSITION (no reserves or refinery; gas and coal are fuels it buys, its last coal plants closed in 2020); EV (battery-electric
+  vehicles are load and a charging business of its own, 'Smart Mobility', not a displaced powertrain, parts or fuel-retail business); CRYPTO
+  (no crypto words; 'blockchain' is a technology the group adopts). DURABLE: no document read contains 'cíclic' (an earlier grep's
+  'cripto' matches were 'suscriptoras' and 'prescriptores').
+- **No Yahoo factor** in 2018-2021 (the scrip issues are not factors), so prices are as traded; the name and listing are unchanged. No
+  anachronism added.
+
+**Results.** RICH 157, FAIR 41, CHEAP 11 of 209 dates (AVOID 141, WATCHLIST 33, ACCUMULATE 24, BUY 11). By year: 2018 RICH 20, FAIR 25,
+CHEAP 7; 2019 RICH 45, FAIR 7; 2020 RICH 53; 2021 RICH 39, FAIR 9, CHEAP 4. The stock traded at 12.1-16.0x the standing EPS in 2018,
+14.8-19.9x in 2019, 15.9-23.5x in 2020 and 14.8-23.4x in 2021, against a ten-year window median of 12.7-14.7x (the window's earlier
+years, 2008-2016's low multiples, still weigh in it); every CHEAP and FAIR date rests on BASE: Q4 2017's, Q2 2018's and Q3 2018's revenue
+growth (+24.3%, +21.8%, +24.4%; Neoenergia consolidated from 2017-08-24 against year-ago quarters without it) from 2018-02-22 to
+2019-02-15, and Q2 2021's +23.0% (against Q2 2020) with the 2021 range's €0.5905 from 2021-07-22 to 2021-10-22.
+
+How far each call moves the classes (`sens_ibe_1821.py`, classified offline before any outcome): a five-year P/E window 58 (41 FAIR to
+CHEAP); every data signal at XBULL 54, at BEAR 51; EPS on the attributable total (discontinued in) 12; FY2017 excluded (the mirror test on
+the gross benefits) 12; the 2021 net profit range unused 9; no net share change in BASE 9; the 2018 net profit point unused 6; the Q4
+reports' years unused until the accounts 0 (1 tier); the 2019 and 2020 words read as growth points (5%, 8%) 0 (1 tier).
+
+**Validation.** Verbatim 656/656; `retro_tool run` on all 209 (point-in-time checks passed; 209 false calendar-year warnings: the
+multi-year targets' '2020' and '2022' in the guide text); controls: 61 (each print's year-to-date revenue, each Q4 report's year, each
+vintage, each guide, dividend, target, pending deal, closing, capital note and theme reading) change only dates on or after their
+publication (0 earlier, 0 inert; run again after the text-only rewording below, the same); scans: `leak_scan` 3 hits, all coincidences in
+2008-2009 models that rebuild byte for byte (a close of €10.37, a 52-week high of €10.66 and, new with this range's facts, 2008-02-08's
+close of €10.09) (positive control 731/731), `forward_refs` 0 (three first-draft forward references, the multi-year targets' notes naming
+2022 outside the quoted filing text, reworded before any outcome), `selftext` 0 misses over 124 sources (one first-draft miss,
+'Australian' in the Infigen note, removed before any outcome).
+
+**Firewall.** The IBE block also plants, from the cutoff, a net profit range in euros for every guided year and a reading of EV and
+CRYPTO. Run serially on 2026-12-17/18 at 28 cutoffs (2018-01-01, each fact date of the range and 2022-01-01): 0 files changed and 0
+models contain planted text at every one (522 to 731 models before each); `IBE.MC.json` and `_GSPC.json` parse after the runs.
+
+**Judgement calls that could carry hindsight.** The session knew what came after (the 2020-2021 rerating of renewables-heavy utilities,
+the PNM merger's failure, the share's later path). Made by the existing rules before any outcome: EPS from continuing operations once the
+accounts present the engineering and construction business apart (12 classes on the total); FY2017 kept on the net sum of its listed
+non-recurring items (12 classes gross); the Q1 2018 'cerca de 3.000' as a net profit point and the 2021 range's midpoint, each over the
+latest print's shares; the 2019 and 2020 words left without a field; the OIR and IP registers as the successors of the relevant-fact
+register; the ESEF accounts' dating; the misprinted Q1 2021 rate; every theme read as out of scope (EV as load and its own charging
+business, the utilities' reading); the Eletropaulo tender left unencoded. The classes rest mostly on the ten-year window's median, which
+still holds the low 2008-2016 multiples (a five-year window moves 58), and on the frozen 2005-2006 rule-T bands.
+
+**Extending to 2022 and later.** The FY2021 accounts (ESEF, register 19237, 2022-02-25) and the 12M 2021 results (OIR 14208, 2022-02-23)
+come next, with the 2022-2025 outlook presentations in the IP register (2022-11-09); GENAI (2022-11-30) and GLP1 (2023-08-08) go live, and
+the PNM merger's outcome is in the OIR register.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

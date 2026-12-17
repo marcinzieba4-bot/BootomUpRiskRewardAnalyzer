@@ -398,3 +398,128 @@ drawdown -20.5 -14.2
 3y (52 dates with one): 42 of 52 cleared, 52 beat SPY; range +43.2% to +100.6%
 1y range -9.2 19.2 excess 2y -3.4 36.0
 drawdown -20.5 -14.7
+
+
+# IBE 2018-2021: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 209 models of 2018-2021 were built, validated, firewalled, committed and
+pushed (retro/README.md, "IBE 2018-2021"), and after the 2008-2017 findings above were first opened. Hypotheses only; none may feed
+`retro/facts/IBE.json`, `retro/build_ibe.py`, the engine or any rule of any ticker. Tables: `python3 retro/generators/ibe/findings_tables.py
+2018,2019,2020,2021` (2-year total returns in euros, dividends in; "call held" is `call_check_2y`; the benchmark is SPY in dollars, the BMW
+question, unadjusted).
+
+## What happened, in one paragraph
+
+The stock (as traded) was €6.74 on 2018-01-05, its low of the range €5.76 on 2018-03-23, €6.9-9.4 in 2019, €8.5-11.7 in 2020 (its high
+€12.51 on 2021-01-08) and €10.41 on 2021-12-30. Over two years (dividends in) the 52 dates of 2018 returned +43.6% to +98.1%, those of 2019
++0.8% to +88.3%, those of 2020 -11.1% to +35.3% and those of 2021 -4.4% to +32.3%. The models said RICH on 157 dates, FAIR on 41 and CHEAP
+on 11; the call held on 108 of 209 (2018: 8 of 52; 2019: 31 of 52; 2020: 52 of 53; 2021: 17 of 52), the 15%/yr hurdle was cleared on 76
+(52, 22, 1, 1) and SPY beaten on 117 (52, 19, 0, 46). Scenario landings at two years: XBULL 146, BULL 31, BASE 32.
+
+## Observations (hypotheses)
+
+1. **The re-rating of 2018-2019 beat every class but CHEAP.** All 52 dates of 2018 cleared the hurdle and beat SPY; the 20 RICH dates of
+   2018 rose 43.6-88.8%, the 25 FAIR 54.4-98.1%, and only the 7 CHEAP (March-April and late October 2018) and 1 FAIR were called right. The class rested
+   on a price of 12.1-16.0x the standing EPS against a ten-year window median of 12.7-13.0x that still holds 2008-2016's sovereign and
+   regulatory crisis years; the stock re-rated to 15-23x by 2020 with the renewables-heavy utilities (the 2014-2017 pattern again, now
+   twice). Hypothesis: for a regulated, growing utility the window's median is a stale anchor once the crisis years dominate it; a
+   five-year window would have moved 58 classes, mostly FAIR to CHEAP, all in the rising years.
+2. **RICH held once the re-rating was in the price.** From mid-2019 to 2020 the RICH calls held (30 of 45 in 2019 from the Q1 2019 print,
+   52 of 53 in 2020), the 2-year returns falling to -11.1% to +35.3% and none of 2020's dates beating SPY. The same rule that missed the
+   start of the move was right near its top. Hypothesis: the method's multiple test is a level test, not a trend test; it is right about
+   where a utility sits against its own history only when the history is from the same rate and regulatory regime.
+3. **BASE on Neoenergia's consolidation helped, by accident.** Every CHEAP and FAIR date of 2018 rested on BASE (Q4 2017, Q2 and Q3 2018
+   revenue +22-24% with Neoenergia consolidated against year-ago quarters without it); the 2008-2009 batch had the same acquisition effect
+   (ScottishPower, Energy East) and it misled then. Here it pointed the right way for the wrong reason: no hypothesis about acquisition
+   growth follows from it; the rule's output was luck in both directions.
+4. **The guides and the batch's EPS calls moved little and did not decide outcomes.** The Q1 2018 net profit point (€0.466) moved 6 classes,
+   the 2021 range (€0.5905) 9, continuing against total EPS 12, FY2017 excluded 12; the 2019-2020 words read as growth points none. The 2021
+   FAIR and CHEAP dates (on the 2021 range and Q2 2021's +23% revenue) returned +11.7% to +32.3% and held on 11 of 13.
+5. **Beating SPY and clearing the hurdle were again different questions** (the BMW benchmark question): 2021's dates beat SPY on 46 of 52
+   while clearing 15%/yr on 1; 2019's cleared the hurdle on 22 and beat SPY on 19.
+6. Profile drift: today's profile reads IBE as DURABLE, risk 1; on these dates the filings gave DURABLE, risk 2 and no live theme in scope
+   (EV and CRYPTO read as out of scope with the others). Nothing of it enters a model.
+
+## Tables (2018-2021)
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-07-20) | 15 | +64.3% | +46.3% to +88.8% | 15 | 15 | +38.7% | 0 |
+| class FAIR, legacy tier BUY (2018-02-22 to 2018-10-12) | 5 | +75.1% | +54.4% to +98.1% | 5 | 5 | +47.2% | 0 |
+| class CHEAP, legacy tier BUY (2018-03-02 to 2018-04-06) | 5 | +59.6% | +49.0% to +92.8% | 5 | 5 | +50.7% | 5 |
+| class RICH, legacy tier WATCHLIST (2018-04-26 to 2018-06-08) | 5 | +56.2% | +43.6% to +70.5% | 5 | 5 | +45.2% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2018-07-26 to 2018-12-07) | 17 | +80.3% | +72.3% to +86.3% | 17 | 17 | +51.0% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2018-10-25 to 2018-11-02) | 2 | +80.0% | +76.7% to +80.0% | 2 | 2 | +57.1% | 2 |
+| class FAIR, legacy tier WATCHLIST (2018-12-14 to 2018-12-28) | 3 | +71.2% | +71.0% to +79.9% | 3 | 3 | +45.5% | 1 |
+| FY17E €0.421 (last full year, FY16) (2018-01-05 to 2018-02-16) | 7 | +58.3% | +46.3% to +88.8% | 7 | 7 | +30.0% | 0 |
+| FY18E €0.44 (last full year, FY17) (2018-02-22 to 2018-02-22) | 1 | +98.1% | +98.1% to +98.1% | 1 | 1 | +47.2% | 0 |
+| FY18E €0.478 (last full year, FY17) (2018-03-02 to 2018-04-20) | 8 | +59.6% | +49.0% to +92.8% | 8 | 8 | +50.2% | 5 |
+| FY18E €0.466 (the Q1 2018 presentation's net profit guide) (2018-04-26 to 2018-12-28) | 36 | +78.6% | +43.6% to +97.0% | 36 | 36 | +48.0% | 3 |
+| latest print Q3 2017 (2018-01-05 to 2018-02-16) | 7 | +58.3% | +46.3% to +88.8% | 7 | 7 | +30.0% | 0 |
+| latest print Q4 2017 (2018-02-22 to 2018-04-20) | 9 | +59.6% | +49.0% to +98.1% | 9 | 9 | +49.9% | 5 |
+| latest print Q1 2018 (2018-04-26 to 2018-07-20) | 13 | +64.3% | +43.6% to +79.1% | 13 | 13 | +40.5% | 0 |
+| latest print Q2 2018 (2018-07-26 to 2018-10-19) | 13 | +79.6% | +72.3% to +97.0% | 13 | 13 | +50.2% | 0 |
+| latest print Q3 2018 (2018-10-25 to 2018-12-28) | 10 | +80.0% | +71.0% to +85.1% | 10 | 10 | +51.3% | 3 |
+3y (52 dates with one): 52 of 52 cleared, 43 beat SPY; range +55.4% to +109.8%
+1y range 9.6 59.4 excess 2y 13.5 74.0
+drawdown -27.3 -13.9
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2019-01-04 to 2019-02-15) | 7 | +76.1% | +58.9% to +88.3% | 7 | 7 | +46.2% | 1 |
+| class RICH, legacy tier AVOID (2019-02-21 to 2019-12-27) | 45 | +26.9% | +0.8% to +58.8% | 15 | 12 | +23.8% | 30 |
+| FY18E €0.466 (the Q1 2018 presentation's net profit guide) (2019-01-04 to 2019-02-15) | 7 | +76.1% | +58.9% to +88.3% | 7 | 7 | +46.2% | 1 |
+| FY19E €0.47 (last full year, FY18) (2019-02-21 to 2019-02-21) | 1 | +52.4% | +52.4% to +52.4% | 1 | 1 | +41.7% | 0 |
+| FY19E €0.475 (last full year, FY18) (2019-03-01 to 2019-12-27) | 44 | +26.9% | +0.8% to +58.8% | 14 | 11 | +23.8% | 30 |
+| latest print Q3 2018 (2019-01-04 to 2019-02-15) | 7 | +76.1% | +58.9% to +88.3% | 7 | 7 | +46.2% | 1 |
+| latest print Q4 2018 (2019-02-21 to 2019-04-18) | 9 | +50.8% | +48.0% to +58.8% | 9 | 9 | +37.5% | 0 |
+| latest print Q1 2019 (2019-04-26 to 2019-07-19) | 13 | +31.4% | +26.8% to +53.3% | 6 | 3 | +29.3% | 7 |
+| latest print Q2 2019 (2019-07-25 to 2019-10-25) | 14 | +19.3% | +0.8% to +30.2% | 0 | 0 | +18.1% | 14 |
+| latest print Q3 2019 (2019-10-31 to 2019-12-27) | 9 | +20.3% | +13.9% to +24.9% | 0 | 0 | +19.5% | 9 |
+3y (52 dates with one): 6 of 52 cleared, 10 beat SPY; range +15.2% to +63.7%
+1y range 8.4 56.1 excess 2y -48.7 37.7
+drawdown -30.9 -27.3
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +6.5% | -11.1% to +35.3% | 1 | 0 | -3.6% | 52 |
+| FY19E €0.475 (last full year, FY18) (2020-01-03 to 2020-02-21) | 8 | +10.9% | -11.1% to +22.8% | 0 | 0 | +5.5% | 8 |
+| FY20E €0.54 (last full year, FY19) (2020-02-27 to 2020-02-27) | 1 | -0.2% | -0.2% to -0.2% | 0 | 0 | -4.2% | 1 |
+| FY20E €0.534 (last full year, FY19) (2020-03-06 to 2020-12-31) | 44 | +6.5% | -7.7% to +35.3% | 1 | 0 | -4.7% | 43 |
+| latest print Q3 2019 (2020-01-03 to 2020-02-21) | 8 | +10.9% | -11.1% to +22.8% | 0 | 0 | +5.5% | 8 |
+| latest print Q4 2019 (2020-02-27 to 2020-04-24) | 9 | +21.0% | -7.7% to +29.0% | 0 | 0 | +13.4% | 9 |
+| latest print Q1 2020 (2020-04-30 to 2020-07-17) | 12 | +16.0% | -3.7% to +35.3% | 1 | 0 | +3.8% | 11 |
+| latest print Q2 2020 (2020-07-23 to 2020-10-16) | 13 | +5.8% | -7.4% to +10.2% | 0 | 0 | -5.8% | 13 |
+| latest print Q3 2020 (2020-10-22 to 2020-12-31) | 11 | +1.5% | -3.1% to +9.7% | 0 | 0 | -10.2% | 11 |
+3y (53 dates with one): 1 of 53 cleared, 5 beat SPY; range +5.8% to +54.4%
+1y range -14.6 41.8 excess 2y -78.3 -3.8
+drawdown -30.9 -30.9
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-07-16) | 28 | +10.1% | -4.4% to +22.6% | 0 | 22 | -4.1% | 6 |
+| class FAIR, legacy tier WATCHLIST (2021-07-22 to 2021-09-10) | 7 | +17.1% | +11.7% to +21.9% | 0 | 7 | +7.6% | 7 |
+| class RICH, legacy tier WATCHLIST (2021-08-20 to 2021-12-30) | 11 | +22.1% | +7.6% to +30.9% | 0 | 11 | +9.8% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2021-09-17 to 2021-10-08) | 3 | +28.7% | +17.5% to +29.2% | 0 | 3 | +17.1% | 3 |
+| class CHEAP, legacy tier BUY (2021-10-01 to 2021-10-01) | 1 | +32.3% | +32.3% to +32.3% | 1 | 1 | +25.8% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2021-10-15 to 2021-10-22) | 2 | +21.8% | +16.5% to +21.8% | 0 | 2 | +16.5% | 0 |
+| FY20E €0.534 (last full year, FY19) (2021-01-08 to 2021-02-19) | 7 | +3.3% | -4.4% to +12.1% | 0 | 1 | -8.0% | 6 |
+| FY21E €0.5905 (the FY2020 results presentation's net profit range) (2021-02-25 to 2021-12-30) | 45 | +16.5% | +6.6% to +32.3% | 1 | 45 | +5.3% | 11 |
+| latest print Q3 2020 (2021-01-08 to 2021-02-19) | 7 | +3.3% | -4.4% to +12.1% | 0 | 1 | -8.0% | 6 |
+| latest print Q4 2020 (2021-02-25 to 2021-05-07) | 11 | +9.8% | +6.6% to +14.4% | 0 | 11 | -4.3% | 0 |
+| latest print Q1 2021 (2021-05-13 to 2021-07-16) | 10 | +18.0% | +8.4% to +22.6% | 0 | 10 | +0.8% | 0 |
+| latest print Q2 2021 (2021-07-22 to 2021-10-22) | 14 | +17.8% | +7.6% to +32.3% | 1 | 14 | +8.7% | 11 |
+| latest print Q3 2021 (2021-10-28 to 2021-12-30) | 10 | +23.2% | +10.4% to +30.9% | 0 | 10 | +10.4% | 0 |
+3y (52 dates with one): 7 of 52 cleared, 23 beat SPY; range +6.9% to +76.6%
+1y range -14.6 17.7 excess 2y -10.4 30.9
+drawdown -31.0 -19.3
+landing {'XBULL': 146, 'BULL': 31, 'BASE': 32}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "reviewed": "2026-09-22", "risk": 1, "why": "Iberdrola: regulated networks + renewables co'}
+no 2-year horizon yet: 0 [] []

@@ -31,7 +31,7 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     npg = re.search(r"(FY\d{4}E): net profit guide, the (.+?)'s '", eps)          # (IBE 2010-2013) the net profit range
     n = re.search(r"(FY\d{4}E): .*?(FY\d\d)'s €([\d.]+) stands", eps)
     src = (f"the {g.group(2)}'s ~25% growth" if g else
-           f"the {npg.group(2)}'s net profit {'range' if 'Entre' in eps else 'guide'}" if npg   # (IBE 2014-2017) points too
+           f"the {npg.group(2)}'s net profit {'range' if ('Entre' in eps or 'the midpoint €' in eps) else 'guide'}" if npg   # (IBE 2014-2017) points too; (2018-2021) the range in euros
            else f"last full year, {n.group(2)}")
     fyl = (g or npg or n).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)

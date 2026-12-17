@@ -1972,6 +1972,14 @@ if TICKER == "IBE":   # (retro/README.md, "IBE") the model test (no gate: every 
                                  "shares_source": last["source"], "quote": "PLANTED", "note": "PLANTED"}]
         for th in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+        # (IBE 2018-2021) a later net profit range in euros for every guided year, the cutoff's and the next, and a later reading
+        # of the two themes that go live in 2020 (EV, CRYPTO)
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "kind": "np_range",
+                                    "low_m": 0.01, "high_m": 0.01, "shares_m": 1.0, "shares_source": last["source"],
+                                    "quote": "PLANTED", "note": "PLANTED"})
+        for th in ("EV", "CRYPTO"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()

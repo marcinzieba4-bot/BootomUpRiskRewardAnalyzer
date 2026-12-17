@@ -81,7 +81,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "quote", "note"}
 NP_RANGE_KEYS = {"low_pct", "high_pct", "base_np_m", "base_source", "shares_m", "shares_source"}   # (IBE 2010-2013)
 NP_POINT_KEYS = {"np_m", "shares_m", "shares_source"}                                               # (IBE 2014-2017)
 NP_GROWTH_POINT_KEYS = {"growth_pct", "base_np_m", "base_source", "shares_m", "shares_source"}       # (IBE 2014-2017)
-THEME_ORDER = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]                  # by live date (IBE 2014-2017)
+NP_RANGE_ABS_KEYS = {"low_m", "high_m", "shares_m", "shares_source"}                                # (IBE 2018-2021)
+THEME_ORDER = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]   # by live date (IBE 2018-2021)
 
 
 def trading_days(symbol):
@@ -262,7 +263,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert ((set(g) - {"growth_pct"} == GUIDE_KEYS and g["kind"] in ("growth_point", "bound"))
                 or (set(g) - NP_RANGE_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_range")
                 or (set(g) - NP_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_point")
-                or (set(g) - NP_GROWTH_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_point")), (g["doc"], "a guide field with no encoding yet")
+                or (set(g) - NP_GROWTH_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_point")
+                or (set(g) - NP_RANGE_ABS_KEYS == GUIDE_KEYS and g["kind"] == "np_range")), (g["doc"], "a guide field with no encoding yet")
     eg = egs[-1] if egs else None
     guide_ids = [x for g in egs for x in (g["source"], g.get("base_source"), g.get("shares_source")) if x]
     if eg and eg["kind"] == "np_growth_range":
@@ -282,6 +284,13 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = (f"{fy_e}: net profit guide, the {eg['doc']}'s '{eg['quote']}': €{eg['np_m']:,.1f}M over {eg['shares_m']:,.3f}M "
                      f"shares ({eg['shares_source']}) = €{money(eps_now)}")
         how = f"the {eg['doc']}'s net profit point (€{eg['np_m']:,.0f}M) over the latest print's shares"
+    elif eg and eg["kind"] == "np_range":
+        # a net profit range in euros (IBE 2018-2021): its midpoint over the share count of the latest print public on the guide's date
+        mid_m = (eg["low_m"] + eg["high_m"]) / 2
+        eps_now = round(mid_m / eg["shares_m"], 4)
+        eps_label = (f"{fy_e}: net profit guide, the {eg['doc']}'s '{eg['quote']}': the midpoint €{mid_m:,.1f}M over {eg['shares_m']:,.3f}M "
+                     f"shares ({eg['shares_source']}) = €{money(eps_now)}")
+        how = f"the {eg['doc']}'s net profit range (€{eg['low_m']:,.0f}M to €{eg['high_m']:,.0f}M), its midpoint over the latest print's shares"
     elif eg and eg["kind"] == "np_growth_point":
         # a net profit growth point (IBE 2014-2017): on the last full year's net profit, over the share count of the latest print
         # public on the guide's date
@@ -389,7 +398,10 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]
-    if same_day:   # a print registered on AS_OF itself: before the open or during the session, public by the close
+    if same_day and same_day[-1]["release"] < as_of:   # (IBE 2018-2021) registered after the previous day's close: public at the open
+        assert "after the" in same_day[-1]["release_time"], (as_of, "same day")
+        tag = f"(day after the {same_day[-1]['quarter']} print, registered after the previous close)"
+    elif same_day:   # a print registered on AS_OF itself: before the open or during the session, public by the close
         assert "registered" in same_day[-1]["release_time"] and "after the" not in same_day[-1]["release_time"], (as_of, "same day")
         tag = f"(day of the {same_day[-1]['quarter']} print, public by the close)"
 
