@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ISRG",
+ "company": "Intuitive Surgical, Inc.",
+ "as_of": "2020-06-26",
+ "price_date": "2020-06-26",
+ "price": 549.85,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); surgical robotics signals with Intuitive Surgical's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Intuitive is committed to advancing patient care in surgery and other acute medical interventions.' The economic risk factor: 'ECONOMIC CONDITIONS COULD HAVE A MATERIAL ADVERSE EFFECT ON OUR COMPANY.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a medical device company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a medical device company), so the watch list is empty; the FY2019 10-K does not name cloud computing as a market or a competitor: the word 'cloud' occurs only in an accounting standard's title ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract', ASU No. 2018-15); the FY2019 10-K names no e-commerce, online retail, streaming, oil, gas, refining or greenhouse gas (asserted), and its one 'climate' is 'changes in political climate' (its operations outside the U.S.): ECOMMERCE, STREAMING, ENERGY_TRANSITION and EV are scoped to other industries, none to a medical device company; the FY2019 10-K names no electric vehicle, cryptocurrency, blockchain or digital currency (asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Intuitive is committed to advancing patient care in surgery and other acute medical interventions.' The economic risk factor: 'ECONOMIC CONDITIONS COULD HAVE A MATERIAL ADVERSE EFFECT ON OUR COMPANY.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a medical device company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a medical device company), so the watch list is empty; the FY2019 10-K does not name cloud computing as a market or a competitor: the word 'cloud' occurs only in an accounting standard's title ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract', ASU No. 2018-15); the FY2019 10-K names no e-commerce, online retail, streaming, oil, gas, refining or greenhouse gas (asserted), and its one 'climate' is 'changes in political climate' (its operations outside the U.S.): ECOMMERCE, STREAMING, ENERGY_TRANSITION and EV are scoped to other industries, none to a medical device company; the FY2019 10-K names no electric vehicle, cryptocurrency, blockchain or digital currency (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.61x; +64% to EPP floor; model-vs-market gap -1.52; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.61,
+  "ratio_b_fmt": "2.61x",
+  "epp": 334.66,
+  "epp_gap_pct": 64.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.5,
+  "sca": -0.062,
+  "adj_composite": 1.338,
+  "market_composite": 2.86,
+  "adj_gap": -1.52,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.64,
+    "pe": 28.1,
+    "price": 158,
+    "desc": "EPS -30.1%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.74,
+    "pe": 35.9,
+    "price": 529,
+    "desc": "EPS +13.0%/yr (Q1 revenue growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 15.39,
+    "pe": 45.5,
+    "price": 700,
+    "desc": "EPS +15.5%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 23.08,
+    "pe": 52.5,
+    "price": 1212,
+    "desc": "EPS +41.4%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.61,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.43,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 129.48,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -1.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.26,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.07,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.61,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.61,
+   "epp_gap_pct": 48.9,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.61,
+   "epp_gap_pct": 64.3,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ISRG (retrospective, 2020-06-26) ✕ AVOID — Ratio B 2.61x (71.3% downside to Bear $158 / +27.3% upside to Bull $700) | Adj composite 1.34 vs market 2.86: gap -1.52 [OVERVALUED] | +64% above the EPP floor $335 (29x FY20E $11.54) | Conservative 2-yr case: -9.4% total (-4.7%/yr) | At 47.6x FY20E the 15% hurdle price $727 sits above the BULL case; instruments and accessories +11.8%, systems +14.5% and EPS +2.3% (GAAP) in Q1 2020, forward revenues +12.9% (no FY20 revenue guide, Q1 2020 revenue growth); no theme in the registry is live for a medical device company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV are scoped to other industries).",
+ "sources": [
+  {
+   "id": "IS91",
+   "published": "2020-02-10",
+   "filed": "accepted 2020-02-07 17:18 ET, after the close; counts from 2020-02-10, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526720000032/0001035267-20-000032.txt",
+   "supports": "history vintage: Item 6 (revenue, diluted EPS and shares, 2015-2019), the statements of income and cash flows, the MD&A revenue table"
+  },
+  {
+   "id": "IS90",
+   "published": "2020-01-24",
+   "filed": "accepted 2020-01-23 16:07 ET, after the close; counts from 2020-01-24, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q4 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526720000011/0001035267-20-000011.txt",
+   "supports": "Q4 2019 print: revenue by product line, the unaudited consolidated statements of income, the year's actuals and its listed items"
+  },
+  {
+   "id": "IS93",
+   "published": "2020-04-17",
+   "filed": "accepted 2020-04-16 16:07 ET, after the close; counts from 2020-04-17, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q1 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526720000073/0001035267-20-000073.txt",
+   "supports": "Q1 2020 print: revenue by product line, the unaudited consolidated statements of income"
+  },
+  {
+   "id": "IS89",
+   "published": "2020-01-10",
+   "filed": "accepted 2020-01-09 16:14 ET, after the close; counts from 2020-01-10, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. 8-K of 2020-01-09 (exhibit 99.1, preliminary Q4 2019 results)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526720000003/0001035267-20-000003.txt",
+   "supports": "the Q4 2019 revenue estimate (a guide for the quarter just ended); the next year's procedure growth estimate (display only)"
+  },
+  {
+   "id": "IS92",
+   "published": "2020-04-08",
+   "filed": "accepted 2020-04-08 09:17 ET, before the open",
+   "title": "Intuitive Surgical, Inc. 8-K of 2020-04-08 (exhibit 99.1, preliminary first quarter 2020 results)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526720000071/0001035267-20-000071.txt",
+   "supports": "the withdrawal of the full year 2020 financial and procedure guidance (no revenue figure for the quarter)"
+  },
+  {
+   "id": "IS1",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-12 16:00 ET, after the close; counts from 2004-03-15, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312504040493/0001193125-04-040493.txt",
+   "supports": "rule T: Item 6 (sales, gross profit, income (loss) from operations) and the MD&A revenue table (instruments and accessories, systems)"
+  },
+  {
+   "id": "IS72",
+   "published": "2017-08-14",
+   "filed": "accepted 2017-08-11 16:13 ET, after the close; counts from 2017-08-14, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. 8-K of 2017-08-11 (exhibit 99.1, three-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000116/0001035267-17-000116.txt",
+   "supports": "the three-for-one split: approved by the Board, subject to the stockholders' approval, split-adjusted trading from 2017-10-06"
+  },
+  {
+   "id": "IS84",
+   "published": "2019-02-01",
+   "filed": "accepted 2019-02-01 09:06 ET, before the open",
+   "title": "Intuitive Surgical, Inc. 8-K of 2019-02-01 (Item 7.01, share repurchase program)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526719000009/0001035267-19-000009.txt",
+   "supports": "a repurchase program (text only)"
+  },
+  {
+   "id": "IS7",
+   "published": "2007-07-20",
+   "filed": "accepted 2007-07-19 16:55 ET, after the close; counts from 2007-07-20, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q2 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312507158221/0001193125-07-158221.txt",
+   "supports": "Q2 2007 print: revenue by product line, the unaudited consolidated statement of income"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-06-26",
+   "title": "Yahoo Finance daily prices, Intuitive Surgical, Inc. common stock (NASDAQ: ISRG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ISRG/history",
+   "supports": "close $549.85 as traded on AS_OF (Yahoo's close x3: the split factors it records after AS_OF undone), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-06-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}
