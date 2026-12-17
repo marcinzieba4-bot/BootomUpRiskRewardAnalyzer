@@ -345,3 +345,86 @@ year, so 2020 holds 53.
   2021.
 - **The kind held:** DURABLE then (no 10-K called the business cyclical), DURABLE in today's profile (`profile_drift`), at a lower risk
   (1). Label only.
+
+# 2022-2026 (hindsight)
+
+Patterns seen in `outcome.json` for the 258 ISRG weekly dates from 2022-01-07 to 2026-12-11, all Intuitive Surgical, Inc. (Nasdaq:
+ISRG). Labels and hypotheses, never inputs. The batch was scored only after its point-in-time build, validation outputs, README section
+and firewall result were committed and pushed (809ba4ee39, b326b61e65, fd9c0369bc, 0676daead5, 078824a26d, 469b07bab5), on 2026-12-17;
+the 2008-2021 outcomes, SERIES.md and the findings above were first opened after that. This is the series' last range, so the horizons
+are short: a 2-year return exists for the dates to 2024-12-13 (154), a 1-year one to 2025-12 (50 of 2025's 52 dates), a 6-month one to
+2026-06; the 2026 CHEAP calls are mostly unscored. No dividend was paid and no split fell in the range. The hurdle and the call test are
+those above (FAIR: within 15 points of SPY over two years).
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 28 | +39.1% | -0.6% to +111.8% | 25 | 27 | +17.0% | 1 |
+| class RICH, legacy tier WATCHLIST (2022-04-29 to 2022-10-20) | 11 | +92.8% | +56.3% to +145.8% | 11 | 11 | +54.0% | 0 |
+| class RICH, legacy tier ACCUMULATE (2022-06-03 to 2022-10-07) | 11 | +112.9% | +85.4% to +162.1% | 11 | 11 | +68.2% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2022-06-17 to 2022-06-17) | 1 | +123.9% | +123.9% to +123.9% | 1 | 1 | +78.5% | 1 |
+| class RICH, legacy tier BUY (2022-10-14 to 2022-10-14) | 1 | +166.4% | +166.4% to +166.4% | 1 | 1 | +114.8% | 0 |
+| FY21E $2.94 (2022-01-07 to 2022-01-14) | 2 | +18.2% | -0.6% to +18.2% | 0 | 1 | -4.9% | 1 |
+| FY22E $4.66 (2022-01-21 to 2022-12-30) | 50 | +99.4% | +29.2% to +166.4% | 49 | 50 | +58.8% | 1 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-14) | 2 | +18.2% | -0.6% to +18.2% | 0 | 1 | -4.9% | 1 |
+| latest print Q4 2021 (2022-01-21 to 2022-04-14) | 13 | +35.3% | +29.2% to +39.1% | 12 | 13 | +9.2% | 0 |
+| latest print Q1 2022 (2022-04-22 to 2022-07-15) | 13 | +85.4% | +46.2% to +123.9% | 13 | 13 | +55.6% | 1 |
+| latest print Q2 2022 (2022-07-22 to 2022-10-14) | 13 | +127.0% | +82.3% to +166.4% | 13 | 13 | +74.1% | 0 |
+| latest print Q3 2022 (2022-10-20 to 2022-12-30) | 11 | +102.4% | +98.6% to +145.8% | 11 | 11 | +64.0% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +57.9% to +166.6%
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 52 | +75.8% | +45.9% to +155.8% | 52 | 48 | +73.0% | 0 |
+| FY22E $4.66 (2023-01-06 to 2023-01-20) | 3 | +108.5% | +100.6% to +130.8% | 3 | 3 | +73.0% | 0 |
+| FY23E $3.65 (2023-01-26 to 2023-12-29) | 49 | +72.5% | +45.9% to +155.8% | 49 | 45 | +71.4% | 0 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | +108.5% | +100.6% to +130.8% | 3 | 3 | +73.0% | 0 |
+| latest print Q4 2022 (2023-01-26 to 2023-04-14) | 12 | +127.2% | +75.8% to +155.8% | 12 | 12 | +89.3% | 0 |
+| latest print Q1 2023 (2023-04-20 to 2023-07-14) | 13 | +68.2% | +45.9% to +83.9% | 13 | 13 | +62.4% | 0 |
+| latest print Q2 2023 (2023-07-21 to 2023-10-13) | 13 | +54.3% | +46.8% to +68.3% | 13 | 9 | +75.2% | 0 |
+| latest print Q3 2023 (2023-10-20 to 2023-12-29) | 11 | +79.1% | +70.6% to +112.9% | 11 | 11 | +67.4% | 0 |
+3y (50 dates with one): 22 of 52 cleared, 15 beat SPY; range +4.0% to +119.3%
+
+## 2024 (50 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-13) | 50 | -4.0% | -27.2% to +75.6% | 4 | 2 | +13.8% | 46 |
+| FY23E $3.65 (2024-01-05 to 2024-01-19) | 3 | +57.5% | +42.7% to +75.6% | 3 | 2 | +43.7% | 0 |
+| FY24E $5.03 (2024-01-25 to 2024-12-13) | 47 | -8.4% | -27.2% to +39.7% | 1 | 0 | +9.9% | 46 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +57.5% | +42.7% to +75.6% | 3 | 2 | +43.7% | 0 |
+| latest print Q4 2023 (2024-01-25 to 2024-04-12) | 12 | +26.3% | +13.4% to +39.7% | 1 | 0 | +31.9% | 11 |
+| latest print Q1 2024 (2024-04-19 to 2024-07-12) | 13 | +5.6% | -9.0% to +28.5% | 0 | 0 | +23.7% | 13 |
+| latest print Q2 2024 (2024-07-19 to 2024-10-11) | 13 | -21.4% | -24.6% to -12.5% | 0 | 0 | -3.1% | 13 |
+| latest print Q3 2024 (2024-10-18 to 2024-12-13) | 9 | -18.1% | -27.2% to -11.5% | 0 | 0 | -14.7% | 9 |
+3y: none yet
+
+## 2025-2026 (short horizons only)
+
+- **2025 (52 dates, RICH and AVOID on all, FY24E $6.42 at 67-93x):** 1-year total return median -17.9% (range -33.4% to +7.1%, 50 dates),
+  none beat SPY; 6-month median +0.1% (7 of 52 beat SPY). The RICH calls held over one year.
+- **2026 to 2026-03-20 (11 RICH dates, FY25E $7.87):** 6-month median -25.2% (-36.6% to -17.4%), none beat SPY.
+- **2026-03-13 to 2026-04-23 (5 FAIR dates):** 6-month median -10.5% (-21.8% to -5.5%), none beat SPY.
+- **From 2026-04-10 (34 CHEAP dates):** 6 months exist for 8 (median -1.1%, -8.9% to +5.3%, 5 beat SPY); the rest are unscored.
+
+## What the labels suggest, 2022-2026 (hypotheses only)
+
+- **RICH on 218 of 258 dates; the call held on 47 of the 153 RICH dates with a 2-year horizon:** 1 of 51 in 2022, 0 of 52 in 2023
+  (median 2-year returns +39% to +113% by tier, every one of them clearing the hurdle), and 46 of 50 in 2024 (median -4.0%, 2 beat
+  SPY), then every scored 2025 date lower after a year. As in 2014-2019, RICH on a GAAP P/E of 40-118x missed through two years of strong
+  revenue growth and held only once the multiple stopped expanding. The class did not change between the stretches; the market did.
+- **The rollover rule again priced a depressed year:** FY22's $3.65 (the strategic investment losses and a higher tax rate) stood for
+  2023 at 62-103x and the 2023 dates were the best of the range (+76% median over two years). The same hypothesis as 2018-2021 about the
+  last full year's GAAP EPS on a company that guides only on its calls, never a rule to fold back.
+- **The one CHEAP date of 2022 (2022-06-17, 41x) returned +124% over two years, the call held**; one date, no pattern. The 2026 CHEAP
+  run (34 dates at 43-58x against a 59x median, as the window lost 2012-2016's low multiples) is too recent to score.
+- **The two-year price landed nearest BULL on 73 dates and XBULL on 68 (BASE on 13):** the frozen rule-T signals at XBULL would have
+  moved 52 classes, mostly RICH to FAIR or CHEAP, the largest of the batch's sensitivities; the procedure estimates read as revenue guides
+  13, the non-GAAP margin outlooks 2.
+- **Drawdowns:** every 2022 date saw a fall of 27-44% within two years, 2023's 26-30%, 2024's 30-46%.
+- **GLP1 on the watch list from 2024-02-02 (text only):** the dates that carry it are RICH and the 2024 calls held, but the theme moves no
+  class by construction and nothing here separates its effect from the multiple's. **The kind held:** DURABLE then, DURABLE in today's
+  profile (`profile_drift`), at a lower risk (1). Label only.

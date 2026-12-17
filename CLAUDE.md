@@ -4147,6 +4147,27 @@ touching either directory.
   FY2020 10-K's "Intuitive cloud" its own systems' connectivity; no anachronism added; RICH 206, FAIR 2, CHEAP 1 of 209 dates (FAIR and
   CHEAP only in March-April 2020); a five-year window moves 9 classes, the signals at XBULL 8, FY2017 without the Tax Act 1; built in a
   new session without opening the 2008-2017 outcomes or findings (retro/README.md, "ISRG 2018-2021").
+  From 2022 (a full-data batch, `gen_isrg_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; ISRG's last
+  range): 258 dates, 2022-01-07 to 2026-12-11 (the last date of the other 2022-2026 ranges), none refused, no Yahoo factor after the 2021
+  split; the FY2021-FY2025 10-Ks reserve Item 6, so each vintage takes its statement of income's three years, the rest carried with their
+  publication dates (each reprinted year equal to the earlier filing's on the 2021 split basis, asserted); GAAP EPS every year (FY21
+  $4.66, FY22 $3.65, FY23 $5.03, FY24 $6.42, FY25 $7.87), each kept by the one-off tests on its Q4 release's listed items (the non-GAAP
+  measures still remove recurring share-based compensation, amortization, expensed IP and excess tax benefits), FY2012-FY2013 at the
+  company's figures until they leave the ten years, so BEAR is -30.1%/yr to the Q4 2023 print, then 2020's -23.6%; no EPS or revenue guide
+  for a year, so the last full year's EPS stands; the five January preliminary 8-Ks' revenue for the quarter just ended are that quarter's
+  guide (17%, 7%, 17%, 25%, 19%), BASE the latest quarter's growth otherwise; the procedure growth estimates display only, and from the Q4
+  2024 release each release's filed "Financial Outlook" (procedures, a non-GAAP gross margin range, non-GAAP operating expense growth) is
+  display only (`cost_outlook`, `procedure_words`, new in `build_isrg.py`: components, no revenue or operating margin guide, so no field);
+  the Q3 2026 $450 million antitrust settlement charge and the 2026 IEEPA tariff refunds in the prints as reported; the 2022 repurchase
+  authorization and accelerated repurchases and the May 2025 authorization (from the FY2025 10-K) text; the acquisition of the da Vinci and
+  Ion distribution businesses text while pending (`deals`, new) and in the figures from 2026-03-01; DURABLE; GENAI out of scope (AI as
+  Intuitive's own technology and a cyber risk; `genai_note`), GLP1 read as in scope (its scope's diabetes devices; the 10-Ks' bariatric
+  surgery "to treat patients with morbid obesity and its secondary effects, such as diabetes") and on the watch list, company-acknowledged
+  with no market read, from the FY2023 10-K's "weight loss drugs have adversely impacted our da Vinci surgical system bariatric procedures"
+  (2024-02-02; the PEP and SBUX GLP1 rule, `glp1_acknowledged`, text only), the batch's theme call; no anachronism added; RICH 218, CHEAP
+  35, FAIR 5 of 258 dates (CHEAP on 34 of 2026 on FY25's $7.87 at 43-58x against a 59x median); the signals at XBULL move 52 classes, a
+  five-year window 46, the procedure estimates as revenue guides 13; built in a new session without opening the 2008-2021 outcomes or
+  findings (retro/README.md, "ISRG 2022-2026").
   XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
   machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern

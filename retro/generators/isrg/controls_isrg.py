@@ -9,7 +9,8 @@ The generic retro/tools/controls.py alters a print's eps_q alone, which build_is
 refuses; here each print's revenue is raised 10% with every derived field re-derived, a Q4 print's full-year revenue and EPS are
 raised, each vintage's last-year EPS and revenue are raised, each guide's revenue growth (and each next-quarter estimate) is raised by
 5 points, each procedure growth estimate by 5 points, each Q4 print's restatement of an earlier year by 0.01, and each repurchase
-program's text is replaced (from ISRG 2018-2021 also each withdrawal's text).
+program's text is replaced (from ISRG 2018-2021 also each withdrawal's text; from ISRG 2022-2026 each cost outlook, deal and GLP1
+acknowledgement text).
 """
 import argparse
 import contextlib
@@ -95,6 +96,9 @@ for i, g in enumerate(facts0["guides"]):
     if "procedure_growth" in g:                           # (ISRG 2014-2017) display only
         cs.append((f"FY{g['fy']} procedure_growth of {g['published']} ({g['doc']}), +5", g["published"],
                    lambda f, i=i: f["guides"][i].update(procedure_growth=[x + 5 for x in f["guides"][i]["procedure_growth"]])))
+    if "cost_outlook" in g:                               # (ISRG 2022-2026) display only
+        cs.append((f"FY{g['fy']} cost_outlook of {g['published']} ({g['doc']}), text replaced", g["published"],
+                   lambda f, i=i: f["guides"][i].update(cost_outlook=["CONTROL"])))
     if "withdrawn" in g:                                  # (ISRG 2018-2021) display only
         cs.append((f"FY{g['fy']} withdrawal of {g['published']} ({g['doc']}), text replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(withdrawn="CONTROL")))
@@ -105,6 +109,14 @@ for i, b in enumerate(facts0.get("buyback_programs", [])):
     if inside(b):
         cs.append((f"repurchase program of {b['published']}, text replaced", b["published"],
                    lambda f, i=i: f["buyback_programs"][i].update(text="CONTROL")))
+for i, x in enumerate(facts0.get("deals", [])):           # (ISRG 2022-2026) text only
+    if inside(x):
+        cs.append((f"{x['status']} deal of {x['published']}, text replaced", x["published"],
+                   lambda f, i=i: f["deals"][i].update(text="CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):        # (ISRG 2022-2026) the GLP1 acknowledgement, text only
+    if inside(v) and "glp1_acknowledged" in v:
+        cs.append((f"{v['fy_label']} vintage's GLP1 acknowledgement, quote replaced", v["published"],
+                   lambda f, i=i: f["history_vintages"][i]["glp1_acknowledged"].update(risk_quote="CONTROL")))
 try:
     base = build_all(facts0)
     bad = live = 0

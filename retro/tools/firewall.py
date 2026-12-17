@@ -438,7 +438,8 @@ next, a later repurchase program, and the generic dividend, listing, company nam
 ISRG 2010-2013 also the later vintage's cloud reading and capex label; from ISRG 2014-2017 also the later vintage's theme reading, a
 restatement of the latest year on the planted print, and a later procedure growth estimate for every guided year and the cutoff's
 year and the next; from ISRG 2018-2021 also the later vintage's EV and CRYPTO reading and a later withdrawal of every such year's
-estimate. Run
+estimate; from ISRG 2022-2026 also the later vintage's GENAI and GLP1 readings and GLP1 acknowledgement, the planted procedure estimates'
+cost outlooks and words, and a later deal. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -5191,7 +5192,10 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  cloud_note="PLANTED", capex_label="PLANTED",   # the later vintage's cloud reading and capex label (ISRG 2010-2013)
                  theme_note="PLANTED",                          # and its theme reading (ISRG 2014-2017)
-                 later_theme_note="PLANTED")                    # and its EV and CRYPTO reading (ISRG 2018-2021)
+                 later_theme_note="PLANTED",                    # and its EV and CRYPTO reading (ISRG 2018-2021)
+                 genai_note="PLANTED", glp1_note="PLANTED",     # and its GENAI and GLP1 readings (ISRG 2022-2026)
+                 glp1_acknowledged={"doc": "PLANTED", "source": last["source"], "published": later, "risk_quote": "PLANTED",
+                                    "scope_quote": "PLANTED"})
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]          # the generic plant's guide carries fields ISRG's lack
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
@@ -5200,13 +5204,16 @@ try:
                                                 for yy in (y, y + 1) for k in (1, 2, 3, 4)]})
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),   # (ISRG
                                 "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",                         # 2014-2017)
-                                "procedure_growth": [-50, -40], "revenue_words": "PLANTED"})
+                                "procedure_growth": [-50, -40], "revenue_words": "PLANTED",
+                                "cost_outlook": ["PLANTED"], "procedure_words": "PLANTED"})                     # (ISRG 2022-2026)
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),   # (ISRG
                                 "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": "PLANTED"})  # 2018-2021)
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff]   # the generic dividend (no ISRG encoding: refused if public)
         f["dividends"].append({"published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"})
         f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED"})
+        f["deals"] = [x for x in f.get("deals", []) if x["published"] < cutoff] + [   # a later deal (ISRG 2022-2026)
+            {"published": later, "source": last["source"], "status": "completed", "text": "PLANTED"}]
     if TICKER == "SYK":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted (with per-year publication dates for the split
                            # helper), a later EPS point and sales range for every guided year and the cutoff's year, and a later dividend
