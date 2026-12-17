@@ -132,6 +132,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 WEC          # the WEC series (Wisconsin Energy Corporation) in staging/retrospective (retro/README.md, "WEC")
     python3 retro/tools/firewall.py 2014-01-01 WEC          # WEC 2010-2013 (the 2011 split, the investor presentations' ranges, the declared dividends; retro/README.md, "WEC 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WEC          # WEC 2014-2017 (the Integrys acquisition, the name, the FY2015 guide basis, the live themes; retro/README.md, "WEC 2014-2017")
+    python3 retro/tools/firewall.py 2022-01-01 WEC          # WEC 2018-2021 (the Tax Act's 2017, the presentations' ranges and dividends, EV and CRYPTO read; retro/README.md, "WEC 2018-2021")
     python3 retro/tools/firewall.py 2010-01-01 PEG          # the PEG series (Public Service Enterprise Group Incorporated) in staging/retrospective (retro/README.md, "PEG")
     python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 PEG          # PEG 2014-2017: the plant unchanged (the later vintage's five theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2014-2017" lists
@@ -3900,6 +3901,7 @@ try:
         # (WEC 2014-2017) the later vintage's own theme readings and key-trigger text, a restatement of every history year on the planted
         # full-year actuals, a later name, a later pending deal (and its close), and a later end of every guided year's guide basis
         v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, key_tail="PLANTED")
+        v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")         # (WEC 2018-2021) the later vintage's EV and CRYPTO readings
         last["fy_actual"]["restates"] = {y: {"eps_normalized": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"], "note": "PLANTED"})
         f.setdefault("pending_deals", []).append({"published": later, "source": "PLANTED", "note": "PLANTED"})
