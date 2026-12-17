@@ -69939,6 +69939,185 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
 
+### ISRG 2022-2026: five more vintages from the statements, GAAP every year, five quarter estimates, the filed non-GAAP outlooks display only, GLP1 on the watch list, 258 dates
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for ISRG, 2022-2026. same rules as before"), the series'
+last range; the code is the branch `claude/peaceful-feynman-bldrsl` at 362b2c4bb7 (94 tickers), as the coordinating session named it;
+nothing else was merged in. The batch was built in a new session without opening ISRG's 2008-2021 outcome.json files, SERIES.md or
+FINDINGS.md before its own models were built and committed; XEL, IBE and ENEL (built at the same time in other sessions) were not
+touched. 258 weekly dates, 2022-01-07 to 2026-12-11 (from the Monday after the last built week, 2021-12-31, to the last date of the other
+tickers' 2022-2026 ranges), none refused.
+
+```bash
+python3 retro/tools/edgar.py index 1035267 <dir>
+python3 retro/tools/edgar.py fetch 1035267 <dir> --from 2021-12-01 --to 2026-12-17 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/isrg/gen_isrg_2226.py --filings <dir> --facts-in <the 2008-2021 sheet>    # -> retro/facts/ISRG.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_isrg_2226.json                                     # 372/372
+python3 retro/build_isrg.py --weekly 2008-01-01 2021-12-31 --out <scratch>                           # the regression (and 2013-12-31)
+python3 retro/build_isrg.py --weekly 2022-01-03 2026-12-11                                           # 258 dates
+for d in staging/retrospective/ISRG/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/isrg/controls_isrg.py --from 2022-01-01 --to 2026-12-11 --start 2008-01-01 --end 2026-12-11
+python3 retro/generators/isrg/sens_isrg_2226.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c ISRG; done
+```
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02, exhibit 99.1: the text, the footnotes, the
+unaudited quarterly and twelve-month or annual statements of income and, from the Q4 2024 release, the "Financial Outlook"); the five
+January preliminary-results 8-Ks (2022-01-12, 2023-01-11, 2024-01-09, 2025-01-15, 2026-01-14); the statements of income and cash flows,
+the MD&A revenue tables, Items 1, 1A and 5 and the dividend and repurchase paragraphs of the FY2021-FY2025 10-Ks, each scanned whole for
+the live themes' words and 'cyclical'; the accelerated repurchase 8-Ks of 2022-08-02 and 2022-10-25; the Q4 2024 release's Item 8.01
+(the agreement to acquire the da Vinci and Ion distribution businesses in Italy, Spain, Portugal, Malta and San Marino) and the 8-K of
+2026-03-02 (its completion); and every other 8-K of the range by its items and exhibits (officers and directors, the annual meetings,
+the 2023 and 2025 leadership changes, the 2024 da Vinci 5 clearance release, the 2026 bylaws and incentive plan): none states a guided
+number. **Not read:** the 10-Qs (the releases carry every figure the models use; so the May 2025 repurchase authorization is dated from
+the FY2025 10-K, the first filing read that states it, though a 2025 10-Q may state it earlier: text only), the proxy statements, the
+conference calls, the "supplemental financial and procedure information" and website material the releases point to (not filed), and
+the January 2027 preliminary 8-K (after the range). Every figure is read from its labelled row of a named table of its own filing; every
+quote is asserted verbatim (372/372). The new source ids are `IS104`-`IS136`, in order of publication. Decided before any 2022-2026
+model was built:
+
+- **Builder additions** (each moves no 2008-2021 model, asserted by the regression): the releases' filed non-GAAP cost outlooks and
+  procedure words beside a procedure growth estimate (`cost_outlook`, `procedure_words`, display only: the builder refuses them without
+  `procedure_growth`); a deal's text (`deals`, display only, in the balance text); a repurchase authorization stated in the vintage 10-K
+  named by that 10-K; the GENAI and GLP1 readings (`genai_note`, `glp1_note`, `glp1_acknowledged`), with the seven earlier themes'
+  wording kept as it was. The engine and its rule-T thresholds are the 2008-2009 ones, frozen (rule T over 1997-2006).
+- **The listing and name:** Intuitive Surgical, Inc., Nasdaq: ISRG on every date (each release's "Intuitive ... (Nasdaq: ISRG)", the
+  brand, as decided in 2018-2021; each 10-K's cover names the registrant, asserted). No dividend ("We have never declared or paid any cash
+  dividends on our common stock.", each 10-K), no distribution, and Yahoo records no factor after the 2021 split (the builder asserts
+  its encoded factors on every date), so the close is the close as traded ($324.29 on 2022-01-07, $402.67 on 2026-12-11).
+- **Release timing.** Every earnings 8-K of the range was accepted after the 16:00 close (16:00-16:09 ET), so each print counts from
+  the next trading day: Q4 2021 from 2022-01-21 to Q3 2026 from 2026-10-21 (a Thursday-evening release, Q2 2026, dates its Friday's
+  model, 2026-07-17). The preliminary 8-Ks came before the open (09:00 ET) but 2024-01-09's (16:03 ET, counting from 2024-01-10). The
+  10-Ks were accepted after the close: FY2021 (2022-02-03 16:59 ET) from 2022-02-04, FY2022 (Friday 2023-02-10) from 2023-02-13, FY2023
+  (2024-01-31) from 2024-02-01, FY2024 (Friday 2025-01-31) from 2025-02-03, FY2025 (2026-02-03) from 2026-02-04. Each Q4 print's
+  twelve-month statement extends the history from its date until the 10-K (`fy_actual`, 1 or 2 dates each), the FY2025 one from the
+  release's "ANNUAL CONDENSED CONSOLIDATED STATEMENTS OF INCOME".
+- **Five more history vintages** (the FY2021-FY2025 10-Ks), each reserving Item 6, so each takes its statement of income's three years
+  (revenue, diluted EPS attributable to Intuitive Surgical, Inc., diluted shares) and carries the earlier years from the latest earlier
+  vintage with their sources and publication dates (`carried_from`, `eps_published`, `shares_published`), the ten fiscal years to the
+  latest one. Every year a 10-K reprints equals the earlier filing's figure on the 2021 split's basis (asserted: FY2019 $11.54/3 = $3.85,
+  FY2020 $8.82/3 = $2.94; no restatement), and the shares to 0.3 million. FY2012 and FY2013 keep the company's figures excluding the
+  one-time tax benefits (the Q4 2013 release, as decided in 2014-2017) until they leave the ten years (with the FY2022 and FY2023 10-Ks).
+- **EPS: GAAP diluted EPS every year** (FY21 $4.66, FY22 $3.65, FY23 $5.03, FY24 $6.42, FY25 $7.87, all after the 2021 split): the
+  releases' non-GAAP measures still remove share-based compensation, intangible amortization, expensed IP and the excess tax benefits of
+  share-based compensation, which recur, and no filing prints a year excluding only its one-offs. The one-off tests on each Q4
+  release's listed twelve-month items (`one_off_tests`; the excess tax benefits, the amortization and expensed IP left out as recurring)
+  keep every year: 2021's $30.0 million Foundation contribution and $11.1 million discrete tax expense, and $81.1 million of benefits
+  (strategic investment gains, a deferred tax re-measurement), against $1,704.6 million; 2022's $21.0 million of strategic investment
+  losses against $1,322.3 million; 2023's $40.0 million contribution and $182.2 million of one-time and discrete tax benefits (the
+  Swiss items, a release of unrecognized tax benefits) against $1,798.0 million; 2024's $45.0 million and $27.0 million against $2,322.6
+  million; 2025's $70.0 million and $45.5 million against $2,856.0 million. BEAR stays 2013-2014's -30.1%/yr (FY13's company $15.88 to
+  FY14's $11.11) until FY2013 leaves the ten years with the Q4 2023 print (2024-01-25); from then the decade's worst year is 2020's
+  -23.6% (FY19 $3.85 to FY20 $2.94, after the 2021 split), 2022's -21.7% (FY21 $4.66 to FY22 $3.65) the next.
+- **The prints stay as reported** (GAAP), each against the year-ago quarter in its release's own column: the Q2 and Q3 2026 IEEPA tariff
+  refunds ($0.08 and $0.06 a share) and the Q3 2026 litigation charges ($454.9 million in selling, general and administrative expenses,
+  $1.00 a share, the $450 million antitrust class action settlement agreed in October 2026, pending court approval: operating margin
+  -1,089bp, EPS -23.6%) are in the figures as published, each print's note quoting its release; the da Vinci and Ion distribution
+  businesses are in the figures from their 2026-03-01 acquisition. No year-ago quarter is a loss (asserted).
+- **Current-FY EPS: the last full year's EPS** (the rollover rule): no filing of 2022-2026 gives an EPS or revenue guide for a year.
+  FY20's $2.94 (after the split) stands for FY2021E on the two dates of January 2022, then FY21's $4.66 for FY2022E, FY22's $3.65 for
+  FY2023E, FY23's $5.03 for FY2024E, FY24's $6.42 for FY2025E and FY25's $7.87 for FY2026E.
+- **Forward revenue growth.** The five January preliminary-results 8-Ks state the revenue of the quarter just ended and are read as that
+  quarter's guide (the TMO and AMD rule, as in 2009-2021): Q4 2021 "an increase of 17%", Q4 2022 "7%", Q4 2023 "17%", Q4 2024 "25%", Q4
+  2025 "19%", each from its date to the print; their full-year figures are no guide. Otherwise BASE is the latest quarter's revenue
+  growth as reported: +4.0% (Q2 2022) to +25.2% (Q4 2024).
+- **The filed outlook, display only.** The January 8-Ks state the year's da Vinci procedure growth (2022 "approximately 11% to 15%",
+  2023 12-16%, 2024-2025 13-16%, 2026 13-15%), and from the Q4 2024 release each release's "Financial Outlook" restates it (2025 13-16%,
+  15-17%, 15.5-17%, 17-17.5%; 2026 13-15%, 13.5-15.5% twice with "The Company expects to be closer to the midpoint of this range.", 14-15%)
+  beside a non-GAAP gross profit margin range (2025 "67% and 68%" to "67% and 67.5%", 2026 "67% and 68%" to "68.7% to 69.3%", with stated
+  tariff effects) and a non-GAAP operating expense growth range. Procedures are a volume component (the 2014-2017 reading); the margin and
+  expense ranges are non-GAAP components that name no revenue and no operating margin ("We do not provide a reconciliation of non-GAAP
+  outlook measures to corresponding GAAP measures on a forward-looking basis"), so none is method r2's guided margin step (the INTC FY2021
+  gross-margin-only reading) and none gives a field; they are in the guide line (`cost_outlook`).
+- **No margin guide, no dividend.** The repurchases are text from their dates (`buyback_programs`): the July 2022 increase of the
+  authorization to $3.5 billion (the Q2 2022 release), the $1 billion accelerated repurchases with Goldman Sachs (2022-08-02) and Citibank
+  (2022-10-25), and the May 2025 increase to $4.0 billion (stated in the FY2025 10-K), reaching BASE only through the diluted share count.
+  The distribution-business acquisition is text (`deals`): pending from the Q4 2024 release's 8-K (2025-01-24), completed, in the figures
+  as published, from the 8-K of 2026-03-02 (2026-03-03).
+- **Signals and thresholds** as in 2008-2009 (instruments and accessories, systems and revenue growth, the GAAP operating and gross
+  margin changes; rule T over 1997-2006, frozen), each print against the year-ago column of its own release (USD millions).
+- **Durability: DURABLE, risk 2:** no FY2021-FY2025 10-K contains the word "cyclical" (asserted). The "why" quotes each 10-K's first
+  business sentence ("Intuitive is committed to advancing minimally invasive care through a comprehensive ecosystem of products and
+  services.") and its economic risk factor (from FY2022 "MACROECONOMIC CONDITIONS ..."). **Themes.** The seven earlier themes are read on
+  each 10-K's words as before (`cloud_note`, `theme_note`, `later_theme_note`): 'cloud' is Intuitive's own cloud-enabled products and
+  analytics; 'climate' a physical risk to its own facilities and greenhouse gas regulation as a cost; no e-commerce, streaming, oil, gas,
+  refining, electric vehicle or crypto words (asserted). **GENAI** (live 2022-11-30) is scoped to software seats, IT services, BPO,
+  professional information, search, education and mobility, no medical device: out of scope, its reading quoted (`genai_note`: the
+  FY2021-FY2022 10-Ks name no artificial intelligence; from FY2023 AI is a technology Intuitive incorporates into its own products and a
+  technique used against its systems). **GLP1** (live 2023-08-08; "GLP-1 obesity drugs reduce demand for snacks, beverages,
+  sleep-apnea/diabetes/cardio devices") is read as **in scope**: the da Vinci is used in bariatric surgery, which the 10-Ks describe as
+  treating "patients with morbid obesity and its secondary effects, such as diabetes" (the batch's theme call: the scope names diabetes
+  devices, not surgical systems; SYK's reading left the question open, as no SYK 10-K named the drugs). The FY2021-FY2022 10-Ks name
+  weight loss only as a COVID-era reason for bariatric procedures and no drug for weight loss (asserted; `glp1_note`), so GLP1 stays off
+  the watch list to the FY2023 10-K; that 10-K says "The availability and effectiveness of weight loss drugs have adversely impacted our da
+  Vinci surgical system bariatric procedures by causing some patients to reconsider the surgical option." (the FY2024-FY2025 10-Ks: "have
+  reduced the number of bariatric procedures performed"), so from 2024-02-02 GLP1 is on the watch list, company-acknowledged with no market
+  read (the PEP and SBUX GLP1 rule, `glp1_acknowledged`): text only, as the watch list moves no class.
+- **Anachronism list:** nothing added. The names first filed in the range (the distribution businesses' owners, ab medica, Abex and
+  Excelencia Robótica; IEEPA) are quoted only from their own filings' dates, and the later product names (da Vinci 5 among them) were
+  listed by the 2008-2009 batch.
+
+Controls and checks (before any outcome):
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte from the extended sheet and builder; the generator asserts every
+  2008-2021 fact unchanged. `staging/retrospective/index.json` gains the 258 ISRG entries and changes no other.
+- **`retro_tool run` passes on all 258 dates, with no warning** (run with `cmd_run` in one process, the index written once at the end).
+- **Controls** (`controls_isrg.py --from 2022-01-01 --to 2026-12-11`, over all 989 dates, in memory): each 2022-2026
+  print's revenue +10% with its fields re-derived, each Q4 print's full-year EPS and revenue, each vintage's last-year EPS and revenue,
+  each quarter estimate and procedure growth estimate +5 points, each cost outlook, repurchase, deal and GLP1 acknowledgement text: 65
+  controls, none changes an earlier date (2008-2021 included), 63 change dates from the first weekly date on or after their publication
+  (the January procedure estimates from the Q4 print that makes their year current, display only by design), and 2 are inert: the
+  January 2025 and 2026 procedure estimates, which the Q4 2024 and Q4 2025 releases' own outlooks replace on the day the year becomes
+  current.
+- **Leak scan** (`--from 2022-01-01`, 258 models): 12 hits in 122,958 (model, later token) pairs, all benign: the builder's own wording
+  "FYnn income from operations on revenue, as reported" on the dates a Q4 print extends the history (the next vintage carries the same
+  words), and 2011's diluted shares restated by both splits (40.2 x 9 = 361.8 million), equal to a later quarter's count; positive control
+  258 of 258. **Forward references:** 0 in 85 facts. **Self-text scan** (`--from 2022-01-01 --allow IS Ks MD&A USD`): 0 misses in 723
+  tokens (its first run caught "IP" in the Q4 2021 print's note, whose release names "intangible asset charges", and "GLP" in the
+  FY2021-FY2022 GLP1 note; both reworded before any outcome).
+- **Firewall:** FIREWALL_LINE
+
+Seen in the build (method behaviour, not tuned). The window holds Intuitive Surgical's own 2012-2026 multiples on its last full year's
+GAAP EPS, a median rising from 42x to 59x as the low-multiple 2012-2016 years leave:
+- **RICH 218, CHEAP 35, FAIR 5 of 258 dates;** legacy tier AVOID 180, BUY 33, WATCHLIST 25, ACCUMULATE 20.
+- **FY21E $2.94** (2022-01-07, 2022-01-14): RICH at 105-110x, FY2020's COVID-year EPS.
+- **FY22E $4.66** (2022-01-21 to 2023-01-20, 53 dates): RICH on 52 at 39-66x; CHEAP on 2022-06-17 (41x, the 37th percentile against a
+  43x median), as Q1 2022's growth slowed and the price fell.
+- **FY23E $3.65** (2023-01-26 to 2024-01-19, 52 dates) and **FY24E $5.03** (2024-01-25 to 2025-01-17, 52 dates): RICH on all at 62-118x
+  (the 76th-100th percentile), FY2022's lower EPS (the strategic investment losses, the higher tax rate) pricing 2023.
+- **FY25E $6.42** (2025-01-24 to 2026-01-16, 52 dates): RICH on all at 67-93x.
+- **FY26E $7.87** (2026-01-23 to 2026-12-11, 47 dates): RICH on 8 to 2026-03-06, then FAIR on 5 and CHEAP on 34 at 43-61x against a
+  59x median (the 9th-57th percentile), BASE on +18.5% to +23.0% quarterly growth.
+
+How far each call moves the classes (the 258 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_isrg_2226.py`; no outcome consulted):
+- **every data signal at its XBULL value:** 52 classes (25 RICH to FAIR, 22 RICH to CHEAP, 5 FAIR to CHEAP); **at its BEAR value:** 11
+  (5 FAIR and 2 CHEAP to RICH, 4 CHEAP to FAIR): the frozen rule-T bands;
+- **a five-year P/E window:** 46 classes (22 RICH to FAIR, 19 RICH to CHEAP, 5 FAIR to CHEAP), 92 tiers;
+- **the procedure growth estimates read as the year's revenue guide** (the 2014-2017 call): 13 classes (7 CHEAP to FAIR, 5 FAIR to RICH,
+  1 CHEAP to RICH), 28 tiers;
+- **the non-GAAP gross margin outlooks read as a guided margin step on the GAAP operating margin** (a mixed basis, tested for scale): 2
+  classes, 7 tiers;
+- **GAAP FY2012-FY2013** (the 2014-2017 call): 4 tiers, no class; **no net buyback term:** 1 tier;
+- **the quarter estimates unused** and **the Q3 2026 print without its litigation charges:** no class, no tier; **GLP1 off the watch
+  list:** no class (text only, by construction).
+
+Judgement calls that could carry hindsight:
+- the frozen rule-T bands (over 1997-2006, start-up years in) and the signal choice, made by the 2008-2009 builder who knows these years
+  (at XBULL 52 classes move);
+- FY2021-FY2025 at GAAP, as no filing prints a year excluding only its one-offs and every year passes the one-off tests (the company's
+  non-GAAP EPS, which also removes recurring share-based compensation, was not tested: the sheet does not carry it);
+- GLP1 read as in scope through its scope's diabetes devices and the 10-Ks' bariatric surgery words, and on the watch list from the
+  FY2023 10-K (text only); GENAI out of scope;
+- the January quarter estimates read as guides (no class), the procedure growth estimates and the non-GAAP cost outlooks display only (13
+  and 2 classes the other way);
+- the Q3 2026 litigation charges and the 2026 tariff refunds left in the prints as reported (no class);
+- DURABLE rather than CYCLICAL (label only), as no 10-K calls the business cyclical;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
+
 ## XEL (Xcel Energy Inc.): the ninety-second ticker, in staging, 2008-2009
 
 The XEL series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
