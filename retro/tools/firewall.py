@@ -4400,12 +4400,15 @@ try:
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
                  # (SRE 2010-2013) the later vintage's cloud reading and recast note
                  theme_quotes={"CLOUD_absent": "PLANTED"}, vintage_note="PLANTED",
-                 # (SRE 2014-2017) the later vintage's reading of each theme live from 2015
-                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+                 # (SRE 2014-2017) the later vintage's reading of each theme live from 2015; (SRE 2018-2021) EV and CRYPTO too
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})
         for y in sorted({g["fy"] for g in f["eps_guides"] + f["guide_words"] + f["segment_ranges"] if g["published"] < cutoff}
                         | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                     "quote": "PLANTED", "note": "PLANTED"})
+            # (SRE 2018-2021) a later GAAP range, the guide once a basis statement voids the year's adjusted range
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.03, 0.04],
+                                    "quote": "PLANTED", "note": "PLANTED", "basis": "GAAP"})
             # (SRE 2010-2013) a later statement that the year's range leaves a business's results out
             f.setdefault("basis_statements", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
                                                          "quote": "PLANTED", "what": "PLANTED", "note": "PLANTED"})

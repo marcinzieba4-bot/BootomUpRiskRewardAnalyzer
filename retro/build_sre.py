@@ -46,6 +46,16 @@ expenses, are display only from the Q4 2014 release ('basis_statements'), so FY1
 where a quarter's adjusted figure leaves them out (the 2015 quarters and Q1 2016); SDG&E's and SoCalGas's adjusted earnings where the
 release prints either; ECOMMERCE, STREAMING and ENERGY_TRANSITION (from 2015) read on each vintage 10-K's words, all out of scope.
 
+From 2018 (retro/README.md, "SRE 2018-2021"): the same EPS rule, the company's adjusted EPS in every vintage (2017 $5.42, 2018
+$5.57, 2019 $6.78, 2020 $8.03; Sempra Energy's adjusted earnings keep the South American businesses' results until their 2020 sale);
+the adjusted ranges are the guides while every excluded item is a listed one-off (the Q2 2019 range's exclusion of a potential wildfire
+fund charge read as an assumption); from the Q1 2021 release the adjusted measures also leave out the foreign currency and inflation
+effects and the unrealized commodity derivative marks, recurring marks, so the 2021 adjusted ranges are display only ('basis_statements')
+and the GAAP ranges the same releases publish are the guides ('basis': 'GAAP'), and the 2021 prints' EPS is as reported; the 2018-2020
+prints' EPS at the company's adjusted figures (a quarter whose reconciliation lists no item at its GAAP EPS); EV and CRYPTO read on each
+vintage 10-K's words, out of scope. Oncor (from 2018-03-09, equity method), the South American businesses (discontinued from 2019, sold
+2020), the 2018 equity and preferred issues, the IEnova exchange offer and the KKR minority sale are in the figures as published.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted during the session; the two released on a Friday
 (2008-05-02, 2009-07-31) date their own week and meet that day's close (the SCHW rule).
@@ -56,6 +66,7 @@ Usage
   python3 retro/build_sre.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_sre.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_sre.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_sre.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_sre.py 2008-05-02
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SRE/<AS_OF>
 """
@@ -92,7 +103,8 @@ RAW_KEYS = {"rev_m", "rev_prior_m", "urev_m", "urev_prior_m", "pti_m", "pti_prio
             # quarters' figures excluding only listed one-offs (the ACN rule)
             "eps_adj", "eps_adj_prior", "util_adj_m", "util_adj_prior_m"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
-GUIDE_OPTIONAL = {"note"}           # (SRE 2010-2013) the reading of a range given with an item excluded
+GUIDE_OPTIONAL = {"note",           # (SRE 2010-2013) the reading of a range given with an item excluded
+                  "basis"}          # (SRE 2018-2021) 'GAAP': a GAAP range, the guide once a basis statement voids the year's adjusted range
 # Yahoo's SRE series records one factor, the 2023-08-22 two-for-one split, after every built date (the price as traded is Yahoo's close
 # times it); the builder refuses a date on or after any factor until it is encoded (no split record is in the fact sheet)
 YAHOO_FACTORS = {"2023-08-22": 2.0}
@@ -241,15 +253,20 @@ def build(as_of, facts, raw, spx, engine, out):
     # Commodities in 2010) makes the range display only, and the last full year's EPS stands (the D 2008 encoding)
     stated = [b for b in facts.get("basis_statements", []) if b["published"] <= as_of and b["fy"] == cur_fy]
     unused = egs[-1] if egs and stated else None
+    gaap_used = None
     if unused:
-        egs = []
+        # (SRE 2018-2021) a GAAP range of the year stands once the adjusted range is voided (the PCG 2020, SYK and UNH rule)
+        gaap = [g for g in egs if g.get("basis") == "GAAP"]
+        egs = gaap
+        if gaap:
+            unused, gaap_used = None, stated[-1]
     if egs:
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
         how = f"the {eg['doc']}'s EPS guidance ${money(lo)}-{money(hi)}, midpoint"
         eps_label = f"{fy_e}: EPS guide (GAAP, diluted), {how} = ${money(eps_now)}"
-        guide_ids = [eg["source"]]
+        guide_ids = [eg["source"]] + ([gaap_used["source"]] if gaap_used else [])
     else:
         eg = None
         eps_now = eps_hist[last_fy]
@@ -272,6 +289,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      if eg else
                      f"EPS guidance ${money(unused['eps_guide'][0])}-{money(unused['eps_guide'][1])} from the {unused['doc']}, display "
                      f"only: '{stated[-1]['quote']}' ({stated[-1]['source']}): {stated[-1]['note']}" if unused else "no EPS guide for the year")
+                  + (f"; the year's adjusted range is display only from the {gaap_used['doc']}: '{gaap_used['quote']}' "
+                     f"({gaap_used['source']}): {gaap_used['note']}" if gaap_used else "")
                   + "".join(f"; words, no field (the last numeric range stands): '{w['quote']}' ({w['source']})" for w in words)
                   + "".join(f"; a segment component, display only: '{x['quote']}' ({x['source']})" for x in seg_r))
     margin_guided = False                          # no margin guide: no guided step
@@ -322,8 +341,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (SRE 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION join from 2015, each read on the vintage 10-K's own words (theme_reads)
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
-    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 6)], (as_of, "a live theme needs its scope reading for SRE first", live)
+    # (SRE 2018-2021) EV (from 2020-01-01) and CRYPTO (from 2020-10-21) likewise
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    assert [k for _, k, _ in live] in [order[:n] for n in range(1, len(order) + 1)], \
+        (as_of, "a live theme needs its scope reading for SRE first", live)
     assert len(live) <= 2 or all(k in h.get("theme_reads", {}) for _, k, _ in live if k != "OFFSHORE"), \
         (as_of, "a theme live from 2015 needs the vintage's reading")
     stage, watch, factors = "none", [], []
