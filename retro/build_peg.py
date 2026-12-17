@@ -48,6 +48,12 @@ the one-off tests on its Q4 release's listed items at their most adverse bounds)
 statement of operations' three years; every operating guide still on the NDT/MTM basis (no field); from the Q1 2019 10-Q the dividend is
 the statement of stockholders' equity's; EV (2020-01-01) and CRYPTO (2020-10-21) join the live themes read on each vintage's own 10-K
 ('theme_reads'), out of scope with the other five.
+(PEG 2022-2026) The FY2021-FY2025 10-Ks are five more vintages (each reserves Item 6: three statement years, the rest carried); FY2021 is
+a GAAP loss ($(1.29), the PSEG Fossil sale's impairment), excluded as the latest year and then a gap ('eps_excluded' on the vintage,
+'excluded' on the Q4 print's year), its own days out of the P/E window ("ex-FY21"); FY2022-FY2025 are GAAP, each kept by the one-off tests;
+every operating guide still on the NDT/MTM basis (no field); from the Q1 2022 release the frozen PSEG Power earnings signal reads the
+merchant column that holds PSEG Power (CFIO, then PSEG Power & Other); EPS growth over a year-ago $0.00 (Q1 2023) is n/m (None, BASE);
+GENAI (2022-11-30) and GLP1 (2023-08-08) join the live themes read on each vintage's own 10-K, out of scope with the other seven.
 The kind is DURABLE: no PSEG 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 energy holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -64,6 +70,7 @@ Usage
   python3 retro/build_peg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_peg.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_peg.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_peg.py --weekly 2022-01-03 2026-12-11
   python3 retro/build_peg.py 2008-02-05
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PEG/<AS_OF>
 """
@@ -98,6 +105,7 @@ RAW_KEYS = {"rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "power_m", "power_prio
             "eps_op_q_prior", "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "rows",
             "normalization_note"}
+FYA_OPT = {"excluded"}                      # (PEG 2022-2026) a year excluded (FY2021, a GAAP loss): its reason
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "basis_recurring"}
 
 
@@ -151,11 +159,13 @@ def check_print(p):
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g1(r["rev_prior_m"], r["rev_m"]), "opm": mg(r["oi_m"], r["rev_m"]),
             "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "power_pct": g1(r["power_prior_m"], r["power_m"]), "pseg_pct": g1(r["pseg_prior_m"], r["pseg_m"]),
-            "eps_q": e, "eps_q_prior": e0, "eps_pct": g1(e0, e), "diluted_shares_m": r["dil_sh_m"]}
+            "eps_q": e, "eps_q_prior": e0, "eps_pct": None if e0 == 0 else g1(e0, e), "diluted_shares_m": r["dil_sh_m"]}
+    # (PEG 2022-2026) EPS growth over a year-ago $0.00 (Q1 2023 against Q1 2022) is n/m: None, which the engine scores BASE (n/r)
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (p[k] is not None and v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
-        assert p["q"] == 4 and set(p["fy_actual"]) == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and FYA_KEYS <= set(p["fy_actual"]) <= FYA_KEYS | FYA_OPT and p["fy_actual"]["fy"] == p["fy"], (
+            p["quarter"], "fy_actual")
 
 
 def on_basis(facts, as_of):
@@ -241,7 +251,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = copy.deepcopy(vintages[-1])
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in public if guide_fy(p) >= first_fy]
@@ -253,7 +263,10 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] not in reported(h):
             y = str(a["fy"])
             keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
-            h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], y: a["eps_normalized"]}),
+            if a.get("excluded"):                  # (PEG 2022-2026) a year excluded (a GAAP loss): a gap with its reason (the AEP rule)
+                h["eps_excluded"] = keep({**h.get("eps_excluded", {}), y: a["excluded"]})
+            h.update(fy_label=a["fy_label"],
+                     eps_normalized=keep({**h["eps_normalized"], **({} if a.get("excluded") else {y: a["eps_normalized"]})}),
                      eps_gaap=keep({**h["eps_gaap"], y: a["eps_gaap"]}),
                      revenue_usd_b=keep({**h["revenue_usd_b"], y: a["revenue_usd_b"]}),
                      eps_published=keep({**h["eps_published"], y: p["published"]}),
@@ -346,9 +359,12 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
-    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    excluded = {int(k) for k in h.get("eps_excluded", {})}       # (PEG 2022-2026) an excluded year's own days leave the window
+    gone = sorted({fy(d) for d in window} & excluded)
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window = [d for d in window if fy(d) not in excluded]
+    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -365,7 +381,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # (PEG 2010-2013) CLOUD, live from 2012-10-30, is read on the vintage's own 10-K ('theme_reads'); (PEG 2014-2017) so are ECOMMERCE
     # (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12); any other live theme is refused
     # (PEG 2018-2021) and EV (2020-01-01) and CRYPTO (2020-10-21)
-    READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    # (PEG 2022-2026) and GENAI (2022-11-30) and GLP1 (2023-08-08)
+    READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert [k for _, k, _ in live] == READ[:len(live)], (as_of, "a live theme needs its scope reading for PEG first", live)
     assert len(live) == 1 or set(h.get("theme_reads", {})) >= {k for _, k, _ in live}, (as_of, "a live theme needs the vintage's reading")
     stage, watch, factors = "none", [], []
@@ -373,6 +390,10 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no theme in the registry is live for an energy holding company on this date; none has dated evidence"
     key_tail = ("PSEG Power carries most of the operating earnings, PSE&G most of the\n"
                 "  rest; the bear needs the merchant fleet's prices to give way.")
+    if (latest["fy"], latest["q"]) >= (2021, 4):   # (PEG 2022-2026) the Fossil sale completed: PSE&G is most of the earnings
+        key_tail = ("PSE&G carries most of the operating earnings since the Fossil sale,\n"
+                    "  PSEG Power & Other (the nuclear fleet) the rest; the bear needs the\n"
+                    "  regulated returns or the fleet's prices to give way.")
     why = h["why"] + (f"; no disruption theme in the registry is live for an energy holding company on this date (OFFSHORE is scoped "
                       f"to '{live[0][2]}'), so the watch list is empty")
     if len(live) > 1:                              # (PEG 2010-2013) each live theme's reading on the vintage's own 10-K
@@ -419,6 +440,7 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
+    first_excl = "; ".join([x for x in [first_excl] if x] + [t for _, t in sorted(h.get("eps_excluded", {}).items())])   # (PEG 2022-2026)
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     basis_txt = (f" (per-share figures in this text before the {latest['split_ratio']:g}-for-1 split)" if latest["split_ratio"] != 1 else "")
     activity = (f"Activity: {rev_note}; {latest['seg_note']}; EPS {latest['eps_note']}{basis_txt}")

@@ -66134,6 +66134,200 @@ Judgement calls that could carry hindsight:
 - each earnings 8-K dated by its acceptance time and the Friday models that hold a release (untested);
 - the frozen rule-T thresholds (1 class at the extremes), and the signal and theme labels (DURABLE).
 
+### PEG 2022-2026: GAAP still, FY2021 a loss and a gap, the merchant column read as CFIO and PSEG Power & Other, every operating guide on the NDT/MTM basis, GENAI and GLP1 read
+
+The coordinating session asked for 2022-2026 ("find newest code. do retrospective analysis for PEG, 2022-2026. same rules as before"),
+from its branch `claude/peaceful-goodall-nfkhoa` (4256ddb2c4, "Merge PEG 2018-2021", 88 tickers); nothing else was merged in. PEG's last
+range. Built in a new session without opening the 2008-2021 outcomes, SERIES.md or FINDINGS.md before this range's models were built and
+committed. AEP's, D's, PCG's, ETR's, NEE's, SO's and EIX's sections were read for method encodings only (the loss rule's gap and its "ex-FY"
+window of AEP, MU, NEM and MMM; the three statement years of a 10-K without Item 6; the ETR, EIX and AEP readings of GENAI and GLP1 for an
+electric utility); DTE, DUK, EXC, SRE and WEC, built at the same time, are separate. Any PEG profile in `data/business_profiles.json`,
+`scripts/quality_classify.py`, `reports/*.json` and any live model at the repository root are 2026 analyses and were not opened. Every
+judgement call below was decided before any 2022-2026 outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py index 788784 DIR
+python3 retro/tools/edgar.py fetch 788784 DIR --from 2021-12-01 --to 2026-12-11 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 788784 DIR --acc 0000930413-07-001699 0000930413-09-001045 0000950117-04-000500   # for selftext.py only
+python3 -I retro/generators/peg/gen_peg_2226.py --filings DIR --facts-in <the 2008-2021 sheet>   # -> retro/facts/PEG.json
+python3 -I retro/tools/verbatim.py DIR/checklist_peg_2226.json                                     # 440/440
+python3 retro/build_peg.py --weekly 2008-01-01 2009-12-31                                          # the 731 earlier models,
+python3 retro/build_peg.py --weekly 2010-01-04 2013-12-31                                          #   byte-identical
+python3 retro/build_peg.py --weekly 2014-01-06 2017-12-31
+python3 retro/build_peg.py --weekly 2018-01-01 2021-12-31
+python3 retro/build_peg.py --weekly 2022-01-03 2026-12-11                                          # 258 dates, 2022-01-07 .. 2026-12-11
+for d in staging/retrospective/PEG/202{2,3,4,5,6}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/peg/controls_peg.py --from 2022-01-01 --to 2026-12-11 --start 2022-01-01 --end 2026-12-11
+python3 retro/generators/peg/sens_peg_2226.py SCRATCH
+for c in 2022-01-08 2022-02-24 2022-02-25 2022-05-03 2022-11-14 2022-11-30 2023-02-22 2023-05-02 2023-08-08 2023-12-20 2024-02-27 \
+         2025-02-26 2026-02-27 2026-11-02 2026-12-12; do python3 retro/tools/firewall.py $c PEG; done
+```
+
+`<the 2008-2021 sheet>` is `git show 4256ddb2c4:retro/facts/PEG.json`. The `run` loop rebuilds `staging/retrospective/index.json` after
+every date (about 45 seconds each); the session ran `retro_tool`'s own `cmd_run` on the 258 folders in one process with the index rebuilt
+once at the end (the same checks; nothing else differs).
+
+**A full-data batch.** On 2026-12-17 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name (no contact address); Yahoo
+answered without a 429 and its PEG series records no split or distribution factor after 2008-02-05 (asserted by the builder on every date).
+Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Items 2.02
+and 7.01, exhibit 99: the headline and guidance lines, the operating earnings definition, the consolidating statements of operations for the
+quarter and the year-ago quarter (and for a Q4 the two years), the "Consolidated Operating Earnings (non-GAAP) Reconciliation" and its
+footnotes); PSEG's statements of operations, of stockholders' equity and of cash flows and the segment note's operating revenues in the
+FY2021-FY2025 10-Ks, each 10-K's whole text searched for the words the "why" and the theme readings need (cyclical, cloud, offshore,
+e-commerce, online, streaming, electric vehicle, EV, crypto, blockchain, bitcoin, digital currency, artificial intelligence, AI, generative,
+machine learning, GLP-1, obesity, weight loss, data center, reserves, mine, refinery, climate change); PSEG's condensed statement of
+stockholders' equity in the fifteen 10-Qs of Q1 2022 to Q3 2026 (the dividend line); and every Item 7.01 and 8.01 8-K of the range, each
+exhibit scanned for an EPS range. **Not read:** the 10-Qs beyond that statement, the subsidiary registrants' sections, the proxy
+statements, the calls and webcasts, the releases' slide exhibits (99.1), and the 5.02, 5.03 and 5.07 officer, bylaw and meeting 8-Ks beyond
+their items. The sheet is generated by `gen_peg_2226.py` from the converted rows, appending to the 2008-2021 sheet (every earlier source id
+and fact asserted unchanged; the new ids are `PG134`-`PG175`); each figure is read from its own labelled row under PSEG's own heading, every
+rate, margin and change is computed, every quotation asserted in its own filing (440/440 with `verbatim.py`). Decided on 2026-12-17,
+before any 2022-2026 PEG outcome was computed:
+
+- **EPS: GAAP diluted EPS every year, as from 2009** (no discontinued operations in the range; the generator asserts no release and no
+  statement of operations mentions one). Every release still defines non-GAAP operating earnings as excluding "the impact of returns
+  (losses)" (from the Q1 2023 release "gains (losses)") "associated with the Nuclear Decommissioning Trust (NDT), Mark-to-Market (MTM)
+  accounting and material one-time items" (from the Q4 2023 release "other material infrequent items"), recurring marks among them, so no
+  filing publishes a year excluding only one-offs.
+  - **FY2021 is a GAAP loss, $(1.29)** (the Q4 2021 release of 2022-02-24 and the FY2021 10-K: "a PSEG Power pre-tax impairment loss of
+    approximately $2.7 billion, taken in connection with the Fossil sale"), so it has no P/E and is **excluded as the latest year and then a
+    gap** (the MU, NEM, LYB, MMM and AEP loss rule; `eps_excluded` on each vintage while it is among the ten years, `excluded` on the Q4 2021
+    print's year, new in `build_peg.py`): its own days leave the P/E window ("10-yr ex-FY21") and FY20's $3.76 stands for FY2022E (52
+    dates). Kept at the company's operating $3.65 instead, 36 classes move (below).
+  - FY2022 $2.06, FY2023 $5.13, FY2024 $3.54 and FY2025 $4.22 are GAAP, each kept by the AAPL FY2002 test and its mirror on its Q4
+    release's listed reconciling items other than the NDT and MTM lines, run at their most adverse bounds as in 2018-2021
+    (`one_off_test`): FY2022 the plant retirements, dispositions and impairments $(31) million and lease activity $(78) million pre-tax
+    against $1,031 million; FY2023 the pension settlement charges $(338) million (the "lift-out"), lease $(7) million and the exit incentive
+    program $(29) million against $2,563 million; FY2024 a $4 million lease benefit; FY2025 no item but the NDT and MTM lines. The years'
+    swings are the MTM marks as published (FY2022 $635 million of pre-tax MTM losses, FY2023 $1,334 million of gains), read as recurring:
+    at the company's operating EPS (FY22 $3.47, FY23 $3.48, FY24 $3.68, FY25 $4.05) 36 classes move.
+  - BEAR is FY2016's -47.0%/yr while 2016 is among the ten years (to the FY2024 vintage), then FY2024's -31.0%/yr (against FY2023's $5.13)
+    from the FY2025 10-K; growth is measured only between years in the history, so FY2022 is never set against FY2020 across the gap.
+- **The 10-Ks reserve Item 6** ("ITEM 6. [RESERVED]", asserted), so each vintage takes the statement of operations' three years
+  (revenue, diluted EPS, diluted shares) and carries the rest from the latest earlier vintage (as for FY2020), its dividend the statement of
+  stockholders' equity's "Cash Dividends at $X per share on Common Stock" for its year ($2.04, $2.16, $2.28, $2.40, $2.52); the ten fiscal
+  years to the latest one. No year is restated.
+- **A Q4 print extends the history only where a weekly date falls before its 10-K**: every Q4 release of the range came before the open
+  and its 10-K the same evening (or, for Q4 2021, 17:12 ET the same day), each 10-K public by the next weekly date, so the extension is inert
+  (the controls show it); the Q4 2021 print's year carries its exclusion all the same.
+- **Current-FY EPS: the last full year's EPS on every date.** Every 2022-2026 range is non-GAAP operating EPS on the NDT/MTM basis (FY2022
+  $3.35-3.55, then $3.40-3.50; FY2023 $3.35-3.55 from the investor-materials 8-K of 2022-11-14, then $3.40-3.50; FY2024 $3.60-3.70 from the
+  8-K of 2023-12-19, then $3.64-3.68; FY2025 $3.94-4.06, then $4.00-4.06; FY2026 $4.28-4.40), each carrying its filing's definition
+  (`basis_recurring`), so none gives a field (the D `basis_statements` rule, as since 2009): FY20's $3.76 (FY2021 a gap) for the 52 FY2022E
+  dates after the 7 of January-February 2022, then FY22's $2.06, FY23's $5.13, FY24's $3.54 and FY25's $4.22, each from its 10-K. Every
+  release of the range states PSEG "is unable to reconcile this non-GAAP financial measure to the most directly comparable GAAP financial
+  measure" (no GAAP range in any filing). No filing withdraws a range.
+- **Prints.** As since the Q1 2009 release: EPS growth on GAAP (`eps_basis` "reported"), the subsidiaries' earnings their net income from the
+  release's consolidating statement, revenue and the operating margin from it, each quarter against the year-ago quarter as that release
+  shows it. **The merchant column changes** (the batch's own encoding call): "PSEGPower" in the Q4 2021 release, then "Carbon-Free,
+  Infrastructure & Other (CFIO)" through the Q4 2022 release and "PSEG Power & Other" from the Q1 2023 release, each footnoted "Includes
+  activities at PSEG Power, Energy Holdings, PSEG Long Island and the Parent." (2022; from the Q4 2022 release "..., PSEG Services
+  Corporation and the Parent."), quoted in each print's note; the frozen PSEG Power earnings signal reads that column, the one holding PSEG
+  Power (the HON and D successor reading, new in `gen_peg_2226.py`'s column locator), each quarter against the release's recast year-ago
+  column (`seg_basis` names it; as n/r instead, 12 classes move). The engine's signal label stays "PSEG Power earnings growth". The
+  shares and per-share net income come from the reconciliation, asserted equal to net income over the shares to a cent (Q1 2022's $2 million
+  net loss is printed $0.00, "less than $0.01 per share"); **EPS growth over a year-ago $0.00 is n/m** (the F rule): the Q1 2023 print's is
+  None, which the engine already scores BASE and prints n/r (`check_print` now derives it so; 13 dates). Large rates as published: the
+  merchant column Q3 2022 +85.4% and Q1 2023 +256.6% (MTM gains against 2022's losses), Q4 2024 -136.1%, Q3 2026 -221.5%; GAAP EPS Q2 2023
+  +353.8%, Q3 2024 +285.2%.
+- **Release timing.** Every earnings 8-K of the range was accepted before the open (08:30-09:03 ET), so each print counts from its own day
+  and the week's model is the next trading day (the existing rule). The Q1 2024 release prints "Three Months ended" (lower case), read by
+  the locator.
+- **No revenue or margin guide in numbers** (the releases' PSE&G and PSEG Power & Other net income and operating earnings forecasts are
+  components, display only, and the 5% to 7% long-term growth rate is words), so BASE is the latest quarter's revenue growth plus the
+  buyback, as before (-26.5% Q1 2024 to +62.3% Q1 2023: the Fossil sale and the MTM marks in operating revenues, as published).
+- **Dividends:** each 10-Q's statement of stockholders' equity, "Cash Dividends at $X per share on Common Stock" in its first block, the
+  quarter's three months (asserted by the block's balance dates): $0.54 (2022), $0.57, $0.60, $0.63 and $0.67 (2026); the 10-Ks' years
+  between. The "$500 million share repurchase program" the 2022 releases name reaches BASE through the diluted shares only.
+- **The PSEG Fossil sale** (completed, as the Q4 2021 release of 2022-02-24 states) and the other dispositions are in the figures as
+  published (no discontinued operations); pro forma figures unused.
+- **Groups:** the segment note's operating revenues by its own header: PSE&G against the rest (PSEG Power & Other and eliminations, net),
+  display only.
+- **Durability and themes.** DURABLE: no FY2021-FY2025 10-K uses the word cyclical (asserted). The "why" quotes each 10-K's first "We are
+  an energy company ..." or "We are a public utility holding company ..." sentence (from the FY2022 10-K: "We are an energy company
+  consisting primarily of a regulated electric and gas utility and a nuclear generation business.") and "As a holding company, our
+  profitability depends on our subsidiaries' operating results.". **GENAI (live 2022-11-30) and GLP1 (2023-08-08) join** the seven themes
+  read on each vintage's own 10-K (`theme_reads`; the builder now accepts the nine in their registry order and refuses any other); every
+  vintage carries all nine readings, all out of scope, so the watch list stays empty:
+  - GENAI: PSEG sells electricity and gas, no software seats, IT services, professional information or content; the FY2021-FY2022 10-Ks have
+    no AI words, the FY2023-FY2025 10-Ks' are a cybersecurity risk ("may be generated or enhanced through the use of Artificial Intelligence
+    (AI)"), a technology PSEG and its vendors adopt, and (FY2023-FY2025) data centers as electric load, quoted (the ETR, EIX and AEP reading).
+  - GLP1: no GLP-1, obesity or weight-loss words in any 10-K (asserted); PSEG sells no snack, beverage or device.
+  - CRYPTO: the FY2024-FY2025 10-Ks' one crypto word is "Post-Quantum Cryptography" (encryption, among the AI words; asserted), never a
+    cryptocurrency.
+  - ECOMMERCE: no e-commerce words; the FY2024-FY2025 10-Ks' one "online" is generating units "placed online" (asserted), quoted.
+  - CLOUD: PSE&G's "Energy Cloud" metering program, the CISO's "Certificate of Cloud Security Knowledge" (FY2023) and attacks enhanced
+    through AI "and/or cloud-based infrastructure" (FY2024-FY2025), every cloud word one of the three (asserted).
+  - OFFSHORE (scoped to IT services): every offshore word is offshore wind or its transmission (PSEG's former Ocean Wind interest, the
+    state's and PJM's solicitations), power generation; the FY2025 10-K has none.
+  - EV: PSE&G's own Clean Energy Future EV program and EV adoption as electric load, quoted; STREAMING: no words.
+  - ENERGY_TRANSITION out of scope, as since 2015: PSEG holds no oil, gas or coal reserves, mine or refinery of its own (asserted); each
+    10-K's stranded natural gas assets sentence (FY2021-FY2024) or "We are subject to physical, financial and transition risks related to
+    climate change ..." (FY2025) is quoted (text only; the theme strands reserves and refining, not a gas utility's pipes).
+- No name, listing, split or distribution changes. Nothing joins the anachronism list.
+- **Adds nothing:** the Item 7.01 8-Ks of 2022-11-10 (no exhibit), 2023-03-09, 2023-10-10, 2024-01-03, 2024-03-04, 2024-10-07, 2024-11-08,
+  2026-07-01 and 2026-11-06 (each range one a release or an earlier 8-K states for the same year, or none); the 8.01 debt, financing and
+  dividend 8-Ks.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates, with no warning.**
+- **Controls** (`controls_peg.py`, in memory): 89 controls, 44 change the first weekly date on or after their publication and 45 are inert,
+  none changes an earlier date. The inert ones are every guide's +$0.10 and every later guide's basis drop of a year whose first guide keeps
+  its basis (no guide gives a field), and the five Q4 full-year actuals (each 10-K public by the next weekly date; FY2021's excluded anyway).
+  The 2008 split's ratio set to 3 is refused on all 258 dates. (The controls ran before a guide title was reworded, below; titles are text.)
+- **Leak scan:** 0 hits in 90,804 pairs; the latest print shows a token of its own in 258 of 258 models. **Forward references:** 0 in the
+  104 new dated facts (a first draft's guide title, "8-K of 2023-12-19 (2024 guidance)", named its guide's year; renamed "(guidance
+  initiation)" before any outcome and the 52 models it reaches rebuilt and re-run). **Self-text scan:** 0 misses of 1,301 tokens (with the
+  FY2006 and FY2008 10-Ks and the Q4 2003 release added for the carried words, and GLP allowed as a theme name).
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte; the shared code is untouched but for the firewall tool's PEG plant
+  (a planted excluded year on the later vintage and the planted print's year) and usage line.
+- **Firewall** (run serially after the set-up, build and validation were committed): it passes at all 15 cutoffs above (the first week after the first built
+  date, the Q4 2021 print and its 10-K, the Q1 2022 print (the CFIO column), the 8-K of 2022-11-14, GENAI's live date, the FY2022 10-K, the
+  Q1 2023 print (EPS n/m), GLP1's live date, the 8-K of 2023-12-19, the FY2023-FY2025 10-Ks, the Q3 2026 print and 2026-12-12: 732 to 989
+  dates each), 0 files changed and no planted text. The plant is the 2018-2021 one with a planted excluded year on the later vintage and on
+  the planted print's year.
+
+Seen in the build (method behaviour, not tuned). PSEG's ten-year window, 2021's days left out, holds 2012-2025's multiples, its median
+rising from 14.2x to 18.3x:
+- **Totals: RICH 177, FAIR 62, CHEAP 19.** Legacy tiers: AVOID 146, WATCHLIST 93, ACCUMULATE 19.
+- **FY20's $3.76 for FY2021E** (2022-01-07 to 2022-02-18, 7 dates; the latest print Q3 2021): RICH (17.2-17.8x).
+- **FY20's $3.76 for FY2022E** (2022-02-25 to 2023-02-17, 52 dates, FY2021 a gap): FAIR 24, RICH 21, CHEAP 7 (14.3-19.6x); CHEAP on
+  2022-02-25 and 2022-03-11 while BASE carries Q4 2021's +27.2% revenue growth and on 5 dates of November-December 2022 on Q3 2022's +19.4%.
+- **FY22's $2.06** (2023-02-22 to 2024-02-23, 53 dates): RICH 40, FAIR 13 (27.4-31.6x, the 79th-94th percentile).
+- **FY23's $5.13** (2024-02-27 to 2025-02-21, 52 dates): RICH on all (12.0-18.4x, the 11th-71st percentile), as BASE takes Q4 2023's
+  -17.0% and Q1 2024's -26.5% revenue growth and the history's buyback term is flat.
+- **FY24's $3.54** (2025-02-26 to 2026-02-20, 52 dates): RICH 38, FAIR 14 (22.0-25.1x).
+- **FY25's $4.22** (2026-02-27 to 2026-12-11, 42 dates): RICH 19, CHEAP 12, FAIR 11 (15.9-20.4x against an 18.0-18.3x median); CHEAP on
+  12 dates of March-July 2026 on Q4 2025's +18.3% and Q1 2026's +19.4% revenue growth.
+
+How far each call moves the classes (`sens_peg_2226.py`, the 258 dates rebuilt with one encoding changed and classified offline with
+`retro_tool`'s own classifier; no outcome consulted):
+- the operating guides used as fields (the recurring-basis rule not applied): 87 classes (RICH to FAIR 39, FAIR to CHEAP 35, CHEAP to FAIR
+  7, FAIR to RICH 6) and 84 tiers: the largest EPS-side call;
+- every data signal at its BEAR value: 81 classes (FAIR to RICH 62, CHEAP to RICH 19); at its XBULL value: 45 (RICH to FAIR 35, RICH to
+  CHEAP 10); no tier either way;
+- a five-year P/E window: 79 classes (FAIR to CHEAP 48, RICH to FAIR 30, RICH to CHEAP 1) and 83 tiers;
+- operating EPS throughout (the 2009-2025 history at the company's operating figures, FY2021 kept at $3.65, every guide a field): 60
+  classes and 151 tiers;
+- FY2021 at the company's operating $3.65 instead of a gap: 36 classes (CHEAP to FAIR 17, FAIR to RICH 12, RICH to CHEAP 6, RICH to FAIR
+  1) and 34 tiers;
+- FY2022-FY2025 at the company's operating EPS (the NDT and MTM marks read as one-offs, FY2021 still a gap): 36 classes and 76 tiers;
+- the PSEG Power signal n/r from Q1 2022 (CFIO and PSEG Power & Other not read as its successor): 12 classes, no tier;
+- the prints' EPS signal on operating EPS: no class, no tier.
+
+Judgement calls that could carry hindsight:
+- GAAP every year with the NDT fund's and MTM results read as recurring, so the MTM-driven swings (FY22 $2.06, FY23 $5.13) set the history,
+  the multiples and BEAR (FY2022-FY2025 at operating EPS: 36 classes; operating throughout: 60);
+- no 2022-2026 guide used, as every range is on the NDT/MTM basis (87 classes, the largest call);
+- FY2021 excluded as a loss and a gap rather than kept at an operating figure without the Fossil impairment (36 classes);
+- the CFIO and PSEG Power & Other column read as the frozen PSEG Power signal (12 classes as n/r), and Q1 2023's EPS growth as n/m;
+- GENAI, ENERGY_TRANSITION, EV and CLOUD read as out of scope for a utility holding company whose 10-Ks name AI as a cyber risk, data
+  centers as load, stranded gas assets, its own EV program and an "Energy Cloud" (untested: the watch list carries no factor for PSEG);
+- each earnings 8-K dated by its acceptance time (untested), and the frozen rule-T thresholds (81 and 45 classes at the extremes), and the
+  signal and theme labels (DURABLE).
+
 ## SRE (Sempra Energy): the eighty-seventh ticker, in staging, 2008-2009
 
 The SRE series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
