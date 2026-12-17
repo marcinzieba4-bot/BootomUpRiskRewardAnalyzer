@@ -75,14 +75,11 @@ for g in f["eps_guides"]:
         g.update(base_np_m=0.459 * 1000, shares_m=1000.0)
 V.append(("the FY2013 range's midpoint on FY12's EPS (€0.459), no share count", f, engine0, B))
 f = copy.deepcopy(facts0)                       # (3) EPS as first published (no restatement for the later bonus issues)
+FIRST = {"2009": 0.556, "2010": 0.527, "2011": 0.482}    # each year as its own year's accounts print it (FY2009, FY2010, FY2011)
 for v in f["history_vintages"]:
-    if v["source"] == "IB39":
-        v["eps_normalized"]["2009"] = 0.532
-    if v["source"] == "IB46":
-        v["eps_normalized"]["2010"], v["eps_normalized"]["2011"] = 0.527, 0.482
-for v in f["history_vintages"]:
-    if v["source"] == "IB39":
-        v["eps_normalized"]["2010"] = 0.527
+    for y, e in FIRST.items():
+        if y in v["eps_normalized"]:
+            v["eps_normalized"][y] = e
 V.append(("each year's EPS as its own accounts first print it (no IAS 33 bonus restatement)", f, engine0, B))
 f = copy.deepcopy(facts0)                       # (4) the FY2012 accounts from the PDF's creation, not its modification
 for v in f["history_vintages"]:

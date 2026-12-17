@@ -28,8 +28,11 @@ public by the close; after the 17:30 close it counts from the next IBE.MC tradin
 only, and its 'publication' date is the date of the last substitution: each counts from the next trading day after the later of that
 date and the scanned PDF's own creation date (the conservative reading, never earlier than the document).
 
-Extending to 2010 and later: append the later relevant facts and accounts to SRC, YTD, ANNUAL and the vintages (the 2009 interim
-reports on the CNMV's interim-information pages also carry XBRL); every 2008-2009 fact is then asserted unchanged.
+Extending: append the later relevant facts and accounts to SRC, YTD, PRINTS, ANNUAL and the vintages; every earlier fact is then
+asserted unchanged. 2010-2013 (retro/README.md, "IBE 2010-2013") added the Q1 and Q3 'Informe trimestral' reports of the CNMV's interim
+financial information register (https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A-48010615; DIR/hr_urls.json maps their
+IFI<nreg>_1 files to the register's links), the FY2009-FY2012 accounts, a net profit growth range, the remuneration, capital notes and
+the CLOUD reading.
 """
 import datetime as dt
 import json

@@ -4149,6 +4149,22 @@ touching either directory.
   Flexible" and "East Anglia One" join the anachronism list; CHEAP 103, FAIR 1, RICH 1 of 105 dates, BUY on all; BASE at 0% on the
   quarters against year-ago quarters without ScottishPower moves 28 classes, the signals at BEAR 25, every guide and EPS-date call 0; any
   IBE profile in `data/business_profiles.json`, `reports/*`, `scripts/quality_classify.py` and any root signal model is a 2026 analysis,
-  never an input; the XEL, ENEL and ISRG batches are separate (retro/README.md, "IBE").
+  never an input; the XEL, ENEL and ISRG batches are separate (retro/README.md, "IBE"). From 2010 (209 dates, 2010-01-08 to
+  2013-12-31, none refused; every 2008-2009 fact asserted unchanged, the 105 earlier models byte for byte): the CNMV's interim
+  financial information register (listaifi) adds the Q1 and Q3 'Informe trimestral' reports, dated by their 'Información financiera
+  intermedia' relevant facts; the FY2009 accounts are a scan (OCR, pages 232 and 365, one digit corrected by the arithmetic), FY2010-FY2012
+  text; the accounts count from the latest of the register's date, the PDF's creation and, new, its modification (FY2012 from
+  2013-03-06; no earlier date moves); EPS each year from the latest accounts (2009 €0.556 then €0.532, 2010 €0.527 then €0.513, 2011
+  €0.482 then €0.458, 2012 €0.459: IAS 33 restatements for the later scrip issues, the years before as first published, a seam; Yahoo
+  books the scrip rights as dividends, no factor), each Q4 report's year-end-share EPS until the accounts; two revenue seams as published
+  (Q4 2009 -35.4%, the FY2010 report's restated 2009); 2010-2012 guided in words and multi-year targets (display only), so the last full
+  year's EPS stands; FY2013 from the Q1 2013 presentation's net profit 'Entre 0% y ‐5% vs. 2012' (new `np_growth_range`: the midpoint on
+  FY2012's €2,840.7M over the Q1 2013 report's 6,281.184M shares, €0.4409); the remuneration as each results presentation states it, cash
+  plus the scrip rights' guaranteed price (€0.326, €0.326, €0.300; 2008's €0.327 to 2011-02-24); the scrip issues, Qatar Holding's share
+  issue, the Iberdrola Renovables merger and the 2013 capital reduction text (`capital_notes`), Elektro text until its 2011-04-28 close;
+  CLOUD read on the accounts' words and out of scope (`theme_reads`: their one 'Cloud' is a US wind company), DURABLE; CHEAP 174, RICH 30,
+  FAIR 5, BUY on all 209; the signals at BEAR move 64 classes, a five-year window 16, no share change in BASE 13, the FY2013 range unused
+  5; verbatim 292/292, controls 38 (0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 26 cutoffs;
+  built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "IBE 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
