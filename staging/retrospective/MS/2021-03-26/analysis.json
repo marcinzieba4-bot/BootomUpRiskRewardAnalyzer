@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2020 net revenue included $25.95B in Institutional Securities, $19.05B in Wealth Management and $3.73B in Investment Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2020 10-K (2021-03-01, Item 1, E*TRADE and Item 1A, acquisitions) cites “we completed the acquisition of E*TRADE”. The acquired brokerage adds self-directed clients alongside advised accounts. Integrating data systems and controls creates execution risk, particularly with employees working remotely. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD), retail distribution (ECOMMERCE), pay TV (STREAMING), fossil fuel production (ENERGY_TRANSITION), combustion vehicles (EV). CRYPTO is live. The FY2020 10-K does not identify it as a competitive threat to this franchise.",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2020",
+   "R2020Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.69x; +22% to EPP floor; model-vs-market gap +2.36; conservative 2yr +55%.",
+  "quality_note": "FY2020 net revenue included $25.95B in Institutional Securities, $19.05B in Wealth Management and $3.73B in Investment Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2020 10-K (2021-03-01, Item 1, E*TRADE and Item 1A, acquisitions) cites “we completed the acquisition of E*TRADE”. The acquired brokerage adds self-directed clients alongside advised accounts. Integrating data systems and controls creates execution risk, particularly with employees working remotely. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD), retail distribution (ECOMMERCE), pay TV (STREAMING), fossil fuel production (ENERGY_TRANSITION), combustion vehicles (EV). CRYPTO is live. The FY2020 10-K does not identify it as a competitive threat to this franchise.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.69x; +22% to EPP floor; model-vs-market gap +2.36; conservative 2yr +55%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -100,7 +101,7 @@
    "price_state": "FAIR"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.65,
    "epp_gap_pct": 21.6,
    "adj_gap": 2.36,
@@ -110,7 +111,7 @@
    "price_state": "CHEAP"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.72,
    "epp_gap_pct": 21.6,
    "adj_gap": 2.36,
@@ -154,15 +155,8 @@
   "CHEAP",
   "FAIR"
  ],
- "summary": "MS (retrospective, 2021-03-26) ◉ BUY — Ratio B 0.69x (100.0% downside to Bear $0.00 / +145.4% upside to Bull $196.27) | Adj composite 3.58 vs market 1.22: gap +2.36 [UNDERVALUED] | +22% above the EPP floor $65.80 (10x FY21E $6.58) | Conservative 2-yr case: +55.3% total (+27.6%/yr) | At 12.2x FY21E the 15% hurdle price $105.77 sits at or below the BASE case; revenue +25.6% YoY in Q4 FY2020, forward revenues +25.6% (Q4 FY2020 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2021-03-26) ◉ BUY — Ratio B 0.69x (100.0% downside to Bear $0.00 / +145.4% upside to Bull $196.27) | Adj composite 3.58 vs market 1.22: gap +2.36 [UNDERVALUED] | +22% vs the EPP floor $65.80 (10x FY21E $6.58) | Conservative 2-yr case: +55.3% total (+24.6%/yr CAGR) | At 12.2x FY21E the 15% hurdle price $105.77 sits at or below the BASE case; revenue +25.6% YoY in Q4 FY2020, forward revenues +25.6% (Q4 FY2020 net revenue); no disruption theme on watch. Closest grid EV $181.81 misses the hurdle target by $76.03. Interpret the composite gap with caution.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -237,39 +231,7 @@
    "accepted_et": "2011-02-28T16:44:00-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
    "title": "Morgan Stanley FY2010 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
-  },
-  {
-   "id": "K2011",
-   "published": "2012-02-28",
-   "accepted_et": "2012-02-27T16:49:37-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
-   "title": "Morgan Stanley FY2011 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
-  },
-  {
-   "id": "K2012",
-   "published": "2013-02-27",
-   "accepted_et": "2013-02-26T17:13:37-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
-   "title": "Morgan Stanley FY2012 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
-  },
-  {
-   "id": "K2013",
-   "published": "2014-02-26",
-   "accepted_et": "2014-02-25T16:34:54-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
-   "title": "Morgan Stanley FY2013 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
-  },
-  {
-   "id": "K2014",
-   "published": "2015-03-02",
-   "accepted_et": "2015-03-02T09:16:58-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
-   "title": "Morgan Stanley FY2014 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Activities Restrictions under the Volcker Rule."
   },
   {
    "id": "R2011Q4",
@@ -280,12 +242,36 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2015",
-   "published": "2016-02-24",
-   "accepted_et": "2016-02-23T16:13:59-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
-   "title": "Morgan Stanley FY2015 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "id": "K2011",
+   "published": "2012-02-28",
+   "accepted_et": "2012-02-27T16:49:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
+   "title": "Morgan Stanley FY2011 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Item 1A, funding risk."
+  },
+  {
+   "id": "K2012",
+   "published": "2013-02-27",
+   "accepted_et": "2013-02-26T17:13:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
+   "title": "Morgan Stanley FY2012 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit. Executive Summary, non-GAAP reconciliation of earnings excluding the debt valuation adjustment. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary and reconciliation excluding DVA."
+  },
+  {
+   "id": "K2013",
+   "published": "2014-02-26",
+   "accepted_et": "2014-02-25T16:34:54-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
+   "title": "Morgan Stanley FY2013 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Wealth Management JV."
+  },
+  {
+   "id": "K2014",
+   "published": "2015-03-02",
+   "accepted_et": "2015-03-02T09:16:58-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+   "title": "Morgan Stanley FY2014 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Legal proceedings, Civil Division."
   },
   {
    "id": "R2012Q4",
@@ -294,6 +280,14 @@
    "title": "Q4 FY2012 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313000173/0001157523-13-000173.txt",
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2015",
+   "published": "2016-02-24",
+   "accepted_et": "2016-02-23T16:13:59-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
+   "title": "Morgan Stanley FY2015 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Investment Management."
   },
   {
    "id": "R2013Q4",
@@ -339,14 +333,6 @@
    "accepted_utc": "2015-03-02T14:16:58.000Z"
   },
   {
-   "id": "K2016",
-   "published": "2017-02-28",
-   "accepted_et": "2017-02-27T17:05:04-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
-   "title": "Morgan Stanley FY2016 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
-  },
-  {
    "id": "R2015Q4",
    "published": "2016-01-19",
    "accepted_et": "2016-01-19T06:58:10-05:00",
@@ -355,12 +341,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2017",
-   "published": "2018-02-28",
-   "accepted_et": "2018-02-27T16:09:47-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
-   "title": "Morgan Stanley FY2017 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision"
+   "id": "K2016",
+   "published": "2017-02-28",
+   "accepted_et": "2017-02-27T17:05:04-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
+   "title": "Morgan Stanley FY2016 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
   },
   {
    "id": "R2016Q4",
@@ -371,12 +357,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2018",
-   "published": "2019-02-27",
-   "accepted_et": "2019-02-26T16:12:52-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
-   "title": "Morgan Stanley FY2018 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2017",
+   "published": "2018-02-28",
+   "accepted_et": "2018-02-27T16:09:47-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
+   "title": "Morgan Stanley FY2017 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
   },
   {
    "id": "R2017Q4",
@@ -384,15 +370,15 @@
    "accepted_et": "2018-01-18T08:15:22-05:00",
    "title": "Q4 FY2017 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318000071/0001157523-18-000071.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Net discrete tax reconciliation includes the FY2016 comparative."
   },
   {
-   "id": "K2019",
-   "published": "2020-02-28",
-   "accepted_et": "2020-02-27T16:34:27-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
-   "title": "Morgan Stanley FY2019 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2018",
+   "published": "2019-02-27",
+   "accepted_et": "2019-02-26T16:12:52-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
+   "title": "Morgan Stanley FY2018 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 7, Executive Summary, Wealth Management."
   },
   {
    "id": "R2018Q4",
@@ -403,12 +389,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2020",
-   "published": "2021-03-01",
-   "accepted_et": "2021-02-26T16:23:40-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
-   "title": "Morgan Stanley FY2020 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2019",
+   "published": "2020-02-28",
+   "accepted_et": "2020-02-27T16:34:27-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
+   "title": "Morgan Stanley FY2019 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Competition."
   },
   {
    "id": "R2019Q4",
@@ -417,6 +403,14 @@
    "title": "Q4 FY2019 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752320000072/0001157523-20-000072.txt",
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2020",
+   "published": "2021-03-01",
+   "accepted_et": "2021-02-26T16:23:40-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
+   "title": "Morgan Stanley FY2020 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 1, E*TRADE and Item 1A, acquisitions."
   },
   {
    "id": "R2020Q4",
@@ -443,5 +437,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

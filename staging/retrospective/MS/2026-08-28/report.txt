@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   MS  ·  Morgan Stanley  ·  $214.77  ·  RETROSPECTIVE as of 2026-08-28
   Signal: ✕ AVOID   Ratio B: 5.20x   Adj gap: -0.40  [MODESTLY OVERVALUED]
-  Point-in-time: 32 sources, latest published 2026-08-28; latest print Q2 FY2026 (2026-07-15)
+  Point-in-time: 31 sources, latest published 2026-08-28; latest print Q2 FY2026 (2026-07-15)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
@@ -26,10 +26,15 @@
   Quarterly figures in USD millions · compensation 8,187 · expenses 13,902 · income taxes 1,695 · assets 1,675,057 · shareholders’ equity 116,329
   Current and comparative quarters use the release and subsequent dated revisions where available.
   No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.
+  FY2025 10-K (2026-02-20, Wealth Management, Net Interest and Competition) cites “lending growth and changes in balance sheet mix”. Lending and the mix of assets helped wealth interest revenue rise despite pressure from lower rates. Loan losses and funding costs can erode those gains.
+  Watch CRYPTO — The FY2025 10-K identifies a competitive risk (“technology innovation, such as tokenization, competing for the same clients”). Monitor whether clients bypass brokerage and custody services through digital assets. The filing alone gives no market evidence of displacement.
+  Watch GENAI — The FY2025 10-K identifies a competitive risk (“including generative artificial intelligence and tokenization, will likely continue the pressure on our revenues”). Monitor execution pricing and whether clients replace paid advice or trading services with automation. The filing alone gives no market evidence of displacement.
 
-  FY2026E EPS check:  $89.780B × 31.1% pre-tax × (1 − 22.5%) ÷ 1.569B  =  $13.79  (No numeric EPS guide. FY2025 reported diluted EPS, continuing operations where separately stated.)
-  FY2028E BEAR check: $89.780B × 31.1% ÷ 1.510B  =  $14.33  (scenario $6.11)
-  FY2028E BULL check: $105.210B × 31.5% ÷ 1.510B  =  $17.01  (scenario $16.99)
+  Bridge checks use FY2025 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2026E EPS check:  $89.780B × 31.08% pre-tax × (1 − 22.45%) ÷ 1.5690B  ≈  $13.79
+  FY2028E BEAR check: $89.780B × 31.08% pre-tax × (1 − 22.45%) ÷ 1.5097B  ≈  $14.33  (scenario $6.11)
+  FY2028E BULL check: $105.210B × 31.48% pre-tax × (1 − 22.45%) ÷ 1.5097B  ≈  $17.01  (scenario $16.99)
   Every 1pp of pre-tax margin ≈ $0.444 EPS ≈ $5.41/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -40,10 +45,10 @@
   Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp   -11.0pp  ▲ BULL  ███░
   Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +1.9x  ◦ BASE  ██░░
   Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp  +689.5bp  ★ XBULL  ████
-  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Watch CRYPTO and GENAI                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    3.05 / 4.00
-  Market composite:   3.35 / 4.00  (back-solved from $214.77 + 15% hurdle)
+  Market composite:   3.35 / 4.00  (closest grid fit to the 15% hurdle)
   SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.95  →  Gap -0.40  [MODESTLY OVERVALUED]
 
   Structural factors:
@@ -60,22 +65,22 @@
   Expense growth less revenue          -11.0pp   +15.0pp  +26.0pp  Operating expenses do not fall as fas…
   Assets-to-equity leverage              +1.9x     +7.7x   +5.8x  Assets rise relative to shareholders’…
   Pre-tax margin change               +689.5bp  -1230.0bp  -1919.5bp  Operating expenses take more positive…
-  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+  Watch CRYPTO and GENAI                +2.0/4    +1.0/4  -1.0/4  New channels erode fee income
 
   Bear composite:  1.00  →  Bear scenario price: ~$97.96  (model)  /  $50.71 (defined)
   Bear probability (proxy model):  4.4%
 
   KEY TRIGGER: net revenue went from +16.0% (Q1 FY2026) to +27.1% YoY (Q2 FY2026), +3.7% QoQ;
-  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+  rising compensation share and balance-sheet leverage would add downside risk.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $10.21  (No numeric EPS guide. FY2025 reported diluted EPS, continuing operations where separately stated.)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2016 10.6x, 2017 11.3x, 2018 8.0x, 2019 7.9x, 2020 4.2x, 2021 8.2x, 2022 11.5x, 2023 13.6x, 2024 10.6x, 2025 9.8x, 2026 15.1x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2016 10.8x, 2017 11.3x, 2018 8.0x, 2019 7.9x, 2020 4.2x, 2021 8.2x, 2022 11.5x, 2023 13.6x, 2024 10.6x, 2025 9.8x, 2026 15.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $102.10/share
   Current $214.77 vs Updated EPP $102.10:  +110%  ⚠ far above floor — large drawdown room
-  Bear $50.71 vs Updated EPP $102.10:  -50%  ← bear sits below the floor (multiple-driven)
+  Bear $50.71 vs Updated EPP $102.10:  -50%  ← bear sits below the floor
   EPP-distance adjustment (v2):    -0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -86,32 +91,32 @@
   Expense growth less revenue                    8.0      +19.0   BASE floor (vs -11.0pp now)
   Assets-to-equity leverage                      4.3       +2.4   BASE floor (vs +1.9x now)
   Pre-tax margin change                       -630.0    -1319.5   BASE floor (vs +689.5bp now)
-  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  Watch CRYPTO and GENAI                         2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $10.21 × (1+27.0%)² = $16.47
   At 12x P/E (conservative):  $197.63/share
   + Cumul. dividends (2yr):  +$9.48/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $197.63  (▼17.14 from $214.77)
-  Conservative total return:  -4% over 2yr  = -2%/yr
+  Conservative total return:  -3.6% over 2yr  = -1.8%/yr CAGR
 
   27.0% EPS growth is what is left once the premium multiple (21.0x)
   mean-reverts to 12x. Breakeven at 12x needs FY2028E EPS of $17.11,
-  i.e. 29.4%/yr — the multiple, not the business, is the risk.
+  i.e. 29.4%/yr — a lower exit multiple raises the earnings needed to break even.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $145.66  –  $232.25  (at 80th pct of range)
+  52-week range:        $145.66  –  $232.25  (at 80% of range)
   Annual dividend:      $4.60/share  (yield 2.1%)
   Realized vol:         28% annualized (1-yr daily log returns)
   Beta vs broad market: 1.37
   1-sigma range (1yr):  $154.63  –  $274.91  ($214.77 ± 28%)
   2-sigma range (1yr):  $94.50  –  $335.04
   ────────────────────────────────────────────────────────────
-  Bear $50.71 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  Bear $50.71 is -2.7σ from the current price (1-yr volatility scale)
   An investment bank whose earnings follow capital markets: the stock is +45% off its September
   low (52 weeks) while net revenue went from +16.0% (Q1 FY2026) to +27.1% YoY (Q2 FY2026), +3.7% QoQ.
-  The rally is in the multiple, not the numbers.
+  The current multiple is 21.0x against a 10-yr median of 12.2x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -123,11 +128,10 @@
 
   Proxy EV (2yr): $257.43  /  Market EV: $283.79  /  Current: $214.77
   Conservative EV (2yr, ④): $197.63 + $9.48 divs = $207.11 total value
-  Downside (→ Bear $50.71): 76.4%   Upside (→ Bull $246.35): 14.7%   Ratio B 5.20x  →  ✕ AVOID
-
-  To earn the 15%/yr hurdle from $214.77 the market needs $284.03 in two years —
-  above the BULL case. That is a market composite of 3.35 against a model
-  read of 2.95: the price asks for more than the numbers support.
+  Return to Bear $50.71 is -76.4%. Return to Bull $246.35 is +14.7%. Ratio B 5.20x  →  ✕ AVOID
+  The 15%/yr hurdle requires $284.03 in two years, above the BULL case.
+  The closest market composite is 3.35 against a model reading of 2.95.
+  At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -135,8 +139,8 @@
   Main case                                       5.20x    +110%    -0.40  MODESTLY OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     2.12x    +110%    +0.25  MODESTLY UNDERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx    +110%    -0.80  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          4.16x    +110%    -0.31  MODESTLY OVERVALUED / AVOID
-  Scenario EPS -1.5pp/yr                          6.83x    +110%    -0.50  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           4.16x    +110%    -0.31  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           6.83x    +110%    -0.50  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)             5.20x    +110%    -0.10  FAIRLY VALUED / AVOID
   EPP P/E +3 turns (softer floor)                 5.20x     +62%    -0.30  MODESTLY OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                    5.20x    +110%    -0.13  FAIRLY VALUED / AVOID
@@ -145,7 +149,7 @@
   Key catalysts to watch (from the as-of date):
   (1) Next earnings report — revenue against the Q2 FY2026 net revenue: +27.1% YoY
   (2) Operating leverage — compensation share +38.4% in Q2 FY2026 (-446.8bp YoY)
-    (3) Net revenue — next quarterly comparison
+    (3) Compare growth in loan balances with provisions, spreads and funding costs.
     (4) Balance sheet leverage — assets relative to shareholders’ equity
   (5) Capital at 21x — Annualized regular dividend $4.60 per share
   ✕ AVOID  |  EPP floor $102.10  |  ADD below ~$176.19  |  TRIM above $246.35

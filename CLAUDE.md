@@ -4072,13 +4072,16 @@ touching either directory.
   list; CHEAP 125, FAIR 75, RICH 58 of 258 dates (RICH on all of 2022, CHEAP on all of 2024); the distribution read as a split moves 179
   classes, the batch's largest call, a five-year window 102, the history from 2019 100, adjusted EPS throughout 58; built in a new
   session without opening the 2008-2021 outcomes or findings (retro/README.md, "EXC 2022-2026").
-- **MS, BRK.B and MRSH** each have 989 weekly observations through 2026-12-11 in staging.
-  See retro/README.md, "Weekly coverage for MS, BRK.B and MRSH", for batch boundaries and
-  `python3 retro/tools/replay_staged.py TICKER` for the date-by-date regression against the original price vintage.
-  MS uses net revenue and dated revisions. Q4 FY2007 net revenue is negative and FY2012 continuing EPS
+- **MS, BRK.B and MRSH** have 989 weeks each through 2026-12-11 in staging. See retro/README.md,
+  “Weekly coverage for MS, BRK.B and MRSH”, and [retro/financial_checks.md](retro/financial_checks.md).
+  Run `python3 retro/tools/check_financial_vintages.py` offline and `python3 retro/tools/replay_staged.py TICKER --cache retro/.cache`
+  with the original Yahoo responses. Use the independent sensitivity script only for input checks.
+  MS keeps revenue and shares for loss years. Its Q4 FY2007 net revenue is negative and FY2012 diluted continuing EPS
   reaches $0.02 in the 10-K. Both can cause extreme model values. BRK.B uses Yahoo BRK-B, with 30 Class B shares
   per Class A equivalent before 2010-01-21 and 1,500 thereafter. It retains GAAP investment marks and skips
-  FY2017 and FY2022 for EPS. MRSH reports show MMC until the ticker change in January 2026. Its P/E history
-  starts in FY2006 after the Putnam recast. The three FINDINGS.md files and outcomes are hindsight only.
+  FY2017 and FY2022 for EPS. The FY2021–22 insurance recast enters on 2023-05-08. MRSH reports show MMC
+  until the ticker change in January 2026. Its P/E history starts in FY2006 after the Putnam recast. Its dividend
+  changes enter the session after declaration. Keep the two overlapping cost signals visible as a limitation.
+  The three FINDINGS.md files, their table generator and outcomes are hindsight only.
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

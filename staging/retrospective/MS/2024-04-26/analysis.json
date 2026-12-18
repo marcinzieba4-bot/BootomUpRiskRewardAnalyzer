@@ -9,10 +9,28 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
-  "theme_watch": [],
+  "why": "FY2023 net revenue included $23.06B in Institutional Securities, $26.27B in Wealth Management and $5.37B in Investment Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2023 10-K (2024-02-23, Institutional Securities, Investment Banking and Item 1A, Competition) cites “Net revenues of $4,578 million in 2023 decreased 13%”. Lower investment banking revenue shows the sensitivity of advice and underwriting to deal activity. A recovery in issuance could coincide with lower execution fees. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD), retail distribution (ECOMMERCE), pay TV (STREAMING), fossil fuel production (ENERGY_TRANSITION), combustion vehicles (EV), food and medical devices (GLP1). CRYPTO watch. The FY2023 10-K identifies a competitive risk (“access to digital asset capabilities and services”). Monitor whether clients bypass brokerage and custody services through digital assets. The filing alone gives no market evidence of displacement. GENAI watch. The FY2023 10-K identifies a competitive risk (“including generative artificial intelligence, will likely continue the pressure on revenues”). Monitor execution pricing and whether clients replace paid advice or trading services with automation. The filing alone gives no market evidence of displacement.",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged, no market read",
+    "reason": "The FY2023 10-K identifies a competitive risk (“access to digital asset capabilities and services”). Monitor whether clients bypass brokerage and custody services through digital assets. The filing alone gives no market evidence of displacement.",
+    "evidence": [
+     "K2023"
+    ]
+   },
+   {
+    "theme": "GENAI",
+    "status": "live, company-acknowledged, no market read",
+    "reason": "The FY2023 10-K identifies a competitive risk (“including generative artificial intelligence, will likely continue the pressure on revenues”). Monitor execution pricing and whether clients replace paid advice or trading services with automation. The filing alone gives no market evidence of displacement.",
+    "evidence": [
+     "K2023"
+    ]
+   }
+  ],
   "evidence": [
-   "K2006"
+   "K2023",
+   "R2023Q4"
   ]
  },
  "classification": {
@@ -23,7 +41,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 53.68x; +79% to EPP floor; model-vs-market gap -0.74; conservative 2yr -26%.",
+  "quality_note": "FY2023 net revenue included $23.06B in Institutional Securities, $26.27B in Wealth Management and $5.37B in Investment Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2023 10-K (2024-02-23, Institutional Securities, Investment Banking and Item 1A, Competition) cites “Net revenues of $4,578 million in 2023 decreased 13%”. Lower investment banking revenue shows the sensitivity of advice and underwriting to deal activity. A recovery in issuance could coincide with lower execution fees. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD), retail distribution (ECOMMERCE), pay TV (STREAMING), fossil fuel production (ENERGY_TRANSITION), combustion vehicles (EV), food and medical devices (GLP1). CRYPTO watch. The FY2023 10-K identifies a competitive risk (“access to digital asset capabilities and services”). Monitor whether clients bypass brokerage and custody services through digital assets. The filing alone gives no market evidence of displacement. GENAI watch. The FY2023 10-K identifies a competitive risk (“including generative artificial intelligence, will likely continue the pressure on revenues”). Monitor execution pricing and whether clients replace paid advice or trading services with automation. The filing alone gives no market evidence of displacement.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 53.68x; +79% to EPP floor; model-vs-market gap -0.76; conservative 2yr -26%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -37,8 +55,8 @@
   "proxy_composite": 2.65,
   "sca": 0.014,
   "adj_composite": 2.564,
-  "market_composite": 3.3,
-  "adj_gap": -0.74,
+  "market_composite": 3.32,
+  "adj_gap": -0.76,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -25.7,
   "scenarios": {
@@ -61,10 +79,10 @@
     "desc": "EPS +13.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 9.39,
+    "eps": 9.27,
     "pe": 17.7,
-    "price": 166.2,
-    "desc": "EPS +34.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+    "price": 164.08,
+    "desc": "EPS +33.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -73,7 +91,7 @@
    "variant": "Main case",
    "ratio_b": 53.68,
    "epp_gap_pct": 79.2,
-   "adj_gap": -0.74,
+   "adj_gap": -0.76,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
@@ -81,9 +99,9 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 2.43,
+   "ratio_b": 2.42,
    "epp_gap_pct": 79.2,
-   "adj_gap": -0.24,
+   "adj_gap": -0.25,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
@@ -100,20 +118,20 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 16.22,
    "epp_gap_pct": 79.2,
-   "adj_gap": -0.69,
+   "adj_gap": -0.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 79.2,
-   "adj_gap": -0.8,
+   "adj_gap": -0.82,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
@@ -123,7 +141,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 53.68,
    "epp_gap_pct": 79.2,
-   "adj_gap": -0.44,
+   "adj_gap": -0.46,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
@@ -133,7 +151,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 53.68,
    "epp_gap_pct": 37.9,
-   "adj_gap": -0.64,
+   "adj_gap": -0.66,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
@@ -143,7 +161,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 53.68,
    "epp_gap_pct": 79.2,
-   "adj_gap": -0.58,
+   "adj_gap": -0.59,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -25.7,
@@ -153,15 +171,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2024-04-26) ✕ AVOID — Ratio B 53.68x (72.3% downside to Bear $25.73 / +1.3% upside to Bull $94.08) | Adj composite 2.56 vs market 3.30: gap -0.74 [OVERVALUED] | +79% above the EPP floor $51.80 (10x FY24E $5.18) | Conservative 2-yr case: -25.7% total (-12.8%/yr) | At 17.9x FY24E the 15% hurdle price $122.77 sits above the BULL case; revenue +4.3% YoY in Q1 FY2024, forward revenues +4.3% (Q1 FY2024 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2024-04-26) ✕ AVOID — Ratio B 53.68x (72.3% downside to Bear $25.73 / +1.3% upside to Bull $94.08) | Adj composite 2.56 vs market 3.32: gap -0.76 [OVERVALUED] | +79% vs the EPP floor $51.80 (10x FY24E $5.18) | Conservative 2-yr case: -25.7% total (-13.8%/yr CAGR) | At 17.9x FY24E the 15% hurdle price $122.77 sits above the BULL case; revenue +4.3% YoY in Q1 FY2024, forward revenues +4.3% (Q1 FY2024 net revenue); CRYPTO and GENAI on watch, no identified market repricing.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -245,23 +256,7 @@
    "accepted_et": "2014-02-25T16:34:54-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
    "title": "Morgan Stanley FY2013 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
-  },
-  {
-   "id": "K2014",
-   "published": "2015-03-02",
-   "accepted_et": "2015-03-02T09:16:58-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
-   "title": "Morgan Stanley FY2014 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
-  },
-  {
-   "id": "K2015",
-   "published": "2016-02-24",
-   "accepted_et": "2016-02-23T16:13:59-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
-   "title": "Morgan Stanley FY2015 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Wealth Management JV."
   },
   {
    "id": "R2014Q4",
@@ -270,6 +265,22 @@
    "title": "Q4 FY2014 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752315000138/0001157523-15-000138.txt",
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2014",
+   "published": "2015-03-02",
+   "accepted_et": "2015-03-02T09:16:58-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+   "title": "Morgan Stanley FY2014 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Legal proceedings, Civil Division."
+  },
+  {
+   "id": "K2015",
+   "published": "2016-02-24",
+   "accepted_et": "2016-02-23T16:13:59-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
+   "title": "Morgan Stanley FY2015 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Investment Management."
   },
   {
    "id": "DOJ14",
@@ -290,14 +301,6 @@
    "accepted_utc": "2015-03-02T14:16:58.000Z"
   },
   {
-   "id": "K2016",
-   "published": "2017-02-28",
-   "accepted_et": "2017-02-27T17:05:04-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
-   "title": "Morgan Stanley FY2016 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
-  },
-  {
    "id": "R2015Q4",
    "published": "2016-01-19",
    "accepted_et": "2016-01-19T06:58:10-05:00",
@@ -306,12 +309,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2017",
-   "published": "2018-02-28",
-   "accepted_et": "2018-02-27T16:09:47-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
-   "title": "Morgan Stanley FY2017 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision"
+   "id": "K2016",
+   "published": "2017-02-28",
+   "accepted_et": "2017-02-27T17:05:04-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
+   "title": "Morgan Stanley FY2016 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
   },
   {
    "id": "R2016Q4",
@@ -322,12 +325,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2018",
-   "published": "2019-02-27",
-   "accepted_et": "2019-02-26T16:12:52-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
-   "title": "Morgan Stanley FY2018 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2017",
+   "published": "2018-02-28",
+   "accepted_et": "2018-02-27T16:09:47-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
+   "title": "Morgan Stanley FY2017 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
   },
   {
    "id": "R2017Q4",
@@ -335,15 +338,15 @@
    "accepted_et": "2018-01-18T08:15:22-05:00",
    "title": "Q4 FY2017 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318000071/0001157523-18-000071.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Net discrete tax reconciliation includes the FY2016 comparative."
   },
   {
-   "id": "K2019",
-   "published": "2020-02-28",
-   "accepted_et": "2020-02-27T16:34:27-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
-   "title": "Morgan Stanley FY2019 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2018",
+   "published": "2019-02-27",
+   "accepted_et": "2019-02-26T16:12:52-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
+   "title": "Morgan Stanley FY2018 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 7, Executive Summary, Wealth Management."
   },
   {
    "id": "R2018Q4",
@@ -354,12 +357,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2020",
-   "published": "2021-03-01",
-   "accepted_et": "2021-02-26T16:23:40-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
-   "title": "Morgan Stanley FY2020 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2019",
+   "published": "2020-02-28",
+   "accepted_et": "2020-02-27T16:34:27-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
+   "title": "Morgan Stanley FY2019 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Competition."
   },
   {
    "id": "R2019Q4",
@@ -370,12 +373,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2021",
-   "published": "2022-02-25",
-   "accepted_et": "2022-02-24T16:06:17-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/0000895421-22-000400.txt",
-   "title": "Morgan Stanley FY2021 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2020",
+   "published": "2021-03-01",
+   "accepted_et": "2021-02-26T16:23:40-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
+   "title": "Morgan Stanley FY2020 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 1, E*TRADE and Item 1A, acquisitions."
   },
   {
    "id": "R2020Q4",
@@ -386,12 +389,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2022",
-   "published": "2023-02-27",
-   "accepted_et": "2023-02-24T16:05:43-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/0000895421-23-000284.txt",
-   "title": "Morgan Stanley FY2022 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2021",
+   "published": "2022-02-25",
+   "accepted_et": "2022-02-24T16:06:17-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/0000895421-22-000400.txt",
+   "title": "Morgan Stanley FY2021 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 1, Eaton Vance and Competition."
   },
   {
    "id": "R2021Q4",
@@ -402,12 +405,12 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
-   "id": "K2023",
-   "published": "2024-02-23",
-   "accepted_et": "2024-02-22T16:08:52-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000300/0000895421-24-000300.txt",
-   "title": "Morgan Stanley FY2023 Form 10-K",
-   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+   "id": "K2022",
+   "published": "2023-02-27",
+   "accepted_et": "2023-02-24T16:05:43-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/0000895421-23-000284.txt",
+   "title": "Morgan Stanley FY2022 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Wealth Management, Net Interest and Competition."
   },
   {
    "id": "R2022Q4",
@@ -416,6 +419,14 @@
    "title": "Q4 FY2022 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752323000051/0001157523-23-000051.txt",
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2023",
+   "published": "2024-02-23",
+   "accepted_et": "2024-02-22T16:08:52-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000300/0000895421-24-000300.txt",
+   "title": "Morgan Stanley FY2023 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Institutional Securities, Investment Banking and Item 1A, Competition."
   },
   {
    "id": "R2023Q4",
@@ -442,5 +453,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

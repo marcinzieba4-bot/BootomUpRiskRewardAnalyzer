@@ -91,6 +91,11 @@ def main():
         locate, read = extract(folder, summary, checks)
         header = locate(r".*except per share figures\)")
         column_years = list(range(year, year - n, -1))
+        sources[key]["supports"] = (
+            f"Revised {column_years[-1]}–{year} revenue, operating and pretax income, taxes, "
+            f"diluted continuing EPS and shares. FY{year} segment revenue in the revised presentation.")
+        if year == 2006:
+            sources[key]["supports"] += " Settlement and restructuring charges relative to continuing income."
         if read(r".*except per share figures\)", n) != column_years:
             raise ValueError(f"{acc}: incorrect fiscal year order")
         columns = {

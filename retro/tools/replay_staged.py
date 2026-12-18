@@ -5,9 +5,11 @@ Run from the root with the original Yahoo price caches. Each rebuild goes to
 a temporary directory. The test never reads outcomes or updates the archive.
 """
 import argparse
+from collections import Counter
 from contextlib import redirect_stdout
 import copy
 from functools import lru_cache
+import hashlib
 import importlib
 import io
 import json
@@ -19,6 +21,29 @@ RETRO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RETRO))
 import retro_tool
 from build_acn import load_series, weekly_dates
+
+
+def chart_path(folder, symbol):
+    return Path(folder) / (symbol.replace('^', '_') + '.json')
+
+
+def cache_digests(folder, symbols):
+    """SHA-256 of the original Yahoo responses, including metadata."""
+    return {s: hashlib.sha256(chart_path(folder, s).read_bytes()).hexdigest() for s in symbols}
+
+
+def use_cache(folder):
+    """Use only the supplied Yahoo JSON files for this process, regardless of age."""
+    @lru_cache(maxsize=None)
+    def offline_chart(symbol):
+        path = chart_path(folder, symbol)
+        chart = json.loads(path.read_bytes())['chart']['result'][0]
+        if chart['meta']['symbol'] != symbol:
+            raise ValueError(f'{path} does not contain prices for {symbol}')
+        return chart
+
+    retro_tool.chart = offline_chart
+
 
 RANGES = (
     ('2008-01-01', '2009-12-31'),
@@ -40,6 +65,36 @@ def truncate(value, date):
     if isinstance(value, dict):
         return {key: truncate(item, date) for key, item in value.items() if visible(item, date)}
     return value
+
+
+def perturb(data, ticker, kind):
+    """Change one active datum in a private copy. Keep the date and source fixed."""
+    if kind == 'quarter':
+        current = data['prints'][-1]
+        row = current['current'] if ticker == 'MRSH' else current['actual']
+        field = 'net_revenue_m' if ticker == 'MS' else 'revenue'
+        row[field] += 1
+    elif kind == 'annual':
+        annual = data['history_vintages'][-1]
+        if ticker == 'MRSH':
+            eps = annual['eps_normalized']
+            eps[max(eps)] += .01
+        else:
+            rows = annual['fiscal_years']
+            row = rows[max(rows)]
+            if ticker == 'BRK.B':
+                # Shares survive even when the year's EPS is excluded.
+                row['shares'] += 1
+            elif 'diluted_shares_m' in row:
+                # A later MS 10-K can confirm GAAP while an issuer adjustment
+                # from the release remains the EPS used for valuation.
+                row['diluted_shares_m'] += 1
+            else:
+                row['diluted_eps'] += .01
+    elif kind == 'dividend':
+        data['dividends'][-1]['quarterly'] += .01
+    else:
+        raise ValueError(f'unknown control {kind}')
 
 
 def check(ticker):
@@ -74,22 +129,30 @@ def check(ticker):
 
             if rebuild(limited) != expected:
                 raise ValueError(f'{ticker} {date} changed when future records were removed')
-            latest = max(limited['prints'], key=lambda p: p['published'])
-            key = latest['published']
-            if key not in controls:
-                # A newly available quarter must affect its first eligible snapshot.
+            # Run once per newly visible input. Compare against the actual staged
+            # model rather than against another output of the same builder.
+            inputs = {'quarter': 'prints', 'annual': 'history_vintages'}
+            if ticker == 'MRSH':
+                inputs['dividend'] = 'dividends'
+            for kind, field in inputs.items():
+                key = (kind, limited[field][-1]['published'])
+                if key in controls:
+                    continue
                 changed = copy.deepcopy(limited)
-                current = changed['prints'][-1]
-                row = current['current'] if ticker == 'MRSH' else current['actual']
-                field = 'net_revenue_m' if ticker == 'MS' else 'revenue'
-                row[field] += 1
+                perturb(changed, ticker, kind)
                 if rebuild(changed) == expected:
-                    raise ValueError(f'{ticker} {date} missed the {key} revenue control')
+                    raise ValueError(f'{ticker} {date} missed the {key} control')
                 controls.add(key)
-    print(f'{ticker}: {len(dates)} byte-identical models, {len(controls)} active revenue controls')
+    counts = Counter(kind for kind, _ in controls)
+    print(f'{ticker}: {len(dates)} byte-identical models, active controls {dict(counts)}')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('ticker', choices=['MS', 'MRSH', 'BRK.B'])
-    check(parser.parse_args().ticker)
+    parser.add_argument('--cache', type=Path, help='Use saved Yahoo responses without refreshing them')
+    args = parser.parse_args()
+    if args.cache:
+        use_cache(args.cache)
+        print(cache_digests(args.cache, (args.ticker.replace('.', '-'), '^GSPC')))
+    check(args.ticker)

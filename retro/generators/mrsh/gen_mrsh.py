@@ -5,7 +5,8 @@
     python3 -I retro/tools/verbatim.py SCRATCH/checklist.json
 
 SCRATCH contains edgar.py index 62709, the split 10-K and 8-K files (earnings
-plus the recasts listed below), and the prestart.py output. The issuer reports
+plus the recasts listed below), and the prestart.py, recasts.py and
+dividends.py outputs. The issuer reports
 in millions of dollars and shares. Revenue, operating income and quarterly
 comparisons are GAAP. Annual diluted EPS uses the continuing-operations line
 and the issuer's reconciliation where it excludes only special items.
@@ -20,6 +21,9 @@ RETRO = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(RETRO), str(RETRO / "tools")]
 from build_acn import load_series
 import edgar
+import retro_tool
+from dividends import declarations
+from profiles import readings
 
 
 def number(cell):
@@ -101,6 +105,64 @@ class Document:
             return {fy: read(1, -1), fy-1: read(3, -1)}
         return {fy: read(1, 2), fy-1: read(1, 4)}
 
+    def reconcile_fourth_quarter(self, fy, release, annual):
+        """Compare *both* columns of the 8-K with the subsequent 10-K.
+
+        The quarterly table ends with FY2020. Check the full-year figures
+        against the release in every year to catch new exceptions.
+        """
+        assert release["fy"] == fy and release["q"] == 4
+        diff = {k for k, v in annual.items() if release["actual"][k] != v}
+        assert diff == ({"op", "pretax", "tax", "eps"} if fy == 2009 else set()), (fy, diff)
+        if fy > 2020:
+            assert not any(line.startswith("SELECTED QUARTERLY FINANCIAL DATA") for line in self.lines)
+            return
+        start = self.lines.index("SELECTED QUARTERLY FINANCIAL DATA AND")
+        table = self.lines[start:start+40]
+        self.quote(table[0])
+        self.quote("FirstQuarter | SecondQuarter | ThirdQuarter | FourthQuarter")
+        rows = []
+
+        def q4(y):
+            idx = table.index(f"{y}:")
+            revenue, op = table[idx+1:idx+3]
+            diluted = next(i for i in range(idx+3, idx+13) if table[i].startswith("Diluted Per Share Data"))
+            eps = table[diluted+1]
+            assert revenue.startswith("Revenue |") and op.startswith("Operating ")
+            assert "continuing operations" in eps.lower() or eps.startswith("Net income attributable")
+            rows.extend([table[idx], revenue, op, table[diluted], eps])
+            self.quote(table[idx])
+            self.quote(table[diluted])
+            return dict(revenue=self.values(revenue, 4)[3], op=self.values(op, 4)[3], eps=self.values(eps, 4)[3])
+
+        current, prior = q4(fy), q4(fy-1)
+        original = dict(release["current"], eps=release["eps_q"])
+        changes = {("current", k) for k, v in current.items() if v != original[k]}
+        changes |= {("prior", k) for k, v in prior.items() if v != release["prior"][k]}
+        expected = {2009: {("current", "op"), ("current", "eps")}, 2010: {("prior", "revenue")}}
+        assert changes == expected.get(fy, set()), (fy, changes)
+        if changes:
+            # Keep the earnings release immutable and retain the segments
+            # and share count which the quarterly table does not restate.
+            revision = dict(source=f"K{fy}", published=self.source["published"],
+                            eps_q=current.pop("eps"), current=current, prior=prior, rows=rows)
+            if fy == 2009:
+                # Only Q4 absorbs the additional settlement accrual.
+                revision["quote"] = self.quote(
+                    "subsequently agreed to opt in to the settlement for an additional payment of $25 million. "
+                    "This additional settlement cost has been accrued in the consolidated balance sheet at December 31, 2009.")
+                charge = release["actual"]["op"] - annual["op"]
+                revision["note"] = (f"The additional ${charge} million settlement accrual changed "
+                                    f"a ${original['op']} million operating profit to a ${-current['op']} million loss.")
+                for k in ("op", "pretax", "tax"):
+                    revised = original[k] + annual[k] - release["actual"][k]
+                    assert k not in current or current[k] == revised
+                    current[k] = revised
+            else:
+                revision["note"] = (f"Prior-year Q4 revenue is ${prior['revenue']:,} million "
+                                    f"in the quarterly table versus ${release['prior']['revenue']:,} million in the release.")
+            release["restated"] = [revision]
+
     def quarterly(self, fy, q, key):
         data = self.statement(4 if q == 4 else 2)
         for k, label in [("risk", "Total Risk and Insurance Services"), ("consulting", "Total Consulting")]:
@@ -124,8 +186,11 @@ class Document:
 def publications(base, records, days):
     """Gather changes in filing order. Later filings never rewrite older entries."""
     prints, dividends, listings, annual, docs = [], [], [], [], {}
+    annual_docs = {}
     for r in records:
         day, _, form, acc = r[:4]
+        if acc == "0001206774-07-000563":
+            annual_docs[2006] = Document(base, r, "10-K*", "FY2006 Form 10-K", days)
         if not "2007-05-01" <= day <= "2026-12-11":
             continue
         if form == "8-K" and "2.02" in r[5]:
@@ -137,8 +202,14 @@ def publications(base, records, days):
             doc = docs[key] = Document(base, r, pattern, f"Q{q} FY{fy} results (Form 8-K)", days)
             pub = doc.source["published"]
             item = doc.quarterly(fy, q, key)
+            doc.source["supports"] = (
+                f"Q{q} FY{fy} and the prior-year quarter. Consolidated revenue, operating and pretax income, "
+                "taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue.")
             prints.append(item)
             if q == 4:
+                doc.source["supports"] += f" Full-year statements and segment revenue for FY{fy} and FY{fy-1}."
+                if item["normalized"]:
+                    doc.source["supports"] += " Adjusted diluted EPS reconciliation for both years."
                 year_data = {fy: item["actual"], fy-1: item["comparative"]}
                 annual.append(dict(year=fy, source=key, published=pub, years=year_data,
                                    normalized=item["normalized"]))
@@ -151,10 +222,12 @@ def publications(base, records, days):
                          else "Adjusted earnings per share, as restated")
                 row = next(l for l in doc.lines if l.startswith(label + " |"))
                 eps = number(doc.quote(row).split("|")[6 if q == 1 else 5])
+                doc.source["supports"] += " Revised FY2008 adjusted earnings per share."
                 annual.append(dict(year=2008, source=key, published=pub, years={}, normalized={2008: eps}))
             for line in doc.lines:
                 m = re.search(r"quarterly dividend[^.]{0,40}?(?:from \$\.\d+ (?:per share )?)?to \$(0?\.\d+)", line, re.I)
                 if m and (not dividends or dividends[-1]["quarterly"] != float(m[1])):
+                    doc.source["supports"] += " Quarterly dividend increase."
                     dividends.append(dict(source=key, published=pub, quarterly=float(m[1]), quote=doc.quote(m[0])))
         elif acc == "0001193125-11-212186":
             # The June balance sheet recognizes a dividend payable. The per-share
@@ -164,6 +237,8 @@ def publications(base, records, days):
             declared = doc.quote("Dividends declared – (per share amounts: $0.64 in 2011")
             paid = doc.quote("paid dividends on its common shares of $235 million ($0.42 per share)")
             doc.quote("Dividends payable | 120 | —")
+            doc.source["supports"] = ("Dividend payable at June 30 and per-share dividends declared less "
+                                      "payments in the first half, confirming the quarterly rate.")
             dividends.append(dict(source=key, published=doc.source["published"],
                                   quarterly=round(number(declared.split()[-3])-number(paid.split()[-3].lstrip("(")), 3),
                                   quotes=[declared, paid]))
@@ -171,22 +246,29 @@ def publications(base, records, days):
             fy = int(day[:4]) - 1
             key = f"K{fy}"
             doc = docs[key] = Document(base, r, "10-K*", f"FY{fy} Form 10-K, consolidated income statements", days)
+            annual_docs[fy] = doc
             data = {fy-i: v for i, v in enumerate(doc.statement(3))}
-            annual.append(dict(year=fy, source=key, published=doc.source["published"], years=data))
+            doc.reconcile_fourth_quarter(fy, prints[-1], data[fy])
+            doc.source["supports"] = (f"FY{fy-2} to FY{fy} revenue, operating and pretax income, "
+                                      "taxes, diluted EPS and shares.")
+            if fy <= 2020:
+                doc.source["supports"] += " Selected quarterly data for Q4 and its prior-year comparison."
             if fy == 2009:
-                doc.quote("subsequently agreed to opt in to the settlement for an additional payment of $25 million")
+                doc.source["supports"] += " Additional settlement accrual and revised fourth-quarter income."
+            annual.append(dict(year=fy, source=key, published=doc.source["published"], years=data))
             if fy >= 2023:
                 doc.quote("the threat of digital disruption and other technological change such as generative AI")
                 annual[-1]["watch"] = True
         elif acc == "0000062709-26-000008":
             key = "L26"
             doc = docs[key] = Document(base, r, "8-K*", "Form 8-K, exchange and trading symbol", days)
+            doc.source["supports"] = "Cover page lists the common stock under MRSH on the New York Stock Exchange."
             listings.append(dict(source=key, published=doc.source["published"], effective=day, exchange="NYSE",
                                  symbol="MRSH", quote=doc.quote("Common Stock, par value $1.00 per share | MRSH | New York Stock Exchange")))
     assert len(prints) == 79 and len(listings) == 1
     assert [p["fy"] * 4 + p["q"] for p in prints] == list(range(2007*4+1, 2026*4+4))
     assert len(dividends) == 19, dividends
-    return prints, dividends, listings, annual, docs
+    return prints, dividends, listings, annual, docs, annual_docs
 
 
 def histories(recasts, annual):
@@ -236,8 +318,20 @@ def main():
     records = edgar.load_rows(base)
     calibration = json.loads((base / "prestart.json").read_text())
     amended = json.loads((base / "recasts.json").read_text())
-    prints, dividends, listings, annual, docs = publications(base, records, sorted(load_series("MRSH")))
-    sources = {**calibration["sources"], **amended["sources"], **{k: d.source for k, d in docs.items()}}
+    days = sorted(load_series("MRSH"))
+    prints, confirmations, listings, annual, docs, annual_docs = publications(base, records, days)
+    if retro_tool.split_factor(retro_tool.chart("MRSH"), "2007-01-01") != 1:
+        raise ValueError("Reconcile dividend share basis before rebuilding")
+    _, cash = retro_tool.fetch_prices("MRSH")
+    check = {}
+    dividends, issuer = declarations(base / "issuer", days, cash, confirmations, check)
+    sources = {**calibration["sources"], **amended["sources"], **{k: d.source for k, d in docs.items()}, **issuer}
+    profiles = readings(annual_docs)
+    for event in profiles:
+        src = sources[event["source"]]
+        assert src["published"] == event["published"]
+        src["supports"] += " Business and risk disclosures. " + " / ".join(event["quotes"])
+    assert all(src.get("supports") for src in sources.values())
     recasts = amended["history_vintages"]
     history = histories(recasts, annual)
     # For consolidated comparisons ending FY2003–06 use the pre-start Putnam
@@ -252,10 +346,11 @@ def main():
     exclusions = dict(source="R06", published=recasts[0]["published"], rows=exclusion_rows,
                       years=[2004, 2005], pe_window_start="2006-01-01")
     facts = dict(_doc="Marsh & McLennan Companies, Inc. CIK 62709. Dollars and diluted shares in millions. "
-                      "Sources use the EDGAR acceptance rule. See retro/generators/mrsh/README.md.",
+                      "SEC sources use EDGAR acceptance times. Issuer dividends enter the trading day after declaration. "
+                      "See retro/generators/mrsh/README.md.",
                  sources=sources, rule_t=rule_t, exclusions=exclusions, prints=prints, history_vintages=history,
-                 dividends=dividends, listings=listings)
-    check = {str(d.path): d.quotes for d in docs.values()}
+                 dividends=dividends, listings=listings, profiles=profiles)
+    check.update({str(d.path): d.quotes for d in [annual_docs[2006], *docs.values()]})
     check[str(summary)] = exclusion_rows
     (base / "checklist.json").write_text(json.dumps(check, indent=2, ensure_ascii=False) + "\n")
     args.out.write_text(json.dumps(facts, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

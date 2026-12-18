@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $52.21  ·  RETROSPECTIVE as of 2016-01-15
   Signal: ◉ BUY   Ratio B: 0.53x   Adj gap: -0.32  [MODESTLY OVERVALUED]
-  Point-in-time: 20 sources, latest published 2016-01-15; latest print Q3 FY2015 (2015-10-27)
+  Point-in-time: 21 sources, latest published 2016-01-15; latest print Q3 FY2015 (2015-10-27)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
@@ -20,13 +20,14 @@
   FY2015E = FY14 $12.951B × (1 − 0.8%: reported quarterly revenue growth); split pro rata to FY2014 segment revenue
   Q3 FY2015 (2015-10-27): revenue $3.115B -0.8% YoY (-3.4% QoQ). Risk and Insurance Services $1.584B -1.6%. Consulting $1.540B -0.1%.
   Operating expenses -1.6%. Operating margin 14.80% (+63.2bp); EPS $0.60 vs $0.54
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2015E EPS check:  $12.850B × 17.8% operating × (1−28.5%) ÷ 0.533B  =  $3.06  (FY2014 issuer-adjusted diluted EPS from continuing operations carried forward)
-  FY2017E BEAR check: $12.850B × 17.8% ÷ 0.533B  =  $3.06  (scenario $1.78)
-  FY2017E BULL check: $13.850B × 18.2% ÷ 0.533B  =  $3.38  (scenario $3.65)
+  FY2015E EPS check:  $12.850B × 17.8% operating × (1−28.5%) ÷ 0.533B  =  $3.06  (model anchor $2.82)
+  FY2017E BEAR check: $12.850B × 17.8% × (1−28.5%) ÷ 0.533B  =  $3.06  (scenario $1.78)
+  FY2017E BULL check: $13.850B × 18.2% × (1−28.5%) ÷ 0.533B  =  $3.38  (scenario $3.65)
   Every 1pp of operating margin ≈ $0.172 EPS ≈ $3.02/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,15 +39,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp   +63.2bp  ◦ BASE  ██░░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    1.85 / 4.00
-  Market composite:   2.17 / 4.00  (back-solved from $52.21 + 15% hurdle)
+  Market composite:   2.17 / 4.00  (closest grid fit to the 15%/yr hurdle from $52.21)
   SCA adjustment:    +0.00  ·  EPP-distance adj +0.00  →  Adj composite 1.85  →  Gap -0.32  [MODESTLY OVERVALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 18.5x FY15E vs a 17.5x 10-yr median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
     -  Growth vs own history: Q3 FY2015 revenue growth -0.8% vs a 4.5% 8-yr median  (-0.50 × 20%  =  -0.100)
-    +  Operating margin of 14.8% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q3 FY2015, Risk and Insurance Services generated $1.584B and Consulting $1.540B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2014 Form 10-K, 2015-02-26. Continental European renewals peak in the first quarter. With about 55% of revenue exposed to exchange rates, currency can obscure the trend in client demand.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -56,7 +62,7 @@
   Expense growth less revenue           -0.7pp   +45.0pp  +45.7pp  Operating expenses do not fall with r…
   Consulting revenue growth              -0.1%     -9.0%   -8.9%  Lower demand weakens project revenue
   Operating margin change              +63.2bp  -3320.0bp  -3383.2bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$37.13  (model)  /  $25.45 (defined)
   Bear probability (proxy model):  26.1%
@@ -72,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $42.30/share
   Current $52.21 vs Updated EPP $42.30:  +23%  moderate distance to floor
-  Bear $25.45 vs Updated EPP $42.30:  -40%  ← bear sits below the floor (multiple-driven)
+  Bear $25.45 vs Updated EPP $42.30:  -40%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -90,22 +96,21 @@
   + Cumul. dividends (2yr):  +$2.55/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $47.94  (▼4.27 from $52.21)
-  Conservative total return:  -3% over 2yr  = -2%/yr
+  Conservative total return:  -3.3% over 2yr  = -1.7%/yr CAGR
 
-  At 18.5x the multiple is near or below its 17x median, so the conservative
-  case is a growth question: breakeven at 17x needs FY2017E EPS of $2.92,
-  i.e. 1.8%/yr in earnings growth.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 17x including dividends needs FY2017E EPS of $2.92 (+1.8%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $50.90  –  $59.99  (at 14th pct of range)
+  52-week range:        $50.90  –  $59.99  (at 14% of range)
   Annual dividend:      $1.24/share  (yield 2.4%)
   Realized vol:         18% annualized (1-yr daily log returns)
   Beta vs broad market: 0.98
   1-sigma range (1yr):  $42.97  –  $61.45  ($52.21 ± 18%)
   2-sigma range (1yr):  $33.73  –  $70.69
   ────────────────────────────────────────────────────────────
-  Bear $25.45 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  Bear $25.45 is -2.9σ from the current price (1-yr volatility scale)
   The stock is 1% above its 52-week closing low in September.
   Over the last two reports, revenue went from -2.3% (Q2 FY2015) to -0.8% YoY (Q3 FY2015), -3.4% on the quarter before.
 
@@ -122,7 +127,7 @@
   Downside (→ Bear $25.45): 51.3%   Upside (→ Bull $102.56): 96.4%   Ratio B 0.53x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $52.21 the market needs $69.05 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.17 against a model
+  between the BASE and BULL cases. The closest market composite is 2.17 against a model
   read of 1.85: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -131,8 +136,8 @@
   Main case                                       0.53x     +23%    -0.32  MODESTLY OVERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.32x     +23%    +0.21  MODESTLY UNDERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     2.46x     +23%    -0.79  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          0.49x     +23%    -0.29  MODESTLY OVERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.58x     +23%    -0.36  MODESTLY OVERVALUED / BUY
+  Scenario EPS × 1.015²                           0.49x     +23%    -0.29  MODESTLY OVERVALUED / BUY
+  Scenario EPS × 0.985²                           0.58x     +23%    -0.36  MODESTLY OVERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.53x     +23%    -0.02  FAIRLY VALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.53x      +3%    -0.32  MODESTLY OVERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.53x     +23%    -0.22  MODESTLY OVERVALUED / BUY
@@ -143,7 +148,7 @@
   (2) Risk and Insurance Services — compare with $1.584B in Q3 FY2015 (-1.6% YoY)
   (3) Consulting demand against -0.1% revenue growth.
   (4) Cost discipline against a -0.7pp expense growth gap.
-  (5) Capital at 19x — Quarterly dividend of $0.310 per share, annualized at $1.24.
+  (5) Capital at 19x — Quarterly dividend of $0.310 per share declared 2015-05-21, annualized at $1.24.
   ◉ BUY  |  EPP floor $42.30  |  ADD below ~$41.35  |  TRIM above $102.56
 ════════════════════════════════════════════════════════════════════════
 

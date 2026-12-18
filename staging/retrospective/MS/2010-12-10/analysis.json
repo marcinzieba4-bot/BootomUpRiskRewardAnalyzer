@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2009 net revenue included $12.78B in Institutional Securities, $9.39B in Global Wealth Management Group and $1.34B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2009 10-K (2010-02-26, Item 7, Introduction and Discontinued Operations) cites “51% interest in Morgan Stanley Smith Barney”. Consolidating the joint venture brings in brokerage and advice fees from a larger network. The change in ownership and the transfer of retail asset management to discontinued operations complicate year-over-year comparisons. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2009",
+   "R2009Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; +155% to EPP floor; model-vs-market gap -0.86; conservative 2yr -40%.",
+  "quality_note": "FY2009 net revenue included $12.78B in Institutional Securities, $9.39B in Global Wealth Management Group and $1.34B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2009 10-K (2010-02-26, Item 7, Introduction and Discontinued Operations) cites “51% interest in Morgan Stanley Smith Barney”. Consolidating the joint venture brings in brokerage and advice fees from a larger network. The change in ownership and the transfer of retail asset management to discontinued operations complicate year-over-year comparisons. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; +155% to EPP floor; model-vs-market gap -0.86; conservative 2yr -40%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -49,10 +50,10 @@
     "desc": "EPS -64.2%/yr (worst year FY00-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.58,
+    "eps": 0.56,
     "pe": 18.0,
-    "price": 10.44,
-    "desc": "EPS -19.1%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median"
+    "price": 10.08,
+    "desc": "EPS -20.3%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
    },
    "BULL": {
     "eps": 0.58,
@@ -100,17 +101,17 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.2,
-   "adj_gap": -0.83,
+   "adj_gap": -0.84,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -39.7,
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.2,
    "adj_gap": -0.89,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2010-12-10) ✕ AVOID — Ratio B infx (95.0% downside to Bear $1.36 / -35.0% upside to Bull $17.52) | Adj composite 2.42 vs market 3.28: gap -0.86 [OVERVALUED] | +155% above the EPP floor $10.56 (12x FY10E $0.88) | Conservative 2-yr case: -39.7% total (-19.8%/yr) | At 30.6x FY10E the 15% hurdle price $35.64 sits above the BULL case; revenue -19.9% YoY in Q3 FY2010, forward revenues -19.9% (Q3 FY2010 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2010-12-10) ✕ AVOID — Ratio B infx (95.0% downside to Bear $1.36 / -35.0% upside to Bull $17.52) | Adj composite 2.42 vs market 3.28: gap -0.86 [OVERVALUED] | +155% vs the EPP floor $10.56 (12x FY10E $0.88) | Conservative 2-yr case: -39.7% total (-22.3%/yr CAGR) | At 30.6x FY10E the 15% hurdle price $35.64 sits above the BULL case; revenue -19.9% YoY in Q3 FY2010, forward revenues -19.9% (Q3 FY2010 net revenue); no disruption theme on watch.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "K2008",
@@ -236,7 +230,7 @@
    "accepted_et": "2009-01-28T21:54:54-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
    "title": "Morgan Stanley FY2008 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
   },
   {
    "id": "AUG09",
@@ -253,7 +247,7 @@
    "accepted_et": "2010-02-26T15:34:34-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
    "title": "Morgan Stanley FY2009 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Introduction and Discontinued Operations."
   },
   {
    "id": "R2007Q4",
@@ -261,7 +255,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q4",
@@ -320,5 +314,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

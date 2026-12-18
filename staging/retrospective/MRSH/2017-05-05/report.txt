@@ -20,13 +20,14 @@
   FY2017E = FY16 $13.211B × (1 + 5.0%: reported quarterly revenue growth); split pro rata to FY2016 segment revenue
   Q1 FY2017 (2017-04-27): revenue $3.503B +5.0% YoY (+4.1% QoQ). Risk and Insurance Services $1.989B +6.5%. Consulting $1.526B +3.2%.
   Operating expenses +3.5%. Operating margin 23.09% (+112.2bp); EPS $1.09 vs $0.91
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2017E EPS check:  $13.870B × 20.2% operating × (1−27.6%) ÷ 0.522B  =  $3.88  (FY2016 issuer-adjusted diluted EPS from continuing operations carried forward)
-  FY2019E BEAR check: $13.870B × 20.2% ÷ 0.518B  =  $3.91  (scenario $2.16)
-  FY2019E BULL check: $14.630B × 20.6% ÷ 0.518B  =  $4.20  (scenario $4.62)
+  FY2017E EPS check:  $13.870B × 20.2% operating × (1−27.6%) ÷ 0.522B  =  $3.88  (model anchor $3.42)
+  FY2019E BEAR check: $13.870B × 20.2% × (1−27.6%) ÷ 0.518B  =  $3.91  (scenario $2.16)
+  FY2019E BULL check: $14.630B × 20.6% × (1−27.6%) ÷ 0.518B  =  $4.20  (scenario $4.62)
   Every 1pp of operating margin ≈ $0.192 EPS ≈ $3.31/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,15 +39,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  +112.2bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.50 / 4.00
-  Market composite:   2.59 / 4.00  (back-solved from $74.51 + 15% hurdle)
+  Market composite:   2.59 / 4.00  (closest grid fit to the 15%/yr hurdle from $74.51)
   SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.43  →  Gap -0.16  [FAIRLY VALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 21.8x FY17E vs a 17.2x 10-yr median (83rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q1 FY2017 revenue growth +5% vs a 3.5% 9-yr median  (+0.15 × 20%  =  +0.030)
-    +  Operating margin of 23.1% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q1 FY2017, Risk and Insurance Services generated $1.989B and Consulting $1.526B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2016 Form 10-K, 2017-02-24. Established providers and new entrants can reach clients directly. The risk is greatest where a client can compare prices easily or replace a single project.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -56,7 +62,7 @@
   Expense growth less revenue           -1.5pp   +45.0pp  +46.5pp  Operating expenses do not fall with r…
   Consulting revenue growth              +3.2%     -9.0%  -12.2%  Lower demand weakens project revenue
   Operating margin change             +112.2bp  -3320.0bp  -3432.2bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$44.30  (model)  /  $30.89 (defined)
   Bear probability (proxy model):  9.3%
@@ -72,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $51.30/share
   Current $74.51 vs Updated EPP $51.30:  +45%  ⚠ far above floor — large drawdown room
-  Bear $30.89 vs Updated EPP $51.30:  -40%  ← bear sits below the floor (multiple-driven)
+  Bear $30.89 vs Updated EPP $51.30:  -40%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    -0.10 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -90,22 +96,21 @@
   + Cumul. dividends (2yr):  +$2.80/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $62.13  (▼12.38 from $74.51)
-  Conservative total return:  -13% over 2yr  = -6%/yr
+  Conservative total return:  -12.9% over 2yr  = -6.6%/yr CAGR
 
-  3.4% EPS growth is what is left once the premium multiple (21.8x)
-  mean-reverts to 17x. Breakeven at 17x needs FY2019E EPS of $4.22,
-  i.e. 11.1%/yr. The valuation is sensitive to multiple compression.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 17x including dividends needs FY2019E EPS of $4.22 (+11.1%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $62.33  –  $75.52  (at 92th pct of range)
+  52-week range:        $62.33  –  $75.52  (at 92% of range)
   Annual dividend:      $1.36/share  (yield 1.8%)
   Realized vol:         14% annualized (1-yr daily log returns)
   Beta vs broad market: 1.02
   1-sigma range (1yr):  $64.45  –  $84.57  ($74.51 ± 14%)
   2-sigma range (1yr):  $54.39  –  $94.63
   ────────────────────────────────────────────────────────────
-  Bear $30.89 requires:  ~4.3σ price move  (unusual — requires fundamental break)
+  Bear $30.89 is -4.3σ from the current price (1-yr volatility scale)
   The stock is 19% above its 52-week closing low in October.
   Over the last two reports, revenue went from +0.8% (Q4 FY2016) to +5.0% YoY (Q1 FY2017), +4.1% on the quarter before.
 
@@ -122,7 +127,7 @@
   Downside (→ Bear $30.89): 58.5%   Upside (→ Bull $90.09): 20.9%   Ratio B 2.80x  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $74.51 the market needs $98.54 in two years —
-  above the BULL case. That is a market composite of 2.59 against a model
+  above the BULL case. The closest market composite is 2.59 against a model
   read of 2.43: price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -131,8 +136,8 @@
   Main case                                       2.80x     +45%    -0.16  FAIRLY VALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     0.47x     +45%    +0.35  MODESTLY UNDERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     9.29x     +45%    -0.70  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          2.33x     +45%    -0.10  FAIRLY VALUED / AVOID
-  Scenario EPS -1.5pp/yr                          3.45x     +45%    -0.23  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           2.33x     +45%    -0.10  FAIRLY VALUED / AVOID
+  Scenario EPS × 0.985²                           3.45x     +45%    -0.23  MODESTLY OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)             2.80x     +45%    +0.14  FAIRLY VALUED / AVOID
   EPP P/E +3 turns (softer floor)                 2.80x     +21%    -0.06  FAIRLY VALUED / AVOID
   Hurdle 10%/yr instead of 15%                    2.80x     +45%    +0.01  FAIRLY VALUED / AVOID
@@ -143,7 +148,7 @@
   (2) Risk and Insurance Services — compare with $1.989B in Q1 FY2017 (+6.5% YoY)
   (3) Consulting demand against +3.2% revenue growth.
   (4) Cost discipline against a -1.5pp expense growth gap.
-  (5) Capital at 22x — Quarterly dividend of $0.340 per share, annualized at $1.36.
+  (5) Capital at 22x — Quarterly dividend of $0.340 per share declared 2016-05-19, annualized at $1.36.
   ✕ AVOID  |  EPP floor $51.30  |  ADD below ~$55.56  |  TRIM above $90.09
 ════════════════════════════════════════════════════════════════════════
 

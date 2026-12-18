@@ -20,13 +20,14 @@
   FY2010E = FY09 $10.493B × (1 + 7.1%: reported quarterly revenue growth); split pro rata to FY2009 segment revenue
   Q1 FY2010 (2010-05-04): revenue $2.795B +7.1% YoY (+2.3% QoQ). Risk and Insurance Services $1.492B +8.7%. Consulting $1.155B +6.6%.
   Operating expenses +3.1%. Operating margin 15.71% (+328.8bp); EPS $0.49 vs $0.33
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2010E EPS check:  $11.240B × 4.9% operating × (1−14.5%) ÷ 0.536B  =  $0.87  (FY2009 issuer-adjusted diluted EPS from continuing operations carried forward)
-  FY2012E BEAR check: $11.240B × 4.9% ÷ 0.517B  =  $0.90  (scenario $1.23)
-  FY2012E BULL check: $11.380B × 5.3% ÷ 0.517B  =  $0.99  (scenario $2.00)
+  FY2010E EPS check:  $11.240B × 4.9% operating × (1−14.5%) ÷ 0.536B  =  $0.87  (model anchor $1.58)
+  FY2012E BEAR check: $11.240B × 4.9% × (1−14.5%) ÷ 0.517B  =  $0.90  (scenario $1.23)
+  FY2012E BULL check: $11.380B × 5.3% × (1−14.5%) ÷ 0.517B  =  $0.99  (scenario $2.00)
   Every 1pp of operating margin ≈ $0.179 EPS ≈ $3.62/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,15 +39,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  +328.8bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.50 / 4.00
-  Market composite:   1.55 / 4.00  (back-solved from $22.38 + 15% hurdle)
+  Market composite:   1.55 / 4.00  (closest grid fit to the 15%/yr hurdle from $22.38)
   SCA adjustment:    +0.32  ·  EPP-distance adj +0.20  →  Adj composite 3.02  →  Gap +1.47  [UNDERVALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     +  Multiple: 14.2x FY10E vs a 20.2x 4.5-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: Q1 FY2010 revenue growth +7.1% vs a 3.4% 3-yr median  (+0.37 × 20%  =  +0.074)
-    +  Operating margin of 15.7% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q1 FY2010, Risk and Insurance Services generated $1.492B and Consulting $1.155B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2009 Form 10-K, 2010-02-26. A shift to self-insurance or capital market alternatives can reduce premiums placed. Clients may still need advice on which risks to retain.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -56,7 +62,7 @@
   Expense growth less revenue           -4.0pp   +45.0pp  +49.0pp  Operating expenses do not fall with r…
   Consulting revenue growth              +6.6%     -9.0%  -15.6%  Lower demand weakens project revenue
   Operating margin change             +328.8bp  -3320.0bp  -3648.8bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$23.42  (model)  /  $15.99 (defined)
   Bear probability (proxy model):  9.3%
@@ -72,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $23.70/share
   Current $22.38 vs Updated EPP $23.70:  -6%  ✓ BELOW panic floor — deep-value zone
-  Bear $15.99 vs Updated EPP $23.70:  -33%  ← bear sits below the floor (multiple-driven)
+  Bear $15.99 vs Updated EPP $23.70:  -33%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -90,22 +96,21 @@
   + Cumul. dividends (2yr):  +$1.65/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $36.12  (▲13.74 from $22.38)
-  Conservative total return:  +69% over 2yr  = +34%/yr
+  Conservative total return:  +68.8% over 2yr  = +29.9%/yr CAGR
 
-  At 14.2x the multiple is near or below its 20x median, so the conservative
-  case is a growth question: breakeven at 20x needs FY2012E EPS of $1.04,
-  i.e. -19.0%/yr in earnings growth.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 20x including dividends needs FY2012E EPS of $1.04 (-19.0%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $18.46  –  $25.47  (at 56th pct of range)
+  52-week range:        $18.46  –  $25.47  (at 56% of range)
   Annual dividend:      $0.80/share  (yield 3.6%)
   Realized vol:         23% annualized (1-yr daily log returns)
   Beta vs broad market: 0.86
   1-sigma range (1yr):  $17.21  –  $27.55  ($22.38 ± 23%)
   2-sigma range (1yr):  $12.04  –  $32.72
   ────────────────────────────────────────────────────────────
-  Bear $15.99 requires:  ~1.2σ price move  (within normal vol range)
+  Bear $15.99 is -1.2σ from the current price (1-yr volatility scale)
   The stock is 20% above its 52-week closing low in July.
   Over the last two reports, revenue went from +3.4% (Q4 FY2009) to +7.1% YoY (Q1 FY2010), +2.3% on the quarter before.
 
@@ -122,7 +127,7 @@
   Downside (→ Bear $15.99): 28.6%   Upside (→ Bull $53.80): 140.4%   Ratio B 0.20x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $22.38 the market needs $29.60 in two years —
-  at or below the BASE case. That is a market composite of 1.55 against a model
+  at or below the BASE case. The closest market composite is 1.55 against a model
   read of 3.02: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -131,8 +136,8 @@
   Main case                                       0.20x      -6%    +1.47  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.11x      -6%    +1.71  UNDERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     0.39x      -6%    +0.99  UNDERVALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.18x      -6%    +1.51  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.23x      -6%    +1.43  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.18x      -6%    +1.51  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.23x      -6%    +1.43  UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.20x      -6%    +1.77  UNDERVALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.20x     -21%    +1.47  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.20x      -6%    +1.59  UNDERVALUED / BUY
@@ -143,7 +148,7 @@
   (2) Risk and Insurance Services — compare with $1.492B in Q1 FY2010 (+8.7% YoY)
   (3) Consulting demand against +6.6% revenue growth.
   (4) Cost discipline against a -4.0pp expense growth gap.
-  (5) Capital at 14x — Quarterly dividend of $0.200 per share, annualized at $0.80.
+  (5) Capital at 14x — Quarterly dividend of $0.200 per share declared 2008-01-17, annualized at $0.80.
   ◉ BUY  |  EPP floor $23.70  |  ADD below ~$32.10  |  TRIM above $53.80
 ════════════════════════════════════════════════════════════════════════
 
