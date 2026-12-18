@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PGR",
+ "company": "The Progressive Corporation",
+ "as_of": "2015-05-22",
+ "price_date": "2015-05-22",
+ "price": 27.28,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Progressive's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Our insurance subsidiaries and mutual insurance company affiliate provide personal auto insurance, commercial auto and truck insurance principally for small businesses, and other specialty property-casualty insurance and related services.' 'Historically, the auto insurance industry has been known as a cyclical industry, with periods of relatively strong profitability being followed by increased pricing competition among insurers.' 'We cannot be certain whether and to what extent such cyclicality is currently impacting the auto insurance market, nor can we predict whether it will do so in the future.' (FY2014 10-K, Items 1 and 1A): the company's own industry, called cyclical in its own words (the CB, XOM and CAT reading, as from the FY2008 10-K), so CYCLICAL (label only); 'We also do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.'; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words (FY2014 10-K, Item 1A): 'We also conduct significant business functions and computer operations using the systems of third-party vendors, which may provide software, data storage, communication, and other computer services to us (some of which may be referred to as “cloud computing”).': Progressive buys such services from its vendors, and no insurance product is displaced (text only); ECOMMERCE read on the company's own words: no FY2014 10-K word names e-commerce (the 10-K and its annual report contain neither 'e-commerce' nor 'ecommerce'); Progressive sells insurance online and by phone as its own direct channel, no physical retail is displaced: out of scope (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our insurance subsidiaries and mutual insurance company affiliate provide personal auto insurance, commercial auto and truck insurance principally for small businesses, and other specialty property-casualty insurance and related services.' 'Historically, the auto insurance industry has been known as a cyclical industry, with periods of relatively strong profitability being followed by increased pricing competition among insurers.' 'We cannot be certain whether and to what extent such cyclicality is currently impacting the auto insurance market, nor can we predict whether it will do so in the future.' (FY2014 10-K, Items 1 and 1A): the company's own industry, called cyclical in its own words (the CB, XOM and CAT reading, as from the FY2008 10-K), so CYCLICAL (label only); 'We also do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.'; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words (FY2014 10-K, Item 1A): 'We also conduct significant business functions and computer operations using the systems of third-party vendors, which may provide software, data storage, communication, and other computer services to us (some of which may be referred to as “cloud computing”).': Progressive buys such services from its vendors, and no insurance product is displaced (text only); ECOMMERCE read on the company's own words: no FY2014 10-K word names e-commerce (the 10-K and its annual report contain neither 'e-commerce' nor 'ecommerce'); Progressive sells insurance online and by phone as its own direct channel, no physical retail is displaced: out of scope (text only). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.04x; +27% to EPP floor; model-vs-market gap -1.15; conservative 2yr +10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.04,
+  "ratio_b_fmt": "2.04x",
+  "epp": 21.5,
+  "epp_gap_pct": 26.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.85,
+  "sca": 0.111,
+  "adj_composite": 1.961,
+  "market_composite": 3.11,
+  "adj_gap": -1.15,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 10.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.33,
+    "pe": 10.6,
+    "price": 14.1,
+    "desc": "EPS -21.4%/yr (worst year FY05-FY14 ex-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.48,
+    "pe": 12.5,
+    "price": 31.0,
+    "desc": "EPS +7.3%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 2.48,
+    "pe": 13.6,
+    "price": 33.73,
+    "desc": "EPS +7.3%/yr (FY05-FY14 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.12,
+    "pe": 14.4,
+    "price": 44.93,
+    "desc": "EPS +20.5%/yr (best 2-yr run FY05-FY14 ex-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.79,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.71,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.5,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": -2.4,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PGR (retrospective, 2015-05-22) ✕ AVOID — Ratio B 2.04x (48.3% downside to Bear $14.10 / +23.6% upside to Bull $33.73) | Adj composite 1.96 vs market 3.11: gap -1.15 [OVERVALUED] | +27% above the EPP floor $21.50 (10x FY15E $2.15) | Conservative 2-yr case: +10.2% total (+5.1%/yr) | At 12.7x FY15E the 15% hurdle price $36.08 sits above the BULL case; revenue +4.0% YoY in Q1 2015, forward revenues +4% (Q1 2015 revenue growth (no Q2 2015 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PG52",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-03-02 10:59 ET, during the session",
+   "title": "Progressive FY2014 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066115000010/0000080661-15-000010.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG10",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 10:46 ET, during the session",
+   "title": "Progressive FY2007 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000095015208001442/0000950152-08-001442.txt",
+   "supports": "the statements of income; the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG11",
+   "published": "2009-02-25",
+   "filed": "accepted 2009-02-25 11:48 ET, during the session",
+   "title": "Progressive FY2008 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000119312509037067/0001193125-09-037067.txt",
+   "supports": "the statements of income; the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG28",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-03-01 12:58 ET, during the session",
+   "title": "Progressive FY2009 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000119312510044296/0001193125-10-044296.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG29",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-03-01 11:13 ET, during the session",
+   "title": "Progressive FY2010 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000119312511051378/0001193125-11-051378.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG30",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-28 11:01 ET, during the session",
+   "title": "Progressive FY2011 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000119312512083846/0001193125-12-083846.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG31",
+   "published": "2013-02-26",
+   "filed": "accepted 2013-02-26 11:06 ET, during the session",
+   "title": "Progressive FY2012 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000119312513075784/0001193125-13-075784.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG51",
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-26 13:05 ET, during the session",
+   "title": "Progressive FY2013 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066114000010/0000080661-14-000010.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG59",
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 09:06 ET, before the open: public before that day's close",
+   "title": "Progressive December 2014 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066115000003/0000080661-15-000003.txt",
+   "supports": "Q4 2014: the month and quarter table, the year-to-date statement of income, book value per share; the full year"
+  },
+  {
+   "id": "PG60",
+   "published": "2015-04-15",
+   "filed": "accepted 2015-04-15 09:06 ET, before the open: public before that day's close",
+   "title": "Progressive March 2015 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066115000023/0000080661-15-000023.txt",
+   "supports": "Q1 2015: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG56",
+   "published": "2014-04-09",
+   "filed": "accepted 2014-04-09 11:34 ET, during the session: public before that day's close",
+   "title": "Progressive March 2014 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066114000019/0000080661-14-000019.txt",
+   "supports": "Q1 2014: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-05-22",
+   "title": "Yahoo Finance daily prices, PGR and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PGR/history",
+   "supports": "close $27.28 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 2005-05-23"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

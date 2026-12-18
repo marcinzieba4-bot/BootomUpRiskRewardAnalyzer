@@ -1,0 +1,211 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AWK",
+ "company": "American Water Works Company, Inc.",
+ "as_of": "2010-01-08",
+ "price_date": "2010-01-08",
+ "price": 23.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); regulated water utility signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY08 history (AW14, the 10-K): the 10-K does not use the word 'cyclical' (asserted), so the kind is DURABLE (label only; the LLY, AMD and DOW rule): a regulated water and wastewater utility, 'Our Regulated Businesses that provide these services are generally subject to economic regulation by state PUCs in the states in which they operate.' Its revenue rests on usage and rates: 'Our Regulated Businesses are heavily dependent upon operating revenue generated from rates we charge to our customers for the volume of water they use.' and weather: 'Summer weather that is cooler and wetter than average generally serves to suppress customer water demand and can have a downward effect on water operating revenue and operating income.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a water utility (the 10-K does not use the words 'offshore' or 'outsourcing', asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY08 history (AW14, the 10-K): the 10-K does not use the word 'cyclical' (asserted), so the kind is DURABLE (label only; the LLY, AMD and DOW rule): a regulated water and wastewater utility, 'Our Regulated Businesses that provide these services are generally subject to economic regulation by state PUCs in the states in which they operate.' Its revenue rests on usage and rates: 'Our Regulated Businesses are heavily dependent upon operating revenue generated from rates we charge to our customers for the volume of water they use.' and weather: 'Summer weather that is cooler and wetter than average generally serves to suppress customer water demand and can have a downward effect on water operating revenue and operating income.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a water utility (the 10-K does not use the words 'offshore' or 'outsourcing', asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.67x; +39% to EPP floor; model-vs-market gap -1.49; conservative 2yr -6%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.67,
+  "ratio_b_fmt": "1.67x",
+  "epp": 16.5,
+  "epp_gap_pct": 39.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": -0.09,
+  "adj_composite": 2.26,
+  "market_composite": 3.75,
+  "adj_gap": -1.49,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -6.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.1,
+    "pe": 16.5,
+    "price": 18,
+    "desc": "EPS +0.0%/yr (worst year FY07-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.12,
+    "pe": 18.2,
+    "price": 20,
+    "desc": "EPS +1.1%/yr (Q3 operating revenues + margin + buyback); P/E at its 1.7-yr median"
+   },
+   "BULL": {
+    "eps": 1.36,
+    "pe": 19.2,
+    "price": 26,
+    "desc": "EPS +11.1%/yr (FY07-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.36,
+    "pe": 20.0,
+    "price": 27,
+    "desc": "EPS +11.1%/yr (no 2-yr run in FY07-FY08: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.0,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.5,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 16.2,
+   "adj_gap": -1.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 39.4,
+   "adj_gap": -1.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AWK (retrospective, 2010-01-08) ◐ WATCHLIST — Ratio B 1.67x (21.7% downside to Bear $18 / +13.0% upside to Bull $26) | Adj composite 2.26 vs market 3.75: gap -1.49 [OVERVALUED] | +39% above the EPP floor $16 (15x FY09E $1.10) | Conservative 2-yr case: -6.4% total (-3.2%/yr) | At 20.9x FY09E the 15% hurdle price $30 sits above the BULL case; operating revenues +1.1% and the O&M gap -1.6pp in Q3 2009, forward revenues +1.1% (no FY09 revenue guide in numbers, Q3 2009 operating revenues as reported); no theme in the registry is live for a water utility on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "AW14",
+   "published": "2009-02-27",
+   "filed": "2009-02-27 13:40 ET (during the session)",
+   "accession": "0001193125-09-040650",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509040650/d10k",
+   "supports": "Item 6's selected financial data 2004-2008, the segment revenues, the risk factors"
+  },
+  {
+   "id": "AW13",
+   "published": "2009-02-26",
+   "filed": "2009-02-25 20:29 ET (after the close)",
+   "accession": "0001193125-09-037732",
+   "title": "American Water fourth quarter 2008 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509037732/dex991",
+   "supports": "Q4 2008 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
+  },
+  {
+   "id": "AW15",
+   "published": "2009-05-06",
+   "filed": "2009-05-05 18:55 ET (after the close)",
+   "accession": "0001193125-09-100206",
+   "title": "American Water first quarter 2009 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509100206/dex991",
+   "supports": "Q1 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
+  },
+  {
+   "id": "AW16",
+   "published": "2009-08-06",
+   "filed": "2009-08-05 17:04 ET (after the close)",
+   "accession": "0001193125-09-165547",
+   "title": "American Water second quarter 2009 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509165547/dex991",
+   "supports": "Q2 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
+  },
+  {
+   "id": "AW17",
+   "published": "2009-11-09",
+   "filed": "2009-11-09 07:01 ET (before the open)",
+   "accession": "0001193125-09-228394",
+   "title": "American Water third quarter 2009 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509228394/dex991",
+   "supports": "Q3 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-01-08",
+   "title": "Yahoo Finance daily prices, American Water Works Company, Inc. (NYSE: AWK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AWK/history",
+   "supports": "close $23.00 as traded on AS_OF, 52-week range, realized vol, beta, the 1.7-yr P/E distribution from the listing (2008-04-23)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

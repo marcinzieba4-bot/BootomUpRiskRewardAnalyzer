@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $131.25  ·  RETROSPECTIVE as of 2024-10-04
+  Signal: ◐ WATCHLIST   Ratio B: 1.32x   Adj gap: -0.76  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2024-10-04; latest print Q2 2024 (July 23, 2024)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    61.3  $  61.3  $  67.4      +0.0      +6.1
+    -6.6% revenues in FY23
+  International Package     $    18.2  $  18.2  $  20.1      +0.0      +1.9
+    -9.5% revenues in FY23
+  Supply Chain Solutions    $    13.5  $  13.5  $  14.8      +0.0      +1.3
+    -19.9% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    93.0  $  93.0  $ 102.3      +0.0      +9.3
+  FY2024E = FY23 $90.96B × (1 + 2.2%: FY24 revenue guide midpoint (Q2 2024 release)); split pro rata to FY23 segment revenue (FY2023 10-K, the revenue disaggregation)
+  Q2 2024 (July 23, 2024): revenue $21.82B -1.1%; U.S. domestic volume +0.7%, International Package operating profit -8.6%;
+  operating margin 9.46% (-378.0bp); pre-tax margin 9.14% (-382.0bp); EPS $1.79 vs $2.54
+  Activity: revenue $21,818M vs $22,055M a year earlier; U.S. Domestic Package average daily volume 17,864K vs 17,740K; International Package operating profit $824M vs $902M as adjusted (reported $718M vs $883M); operating profit $2,064M, income before income taxes $1,995M as adjusted (reported $1,944M and $1,869M; a year earlier $2,780M and $2,720M); EPS diluted $1.79 vs $2.54 as adjusted (reported $1.65 vs $2.42)
+  FY24: revenue $93.0B (+2.2% on FY23's $90.958B) from the Q2 2024 release: 'Consolidated revenue expected to be approximately $93.0 billion'; adjusted operating margin 9.4% from the Q2 2024 release: 'Consolidated adjusted operating margin expected to be approximately 9.4%' (a step from FY23's 10.85% excluding the listed items: method r2's guided step); no EPS guide, FY23's $8.78 stands
+
+  FY2024E EPS check:  $93.0B × 10.6% pre-tax × (1−21.8%) ÷ 0.857B  =  $9.01  (FY2024E: no fiscal-year EPS guide (the releases guide revenue and an adjusted operating margin, not EPS), FY23's $8.78 stands (the rollover rule))
+  FY2026E BEAR check: $93.0B × 10.6% ÷ 0.843B  =  $9.15  (scenario $4.04)
+  FY2026E BULL check: $102.3B × 11.0% ÷ 0.843B  =  $10.45  (scenario $10.06)
+  Every 1pp of pre-tax margin ≈ $0.85 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     +0.7%  ◦ BASE  ██░░
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%     -8.6%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     -1.1%  ⚠ BEAR  █░░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp  -378.0bp  ⚠ BEAR  █░░░
+  Guided operating margin step      -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp  -145.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   2.65 / 4.00  (back-solved from $131 + 15% hurdle)
+  SCA adjustment:    +0.19  ·  EPP-distance adj +0.00  →  Adj composite 1.89  →  Gap -0.76  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue -9.3%; Q2 U.S. domestic volume +0.7%, operating margin 9.46% (-378bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.9x FY24E vs a 17.1x 10-yr median (25th percentile of its own range)  (+0.42 × 25%  =  +0.105)
+    -  Growth vs own history: FY24 revenue guide (Q2 2024 release) +2.2% vs a 4.1% 9-yr median  (-0.19 × 20%  =  -0.038)
+    +  FY23 free cash flow $5.08B, dividend $6.52 a year, purchases of common stock $2,250M in 2023 (FY2023 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          +0.7%     -7.0%   -7.7%  U.S. shipments fall with the economy
+  Intl Package op. profit growth       -8.6%   -171.0%  -162.4%  Export volume and yields fall with trade
+  Revenue growth                       -1.1%     -8.0%   -6.9%  Volume, fuel surcharges and pricing fall
+  Operating margin change           -378.0bp  -470.0bp  -92.0bp  Network costs outrun lower volume
+  Guided operating margin step      -145.0bp  -800.0bp  -655.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$78  (model)  /  $55 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: U.S. domestic volume growth went from -3.2% (Q1 2024) to +0.7% (Q2 2024);
+  the bear case needs International (-8.6% now) and revenue
+  (-1.1% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.78  (FY2024E: no fiscal-year EPS guide (the releases guide revenue and an adjusted operating margin, not EPS), FY23's $8.78 stands (the rollover rule))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2014 19.9x, 2015 17.4x, 2016 15.4x, 2017 17.1x, 2018 12.4x, 2019 12.3x, 2020 10.5x, 2021 12.8x, 2022 12.3x, 2023 15.4x, 2024 14.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $123/share
+  Current $131 vs Updated EPP $123:  +7%  moderate distance to floor
+  Bear $55 vs Updated EPP $123:  -55%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       -2.7   BASE floor (vs +1 now)
+  Intl Package op. profit growth             -55.0      -46.4   BASE floor (vs -9 now)
+  Revenue growth                               0.0       +1.1   BASE floor (vs -1 now)
+  Operating margin change                   -220.0     +158.0   BASE floor (vs -378 now)
+  Guided operating margin step              -400.0     -255.0   BASE floor (vs -145 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.78 × (1+0.0%)² = $8.78
+  At 17x P/E (conservative):  $149/share
+  + Cumul. dividends (2yr):  +$13.43/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $149  (▲18 from $131)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 14.9x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2026E EPS of $6.93,
+  i.e. -11.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $123.12  –  $163.82  (at 20th pct of range)
+  Annual dividend:      $6.52/share  (yield 5.0%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $95  –  $167  ($131 ± 27%)
+  2-sigma range (1yr):  $59  –  $203
+  ────────────────────────────────────────────────────────────
+  Bear $55 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A package delivery network whose volumes follow the economy with a 0.8 beta: the stock is +6% off its August
+  low while U.S. domestic volume growth went from -3.2% (Q1 2024) to +0.7% (Q2 2024).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.04  13.5x  $     55    36.7%      6.7%   +30.0pp  EPS -32.1%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        6.73  17.1x  $    115    47.2%     23.5%   +23.7pp  EPS -12.4%/yr (FY24 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       10.06  18.8x  $    189    13.5%     58.7%   -45.2pp  EPS +7.1%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.14  20.2x  $    286     2.6%     11.1%    -8.5pp  EPS +26.9%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $107  /  Market EV: $173  /  Current: $131
+  Conservative EV (2yr, ④): $149 + $13.43 divs = $163 total value
+  Downside (→ Bear $55): 58.1%   Upside (→ Bull $189): 44.0%   Ratio B 1.32x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $131 the market needs $174 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.65 against a model
+  read of 1.89: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.32x      +7%    -0.76  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.98x      +7%    -0.57  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.94x      +7%    -1.05  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.18x      +7%    -0.69  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.51x      +7%    -0.84  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.32x      +7%    -0.46  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.32x     -12%    -0.56  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.32x      +7%    -0.58  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on U.S. volume (+0.7% now) and International (-8.6% now)
+  (2) Margins — operating -378.0bp and pre-tax -382.0bp in Q2 2024: fuel, network costs and interest
+  (3) The FY24 outlook — no EPS guide, FY23's $8.78 stands; revenue $93.0B (Q2 2024 release), adjusted operating margin 9.4% (Q2 2024 release)
+  (4) Free cash flow — FY23 net cash from operating activities $10,238M less capital expenditures $5,158M (FY2023 10-K)
+  (5) Capital return at 15x — purchases of common stock $2,250M in 2023 (FY2023 10-K's statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $123  |  ADD below ~$98  |  TRIM above $189
+════════════════════════════════════════════════════════════════════════
+

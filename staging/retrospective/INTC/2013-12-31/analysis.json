@@ -1,0 +1,279 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTC",
+ "company": "Intel Corporation",
+ "as_of": "2013-12-31",
+ "price_date": "2013-12-31",
+ "price": 25.96,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Intel's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We design and manufacture advanced integrated digital technology platforms.' 'At the same time, demand for our products is highly variable.' 'Competitors include Advanced Micro Devices, Inc. (AMD), International Business Machines (IBM), Oracle Corporation, as well as ARM* architecture licensees from ARM Limited, such as QUALCOMM Incorporated, NVIDIA Corporation, Samsung Electronics Co., Ltd. and Texas Instruments Incorporated.' (FY2012 10-K); DURABLE: no Intel 10-K of FY2006-FY2012 calls its own business cyclical (the MU rule; the word appears in none of FY2009-FY2012); the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), read as out of scope: the FY2012 10-K names the cloud as a market Intel's own data center products serve ('Our server business benefited from growth in the number of devices that compute and connect to the Internet, driving the build-out of the cloud infrastructure.'), not a substitute for them (the AVGO FY2012 and NVDA FY2013 reading), so the watch list is empty and the downturn words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We design and manufacture advanced integrated digital technology platforms.' 'At the same time, demand for our products is highly variable.' 'Competitors include Advanced Micro Devices, Inc. (AMD), International Business Machines (IBM), Oracle Corporation, as well as ARM* architecture licensees from ARM Limited, such as QUALCOMM Incorporated, NVIDIA Corporation, Samsung Electronics Co., Ltd. and Texas Instruments Incorporated.' (FY2012 10-K); DURABLE: no Intel 10-K of FY2006-FY2012 calls its own business cyclical (the MU rule; the word appears in none of FY2009-FY2012); the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), read as out of scope: the FY2012 10-K names the cloud as a market Intel's own data center products serve ('Our server business benefited from growth in the number of devices that compute and connect to the Internet, driving the build-out of the cloud infrastructure.'), not a substitute for them (the AVGO FY2012 and NVDA FY2013 reading), so the watch list is empty and the downturn words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +11% to EPP floor; model-vs-market gap +0.52; conservative 2yr +45%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.68,
+  "ratio_b_fmt": "0.68x",
+  "epp": 23.43,
+  "epp_gap_pct": 10.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.08,
+  "adj_composite": 2.38,
+  "market_composite": 1.86,
+  "adj_gap": 0.52,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 45.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.8,
+    "pe": 9.6,
+    "price": 7.68,
+    "desc": "EPS -38.6%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.32,
+    "pe": 16.2,
+    "price": 37.58,
+    "desc": "EPS +4.5%/yr (Q4 2013 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.61,
+    "pe": 20.3,
+    "price": 52.98,
+    "desc": "EPS +10.7%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.35,
+    "pe": 23.1,
+    "price": 100.48,
+    "desc": "EPS +42.9%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 45.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.68,
+   "epp_gap_pct": -12.9,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "INTC (retrospective, 2013-12-31) ◉ BUY — Ratio B 0.68x (70.4% downside to Bear $7.68 / +104.1% upside to Bull $52.98) | Adj composite 2.38 vs market 1.86: gap +0.52 [UNDERVALUED] | +11% above the EPP floor $23.43 (11x FY13E $2.13) | Conservative 2-yr case: +45.0% total (+22.5%/yr) | At 12.2x FY13E the 15% hurdle price $34.33 sits at or below the BASE case; revenue +0.2% YoY in Q3 2013, forward revenues -2.1% to +5.4% (Q4 2013 revenue guide (Q3 2013 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IC11",
+   "published": "2008-02-20",
+   "filed": "accepted 2008-02-19 19:50 ET, after the close: counts from 2008-02-20",
+   "title": "Intel FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161808000106/0000891618-08-000106.txt",
+   "supports": "history vintage FY2007 (Item 6: 2003-2007); the 'why'"
+  },
+  {
+   "id": "IC12",
+   "published": "2009-02-23",
+   "filed": "accepted 2009-02-20 17:44 ET, after the close: counts from 2009-02-23",
+   "title": "Intel FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161809000047/0000891618-09-000047.txt",
+   "supports": "history vintage FY2008 (Item 6: 2004-2008); the 'why'"
+  },
+  {
+   "id": "IC33",
+   "published": "2010-01-15",
+   "filed": "accepted 2010-01-14 16:23 ET, after the close: counts from 2010-01-15",
+   "title": "Intel fourth-quarter 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752310000165/0001157523-10-000165.txt",
+   "supports": "the Q4 2009 print, FY2009 and the Q1 2010 outlook; FY2009 and FY2008 EPS excluding the EC fine, the AMD settlement and the Clearwire impairment (the company's figures)"
+  },
+  {
+   "id": "IC34",
+   "published": "2010-02-23",
+   "filed": "accepted 2010-02-22 17:14 ET, after the close: counts from 2010-02-23",
+   "title": "Intel FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000095012310015237/0000950123-10-015237.txt",
+   "supports": "history vintage FY2009 (Item 6: 2005-2009); the 'why'"
+  },
+  {
+   "id": "IC43",
+   "published": "2011-02-22",
+   "filed": "accepted 2011-02-18 17:20 ET, after the close: counts from 2011-02-22",
+   "title": "Intel FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000095012311015783/0000950123-11-015783.txt",
+   "supports": "history vintage FY2010 (Item 6: 2006-2010); the 'why'; the Q4 2010 print as restated (the quarterly data)"
+  },
+  {
+   "id": "IC50",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-23 17:05 ET, after the close: counts from 2012-02-24",
+   "title": "Intel FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312512075534/0001193125-12-075534.txt",
+   "supports": "history vintage FY2011 (Item 6: 2007-2011); the 'why'"
+  },
+  {
+   "id": "IC57",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-19 17:06 ET, after the close: counts from 2013-02-20",
+   "title": "Intel FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312513065416/0001193125-13-065416.txt",
+   "supports": "history vintage FY2012 (Item 6: 2008-2012); the 'why'"
+  },
+  {
+   "id": "IC56",
+   "published": "2013-01-18",
+   "filed": "accepted 2013-01-17 16:08 ET, after the close: counts from 2013-01-18",
+   "title": "Intel fourth-quarter 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752313000168/0001157523-13-000168.txt",
+   "supports": "the Q4 2012 print, FY2012 and the Q1 2013 outlook"
+  },
+  {
+   "id": "IC55",
+   "published": "2012-10-17",
+   "filed": "accepted 2012-10-16 16:11 ET, after the close: counts from 2012-10-17",
+   "title": "Intel third-quarter 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752312005134/0001157523-12-005134.txt",
+   "supports": "the Q3 2012 print and the Q4 2012 outlook"
+  },
+  {
+   "id": "IC58",
+   "published": "2013-04-17",
+   "filed": "accepted 2013-04-16 16:12 ET, after the close: counts from 2013-04-17",
+   "title": "Intel first-quarter 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752313001800/0001157523-13-001800.txt",
+   "supports": "the Q1 2013 print and the Q2 2013 outlook"
+  },
+  {
+   "id": "IC51",
+   "published": "2012-04-18",
+   "filed": "accepted 2012-04-17 16:14 ET, after the close: counts from 2012-04-18",
+   "title": "Intel first-quarter 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752312001849/0001157523-12-001849.txt",
+   "supports": "the Q1 2012 print and the Q2 2012 outlook"
+  },
+  {
+   "id": "IC59",
+   "published": "2013-07-18",
+   "filed": "accepted 2013-07-17 16:13 ET, after the close: counts from 2013-07-18",
+   "title": "Intel second-quarter 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752313003366/0001157523-13-003366.txt",
+   "supports": "the Q2 2013 print and the Q3 2013 outlook"
+  },
+  {
+   "id": "IC53",
+   "published": "2012-07-18",
+   "filed": "accepted 2012-07-17 16:14 ET, after the close: counts from 2012-07-18",
+   "title": "Intel second-quarter 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752312003647/0001157523-12-003647.txt",
+   "supports": "the Q2 2012 print and the Q3 2012 outlook"
+  },
+  {
+   "id": "IC60",
+   "published": "2013-10-16",
+   "filed": "accepted 2013-10-15 16:04 ET, after the close: counts from 2013-10-16",
+   "title": "Intel third-quarter 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086313000093/0000050863-13-000093.txt",
+   "supports": "the Q3 2013 print and the Q4 2013 outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-12-31",
+   "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTC/history",
+   "supports": "close $25.96 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2004-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

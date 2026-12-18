@@ -1,0 +1,208 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NFLX",
+ "company": "Netflix, Inc.",
+ "as_of": "2011-04-01",
+ "price_date": "2011-04-01",
+ "price": 242.09,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription rental signals with Netflix's rule-T thresholds; the listing rule (NFLX listed 2002-05-23), the window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With 20 million subscribers as of December 31, 2010, Netflix Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading Internet subscription service for enjoying TV shows and movies.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'New technologies and evolving business models for delivery of entertainment video continue to develop at a fast pace.' (FY2010 10-K); no disruption theme in taxonomy_eras.json is live for an online movie rental subscription service on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'With 20 million subscribers as of December 31, 2010, Netflix Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading Internet subscription service for enjoying TV shows and movies.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'New technologies and evolving business models for delivery of entertainment video continue to develop at a fast pace.' (FY2010 10-K); no disruption theme in taxonomy_eras.json is live for an online movie rental subscription service on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +411% to EPP floor; model-vs-market gap -1.82; conservative 2yr -44%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 47.36,
+  "epp_gap_pct": 411.2,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.15,
+  "sca": 0.1,
+  "adj_composite": 1.95,
+  "market_composite": 3.77,
+  "adj_gap": -1.82,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -43.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.96,
+    "pe": 18.4,
+    "price": 54.46,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.83,
+    "pe": 24.5,
+    "price": 142.84,
+    "desc": "EPS +40.3%/yr (Q4 revenue YoY + margin + buyback); P/E at its 5.2-yr median"
+   },
+   "BULL": {
+    "eps": 6.04,
+    "pe": 37.1,
+    "price": 224.08,
+    "desc": "EPS +42.9%/yr (FY06-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.64,
+    "pe": 50.4,
+    "price": 334.66,
+    "desc": "EPS +49.7%/yr (best 2-yr run FY06-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.86,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 330.5,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 411.2,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -43.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "NFLX (retrospective, 2011-04-01) ✕ AVOID — Ratio B infx (77.5% downside to Bear $54.46 / -7.4% upside to Bull $224.08) | Adj composite 1.95 vs market 3.77: gap -1.82 [OVERVALUED] | +411% above the EPP floor $47.36 (16x FY11E $2.96) | Conservative 2-yr case: -43.9% total (-21.9%/yr) | At 81.8x FY11E the 15% hurdle price $320.16 sits above the BULL case; revenue +34.1% YoY in Q4 2010, forward revenues +34.1% (Q4 2010 revenue growth (the Q1 2011 guide is by segment only)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NF30",
+   "published": "2011-02-18",
+   "filed": "accepted 2011-02-18 14:42 ET, during the session",
+   "title": "Netflix FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312511040217/0001193125-11-040217.txt",
+   "supports": "history vintage FY2010 (Item 6 and the statements); the 'why'"
+  },
+  {
+   "id": "NF5",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:40 ET, after the close: counts from 2007-03-01",
+   "title": "Netflix FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312507042689/0001193125-07-042689.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), fourth-quarter churn for 2005 and 2006 (MD&A); FY2005's deferred tax benefit; the listing; the 'why'"
+  },
+  {
+   "id": "NF29",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-26 16:10 ET, after the close: counts from 2011-01-27",
+   "title": "Netflix Q4 2010 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312511014840/0001193125-11-014840.txt",
+   "supports": "Q4 2010 print: statements of operations, balance sheet, cash flows, other data and segment information; business outlook"
+  },
+  {
+   "id": "NF28",
+   "published": "2010-10-21",
+   "filed": "accepted 2010-10-20 16:11 ET, after the close: counts from 2010-10-21",
+   "title": "Netflix Q3 2010 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312510232617/0001193125-10-232617.txt",
+   "supports": "Q3 2010 print: statements of operations, balance sheet, cash flows, other data and segment information; business outlook"
+  },
+  {
+   "id": "NF23",
+   "published": "2009-11-10",
+   "filed": "accepted 2009-11-09 16:02 ET, after the close: counts from 2009-11-10",
+   "title": "Netflix 8-K of 2009-11-09 (Items 1.01, 1.02, 2.03): the 8.50% Senior Notes due 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312509229334/0001193125-09-229334.txt",
+   "supports": "the balance text (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-04-01",
+   "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NFLX/history",
+   "supports": "close $242.09 as traded on AS_OF (Yahoo's split-adjusted close x70), 52-week range, realized vol, beta, the 5.2-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2012, 2017, 2030 after 2011 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}

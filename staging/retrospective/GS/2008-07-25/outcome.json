@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GS",
+ "as_of": "2008-07-25",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (GS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-01-23",
+   "price": 74.91,
+   "dividends": 0.35,
+   "total_return_pct": -57.9,
+   "benchmark_total_return_pct": -32.6,
+   "excess_pct": -25.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2009-07-24",
+   "price": 164.72,
+   "dividends": 1.17,
+   "total_return_pct": -7.1,
+   "benchmark_total_return_pct": -19.9,
+   "excess_pct": 12.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2010-07-23",
+   "price": 147.38,
+   "dividends": 2.57,
+   "total_return_pct": -16.1,
+   "benchmark_total_return_pct": -8.3,
+   "excess_pct": -7.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2011-07-25",
+   "price": 136.85,
+   "dividends": 3.97,
+   "total_return_pct": -21.2,
+   "benchmark_total_return_pct": 12.3,
+   "excess_pct": -33.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2009-10-14",
+   "price": 192.28
+  },
+  "low": {
+   "date": "2008-11-20",
+   "price": 52.0
+  },
+  "max_drawdown_pct": -72.1,
+  "return_to_avg_price_m12_m24_pct": -9.2
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}

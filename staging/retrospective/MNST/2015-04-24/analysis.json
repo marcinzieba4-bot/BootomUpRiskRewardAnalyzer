@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MNST",
+ "company": "Monster Beverage Corporation",
+ "as_of": "2015-04-24",
+ "price_date": "2015-04-24",
+ "price": 141.78,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); beverage signals with Hansen Natural's rule-T thresholds; no guide in any filing (the rollover and UNP rules)",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We develop, market, sell and distribute “alternative” beverage category beverages' 'The beverage industry is highly competitive. The principal areas of competition are pricing, packaging, development of new products and flavors as well as promotional and marketing strategies.' 'A substantial portion of our sales are derived from our energy drinks, including in particular our Monster Energy® brand energy drinks. Our DSD segment, which is comprised primarily of energy drinks, represented 96.1% of net sales for the year ended December 31, 2014.' (FY2014 10-K); no 10-K of the range calls the business cyclical; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': CLOUD out of scope: the FY2014 10-K does not contain the word cloud (asserted), and Monster sells beverages, holding no on-premise hardware, storage, database or data-center business; ECOMMERCE out of scope: Monster owns brands it sells through bottlers and distributors to retailers, and is no physical retailer, mall, grocer or distributor whose channel e-commerce displaces; the FY2014 10-K contains neither e-commerce nor ecommerce, and its one 'online' is its trademark enforcement ('We aggressively pursue individuals and/or entities seeking to profit from the unauthorized use of our trademarks and copyrights, including, without limitation, wholesalers, street vendors, retailers, online auction site sellers and website operators.')), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We develop, market, sell and distribute “alternative” beverage category beverages' 'The beverage industry is highly competitive. The principal areas of competition are pricing, packaging, development of new products and flavors as well as promotional and marketing strategies.' 'A substantial portion of our sales are derived from our energy drinks, including in particular our Monster Energy® brand energy drinks. Our DSD segment, which is comprised primarily of energy drinks, represented 96.1% of net sales for the year ended December 31, 2014.' (FY2014 10-K); no 10-K of the range calls the business cyclical; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': CLOUD out of scope: the FY2014 10-K does not contain the word cloud (asserted), and Monster sells beverages, holding no on-premise hardware, storage, database or data-center business; ECOMMERCE out of scope: Monster owns brands it sells through bottlers and distributors to retailers, and is no physical retailer, mall, grocer or distributor whose channel e-commerce displaces; the FY2014 10-K contains neither e-commerce nor ecommerce, and its one 'online' is its trademark enforcement ('We aggressively pursue individuals and/or entities seeking to profit from the unauthorized use of our trademarks and copyrights, including, without limitation, wholesalers, street vendors, retailers, online auction site sellers and website operators.')), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +156% to EPP floor; model-vs-market gap -0.96; conservative 2yr -37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 55.4,
+  "epp_gap_pct": 155.9,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.65,
+  "sca": -0.046,
+  "adj_composite": 2.404,
+  "market_composite": 3.36,
+  "adj_gap": -0.96,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -37.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.45,
+    "pe": 16.7,
+    "price": 24.21,
+    "desc": "EPS -27.6%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.55,
+    "pe": 26.0,
+    "price": 92.3,
+    "desc": "EPS +13.2%/yr (Q4 net sales YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.46,
+    "pe": 31.3,
+    "price": 139.6,
+    "desc": "EPS +26.9%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.48,
+    "pe": 38.3,
+    "price": 248.18,
+    "desc": "EPS +52.9%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.88,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 57.27,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 122.5,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 155.9,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MNST (retrospective, 2015-04-24) ✕ AVOID — Ratio B infx (82.9% downside to Bear $24.21 / -1.5% upside to Bull $139.60) | Adj composite 2.40 vs market 3.36: gap -0.96 [OVERVALUED] | +156% above the EPP floor $55.40 (20x FY15E $2.77) | Conservative 2-yr case: -37.2% total (-18.6%/yr) | At 51.2x FY15E the 15% hurdle price $187.50 sits above the BULL case; revenue +12.0% YoY in Q4 2014, forward revenues +12% (Q4 2014 net sales growth (no Q1 2015 guide in numbers)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MN70",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-03-02 14:30 ET, during the session",
+   "title": "Monster Beverage Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465915015731/0001104659-15-015731.txt",
+   "supports": "history vintage FY2014: Item 6, the statements of income, the segment note, the cash flow statement, the balance sheet; the 'why'"
+  },
+  {
+   "id": "MN9",
+   "published": "2007-06-07",
+   "filed": "accepted 2007-06-06 16:15 ET, after the close: counts from 2007-06-07",
+   "title": "Hansen Natural Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465907045794/0001104659-07-045794.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6); the stock option restatement; the four-for-one split of 2006; the listing and the 'why'"
+  },
+  {
+   "id": "MN77",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-26 16:13 ET, after the close: counts from 2015-02-27",
+   "title": "Monster Beverage Corporation Q4 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465915014383/0001104659-15-014383.txt",
+   "supports": "Q4 2014 print: condensed consolidated statements of income and balance sheets"
+  },
+  {
+   "id": "MN76",
+   "published": "2014-11-07",
+   "filed": "accepted 2014-11-06 16:14 ET, after the close: counts from 2014-11-07",
+   "title": "Monster Beverage Corporation Q3 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465914077709/0001104659-14-077709.txt",
+   "supports": "Q3 2014 print: condensed consolidated statements of income and balance sheets"
+  },
+  {
+   "id": "MN100",
+   "published": "2015-02-17",
+   "filed": "accepted 2015-02-13 17:25 ET, after the close: counts from 2015-02-17",
+   "title": "Monster Beverage Corporation 8-K of 2015-02-13 (Item 8.01): the distributor terminations",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465915010494/0001104659-15-010494.txt",
+   "supports": "no guide in numbers (display only)"
+  },
+  {
+   "id": "MN8",
+   "published": "2006-03-16",
+   "filed": "accepted 2006-03-15 17:29 ET, after the close: counts from 2006-03-16",
+   "title": "Hansen Natural Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575206000099/0000865752-06-000099.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6); 2001's EPS and net sales; 2003's diluted shares; the two-for-one split of 2005"
+  },
+  {
+   "id": "MN37",
+   "published": "2012-01-12",
+   "filed": "accepted 2012-01-11 16:38 ET, after the close: counts from 2012-01-12",
+   "title": "Monster Beverage Corporation 8-K of 2012-01-11 (Item 8.01): the two-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465912001617/0001104659-12-001617.txt",
+   "supports": "the two-for-one split, effective on Yahoo's split date 2012-02-16"
+  },
+  {
+   "id": "MN31",
+   "published": "2008-04-25",
+   "filed": "accepted 2008-04-25 11:33 ET, during the session",
+   "title": "Hansen Natural Corporation 8-K of 2008-04-25 (Item 8.01): the $200 million share repurchase program",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465908026790/0001104659-08-026790.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN58",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-12 15:13 ET, during the session",
+   "title": "Hansen Natural Corporation 8-K of 2010-03-12 (Item 8.01): the $200 million share repurchase program of 2010-03-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465910013967/0001104659-10-013967.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN59",
+   "published": "2011-10-13",
+   "filed": "accepted 2011-10-12 17:22 ET, after the close: counts from 2011-10-13",
+   "title": "Hansen Natural Corporation 8-K of 2011-10-12 (Item 8.01): the $250 million share repurchase program of 2011-10-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575211000010/0000865752-11-000010.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN60",
+   "published": "2012-08-14",
+   "filed": "accepted 2012-08-13 16:27 ET, after the close: counts from 2012-08-14",
+   "title": "Monster Beverage Corporation 8-K of 2012-08-13 (Item 8.01): the $250 million increase of 2012-08-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575212000009/0000865752-12-000009.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN61",
+   "published": "2012-11-13",
+   "filed": "accepted 2012-11-13 14:20 ET, during the session",
+   "title": "Monster Beverage Corporation 8-K of 2012-11-13 (Item 8.01): the $250 million share repurchase program of 2012-11-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575212000013/0000865752-12-000013.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN62",
+   "published": "2013-04-09",
+   "filed": "accepted 2013-04-08 16:24 ET, after the close: counts from 2013-04-09",
+   "title": "Monster Beverage Corporation 8-K of 2013-04-08 (Item 8.01): the $200 million share repurchase program of 2013-04-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000086575213000004/0000865752-13-000004.txt",
+   "supports": "the repurchase program (display only)"
+  },
+  {
+   "id": "MN36",
+   "published": "2012-01-06",
+   "filed": "accepted 2012-01-06 15:01 ET, during the session",
+   "title": "Monster Beverage Corporation 8-K of 2012-01-06 (Items 5.03, 5.07, 8.01): the name Monster Beverage Corporation and the symbol MNST",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465912000837/0001104659-12-000837.txt",
+   "supports": "the company's name from its publication; the symbol MNST from the effective date the 8-K states"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-04-24",
+   "title": "Yahoo Finance daily prices, MNST and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MNST/history",
+   "supports": "close $141.78 as traded on AS_OF (Yahoo's split-adjusted close x12), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2005-04-25"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

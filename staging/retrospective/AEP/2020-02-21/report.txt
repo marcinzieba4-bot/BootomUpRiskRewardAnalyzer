@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AEP  ·  American Electric Power Company, Inc.  ·  $101.71  ·  RETROSPECTIVE as of 2020-02-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.52  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2020-02-21; latest print Q4 2019 (Feb 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Vertically Integrated Ut  $     8.8  $   8.8  $   8.9      +0.0      +0.1
+    -3.3% revenues in FY19
+  Transmission and Distrib  $     4.1  $   4.1  $   4.2      +0.0      +0.1
+    -5.1% revenues in FY19
+  Generation & Marketing    $     1.6  $   1.6  $   1.7      +0.0      +0.1
+    -5.3% revenues in FY19
+  Other Revenues            $     0.3  $   0.3  $   0.3      +0.0      +0.0
+    +2.3% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.8  $  14.8  $  15.1      +0.0      +0.3
+  FY2020E = FY19 $15.56B × (1 − 4.9%: no FY20 revenue guide, Q4 2019 revenue growth (the statement of income), applied to the year (no FY20 revenue guide)); split pro rata to FY19 revenues by line (the statement of income's revenue lines)
+  Q4 2019 (Feb 20): revenues $3.62B -4.9%; regulated utilities' operating earnings -21.0%, retail KWH -2.1%;
+  operating margin 8.15% (-635.0bp); GAAP EPS $0.31 vs $0.74
+  Activity: revenues $3,616.0M vs $3,801.1M, operating income $294.7M vs $551.1M (the FY2019 10-K quarterly data), public 2020-02-20; regulated utilities' operating earnings $207.5M vs $262.6M (Vertically Integrated Utilities $136.5M vs $130.5M plus Transmission & Distribution Utilities $71.0M vs $132.1M, both columns as this release shows them; their special items are one-offs, the mark-to-market line falling in Generation & Marketing); total retail sales 40,240 vs 41,123 million KWH (the two utility segments' retail totals); EPS GAAP $0.31 vs $0.74 (operating $0.60 vs $0.72: the operating measure also removes the mark-to-market impact of commodity hedging activities, a recurring item)
+  FY20: no revenue or margin guide in numbers (BASE takes Q4 2019 revenue growth); operating EPS $4.25-4.45 from the Q4 2019 release: 'Management reaffirms its 2020 operating earnings guidance range of $4.25 to $4.45 per share.' (display only: the operating measure also removes the mark-to-market impact of commodity hedging activities, a recurring item, and AEP gives no GAAP forecast of the year), so FY19's EPS stands
+
+  FY2020E EPS check:  $14.8B × 11.8% pre-tax × (1−-0.7%) ÷ 0.494B  =  $3.56  (FY2020E: the Q4 2019 release's operating EPS range $4.25-4.45 is display only (it also removes mark-to-market marks; no GAAP forecast of the year), FY19's GAAP $3.89 stands)
+  FY2022E BEAR check: $14.8B × 11.8% ÷ 0.497B  =  $3.53  (scenario $3.82)
+  FY2022E BULL check: $15.1B × 12.2% ÷ 0.497B  =  $3.73  (scenario $4.11)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility operating earnings growth   -27.0%  ≥-14.0%   ≥-1.0%    ≥4.0%    -21.0%  ⚠ BEAR  █░░░
+  Retail KWH sales growth             -5.0%   ≥-2.0%    ≥1.0%    ≥5.0%     -2.1%  ⚠ BEAR  █░░░
+  Revenue growth                     -62.0%  ≥-29.0%    ≥4.0%   ≥61.0%     -4.9%  ◦ BASE  ██░░
+  Operating margin change           -1260.0bp  ≥-680.0bp  ≥-110.0bp  ≥600.0bp  -635.0bp  ◦ BASE  ██░░
+  EPS growth (GAAP)                  -19.0%  ≥-12.0%   ≥-4.0%   ≥17.0%    -58.1%  ⚠ BEAR  █░░░
+  Energy transition: CO2 rules on coal units and the lignite mine   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $102 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.25  →  Gap -2.52  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues -3.9%; Q4 Utility Operations ongoing earnings -21.0%, retail KWH -2.1%, operating margin 8.15% (-635bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.1x FY20E vs a 15.6x 10-yr ex-FY16 median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY20 revenue guide, Q4 2019 revenue growth (the statement of income) -4.9% vs a -0.1% 9-yr median  (-0.48 × 20%  =  -0.096)
+    +  FY19 free cash flow $(1.78)B (consolidated), dividend $2.71 a year, dividends paid on common stock $1,350.0M in 2019 ($2.71 a share declared); no repurchase program in the statement of cash flows  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility operating earnings growth    -21.0%    -27.0%   -6.0%  Rate cases, weather and costs go agai…
+  Retail KWH sales growth              -2.1%     -5.0%   -2.9%  Industrial and retail demand falls
+  Revenue growth                       -4.9%    -62.0%  -57.1%  Fuel, wholesale prices and volumes fall
+  Operating margin change           -635.0bp  -1260.0bp  -625.0bp  Costs and charges outrun revenues
+  EPS growth (GAAP)                   -58.1%    -19.0%  +39.1%  GAAP earnings per share fall
+  Energy transition: CO2 rules on coal units and the lignite mine    +2.0/4    +1.0/4  -1.0/4  CO2 rules retire coal units and stran…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$49  (model)  /  $45 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Regulated utilities' operating earnings growth went from +15.6% (Q3 2019) to -21.0% (Q4 2019);
+  the bear case needs retail KWH (-2.1% now) and revenues
+  (-4.9% now) to give way as well. The two regulated utility segments and AEP Transmission Holdco carry most
+  of the earnings, Generation & Marketing the rest; the bear needs the utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.89  (FY2020E: the Q4 2019 release's operating EPS range $4.25-4.45 is display only (it also removes mark-to-market marks; no GAAP forecast of the year), FY19's GAAP $3.89 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2010 10.2x, 2011 10.8x, 2012 12.0x, 2013 13.0x, 2014 14.2x, 2015 14.6x, 2017 16.0x, 2018 16.1x, 2019 18.7x, 2020 24.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $54/share
+  Current $102 vs Updated EPP $54:  +87%  ⚠ far above floor — large drawdown room
+  Bear $45 vs Updated EPP $54:  -17%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility operating earnings growth           -14.0       +7.0   BASE floor (vs -21 now)
+  Retail KWH sales growth                     -2.0       +0.1   BASE floor (vs -2 now)
+  Revenue growth                             -29.0      -24.1   BASE floor (vs -5 now)
+  Operating margin change                   -680.0      -45.0   BASE floor (vs -635 now)
+  EPS growth (GAAP)                          -12.0      +46.1   BASE floor (vs -58 now)
+  Energy transition: CO2 rules on coal units and the lignite mine             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.89 × (1+0.0%)² = $3.89
+  At 15x P/E (conservative):  $58/share
+  + Cumul. dividends (2yr):  +$5.58/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $58  (▼43 from $102)
+  Conservative total return:  -37% over 2yr  = -19%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (26.1x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2022E EPS of $6.41,
+  i.e. 28.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $79.91  –  $104.97  (at 87th pct of range)
+  Annual dividend:      $2.71/share  (yield 2.7%)
+  Realized vol (1yr):   13% annualized
+  Beta vs broad market: 0.11
+  1-sigma range (1yr):  $88  –  $115  ($102 ± 13%)
+  2-sigma range (1yr):  $75  –  $129
+  ────────────────────────────────────────────────────────────
+  Bear $45 requires:  ~4.2σ price move  (unusual — requires fundamental break)
+  An electric utility holding company (rate-regulated utilities with wholesale sales) with a 0.1 beta: the stock is +26% off its February
+  low while Regulated utilities' operating earnings growth went from +15.6% (Q3 2019) to -21.0% (Q4 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.82  11.8x  $     45    57.2%      1.2%   +56.0pp  EPS -1.0%/yr (worst year FY10-FY19 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        3.49  15.6x  $     54    31.9%      4.3%   +27.6pp  EPS -5.2%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        4.11  18.0x  $     74     9.1%     15.0%    -5.9pp  EPS +2.8%/yr (FY10-FY19 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.32  21.4x  $     92     1.7%     79.5%   -77.7pp  EPS +5.4%/yr (best 2-yr run FY10-FY19 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $51  /  Market EV: $87  /  Current: $102
+  Conservative EV (2yr, ④): $58 + $5.58 divs = $64 total value
+  Downside (→ Bear $45): 55.8%   Upside (→ Bull $74): -27.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $102 the market needs $135 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +87%    -2.52  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +87%    -2.68  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +87%    -2.50  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +87%    -2.50  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +87%    -2.52  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +87%    -2.22  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +54%    -2.52  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +87%    -2.52  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on the regulated utilities (-21.0% now) and retail KWH (-2.1% now)
+  (2) Margins — operating -635.0bp in Q4 2019: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY20 outlook — operating EPS $4.25-4.45 (Q4 2019 release), display only: it also removes mark-to-market marks, and AEP gives no GAAP forecast of the year
+  (4) Free cash flow — FY19 net cash flows from operating activities $4,270.1M less construction expenditures $6,051.4M (the utilities' generation, transmission and distribution build-out)
+  (5) Capital return at 26x — dividends paid on common stock $1,350.0M in 2019 ($2.71 a share declared); no repurchase program in the statement of cash flows: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $54  |  ADD below ~$46  |  TRIM above $74
+════════════════════════════════════════════════════════════════════════
+

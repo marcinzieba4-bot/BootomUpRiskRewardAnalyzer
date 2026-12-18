@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SYK  ·  Stryker Corporation  ·  $262.31  ·  RETROSPECTIVE as of 2023-02-24
+  Signal: ✕ AVOID   Ratio B: 5.06x   Adj gap: -1.35  [OVERVALUED]
+  Point-in-time: 25 sources, latest published 2023-02-24; latest print Q4 2022 (released January 31, 2023 after the close (conference call 4:30 p.m. ET))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  MedSurg and Neurotechnol  $    11.4  $  11.4  $  13.4      +0.0      +2.0
+    +11.2% revenues in 2022
+  Orthopaedics and Spine    $     8.4  $   8.4  $   9.9      +0.0      +1.5
+    +3.5% revenues in 2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.8  $  19.8  $  23.3      +0.0      +3.5
+  FY2023E = FY22 $18.45B × (1 + 7.8%: FY23 organic sales guide midpoint (no currency guide with it), applied to FY22 net sales); split pro rata to 2022 net sales by segment (MedSurg and Neurotechnology, Orthopaedics and Spine)
+  Q4 2022 (released January 31, 2023 after the close (conference call 4:30 p.m. ET)): net sales $5.20B +10.7%; constant currency +14.5%, Orthopaedic Implants n/r constant currency;
+  gross margin 62.21% (-256.0bp); EPS $1.47 vs $1.73 (-15.0%), diluted EPS as reported (the year-ago quarter as this release shows it); the release's adjusted figure also excludes the amortization of intangible assets, which recurs, so it is not used (from 2014); Orthopaedic Implants is not reported (two segments from the Q4 2021 release: MedSurg and Neurotechnology, Orthopaedics and Spine), so that signal is n/r
+  Activity: Q4 2022 constant-currency net sales +14.5%, Orthopaedic Implants n/r (two segments from Q4 2021: MedSurg and Neurotechnology, Orthopaedics and Spine), net sales +10.7% as reported
+  FY23 guide (Q4 2022 release): adjusted EPS $9.85-10.15 (Q4 2022 release; adjusted diluted EPS that also excludes the amortization of intangible assets, which recurs: no field (the SPGI and HON reading, `eps_guide_amort`); guide line only; the release gives no reported range ('We are unable to present a quantitative reconciliation of our expected net earnings per diluted share to expected adjusted net earnings per diluted share')); organic net sales +7-8.5% (organic (constant currency without acquisitions): the release's only sales range, read as the year's sales guide (the MMM organic rule)); no margin guide
+
+  FY2023E EPS check:  $19.8B × 14.5% pre-tax × (1−12.1%) ÷ 0.382B  =  $6.62  (FY2023E: no EPS guide in a field (the year's guides are adjusted and also exclude the amortization of intangible assets, which recurs), so FY22's $6.17 stands)
+  FY2025E BEAR check: $19.8B × 14.5% ÷ 0.382B  =  $6.62  (scenario $2.12)
+  FY2025E BULL check: $23.3B × 14.9% ÷ 0.382B  =  $8.00  (scenario $7.16)
+  Every 1pp of pre-tax margin ≈ $0.46 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Constant-currency sales growth      +7.0%   ≥11.0%   ≥15.0%   ≥90.0%    +14.5%  ◦ BASE  ██░░
+  EPS growth (adjusted)               +4.0%   ≥13.0%   ≥21.0%   ≥36.0%    -15.0%  ⚠ BEAR  █░░░
+  Sales growth                        +1.0%    ≥8.0%   ≥14.0%   ≥91.0%    +10.7%  ◦ BASE  ██░░
+  Gross margin chg                  -370.0bp  ≥-150.0bp  ≥70.0bp  ≥450.0bp  -256.0bp  ⚠ BEAR  █░░░
+  Ortho Implants growth (cc)          +3.0%    ≥8.0%   ≥13.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.90 / 4.00  (back-solved from $262 + 15% hurdle)
+  SCA adjustment:    -0.00  ·  EPP-distance adj -0.10  →  Adj composite 1.54  →  Gap -1.35  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +7.8%, constant currency +11.0%; Q4 constant currency +14.5%, gross margin 62.21% (-256bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 42.5x FY23E vs a 32.3x 10-yr ex-FY14 ex-FY17 median (74th percentile of its own range)  (-0.40 × 25%  =  -0.100)
+    -  Growth vs own history: FY23 organic sales guide +7-8.5% vs a 9.3% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  FY22 free cash flow $2.04B (operating cash flow $2.624B less capital spending $0.588B), dividend $3.00 a year, a quarterly dividend of $0.75 declared for the next quarter; no share repurchase in 2022  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Constant-currency sales growth      +14.5%     +7.0%   -7.5%  Procedures deferred and capital budge…
+  EPS growth (adjusted)               -15.0%     +4.0%  +19.0%  Sales slow faster than costs are cut
+  Sales growth                        +10.7%     +1.0%   -9.7%  Slower volumes and a stronger dollar
+  Gross margin chg                  -256.0bp  -370.0bp  -114.0bp  Pricing pressure and mix erode margins
+  Ortho Implants growth (cc)             n/r     +3.0%     n/r  Implant pricing and elective volumes …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers medic…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$99  (model)  /  $36 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: Constant-currency sales growth went from +11.4% (Q3 2022) to +14.5% (Q4 2022);
+  the bear case needs EPS (-15.0% now) and sales
+  (+10.7% now) to give way as well. Two segments, MedSurg and Neurotechnology (equipment bought from hospital capital
+  budgets, neurovascular products) and orthopaedic implants; the bear needs both to slow.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.17  (FY2023E: no EPS guide in a field (the year's guides are adjusted and also exclude the amortization of intangible assets, which recurs), so FY22's $6.17 stands)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2013 14.7x, 2015 23.8x, 2016 20.1x, 2018 15.5x, 2019 27.8x, 2020 30.1x, 2021 42.4x, 2022 30.7x, 2023 39.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $167/share
+  Current $262 vs Updated EPP $167:  +57%  ⚠ far above floor — large drawdown room
+  Bear $36 vs Updated EPP $167:  -78%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Constant-currency sales growth              11.0       -3.5   BASE floor (vs +14 now)
+  EPS growth (adjusted)                       13.0      +28.0   BASE floor (vs -15 now)
+  Sales growth                                 8.0       -2.7   BASE floor (vs +11 now)
+  Gross margin chg                          -150.0     +106.0   BASE floor (vs -256 now)
+  Ortho Implants growth (cc)                   8.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.17 × (1+5.7%)² = $6.90
+  At 32x P/E (conservative):  $221/share
+  + Cumul. dividends (2yr):  +$6.18/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $221  (▼42 from $262)
+  Conservative total return:  -13% over 2yr  = -7%/yr
+
+  5.7% EPS growth is what is left once the premium multiple (42.5x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2025E EPS of $8.00,
+  i.e. 13.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $188.84  –  $284.00  (at 77th pct of range)
+  Annual dividend:      $3.00/share  (yield 1.1%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  $178  –  $347  ($262 ± 32%)
+  2-sigma range (1yr):  $93  –  $431
+  ────────────────────────────────────────────────────────────
+  Bear $36 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A medical technology company with a 1.0 beta: the stock is +39% off its July
+  low while Constant-currency sales growth went from +11.4% (Q3 2022) to +14.5% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.12  17.0x  $     36    40.7%      4.9%   +35.8pp  EPS -41.3%/yr (worst year FY13-FY22 ex-FY14 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        7.16  32.3x  $    231    44.2%     17.1%   +27.2pp  EPS +7.7%/yr (FY23 organic guide + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY17 median
+  BULL        7.16  42.9x  $    307    12.7%     59.5%   -46.9pp  EPS +7.7%/yr (FY13-FY22 ex-FY14 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.25  49.9x  $    661     2.4%     18.5%   -16.1pp  EPS +46.5%/yr (best 2-yr run FY13-FY22 ex-FY14 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $172  /  Market EV: $346  /  Current: $262
+  Conservative EV (2yr, ④): $221 + $6.18 divs = $227 total value
+  Downside (→ Bear $36): 86.3%   Upside (→ Bull $307): 17.0%   Ratio B 5.06x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $262 the market needs $347 in two years —
+  above the BULL case. That is a market composite of 2.90 against a model
+  read of 1.54: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.06x     +57%    -1.35  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.25x     +57%    -0.93  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +57%    -1.67  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.20x     +57%    -1.31  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.37x     +57%    -1.41  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.06x     +57%    -1.06  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.06x     +42%    -1.35  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.06x     +57%    -1.17  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2023 print — the next read on constant-currency sales (+14.5% now) and Orthopaedic Implants (n/r now)
+  (2) Margins — gross -256.0bp in Q4 2022: pricing, mix and the cost of compliance
+  (3) The FY23 outlook — none yet
+  (4) FY23 organic sales guide +7-8.5% (Q4 2022 release)
+  (5) Capital return at 43x — a quarterly dividend of $0.75 declared for the next quarter; no share repurchase in 2022: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $167  |  ADD below ~$196  |  TRIM above $307
+════════════════════════════════════════════════════════════════════════
+

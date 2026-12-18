@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AMGN",
+ "as_of": "2019-12-20",
+ "computed": "2026-12-01",
+ "data_source": "Yahoo Finance daily closes + dividends (AMGN, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-06-19",
+   "price": 238.7,
+   "dividends": 3.2,
+   "total_return_pct": -0.5,
+   "benchmark_total_return_pct": -2.9,
+   "excess_pct": 2.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-12-18",
+   "price": 228.49,
+   "dividends": 6.4,
+   "total_return_pct": -3.4,
+   "benchmark_total_return_pct": 16.9,
+   "excess_pct": -20.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-12-20",
+   "price": 219.99,
+   "dividends": 13.44,
+   "total_return_pct": -4.0,
+   "benchmark_total_return_pct": 45.4,
+   "excess_pct": -49.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-12-20",
+   "price": 264.75,
+   "dividends": 21.2,
+   "total_return_pct": 17.6,
+   "benchmark_total_return_pct": 24.2,
+   "excess_pct": -6.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-07-20",
+   "price": 260.95
+  },
+  "low": {
+   "date": "2020-03-12",
+   "price": 182.24
+  },
+  "max_drawdown_pct": -25.0,
+  "return_to_avg_price_m12_m24_pct": -4.8
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Amgen: biotech with biosimilar and obesity pipeline",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

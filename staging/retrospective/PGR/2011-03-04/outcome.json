@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PGR",
+ "as_of": "2011-03-04",
+ "computed": "2026-12-14",
+ "data_source": "Yahoo Finance daily closes + dividends (PGR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2011-09-02",
+   "price": 18.3,
+   "dividends": 0,
+   "total_return_pct": -12.4,
+   "benchmark_total_return_pct": -10.1,
+   "excess_pct": -2.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2012-03-02",
+   "price": 21.57,
+   "dividends": 0.41,
+   "total_return_pct": 5.3,
+   "benchmark_total_return_pct": 5.6,
+   "excess_pct": -0.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2013-03-04",
+   "price": 24.52,
+   "dividends": 1.69,
+   "total_return_pct": 25.5,
+   "benchmark_total_return_pct": 19.7,
+   "excess_pct": 5.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2014-03-04",
+   "price": 24.22,
+   "dividends": 3.19,
+   "total_return_pct": 31.3,
+   "benchmark_total_return_pct": 48.4,
+   "excess_pct": -17.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2013-02-22",
+   "price": 24.72
+  },
+  "low": {
+   "date": "2011-09-22",
+   "price": 17.09
+  },
+  "max_drawdown_pct": -22.1,
+  "return_to_avg_price_m12_m24_pct": 3.5
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 1,
+   "why": "Progressive: elite underwriter, but combined ratio is at a cyclical peak",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

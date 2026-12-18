@@ -1,0 +1,301 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BLK",
+ "company": "BlackRock, Inc.",
+ "as_of": "2021-10-22",
+ "price_date": "2021-10-22",
+ "price": 914.97,
+ "methodology": "house v2, retro method r2. Reduced-data GAAP filing draft. Quarterly AUM and advisory fees n/r (35% total signal weight). Each unavailable signal uses the established BASE score. Filing-lag carry-forward draft. Operating inputs carried from Q2 2021 available 2021-08-06, 77 calendar days before as-of. Q3 2021 earnings on 2021-10-13 date the newer event only. Its unavailable operating metrics are n/r in this draft. Separately reported Q3 2021 GAAP diluted EPS of $10.89 is shown for reference only.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [],
+  "why": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business."
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.84x; +121% to EPP floor; model-vs-market gap -1.37; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.84,
+  "ratio_b_fmt": "3.84x",
+  "epp": 414.05,
+  "epp_gap_pct": 121.0,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.1,
+  "adj_composite": 2.4,
+  "market_composite": 3.77,
+  "adj_gap": -1.37,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 1.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 24.8,
+    "pe": 13.3,
+    "price": 329.84,
+    "desc": "EPS -11.8%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 57.38,
+    "pe": 16.6,
+    "price": 952.51,
+    "desc": "EPS +34.2%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 57.38,
+    "pe": 18.6,
+    "price": 1067.27,
+    "desc": "EPS +34.2%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 57.38,
+    "pe": 21.1,
+    "price": 1210.72,
+    "desc": "EPS +34.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.85,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 15.98,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.12,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.94,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 79.5,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 121.0,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "BLK (retrospective, 2021-10-22) ✕ AVOID — Ratio B 3.84x (64.0% downside to Bear $329.84 / +16.6% upside to Bull $1067.27) | Adj composite 2.40 vs market 3.77: gap -1.37 [OVERVALUED] | +121% above the EPP floor $414.05 (13x FY21E $31.85) | Conservative 2-yr case: +1.1% total (+0.5%/yr) | At 28.7x FY21E the 15% hurdle price $1,210.05 sits above the BULL case; revenue +32.1% YoY in Q2 2021, forward revenues +32.1% (Q2 2021 carried revenue-growth observation); no disruption theme has contemporary evidence in the available filings. house v2, retro method r2. Reduced-data GAAP filing draft. Quarterly AUM and advisory fees n/r (35% total signal weight). Each unavailable signal uses the established BASE score. Filing-lag carry-forward draft. Operating inputs carried from Q2 2021 available 2021-08-06, 77 calendar days before as-of. Q3 2021 earnings on 2021-10-13 date the newer event only. Its unavailable operating metrics are n/r in this draft. Separately reported Q3 2021 GAAP diluted EPS of $10.89 is shown for reference only.",
+ "sources": [
+  {
+   "id": "BLK-2007-03-13",
+   "published": "2007-03-14",
+   "filing_date": "2007-03-13",
+   "title": "BlackRock Form 10-K, filed 2007-03-13",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2007-03-13.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-annual-2020",
+   "published": "2021-02-26",
+   "filing_date": "2021-02-25",
+   "title": "BlackRock FY2020 Form 10-K MD&A",
+   "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2020/BLK.txt",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459021008796/0001564590-21-008796-index.htm",
+   "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+  },
+  {
+   "id": "BLK-GAAP-2021Q2",
+   "published": "2021-08-06",
+   "filing_date": "2021-08-05",
+   "accession": "0001564590-21-041406",
+   "title": "BlackRock Q2 2021 original Form 10-Q GAAP items",
+   "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+   "supports": "Original accession-tagged consolidated quarterly revenue, operating expense and income, diluted EPS and weighted-average diluted shares."
+  },
+  {
+   "id": "BLK-GAAP-2021Q2-preceding-quarter",
+   "published": "2021-05-07",
+   "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+   "title": "BlackRock Q2 2021 sequential comparison",
+   "supports": "original direct quarterly comparative"
+  },
+  {
+   "id": "BLK-carry-forward-dividend-2021-09-03",
+   "published": "2021-09-03",
+   "title": "BlackRock quarterly dividend observed by its historical ex-date",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "Reported historical ex-date and per-share cash dividend."
+  },
+  {
+   "id": "BLK-2016-02-26",
+   "published": "2016-02-29",
+   "filing_date": "2016-02-26",
+   "title": "BlackRock Form 10-K, filed 2016-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2016-02-26.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459016013511/0001564590-16-013511-index.htm"
+  },
+  {
+   "id": "BLK-2017-02-28",
+   "published": "2017-03-01",
+   "filing_date": "2017-02-28",
+   "title": "BlackRock Form 10-K, filed 2017-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2017-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459017002816/0001564590-17-002816-index.htm"
+  },
+  {
+   "id": "BLK-2018-02-28",
+   "published": "2018-03-01",
+   "filing_date": "2018-02-28",
+   "title": "BlackRock Form 10-K, filed 2018-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2018-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459018003744/0001564590-18-003744-index.htm"
+  },
+  {
+   "id": "BLK-2019-02-28",
+   "published": "2019-03-01",
+   "filing_date": "2019-02-28",
+   "title": "BlackRock Form 10-K, filed 2019-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459019005479/0001564590-19-005479-index.htm"
+  },
+  {
+   "id": "BLK-annual-2019",
+   "published": "2020-03-02",
+   "filing_date": "2020-02-28",
+   "title": "BlackRock FY2019 Form 10-K MD&A",
+   "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2019/BLK.txt",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459020007807/0001564590-20-007807-index.htm",
+   "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+  },
+  {
+   "id": "BLK-2014-02-28",
+   "published": "2014-03-03",
+   "filing_date": "2014-02-28",
+   "title": "BlackRock Form 10-K, filed 2014-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2014-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514076587/0001193125-14-076587-index.htm"
+  },
+  {
+   "id": "BLK-2015-02-27",
+   "published": "2015-03-02",
+   "filing_date": "2015-02-27",
+   "title": "BlackRock Form 10-K, filed 2015-02-27",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2015-02-27.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515069955/0001193125-15-069955-index.htm"
+  },
+  {
+   "id": "BLK-annual-2019-xbrl",
+   "published": "2020-03-02",
+   "filing_date": "2020-02-28",
+   "title": "BlackRock FY2019 Form 10-K XBRL facts",
+   "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459020007807/0001564590-20-007807-index.htm",
+   "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+  },
+  {
+   "id": "BLK-annual-2020-xbrl",
+   "published": "2021-02-26",
+   "filing_date": "2021-02-25",
+   "title": "BlackRock FY2020 Form 10-K XBRL facts",
+   "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459021008796/0001564590-21-008796-index.htm",
+   "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+  },
+  {
+   "id": "BLK-carry-forward-earnings-date-2021Q3",
+   "published": "2021-10-13",
+   "title": "BlackRock Q3 2021 earnings date",
+   "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4459701-blackrock-inc-blk-ceo-laurence-fink-on-q3-2021-results-earnings-call-transcript.txt",
+   "supports": "Documents the newer earnings event and dates no financial input."
+  },
+  {
+   "id": "BLK-carry-forward-2021Q3-EPS-early-news",
+   "published": "2021-10-13",
+   "title": "Contemporaneous coverage of reported BlackRock EPS",
+   "url": "https://github.com/heiditam/ai_sector_signal_research/blob/b3d8e03c1f59ef36bcb1874015878c265b4ca9e6/data/news_cache_eodhd/BLK_2021.csv#L1047",
+   "supports": "Reported GAAP EPS headline for display only."
+  },
+  {
+   "id": "BLK-market",
+   "published": "2021-10-22",
+   "title": "Yahoo Finance BLK and S&P 500 daily prices",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "As-traded close, market statistics and P/E window through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-10"
+}

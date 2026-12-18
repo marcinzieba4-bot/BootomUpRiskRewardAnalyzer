@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SYK",
+ "company": "Stryker Corporation",
+ "as_of": "2011-01-21",
+ "price_date": "2011-01-21",
+ "price": 57.65,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical technology signals with Stryker's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Stryker Corporation (the Company or Stryker) is one of the world’s leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK28); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the medical technology industry could have a negative impact on the Company’s future operating results.' The business is called cyclical in no 10-K of FY2006-FY2009.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Stryker Corporation (the Company or Stryker) is one of the world’s leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK28); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the medical technology industry could have a negative impact on the Company’s future operating results.' The business is called cyclical in no 10-K of FY2006-FY2009.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.07x; -24% to EPP floor; model-vs-market gap +0.65; conservative 2yr +82%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.07,
+  "ratio_b_fmt": "0.07x",
+  "epp": 76.36,
+  "epp_gap_pct": -24.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.65,
+  "sca": 0.145,
+  "adj_composite": 1.995,
+  "market_composite": 1.34,
+  "adj_gap": 0.65,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 81.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.32,
+    "pe": 14.8,
+    "price": 49,
+    "desc": "EPS +0.0%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.84,
+    "pe": 28.3,
+    "price": 109,
+    "desc": "EPS +7.6%/yr (FY10 cc guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.82,
+    "pe": 36.8,
+    "price": 177,
+    "desc": "EPS +20.5%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.21,
+    "pe": 41.8,
+    "price": 260,
+    "desc": "EPS +36.7%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.11,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -33.2,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -24.5,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SYK (retrospective, 2011-01-21) ◉ BUY — Ratio B 0.07x (15.0% downside to Bear $49 / +207.0% upside to Bull $177) | Adj composite 1.99 vs market 1.34: gap +0.65 [UNDERVALUED] | -25% above the EPP floor $76 (23x FY10E $3.32) | Conservative 2-yr case: +81.9% total (+40.9%/yr) | At 17.4x FY10E the 15% hurdle price $76 sits at or below the BASE case; constant-currency sales +7.0% and EPS +15.9% (adjusted) in Q3 2010, forward revenues +7-8% (FY10 constant-currency sales guide); no theme in the registry is live for a medical technology company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "SK4",
+   "published": "2001-03-16",
+   "filed": "filed 2001-03-16 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Stryker Corporation FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076401500006/0000310764-01-500006.txt",
+   "supports": "rule T: 1999 net sales change components; 1996-2000 net sales, gross profit (before the inventory step-up) and 1996 diluted EPS; 1998-2000 diluted EPS excluding nonrecurring items; 2000 Orthopaedic Implants growth excluding foreign currency; the two-for-one split effective May 12, 2000"
+  },
+  {
+   "id": "SK5",
+   "published": "2002-03-15",
+   "filed": "filed 2002-03-15 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Stryker Corporation FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076402000013/0000310764-02-000013.txt",
+   "supports": "1997 diluted EPS, net sales and shares; 1999 EPS excluding nonrecurring charges; rule T: 2000 components, 2001 Orthopaedic Implants growth excluding foreign currency, 1997-1998 gross margin"
+  },
+  {
+   "id": "SK7",
+   "published": "2004-03-12",
+   "filed": "accepted 2004-03-12 10:44 ET, during market hours",
+   "title": "Stryker Corporation FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000123933804000002/0001239338-04-000002.txt",
+   "supports": "1999 net sales and diluted shares; rule T: 2002 components and Orthopaedic Implants growth, 1999-2000 gross margin"
+  },
+  {
+   "id": "SK8",
+   "published": "2005-03-03",
+   "filed": "accepted 2005-03-02 16:50 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076405000008/0000310764-05-000008.txt",
+   "supports": "2000 diluted EPS, net sales and shares (after the 2004 split); rule T: 2003 components and Orthopaedic Implants growth, 2000-2001 gross margin; the two-for-one split effective May 14, 2004"
+  },
+  {
+   "id": "SK9",
+   "published": "2006-03-07",
+   "filed": "accepted 2006-03-06 17:45 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076406000040/0000310764-06-000040.txt",
+   "supports": "2001 diluted EPS, net sales and shares; rule T: 2004 components and 2005 Orthopaedic Implants growth, 2001-2002 gross margin"
+  },
+  {
+   "id": "SK10",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 15:32 ET, during market hours",
+   "title": "Stryker Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076407000062/0000310764-07-000062.txt",
+   "supports": "history vintage FY2006 (2002-2006 restated for FASB Statement No. 123 (revised), adjusted EPS 2004-2006); rule T: 2005 and 2006 components, 2006 Orthopaedic Implants growth, 2002-2006 gross margin; the listing"
+  },
+  {
+   "id": "SK11",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-28 15:55 ET, during market hours",
+   "title": "Stryker Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076408000047/0000310764-08-000047.txt",
+   "supports": "history vintage FY2007 (2003-2007 from continuing operations; adjusted EPS 2005-2007)"
+  },
+  {
+   "id": "SK12",
+   "published": "2009-02-23",
+   "filed": "accepted 2009-02-20 17:03 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076409000035/0000310764-09-000035.txt",
+   "supports": "history vintage FY2008 (2004-2008 from continuing operations; adjusted EPS 2006-2008)"
+  },
+  {
+   "id": "SK28",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:32 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000119312510042997/0001193125-10-042997.txt",
+   "supports": "history vintage FY2009 (Item 6, five years; adjusted diluted EPS in Item 7's reconciliation); the quarterly dividend declared; the business and risk-factor sentences"
+  },
+  {
+   "id": "SK32",
+   "published": "2010-01-27",
+   "filed": "accepted 2010-01-26 16:02 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation 8-K (Item 2.02): Q4 2009 operating results, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076410000012/0000310764-10-000012.txt",
+   "supports": "Q4 2009 print: net sales, gross profit, constant-currency growth (total and Orthopaedic Implants), diluted EPS (adjusted where reconciled), diluted shares, the outlook"
+  },
+  {
+   "id": "SK33",
+   "published": "2010-04-21",
+   "filed": "accepted 2010-04-20 16:01 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation 8-K (Item 2.02): Q1 2010 operating results, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076410000054/0000310764-10-000054.txt",
+   "supports": "Q1 2010 print: net sales, gross profit, constant-currency growth (total and Orthopaedic Implants), diluted EPS (adjusted where reconciled), diluted shares, the outlook"
+  },
+  {
+   "id": "SK34",
+   "published": "2010-07-21",
+   "filed": "accepted 2010-07-20 16:02 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation 8-K (Item 2.02): Q2 2010 operating results, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076410000070/0000310764-10-000070.txt",
+   "supports": "Q2 2010 print: net sales, gross profit, constant-currency growth (total and Orthopaedic Implants), diluted EPS (adjusted where reconciled), diluted shares, the outlook"
+  },
+  {
+   "id": "SK35",
+   "published": "2010-10-20",
+   "filed": "accepted 2010-10-19 16:03 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation 8-K (Item 2.02): Q3 2010 operating results, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076410000072/0000310764-10-000072.txt",
+   "supports": "Q3 2010 print: net sales, gross profit, constant-currency growth (total and Orthopaedic Implants), diluted EPS (adjusted where reconciled), diluted shares, the outlook"
+  },
+  {
+   "id": "SK48",
+   "published": "2010-01-12",
+   "filed": "accepted 2010-01-12 07:06 ET, before the open",
+   "title": "Stryker Corporation 8-K (Item 2.02) of January 12, 2010: 'Stryker Updates Expected 2009 Results and Provides 2010 Outlook', exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076410000005/0000310764-10-000005.txt",
+   "supports": "FY2009 adjusted EPS range $2.94-2.96 (preliminary results: no print); FY2010 guide"
+  },
+  {
+   "id": "SK49",
+   "published": "2010-12-13",
+   "filed": "accepted 2010-12-10 16:43 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation 8-K of December 10, 2010: the OP-1 sale agreement (release of December 6, 2010), exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076410000083/0000310764-10-000083.txt",
+   "supports": "FY2010 adjusted EPS range $3.27-3.30 unchanged, excluding the OP-1 charge"
+  },
+  {
+   "id": "SK50",
+   "published": "2011-01-11",
+   "filed": "accepted 2011-01-10 17:28 ET (after the close), so dated the next trading day",
+   "title": "Stryker Corporation 8-K (Item 2.02) of January 10, 2011: 'Stryker Increases Expected 2010 Results and Provides 2011 Outlook', exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076411000004/0000310764-11-000004.txt",
+   "supports": "FY2010 adjusted EPS range $3.31-3.33 (preliminary results: no print); FY2011 guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-01-21",
+   "title": "Yahoo Finance daily prices, Stryker Corporation common stock (NYSE: SYK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SYK/history",
+   "supports": "close $57.65 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2001-01-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

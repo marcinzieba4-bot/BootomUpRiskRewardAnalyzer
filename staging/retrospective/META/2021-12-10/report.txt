@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Meta Platforms, Inc.  ·  $329.75  ·  RETROSPECTIVE as of 2021-12-10
+  Signal: ◉ BUY   Ratio B: 0.21x   Adj gap: +0.06  [FAIRLY VALUED]
+  Point-in-time: 16 sources, latest published 2021-12-10; latest print Q3 2021 (Oct 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $ 98.20  $98.20  $197.42    +0.00   +99.22
+    +20.8% revenue in FY20
+  Other revenue                 $  2.10  $ 2.10  $ 4.21    +0.00    +2.11
+    +72.4% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $100.30  $100.30  $201.63    +0.00   +101.33
+  FY2021E = FY20 $85.965B × (1 + 16.7%: the Q4 2021 revenue guide $31.5-34B vs $28,072M a year earlier, YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 revenue by source (FY20 growth)
+  Q3 2021 (Oct 25): revenue $29.010B +35.1% YoY (-0.2% QoQ); MAUs +6% YoY; R&D + M&S + G&A +38.8%;
+  gross margin 80.11% (-35.9bp); operating margin 35.93% (-151.9bp); EPS $3.22 vs $2.71
+  Revenue: revenue $29,010M vs $21,470M a year earlier, $29,077M the quarter before; advertising revenue $28,276M vs $21,221M a year earlier (the release's highlights table: 'Advertising | 28,276 | 21,221 | 33%'); users: 'Facebook monthly active users (MAUs) – MAUs were 2.91 billion as of September 30, 2021, an increase of 6% year-over-year.' 'Facebook daily active users (DAUs) – DAUs were 1.93 billion on average for September 2021, an increase of 6% year-over-year.'; GAAP diluted EPS $3.22 vs $2.71 (the year-ago quarter as the release prints it: '(1) Our third quarter 2020 effective tax rate was 4%, which reflects a one-time income tax benefit of $913 million related to the effects of a tax election to capitalize and amortize certain research and development expenses for U.S. income tax purposes. Excluding this tax benefit, our effective tax rate would have been 11 percentage points higher and our diluted EPS would have been $0.31 lower.'); diluted shares 2,859M (GAAP)
+  Q4 2021: revenue guide in numbers, Q4 2021 revenue guide $31.5-34B vs $28,072M a year earlier (META46), no EPS or margin guide; the release's outlook commentary: 'We expect fourth quarter 2021 total revenue to be in a range of $31.5 billion to $34 billion.' and 'We expect 2021 total expenses to be in the range of $70-71 billion, updated from our prior outlook of $70-73 billion.' (total expenses: a cost component, display only); in words, the FY2020 10-K: 'We also expect our revenue growth rate will continue to decline over time as our revenue increases to higher levels.' (display only)
+
+  FY2021E EPS check:  $100.300B × 38.6% pre-tax × (1−12.2%) ÷ 2.859B  =  $11.90  (FY2021E: no EPS guide in numbers, FY20's $10.09 stands)
+  FY2023E BEAR check: $100.300B × 38.6% ÷ 3.271B  =  $10.40  (scenario $7.28)
+  FY2023E BULL check: $201.630B × 39.0% ÷ 3.271B  =  $21.12  (scenario $20.04)
+  Every 1pp of pre-tax margin ≈ $0.308 EPS ≈ $9.92/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%    +35.1%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp   -35.9bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp    +3.6pp  ◦ BASE  ██░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%     +6.0%  ⚠ BEAR  █░░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp  -151.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.61 / 4.00  (back-solved from $329.75 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 1.67  →  Gap +0.06  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue +21.6%, gross margin 80.6%; Q3 monthly active users +6%, gross margin 80.11% (-36bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 32.7x FY21E vs a 32.2x 8.9-yr ex-FY12 median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
+    -  Growth vs own history: Q4 2021 revenue guide $31.5-34B vs $28,072M a year earlier +12.21-21.12% vs a 43.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $58.075B, no borrowings; operating lease liabilities $1,086M current and $11,554M non-current (Q3 2021), FY20 free cash flow $23.028B (free cash flow $23,028M (the 10-K's reconciliation, the company's definition of the year)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +35.1%    +35.0%   -0.1%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                  -35.9bp  -4030.0bp  -3994.1bp  Data-center and infrastructure costs …
+  Opex growth less revenue              +3.6pp  +208.0pp  +204.4pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth             +6.0%    +24.0%  +18.0%  User growth stalls: fewer people to s…
+  Operating margin change             -151.9bp  -4620.0bp  -4468.1bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$298.60  (model)  /  $164.53 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +55.6% (Q2 2021) to +35.1% YoY (Q3 2021), -0.2% on the quarter before;
+  the bear case needs a downturn in gross margin (-35.9bp now)
+  and user growth (+6% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets to give way
+  as growth in users and engagement slows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.09  (FY2021E: no EPS guide in numbers, FY20's $10.09 stands)
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2013 38.2x, 2014 48.7x, 2015 57.4x, 2016 27.0x, 2017 21.7x, 2018 16.4x, 2019 20.5x, 2020 14.5x, 2021 24.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $242.16/share
+  Current $329.75 vs Updated EPP $242.16:  +36%  moderate distance to floor
+  Bear $164.53 vs Updated EPP $242.16:  -32%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +42.9   BASE floor (vs +35 now)
+  Gross margin change                        -1880.0    -1844.1   BASE floor (vs -36 now)
+  Opex growth less revenue                      56.0      +52.4   BASE floor (vs +4 now)
+  Monthly active user growth                    39.0      +33.0   BASE floor (vs +6 now)
+  Operating margin change                     -500.0     -348.1   BASE floor (vs -152 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.09 × (1+7.7%)² = $11.70
+  At 32x P/E (conservative):  $374.52/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $374.52  (▲44.77 from $329.75)
+  Conservative total return:  +14% over 2yr  = +7%/yr
+
+  At 32.7x the multiple is already near its 32x median, so the conservative
+  case is a growth question: breakeven at 32x needs FY2023E EPS of $10.30,
+  i.e. 1.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $244.61  –  $384.33  (at 61th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         29% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.29
+  1-sigma range (1yr):  $233.46  –  $426.04  ($329.75 ± 29%)
+  2-sigma range (1yr):  $137.18  –  $522.32
+  ────────────────────────────────────────────────────────────
+  Bear $164.53 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +34% off its January
+  low (52 weeks, or since the listing) while revenue went from +55.6% (Q2 2021) to +35.1% YoY (Q3 2021), -0.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        7.28   22.6x  $ 164.53    40.7%     44.0%    -3.3pp  EPS -15.1%/yr (worst year FY11-FY20 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE       12.14   32.2x  $ 390.91    44.2%     41.8%    +2.4pp  EPS +9.7%/yr (Q4 guide YoY + margin + buyback); P/E at its 8.9-yr ex-FY12 median
+  BULL       20.04   55.4x  $1,110.22    12.7%     12.0%    +0.7pp  EPS +40.9%/yr (FY11-FY20 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      42.16   69.8x  $2,942.77     2.4%      2.3%    +0.1pp  EPS +104.4%/yr (best 2-yr run FY11-FY20 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $451.02  /  Market EV: $435.31  /  Current: $329.75
+  Conservative EV (2yr, ④): $374.52 + $0.00 divs = $374.52 total value
+  Downside (→ Bear $164.53): 50.1%   Upside (→ Bull $1110.22): 236.7%   Ratio B 0.21x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $329.75 the market needs $436.09 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.61 against a model
+  read of 1.67: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.21x     +36%    +0.06  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.13x     +36%    +0.36  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.57x     +36%    -0.39  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.20x     +36%    +0.09  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.23x     +36%    +0.02  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.21x     +36%    +0.36  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.21x     +21%    +0.06  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.21x     +36%    +0.15  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2021 print (the quarter ends in December) — revenue against the Q4 2021 revenue guide $31.5-34B vs $28,072M a year earlier: +12.21-21.12% YoY
+  (2) Gross margin — -35.9bp in Q3 2021: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) The Q4 2021 revenue guide, +12.2% to +21.1% YoY: the first revenue outlook in numbers in any Facebook filing; daily active users and the advertising revenue line are in each release
+  (4) Users — monthly active users +6% YoY in Q3 2021 (the rule-T years: +69%, +39%): slower user growth would show here before revenue
+  (5) Capital structure at 33x — no dividend; repurchases of Class A common stock $13,457M in the quarter (the release's statement of cash flows); the 8-K's Item 8.01: 'On October 25, 2021, Facebook announced an increase of $50 billion in the amount authorized for repurchases under the program.'
+  ◉ BUY  |  EPP floor $242.16  |  ADD below ~$332.27  |  TRIM above $1,110.22
+════════════════════════════════════════════════════════════════════════
+

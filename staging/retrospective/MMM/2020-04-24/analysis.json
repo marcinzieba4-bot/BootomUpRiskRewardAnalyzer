@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MMM",
+ "company": "3M Company",
+ "as_of": "2020-04-24",
+ "price_date": "2020-04-24",
+ "price": 147.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with 3M's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'3M is a diversified technology company with a global presence in the following businesses: Safety and Industrial; Transportation and Electronics; Health Care; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic, political, regulatory, capital markets and other external conditions.' No 3M 10-K of FY2006-FY2019 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a diversified industrial), so the watch list is empty; the FY2019 10-K uses the word cloud for an accounting standard ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'), for cloud service providers among the risks to its own information systems and for the acquired technology business of M*Modal ('M*Modal is a leading healthcare technology provider of cloud-based, conversational artificial intelligence-powered systems that help physicians efficiently capture and improve the patient narrative'), 3M's own offering: none a substitute for 3M's products (the SCHW cloud_words reading); the FY2019 10-K names e-commerce only as one of its own distribution channels ('3M products are sold through numerous distribution channels, including directly to users and through numerous e-commerce and traditional wholesalers, retailers, jobbers, distributors and dealers'), not a business it displaces, and no streaming competition; the FY2019 10-K's risk factor on climate change ('Climate change, as well as related environmental and social regulations, may negatively impact the Company or its customers and suppliers') names costs, supply and demand effects, not the stranding of reserves ENERGY_TRANSITION is scoped to (3M holds none); EV is read as out of scope: the FY2019 10-K names no electric vehicles or electrification (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'3M is a diversified technology company with a global presence in the following businesses: Safety and Industrial; Transportation and Electronics; Health Care; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic, political, regulatory, capital markets and other external conditions.' No 3M 10-K of FY2006-FY2019 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a diversified industrial), so the watch list is empty; the FY2019 10-K uses the word cloud for an accounting standard ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'), for cloud service providers among the risks to its own information systems and for the acquired technology business of M*Modal ('M*Modal is a leading healthcare technology provider of cloud-based, conversational artificial intelligence-powered systems that help physicians efficiently capture and improve the patient narrative'), 3M's own offering: none a substitute for 3M's products (the SCHW cloud_words reading); the FY2019 10-K names e-commerce only as one of its own distribution channels ('3M products are sold through numerous distribution channels, including directly to users and through numerous e-commerce and traditional wholesalers, retailers, jobbers, distributors and dealers'), not a business it displaces, and no streaming competition; the FY2019 10-K's risk factor on climate change ('Climate change, as well as related environmental and social regulations, may negatively impact the Company or its customers and suppliers') names costs, supply and demand effects, not the stranding of reserves ENERGY_TRANSITION is scoped to (3M holds none); EV is read as out of scope: the FY2019 10-K names no electric vehicles or electrification (text only). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.64x; -4% to EPP floor; model-vs-market gap -0.11; conservative 2yr +28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.64,
+  "ratio_b_fmt": "0.64x",
+  "epp": 152.4,
+  "epp_gap_pct": -3.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.183,
+  "adj_composite": 2.183,
+  "market_composite": 2.29,
+  "adj_gap": -0.11,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 28.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.21,
+    "pe": 14.0,
+    "price": 101,
+    "desc": "EPS -13.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.19,
+    "pe": 18.8,
+    "price": 192,
+    "desc": "EPS +3.4%/yr (FY20 LC guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.55,
+    "pe": 20.8,
+    "price": 219,
+    "desc": "EPS +5.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.21,
+    "pe": 22.2,
+    "price": 271,
+    "desc": "EPS +13.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -3.5,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.96,
+   "epp_gap_pct": -3.5,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 28.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.74,
+   "epp_gap_pct": -3.5,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -18.8,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -3.5,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "MMM (retrospective, 2020-04-24) ◉ BUY — Ratio B 0.64x (31.3% downside to Bear $101 / +49.0% upside to Bull $219) | Adj composite 2.18 vs market 2.29: gap -0.11 [FAIRLY VALUED] | -4% above the EPP floor $152 (16x FY20E $9.53) | Conservative 2-yr case: +28.2% total (+14.1%/yr) | At 15.4x FY20E the 15% hurdle price $194 sits between the BASE and BULL cases; local-currency sales +3.0% and EPS -15.6% (excluding special items) in Q4 2019, forward revenues +0-2% (FY20 local-currency sales guide); no theme in the registry is live for a diversified industrial on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV are scoped to other industries).",
+ "sources": [
+  {
+   "id": "MM102",
+   "published": "2020-02-07",
+   "filed": "accepted 2020-02-06 16:16 ET, after the close: counts from 2020-02-07",
+   "title": "3M Company FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837020000581/0001558370-20-000581.txt",
+   "supports": "history vintage FY2019: Item 6, the statements of income and cash flows, Item 7's reconciliation of the company's adjusted (non-GAAP) figures, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM39",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 08:17 ET, before the open",
+   "title": "3M Q4 2010 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465911002755/0001104659-11-002755.txt",
+   "supports": "the Q4 2010 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM75",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-11 17:16 ET, after the close: counts from 2016-02-12",
+   "title": "3M Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837016003162/0001558370-16-003162.txt",
+   "supports": "history vintage FY2015: Item 6, the statements of income and cash flows, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM83",
+   "published": "2017-02-10",
+   "filed": "accepted 2017-02-09 16:56 ET, after the close: counts from 2017-02-10",
+   "title": "3M Company FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837017000479/0001558370-17-000479.txt",
+   "supports": "history vintage FY2016: Item 6, the statements of income and cash flows, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM92",
+   "published": "2018-05-08",
+   "filed": "accepted 2018-05-08 12:49 ET, during the session",
+   "title": "3M 8-K updating the FY2017 10-K (Item 8.01, exhibit 99: the annual report recast)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837018004256/0001558370-18-004256.txt",
+   "supports": "history vintage FY2017 recast: ASU No. 2017-07 (non-service pension and postretirement costs moved outside operating income) and the 2018 business segment changes (operating income and segment figures change; net sales, income before taxes and EPS unchanged)"
+  },
+  {
+   "id": "MM97",
+   "published": "2019-02-08",
+   "filed": "accepted 2019-02-07 17:15 ET, after the close: counts from 2019-02-08",
+   "title": "3M Company FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837019000470/0001558370-19-000470.txt",
+   "supports": "history vintage FY2018: Item 6, the statements of income and cash flows, Item 7's reconciliation of the company's adjusted (non-GAAP) figures, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM101",
+   "published": "2020-01-28",
+   "filed": "accepted 2020-01-28 07:31 ET, before the open",
+   "title": "3M Q4 2019 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465920007328/0001104659-20-007328.txt",
+   "supports": "the Q4 2019 print: the statement of income, the reconciliation of the company's adjusted figures where the release gives one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM100",
+   "published": "2019-10-24",
+   "filed": "accepted 2019-10-24 06:50 ET, before the open",
+   "title": "3M Q3 2019 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465919055973/0001104659-19-055973.txt",
+   "supports": "the Q3 2019 print: the statement of income, the reconciliation of the company's adjusted figures where the release gives one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM8",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-24 09:00 ET, before the open",
+   "title": "3M Company FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465905008057/0001104659-05-008057.txt",
+   "supports": "rule T: 2000-2004 net sales, 2003's components and the operating margin of 2002-2004; 2002 diluted shares; the 2003 two-for-one split"
+  },
+  {
+   "id": "MM10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 21:35 ET, after the close: counts from 2007-02-26",
+   "title": "3M Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907013613/0001104659-07-013613.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 net sales, 2005's and 2006's components and the 2004-2006 operating margin"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-04-24",
+   "title": "Yahoo Finance daily prices, 3M Company common stock (NYSE: MMM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MMM/history",
+   "supports": "close $147.00 as traded on AS_OF (Yahoo's adjusted close x1.196), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-04-26"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

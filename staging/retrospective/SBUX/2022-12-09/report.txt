@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SBUX  ·  Starbucks Corporation  ·  $101.79  ·  RETROSPECTIVE as of 2022-12-09
+  Signal: ✕ AVOID   Ratio B: 11.91x   Adj gap: -1.32  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2022-12-09; latest print Q4 FY22 (November 3, 2022)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America                 $ 24.21  $24.21  $28.76    +0.00    +4.55
+    +14.3% revenue in FY22
+  International                 $  7.19  $ 7.19  $ 8.54    +0.00    +1.35
+    +0.3% revenue in FY22
+  Channel Development           $  1.91  $ 1.91  $ 2.27    +0.00    +0.36
+    +15.7% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 33.31  $33.31  $39.57    +0.00    +6.26
+  FY2023E = FY22 $32.250B × (1 + 3.3%: the Q4 FY22 revenue growth (no Q1 FY23 or FY23 revenue guide in numbers), YoY, applied to the year (no FY23 revenue guide in numbers)); split pro rata to FY22 segment revenue (FY2022 10-K)
+  Q4 FY22 (November 3, 2022): revenue $8.414B +3.3% YoY (+3.2% QoQ); comparable store sales +7.0%; stores 35,711 (+5.6% YoY);
+  operating margin 14.21% (-398.6bp); EPS $0.76 vs $1.49 (-49.0%; GAAP)
+  Revenue: total net revenues $8,414.2M vs $8,146.7M a year earlier, $8,150.1M the quarter before; consolidated comparable store sales +7% (the release's highlights: 'Global comparable store sales increased 7%'); stores open 35,711 vs 33,833 a year earlier (the release's store data); operating margin 14.21% vs 18.19% (GAAP); diluted EPS $0.76 vs $1.49 (GAAP); diluted shares 1,152.5M; a 13-week quarter against the 14-week Q4 FY21, as published ('Net revenues for the North America segment grew 6% (15% on a 13-week basis) over Q4 FY21 ...')
+  Q1 FY23 outlook: Q1 FY23: no revenue guide in numbers for the quarter or the year; the latest quarter's revenue growth stands in (the UNP rule); FY23 guides (Q4 FY22 release): no FY23 EPS guide in numbers yet; no FY23 revenue guide in numbers; targets not in the release, no field: the targets introduced at the 2022 Investor Day and given on the call (not filed) ('The company will discuss fiscal year 2023 financial targets, originally introduced at Starbucks 2022 Investor Day, during its Q4 FY22 and Full Year earnings conference call starting today at 2:00 p.m. Pacific Time.', Q4 FY22 release); no figure in the release: the last full year's EPS stands and BASE is the latest quarter's revenue growth; no FY23 consolidated operating margin guide in numbers, so no guided step
+
+  FY2023E EPS check:  $33.310B × 13.1% pre-tax × (1−22.4%) ÷ 1.153B  =  $2.94  (FY2023E: no FY23 EPS guide in numbers yet, FY22's $2.83 stands)
+  FY2025E BEAR check: $33.310B × 13.1% ÷ 1.082B  =  $3.13  (scenario $0.21)
+  FY2025E BULL check: $39.570B × 13.5% ÷ 1.082B  =  $3.84  (scenario $3.47)
+  Every 1pp of pre-tax margin ≈ $0.224 EPS ≈ $6.55/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +17.0%    ≥20.0%    ≥24.0%    ≥34.0%     +3.3%  ⚠ BEAR  █░░░
+  Comparable store sales                 +4.0%     ≥5.0%     ≥7.0%    ≥10.0%     +7.0%  ▲ BULL  ███░
+  Store count growth                    +13.0%    ≥19.0%    ≥24.0%    ≥40.0%     +5.6%  ⚠ BEAR  █░░░
+  EPS growth                            -46.0%   ≥-11.0%    ≥23.0%    ≥88.0%    -49.0%  ⚠ BEAR  █░░░
+  Operating margin change             -250.0bp  ≥-100.0bp   ≥60.0bp  ≥110.0bp  -398.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.55 / 4.00
+  Market composite:   2.67 / 4.00  (back-solved from $101.79 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.35  →  Gap -1.32  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +11.0%, comparable store sales +8%, stores open 35,711 (+5.6%)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 36.0x FY23E vs a 29.2x 10-yr median (87th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 FY22 revenue growth (no Q1 FY23 or FY23 revenue guide in numbers) +3.3% vs a 10.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $3.183B (Q4 FY22), debt $15.044B (long-term debt, its current portion and short-term debt in the balance sheet), FY22 free cash flow $2.556B (net cash provided by operating activities $4,397.3M less additions to property, plant and equipment $1,841.3M), dividend $0.53 a quarter  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +3.3%    +17.0%  +13.7%  Traffic falls and new stores stop add…
+  Comparable store sales                 +7.0%     +4.0%   -3.0%  Fewer transactions in stores open 13 …
+  Store count growth                     +5.6%    +13.0%   +7.4%  Net new store openings slow or closur…
+  EPS growth                            -49.0%    -46.0%   +3.0%  Fixed store costs deleverage on softe…
+  Operating margin change             -398.6bp  -250.0bp  +148.6bp  Occupancy and store labour outgrow re…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$33.44  (model)  /  $3.99 (defined)
+  Bear probability (proxy model):  48.9%
+
+  KEY TRIGGER: revenue went from +8.7% (Q3 FY22) to +3.3% YoY (Q4 FY22), +3.2% on the quarter before;
+  the bear case needs comparable store sales (+7.0% now) and the operating
+  margin (-398.6bp now) giving way. A slowdown shows up in comparable store sales first, then in
+  the operating margin as fixed store costs deleverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.83  (FY2023E: no FY23 EPS guide in numbers yet, FY22's $2.83 stands)
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2012 23.3x, 2013 23.5x, 2014 19.8x, 2015 21.8x, 2016 26.3x, 2017 16.6x, 2018 15.0x, 2019 21.1x, 2020 24.0x, 2021 27.3x, 2022 24.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $65.09/share
+  Current $101.79 vs Updated EPP $65.09:  +56%  ⚠ far above floor — large drawdown room
+  Bear $3.99 vs Updated EPP $65.09:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                20.0      +16.7   BASE floor (vs +3 now)
+  Comparable store sales                         5.0       -2.0   BASE floor (vs +7 now)
+  Store count growth                            19.0      +13.4   BASE floor (vs +6 now)
+  EPS growth                                   -11.0      +38.0   BASE floor (vs -49 now)
+  Operating margin change                     -100.0     +298.6   BASE floor (vs -399 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.83 × (1+4.4%)² = $3.08
+  At 29x P/E (conservative):  $89.45/share
+  + Cumul. dividends (2yr):  +$4.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $89.45  (▼12.34 from $101.79)
+  Conservative total return:  -8% over 2yr  = -4%/yr
+
+  4.4% EPS growth is what is left once the premium multiple (36.0x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2025E EPS of $3.36,
+  i.e. 9.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.39  –  $117.80  (at 68th pct of range)
+  Annual dividend:      $2.12/share  (yield 2.1%)
+  Realized vol:         36% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $65.25  –  $138.33  ($101.79 ± 36%)
+  2-sigma range (1yr):  $28.70  –  $174.88
+  ────────────────────────────────────────────────────────────
+  Bear $3.99 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A coffee retailer priced on its growth: the stock is +46% off its May
+  low (52 weeks) while revenue went from +8.7% (Q3 FY22) to +3.3% YoY (Q4 FY22), +3.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.21   19.0x  $   3.99    48.9%      6.4%   +42.5pp  EPS -72.9%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.20   29.2x  $  93.44    38.1%     22.4%   +15.7pp  EPS +6.4%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.47   31.7x  $ 110.00    10.9%     59.9%   -49.0pp  EPS +10.7%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.14   41.3x  $ 418.78     2.1%     11.3%    -9.2pp  EPS +89.3%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $58.19  /  Market EV: $134.41  /  Current: $101.79
+  Conservative EV (2yr, ④): $89.45 + $4.37 divs = $93.81 total value
+  Downside (→ Bear $3.99): 96.1%   Upside (→ Bull $110.00): 8.1%   Ratio B 11.91x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $101.79 the market needs $134.62 in two years —
+  above the BULL case. That is a market composite of 2.67 against a model
+  read of 1.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      11.91x     +56%    -1.32  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.32x     +56%    -0.70  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +56%    -1.55  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          8.47x     +56%    -1.26  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         19.86x     +56%    -1.40  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            11.91x     +56%    -1.02  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                11.91x     +38%    -1.22  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   11.91x     +56%    -1.15  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY23 print (February) — revenue against the Q4 FY22 revenue growth (no Q1 FY23 or FY23 revenue guide in numbers): +3.3% YoY
+  (2) Comparable store sales — +7.0% in Q4 FY22: traffic and ticket in stores open 13 months or longer
+  (3) A numeric FY23 EPS guide — none in force
+  (4) Net new stores — 35,711 open, +5.6% YoY in Q4 FY22 (FY22: +5.6%)
+  (5) Capital structure at 36x — repurchases $4.01B and dividends paid $2.26B in FY22 (the cash flow statement)
+  ✕ AVOID  |  EPP floor $65.09  |  ADD below ~$79.42  |  TRIM above $110.00
+════════════════════════════════════════════════════════════════════════
+

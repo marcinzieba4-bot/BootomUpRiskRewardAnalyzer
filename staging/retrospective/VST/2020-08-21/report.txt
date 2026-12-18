@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VST  ·  Vistra Corp.  ·  $19.10  ·  RETROSPECTIVE as of 2020-08-21
+  Signal: ◐ WATCHLIST   Ratio B: 1.22x   Adj gap: -1.76  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2020-08-21; latest print Q2 2020 (2020-08-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Retail                    $   6.089  $ 6.089  $ 6.089    +0.000    +0.000
+    +22.8% revenues in FY2019
+  Generation, corporate an  $   4.374  $ 4.374  $ 4.374    +0.000    +0.000
+    +39.2% revenues in FY2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  10.463  $10.463  $10.463    +0.000    +0.000
+  FY2020E = FY19 $11.809B × (1 − 11.4%: no FY20 revenue guide in numbers, Q2 2020 operating revenues as reported, applied to the year); split pro rata to FY2019 operating revenues by segment (the VS23 segment note: Retail, and the generation segments, Corporate and Other and the eliminations together)
+  Q2 2020 (2020-08-05): operating revenues $2.509B -11.4%; Adjusted EBITDA: Retail +36.9%, generation +24.5%;
+  operating margin 15.03% (-1071.6bp); pre-tax margin 9.25% (-847.9bp); EPS $0.34 vs $0.70
+  Activity: operating revenues $2,509M vs $2,832M; Ongoing Operations Adjusted EBITDA $929M vs $717M (Retail $401M vs $293M); operating income $377M vs $729M; income (loss) before income taxes $232M vs $502M; EPS GAAP, diluted, from the Q2 2020 10-Q
+  FY20: the guidance reconciliation's net income, 'Net Income (loss) | 849 | 1,081 | (95) | (75) | 754 | 1,006' (its last two columns, Vistra consolidated; VS32, 2020-08-05), read as a GAAP earnings guide (the KMI, TRGP, VMC and OKE rule); the Adjusted EBITDA and free cash flow ranges are non-GAAP, display only; no revenue or margin guide in numbers (BASE takes Q2 2020 operating revenue growth as reported)
+
+  FY2020E EPS check:  $10.463B × 10.3% pre-tax × (1−23.8%) ÷ 0.490B  =  $1.67  (FY2020E: the GAAP earnings guide, consolidated net income $754 to $1,006M (VS32, 2020-08-05): midpoint $880.0M, over 490.5M diluted shares (Q2 2020) = $1.79)
+  FY2022E BEAR check: $10.463B × 10.3% ÷ 0.490B  =  $1.67  (scenario $1.79)
+  FY2022E BULL check: $10.463B × 10.7% ÷ 0.490B  =  $1.74  (scenario $1.41)
+  Every 1pp of pre-tax margin ≈ $0.16 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Retail Adjusted EBITDA growth      -11.0%   ≥-4.0%    ≥2.0%    ≥8.0%    +36.9%  ★ XBULL  ████
+  Generation Adjusted EBITDA growth   -93.0%   ≥31.0%  ≥155.0%  ≥279.0%    +24.5%  ⚠ BEAR  █░░░
+  Revenue growth                     +10.0%   ≥29.0%   ≥49.0%   ≥68.0%    -11.4%  ⚠ BEAR  █░░░
+  Operating margin change           -320.0bp  ≥170.0bp  ≥660.0bp  ≥1150.0bp  -1071.6bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1430.0bp  ≥-570.0bp  ≥280.0bp  ≥1140.0bp  -847.9bp  ⚠ BEAR  █░░░
+  Energy transition: CO2 rules on lignite mines and coal units   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.76 / 4.00  (back-solved from $19 + 15% hurdle)
+  SCA adjustment:    +0.25  ·  EPP-distance adj +0.00  →  Adj composite 2.00  →  Gap -1.76  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 operating revenues (no prior year in the history); Q2 Retail Adjusted EBITDA +36.9%, operating margin 15.0%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.6x FY20E vs a 12.7x 1.6-yr median (17th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    ·  Growth vs own history: no FY20 revenue guide in numbers, Q2 2020 operating revenues as reported -11.4%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash and cash equivalents $0.38B (Q2 2020), dividend $0.540 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Retail Adjusted EBITDA growth       +36.9%    -11.0%  -47.9%  Power costs and churn squeeze retail …
+  Generation Adjusted EBITDA growth    +24.5%    -93.0%  -117.5%  Power prices, outages and fuel costs …
+  Revenue growth                      -11.4%    +10.0%  +21.4%  Prices, volumes and hedge marks pull …
+  Operating margin change           -1071.6bp  -320.0bp  +751.6bp  Fuel and purchased power outrun revenue
+  Pre-tax margin change             -847.9bp  -1430.0bp  -582.1bp  Hedge marks, interest and charges as …
+  Energy transition: CO2 rules on lignite mines and coal units    +2.0/4    +1.0/4  -1.0/4  CO2 rules retire coal units and stran…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$18  (model)  /  $18 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: Retail Adjusted EBITDA growth went from +21.0% (Q1 2020) to +36.9% (Q2 2020);
+  the bear case needs generation Adjusted EBITDA (+24.5% now) and the
+  pre-tax margin (-848bp now) to give way as well. Hedges set most of a year's margin in advance; weather, ERCOT
+  scarcity pricing and fuel supply decide the rest.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.79  (FY2020E: the GAAP earnings guide, consolidated net income $754 to $1,006M (VS32, 2020-08-05): midpoint $880.0M, over 490.5M diluted shares (Q2 2020) = $1.79)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2019 11.5x, 2020 7.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16/share
+  Current $19 vs Updated EPP $16:  +18%  moderate distance to floor
+  Bear $18 vs Updated EPP $16:  +11%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Retail Adjusted EBITDA growth               -4.0      -40.9   BASE floor (vs +37 now)
+  Generation Adjusted EBITDA growth            31.0       +6.5   BASE floor (vs +24 now)
+  Revenue growth                              29.0      +40.4   BASE floor (vs -11 now)
+  Operating margin change                    170.0    +1241.6   BASE floor (vs -1072 now)
+  Pre-tax margin change                     -570.0     +277.9   BASE floor (vs -848 now)
+  Energy transition: CO2 rules on lignite mines and coal units             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.79 × (1+0.0%)² = $1.79
+  At 12x P/E (conservative):  $22/share
+  + Cumul. dividends (2yr):  +$1.11/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $22  (▲2 from $19)
+  Conservative total return:  +19% over 2yr  = +9%/yr
+
+  At 10.6x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2022E EPS of $1.50,
+  i.e. -8.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $11.30  –  $27.96  (at 47th pct of range)
+  Annual dividend:      $0.54/share  (yield 2.8%)
+  Realized vol (1yr):   49% annualized
+  Beta vs broad market: 0.99
+  1-sigma range (1yr):  $10  –  $29  ($19 ± 49%)
+  2-sigma range (1yr):  $0  –  $38
+  ────────────────────────────────────────────────────────────
+  Bear $18 requires:  ~0.1σ price move  (within normal vol range)
+  A retail electricity and power generation company with a 1.0 beta: the stock is +52% off its March
+  low while Retail Adjusted EBITDA growth went from +21.0% (Q1 2020) to +36.9% (Q2 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.79  10.3x  $     18    33.0%      1.2%   +31.7pp  Flat EPS (no EPS change in FY19-FY19 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.41  12.7x  $     18    50.0%      4.3%   +45.7pp  EPS -11.4%/yr (Q2 revenue + margin + buyback); P/E at its 1.6-yr median
+  BULL        1.41  13.9x  $     20    14.3%     15.0%    -0.7pp  EPS -11.4%/yr (no FY19-FY19 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       1.41  14.3x  $     20     2.7%     79.5%   -76.8pp  EPS -11.4%/yr (no 2-yr run in FY19-FY19: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $18  /  Market EV: $20  /  Current: $19
+  Conservative EV (2yr, ④): $22 + $1.11 divs = $23 total value
+  Downside (→ Bear $18): 5.8%   Upside (→ Bull $20): 4.7%   Ratio B 1.22x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $19 the market needs $25 in two years —
+  above the BULL case. That is a market composite of 3.76 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.22x     +18%    -1.76  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)    -1.00x     +18%    -1.77  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +18%    -1.75  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.11x     +18%    -1.77  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                           infx     +18%    -1.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.22x     +18%    -1.46  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.22x     -11%    -1.56  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.22x     +18%    -1.76  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2020 results — the next read on Retail (+36.9% now) and generation (+24.5% now) Adjusted EBITDA
+  (2) Margins — operating -1071.6bp and pre-tax -847.9bp in Q2 2020: power prices, fuel, hedge marks and charges
+  (3) The FY20 earnings guide — $1.79 a share from the guidance reconciliation's net income
+  (4) Generation — Adjusted EBITDA +24.5% and the operating margin -1072bp in Q2 2020: power prices, fuel and outages against the hedges
+  (5) Capital return at 11x — a $0.540 dividend a year; share repurchases reach BASE through the diluted share count: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $16  |  ADD below ~$15  |  TRIM above $20
+════════════════════════════════════════════════════════════════════════
+

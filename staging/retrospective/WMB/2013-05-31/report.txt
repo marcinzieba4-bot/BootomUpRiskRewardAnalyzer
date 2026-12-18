@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WMB  ·  The Williams Companies, Inc.  ·  $35.18  ·  RETROSPECTIVE as of 2013-05-31
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.22  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2013-05-31; latest print Q1 2013 (May 7)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Williams Partners         $     6.5  $   6.5  $   6.0      +0.0      -0.5
+    -5.1% revenues in FY12
+  Williams NGL & Petchem S  $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    -18.2% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     6.7  $   6.7  $   6.2      +0.0      -0.5
+  FY2013E = FY12 $7.49B × (1 − 10.4%: no FY13 revenue guide in numbers, Q1 2013 revenues as reported, applied to the year (no FY13 revenue guide)); split pro rata to FY12 segment revenues (the segment note; Other and eliminations left out)
+  Q1 2013 (May 7): revenues $1.81B -10.4%; Midstream segment profit n/r, E&P segment profit n/r;
+  operating margin 23.54% (-256.0bp); pre-tax margin 18.07% (-630.0bp); EPS $0.22 vs $0.39
+  Activity: revenues $1,810M vs $2,019M a year earlier; Midstream Gas & Liquids segment profit n/r: from the Q1 2010 release the Williams Partners segment holds the midstream business with the gas pipelines, and no release reports Midstream Gas & Liquids segment profit (scored at BASE); Exploration & Production segment profit n/r: WPX Energy, the former segment, is in discontinued operations from this release (spun off 2011-12-31; scored at BASE); operating income $426M, income from continuing operations before income taxes $327M (before the noncontrolling interests, SFAS No. 160; the year-ago quarter as the release recasts it); cash and cash equivalents $702M at the quarter's end (consolidated); EPS adjusted diluted $0.22 vs $0.39 (GAAP from continuing operations $0.23 vs $0.47)
+  FY13: no revenue or margin guide in numbers (BASE takes Q1 2013 revenue growth as reported); EPS $0.73 from the Q1 2013 release: 'Adjusted diluted EPS | 0.73 | 1.30'
+
+  FY2013E EPS check:  $6.7B × 17.2% pre-tax × (1−27.9%) ÷ 0.687B  =  $1.21  (FY2013E: adjusted EPS guide (the history's measure), the Q1 2013 release's 'Adjusted diluted EPS' $0.73, a midpoint stated alone (a point) = $0.73)
+  FY2015E BEAR check: $6.7B × 17.2% ÷ 0.693B  =  $1.20  (scenario $0.11)
+  FY2015E BULL check: $6.2B × 17.6% ÷ 0.693B  =  $1.14  (scenario $0.82)
+  Every 1pp of pre-tax margin ≈ $0.07 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Midstream segment profit growth    -81.0%  ≥-38.0%    ≥4.0%  ≥179.0%       n/r  ◦ BASE  ██░░
+  E&P segment profit growth         -134.0%  ≥-41.0%   ≥52.0%  ≥982.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -72.0%  ≥-30.0%   ≥12.0%  ≥385.0%    -10.4%  ◦ BASE  ██░░
+  Operating margin change           -4710.0bp  ≥-2460.0bp  ≥-220.0bp  ≥540.0bp  -256.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -9060.0bp  ≥-4550.0bp  ≥-40.0bp  ≥2610.0bp  -630.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.92 / 4.00  (back-solved from $35 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.70  →  Gap -1.22  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenues -5.6%; Q1 Midstream segment profit n/r, operating margin 23.54% (-256bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 48.2x FY13E vs a 29.5x 8.4-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY13 revenue guide in numbers, Q1 2013 revenues as reported -10.4% vs a -4.6% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY12 free cash flow $(0.69)B (consolidated), dividend $1.35 a year, no purchases of treasury stock in 2012 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Midstream segment profit growth        n/r    -81.0%     n/r  NGL margins and processing volumes fall
+  E&P segment profit growth              n/r   -134.0%     n/r  Gas prices and basis differentials fall
+  Revenue growth                      -10.4%    -72.0%  -61.6%  Commodity prices and marketed volumes…
+  Operating margin change           -256.0bp  -4710.0bp  -4454.0bp  Costs and charges outrun revenues
+  Pre-tax margin change             -630.0bp  -9060.0bp  -8430.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers natur…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$8  (model)  /  $2 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Midstream segment profit growth went from n/r (Q4 2012) to n/r (Q1 2013);
+  the bear case needs E&P (n/r now) and revenues
+  (-10.4% now) to give way as well. Fee-based pipelines and gathering carry most of the cash, NGL and olefin margins
+  the rest; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.73  (FY2013E: adjusted EPS guide (the history's measure), the Q1 2013 release's 'Adjusted diluted EPS' $0.73, a midpoint stated alone (a point) = $0.73)
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2005 20.4x, 2006 36.1x, 2007 25.3x, 2008 13.5x, 2009 28.1x, 2010 19.4x, 2011 19.0x, 2012 24.2x, 2013 45.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18/share
+  Current $35 vs Updated EPP $18:  +101%  ⚠ far above floor — large drawdown room
+  Bear $2 vs Updated EPP $18:  -89%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Midstream segment profit growth            -38.0        n/r   BASE floor (not reported now)
+  E&P segment profit growth                  -41.0        n/r   BASE floor (not reported now)
+  Revenue growth                             -30.0      -19.6   BASE floor (vs -10 now)
+  Operating margin change                  -2460.0    -2204.0   BASE floor (vs -256 now)
+  Pre-tax margin change                    -4550.0    -3920.0   BASE floor (vs -630 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.73 × (1+0.0%)² = $0.73
+  At 29x P/E (conservative):  $21/share
+  + Cumul. dividends (2yr):  +$2.78/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $21  (▼14 from $35)
+  Conservative total return:  -32% over 2yr  = -16%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (48.2x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2015E EPS of $1.12,
+  i.e. 23.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.25  –  $38.57  (at 70th pct of range)
+  Annual dividend:      $1.35/share  (yield 3.8%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 1.08
+  1-sigma range (1yr):  $28  –  $43  ($35 ± 22%)
+  2-sigma range (1yr):  $20  –  $50
+  ────────────────────────────────────────────────────────────
+  Bear $2 requires:  ~4.4σ price move  (unusual — requires fundamental break)
+  An energy infrastructure company: interstate gas pipelines, gathering and processing, NGLs and olefins with a 1.1 beta: the stock is +29% off its June
+  low while Midstream segment profit growth went from n/r (Q4 2012) to n/r (Q1 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.11  21.9x  $      2    17.6%      4.8%   +12.8pp  EPS -61.1%/yr (worst year FY05-FY12, capped at 0%); P/E to its 10th pct
+  BASE        0.58  29.5x  $     17    61.5%     16.8%   +44.6pp  EPS -10.9%/yr (Q1 revenues + margin + buyback); P/E at its 8.4-yr median
+  BULL        0.82  40.8x  $     33    17.6%     58.8%   -41.2pp  EPS +5.8%/yr (FY05-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.57  48.0x  $    123     3.3%     19.6%   -16.2pp  EPS +87.5%/yr (best 2-yr run FY05-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $21  /  Market EV: $46  /  Current: $35
+  Conservative EV (2yr, ④): $21 + $2.78 divs = $24 total value
+  Downside (→ Bear $2): 94.3%   Upside (→ Bull $33): -6.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $35 the market needs $47 in two years —
+  above the BULL case. That is a market composite of 2.92 against a model
+  read of 1.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +101%    -1.22  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     8.42x    +101%    -0.96  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +101%    -1.40  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +101%    -1.19  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +101%    -1.25  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +101%    -0.92  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +78%    -1.12  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +101%    -1.14  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July or early August) — the next read on Midstream (n/r now) and E&P (n/r now) segment profit
+  (2) Margins — operating -256.0bp and pre-tax -630.0bp in Q1 2013: charges, interest and commodity prices
+  (3) The FY13 outlook — adjusted EPS $0.73 (the Q1 2013 release's 'Adjusted diluted EPS' $0.73, a midpoint stated alone (a point)); no revenue or margin guide in numbers
+  (4) Free cash flow — FY12 net cash provided by operating activities $1,835.0M less capital expenditures $2,529.0M (consolidated, Williams Partners included)
+  (5) Capital return at 48x — no purchases of treasury stock in 2012 (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $18  |  ADD below ~$14  |  TRIM above $33
+════════════════════════════════════════════════════════════════════════
+

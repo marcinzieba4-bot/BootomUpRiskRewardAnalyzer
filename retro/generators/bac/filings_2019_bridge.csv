@@ -1,0 +1,2 @@
+ticker,period_end,form,filing_date,accession,mirror_path,mirror_sha256
+BAC,2018-12-31,10-K,2019-02-26,0000070858-19-000012,data/scraped_10k/0000070858/0000070858_2019-02-26.html,104dfc79bc211c060c104b7e4e1d98c6bdef82400d11e7e5ae4b57744db03840

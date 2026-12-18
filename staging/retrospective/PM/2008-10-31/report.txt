@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  PM  ·  Philip Morris International Inc.  ·  $43.47  ·  RETROSPECTIVE as of 2008-10-31
+  Signal: ◉ BUY   Ratio B: 0.07x   Adj gap: +0.96  [UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2008-10-31; latest print Q3 2008 (2008-10-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  European Union            $   9.483  $ 9.483  $11.334    +0.000    +1.851
+    +11.7% revenues in 2007
+  Eastern Europe, Middle E  $   6.830  $ 6.830  $ 8.164    +0.000    +1.334
+    +13.2% revenues in 2007
+  Asia                      $   6.076  $ 6.076  $ 7.262    +0.000    +1.186
+    +1.9% revenues in 2007
+  Latin America             $   2.141  $ 2.141  $ 2.559    +0.000    +0.418
+    +13.4% revenues in 2007
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  24.530  $24.530  $29.319    +0.000    +4.789
+  FY2008E = FY07 $22.798B × (1 + 7.6%: no FY08 revenue guide in numbers: the Q3 2008 growth excluding currency (+7.6%) on FY07 (display)); split pro rata to 2007 net revenues excluding excise taxes by segment (the Form 10's MD&A)
+  Q3 2008 (2008-10-22): net revenues excl. excise $6.953B +17.5% (+7.6% excl. currency); cigarette volume +4.0%;
+  gross margin 64.32% (+199.5bp); operating margin 41.56% (-60.9bp); EPS $1.01 vs $0.82
+  Activity: cigarette shipment volume 225,914 vs 217,206 million units; net revenues $17,365M less excise taxes $10,412M; currency +$590M on net revenues excluding excise taxes; EPS GAAP, diluted
+  FY08 outlook (Q3 2008): adjusted diluted EPS $3.32-3.38 (adjusted: excluding the special items the release lists (asset impairment and exit costs, tax items, the equity loss from the RBH legal settlement), one-offs (the ACN rule)); no revenue or margin guide in numbers (the long-term targets are multi-year averages, display only)
+
+  FY2008E EPS check:  $24.530B × 38.9% pre-tax × (1−28.9%) ÷ 2.064B  =  $3.28  (FY2008E: adjusted diluted EPS guide $3.32-3.38 (Q3 2008 release), midpoint $3.35)
+  FY2010E BEAR check: $24.530B × 38.9% ÷ 2.064B  =  $3.28  (scenario $3.21)
+  FY2010E BULL check: $29.319B × 39.3% ÷ 2.064B  =  $3.97  (scenario $4.06)
+  Every 1pp of pre-tax margin ≈ $0.08 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cigarette shipment volume           +1.0%    ≥2.0%    ≥3.0%    ≥6.0%     +4.0%  ▲ BULL  ███░
+  Gross margin change               -250.0bp  ≥-100.0bp  ≥50.0bp  ≥180.0bp  +199.5bp  ★ XBULL  ████
+  Revenue growth                      -2.0%    ≥4.0%   ≥10.0%   ≥14.0%    +17.5%  ★ XBULL  ████
+  Opex growth less revenue          +23.0pp  ≤11.0pp  ≤-1.0pp  ≤-3.0pp   +15.4pp  ⚠ BEAR  █░░░
+  Operating margin change           -410.0bp  ≥-200.0bp  ≥10.0bp  ≥180.0bp   -60.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.75 / 4.00
+  Market composite:   1.99 / 4.00  (back-solved from $43 + 15% hurdle)
+  SCA adjustment:    +0.20  ·  EPP-distance adj +0.00  →  Adj composite 2.95  →  Gap +0.96  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net revenues excl. excise +9.6%; Q3 cigarette volume +4.0%, revenues +7.6% excluding currency  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.0x FY08E vs a 15.3x 152-trading-day median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2008 net revenue growth excluding excise taxes and currency (excluding currency, derived from the release's own currency effect of $590 million (+7.6%; the release states 7.2% excluding currency and acquisitions)) +7.6% vs a 9.9% 4-yr median  (-0.23 × 20%  =  -0.046)
+    +  FY07 free cash flow $4.52B, dividend $2.16 a year; no PMI share count yet: no net buyback  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cigarette shipment volume            +4.0%     +1.0%   -3.0%  Excise-driven price rises and smoking…
+  Gross margin change               +199.5bp  -250.0bp  -449.5bp  Pricing stops covering leaf, material…
+  Revenue growth                      +17.5%     -2.0%  -19.5%  Net revenues excluding excise taxes s…
+  Opex growth less revenue           +15.4pp   +23.0pp  +7.6pp  Marketing, administration and researc…
+  Operating margin change            -60.9bp  -410.0bp  -349.1bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$47  (model)  /  $42 (defined)
+  Bear probability (proxy model):  5.3%
+
+  KEY TRIGGER: cigarette shipment volume growth went from +1.0% (Q2 2008) to +4.0% (Q3 2008);
+  the bear case needs pricing (revenues +7.6% excluding currency now) and the
+  gross margin (+199.5bp now) to give way as well. Regulation and excise taxes are the company's own named risks; the bear needs
+  volume and pricing to give way together, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.35  (FY2008E: adjusted diluted EPS guide $3.32-3.38 (Q3 2008 release), midpoint $3.35)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2008 11.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $37/share
+  Current $43 vs Updated EPP $37:  +18%  moderate distance to floor
+  Bear $42 vs Updated EPP $37:  +14%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cigarette shipment volume                    2.0       -2.0   BASE floor (vs +4 now)
+  Gross margin change                       -100.0     -299.5   BASE floor (vs +200 now)
+  Revenue growth                               4.0      -13.5   BASE floor (vs +18 now)
+  Opex growth less revenue                    11.0       -4.4   BASE floor (vs +15 now)
+  Operating margin change                   -200.0     -139.1   BASE floor (vs -61 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.35 × (1+5.6%)² = $3.74
+  At 15x P/E (conservative):  $56/share
+  + Cumul. dividends (2yr):  +$4.45/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $56  (▲13 from $43)
+  Conservative total return:  +39% over 2yr  = +20%/yr
+
+  At 13.0x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2010E EPS of $2.60,
+  i.e. -11.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  since the listing range:$33.30  –  $56.26  (at 44th pct of range)
+  Annual dividend:      $2.16/share  (yield 5.0%)
+  Realized vol:         42% annualized (since the listing, 151 daily returns)
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $25  –  $62  ($43 ± 42%)
+  2-sigma range (1yr):  $7  –  $80
+  ────────────────────────────────────────────────────────────
+  Bear $42 requires:  ~0.1σ price move  (within normal vol range)
+  An international tobacco company with a 0.8 beta: the stock is +11% off its October
+  low while cigarette shipment volume growth went from +1.0% (Q2 2008) to +4.0% (Q3 2008).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.21  13.0x  $     42     5.3%     18.1%   -12.8pp  EPS -2.1%/yr (worst year FY03-FY07, capped at 0%); P/E to its 10th pct
+  BASE        3.88  15.3x  $     59    18.4%     61.1%   -42.7pp  EPS +7.6%/yr (Q3 growth (excl. FX) + margin + buyback); P/E at its 152-trading-day median
+  BULL        4.06  15.9x  $     65    64.2%     17.5%   +46.7pp  EPS +10.0%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.62  16.3x  $     75    12.1%      3.3%    +8.8pp  EPS +17.5%/yr (best 2-yr run FY03-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $64  /  Market EV: $58  /  Current: $43
+  Conservative EV (2yr, ④): $56 + $4.45 divs = $60 total value
+  Downside (→ Bear $42): 3.4%   Upside (→ Bull $65): 49.5%   Ratio B 0.07x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $43 the market needs $57 in two years —
+  at or below the BASE case. That is a market composite of 1.99 against a model
+  read of 2.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.07x     +18%    +0.96  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.20x     +18%    +1.27  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.19x     +18%    +0.73  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.02x     +18%    +1.12  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.18x     +18%    +0.76  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.07x     +18%    +1.26  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.07x      -7%    +1.16  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.07x     +18%    +1.34  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2008 results (the release date was not yet public) — the next read on shipment volume (+4.0% now) and pricing (+7.6% revenues excl. currency now)
+  (2) Currency — revenues +17.5% as reported against +7.6% excluding currency in Q3 2008: the dollar moves EPS
+  (3) The FY08 outlook — adjusted diluted EPS $3.32-3.38 (currency moves it most)
+  (4) Free cash flow — FY07 $4.52B: operating cash flow less capital expenditures
+  (5) Capital return at 13x — a dividend of $2.16 a year ($0.54 a quarter) and the $13.0 billion two-year share repurchase program begun in May 2008: management's own read of the multiple
+  ◉ BUY  |  EPP floor $37  |  ADD below ~$50  |  TRIM above $65
+════════════════════════════════════════════════════════════════════════
+

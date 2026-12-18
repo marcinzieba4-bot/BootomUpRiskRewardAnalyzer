@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  D  ·  Dominion Resources, Inc.  ·  $67.14  ·  RETROSPECTIVE as of 2015-06-05
+  Signal: ✕ AVOID   Ratio B: 3.04x   Adj gap: -1.30  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2015-06-05; latest print Q1 2015 (2015-05-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Dominion Generation       $     7.2  $   7.2  $   6.7      +0.0      -0.5
+    -9.2% revenues in FY14
+  Dominion Virginia Power   $     1.8  $   1.8  $   1.7      +0.0      -0.1
+    +5.1% revenues in FY14
+  Dominion Energy           $     1.6  $   1.6  $   1.5      +0.0      -0.1
+    -3.6% revenues in FY14
+  Corporate and eliminatio  $     1.1  $   1.1  $   1.0      +0.0      -0.1
+    +6.4% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    11.7  $  11.7  $  10.9      +0.0      -0.8
+  FY2015E = FY14 $12.44B × (1 − 6.1%: no Q2 2015 revenue guide, Q1 2015 revenue as reported, applied to the year (no FY15 revenue guide)); split pro rata to FY14 total revenue from external customers by segment (D62; Corporate and the adjustments and eliminations as the rest of the consolidated total)
+  Q1 2015 (2015-05-04): total revenues $3.41B -6.1%; Generation operating earnings -8.7%; delivery and energy operating earnings +2.4%;
+  operating earnings margin 17.13% (+40.9bp); EPS $0.99 vs $1.04 (operational)
+  Schedule 1's operating earnings: Dominion Generation -8.7% ($309M to $282M), Dominion Virginia Power and Dominion Energy +2.4% (Dominion Virginia Power $131M to $140M, Dominion Energy $208M to $207M); operating revenue -6.1% ($3,630M to $3,409M, GAAP based; Q1 2015 operating revenue $3,409M vs $3,630M from the Q1 2015 10-Q's statement of income (D74, public 2015-05-05; the release prints no revenue)); operating earnings $607M to $584M, GAAP earnings $379M to $536M; EPS: operating EPS $0.99 vs $1.04, the company's figure excluding only its listed items (every item excluded in either quarter a one-off); reported EPS $0.91 vs $0.65
+  FY15: operating EPS guidance $3.50-3.85 (Dominion Q1 2015 earnings release, 2015-05-04): 'Company affirms 2015 operating earnings guidance of $3.50 to $3.85 per share' — basis: operating earnings, as published (no reconciliation of the year's operating earnings public on its date shows a recurring item left out); no revenue or margin guide in numbers (BASE takes Q1 2015 revenue growth)
+
+  FY2015E EPS check:  $11.7B × 14.3% pre-tax × (1−25.4%) ÷ 0.590B  =  $2.12  (FY2015E guide midpoint $3.50-3.85 (Dominion Q1 2015 earnings release, 2015-05-04))
+  FY2017E BEAR check: $11.7B × 14.3% ÷ 0.568B  =  $2.20  (scenario $2.14)
+  FY2017E BULL check: $10.9B × 14.7% ÷ 0.568B  =  $2.10  (scenario $4.02)
+  Every 1pp of pre-tax margin ≈ $0.15 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Generation operating earnings      -46.0%  ≥-22.0%    ≥3.0%   ≥29.0%     -8.7%  ◦ BASE  ██░░
+  Delivery + energy op. earnings     -52.0%  ≥-18.0%   ≥16.0%   ≥19.0%     +2.4%  ◦ BASE  ██░░
+  Revenue growth                     -47.0%  ≥-16.0%   ≥14.0%   ≥68.0%     -6.1%  ◦ BASE  ██░░
+  EPS growth                         -25.0%   ≥-6.0%   ≥13.0%   ≥27.0%     -4.8%  ◦ BASE  ██░░
+  Operating earnings margin         -540.0bp  ≥-220.0bp  ≥100.0bp  ≥340.0bp   +40.9bp  ◦ BASE  ██░░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.35 / 4.00  (back-solved from $67 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 2.05  →  Gap -1.30  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue -5.2%, Dominion Generation's earnings +6.8% ($1,101M), the delivery and energy segments' +5.5% ($1,179M); Q1 2015 operating earnings margin 17.1% (+40.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.3x FY15E vs a 17.1x 10-yr median (61st percentile of its own range)  (-0.18 × 25%  =  -0.045)
+    -  Growth vs own history: no Q2 2015 revenue guide, Q1 2015 revenue as reported -6.1% vs a -4.4% 9-yr median  (-0.17 × 20%  =  -0.034)
+    +  FY14 year-end cash $0.318B, FY14 free cash flow $-1.91B (net cash provided by operating activities $3,439M less plant construction and other property additions $5,345M (D62)), dividend $2.59 a year, no repurchase of common stock, issuance of common stock $205M and common dividends $1,398M in 2014 (D62 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Generation operating earnings        -8.7%    -46.0%  -37.3%  Merchant power prices, outages and fu…
+  Delivery + energy op. earnings       +2.4%    -52.0%  -54.4%  Weather, rate cases and gas margins c…
+  Revenue growth                       -6.1%    -47.0%  -40.9%  Commodity prices, fuel recovery and d…
+  EPS growth                           -4.8%    -25.0%  -20.2%  Costs, outages and lower power prices…
+  Operating earnings margin          +40.9bp  -540.0bp  -580.9bp  Fuel, O&M and interest outrun revenue
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$38  (model)  /  $28 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Dominion Generation's operating earnings went from +21.8% (Q4 2014) to -8.7% (Q1 2015);
+  the bear case needs a power-price and cost squeeze that the operating earnings margin (+40.9bp now)
+  and the delivery and energy segments (+2.4% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.67  (FY2015E guide midpoint $3.50-3.85 (Dominion Q1 2015 earnings release, 2015-05-04))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2005 15.6x, 2006 13.6x, 2007 15.6x, 2008 12.2x, 2009 12.5x, 2010 10.9x, 2011 16.6x, 2012 19.8x, 2013 16.9x, 2014 18.5x, 2015 18.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55/share
+  Current $67 vs Updated EPP $55:  +22%  moderate distance to floor
+  Bear $28 vs Updated EPP $55:  -49%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Generation operating earnings              -22.0      -13.3   BASE floor (vs -9 now)
+  Delivery + energy op. earnings             -18.0      -20.4   BASE floor (vs +2 now)
+  Revenue growth                             -16.0       -9.9   BASE floor (vs -6 now)
+  EPS growth                                  -6.0       -1.2   BASE floor (vs -5 now)
+  Operating earnings margin                 -220.0     -260.9   BASE floor (vs +41 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.67 × (1+0.0%)² = $3.67
+  At 17x P/E (conservative):  $62/share
+  + Cumul. dividends (2yr):  +$5.34/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $62  (▼5 from $67)
+  Conservative total return:  +1% over 2yr  = +0%/yr
+
+  At 18.3x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2017E EPS of $3.64,
+  i.e. -0.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $64.71  –  $80.89  (at 15th pct of range)
+  Annual dividend:      $2.59/share  (yield 3.9%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $55  –  $79  ($67 ± 18%)
+  2-sigma range (1yr):  $43  –  $91
+  ────────────────────────────────────────────────────────────
+  Bear $28 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.8 beta: the stock is +3% off its August
+  low while Dominion Generation's operating earnings went from +21.8% (Q4 2014) to -8.7% (Q1 2015).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.14  13.1x  $     28    17.6%      3.0%   +14.6pp  EPS -23.7%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        3.36  17.1x  $     57    61.5%     10.4%   +51.1pp  EPS +-4.3%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        4.02  19.8x  $     80    17.6%     36.2%   -18.6pp  EPS +4.6%/yr (FY05-FY14 CAGR); P/E holds its 75th pct
+  XBULL       5.06  20.8x  $    105     3.3%     50.5%   -47.2pp  EPS +17.4%/yr (best 2-yr run FY05-FY14); P/E at its 90th pct
+
+  Proxy EV (2yr): $58  /  Market EV: $89  /  Current: $67
+  Conservative EV (2yr, ④): $62 + $5.34 divs = $68 total value
+  Downside (→ Bear $28): 58.3%   Upside (→ Bull $80): 19.2%   Ratio B 3.04x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $67 the market needs $89 in two years —
+  above the BULL case. That is a market composite of 3.35 against a model
+  read of 2.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.04x     +22%    -1.30  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.02x     +22%    -1.01  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    21.58x     +22%    -1.55  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.57x     +22%    -1.22  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.07x     +22%    -1.41  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.04x     +22%    -1.00  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.04x      +2%    -1.30  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.04x     +22%    -1.01  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2015 print (late July or early August) — the next read on Dominion Generation's operating earnings (-8.7% now); no revenue guide in numbers to read it against
+  (2) Operating earnings margin — +40.9bp in Q1 2015: fuel and purchased power, O&M, outages, interest and depreciation against revenue
+  (3) The FY15 operating EPS guidance ($3.50-3.85, Dominion Q1 2015 earnings release) — midpoint $3.67 anchors the multiple
+  (4) Dominion Generation's operating earnings — -8.7% in Q1 2015 ($309M to $282M): merchant power prices, outages and the Virginia fuel factor
+  (5) Capital return at 18x — no repurchase of common stock, issuance of common stock $205M and common dividends $1,398M in 2014 (D62 cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $55  |  ADD below ~$48  |  TRIM above $80
+════════════════════════════════════════════════════════════════════════
+

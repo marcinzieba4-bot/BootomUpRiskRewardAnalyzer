@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ADBE",
+ "as_of": "2023-06-23",
+ "computed": "2026-12-02",
+ "data_source": "Yahoo Finance daily closes + dividends (ADBE, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-12-22",
+   "price": 598.75,
+   "dividends": 0,
+   "total_return_pct": 23.5,
+   "benchmark_total_return_pct": 10.1,
+   "excess_pct": 13.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-06-21",
+   "price": 533.44,
+   "dividends": 0,
+   "total_return_pct": 10.1,
+   "benchmark_total_return_pct": 27.3,
+   "excess_pct": -17.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-06-23",
+   "price": 380.12,
+   "dividends": 0,
+   "total_return_pct": -21.6,
+   "benchmark_total_return_pct": 41.8,
+   "excess_pct": -63.3,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-06-23",
+   "price": 197.43,
+   "dividends": 0,
+   "total_return_pct": -59.3,
+   "benchmark_total_return_pct": 74.3,
+   "excess_pct": -133.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-02-02",
+   "price": 634.76
+  },
+  "low": {
+   "date": "2025-04-08",
+   "price": 340.0
+  },
+  "max_drawdown_pct": -46.4,
+  "return_to_avg_price_m12_m24_pct": -3.3
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "AI_EXPOSED",
+   "risk": 3,
+   "why": "Adobe: creative-suite moat vs generative-AI substitution (Sora/Midjourney/Canva); CEO seat vacant",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

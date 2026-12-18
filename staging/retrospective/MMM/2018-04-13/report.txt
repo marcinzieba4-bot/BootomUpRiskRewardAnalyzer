@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MMM  ·  3M Company  ·  $215.52  ·  RETROSPECTIVE as of 2018-04-13
+  Signal: ✕ AVOID   Ratio B: 3.44x   Adj gap: -1.13  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2018-04-13; latest print Q4 2017 (2018-01-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Industrial                $    11.0  $  11.0  $  11.6      +0.0      +0.6
+    +4.9% revenues in 2017
+  Safety and Graphics       $     6.2  $   6.2  $   6.5      +0.0      +0.3
+    +4.5% revenues in 2017
+  Health Care               $     5.9  $   5.9  $   6.2      +0.0      +0.3
+    +4.4% revenues in 2017
+  Electronics and Energy    $     5.2  $   5.2  $   5.5      +0.0      +0.3
+    +11.1% revenues in 2017
+  Consumer                  $     4.6  $   4.6  $   4.9      +0.0      +0.3
+    +2.3% revenues in 2017
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    32.9  $  32.9  $  34.7      +0.0      +1.8
+  FY2018E = FY17 $31.66B × (1 + 4.0%: FY18 local-currency sales guide midpoint, applied to FY17 net sales (no currency guide)); split pro rata to 2017 net sales by business segment
+  Q4 2017 (2018-01-25): net sales $7.99B +9.0%; local currency +7.8%, price +0.2%;
+  operating margin 22.79% (+7.0bp); EPS $2.10 vs $1.88 (+11.7%), both excluding special items
+  Activity: Q4 2017 local-currency sales +7.8%, selling prices +0.2%, net sales +9.0%; the release's reconciliation: the company's adjusted figures, operating income $1,821M (GAAP $1,821M) and diluted EPS $2.10 (GAAP $0.85); the year-ago quarter $1,665M and $1.88, as the release's reconciliation shows it; local-currency sales including acquisitions: organic +6.0% plus acquisitions +1.8%
+  FY18 guide (8-K of 2017-12-12, Q4 2017 release): EPS $10.20-10.70 (GAAP, as published); local-currency sales +3-5% (organic local-currency sales growth, excluding acquisitions)
+
+  FY2018E EPS check:  $32.9B × 23.8% pre-tax × (1−35.5%) ÷ 0.613B  =  $8.25  (FY2018E: the Q4 2017 release's $10.20-10.70 a diluted share (GAAP, as published), midpoint = $10.45)
+  FY2020E BEAR check: $32.9B × 23.8% ÷ 0.594B  =  $8.52  (scenario $8.60)
+  FY2020E BULL check: $34.7B × 24.2% ÷ 0.594B  =  $9.14  (scenario $11.87)
+  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Local-currency sales growth         -7.0%   ≥-1.0%    ≥6.0%   ≥11.0%     +7.8%  ▲ BULL  ███░
+  EPS growth (ex special items)      -24.0%   ≥-7.0%   ≥10.0%   ≥24.0%    +11.7%  ▲ BULL  ███░
+  Sales growth                       -14.0%   ≥-4.0%    ≥6.0%   ≥12.0%     +9.0%  ▲ BULL  ███░
+  Op. margin chg (ex special)       -300.0bp  ≥-110.0bp  ≥80.0bp  ≥260.0bp    +7.0bp  ◦ BASE  ██░░
+  Selling price change                -3.0%   ≥-1.0%    ≥0.0%    ≥1.0%     +0.2%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $216 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.64  →  Gap -1.13  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales +5.1%, local currency +5.6%; Q4 local currency +7.8%, operating margin 22.79% (+7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.6x FY18E vs a 16.4x 10-yr median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    +  Growth vs own history: FY18 local-currency sales guide +3-5% vs a 3.1% 9-yr median  (+0.09 × 20%  =  +0.018)
+    +  FY17 free cash flow $4.87B (operating cash flow $6.240B less capital spending $1.373B), dividend $5.44 a year, In February 2016, 3M's Board of Directors authorized the repurchase of up to $10 billion of 3M's outstanding common stock, with no pre-established end date. In 2017, the Company purchased $2.1 billion of its own stock, compared to purchases of $3.8 billion in 2016 and $5.2 billion in 2015.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Local-currency sales growth          +7.8%     -7.0%  -14.8%  Organic volumes fall with industrial …
+  EPS growth (ex special items)       +11.7%    -24.0%  -35.7%  Volume deleverage outruns the cost ac…
+  Sales growth                         +9.0%    -14.0%  -23.0%  Volumes and a stronger dollar both cu…
+  Op. margin chg (ex special)         +7.0bp  -300.0bp  -307.0bp  Deleverage and raw materials squeeze …
+  Selling price change                 +0.2%     -3.0%   -3.2%  Prices cut to hold volume
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$140  (model)  /  $114 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Local-currency sales growth went from +6.6% (Q3 2017) to +7.8% (Q4 2017);
+  the bear case needs EPS (+11.7% now) and sales
+  (+9.0% now) to give way as well. Five businesses, more than 60% of sales outside the United States and price
+  increases against raw materials; the bear needs volume to fall across most of them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.45  (FY2018E: the Q4 2017 release's $10.20-10.70 a diluted share (GAAP, as published), midpoint = $10.45)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2008 10.3x, 2009 8.9x, 2010 13.0x, 2011 11.9x, 2012 13.1x, 2013 14.1x, 2014 16.5x, 2015 18.2x, 2016 16.8x, 2017 19.0x, 2018 20.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $146/share
+  Current $216 vs Updated EPP $146:  +47%  ⚠ far above floor — large drawdown room
+  Bear $114 vs Updated EPP $146:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Local-currency sales growth                 -1.0       -8.8   BASE floor (vs +8 now)
+  EPS growth (ex special items)               -7.0      -18.7   BASE floor (vs +12 now)
+  Sales growth                                -4.0      -13.0   BASE floor (vs +9 now)
+  Op. margin chg (ex special)               -110.0     -117.0   BASE floor (vs +7 now)
+  Selling price change                        -1.0       -1.2   BASE floor (vs +0 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.45 × (1+3.6%)² = $11.22
+  At 16x P/E (conservative):  $179/share
+  + Cumul. dividends (2yr):  +$11.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $179  (▼36 from $216)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  3.6% EPS growth is what is left once the premium multiple (20.6x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2020E EPS of $12.77,
+  i.e. 10.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $189.29  –  $259.77  (at 37th pct of range)
+  Annual dividend:      $5.44/share  (yield 2.5%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $175  –  $256  ($216 ± 19%)
+  2-sigma range (1yr):  $135  –  $296
+  ────────────────────────────────────────────────────────────
+  Bear $114 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.1 beta: the stock is +14% off its April
+  low while Local-currency sales growth went from +6.6% (Q3 2017) to +7.8% (Q4 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.60  13.2x  $    114     6.0%      1.2%    +4.7pp  EPS -9.3%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE       11.65  16.4x  $    191    20.8%      4.3%   +16.5pp  EPS +5.6%/yr (FY18 LC guide + margin + buyback); P/E at its 10-yr median
+  BULL       11.87  20.6x  $    245    61.6%     15.0%   +46.6pp  EPS +6.6%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.28  22.0x  $    292    11.6%     79.5%   -67.8pp  EPS +12.7%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $231  /  Market EV: $278  /  Current: $216
+  Conservative EV (2yr, ④): $179 + $11.21 divs = $191 total value
+  Downside (→ Bear $114): 47.1%   Upside (→ Bull $245): 13.7%   Ratio B 3.44x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $216 the market needs $285 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.64: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.44x     +47%    -1.13  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.03x     +47%    -0.52  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +47%    -1.16  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.70x     +47%    -1.06  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.91x     +47%    -1.13  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.44x     +47%    -0.83  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.44x     +21%    -1.03  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.44x     +47%    -0.74  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 print — the next read on local-currency sales (+7.8% now) and price (+0.2% now)
+  (2) Margins — operating +7.0bp in Q4 2017 (excluding special items): volume, raw materials and restructuring
+  (3) The FY18 outlook — EPS $10.20-10.70 (Q4 2017 release, GAAP, as published)
+  (4) FY18 local-currency sales guide +3-5% (Q4 2017 release)
+  (5) Capital return at 21x — In February 2016, 3M's Board of Directors authorized the repurchase of up to $10 billion of 3M's outstanding common stock, with no pre-established end date. In 2017, the Company purchased $2.1 billion of its own stock, compared to purchases of $3.8 billion in 2016 and $5.2 billion in 2015.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $146  |  ADD below ~$162  |  TRIM above $245
+════════════════════════════════════════════════════════════════════════
+

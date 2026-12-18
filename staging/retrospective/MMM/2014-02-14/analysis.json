@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MMM",
+ "company": "3M Company",
+ "as_of": "2014-02-14",
+ "price_date": "2014-02-14",
+ "price": 132.12,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with 3M's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'3M is a diversified technology company with a global presence in the following businesses: Industrial; Safety and Graphics; Electronics and Energy; Health Care; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic and capital markets conditions.' No 3M 10-K of FY2006-FY2013 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a diversified industrial), so the watch list is empty; no 3M 10-K of FY2006-FY2013 uses the word cloud",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'3M is a diversified technology company with a global presence in the following businesses: Industrial; Safety and Graphics; Electronics and Energy; Health Care; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic and capital markets conditions.' No 3M 10-K of FY2006-FY2013 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a diversified industrial), so the watch list is empty; no 3M 10-K of FY2006-FY2013 uses the word cloud. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.57x; +27% to EPP floor; model-vs-market gap -0.85; conservative 2yr -3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.57,
+  "ratio_b_fmt": "2.57x",
+  "epp": 103.95,
+  "epp_gap_pct": 27.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": -0.006,
+  "adj_composite": 2.644,
+  "market_composite": 3.49,
+  "adj_gap": -0.85,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -3.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.11,
+    "pe": 13.2,
+    "price": 81,
+    "desc": "EPS -9.3%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.35,
+    "pe": 15.7,
+    "price": 131,
+    "desc": "EPS +6.1%/yr (FY14 LC guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.56,
+    "pe": 17.8,
+    "price": 152,
+    "desc": "EPS +7.3%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.44,
+    "pe": 20.6,
+    "price": 194,
+    "desc": "EPS +12.7%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -3.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 30.91,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.41,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.57,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MMM (retrospective, 2014-02-14) ✕ AVOID — Ratio B 2.57x (38.7% downside to Bear $81 / +15.0% upside to Bull $152) | Adj composite 2.64 vs market 3.49: gap -0.85 [OVERVALUED] | +27% above the EPP floor $104 (14x FY14E $7.42) | Conservative 2-yr case: -3.4% total (-1.7%/yr) | At 17.8x FY14E the 15% hurdle price $175 sits above the BULL case; local-currency sales +4.1% and EPS +14.9% (excluding special items) in Q4 2013, forward revenues +3-6% (FY14 local-currency sales guide); no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to IT).",
+ "sources": [
+  {
+   "id": "MM60",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-13 16:16 ET, after the close: counts from 2014-02-14",
+   "title": "3M Company FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465914009773/0001104659-14-009773.txt",
+   "supports": "history vintage FY2013: Item 6, the statements of income and cash flows, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM13",
+   "published": "2007-01-30",
+   "filed": "accepted 2007-01-30 07:49 ET, before the open",
+   "title": "3M Q4 2006 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907005584/0001104659-07-005584.txt",
+   "supports": "the Q4 2006 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM17",
+   "published": "2008-01-29",
+   "filed": "accepted 2008-01-29 07:53 ET, before the open",
+   "title": "3M Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465908005272/0001104659-08-005272.txt",
+   "supports": "the Q4 2007 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM21",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:20 ET, before the open",
+   "title": "3M Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909004822/0001104659-09-004822.txt",
+   "supports": "the Q4 2008 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM27",
+   "published": "2009-05-13",
+   "filed": "accepted 2009-05-12 20:40 ET, after the close: counts from 2009-05-13",
+   "title": "3M 8-K updating the FY2008 10-K (Item 8.01, exhibit 99: the annual report recast)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909031954/0001104659-09-031954.txt",
+   "supports": "history vintage FY2008 recast: SFAS No. 160 and FSP No. APB 14-1 (2004-2005 EPS restated), the 2009 segments with dual credit"
+  },
+  {
+   "id": "MM30",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 08:25 ET, before the open",
+   "title": "3M Q4 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465910003430/0001104659-10-003430.txt",
+   "supports": "the Q4 2009 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM39",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 08:17 ET, before the open",
+   "title": "3M Q4 2010 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465911002755/0001104659-11-002755.txt",
+   "supports": "the Q4 2010 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM59",
+   "published": "2014-01-30",
+   "filed": "accepted 2014-01-30 08:02 ET, before the open",
+   "title": "3M Q4 2013 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465914005042/0001104659-14-005042.txt",
+   "supports": "the Q4 2013 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM57",
+   "published": "2013-10-24",
+   "filed": "accepted 2013-10-24 07:53 ET, before the open",
+   "title": "3M Q3 2013 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465913077472/0001104659-13-077472.txt",
+   "supports": "the Q3 2013 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM58",
+   "published": "2013-12-17",
+   "filed": "accepted 2013-12-17 09:14 ET, before the open",
+   "title": "3M 8-K of 2013-12-17 (Item 7.01, exhibits 99.1 and 99.2: the dividend declared and the outlook)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465913090593/0001104659-13-090593.txt",
+   "supports": "the first quarterly dividend of 2014 and the FY2014 outlook"
+  },
+  {
+   "id": "MM8",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-24 09:00 ET, before the open",
+   "title": "3M Company FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465905008057/0001104659-05-008057.txt",
+   "supports": "rule T: 2000-2004 net sales, 2003's components and the operating margin of 2002-2004; 2002 diluted shares; the 2003 two-for-one split"
+  },
+  {
+   "id": "MM10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 21:35 ET, after the close: counts from 2007-02-26",
+   "title": "3M Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907013613/0001104659-07-013613.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 net sales, 2005's and 2006's components and the 2004-2006 operating margin"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-02-14",
+   "title": "Yahoo Finance daily prices, 3M Company common stock (NYSE: MMM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MMM/history",
+   "supports": "close $132.12 as traded on AS_OF (Yahoo's adjusted close x1.196), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2004-02-17"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  BMW  ·  Bayerische Motoren Werke Aktiengesellschaft  ·  €59.06  ·  RETROSPECTIVE as of 2020-09-25
+  Signal: ✕ AVOID   Ratio B: 3.20x   Adj gap: -0.37  [MODESTLY OVERVALUED]
+  Point-in-time: 5 sources, latest published 2020-09-25; latest print Q2 2020 (2020-08-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, EUR bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                €  71.237  €71.237  €80.393    +0.000    +9.156
+    +6.8% revenues in 2019
+  Motorcycles               €   1.840  € 1.840  € 2.076    +0.000    +0.236
+    +9.0% revenues in 2019
+  Financial Services        €  22.998  €22.998  €25.954    +0.000    +2.956
+    +6.8% revenues in 2019
+  Other Entities            €   0.004  € 0.004  € 0.004    +0.000    +0.000
+    -16.7% revenues in 2019
+  Eliminations              € -15.107  €-15.107  €-17.049    +0.000    -1.942
+    +3.0% revenues in 2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €  80.972  €80.972  €91.378    +0.000    +10.406
+  FY2020E = FY19 €104.210B × (1 − 22.3%: no FY20 revenue guide in numbers, Q2 2020 Group revenues as reported, applied to the year); split pro rata to 2019 segment revenues (Automotive, Motorcycles, Financial Services, Other Entities, Eliminations), € bn
+  Q2 2020 (2020-08-05): revenues €19.973B -22.3%; automobile deliveries -25.3%, Financial Services pre-tax -83.1%;
+  Automotive EBIT margin -10.44% (-1693.8bp); pre-tax margin -1.50% (-948.6bp); EPS €(0.35) vs €2.21 (common stock)
+  Activity: Group revenues €19,973M vs €25,715M; automobile deliveries 485,464 vs 649,856; Automotive EBIT €-1,554M on €14,878M; Financial Services profit before tax €97M vs €573M; Group profit before tax €-300M vs €2,053M
+  FY20 outlook (BM20): Group profit before tax 'significant decrease', deliveries 'significant decrease' (words, no field); Automotive EBIT margin 'between 0 and 3' %: the guided step from FY19's 4.91% to the 1.5% midpoint
+
+  FY2020E EPS check:  €80.972B × 6.8% pre-tax × (1−30.1%) ÷ 0.659B  =  €5.87  (FY2020E: no EPS guide, FY19's €7.47 (common stock) stands)
+  FY2022E BEAR check: €80.972B × 6.8% ÷ 0.660B  =  €5.86  (scenario €3.71)
+  FY2022E BULL check: €91.378B × 7.2% ÷ 0.660B  =  €7.00  (scenario €7.48)
+  Every 1pp of pre-tax margin ≈ €0.86 EPS ≈ €7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Automobile deliveries              -29.0%  ≥-10.0%    ≥8.0%   ≥14.0%    -25.3%  ⚠ BEAR  █░░░
+  Financial Services pre-tax profit   -31.0%  ≥-13.0%    ≥5.0%   ≥15.0%    -83.1%  ⚠ BEAR  █░░░
+  Revenue growth                     -22.0%   ≥-5.0%   ≥12.0%   ≥19.0%    -22.3%  ⚠ BEAR  █░░░
+  Automotive EBIT margin change     -210.0bp  ≥-140.0bp  ≥-70.0bp  ≥20.0bp  -341.0bp  ⚠ BEAR  █░░░
+  Group pre-tax margin change       -1270.0bp  ≥-630.0bp  ≥20.0bp  ≥720.0bp  -948.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   1.59 / 4.00  (back-solved from €59 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 1.22  →  Gap -0.37  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +7.6%; Q2 deliveries -25.3%, Automotive EBIT margin -10.4%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.9x FY20E vs a 8.3x 9.7-yr median (40th percentile of its own range)  (+0.17 × 25%  =  +0.043)
+    -  Growth vs own history: no FY20 revenue guide in numbers, Q2 2020 Group revenues as reported -22.3% vs a 5.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 Automotive free cash flow €2.57B, dividend €2.50 a share of common stock (proposed for 2019); no repurchases, the preferred employee shares in BASE as dilution  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Automobile deliveries               -25.3%    -29.0%   -3.7%  Deliveries fall as in 2009
+  Financial Services pre-tax profit    -83.1%    -31.0%  +52.1%  Credit losses and residual values
+  Revenue growth                      -22.3%    -22.0%   +0.3%  Volume and price fall together
+  Automotive EBIT margin change     -341.0bp  -210.0bp  +131.0bp  Mix, pricing and launch costs squeeze…
+  Group pre-tax margin change       -948.6bp  -1270.0bp  -321.4bp  Group earnings fall as in 2008
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a pre…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€51  (model)  /  €24 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: automobile delivery growth went from -20.6% (Q1 2020) to -25.3% (Q2 2020);
+  the bear case needs Financial Services profit (-83.1% now) and revenues
+  (-22.3% now) to give way as well. BMW's reports do not call the business cyclical; the bear needs
+  the 2008-2009 order of decline (deliveries -10%, revenues -5%), not one quarter's.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €7.47  (FY2020E: no EPS guide, FY19's €7.47 (common stock) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2011 6.0x, 2012 6.9x, 2013 7.9x, 2014 8.8x, 2015 7.8x, 2016 6.2x, 2017 5.9x, 2018 6.6x, 2019 7.9x, 2020 5.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €45/share
+  Current €59 vs Updated EPP €45:  +32%  moderate distance to floor
+  Bear €24 vs Updated EPP €45:  -46%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Automobile deliveries                      -10.0      +15.3   BASE floor (vs -25 now)
+  Financial Services pre-tax profit           -13.0      +70.1   BASE floor (vs -83 now)
+  Revenue growth                              -5.0      +17.3   BASE floor (vs -22 now)
+  Automotive EBIT margin change             -140.0     +201.0   BASE floor (vs -341 now)
+  Group pre-tax margin change               -630.0     +318.6   BASE floor (vs -949 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €7.47 × (1+0.0%)² = €7.47
+  At 8x P/E (conservative):  €60/share
+  + Cumul. dividends (2yr):  +€5.15/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €60  (▲1 from €59)
+  Conservative total return:  +10% over 2yr  = +5%/yr
+
+  At 7.9x the multiple is already near its 8x median, so the conservative
+  case is a growth question: breakeven at 8x needs FY2022E EPS of €6.74,
+  i.e. -5.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €36.60  –  €77.06  (at 56th pct of range)
+  Annual dividend:      €2.50/share  (yield 4.2%)
+  Realized vol (1yr):   44% annualized
+  Beta vs broad market: 0.78
+  1-sigma range (1yr):  €33  –  €85  (€59 ± 44%)
+  2-sigma range (1yr):  €7  –  €111
+  ────────────────────────────────────────────────────────────
+  Bear €24 requires:  ~1.3σ price move  (within normal vol range)
+  A premium carmaker with a captive finance arm with a 0.8 beta: the stock is +57% off its March
+  low while automobile delivery growth went from -20.6% (Q1 2020) to -25.3% (Q2 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.71   6.6x  €     24    72.2%     45.6%   +26.6pp  EPS -29.5%/yr (worst year FY11-FY19, capped at 0%); P/E to its 10th pct
+  BASE       16.74   8.3x  €    139    20.7%     40.6%   -19.9pp  EPS -249.7%/yr (Q2 revenues + margin + buyback); P/E at its 9.7-yr median
+  BULL        7.48   9.4x  €     70     5.9%     11.6%    -5.7pp  EPS +0.0%/yr (FY11-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.07  10.2x  €    103     1.1%      2.2%    -1.1pp  EPS +16.1%/yr (best 2-yr run FY11-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €51  /  Market EV: €78  /  Current: €59
+  Conservative EV (2yr, ④): €60 + €5.15 divs = €65 total value
+  Downside (→ Bear €24): 59.4%   Upside (→ Bull €70): 18.5%   Ratio B 3.20x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €59 the market needs €78 in two years —
+  above the BULL case. That is a market composite of 1.59 against a model
+  read of 1.22: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.20x     +32%    -0.37  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.89x     +32%    -0.27  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    11.93x     +32%    -0.48  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.63x     +32%    -0.35  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.92x     +32%    -0.40  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.20x     +32%    -0.07  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.20x     -12%    -0.17  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.20x     +32%    -0.29  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Quarterly Statement to 30 September 2020 (scheduled for 4 November 2020 in the financial calendar) — the next read on deliveries (-25.3% now) and Financial Services (-83.1% now)
+  (2) Automotive EBIT margin — -1693.8bp in Q2 2020: mix and pricing against launch and technology costs
+  (3) The FY20 outlook — Automotive EBIT margin 'between 0 and 3' %, the rest in words (profit before tax 'significant decrease')
+  (4) Free cash flow — FY19 Automotive segment €2.57B (the Automotive segment's free cash flow as the report states it): the car business funds its investment and the dividend
+  (5) Capital return at 8x — a dividend of €2.50 a share proposed for 2019; no share repurchases: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €45  |  ADD below ~€118  |  TRIM above €70
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PYPL  ·  PayPal Holdings, Inc.  ·  $164.36  ·  RETROSPECTIVE as of 2020-06-19
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.27  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2020-06-19; latest print Q1 2020 (2020-05-07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Transaction revenues      $  18.192  $18.192  $25.219    +0.000    +7.027
+    +17.4% revenues in 2019
+  Other value added servic  $   1.890  $ 1.890  $ 2.621    +0.000    +0.731
+    -4.0% revenues in 2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  20.082  $20.082  $27.840    +0.000    +7.758
+  FY2020E = FY19 $17.772B × (1 + 13.0%: no FY20 revenue guide (withdrawn): the Q2 2020 guide's 13% at spot on FY19); split pro rata to 2019 net revenues by type (FY2019 10-K)
+  Q1 2020 (2020-05-07): net revenues $4.618B +11.9%; TPV +18.0%, active accounts +17.3%;
+  transaction margin 49.55% (-467.0bp); operating margin 8.62% (-393.0bp); EPS $0.07 vs $0.56
+  Activity: TPV $190,567M vs $161,492M; active customer accounts 325M vs 277M; transaction expense $1,739M and transaction and loan losses $591M on net revenues $4,618M; EPS GAAP, diluted
+  FY20 guidance withdrawn (Q1 2020 release: 'PayPal is withdrawing its full year 2020 revenue and earnings guidance.'); Q2 2020: revenue (13% at spot, 15% FX-neutral), GAAP EPS -34--28% on Q2 2019's $0.69; no GAAP margin guide (non-GAAP EPS and margins display only)
+
+  FY2020E EPS check:  $20.082B × 16.9% pre-tax × (1−18.0%) ÷ 1.185B  =  $2.34  (FY2020E: no GAAP EPS guide (the Q1 2020 release withdraws the 2020 guidance); FY19's $2.07 stands)
+  FY2022E BEAR check: $20.082B × 16.9% ÷ 1.165B  =  $2.39  (scenario $2.07)
+  FY2022E BULL check: $27.840B × 17.3% ÷ 1.165B  =  $3.39  (scenario $2.98)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total payment volume               +22.0%   ≥24.0%   ≥25.0%   ≥26.0%    +18.0%  ⚠ BEAR  █░░░
+  Active customer accounts            +8.0%   ≥10.0%   ≥13.0%   ≥16.0%    +17.3%  ★ XBULL  ████
+  Revenue growth                     +11.0%   ≥15.0%   ≥19.0%   ≥28.0%    +11.9%  ⚠ BEAR  █░░░
+  Transaction margin change         -230.0bp  ≥-190.0bp  ≥-150.0bp  ≥-30.0bp  -467.0bp  ⚠ BEAR  █░░░
+  Operating margin change           -150.0bp  ≥-40.0bp  ≥70.0bp  ≥320.0bp  -393.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $164 + 15% hurdle)
+  SCA adjustment:    -0.05  ·  EPP-distance adj -0.20  →  Adj composite 1.50  →  Gap -2.27  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net revenues +15.0%; Q1 TPV +18.0%, active accounts +17.3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 79.4x FY20E vs a 44.7x 4.9-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 2020 revenue guide, FX-neutral +15% vs a 17.6% 4-yr median  (-0.26 × 20%  =  -0.052)
+    +  FY19 free cash flow $3.86B, no dividend; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total payment volume                +18.0%    +22.0%   +4.0%  Merchants and consumers take volume e…
+  Active customer accounts            +17.3%     +8.0%   -9.3%  New accounts stall
+  Revenue growth                      +11.9%    +11.0%   -0.9%  Volume and take rate slow together
+  Transaction margin change         -467.0bp  -230.0bp  +237.0bp  Funding costs and losses outgrow revenue
+  Operating margin change           -393.0bp  -150.0bp  +243.0bp  Spending runs ahead of revenue
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a dig…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$84  (model)  /  $66 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: total payment volume growth went from +21.9% (Q4 2019) to +18.0% (Q1 2020);
+  the bear case needs active accounts (+17.3% now) and revenues
+  (+11.9% now) to give way as well. Competition is the company's own named risk; the bear needs volume and
+  accounts to slow together, not one quarter's take rate.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.07  (FY2020E: no GAAP EPS guide (the Q1 2020 release withdraws the 2020 guidance); FY19's $2.07 stands)
+  Min viable P/E at panic:          35x  [median of calendar-year P/E lows: 2015 30.6x, 2016 27.1x, 2017 26.7x, 2018 41.9x, 2019 39.7x, 2020 41.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $72/share
+  Current $164 vs Updated EPP $72:  +127%  ⚠ far above floor — large drawdown room
+  Bear $66 vs Updated EPP $72:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total payment volume                        24.0       +6.0   BASE floor (vs +18 now)
+  Active customer accounts                    10.0       -7.3   BASE floor (vs +17 now)
+  Revenue growth                              15.0       +3.1   BASE floor (vs +12 now)
+  Transaction margin change                 -190.0     +277.0   BASE floor (vs -467 now)
+  Operating margin change                    -40.0     +353.0   BASE floor (vs -393 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.07 × (1+13.9%)² = $2.68
+  At 44x P/E (conservative):  $118/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $118  (▼46 from $164)
+  Conservative total return:  -28% over 2yr  = -14%/yr
+
+  13.9% EPS growth is what is left once the premium multiple (79.4x)
+  mean-reverts to 44x. Breakeven at 44x needs FY2022E EPS of $3.74,
+  i.e. 34.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $82.07  –  $171.12  (at 92th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         47% annualized (52-week, 252 daily returns)
+  Beta vs broad market: 1.16
+  1-sigma range (1yr):  $86  –  $242  ($164 ± 47%)
+  2-sigma range (1yr):  $9  –  $320
+  ────────────────────────────────────────────────────────────
+  Bear $66 requires:  ~1.3σ price move  (within normal vol range)
+  A digital payments platform with a 1.2 beta: the stock is +93% off its March
+  low while total payment volume growth went from +21.9% (Q4 2019) to +18.0% (Q1 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.07  31.7x  $     66    33.0%      1.2%   +31.7pp  EPS +0.0%/yr (worst year FY15-FY19, capped at 0%); P/E to its 10th pct
+  BASE        2.78  44.7x  $    124    50.0%      4.3%   +45.7pp  EPS +15.9%/yr (Q2 guide (FXN) + margin + buyback); P/E at its 4.9-yr median
+  BULL        2.98  50.6x  $    151    14.3%     15.0%    -0.7pp  EPS +19.9%/yr (FY15-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.08  54.0x  $    166     2.7%     79.5%   -76.8pp  EPS +21.9%/yr (best 2-yr run FY15-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $110  /  Market EV: $161  /  Current: $164
+  Conservative EV (2yr, ④): $118 + $0.00 divs = $118 total value
+  Downside (→ Bear $66): 59.8%   Upside (→ Bull $151): -8.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $164 the market needs $217 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +127%    -2.27  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +127%    -2.06  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +127%    -2.25  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +127%    -2.25  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +127%    -2.43  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +127%    -1.97  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +109%    -2.27  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +127%    -2.27  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2020 results (the release date was not yet public) — the next read on TPV (+18.0% now) and active accounts (+17.3% now)
+  (2) Transaction margin — -467.0bp in Q1 2020: the funding mix and losses against the take rate
+  (3) The FY20 guidance — withdrawn in the Q1 2020 release; the next fiscal-year guide resets the anchor
+  (4) Free cash flow — FY19 $3.86B: operating cash flow less purchases of property and equipment
+  (5) Capital return at 79x — no dividend; share repurchases as each release reports them: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $72  |  ADD below ~$105  |  TRIM above $151
+════════════════════════════════════════════════════════════════════════
+

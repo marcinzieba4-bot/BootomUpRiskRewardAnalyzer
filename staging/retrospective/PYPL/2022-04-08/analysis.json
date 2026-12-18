@@ -1,0 +1,201 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PYPL",
+ "company": "PayPal Holdings, Inc.",
+ "as_of": "2022-04-08",
+ "price_date": "2022-04-08",
+ "price": 111.21,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); digital payments signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY21 filing (PY55): PayPal 'is a leading technology platform that enables digital payments and simplifies commerce experiences on behalf of merchants and consumers worldwide.' Risk factor: 'We face substantial and increasingly intense competition worldwide in the global payments industry' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it); no PayPal 10-K names electric vehicles (FY21 10-K read; EV text only); the FY21 10-K names cloud computing only among its own suppliers ('(including data center and cloud computing providers)'; text only); CRYPTO is live (from 2020-10-21) and its scope names payments networks and remittance ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): the 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PayPal",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: PayPal's own FY21 10-K names among its competitors 'and virtual currencies, such as cryptocurrencies and stablecoins.' It names a crypto service of its own: 'PayPal’s service enabling customers to buy, hold, and sell cryptocurrency directly from their PayPal or Venmo account.' The stock trades at 36.3x FY22E — near its own median. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of PayPal specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY21 filing (PY55): PayPal 'is a leading technology platform that enables digital payments and simplifies commerce experiences on behalf of merchants and consumers worldwide.' Risk factor: 'We face substantial and increasingly intense competition worldwide in the global payments industry' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it); no PayPal 10-K names electric vehicles (FY21 10-K read; EV text only); the FY21 10-K names cloud computing only among its own suppliers ('(including data center and cloud computing providers)'; text only); CRYPTO is live (from 2020-10-21) and its scope names payments networks and remittance ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): the 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PayPal. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.11x; +21% to EPP floor; model-vs-market gap +0.07; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.11,
+  "ratio_b_fmt": "0.11x",
+  "epp": 91.8,
+  "epp_gap_pct": 21.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.55,
+  "sca": 0.1,
+  "adj_composite": 1.65,
+  "market_composite": 1.58,
+  "adj_gap": 0.07,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 38.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.03,
+    "pe": 31.7,
+    "price": 96,
+    "desc": "EPS -0.6%/yr (worst year FY15-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.48,
+    "pe": 46.6,
+    "price": 162,
+    "desc": "EPS +6.6%/yr (Q1 guide (FXN) + margin + buyback); P/E at its 6.7-yr median"
+   },
+   "BULL": {
+    "eps": 4.65,
+    "pe": 53.1,
+    "price": 247,
+    "desc": "EPS +23.3%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.33,
+    "pe": 69.4,
+    "price": 439,
+    "desc": "EPS +43.9%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 21.1,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 21.1,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 21.1,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 21.1,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 21.1,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 21.1,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 10.1,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 21.1,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "PYPL (retrospective, 2022-04-08) ◉ BUY — Ratio B 0.11x (13.7% downside to Bear $96 / +122.1% upside to Bull $247) | Adj composite 1.65 vs market 1.58: gap +0.07 [FAIRLY VALUED] | +21% above the EPP floor $92 (30x FY22E $3.06) | Conservative 2-yr case: +38.5% total (+19.2%/yr) | At 36.3x FY22E the 15% hurdle price $147 sits at or below the BASE case; total payment volume +22.5% and active accounts +13.0% in Q4 2021, forward revenues +6% (Q1 2022 revenue guide, FX-neutral); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "PY55",
+   "published": "2022-02-04",
+   "filed": "2022-02-03 16:55 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000027/pypl-20211231.htm"
+  },
+  {
+   "id": "PY35",
+   "published": "2022-02-02",
+   "filed": "2022-02-01 16:28 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q4 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000021/q4-fyx21xpaypalxearnings.htm"
+  },
+  {
+   "id": "PY34",
+   "published": "2021-11-09",
+   "filed": "2021-11-08 16:28 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q3 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391721000167/q3-21paypalearningsrelea.htm"
+  },
+  {
+   "id": "PY2",
+   "published": "2016-02-12",
+   "filed": "2016-02-11 16:44 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000113/pypl201510-k.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-04-08",
+   "title": "Yahoo Finance daily prices, PayPal Holdings, Inc. common stock (NASDAQ: PYPL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PYPL/history",
+   "supports": "close $111.21 as traded on AS_OF, the 52-week range, realized vol, beta, the 6.7-yr P/E distribution from the listing (2015-07-20; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

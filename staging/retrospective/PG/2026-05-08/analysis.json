@@ -1,0 +1,223 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PG",
+ "company": "The Procter & Gamble Company",
+ "as_of": "2026-05-08",
+ "price_date": "2026-05-08",
+ "price": 146.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded consumer products signals with P&G's rule-T thresholds; fiscal year ends June 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a consumer products company that relies on continued global demand for our brands and products.' 'The consumer products industry is highly competitive.' (the FY2025 10-K; no filing of the vintage calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'; GLP1 (from 2023-08-08), scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': not P&G's business (a consumer products company), so the watch list is empty; CLOUD read on the vintage's 10-K: out of scope: the FY2025 10-K contains no 'cloud' (asserted); P&G's own filings give no reading that the theme covers a consumer products company; ECOMMERCE read on the vintage's 10-K: out of scope: P&G is a manufacturer that sells through retailers, e-commerce and digital commerce among them, not a physical retailer, mall, grocer or distributor; the FY2025 10-K: 'Failure to successfully respond to competitive factors and emerging retail trends and effectively compete in growing sales channels and business models, particularly e-commerce and mobile or social commerce applications, could negatively impact our results of operations or cash flows.'; STREAMING read on the vintage's 10-K: out of scope: no pay-TV or media business, and the FY2025 10-K contains no 'streaming' (asserted); ENERGY_TRANSITION read on the vintage's 10-K: out of scope: P&G holds no oil, gas or coal reserves and no refining; the FY2025 10-K names greenhouse gas emissions only as its own operations' ('Our Climate Transition Action Plan outlines the Company’s ongoing efforts toward reducing greenhouse gas emissions across scopes 1 and 2 and elements of scope 3.'), climate change as a cause of supply disruption ('increasing severity or frequency of extreme weather events due to climate change or otherwise') and among the subjects of the laws it must comply with ('policies related to environmental and climate change matters'), and oil only as an input it buys: 'We have significant exposures to certain commodities and input materials, in particular certain oil-derived materials like resins and paper-based materials like pulp.'; EV read on the vintage's 10-K: out of scope: no internal-combustion powertrain, auto parts or fuel retail business, and the FY2025 10-K contains no 'electric vehicle' (asserted); CRYPTO read on the vintage's 10-K: out of scope: no payments network, bank, exchange or remittance business, and the FY2025 10-K contains no 'crypto', 'blockchain', 'bitcoin' or 'digital currency' (asserted); GENAI read on the vintage's 10-K: out of scope: P&G sells physical consumer products, not software seats, IT services or BPO hours, professional information, search or education content; the FY2025 10-K names AI as a technology it and its suppliers use and as a cybersecurity and regulatory risk, never as a substitute for its products, and never 'generative' (asserted): 'Periodically, we and/or our suppliers also upgrade IT/OT systems or adopt new technologies, including those enabled by machine learning or artificial intelligence.'; and as a technology to adopt against competitors: 'Failure to continually innovate, improve and respond to competitive moves, changing consumer habits and platform evolution, including the timely, responsible and effective adoption of emerging technologies such as artificial intelligence, could compromise our competitive position and adversely impact our financial condition, results of operations or cash flows.'; GLP1 read on the vintage's 10-K: out of scope: P&G sells no snacks, beverages or sleep-apnea, diabetes or cardio devices (its Health Care segment is oral care and personal health care), and the FY2025 10-K contains no 'GLP-1', 'obesity' or 'weight loss' (asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a consumer products company that relies on continued global demand for our brands and products.' 'The consumer products industry is highly competitive.' (the FY2025 10-K; no filing of the vintage calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'; GLP1 (from 2023-08-08), scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': not P&G's business (a consumer products company), so the watch list is empty; CLOUD read on the vintage's 10-K: out of scope: the FY2025 10-K contains no 'cloud' (asserted); P&G's own filings give no reading that the theme covers a consumer products company; ECOMMERCE read on the vintage's 10-K: out of scope: P&G is a manufacturer that sells through retailers, e-commerce and digital commerce among them, not a physical retailer, mall, grocer or distributor; the FY2025 10-K: 'Failure to successfully respond to competitive factors and emerging retail trends and effectively compete in growing sales channels and business models, particularly e-commerce and mobile or social commerce applications, could negatively impact our results of operations or cash flows.'; STREAMING read on the vintage's 10-K: out of scope: no pay-TV or media business, and the FY2025 10-K contains no 'streaming' (asserted); ENERGY_TRANSITION read on the vintage's 10-K: out of scope: P&G holds no oil, gas or coal reserves and no refining; the FY2025 10-K names greenhouse gas emissions only as its own operations' ('Our Climate Transition Action Plan outlines the Company’s ongoing efforts toward reducing greenhouse gas emissions across scopes 1 and 2 and elements of scope 3.'), climate change as a cause of supply disruption ('increasing severity or frequency of extreme weather events due to climate change or otherwise') and among the subjects of the laws it must comply with ('policies related to environmental and climate change matters'), and oil only as an input it buys: 'We have significant exposures to certain commodities and input materials, in particular certain oil-derived materials like resins and paper-based materials like pulp.'; EV read on the vintage's 10-K: out of scope: no internal-combustion powertrain, auto parts or fuel retail business, and the FY2025 10-K contains no 'electric vehicle' (asserted); CRYPTO read on the vintage's 10-K: out of scope: no payments network, bank, exchange or remittance business, and the FY2025 10-K contains no 'crypto', 'blockchain', 'bitcoin' or 'digital currency' (asserted); GENAI read on the vintage's 10-K: out of scope: P&G sells physical consumer products, not software seats, IT services or BPO hours, professional information, search or education content; the FY2025 10-K names AI as a technology it and its suppliers use and as a cybersecurity and regulatory risk, never as a substitute for its products, and never 'generative' (asserted): 'Periodically, we and/or our suppliers also upgrade IT/OT systems or adopt new technologies, including those enabled by machine learning or artificial intelligence.'; and as a technology to adopt against competitors: 'Failure to continually innovate, improve and respond to competitive moves, changing consumer habits and platform evolution, including the timely, responsible and effective adoption of emerging technologies such as artificial intelligence, could compromise our competitive position and adversely impact our financial condition, results of operations or cash flows.'; GLP1 read on the vintage's 10-K: out of scope: P&G sells no snacks, beverages or sleep-apnea, diabetes or cardio devices (its Health Care segment is oral care and personal health care), and the FY2025 10-K contains no 'GLP-1', 'obesity' or 'weight loss' (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.07x; +5% to EPP floor; model-vs-market gap -0.87; conservative 2yr +19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.07,
+  "ratio_b_fmt": "0.07x",
+  "epp": 139.34,
+  "epp_gap_pct": 5.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.75,
+  "sca": 0.24,
+  "adj_composite": 1.99,
+  "market_composite": 2.86,
+  "adj_gap": -0.87,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 19.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.97,
+    "pe": 20.5,
+    "price": 143,
+    "desc": "EPS +0.0%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.49,
+    "pe": 23.2,
+    "price": 174,
+    "desc": "EPS +3.7%/yr (FY26 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.0,
+    "pe": 24.5,
+    "price": 196,
+    "desc": "EPS +7.1%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.72,
+    "pe": 25.3,
+    "price": 221,
+    "desc": "EPS +11.9%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.12,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.01,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -8.6,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 5.1,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "PG (retrospective, 2026-05-08) ◉ BUY — Ratio B 0.07x (2.3% downside to Bear $143 / +33.9% upside to Bull $196) | Adj composite 1.99 vs market 2.86: gap -0.87 [OVERVALUED] | +5% above the EPP floor $139 (20x FY26E $6.97) | Conservative 2-yr case: +19.2% total (+9.6%/yr) | At 21.0x FY26E the 15% hurdle price $194 sits between the BASE and BULL cases; organic sales +3.0% and organic volume +2.0% in Q3 FY26, forward revenues +0-4% (FY26 organic sales guide (no Q4 FY26 guide)); no disruption theme in the registry is live for a consumer products company on this date.",
+ "sources": [
+  {
+   "id": "PG144",
+   "published": "2025-08-05",
+   "filed": "accepted 2025-08-04 16:20 ET, after the close: counts from 2025-08-05",
+   "title": "P&G FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/0000080424-25-000076.txt",
+   "supports": "the statements of earnings and cash flows, the EPS note and the core EPS reconciliation; history vintage"
+  },
+  {
+   "id": "PG135",
+   "published": "2025-07-29",
+   "filed": "accepted 2025-07-29 07:03 ET, before the open",
+   "title": "P&G Q4 FY25 results (April - June 2025; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000067/0000080424-25-000067.txt",
+   "supports": "Q4 FY25: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year and its core EPS; the guidance paragraphs"
+  },
+  {
+   "id": "PG136",
+   "published": "2025-10-24",
+   "filed": "accepted 2025-10-24 07:04 ET, before the open",
+   "title": "P&G Q1 FY26 results (July - September 2025; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000240/0000080424-25-000240.txt",
+   "supports": "Q1 FY26: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG137",
+   "published": "2026-01-22",
+   "filed": "accepted 2026-01-22 07:02 ET, before the open",
+   "title": "P&G Q2 FY26 results (October - December 2025; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000006/0000080424-26-000006.txt",
+   "supports": "Q2 FY26: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG138",
+   "published": "2026-04-24",
+   "filed": "accepted 2026-04-24 07:01 ET, before the open",
+   "title": "P&G Q3 FY26 results (January - March 2026; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000056/0000080424-26-000056.txt",
+   "supports": "Q3 FY26: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG150",
+   "published": "2026-04-15",
+   "filed": "accepted 2026-04-14 16:17 ET, after the close: counts from 2026-04-15",
+   "title": "P&G 8-K: quarterly dividend declaration (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000048/0000080424-26-000048.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "PG11",
+   "published": "2007-08-03",
+   "filed": "accepted 2007-08-03 08:41 ET, before the open",
+   "title": "P&G Q4 FY07 results (April - June 2007; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042407000131/0000080424-07-000131.txt",
+   "supports": "Q4 FY07: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year; the guidance paragraphs"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-05-08",
+   "title": "Yahoo Finance daily prices, The Procter & Gamble Company common stock (NYSE: PG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PG/history",
+   "supports": "close $146.42 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-05-09 (on today's share basis, after the 2004 two-for-one split, as every per-share figure is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

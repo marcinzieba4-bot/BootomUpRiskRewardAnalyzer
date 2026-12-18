@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  BLK  ·  BlackRock, Inc.  ·  $475.13  ·  RETROSPECTIVE as of 2017-10-27
+  Signal: ✕ AVOID   Ratio B: 27.29x   Adj gap: -0.86  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2017-10-27; latest print Q2 2017 (2017-08-09)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advisory/admin fees           $ 10.75  $10.75  $12.94    +0.00    +2.19
+    new in FY2016, no prior-year revenue
+  Other revenue                 $  1.04  $ 1.04  $ 1.25    +0.00    +0.21
+    new in FY2016, no prior-year revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 11.79  $11.79  $14.19    +0.00    +2.40
+  FY2017E = FY16 $11.155B × (1 + 5.7%: latest available reported quarter revenue growth, applied to the full year); split pro rata to FY2016 stated line items; other is the residual
+  Q2 2017 (2017-08-09): revenue $2.965B +5.7% YoY (+5.0% QoQ); assets under management $5,689.3B +16.3%; advisory and administration fees $2.723B +6.2%;
+  operating expenses +5.6%; operating margin 41.89% (+5.6bp); EPS $5.22 vs $4.73
+  As-filed financial rows. Earlier 8-K publication time and interim news remain unverified.
+  No numerical guide observed in the available 10-K/10-Q inventory. Earnings 8-Ks were unavailable.
+
+  FY2017E EPS check:  $11.790B × 41.0% operating × (1−28.9%) ÷ 0.164B  =  $20.91  (FY2016 diluted GAAP. No numerical guide observed in available filings.)
+  FY2019E BEAR check: $11.790B × 41.0% ÷ 0.173B  =  $19.87  (scenario $11.71)
+  FY2019E BULL check: $14.190B × 41.4% ÷ 0.173B  =  $24.14  (scenario $23.51)
+  Every 1pp of operating margin ≈ $0.511 EPS ≈ $8.93/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -14.0%     ≥4.0%    ≥21.0%    ≥76.0%     +5.7%  ◦ BASE  ██░░
+  Assets under management growth         +7.0%    ≥10.0%    ≥14.0%   ≥148.0%    +16.3%  ▲ BULL  ███░
+  Expense growth less revenue          +61.0pp   ≤30.0pp   ≤-1.0pp  ≤-12.0pp    -0.1pp  ◦ BASE  ██░░
+  Advisory and administration fees      -37.0%     ≥2.0%    ≥40.0%    ≥81.0%     +6.2%  ◦ BASE  ██░░
+  Operating margin change             -3150.0bp  ≥-1530.0bp   ≥90.0bp  ≥570.0bp    +5.6bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.98 / 4.00  (back-solved from $475.13 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.12  →  Gap -0.86  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: multiple products and distribution channels as described in the annual filing.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.0x FY17E vs a 17.5x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2017 reported revenue growth +5.7% vs a 4.5% 9-yr median  (+0.12 × 20%  =  +0.024)
+    +  Assets under management $5,689.3B, operating margin 41.9%.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +5.7%    -14.0%  -19.7%  Asset-based fees fall with markets an…
+  Assets under management growth        +16.3%     +7.0%   -9.3%  Assets under management shrink with m…
+  Expense growth less revenue           -0.1pp   +61.0pp  +61.1pp  Operating expenses do not fall with r…
+  Advisory and administration fees       +6.2%    -37.0%  -43.2%  Advisory and administration fees decline
+  Operating margin change               +5.6bp  -3150.0bp  -3155.6bp  Operating expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live in-scope theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$232.17  (model)  /  $160.43 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: revenue went from +7.6% (Q1 2017) to +5.7% YoY (Q2 2017), +5.0% on the quarter before;
+  the bear case needs assets under management (+16.3% YoY now) shrinking further
+  and advisory fees (+6.2% YoY) falling with them. The bear needs lower assets and weaker fee revenue to reach total revenue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $19.04  (FY2016 diluted GAAP. No numerical guide observed in available filings.)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2007 25.0x, 2008 17.1x, 2009 14.8x, 2010 13.2x, 2011 11.5x, 2012 11.8x, 2013 12.6x, 2014 14.9x, 2015 14.8x, 2016 15.2x, 2017 19.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $266.56/share
+  Current $475.13 vs Updated EPP $266.56:  +78%  ⚠ far above floor — large drawdown room
+  Bear $160.43 vs Updated EPP $266.56:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 4.0       -1.7   BASE floor (vs +6 now)
+  Assets under management growth                10.0       -6.3   BASE floor (vs +16 now)
+  Expense growth less revenue                   30.0      +30.1   BASE floor (vs -0 now)
+  Advisory and administration fees               2.0       -4.2   BASE floor (vs +6 now)
+  Operating margin change                    -1530.0    -1535.6   BASE floor (vs +6 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $19.04 × (1+1.1%)² = $19.46
+  At 17x P/E (conservative):  $330.82/share
+  + Cumul. dividends (2yr):  +$20.60/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $330.82  (▼144.31 from $475.13)
+  Conservative total return:  -26% over 2yr  = -13%/yr
+
+  1.1% EPS growth is what is left once the premium multiple (25.0x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2019E EPS of $26.74,
+  i.e. 18.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $337.43  –  $489.79  (at 90th pct of range)
+  Annual dividend:      $10.00/share  (yield 2.1%)
+  Realized vol:         15% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.38
+  1-sigma range (1yr):  $401.96  –  $548.30  ($475.13 ± 15%)
+  2-sigma range (1yr):  $328.79  –  $621.47
+  ────────────────────────────────────────────────────────────
+  Bear $160.43 requires:  ~4.3σ price move  (unusual — requires fundamental break)
+  A broker whose earnings follow markets and rates: the stock is +40% off its November
+  low (52 weeks) while revenue went from +7.6% (Q1 2017) to +5.7% YoY (Q2 2017), +5.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       11.71   13.7x  $ 160.43    14.7%      4.6%   +10.1pp  EPS -21.6%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE       20.24   17.5x  $ 354.20    51.3%     16.1%   +35.1pp  EPS +3.1%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       23.51   20.7x  $ 486.66    28.6%     56.3%   -27.7pp  EPS +11.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      38.55   32.6x  $1,256.73     5.4%     22.9%   -17.5pp  EPS +42.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $412.42  /  Market EV: $626.57  /  Current: $475.13
+  Conservative EV (2yr, ④): $330.82 + $20.60 divs = $351.42 total value
+  Downside (→ Bear $160.43): 66.2%   Upside (→ Bull $486.66): 2.4%   Ratio B 27.29x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $475.13 the market needs $628.36 in two years —
+  above the BULL case. That is a market composite of 2.98 against a model
+  read of 2.12: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      27.29x     +78%    -0.86  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.01x     +78%    -0.28  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +78%    -1.34  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         11.81x     +78%    -0.82  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +78%    -0.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            27.29x     +78%    -0.56  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                27.29x     +47%    -0.86  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   27.29x     +78%    -0.74  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next reported quarter — revenue against the Q2 2017 reported revenue growth: +5.7% YoY
+  (2) Client assets — $5,689.3B at the end of Q2 2017 (+16.3% YoY): asset-based revenue follows them
+  (3) Numerical guide — unavailable from the collected filing inventory.
+  (4) Advisory and administration fees — compare the next disclosed period.
+  (5) Capital at 25x — Last documented quarterly cash dividend annualizes to $10.00 per share.
+  ✕ AVOID  |  EPP floor $266.56  |  ADD below ~$301.07  |  TRIM above $486.66
+════════════════════════════════════════════════════════════════════════
+

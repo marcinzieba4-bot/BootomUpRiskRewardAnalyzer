@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMD  ·  Advanced Micro Devices, Inc.  ·  $68.59  ·  RETROSPECTIVE as of 2022-12-09
+  Signal: ◉ BUY   Ratio B: 0.02x   Adj gap: +1.33  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2022-12-09; latest print Q3 2022 (Nov 1)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Computing and Graphics        $ 13.34  $13.34  $17.07    +0.00    +3.73
+    +45.1% revenue in FY21
+  Enterprise, Embedded and Sem  $ 10.16  $10.16  $12.99    +0.00    +2.83
+    +113.2% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 23.50  $23.50  $30.06    +0.00    +6.56
+  FY2022E = FY21 $16.434B × (1 + 43.0%: the FY22 revenue growth guide (Q3 2022 release), +43%); split pro rata to FY21 segment net revenue (FY2021 10-K)
+  Q3 2022 (Nov 1): revenue $5.565B +29.0% YoY (-15.0% QoQ); inventories +77.1%; R&D + MG&A +60.9%;
+  gross margin 42.30% (-606.5bp); operating margin -1.15% (-2313.0bp); EPS $0.04 vs $0.75
+  Revenue: net revenue $5,565M vs $4,313M a year earlier, $6,550M the quarter before (the Q2 2022 release); inventories $3,369M (2022-09-24) vs $1,902M a year earlier (the Q3 2021 10-Q); GAAP diluted EPS $0.04 vs $0.75; shares used in the per-share calculation 1,625M; 'Gross margin and non-GAAP gross margin include $160 million of charges for inventory, pricing, and related reserves in the graphics and client businesses.' (as published)
+  Q4 2022 outlook (Q3 2022 release): revenue $5,200.00M-$5,800.00M ('For the fourth quarter of 2022, AMD expects revenue to be approximately $5.5 billion, plus or minus $300 million, an increase of approximately 14% year-over-year and flat sequentially.') against Q4 2021's $4,826.0M: +7.7% to +20.2% YoY; display only: a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide); 'AMD's fourth quarter is a 14-week quarter.' (display only: the level is read against the 13-week year-ago quarter as published); FY22 revenue (Q3 2022 release): 'For the full year 2022, AMD expects revenue to be approximately $23.5 billion, plus or minus $300 million, an increase of approximately 43% over 2021 led by growth in the Embedded and Data Center segments.' (+43%: the fiscal-year revenue guide's stated growth sets the segment bridge's total only (display; the r2 order puts the next quarter first, the ADBE rule)); no EPS or operating margin guide
+
+  FY2022E EPS check:  $23.500B × 22.4% pre-tax × (1−14.0%) ÷ 1.625B  =  $2.78  (FY2022E: no EPS guide in numbers, FY21's $2.57 stands)
+  FY2024E BEAR check: $23.500B × 22.4% ÷ 1.808B  =  $2.50  (scenario $2.26)
+  FY2024E BULL check: $30.060B × 22.8% ÷ 1.808B  =  $3.26  (scenario $10.31)
+  Every 1pp of pre-tax margin ≈ $0.124 EPS ≈ $5.03/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -76.0%   ≥-31.0%    ≥15.0%    ≥63.0%    +29.0%  ▲ BULL  ███░
+  Gross margin change                 -2830.0bp  ≥-1240.0bp  ≥350.0bp  ≥1460.0bp  -606.5bp  ◦ BASE  ██░░
+  Opex growth less revenue             +89.0pp   ≤48.0pp    ≤6.0pp  ≤-57.0pp   +31.9pp  ◦ BASE  ██░░
+  Inventory growth less revenue       +220.0pp  ≤113.0pp    ≤6.0pp  ≤-72.0pp   +48.1pp  ◦ BASE  ██░░
+  Operating margin change             -8630.0bp  ≥-4390.0bp  ≥-150.0bp  ≥3880.0bp  -2313.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $68.59 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 2.55  →  Gap +1.33  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net revenue +68.3%, gross margin 48.2%; Q3 gross margin 42.30% (-606bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 26.7x FY22E vs a 40.4x 4.9-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 median (12th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 2022 revenue guide (Q3 2022 release) +7.7-20.2% vs a 8.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $5.591B, long-term debt $2,466M and short-term debt or the current portion $0M (Long-term debt, net; Short-term debt) (Q3 2022), FY21 free cash flow $3.220B (net cash provided by operating activities $3,521M less purchases of property and equipment $301M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +29.0%    -76.0%  -105.0%  Price competition and a weak PC marke…
+  Gross margin change                 -606.5bp  -2830.0bp  -2223.5bp  Average selling prices fall faster th…
+  Opex growth less revenue             +31.9pp   +89.0pp  +57.1pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue        +48.1pp  +220.0pp  +171.9pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -2313.0bp  -8630.0bp  -6317.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$130.77  (model)  /  $58.76 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: revenue went from +70.1% (Q2 2022) to +29.0% YoY (Q3 2022), -15.0% on the quarter before;
+  the bear case needs a downturn in gross margin (-606.5bp now)
+  and inventories (+48.1pp against revenue) giving way. A microprocessor price war shows up in average selling prices and
+  gross margin first; the bear needs it in inventories as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.57  (FY2022E: no EPS guide in numbers, FY21's $2.57 stands)
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2018 29.8x, 2019 22.1x, 2020 18.8x, 2021 28.4x, 2022 21.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $56.54/share
+  Current $68.59 vs Updated EPP $56.54:  +21%  moderate distance to floor
+  Bear $58.76 vs Updated EPP $56.54:  +4%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -60.0   BASE floor (vs +29 now)
+  Gross margin change                        -1240.0     -633.5   BASE floor (vs -606 now)
+  Opex growth less revenue                      48.0      +16.1   BASE floor (vs +32 now)
+  Inventory growth less revenue                113.0      +64.9   BASE floor (vs +48 now)
+  Operating margin change                    -4390.0    -2077.0   BASE floor (vs -2313 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.57 × (1+6.5%)² = $2.91
+  At 40x P/E (conservative):  $116.56/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $116.56  (▲47.97 from $68.59)
+  Conservative total return:  +70% over 2yr  = +35%/yr
+
+  At 26.7x the multiple is already near its 40x median, so the conservative
+  case is a growth question: breakeven at 40x needs FY2024E EPS of $1.71,
+  i.e. -18.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $54.57  –  $156.73  (at 14th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         62% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.08
+  1-sigma range (1yr):  $26.13  –  $111.05  ($68.59 ± 62%)
+  2-sigma range (1yr):  $-16.32  –  $153.50
+  ────────────────────────────────────────────────────────────
+  Bear $58.76 requires:  ~0.2σ price move  (within normal vol range)
+  A microprocessor and graphics maker priced against one dominant rival: the stock is +23% off its October
+  low (52 weeks) while revenue went from +70.1% (Q2 2022) to +29.0% YoY (Q3 2022), -15.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.26   26.0x  $  58.76    14.7%     72.2%   -57.6pp  EPS -6.2%/yr (worst year FY18-FY21, capped at 0%); P/E to its 10th pct
+  BASE        3.02   40.4x  $ 122.01    51.3%     20.7%   +30.6pp  EPS +8.5%/yr (Q4 2022 guide YoY + margin + buyback); P/E at its 4.9-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 median
+  BULL       10.31   63.0x  $ 649.53    28.6%      5.9%   +22.7pp  EPS +100.3%/yr (FY18-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      22.02   99.5x  $2,190.99     5.4%      1.1%    +4.3pp  EPS +192.7%/yr (best 2-yr run FY18-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $375.52  /  Market EV: $130.77  /  Current: $68.59
+  Conservative EV (2yr, ④): $116.56 + $0.00 divs = $116.56 total value
+  Downside (→ Bear $58.76): 14.3%   Upside (→ Bull $649.53): 847.0%   Ratio B 0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $68.59 the market needs $90.71 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.55: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.02x     +21%    +1.33  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x     +21%    +1.33  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.04x     +21%    +1.33  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.01x     +21%    +1.55  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.02x     +21%    +1.55  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.02x     +21%    +1.63  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.02x      +7%    +1.33  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.02x     +21%    +1.33  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2022 print (late January) — revenue against the Q4 2022 revenue guide (Q3 2022 release): +7.7-20.2% YoY
+  (2) Gross margin — -606.5bp in Q3 2022: selling prices against unit cost, what must hold if revenue does not
+  (3) The Q4 2022 guide — revenue $5,200.00M-$5,800.00M (+7.7% to +20.2% YoY): AMD guides one quarter at a time, mostly in words
+  (4) Inventories — +77.1% against revenue +29.0% in Q3 2022 (+48.1pp): write-downs follow if selling prices fall below cost
+  (5) Capital structure at 27x — no dividend; 'The company repaid the $312 million 7.50% Senior Notes that matured in August and repurchased $617 million of common stock during the quarter.' (Q3 2022 release; display only, the repurchases reach the share counts)
+  ◉ BUY  |  EPP floor $56.54  |  ADD below ~$103.71  |  TRIM above $649.53
+════════════════════════════════════════════════════════════════════════
+

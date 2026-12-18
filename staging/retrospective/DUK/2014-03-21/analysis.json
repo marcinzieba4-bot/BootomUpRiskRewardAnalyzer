@@ -1,0 +1,215 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DUK",
+ "company": "Duke Energy Corporation",
+ "as_of": "2014-03-21",
+ "price_date": "2014-03-21",
+ "price": 69.08,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on Duke's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'BUSINESS DUKE ENERGY General Duke Energy Corporation (collectively with its subsidiaries, Duke Energy)' (DK42); no sentence of the FY2013 10-K calls a business of Duke's cyclical (asserted); the greenhouse gas words: 'The EPA has proposed new federal regulations governing the management of coal combustion by-products, cooling water intake structures, wastewater and carbon dioxide (CO2) emissions.' (DK42); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an electric utility, and the FY2013 10-K does not contain the word 'cloud' (asserted)), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'BUSINESS DUKE ENERGY General Duke Energy Corporation (collectively with its subsidiaries, Duke Energy)' (DK42); no sentence of the FY2013 10-K calls a business of Duke's cyclical (asserted); the greenhouse gas words: 'The EPA has proposed new federal regulations governing the management of coal combustion by-products, cooling water intake structures, wastewater and carbon dioxide (CO2) emissions.' (DK42); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an electric utility, and the FY2013 10-K does not contain the word 'cloud' (asserted)), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.62x; +9% to EPP floor; model-vs-market gap +0.98; conservative 2yr +7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.62,
+  "ratio_b_fmt": "0.62x",
+  "epp": 63.58,
+  "epp_gap_pct": 8.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.25,
+  "sca": 0.034,
+  "adj_composite": 3.284,
+  "market_composite": 2.3,
+  "adj_gap": 0.98,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 6.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.31,
+    "pe": 15.0,
+    "price": 35,
+    "desc": "EPS -21.4%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.66,
+    "pe": 18.5,
+    "price": 68,
+    "desc": "EPS +-1.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.34,
+    "pe": 28.5,
+    "price": 124,
+    "desc": "EPS +7.7%/yr (FY04-FY13 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.82,
+    "pe": 31.6,
+    "price": 184,
+    "desc": "EPS +24.8%/yr (best 2-yr run FY04-FY13); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.62,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.3,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 6.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 1.02,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.62,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.62,
+   "epp_gap_pct": -7.6,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.62,
+   "epp_gap_pct": 8.7,
+   "adj_gap": 1.11,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 6.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "DUK (retrospective, 2014-03-21) ◉ BUY — Ratio B 0.62x (49.3% downside to Bear $35 / +79.5% upside to Bull $124) | Adj composite 3.28 vs market 2.30: gap +0.98 [UNDERVALUED] | +9% above the EPP floor $64 (17x FY14E $3.74) | Conservative 2-yr case: +6.8% total (+3.4%/yr) | At 18.5x FY14E the 15% hurdle price $91 sits between the BASE and BULL cases; the franchise segment's EBIT (Regulated Utilities; U.S. Franchised Electric and Gas on the old definition) +26.0% in Q4 2013, forward revenues +7.3% (no Q1 2014 revenue guide, Q4 2013 revenue as reported); no disruption theme is live for an electric utility on this date.",
+ "sources": [
+  {
+   "id": "DK42",
+   "published": "2014-02-28",
+   "filed": "2014-02-28 15:50 ET (during the session)",
+   "title": "Duke Energy Corporation FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616014000003/form10k",
+   "supports": "five-year selected data 2009-2013 (revenue, continuing EPS, dividends), the statements of operations and cash flows (pre-tax income, tax, diluted shares), the segment note, Item 7's franchise segment table, Items 1, 1A and 5"
+  },
+  {
+   "id": "DK41",
+   "published": "2014-02-18",
+   "filed": "2014-02-18 07:31 ET (before the open)",
+   "title": "Duke Energy Q4 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312514056188/d679733dex991",
+   "supports": "Q4 2013 quarterly highlights (EPS, shares, the franchise segment's operating income and other income and expenses, Duke Energy Carolinas' GWh sales), the condensed consolidated statement of operations, the reconciliation of reported to adjusted EPS and every guidance sentence, the full year"
+  },
+  {
+   "id": "DK40",
+   "published": "2013-11-06",
+   "filed": "2013-11-06 07:17 ET (before the open)",
+   "title": "Duke Energy Q3 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312513428929/d622815dex991",
+   "supports": "Q3 2013 quarterly highlights (EPS, shares, dividends, U.S. Franchised Electric and Gas, GWh sales), the condensed consolidated statement of operations and the reconciliation of reported to adjusted earnings"
+  },
+  {
+   "id": "DK4",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 17:26 ET (after the close)",
+   "title": "Duke Energy Corporation FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312507044568/d10k",
+   "supports": "the April 2006 merger structure (Duke Energy Holding Corp. as the parent, one share for each Old Duke Energy share), the listing"
+  },
+  {
+   "id": "DK16",
+   "published": "2006-12-11",
+   "filed": "2006-12-11 15:13 ET (during the session)",
+   "title": "Duke Energy 8-K of 2006-12-11 (Item 8.01): the Spectra Energy distribution approved",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465906080687/a06-25402_18k",
+   "supports": "the distribution of one-half share of Spectra Energy common stock for each Duke Energy share, record date 2006-12-18"
+  },
+  {
+   "id": "DK33",
+   "published": "2012-07-05",
+   "filed": "2012-07-03 17:07 ET (after the close)",
+   "title": "Duke Energy 8-K of 2012-07-03 (Items 2.01, 5.03, 7.01, 8.01; exhibit 99.2): the Progress Energy merger completed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000119312512293901/d376342dex992",
+   "supports": "the merger's completion, the 1-for-3 reverse stock split effected immediately before it, the combined 2012 guidance range"
+  },
+  {
+   "id": "W0",
+   "published": "2014-03-21",
+   "title": "Yahoo Finance daily prices, DUK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DUK/history",
+   "supports": "close $69.08 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution (days before 2007-01-03 as traded, with Spectra Energy)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

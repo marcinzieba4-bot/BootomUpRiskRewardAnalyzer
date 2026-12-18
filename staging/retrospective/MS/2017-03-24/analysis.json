@@ -1,0 +1,442 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MS",
+ "company": "Morgan Stanley",
+ "as_of": "2017-03-24",
+ "price_date": "2017-03-24",
+ "price": 42.46,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2; Morgan Stanley rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2016 net revenue included $17.46B in Institutional Securities, $15.35B in Wealth Management and $2.11B in Investment Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2016 10-K (2017-02-28, Item 7, Executive Summary, Wealth Management) cites “growth in Net interest income”. Interest income helped offset lower wealth commissions and investment banking revenue. That cushion depends on loan and deposit pricing as well as trading activity. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD), retail distribution (ECOMMERCE), pay TV (STREAMING), fossil fuel production (ENERGY_TRANSITION).",
+  "theme_watch": [],
+  "evidence": [
+   "K2016",
+   "R2016Q4"
+  ]
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2016 net revenue included $17.46B in Institutional Securities, $15.35B in Wealth Management and $2.11B in Investment Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2016 10-K (2017-02-28, Item 7, Executive Summary, Wealth Management) cites “growth in Net interest income”. Interest income helped offset lower wealth commissions and investment banking revenue. That cushion depends on loan and deposit pricing as well as trading activity. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD), retail distribution (ECOMMERCE), pay TV (STREAMING), fossil fuel production (ENERGY_TRANSITION).. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.61x; +21% to EPP floor; model-vs-market gap +2.05; conservative 2yr +48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
+  "epp": 35.04,
+  "epp_gap_pct": 21.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.0,
+  "sca": 0.27,
+  "adj_composite": 3.27,
+  "market_composite": 1.22,
+  "adj_gap": 2.05,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 48.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 10.4,
+    "price": 0.0,
+    "desc": "EPS -98.4%/yr (worst year FY07-FY16 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.54,
+    "pe": 18.4,
+    "price": 65.14,
+    "desc": "EPS +10.0%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 3.54,
+    "pe": 31.7,
+    "price": 112.22,
+    "desc": "EPS +10.0%/yr (FY07-FY16 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 235.06,
+    "pe": 675.5,
+    "price": 158783.03,
+    "desc": "EPS +797.2%/yr (best 2-yr run FY07-FY16 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.87,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 48.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.64,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 2.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "MS (retrospective, 2017-03-24) ◉ BUY — Ratio B 0.61x (100.0% downside to Bear $0.00 / +164.3% upside to Bull $112.22) | Adj composite 3.27 vs market 1.22: gap +2.05 [UNDERVALUED] | +21% vs the EPP floor $35.04 (12x FY17E $2.92) | Conservative 2-yr case: +48.4% total (+21.8%/yr CAGR) | At 14.5x FY17E the 15% hurdle price $56.15 sits at or below the BASE case; revenue +16.6% YoY in Q4 FY2016, forward revenues +16.6% (Q4 FY2016 net revenue); no disruption theme on watch. Closest grid EV $1,798.74 misses the hurdle target by $1,742.59. Interpret the composite gap with caution.",
+ "sources": [
+  {
+   "id": "H97",
+   "published": "2002-02-15",
+   "title": "Morgan Stanley Dean Witter FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+   "supports": "Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2002-02-14",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H98",
+   "published": "2003-02-19",
+   "title": "Morgan Stanley FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt",
+   "supports": "Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2003-02-19",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H99",
+   "published": "2004-10-29",
+   "title": "Morgan Stanley October 2004 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2004-10-28",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H00",
+   "published": "2005-10-13",
+   "title": "Morgan Stanley October 2005 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.",
+   "filed": "2005-10-12",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+   "shares_filed": "2002-02-14"
+  },
+  {
+   "id": "H01",
+   "published": "2006-02-13",
+   "title": "Morgan Stanley FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt",
+   "supports": "Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.",
+   "filed": "2006-02-13",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "shares_filed": "2004-10-28"
+  },
+  {
+   "id": "H02_06",
+   "published": "2007-10-26",
+   "title": "Morgan Stanley October 2007 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.",
+   "filed": "2007-10-26",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "shares_filed": "2004-10-28"
+  },
+  {
+   "id": "K2007",
+   "published": "2008-01-29",
+   "accepted_et": "2008-01-28T20:55:31-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
+   "title": "Morgan Stanley FY2007 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
+  },
+  {
+   "id": "K2008",
+   "published": "2009-01-29",
+   "accepted_et": "2009-01-28T21:54:54-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
+   "title": "Morgan Stanley FY2008 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
+  },
+  {
+   "id": "AUG09",
+   "published": "2009-08-25",
+   "title": "Morgan Stanley 8-K MSCI disposal and two-class EPS",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509180548/0001193125-09-180548.txt",
+   "supports": "Exhibit 99.3 Selected Financial Data. Exhibit 99.1 diluted shares, tax and segment revenue.",
+   "filed": "2009-08-25",
+   "accepted_utc": "2009-08-24T23:06:59.000Z"
+  },
+  {
+   "id": "K2009",
+   "published": "2010-02-26",
+   "accepted_et": "2010-02-26T15:34:34-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
+   "title": "Morgan Stanley FY2009 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Introduction and Discontinued Operations."
+  },
+  {
+   "id": "K2010",
+   "published": "2011-03-01",
+   "accepted_et": "2011-02-28T16:44:00-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
+   "title": "Morgan Stanley FY2010 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Activities Restrictions under the Volcker Rule."
+  },
+  {
+   "id": "R2007Q4",
+   "published": "2007-12-19",
+   "accepted_et": "2007-12-19T07:31:01-05:00",
+   "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
+  },
+  {
+   "id": "R2008Q4",
+   "published": "2008-12-17",
+   "accepted_et": "2008-12-17T08:00:48-05:00",
+   "title": "Q4 FY2008 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308009902/0001157523-08-009902.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2011",
+   "published": "2012-02-28",
+   "accepted_et": "2012-02-27T16:49:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
+   "title": "Morgan Stanley FY2011 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Item 1A, funding risk."
+  },
+  {
+   "id": "K2012",
+   "published": "2013-02-27",
+   "accepted_et": "2013-02-26T17:13:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
+   "title": "Morgan Stanley FY2012 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit. Executive Summary, non-GAAP reconciliation of earnings excluding the debt valuation adjustment. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary and reconciliation excluding DVA."
+  },
+  {
+   "id": "R2009Q4",
+   "published": "2010-01-20",
+   "accepted_et": "2010-01-20T08:01:19-05:00",
+   "title": "Q4 FY2009 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752310000201/0001157523-10-000201.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2010Q4",
+   "published": "2011-01-20",
+   "accepted_et": "2011-01-20T07:30:41-05:00",
+   "title": "Q4 FY2010 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752311000250/0001157523-11-000250.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2013",
+   "published": "2014-02-26",
+   "accepted_et": "2014-02-25T16:34:54-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
+   "title": "Morgan Stanley FY2013 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Wealth Management JV."
+  },
+  {
+   "id": "R2011Q4",
+   "published": "2012-01-19",
+   "accepted_et": "2012-01-19T07:15:49-05:00",
+   "title": "Q4 FY2011 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752312000193/0001157523-12-000193.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2014",
+   "published": "2015-03-02",
+   "accepted_et": "2015-03-02T09:16:58-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+   "title": "Morgan Stanley FY2014 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Legal proceedings, Civil Division."
+  },
+  {
+   "id": "R2012Q4",
+   "published": "2013-01-18",
+   "accepted_et": "2013-01-18T07:16:03-05:00",
+   "title": "Q4 FY2012 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752313000173/0001157523-13-000173.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2015",
+   "published": "2016-02-24",
+   "accepted_et": "2016-02-23T16:13:59-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
+   "title": "Morgan Stanley FY2015 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Investment Management."
+  },
+  {
+   "id": "R2013Q4",
+   "published": "2014-01-17",
+   "accepted_et": "2014-01-17T07:15:32-05:00",
+   "title": "Q4 FY2013 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752314000120/0001157523-14-000120.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "FHFA13",
+   "published": "2014-02-05",
+   "title": "Morgan Stanley 8-K FHFA settlement",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095010314000764/0000950103-14-000764.txt",
+   "supports": "Item 8.01. Incremental reserve and change to diluted continuing EPS in Q4 and FY2013.",
+   "filed": "2014-02-04",
+   "accepted_utc": "2014-02-04T21:25:27.000Z"
+  },
+  {
+   "id": "R2014Q4",
+   "published": "2015-01-20",
+   "accepted_et": "2015-01-20T07:00:37-05:00",
+   "title": "Q4 FY2014 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752315000138/0001157523-15-000138.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "DOJ14",
+   "published": "2015-02-26",
+   "title": "Morgan Stanley 8-K DOJ settlement",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095010315001485/0000950103-15-001485.txt",
+   "supports": "Item 2.02. Approximate increase in FY2014 reserves, exact change in annual continuing diluted EPS.",
+   "filed": "2015-02-25",
+   "accepted_utc": "2015-02-25T22:27:20.000Z"
+  },
+  {
+   "id": "K14check",
+   "published": "2015-03-02",
+   "title": "Morgan Stanley 10-K FY2014 financial statements",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
+   "supports": "Item 6 and Note 24, exact reserve change and revised Q4. Basic share count from the release for the quarter with a loss.",
+   "filed": "2015-03-02",
+   "accepted_utc": "2015-03-02T14:16:58.000Z"
+  },
+  {
+   "id": "R2015Q4",
+   "published": "2016-01-19",
+   "accepted_et": "2016-01-19T06:58:10-05:00",
+   "title": "Q4 FY2015 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752316004228/0001157523-16-004228.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "K2016",
+   "published": "2017-02-28",
+   "accepted_et": "2017-02-27T17:05:04-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
+   "title": "Morgan Stanley FY2016 Form 10-K",
+   "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
+  },
+  {
+   "id": "R2016Q4",
+   "published": "2017-01-17",
+   "accepted_et": "2017-01-17T08:15:18-05:00",
+   "title": "Q4 FY2016 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752317000079/0001157523-17-000079.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2016Q3",
+   "published": "2016-10-19",
+   "accepted_et": "2016-10-19T06:55:27-04:00",
+   "title": "Q3 FY2016 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752316006891/0001157523-16-006891.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "Q3K2016",
+   "published": "2016-11-03",
+   "accepted_et": "2016-11-02T16:09:20-04:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516757027/0001193125-16-757027.txt",
+   "title": "Morgan Stanley Q3 FY2016 Form 10-Q",
+   "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-03-24",
+   "title": "Yahoo Finance daily MS and S&P 500 prices",
+   "url": "https://finance.yahoo.com/quote/MS/history",
+   "supports": "Prices and market statistics through this date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-18"
+}

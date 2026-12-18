@@ -1,0 +1,22 @@
+{
+  "period_end": "2024-09-30",
+  "source_form": "10-Q",
+  "filing_or_release_date": "2024-11-06",
+  "sec_acceptance_utc_from_catalog": "2024-11-06T21:09:36.000Z",
+  "source_sha256": "1b7487025620f179260e5637cd73242ac2b8585406e50823bd6f3f4379a80138",
+  "pinned_original_text": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2024q3_10-q.txt",
+  "sec_document_reference_only": "https://www.sec.gov/Archives/edgar/data/2012383/000095017024122256/blk-20240930.htm",
+  "acceptance_and_filing_metadata_source": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+  "rows": {
+    "consolidated_aum_end_of_period": [8748, 8752, 8756],
+    "total_advisory_admin_and_securities_lending_revenue": [518, 522, 524],
+    "investment_advisory_performance_fees": [530, 532, 534],
+    "consolidated_revenue": [570, 572, 574],
+    "consolidated_operating_expense": [654, 656, 658],
+    "consolidated_operating_income": [664, 666, 668],
+    "consolidated_pretax_income": [724, 726, 728],
+    "consolidated_income_tax": [734, 736, 738],
+    "gaap_diluted_eps": [810, 814, 818],
+    "diluted_weighted_average_common_shares": [842, 844, 846]
+  }
+}

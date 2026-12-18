@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EXC  ·  Exelon Corporation  ·  $46.61  ·  RETROSPECTIVE as of 2009-11-13
+  Signal: ◉ BUY   Ratio B: -0.02x   Adj gap: +0.56  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2009-11-13; latest print Q3 2009 (Oct 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  ComEd                     $     5.1  $   5.1  $   6.1      +0.0      +1.0
+    +0.5% revenues in FY08
+  PECO                      $     4.6  $   4.6  $   5.6      +0.0      +1.0
+    -0.8% revenues in FY08
+  Generation and other (ne  $     5.9  $   5.9  $   7.2      +0.0      +1.3
+    -0.6% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.6  $  15.6  $  18.9      +0.0      +3.3
+  FY2009E = FY08 $18.86B × (1 − 17.0%: no FY09 revenue guide, Q3 2009 revenue growth (the release's statements), applied to the year (no FY09 revenue guide)); split pro rata to FY08 operating revenues by registrant (the selected data: ComEd's and PECO's own, the rest of Exelon's total)
+  Q3 2009 (Oct 23): revenues $4.34B -17.0%; nuclear output -2.1%, retail deliveries -8.5%;
+  operating margin 32.33% (+530.0bp); GAAP EPS $1.14 vs $1.06
+  Activity: operating revenues $4,339M vs $5,228M, operating income $1,403M vs $1,413M (the release's consolidating statements of operations); Generation's nuclear supply 35,684 vs 36,451 GWh; ComEd's and PECO's total retail deliveries 32,904 vs 35,963 GWh (ComEd 22,641 vs 25,096, PECO 10,263 vs 10,867); EPS GAAP $1.14 vs $1.06 diluted from continuing operations (adjusted (non-GAAP) operating $0.96 vs $1.07)
+  FY09: no revenue or margin guide in numbers (BASE takes Q3 2009 revenue growth); no GAAP EPS guide for the year; the Q3 2009 release's adjusted (non-GAAP) operating range $4.00-4.10, 'Exelon narrowed its guidance range for 2009 adjusted (non-GAAP) operating earnings to $4.00 to $4.10 per share from $4.00 to $4.30 per share.', is display only: it removes recurring items and no filing gives a GAAP range for the year (the GAAP EPS range is the field; the adjusted (non-GAAP) operating outlook excludes 'mark-to-market adjustments from economic hedging activities', which recur, so it is display only; 'Both Exelon’s operating earnings and GAAP earnings guidance are based on the assumption of normal weather.' (each release from the Q2 2007 release))
+
+  FY2009E EPS check:  $15.6B × 21.4% pre-tax × (1−32.6%) ÷ 0.662B  =  $3.39  (FY2009E: no GAAP EPS guide for the year in scope, FY08's GAAP $4.10 stands)
+  FY2011E BEAR check: $15.6B × 21.4% ÷ 0.648B  =  $3.47  (scenario $4.10)
+  FY2011E BULL check: $18.9B × 21.8% ÷ 0.648B  =  $4.28  (scenario $7.15)
+  Every 1pp of pre-tax margin ≈ $0.16 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nuclear output growth               -3.0%   ≥-1.0%    ≥1.0%   ≥16.0%     -2.1%  ⚠ BEAR  █░░░
+  Retail deliveries growth            -5.0%   ≥-2.0%    ≥2.0%    ≥5.0%     -8.5%  ⚠ BEAR  █░░░
+  Revenue growth                     -15.0%   ≥-7.0%    ≥2.0%    ≥9.0%    -17.0%  ⚠ BEAR  █░░░
+  Operating margin change           -1380.0bp  ≥-740.0bp  ≥-100.0bp  ≥890.0bp  +530.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                 -116.0%  ≥-50.0%   ≥16.0%  ≥105.0%     +7.5%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.39 / 4.00  (back-solved from $47 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.95  →  Gap +0.56  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenues -0.3%; Q3 nuclear output -2.1%, retail deliveries -8.5%, operating margin 32.33% (+530bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.4x FY09E vs a 18.9x 3.9-yr median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY09 revenue guide, Q3 2009 revenue growth (the release's statements) -17% vs a 10.3% 2-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY08 free cash flow $3.43B (consolidated), dividend $2.10 a year, dividends paid on common stock $1,335M in 2008 ($2.03 a share) and treasury stock purchased $436M  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nuclear output growth                -2.1%     -3.0%   -0.9%  Refueling and unplanned outages cut o…
+  Retail deliveries growth             -8.5%     -5.0%   +3.5%  Weather and industrial demand fall
+  Revenue growth                      -17.0%    -15.0%   +2.0%  Power prices and volumes fall
+  Operating margin change           +530.0bp  -1380.0bp  -1910.0bp  Costs, charges and hedge marks outrun…
+  EPS growth (GAAP)                    +7.5%   -116.0%  -123.5%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$58  (model)  /  $49 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: Generation's nuclear output growth went from -0.2% (Q2 2009) to -2.1% (Q3 2009);
+  the bear case needs retail deliveries (-8.5% now) and revenues
+  (-17.0% now) to give way as well. Generation's nuclear fleet carries most of the earnings; ComEd
+  and PECO the rest; the bear needs power prices and the fleet to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.10  (FY2009E: no GAAP EPS guide for the year in scope, FY08's GAAP $4.10 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2006 21.9x, 2007 14.7x, 2008 11.0x, 2009 9.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $49/share
+  Current $47 vs Updated EPP $49:  -5%  ✓ BELOW panic floor — deep-value zone
+  Bear $49 vs Updated EPP $49:  -0%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nuclear output growth                       -1.0       +1.1   BASE floor (vs -2 now)
+  Retail deliveries growth                    -2.0       +6.5   BASE floor (vs -8 now)
+  Revenue growth                              -7.0      +10.0   BASE floor (vs -17 now)
+  Operating margin change                   -740.0    -1270.0   BASE floor (vs +530 now)
+  EPS growth (GAAP)                          -50.0      -57.5   BASE floor (vs +8 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.10 × (1+0.0%)² = $4.10
+  At 18x P/E (conservative):  $74/share
+  + Cumul. dividends (2yr):  +$4.33/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $74  (▲27 from $47)
+  Conservative total return:  +68% over 2yr  = +34%/yr
+
+  At 11.4x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2011E EPS of $2.35,
+  i.e. -24.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $38.41  –  $58.98  (at 40th pct of range)
+  Annual dividend:      $2.10/share  (yield 4.5%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.78
+  1-sigma range (1yr):  $29  –  $64  ($47 ± 37%)
+  2-sigma range (1yr):  $12  –  $81
+  ────────────────────────────────────────────────────────────
+  Bear $49 requires:  ~-0.1σ price move  (within normal vol range)
+  A utility services holding company (merchant nuclear generation with regulated electric and gas delivery) with a 0.8 beta: the stock is +16% off its March
+  low while Generation's nuclear output growth went from -0.2% (Q2 2009) to -2.1% (Q3 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.10  11.9x  $     49    44.8%     62.0%   -17.2pp  EPS +0.0%/yr (worst year FY06-FY08, capped at 0%); P/E to its 10th pct
+  BASE        2.90  18.9x  $     55    41.2%     28.3%   +12.9pp  EPS -15.9%/yr (Q3 revenue + margin + buyback); P/E at its 3.9-yr median
+  BULL        7.15  22.4x  $    160    11.8%      8.1%    +3.7pp  EPS +32.1%/yr (FY06-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.15  25.0x  $    179     2.2%      1.5%    +0.7pp  EPS +32.1%/yr (best 2-yr run FY06-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $67  /  Market EV: $62  /  Current: $47
+  Conservative EV (2yr, ④): $74 + $4.33 divs = $78 total value
+  Downside (→ Bear $49): -5.1%   Upside (→ Bull $160): 243.3%   Ratio B -0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $47 the market needs $62 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.39 against a model
+  read of 1.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.02x      -5%    +0.56  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.06x      -5%    +0.95  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.00x      -5%    -0.06  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.03x      -5%    +0.61  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.00x      -5%    +0.47  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.02x      -5%    +0.86  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.02x     -24%    +0.56  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.02x      -5%    +0.84  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (late January) — the next read on nuclear output (-2.1% now) and retail deliveries (-8.5% now)
+  (2) Margins — operating +530.0bp in Q3 2009: power prices, hedges and their marks, rate cases and charges
+  (3) The FY09 outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers
+  (4) Free cash flow — FY08 net cash flows provided by operating activities $6,551M less capital expenditures $3,117M (nuclear fuel, the utilities' delivery systems and generation)
+  (5) Capital return at 11x — dividends paid on common stock $1,335M in 2008 ($2.03 a share) and treasury stock purchased $436M: management's own read of the multiple
+  ◉ BUY  |  EPP floor $49  |  ADD below ~$47  |  TRIM above $160
+════════════════════════════════════════════════════════════════════════
+

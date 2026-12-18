@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EXC",
+ "company": "Exelon Corporation",
+ "as_of": "2008-08-22",
+ "price_date": "2008-08-22",
+ "price": 75.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Exelon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; +8% to EPP floor; model-vs-market gap +0.88; conservative 2yr +15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.04,
+  "ratio_b_fmt": "0.04x",
+  "epp": 70.2,
+  "epp_gap_pct": 8.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.093,
+  "adj_composite": 2.392,
+  "market_composite": 1.51,
+  "adj_gap": 0.88,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 14.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.9,
+    "pe": 17.3,
+    "price": 67,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.11,
+    "pe": 21.3,
+    "price": 88,
+    "desc": "EPS +2.7%/yr (Q2 revenue + margin + buyback); P/E at its 2.6-yr median"
+   },
+   "BULL": {
+    "eps": 11.47,
+    "pe": 24.1,
+    "price": 276,
+    "desc": "EPS +71.5%/yr (FY06-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.47,
+    "pe": 25.4,
+    "price": 291,
+    "desc": "EPS +71.5%/yr (no 2-yr run in FY06-FY07: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 0.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -7.3,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 8.1,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "EXC (retrospective, 2008-08-22) ◉ BUY — Ratio B 0.04x (11.7% downside to Bear $67 / +263.6% upside to Bull $276) | Adj composite 2.39 vs market 1.51: gap +0.88 [UNDERVALUED] | +8% above the EPP floor $70 (18x FY08E $3.90) | Conservative 2-yr case: +14.8% total (+7.4%/yr) | At 19.5x FY08E the 15% hurdle price $100 sits between the BASE and BULL cases; nuclear output +2.1% and retail deliveries -2.5% in Q2 2008, forward revenues +2.7% (no FY08 revenue guide, Q2 2008 revenue growth (the release's statements)); no theme in the registry is live for a utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EX5",
+   "published": "2008-02-07",
+   "filed": "accepted 2008-02-07 06:27 ET, before the open",
+   "title": "Exelon Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312508022265/0001193125-08-022265.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "EX10",
+   "published": "2008-01-23",
+   "filed": "accepted 2008-01-23 08:41 ET, before the open",
+   "title": "Exelon Q4 2007 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312508010131/0001193125-08-010131.txt",
+   "supports": "the Q4 2007 print and its earnings guidance"
+  },
+  {
+   "id": "EX11",
+   "published": "2008-04-24",
+   "filed": "accepted 2008-04-24 08:44 ET, before the open",
+   "title": "Exelon Q1 2008 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312508088711/0001193125-08-088711.txt",
+   "supports": "the Q1 2008 print and its earnings guidance"
+  },
+  {
+   "id": "EX12",
+   "published": "2008-07-23",
+   "filed": "accepted 2008-07-23 08:57 ET, before the open",
+   "title": "Exelon Q2 2008 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312508155828/0001193125-08-155828.txt",
+   "supports": "the Q2 2008 print and its earnings guidance"
+  },
+  {
+   "id": "EX4",
+   "published": "2007-02-14",
+   "filed": "accepted 2007-02-13 16:57 ET, after the close: counts from 2007-02-14",
+   "title": "Exelon Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312507029587/0001193125-07-029587.txt",
+   "supports": "history vintage FY2006; rule T: revenue, the operating margin and EPS 2003-2006 (Selected Financial Data: 2002-2006), nuclear generation and retail deliveries 2005-2006; FY2005's exclusion; the 'why'"
+  },
+  {
+   "id": "EX2",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-23 16:24 ET, after the close: counts from 2005-02-24",
+   "title": "Exelon Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312505035141/0001193125-05-035141.txt",
+   "supports": "rule T: nuclear generation and retail deliveries, 2003 against 2002 (MD&A); the 2-for-1 stock split of May 5, 2004"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-08-22",
+   "title": "Yahoo Finance daily prices, Exelon Corporation common stock (NYSE: EXC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EXC/history",
+   "supports": "close $75.90 as traded on AS_OF, 52-week range, realized vol, beta, the 2.6-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

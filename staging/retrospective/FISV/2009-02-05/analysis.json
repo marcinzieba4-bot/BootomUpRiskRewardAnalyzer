@@ -1,0 +1,252 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FISV",
+ "company": "Fiserv, Inc.",
+ "as_of": "2009-02-05",
+ "price_date": "2009-02-05",
+ "price": 35.17,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); financial-institution processor signals with Fiserv's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We provide integrated information management systems and services, including transaction processing, electronic commerce products and services, business process outsourcing, document distribution services, and software and systems solutions.' (the FY2007 10-K's own words); the FY2007 10-K does not call Fiserv's own business cyclical (its 'cyclical' names only its clients' markets: 'In addition, commoditization of products and cyclical market conditions put pressure on our clients to distinguish their products and services.' 'Cyclical fluctuations in economic conditions affect the profitability and revenue growth of those that use our products and services, including banks, credit unions and other financial institutions.'): DURABLE (the MU, CAT and TMO rule; the clients' cycle read as in SPGI's 'Cyclical Nature of Customers' Businesses'; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers Fiserv's outsourced account and transaction processing for financial institutions; Fiserv's FY2007 10-K names no offshore or Indian provider among its competitors ('Our principal competitors include internal data processing departments, data processing affiliates of large companies or large computer hardware manufacturers, independent computer service firms and processing centers owned and operated as user cooperatives.'); its one use of the word is its own captive: 'Selling, general and administrative expenses in 2007 were negatively impacted by the following: charges totaling $12 million primarily related to employee severance and facility shutdown expenses in our lending businesses to reduce our cost structure due in part to the significant downturn in the mortgage markets in the United States in the second half of 2007; merger and integration costs of $8 million related to our acquisition of CheckFree, including integration project management, employee severance and retention bonuses; a charge of $8 million associated with the amendment of an employment agreement related to the creation of our wholly-owned offshore captive operation; and amortization expense of $6 million related to intangible assets acquired in the CheckFree acquisition.'. No dated evidence shows the market pricing offshore substitution for Fiserv."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We provide integrated information management systems and services, including transaction processing, electronic commerce products and services, business process outsourcing, document distribution services, and software and systems solutions.' (the FY2007 10-K's own words); the FY2007 10-K does not call Fiserv's own business cyclical (its 'cyclical' names only its clients' markets: 'In addition, commoditization of products and cyclical market conditions put pressure on our clients to distinguish their products and services.' 'Cyclical fluctuations in economic conditions affect the profitability and revenue growth of those that use our products and services, including banks, credit unions and other financial institutions.'): DURABLE (the MU, CAT and TMO rule; the clients' cycle read as in SPGI's 'Cyclical Nature of Customers' Businesses'; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.13x; -8% to EPP floor; model-vs-market gap +0.77; conservative 2yr +43%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.13,
+  "ratio_b_fmt": "0.13x",
+  "epp": 38.16,
+  "epp_gap_pct": -7.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.95,
+  "sca": 0.15,
+  "adj_composite": 2.3,
+  "market_composite": 1.53,
+  "adj_gap": 0.77,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 43.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.59,
+    "pe": 18.5,
+    "price": 29,
+    "desc": "EPS -13.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.28,
+    "pe": 23.8,
+    "price": 54,
+    "desc": "EPS +3.7%/yr (FY09 internal growth guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.69,
+    "pe": 31.4,
+    "price": 84,
+    "desc": "EPS +12.6%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.09,
+    "pe": 36.7,
+    "price": 150,
+    "desc": "EPS +38.8%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 1.07,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -21.0,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -7.8,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "FISV (retrospective, 2009-02-05) ◉ BUY — Ratio B 0.13x (17.5% downside to Bear $29 / +138.8% upside to Bull $84) | Adj composite 2.30 vs market 1.53: gap +0.77 [UNDERVALUED] | -8% above the EPP floor $38 (18x FY09E $2.12) | Conservative 2-yr case: +43.4% total (+21.7%/yr) | At 16.6x FY09E the 15% hurdle price $47 sits at or below the BASE case; processing and services revenues +15.9% and EPS -18.2% (GAAP, continuing) in Q4 2008, forward revenues +0-4% (FY09 adjusted internal revenue growth guide); offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no dated evidence.",
+ "sources": [
+  {
+   "id": "FV10",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 16:46 ET, after the close: counts from 2008-02-29",
+   "title": "Fiserv FY2007 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312508041891/0001193125-08-041891.txt",
+   "supports": "the statement of income and the selected financial data; history vintage"
+  },
+  {
+   "id": "FV5",
+   "published": "2003-03-03",
+   "filed": "accepted 2003-02-28 17:23 ET, after the close: counts from 2003-03-03",
+   "title": "Fiserv FY2002 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000095013103001033/0000950131-03-001033.txt",
+   "supports": "the statement of income and the selected financial data; rule T and the earlier years of the history"
+  },
+  {
+   "id": "FV6",
+   "published": "2004-02-27",
+   "filed": "accepted 2004-02-27 13:37 ET, during the session",
+   "title": "Fiserv FY2003 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312504031049/0001193125-04-031049.txt",
+   "supports": "the statement of income and the selected financial data; rule T and the earlier years of the history"
+  },
+  {
+   "id": "FV7",
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-25 16:54 ET, after the close: counts from 2005-02-28",
+   "title": "Fiserv FY2004 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312505037404/0001193125-05-037404.txt",
+   "supports": "the statement of income and the selected financial data; rule T and the earlier years of the history"
+  },
+  {
+   "id": "FV8",
+   "published": "2006-03-16",
+   "filed": "accepted 2006-03-15 16:56 ET, after the close: counts from 2006-03-16",
+   "title": "Fiserv FY2005 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312506055120/0001193125-06-055120.txt",
+   "supports": "the statement of income and the selected financial data; rule T and the earlier years of the history"
+  },
+  {
+   "id": "FV9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:53 ET, after the close: counts from 2007-03-01",
+   "title": "Fiserv FY2006 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312507042737/0001193125-07-042737.txt",
+   "supports": "the statement of income and the selected financial data; history vintage"
+  },
+  {
+   "id": "FV18",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-03 16:25 ET, after the close: counts from 2009-02-04",
+   "title": "Fiserv Q4 2008 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312509017591/0001193125-09-017591.txt",
+   "supports": "Q4 2008: processing and services and total revenues, operating income, pre-tax income from continuing operations, diluted EPS from continuing operations and shares, adjusted internal revenue growth, the full year, the outlook"
+  },
+  {
+   "id": "FV3",
+   "published": "2001-02-27",
+   "filed": "filed 2001-02-27 (EDGAR gives the date only)",
+   "title": "Fiserv FY2000 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000095013101001283/0000950131-01-001283.txt",
+   "supports": "the statement of income and the selected financial data; rule T and the earlier years of the history"
+  },
+  {
+   "id": "FV4",
+   "published": "2002-02-27",
+   "filed": "the 10-K405 filed 2002-02-27 (EDGAR gives the date only)",
+   "title": "Fiserv FY2001 10-K405 (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000095013102000697/0000950131-02-000697.txt",
+   "supports": "the statement of income and the selected financial data; rule T and the earlier years of the history"
+  },
+  {
+   "id": "FV17",
+   "published": "2008-10-29",
+   "filed": "accepted 2008-10-28 16:32 ET, after the close: counts from 2008-10-29",
+   "title": "Fiserv Q3 2008 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312508217978/0001193125-08-217978.txt",
+   "supports": "Q3 2008: processing and services and total revenues, operating income, pre-tax income from continuing operations, diluted EPS from continuing operations and shares, adjusted internal revenue growth, the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-05",
+   "title": "Yahoo Finance daily prices, Fiserv, Inc. common stock (Nasdaq: FISV) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FISV/history",
+   "supports": "close $35.17 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-02-08 (on AS_OF's share basis, after the 2001 three-for-two split, as every per-share fact is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

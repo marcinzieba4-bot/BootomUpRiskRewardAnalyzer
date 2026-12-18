@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TMO  ·  Thermo Fisher Scientific Inc.  ·  $146.85  ·  RETROSPECTIVE as of 2016-04-22
+  Signal: ◐ WATCHLIST   Ratio B: 1.45x   Adj gap: +0.01  [FAIRLY VALUED]
+  Point-in-time: 12 sources, latest published 2016-04-22; latest print Q4 2015 (2016-01-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Life Sciences Solutions   $     4.6  $   4.6  $   6.4      +0.0      +1.8
+    +5.8% revenues in 2015
+  Analytical Instruments    $     3.3  $   3.3  $   4.6      +0.0      +1.3
+    -1.4% revenues in 2015
+  Specialty Diagnostics     $     3.4  $   3.4  $   4.7      +0.0      +1.3
+    -3.0% revenues in 2015
+  Laboratory Products and   $     6.9  $   6.9  $   9.6      +0.0      +2.7
+    +0.9% revenues in 2015
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.2  $  18.2  $  25.3      +0.0      +7.1
+  FY2016E = FY15 $16.97B × (1 + 7.0%: no FY16 revenue guide, Q4 2015 organic growth, applied to the year); split pro rata to 2015 revenues by business segment
+  Q4 2015 (2016-01-28): revenues $4.65B +3.6%; organic +7.0%;
+  operating margin 14.84% (+62.0bp), pre-tax 12.52% (+57.0bp); EPS $1.51 vs $1.49 (+1.3%), GAAP from continuing operations
+  Activity: Q4 2015 revenues +3.6%, organic +7.0% (organic +7% as the release states it (as reported; currency -4%, acquisitions +1%) (the release: 'Revenue for the quarter grew 4% to $4.65 billion in 2015, versus $4.49 billion in 2014. Organic revenue growth was 7%; acquisitions increased revenues by 1% and currency translation reduced revenue by 4%.')); GAAP figures as the release reports them (diluted EPS from continuing operations), the year-ago quarter from its own column
+  FY16: no guide yet
+
+  FY2016E EPS check:  $18.2B × 11.4% pre-tax × (1−-2.3%) ÷ 0.402B  =  $5.28  (FY2016E: no guide yet, FY15's GAAP $4.93 stands)
+  FY2018E BEAR check: $18.2B × 11.4% ÷ 0.463B  =  $4.58  (scenario $3.85)
+  FY2018E BULL check: $25.3B × 11.8% ÷ 0.463B  =  $6.60  (scenario $7.43)
+  Every 1pp of pre-tax margin ≈ $0.46 EPS ≈ $11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic revenue growth             -14.0%   ≥-5.0%    ≥4.0%    ≥7.0%     +7.0%  ★ XBULL  ████
+  EPS growth (GAAP, continuing)      -73.0%  ≥-32.0%    ≥9.0%  ≥185.0%     +1.3%  ◦ BASE  ██░░
+  Revenue growth                     -22.0%   ≥-6.0%   ≥10.0%   ≥44.0%     +3.6%  ◦ BASE  ██░░
+  Op. margin chg (GAAP)             -1630.0bp  ≥-820.0bp   ≥0.0bp  ≥490.0bp   +62.0bp  ▲ BULL  ███░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-610.0bp  ≥-270.0bp  ≥1040.0bp   +57.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   2.58 / 4.00  (back-solved from $147 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj -0.10  →  Adj composite 2.59  →  Gap +0.01  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenues +0.4% as reported (acquisitions in, as published), organic +5.0% (the FY2015 10-K: 'Aside from the effects of currency translation, acquisitions and divestitures, revenues increased $803 million (5%)'); Q4 organic +7.0%, operating margin 14.84% (+62bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.8x FY16E vs a 24.8x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY16 revenue guide, Q4 2015 organic growth +7% vs a 7.4% 9-yr median  (-0.04 × 20%  =  -0.008)
+    +  FY15 free cash flow $2.39B (operating cash flow $2.817B less capital spending $0.423B), dividend $0.15 a quarter, On November 12, 2015, the Board of Directors replaced the existing repurchase authorization with a new authorization to repurchase up to $1.00 billion of the company's common stock. At December 31, 2015, $1.00 billion was available for future repurchases of the company's common stock under this authorization.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic revenue growth               +7.0%    -14.0%  -21.0%  Instrument orders fall with capital b…
+  EPS growth (GAAP, continuing)        +1.3%    -73.0%  -74.3%  Deleverage outruns the merger synergies
+  Revenue growth                       +3.6%    -22.0%  -25.6%  Volumes and a stronger dollar both cu…
+  Op. margin chg (GAAP)              +62.0bp  -1630.0bp  -1692.0bp  Deleverage and mix squeeze margins
+  Pre-tax margin change (GAAP)       +57.0bp  -940.0bp  -997.0bp  Interest and other costs add to the s…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers life-…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$91  (model)  /  $67 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Organic revenue growth went from +4.0% (Q3 2015) to +7.0% (Q4 2015);
+  the bear case needs EPS (+1.3% now) and sales
+  (+3.6% now) to give way as well. Four segments, instruments sold on customers' capital budgets beside
+  life-science reagents, diagnostics, consumables and services; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.93  (FY2016E: no guide yet, FY15's GAAP $4.93 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2006 43.6x, 2007 26.4x, 2008 13.4x, 2009 17.0x, 2010 17.5x, 2011 16.4x, 2012 13.4x, 2013 18.5x, 2014 23.3x, 2015 24.0x, 2016 24.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $89/share
+  Current $147 vs Updated EPP $89:  +65%  ⚠ far above floor — large drawdown room
+  Bear $67 vs Updated EPP $89:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic revenue growth                      -5.0      -12.0   BASE floor (vs +7 now)
+  EPS growth (GAAP, continuing)              -32.0      -33.3   BASE floor (vs +1 now)
+  Revenue growth                              -6.0       -9.6   BASE floor (vs +4 now)
+  Op. margin chg (GAAP)                     -820.0     -882.0   BASE floor (vs +62 now)
+  Pre-tax margin change (GAAP)              -610.0     -667.0   BASE floor (vs +57 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.93 × (1+0.0%)² = $4.93
+  At 24x P/E (conservative):  $118/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $118  (▼29 from $147)
+  Conservative total return:  -19% over 2yr  = -9%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (29.8x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2018E EPS of $6.07,
+  i.e. 10.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $117.10  –  $147.94  (at 96th pct of range)
+  Annual dividend:      $0.60/share  (yield 0.4%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $113  –  $180  ($147 ± 23%)
+  2-sigma range (1yr):  $80  –  $214
+  ────────────────────────────────────────────────────────────
+  Bear $67 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A life-science tools company with a 1.1 beta: the stock is +24% off its September
+  low while Organic revenue growth went from +4.0% (Q3 2015) to +7.0% (Q4 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.85  17.3x  $     67     6.0%      7.9%    -1.9pp  EPS -11.6%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        4.90  24.8x  $    122    20.8%     27.5%    -6.6pp  EPS -0.3%/yr (Q4 organic + margin + buyback); P/E at its 10-yr median
+  BULL        7.43  27.2x  $    202    61.6%     54.4%    +7.2pp  EPS +22.7%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.65  32.8x  $    448    11.6%     10.3%    +1.4pp  EPS +66.4%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $206  /  Market EV: $195  /  Current: $147
+  Conservative EV (2yr, ④): $118 + $1.24 divs = $120 total value
+  Downside (→ Bear $67): 54.4%   Upside (→ Bull $202): 37.6%   Ratio B 1.45x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $147 the market needs $194 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.58 against a model
+  read of 2.59: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.45x     +65%    +0.01  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.70x     +65%    +0.38  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.28x     +65%    -0.27  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.27x     +65%    +0.07  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.67x     +65%    -0.05  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.45x     +65%    +0.31  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.45x     +42%    +0.01  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.45x     +65%    +0.17  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2016 print — the next read on organic revenue growth (+7.0% now) and revenues (+3.6% now)
+  (2) Margins — operating +62.0bp in Q4 2015 (GAAP): volume, mix, merger synergies and amortization
+  (3) The FY16 outlook — none yet
+  (4) A FY16 revenue guide in numbers — none yet
+  (5) Capital return at 30x — On November 12, 2015, the Board of Directors replaced the existing repurchase authorization with a new authorization to repurchase up to $1.00 billion of the company's common stock. At December 31, 2015, $1.00 billion was available for future repurchases of the company's common stock under this authorization.: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $89  |  ADD below ~$104  |  TRIM above $202
+════════════════════════════════════════════════════════════════════════
+

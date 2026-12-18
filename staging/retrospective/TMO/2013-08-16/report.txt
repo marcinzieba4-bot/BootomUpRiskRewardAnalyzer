@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TMO  ·  Thermo Fisher Scientific Inc.  ·  $90.69  ·  RETROSPECTIVE as of 2013-08-16
+  Signal: ✕ AVOID   Ratio B: 2.50x   Adj gap: -0.62  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2013-08-16; latest print Q2 2013 (2013-07-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Analytical Technologies   $     4.1  $   4.1  $   6.2      +0.0      +2.1
+    +7.2% revenues in 2012
+  Specialty Diagnostics     $     2.9  $   2.9  $   4.5      +0.0      +1.6
+    +19.9% revenues in 2012
+  Laboratory Products and   $     5.9  $   5.9  $   9.0      +0.0      +3.1
+    +3.9% revenues in 2012
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.9  $  12.9  $  19.7      +0.0      +6.8
+  FY2013E = FY12 $12.51B × (1 + 3.5%: FY13 revenue guide's stated growth, applied to FY12 revenues (no currency guide)); split pro rata to 2012 revenues by business segment
+  Q2 2013 (2013-07-24): revenues $3.24B +4.2%; organic +2.0%;
+  operating margin 11.59% (-24.0bp), pre-tax 8.64% (-160.0bp); EPS $0.76 vs $0.79 (-3.8%), GAAP from continuing operations
+  Activity: Q2 2013 revenues +4.2%, organic +2.0% (organic +2% as the release states it (as reported; a 'nominal' currency effect is 0; currency +0%, acquisitions +2%) (the release: 'Revenue for the quarter grew 4% to $3.24 billion in 2013, versus $3.11 billion in 2012. Organic revenue growth was 2%, with acquisitions increasing revenue by 2% and currency translation having a nominal negative impact.')); GAAP figures as the release reports them (diluted EPS from continuing operations), the year-ago quarter from its own column
+  FY13 guide (Q4 2012 release, Q1 2013 release, Q2 2013 release): revenues $12.83-12.95B, +3-4% over FY2012 as reported; the pending Life Technologies acquisition out (the growth the release states); adjusted EPS $5.29-5.39 (excludes the amortization of acquisition-related intangible assets, which recurs): no field; no margin guide
+
+  FY2013E EPS check:  $12.9B × 10.2% pre-tax × (1−0.9%) ÷ 0.363B  =  $3.57  (FY2013E: the Q2 2013 release guides adjusted EPS only ($5.29-5.39, without the recurring amortization of acquisition-related intangible assets): no field, so FY12's GAAP $3.43 stands (the rollover rule))
+  FY2015E BEAR check: $12.9B × 10.2% ÷ 0.425B  =  $3.05  (scenario $1.43)
+  FY2015E BULL check: $19.7B × 10.6% ÷ 0.425B  =  $4.85  (scenario $4.46)
+  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic revenue growth             -14.0%   ≥-5.0%    ≥4.0%    ≥7.0%     +2.0%  ◦ BASE  ██░░
+  EPS growth (GAAP, continuing)      -73.0%  ≥-32.0%    ≥9.0%  ≥185.0%     -3.8%  ◦ BASE  ██░░
+  Revenue growth                     -22.0%   ≥-6.0%   ≥10.0%   ≥44.0%     +4.2%  ◦ BASE  ██░░
+  Op. margin chg (GAAP)             -1630.0bp  ≥-820.0bp   ≥0.0bp  ≥490.0bp   -24.0bp  ◦ BASE  ██░░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-610.0bp  ≥-270.0bp  ≥1040.0bp  -160.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.59 / 4.00  (back-solved from $91 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 1.97  →  Gap -0.62  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenues +8.2% as reported (acquisitions in, as published), organic +4.0% (the FY2012 10-K: 'Aside from the effects of currency translation and other acquisitions, net of divestitures, revenues in 2012 increased $474 million (4%) over pro forma 2011 revenues'); Q2 organic +2.0%, operating margin 11.59% (-24bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.4x FY13E vs a 22.5x 10-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    -  Growth vs own history: FY13 revenue guide +3-4% vs a 11.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY12 free cash flow $1.72B (operating cash flow $2.039B less capital spending $0.315B), dividend $0.15 a quarter, On November 8, 2012, the Board of Directors authorized the repurchase of up to $1 billion of the company's common stock beginning January 1, 2013.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic revenue growth               +2.0%    -14.0%  -16.0%  Instrument orders fall with capital b…
+  EPS growth (GAAP, continuing)        -3.8%    -73.0%  -69.2%  Deleverage outruns the merger synergies
+  Revenue growth                       +4.2%    -22.0%  -26.2%  Volumes and a stronger dollar both cu…
+  Op. margin chg (GAAP)              -24.0bp  -1630.0bp  -1606.0bp  Deleverage and mix squeeze margins
+  Pre-tax margin change (GAAP)      -160.0bp  -940.0bp  -780.0bp  Interest and other costs add to the s…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers life-…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43  (model)  /  $25 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Organic revenue growth went from +3.0% (Q1 2013) to +2.0% (Q2 2013);
+  the bear case needs EPS (-3.8% now) and sales
+  (+4.2% now) to give way as well. Three segments, instruments sold on customers' capital budgets beside
+  diagnostics, consumables and services; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.43  (FY2013E: the Q2 2013 release guides adjusted EPS only ($5.29-5.39, without the recurring amortization of acquisition-related intangible assets): no field, so FY12's GAAP $3.43 stands (the rollover rule))
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2003 20.4x, 2004 18.5x, 2005 20.0x, 2006 38.8x, 2007 26.4x, 2008 13.4x, 2009 17.0x, 2010 17.5x, 2011 16.4x, 2012 13.4x, 2013 18.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $62/share
+  Current $91 vs Updated EPP $62:  +47%  ⚠ far above floor — large drawdown room
+  Bear $25 vs Updated EPP $62:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic revenue growth                      -5.0       -7.0   BASE floor (vs +2 now)
+  EPS growth (GAAP, continuing)              -32.0      -28.2   BASE floor (vs -4 now)
+  Revenue growth                              -6.0      -10.2   BASE floor (vs +4 now)
+  Op. margin chg (GAAP)                     -820.0     -796.0   BASE floor (vs -24 now)
+  Pre-tax margin change (GAAP)              -610.0     -450.0   BASE floor (vs -160 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.43 × (1+0.0%)² = $3.43
+  At 22x P/E (conservative):  $75/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $75  (▼15 from $91)
+  Conservative total return:  -15% over 2yr  = -8%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (26.4x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2015E EPS of $4.07,
+  i.e. 8.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $55.94  –  $92.72  (at 94th pct of range)
+  Annual dividend:      $0.60/share  (yield 0.7%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 1.04
+  1-sigma range (1yr):  $73  –  $108  ($91 ± 19%)
+  2-sigma range (1yr):  $56  –  $126
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A life-science tools company with a 1.0 beta: the stock is +61% off its August
+  low while Organic revenue growth went from +3.0% (Q1 2013) to +2.0% (Q2 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.43  17.3x  $     25    15.5%      7.7%    +7.8pp  EPS -35.5%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        3.12  22.5x  $     70    54.1%     26.9%   +27.2pp  EPS -4.6%/yr (FY13 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.46  26.2x  $    117    25.6%     55.0%   -29.5pp  EPS +14.1%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.50  35.6x  $    338     4.8%     10.4%    -5.6pp  EPS +66.4%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $88  /  Market EV: $120  /  Current: $91
+  Conservative EV (2yr, ④): $75 + $1.24 divs = $77 total value
+  Downside (→ Bear $25): 72.4%   Upside (→ Bull $117): 29.0%   Ratio B 2.50x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $91 the market needs $120 in two years —
+  above the BULL case. That is a market composite of 2.59 against a model
+  read of 1.97: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.50x     +47%    -0.62  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.90x     +47%    -0.21  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     7.27x     +47%    -0.96  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.24x     +47%    -0.57  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.99x     +47%    -0.67  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.50x     +47%    -0.32  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.50x     +26%    -0.52  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.50x     +47%    -0.48  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2013 print — the next read on organic revenue growth (+2.0% now) and revenues (+4.2% now)
+  (2) Margins — operating -24.0bp in Q2 2013 (GAAP): volume, mix, merger synergies and amortization
+  (3) The FY13 outlook — revenues $12.83-12.95B (Q2 2013 release); EPS guided on the adjusted basis only
+  (4) FY13 revenue growth +3-4% as stated (Q2 2013 release, against FY2012 as reported; the pending Life Technologies acquisition out)
+  (5) Capital return at 26x — On November 8, 2012, the Board of Directors authorized the repurchase of up to $1 billion of the company's common stock beginning January 1, 2013.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $62  |  ADD below ~$60  |  TRIM above $117
+════════════════════════════════════════════════════════════════════════
+

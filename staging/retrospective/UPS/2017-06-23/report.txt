@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $110.27  ·  RETROSPECTIVE as of 2017-06-23
+  Signal: ✕ AVOID   Ratio B: 2.57x   Adj gap: -0.50  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2017-06-23; latest print Q1 2017 (April 27, 2017)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    40.7  $  40.7  $  42.6      +0.0      +1.9
+    +4.2% revenues in FY16
+  International Package     $    13.1  $  13.1  $  13.7      +0.0      +0.6
+    +1.7% revenues in FY16
+  Supply Chain & Freight    $    10.9  $  10.9  $  11.4      +0.0      +0.5
+    +8.3% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    64.7  $  64.7  $  67.7      +0.0      +3.0
+  FY2017E = FY16 $60.91B × (1 + 6.2%: no FY17 revenue guide in numbers, Q1 2017 revenue as reported, applied to the year (no FY17 revenue guide)); split pro rata to FY16 segment revenue (FY2016 10-K, Item 6)
+  Q1 2017 (April 27, 2017): revenue $15.31B +6.2%; U.S. domestic volume +2.6%, International Package operating profit -7.8%;
+  operating margin 11.65% (-99.0bp); pre-tax margin 11.08% (-104.0bp); EPS $1.32 vs $1.27
+  Activity: revenue $15,315M vs $14,418M a year earlier; U.S. Domestic Package average daily volume 15,575K vs 15,187K; International Package operating profit $529M vs $574M; operating profit $1,784M, income before income taxes $1,697M (as reported: the quarter's table prints no 'As adjusted' rows); EPS diluted $1.32 vs $1.27
+  FY17: no revenue or margin guide in numbers (BASE takes Q1 2017 revenue growth as reported); EPS $5.95 from the Q1 2017 release: 'UPS reaffirms 2017 adjusted diluted EPS guidance to be between $5.80 and $6.10, which includes more than $400 million, or $0.30 per share of pre-tax currency headwinds.'
+
+  FY2017E EPS check:  $64.7B × 12.8% pre-tax × (1−34.4%) ÷ 0.879B  =  $6.17  (FY2017E: UPS's diluted EPS guidance, the Q1 2017 release's $5.80-6.10 a diluted share, midpoint = $5.95 (the company's guides, like its adjusted EPS, exclude the charges it lists))
+  FY2019E BEAR check: $64.7B × 12.8% ÷ 0.844B  =  $6.43  (scenario $2.11)
+  FY2019E BULL check: $67.7B × 13.2% ÷ 0.844B  =  $6.94  (scenario $6.97)
+  Every 1pp of pre-tax margin ≈ $0.48 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     +2.6%  ◦ BASE  ██░░
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%     -7.8%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     +6.2%  ◦ BASE  ██░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp   -99.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp  -104.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.67 / 4.00  (back-solved from $110 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 2.17  →  Gap -0.50  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenue +4.4%; Q1 U.S. domestic volume +2.6%, operating margin 11.65% (-99bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.5x FY17E vs a 18.5x 10-yr median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
+    +  Growth vs own history: no FY17 revenue guide in numbers, Q1 2017 revenue as reported +6.2% vs a 3.6% 9-yr median  (+0.26 × 20%  =  +0.052)
+    +  FY16 free cash flow $3.51B, dividend $3.32 a year, purchases of common stock $2,678M in 2016 (FY2016 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          +2.6%     -7.0%   -9.6%  U.S. shipments fall with the economy
+  Intl Package op. profit growth       -7.8%   -171.0%  -163.2%  Export volume and yields fall with trade
+  Revenue growth                       +6.2%     -8.0%  -14.2%  Volume, fuel surcharges and pricing fall
+  Operating margin change            -99.0bp  -470.0bp  -371.0bp  Network costs outrun lower volume
+  Pre-tax margin change             -104.0bp  -800.0bp  -696.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$63  (model)  /  $34 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: U.S. domestic volume growth went from +5.0% (Q4 2016) to +2.6% (Q1 2017);
+  the bear case needs International (-7.8% now) and revenue
+  (+6.2% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.95  (FY2017E: UPS's diluted EPS guidance, the Q1 2017 release's $5.80-6.10 a diluted share, midpoint = $5.95 (the company's guides, like its adjusted EPS, exclude the charges it lists))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2007 16.6x, 2008 12.5x, 2009 18.0x, 2010 16.1x, 2011 14.2x, 2012 15.5x, 2013 16.7x, 2014 19.7x, 2015 17.4x, 2016 15.4x, 2017 17.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $95/share
+  Current $110 vs Updated EPP $95:  +16%  moderate distance to floor
+  Bear $34 vs Updated EPP $95:  -64%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       -4.6   BASE floor (vs +3 now)
+  Intl Package op. profit growth             -55.0      -47.2   BASE floor (vs -8 now)
+  Revenue growth                               0.0       -6.2   BASE floor (vs +6 now)
+  Operating margin change                   -220.0     -121.0   BASE floor (vs -99 now)
+  Pre-tax margin change                     -400.0     -296.0   BASE floor (vs -104 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.95 × (1+6.2%)² = $6.71
+  At 18x P/E (conservative):  $121/share
+  + Cumul. dividends (2yr):  +$6.84/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $121  (▲11 from $110)
+  Conservative total return:  +16% over 2yr  = +8%/yr
+
+  At 18.5x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2019E EPS of $5.75,
+  i.e. -1.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $102.12  –  $120.44  (at 44th pct of range)
+  Annual dividend:      $3.32/share  (yield 3.0%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.87
+  1-sigma range (1yr):  $95  –  $126  ($110 ± 14%)
+  2-sigma range (1yr):  $79  –  $141
+  ────────────────────────────────────────────────────────────
+  Bear $34 requires:  ~4.9σ price move  (unusual — requires fundamental break)
+  A package delivery network whose volumes follow the economy with a 0.9 beta: the stock is +7% off its May
+  low while U.S. domestic volume growth went from +5.0% (Q4 2016) to +2.6% (Q1 2017).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.11  16.3x  $     34    17.6%      6.4%   +11.2pp  EPS -40.5%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        6.97  18.5x  $    129    61.5%     22.4%   +39.1pp  EPS +8.2%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        6.97  20.1x  $    140    17.6%     59.9%   -42.3pp  EPS +8.2%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.15  22.4x  $    272     3.3%     11.3%    -8.0pp  EPS +42.9%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $119  /  Market EV: $146  /  Current: $110
+  Conservative EV (2yr, ④): $121 + $6.84 divs = $128 total value
+  Downside (→ Bear $34): 69.2%   Upside (→ Bull $140): 27.0%   Ratio B 2.57x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $110 the market needs $146 in two years —
+  above the BULL case. That is a market composite of 2.67 against a model
+  read of 2.17: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.57x     +16%    -0.50  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.62x     +16%    -0.14  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.13x     +16%    -0.76  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.23x     +16%    -0.40  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.00x     +16%    -0.61  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.57x     +16%    -0.20  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.57x      -2%    -0.30  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.57x     +16%    -0.21  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on U.S. volume (+2.6% now) and International (-7.8% now)
+  (2) Margins — operating -99.0bp and pre-tax -104.0bp in Q1 2017: fuel, network costs and interest
+  (3) The FY17 outlook — EPS $5.95 (the Q1 2017 release's $5.80-6.10 a diluted share, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY16 net cash from operating activities $6,473M less capital expenditures $2,965M (FY2016 10-K)
+  (5) Capital return at 19x — purchases of common stock $2,678M in 2016 (FY2016 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $95  |  ADD below ~$110  |  TRIM above $140
+════════════════════════════════════════════════════════════════════════
+

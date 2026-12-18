@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MNST  ·  Monster Beverage Corporation  ·  $62.89  ·  RETROSPECTIVE as of 2018-02-09
+  Signal: ✕ AVOID   Ratio B: 15.05x   Adj gap: -1.18  [OVERVALUED]
+  Point-in-time: 26 sources, latest published 2018-02-09; latest print Q3 2017 (Nov 08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Monster Energy® Drinks        $  3.18  $ 3.18  $ 4.17    +0.00    +0.99
+    +9.6% revenue in FY16
+  Strategic Brands              $  0.31  $ 0.31  $ 0.41    +0.00    +0.10
+    +90.2% revenue in FY16
+  Other                         $  0.02  $ 0.02  $ 0.03    +0.00    +0.01
+    -72.0% revenue in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  3.51  $ 3.51  $ 4.61    +0.00    +1.10
+  FY2017E = FY16 $3.049B × (1 + 15.4%: the Q3 2017 net sales growth (no Q4 2017 guide in numbers), YoY, applied to the year (no FY17 revenue guide)); split pro rata to FY16 net sales by segment (FY2016 10-K's segment note), growth on the year before
+  Q3 2017 (Nov 08): net sales $0.909B +15.4% YoY (+0.3% QoQ); gross sales +14.1%; promotional allowances 12.72% of gross sales (-100bp); opex +18.7%;
+  gross margin 62.64% (-119.2bp); operating margin 34.90% (-195.6bp); EPS $0.38 vs $0.33
+  Net sales: net sales $909.5M vs $788.0M a year earlier, $907.1M the quarter before; gross sales $1,042.0M vs $913.3M, promotional and other allowances 12.7% of gross sales vs 13.7% (the Q3 2017 10-Q's MD&A table (accepted the same evening; MN90), as the release states gross sales only to $0.01 billion ('Gross sales for the 2017 third quarter increased 14.1 percent to $1.04 billion from $913.3 million for the same period last year.')); GAAP diluted EPS $0.38 vs $0.33; diluted shares 578.4M; as reported: the release tabulates identified items but states no operating income excluding them; case sales 96.18M 192-ounce case equivalents vs 82.77M a year earlier (+16.2%; the release's table, display only)
+  Q4 2017 and FY17 outlook: none in numbers (no release or 8-K of the range gives a revenue, EPS or margin outlook); the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); no margin guide; 8-K of 2018-01-18: 'A copy of the slides that will be used in the meeting is furnished as Exhibit 99.1 hereto.' (results to date and no outlook: no field)
+
+  FY2017E EPS check:  $3.510B × 35.4% pre-tax × (1−34.0%) ÷ 0.578B  =  $1.42  (FY2017E: no EPS guide in any filing, FY16's $1.19 stands (the rollover rule))
+  FY2019E BEAR check: $3.510B × 35.4% ÷ 0.580B  =  $1.41  (scenario $0.62)
+  FY2019E BULL check: $4.610B × 35.8% ÷ 0.580B  =  $1.88  (scenario $1.68)
+  Every 1pp of pre-tax margin ≈ $0.040 EPS ≈ $1.18/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -6.0%     ≥8.0%    ≥23.0%    ≥93.0%    +15.4%  ◦ BASE  ██░░
+  Promotional allowances share        +430.0bp  ≤240.0bp   ≤50.0bp  ≤-350.0bp  -100.0bp  ▲ BULL  ███░
+  Gross margin change                 -1080.0bp  ≥-460.0bp  ≥170.0bp  ≥780.0bp  -119.2bp  ◦ BASE  ██░░
+  Opex growth less net sales           +51.0pp   ≤26.0pp    ≤2.0pp  ≤-34.0pp    +3.3pp  ◦ BASE  ██░░
+  Operating margin change             -780.0bp  ≥-350.0bp   ≥90.0bp  ≥1090.0bp  -195.6bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.25 / 4.00  (back-solved from $62.89 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj -0.20  →  Adj composite 2.07  →  Gap -1.18  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales +12.0%, gross sales n/r (not in the 10-K, a non-GAAP measure), gross margin 63.7%; Monster Energy® Drinks 91% of FY16 net sales; Q3 net sales +15.4% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 52.8x FY17E vs a 29.4x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2017 net sales growth (no Q4 2017 guide in numbers) +15.4% vs a 12.0% 9-yr median  (+0.34 × 20%  =  +0.068)
+    +  Cash, cash equivalents and short-term investments $1.096B and long-term investments $0.007B (Q3 2017, the release's balance sheet), FY16 free cash flow $0.602B (net cash provided by operating activities $701.4M less purchases of property and equipment $99.8M (derived; the 10-K defines no free cash flow)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +15.4%     -6.0%  -21.4%  Sell-in slows: distributors and retai…
+  Promotional allowances share        -100.0bp  +430.0bp  +530.0bp  More of each gross sales dollar goes …
+  Gross margin change                 -119.2bp  -1080.0bp  -960.8bp  Can, ingredient and freight costs out…
+  Opex growth less net sales            +3.3pp   +51.0pp  +47.7pp  Selling, marketing and distribution c…
+  Operating margin change             -195.6bp  -780.0bp  -584.4bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22.56  (model)  /  $10.66 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: revenue went from +9.6% (Q2 2017) to +15.4% YoY (Q3 2017), +0.3% on the quarter before;
+  the bear case needs net sales growth (+15.4% YoY now) and the operating
+  margin (-195.6bp now) giving way. A sell-in slowdown shows up in the promotional allowances' share of gross sales
+  and the gross margin first, then in net sales a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.19  (FY2017E: no EPS guide in any filing, FY16's $1.19 stands (the rollover rule))
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2008 19.1x, 2009 12.9x, 2010 16.4x, 2011 17.0x, 2012 22.1x, 2013 23.7x, 2014 22.9x, 2015 38.0x, 2016 32.7x, 2017 34.8x, 2018 52.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $26.18/share
+  Current $62.89 vs Updated EPP $26.18:  +140%  ⚠ far above floor — large drawdown room
+  Bear $10.66 vs Updated EPP $26.18:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                               8.0       -7.4   BASE floor (vs +15 now)
+  Promotional allowances share                 240.0     +340.0   BASE floor (vs -100 now)
+  Gross margin change                         -460.0     -340.8   BASE floor (vs -119 now)
+  Opex growth less net sales                    26.0      +22.7   BASE floor (vs +3 now)
+  Operating margin change                     -350.0     -154.4   BASE floor (vs -196 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.19 × (1+13.3%)² = $1.53
+  At 29x P/E (conservative):  $44.28/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $44.28  (▼18.61 from $62.89)
+  Conservative total return:  -30% over 2yr  = -15%/yr
+
+  13.3% EPS growth is what is left once the premium multiple (52.8x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2019E EPS of $2.17,
+  i.e. 35.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $41.02  –  $70.22  (at 75th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.75
+  1-sigma range (1yr):  $49.68  –  $76.10  ($62.89 ± 21%)
+  2-sigma range (1yr):  $36.48  –  $89.30
+  ────────────────────────────────────────────────────────────
+  Bear $10.66 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A beverage brand priced on its growth: the stock is +52% off its February
+  low (52 weeks) while revenue went from +9.6% (Q2 2017) to +15.4% YoY (Q3 2017), +0.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.62   17.2x  $  10.66    14.7%      3.5%   +11.2pp  EPS -27.6%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.58   29.4x  $  46.45    51.3%     12.1%   +39.2pp  EPS +15.3%/yr (Q3 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.68   39.5x  $  66.36    28.6%     42.2%   -13.6pp  EPS +18.8%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.47   47.1x  $ 116.34     5.4%     42.2%   -36.8pp  EPS +44.0%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $50.67  /  Market EV: $83.12  /  Current: $62.89
+  Conservative EV (2yr, ④): $44.28 + $0.00 divs = $44.28 total value
+  Downside (→ Bear $10.66): 83.0%   Upside (→ Bull $66.36): 5.5%   Ratio B 15.05x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $62.89 the market needs $83.17 in two years —
+  above the BULL case. That is a market composite of 3.25 against a model
+  read of 2.07: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      15.05x    +140%    -1.18  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.00x    +140%    -0.78  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +140%    -1.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          9.47x    +140%    -1.13  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         35.26x    +140%    -1.24  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            15.05x    +140%    -0.88  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                15.05x    +111%    -1.18  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   15.05x    +140%    -1.02  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2017 print (February) — revenue against the Q3 2017 net sales growth (no Q4 2017 guide in numbers): +15.4% YoY
+  (2) Promotional allowances — 12.72% of gross sales in Q3 2017 (-100bp YoY): promotions rise before net sales slow
+  (3) A numeric FY17 guide — none: Monster gives no revenue, EPS or margin outlook
+  (4) Operating margin — 34.90% in Q3 2017 (-196bp YoY): what the energy drinks' growth leaves after selling, marketing and distribution
+  (5) Capital structure at 53x — $500 million share repurchase program of 2017-02-28 (display only; the shares it retires reach BASE through the diluted counts) ('On February 28, 2017, the Company’s Board of Directors authorized a new repurchase program for the repurchase of up to $500 million of the Company’s outstanding shares of common stock.', 2017-03-02); no dividend
+  ✕ AVOID  |  EPP floor $26.18  |  ADD below ~$39.48  |  TRIM above $66.36
+════════════════════════════════════════════════════════════════════════
+

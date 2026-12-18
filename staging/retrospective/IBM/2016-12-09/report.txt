@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBM  ·  International Business Machines Corporation  ·  $166.52  ·  RETROSPECTIVE as of 2016-12-09
+  Signal: ◐ WATCHLIST   Ratio B: 1.18x   Adj gap: -0.98  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2016-12-09; latest print Q3 2016 (2016-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Technology Servic  $    31.8  $  31.8  $  31.0      +0.0      -0.8
+    -9.7% revenues in FY15
+  Global Business Services  $    17.0  $  17.0  $  16.6      +0.0      -0.4
+    -12.0% revenues in FY15
+  Systems Hardware          $     7.5  $   7.5  $   7.3      +0.0      -0.2
+    -24.2% revenues in FY15
+  Software                  $    22.8  $  22.8  $  22.2      +0.0      -0.6
+    -9.8% revenues in FY15
+  Global Financing          $     1.8  $   1.8  $   1.8      +0.0      +0.0
+    -9.5% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    80.9  $  80.9  $  78.9      +0.0      -2.0
+  FY2016E = FY15 $81.74B × (1 − 1.0%: no FY16 revenue guide, Q3 2016 revenue growth adjusting for currency, applied to the year (no FY16 revenue guide)); split pro rata to FY15 segment revenues (the 10-K's segment table)
+  Q3 2016 (2016-10-18): revenue $19.23B -0.3% (-1% adjusting for currency); Global Services n/r, Software n/r;
+  gross margin 46.88% (-206.0bp); pre-tax margin 16.97% (-181.0bp); EPS $2.98 vs $3.02
+  Activity: revenue from continuing operations $19,226M vs $19,280M a year earlier (+0% as reported, -1% adjusting for currency, the release); Global Services and Software not reported: from Q1 2016 the release's segments are Cognitive Solutions, Global Business Services, Technology Services & Cloud Platforms, Systems and Global Financing; gross margin 46.88% (-206bp), income before income taxes $3,263M, a 16.97% pre-tax margin (-181bp); EPS diluted $2.98 vs $3.02 (continuing operations)
+  FY16: no revenue or margin guide (BASE takes Q3 2016 revenue growth adjusting for currency, -1%: 'Year/Year adjusting for currency | -1% | 15% | 42%'); no numeric EPS range for the year (FY15's $13.60 stands); shown only: 'The company continues to expect operating (non-GAAP) diluted earnings per share of at least $13.50 and GAAP diluted earnings per share of at least $12.23' (Q3 2016 release, a one-sided bound)
+
+  FY2016E EPS check:  $80.9B × 19.5% pre-tax × (1−16.2%) ÷ 0.957B  =  $13.82  (FY2016E: no numeric EPS range for the year in scope, FY15's $13.60 stands (the rollover rule); the Q3 2016 release's 'at least $12.23' is a one-sided bound, shown only)
+  FY2018E BEAR check: $80.9B × 19.5% ÷ 0.860B  =  $15.38  (scenario $10.35)
+  FY2018E BULL check: $78.9B × 19.9% ÷ 0.860B  =  $15.31  (scenario $16.28)
+  Every 1pp of pre-tax margin ≈ $0.71 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global Services revenue growth      -3.0%    ≥2.0%    ≥7.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Software revenue growth             -9.0%   ≥-2.0%    ≥5.0%    ≥9.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -13.0%   ≥-5.0%    ≥2.0%   ≥10.0%     -0.3%  ◦ BASE  ██░░
+  Gross margin change               -260.0bp  ≥-130.0bp   ≥0.0bp  ≥310.0bp  -206.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -950.0bp  ≥-450.0bp  ≥40.0bp  ≥290.0bp  -181.0bp  ◦ BASE  ██░░
+  Offshore: net effect on services   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.97 / 4.00  (back-solved from $167 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 1.99  →  Gap -0.98  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue -11.9%; Q3 Global Services revenue n/r, Software n/r, gross margin 46.88% (-206bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.2x FY16E vs a 12.2x 10-yr median (51st percentile of its own range)  (-0.02 × 25%  =  -0.005)
+    +  Growth vs own history: no FY16 revenue guide, Q3 2016 revenue growth adjusting for currency -1% vs a -2.1% 9-yr median  (+0.11 × 20%  =  +0.022)
+    +  FY15 free cash flow $12.86B, dividend $5.60 a year, common stock repurchases $4,609M in 2015 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+    +  the global delivery model among IBM's services advantages: IBM runs global delivery itself  (+0.20 × 10%  =  +0.020)
+    -  India-based service providers named among the services competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global Services revenue growth         n/r     -3.0%     n/r  Outsourcing and consulting demand falls
+  Software revenue growth                n/r     -9.0%     n/r  License and middleware spending falls
+  Revenue growth                       -0.3%    -13.0%  -12.7%  IT spending and the dollar both turn …
+  Gross margin change               -206.0bp  -260.0bp  -54.0bp  Mix shifts back to hardware and price…
+  Pre-tax margin change             -181.0bp  -950.0bp  -769.0bp  Charges and pension costs as revenue …
+  Offshore: net effect on services    +2.0/4    +1.0/4  -1.0/4  Indian providers take infrastructure …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$131  (model)  /  $107 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: Global Services revenue growth went from n/r (Q2 2016) to n/r (Q3 2016);
+  the bear case needs Software (n/r now) and revenue
+  (-0.3% now) to give way as well. Services and software annuities carry most of the profit, hardware and
+  transactional software the cycle; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.60  (FY2016E: no numeric EPS range for the year in scope, FY15's $13.60 stands (the rollover rule); the Q3 2016 release's 'at least $12.23' is a one-sided bound, shown only)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2006 15.5x, 2007 12.7x, 2008 8.1x, 2009 8.2x, 2010 10.4x, 2011 11.1x, 2012 12.2x, 2013 11.3x, 2014 9.7x, 2015 9.7x, 2016 8.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $136/share
+  Current $167 vs Updated EPP $136:  +22%  moderate distance to floor
+  Bear $107 vs Updated EPP $136:  -21%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global Services revenue growth               2.0        n/r   BASE floor (not reported now)
+  Software revenue growth                     -2.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -5.0       -4.7   BASE floor (vs -0 now)
+  Gross margin change                       -130.0      +76.0   BASE floor (vs -206 now)
+  Pre-tax margin change                     -450.0     -269.0   BASE floor (vs -181 now)
+  Offshore: net effect on services             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.60 × (1+2.2%)² = $14.21
+  At 12x P/E (conservative):  $171/share
+  + Cumul. dividends (2yr):  +$11.54/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $171  (▲4 from $167)
+  Conservative total return:  +9% over 2yr  = +5%/yr
+
+  At 12.2x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2018E EPS of $12.92,
+  i.e. -2.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $116.90  –  $166.72  (at 100th pct of range)
+  Annual dividend:      $5.60/share  (yield 3.4%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $133  –  $200  ($167 ± 20%)
+  2-sigma range (1yr):  $99  –  $234
+  ────────────────────────────────────────────────────────────
+  Bear $107 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  An IT services, software and systems company with a 0.9 beta: the stock is +41% off its February
+  low while Global Services revenue growth went from n/r (Q2 2016) to n/r (Q3 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       10.35  10.3x  $    107    26.1%      4.7%   +21.4pp  EPS -12.8%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE       14.77  12.2x  $    180    55.2%     16.3%   +38.9pp  EPS +4.2%/yr (Q3 revenue @CC + margin + buyback); P/E at its 10-yr median
+  BULL       16.28  13.3x  $    217    15.8%     56.8%   -41.0pp  EPS +9.4%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      19.98  14.1x  $    282     3.0%     22.3%   -19.3pp  EPS +21.2%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $170  /  Market EV: $220  /  Current: $167
+  Conservative EV (2yr, ④): $171 + $11.54 divs = $182 total value
+  Downside (→ Bear $107): 35.7%   Upside (→ Bull $217): 30.3%   Ratio B 1.18x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $167 the market needs $220 in two years —
+  above the BULL case. That is a market composite of 2.97 against a model
+  read of 1.99: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.18x     +22%    -0.98  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.80x     +22%    -0.55  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.05x     +22%    -1.27  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.00x     +22%    -0.82  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.46x     +22%    -1.12  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.18x     +22%    -0.68  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.18x      -6%    -0.78  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.18x     +22%    -0.52  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (mid-January) — the next read on Global Services (n/r now) and Software (n/r now) revenue
+  (2) Margins — gross -206.0bp and pre-tax -181.0bp in Q3 2016: the mix, productivity and currency
+  (3) The FY16 outlook — IBM guides EPS as 'at least' a figure, a one-sided bound: FY15's $13.60 stands; no revenue or margin guide
+  (4) Free cash flow — FY15 net cash provided by operating activities $17,008M less payments for property, plant and equipment $3,579M and investment in software $572M (the statement of cash flows)
+  (5) Capital return at 12x — common stock repurchases $4,609M in 2015 (the statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $136  |  ADD below ~$153  |  TRIM above $217
+════════════════════════════════════════════════════════════════════════
+

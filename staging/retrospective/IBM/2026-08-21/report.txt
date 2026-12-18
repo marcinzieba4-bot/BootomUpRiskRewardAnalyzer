@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBM  ·  International Business Machines Corporation  ·  $235.68  ·  RETROSPECTIVE as of 2026-08-21
+  Signal: ✕ AVOID   Ratio B: 2.01x   Adj gap: -0.14  [FAIRLY VALUED]
+  Point-in-time: 7 sources, latest published 2026-08-21; latest print Q2 2026 (2026-07-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Software                  $    31.3  $  31.3  $  30.2      +0.0      -1.1
+    +10.6% revenues in FY25
+  Consulting                $    22.0  $  22.0  $  21.2      +0.0      -0.8
+    +1.8% revenues in FY25
+  Infrastructure            $    16.4  $  16.4  $  15.8      +0.0      -0.6
+    +12.1% revenues in FY25
+  Financing                 $     0.8  $   0.8  $   0.7      +0.0      -0.1
+    +3.4% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    70.5  $  70.5  $  67.9      +0.0      -2.6
+  FY2026E = FY25 $67.53B × (1 + 4.5%: FY26 revenue growth guide at constant currency, applied to the year); split pro rata to FY25 segment revenues (the 10-K's segment table)
+  Q2 2026 (2026-07-23): revenue $17.16B +1.1% (+1% adjusting for currency); Global Services n/r, Software +5.1%;
+  gross margin 57.73% (-104.0bp); pre-tax margin 14.44% (-86.0bp); EPS $2.27 vs $2.31
+  Activity: revenue from continuing operations $17,162M vs $16,977M a year earlier (+1% as reported; the release states no total growth at constant currency); Software (the segment by its own label; the year-ago quarter as the release shows it) $7,761M vs $7,387M; Global Services not reported (the segments are Software, Consulting, Infrastructure and Financing); gross margin 57.73% (-104bp), income before income taxes $2,479M, a 14.44% pre-tax margin (-86bp); EPS diluted $2.27 vs $2.31 (continuing operations)
+  FY26: BASE takes the Q2 2026 release's revenue growth range: 'Revenue: The company now expects full-year constant currency revenue growth in the range of four-to-five percent.'; no margin guide; no EPS figure or bound for the year in any filing (FY25's $11.14 stands)
+
+  FY2026E EPS check:  $70.5B × 15.3% pre-tax × (1−-2.3%) ÷ 0.953B  =  $11.57  (FY2026E: no numeric EPS range for the year in scope, FY25's $11.14 stands (the rollover rule))
+  FY2028E BEAR check: $70.5B × 15.3% ÷ 0.951B  =  $11.60  (scenario $2.74)
+  FY2028E BULL check: $67.9B × 15.7% ÷ 0.951B  =  $11.46  (scenario $12.19)
+  Every 1pp of pre-tax margin ≈ $0.76 EPS ≈ $18/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global Services revenue growth      -3.0%    ≥2.0%    ≥7.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Software revenue growth             -9.0%   ≥-2.0%    ≥5.0%    ≥9.0%     +5.1%  ▲ BULL  ███░
+  Revenue growth                     -13.0%   ≥-5.0%    ≥2.0%   ≥10.0%     +1.1%  ◦ BASE  ██░░
+  Gross margin change               -260.0bp  ≥-130.0bp   ≥0.0bp  ≥310.0bp  -104.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -950.0bp  ≥-450.0bp  ≥40.0bp  ≥290.0bp   -86.0bp  ◦ BASE  ██░░
+  Offshore: net effect on services   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.56 / 4.00  (back-solved from $236 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.42  →  Gap -0.14  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +7.6%; Q2 Global Services revenue n/r, Software +5.1%, gross margin 57.73% (-104bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 21.2x FY26E vs a 23.3x 10-yr ex-FY22 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Growth vs own history: FY26 revenue growth guide at constant currency +4-5% vs a 1.4% 9-yr median  (+0.31 × 20%  =  +0.062)
+    +  FY25 free cash flow $11.46B, dividend $6.76 a year, no common stock repurchases in 2025 (the statement of cash flows: repurchases for tax withholdings only)  (+0.30 × 15%  =  +0.045)
+    +  Consulting's industry expertise and hybrid cloud, data and AI capabilities among IBM's own advantages  (+0.20 × 10%  =  +0.020)
+    -  India-based service providers named among Consulting's competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global Services revenue growth         n/r     -3.0%     n/r  Outsourcing and consulting demand falls
+  Software revenue growth              +5.1%     -9.0%  -14.1%  License and middleware spending falls
+  Revenue growth                       +1.1%    -13.0%  -14.1%  IT spending and the dollar both turn …
+  Gross margin change               -104.0bp  -260.0bp  -156.0bp  Mix shifts back to hardware and price…
+  Pre-tax margin change              -86.0bp  -950.0bp  -864.0bp  Charges and pension costs as revenue …
+  Offshore: net effect on services    +2.0/4    +1.0/4  -1.0/4  Indian providers take infrastructure …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$114  (model)  /  $42 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Global Services revenue growth went from n/r (Q1 2026) to n/r (Q2 2026);
+  the bear case needs Software (+5.1% now) and revenue
+  (+1.1% now) to give way as well. Services and software annuities carry most of the profit, hardware and
+  transactional software the cycle; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.14  (FY2026E: no numeric EPS range for the year in scope, FY25's $11.14 stands (the rollover rule))
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2016 12.1x, 2017 22.8x, 2018 11.3x, 2019 14.1x, 2020 21.6x, 2021 22.2x, 2023 14.8x, 2024 24.8x, 2025 19.5x, 2026 18.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $212/share
+  Current $236 vs Updated EPP $212:  +11%  moderate distance to floor
+  Bear $42 vs Updated EPP $212:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global Services revenue growth               2.0        n/r   BASE floor (not reported now)
+  Software revenue growth                     -2.0       -7.1   BASE floor (vs +5 now)
+  Revenue growth                              -5.0       -6.1   BASE floor (vs +1 now)
+  Gross margin change                       -130.0      -26.0   BASE floor (vs -104 now)
+  Pre-tax margin change                     -450.0     -364.0   BASE floor (vs -86 now)
+  Offshore: net effect on services             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.14 × (1+2.6%)² = $11.73
+  At 23x P/E (conservative):  $270/share
+  + Cumul. dividends (2yr):  +$13.93/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $270  (▲34 from $236)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  At 21.2x the multiple is already near its 23x median, so the conservative
+  case is a growth question: breakeven at 23x needs FY2028E EPS of $9.64,
+  i.e. -7.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $199.19  –  $332.46  (at 27th pct of range)
+  Annual dividend:      $6.76/share  (yield 2.9%)
+  Realized vol (1yr):   50% annualized
+  Beta vs broad market: 0.89
+  1-sigma range (1yr):  $117  –  $354  ($236 ± 50%)
+  2-sigma range (1yr):  $-2  –  $473
+  ────────────────────────────────────────────────────────────
+  Bear $42 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  An IT services, software and systems company with a 0.9 beta: the stock is +15% off its July
+  low while Global Services revenue growth went from n/r (Q1 2026) to n/r (Q2 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.74  15.3x  $     42    14.7%      8.2%    +6.5pp  EPS -50.4%/yr (worst year FY16-FY25 ex-FY22, capped at 0%); P/E to its 10th pct
+  BASE       12.19  23.3x  $    284    51.3%     28.7%   +22.6pp  EPS +4.6%/yr (FY26 revenue guide @CC + margin + buyback); P/E at its 10-yr ex-FY22 median
+  BULL       12.19  27.2x  $    332    28.6%     53.1%   -24.5pp  EPS +4.6%/yr (FY16-FY25 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      17.43  29.0x  $    505     5.4%     10.0%    -4.6pp  EPS +25.1%/yr (best 2-yr run FY16-FY25 ex-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $274  /  Market EV: $312  /  Current: $236
+  Conservative EV (2yr, ④): $270 + $13.93 divs = $284 total value
+  Downside (→ Bear $42): 82.2%   Upside (→ Bull $332): 40.9%   Ratio B 2.01x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $236 the market needs $312 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.56 against a model
+  read of 2.42: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.01x     +11%    -0.14  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.59x     +11%    +0.24  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.13x     +11%    -0.62  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.81x     +11%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.26x     +11%    -0.24  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.01x     +11%    +0.16  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.01x      -4%    +0.06  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.01x     +11%    +0.11  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (mid-October) — the next read on Global Services (n/r now) and Software (+5.1% now) revenue
+  (2) Margins — gross -104.0bp and pre-tax -86.0bp in Q2 2026: the mix, productivity and currency
+  (3) The FY26 outlook — no EPS figure: FY25's $11.14 stands; revenue: FY26 revenue growth guide at constant currency, 4-5%; no margin step
+  (4) Free cash flow — FY25 net cash provided by operating activities $13,193M less payments for property, plant and equipment $1,091M and investment in software $647M (the statement of cash flows)
+  (5) Capital return at 21x — no common stock repurchases in 2025 (the statement of cash flows: repurchases for tax withholdings only): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $212  |  ADD below ~$241  |  TRIM above $332
+════════════════════════════════════════════════════════════════════════
+

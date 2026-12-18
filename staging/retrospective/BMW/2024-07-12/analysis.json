@@ -1,0 +1,204 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BMW",
+ "company": "Bayerische Motoren Werke Aktiengesellschaft",
+ "as_of": "2024-07-12",
+ "price_date": "2024-07-12",
+ "price": 92.18,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); automaker signals, BMW Group's own reports",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY23 annual report: 'The BMW Group aims to be the most successful and sustainable premium provider of individual mobility.' The kind is DURABLE: no BMW report public by the date calls its business cyclical (the BMW Group Report 2023 has no 'cyclical'; 'Cyclic Materials' is a company BMW invests in) (the MU, MMM and AXP rule: a kind from the company's own words); the 2008-2009 deliveries and revenues in the ten-year comparison are in rule T; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a carmaker or its financial services; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': the BMW Group Report 2023 names no crypto asset, digital currency or blockchain: the theme's scope names no carmaker or captive car financier, so it is out of scope (text only); GENAI is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the BMW Group Report 2023 names generative AI only as BMW's own tool ('The development of generative AI is still in its infancy and industrialisation has only just begun.'): the theme's scope names no carmaker or captive car financier, so it is out of scope (text only); GLP1 is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the BMW Group Report 2023 names no GLP-1 drug, obesity or weight loss: the theme's scope names no carmaker, so it is out of scope (text only); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail' and the BMW Group Report 2023's risk report puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for BMW (the F encoding: a factor pair netting to zero, text only)",
+  "theme_watch": [
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: BMW's own BMW Group Report 2023, in its 'Risks and Opportunities', says 'For instance, the BMW Group could be confronted with short-term disruptions in both supply and demand during the transition from conventionally powered vehicles to alternative drive systems.' Its business: 'The BMW Group aims to be the most successful and sustainable premium provider of individual mobility.' The stock trades at 5.2x FY24E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution of BMW's combustion-engine profits specifically."
+   }
+  ],
+  "evidence": [
+   "BM22",
+   "BM26",
+   "BM30",
+   "BM34"
+  ]
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY23 annual report: 'The BMW Group aims to be the most successful and sustainable premium provider of individual mobility.' The kind is DURABLE: no BMW report public by the date calls its business cyclical (the BMW Group Report 2023 has no 'cyclical'; 'Cyclic Materials' is a company BMW invests in) (the MU, MMM and AXP rule: a kind from the company's own words); the 2008-2009 deliveries and revenues in the ten-year comparison are in rule T; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a carmaker or its financial services; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': the BMW Group Report 2023 names no crypto asset, digital currency or blockchain: the theme's scope names no carmaker or captive car financier, so it is out of scope (text only); GENAI is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': the BMW Group Report 2023 names generative AI only as BMW's own tool ('The development of generative AI is still in its infancy and industrialisation has only just begun.'): the theme's scope names no carmaker or captive car financier, so it is out of scope (text only); GLP1 is scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the BMW Group Report 2023 names no GLP-1 drug, obesity or weight loss: the theme's scope names no carmaker, so it is out of scope (text only); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail' and the BMW Group Report 2023's risk report puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for BMW (the F encoding: a factor pair netting to zero, text only). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.47x; -13% to EPP floor; model-vs-market gap +0.20; conservative 2yr +48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.47,
+  "ratio_b_fmt": "0.47x",
+  "epp": 106.02,
+  "epp_gap_pct": -13.1,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 1.95,
+  "adj_gap": 0.2,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 47.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 8.78,
+    "pe": 4.9,
+    "price": 43,
+    "desc": "EPS -29.5%/yr (worst year FY14-FY23 ex-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.53,
+    "pe": 7.5,
+    "price": 109,
+    "desc": "EPS -9.3%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 20.62,
+    "pe": 9.5,
+    "price": 196,
+    "desc": "EPS +8.0%/yr (FY14-FY23 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 44.4,
+    "pe": 10.5,
+    "price": 466,
+    "desc": "EPS +58.5%/yr (best 2-yr run FY14-FY23 ex-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -13.1,
+   "adj_gap": 0.2,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -13.1,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.83,
+   "epp_gap_pct": -13.1,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.44,
+   "epp_gap_pct": -13.1,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -13.1,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -13.1,
+   "adj_gap": 0.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -42.0,
+   "adj_gap": 0.2,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -13.1,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 47.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BMW (retrospective, 2024-07-12) ◉ BUY — Ratio B 0.47x (53.4% downside to Bear €43 / +112.6% upside to Bull €196) | Adj composite 2.15 vs market 1.95: gap +0.20 [MODESTLY UNDERVALUED] | -13% above the EPP floor €106 (6x FY24E €17.67) | Conservative 2-yr case: +47.6% total (+23.8%/yr) | At 5.2x FY24E the 15% hurdle price €122 sits between the BASE and BULL cases; automobile deliveries +1.1% and Financial Services pre-tax -22.8% in Q1 2024, forward revenues -0.7% (no FY24 revenue guide in numbers, Q1 2024 Group revenues as reported); EV is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "BM34",
+   "published": "2024-03-21",
+   "released": "2024-03-20",
+   "release_time": "released 2024-03-20 ('20 March 2024 BMW Group Report 2023', the financial calendar of the Report 2022); no BMW document states the time of day, so it counts from the next Xetra trading day, 2024-03-21",
+   "title": "BMW Group Report 2023",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2024/bericht/BMW-Group-Report-2023-en.pdf",
+   "supports": "the FY23 history vintage, the Q4 2023 year less the nine months, the 2024 outlook, the dividend proposal, the risk report's words, the dates of the 2024 reports"
+  },
+  {
+   "id": "BM35",
+   "published": "2024-05-09",
+   "released": "2024-05-08",
+   "release_time": "released 2024-05-08 ('8 May 2024 Quarterly Statement to 31 March 2024', the financial calendar of the Report 2023); no BMW document states the time of day, so it counts from the next Xetra trading day, 2024-05-09",
+   "title": "BMW Group Quarterly Statement to 31 March 2024",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2024/q1/BMW_Q1-2024_EN.pdf",
+   "supports": "the quarter's 'BMW Group in Figures' tables and the outlook's Automotive EBIT margin"
+  },
+  {
+   "id": "BM33",
+   "published": "2023-11-06",
+   "released": "2023-11-03",
+   "release_time": "released 2023-11-03 ('3 November 2023 Quarterly Statement to 30 September 2023', the financial calendar of the Report 2022); no BMW document states the time of day, so it counts from the next Xetra trading day, 2023-11-06",
+   "title": "BMW Group Quarterly Statement to 30 September 2023",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2023/q3/BMW_Q3-2023_EN.pdf",
+   "supports": "the Q3 2023 quarter and the nine months (for the Q4 2023 figures), the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-07-12",
+   "title": "Yahoo Finance daily prices, BMW AG common stock (Xetra, BMW.DE, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BMW.DE/history",
+   "supports": "close €92.18 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 10-yr ex-FY22 P/E distribution from 2014-07-14"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

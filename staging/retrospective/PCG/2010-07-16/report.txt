@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCG  ·  PG&E Corporation  ·  $42.56  ·  RETROSPECTIVE as of 2010-07-16
+  Signal: ✕ AVOID   Ratio B: 3.46x   Adj gap: -0.41  [MODESTLY OVERVALUED]
+  Point-in-time: 15 sources, latest published 2010-07-16; latest print Q1 2010 (May 7)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric                  $    10.4  $  10.4  $  11.1      +0.0      +0.7
+    -4.5% revenues in FY09
+  Natural gas               $     3.2  $   3.2  $   3.4      +0.0      +0.2
+    -19.2% revenues in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.6  $  13.6  $  14.5      +0.0      +0.9
+  FY2010E = FY09 $13.40B × (1 + 1.3%: no FY10 revenue guide in numbers, Q1 2010 revenue as reported, applied to the year (no FY10 revenue guide)); split pro rata to FY09 operating revenues by line (the statement of income)
+  Q1 2010 (May 7): revenues $3.48B +1.3%; Utility earnings +27.0%, electric revenues +3.5%;
+  operating margin 17.78% (+283.0bp); pre-tax margin 12.83% (+237.0bp); EPS from operations $0.79 vs $0.66
+  Activity: total operating revenues $3,475M vs $3,431M a year earlier; Pacific Gas and Electric Company earnings from operations $306M vs $241M; electric operating revenues $2,510M vs $2,426M; operating income $618M, income before income taxes $446M; dividends declared $0.46 a share in the quarter (the statement's rounding of $0.455); EPS from operations $0.79 vs $0.66 (GAAP net $0.67 vs $0.65); items impacting comparability excluded: Statewide ballot initiative, Federal healthcare law
+  FY10: no revenue or margin guide in numbers (BASE takes Q1 2010 revenue growth as reported); EPS from operations $3.425 from the Q1 2010 release: 'PG&E Corporation reaffirms its previous guidance for earnings from operations in the range of $3.35-$3.50 per share for 2010'; shown only: 'Estimated EPS on a GAAP Basis | 3.21 | 3.36' (Q1 2010 release, GAAP diluted EPS, with the items impacting comparability the company estimates (Statewide ballot initiative, Federal healthcare law))
+
+  FY2010E EPS check:  $13.6B × 12.6% pre-tax × (1−27.2%) ÷ 0.389B  =  $3.22  (FY2010E: EPS from operations guide, the Q1 2010 release's earnings from operations EPS range $3.35-3.50, midpoint = $3.425; the Q1 2010 release's $3.21-3.36 is GAAP diluted EPS, with the items impacting comparability the company estimates (Statewide ballot initiative, Federal healthcare law), so it is shown only)
+  FY2012E BEAR check: $13.6B × 12.6% ÷ 0.395B  =  $3.17  (scenario $0.63)
+  FY2012E BULL check: $14.5B × 13.0% ÷ 0.395B  =  $3.49  (scenario $3.54)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility earnings growth           -1123.0%  ≥-560.0%    ≥4.0%  ≥340.0%    +27.0%  ▲ BULL  ███░
+  Electric revenue growth            -17.0%   ≥-7.0%    ≥2.0%   ≥12.0%     +3.5%  ▲ BULL  ███░
+  Revenue growth                     -16.0%   ≥-5.0%    ≥6.0%   ≥59.0%     +1.3%  ◦ BASE  ██░░
+  Operating margin change           -14390.0bp  ≥-7420.0bp  ≥-450.0bp  ≥7780.0bp  +283.0bp  ▲ BULL  ███░
+  EPS growth (from operations)      -125.0%  ≥-57.0%   ≥10.0%   ≥60.0%    +19.7%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   3.20 / 4.00  (back-solved from $43 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj +0.00  →  Adj composite 2.79  →  Gap -0.41  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenues -8.4%; Q1 Utility earnings from operations +27.0%, operating margin 17.78% (+283bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.4x FY10E vs a 13.0x 9.5-yr median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
+    -  Growth vs own history: no FY10 revenue guide in numbers, Q1 2010 revenue as reported +1.3% vs a 5.6% 8-yr median  (-0.43 × 20%  =  -0.086)
+    +  FY09 free cash flow $(0.92)B (consolidated), dividend $1.82 a year, common stock dividends paid $590M in 2009; common stock issued $219M, none repurchased (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility earnings growth             +27.0%  -1123.0%  -1150.0%  Rate cases and cost recovery go again…
+  Electric revenue growth              +3.5%    -17.0%  -20.5%  Electric rates, loads and procurement…
+  Revenue growth                       +1.3%    -16.0%  -17.3%  Gas and power prices and volumes fall
+  Operating margin change           +283.0bp  -14390.0bp  -14673.0bp  Costs and charges outrun revenues
+  EPS growth (from operations)        +19.7%   -125.0%  -144.7%  Earnings from operations per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15  (model)  /  $3 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Utility earnings growth went from +10.9% (Q4 2009) to +27.0% (Q1 2010);
+  the bear case needs electric revenues (+3.5% now) and revenues
+  (+1.3% now) to give way as well. the Utility's rate-regulated earnings on its rate base carry almost
+  all of it; the bear needs the rate cases to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.42  (FY2010E: EPS from operations guide, the Q1 2010 release's earnings from operations EPS range $3.35-3.50, midpoint = $3.425; the Q1 2010 release's $3.21-3.36 is GAAP diluted EPS, with the items impacting comparability the company estimates (Statewide ballot initiative, Federal healthcare law), so it is shown only)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2001 2.3x, 2002 1.8x, 2003 6.2x, 2004 12.4x, 2005 13.6x, 2006 14.1x, 2007 15.4x, 2008 10.1x, 2009 10.8x, 2010 11.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $38/share
+  Current $43 vs Updated EPP $38:  +13%  moderate distance to floor
+  Bear $3 vs Updated EPP $38:  -92%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility earnings growth                   -560.0     -587.0   BASE floor (vs +27 now)
+  Electric revenue growth                     -7.0      -10.5   BASE floor (vs +4 now)
+  Revenue growth                              -5.0       -6.3   BASE floor (vs +1 now)
+  Operating margin change                  -7420.0    -7703.0   BASE floor (vs +283 now)
+  EPS growth (from operations)               -57.0      -76.7   BASE floor (vs +20 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.42 × (1+0.0%)² = $3.42
+  At 13x P/E (conservative):  $45/share
+  + Cumul. dividends (2yr):  +$3.75/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $45  (▲2 from $43)
+  Conservative total return:  +13% over 2yr  = +7%/yr
+
+  At 12.4x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2012E EPS of $2.99,
+  i.e. -6.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $34.95  –  $45.79  (at 70th pct of range)
+  Annual dividend:      $1.82/share  (yield 4.3%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.52
+  1-sigma range (1yr):  $36  –  $49  ($43 ± 16%)
+  2-sigma range (1yr):  $29  –  $56
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~5.7σ price move  (unusual — requires fundamental break)
+  A regulated electric and natural gas utility holding company with a 0.5 beta: the stock is +13% off its July
+  low while Utility earnings growth went from +10.9% (Q4 2009) to +27.0% (Q1 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.63   4.5x  $      3     6.0%      3.7%    +2.3pp  EPS -57.2%/yr (worst year FY01-FY09, capped at 0%); P/E to its 10th pct
+  BASE        3.46  13.0x  $     45    20.8%     12.9%    +7.9pp  EPS +0.6%/yr (Q1 revenue + margin + buyback); P/E at its 9.5-yr median
+  BULL        3.54  15.3x  $     54    61.6%     45.1%   +16.4pp  EPS +1.7%/yr (FY01-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.17  16.4x  $     68    11.6%     38.2%   -26.6pp  EPS +10.4%/yr (best 2-yr run FY01-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $51  /  Market EV: $56  /  Current: $43
+  Conservative EV (2yr, ④): $45 + $3.75 divs = $48 total value
+  Downside (→ Bear $3): 93.0%   Upside (→ Bull $54): 26.9%   Ratio B 3.46x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $43 the market needs $56 in two years —
+  above the BULL case. That is a market composite of 3.20 against a model
+  read of 2.79: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.46x     +13%    -0.41  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.37x     +13%    +0.08  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    11.79x     +13%    -0.78  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.94x     +13%    -0.28  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.79x     +13%    -0.50  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.46x     +13%    -0.11  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.46x     -11%    -0.21  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.46x     +13%    +0.02  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — the next read on the Utility's earnings (+27.0% now) and electric revenues (+3.5% now)
+  (2) Margins — operating +283.0bp and pre-tax +237.0bp in Q1 2010: rate cases, power prices and charges
+  (3) The FY10 outlook — EPS from operations $3.425 (the Q1 2010 release's earnings from operations EPS range $3.35-3.50, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY09 net cash provided by operating activities $3,039M less capital expenditures $3,958M (consolidated: the Utility's investment in its rate base above all)
+  (5) Capital return at 12x — common stock dividends paid $590M in 2009; common stock issued $219M, none repurchased (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $38  |  ADD below ~$38  |  TRIM above $54
+════════════════════════════════════════════════════════════════════════
+

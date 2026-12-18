@@ -1,0 +1,430 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BRK.B",
+ "company": "Berkshire Hathaway Inc.",
+ "as_of": "2023-11-07",
+ "price_date": "2023-11-07",
+ "price": 346.17,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Berkshire rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Insurance float of about $164B at FY2022 end can earn income before claims fall due. Underwriting losses can offset that benefit. Diversified operations limit dependence on any one business. Berkshire Hathaway Energy still plans to retire another 16 coal generation units. (BRK2022Q4, PDF pp. 57 and 26)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "source": "BRK2022Q4",
+    "pdf_page": 26,
+    "why": "Replacing coal generation can raise utility capital spending."
+   },
+   {
+    "theme": "EV",
+    "source": "BRK2022Q4",
+    "pdf_page": 40,
+    "quote": "Pilot procures and sells diesel fuel",
+    "why": "A shift to electric vehicles could reduce Pilot’s diesel sales. Berkshire also earns money from insurance, freight and manufacturing."
+   }
+  ],
+  "evidence": [
+   "BRK2022Q4"
+  ]
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Insurance float of about $164B at FY2022 end can earn income before claims fall due. Underwriting losses can offset that benefit. Diversified operations limit dependence on any one business. Berkshire Hathaway Energy still plans to retire another 16 coal generation units. (BRK2022Q4, PDF pp. 57 and 26). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.49x; -27% to EPP floor; model-vs-market gap +2.17; conservative 2yr +116%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.49,
+  "ratio_b_fmt": "0.49x",
+  "epp": 476.43,
+  "epp_gap_pct": -27.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.9,
+  "sca": 0.295,
+  "adj_composite": 3.395,
+  "market_composite": 1.22,
+  "adj_gap": 2.17,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 116.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 11.37,
+    "pe": 6.3,
+    "price": 71.63,
+    "desc": "EPS -46.5%/yr (worst year FY13-FY21 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 59.54,
+    "pe": 13.3,
+    "price": 791.88,
+    "desc": "EPS +22.5%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 59.54,
+    "pe": 15.3,
+    "price": 910.96,
+    "desc": "EPS +22.5%/yr (FY13-FY21 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 432.87,
+    "pe": 119.9,
+    "price": 51901.11,
+    "desc": "EPS +230.2%/yr (best 2-yr run FY13-FY21 ex-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.49,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.62,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 1.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.46,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 2.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.49,
+   "epp_gap_pct": -27.3,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 116.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BRK.B (retrospective, 2023-11-07) ◉ BUY — Ratio B 0.49x (-79.3% return to Bear $71.63 / +163.2% return to Bull $910.96) | Adj composite 3.40 vs market 1.22: gap +2.17 [UNDERVALUED] | -27% vs the EPP floor $476.43 (12x FY2021 $39.70) | Conservative 2-yr case: +116.3% total (+47.1%/yr CAGR) | At 8.7x FY2021 EPS the 15% hurdle price $457.81 sits at or below the BASE case; FY2021 GAAP earnings per Class B equivalent anchor the valuation. Revenue +21.2% YoY in Q3 FY2023, forward revenues +21.2% (Q3 FY2023 revenue); monitor ENERGY_TRANSITION, EV at subsidiary level.",
+ "sources": [
+  {
+   "id": "BRKH1998",
+   "url": "https://www.berkshirehathaway.com/1998ar/1998ar.pdf",
+   "published": "1999-03-30",
+   "title": "Berkshire Hathaway FY1998 annual report, earnings p. 23, MD&A p. 42 (10-K 0000950150-99-000379)",
+   "accepted_et": "1999-03-30T00:00:00-05:00",
+   "supports": "FY1996 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration."
+  },
+  {
+   "id": "BRKH2000",
+   "url": "https://www.berkshirehathaway.com/2000ar/2000ar.pdf",
+   "published": "2001-03-30",
+   "title": "Berkshire Hathaway FY2000 annual report, earnings p. 25, MD&A p. 46, selected financial data p. 22 (10-K 0000950150-01-000114)",
+   "accepted_et": "2001-03-30T00:00:00-05:00",
+   "supports": "FY1998 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY1996 consolidated revenue, premiums earned, net earnings, investment gains and EPS."
+  },
+  {
+   "id": "BRKH1999",
+   "url": "https://www.berkshirehathaway.com/1999ar/1999ar.pdf",
+   "published": "2000-03-29",
+   "title": "Berkshire Hathaway FY1999 annual report, earnings p. 23, MD&A p. 43 (10-K 0000950150-00-000239)",
+   "accepted_et": "2000-03-29T00:00:00-05:00",
+   "supports": "FY1997 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration."
+  },
+  {
+   "id": "BRKH2001",
+   "url": "https://www.berkshirehathaway.com/2001ar/2001ar.pdf",
+   "published": "2002-04-01",
+   "title": "Berkshire Hathaway FY2001 annual report, earnings p. 23, MD&A p. 47, selected financial data p. 20 (10-K 0000950150-02-000303)",
+   "accepted_et": "2002-03-29T00:00:00-05:00",
+   "supports": "FY1999 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY1997 consolidated revenue, premiums earned, net earnings, investment gains and EPS."
+  },
+  {
+   "id": "BRKH2002",
+   "url": "https://www.berkshirehathaway.com/2002ar/2002ar.pdf",
+   "published": "2003-03-28",
+   "title": "Berkshire Hathaway FY2002 annual report, earnings p. 28, MD&A p. 52, selected financial data p. 24 (10-K 0000950150-03-000377)",
+   "accepted_et": "2003-03-27T17:19:22-05:00",
+   "supports": "FY2000 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY1998 consolidated revenue, premiums earned, net earnings, investment gains and EPS."
+  },
+  {
+   "id": "BRKH2003",
+   "url": "https://www.berkshirehathaway.com/2003ar/2003ar.pdf",
+   "published": "2004-03-15",
+   "title": "Berkshire Hathaway FY2003 annual report, earnings p. 27, MD&A p. 52, selected financial data p. 24 (10-K 0000950150-04-000327)",
+   "accepted_et": "2004-03-12T17:23:17-05:00",
+   "supports": "FY2001 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY1999 consolidated revenue, premiums earned, net earnings, investment gains and EPS."
+  },
+  {
+   "id": "BRKH2004",
+   "url": "https://www.berkshirehathaway.com/2004ar/2004ar.pdf",
+   "published": "2005-03-15",
+   "title": "Berkshire Hathaway FY2004 annual report, earnings p. 30, MD&A p. 57, selected financial data p. 27 (10-K 0000950129-05-002423)",
+   "accepted_et": "2005-03-15T14:59:29-05:00",
+   "supports": "FY2002 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY2000 consolidated revenue, premiums earned, net earnings, investment gains and EPS."
+  },
+  {
+   "id": "BRKH2005",
+   "url": "https://www.berkshirehathaway.com/2005ar/2005ar.pdf",
+   "published": "2006-03-13",
+   "title": "Berkshire Hathaway FY2005 annual report, earnings p. 28, MD&A p. 56, selected financial data p. 55 (10-K 0000950129-06-002521)",
+   "accepted_et": "2006-03-10T19:21:39-05:00",
+   "supports": "FY2003 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY2001 consolidated revenue, premiums earned, net earnings, investment gains and EPS. The attack-loss footnote supports the opening EPS exclusion."
+  },
+  {
+   "id": "BRKH2006",
+   "url": "https://www.berkshirehathaway.com/2006ar/2006ar.pdf",
+   "published": "2007-03-02",
+   "title": "Berkshire Hathaway FY2006 annual report, earnings p. 28, MD&A p. 54, selected financial data p. 53 (10-K 0000950134-07-004573)",
+   "accepted_et": "2007-03-01T16:16:44-05:00",
+   "supports": "FY2004, FY2005, FY2006 average equivalent Class A shares and after-tax insurance results for the initial rule T calibration. Five-year table for FY2002, FY2003, FY2004, FY2005, FY2006 consolidated revenue, premiums earned, net earnings, investment gains and EPS."
+  },
+  {
+   "id": "BRK2015Q4",
+   "title": "Q4 FY2015 results (10-K 0001193125-16-483023)",
+   "url": "https://www.berkshirehathaway.com/2015ar/2015ar.pdf",
+   "published": "2016-02-29",
+   "accepted_et": "2016-02-26T21:02:20-05:00",
+   "pdf_pages": {
+    "earnings": 40,
+    "after_tax_breakdown": 77,
+    "quarterly_data": 76,
+    "selected_data": 36
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 40. After-tax underwriting, investment income and attributable earnings on PDF p. 77. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 84, operating context on PDF p. 26. Q4 revenue on PDF p. 76. Additional revenue comparatives on PDF p. 36."
+  },
+  {
+   "id": "BRK2016Q4",
+   "title": "Q4 FY2016 results (10-K 0001193125-17-056969)",
+   "url": "https://www.berkshirehathaway.com/2016ar/2016ar.pdf",
+   "published": "2017-02-27",
+   "accepted_et": "2017-02-24T21:03:56-05:00",
+   "pdf_pages": {
+    "earnings": 38,
+    "after_tax_breakdown": 80,
+    "quarterly_data": 79,
+    "selected_data": 34
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 38. After-tax underwriting, investment income and attributable earnings on PDF p. 80. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 87, operating context on PDF p. 88. Q4 revenue on PDF p. 79. Additional revenue comparatives on PDF p. 34."
+  },
+  {
+   "id": "BRK2017Q4",
+   "title": "Q4 FY2017 results (10-K 0001193125-18-057033)",
+   "url": "https://www.berkshirehathaway.com/2017ar/2017ar.pdf",
+   "published": "2018-02-26",
+   "accepted_et": "2018-02-26T06:12:56-05:00",
+   "pdf_pages": {
+    "earnings": 96,
+    "after_tax_breakdown": 64,
+    "quarterly_data": 135,
+    "selected_data": 63
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 96. After-tax underwriting, investment income and attributable earnings on PDF p. 64. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 71, operating context on PDF p. 72. Q4 revenue on PDF p. 135. Additional revenue comparatives on PDF p. 63."
+  },
+  {
+   "id": "BRK2018Q4",
+   "title": "Q4 FY2018 results (10-K 0001193125-19-048926)",
+   "url": "https://www.berkshirehathaway.com/2018ar/2018ar.pdf",
+   "published": "2019-02-25",
+   "accepted_et": "2019-02-25T06:20:28-05:00",
+   "pdf_pages": {
+    "earnings": 86,
+    "after_tax_breakdown": 52,
+    "quarterly_data": 128,
+    "selected_data": 51
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 86. After-tax underwriting, investment income and attributable earnings on PDF p. 52. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 59, operating context on PDF p. 60. Q4 revenue on PDF p. 128. Additional revenue comparatives on PDF p. 51."
+  },
+  {
+   "id": "BRK2019Q4",
+   "title": "Q4 FY2019 results (10-K 0001564590-20-005874)",
+   "url": "https://www.berkshirehathaway.com/2019ar/2019ar.pdf",
+   "published": "2020-02-24",
+   "accepted_et": "2020-02-24T06:23:37-05:00",
+   "pdf_pages": {
+    "earnings": 88,
+    "after_tax_breakdown": 52,
+    "quarterly_data": 131,
+    "selected_data": 51
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 88. After-tax underwriting, investment income and attributable earnings on PDF p. 52. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 59, operating context on PDF p. 61. Q4 revenue on PDF p. 131. Additional revenue comparatives on PDF p. 51."
+  },
+  {
+   "id": "BRK2020Q4",
+   "title": "Q4 FY2020 results (10-K 0001564590-21-009611)",
+   "url": "https://www.berkshirehathaway.com/2020ar/2020ar.pdf",
+   "published": "2021-03-01",
+   "accepted_et": "2021-03-01T06:22:33-05:00",
+   "pdf_pages": {
+    "earnings": 92,
+    "after_tax_breakdown": 53,
+    "quarterly_data": 135,
+    "selected_data": 52
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 92. After-tax underwriting, investment income and attributable earnings on PDF p. 53. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 61, operating context on PDF p. 63. Q4 revenue on PDF p. 135. Additional revenue comparatives on PDF p. 52."
+  },
+  {
+   "id": "BRK2021Q4",
+   "title": "Q4 FY2021 results (10-K 0001564590-22-007322)",
+   "url": "https://www.berkshirehathaway.com/2021ar/2021ar.pdf",
+   "published": "2022-02-28",
+   "accepted_et": "2022-02-28T06:04:52-05:00",
+   "pdf_pages": {
+    "earnings": 87,
+    "after_tax_breakdown": 47
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 87. After-tax underwriting, investment income and attributable earnings on PDF p. 47. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 55, operating context on PDF p. 25."
+  },
+  {
+   "id": "BRK2022Q4",
+   "title": "Q4 FY2022 results (10-K 0000950170-23-004451)",
+   "url": "https://www.berkshirehathaway.com/2022ar/2022ar.pdf",
+   "published": "2023-02-27",
+   "accepted_et": "2023-02-27T06:04:49-05:00",
+   "pdf_pages": {
+    "earnings": 88,
+    "after_tax_breakdown": 49
+   },
+   "supports": "Annual and comparative revenue, premiums, Class A EPS and shares on PDF p. 88. After-tax underwriting, investment income and attributable earnings on PDF p. 49. Revenue components, dividend history and annual risk assessment. Group float on PDF p. 57, operating context on PDF p. 26."
+  },
+  {
+   "id": "BRK2023Q1",
+   "title": "Q1 FY2023 results (10-Q 0000950170-23-018438), Item 5 pp. 48–49 (annual revisions)",
+   "url": "https://www.berkshirehathaway.com/qtrly/1stqtr23.pdf",
+   "published": "2023-05-08",
+   "accepted_et": "2023-05-08T06:01:35-04:00",
+   "pdf_pages": {
+    "earnings": 5,
+    "after_tax_breakdown": 29
+   },
+   "supports": "Quarter and comparative revenue, premiums, Class A EPS and shares on PDF p. 5. After-tax underwriting, investment income and attributable earnings on PDF p. 29. Item 5 revises FY2021 and FY2022 premiums, earnings and EPS."
+  },
+  {
+   "id": "BRK2023Q2",
+   "title": "Q2 FY2023 results (10-Q 0000950170-23-038705)",
+   "url": "https://www.berkshirehathaway.com/qtrly/2ndqtr23.pdf",
+   "published": "2023-08-07",
+   "accepted_et": "2023-08-07T06:04:06-04:00",
+   "pdf_pages": {
+    "earnings": 5,
+    "after_tax_breakdown": 32
+   },
+   "supports": "Quarter and comparative revenue, premiums, Class A EPS and shares on PDF p. 5. After-tax underwriting, investment income and attributable earnings on PDF p. 32."
+  },
+  {
+   "id": "BRKR2023Q2",
+   "title": "Q2 FY2023 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/aug0523.pdf",
+   "published": "2023-08-07",
+   "supports": "Q2 operating earnings for FY2023. The release also reports net earnings, insurance underwriting and investment income.",
+   "release_date": "2023-08-05"
+  },
+  {
+   "id": "BRK2023Q3",
+   "title": "Q3 FY2023 results (10-Q 0000950170-23-058993)",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr23.pdf",
+   "published": "2023-11-06",
+   "accepted_et": "2023-11-06T06:05:03-05:00",
+   "pdf_pages": {
+    "earnings": 5,
+    "after_tax_breakdown": 31
+   },
+   "supports": "Quarter and comparative revenue, premiums, Class A EPS and shares on PDF p. 5. After-tax underwriting, investment income and attributable earnings on PDF p. 31. Nine-month comparatives also support the fourth-quarter calculation."
+  },
+  {
+   "id": "BRKR2023Q3",
+   "title": "Q3 FY2023 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/nov0423.pdf",
+   "published": "2023-11-06",
+   "supports": "Q3 operating earnings for FY2023. The release also reports net earnings, insurance underwriting and investment income.",
+   "release_date": "2023-11-04"
+  },
+  {
+   "id": "BRKS",
+   "published": "2010-01-21",
+   "title": "Berkshire Class B split and conversion ratio",
+   "url": "https://www.berkshirehathaway.com/news/jan2010.pdf",
+   "release_date": "2010-01-20",
+   "supports": "Class B split 50 for 1 at the next open. Each A share converts to 1,500 new B shares."
+  },
+  {
+   "id": "BRKR2018Q1",
+   "title": "Q1 FY2018 results (Berkshire news release)",
+   "url": "https://www.berkshirehathaway.com/news/may0518.pdf",
+   "published": "2018-05-07",
+   "supports": "Q1 operating earnings for FY2018. The release also reports net earnings, insurance underwriting and investment income. Unrealized equity gains and losses enter net earnings.",
+   "release_date": "2018-05-05"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-11-07",
+   "title": "Daily BRK.B and S&P 500 prices through the as-of date",
+   "url": "https://finance.yahoo.com/quote/BRK-B/history",
+   "supports": "Class B close $346.17 in as-traded units, 10-yr ex-FY17 ex-FY22 P/E range, 52-week range, volatility and beta"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-18"
+}

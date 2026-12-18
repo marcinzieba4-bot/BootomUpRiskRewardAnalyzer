@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AWK  ·  American Water Works Company, Inc.  ·  $169.87  ·  RETROSPECTIVE as of 2022-04-08
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.80  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2022-04-08; latest print Q4 2021 (2022-02-17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Regulated Businesses      $   3.473  $ 3.473  $ 3.728    +0.000    +0.255
+    +4.0% revenues in FY2021
+  Market-Based Businesses   $   0.575  $ 0.575  $ 0.618    +0.000    +0.043
+    +4.3% revenues in FY2021
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   4.048  $ 4.048  $ 4.346    +0.000    +0.298
+  FY2022E = FY21 $3.930B × (1 + 3.0%: no FY22 revenue guide in numbers, Q4 2021 operating revenues as reported, applied to the year); split pro rata to FY2021 operating revenues by segment (AW102's MD&A tables; before inter-segment eliminations)
+  Q4 2021 (2022-02-17): operating revenues $0.951B +3.0%; O&M gap +11.4pp, interest gap -3.0pp;
+  operating margin ex impairment 23.13% (-536.0bp); pre-tax margin ex impairment 94.01% (+7439.6bp); EPS $3.55 vs $0.80 (GAAP diluted EPS (the release's statement; no adjusted figure for the quarter))
+  Activity: operating revenues $951.0M vs $923.0M; operation and maintenance $491.0M vs $429.0M; impairment charge $0.0M vs $0.0M; interest, net $99.0M vs $99.0M; income (loss) before income taxes $894.0M vs $181.0M; GAAP diluted EPS 3.55 vs 0.80
+  FY22: EPS guide $4.39-$4.49 (AW103, 2022-02-17: 'The Company affirms its 2022 earnings guidance range of $4.39 to $4.49 per share.'; a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)); no revenue or margin guide in numbers (BASE takes Q4 2021 operating revenue growth as reported)
+
+  FY2022E EPS check:  $4.048B × 41.7% pre-tax × (1−23.0%) ÷ 0.182B  =  $7.15  (FY2022E: the guide's midpoint $4.44 ($4.39-$4.49, AW103, 2022-02-17))
+  FY2024E BEAR check: $4.048B × 41.7% ÷ 0.183B  =  $7.11  (scenario $4.44)
+  FY2024E BULL check: $4.346B × 42.1% ÷ 0.183B  =  $7.71  (scenario $5.19)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth           -10.0%   ≥-2.0%    ≥6.0%    ≥7.0%     +3.0%  ◦ BASE  ██░░
+  O&M growth less revenue growth     +2.0pp   ≤1.0pp   ≤0.0pp  ≤-4.0pp   +11.4pp  ⚠ BEAR  █░░░
+  Op. margin ex impairment change   -420.0bp  ≥-200.0bp  ≥20.0bp  ≥180.0bp  -536.0bp  ⚠ BEAR  █░░░
+  Interest growth less revenue      +11.0pp   ≤8.0pp   ≤5.0pp  ≤-28.0pp    -3.0pp  ▲ BULL  ███░
+  Pre-tax margin ex imp. change     -630.0bp  ≥-260.0bp  ≥120.0bp  ≥610.0bp  +7439.6bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $170 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.97  →  Gap -1.80  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 operating revenues +4.1%; Q4 operating revenues +3.0%, operating margin ex impairment 23.1%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 38.3x FY22E vs a 25.6x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY22 revenue guide in numbers, Q4 2021 operating revenues as reported +3% vs a 4.5% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  Cash and cash equivalents $0.116B (Q4 2021 release), dividend $2.41 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Operating revenue growth             +3.0%    -10.0%  -13.0%  Rate relief stalls and wet weather cu…
+  O&M growth less revenue growth     +11.4pp    +2.0pp  -9.4pp  Costs outrun rates: regulatory lag
+  Op. margin ex impairment change   -536.0bp  -420.0bp  +116.0bp  Rate cases fall short of costs
+  Interest growth less revenue        -3.0pp   +11.0pp  +14.0pp  Debt-funded capex outruns rate base r…
+  Pre-tax margin ex imp. change     +7439.6bp  -630.0bp  -8069.6bp  Costs and interest outrun rate relief
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a reg…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$95  (model)  /  $80 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: operating revenue growth went from +1.2% (Q3 2021) to +3.0% (Q4 2021);
+  the bear case needs the O&M gap (+11.4pp now) and the pre-tax
+  margin ex impairment (+7440bp now) to give way as well. Rate cases set revenue, weather sets usage, and the goodwill
+  left from RWE's 2003 purchase can be written down again.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.44  (FY2022E: the guide's midpoint $4.44 ($4.39-$4.49, AW103, 2022-02-17))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2012 15.7x, 2013 16.9x, 2014 16.9x, 2015 18.4x, 2016 20.9x, 2017 23.3x, 2018 23.0x, 2019 24.6x, 2020 24.8x, 2021 31.1x, 2022 32.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $102/share
+  Current $170 vs Updated EPP $102:  +66%  ⚠ far above floor — large drawdown room
+  Bear $80 vs Updated EPP $102:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Operating revenue growth                    -2.0       -5.0   BASE floor (vs +3 now)
+  O&M growth less revenue growth               1.0      -10.4   BASE floor (vs +11 now)
+  Op. margin ex impairment change           -200.0     +336.0   BASE floor (vs -536 now)
+  Interest growth less revenue                 8.0      +11.0   BASE floor (vs -3 now)
+  Pre-tax margin ex imp. change             -260.0    -7699.6   BASE floor (vs +7440 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.44 × (1+0.7%)² = $4.51
+  At 25x P/E (conservative):  $113/share
+  + Cumul. dividends (2yr):  +$4.96/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $113  (▼57 from $170)
+  Conservative total return:  -31% over 2yr  = -15%/yr
+
+  0.7% EPS growth is what is left once the premium multiple (38.3x)
+  mean-reverts to 25x. Breakeven at 25x needs FY2024E EPS of $6.60,
+  i.e. 21.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $144.20  –  $189.65  (at 56th pct of range)
+  Annual dividend:      $2.41/share  (yield 1.4%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.40
+  1-sigma range (1yr):  $136  –  $204  ($170 ± 20%)
+  2-sigma range (1yr):  $102  –  $238
+  ────────────────────────────────────────────────────────────
+  Bear $80 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A regulated water and wastewater utility with a 0.4 beta: the stock is +16% off its February
+  low while operating revenue growth went from +1.2% (Q3 2021) to +3.0% (Q4 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.44  18.0x  $     80    16.3%      1.2%   +15.0pp  EPS +0.0%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        4.69  25.6x  $    120    56.8%      4.3%   +52.5pp  EPS +2.7%/yr (Q4 operating revenues + margin + buyback); P/E at its 10-yr median
+  BULL        5.19  32.3x  $    168    22.7%     15.0%    +7.7pp  EPS +8.1%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.30  37.4x  $    198     4.3%     79.5%   -75.2pp  EPS +9.3%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $128  /  Market EV: $189  /  Current: $170
+  Conservative EV (2yr, ④): $113 + $4.96 divs = $118 total value
+  Downside (→ Bear $80): 52.9%   Upside (→ Bull $168): -1.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $170 the market needs $225 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.97: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +66%    -1.80  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.39x     +66%    -1.78  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +66%    -1.78  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         28.07x     +66%    -1.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +66%    -1.96  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +66%    -1.50  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +47%    -1.80  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +66%    -1.80  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q1 2022 release — the next read on operating revenues (+3.0% now) and the O&M gap (+11.4pp now)
+  (2) Margins ex impairment — operating -536.0bp and pre-tax +7439.6bp in Q4 2021: rate relief, weather, costs and interest
+  (3) The FY22 outlook — no FY22 revenue guide in numbers, Q4 2021 operating revenues as reported
+  (4) Rate relief against costs — O&M +11.4pp and interest -3.0pp against revenue growth in Q4 2021: the regulatory lag
+  (5) Capital return at 38x — a $2.41 dividend a year; no share repurchases; new shares reach BASE through the diluted share count: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $102  |  ADD below ~$102  |  TRIM above $168
+════════════════════════════════════════════════════════════════════════
+

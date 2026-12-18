@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PG",
+ "company": "The Procter & Gamble Company",
+ "as_of": "2008-05-16",
+ "price_date": "2008-05-16",
+ "price": 66.75,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded consumer products signals with P&G's rule-T thresholds; fiscal year ends June 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a consumer products company and rely on continued global demand for our brands and products.' 'Our market environment is highly competitive, with global, regional and local competitors.' (the FY2007 10-K; no 10-K of FY2007-FY2009 calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not P&G's business (a consumer products company), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a consumer products company and rely on continued global demand for our brands and products.' 'Our market environment is highly competitive, with global, regional and local competitors.' (the FY2007 10-K; no 10-K of FY2007-FY2009 calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not P&G's business (a consumer products company), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.30x; -4% to EPP floor; model-vs-market gap +0.80; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.3,
+  "ratio_b_fmt": "0.30x",
+  "epp": 69.8,
+  "epp_gap_pct": -4.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.194,
+  "adj_composite": 2.544,
+  "market_composite": 1.74,
+  "adj_gap": 0.8,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 38.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.16,
+    "pe": 20.2,
+    "price": 44,
+    "desc": "EPS -21.4%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.85,
+    "pe": 24.4,
+    "price": 94,
+    "desc": "EPS +5.1%/yr (Q4 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.31,
+    "pe": 32.9,
+    "price": 142,
+    "desc": "EPS +11.1%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.45,
+    "pe": 38.4,
+    "price": 248,
+    "desc": "EPS +35.9%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.67,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -16.8,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -4.4,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PG (retrospective, 2008-05-16) ◉ BUY — Ratio B 0.30x (34.1% downside to Bear $44 / +112.7% upside to Bull $142) | Adj composite 2.54 vs market 1.74: gap +0.80 [UNDERVALUED] | -4% above the EPP floor $70 (20x FY08E $3.49) | Conservative 2-yr case: +38.2% total (+19.1%/yr) | At 19.1x FY08E the 15% hurdle price $88 sits at or below the BASE case; organic sales +5.0% and organic volume +5.0% in Q3 FY08, forward revenues +4-6% (Q4 FY08 organic sales guide); no disruption theme in the registry is live for a consumer products company on this date.",
+ "sources": [
+  {
+   "id": "PG8",
+   "published": "2007-08-29",
+   "filed": "accepted 2007-08-28 16:38 ET, after the close: counts from 2007-08-29",
+   "title": "P&G FY2007 10-K (Exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000095015207007152/0000950152-07-007152.txt",
+   "supports": "the eleven-year financial summary, the statements of earnings and cash flows and the EPS note; history vintage"
+  },
+  {
+   "id": "PG11",
+   "published": "2007-08-03",
+   "filed": "accepted 2007-08-03 08:41 ET, before the open",
+   "title": "P&G Q4 FY07 results (April - June 2007; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042407000131/0000080424-07-000131.txt",
+   "supports": "Q4 FY07: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year; the guidance paragraphs"
+  },
+  {
+   "id": "PG12",
+   "published": "2007-10-31",
+   "filed": "accepted 2007-10-30 16:40 ET, after the close: counts from 2007-10-31",
+   "title": "P&G Q1 FY08 results (July - September 2007; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042407000235/0000080424-07-000235.txt",
+   "supports": "Q1 FY08: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG13",
+   "published": "2008-02-01",
+   "filed": "accepted 2008-01-31 19:44 ET, after the close: counts from 2008-02-01",
+   "title": "P&G Q2 FY08 results (October - December 2007; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042408000033/0000080424-08-000033.txt",
+   "supports": "Q2 FY08: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG14",
+   "published": "2008-04-30",
+   "filed": "accepted 2008-04-30 07:58 ET, before the open",
+   "title": "P&G Q3 FY08 results (January - March 2008; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042408000049/0000080424-08-000049.txt",
+   "supports": "Q3 FY08: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG26",
+   "published": "2008-04-09",
+   "filed": "accepted 2008-04-08 16:44 ET, after the close: counts from 2008-04-09",
+   "title": "P&G 8-K: quarterly dividend declaration (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042408000043/0000080424-08-000043.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-05-16",
+   "title": "Yahoo Finance daily prices, The Procter & Gamble Company common stock (NYSE: PG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PG/history",
+   "supports": "close $66.75 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-05-18 (on today's share basis, after the 2004 two-for-one split, as every per-share figure is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

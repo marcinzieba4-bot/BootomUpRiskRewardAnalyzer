@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AWK  ·  American Water Works Company, Inc.  ·  $149.60  ·  RETROSPECTIVE as of 2026-11-13
+  Signal: ◉ BUY   Ratio B: 0.14x   Adj gap: -0.02  [FAIRLY VALUED]
+  Point-in-time: 15 sources, latest published 2026-11-13; latest print Q3 2026 (2026-10-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Regulated Businesses      $   4.913  $ 4.913  $ 5.421    +0.000    +0.508
+    +9.9% revenues in FY2025
+  Other                     $   0.437  $ 0.437  $ 0.482    +0.000    +0.045
+    +7.5% revenues in FY2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   5.350  $ 5.350  $ 5.903    +0.000    +0.553
+  FY2026E = FY25 $5.140B × (1 + 4.1%: no FY26 revenue guide in numbers, Q3 2026 operating revenues as reported, applied to the year); split pro rata to FY2025 operating revenues by segment (AW123's MD&A tables; before inter-segment eliminations)
+  Q3 2026 (2026-10-29): operating revenues $1.510B +4.1%; O&M gap -2.5pp, interest gap +17.4pp;
+  operating margin ex impairment 42.45% (+13.5bp); pre-tax margin ex impairment 33.05% (-99.9bp); EPS $1.94 vs $1.94 (GAAP diluted EPS (the release's statement; its adjusted figure, where it prints one, also removes a recurring item: the weather estimate or the incremental interest on the amended HOS seller note))
+  Activity: operating revenues $1,510.0M vs $1,451.0M; operation and maintenance $531.0M vs $523.0M; impairment charge $0.0M vs $0.0M; interest, net $164.0M vs $135.0M; income (loss) before income taxes $499.0M vs $494.0M; GAAP diluted EPS 1.94 vs 1.94
+  FY26: EPS guide $6.02-$6.12 (AW122, 2025-10-30: 'Initiating 2026 earnings per share guidance range of $6.02 to $6.12'; FY2026: the year after the current one (FY2025 stays current until its Q4 release adds it to the history): no field before then; it assumes the HOS note repaid around the year-end and excludes only the transaction expenses of the proposed merger (a listed one-off: the ACN rule)); then $6.02-$6.12, the range standing: 'The company affirms its 2026 adjusted EPS guidance range of $6.02 to $6.12 (non-GAAP)' (AW124, 2026-02-19; no field: the company's adjusted range leaves out, besides the merger's transaction costs (a listed one-off) and weather (the normal-weather assumption), the incremental interest on the amended HOS seller note up to its repayment on 2026-02-13, an item read as recurring in 2024-2025, and no GAAP range is given; the FY2026 range of the Q3 2025 release, which assumed the note repaid around the year-end and excludes only the merger's transaction costs, stands (the 2020 reading; the TMO, MMM and LLY adjusted-only rule)); then $6.02-$6.12, the range standing: '2026 earnings per share guidance range of $6.02 to $6.12 affirmed' (AW125, 2026-04-30; no field: the company's adjusted range leaves out, besides the merger's transaction costs (a listed one-off) and weather (the normal-weather assumption), the incremental interest on the amended HOS seller note up to its repayment on 2026-02-13, an item read as recurring in 2024-2025, and no GAAP range is given; the FY2026 range of the Q3 2025 release, which assumed the note repaid around the year-end and excludes only the merger's transaction costs, stands (the 2020 reading; the TMO, MMM and LLY adjusted-only rule)); then $6.02-$6.12, the range standing: '2026 earnings per share guidance range of $6.02 to $6.12 affirmed; long-term targets affirmed' (AW126, 2026-07-30; no field: the company's adjusted range leaves out, besides the merger's transaction costs (a listed one-off) and weather (the normal-weather assumption), the incremental interest on the amended HOS seller note up to its repayment on 2026-02-13, an item read as recurring in 2024-2025, and no GAAP range is given; the FY2026 range of the Q3 2025 release, which assumed the note repaid around the year-end and excludes only the merger's transaction costs, stands (the 2020 reading; the TMO, MMM and LLY adjusted-only rule)); then $6.07-$6.12, the range standing: '2026 adjusted earnings per share (EPS) guidance range is narrowed to $6.07 to $6.12 from $6.02 to $6.12' (AW127, 2026-10-29; no field: the company's adjusted range leaves out, besides the merger's transaction costs (a listed one-off) and weather (the normal-weather assumption), the incremental interest on the amended HOS seller note up to its repayment on 2026-02-13, an item read as recurring in 2024-2025, and no GAAP range is given; the FY2026 range of the Q3 2025 release, which assumed the note repaid around the year-end and excludes only the merger's transaction costs, stands (the 2020 reading; the TMO, MMM and LLY adjusted-only rule)); no revenue or margin guide in numbers (BASE takes Q3 2026 operating revenue growth as reported)
+
+  FY2026E EPS check:  $5.350B × 27.7% pre-tax × (1−21.9%) ÷ 0.199B  =  $5.81  (FY2026E: the guide's midpoint $6.07 ($6.02-$6.12, AW122, 2025-10-30) (later words and adjusted-only ranges with no field keep the range))
+  FY2028E BEAR check: $5.350B × 27.7% ÷ 0.203B  =  $5.70  (scenario $6.07)
+  FY2028E BULL check: $5.903B × 28.1% ÷ 0.203B  =  $6.38  (scenario $7.10)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth           -10.0%   ≥-2.0%    ≥6.0%    ≥7.0%     +4.1%  ◦ BASE  ██░░
+  O&M growth less revenue growth     +2.0pp   ≤1.0pp   ≤0.0pp  ≤-4.0pp    -2.5pp  ▲ BULL  ███░
+  Op. margin ex impairment change   -420.0bp  ≥-200.0bp  ≥20.0bp  ≥180.0bp   +13.5bp  ◦ BASE  ██░░
+  Interest growth less revenue      +11.0pp   ≤8.0pp   ≤5.0pp  ≤-28.0pp   +17.4pp  ⚠ BEAR  █░░░
+  Pre-tax margin ex imp. change     -630.0bp  ≥-260.0bp  ≥120.0bp  ≥610.0bp   -99.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.05 / 4.00
+  Market composite:   2.29 / 4.00  (back-solved from $150 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.27  →  Gap -0.02  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 operating revenues +9.7%; Q3 operating revenues +4.1%, operating margin ex impairment 42.5%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 24.6x FY26E vs a 27.3x 10-yr median (25th percentile of its own range)  (+0.42 × 25%  =  +0.105)
+    -  Growth vs own history: no FY26 revenue guide in numbers, Q3 2026 operating revenues as reported +4.1% vs a 4.6% 9-yr median  (-0.05 × 20%  =  -0.010)
+    +  Cash and cash equivalents $0.121B (Q3 2026 release), dividend $3.58 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Operating revenue growth             +4.1%    -10.0%  -14.1%  Rate relief stalls and wet weather cu…
+  O&M growth less revenue growth      -2.5pp    +2.0pp  +4.5pp  Costs outrun rates: regulatory lag
+  Op. margin ex impairment change    +13.5bp  -420.0bp  -433.5bp  Rate cases fall short of costs
+  Interest growth less revenue       +17.4pp   +11.0pp  -6.4pp  Debt-funded capex outruns rate base r…
+  Pre-tax margin ex imp. change      -99.9bp  -630.0bp  -530.1bp  Costs and interest outrun rate relief
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a reg…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$152  (model)  /  $137 (defined)
+  Bear probability (proxy model):  17.0%
+
+  KEY TRIGGER: operating revenue growth went from +6.2% (Q2 2026) to +4.1% (Q3 2026);
+  the bear case needs the O&M gap (-2.5pp now) and the pre-tax
+  margin ex impairment (-100bp now) to give way as well. Rate cases set revenue, weather sets usage, and the goodwill
+  left from RWE's 2003 purchase can be written down again.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.07  (FY2026E: the guide's midpoint $6.07 ($6.02-$6.12, AW122, 2025-10-30) (later words and adjusted-only ranges with no field keep the range))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2016 24.9x, 2017 23.3x, 2018 23.0x, 2019 24.6x, 2020 24.8x, 2021 31.1x, 2022 27.9x, 2023 23.6x, 2024 21.1x, 2025 21.1x, 2026 20.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $140/share
+  Current $150 vs Updated EPP $140:  +7%  moderate distance to floor
+  Bear $137 vs Updated EPP $140:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Operating revenue growth                    -2.0       -6.1   BASE floor (vs +4 now)
+  O&M growth less revenue growth               1.0       +3.5   BASE floor (vs -2 now)
+  Op. margin ex impairment change           -200.0     -213.5   BASE floor (vs +14 now)
+  Interest growth less revenue                 8.0       -9.4   BASE floor (vs +17 now)
+  Pre-tax margin ex imp. change             -260.0     -160.1   BASE floor (vs -100 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.07 × (1+1.2%)² = $6.21
+  At 27x P/E (conservative):  $168/share
+  + Cumul. dividends (2yr):  +$7.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $168  (▲18 from $150)
+  Conservative total return:  +17% over 2yr  = +9%/yr
+
+  At 24.6x the multiple is already near its 27x median, so the conservative
+  case is a growth question: breakeven at 27x needs FY2028E EPS of $5.27,
+  i.e. -6.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $120.57  –  $153.69  (at 88th pct of range)
+  Annual dividend:      $3.58/share  (yield 2.4%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: -0.46
+  1-sigma range (1yr):  $116  –  $183  ($150 ± 22%)
+  2-sigma range (1yr):  $83  –  $216
+  ────────────────────────────────────────────────────────────
+  Bear $137 requires:  ~0.4σ price move  (within normal vol range)
+  A regulated water and wastewater utility with a -0.5 beta: the stock is +24% off its June
+  low while operating revenue growth went from +6.2% (Q2 2026) to +4.1% (Q3 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.07  22.5x  $    137    17.0%     13.1%    +3.8pp  EPS +0.0%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        6.46  27.3x  $    176    59.2%     45.8%   +13.4pp  EPS +3.2%/yr (Q3 operating revenues + margin + buyback); P/E at its 10-yr median
+  BULL        7.10  33.4x  $    237    20.0%     34.5%   -14.5pp  EPS +8.1%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.25  37.3x  $    270     3.8%      6.5%    -2.7pp  EPS +9.3%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $185  /  Market EV: $198  /  Current: $150
+  Conservative EV (2yr, ④): $168 + $7.37 divs = $175 total value
+  Downside (→ Bear $137): 8.4%   Upside (→ Bull $237): 58.4%   Ratio B 0.14x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $150 the market needs $198 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.29 against a model
+  read of 2.27: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.14x      +7%    -0.02  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x      +7%    +0.62  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.40x      +7%    -0.74  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.09x      +7%    +0.09  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.21x      +7%    -0.11  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.14x      +7%    +0.28  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.14x      -5%    +0.18  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.14x      +7%    +0.34  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q4 2026 release — the next read on operating revenues (+4.1% now) and the O&M gap (-2.5pp now)
+  (2) Margins ex impairment — operating +13.5bp and pre-tax -99.9bp in Q3 2026: rate relief, weather, costs and interest
+  (3) The FY26 outlook — no FY26 revenue guide in numbers, Q3 2026 operating revenues as reported
+  (4) Rate relief against costs — O&M -2.5pp and interest +17.4pp against revenue growth in Q3 2026: the regulatory lag
+  (5) Capital return at 25x — a $3.58 dividend a year; no share repurchases; new shares reach BASE through the diluted share count: management's own read of the multiple
+  ◉ BUY  |  EPP floor $140  |  ADD below ~$150  |  TRIM above $237
+════════════════════════════════════════════════════════════════════════
+

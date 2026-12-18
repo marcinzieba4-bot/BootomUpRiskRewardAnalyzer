@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBM  ·  International Business Machines Corporation  ·  $204.51  ·  RETROSPECTIVE as of 2013-05-03
+  Signal: ◉ BUY   Ratio B: 0.42x   Adj gap: -0.66  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2013-05-03; latest print Q1 2013 (2013-04-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Technology Servic  $    39.2  $  39.2  $  40.7      +0.0      +1.5
+    -1.6% revenues in FY12
+  Global Business Services  $    18.1  $  18.1  $  18.8      +0.0      +0.7
+    -3.7% revenues in FY12
+  Systems and Technology    $    17.2  $  17.2  $  17.9      +0.0      +0.7
+    -6.9% revenues in FY12
+  Software                  $    24.8  $  24.8  $  25.7      +0.0      +0.9
+    +2.0% revenues in FY12
+  Global Financing          $     2.0  $   2.0  $   2.0      +0.0      +0.0
+    -4.2% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   101.3  $ 101.3  $ 105.1      +0.0      +3.8
+  FY2013E = FY12 $104.51B × (1 − 3.0%: no FY13 revenue guide, Q1 2013 revenue growth adjusting for currency, applied to the year (no FY13 revenue guide)); split pro rata to FY12 segment revenues (the 10-K's segment table)
+  Q1 2013 (2013-04-19): revenue $23.41B -5.1% (-3% adjusting for currency); Global Services -4.0%, Software -0.5%;
+  gross margin 45.62% (+56.0bp); pre-tax margin 15.40% (-15.0bp); EPS $2.70 vs $2.61
+  Activity: revenue $23,408M vs $24,673M a year earlier (-5% as reported, -3% adjusting for currency, the release); Global Services (Global Technology Services plus Global Business Services) $14,089M vs $14,672M; Software $5,572M vs $5,600M; gross margin 45.62% (+56bp), income before income taxes $3,606M, a 15.40% pre-tax margin (-15bp); EPS diluted $2.70 vs $2.61
+  FY13: no revenue or margin guide (BASE takes Q1 2013 revenue growth adjusting for currency, -3%: 'Total revenues for the first quarter of 2013 of $23.4 billion were down 5 percent (down 3 percent, adjusting for currency)'); no numeric EPS range for the year (FY12's $14.37 stands); shown only: 'IBM is reiterating its expectation for full-year 2013 GAAP diluted earnings per share of at least $15.53' (Q1 2013 release, a one-sided bound)
+
+  FY2013E EPS check:  $101.3B × 21.0% pre-tax × (1−24.2%) ÷ 1.124B  =  $14.32  (FY2013E: no numeric EPS range for the year in scope, FY12's $14.37 stands (the rollover rule); the Q1 2013 release's 'at least $15.53' is a one-sided bound, shown only)
+  FY2015E BEAR check: $101.3B × 21.0% ÷ 1.020B  =  $15.78  (scenario $14.37)
+  FY2015E BULL check: $105.1B × 21.4% ÷ 1.020B  =  $16.69  (scenario $19.36)
+  Every 1pp of pre-tax margin ≈ $0.68 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global Services revenue growth      -3.0%    ≥2.0%    ≥7.0%   ≥17.0%     -4.0%  ⚠ BEAR  █░░░
+  Software revenue growth             -9.0%   ≥-2.0%    ≥5.0%    ≥9.0%     -0.5%  ◦ BASE  ██░░
+  Revenue growth                     -13.0%   ≥-5.0%    ≥2.0%   ≥10.0%     -5.1%  ⚠ BEAR  █░░░
+  Gross margin change               -260.0bp  ≥-130.0bp   ≥0.0bp  ≥310.0bp   +56.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -950.0bp  ≥-450.0bp  ≥40.0bp  ≥290.0bp   -15.0bp  ◦ BASE  ██░░
+  Offshore: net effect on services   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.45 / 4.00  (back-solved from $205 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj +0.00  →  Adj composite 1.79  →  Gap -0.66  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenue -2.3%; Q1 Global Services revenue -4.0%, Software -0.5%, gross margin 45.62% (+56bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.2x FY13E vs a 13.8x 10-yr median (59th percentile of its own range)  (-0.15 × 25%  =  -0.037)
+    -  Growth vs own history: no FY13 revenue guide, Q1 2013 revenue growth adjusting for currency -3% vs a 4.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY12 free cash flow $14.87B, dividend $3.80 a year, common stock repurchases $11,995M in 2012 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+    +  the global delivery model among IBM's services advantages: IBM runs global delivery itself  (+0.20 × 10%  =  +0.020)
+    -  India-based service providers named among the services competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global Services revenue growth       -4.0%     -3.0%   +1.0%  Outsourcing and consulting demand falls
+  Software revenue growth              -0.5%     -9.0%   -8.5%  License and middleware spending falls
+  Revenue growth                       -5.1%    -13.0%   -7.9%  IT spending and the dollar both turn …
+  Gross margin change                +56.0bp  -260.0bp  -316.0bp  Mix shifts back to hardware and price…
+  Pre-tax margin change              -15.0bp  -950.0bp  -935.0bp  Charges and pension costs as revenue …
+  Offshore: net effect on services    +2.0/4    +1.0/4  -1.0/4  Indian providers take infrastructure …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$180  (model)  /  $158 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: Global Services revenue growth went from -2.1% (Q4 2012) to -4.0% (Q1 2013);
+  the bear case needs Software (-0.5% now) and revenue
+  (-5.1% now) to give way as well. Services and software annuities carry most of the profit, hardware and
+  transactional software the cycle; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $14.37  (FY2013E: no numeric EPS range for the year in scope, FY12's $14.37 stands (the rollover rule); the Q1 2013 release's 'at least $15.53' is a one-sided bound, shown only)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2003 21.2x, 2004 18.7x, 2005 14.7x, 2006 12.2x, 2007 12.7x, 2008 8.1x, 2009 8.2x, 2010 10.6x, 2011 11.3x, 2012 12.5x, 2013 13.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $172/share
+  Current $205 vs Updated EPP $172:  +19%  moderate distance to floor
+  Bear $158 vs Updated EPP $172:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global Services revenue growth               2.0       +6.0   BASE floor (vs -4 now)
+  Software revenue growth                     -2.0       -1.5   BASE floor (vs -0 now)
+  Revenue growth                              -5.0       +0.1   BASE floor (vs -5 now)
+  Gross margin change                       -130.0     -186.0   BASE floor (vs +56 now)
+  Pre-tax margin change                     -450.0     -435.0   BASE floor (vs -15 now)
+  Offshore: net effect on services             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $14.37 × (1+0.0%)² = $14.37
+  At 13x P/E (conservative):  $187/share
+  + Cumul. dividends (2yr):  +$7.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $187  (▼18 from $205)
+  Conservative total return:  -5% over 2yr  = -2%/yr
+
+  At 14.2x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2015E EPS of $15.13,
+  i.e. 2.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $181.85  –  $215.90  (at 67th pct of range)
+  Annual dividend:      $3.80/share  (yield 1.9%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $166  –  $243  ($205 ± 19%)
+  2-sigma range (1yr):  $128  –  $281
+  ────────────────────────────────────────────────────────────
+  Bear $158 requires:  ~1.2σ price move  (within normal vol range)
+  An IT services, software and systems company with a 0.8 beta: the stock is +12% off its July
+  low while Global Services revenue growth went from -2.1% (Q4 2012) to -4.0% (Q1 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       14.37  11.0x  $    158    29.4%     10.2%   +19.2pp  EPS +0.0%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE       14.87  13.8x  $    205    52.7%     35.5%   +17.1pp  EPS +1.7%/yr (Q1 revenue @CC + margin + buyback); P/E at its 10-yr median
+  BULL       19.36  16.2x  $    314    15.1%     45.6%   -30.6pp  EPS +16.1%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.12  21.2x  $    448     2.9%      8.6%    -5.8pp  EPS +21.2%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $215  /  Market EV: $271  /  Current: $205
+  Conservative EV (2yr, ④): $187 + $7.83 divs = $195 total value
+  Downside (→ Bear $158): 22.7%   Upside (→ Bull $314): 53.5%   Ratio B 0.42x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $205 the market needs $270 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.45 against a model
+  read of 1.79: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.42x     +19%    -0.66  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.11x     +19%    -0.22  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.95x     +19%    -1.27  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.35x     +19%    -0.59  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.52x     +19%    -0.73  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.42x     +19%    -0.36  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.42x      -5%    -0.46  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.42x     +19%    -0.46  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (mid-July) — the next read on Global Services (-4.0% now) and Software (-0.5% now) revenue
+  (2) Margins — gross +56.0bp and pre-tax -15.0bp in Q1 2013: the mix, productivity and currency
+  (3) The FY13 outlook — IBM guides EPS as 'at least' a figure, a one-sided bound: FY12's $14.37 stands; no revenue or margin guide
+  (4) Free cash flow — FY12 net cash provided by operating activities $19,586M less payments for property, plant and equipment $4,082M and investment in software $635M (the statement of cash flows)
+  (5) Capital return at 14x — common stock repurchases $11,995M in 2012 (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $172  |  ADD below ~$174  |  TRIM above $314
+════════════════════════════════════════════════════════════════════════
+

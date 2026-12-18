@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCG  ·  PG&E Corporation  ·  $17.82  ·  RETROSPECTIVE as of 2023-07-14
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.26  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2023-07-14; latest print Q1 2023 (May 4)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric                  $    16.1  $  16.1  $  17.4      +0.0      +1.3
+    -0.5% revenues in FY22
+  Natural gas               $     7.1  $   7.1  $   7.6      +0.0      +0.5
+    +20.1% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    23.2  $  23.2  $  25.0      +0.0      +1.8
+  FY2023E = FY22 $21.68B × (1 + 7.1%: no FY23 revenue guide in numbers, Q1 2023 revenue as reported, applied to the year (no FY23 revenue guide)); split pro rata to FY22 operating revenues by line (the statement of income)
+  Q1 2023 (May 4): revenues $6.21B +7.1%; Utility earnings n/r, electric revenues -0.9%;
+  operating margin 10.13% (+89.0bp); pre-tax margin 3.61% (-112.0bp); EPS from operations $0.27 vs $0.22
+  Activity: total operating revenues $6,209M vs $5,798M a year earlier; Pacific Gas and Electric Company earnings from operations not reported (the release reconciles PG&E Corporation's only, from Q1 2013): n/r; electric operating revenues $4,119M vs $4,158M; operating income $629M, income before income taxes $224M; the release's statement of income prints no dividend row (dividends suspended from the fourth quarter of 2017); EPS GAAP net $0.27 vs $0.22 (non-GAAP core earnings $0.29 vs $0.30, which exclude the amortization of the Wildfire Fund contribution, a recurring expense, so GAAP is used); non-core items excluded from non-GAAP core earnings: Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Fire Victim Trust tax benefit net of securitization, Investigation remedies, Prior period net regulatory impact, Strategic repositioning costs, Wildfire-related costs, net of insurance
+  FY23: no revenue or margin guide in numbers (BASE takes Q1 2023 revenue growth as reported); GAAP EPS $1.065 from the Q1 2023 release: 'PG&E Corporation is updating 2023 GAAP earnings guidance in the range of $1.00 to $1.13 per diluted share.'; shown only: 'The guidance range for projected 2023 non-GAAP core earnings is reaffirmed at $1.19 to $1.23 per diluted share.' (Q1 2023 release, non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life))
+
+  FY2023E EPS check:  $23.2B × 2.2% pre-tax × (1−-281.1%) ÷ 2.132B  =  $0.91  (FY2023E: GAAP EPS guide, the Q1 2023 release's GAAP EPS range $1.00 to $1.13, midpoint = $1.065 (GAAP diluted EPS, which includes the year's estimated non-core items (Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Fire Victim Trust tax benefit net of securitization, Investigation remedies, Prior period net regulatory impact, Strategic repositioning costs, Wildfire-related costs, net of insurance); the company's non-GAAP core range also excludes the amortization of the Wildfire Fund contribution, a recurring expense); the Q1 2023 release's non-GAAP core $1.19-1.23 is non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life), so it is shown only)
+  FY2025E BEAR check: $23.2B × 2.2% ÷ 2.868B  =  $0.68  (scenario $0.85)
+  FY2025E BULL check: $25.0B × 2.6% ÷ 2.868B  =  $0.86  (scenario $0.88)
+  Every 1pp of pre-tax margin ≈ $0.41 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility earnings growth           -1123.0%  ≥-560.0%    ≥4.0%  ≥340.0%       n/r  ◦ BASE  ██░░
+  Electric revenue growth            -17.0%   ≥-7.0%    ≥2.0%   ≥12.0%     -0.9%  ◦ BASE  ██░░
+  Revenue growth                     -16.0%   ≥-5.0%    ≥6.0%   ≥59.0%     +7.1%  ▲ BULL  ███░
+  Operating margin change           -14390.0bp  ≥-7420.0bp  ≥-450.0bp  ≥7780.0bp   +89.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                 -125.0%  ≥-57.0%   ≥10.0%   ≥60.0%    +22.7%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $18 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.51  →  Gap -1.26  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenues +5.0%; Q1 Utility earnings from operations n/r (not reported from Q1 2013), operating margin 10.13% (+89bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.7x FY23E vs a 14.9x 10-yr ex-FY20 ex-FY21 median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    +  Growth vs own history: no FY23 revenue guide in numbers, Q1 2023 revenue as reported +7.1% vs a 4.9% 9-yr median  (+0.22 × 20%  =  +0.044)
+    +  FY22 free cash flow $(5.86)B (consolidated), dividend $0.00 a year, no common stock dividends paid in 2022 (suspended from the fourth quarter of 2017); no common stock issued, none repurchased (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility earnings growth                n/r  -1123.0%     n/r  Rate cases and cost recovery go again…
+  Electric revenue growth              -0.9%    -17.0%  -16.1%  Electric rates, loads and procurement…
+  Revenue growth                       +7.1%    -16.0%  -23.1%  Gas and power prices and volumes fall
+  Operating margin change            +89.0bp  -14390.0bp  -14479.0bp  Costs and charges outrun revenues
+  EPS growth (GAAP)                   +22.7%   -125.0%  -147.7%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7  (model)  /  $4 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: Utility earnings growth went from n/r (Q4 2022) to n/r (Q1 2023);
+  the bear case needs electric revenues (-0.9% now) and revenues
+  (+7.1% now) to give way as well. the Utility's rate-regulated earnings on its rate base carry almost
+  all of it; the bear needs the rate cases to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.06  (FY2023E: GAAP EPS guide, the Q1 2023 release's GAAP EPS range $1.00 to $1.13, midpoint = $1.065 (GAAP diluted EPS, which includes the year's estimated non-core items (Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Fire Victim Trust tax benefit net of securitization, Investigation remedies, Prior period net regulatory impact, Strategic repositioning costs, Wildfire-related costs, net of insurance); the company's non-GAAP core range also excludes the amortization of the Wildfire Fund contribution, a recurring expense); the Q1 2023 release's non-GAAP core $1.19-1.23 is non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life), so it is shown only)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2013 14.7x, 2014 11.3x, 2015 15.3x, 2016 13.6x, 2017 12.1x, 2018 4.4x, 2019 1.0x, 2022 11.6x, 2023 14.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $13/share
+  Current $18 vs Updated EPP $13:  +39%  moderate distance to floor
+  Bear $4 vs Updated EPP $13:  -69%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility earnings growth                   -560.0        n/r   BASE floor (not reported now)
+  Electric revenue growth                     -7.0       -6.1   BASE floor (vs -1 now)
+  Revenue growth                              -5.0      -12.1   BASE floor (vs +7 now)
+  Operating margin change                  -7420.0    -7509.0   BASE floor (vs +89 now)
+  EPS growth (GAAP)                          -57.0      -79.7   BASE floor (vs +23 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.06 × (1+0.0%)² = $1.06
+  At 14x P/E (conservative):  $15/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $15  (▼3 from $18)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (16.7x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2025E EPS of $1.27,
+  i.e. 9.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $9.95  –  $18.19  (at 96th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.66
+  1-sigma range (1yr):  $13  –  $22  ($18 ± 26%)
+  2-sigma range (1yr):  $9  –  $27
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A regulated electric and natural gas utility holding company with a 0.7 beta: the stock is +73% off its July
+  low while Utility earnings growth went from n/r (Q4 2022) to n/r (Q1 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.85   4.9x  $      4    10.2%      1.2%    +9.0pp  EPS -10.9%/yr (worst year FY13-FY22 ex-FY20 ex-FY21, capped at 0%); P/E to its 10th pct
+  BASE        0.88  14.9x  $     13    35.5%      4.3%   +31.2pp  EPS -8.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY20 ex-FY21 median
+  BULL        0.88  16.6x  $     15    45.6%     15.0%   +30.6pp  EPS -8.9%/yr (FY13-FY22 ex-FY20 ex-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.26  17.8x  $     22     8.6%     79.5%   -70.8pp  EPS +8.6%/yr (best 2-yr run FY13-FY22 ex-FY20 ex-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $14  /  Market EV: $20  /  Current: $18
+  Conservative EV (2yr, ④): $15 + $0.00 divs = $15 total value
+  Downside (→ Bear $4): 77.6%   Upside (→ Bull $15): -15.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $18 the market needs $24 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.51: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +39%    -1.26  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +39%    -1.42  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +39%    -1.26  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +39%    -1.26  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +39%    -1.26  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +39%    -0.96  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +12%    -1.26  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +39%    -1.26  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on the Utility's earnings (n/r now) and electric revenues (-0.9% now)
+  (2) Margins — operating +89.0bp and pre-tax -112.0bp in Q1 2023: rate cases, power prices and charges
+  (3) The FY23 outlook — GAAP EPS $1.065 (the Q1 2023 release's GAAP EPS range $1.00 to $1.13, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY22 net cash provided by operating activities $3,721M less capital expenditures $9,584M (consolidated: the Utility's investment in its rate base above all)
+  (5) Capital return at 17x — no common stock dividends paid in 2022 (suspended from the fourth quarter of 2017); no common stock issued, none repurchased (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $13  |  ADD below ~$11  |  TRIM above $15
+════════════════════════════════════════════════════════════════════════
+

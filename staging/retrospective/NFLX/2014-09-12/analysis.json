@@ -1,0 +1,216 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NFLX",
+ "company": "Netflix, Inc.",
+ "as_of": "2014-09-12",
+ "price_date": "2014-09-12",
+ "price": 476.55,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription rental signals with Netflix's rule-T thresholds; the listing rule (NFLX listed 2002-05-23), the window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Netflix, Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading Internet television network with more than 44 million streaming members in over 40 countries enjoying more than one billion hours of TV shows and movies per month, including original series.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'New technologies and evolving business models for delivery of entertainment video continue to develop at a fast pace.' (FY2013 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': 'Amazon Web Services (\"AWS\") provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2013 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Netflix, Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading Internet television network with more than 44 million streaming members in over 40 countries enjoying more than one billion hours of TV shows and movies per month, including original series.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'New technologies and evolving business models for delivery of entertainment video continue to develop at a fast pace.' (FY2013 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': 'Amazon Web Services (\"AWS\") provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2013 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +1510% to EPP floor; model-vs-market gap -1.73; conservative 2yr -77%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 29.6,
+  "epp_gap_pct": 1510.0,
+  "epp_adj": -0.3,
+  "proxy_composite": 1.8,
+  "sca": 0.082,
+  "adj_composite": 1.582,
+  "market_composite": 3.31,
+  "adj_gap": -1.73,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -76.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.01,
+    "pe": 19.6,
+    "price": 0.2,
+    "desc": "EPS -93.0%/yr (worst year FY06-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.99,
+    "pe": 38.1,
+    "price": 113.92,
+    "desc": "EPS +27.1%/yr (Q2 revenue YoY + margin + buyback); P/E at its 8.7-yr median"
+   },
+   "BULL": {
+    "eps": 2.99,
+    "pe": 131.8,
+    "price": 394.08,
+    "desc": "EPS +27.1%/yr (FY06-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.15,
+    "pe": 237.5,
+    "price": 985.63,
+    "desc": "EPS +49.7%/yr (best 2-yr run FY06-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -1.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -2.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1255.8,
+   "adj_gap": -1.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1510.0,
+   "adj_gap": -1.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -76.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "NFLX (retrospective, 2014-09-12) ✕ AVOID — Ratio B infx (100.0% downside to Bear $0.20 / -17.3% upside to Bull $394.08) | Adj composite 1.58 vs market 3.31: gap -1.73 [OVERVALUED] | +1510% above the EPP floor $29.60 (16x FY14E $1.85) | Conservative 2-yr case: -76.9% total (-38.4%/yr) | At 257.6x FY14E the 15% hurdle price $630.24 sits above the BULL case; revenue +25.3% YoY in Q2 2014, forward revenues +25.3% (Q2 2014 revenue growth (the Q3 2014 guide is by segment only)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NF51",
+   "published": "2014-02-03",
+   "filed": "accepted 2014-01-31 19:14 ET, after the close: counts from 2014-02-03",
+   "title": "Netflix FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528014000006/0001065280-14-000006.txt",
+   "supports": "history vintage FY2013 (Item 6 and the statements); the 'why'"
+  },
+  {
+   "id": "NF5",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:40 ET, after the close: counts from 2007-03-01",
+   "title": "Netflix FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312507042689/0001193125-07-042689.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), fourth-quarter churn for 2005 and 2006 (MD&A); FY2005's deferred tax benefit; the listing; the 'why'"
+  },
+  {
+   "id": "NF50",
+   "published": "2014-01-23",
+   "filed": "accepted 2014-01-22 16:07 ET, after the close: counts from 2014-01-23",
+   "title": "Netflix Q4 2013 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528014000003/0001065280-14-000003.txt",
+   "supports": "Q4 2013 print: statements of operations, balance sheet, cash flows and segment information; the summary table and its forecast column for the next quarter"
+  },
+  {
+   "id": "NF53",
+   "published": "2014-04-22",
+   "filed": "accepted 2014-04-21 16:02 ET, after the close: counts from 2014-04-22",
+   "title": "Netflix Q1 2014 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528014000009/0001065280-14-000009.txt",
+   "supports": "Q1 2014 print: statements of operations, balance sheet, cash flows and segment information; the summary table and its forecast column for the next quarter"
+  },
+  {
+   "id": "NF54",
+   "published": "2014-07-22",
+   "filed": "accepted 2014-07-21 16:03 ET, after the close: counts from 2014-07-22",
+   "title": "Netflix Q2 2014 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528014000018/0001065280-14-000018.txt",
+   "supports": "Q2 2014 print: statements of operations, balance sheet, cash flows and segment information; the summary table and its forecast column for the next quarter"
+  },
+  {
+   "id": "NF52",
+   "published": "2014-02-20",
+   "filed": "accepted 2014-02-19 16:05 ET, after the close: counts from 2014-02-20",
+   "title": "Netflix 8-K of 2014-02-19 (Items 1.01, 2.03): the 5.750% Senior Notes due 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312514058772/0001193125-14-058772.txt",
+   "supports": "the balance text (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-09-12",
+   "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NFLX/history",
+   "supports": "close $476.55 as traded on AS_OF (Yahoo's split-adjusted close x70), 52-week range, realized vol, beta, the 8.7-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2021, 2024, 2030 after 2014 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}

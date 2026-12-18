@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EXC",
+ "company": "Exelon Corporation",
+ "as_of": "2020-11-20",
+ "price_date": "2020-11-20",
+ "price": 41.87,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Exelon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Exelon is a utility services holding company engaged in the generation, delivery and marketing of energy through Generation and the energy distribution and transmission businesses through ComEd, PECO, BGE, Pepco, DPL and ACE.' 'Generation’s integrated business consists of the generation, physical delivery and marketing of power across multiple geographical regions through its customer-facing business, Constellation, which sells electricity and natural gas to both wholesale and retail customers.' (the FY2019 10-K's own words; no Exelon 10-K of FY2006-FY2019 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2019 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: scoped to IT services; the 10-K does not contain the word; CLOUD (live from 2012-10-30): out of scope: scoped to on-premise IT; the 10-K's cloud words are an accounting standard ('Cloud Computing Arrangements (Issued August 2018)') and Exelon's own software costs ('Similar costs incurred for cloud-based solutions treated as service arrangements are capitalized'); ECOMMERCE (live from 2015-01-01): out of scope: scoped to physical retail and distribution; the 10-K names neither e-commerce nor online retail; STREAMING (live from 2015-08-04): out of scope: scoped to linear and pay television; the 10-K does not contain the word streaming; ENERGY_TRANSITION (live from 2015-12-12): out of scope: the 10-K names Upstream only in its glossary ('Upstream | Natural gas and oil exploration and production activities') and in a table of debt; Exelon holds no oil, gas or coal reserves or refining; EV (live from 2020-01-01): out of scope: scoped to ICE powertrains, auto parts suppliers and fuel retail; the 10-K does not name electric vehicles; CRYPTO (live from 2020-10-21): out of scope: scoped to payments networks, banks, exchanges and remittance; the 10-K does not name crypto, blockchain or digital currencies; no live theme is in scope, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Exelon is a utility services holding company engaged in the generation, delivery and marketing of energy through Generation and the energy distribution and transmission businesses through ComEd, PECO, BGE, Pepco, DPL and ACE.' 'Generation’s integrated business consists of the generation, physical delivery and marketing of power across multiple geographical regions through its customer-facing business, Constellation, which sells electricity and natural gas to both wholesale and retail customers.' (the FY2019 10-K's own words; no Exelon 10-K of FY2006-FY2019 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2019 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: scoped to IT services; the 10-K does not contain the word; CLOUD (live from 2012-10-30): out of scope: scoped to on-premise IT; the 10-K's cloud words are an accounting standard ('Cloud Computing Arrangements (Issued August 2018)') and Exelon's own software costs ('Similar costs incurred for cloud-based solutions treated as service arrangements are capitalized'); ECOMMERCE (live from 2015-01-01): out of scope: scoped to physical retail and distribution; the 10-K names neither e-commerce nor online retail; STREAMING (live from 2015-08-04): out of scope: scoped to linear and pay television; the 10-K does not contain the word streaming; ENERGY_TRANSITION (live from 2015-12-12): out of scope: the 10-K names Upstream only in its glossary ('Upstream | Natural gas and oil exploration and production activities') and in a table of debt; Exelon holds no oil, gas or coal reserves or refining; EV (live from 2020-01-01): out of scope: scoped to ICE powertrains, auto parts suppliers and fuel retail; the 10-K does not name electric vehicles; CRYPTO (live from 2020-10-21): out of scope: scoped to payments networks, banks, exchanges and remittance; the 10-K does not name crypto, blockchain or digital currencies; no live theme is in scope, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.40x; +16% to EPP floor; model-vs-market gap -1.13; conservative 2yr +15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.4,
+  "ratio_b_fmt": "3.40x",
+  "epp": 36.12,
+  "epp_gap_pct": 15.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.6,
+  "sca": 0.058,
+  "adj_composite": 1.658,
+  "market_composite": 2.79,
+  "adj_gap": -1.13,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 15.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.43,
+    "pe": 10.2,
+    "price": 4,
+    "desc": "EPS -62.1%/yr (worst year FY10-FY19 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.71,
+    "pe": 15.1,
+    "price": 41,
+    "desc": "EPS -5.1%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 2.85,
+    "pe": 18.5,
+    "price": 53,
+    "desc": "EPS -2.8%/yr (FY10-FY19 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.72,
+    "pe": 22.2,
+    "price": 105,
+    "desc": "EPS +25.2%/yr (best 2-yr run FY10-FY19 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.4,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.74,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 33.51,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.04,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.15,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.4,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.4,
+   "epp_gap_pct": -7.3,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.4,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "EXC (retrospective, 2020-11-20) ✕ AVOID — Ratio B 3.40x (90.4% downside to Bear $4 / +26.6% upside to Bull $53) | Adj composite 1.66 vs market 2.79: gap -1.13 [OVERVALUED] | +16% above the EPP floor $36 (12x FY20E $3.01) | Conservative 2-yr case: +15.4% total (+7.7%/yr) | At 13.9x FY20E the 15% hurdle price $55 sits above the BULL case; nuclear output -2.9% and retail deliveries -2.2% in Q3 2020, forward revenues -0.9% (no FY20 revenue guide, Q3 2020 revenue growth (the release's statements)); no theme in the registry is live for a utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EX71",
+   "published": "2020-02-12",
+   "filed": "accepted 2020-02-11 16:02 ET, after the close: counts from 2020-02-12",
+   "title": "Exelon Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935720000053/0001109357-20-000053.txt",
+   "supports": "history vintage FY2019; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX49",
+   "published": "2015-02-17",
+   "filed": "accepted 2015-02-13 16:15 ET, after the close: counts from 2015-02-17",
+   "title": "Exelon Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312515049964/0001193125-15-049964.txt",
+   "supports": "history vintage FY2014; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX50",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-10 16:36 ET, after the close: counts from 2016-02-11",
+   "title": "Exelon Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312516457652/0001193125-16-457652.txt",
+   "supports": "history vintage FY2015; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX51",
+   "published": "2017-02-13",
+   "filed": "accepted 2017-02-13 10:58 ET, during the session",
+   "title": "Exelon Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312517039639/0001193125-17-039639.txt",
+   "supports": "history vintage FY2016; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX69",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 08:40 ET, before the open",
+   "title": "Exelon Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828018001324/0001628280-18-001324.txt",
+   "supports": "history vintage FY2017; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX70",
+   "published": "2019-02-08",
+   "filed": "accepted 2019-02-08 15:11 ET, during the session",
+   "title": "Exelon Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828019001107/0001628280-19-001107.txt",
+   "supports": "history vintage FY2018; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX81",
+   "published": "2020-02-11",
+   "filed": "accepted 2020-02-11 06:53 ET, before the open",
+   "title": "Exelon Q4 2019 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935720000050/0001109357-20-000050.txt",
+   "supports": "the Q4 2019 print and its full year"
+  },
+  {
+   "id": "EX82",
+   "published": "2020-05-08",
+   "filed": "accepted 2020-05-08 07:03 ET, before the open",
+   "title": "Exelon Q1 2020 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935720000106/0001109357-20-000106.txt",
+   "supports": "the Q1 2020 print"
+  },
+  {
+   "id": "EX83",
+   "published": "2020-08-04",
+   "filed": "accepted 2020-08-04 06:55 ET, before the open",
+   "title": "Exelon Q2 2020 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935720000161/0001109357-20-000161.txt",
+   "supports": "the Q2 2020 print"
+  },
+  {
+   "id": "EX84",
+   "published": "2020-11-03",
+   "filed": "accepted 2020-11-03 06:53 ET, before the open",
+   "title": "Exelon Q3 2020 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935720000204/0001109357-20-000204.txt",
+   "supports": "the Q3 2020 print"
+  },
+  {
+   "id": "EX89",
+   "published": "2019-09-16",
+   "filed": "accepted 2019-09-13 16:08 ET, after the close: counts from 2019-09-16",
+   "title": "Exelon 8-K of 2019-09-13 (Item 3.01: the transfer of the listing to Nasdaq)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000162828019011701/0001628280-19-011701.txt",
+   "supports": "the listing: Nasdaq from 2019-09-25, the symbol unchanged"
+  },
+  {
+   "id": "EX2",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-23 16:24 ET, after the close: counts from 2005-02-24",
+   "title": "Exelon Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312505035141/0001193125-05-035141.txt",
+   "supports": "rule T: nuclear generation and retail deliveries, 2003 against 2002 (MD&A); the 2-for-1 stock split of May 5, 2004"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-11-20",
+   "title": "Yahoo Finance daily prices, Exelon Corporation common stock (NASDAQ: EXC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EXC/history",
+   "supports": "close $41.87 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution from 2010-11-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

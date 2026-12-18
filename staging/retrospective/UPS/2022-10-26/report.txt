@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $168.99  ·  RETROSPECTIVE as of 2022-10-26
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +0.91  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2022-10-26; latest print Q3 2022 (October 25, 2022)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    63.2  $  63.2  $  72.0      +0.0      +8.8
+    +12.7% revenues in FY21
+  International Package     $    20.5  $  20.5  $  23.3      +0.0      +2.8
+    +22.6% revenues in FY21
+  Supply Chain Solutions    $    18.3  $  18.3  $  20.8      +0.0      +2.5
+    +14.8% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   102.0  $ 102.0  $ 116.1      +0.0     +14.1
+  FY2022E = FY21 $97.29B × (1 + 4.8%: FY22 revenue guide midpoint (Q3 2022 release)); split pro rata to FY21 segment revenue (FY2021 10-K, the segment note)
+  Q3 2022 (October 25, 2022): revenue $24.16B +4.2%; U.S. domestic volume -1.5%, International Package operating profit -9.4%;
+  operating margin 13.03% (+22.0bp); pre-tax margin 13.68% (+45.0bp); EPS $2.99 vs $2.71
+  Activity: revenue $24,161M vs $23,184M a year earlier; U.S. Domestic Package average daily volume 19,539K vs 19,835K; International Package operating profit $1,004M vs $1,108M as adjusted (reported $997M vs $1,051M); operating profit $3,149M, income before income taxes $3,305M as adjusted (reported $3,113M and $3,269M; a year earlier $2,896M and $2,993M); EPS diluted $2.99 vs $2.71 as adjusted (reported $2.96 vs $2.65)
+  FY22: revenue $102.0B (+4.8% on FY21's $97.287B) from the Q3 2022 release: 'For the full year 2022, the company reaffirms its consolidated financial targets of revenue of around $102 billion, an adjusted operating margin of about 13.7% and adjusted return on invested capital above 30%.'; adjusted operating margin 13.7% from the Q3 2022 release (a step from FY21's 13.51% excluding the listed items: method r2's guided step); no EPS guide, FY21's $12.13 stands
+
+  FY2022E EPS check:  $102.0B × 14.0% pre-tax × (1−22.0%) ÷ 0.872B  =  $12.81  (FY2022E: no fiscal-year EPS guide (the releases guide revenue and an adjusted operating margin, not EPS), FY21's $12.13 stands (the rollover rule))
+  FY2024E BEAR check: $102.0B × 14.0% ÷ 0.853B  =  $13.10  (scenario $12.13)
+  FY2024E BULL check: $116.1B × 14.4% ÷ 0.853B  =  $15.33  (scenario $15.10)
+  Every 1pp of pre-tax margin ≈ $0.91 EPS ≈ $16/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     -1.5%  ◦ BASE  ██░░
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%     -9.4%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     +4.2%  ◦ BASE  ██░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp   +22.0bp  ◦ BASE  ██░░
+  Guided operating margin step      -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp   +19.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.65 / 4.00  (back-solved from $169 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.20  →  Adj composite 2.56  →  Gap +0.91  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +15.0%; Q3 U.S. domestic volume -1.5%, operating margin 13.03% (+22bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.9x FY22E vs a 17.8x 10-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY22 revenue guide (Q3 2022 release) +4.8% vs a 6.7% 9-yr median  (-0.19 × 20%  =  -0.038)
+    +  FY21 free cash flow $10.81B, dividend $6.08 a year, purchases of common stock $500M in 2021 (FY2021 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          -1.5%     -7.0%   -5.5%  U.S. shipments fall with the economy
+  Intl Package op. profit growth       -9.4%   -171.0%  -161.6%  Export volume and yields fall with trade
+  Revenue growth                       +4.2%     -8.0%  -12.2%  Volume, fuel surcharges and pricing fall
+  Operating margin change            +22.0bp  -470.0bp  -492.0bp  Network costs outrun lower volume
+  Guided operating margin step       +19.0bp  -800.0bp  -819.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$193  (model)  /  $166 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: U.S. domestic volume growth went from -4.0% (Q2 2022) to -1.5% (Q3 2022);
+  the bear case needs International (-9.4% now) and revenue
+  (+4.2% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $12.13  (FY2022E: no fiscal-year EPS guide (the releases guide revenue and an adjusted operating margin, not EPS), FY21's $12.13 stands (the rollover rule))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 15.5x, 2013 16.7x, 2014 19.7x, 2015 17.4x, 2016 15.4x, 2017 17.1x, 2018 12.4x, 2019 12.3x, 2020 10.5x, 2021 12.8x, 2022 13.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $182/share
+  Current $169 vs Updated EPP $182:  -7%  ✓ BELOW panic floor — deep-value zone
+  Bear $166 vs Updated EPP $182:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       -0.5   BASE floor (vs -2 now)
+  Intl Package op. profit growth             -55.0      -45.6   BASE floor (vs -9 now)
+  Revenue growth                               0.0       -4.2   BASE floor (vs +4 now)
+  Operating margin change                   -220.0     -242.0   BASE floor (vs +22 now)
+  Guided operating margin step              -400.0     -419.0   BASE floor (vs +19 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $12.13 × (1+5.3%)² = $13.45
+  At 17x P/E (conservative):  $229/share
+  + Cumul. dividends (2yr):  +$12.52/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $229  (▲60 from $169)
+  Conservative total return:  +43% over 2yr  = +21%/yr
+
+  At 13.9x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2024E EPS of $9.20,
+  i.e. -12.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $154.87  –  $233.72  (at 18th pct of range)
+  Annual dividend:      $6.08/share  (yield 3.6%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 0.86
+  1-sigma range (1yr):  $119  –  $219  ($169 ± 30%)
+  2-sigma range (1yr):  $68  –  $270
+  ────────────────────────────────────────────────────────────
+  Bear $166 requires:  ~0.1σ price move  (within normal vol range)
+  A package delivery network whose volumes follow the economy with a 0.9 beta: the stock is +6% off its October
+  low while U.S. domestic volume growth went from -4.0% (Q2 2022) to -1.5% (Q3 2022).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       12.13  13.7x  $    166    15.5%     40.7%   -25.2pp  EPS +0.0%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       13.96  17.8x  $    248    54.1%     44.2%    +9.9pp  EPS +7.3%/yr (FY22 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       15.10  19.1x  $    288    25.6%     12.7%   +12.9pp  EPS +11.6%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      19.54  20.6x  $    403     4.8%      2.4%    +2.4pp  EPS +26.9%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $253  /  Market EV: $223  /  Current: $169
+  Conservative EV (2yr, ④): $229 + $12.52 divs = $241 total value
+  Downside (→ Bear $166): 1.8%   Upside (→ Bull $288): 70.4%   Ratio B 0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $169 the market needs $223 in two years —
+  at or below the BASE case. That is a market composite of 1.65 against a model
+  read of 2.56: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.03x      -7%    +0.91  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.13x      -7%    +1.18  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.11x      -7%    +0.49  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.02x      -7%    +0.99  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.07x      -7%    +0.82  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x      -7%    +1.21  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x     -23%    +0.91  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x      -7%    +1.15  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (late January or early February) — the next read on U.S. volume (-1.5% now) and International (-9.4% now)
+  (2) Margins — operating +22.0bp and pre-tax +45.0bp in Q3 2022: fuel, network costs and interest
+  (3) The FY22 outlook — no EPS guide, FY21's $12.13 stands; revenue $102.0B (Q3 2022 release), adjusted operating margin 13.7% (Q3 2022 release)
+  (4) Free cash flow — FY21 net cash from operating activities $15,007M less capital expenditures $4,194M (FY2021 10-K)
+  (5) Capital return at 14x — purchases of common stock $500M in 2021 (FY2021 10-K's statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $182  |  ADD below ~$211  |  TRIM above $288
+════════════════════════════════════════════════════════════════════════
+

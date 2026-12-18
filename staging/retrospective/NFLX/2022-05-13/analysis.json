@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NFLX",
+ "company": "Netflix, Inc.",
+ "as_of": "2022-05-13",
+ "price_date": "2022-05-13",
+ "price": 187.64,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription rental signals with Netflix's rule-T thresholds; the listing rule (NFLX listed 2002-05-23), the window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Netflix, Inc. (“Netflix”, “the Company”, “registrant”, “we”, or “us”) is one of the world’s leading entertainment services with approximately 222 million paid memberships in over 190 countries enjoying TV series, documentaries, feature films and mobile games across a wide variety of genres and languages.' 'The market for video entertainment is intensely competitive and subject to rapid change.' 'We compete against other entertainment video providers, such as multichannel video programming distributors (“MVPDs”), streaming entertainment providers (including those that provide pirated content), video gaming providers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2021 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': 'Amazon Web Services (“AWS”) provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2021 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service; 'As our international offering evolves, we are managing and adjusting our business to address varied content offerings, consumer customs and practices, in particular those dealing with e-commerce and streaming video, as well as differing legal and regulatory environments.' (FY2021 10-K) names e-commerce only as a consumer custom abroad, and 'Traditional providers of entertainment video, including broadcasters and cable network operators, as well as internet based e-commerce or entertainment video providers are increasing their streaming video offerings.' (FY2021 10-K) names internet based e-commerce providers only as competitors adding video offerings: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces; 'We compete against other entertainment video providers, such as multichannel video programming distributors (“MVPDs”), streaming entertainment providers (including those that provide pirated content), video gaming providers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2021 10-K) places Netflix's own streaming service beside the linear TV and streaming providers it competes with: the theme's displacing side is Netflix's own market, not a linear TV network or pay-TV bundle it owns (the LLY GLP1 reading: the company's own market); no 10-K names oil, gas or coal reserves, refining or climate change: Netflix holds none; no 10-K names electric vehicles: Netflix makes no ICE powertrain or auto part and sells no fuel; no 10-K names crypto, bitcoin or blockchain: Netflix is no payments network, bank, exchange or remittance business), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Netflix, Inc. (“Netflix”, “the Company”, “registrant”, “we”, or “us”) is one of the world’s leading entertainment services with approximately 222 million paid memberships in over 190 countries enjoying TV series, documentaries, feature films and mobile games across a wide variety of genres and languages.' 'The market for video entertainment is intensely competitive and subject to rapid change.' 'We compete against other entertainment video providers, such as multichannel video programming distributors (“MVPDs”), streaming entertainment providers (including those that provide pirated content), video gaming providers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2021 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': 'Amazon Web Services (“AWS”) provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2021 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service; 'As our international offering evolves, we are managing and adjusting our business to address varied content offerings, consumer customs and practices, in particular those dealing with e-commerce and streaming video, as well as differing legal and regulatory environments.' (FY2021 10-K) names e-commerce only as a consumer custom abroad, and 'Traditional providers of entertainment video, including broadcasters and cable network operators, as well as internet based e-commerce or entertainment video providers are increasing their streaming video offerings.' (FY2021 10-K) names internet based e-commerce providers only as competitors adding video offerings: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces; 'We compete against other entertainment video providers, such as multichannel video programming distributors (“MVPDs”), streaming entertainment providers (including those that provide pirated content), video gaming providers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2021 10-K) places Netflix's own streaming service beside the linear TV and streaming providers it competes with: the theme's displacing side is Netflix's own market, not a linear TV network or pay-TV bundle it owns (the LLY GLP1 reading: the company's own market); no 10-K names oil, gas or coal reserves, refining or climate change: Netflix holds none; no 10-K names electric vehicles: Netflix makes no ICE powertrain or auto part and sells no fuel; no 10-K names crypto, bitcoin or blockchain: Netflix is no payments network, bank, exchange or remittance business), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.01x; -77% to EPP floor; model-vs-market gap +0.93; conservative 2yr +553%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.01,
+  "ratio_b_fmt": "0.01x",
+  "epp": 809.28,
+  "epp_gap_pct": -76.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 1.22,
+  "adj_gap": 0.93,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 552.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.29,
+    "pe": 50.1,
+    "price": 114.73,
+    "desc": "EPS -54.8%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.61,
+    "pe": 109.8,
+    "price": 1274.78,
+    "desc": "EPS +1.6%/yr (Q2 2022 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 39.35,
+    "pe": 203.6,
+    "price": 8011.66,
+    "desc": "EPS +87.1%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 174.22,
+    "pe": 284.5,
+    "price": 49565.59,
+    "desc": "EPS +293.7%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -77.7,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -76.8,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 552.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "NFLX (retrospective, 2022-05-13) ◉ BUY — Ratio B 0.01x (38.9% downside to Bear $114.73 / +4169.7% upside to Bull $8011.66) | Adj composite 2.15 vs market 1.22: gap +0.93 [UNDERVALUED] | -77% above the EPP floor $809.28 (72x FY22E $11.24) | Conservative 2-yr case: +552.9% total (+276.5%/yr) | At 16.7x FY22E the 15% hurdle price $248.15 sits at or below the BASE case; revenue +9.8% YoY in Q1 2022, forward revenues +9.7% (Q2 2022 revenue guide (Q1 2022 letter)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NF106",
+   "published": "2022-01-28",
+   "filed": "accepted 2022-01-27 17:03 ET, after the close: counts from 2022-01-28",
+   "title": "Netflix FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528022000036/0001065280-22-000036.txt",
+   "supports": "history vintage FY2021 (the statements of operations, the MD&A's performance highlights and free cash flow, the balance sheet); the 'why'"
+  },
+  {
+   "id": "NF5",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:40 ET, after the close: counts from 2007-03-01",
+   "title": "Netflix FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312507042689/0001193125-07-042689.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), fourth-quarter churn for 2005 and 2006 (MD&A); FY2005's deferred tax benefit; the listing; the 'why'"
+  },
+  {
+   "id": "NF105",
+   "published": "2022-01-21",
+   "filed": "accepted 2022-01-20 16:01 ET, after the close: counts from 2022-01-21",
+   "title": "Netflix Q4 2021 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528022000035/0001065280-22-000035.txt",
+   "supports": "Q4 2021 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin and revenue"
+  },
+  {
+   "id": "NF107",
+   "published": "2022-04-20",
+   "filed": "accepted 2022-04-19 16:03 ET, after the close: counts from 2022-04-20",
+   "title": "Netflix Q1 2022 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528022000144/0001065280-22-000144.txt",
+   "supports": "Q1 2022 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin and revenue"
+  },
+  {
+   "id": "NF103",
+   "published": "2021-07-21",
+   "filed": "accepted 2021-07-20 16:04 ET, after the close: counts from 2021-07-21",
+   "title": "Netflix Q2 2021 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000249/0001065280-21-000249.txt",
+   "supports": "Q2 2021 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "NF60",
+   "published": "2015-06-24",
+   "filed": "accepted 2015-06-23 16:40 ET, after the close: counts from 2015-06-24",
+   "title": "Netflix 8-K of 2015-06-23 (Item 8.01): the seven-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528015000027/0001065280-15-000027.txt",
+   "supports": "the 2015 split (per-share basis)"
+  },
+  {
+   "id": "NF102",
+   "published": "2021-06-18",
+   "filed": "accepted 2021-06-17 16:11 ET, after the close: counts from 2021-06-18",
+   "title": "Netflix 8-K of 2021-06-17 (Items 1.01, 2.03): the Second Amendment to the revolving credit agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312521193187/0001193125-21-193187.txt",
+   "supports": "the balance text (display only)"
+  },
+  {
+   "id": "NF101",
+   "published": "2021-04-21",
+   "filed": "accepted 2021-04-20 16:06 ET, after the close: counts from 2021-04-21",
+   "title": "Netflix Q1 2021 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000143/0001065280-21-000143.txt",
+   "supports": "Q1 2021 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "NF104",
+   "published": "2021-10-20",
+   "filed": "accepted 2021-10-19 16:02 ET, after the close: counts from 2021-10-20",
+   "title": "Netflix Q3 2021 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000362/0001065280-21-000362.txt",
+   "supports": "Q3 2021 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-05-13",
+   "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NFLX/history",
+   "supports": "close $187.64 as traded on AS_OF (Yahoo's split-adjusted close x10), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2012-05-14"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2026, 2030 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}

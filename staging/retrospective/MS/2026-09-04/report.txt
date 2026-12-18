@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MS  ·  Morgan Stanley  ·  $217.72  ·  RETROSPECTIVE as of 2026-09-04
+  Signal: ✕ AVOID   Ratio B: 5.83x   Adj gap: -0.44  [MODESTLY OVERVALUED]
+  Point-in-time: 31 sources, latest published 2026-09-04; latest print Q2 FY2026 (2026-07-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Institutional Securities      $ 42.04  $42.04  $49.26    +0.00    +7.22
+    +17.8% revenue in FY2025
+  Wealth Management             $ 40.36  $40.36  $47.29    +0.00    +6.93
+    +11.7% revenue in FY2025
+  Investment Management         $  8.29  $ 8.29  $ 9.72    +0.00    +1.43
+    +11.3% revenue in FY2025
+  Intersegment Eliminations     $ -0.91  $-0.91  $-1.06    +0.00    -0.15
+    growth comparison unavailable
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 89.78  $89.78  $105.21    +0.00   +15.43
+  FY2026E = FY2025 $70.645B × (1 + 27.1%: Q2 FY2026 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2025 segment revenue weights
+  Q2 FY2026 (2026-07-15): net revenue $21.348B, +27.1% YoY, +3.7% QoQ; operating expenses +16.1% YoY
+  Compensation share +38.4% (-446.8bp YoY); assets-to-equity 14.4x (+1.9x YoY)
+  Pre-tax margin +34.4% (+689.5bp YoY); diluted EPS $3.46 vs $2.13
+  Quarterly figures in USD millions · compensation 8,187 · expenses 13,902 · income taxes 1,695 · assets 1,675,057 · shareholders’ equity 116,329
+  Current and comparative quarters use the release and subsequent dated revisions where available.
+  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.
+  FY2025 10-K (2026-02-20, Wealth Management, Net Interest and Competition) cites “lending growth and changes in balance sheet mix”. Lending and the mix of assets helped wealth interest revenue rise despite pressure from lower rates. Loan losses and funding costs can erode those gains.
+  Watch CRYPTO — The FY2025 10-K identifies a competitive risk (“technology innovation, such as tokenization, competing for the same clients”). Monitor whether clients bypass brokerage and custody services through digital assets. The filing alone gives no market evidence of displacement.
+  Watch GENAI — The FY2025 10-K identifies a competitive risk (“including generative artificial intelligence and tokenization, will likely continue the pressure on our revenues”). Monitor execution pricing and whether clients replace paid advice or trading services with automation. The filing alone gives no market evidence of displacement.
+
+  Bridge checks use FY2025 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2026E EPS check:  $89.780B × 31.08% pre-tax × (1 − 22.45%) ÷ 1.5690B  ≈  $13.79
+  FY2028E BEAR check: $89.780B × 31.08% pre-tax × (1 − 22.45%) ÷ 1.5097B  ≈  $14.33  (scenario $6.11)
+  FY2028E BULL check: $105.210B × 31.48% pre-tax × (1 − 22.45%) ÷ 1.5097B  ≈  $17.01  (scenario $16.99)
+  Every 1pp of pre-tax margin ≈ $0.444 EPS ≈ $5.41/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -73.0%   ≥-29.0%    ≥15.0%    ≥34.0%    +27.1%  ▲ BULL  ███░
+  Compensation share of revenue       +690.0bp  ≤380.0bp   ≤80.0bp  ≤-240.0bp  -446.8bp  ★ XBULL  ████
+  Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp   -11.0pp  ▲ BULL  ███░
+  Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +1.9x  ◦ BASE  ██░░
+  Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp  +689.5bp  ★ XBULL  ████
+  Watch CRYPTO and GENAI                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.05 / 4.00
+  Market composite:   3.39 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.95  →  Gap -0.44  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: investment banking, trading and wealth management  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.3x FY26E vs a 12.2x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 FY2026 net revenue +27.1% vs a 9.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Shareholders’ equity $116.33B, assets-to-equity 14.4x  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +27.1%    -73.0%  -100.1%  Markets and transaction revenues weaken
+  Compensation share of revenue       -446.8bp  +690.0bp  +1136.8bp  Compensation absorbs more positive ne…
+  Expense growth less revenue          -11.0pp   +15.0pp  +26.0pp  Operating expenses do not fall as fas…
+  Assets-to-equity leverage              +1.9x     +7.7x   +5.8x  Assets rise relative to shareholders’…
+  Pre-tax margin change               +689.5bp  -1230.0bp  -1919.5bp  Operating expenses take more positive…
+  Watch CRYPTO and GENAI                +2.0/4    +1.0/4  -1.0/4  New channels erode fee income
+
+  Bear composite:  1.00  →  Bear scenario price: ~$97.96  (model)  /  $50.71 (defined)
+  Bear probability (proxy model):  4.4%
+
+  KEY TRIGGER: net revenue went from +16.0% (Q1 FY2026) to +27.1% YoY (Q2 FY2026), +3.7% QoQ;
+  rising compensation share and balance-sheet leverage would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.21  (No numeric EPS guide. FY2025 reported diluted EPS, continuing operations where separately stated.)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2016 10.8x, 2017 11.3x, 2018 8.0x, 2019 7.9x, 2020 4.2x, 2021 8.2x, 2022 11.5x, 2023 13.6x, 2024 10.6x, 2025 9.8x, 2026 15.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $102.10/share
+  Current $217.72 vs Updated EPP $102.10:  +113%  ⚠ far above floor — large drawdown room
+  Bear $50.71 vs Updated EPP $102.10:  -50%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -29.0      -56.1   BASE floor (vs +27.1% now)
+  Compensation share of revenue                380.0     +826.8   BASE floor (vs -446.8bp now)
+  Expense growth less revenue                    8.0      +19.0   BASE floor (vs -11.0pp now)
+  Assets-to-equity leverage                      4.3       +2.4   BASE floor (vs +1.9x now)
+  Pre-tax margin change                       -630.0    -1319.5   BASE floor (vs +689.5bp now)
+  Watch CRYPTO and GENAI                         2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $10.21 × (1+27.0%)² = $16.47
+  At 12x P/E (conservative):  $197.63/share
+  + Cumul. dividends (2yr):  +$9.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $197.63  (▼20.09 from $217.72)
+  Conservative total return:  -4.9% over 2yr  = -2.5%/yr CAGR
+
+  27.0% EPS growth is what is left once the premium multiple (21.3x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2028E EPS of $17.35,
+  i.e. 30.4%/yr — a lower exit multiple raises the earnings needed to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $146.29  –  $232.25  (at 83% of range)
+  Annual dividend:      $4.60/share  (yield 2.1%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.37
+  1-sigma range (1yr):  $156.76  –  $278.68  ($217.72 ± 28%)
+  2-sigma range (1yr):  $95.80  –  $339.64
+  ────────────────────────────────────────────────────────────
+  Bear $50.71 is -2.7σ from the current price (1-yr volatility scale)
+  An investment bank whose earnings follow capital markets: the stock is +47% off its September
+  low (52 weeks) while net revenue went from +16.0% (Q1 FY2026) to +27.1% YoY (Q2 FY2026), +3.7% QoQ.
+  The current multiple is 21.3x against a 10-yr median of 12.2x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.11    8.3x  $  50.71     4.4%      2.8%    +1.6pp  EPS -22.6%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       16.99   12.2x  $ 207.28    15.2%      9.7%    +5.6pp  EPS +29.0%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       16.99   14.5x  $ 246.35    53.1%     33.7%   +19.4pp  EPS +29.0%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      20.12   16.9x  $ 340.03    27.3%     53.8%   -26.5pp  EPS +40.4%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $257.43  /  Market EV: $287.57  /  Current: $217.72
+  Conservative EV (2yr, ④): $197.63 + $9.48 divs = $207.11 total value
+  Return to Bear $50.71 is -76.7%. Return to Bull $246.35 is +13.1%. Ratio B 5.83x  →  ✕ AVOID
+  The 15%/yr hurdle requires $287.93 in two years, above the BULL case.
+  The closest market composite is 3.39 against a model reading of 2.95.
+  At that level, the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.83x    +113%    -0.44  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.25x    +113%    +0.19  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +113%    -0.80  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           4.59x    +113%    -0.35  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           7.91x    +113%    -0.54  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.83x    +113%    -0.14  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.83x     +64%    -0.34  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.83x    +113%    -0.18  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings report — revenue against the Q2 FY2026 net revenue: +27.1% YoY
+  (2) Operating leverage — compensation share +38.4% in Q2 FY2026 (-446.8bp YoY)
+    (3) Compare growth in loan balances with provisions, spreads and funding costs.
+    (4) Balance sheet leverage — assets relative to shareholders’ equity
+  (5) Capital at 21x — Annualized regular dividend $4.60 per share
+  ✕ AVOID  |  EPP floor $102.10  |  ADD below ~$176.19  |  TRIM above $246.35
+════════════════════════════════════════════════════════════════════════
+

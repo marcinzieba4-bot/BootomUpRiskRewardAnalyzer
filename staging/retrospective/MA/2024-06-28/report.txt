@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MA  ·  Mastercard Incorporated  ·  $441.16  ·  RETROSPECTIVE as of 2024-06-28
+  Signal: ✕ AVOID   Ratio B: 1.75x   Adj gap: -1.10  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2024-06-28; latest print Q1 2024 (May 1)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Payment network               $ 17.47  $17.47  $21.71    +0.00    +4.24
+    +10.2% revenue in FY23
+  Value-added services and sol  $ 10.24  $10.24  $12.72    +0.00    +2.48
+    +17.7% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 27.71  $27.71  $34.43    +0.00    +6.72
+  FY2024E = FY23 $25.098B × (1 + 10.4%: the Q1 2024 net revenue growth (no FY24 revenue guide in numbers), YoY, applied to the year); split pro rata to FY23 net revenue by category, payment network and value-added services and solutions, each net of rebates and incentives (FY2023 10-K's revenue table; growth on FY22); no gross revenue
+  Q1 2024 (May 1): net revenues $6.348B +10.4% YoY (-3.1% QoQ); receivables +20.5%; operating expenses ex special items +9.0%;
+  net-to-gross n/r% (n/rbp); operating margin 58.77% (+54.5bp); EPS $3.22 vs $2.47
+  Revenue: net revenue $6,348.0M vs $5,748.0M a year earlier, $6,548.0M the quarter before; gross revenue not reported (from its FY2022 10-K Mastercard reports net revenue by payment network and value-added services and solutions, each net of rebates and incentives, and no 10-Q or 10-K reports gross revenue or rebates: the net-to-gross signal is n/r); operating expenses $2,744M as reported and $2,617M excluding special items, against $2,612M and $2,401M a year earlier (the release's reconciliation; the quarter's items: Litigation provisions; the year-ago quarter's: Litigation provisions): the special items in operating expenses leave the operating margin and the expense signal, as the reconciliation does; accounts receivable $4,231.0M (2024-03-31) vs $3,511.0M a year earlier (2023-03-31); diluted EPS $3.22 vs $2.47 as reported (GAAP: the company's non-GAAP EPS also excludes gains and losses on equity investments, which recur; its figures $3.31 vs $2.80); diluted weighted average shares 935M (the release rounds to millions)
+  FY24: no outlook in numbers in any filing; the Q1 2024 release files no presentation ('A live audio webcast of this call, along with presentation slides, can also be accessed through the Investor Relations section of the Company’s website at investor.mastercard.com.': the slides were posted, not filed), so it gives no field: the latest quarter's net revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided margin step; the investment community meetings' longer-term objectives are multi-year and add nothing
+
+  FY2024E EPS check:  $27.710B × 54.3% pre-tax × (1−17.9%) ÷ 0.935B  =  $13.22  (FY2024E: no EPS guide in numbers, FY23's $11.83 stands)
+  FY2026E BEAR check: $27.710B × 54.3% ÷ 0.891B  =  $13.87  (scenario $7.61)
+  FY2026E BULL check: $34.430B × 54.7% ÷ 0.891B  =  $17.36  (scenario $15.93)
+  Every 1pp of pre-tax margin ≈ $0.243 EPS ≈ $7.69/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +8.0%    ≥11.0%    ≥15.0%    ≥19.0%    +10.4%  ⚠ BEAR  █░░░
+  Net-to-gross revenue change         -660.0bp  ≥-540.0bp  ≥-410.0bp   ≥50.0bp       n/r  ◦ BASE  ██░░
+  Opex growth less revenue             +20.0pp    ≤9.0pp   ≤-2.0pp   ≤-9.0pp    -1.4pp  ◦ BASE  ██░░
+  Receivables growth less revenue      +28.0pp   ≤17.0pp    ≤5.0pp   ≤-7.0pp   +10.1pp  ◦ BASE  ██░░
+  Operating margin change (excl. special items)  -1440.0bp  ≥-630.0bp  ≥190.0bp  ≥700.0bp   +54.5bp  ◦ BASE  ██░░
+  Crypto: disintermediation of card payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.77 / 4.00  (back-solved from $441.16 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.67  →  Gap -1.10  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net revenues +12.9%; the share of gross revenues kept after rebates and incentives is n/r (from its FY2022 10-K Mastercard reports net revenue by payment network and value-added services and solutions, each net of rebates and incentives, and no 10-Q or 10-K reports gross revenue or rebates)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 37.3x FY24E vs a 31.6x 10-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    -  Growth vs own history: Q1 2024 net revenue growth (no FY24 revenue guide in numbers) +10.4% vs a 12.9% 9-yr median  (-0.25 × 20%  =  -0.050)
+    +  Cash and cash equivalents $7.293B, long-term debt $13,543.0M (Q1 2024), FY23 free cash flow $10.892B (net cash provided by operating activities $11,980M less purchases of property and equipment and capitalized software $1,088M), dividend $2.64 a year  (+0.30 × 15%  =  +0.045)
+    +  Crypto: Mastercard's own crypto offering (FY23 10-K)  (+0.20 × 10%  =  +0.020)
+    -  Crypto competition (FY23 10-K): cryptocurrencies among the changes in global payments  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +10.4%     +8.0%   -2.4%  Spending and cross-border travel slow…
+  Net-to-gross revenue change              n/r  -660.0bp     n/r  Rebates and incentives take more of g…
+  Opex growth less revenue              -1.4pp   +20.0pp  +21.4pp  Marketing and personnel do not slow w…
+  Receivables growth less revenue      +10.1pp   +28.0pp  +17.9pp  Customers pay more slowly: collection…
+  Operating margin change (excl. special items)   +54.5bp  -1440.0bp  -1494.5bp  Operating leverage works in reverse
+  Crypto: disintermediation of card payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$278.87  (model)  /  $187.97 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +12.6% (Q4 2023) to +10.4% YoY (Q1 2024), -3.1% on the quarter before;
+  the bear case needs rebates and incentives taking more of gross revenues (n/rbp now)
+  and receivables (+10.1pp against revenue) giving way. A spending slowdown shows up in gross dollar volume and cross-border volume first;
+  the bear needs it in processed transactions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.83  (FY2024E: no EPS guide in numbers, FY23's $11.83 stands)
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2014 22.5x, 2015 23.5x, 2016 21.4x, 2017 22.9x, 2018 23.4x, 2019 22.8x, 2020 31.9x, 2021 35.0x, 2022 27.7x, 2023 29.1x, 2024 35.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $272.09/share
+  Current $441.16 vs Updated EPP $272.09:  +62%  ⚠ far above floor — large drawdown room
+  Bear $187.97 vs Updated EPP $272.09:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                11.0       +0.6   BASE floor (vs +10 now)
+  Net-to-gross revenue change                 -540.0        n/r   BASE floor (vs n/r now)
+  Opex growth less revenue                       9.0      +10.4   BASE floor (vs -1 now)
+  Receivables growth less revenue               17.0       +6.9   BASE floor (vs +10 now)
+  Operating margin change (excl. special items)          -630.0     -684.5   BASE floor (vs +54 now)
+  Crypto: disintermediation of card payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.83 × (1+10.8%)² = $14.52
+  At 31x P/E (conservative):  $450.06/share
+  + Cumul. dividends (2yr):  +$5.44/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $450.06  (▲8.90 from $441.16)
+  Conservative total return:  +3% over 2yr  = +2%/yr
+
+  10.8% EPS growth is what is left once the premium multiple (37.3x)
+  mean-reverts to 31x. Breakeven at 31x needs FY2026E EPS of $14.06,
+  i.e. 9.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $359.77  –  $490.00  (at 62th pct of range)
+  Annual dividend:      $2.64/share  (yield 0.6%)
+  Realized vol:         15% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.76
+  1-sigma range (1yr):  $374.99  –  $507.33  ($441.16 ± 15%)
+  2-sigma range (1yr):  $308.81  –  $573.51
+  ────────────────────────────────────────────────────────────
+  Bear $187.97 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A payments network whose revenue follows consumer spending: the stock is +21% off its October
+  low (52 weeks) while revenue went from +12.6% (Q4 2023) to +10.4% YoY (Q1 2024), -3.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        7.61   24.7x  $ 187.97    29.4%      5.2%   +24.2pp  EPS -19.8%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       15.05   31.6x  $ 475.58    52.7%     18.2%   +34.4pp  EPS +12.8%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       15.93   36.8x  $ 586.22    15.1%     63.7%   -48.6pp  EPS +16.0%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      20.51   42.9x  $ 879.88     2.9%     12.9%   -10.0pp  EPS +31.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $419.27  /  Market EV: $582.97  /  Current: $441.16
+  Conservative EV (2yr, ④): $450.06 + $5.44 divs = $455.49 total value
+  Downside (→ Bear $187.97): 57.4%   Upside (→ Bull $586.22): 32.9%   Ratio B 1.75x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $441.16 the market needs $583.43 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.77 against a model
+  read of 1.67: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.75x     +62%    -1.10  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.97x     +62%    -0.57  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.14x     +62%    -1.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.52x     +62%    -0.98  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.03x     +62%    -1.22  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.75x     +62%    -0.80  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.75x     +43%    -1.10  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.75x     +62%    -0.79  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2024 print — revenue against the Q1 2024 net revenue growth (no FY24 revenue guide in numbers): +10.4% YoY
+  (2) Rebates and incentives — n/r in Q1 2024 (from its FY2022 10-K Mastercard reports no gross revenue or rebates): pricing, what must hold if volume does not
+  (3) Gross dollar volume, processed transactions and cross-border volume — the drivers of assessments and operations fees, in each release (Q1 2024: see the revenue line)
+  (4) Receivables — +20.5% against revenue +10.4% in Q1 2024 (+10.1pp): customers paying more slowly would show here first
+  (5) Capital structure at 37x — dividend $0.66 a quarter, declared December 5, 2023 (the FY2023 10-K, the first filing that states it)
+  ✕ AVOID  |  EPP floor $272.09  |  ADD below ~$404.24  |  TRIM above $586.22
+════════════════════════════════════════════════════════════════════════
+

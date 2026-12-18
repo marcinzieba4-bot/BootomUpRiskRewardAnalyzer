@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  DUK  ·  Duke Energy Corporation  ·  $63.01  ·  RETROSPECTIVE as of 2012-12-28
+  Signal: ◉ BUY   Ratio B: 0.11x   Adj gap: +1.62  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2012-12-28; latest print Q3 2012 (2012-11-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Franchised Electric  $    18.0  $  18.0  $  22.7      +0.0      +4.7
+    +0.2% revenues in FY11
+  Commercial Power          $     4.2  $   4.2  $   5.3      +0.0      +1.1
+    +1.6% revenues in FY11
+  International Energy      $     2.5  $   2.5  $   3.2      +0.0      +0.7
+    +21.8% revenues in FY11
+  Other and eliminations    $    -0.0  $  -0.0  $  -0.0      +0.0      +0.0
+    new in FY11 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    24.7  $  24.7  $  31.2      +0.0      +6.5
+  FY2012E = FY11 $14.53B × (1 + 69.6%: no Q4 2012 revenue guide, Q3 2012 revenue as reported, applied to the year (no FY12 revenue guide)); split pro rata to FY11 unaffiliated revenues by segment (DK31's segment note; Other and eliminations the rest of the total)
+  Q3 2012 (2012-11-08): total revenues $6.72B +69.6%; USFE&G segment EBIT +124.6%; Duke Energy Carolinas GWh sales -0.2%;
+  pre-tax margin 12.53% (-455.3bp); EPS $0.84 vs $1.06 (as-reported)
+  the release's quarterly highlights: U.S. Franchised Electric and Gas segment EBIT +124.6% ($676M to $1,518M), Duke Energy Carolinas GWh sales -0.2% (22,832 to 22,780); operating revenues +69.6% ($3,964M to $6,722M); pre-tax income from continuing operations $677M to $842M, net income $472M to $594M; EPS: reported diluted EPS from continuing operations $0.84 vs $1.06 (both on the post-split basis, the release's own year-ago figure restated for the 1-for-3 reverse split) (the release's highlights); the release's adjusted $1.47 vs $1.50 also removes the mark-to-market of Commercial Power's economic hedges, a recurring mark, so the reported figure stands
+  FY12: adjusted diluted EPS guidance range $4.20-4.35 (the 8-K of 2012-07-03, 2012-07-05, display only): 'The combined company continues to target a 2012 adjusted diluted EPS guidance range of $4.20 to $4.35.' — basis: adjusted diluted EPS (special items and the mark-to-market of Commercial Power's economic hedges excluded); the 2012 range is on adjusted diluted EPS, which also excludes the mark-to-market of Commercial Power's economic hedges ('Mark-to-market adjustments reflect the mark-to-market impact of derivative contracts, which is recognized in GAAP earnings immediately as such derivative contracts do not qualify for hedge accounting or regulatory accounting treatment, used in Duke Energy’s hedging of a portion of the economic value of its generation assets in the Commercial Power segment.', the Q4 2009 release), a recurring mark (the NEE, WMB and AEP reading of such marks); no GAAP range is published, so the last full year's EPS stands (the rollover rule, the D 2008 encoding); no revenue or margin guide in numbers (BASE takes Q3 2012 revenue growth)
+
+  FY2012E EPS check:  $24.7B × 17.0% pre-tax × (1−30.5%) ÷ 0.699B  =  $4.17  (FY2012E: no EPS guide on a usable basis (the 8-K of 2012-07-03's $4.20-4.35 range is adjusted EPS, which also removes the mark-to-market of economic hedges), FY11's $3.84 stands)
+  FY2014E BEAR check: $24.7B × 17.0% ÷ 0.763B  =  $3.82  (scenario $2.53)
+  FY2014E BULL check: $31.2B × 17.4% ÷ 0.763B  =  $4.93  (scenario $10.47)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  USFE&G segment EBIT                 -8.0%    ≥2.0%   ≥12.0%   ≥21.0%   +124.6%  ★ XBULL  ████
+  Carolinas GWh sales                 -6.0%   ≥-3.0%    ≥0.0%    ≥3.0%     -0.2%  ◦ BASE  ██░░
+  Revenue growth                     -14.0%    ≥9.0%   ≥32.0%   ≥55.0%    +69.6%  ★ XBULL  ████
+  EPS growth                         -24.0%   ≥-1.0%   ≥21.0%   ≥44.0%    -20.8%  ⚠ BEAR  █░░░
+  Pre-tax margin                    -920.0bp  ≥-430.0bp  ≥70.0bp  ≥560.0bp  -455.3bp  ⚠ BEAR  █░░░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   1.10 / 4.00  (back-solved from $63 + 15% hurdle)
+  SCA adjustment:    +0.32  ·  EPP-distance adj +0.00  →  Adj composite 2.72  →  Gap +1.62  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenue +1.8%, U.S. Franchised Electric and Gas EBIT -12.2% ($2,604M), Duke Energy Carolinas GWh sales -3.9%; Q3 2012 pre-tax margin 12.5% (-455.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.4x FY12E vs a 17.6x 9.0-yr median (27th percentile of its own range)  (+0.38 × 25%  =  +0.095)
+    +  Growth vs own history: no Q4 2012 revenue guide, Q3 2012 revenue as reported +69.6% vs a 8.6% 7-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY11 year-end cash $2.110B, FY11 free cash flow $-0.69B (net cash provided by operating activities $3,672M less capital expenditures $4,363M (DK31)), dividend $3.06 a year, dividends paid $1,329M in 2011, no share repurchases (DK31 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  USFE&G segment EBIT                +124.6%     -8.0%  -132.6%  Weather, rate cases and O&M cut the r…
+  Carolinas GWh sales                  -0.2%     -6.0%   -5.8%  Weather and industrial demand cut the…
+  Revenue growth                      +69.6%    -14.0%  -83.6%  Fuel recovery, volumes and wholesale …
+  EPS growth                          -20.8%    -24.0%   -3.2%  Costs, marks and lower volumes outrun…
+  Pre-tax margin                    -455.3bp  -920.0bp  -464.7bp  Fuel, O&M, interest and the marks out…
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$87  (model)  /  $37 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: U.S. Franchised Electric and Gas segment EBIT went from +15.3% (Q2 2012) to +124.6% (Q3 2012);
+  the bear case needs a volume and cost squeeze that the pre-tax margin (-455.3bp now)
+  and the Carolinas volumes (-0.2% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.84  (FY2012E: no EPS guide on a usable basis (the 8-K of 2012-07-03's $4.20-4.35 range is adjusted EPS, which also removes the mark-to-market of economic hedges), FY11's $3.84 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2004 29.8x, 2005 26.8x, 2006 27.5x, 2007 13.7x, 2008 14.3x, 2009 14.4x, 2010 15.6x, 2011 13.5x, 2012 15.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $58/share
+  Current $63 vs Updated EPP $58:  +9%  moderate distance to floor
+  Bear $37 vs Updated EPP $58:  -36%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  USFE&G segment EBIT                          2.0     -122.6   BASE floor (vs +125 now)
+  Carolinas GWh sales                         -3.0       -2.8   BASE floor (vs -0 now)
+  Revenue growth                               9.0      -60.6   BASE floor (vs +70 now)
+  EPS growth                                  -1.0      +19.8   BASE floor (vs -21 now)
+  Pre-tax margin                            -430.0      +25.3   BASE floor (vs -455 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.84 × (1+63.1%)² = $10.22
+  At 17x P/E (conservative):  $174/share
+  + Cumul. dividends (2yr):  +$6.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $174  (▲111 from $63)
+  Conservative total return:  +186% over 2yr  = +93%/yr
+
+  At 16.4x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2014E EPS of $3.34,
+  i.e. -6.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $59.63  –  $71.13  (at 29th pct of range)
+  Annual dividend:      $3.06/share  (yield 4.9%)
+  Realized vol (1yr):   12% annualized
+  Beta vs broad market: 0.28
+  1-sigma range (1yr):  $55  –  $71  ($63 ± 12%)
+  2-sigma range (1yr):  $47  –  $79
+  ────────────────────────────────────────────────────────────
+  Bear $37 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.3 beta: the stock is +5% off its November
+  low while U.S. Franchised Electric and Gas segment EBIT went from +15.3% (Q2 2012) to +124.6% (Q3 2012).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.53  14.8x  $     37    11.1%     72.2%   -61.1pp  EPS -18.8%/yr (worst year FY04-FY11, capped at 0%); P/E to its 10th pct
+  BASE       10.47  17.6x  $    184    38.8%     20.7%   +18.1pp  EPS +65.1%/yr (Q3 revenue + margin + buyback); P/E at its 9.0-yr median
+  BULL       10.47  29.5x  $    309    42.1%      5.9%   +36.2pp  EPS +65.1%/yr (FY04-FY11 CAGR); P/E holds its 75th pct
+  XBULL      10.47  32.3x  $    338     8.0%      1.1%    +6.8pp  EPS +65.1%/yr (best 2-yr run FY04-FY11); P/E at its 90th pct
+
+  Proxy EV (2yr): $233  /  Market EV: $87  /  Current: $63
+  Conservative EV (2yr, ④): $174 + $6.30 divs = $180 total value
+  Downside (→ Bear $37): 41.3%   Upside (→ Bull $309): 390.4%   Ratio B 0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $63 the market needs $83 in two years —
+  at or below the BASE case. That is a market composite of 1.10 against a model
+  read of 2.72: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.11x      +9%    +1.62  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.08x      +9%    +1.72  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.22x      +9%    +1.40  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.09x      +9%    +1.72  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.11x      +9%    +1.72  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.11x      +9%    +1.92  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.11x      -9%    +1.82  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.11x      +9%    +1.62  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2012 print (February) — the next read on U.S. Franchised Electric and Gas segment EBIT (+124.6% now); no revenue guide in numbers to read it against
+  (2) Pre-tax margin — -455.3bp in Q3 2012: fuel and purchased power, O&M, Commercial Power's marks, Crescent, interest and depreciation against revenue
+  (3) The FY12 adjusted EPS guidance range ($4.20-4.35, the 8-K of 2012-07-03) — display only: it removes the mark-to-market of economic hedges, so FY11's $3.84 anchors the multiple
+  (4) U.S. Franchised Electric and Gas segment EBIT — +124.6% in Q3 2012 ($676M to $1,518M): weather, rate cases, the Carolinas and Midwest volumes and O&M
+  (5) Capital return at 16x — dividends paid $1,329M in 2011, no share repurchases (DK31 cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $58  |  ADD below ~$156  |  TRIM above $309
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,163 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMGN  ·  Amgen Inc.  ·  $231.69  ·  RETROSPECTIVE as of 2021-02-19
+  Signal: ◐ WATCHLIST   Ratio B: 1.40x   Adj gap: -1.63  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2021-02-19; latest print Q4 2020 (Feb 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Other products            $     7.1  $   7.1  $   7.9      +0.0      +0.8
+    +18.7% revenues in FY20
+  ENBREL                    $     5.4  $   5.4  $   6.0      +0.0      +0.6
+    -4.4% revenues in FY20
+  Prolia                    $     3.0  $   3.0  $   3.3      +0.0      +0.3
+    +3.4% revenues in FY20
+  Neulasta                  $     2.5  $   2.5  $   2.8      +0.0      +0.3
+    -28.8% revenues in FY20
+  Otezla                    $     2.4  $   2.4  $   2.6      +0.0      +0.2
+    +1133.1% revenues in FY20
+  XGEVA                     $     2.1  $   2.1  $   2.3      +0.0      +0.2
+    -1.9% revenues in FY20
+  Aranesp                   $     1.7  $   1.7  $   1.9      +0.0      +0.2
+    -9.3% revenues in FY20
+  KYPROLIS                  $     1.2  $   1.2  $   1.3      +0.0      +0.1
+    +2.0% revenues in FY20
+  Repatha                   $     1.0  $   1.0  $   1.1      +0.0      +0.1
+    +34.2% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    26.4  $  26.4  $  29.2      +0.0      +2.8
+  FY2021E = FY20 $25.42B × (1 + 3.1%: FY21 revenue guide midpoint); split pro rata to FY20 product sales by product (FY2020 10-K, MD&A product sales table)
+  Q4 2020 (Feb 2): total revenues $6.63B +7.1%; U.S. product sales +6.7%; international +10.7%; gross margin on product sales 74.79% (-390.7bp);
+  pre-tax margin 28.29% (-370.6bp); EPS $2.76 vs $2.85
+  U.S. and international product sales: U.S. product sales $4,660M against $4,369M, international $1,674M against $1,512M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2019 release (AM88), whose total product sales the table repeats); product sales growth as reported +7.7% (the release states no total product sales growth excluding foreign exchange); GAAP diluted EPS $2.76 against $2.85; the company's non-GAAP $3.81 against $3.64 (shown only)
+  FY21 guide (Q4 2020 release): GAAP EPS $12.12-13.17; the company's non-GAAP EPS $16.00-17.00 (shown only: it also removes the amortization of acquired intangible assets, which recurs); total revenue $25.8-26.6B (+1.5-4.6% on FY20's $25.42B)
+
+  FY2021E EPS check:  $26.4B × 32.0% pre-tax × (1−10.7%) ÷ 0.585B  =  $12.89  (FY2021E GAAP EPS, guide midpoint)
+  FY2023E BEAR check: $26.4B × 32.0% ÷ 0.528B  =  $14.28  (scenario $11.55)
+  FY2023E BULL check: $29.2B × 32.4% ÷ 0.528B  =  $15.99  (scenario $16.20)
+  Every 1pp of pre-tax margin ≈ $0.40 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. product sales growth           -1.0%    ≥8.0%   ≥17.0%   ≥44.0%     +6.7%  ⚠ BEAR  █░░░
+  International product sales growth   -36.0%  ≥-10.0%   ≥15.0%  ≥123.0%    +10.7%  ◦ BASE  ██░░
+  Total revenue growth                -2.0%    ≥7.0%   ≥16.0%   ≥51.0%     +7.1%  ◦ BASE  ██░░
+  Gross margin change               -460.0bp  ≥-230.0bp   ≥0.0bp  ≥220.0bp  -390.7bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -10630.0bp  ≥-5440.0bp  ≥-240.0bp  ≥5040.0bp  -370.6bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.09 / 4.00  (back-solved from $232 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 1.46  →  Gap -1.63  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 total revenues +8.8% (U.S. product sales +8.8%, international +10.3%), Other products 27% of product sales; Q4 gross margin 74.79% (-390.7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.3x FY21E vs a 15.8x 10-yr ex-FY17 median (83rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY21 revenue guide +1.5-4.6% vs a 7.4% 9-yr median  (-0.44 × 20%  =  -0.088)
+    +  FY20 year-end cash and short-term investments $10.65B, FY20 free cash flow $9.89B, dividend $7.04 a year, dividend $1.76 a quarter; repurchases of common stock $3,497M in 2020 (FY2020 10-K, statement of stockholders' equity)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. product sales growth            +6.7%     -1.0%   -7.7%  Reimbursement and label changes cut U…
+  International product sales growth    +10.7%    -36.0%  -46.7%  Biosimilars, price cuts and currency …
+  Total revenue growth                 +7.1%     -2.0%   -9.1%  Franchise declines outrun new products
+  Gross margin change               -390.7bp  -460.0bp  -69.3bp  Excess capacity and write-offs raise …
+  Pre-tax margin change             -370.6bp  -10630.0bp  -10259.4bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$181  (model)  /  $154 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: U.S. product sales growth went from +14.6% (Q3 2020) to +6.7% (Q4 2020);
+  the bear case needs U.S. demand losses that international growth (+10.7% now)
+  and the cost base no longer absorb. Reimbursement, label and biosimilar pressure drive the decline, by the company's own
+  account; the bear needs new products and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $12.64  (FY2021E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2011 11.9x, 2012 11.6x, 2013 12.4x, 2014 16.5x, 2015 14.6x, 2016 13.2x, 2018 13.2x, 2019 12.9x, 2020 14.8x, 2021 17.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $164/share
+  Current $232 vs Updated EPP $164:  +41%  ⚠ far above floor — large drawdown room
+  Bear $154 vs Updated EPP $164:  -6%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. product sales growth                    8.0       +1.3   BASE floor (vs +7 now)
+  International product sales growth           -10.0      -20.7   BASE floor (vs +11 now)
+  Total revenue growth                         7.0       -0.1   BASE floor (vs +7 now)
+  Gross margin change                       -230.0     +160.7   BASE floor (vs -391 now)
+  Pre-tax margin change                    -5440.0    -5069.4   BASE floor (vs -371 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $12.64 × (1+6.0%)² = $14.21
+  At 15x P/E (conservative):  $213/share
+  + Cumul. dividends (2yr):  +$14.50/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $213  (▼19 from $232)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  6.0% EPS growth is what is left once the premium multiple (18.3x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2023E EPS of $14.48,
+  i.e. 7.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $177.05  –  $276.69  (at 55th pct of range)
+  Annual dividend:      $7.04/share  (yield 3.0%)
+  Realized vol (1yr):   38% annualized
+  Beta vs broad market: 0.78
+  1-sigma range (1yr):  $145  –  $319  ($232 ± 38%)
+  2-sigma range (1yr):  $57  –  $406
+  ────────────────────────────────────────────────────────────
+  Bear $154 requires:  ~0.9σ price move  (within normal vol range)
+  A biotechnology company with a 0.8 beta: the stock is +27% off its March
+  low while U.S. product sales growth went from +14.6% (Q3 2020) to +6.7% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       11.55  13.3x  $    154    40.7%      4.2%   +36.5pp  EPS -4.4%/yr (worst year FY11-FY20 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE       14.75  15.8x  $    233    44.2%     14.7%   +29.6pp  EPS +8.0%/yr (FY21 guide + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL       16.20  17.7x  $    287    12.7%     51.1%   -38.5pp  EPS +13.2%/yr (FY11-FY20 ex-FY17 CAGR); P/E holds its 75th pct
+  XBULL      20.78  19.1x  $    397     2.4%     30.0%   -27.6pp  EPS +28.2%/yr (best 2-yr run FY11-FY20 ex-FY17); P/E at its 90th pct
+
+  Proxy EV (2yr): $212  /  Market EV: $307  /  Current: $232
+  Conservative EV (2yr, ④): $213 + $14.50 divs = $228 total value
+  Downside (→ Bear $154): 33.5%   Upside (→ Bull $287): 23.9%   Ratio B 1.40x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $232 the market needs $306 in two years —
+  above the BULL case. That is a market composite of 3.09 against a model
+  read of 1.46: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.40x     +41%    -1.63  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.85x     +41%    -1.11  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     3.48x     +41%    -1.91  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.16x     +41%    -1.53  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.79x     +41%    -1.73  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.40x     +41%    -1.33  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.40x     +15%    -1.53  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.40x     +41%    -1.24  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 print (late April) — the next read on U.S. product sales (+6.7% now) and the guide
+  (2) Gross margin — -390.7bp in Q4 2020: cost of sales against excess capacity and mix, what must hold if U.S. product sales do not
+  (3) FY21 GAAP EPS guide $12.12-13.17 (Q4 2020 release)
+  (4) Pre-tax margin — 28.29% in Q4 2020 (-370.6bp): where in-process R&D, restructuring and impairment charges land
+  (5) Capital return at 18x — 'During the fourth quarter of 2020, the Company repurchased 5.3 million shares of common stock at a total cost of $1.2 billion.': management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $164  |  ADD below ~$198  |  TRIM above $287
+════════════════════════════════════════════════════════════════════════
+

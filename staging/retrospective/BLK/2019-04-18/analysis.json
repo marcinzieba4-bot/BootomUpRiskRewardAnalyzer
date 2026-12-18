@@ -1,0 +1,276 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BLK",
+ "company": "BlackRock, Inc.",
+ "as_of": "2019-04-18",
+ "price_date": "2019-04-18",
+ "price": 465.69,
+ "methodology": "house v2, retro method r2. Reduced-data draft. 10-K/10-Q filing inventory only. Filing-lag carry-forward draft. Operating inputs carried from Q4 2018 available 2019-03-01, 48 calendar days before as-of. Q1 2019 earnings on 2019-04-16 date the newer event only. Its unavailable operating metrics are n/r in this draft. Separately reported Q1 2019 GAAP diluted EPS of $6.61 is shown for reference only.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [],
+  "why": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business."
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.91x; +35% to EPP floor; model-vs-market gap -1.21; conservative 2yr -3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.91,
+  "ratio_b_fmt": "0.91x",
+  "epp": 345.54,
+  "epp_gap_pct": 34.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": -0.032,
+  "adj_composite": 1.417,
+  "market_composite": 2.63,
+  "adj_gap": -1.21,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -2.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 20.7,
+    "pe": 13.0,
+    "price": 269.1,
+    "desc": "EPS -11.8%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 21.32,
+    "pe": 16.2,
+    "price": 345.38,
+    "desc": "EPS -10.4%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 36.85,
+    "pe": 18.5,
+    "price": 681.73,
+    "desc": "EPS +17.7%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 53.81,
+    "pe": 20.6,
+    "price": 1108.49,
+    "desc": "EPS +42.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.56,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.8,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.05,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 34.8,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "BLK (retrospective, 2019-04-18) ◎ ACCUMULATE — Ratio B 0.91x (42.2% downside to Bear $269.10 / +46.4% upside to Bull $681.73) | Adj composite 1.42 vs market 2.63: gap -1.21 [OVERVALUED] | +35% above the EPP floor $345.54 (13x FY19E $26.58) | Conservative 2-yr case: -2.8% total (-1.4%/yr) | At 17.5x FY19E the 15% hurdle price $615.88 sits between the BASE and BULL cases; revenue -8.8% YoY in Q4 2018, forward revenues -8.8% (Q4 2018 carried revenue-growth observation); no disruption theme has contemporary evidence in the available filings. house v2, retro method r2. Reduced-data draft. 10-K/10-Q filing inventory only. Filing-lag carry-forward draft. Operating inputs carried from Q4 2018 available 2019-03-01, 48 calendar days before as-of. Q1 2019 earnings on 2019-04-16 date the newer event only. Its unavailable operating metrics are n/r in this draft. Separately reported Q1 2019 GAAP diluted EPS of $6.61 is shown for reference only.",
+ "sources": [
+  {
+   "id": "BLK-2007-03-13",
+   "published": "2007-03-14",
+   "filing_date": "2007-03-13",
+   "title": "BlackRock Form 10-K, filed 2007-03-13",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2007-03-13.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-2019-02-28",
+   "published": "2019-03-01",
+   "filing_date": "2019-02-28",
+   "title": "BlackRock Form 10-K, filed 2019-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459019005479/0001564590-19-005479-index.htm"
+  },
+  {
+   "id": "BLK-2018-11-09",
+   "published": "2018-11-12",
+   "filing_date": "2018-11-09",
+   "title": "BlackRock Form 10-Q, filed 2018-11-09",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2018-11-09.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459018028881/0001564590-18-028881-index.htm"
+  },
+  {
+   "id": "BLK-carry-forward-dividend-2019-03-05",
+   "published": "2019-03-05",
+   "title": "BlackRock quarterly dividend observed by its historical ex-date",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "Reported historical ex-date and per-share cash dividend."
+  },
+  {
+   "id": "BLK-2014-02-28",
+   "published": "2014-03-03",
+   "filing_date": "2014-02-28",
+   "title": "BlackRock Form 10-K, filed 2014-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2014-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514076587/0001193125-14-076587-index.htm"
+  },
+  {
+   "id": "BLK-2015-02-27",
+   "published": "2015-03-02",
+   "filing_date": "2015-02-27",
+   "title": "BlackRock Form 10-K, filed 2015-02-27",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2015-02-27.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515069955/0001193125-15-069955-index.htm"
+  },
+  {
+   "id": "BLK-2016-02-26",
+   "published": "2016-02-29",
+   "filing_date": "2016-02-26",
+   "title": "BlackRock Form 10-K, filed 2016-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2016-02-26.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459016013511/0001564590-16-013511-index.htm"
+  },
+  {
+   "id": "BLK-2017-02-28",
+   "published": "2017-03-01",
+   "filing_date": "2017-02-28",
+   "title": "BlackRock Form 10-K, filed 2017-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2017-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459017002816/0001564590-17-002816-index.htm"
+  },
+  {
+   "id": "BLK-2018-02-28",
+   "published": "2018-03-01",
+   "filing_date": "2018-02-28",
+   "title": "BlackRock Form 10-K, filed 2018-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2018-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459018003744/0001564590-18-003744-index.htm"
+  },
+  {
+   "id": "BLK-2012-02-28",
+   "published": "2012-02-29",
+   "filing_date": "2012-02-28",
+   "title": "BlackRock Form 10-K, filed 2012-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2012-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312512085869/0001193125-12-085869-index.htm"
+  },
+  {
+   "id": "BLK-2013-03-01",
+   "published": "2013-03-04",
+   "filing_date": "2013-03-01",
+   "title": "BlackRock Form 10-K, filed 2013-03-01",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2013-03-01.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312513084957/0001193125-13-084957-index.htm"
+  },
+  {
+   "id": "BLK-carry-forward-earnings-date-2019Q1",
+   "published": "2019-04-16",
+   "title": "BlackRock Q1 2019 earnings date",
+   "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254752-blackrock-inc-s-blk-ceo-laurence-fink-on-q1-2019-results-earnings-call-transcript.txt",
+   "supports": "Documents the newer earnings event and dates no financial input."
+  },
+  {
+   "id": "BLK-carry-forward-2019Q1-EPS-early-news",
+   "published": "2019-04-16",
+   "title": "Contemporaneous coverage of reported BlackRock EPS",
+   "url": "https://github.com/hugocedervall/stock-news-price-prediction/blob/9c6f065c02a6a6e0f879a8b38031389039e77c9f/news_data/BLK#L1565",
+   "supports": "Reported GAAP EPS headline for display only."
+  },
+  {
+   "id": "BLK-market",
+   "published": "2019-04-18",
+   "title": "Yahoo Finance BLK and S&P 500 daily prices",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "As-traded close, market statistics and P/E window through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-10"
+}

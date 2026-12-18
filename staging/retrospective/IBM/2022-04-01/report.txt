@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBM  ·  International Business Machines Corporation  ·  $130.15  ·  RETROSPECTIVE as of 2022-04-01
+  Signal: ◎ ACCUMULATE   Ratio B: 0.75x   Adj gap: +0.36  [MODESTLY UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2022-04-01; latest print Q4 2021 (2022-01-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Software                  $    26.4  $  26.4  $  23.2      +0.0      -3.2
+    +5.3% revenues in FY21
+  Consulting                $    19.5  $  19.5  $  17.1      +0.0      -2.4
+    +9.8% revenues in FY21
+  Infrastructure            $    15.5  $  15.5  $  13.6      +0.0      -1.9
+    -2.4% revenues in FY21
+  Financing                 $     0.8  $   0.8  $   0.7      +0.0      -0.1
+    -20.6% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    62.2  $  62.2  $  54.6      +0.0      -7.6
+  FY2022E = FY21 $57.35B × (1 + 8.6%: no FY22 revenue guide in numbers, Q4 2021 revenue growth at constant currency, applied to the year (no FY22 revenue range)); split pro rata to FY21 segment revenues (the 10-K's segment table)
+  Q4 2021 (2022-01-25): revenue $16.70B +6.5% (+9% adjusting for currency); Global Services n/r, Software +8.2%;
+  gross margin 56.90% (-201.0bp); pre-tax margin 17.18% (+1071.0bp); EPS $2.72 vs $1.32
+  Activity: revenue from continuing operations $16,695M vs $15,682M a year earlier (+6.5% as reported, +8.6% at constant currency, the release); Software (the segment by its own label; the year-ago quarter as the release shows it) $7,273M vs $6,719M; Global Services not reported (the segments are Software, Consulting, Infrastructure and Financing); gross margin 56.90% (-201bp), income before income taxes $2,869M, a 17.18% pre-tax margin (+1071bp); EPS diluted $2.72 vs $1.32 (continuing operations)
+  FY22: no revenue guide in numbers (BASE takes Q4 2021 revenue growth, +8.6% at constant currency: 'Revenue of $16.7 billion, up 6.5 percent, up 8.6 percent at constant currency (including about 3.5 points from incremental external sales to Kyndryl)'); margin: the Q4 2021 release, Exhibit 99.3 (the earnings presentation)'s full-year GAAP pre-tax income margin change, 'Pre-tax Income Margin Yr/Yr Expectation B/(W) B/(W) 1Q 2022 Full Year 2022 4 to 5 pts ~5 pts 2 to 3 pts ~4 pts' (+5 points), a guided step to 13.43% from FY21's 8.43%; no EPS figure or bound for the year in any filing (FY21's $5.21 stands)
+
+  FY2022E EPS check:  $62.2B × 8.4% pre-tax × (1−2.6%) ÷ 0.907B  =  $5.64  (FY2022E: no numeric EPS range for the year in scope, FY21's $5.21 stands (the rollover rule))
+  FY2024E BEAR check: $62.2B × 8.4% ÷ 0.857B  =  $5.96  (scenario $1.28)
+  FY2024E BULL check: $54.6B × 8.8% ÷ 0.857B  =  $5.48  (scenario $11.50)
+  Every 1pp of pre-tax margin ≈ $0.67 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global Services revenue growth      -3.0%    ≥2.0%    ≥7.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Software revenue growth             -9.0%   ≥-2.0%    ≥5.0%    ≥9.0%     +8.2%  ▲ BULL  ███░
+  Revenue growth                     -13.0%   ≥-5.0%    ≥2.0%   ≥10.0%     +6.5%  ▲ BULL  ███░
+  Gross margin change               -260.0bp  ≥-130.0bp   ≥0.0bp  ≥310.0bp  -201.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -950.0bp  ≥-450.0bp  ≥40.0bp  ≥290.0bp  +500.0bp  ★ XBULL  ████
+  Offshore: net effect on services   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   2.05 / 4.00  (back-solved from $130 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj -0.20  →  Adj composite 2.41  →  Gap +0.36  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +3.9%; Q4 Global Services revenue n/r, Software +8.2%, gross margin 56.90% (-201bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.0x FY22E vs a 14.8x 10-yr median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
+    +  Growth vs own history: no FY22 revenue guide in numbers, Q4 2021 revenue growth at constant currency +8.6% vs a -4.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $10.03B, dividend $6.56 a year, no common stock repurchases in 2021 (the statement of cash flows: repurchases for tax withholdings only)  (+0.30 × 15%  =  +0.045)
+    +  Consulting's breadth and depth of expertise across technologies among IBM's own advantages  (+0.20 × 10%  =  +0.020)
+    -  India-based service providers named among Consulting's competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global Services revenue growth         n/r     -3.0%     n/r  Outsourcing and consulting demand falls
+  Software revenue growth              +8.2%     -9.0%  -17.2%  License and middleware spending falls
+  Revenue growth                       +6.5%    -13.0%  -19.5%  IT spending and the dollar both turn …
+  Gross margin change               -201.0bp  -260.0bp  -59.0bp  Mix shifts back to hardware and price…
+  Pre-tax margin change             +500.0bp  -950.0bp  -1450.0bp  Charges and pension costs as revenue …
+  Offshore: net effect on services    +2.0/4    +1.0/4  -1.0/4  Indian providers take infrastructure …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$66  (model)  /  $15 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: Global Services revenue growth went from +1.5% (Q3 2021) to n/r (Q4 2021);
+  the bear case needs Software (+8.2% now) and revenue
+  (+6.5% now) to give way as well. Services and software annuities carry most of the profit, hardware and
+  transactional software the cycle; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.21  (FY2022E: no numeric EPS range for the year in scope, FY21's $5.21 stands (the rollover rule))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2012 12.4x, 2013 11.3x, 2014 9.7x, 2015 9.7x, 2016 9.5x, 2017 22.8x, 2018 11.3x, 2019 14.1x, 2020 21.6x, 2021 22.2x, 2022 23.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $63/share
+  Current $130 vs Updated EPP $63:  +108%  ⚠ far above floor — large drawdown room
+  Bear $15 vs Updated EPP $63:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global Services revenue growth               2.0        n/r   BASE floor (not reported now)
+  Software revenue growth                     -2.0      -10.2   BASE floor (vs +8 now)
+  Revenue growth                              -5.0      -11.5   BASE floor (vs +6 now)
+  Gross margin change                       -130.0      +71.0   BASE floor (vs -201 now)
+  Pre-tax margin change                     -450.0     -950.0   BASE floor (vs +500 now)
+  Offshore: net effect on services             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.21 × (1+46.6%)² = $11.20
+  At 14x P/E (conservative):  $157/share
+  + Cumul. dividends (2yr):  +$13.51/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $157  (▲27 from $130)
+  Conservative total return:  +31% over 2yr  = +15%/yr
+
+  46.6% EPS growth is what is left once the premium multiple (25.0x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2024E EPS of $8.33,
+  i.e. 26.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $114.56  –  $152.84  (at 41th pct of range)
+  Annual dividend:      $6.56/share  (yield 5.0%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.46
+  1-sigma range (1yr):  $102  –  $159  ($130 ± 22%)
+  2-sigma range (1yr):  $73  –  $187
+  ────────────────────────────────────────────────────────────
+  Bear $15 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  An IT services, software and systems company with a 0.5 beta: the stock is +12% off its November
+  low while Global Services revenue growth went from +1.5% (Q3 2021) to n/r (Q4 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.28  11.5x  $     15     9.3%     17.0%    -7.7pp  EPS -50.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       11.50  14.8x  $    170    32.4%     59.2%   -26.8pp  EPS +48.6%/yr (Q4 revenue @CC + margin + buyback); P/E at its 10-yr median
+  BULL       11.50  24.6x  $    283    49.1%     20.0%   +29.1pp  EPS +48.6%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.50  27.7x  $    319     9.3%      3.8%    +5.5pp  EPS +48.6%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $225  /  Market EV: $172  /  Current: $130
+  Conservative EV (2yr, ④): $157 + $13.51 divs = $170 total value
+  Downside (→ Bear $15): 88.5%   Upside (→ Bull $283): 117.4%   Ratio B 0.75x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $130 the market needs $172 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.05 against a model
+  read of 2.41: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.75x    +108%    +0.36  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.60x    +108%    +0.80  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.91x    +108%    -0.38  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.72x    +108%    +0.41  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.81x    +108%    +0.30  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.75x    +108%    +0.66  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.75x     +67%    +0.46  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.75x    +108%    +0.51  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on Global Services (n/r now) and Software (+8.2% now) revenue
+  (2) Margins — gross -201.0bp and pre-tax +1071.0bp in Q4 2021: the mix, productivity and currency
+  (3) The FY22 outlook — no EPS figure: FY21's $5.21 stands; revenue: no range in numbers; margin: GAAP pre-tax margin to 13.43%
+  (4) Free cash flow — FY21 net cash provided by operating activities $12,796M less payments for property, plant and equipment $2,062M and investment in software $706M (the statement of cash flows)
+  (5) Capital return at 25x — no common stock repurchases in 2021 (the statement of cash flows: repurchases for tax withholdings only): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $63  |  ADD below ~$144  |  TRIM above $283
+════════════════════════════════════════════════════════════════════════
+

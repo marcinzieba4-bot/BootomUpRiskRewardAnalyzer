@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTE  ·  DTE Energy Company  ·  $60.38  ·  RETROSPECTIVE as of 2012-10-12
+  Signal: ◐ WATCHLIST   Ratio B: 1.68x   Adj gap: -0.04  [FAIRLY VALUED]
+  Point-in-time: 17 sources, latest published 2012-10-12; latest print Q2 2012 (Jul 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility (Detroi  $     5.1  $   5.1  $   5.5      +0.0      +0.4
+    +3.2% revenues in FY11
+  Gas Utility, non-utility  $     3.7  $   3.7  $   4.0      +0.0      +0.3
+    +5.0% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     8.8  $   8.8  $   9.5      +0.0      +0.7
+  FY2012E = FY11 $8.90B × (1 − 0.1%: no Q3 2012 revenue guide, Q2 2012 revenue as reported, applied to the year (no FY12 revenue guide)); split pro rata to FY11 operating revenues: the Electric segment (MD&A) and the rest of the consolidated total
+  Q2 2012 (Jul 27): total revenues $2.02B -0.1%; Electric Utility reported earnings +23.3%; Detroit Edison electric sales +2.3%;
+  operating margin 14.52% (+31.7bp); EPS $0.86 vs $1.19 (as reported)
+  the release's segment net income: Electric Utility (Detroit Edison) +23.3% ($103M to $127M reported); Detroit Edison's total electric sales +2.3% (11,658 to 11,930 GWh, the sales analysis; the year-ago total as this release's sales analysis shows it); operating revenues -0.1% ($2,028M to $2,025M); operating income $288M to $294M; EPS: diluted EPS $0.86 vs $1.19 (operating $0.86 vs $0.65)
+  FY12: operating EPS guidance $3.65-3.95 (Q2 2012 release, 2012-07-27): DTE Energy reiterated its 2012 operating earnings guidance of $3.65 to $3.95 per diluted share. “Increased electricity usage so far this summer has boosted operating earnings and helped to offset the impact the warm first quarter had on our gas utility's earnings,” said David E. — basis: operating EPS; no revenue or margin guide in numbers (BASE takes Q2 2012 revenue growth)
+
+  FY2012E EPS check:  $8.8B × 11.1% pre-tax × (1−27.1%) ÷ 0.171B  =  $4.16  (FY2012E guide midpoint $3.65-3.95 (Q2 2012 release, 2012-07-27))
+  FY2014E BEAR check: $8.8B × 11.1% ÷ 0.172B  =  $4.14  (scenario $0.77)
+  FY2014E BULL check: $9.5B × 11.5% ÷ 0.172B  =  $4.63  (scenario $3.83)
+  Every 1pp of pre-tax margin ≈ $0.38 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility earnings          -98.0%  ≥-40.0%   ≥17.0%   ≥85.0%    +23.3%  ▲ BULL  ███░
+  Electric sales (GWh)                -2.0%   ≥-2.0%   ≥-1.0%    ≥4.0%     +2.3%  ▲ BULL  ███░
+  Revenue growth                      -8.0%    ≥0.0%    ≥8.0%   ≥28.0%     -0.1%  ⚠ BEAR  █░░░
+  EPS growth                         -72.0%  ≥-37.0%   ≥-2.0%   ≥76.0%    -27.7%  ◦ BASE  ██░░
+  Operating margin change           -860.0bp  ≥-590.0bp  ≥-310.0bp  ≥330.0bp   +31.7bp  ▲ BULL  ███░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.45 / 4.00  (back-solved from $60 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj +0.00  →  Adj composite 2.41  →  Gap -0.04  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenue +4.0%, the Electric Utility segment's net income -1.6% ($434M), Detroit Edison's electric sales and deliveries +0.6% (51,006 GWh); Q2 2012 operating margin 14.5% (+31.7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.9x FY12E vs a 14.8x 10-yr median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    -  Growth vs own history: no Q3 2012 revenue guide, Q2 2012 revenue as reported -0.1% vs a 3.9% 9-yr median  (-0.40 × 20%  =  -0.080)
+    +  FY11 year-end cash $0.068B, FY11 free cash flow $0.52B (net cash from operating activities $2,008M less plant and equipment expenditures $1,382M utility and $102M non-utility), dividend $2.36 a year, dividends on common stock $389M and repurchases of common stock $18M in 2011 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric Utility earnings           +23.3%    -98.0%  -121.3%  Rate cases, weather, storms and the M…
+  Electric sales (GWh)                 +2.3%     -2.0%   -4.3%  Load loss in the auto industry, weath…
+  Revenue growth                       -0.1%     -8.0%   -7.9%  Commodity prices, fuel recovery and d…
+  EPS growth                          -27.7%    -72.0%  -44.3%  Costs, disallowances and lost sales o…
+  Operating margin change            +31.7bp  -860.0bp  -891.7bp  Fuel, O&M and interest outrun revenue
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$26  (model)  /  $9 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: the Electric Utility segment's reported earnings went from +12.9% (Q1 2012) to +23.3% (Q2 2012);
+  the bear case needs a regulatory, weather and load-loss squeeze that the operating margin (+31.7bp now)
+  and Detroit Edison's electric sales (+2.3% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.80  (FY2012E guide midpoint $3.65-3.95 (Q2 2012 release, 2012-07-27))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2002 11.1x, 2003 21.2x, 2004 24.9x, 2005 27.1x, 2006 13.5x, 2007 15.6x, 2008 10.5x, 2009 7.2x, 2010 11.5x, 2011 11.8x, 2012 13.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $49/share
+  Current $60 vs Updated EPP $49:  +22%  moderate distance to floor
+  Bear $9 vs Updated EPP $49:  -82%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric Utility earnings                  -40.0      -63.3   BASE floor (vs +23 now)
+  Electric sales (GWh)                        -2.0       -4.3   BASE floor (vs +2 now)
+  Revenue growth                               0.0       +0.1   BASE floor (vs -0 now)
+  EPS growth                                 -37.0       -9.3   BASE floor (vs -28 now)
+  Operating margin change                   -590.0     -621.7   BASE floor (vs +32 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.80 × (1+0.0%)² = $3.80
+  At 14x P/E (conservative):  $53/share
+  + Cumul. dividends (2yr):  +$4.86/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $53  (▼7 from $60)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (15.9x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2014E EPS of $3.97,
+  i.e. 2.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $49.06  –  $62.56  (at 84th pct of range)
+  Annual dividend:      $2.36/share  (yield 3.9%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.56
+  1-sigma range (1yr):  $52  –  $69  ($60 ± 14%)
+  2-sigma range (1yr):  $44  –  $77
+  ────────────────────────────────────────────────────────────
+  Bear $9 requires:  ~6.1σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.6 beta: the stock is +22% off its November
+  low while the Electric Utility segment's reported earnings went from +12.9% (Q1 2012) to +23.3% (Q2 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.77  11.9x  $      9    11.1%     10.2%    +0.9pp  EPS -55.0%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        3.77  14.8x  $     56    38.8%     35.5%    +3.2pp  EPS +-0.4%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.83  23.8x  $     91    42.1%     45.6%    -3.5pp  EPS +0.3%/yr (FY02-FY11 CAGR); P/E holds its 75th pct
+  XBULL       7.18  28.2x  $    202     8.0%      8.6%    -0.7pp  EPS +37.4%/yr (best 2-yr run FY02-FY11); P/E at its 90th pct
+
+  Proxy EV (2yr): $77  /  Market EV: $80  /  Current: $60
+  Conservative EV (2yr, ④): $53 + $4.86 divs = $58 total value
+  Downside (→ Bear $9): 85.1%   Upside (→ Bull $91): 50.7%   Ratio B 1.68x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $60 the market needs $80 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.45 against a model
+  read of 2.41: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.68x     +22%    -0.04  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     1.06x     +22%    +0.49  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +22%    -0.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.53x     +22%    +0.00  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.86x     +22%    -0.09  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.68x     +22%    +0.26  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.68x      -1%    +0.16  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.68x     +22%    +0.09  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on the Electric Utility segment's earnings (+23.3% now); no revenue guide in numbers to read it against
+  (2) Operating margin — +31.7bp in Q2 2012: fuel, purchased power and gas, O&M, depreciation and asset gains or losses against revenue
+  (3) The FY12 operating EPS guidance ($3.65-3.95, Q2 2012 release) — midpoint $3.80 anchors the multiple
+  (4) Detroit Edison's electric sales — +2.3% in Q2 2012 (11,658 to 11,930 GWh): the Michigan economy and the auto industry, weather and Electric Choice
+  (5) Capital return at 16x — dividends on common stock $389M and repurchases of common stock $18M in 2011 (the statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $49  |  ADD below ~$48  |  TRIM above $91
+════════════════════════════════════════════════════════════════════════
+

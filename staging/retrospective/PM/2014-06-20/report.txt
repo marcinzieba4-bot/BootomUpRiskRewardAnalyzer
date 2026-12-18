@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  PM  ·  Philip Morris International Inc.  ·  $91.14  ·  RETROSPECTIVE as of 2014-06-20
+  Signal: ✕ AVOID   Ratio B: 2.42x   Adj gap: -2.44  [OVERVALUED]
+  Point-in-time: 7 sources, latest published 2014-06-20; latest print Q1 2014 (2014-04-17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  European Union            $   8.458  $ 8.458  $ 9.607    +0.000    +1.149
+    +0.8% revenues in 2013
+  Eastern Europe, Middle E  $   8.626  $ 8.626  $ 9.797    +0.000    +1.171
+    +5.2% revenues in 2013
+  Asia                      $  10.333  $10.333  $11.736    +0.000    +1.403
+    -6.2% revenues in 2013
+  Latin America & Canada    $   3.300  $ 3.300  $ 3.748    +0.000    +0.448
+    +1.0% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  30.717  $30.717  $34.888    +0.000    +4.171
+  FY2014E = FY13 $31.217B × (1 − 1.6%: no FY14 revenue guide in numbers: the Q1 2014 growth excluding currency (-1.6%) on FY13 (display)); split pro rata to 2013 net revenues excluding excise taxes by segment (the Q4 2013 release)
+  Q1 2014 (2014-04-17): net revenues excl. excise $6.917B -8.8% (-1.6% excl. currency); cigarette volume -4.4%;
+  gross margin 65.68% (-150.2bp); operating margin 42.66% (-205.0bp); EPS $1.18 vs $1.28
+  Activity: cigarette shipment volume 195,961 vs 204,947 million units; net revenues $17,779M less excise taxes $10,862M; currency -$542M on net revenues excluding excise taxes; EPS GAAP, diluted
+  FY14 outlook (Q1 2014): reported diluted EPS $5.09-5.19; no revenue or margin guide in numbers (the long-term targets are multi-year averages, display only); 2014-05-07 (PM80): 'The company reaffirms its 2014 full-year reported diluted earnings per share (EPS) forecast to be in a range of $5.09 to $5.19, versus $5.26 in 2013, as previously announced on April 17, 2014.' (words: the range stands)
+
+  FY2014E EPS check:  $30.717B × 40.2% pre-tax × (1−29.3%) ÷ 1.583B  =  $5.52  (FY2014E: reported diluted EPS guide $5.09-5.19 (Q1 2014 release), midpoint $5.14)
+  FY2016E BEAR check: $30.717B × 40.2% ÷ 1.427B  =  $6.12  (scenario $4.92)
+  FY2016E BULL check: $34.888B × 40.6% ÷ 1.427B  =  $7.02  (scenario $6.25)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cigarette shipment volume           +1.0%    ≥2.0%    ≥3.0%    ≥6.0%     -4.4%  ⚠ BEAR  █░░░
+  Gross margin change               -250.0bp  ≥-100.0bp  ≥50.0bp  ≥180.0bp  -150.2bp  ⚠ BEAR  █░░░
+  Revenue growth                      -2.0%    ≥4.0%   ≥10.0%   ≥14.0%     -8.8%  ⚠ BEAR  █░░░
+  Opex growth less revenue          +23.0pp  ≤11.0pp  ≤-1.0pp  ≤-3.0pp    +1.0pp  ◦ BASE  ██░░
+  Operating margin change           -410.0bp  ≥-200.0bp  ≥10.0bp  ≥180.0bp  -205.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   3.54 / 4.00  (back-solved from $91 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.10  →  Gap -2.44  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net revenues excl. excise -0.5%; Q1 cigarette volume -4.4%, revenues -1.6% excluding currency  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.7x FY14E vs a 15.1x 6.2-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 2014 net revenue growth excluding excise taxes and currency (excluding currency as the release's currency schedule states it (-1.6%)) -1.6% vs a 8.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $8.94B, dividend $3.76 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cigarette shipment volume            -4.4%     +1.0%   +5.4%  Excise-driven price rises and smoking…
+  Gross margin change               -150.2bp  -250.0bp  -99.8bp  Pricing stops covering leaf, material…
+  Revenue growth                       -8.8%     -2.0%   +6.8%  Net revenues excluding excise taxes s…
+  Opex growth less revenue            +1.0pp   +23.0pp  +22.0pp  Marketing, administration and researc…
+  Operating margin change           -205.0bp  -410.0bp  -205.0bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$68  (model)  /  $60 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: cigarette shipment volume growth went from -4.3% (Q4 2013) to -4.4% (Q1 2014);
+  the bear case needs pricing (revenues -1.6% excluding currency now) and the
+  gross margin (-150.2bp now) to give way as well. Regulation and excise taxes are the company's own named risks; the bear needs
+  volume and pricing to give way together, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.14  (FY2014E: reported diluted EPS guide $5.09-5.19 (Q1 2014 release), midpoint $5.14)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2008 11.1x, 2009 10.0x, 2010 11.0x, 2011 11.6x, 2012 14.2x, 2013 15.8x, 2014 14.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $57/share
+  Current $91 vs Updated EPP $57:  +61%  ⚠ far above floor — large drawdown room
+  Bear $60 vs Updated EPP $57:  +6%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cigarette shipment volume                    2.0       +6.4   BASE floor (vs -4 now)
+  Gross margin change                       -100.0      +50.2   BASE floor (vs -150 now)
+  Revenue growth                               4.0      +12.8   BASE floor (vs -9 now)
+  Opex growth less revenue                    11.0      +10.0   BASE floor (vs +1 now)
+  Operating margin change                   -200.0       +5.0   BASE floor (vs -205 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.14 × (1+1.5%)² = $5.29
+  At 15x P/E (conservative):  $79/share
+  + Cumul. dividends (2yr):  +$7.75/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79  (▼12 from $91)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  1.5% EPS growth is what is left once the premium multiple (17.7x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2016E EPS of $5.56,
+  i.e. 4.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $75.28  –  $91.81  (at 96th pct of range)
+  Annual dividend:      $3.76/share  (yield 4.1%)
+  Realized vol:         14% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 0.72
+  1-sigma range (1yr):  $78  –  $104  ($91 ± 14%)
+  2-sigma range (1yr):  $65  –  $118
+  ────────────────────────────────────────────────────────────
+  Bear $60 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  An international tobacco company with a 0.7 beta: the stock is +21% off its February
+  low while cigarette shipment volume growth went from -4.3% (Q4 2013) to -4.4% (Q1 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.92  12.1x  $     60    68.8%      2.1%   +66.7pp  EPS -2.1%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        5.50  15.1x  $     83    23.3%      7.2%   +16.1pp  EPS +3.5%/yr (Q1 growth (excl. FX) + margin + buyback); P/E at its 6.2-yr median
+  BULL        6.25  16.6x  $    104     6.7%     25.0%   -18.3pp  EPS +10.3%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.69  17.3x  $    133     1.3%     65.8%   -64.5pp  EPS +22.3%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $69  /  Market EV: $121  /  Current: $91
+  Conservative EV (2yr, ④): $79 + $7.75 divs = $87 total value
+  Downside (→ Bear $60): 34.2%   Upside (→ Bull $104): 14.1%   Ratio B 2.42x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $91 the market needs $121 in two years —
+  above the BULL case. That is a market composite of 3.54 against a model
+  read of 1.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.42x     +61%    -2.44  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.49x     +61%    -2.22  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    11.94x     +61%    -2.83  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.90x     +61%    -2.31  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.36x     +61%    -2.58  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.42x     +61%    -2.14  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.42x     +27%    -2.34  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.42x     +61%    -2.08  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 results (the release date was not yet public) — the next read on shipment volume (-4.4% now) and pricing (-1.6% revenues excl. currency now)
+  (2) Currency — revenues -8.8% as reported against -1.6% excluding currency in Q1 2014: the dollar moves EPS
+  (3) The FY14 outlook — reported diluted EPS $5.09-5.19 (currency moves it most)
+  (4) Free cash flow — FY13 $8.94B: operating cash flow less capital expenditures
+  (5) Capital return at 18x — a dividend of $3.76 a year ($0.94 a quarter) and the $18 billion three-year share repurchase program of August 2012, with a 2014 repurchase target of $4.0 billion (PM64, 2014-02-06): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $57  |  ADD below ~$71  |  TRIM above $104
+════════════════════════════════════════════════════════════════════════
+

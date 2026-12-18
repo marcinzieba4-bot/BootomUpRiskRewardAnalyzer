@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EXC  ·  Exelon Corporation  ·  $45.45  ·  RETROSPECTIVE as of 2019-12-20
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.51  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2019-12-20; latest print Q3 2019 (Oct 31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  ComEd                     $     5.6  $   5.6  $   6.6      +0.0      +1.0
+    +6.2% revenues in FY18
+  PECO                      $     2.9  $   2.9  $   3.4      +0.0      +0.5
+    +5.9% revenues in FY18
+  Generation, BGE, PHI and  $    25.7  $  25.7  $  30.3      +0.0      +4.6
+    +7.6% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    34.2  $  34.2  $  40.3      +0.0      +6.1
+  FY2019E = FY18 $35.98B × (1 − 5.0%: no FY19 revenue guide, Q3 2019 revenue growth (the release's statements), applied to the year (no FY19 revenue guide)); split pro rata to FY18 operating revenues by registrant (the selected data: ComEd's and PECO's own, the rest of Exelon's total)
+  Q3 2019 (Oct 31): revenues $8.93B -5.0%; nuclear output -0.7%, retail deliveries n/r;
+  operating margin 15.15% (+296.0bp); GAAP EPS $0.79 vs $0.76
+  Activity: operating revenues $8,929M vs $9,403M, operating income $1,353M vs $1,146M (the release's consolidating statements of operations; PHI, BGE and Generation in as published); Generation's nuclear supply 46,215 vs 46,549 GWh ('Total Nuclear Generation'; CENG's units at their total output, fully consolidated); ComEd's and PECO's total retail electric deliveries not reported: ComEd's statistics give revenue only ('Revenue (in millions)', no GWh; PECO 10,601 vs 11,048 GWh), so the signal is n/r and scores BASE; BGE's and PHI's are not in the signal; EPS GAAP $0.79 vs $0.76 diluted (adjusted (non-GAAP) operating $0.92 vs $0.88)
+  FY19: no revenue or margin guide in numbers (BASE takes Q3 2019 revenue growth); no GAAP EPS guide for the year; the Q3 2019 release's adjusted (non-GAAP) operating range $3.05-3.20, 'Narrowing guidance range for full year 2019 Adjusted (non-GAAP) Operating Earnings from $3.00- $3.30 per share to $3.05 - $3.20 per share', is display only: it removes recurring items and no filing gives a GAAP range for the year (the GAAP EPS range is the field; the adjusted (non-GAAP) operating outlook excludes 'mark-to-market adjustments from economic hedging activities', which recur, so it is display only; 'Both Exelon’s operating earnings and GAAP earnings guidance are based on the assumption of normal weather.' (each release from the Q2 2007 release))
+
+  FY2019E EPS check:  $34.2B × 6.2% pre-tax × (1−5.4%) ÷ 0.974B  =  $2.06  (FY2019E: no GAAP EPS guide for the year in scope, FY18's GAAP $2.07 stands)
+  FY2021E BEAR check: $34.2B × 6.2% ÷ 1.056B  =  $1.90  (scenario $0.30)
+  FY2021E BULL check: $40.3B × 6.6% ÷ 1.056B  =  $2.38  (scenario $1.78)
+  Every 1pp of pre-tax margin ≈ $0.33 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nuclear output growth               -3.0%   ≥-1.0%    ≥1.0%   ≥16.0%     -0.7%  ◦ BASE  ██░░
+  Retail deliveries growth            -5.0%   ≥-2.0%    ≥2.0%    ≥5.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -15.0%   ≥-7.0%    ≥2.0%    ≥9.0%     -5.0%  ◦ BASE  ██░░
+  Operating margin change           -1380.0bp  ≥-740.0bp  ≥-100.0bp  ≥890.0bp  +296.0bp  ▲ BULL  ███░
+  EPS growth (GAAP)                 -116.0%  ≥-50.0%   ≥16.0%  ≥105.0%     +3.9%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.46 / 4.00  (back-solved from $45 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.95  →  Gap -1.51  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenues +7.2%; Q3 nuclear output -0.7%, retail deliveries n/r, operating margin 15.15% (+296bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.0x FY19E vs a 15.1x 10-yr ex-FY16 median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY19 revenue guide, Q3 2019 revenue growth (the release's statements) -5% vs a 7.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY18 free cash flow $1.05B (consolidated), dividend $1.45 a year, dividends paid on common stock $1,332M in 2018 ($1.38 a share); no treasury stock purchased  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nuclear output growth                -0.7%     -3.0%   -2.3%  Refueling and unplanned outages cut o…
+  Retail deliveries growth               n/r     -5.0%     n/r  Weather and industrial demand fall
+  Revenue growth                       -5.0%    -15.0%  -10.0%  Power prices and volumes fall
+  Operating margin change           +296.0bp  -1380.0bp  -1676.0bp  Costs, charges and hedge marks outrun…
+  EPS growth (GAAP)                    +3.9%   -116.0%  -119.9%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$11  (model)  /  $3 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Generation's nuclear output growth went from -2.1% (Q2 2019) to -0.7% (Q3 2019);
+  the bear case needs retail deliveries (n/r now) and revenues
+  (-5.0% now) to give way as well. Generation's nuclear fleet carries most of the earnings; ComEd
+  and PECO the rest; the bear needs power prices and the fleet to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.07  (FY2019E: no GAAP EPS guide for the year in scope, FY18's GAAP $2.07 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2009 11.9x, 2010 9.7x, 2011 10.6x, 2012 20.1x, 2013 13.5x, 2014 14.2x, 2015 10.0x, 2017 8.4x, 2018 17.4x, 2019 21.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25/share
+  Current $45 vs Updated EPP $25:  +83%  ⚠ far above floor — large drawdown room
+  Bear $3 vs Updated EPP $25:  -88%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nuclear output growth                       -1.0       -0.3   BASE floor (vs -1 now)
+  Retail deliveries growth                    -2.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -7.0       -2.0   BASE floor (vs -5 now)
+  Operating margin change                   -740.0    -1036.0   BASE floor (vs +296 now)
+  EPS growth (GAAP)                          -50.0      -53.9   BASE floor (vs +4 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.07 × (1+0.0%)² = $2.07
+  At 15x P/E (conservative):  $31/share
+  + Cumul. dividends (2yr):  +$2.99/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $31  (▼14 from $45)
+  Conservative total return:  -25% over 2yr  = -13%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (22.0x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2021E EPS of $2.83,
+  i.e. 16.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.10  –  $51.18  (at 29th pct of range)
+  Annual dividend:      $1.45/share  (yield 3.2%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  $38  –  $53  ($45 ± 16%)
+  2-sigma range (1yr):  $30  –  $60
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~5.7σ price move  (unusual — requires fundamental break)
+  A utility services holding company (merchant nuclear generation with regulated electric and gas delivery) with a 0.4 beta: the stock is +4% off its December
+  low while Generation's nuclear output growth went from -2.1% (Q2 2019) to -0.7% (Q3 2019).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.30  10.0x  $      3    15.5%      2.4%   +13.1pp  EPS -62.1%/yr (worst year FY09-FY18 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.71  15.1x  $     26    54.1%      8.5%   +45.6pp  EPS -9.1%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        1.78  20.9x  $     37    25.6%     29.6%    -4.0pp  EPS -7.3%/yr (FY09-FY18 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.25  24.2x  $     79     4.8%     59.5%   -54.7pp  EPS +25.3%/yr (best 2-yr run FY09-FY18 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $28  /  Market EV: $60  /  Current: $45
+  Conservative EV (2yr, ④): $31 + $2.99 divs = $34 total value
+  Downside (→ Bear $3): 93.4%   Upside (→ Bull $37): -18.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $45 the market needs $60 in two years —
+  above the BULL case. That is a market composite of 3.46 against a model
+  read of 1.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +83%    -1.51  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +83%    -1.23  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +83%    -1.82  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +83%    -1.47  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +83%    -1.57  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +83%    -1.21  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +46%    -1.51  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +83%    -1.37  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (late January or February) — the next read on nuclear output (-0.7% now) and retail deliveries (n/r now)
+  (2) Margins — operating +296.0bp in Q3 2019: power prices, hedges and their marks, rate cases and charges
+  (3) The FY19 outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers
+  (4) Free cash flow — FY18 net cash flows provided by operating activities $8,644M less capital expenditures $7,594M (nuclear fuel, the utilities' delivery systems and generation)
+  (5) Capital return at 22x — dividends paid on common stock $1,332M in 2018 ($1.38 a share); no treasury stock purchased: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $25  |  ADD below ~$22  |  TRIM above $37
+════════════════════════════════════════════════════════════════════════
+

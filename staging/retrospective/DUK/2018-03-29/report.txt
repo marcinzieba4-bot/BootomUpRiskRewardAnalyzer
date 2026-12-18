@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  DUK  ·  Duke Energy Corporation  ·  $77.47  ·  RETROSPECTIVE as of 2018-03-29
+  Signal: ◐ WATCHLIST   Ratio B: 1.37x   Adj gap: +0.64  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2018-03-29; latest print Q4 2017 (2018-02-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utilities and I  $    22.2  $  22.2  $  25.2      +0.0      +3.0
+    -0.2% revenues in FY17
+  Gas Utilities and Infras  $     1.8  $   1.8  $   2.1      +0.0      +0.3
+    +99.2% revenues in FY17
+  Commercial Renewables     $     0.5  $   0.5  $   0.5      +0.0      +0.0
+    -5.0% revenues in FY17
+  Other and eliminations    $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    +29.2% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    24.6  $  24.6  $  27.9      +0.0      +3.3
+  FY2018E = FY17 $23.57B × (1 + 4.0%: no Q1 2018 revenue guide, Q4 2017 revenue as reported, applied to the year (no FY18 revenue guide)); split pro rata to FY17 unaffiliated revenues by segment (DK66's segment note; Other and eliminations the rest of the total)
+  Q4 2017 (2018-02-20): total revenues $5.80B +4.0%; Franchise segment EBIT +12.8%; Duke Energy Carolinas GWh sales +2.4%;
+  pre-tax margin 14.93% (+575.3bp); EPS $1.00 vs $0.53 (as-reported)
+  the release's quarterly highlights: the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) +12.8% ($1,245M to $1,405M), Duke Energy Carolinas GWh sales +2.4% (20,655 to 21,146); operating revenues +4.0% ($5,577M to $5,799M); pre-tax income from continuing operations $512M to $866M, net income $-227M to $703M; EPS: reported diluted EPS from continuing operations $1.00 vs $0.53 (the release's highlights, the year-ago quarter as the release shows it); the release's adjusted $0.94 vs $0.81: its year-ago quarter adds back the operating results of the International Disposal Group, a discontinued operation ('Adjusted earnings also include operating results of the International Disposal Group, which has been classified as discontinued operations.'), so the reported figure from continuing operations stands for this print (the quarterly EPS signal as reported, as for 2016-2017)
+  FY18: adjusted diluted EPS guidance range $4.55-4.85, midpoint $4.70 (the Q4 2017 release, 2018-02-20): 'The company has set its 2018 adjusted diluted EPS guidance range of $4.55 to $4.85' — basis: adjusted diluted EPS (special items excluded); the Q4 2017 release's measure is 'Adjusted earnings and adjusted diluted EPS represent income from continuing operations attributable to Duke Energy, adjusted for the dollar and per share impact of special items.': it removes special items only, each a listed one-off in the reconciliations of the year, so the range is usable (the ACN rule; the 2017 reading carried); its guidance note: 'management is unable to project all special items for future periods'; no revenue or margin guide in numbers (BASE takes Q4 2017 revenue growth)
+
+  FY2018E EPS check:  $24.6B × 18.1% pre-tax × (1−28.0%) ÷ 0.700B  =  $4.58  (FY2018E adjusted diluted EPS guidance range $4.55-4.85, midpoint $4.70 (the Q4 2017 release, 2018-02-20))
+  FY2020E BEAR check: $24.6B × 18.1% ÷ 0.779B  =  $4.12  (scenario $2.10)
+  FY2020E BULL check: $27.9B × 18.5% ÷ 0.779B  =  $4.77  (scenario $5.15)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Franchise segment EBIT              -8.0%    ≥2.0%   ≥12.0%   ≥21.0%    +12.8%  ▲ BULL  ███░
+  Carolinas GWh sales                 -6.0%   ≥-3.0%    ≥0.0%    ≥3.0%     +2.4%  ▲ BULL  ███░
+  Revenue growth                     -14.0%    ≥9.0%   ≥32.0%   ≥55.0%     +4.0%  ⚠ BEAR  █░░░
+  EPS growth                         -24.0%   ≥-1.0%   ≥21.0%   ≥44.0%    +88.7%  ★ XBULL  ████
+  Pre-tax margin                    -920.0bp  ≥-430.0bp  ≥70.0bp  ≥560.0bp  +575.3bp  ★ XBULL  ████
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   2.51 / 4.00  (back-solved from $77 + 15% hurdle)
+  SCA adjustment:    +0.30  ·  EPP-distance adj +0.00  →  Adj composite 3.15  →  Gap +0.64  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +3.6%, Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure EBIT +3.4% ($6,345M), Duke Energy Carolinas GWh sales -1.4%; Q4 2017 pre-tax margin 14.9% (+575.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.5x FY18E vs a 19.2x 10-yr median (17th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no Q1 2018 revenue guide, Q4 2017 revenue as reported +4% vs a 1.7% 9-yr median  (+0.23 × 20%  =  +0.046)
+    +  FY17 year-end cash $0.358B, FY17 free cash flow $-1.42B (net cash provided by operating activities $6,634M less capital expenditures $8,052M (DK66)), dividend $3.56 a year, dividends paid $2,450M in 2017, no share repurchases (DK66 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Franchise segment EBIT              +12.8%     -8.0%  -20.8%  Weather, rate cases and O&M cut the r…
+  Carolinas GWh sales                  +2.4%     -6.0%   -8.4%  Weather and industrial demand cut the…
+  Revenue growth                       +4.0%    -14.0%  -18.0%  Fuel recovery, volumes and wholesale …
+  EPS growth                          +88.7%    -24.0%  -112.7%  Costs, marks and lower volumes outrun…
+  Pre-tax margin                    +575.3bp  -920.0bp  -1495.3bp  Fuel, O&M, interest and the marks out…
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$51  (model)  /  $33 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) went from -11.0% (Q3 2017) to +12.8% (Q4 2017);
+  the bear case needs a volume and cost squeeze that the pre-tax margin (+575.3bp now)
+  and the Carolinas volumes (+2.4% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.70  (FY2018E adjusted diluted EPS guidance range $4.55-4.85, midpoint $4.70 (the Q4 2017 release, 2018-02-20))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2008 14.3x, 2009 14.4x, 2010 14.1x, 2011 15.5x, 2012 26.8x, 2013 20.2x, 2014 18.8x, 2015 17.3x, 2016 19.1x, 2017 16.7x, 2018 15.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $75/share
+  Current $77 vs Updated EPP $75:  +3%  moderate distance to floor
+  Bear $33 vs Updated EPP $75:  -56%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Franchise segment EBIT                       2.0      -10.8   BASE floor (vs +13 now)
+  Carolinas GWh sales                         -3.0       -5.4   BASE floor (vs +2 now)
+  Revenue growth                               9.0       +5.0   BASE floor (vs +4 now)
+  EPS growth                                  -1.0      -89.7   BASE floor (vs +89 now)
+  Pre-tax margin                            -430.0    -1005.3   BASE floor (vs +575 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.70 × (1+0.0%)² = $4.70
+  At 19x P/E (conservative):  $89/share
+  + Cumul. dividends (2yr):  +$7.33/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $89  (▲12 from $77)
+  Conservative total return:  +25% over 2yr  = +12%/yr
+
+  At 16.5x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2020E EPS of $3.69,
+  i.e. -11.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $72.93  –  $91.80  (at 24th pct of range)
+  Annual dividend:      $3.56/share  (yield 4.6%)
+  Realized vol (1yr):   12% annualized
+  Beta vs broad market: 0.19
+  1-sigma range (1yr):  $68  –  $87  ($77 ± 12%)
+  2-sigma range (1yr):  $59  –  $96
+  ────────────────────────────────────────────────────────────
+  Bear $33 requires:  ~4.8σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.2 beta: the stock is +4% off its February
+  low while the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) went from -11.0% (Q3 2017) to +12.8% (Q4 2017).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.10  15.8x  $     33     5.0%      9.1%    -4.1pp  EPS -33.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        4.56  19.2x  $     88    17.6%     31.7%   -14.2pp  EPS +-1.5%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.15  21.3x  $    110    61.3%     49.8%   +11.5pp  EPS +4.7%/yr (FY08-FY17 CAGR); P/E holds its 75th pct
+  XBULL       7.55  23.7x  $    179    16.1%      9.4%    +6.7pp  EPS +26.7%/yr (best 2-yr run FY08-FY17); P/E at its 90th pct
+
+  Proxy EV (2yr): $113  /  Market EV: $103  /  Current: $77
+  Conservative EV (2yr, ④): $89 + $7.33 divs = $97 total value
+  Downside (→ Bear $33): 57.4%   Upside (→ Bull $110): 42.0%   Ratio B 1.37x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $77 the market needs $102 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.51 against a model
+  read of 3.15: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.37x      +3%    +0.64  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.93x      +3%    +0.96  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.11x      +3%    +0.28  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.22x      +3%    +0.71  UNDERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.59x      +3%    +0.54  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.37x      +3%    +0.94  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.37x     -13%    +0.84  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.37x      +3%    +0.88  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 print (early May) — the next read on the franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) (+12.8% now); no revenue guide in numbers to read it against
+  (2) Pre-tax margin — +575.3bp in Q4 2017: fuel and purchased power, O&M, impairments, interest and depreciation against revenue
+  (3) The FY18 adjusted EPS guidance range ($4.55-4.85, the Q4 2017 release) — on a measure that removes only special items: its midpoint $4.70 anchors the multiple
+  (4) The franchise segment's EBIT (Electric Utilities and Infrastructure plus Gas Utilities and Infrastructure; U.S. Franchised Electric and Gas on the old definition) — +12.8% in Q4 2017 ($1,245M to $1,405M): weather, rate cases, the Carolinas and Midwest volumes and O&M
+  (5) Capital return at 16x — dividends paid $2,450M in 2017, no share repurchases (DK66 cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $75  |  ADD below ~$75  |  TRIM above $110
+════════════════════════════════════════════════════════════════════════
+

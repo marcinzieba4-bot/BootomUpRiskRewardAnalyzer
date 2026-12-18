@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PEG  ·  Public Service Enterprise Group Incorporated  ·  $64.14  ·  RETROSPECTIVE as of 2021-09-03
+  Signal: ✕ AVOID   Ratio B: 7.45x   Adj gap: -2.02  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2021-09-03; latest print Q2 2021 (Aug 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  PSE&G (regulated electri  $     6.0  $   6.0  $   5.9      +0.0      -0.1
+    -0.3% revenues in FY20
+  PSEG Power, PSEG Long Is  $     2.7  $   2.7  $   2.7      +0.0      +0.0
+    -13.2% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     8.7  $   8.7  $   8.6      +0.0      -0.1
+  FY2021E = FY20 $9.60B × (1 − 8.6%: no FY21 revenue guide, Q2 2021 revenue growth (the release's consolidating statement of operations), applied to the year (no FY21 revenue guide)); split pro rata to FY20 operating revenues (the segment note: PSE&G's and the rest of PSEG's total, net of intercompany sales)
+  Q2 2021 (Aug 3): revenues $1.87B -8.6%; PSEG Power earnings -384.1%, PSE&G earnings +9.2%;
+  operating margin -15.69% (-3554.0bp); EPS (reported) $(0.35) vs $0.89
+  Activity: operating revenues $1,874M vs $2,050M, operating income $-294M vs $407M (the release's consolidating statement of operations); income from continuing operations (GAAP): PSEG Power $-483M vs $170M, PSE&G $309M vs $283M (their operating earnings $50M and $309M leave out the NDT fund's and MTM results); EPS GAAP from continuing operations $(0.35) vs $0.89 (operating $0.70 vs $0.79, which also excludes the NDT fund's and MTM results, recurring marks)
+  FY21: no revenue or margin guide in numbers (BASE takes Q2 2021 revenue growth); the Q4 2020 release: 'Non-GAAP 2021 Operating Earnings Guidance $3.35 - $3.55 per Share', but 'Operating Earnings exclude the impact of returns (losses) associated with the Nuclear Decommissioning Trust (NDT), Mark-to-Market (MTM) accounting and material one-time items.' (the NDT fund's and MTM results recur, so a guide on that basis gives no field: the D rule; the last full year's GAAP EPS from continuing operations stands)
+
+  FY2021E EPS check:  $8.7B × 24.0% pre-tax × (1−17.2%) ÷ 0.504B  =  $3.42  (FY2021E: the Q4 2020 release's operating EPS guide also excludes recurring items, so it gives no field; FY20's GAAP $3.76 stands)
+  FY2023E BEAR check: $8.7B × 24.0% ÷ 0.504B  =  $3.42  (scenario $1.06)
+  FY2023E BULL check: $8.6B × 24.4% ÷ 0.504B  =  $3.44  (scenario $4.02)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  PSEG Power earnings growth         -78.0%  ≥-35.0%    ≥8.0%   ≥22.0%   -384.1%  ⚠ BEAR  █░░░
+  PSE&G earnings growth              -60.0%  ≥-24.0%   ≥11.0%   ≥41.0%     +9.2%  ◦ BASE  ██░░
+  Revenue growth                     -10.0%   ≥-2.0%    ≥6.0%   ≥35.0%     -8.6%  ⚠ BEAR  █░░░
+  Operating margin change           -1740.0bp  ≥-920.0bp  ≥-100.0bp  ≥320.0bp  -3554.0bp  ⚠ BEAR  █░░░
+  EPS growth (reported)             -105.0%  ≥-47.0%   ≥11.0%   ≥92.0%   -139.3%  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   3.20 / 4.00  (back-solved from $64 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.10  →  Adj composite 1.18  →  Gap -2.02  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -4.7%; Q2 PSEG Power earnings -384.1%, PSE&G earnings +9.2% (income from continuing operations), operating margin -15.69% (-3554bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.1x FY21E vs a 14.2x 10-yr median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+    -  Growth vs own history: no FY21 revenue guide, Q2 2021 revenue growth (the release's consolidating statement of operations) -8.6% vs a 1.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 free cash flow $0.18B (consolidated), dividend $2.04 a year, cash dividends paid on common stock $991M in 2020 ($1.96 a share declared)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  PSEG Power earnings growth         -384.1%    -78.0%  +306.1%  Power prices, hedges and nuclear outp…
+  PSE&G earnings growth                +9.2%    -60.0%  -69.2%  Rate cases, weather and costs go agai…
+  Revenue growth                       -8.6%    -10.0%   -1.4%  Energy prices and volumes fall
+  Operating margin change           -3554.0bp  -1740.0bp  +1814.0bp  Costs and charges outrun revenues
+  EPS growth (reported)              -139.3%   -105.0%  +34.3%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24  (model)  /  $13 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: PSEG Power earnings growth went from +1138.5% (Q1 2021) to -384.1% (Q2 2021);
+  the bear case needs PSE&G (+9.2% now) and revenues
+  (-8.6% now) to give way as well. PSEG Power carries most of the operating earnings, PSE&G most of the
+  rest; the bear needs the merchant fleet's prices to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.76  (FY2021E: the Q4 2020 release's operating EPS guide also excludes recurring items, so it gives no field; FY20's GAAP $3.76 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2011 11.1x, 2012 11.6x, 2013 12.2x, 2014 10.5x, 2015 11.2x, 2016 22.0x, 2017 13.5x, 2018 16.4x, 2019 15.2x, 2020 9.8x, 2021 14.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $45/share
+  Current $64 vs Updated EPP $45:  +42%  ⚠ far above floor — large drawdown room
+  Bear $13 vs Updated EPP $45:  -71%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  PSEG Power earnings growth                 -35.0     +349.1   BASE floor (vs -384 now)
+  PSE&G earnings growth                      -24.0      -33.2   BASE floor (vs +9 now)
+  Revenue growth                              -2.0       +6.6   BASE floor (vs -9 now)
+  Operating margin change                   -920.0    +2634.0   BASE floor (vs -3554 now)
+  EPS growth (reported)                      -47.0      +92.3   BASE floor (vs -139 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.76 × (1+0.0%)² = $3.76
+  At 14x P/E (conservative):  $53/share
+  + Cumul. dividends (2yr):  +$4.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $53  (▼12 from $64)
+  Conservative total return:  -11% over 2yr  = -6%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (17.1x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2023E EPS of $4.28,
+  i.e. 6.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.32  –  $65.33  (at 92th pct of range)
+  Annual dividend:      $2.04/share  (yield 3.2%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.65
+  1-sigma range (1yr):  $51  –  $77  ($64 ± 20%)
+  2-sigma range (1yr):  $38  –  $90
+  ────────────────────────────────────────────────────────────
+  Bear $13 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  An energy holding company (a rate-regulated New Jersey utility beside merchant nuclear and fossil generation) with a 0.7 beta: the stock is +25% off its September
+  low while PSEG Power earnings growth went from +1138.5% (Q1 2021) to -384.1% (Q2 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.06  12.1x  $     13    65.1%      3.7%   +61.4pp  EPS -47.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        3.14  14.2x  $     45    26.0%     12.9%   +13.1pp  EPS -8.6%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        4.02  17.6x  $     71     7.5%     45.1%   -37.7pp  EPS +3.5%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.08  19.9x  $    121     1.4%     38.2%   -36.8pp  EPS +27.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27  /  Market EV: $85  /  Current: $64
+  Conservative EV (2yr, ④): $53 + $4.20 divs = $57 total value
+  Downside (→ Bear $13): 79.7%   Upside (→ Bull $71): 10.7%   Ratio B 7.45x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $64 the market needs $85 in two years —
+  above the BULL case. That is a market composite of 3.20 against a model
+  read of 1.18: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.45x     +42%    -2.02  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.22x     +42%    -1.65  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +42%    -2.29  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.77x     +42%    -1.97  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         10.73x     +42%    -2.08  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.45x     +42%    -1.72  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.45x     +14%    -1.92  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.45x     +42%    -1.86  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (early November) — the next read on PSEG Power (-384.1% now) and PSE&G (+9.2% now)
+  (2) Margins — operating -3554.0bp in Q2 2021: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY21 outlook — no operating EPS guide on a one-off basis in scope: PSEG guides operating EPS, not revenue or a margin
+  (4) Free cash flow — FY20 net cash provided by operating activities $3,102M less additions to property, plant and equipment $2,923M
+  (5) Capital return at 17x — cash dividends paid on common stock $991M in 2020 ($1.96 a share declared): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $45  |  ADD below ~$38  |  TRIM above $71
+════════════════════════════════════════════════════════════════════════
+

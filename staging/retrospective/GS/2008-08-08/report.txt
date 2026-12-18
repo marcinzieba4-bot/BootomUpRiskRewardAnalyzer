@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  GS  ·  The Goldman Sachs Group, Inc.  ·  $175.95  ·  RETROSPECTIVE as of 2008-08-08
+  Signal: ◉ BUY   Ratio B: 0.18x   Adj gap: +0.95  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2008-08-08; latest print Q2 FY08 (2008-07-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Investment banking            $  6.99  $ 6.99  $ 9.35    +0.00    +2.36
+    new in FY2007, no prior-year revenue
+  Trading and principal invest  $ 27.49  $27.49  $36.78    +0.00    +9.29
+    new in FY2007, no prior-year revenue
+  Asset management and service  $  4.38  $ 4.38  $ 5.86    +0.00    +1.48
+    new in FY2007, no prior-year revenue
+  Net interest income or expen  $  3.69  $ 3.69  $ 4.94    +0.00    +1.25
+    new in FY2007, no prior-year revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 42.55  $42.55  $56.93    +0.00   +14.38
+  FY2008E = FY2007 $45.987B × (1 − 7.5%: Q2 FY08 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2007 reported revenue components
+  Q2 FY08 (2008-07-08): net revenue $9.422B, -7.5% YoY, +13.0% QoQ; operating expenses -2.4% YoY
+  Compensation share +48.0% (-0.2bp YoY); assets-to-equity 24.3x (-0.2x YoY)
+  Pre-tax margin +30.1% (-363.9bp YoY); diluted EPS $4.58 vs $4.93
+  PROVISIONAL: uses the original annual and quarterly statement copies. Exact 8-K availability and guidance inventory remain unresolved.
+  No numeric firm-wide guide verified in this limited filing set; uses the most recently verified quarterly net revenue growth.
+
+  FY2008E EPS check:  $42.550B × 38.3% pre-tax × (1−34.1%) ÷ 0.447B  =  $23.99  (No numeric EPS guide in the available filing set. FY07 GAAP diluted EPS.)
+  FY2010E BEAR check: $42.550B × 38.3% ÷ 0.434B  =  $24.72  (scenario $12.47)
+  FY2010E BULL check: $56.930B × 38.7% ÷ 0.434B  =  $33.42  (scenario $37.06)
+  Every 1pp of pre-tax margin ≈ $0.627 EPS ≈ $7.02/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -41.0%   ≥-12.0%    ≥18.0%    ≥49.0%     -7.5%  ◦ BASE  ██░░
+  Compensation share of revenue       +1060.0bp  ≤480.0bp  ≤-100.0bp  ≤-340.0bp    -0.2bp  ◦ BASE  ██░░
+  Expense growth less revenue          +23.0pp    ≤9.0pp   ≤-4.0pp  ≤-13.0pp    +5.1pp  ◦ BASE  ██░░
+  Assets-to-equity leverage              +7.3x     ≤4.1x     ≤0.8x    ≤-1.8x     -0.2x  ▲ BULL  ███░
+  Pre-tax margin change               -1630.0bp  ≥-690.0bp  ≥250.0bp  ≥590.0bp  -363.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.55 / 4.00  (back-solved from $175.95 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.50  →  Gap +0.95  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: investment banking, trading and asset management  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.1x FY08E vs a 11.2x 8.7-yr median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 FY08 net revenue -7.5% vs a 20.5% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  Shareholders’ equity $44.82B, assets-to-equity 24.3x  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     -7.5%    -41.0%  -33.5%  Markets and transaction revenues weaken
+  Compensation share of revenue         -0.2bp  +1060.0bp  +1060.2bp  Compensation absorbs more positive ne…
+  Expense growth less revenue           +5.1pp   +23.0pp  +17.9pp  Operating expenses do not fall as fas…
+  Assets-to-equity leverage              -0.2x     +7.3x   +7.5x  Assets rise relative to shareholders’…
+  Pre-tax margin change               -363.9bp  -1630.0bp  -1266.1bp  Operating expenses take more positive…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$168.95  (model)  /  $93.53 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: net revenue went from -34.5% (Q1 FY08) to -7.5% YoY (Q2 FY08), +13.0% QoQ;
+  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $24.73  (No numeric EPS guide in the available filing set. FY07 GAAP diluted EPS.)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 12.4x, 2000 11.6x, 2001 15.4x, 2002 11.6x, 2003 10.7x, 2004 9.3x, 2005 6.4x, 2006 6.5x, 2007 6.7x, 2008 6.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $247.30/share
+  Current $175.95 vs Updated EPP $247.30:  -29%  ✓ BELOW panic floor — deep-value zone
+  Bear $93.53 vs Updated EPP $247.30:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -12.0       -4.5   BASE floor (vs -7.5% now)
+  Compensation share of revenue                480.0     +480.2   BASE floor (vs -0.2bp now)
+  Expense growth less revenue                    9.0       +3.9   BASE floor (vs +5.1pp now)
+  Assets-to-equity leverage                      4.1       +4.3   BASE floor (vs -0.2x now)
+  Pre-tax margin change                       -690.0     -326.1   BASE floor (vs -363.9bp now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $24.73 × (1+0.0%)² = $24.73
+  At 11x P/E (conservative):  $272.03/share
+  + Cumul. dividends (2yr):  +$2.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $272.03  (▲96.08 from $175.95)
+  Conservative total return:  +56% over 2yr  = +28%/yr
+
+  At 7.1x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2010E EPS of $15.73,
+  i.e. -20.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $140.27  –  $250.70  (at 32th pct of range)
+  Annual dividend:      $1.40/share  (yield 0.8%)
+  Realized vol:         45% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.70
+  1-sigma range (1yr):  $96.24  –  $255.66  ($175.95 ± 45%)
+  2-sigma range (1yr):  $16.54  –  $335.36
+  ────────────────────────────────────────────────────────────
+  Bear $93.53 requires:  ~1.0σ price move  (within normal vol range)
+  An investment bank whose earnings follow capital markets: the stock is +17% off its March
+  low (52 weeks) while net revenue went from -34.5% (Q1 FY08) to -7.5% YoY (Q2 FY08), +13.0% QoQ.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       12.47    7.5x  $  93.53    15.5%     48.9%   -33.4pp  EPS -29.0%/yr (worst year FY00-FY07, capped at 0%); P/E to its 10th pct
+  BASE       21.85   11.2x  $ 244.72    54.1%     38.1%   +16.0pp  EPS -6.0%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 8.7-yr median
+  BULL       37.06   17.3x  $ 641.14    25.6%     10.9%   +14.6pp  EPS +22.4%/yr (FY00-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      54.74   20.7x  $1,133.12     4.8%      2.1%    +2.8pp  EPS +48.8%/yr (best 2-yr run FY00-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $365.49  /  Market EV: $232.34  /  Current: $175.95
+  Conservative EV (2yr, ④): $272.03 + $2.88 divs = $274.91 total value
+  Downside (→ Bear $93.53): 46.8%   Upside (→ Bull $641.14): 264.4%   Ratio B 0.18x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $175.95 the market needs $232.69 in two years —
+  at or below the BASE case. That is a market composite of 1.55 against a model
+  read of 2.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.18x     -29%    +0.95  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.11x     -29%    +1.20  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.37x     -29%    +0.56  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.16x     -29%    +0.98  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     -29%    +0.92  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.18x     -29%    +1.25  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.18x     -45%    +0.95  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.18x     -29%    +1.04  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings report — revenue against the Q2 FY08 net revenue: -7.5% YoY
+  (2) Operating leverage — compensation share +48.0% in Q2 FY08 (-0.2bp YoY)
+    (3) Net revenue — next quarterly comparison
+    (4) Balance sheet leverage — assets relative to shareholders’ equity
+  (5) Capital at 7x — Annualized regular dividend $1.40 per share
+  ◉ BUY  |  EPP floor $247.30  |  ADD below ~$208.01  |  TRIM above $641.14
+════════════════════════════════════════════════════════════════════════
+

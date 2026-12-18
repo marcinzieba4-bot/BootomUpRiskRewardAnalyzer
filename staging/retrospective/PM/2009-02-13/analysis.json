@@ -1,0 +1,196 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PM",
+ "company": "Philip Morris International Inc.",
+ "as_of": "2009-02-13",
+ "price_date": "2009-02-13",
+ "price": 35.99,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); international tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY08 filing (PM17): 'Our products are sold in approximately 160 countries and, in many of these countries, they hold the number one or number two market share position.' 'Our business is subject to competitive challenges, including changing consumer preferences and low price competitors.' Risk factors: 'We face intense competition and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of preventing the use of tobacco products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY08 filing (PM17): 'Our products are sold in approximately 160 countries and, in many of these countries, they hold the number one or number two market share position.' 'Our business is subject to competitive challenges, including changing consumer preferences and low price competitors.' Risk factors: 'We face intense competition and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of preventing the use of tobacco products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; +12% to EPP floor; model-vs-market gap +0.41; conservative 2yr +51%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.05,
+  "ratio_b_fmt": "0.05x",
+  "epp": 32.17,
+  "epp_gap_pct": 11.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": 0.216,
+  "adj_composite": 2.166,
+  "market_composite": 1.76,
+  "adj_gap": 0.41,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 50.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.83,
+    "pe": 12.4,
+    "price": 35,
+    "desc": "EPS -1.7%/yr (worst year FY03-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.44,
+    "pe": 15.1,
+    "price": 52,
+    "desc": "EPS +8.5%/yr (Q4 growth (excl. FX) + margin + buyback); P/E at its 223-trading-day median"
+   },
+   "BULL": {
+    "eps": 3.62,
+    "pe": 15.7,
+    "price": 57,
+    "desc": "EPS +11.2%/yr (FY03-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.04,
+    "pe": 16.3,
+    "price": 66,
+    "desc": "EPS +17.5%/yr (best 2-yr run FY03-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 11.9,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.04,
+   "epp_gap_pct": 11.9,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 11.9,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.0,
+   "epp_gap_pct": 11.9,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 11.9,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 11.9,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -12.1,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 11.9,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PM (retrospective, 2009-02-13) ◉ BUY — Ratio B 0.05x (2.8% downside to Bear $35 / +58.4% upside to Bull $57) | Adj composite 2.17 vs market 1.76: gap +0.41 [MODESTLY UNDERVALUED] | +12% above the EPP floor $32 (11x FY09E $2.92) | Conservative 2-yr case: +50.6% total (+25.3%/yr) | At 12.3x FY09E the 15% hurdle price $48 sits at or below the BASE case; cigarette shipment volume +2.0% and revenues +8.5% excluding currency in Q4 2008, forward revenues +8.5% (Q4 2008 net revenue growth excluding excise taxes and currency (excluding currency as the release states it (+8.5%))); no theme in the registry is live for an international tobacco company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PM17",
+   "published": "2009-02-09",
+   "filed": "2009-02-09 08:33 ET (before the open)",
+   "title": "Philip Morris International Inc. 8-K of 2009-02-09 (Item 8.01): the audited consolidated financial statements for 2006-2008, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312509021937/dex991.htm"
+  },
+  {
+   "id": "PM14",
+   "published": "2009-02-04",
+   "filed": "2009-02-04 12:56 ET (during the session)",
+   "title": "Philip Morris International Inc. Q4 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312509018540/dex991.htm"
+  },
+  {
+   "id": "PM13",
+   "published": "2008-10-22",
+   "filed": "2008-10-22 07:17 ET (before the open)",
+   "title": "Philip Morris International Inc. Q3 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312508213977/dex991.htm"
+  },
+  {
+   "id": "PM10",
+   "published": "2008-04-23",
+   "filed": "2008-04-23 08:10 ET (before the open)",
+   "title": "Philip Morris International Inc. Q1 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312508087416/dex991.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-13",
+   "title": "Yahoo Finance daily prices, Philip Morris International Inc. common stock (NYSE: PM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PM/history",
+   "supports": "close $35.99 as traded on AS_OF, the since the listing range, realized vol, beta, the 223-trading-day P/E distribution from the listing (2008-03-31; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2078 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-03"
+}

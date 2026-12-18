@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  GS  ·  The Goldman Sachs Group, Inc.  ·  $306.32  ·  RETROSPECTIVE as of 2021-02-12
+  Signal: ◐ WATCHLIST   Ratio B: 1.13x   Adj gap: +1.20  [UNDERVALUED]
+  Point-in-time: 23 sources, latest published 2021-02-12; latest print Q3 FY20 (2020-11-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Asset Management              $ 11.73  $11.73  $12.70    +0.00    +0.97
+    +1.5% revenue in FY2019
+  Consumer & Wealth Management  $  6.81  $ 6.81  $ 7.37    +0.00    +0.56
+    +0.7% revenue in FY2019
+  Global Markets                $ 19.33  $19.33  $20.94    +0.00    +1.61
+    +2.4% revenue in FY2019
+  Investment Banking            $  9.94  $ 9.94  $10.77    +0.00    +0.83
+    -7.1% revenue in FY2019
+  Credit-loss provision (deduc  $ -1.39  $-1.39  $-1.51    +0.00    -0.12
+    +58.0% revenue in FY2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 46.42  $46.42  $50.27    +0.00    +3.85
+  FY2020E = FY2019 $35.481B × (1 + 30.8%: Q3 FY20 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2019 reported revenue components
+  Q3 FY20 (2020-11-02): net revenue $10.503B, +30.8% YoY, -10.3% QoQ; operating expenses +10.5% YoY
+  Compensation share +29.7% (-432.4bp YoY); assets-to-equity 12.2x (+1.3x YoY)
+  Pre-tax margin +40.9% (+1085.1bp YoY); diluted EPS $8.98 vs $4.79
+  PROVISIONAL: uses the original annual and quarterly statement copies. Exact 8-K availability and guidance inventory remain unresolved. Comparable net revenue is after the separately filed provision for credit losses. Issuer release first states Q4 FY20 GAAP diluted EPS $12.08 and full-year $24.74. The model uses the latest complete dated financial statement bundle.
+  No numeric firm-wide guide verified in this limited filing set; uses the most recently verified quarterly net revenue growth.
+
+  FY2020E EPS check:  $46.420B × 29.8% pre-tax × (1−20.0%) ÷ 0.360B  =  $30.78  (No numeric EPS guide in the available filing set. FY19 GAAP diluted EPS.)
+  FY2022E BEAR check: $46.420B × 29.8% ÷ 0.348B  =  $31.81  (scenario $0.69)
+  FY2022E BULL check: $50.270B × 30.2% ÷ 0.348B  =  $34.91  (scenario $36.89)
+  Every 1pp of pre-tax margin ≈ $1.032 EPS ≈ $10.52/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -41.0%   ≥-12.0%    ≥18.0%    ≥49.0%    +30.8%  ▲ BULL  ███░
+  Compensation share of revenue       +1060.0bp  ≤480.0bp  ≤-100.0bp  ≤-340.0bp  -432.4bp  ★ XBULL  ████
+  Expense growth less revenue          +23.0pp    ≤9.0pp   ≤-4.0pp  ≤-13.0pp   -20.3pp  ★ XBULL  ████
+  Assets-to-equity leverage              +7.3x     ≤4.1x     ≤0.8x    ≤-1.8x     +1.3x  ◦ BASE  ██░░
+  Pre-tax margin change               -1630.0bp  ≥-690.0bp  ≥250.0bp  ≥590.0bp  +1085.1bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   2.04 / 4.00  (back-solved from $306.32 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj -0.10  →  Adj composite 3.24  →  Gap +1.20  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: investment banking, trading and asset management  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.6x FY20E vs a 10.2x 10-yr median (71st percentile of its own range)  (-0.35 × 25%  =  -0.087)
+    +  Growth vs own history: Q3 FY20 net revenue +30.8% vs a 0.9% 19-yr median  (+0.50 × 20%  =  +0.100)
+    +  Shareholders’ equity $92.65B, assets-to-equity 12.2x  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +30.8%    -41.0%  -71.8%  Markets and transaction revenues weaken
+  Compensation share of revenue       -432.4bp  +1060.0bp  +1492.4bp  Compensation absorbs more positive ne…
+  Expense growth less revenue          -20.3pp   +23.0pp  +43.3pp  Operating expenses do not fall as fas…
+  Assets-to-equity leverage              +1.3x     +7.3x   +6.0x  Assets rise relative to shareholders’…
+  Pre-tax margin change               +1085.1bp  -1630.0bp  -2715.1bp  Operating expenses take more positive…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$136.74  (model)  /  $5.80 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: net revenue went from +26.6% (Q2 FY20) to +30.8% YoY (Q3 FY20), -10.3% QoQ;
+  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $21.03  (No numeric EPS guide in the available filing set. FY19 GAAP diluted EPS.)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2011 19.4x, 2012 6.4x, 2013 8.5x, 2014 8.9x, 2015 14.2x, 2016 8.6x, 2017 23.4x, 2018 6.2x, 2019 8.1x, 2020 6.4x, 2021 12.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $168.24/share
+  Current $306.32 vs Updated EPP $168.24:  +82%  ⚠ far above floor — large drawdown room
+  Bear $5.80 vs Updated EPP $168.24:  -97%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -12.0      -42.8   BASE floor (vs +30.8% now)
+  Compensation share of revenue                480.0     +912.4   BASE floor (vs -432.4bp now)
+  Expense growth less revenue                    9.0      +29.3   BASE floor (vs -20.3pp now)
+  Assets-to-equity leverage                      4.1       +2.8   BASE floor (vs +1.3x now)
+  Pre-tax margin change                       -690.0    -1775.1   BASE floor (vs +1085.1bp now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $21.03 × (1+30.4%)² = $35.78
+  At 10x P/E (conservative):  $357.82/share
+  + Cumul. dividends (2yr):  +$10.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $357.82  (▲51.50 from $306.32)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  30.4% EPS growth is what is left once the premium multiple (14.6x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2022E EPS of $29.60,
+  i.e. 18.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $130.85  –  $309.41  (at 98th pct of range)
+  Annual dividend:      $5.00/share  (yield 1.6%)
+  Realized vol:         53% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.26
+  1-sigma range (1yr):  $144.28  –  $468.36  ($306.32 ± 53%)
+  2-sigma range (1yr):  $-17.77  –  $630.41
+  ────────────────────────────────────────────────────────────
+  Bear $5.80 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  An investment bank whose earnings follow capital markets: the stock is +127% off its March
+  low (52 weeks) while net revenue went from +26.6% (Q2 FY20) to +30.8% YoY (Q3 FY20), -10.3% QoQ.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.69    8.4x  $   5.80     3.7%     17.1%   -13.4pp  EPS -81.9%/yr (worst year FY00-FY19, capped at 0%); P/E to its 10th pct
+  BASE       36.89   10.2x  $ 376.28    12.9%     59.7%   -46.7pp  EPS +32.4%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       36.89   15.5x  $ 571.79    45.1%     19.5%   +25.6pp  EPS +32.4%/yr (FY00-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      72.09   25.7x  $1,852.71    38.2%      3.7%   +34.5pp  EPS +85.1%/yr (best 2-yr run FY00-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,015.03  /  Market EV: $405.61  /  Current: $306.32
+  Conservative EV (2yr, ④): $357.82 + $10.30 divs = $368.12 total value
+  Downside (→ Bear $5.80): 98.1%   Upside (→ Bull $571.79): 86.7%   Ratio B 1.13x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $306.32 the market needs $405.11 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.04 against a model
+  read of 3.24: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.13x     +82%    +1.20  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.47x     +82%    +1.65  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     4.30x     +82%    +0.72  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.06x     +82%    +1.25  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.21x     +82%    +1.16  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.13x     +82%    +1.50  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.13x     +32%    +1.30  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.13x     +82%    +1.33  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings report — revenue against the Q3 FY20 net revenue: +30.8% YoY
+  (2) Operating leverage — compensation share +29.7% in Q3 FY20 (-432.4bp YoY)
+    (3) Net revenue — next quarterly comparison
+    (4) Balance sheet leverage — assets relative to shareholders’ equity
+  (5) Capital at 15x — Annualized regular dividend $5.00 per share
+  ◐ WATCHLIST  |  EPP floor $168.24  |  ADD below ~$319.84  |  TRIM above $571.79
+════════════════════════════════════════════════════════════════════════
+

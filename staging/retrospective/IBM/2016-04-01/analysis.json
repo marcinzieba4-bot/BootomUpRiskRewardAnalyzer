@@ -1,0 +1,225 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBM",
+ "company": "International Business Machines Corporation",
+ "as_of": "2016-04-01",
+ "price_date": "2016-04-01",
+ "price": 152.52,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); IT services, software and systems signals with IBM's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The business model is dynamic, adapting to the continuously changing industry and economic environment, including the company's transformation into cloud and as-a-service delivery models. The company continues to strengthen its position through strategic organic investments and acquisitions in higher-value areas while divesting certain businesses.' 'Downturn in Economic Environment and Client Spending Budgets could impact the Company's Business: If overall demand for IBM's products and solutions decreases, whether due to general economic conditions or a shift in client buying patterns, the company's revenue and profit could be impacted.' (the FY2015 10-K); no 10-K of FY2009-FY2015 calls a business cyclical (the FY2008 10-K's 'commoditizing and cyclical businesses' and the earlier 'cyclical transaction-based sales' are gone), so the kind is DURABLE (label only; the HON and UPS rule); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; ECOMMERCE read as out of scope for IBM: the FY2015 10-K never uses the word e-commerce, and IBM sells no goods through physical retail, malls, grocery or distribution; STREAMING read as out of scope for IBM: the FY2015 10-K never uses the word streaming, and IBM owns no linear TV network or pay-TV bundle; ENERGY_TRANSITION read as out of scope for IBM: the FY2015 10-K names no climate change or greenhouse gas limit, and IBM holds no oil, gas or coal reserves and no refining",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: IBM's own FY2015 10-K names Indian service providers among its services competitors: 'The company competes with broad based competitors including: Accenture, Alphabet Inc. (Google), Amazon.com, Inc. (Amazon), Computer Sciences Corporation, Fujitsu, Hewlett-Packard Enterprise (HPE) and Microsoft Corporation (Microsoft); India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('The company's competitive advantages in the services business include its global reach and scale, global delivery model, best-of-breed process and industry skills, extensive technology expertise, services assets, an ability to deliver integrated solutions that can address clients' needs in any environment and a strong set of relationships with clients and strategic business partners worldwide.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers IBM's servers, storage, software and outsourcing. IBM's own FY2015 10-K says 'Client adoption rates and viable economic models are less certain in the high-value, highly competitive, and rapidly-growing segments, and new delivery models may unfavorably impact demand and profitability for our other products or services.' and names Amazon.com among its services competitors: 'The company competes with broad based competitors including: Accenture, Alphabet Inc. (Google), Amazon.com, Inc. (Amazon), Computer Sciences Corporation, Fujitsu, Hewlett-Packard Enterprise (HPE) and Microsoft Corporation (Microsoft); India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' At the same time it sells cloud itself: 'Cloud Platform: New solutions will be built on the IBM Cloud and the company's offerings will be cloud-enabled.' Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution for IBM specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The business model is dynamic, adapting to the continuously changing industry and economic environment, including the company's transformation into cloud and as-a-service delivery models. The company continues to strengthen its position through strategic organic investments and acquisitions in higher-value areas while divesting certain businesses.' 'Downturn in Economic Environment and Client Spending Budgets could impact the Company's Business: If overall demand for IBM's products and solutions decreases, whether due to general economic conditions or a shift in client buying patterns, the company's revenue and profit could be impacted.' (the FY2015 10-K); no 10-K of FY2009-FY2015 calls a business cyclical (the FY2008 10-K's 'commoditizing and cyclical businesses' and the earlier 'cyclical transaction-based sales' are gone), so the kind is DURABLE (label only; the HON and UPS rule); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; ECOMMERCE read as out of scope for IBM: the FY2015 10-K never uses the word e-commerce, and IBM sells no goods through physical retail, malls, grocery or distribution; STREAMING read as out of scope for IBM: the FY2015 10-K never uses the word streaming, and IBM owns no linear TV network or pay-TV bundle; ENERGY_TRANSITION read as out of scope for IBM: the FY2015 10-K names no climate change or greenhouse gas limit, and IBM holds no oil, gas or coal reserves and no refining. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.67x; +12% to EPP floor; model-vs-market gap -1.09; conservative 2yr +17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.67,
+  "ratio_b_fmt": "0.67x",
+  "epp": 136.0,
+  "epp_gap_pct": 12.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.15,
+  "sca": 0.24,
+  "adj_composite": 1.389,
+  "market_composite": 2.48,
+  "adj_gap": -1.09,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 16.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.35,
+    "pe": 10.3,
+    "price": 107,
+    "desc": "EPS -12.8%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.49,
+    "pe": 12.4,
+    "price": 180,
+    "desc": "EPS +3.2%/yr (Q4 revenue @CC + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 16.28,
+    "pe": 13.5,
+    "price": 220,
+    "desc": "EPS +9.4%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 19.98,
+    "pe": 14.3,
+    "price": 286,
+    "desc": "EPS +21.2%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.06,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.82,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.67,
+   "epp_gap_pct": -13.7,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 12.1,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "IBM (retrospective, 2016-04-01) ◉ BUY — Ratio B 0.67x (29.8% downside to Bear $107 / +44.2% upside to Bull $220) | Adj composite 1.39 vs market 2.48: gap -1.09 [OVERVALUED] | +12% above the EPP floor $136 (10x FY16E $13.60) | Conservative 2-yr case: +16.7% total (+8.3%/yr) | At 11.2x FY16E the 15% hurdle price $202 sits between the BASE and BULL cases; Global Services revenue -8.1% and Software revenue -10.7% in Q4 2015, forward revenues -2% (no FY16 revenue guide, Q4 2015 revenue growth adjusting for currency); offshore competition is live and company-acknowledged; no dated evidence ties the multiple to it; cloud is live and on the watch list, company-acknowledged, with no dated evidence.",
+ "sources": [
+  {
+   "id": "IB57",
+   "published": "2016-02-24",
+   "filed": "accepted 2016-02-23 16:19 ET, after the close: counts from 2016-02-24",
+   "title": "IBM FY2015 10-K (Exhibit 13, the annual report; Items 1 and 1A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746916010329/0001047469-16-010329.txt",
+   "supports": "history vintage: the statement of earnings, the five-year comparison of selected financial data, the segment reconciliation, the statement of cash flows; the 'why', the competitors, the cloud words and the live themes' words"
+  },
+  {
+   "id": "IB67",
+   "published": "2016-01-20",
+   "filed": "accepted 2016-01-19 16:10 ET, after the close: counts from 2016-01-20",
+   "title": "IBM Q4 2015 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465916090410/0001104659-16-090410.txt",
+   "supports": "Q4 2015: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares, the full year; the full-year EPS expectation"
+  },
+  {
+   "id": "IB66",
+   "published": "2015-10-20",
+   "filed": "accepted 2015-10-19 16:09 ET, after the close: counts from 2015-10-20",
+   "title": "IBM Q3 2015 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465915071368/0001104659-15-071368.txt",
+   "supports": "Q3 2015: revenue (and its growth adjusting for currency and the divested businesses), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares; the full-year EPS expectation"
+  },
+  {
+   "id": "IB75",
+   "published": "2016-01-20",
+   "filed": "accepted 2016-01-20 08:37 ET, before the open",
+   "title": "IBM Q4 2015 CFO prepared remarks (8-K Item 2.02, with the GAAP reconciliation of the 2016 expectation)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465916090528/0001104659-16-090528.txt",
+   "supports": "the 2016 GAAP EPS expectation, '$12.45+' (a one-sided bound)"
+  },
+  {
+   "id": "IB77",
+   "published": "2015-04-28",
+   "filed": "accepted 2015-04-28 14:22 ET, during the session",
+   "title": "IBM Q1 2015 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114315000003/0000051143-15-000003.txt",
+   "supports": "the quarterly dividend rate (Subsequent Events)"
+  },
+  {
+   "id": "IB13",
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-18 16:20 ET, after the close: counts from 2007-07-19",
+   "title": "IBM Q2 2007 results (8-K Item 2.02, Attachment I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465907054637/0001104659-07-054637.txt",
+   "supports": "Q2 2007: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-04-01",
+   "title": "Yahoo Finance daily prices, International Business Machines Corporation common stock (NYSE: IBM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBM/history",
+   "supports": "close $152.52 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-04-03 (on today's share basis, after the 1999 two-for-one split, as every per-share fact is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

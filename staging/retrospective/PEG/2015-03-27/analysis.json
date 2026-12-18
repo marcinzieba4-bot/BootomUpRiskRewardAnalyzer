@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PEG",
+ "company": "Public Service Enterprise Group Incorporated",
+ "as_of": "2015-03-27",
+ "price_date": "2015-03-27",
+ "price": 41.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); energy holding company signals with Public Service Enterprise Group's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2014 10-K's own words; no PSEG 10-K of FY2006-FY2014 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2014 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2014 10-K's only offshore words are offshore wind projects proposed by third parties (power generation, not IT services delivery): 'To date, no such projects have been placed into the planning process but this mechanism could potentially facilitate transmission projects that are not needed for reliability or market efficiency under PJM standards for transmission, including potential offshore wind projects proposed by third parties, should a state or states agree to fund the costs of such projects.'; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2014 10-K never uses the word cloud; ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope; the FY2014 10-K never uses the words e-commerce or online; no live theme's scope names an energy holding company, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2014 10-K's own words; no PSEG 10-K of FY2006-FY2014 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2014 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2014 10-K's only offshore words are offshore wind projects proposed by third parties (power generation, not IT services delivery): 'To date, no such projects have been placed into the planning process but this mechanism could potentially facilitate transmission projects that are not needed for reliability or market efficiency under PJM standards for transmission, including potential offshore wind projects proposed by third parties, should a state or states agree to fund the costs of such projects.'; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2014 10-K never uses the word cloud; ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope; the FY2014 10-K never uses the words e-commerce or online; no live theme's scope names an energy holding company, so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.73x; +26% to EPP floor; model-vs-market gap +1.36; conservative 2yr +27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.73,
+  "ratio_b_fmt": "0.73x",
+  "epp": 32.89,
+  "epp_gap_pct": 25.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.35,
+  "sca": 0.17,
+  "adj_composite": 3.52,
+  "market_composite": 2.16,
+  "adj_gap": 1.36,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 26.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.43,
+    "pe": 10.0,
+    "price": 24,
+    "desc": "EPS -9.8%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.25,
+    "pe": 12.9,
+    "price": 55,
+    "desc": "EPS +19.2%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.25,
+    "pe": 15.4,
+    "price": 65,
+    "desc": "EPS +19.2%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.06,
+    "pe": 17.7,
+    "price": 90,
+    "desc": "EPS +30.1%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 26.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.64,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 1.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 1.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 25.7,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "PEG (retrospective, 2015-03-27) ◉ BUY — Ratio B 0.73x (41.9% downside to Bear $24 / +57.3% upside to Bull $65) | Adj composite 3.52 vs market 2.16: gap +1.36 [UNDERVALUED] | +26% above the EPP floor $33 (11x FY15E $2.99) | Conservative 2-yr case: +26.6% total (+13.3%/yr) | At 13.8x FY15E the 15% hurdle price $55 sits at or below the BASE case; PSEG Power earnings +377.6% and PSE&G earnings +11.1% in Q4 2014, forward revenues +19.6% (no FY15 revenue guide, Q4 2014 revenue growth (the release's consolidating statement of operations)); no live theme in the registry covers an energy holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PG69",
+   "published": "2015-02-26",
+   "filed": "accepted 2015-02-25 18:45 ET, after the close: counts from 2015-02-26",
+   "title": "Public Service Enterprise Group FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878415000002/0000788784-15-000002.txt",
+   "supports": "history vintage FY2014 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG10",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-27 21:59 ET, after the close: counts from 2008-02-28",
+   "title": "Public Service Enterprise Group FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041308001260/0000930413-08-001260.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "PG11",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-26 17:27 ET, after the close: counts from 2009-02-27",
+   "title": "Public Service Enterprise Group FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041309001045/0000930413-09-001045.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "PG15",
+   "published": "2007-02-01",
+   "filed": "accepted 2007-01-31 17:10 ET, after the close: counts from 2007-02-01",
+   "title": "PSEG Q4 2006 and full-year earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307000854/0000930413-07-000854.txt",
+   "supports": "the company's operating EPS for 2005 and 2006; PSE&G's and PSEG Power's operating earnings 2005-2006 (rule T)"
+  },
+  {
+   "id": "PG18",
+   "published": "2008-02-04",
+   "filed": "accepted 2008-02-01 17:30 ET, after the close: counts from 2008-02-04",
+   "title": "PSEG Q4 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041308000721/0000930413-08-000721.txt",
+   "supports": "the Q4 2007 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG22",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-03 17:27 ET, after the close: counts from 2009-02-04",
+   "title": "PSEG Q4 2008 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041309000640/0000930413-09-000640.txt",
+   "supports": "the Q4 2008 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG36",
+   "published": "2010-02-25",
+   "filed": "accepted 2010-02-25 15:10 ET, during the session",
+   "title": "Public Service Enterprise Group FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312510040508/0001193125-10-040508.txt",
+   "supports": "history vintage FY2009 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG37",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 15:45 ET, during the session",
+   "title": "Public Service Enterprise Group FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312511047330/0001193125-11-047330.txt",
+   "supports": "history vintage FY2010 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG38",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-27 16:50 ET, after the close: counts from 2012-02-28",
+   "title": "Public Service Enterprise Group FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312512081813/0001193125-12-081813.txt",
+   "supports": "history vintage FY2011 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG39",
+   "published": "2013-02-26",
+   "filed": "accepted 2013-02-25 21:47 ET, after the close: counts from 2013-02-26",
+   "title": "Public Service Enterprise Group FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878413000003/0000788784-13-000003.txt",
+   "supports": "history vintage FY2012 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG68",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-26 17:26 ET, after the close: counts from 2014-02-27",
+   "title": "Public Service Enterprise Group FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878414000004/0000788784-14-000004.txt",
+   "supports": "history vintage FY2013 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG76",
+   "published": "2015-02-20",
+   "filed": "accepted 2015-02-20 11:29 ET, during the session",
+   "title": "PSEG Q4 2014 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312515055412/0001193125-15-055412.txt",
+   "supports": "the Q4 2014 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG75",
+   "published": "2014-10-30",
+   "filed": "accepted 2014-10-30 12:48 ET, during the session",
+   "title": "PSEG Q3 2014 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312514388948/0001193125-14-388948.txt",
+   "supports": "the Q3 2014 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG35",
+   "published": "2008-02-04",
+   "filed": "accepted 2008-02-01 17:30 ET, after the close: counts from 2008-02-04",
+   "title": "PSEG Q4 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041308000721/0000930413-08-000721.txt",
+   "supports": "the 2008 two-for-one stock split (the record)"
+  },
+  {
+   "id": "PG9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:56 ET, after the close: counts from 2007-02-28",
+   "title": "Public Service Enterprise Group FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307001699/0000930413-07-001699.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 revenue and the 2005-2006 operating margin changes; 2002's EPS; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-03-27",
+   "title": "Yahoo Finance daily prices, Public Service Enterprise Group Incorporated common stock (NYSE: PEG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PEG/history",
+   "supports": "close $41.33 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2005-03-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

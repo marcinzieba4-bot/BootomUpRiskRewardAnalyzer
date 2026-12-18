@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EXC",
+ "company": "Exelon Corporation",
+ "as_of": "2015-06-19",
+ "price_date": "2015-06-19",
+ "price": 33.53,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals with Exelon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Exelon, incorporated in Pennsylvania in February 1999, is a utility services holding company engaged, through Generation, in the energy generation business, and through ComEd, PECO and BGE, in the energy delivery businesses discussed below.' 'Generation’s integrated business consists of the generation, physical delivery and marketing of power across multiple geographical regions through its customer-facing business, Constellation, which sells electricity and natural gas to both wholesale and retail customers.' (the FY2014 10-K's own words; no Exelon 10-K of FY2006-FY2014 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2014 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: scoped to IT services; the 10-K's one 'offshore' is 'State funding for offshore wind development projects', a line of the 2012 merger commitments' costs; CLOUD (live from 2012-10-30): out of scope: scoped to on-premise IT; the 10-K does not contain the word cloud; ECOMMERCE (live from 2015-01-01): out of scope: scoped to physical retail and distribution; the 10-K names neither e-commerce nor online retail; no live theme's scope names a utility holding company, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Exelon, incorporated in Pennsylvania in February 1999, is a utility services holding company engaged, through Generation, in the energy generation business, and through ComEd, PECO and BGE, in the energy delivery businesses discussed below.' 'Generation’s integrated business consists of the generation, physical delivery and marketing of power across multiple geographical regions through its customer-facing business, Constellation, which sells electricity and natural gas to both wholesale and retail customers.' (the FY2014 10-K's own words; no Exelon 10-K of FY2006-FY2014 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2014 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: scoped to IT services; the 10-K's one 'offshore' is 'State funding for offshore wind development projects', a line of the 2012 merger commitments' costs; CLOUD (live from 2012-10-30): out of scope: scoped to on-premise IT; the 10-K does not contain the word cloud; ECOMMERCE (live from 2015-01-01): out of scope: scoped to physical retail and distribution; the 10-K names neither e-commerce nor online retail; no live theme's scope names a utility holding company, so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.49x; +37% to EPP floor; model-vs-market gap +1.25; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.49,
+  "ratio_b_fmt": "1.49x",
+  "epp": 24.44,
+  "epp_gap_pct": 37.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.3,
+  "sca": 0.205,
+  "adj_composite": 3.505,
+  "market_composite": 2.25,
+  "adj_gap": 1.25,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 38.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.27,
+    "pe": 11.1,
+    "price": 3,
+    "desc": "EPS -62.1%/yr (worst year FY06-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.66,
+    "pe": 17.1,
+    "price": 45,
+    "desc": "EPS +19.0%/yr (Q1 revenue + margin + buyback); P/E at its 9.5-yr median"
+   },
+   "BULL": {
+    "eps": 2.66,
+    "pe": 20.4,
+    "price": 54,
+    "desc": "EPS +19.0%/yr (FY06-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.28,
+    "pe": 25.5,
+    "price": 84,
+    "desc": "EPS +32.1%/yr (best 2-yr run FY06-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.66,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 38.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.36,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.57,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 11.5,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 37.2,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 38.1,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "EXC (retrospective, 2015-06-19) ◐ WATCHLIST — Ratio B 1.49x (91.1% downside to Bear $3 / +61.0% upside to Bull $54) | Adj composite 3.50 vs market 2.25: gap +1.25 [UNDERVALUED] | +37% above the EPP floor $24 (13x FY15E $1.88) | Conservative 2-yr case: +38.1% total (+19.0%/yr) | At 17.8x FY15E the 15% hurdle price $44 sits at or below the BASE case; nuclear output +21.0% and retail deliveries -2.0% in Q1 2015, forward revenues +22% (no FY15 revenue guide, Q1 2015 revenue growth (the release's statements)); no theme in the registry is live for a utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EX49",
+   "published": "2015-02-17",
+   "filed": "accepted 2015-02-13 16:15 ET, after the close: counts from 2015-02-17",
+   "title": "Exelon Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312515049964/0001193125-15-049964.txt",
+   "supports": "history vintage FY2014; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX27",
+   "published": "2011-02-10",
+   "filed": "accepted 2011-02-10 15:36 ET, during the session",
+   "title": "Exelon Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312511030543/0001193125-11-030543.txt",
+   "supports": "history vintage FY2010; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX28",
+   "published": "2012-02-09",
+   "filed": "accepted 2012-02-09 15:21 ET, during the session",
+   "title": "Exelon Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312512049043/0001193125-12-049043.txt",
+   "supports": "history vintage FY2011; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX29",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-21 18:53 ET, after the close: counts from 2013-02-22",
+   "title": "Exelon Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312513069749/0001193125-13-069749.txt",
+   "supports": "history vintage FY2012; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX48",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-13 19:23 ET, after the close: counts from 2014-02-14",
+   "title": "Exelon Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312514051838/0001193125-14-051838.txt",
+   "supports": "history vintage FY2013; the 'why'; the live themes' words"
+  },
+  {
+   "id": "EX56",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 08:05 ET, before the open",
+   "title": "Exelon Q4 2014 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312515048339/0001193125-15-048339.txt",
+   "supports": "the Q4 2014 print and its full year"
+  },
+  {
+   "id": "EX57",
+   "published": "2015-04-29",
+   "filed": "accepted 2015-04-29 08:07 ET, before the open",
+   "title": "Exelon Q1 2015 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312515154550/0001193125-15-154550.txt",
+   "supports": "the Q1 2015 print"
+  },
+  {
+   "id": "EX4",
+   "published": "2007-02-14",
+   "filed": "accepted 2007-02-13 16:57 ET, after the close: counts from 2007-02-14",
+   "title": "Exelon Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312507029587/0001193125-07-029587.txt",
+   "supports": "history vintage FY2006; rule T: revenue, the operating margin and EPS 2003-2006 (Selected Financial Data: 2002-2006), nuclear generation and retail deliveries 2005-2006; FY2005's exclusion; the 'why'"
+  },
+  {
+   "id": "EX2",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-23 16:24 ET, after the close: counts from 2005-02-24",
+   "title": "Exelon Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109357/000119312505035141/0001193125-05-035141.txt",
+   "supports": "rule T: nuclear generation and retail deliveries, 2003 against 2002 (MD&A); the 2-for-1 stock split of May 5, 2004"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-06-19",
+   "title": "Yahoo Finance daily prices, Exelon Corporation common stock (NYSE: EXC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EXC/history",
+   "supports": "close $33.53 as traded on AS_OF, 52-week range, realized vol, beta, the 9.5-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AXP  ·  American Express Company  ·  $38.04  ·  RETROSPECTIVE as of 2008-06-27
+  Signal: ◉ BUY   Ratio B: 0.30x   Adj gap: +1.32  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2008-06-27; latest print Q1 2008 (Apr 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Discount revenue              $ 16.17  $16.17  $17.56    +0.00    +1.39
+    +12.5% revenue in FY07
+  Net card fees                 $  2.27  $ 2.27  $ 2.47    +0.00    +0.20
+    +2.8% revenue in FY07
+  Other revenues net of intere  $ 12.28  $12.28  $13.34    +0.00    +1.06
+    +8.9% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 30.72  $30.72  $33.37    +0.00    +2.65
+  FY2008E = FY07 $27.731B × (1 + 10.8%: the Q1 2008 revenue growth (no Q2 2008 guide), YoY, applied to the year (no FY08 revenue guide)); split pro rata to FY07 revenues by component (discount revenue, net card fees, the rest of revenues net of interest expense; FY07 growth)
+  Q1 2008 (Apr 25): revenues net of interest expense $7.186B +10.8% YoY (-2.4% QoQ); card billed business $166.4B +13.8%;
+  provisions 17.66% of revenues (+441.1bp); expenses +13.7%; pre-tax margin 18.84% (-600.4bp); EPS $0.84 vs $0.90
+  Revenue: revenues net of interest expense $7,186M vs $6,484M a year earlier, $7,364M the quarter before (the release's five-quarter statement of income); card billed business $166.4B vs $146.2B; provisions for losses $1,269M vs $859M (17.66% of revenues); diluted EPS from continuing operations $0.84 vs $0.90, GAAP; diluted shares 1,163M; expenses $4,563M vs $4,014M
+  Q2 2008: no revenue or margin guide in numbers in any filing (billed business growth and write-off rates are components; the long-term targets of at least 8% revenue growth and 12-15% EPS growth 'on average and over time' are words); the latest quarter's revenue growth stands in (the UNP rule); FY2008E $3.53-3.59 (EPS growth of 4-6% on FY07's $3.39, AXP14), midpoint
+
+  FY2008E EPS check:  $30.720B × 20.1% pre-tax × (1−27.3%) ÷ 1.163B  =  $3.86  (FY2008E $3.53-3.59 (EPS growth of 4-6% on FY07's $3.39, AXP14), midpoint)
+  FY2010E BEAR check: $30.720B × 20.1% ÷ 1.125B  =  $3.99  (scenario $0.83)
+  FY2010E BULL check: $33.370B × 20.5% ÷ 1.125B  =  $4.42  (scenario $4.50)
+  Every 1pp of pre-tax margin ≈ $0.192 EPS ≈ $4.38/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (net of interest)      -18.0%    ≥-5.0%     ≥9.0%    ≥13.0%    +10.8%  ▲ BULL  ███░
+  Card billed business growth           -12.0%     ≥0.0%    ≥13.0%    ≥18.0%    +13.8%  ▲ BULL  ███░
+  Provisions / revenue change         +910.0bp  ≤430.0bp  ≤-50.0bp  ≤-290.0bp  +441.1bp  ⚠ BEAR  █░░░
+  Expense growth less revenue          +14.0pp    ≤7.0pp    ≤1.0pp  ≤-10.0pp    +2.9pp  ◦ BASE  ██░░
+  Pre-tax margin change               -1910.0bp  ≥-940.0bp   ≥30.0bp  ≥860.0bp  -600.4bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   1.39 / 4.00  (back-solved from $38.04 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.20  →  Adj composite 2.71  →  Gap +1.32  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenues +10.2%, card billed business $647.3B (+15.3%); Q1 billed business +13.8%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.7x FY08E vs a 22.8x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q1 2008 revenue growth (no Q2 2008 guide) +10.8% vs a 10.2% 9-yr median  (+0.06 × 20%  =  +0.012)
+    +  Provisions for losses 17.7% of revenues in Q1 2008 (+441bp YoY), pre-tax margin 18.8%, dividend $0.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth (net of interest)      +10.8%    -18.0%  -28.8%  Discount revenue and lending income f…
+  Card billed business growth           +13.8%    -12.0%  -25.8%  Cardmembers spend less
+  Provisions / revenue change         +441.1bp  +910.0bp  +468.9bp  Write-offs and reserves rise
+  Expense growth less revenue           +2.9pp   +14.0pp  +11.1pp  Expenses do not fall with revenue
+  Pre-tax margin change               -600.4bp  -1910.0bp  -1309.6bp  Expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$40.55  (model)  /  $14.36 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: revenue went from +10.3% (Q4 2007) to +10.8% YoY (Q1 2008), -2.4% on the quarter before;
+  the bear case needs card billed business (+13.8% YoY now) shrinking
+  and provisions (+441bp of revenue YoY) rising with it. Slower card spending shows up in billed business and discount revenue first;
+  the bear needs credit losses in the provisions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.56  (FY2008E $3.53-3.59 (EPS growth of 4-6% on FY07's $3.39, AXP14), midpoint)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 1998 15.0x, 1999 17.7x, 2000 19.8x, 2001 25.6x, 2002 16.5x, 2003 18.0x, 2004 23.3x, 2005 19.4x, 2006 17.3x, 2007 15.0x, 2008 10.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $60.51/share
+  Current $38.04 vs Updated EPP $60.51:  -37%  ✓ BELOW panic floor — deep-value zone
+  Bear $14.36 vs Updated EPP $60.51:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth (net of interest)              -5.0      -15.8   BASE floor (vs +11 now)
+  Card billed business growth                    0.0      -13.8   BASE floor (vs +14 now)
+  Provisions / revenue change                  430.0      -11.1   BASE floor (vs +441 now)
+  Expense growth less revenue                    7.0       +4.1   BASE floor (vs +3 now)
+  Pre-tax margin change                       -940.0     -339.6   BASE floor (vs -600 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.56 × (1+10.5%)² = $4.34
+  At 22x P/E (conservative):  $95.56/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $95.56  (▲57.52 from $38.04)
+  Conservative total return:  +155% over 2yr  = +78%/yr
+
+  At 10.7x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2010E EPS of $1.66,
+  i.e. -31.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $37.94  –  $65.89  (at 0th pct of range)
+  Annual dividend:      $0.72/share  (yield 1.9%)
+  Realized vol:         43% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.71
+  1-sigma range (1yr):  $21.80  –  $54.28  ($38.04 ± 43%)
+  2-sigma range (1yr):  $5.55  –  $70.53
+  ────────────────────────────────────────────────────────────
+  Bear $14.36 requires:  ~1.5σ price move  (within normal vol range)
+  A card issuer whose earnings follow spending and credit: the stock is +0% off its June
+  low (52 weeks) while revenue went from +10.3% (Q4 2007) to +10.8% YoY (Q1 2008), -2.4% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.83   17.3x  $  14.36    13.8%     62.0%   -48.2pp  EPS -51.7%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.50   22.8x  $ 102.60    48.3%     28.3%   +20.0pp  EPS +12.5%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.50   25.8x  $ 116.10    31.8%      8.1%   +23.7pp  EPS +12.5%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.23   29.4x  $ 183.16     6.0%      1.5%    +4.5pp  EPS +32.3%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $99.53  /  Market EV: $50.21  /  Current: $38.04
+  Conservative EV (2yr, ④): $95.56 + $1.48 divs = $97.05 total value
+  Downside (→ Bear $14.36): 62.3%   Upside (→ Bull $116.10): 205.2%   Ratio B 0.30x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $38.04 the market needs $50.31 in two years —
+  at or below the BASE case. That is a market composite of 1.39 against a model
+  read of 2.71: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.30x     -37%    +1.32  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.24x     -37%    +1.42  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.40x     -37%    +1.20  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.29x     -37%    +1.34  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.32x     -37%    +1.30  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.30x     -37%    +1.62  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.30x     -47%    +1.32  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.30x     -37%    +1.38  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2008 print (the quarter ends in June) — revenue against the Q1 2008 revenue growth (no Q2 2008 guide): +10.8% YoY
+  (2) Card billed business — $166.4B in Q1 2008 (+13.8% YoY): discount revenue follows it
+  (3) A Q2 2008 revenue guide — none: American Express gives no revenue or margin outlook in numbers in any filing; card billed business and the write-off rates in each release track spending and credit
+  (4) Credit — provisions for losses 17.7% of revenues in Q1 2008 (+441bp YoY): the cost of the lending book
+  (5) Capital at 11x — dividend $0.18 a quarter: 'On 11/19/07 the Company's Board of Directors increased the quarterly dividend by 20%, to $0.18 from $0.15 per share.' (Q4 2007 supplement, the first filing that states it)
+  ◉ BUY  |  EPP floor $60.51  |  ADD below ~$87.21  |  TRIM above $116.10
+════════════════════════════════════════════════════════════════════════
+

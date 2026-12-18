@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $51.91  ·  RETROSPECTIVE as of 2014-07-30
+  Signal: ◉ BUY   Ratio B: 0.69x   Adj gap: +0.15  [FAIRLY VALUED]
+  Point-in-time: 19 sources, latest published 2014-07-30; latest print Q2 FY2014 (2014-07-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Risk and Insurance Services   $  7.05  $ 7.05  $ 7.56    +0.00    +0.51
+    share of FY2013 revenue
+  Consulting                    $  6.09  $ 6.09  $ 6.54    +0.00    +0.45
+    share of FY2013 revenue
+  Other and eliminations        $ -0.04  $-0.04  $-0.04    +0.00    +0.00
+    share of FY2013 revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 13.10  $13.10  $14.06    +0.00    +0.96
+  FY2014E = FY13 $12.261B × (1 + 6.9%: reported quarterly revenue growth); split pro rata to FY2013 segment revenue
+  Q2 FY2014 (2014-07-29): revenue $3.300B +6.9% YoY (+1.1% QoQ). Risk and Insurance Services $1.791B +6.1%. Consulting $1.520B +7.8%.
+  Operating expenses +5.7%. Operating margin 19.61% (+92.1bp); EPS $0.78 vs $0.70
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
+  No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
+
+  FY2014E EPS check:  $13.100B × 16.9% operating × (1−30.1%) ÷ 0.556B  =  $2.79  (model anchor $2.48)
+  FY2016E BEAR check: $13.100B × 16.9% × (1−30.1%) ÷ 0.557B  =  $2.78  (scenario $1.57)
+  FY2016E BULL check: $14.060B × 17.3% × (1−30.1%) ÷ 0.557B  =  $3.06  (scenario $3.21)
+  Every 1pp of operating margin ≈ $0.165 EPS ≈ $2.80/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -21.0%    ≥-7.0%     ≥8.0%    ≥27.0%     +6.9%  ◦ BASE  ██░░
+  Risk and Insurance Services growth    -25.0%   ≥-10.0%     ≥6.0%    ≥35.0%     +6.1%  ▲ BULL  ███░
+  Expense growth less revenue          +45.0pp   ≤22.0pp   ≤-1.0pp   ≤-9.0pp    -1.2pp  ▲ BULL  ███░
+  Consulting revenue growth              -9.0%     ≥1.0%    ≥11.0%    ≥39.0%     +7.8%  ◦ BASE  ██░░
+  Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp   +92.1bp  ◦ BASE  ██░░
+  Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.24 / 4.00  (closest grid fit to the 15%/yr hurdle from $51.91)
+  SCA adjustment:    +0.14  ·  EPP-distance adj -0.10  →  Adj composite 2.39  →  Gap +0.15  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.9x FY14E vs a 17.0x 8.6-yr median (64th percentile of its own range)  (-0.23 × 25%  =  -0.058)
+    +  Growth vs own history: Q2 FY2014 revenue growth +6.9% vs a 3.5% 7-yr median  (+0.34 × 20%  =  +0.068)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q2 FY2014, Risk and Insurance Services generated $1.791B and Consulting $1.520B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2013 Form 10-K, 2014-02-27. A client with fewer employees or less property to insure can cut coverage at renewal. A captive insurer can also retain risk that once earned a placement commission.
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +6.9%    -21.0%  -27.9%  Clients cut spending on risk and advice
+  Risk and Insurance Services growth     +6.1%    -25.0%  -31.1%  Falling premium volume cuts commissions
+  Expense growth less revenue           -1.2pp   +45.0pp  +46.2pp  Operating expenses do not fall with r…
+  Consulting revenue growth              +7.8%     -9.0%  -16.8%  Lower demand weakens project revenue
+  Operating margin change              +92.1bp  -3320.0bp  -3412.1bp  Operating expenses outrun revenue
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
+
+  Bear composite:  1.00  →  Bear scenario price: ~$33.93  (model)  /  $22.14 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +4.4% (Q1 FY2014) to +6.9% YoY (Q2 FY2014), +1.1% on the quarter before.
+  Watch Risk and Insurance Services (+6.1% YoY now)
+  and Consulting (+7.8% YoY). A simultaneous slowdown puts pressure on margins.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.48  (FY2013 issuer-adjusted diluted EPS from continuing operations carried forward)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2006 24.5x, 2007 27.5x, 2008 30.4x, 2009 11.4x, 2010 12.8x, 2011 14.5x, 2012 14.3x, 2013 14.0x, 2014 17.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $34.72/share
+  Current $51.91 vs Updated EPP $34.72:  +50%  ⚠ far above floor — large drawdown room
+  Bear $22.14 vs Updated EPP $34.72:  -36%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0      -13.9   BASE floor (vs +7 now)
+  Risk and Insurance Services growth           -10.0      -16.1   BASE floor (vs +6 now)
+  Expense growth less revenue                   22.0      +23.2   BASE floor (vs -1 now)
+  Consulting revenue growth                      1.0       -6.8   BASE floor (vs +8 now)
+  Operating margin change                    -1610.0    -1702.1   BASE floor (vs +92 now)
+  Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.48 × (1+4.8%)² = $2.72
+  At 17x P/E (conservative):  $46.28/share
+  + Cumul. dividends (2yr):  +$2.31/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $46.28  (▼5.63 from $51.91)
+  Conservative total return:  -6.4% over 2yr  = -3.3%/yr CAGR
+
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 17x including dividends needs FY2016E EPS of $2.92 (+8.5%/yr).
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.94  –  $53.55  (at 87% of range)
+  Annual dividend:      $1.12/share  (yield 2.2%)
+  Realized vol:         14% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $44.59  –  $59.23  ($51.91 ± 14%)
+  2-sigma range (1yr):  $37.27  –  $66.55
+  ────────────────────────────────────────────────────────────
+  Bear $22.14 is -4.1σ from the current price (1-yr volatility scale)
+  The stock is 26% above its 52-week closing low in August.
+  Over the last two reports, revenue went from +4.4% (Q1 FY2014) to +6.9% YoY (Q2 FY2014), +1.1% on the quarter before.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.57   14.1x  $  22.14    12.0%     14.0%    -2.0pp  EPS -20.5%/yr (worst year FY06-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.83   17.0x  $  48.11    42.0%     48.9%    -6.9pp  EPS +6.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 8.6-yr median
+  BULL        3.21   29.7x  $  95.34    38.7%     31.2%    +7.5pp  EPS +13.7%/yr (FY06-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.70   36.4x  $ 207.48     7.3%      5.9%    +1.4pp  EPS +51.7%/yr (best 2-yr run FY06-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $74.87  /  Market EV: $68.59  /  Current: $51.91
+  Conservative EV (2yr, ④): $46.28 + $2.31 divs = $48.59 total value
+  Downside (→ Bear $22.14): 57.3%   Upside (→ Bull $95.34): 83.7%   Ratio B 0.69x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $51.91 the market needs $68.65 in two years —
+  between the BASE and BULL cases. The closest market composite is 2.24 against a model
+  read of 2.39: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.69x     +50%    +0.15  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.43x     +50%    +0.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    11.78x     +50%    -0.45  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           0.63x     +50%    +0.19  FAIRLY VALUED / BUY
+  Scenario EPS × 0.985²                           0.75x     +50%    +0.11  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.69x     +50%    +0.45  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.69x     +23%    +0.25  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.69x     +50%    +0.26  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings release — revenue against the Q2 FY2014 revenue growth: +6.9% YoY
+  (2) Risk and Insurance Services — compare with $1.791B in Q2 FY2014 (+6.1% YoY)
+  (3) Consulting demand against +7.8% revenue growth.
+  (4) Cost discipline against a -1.2pp expense growth gap.
+  (5) Capital at 21x — Quarterly dividend of $0.280 per share declared 2014-05-15, annualized at $1.12.
+  ◉ BUY  |  EPP floor $34.72  |  ADD below ~$40.89  |  TRIM above $95.34
+════════════════════════════════════════════════════════════════════════
+

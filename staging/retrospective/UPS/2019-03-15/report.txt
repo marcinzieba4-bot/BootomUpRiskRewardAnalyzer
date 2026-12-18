@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $109.52  ·  RETROSPECTIVE as of 2019-03-15
+  Signal: ◉ BUY   Ratio B: -0.11x   Adj gap: +1.10  [UNDERVALUED]
+  Point-in-time: 17 sources, latest published 2019-03-15; latest print Q4 2018 (January 31, 2019)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    45.6  $  45.6  $  50.5      +0.0      +4.9
+    +6.9% revenues in FY18
+  International Package     $    15.1  $  15.1  $  16.7      +0.0      +1.6
+    +8.2% revenues in FY18
+  Supply Chain & Freight    $    14.5  $  14.5  $  16.0      +0.0      +1.5
+    +10.8% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    75.2  $  75.2  $  83.2      +0.0      +8.0
+  FY2019E = FY18 $71.86B × (1 + 4.6%: no FY19 revenue guide in numbers, Q4 2018 revenue as reported, applied to the year (no FY19 revenue guide)); split pro rata to FY18 segment revenue (FY2018 10-K, Item 6)
+  Q4 2018 (January 31, 2019): revenue $19.85B +4.6%; U.S. domestic volume +3.0%, International Package operating profit +6.3%;
+  operating margin 10.10% (-77.0bp); pre-tax margin 10.93% (-51.0bp); EPS $1.94 vs $1.66
+  Activity: revenue $19,848M vs $18,975M a year earlier; U.S. Domestic Package average daily volume 21,233K vs 20,608K; International Package operating profit $781M vs $735M; operating profit $2,004M, income before income taxes $2,170M as adjusted (reported $2,004M and $543M; a year earlier $2,063M and $1,371M); EPS diluted $1.94 vs $1.66 as adjusted (reported $0.52 vs $1.26)
+  FY19: no revenue or margin guide in numbers (BASE takes Q4 2018 revenue growth as reported); EPS $7.60 from the Q4 2018 release: 'Adjusted, diluted earnings per share to be in a range of $7.45 to $7.75'
+
+  FY2019E EPS check:  $75.2B × 11.1% pre-tax × (1−21.3%) ÷ 0.869B  =  $7.59  (FY2019E: UPS's diluted EPS guidance, the Q4 2018 release's $7.45-7.75 a diluted share, midpoint = $7.60 (the company's guides, like its adjusted EPS, exclude the charges it lists))
+  FY2021E BEAR check: $75.2B × 11.1% ÷ 0.841B  =  $7.84  (scenario $7.60)
+  FY2021E BULL check: $83.2B × 11.5% ÷ 0.841B  =  $8.98  (scenario $9.97)
+  Every 1pp of pre-tax margin ≈ $0.68 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     +3.0%  ▲ BULL  ███░
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%     +6.3%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     +4.6%  ◦ BASE  ██░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp   -77.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp   -51.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.51 / 4.00  (back-solved from $110 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.20  →  Adj composite 2.61  →  Gap +1.10  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +7.9%; Q4 U.S. domestic volume +3.0%, operating margin 10.10% (-77bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.4x FY19E vs a 18.3x 10-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY19 revenue guide in numbers, Q4 2018 revenue as reported +4.6% vs a 6.7% 9-yr median  (-0.21 × 20%  =  -0.042)
+    +  FY18 free cash flow $6.43B, dividend $3.84 a year, purchases of common stock $1,011M in 2018 (FY2018 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          +3.0%     -7.0%  -10.0%  U.S. shipments fall with the economy
+  Intl Package op. profit growth       +6.3%   -171.0%  -177.3%  Export volume and yields fall with trade
+  Revenue growth                       +4.6%     -8.0%  -12.6%  Volume, fuel surcharges and pricing fall
+  Operating margin change            -77.0bp  -470.0bp  -393.0bp  Network costs outrun lower volume
+  Pre-tax margin change              -51.0bp  -800.0bp  -749.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$134  (model)  /  $119 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: U.S. domestic volume growth went from +3.3% (Q3 2018) to +3.0% (Q4 2018);
+  the bear case needs International (+6.3% now) and revenue
+  (+4.6% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.60  (FY2019E: UPS's diluted EPS guidance, the Q4 2018 release's $7.45-7.75 a diluted share, midpoint = $7.60 (the company's guides, like its adjusted EPS, exclude the charges it lists))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2009 21.0x, 2010 16.1x, 2011 14.2x, 2012 15.5x, 2013 16.7x, 2014 19.7x, 2015 17.4x, 2016 15.4x, 2017 17.1x, 2018 12.4x, 2019 12.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $122/share
+  Current $110 vs Updated EPP $122:  -10%  ✓ BELOW panic floor — deep-value zone
+  Bear $119 vs Updated EPP $122:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       -5.0   BASE floor (vs +3 now)
+  Intl Package op. profit growth             -55.0      -61.3   BASE floor (vs +6 now)
+  Revenue growth                               0.0       -4.6   BASE floor (vs +5 now)
+  Operating margin change                   -220.0     -143.0   BASE floor (vs -77 now)
+  Pre-tax margin change                     -400.0     -349.0   BASE floor (vs -51 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.60 × (1+4.2%)² = $8.25
+  At 18x P/E (conservative):  $149/share
+  + Cumul. dividends (2yr):  +$7.91/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $149  (▲39 from $110)
+  Conservative total return:  +43% over 2yr  = +21%/yr
+
+  At 14.4x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2021E EPS of $5.64,
+  i.e. -13.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $89.89  –  $125.09  (at 56th pct of range)
+  Annual dividend:      $3.84/share  (yield 3.5%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 1.06
+  1-sigma range (1yr):  $83  –  $136  ($110 ± 24%)
+  2-sigma range (1yr):  $57  –  $162
+  ────────────────────────────────────────────────────────────
+  Bear $119 requires:  ~-0.4σ price move  (within normal vol range)
+  A package delivery network whose volumes follow the economy with a 1.1 beta: the stock is +22% off its December
+  low while U.S. domestic volume growth went from +3.3% (Q3 2018) to +3.0% (Q4 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.60  15.7x  $    119    14.7%     52.3%   -37.6pp  EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        8.57  18.3x  $    157    51.3%     35.6%   +15.7pp  EPS +6.2%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        9.97  19.8x  $    197    28.6%     10.2%   +18.4pp  EPS +14.6%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.52  22.3x  $    346     5.4%      1.9%    +3.5pp  EPS +42.9%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $173  /  Market EV: $145  /  Current: $110
+  Conservative EV (2yr, ④): $149 + $7.91 divs = $156 total value
+  Downside (→ Bear $119): -8.7%   Upside (→ Bull $197): 79.9%   Ratio B -0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $110 the market needs $145 in two years —
+  at or below the BASE case. That is a market composite of 1.51 against a model
+  read of 2.61: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.11x     -10%    +1.10  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.16x     -10%    +1.61  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.03x     -10%    +0.81  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.14x     -10%    +1.20  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.08x     -10%    +1.01  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.11x     -10%    +1.40  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.11x     -24%    +1.10  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.11x     -10%    +1.60  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on U.S. volume (+3.0% now) and International (+6.3% now)
+  (2) Margins — operating -77.0bp and pre-tax -51.0bp in Q4 2018: fuel, network costs and interest
+  (3) The FY19 outlook — EPS $7.60 (the Q4 2018 release's $7.45-7.75 a diluted share, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY18 net cash from operating activities $12,711M less capital expenditures $6,283M (FY2018 10-K)
+  (5) Capital return at 14x — purchases of common stock $1,011M in 2018 (FY2018 10-K's statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $122  |  ADD below ~$133  |  TRIM above $197
+════════════════════════════════════════════════════════════════════════
+

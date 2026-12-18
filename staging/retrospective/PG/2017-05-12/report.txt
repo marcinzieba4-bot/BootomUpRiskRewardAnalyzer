@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PG  ·  The Procter & Gamble Company  ·  $86.19  ·  RETROSPECTIVE as of 2017-05-12
+  Signal: ◉ BUY   Ratio B: 0.51x   Adj gap: +0.10  [FAIRLY VALUED]
+  Point-in-time: 8 sources, latest published 2017-05-12; latest print Q3 FY17 (2017-04-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Beauty                    $    11.5  $  11.5  $  11.3      +0.0      -0.2
+    -9.0% revenues in FY16
+  Grooming                  $     6.8  $   6.8  $   6.7      +0.0      -0.1
+    -8.4% revenues in FY16
+  Health Care               $     7.4  $   7.4  $   7.2      +0.0      -0.2
+    -4.7% revenues in FY16
+  Fabric & Home Care        $    20.8  $  20.8  $  20.4      +0.0      -0.4
+    -6.9% revenues in FY16
+  Baby, Feminine & Family   $    18.5  $  18.5  $  18.2      +0.0      -0.3
+    -8.6% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    65.0  $  65.0  $  63.8      +0.0      -1.2
+  FY2017E = FY16 $65.30B × (1 − 0.5%: the Q3 FY17 release's FY17 net sales growth -1% to 0%); split pro rata to FY16 segment net sales (the segment results note)
+  Q3 FY17 (2017-04-26): net sales $15.61B -1.0%; organic sales +1.0%, organic volume +1.0%;
+  gross margin 49.79% (+3.0bp); operating margin 21.53% (+47.0bp); EPS $0.93 vs $0.81
+  Activity: net sales $15,605M vs $15,755M a year earlier (-1% as reported, the release's table); continuing operations, the year-ago quarter as the release restates it; organic sales +1% and organic volume +1% (the release's reconciliation and the net sales change drivers table); gross margin 49.79% (+3bp), operating income $3,360M, a 21.53% operating margin (+47bp; GAAP, as the statement prints it); EPS diluted $0.93 vs $0.81 from continuing operations
+  FY17: no Q4 FY17 organic guide, so BASE takes the Q3 FY17 release's fiscal-year organic sales range: 'P&G said it is maintaining its guidance for organic sales growth in the range of two to three percent for fiscal 2017. Fiscal year to date, the Company is at the low end of this range.' (the ACN rule); no operating margin guide; EPS $5.498 from the Q3 FY17 release: 'All-in GAAP earnings per share are expected to increase 48% to 50% versus fiscal year 2016 GAAP EPS of $3.69.' ('The Company also maintained its expectation for core earnings per share growth of mid-single digits versus fiscal 2016 Core EPS of $3.67.')
+
+  FY2017E EPS check:  $65.0B × 20.5% pre-tax × (1−25.0%) ÷ 2.705B  =  $3.69  (FY2017E: EPS guide, the Q3 FY17 release's all-in diluted EPS growth of 48-50% on FY16 diluted EPS $3.69 (the release) = $5.4612-5.5350, midpoint (converted, the UPS 'eps_growth' rule; as published, one-offs and discontinued operations in: the only numeric EPS figure in that filing, its core outlook words) = $5.498)
+  FY2019E BEAR check: $65.0B × 20.5% ÷ 2.598B  =  $3.84  (scenario $4.05)
+  FY2019E BULL check: $63.8B × 20.9% ÷ 2.598B  =  $3.84  (scenario $6.00)
+  Every 1pp of pre-tax margin ≈ $0.18 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth                +3.0%    ≥5.0%    ≥8.0%    ≥8.0%     +1.0%  ⚠ BEAR  █░░░
+  Organic volume growth               +3.0%    ≥5.0%    ≥7.0%   ≥10.0%     +1.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -10.0%   ≥-2.0%    ≥6.0%   ≥20.0%     -1.0%  ◦ BASE  ██░░
+  Gross margin change               -600.0bp  ≥-250.0bp  ≥90.0bp  ≥410.0bp    +3.0bp  ◦ BASE  ██░░
+  Operating margin change           -760.0bp  ≥-340.0bp  ≥90.0bp  ≥420.0bp   +47.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.99 / 4.00  (back-solved from $86 + 15% hurdle)
+  SCA adjustment:    +0.29  ·  EPP-distance adj +0.20  →  Adj composite 2.09  →  Gap +0.10  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales -7.7%; Q3 organic sales +1%, organic volume +1%, gross margin 49.79% (+3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.7x FY17E vs a 20.3x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: FY17 organic sales guide (no Q4 FY17 guide) +2-3% vs a 0.7% 9-yr median  (+0.18 × 20%  =  +0.036)
+    +  FY16 free cash flow $12.12B, dividend $2.76 a year, treasury purchases $4,004M in FY16 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +1.0%     +3.0%   +2.0%  Pricing stops covering lost volume
+  Organic volume growth                +1.0%     +3.0%   +2.0%  Consumers trade down to private label
+  Net sales growth                     -1.0%    -10.0%   -9.0%  The dollar and volume both turn again…
+  Gross margin change                 +3.0bp  -600.0bp  -603.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change            +47.0bp  -760.0bp  -807.0bp  Marketing and overhead do not come do…
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover consu…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$82  (model)  /  $65 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: organic sales growth went from +2.0% (Q2 FY17) to +1.0% (Q3 FY17);
+  the bear case needs organic volume (+1.0% now) and net sales
+  (-1.0% now) to give way as well. Brands, pricing and productivity carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.50  (FY2017E: EPS guide, the Q3 FY17 release's all-in diluted EPS growth of 48-50% on FY16 diluted EPS $3.69 (the release) = $5.4612-5.5350, midpoint (converted, the UPS 'eps_growth' rule; as published, one-offs and discontinued operations in: the only numeric EPS figure in that filing, its core outlook words) = $5.498)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2007 18.2x, 2008 17.5x, 2009 13.5x, 2010 17.2x, 2011 17.3x, 2012 16.8x, 2013 18.8x, 2014 19.7x, 2015 18.5x, 2016 14.9x, 2017 15.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $93/share
+  Current $86 vs Updated EPP $93:  -8%  ✓ BELOW panic floor — deep-value zone
+  Bear $65 vs Updated EPP $93:  -30%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                         5.0       +4.0   BASE floor (vs +1 now)
+  Organic volume growth                        5.0       +4.0   BASE floor (vs +1 now)
+  Net sales growth                            -2.0       -1.0   BASE floor (vs -1 now)
+  Gross margin change                       -250.0     -253.0   BASE floor (vs +3 now)
+  Operating margin change                   -340.0     -387.0   BASE floor (vs +47 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.50 × (1+2.5%)² = $5.78
+  At 20x P/E (conservative):  $116/share
+  + Cumul. dividends (2yr):  +$5.69/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $116  (▲29 from $86)
+  Conservative total return:  +41% over 2yr  = +20%/yr
+
+  At 15.7x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2019E EPS of $4.03,
+  i.e. -14.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $79.41  –  $92.00  (at 54th pct of range)
+  Annual dividend:      $2.76/share  (yield 3.2%)
+  Realized vol (1yr):   13% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $75  –  $98  ($86 ± 13%)
+  2-sigma range (1yr):  $63  –  $109
+  ────────────────────────────────────────────────────────────
+  Bear $65 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  A branded consumer products company with a 0.6 beta: the stock is +8% off its May
+  low while organic sales growth went from +2.0% (Q2 FY17) to +1.0% (Q3 FY17).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.05  16.1x  $     65    44.8%     18.1%   +26.7pp  EPS -14.2%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        6.00  20.3x  $    122    41.2%     61.1%   -19.9pp  EPS +4.5%/yr (FY17 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL        6.00  21.4x  $    128    11.8%     17.5%    -5.7pp  EPS +4.5%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.13  22.3x  $    159     2.2%      3.3%    -1.1pp  EPS +13.9%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $98  /  Market EV: $114  /  Current: $86
+  Conservative EV (2yr, ④): $116 + $5.69 divs = $121 total value
+  Downside (→ Bear $65): 24.6%   Upside (→ Bull $128): 48.5%   Ratio B 0.51x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $86 the market needs $114 in two years —
+  at or below the BASE case. That is a market composite of 1.99 against a model
+  read of 2.09: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.51x      -8%    +0.10  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.23x      -8%    +0.31  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.65x      -8%    -0.34  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.42x      -8%    +0.19  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.60x      -8%    -0.12  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.51x      -8%    +0.40  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.51x     -22%    +0.10  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.51x      -8%    +0.36  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY17 print (late July or early August) — the next read on organic sales (+1.0% now) and organic volume (+1.0% now)
+  (2) Margins — gross +3.0bp and operating +47.0bp in Q3 FY17: commodities, pricing and productivity
+  (3) The FY17 outlook — EPS $5.498 (guided); organic sales 2-3% (FY17 organic guide); no operating margin guide
+  (4) Free cash flow — FY16 total operating activities $15,435M less capital expenditures $3,314M (the statement of cash flows)
+  (5) Capital return at 16x — treasury purchases $4,004M in FY16 (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $93  |  ADD below ~$104  |  TRIM above $128
+════════════════════════════════════════════════════════════════════════
+
