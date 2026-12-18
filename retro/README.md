@@ -71029,6 +71029,140 @@ still holds the low 2008-2016 multiples (a five-year window moves 58), and on th
 come next, with the 2022-2025 outlook presentations in the IP register (2022-11-09); GENAI (2022-11-30) and GLP1 (2023-08-08) go live, and
 the PNM merger's outcome is in the OIR register.
 
+### IBE 2022-2026: the FY2021-FY2025 accounts, twenty more prints, a 2022 range and then guides with no field, Mexico discontinued, the deals, GENAI and GLP1 read
+
+The owner asked for 2022-2026, "same rules as before"; this is IBE's last range. Built in a new session from the newest branch
+(`claude/peaceful-feynman-bldrsl`, 30d2590277) without opening IBE's earlier `outcome.json` files, `SERIES.md` or `FINDINGS.md` before
+this range's models were built, validated and committed. **258 dates, 2022-01-07 to 2026-12-11, none refused** (the last date of the
+other 2022-2026 ranges); every 2008-2021 fact is asserted unchanged and the 731 earlier models rebuild byte for byte. The machinery is
+extended, not replaced (`gen_ibe.py`, `build_ibe.py`, `controls_ibe.py`, `firewall.py`'s IBE block, the new `sens_ibe_2226.py` and
+`esef_ibe.py`); nothing of XEL, ENEL or ISRG, of another ticker or of the 2026 analyses was read.
+
+```bash
+# DIR: the 2008-2021 documents (re-downloaded from the fact sheet's URLs; the OCR and ESEF conversions reproduced the sheet byte for
+# byte) plus the 2022-2026 ones; hr_urls.json maps register numbers, IFI<nreg>_<n>, OIR<n> and IP<n> files to the registers' links
+python3 -I retro/tools/pdf2text.py DIR && python3 -I retro/generators/ibe/ocr_ibe.py DIR      # tesseract 5.3.4 (installed in the session)
+python3 -I retro/generators/ibe/esef_ibe.py DIR/18803.xhtml DIR/19237.xhtml ...           # the ESEF accounts (new: the FY2020 rule, scripted)
+python3 -I retro/generators/ibe/gen_ibe.py DIR && (cd DIR && python3 -I retro/tools/verbatim.py checklist.json)   # 927/927
+python3 retro/build_ibe.py --weekly 2008-01-01 2021-12-31 --out SCRATCH                   # regression: 731 models, byte for byte
+python3 retro/build_ibe.py --weekly 2022-01-03 2026-12-11                                  # 258 built
+# retro_tool run on each new date (cmd_run's per-date rewrite of index.json deferred, then one `retro_tool.py index`)
+python3 retro/generators/ibe/controls_ibe.py --from 2021-12-31 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11
+python3 retro/generators/ibe/sens_ibe_2226.py SCRATCH
+for c in 2022-01-01 ... 2026-12-12; do python3 retro/tools/firewall.py $c IBE; done      # one at a time
+```
+
+**Sources.** The same CNMV registers, read with the headless browser (www.iberdrola.com was not tried again): the 'otra información
+relevante' register (OIR, pages 0-30, the notices of 2021-10 to 2026-12-16), the 'información privilegiada' register (IP, every notice
+from 2022: the Capital Markets Days of 2022-11-09, 2024-03-21 and 2025-09-24, the deals and the 2025 share issue) and the accounts
+listing. Every quarter of the range comes from the OIR 'Resultados' notice (its 'Cuenta de Pérdidas y Ganancias'; the Q4 2023 one is
+registered under the title of an announcement of the results presentation, 26682, and is the results report), every one registered
+before the 09:00 open (the H1 2025 report at 07:30 on 2025-07-23, the day trading was suspended until 15:15 for the share issue, which
+had a close). The **FY2021-FY2025 accounts are ESEF filings** like FY2020's: the register links the individual and consolidated XHTML and
+a ZIP; the standalone XHTML downloads were cut off mid-transfer, so the consolidated XHTML is read from the ZIP (each entry's
+'Fichero ZIP/Xbrl' link, cited as the source's URL), converted by `esef_ibe.py` (new: the 2018-2021 batch had stripped the FY2020 report
+by hand with the same rule; the script reproduces every FY2020 needle, the sheet byte for byte), and each counts from the next trading day
+after the later of the register's date and the ZIP's file timestamps (FY2021 from 2022-02-28, FY2022 2023-03-01, FY2023 2024-02-26,
+FY2024 2025-03-03, FY2025 2026-03-02). Each source cites its URL and listing page.
+
+**Encodings (decided before any outcome).**
+
+- **The quarter** is still the period less the one before, each column as its own document prints it (the year-ago columns restated where
+  the document says so). From the Q1 2026 report the statement presents the Mexican business (sold 2026-04-24) as discontinued and the
+  year-ago columns are restated without it (Q1 2025 revenue 12.582,9 against the Q1 2025 report's 12.864,7: a seam, as published); the net
+  profit read is the reported total ('BENEFICIO NETO REPORTADO', then 'Beneficio neto reportado'), the figure the earlier reports print as
+  'BENEFICIO NETO' (the 2017-2021 reading; continuing operations instead moves no class). Every stated rate checks against the figures.
+- **EPS and the history**: IFRS EPS from continuing operations (basic), each year from the latest accounts that report it, as from 2016:
+  2020 €0.536 (FY2021 accounts, restated under IAS 33 for the scrip issues; its EBIT restated for the new income statement format), 2021
+  €0.585, then €0.567, 2022 €0.655, then €0.637, 2023 €0.718, then €0.697, 2024 €0.840, then **€0.590** (the FY2025 accounts restate 2024
+  with the Mexican business discontinued, its 2024 sale gain moving to discontinued operations), 2025 €0.845; the 'Beneficio neto
+  ajustado' of the EPS note (after the perpetual bonds' interest) checked with the discontinued result and the interest against the
+  attributable total; the ten fiscal years to the latest one. Each Q4 report's EPS on the year-end share count (FY21 €0.584, FY22 €0.652,
+  FY23 €0.719, FY24 €0.841, FY25 €0.925) extends the history for the one weekly date before the accounts.
+- **The one-off tests**: no report gives a per-share figure without its listed items, so IFRS EPS stands, and no year is near either test,
+  on the lines summed or on the gross benefits: 2021's +800 (court rulings and regulatory measures in Spain), -455 (UK deferred taxes)
+  and -166 (efficiency and provisions) against an adjusted 3.705,2; 2022 and 2023 list no year item (2023's Mexican deferred tax, -140,
+  is a half-year one); 2024's asset-rotation gains (Mexico) and its adjustments and efficiencies against an adjusted 5.529,8; 2025's
+  smart-meter gain (379) and US cost recognition (389) against an adjusted 6.231,0.
+- **Guides** (net profit, as since 2013). FY2022: the Q4 2021 presentation's 'PERMITEN REAFIRMAR PERSPECTIVAS DE BENEFICIO NETO PARA 2022
+  DE 4.000 – 4.200 M EUR' is the current year's range in euros (the 2021 `np_range` encoding), its midpoint over the Q4 2021 report's
+  6,366.088M year-end shares, €0.6440, from 2022-02-23; the Perspectivas 2020-2025 had stated the 2022 figure with Iberdrola's estimate for
+  the then pending PNM Resources merger, and the reaffirmation names no basis, so it is used as published. FY2024: the FY2023
+  presentation's 'CRECIMIENTO DEL 5-7% EN EL BENEFICIO NETO', on the reported 2023 net profit (€4,802.8M), is a net profit growth range
+  (the 2013 `np_growth_range` encoding) over the Q4 2023 report's 6,350.278M shares, €0.8017, from 2024-02-22 to the Q1 2024 presentation.
+  **Every other guide gives no field** (`no_field`, new, each with its reason in the model): words ('mid single-digit', 'High Single
+  Digit', 'doble dígito', 'mid to high single digit', 'Double Digit Growth'); one-sided bounds ('>6.200', '>6.600', '>8%', '>10%'); and
+  figures that leave out items that recur, read by the existing rule that a measure removing recurring items is not used (the AVGO, PFE,
+  V and VMC reading): the 2023 range of 8%-10% 'EXCLUYENDO LA TASA SOBRE INGRESOS EN ESPAÑA' (the ~200 M EUR levy on revenues in Spain,
+  charged in each year it is in force, 2023-2024), the 2024-2026 figures 'excluyendo plusvalías por rotación de activos' (the gains on the
+  asset rotation the group carries out every year, the VMC gains reading; the 9M 2024 '~5.500 M Eur' among them) and, from the Capital
+  Markets Day 2025, the adjusted net profit that also leaves out the UK 'capital allowances' (a tax effect of each year's investment). The
+  Q1 2024 presentation's revision of the 2024 outlook in words ('MEJORANDO NUESTRA PREVISIÓN ... a crecimiento “HIGH SINGLE DIGIT”')
+  ends the 5-7% range, as the H1 2016 bound ended the 2016 point (the IBE 2016 encoding: a later revision with no field ends the earlier
+  figure). So the last full year's EPS stands on every other date (FY22's €0.655 through 2023, FY23's €0.718 from 2024-04-25, FY24's
+  €0.840 and FY25's €0.845). The Capital Markets Days' targets (2025 net profit 5.200-5.400, 2026 5.600-5.800, 2028 adjusted ~7.600) are
+  multi-year, display only. No revenue or margin guide in numbers, so BASE is still the latest quarter's revenue growth plus the net
+  share change.
+- **Shareholder remuneration** charged to the year, as its results presentation states it: 2021 €0.44, 2022 €0.49, 2023 €0.55, 2024 €0.635,
+  2025 €0.68.
+- **Capital** (text; the shares reach BASE through the share counts): a buyback programme for a capital reduction each year (0,233%,
+  0,652%, 0,386%, 0,066%, 0,081% of the share capital) and the July 2025 share issue of €5,016.6M by accelerated placement at €15.15, 'con
+  exclusión del derecho de suscripción preferente' (no rights, so no Yahoo factor: none is recorded after 2007, and the builder still
+  refuses any unencoded factor).
+- **Deals** (each text until a filing states it completed, then in the figures as published; the builder now shows every deal agreed
+  from 2022 beside the earlier rule's one, which keeps the 2008-2021 models unchanged): the sale of 8,539 MW of generation in Mexico
+  (letter of intent 2023-04-04, closed 2024-02-26), Iberdrola's merger agreement for the Avangrid shares it did not own (2024-05-17; the
+  2024-12-20 notice only forecasts the closing, so the FY2024 report, which states Iberdrola 'titular del 100 % del capital social de
+  Avangrid', is the closing source), 88% of Electricity North West (2024-08-02, closed 2024-10-22), the sale of Iberdrola México
+  (2025-07-31, completed 2026-04-24; discontinued from the Q1 2026 report), Previ's 30.29% of Neoenergia (2025-09-11; 'consumada el 31
+  de octubre de 2025', stated by the tender offer notice of 2025-11-24), the Neoenergia tender offer (2025-11-24; settled 2026-04-24, the
+  Q1 2026 report) and 80% of Caruna (2026-07-21, pending at the range's end). Avangrid's PNM Resources merger, pending since 2020, ends with
+  its termination (2024-01-02; `deal_terminations`, new: the termination's note until the next accounts, then nothing). The offshore wind
+  minority sales, the BP charging joint venture and the NBIM co-investments are in the figures as published.
+- **Themes and kind.** Every live theme is read on each new accounts' own words; GENAI (live 2022-11-30) first on the FY2021 accounts
+  (the latest on its live date) and GLP1 (2023-08-08) first on the FY2022 accounts (`THEME_ORDER` gains both). All out of scope, the watch
+  list empty: GENAI (an electricity utility sells no software seats, IT services, BPO hours or information products; the accounts name
+  artificial intelligence as a technology the group adopts and governs, 'El uso de la inteligencia artificial generativa en IBERDROLA
+  requiere por tanto de gobierno, supervisión y análisis', and data centres as demand for its electricity); GLP1 (no accounts name GLP-1
+  drugs or obesity: the FY2022 accounts' 'GLP' is liquefied petroleum gas); CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO
+  as before, each quoted from the vintage. DURABLE: from the FY2024 accounts a 'cíclic' word appears, never for the business ('cargas
+  cíclicas' in grid design tools, the 'carácter cíclico' of a monitoring calendar, then 'revisiones cíclicas'), so the kind reading names
+  them from that date (`kind_reading_later`, new). No anachronism is added: the range's new names (Electricity North West, Caruna, Mexico
+  Infrastructure Partners, COX ABG Group) are companies that existed before, not words coined later.
+- **No Yahoo factor** in 2022-2026; prices as traded; the name and listing are unchanged.
+
+**Results.** RICH 186, CHEAP 66, FAIR 6 of 258 dates (AVOID 131, BUY 71, ACCUMULATE 29, WATCHLIST 27). By year: 2022 CHEAP 37, RICH 9,
+FAIR 6; 2023 CHEAP 29, RICH 23; 2024, 2025 and 2026 RICH on every date (52, 52, 50). The stock traded at 13.9-17.6x the standing EPS in
+2022, 15.5-18.2x in 2023, 13.1-19.5x in 2024, 16.2-21.8x in 2025 and 21.7-28.2x in 2026, against a ten-year window median of 14.7-17.0x;
+the CHEAP dates of 2022 and early 2023 rest on BASE, the latest quarter's revenue growth (+20% to +46% on the 2022 quarters' energy
+prices), and from 2023-07-28 (Q2 2023's -12.0% revenue, then the falling revenue of 2023-2024) every date is RICH.
+
+How far each call moves the classes (`sens_ibe_2226.py`, classified offline before any outcome): every data signal at XBULL 61, at BEAR
+37; a five-year P/E window 18; the 2022 net profit range unused 12; the 2023-2024 words as growth points (5, 8, 10%; 8, 10%) 7; the 2024
+words keeping the 5-7% range 3; the 2023 range excluding the levy as a field 0 (3 tiers); the asset-rotation gains as one-offs (the 9M
+2024 '~5.500' a point) 0 (18 tiers); the Q4 reports' years unused until the accounts 0 (3 tiers); FY2024 kept at €0.840 after the Mexico
+restatement 0; the 2026 prints' net profit from continuing operations 0; no net share change in BASE 0.
+
+**Validation.** Verbatim 927/927; `retro_tool run` on all 258 (point-in-time checks passed; 214 false calendar-year warnings: the
+multi-year targets' '2025', '2026' and '2028' in the guide text); controls: 112 (each print's year-to-date revenue, each Q4 report's year, each
+vintage, each guide (a no-field guide's reason), dividend, target, pending deal, closing, termination, capital note, theme reading and
+the later kind reading) change only dates on or after their publication (0 earlier, 0 inert); scans: `leak_scan` 10 hits, all closes and 52-week
+figures that coincide with later facts' numbers (positive control 258/258), `forward_refs` 0, `selftext` 0 misses over 185 sources
+('BPO', the GENAI scope's own word, allowed).
+
+**Firewall.** The IBE block also plants, from the cutoff, a guide with no field for every guided year, a termination of the first pending
+deal, a reading of GENAI and GLP1 and, where it is not yet public, a later kind reading. Run serially on 2026-12-18 at 43 cutoffs (2022-01-01, each fact date of the range and 2026-12-12): 0 files changed and 0 models
+contain planted text at every one (731 to 989 models before each); `IBE.MC.json` and `_GSPC.json` parse after the runs.
+
+**Judgement calls that could carry hindsight.** The session knew what came after (the 2022 energy crisis, Iberdrola's rerating as a
+networks company, the 2025 share issue and the later price). Made by the existing rules before any outcome: the 2022 range used as
+published (it may hold the PNM estimate; unused, 12 classes); every later guide read as giving no field, above all the asset-rotation
+gains and the Spanish levy read as recurring (as one-offs, 0 classes; the levy range, 0) and the Q1 2024 words ending the 5-7% range (3
+classes); EPS from continuing operations with the Mexico restatement of 2024 (0 classes); the reported net profit for the 2026 prints'
+signal (0); the Avangrid closing dated by the first filing that states it; every theme read as out of scope (GENAI as a technology the
+group adopts, data centres as load). The classes rest mostly on BASE in 2022-2023 and on the ten-year window's median from 2024 (a
+five-year window moves 18) and on the frozen 2005-2006 rule-T bands (the signals at XBULL move 61).
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

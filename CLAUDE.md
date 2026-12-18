@@ -4283,6 +4283,25 @@ touching either directory.
   the +22-24% revenue quarters of 2017-2018 with Neoenergia, and Q2 2021 with the 2021 range); a five-year window moves 58 classes, the
   signals at XBULL 54 and at BEAR 51; verbatim 656/656, controls 61/61 (0 earlier), forward references 0, self-text 0 misses, leak scan 3
   coincidences in byte-identical 2008-2009 models, firewall 0 changes at 28 cutoffs; built in a new session without opening the 2008-2017 outcomes or
-  findings (retro/README.md, "IBE 2018-2021").
+  findings (retro/README.md, "IBE 2018-2021"). From 2022 (258 dates, 2022-01-07 to 2026-12-11, the last-date rule, none refused; every 2008-2021 fact
+  asserted unchanged, the 731 earlier models byte for byte; IBE's last range): the same CNMV registers (the OIR 'Resultados' notices for
+  every quarter, the IP register's Capital Markets Days, deals and the 2025 share issue) and the FY2021-FY2025 accounts, ESEF filings whose
+  consolidated XHTML is read from the register's ZIP (`esef_ibe.py`, new, which also reproduces the FY2020 conversion), each from the next
+  trading day after the register's date and the ZIP's timestamps; IFRS EPS from continuing operations (basic) as from 2016 (2021 €0.585 to
+  2025 €0.845; 2024 €0.840, then €0.590 as the FY2025 accounts restate it with the Mexican business discontinued), each Q4 report's
+  year-end-share EPS for the one date before the accounts, no year near the one-off tests; the Q4 2021 presentation's 2022 net profit
+  range of 4.000-4.200 M EUR a field (`np_range`, €0.6440, used as published though the 2020 plan had stated it with the then pending PNM
+  merger) and the FY2023 presentation's 2024 growth of 5-7% (`np_growth_range`, €0.8017) until the Q1 2024 presentation revises it in
+  words; every other guide no field (`no_field`, new, its reason in the model): words, one-sided bounds and figures that leave out
+  recurring items (the 2023-2024 Spanish revenue levy, the gains of the yearly asset rotation, from the CMD 2025 the UK capital
+  allowances), so the last full year's EPS stands; the 2026 prints read on the reported net profit as the statement splits off Mexico
+  (year-ago columns restated); dividends €0.44 to €0.68; the buybacks and the €5,016.6M accelerated placement of July 2025 (no rights, no
+  Yahoo factor) text; the Mexican sales, the Avangrid and Neoenergia minority buy-outs and Electricity North West in the figures from the
+  filing that states each completed, Caruna pending, PNM ended by its termination (`deal_terminations`, new); GENAI and GLP1 read on the
+  accounts' words and out of scope with the others (AI a technology the group adopts, data centres load; 'GLP' is liquefied petroleum
+  gas), the later 'cíclic' words read as not the business (`kind_reading_later`), DURABLE; no anachronism added; RICH 186, CHEAP 66, FAIR
+  6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
+  five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "IBE 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
