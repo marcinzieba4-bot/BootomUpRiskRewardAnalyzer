@@ -7,8 +7,9 @@ EXCHANGE = 'NYSE'
 AS_OF = '2009-06-26'
 PRICE_DATE = '2009-06-26'
 METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format; retro method r2; Morgan Stanley rule T'
-SOURCES = [{'id': 'K2006', 'published': '2007-02-13', 'title': 'Morgan Stanley FY2006 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm', 'supports': 'Business segments and market risks'}, {'id': 'H97', 'published': '2002-02-15', 'title': 'Morgan Stanley Dean Witter FY2001 10-K405', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt', 'supports': 'Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.', 'filed': '2002-02-14', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt', 'shares_filed': '2000-02-25'}, {'id': 'H98', 'published': '2003-02-19', 'title': 'Morgan Stanley FY2002 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt', 'supports': 'Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.', 'filed': '2003-02-19', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt', 'shares_filed': '2000-02-25'}, {'id': 'H99', 'published': '2004-10-29', 'title': 'Morgan Stanley October 2004 8-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt', 'supports': 'Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.', 'filed': '2004-10-28', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt', 'shares_filed': '2000-02-25'}, {'id': 'H00', 'published': '2005-10-13', 'title': 'Morgan Stanley October 2005 8-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt', 'supports': 'Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.', 'filed': '2005-10-12', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt', 'shares_filed': '2002-02-14'}, {'id': 'H01', 'published': '2006-02-13', 'title': 'Morgan Stanley FY2005 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt', 'supports': 'Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.', 'filed': '2006-02-13', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt', 'shares_filed': '2004-10-28'}, {'id': 'H02_06', 'published': '2007-10-26', 'title': 'Morgan Stanley October 2007 8-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt', 'supports': 'Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.', 'filed': '2007-10-26', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt', 'shares_filed': '2004-10-28'}, {'id': 'K2007', 'published': '2008-01-29', 'accepted_et': '2008-01-28T20:55:31-05:00', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt', 'title': 'Morgan Stanley FY2007 Form 10-K', 'supports': 'Selected Financial Data, consolidated statements and diluted share counts'}, {'id': 'K2008', 'published': '2009-01-29', 'accepted_et': '2009-01-28T21:54:54-05:00', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt', 'title': 'Morgan Stanley FY2008 Form 10-K', 'supports': 'Selected Financial Data, consolidated statements and diluted share counts'}, {'id': 'R2007Q4', 'published': '2007-12-19', 'accepted_et': '2007-12-19T07:31:01-05:00', 'title': 'Q4 FY2007 results (Morgan Stanley 8-K)', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt', 'supports': 'Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend'}, {'id': 'R2008Q4', 'published': '2008-12-17', 'accepted_et': '2008-12-17T08:00:48-05:00', 'title': 'Q4 FY2008 results (Morgan Stanley 8-K)', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000115752308009902/0001157523-08-009902.txt', 'supports': 'Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend'}, {'id': 'R2009Q1', 'published': '2009-04-22', 'accepted_et': '2009-04-22T08:02:25-04:00', 'title': 'Q1 FY2009 results (Morgan Stanley 8-K)', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000115752309002817/0001157523-09-002817.txt', 'supports': 'Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend'}, {'id': 'Y0', 'published': '2009-06-26', 'title': 'Yahoo Finance daily MS and S&P 500 prices', 'url': 'https://finance.yahoo.com/quote/MS/history', 'supports': 'Prices and market statistics through this date'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'why': 'Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.', 'theme_watch': [], 'evidence': ['K2006']}
+SOURCES = [{'id': 'H97', 'published': '2002-02-15', 'title': 'Morgan Stanley Dean Witter FY2001 10-K405', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt', 'supports': 'Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.', 'filed': '2002-02-14', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt', 'shares_filed': '2000-02-25'}, {'id': 'H98', 'published': '2003-02-19', 'title': 'Morgan Stanley FY2002 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt', 'supports': 'Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.', 'filed': '2003-02-19', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt', 'shares_filed': '2000-02-25'}, {'id': 'H99', 'published': '2004-10-29', 'title': 'Morgan Stanley October 2004 8-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt', 'supports': 'Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.', 'filed': '2004-10-28', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt', 'shares_filed': '2000-02-25'}, {'id': 'H00', 'published': '2005-10-13', 'title': 'Morgan Stanley October 2005 8-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt', 'supports': 'Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.', 'filed': '2005-10-12', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt', 'shares_filed': '2002-02-14'}, {'id': 'H01', 'published': '2006-02-13', 'title': 'Morgan Stanley FY2005 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt', 'supports': 'Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.', 'filed': '2006-02-13', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt', 'shares_filed': '2004-10-28'}, {'id': 'H02_06', 'published': '2007-10-26', 'title': 'Morgan Stanley October 2007 8-K', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt', 'supports': 'Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.', 'filed': '2007-10-26', 'shares_url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt', 'shares_filed': '2004-10-28'}, {'id': 'K2007', 'published': '2008-01-29', 'accepted_et': '2008-01-28T20:55:31-05:00', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt', 'title': 'Morgan Stanley FY2007 Form 10-K', 'supports': 'Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A.'}, {'id': 'K2008', 'published': '2009-01-29', 'accepted_et': '2009-01-28T21:54:54-05:00', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt', 'title': 'Morgan Stanley FY2008 Form 10-K', 'supports': 'Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A.'}, {'id': 'R2007Q4', 'published': '2007-12-19', 'accepted_et': '2007-12-19T07:31:01-05:00', 'title': 'Q4 FY2007 results (Morgan Stanley 8-K)', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt', 'supports': 'Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt.'}, {'id': 'R2008Q4', 'published': '2008-12-17', 'accepted_et': '2008-12-17T08:00:48-05:00', 'title': 'Q4 FY2008 results (Morgan Stanley 8-K)', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000115752308009902/0001157523-08-009902.txt', 'supports': 'Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend'}, {'id': 'R2009Q1', 'published': '2009-04-22', 'accepted_et': '2009-04-22T08:02:25-04:00', 'title': 'Q1 FY2009 results (Morgan Stanley 8-K)', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000115752309002817/0001157523-09-002817.txt', 'supports': 'Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend'}, {'id': 'Q1K2009', 'published': '2009-05-07', 'accepted_et': '2009-05-07T11:39:57-04:00', 'url': 'https://www.sec.gov/Archives/edgar/data/895421/000119312509102880/d10q.htm', 'title': 'Morgan Stanley Q1 FY2009 Form 10-Q', 'supports': 'Condensed consolidated statements of financial condition, pp. 1–2'}, {'id': 'Y0', 'published': '2009-06-26', 'title': 'Yahoo Finance daily MS and S&P 500 prices', 'url': 'https://finance.yahoo.com/quote/MS/history', 'supports': 'Prices and market statistics through this date'}]
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'why': 'FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together. The reporting segments have no core business in IT services (OFFSHORE).', 'theme_watch': [], 'evidence': ['K2008', 'R2008Q4']}
+FILING_RISK = 'FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together.'
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 28.62
@@ -36,7 +37,7 @@ TAX_RATE = 0.20988194140795802
 CONS_DIVIDEND = 0.2
 VOL_DIVIDEND = 0.2
 RULE_T = {'sales_pct': (-73, -29, 15, 34), 'comp_bp': (690, 380, 80, -240), 'expense_gap_pp': (15, 8, 0, -12), 'leverage_change': (7.7, 4.3, 0.9, -0.9), 'pretax_margin_bp': (-1230, -630, -30, 530)}
-LATEST = {'sales_pct': -61.57635467980296, 'expense_pct': -33.202925667630545, 'comp_bp': 1990.0700537305315, 'expense_gap_pp': 28.373429012172416, 'leverage': 12.843806398687448, 'leverage_change': -20.462518468134228, 'pretax_margin_bp': -5483.477618756134, 'comp_share': 68.44181459566076, 'pretax_margin': -29.092702169625245, 'quarter': 'Q1 FY2009', 'release': '2009-04-22', 'sales_b': 3.042, 'net_revenue_m': 3042, 'eps_q': -0.57, 'eps_q_prior': 1.26, 'seq_pct': None}
+LATEST = {'sales_pct': -61.57635467980296, 'expense_pct': -33.202925667630545, 'comp_bp': 1990.0700537305315, 'expense_gap_pp': 28.373429012172416, 'leverage': 12.901838341370924, 'leverage_change': -20.40448652545075, 'pretax_margin_bp': -5483.477618756134, 'comp_share': 68.44181459566076, 'pretax_margin': -29.092702169625245, 'quarter': 'Q1 FY2009', 'release': '2009-04-22', 'sales_b': 3.042, 'net_revenue_m': 3042, 'eps_q': -0.57, 'eps_q_prior': 1.26, 'seq_pct': None}
 PREV_SALES = (None, 'Q4 FY2008')
 EPP_TODAY_EPS = 1.54
 EPS_LABEL = 'No numeric EPS guide. FY2008 reported diluted EPS, continuing operations where separately stated.'
@@ -54,16 +55,15 @@ GROUPS = [('Institutional Securities', 16.622, 3.2294124953421877), ('Global Wea
 GROUPS_BASIS = 'FY2008 segment revenue weights'
 NEXT_PRINT = 'Next earnings report'
 SHARE_GAIN_TEXT = 'Franchise: investment banking, trading and wealth management'
-BALANCE_TEXT = 'Shareholders’ equity $48.76B, assets-to-equity 12.8x'
-REVENUE_TEXT = 'Current and comparative quarters use the release and subsequent dated revisions where available.'
-QUARTER_TABLE = 'Quarterly figures in USD millions · compensation 2,082 · expenses 3,927 · income taxes -695 · assets 626,264 · shareholders’ equity 48,760'
+BALANCE_TEXT = 'Shareholders’ equity $48.52B, assets-to-equity 12.9x'
+REVENUE_TEXT = 'Current and comparative quarters use the release and subsequent dated revisions where available. Updated through 2009-05-07. The annual dividend uses the regular $0.05 quarterly rate. The $0.016667 December transition payment is separate.'
+QUARTER_TABLE = 'Quarterly figures in USD millions · compensation 2,082 · expenses 3,927 · income taxes -695 · assets 626,023 · shareholders’ equity 48,522'
 CAPITAL_RETURN = 'Annualized regular dividend $0.20 per share'
 THEME_FACTORS = []
-THEME_SIGNAL_NAME = 'Disruption theme: none live'
-THEME_SIGNAL_TRIGGER = 'No dated disruption theme'
-THEME_SUMMARY = 'no disruption theme has dated evidence'
-KEY_TRIGGER_TAIL = 'Watch net revenue and pre-tax income in the next report.'
-CATALYST_3 = '  (3) Net revenue — next quarterly comparison'
+THEME_SIGNAL_NAME = 'No disruption theme on watch'
+THEME_SIGNAL_TRIGGER = 'No company-specific theme on watch'
+THEME_SUMMARY = 'no disruption theme on watch'
+CATALYST_3 = '  (3) Track real estate marks, funding costs and equity relative to assets.'
 CATALYST_4 = '  (4) Balance sheet leverage — assets relative to shareholders’ equity'
 
 
@@ -180,7 +180,7 @@ SEGMENTS = [(n, (f"{lc:+.1f}% revenue in {GROUPS_BASIS.split()[0]}" if lc is not
              round(FY_REVENUE_B * v / _basis, 2), round(FY_REVENUE_B * v / _basis * (1 + REV_CAGR_10Y) ** 2, 2))
             for n, v, lc in GROUPS]
 CHECK_MARGIN = {"CUR": CHECK_PRETAX_MARGIN / 100, "BEAR": CHECK_PRETAX_MARGIN / 100, "BULL": CHECK_PRETAX_MARGIN / 100 + 0.004}
-SHARES_FY25_B = SHARES_DIL_B * (1 - BUYBACK) ** 2
+SHARES_HORIZON_B = SHARES_DIL_B * (1 - BUYBACK) ** 2
 
 # ── SCORING ───────────────────────────────────────────────────────────────────
 def score_signal(val, base_f, bull_f, xbull_f, hib):
@@ -295,7 +295,7 @@ cons_eps_2yr    = EPP_TODAY_EPS * ((1 + CONS_EPS_CAGR) ** 2)
 cons_price_2yr  = cons_eps_2yr * CONS_EXIT_PE
 cons_div_2yr    = CONS_DIVIDEND * 2.06
 cons_total_ret  = (cons_price_2yr - CURRENT_PRICE + cons_div_2yr) / CURRENT_PRICE * 100
-cons_annual_ret = cons_total_ret / 2
+cons_annual_ret = ((1 + cons_total_ret / 100) ** (1 / HORIZON_YEARS) - 1) * 100
 
 sigma_1yr         = CURRENT_PRICE * VOL_ANNUAL_PCT
 sigma_needed_bear = (CURRENT_PRICE - SCENARIOS["BEAR"][2]) / sigma_1yr
@@ -348,17 +348,23 @@ print(f"  Pre-tax margin {_now(L['pretax_margin'], '%')} ({_now(L['pretax_margin
 print(f"  {QUARTER_TABLE}")
 print(f"  {REVENUE_TEXT}")
 print(f"  {GUIDE_TEXT}")
+print(f"  {FILING_RISK}")
+for theme in PIT_PROFILE["theme_watch"]:
+    print(f"  Watch {theme['theme']} — {theme['reason']}")
 
 # This EPS bridge uses the prior pre-tax margin and is a display check only.
-eps_23 = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
-eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_FY25_B
-eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_FY25_B
-print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% pre-tax × (1 {'−' if TAX_RATE >= 0 else '+'} {abs(TAX_RATE)*100:.1f}%) ÷ {SHARES_DIL_B:.3f}B"
-      f"  =  {CUR}{eps_23:.2f}  ({EPS_LABEL})")
-print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% ÷ {SHARES_FY25_B:.3f}B  =  {CUR}{eps_bear:.2f}"
-      f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
-print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% ÷ {SHARES_FY25_B:.3f}B  =  {CUR}{eps_bull:.2f}"
-      f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
+tax_factor = f"(1 {'−' if TAX_RATE >= 0 else '+'} {abs(TAX_RATE)*100:.2f}%)"
+eps_current = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
+eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_HORIZON_B
+eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_HORIZON_B
+print(f"\n  Bridge checks use {FY_PREV} pre-tax margin and effective tax rate. BULL adds 40 bp to margin.")
+print("  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.")
+print(f"  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_DIL_B:.4f}B"
+      f"  ≈  {_usd(eps_current)}")
+print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_HORIZON_B:.4f}B"
+      f"  ≈  {_usd(eps_bear)}  (scenario {_usd(SCENARIOS['BEAR'][0])})")
+print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_HORIZON_B:.4f}B"
+      f"  ≈  {_usd(eps_bull)}  (scenario {_usd(SCENARIOS['BULL'][0])})")
 print(f"  Every 1pp of pre-tax margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
 
 print(f"\n  ① SIGNAL DASHBOARD")
@@ -372,7 +378,7 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     print(f"  {name_:<34}  {bv_s:>8}  {f'{op}{bf:.1f}{u}':>8}  {f'{op}{blf:.1f}{u}':>8}  {f'{op}{xf:.1f}{u}':>8}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
-print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (back-solved from {CUR}{CURRENT_PRICE:,.2f} + {REQUIRED_RETURN*100:.0f}% hurdle)")
+print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}% hurdle)")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")
 
 print(f"\n  Structural factors:")
@@ -392,7 +398,7 @@ print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{C
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
 print(f"""
   KEY TRIGGER: {_rev_move};
-  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. {KEY_TRIGGER_TAIL}""")
+  rising compensation share and balance-sheet leverage would add downside risk.""")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -403,7 +409,7 @@ print(f"  {'─'*60}")
 print(f"  UPDATED EPP:                     {CUR}{epp_updated:,.2f}/share")
 print(f"  Current {CUR}{CURRENT_PRICE:,.2f} vs Updated EPP {CUR}{epp_updated:,.2f}:  {epp_gap_pct:+.0f}%  {epp_label}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} vs Updated EPP {CUR}{epp_updated:,.2f}:  {bear_vs_epp_pct:+.0f}%  "
-      f"{'← bear sits below the floor (multiple-driven)' if bear_vs_epp_pct < 0 else '✓ bear stays above the floor'}")
+      f"{'← bear sits below the floor' if bear_vs_epp_pct < 0 else '✓ bear stays above the floor'}")
 print(f"  EPP-distance adjustment (v2):    {epp_adj:+.2f} on the composite")
 
 print(f"\n  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)")
@@ -419,33 +425,33 @@ print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.2f}
 print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
 print(f"  {'─'*60}")
 print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.2f} from {CUR}{CURRENT_PRICE:,.2f})")
-print(f"  Conservative total return:  {cons_total_ret:+.0f}% over 2yr  = {cons_annual_ret:+.0f}%/yr")
+print(f"  Conservative total return:  {cons_total_ret:+.1f}% over 2yr  = {cons_annual_ret:+.1f}%/yr CAGR")
 _be_eps = (CURRENT_PRICE - cons_div_2yr) / CONS_EXIT_PE
 _be_g   = ((_be_eps / EPP_TODAY_EPS) ** 0.5 - 1) * 100
 if PE_NOW > CONS_EXIT_PE * 1.10:
     print(f"""
   {CONS_EPS_CAGR*100:.1f}% EPS growth is what is left once the premium multiple ({PE_NOW:.1f}x)
   mean-reverts to {CONS_EXIT_PE:.0f}x. Breakeven at {CONS_EXIT_PE:.0f}x needs {FY_H} EPS of {CUR}{_be_eps:.2f},
-  i.e. {_be_g:.1f}%/yr — the multiple, not the business, is the risk.""")
+  i.e. {_be_g:.1f}%/yr — a lower exit multiple raises the earnings needed to break even.""")
 else:
     print(f"""
-  At {PE_NOW:.1f}x the multiple is already near its {CONS_EXIT_PE:.0f}x median, so the conservative
-  case is a growth question: breakeven at {CONS_EXIT_PE:.0f}x needs {FY_H} EPS of {CUR}{_be_eps:.2f},
-  i.e. {_be_g:.1f}%/yr — the business, not the multiple, carries the risk.""")
+  At {PE_NOW:.1f}x today, the conservative case assumes an exit at {CONS_EXIT_PE:.0f}x.
+  Breakeven at that multiple needs {FY_H} EPS of {CUR}{_be_eps:.2f},
+  or {_be_g:.1f}%/yr from the normalized EPS base.""")
 
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
-print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100 if VOL_52W_HIGH > VOL_52W_LOW else 100:.0f}th pct of range)")
+print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100 if VOL_52W_HIGH > VOL_52W_LOW else 100:.0f}% of range)")
 print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
 print(f"  Realized vol:         {VOL_ANNUAL_PCT*100:.0f}% annualized (1-yr daily log returns)")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")
 print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
-print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} requires:  ~{sigma_needed_bear:.1f}σ price move  {'(unusual — requires fundamental break)' if sigma_needed_bear > 1.5 else '(within normal vol range)'}")
+print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
 print(f"""  An investment bank whose earnings follow capital markets: the stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
   low (52 weeks) while {_rev_move}.
-  {'The rally is in the multiple, not the numbers.' if CURRENT_PRICE / REF_LOW > 1.10 else 'Near the low: the multiple has not run ahead of the numbers.'}""")
+  The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} median of {PE_PCTL['median']:.1f}x.""")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
 print("  " + "─" * (W-2))
@@ -461,11 +467,25 @@ _read = ("the price asks for more than the numbers support" if adj_gap < -0.20 e
          "price and numbers roughly agree" if adj_gap <= 0.20 else "the numbers support more than the price asks")
 print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2f}  /  Current: {CUR}{CURRENT_PRICE:,.2f}")
 print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
-print(f"  Downside (→ Bear {CUR}{SCENARIOS['BEAR'][2]:.2f}): {ev['down']*100:.1f}%   Upside (→ Bull {CUR}{SCENARIOS['BULL'][2]:.2f}): {ev['up']*100:.1f}%   Ratio B {ratio_b:.2f}x  →  {signal_full}")
-print(f"""
-  To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f} the market needs {CUR}{market_target_ev:,.2f} in two years —
-  {_band}. That is a market composite of {mkt_composite:.2f} against a model
-  read of {adj_composite:.2f}: {_read}.""")
+print(f"  Return to Bear {CUR}{SCENARIOS['BEAR'][2]:.2f} is {-ev['down']*100:+.1f}%. "
+      f"Return to Bull {CUR}{SCENARIOS['BULL'][2]:.2f} is {ev['up']*100:+.1f}%. "
+      f"Ratio B {ratio_b:.2f}x  →  {signal_full}")
+if math.isinf(ratio_b):
+    print("  Ratio B is infinite because the Bull price offers no upside.")
+print(f"  The {REQUIRED_RETURN*100:.0f}%/yr hurdle requires {CUR}{market_target_ev:,.2f} in two years, {_band}.")
+print(f"  The closest market composite is {mkt_composite:.2f} against a model reading of {adj_composite:.2f}.")
+_warnings = []
+if abs(mkt_ev - market_target_ev) > 0.01 * market_target_ev:
+    _warnings.append(f"Closest grid EV {CUR}{mkt_ev:,.2f} misses the hurdle target by "
+                     f"{CUR}{abs(mkt_ev - market_target_ev):,.2f}. Interpret the composite gap with caution.")
+else:
+    print(f"  At that level, {_read}.")
+for lower, higher in (("BEAR", "BASE"), ("BASE", "BULL"), ("BULL", "XBULL")):
+    if SCENARIOS[higher][2] < SCENARIOS[lower][2]:
+        _warnings.append(f"Scenario prices are inverted. {higher} at {CUR}{SCENARIOS[higher][2]:,.2f} "
+                         f"is below {lower} at {CUR}{SCENARIOS[lower][2]:,.2f}.")
+for message in _warnings:
+    print(f"  Warning — {message}")
 
 # ── ⑦ ROBUSTNESS (retrospective-only: is the verdict an artefact of one input?) ──
 P = PE_PCTL
@@ -473,8 +493,8 @@ VARIANTS = [
     ("Main case",                                  dict()),
     ("Multiples one band richer (p25/p75/p90/max)", dict(scenarios=build_scenarios(pe={"BEAR": P["p25"], "BASE": P["p75"], "BULL": P["p90"], "XBULL": P["max"]}))),
     ("Multiples one band cheaper (p5/p25/med/p75)", dict(scenarios=build_scenarios(pe={"BEAR": P["p5"], "BASE": P["p25"], "BULL": P["median"], "XBULL": P["p75"]}))),
-    ("Scenario EPS +1.5pp/yr",                     dict(scenarios=build_scenarios(eps_mult=1.015 ** 2))),
-    ("Scenario EPS -1.5pp/yr",                     dict(scenarios=build_scenarios(eps_mult=0.985 ** 2))),
+    ("Scenario EPS × 1.015²",                      dict(scenarios=build_scenarios(eps_mult=1.015 ** 2))),
+    ("Scenario EPS × 0.985²",                      dict(scenarios=build_scenarios(eps_mult=0.985 ** 2))),
     ("Structural read +0.30 (bullish SCA)",        dict(sca_shift=0.30)),
     ("EPP P/E +3 turns (softer floor)",            dict(epp_pe=EPP_MIN_PE + 3)),
     ("Hurdle 10%/yr instead of 15%",               dict(hurdle=0.10)),
@@ -510,10 +530,11 @@ summary = (
     f"{TICKER} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% above the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
-    f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr) | "
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
     f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
     f"revenue {_now(L['sales_pct'], '%')} YoY in {L['quarter']}, forward revenues {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}); {THEME_SUMMARY}."
+    + "".join(f" {message}" for message in _warnings)
 )
 RESULT = {
     "ticker":           TICKER,

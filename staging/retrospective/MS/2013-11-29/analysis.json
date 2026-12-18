@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2012 net revenue included $10.55B in Institutional Securities, $13.52B in Global Wealth Management Group and $2.22B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2012 10-K (2013-02-27, Item 7, Executive Summary and reconciliation excluding DVA) cites “negative revenues of $4,402 million due to the impact of DVA”. The debt valuation adjustment amplifies earnings swings. Continuing diluted EPS is $0.02 and the issuer shows $1.64 excluding DVA. A very small positive denominator can dominate P/E comparisons. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2012",
+   "R2012Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; +12942% to EPP floor; model-vs-market gap -0.42; conservative 2yr -96%.",
+  "quality_note": "FY2012 net revenue included $10.55B in Institutional Securities, $13.52B in Global Wealth Management Group and $2.22B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2012 10-K (2013-02-27, Item 7, Executive Summary and reconciliation excluding DVA) cites “negative revenues of $4,402 million due to the impact of DVA”. The debt valuation adjustment amplifies earnings swings. Continuing diluted EPS is $0.02 and the issuer shows $1.64 excluding DVA. A very small positive denominator can dominate P/E comparisons. The reporting segments have no core business in IT services (OFFSHORE), on-premise technology (CLOUD).. durable franchise (obsolescence risk 2/5); price rich; +12942% to EPP floor; model-vs-market gap -0.42; conservative 2yr -96%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -52,7 +53,7 @@
     "eps": 0.04,
     "pe": 17.7,
     "price": 0.71,
-    "desc": "EPS +44.2%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median"
+    "desc": "EPS +44.2%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
    },
    "BULL": {
     "eps": 0.04,
@@ -100,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 12941.7,
    "adj_gap": -0.38,
@@ -110,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 12941.7,
    "adj_gap": -0.45,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2013-11-29) ✕ AVOID — Ratio B infx (100.0% downside to Bear $0.00 / -94.2% upside to Bull $1.83) | Adj composite 3.35 vs market 3.77: gap -0.42 [MODESTLY OVERVALUED] | +12942% above the EPP floor $0.24 (12x FY13E $0.02) | Conservative 2-yr case: -96.5% total (-48.2%/yr) | At 1565.0x FY13E the 15% hurdle price $41.39 sits above the BULL case; revenue +50.2% YoY in Q3 FY2013, forward revenues +50.2% (Q3 FY2013 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2013-11-29) ✕ AVOID — Ratio B infx (100.0% downside to Bear $0.00 / -94.2% upside to Bull $1.83) | Adj composite 3.35 vs market 3.77: gap -0.42 [MODESTLY OVERVALUED] | +12942% vs the EPP floor $0.24 (12x FY13E $0.02) | Conservative 2-yr case: -96.5% total (-81.3%/yr CAGR) | At 1565.0x FY13E the 15% hurdle price $41.39 sits above the BULL case; revenue +50.2% YoY in Q3 FY2013, forward revenues +50.2% (Q3 FY2013 net revenue); no disruption theme on watch. Closest grid EV $40.85 misses the hurdle target by $0.54. Interpret the composite gap with caution.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "K2008",
@@ -236,7 +230,7 @@
    "accepted_et": "2009-01-28T21:54:54-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
    "title": "Morgan Stanley FY2008 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
   },
   {
    "id": "AUG09",
@@ -253,7 +247,7 @@
    "accepted_et": "2010-02-26T15:34:34-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
    "title": "Morgan Stanley FY2009 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Introduction and Discontinued Operations."
   },
   {
    "id": "K2010",
@@ -261,7 +255,7 @@
    "accepted_et": "2011-02-28T16:44:00-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
    "title": "Morgan Stanley FY2010 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Activities Restrictions under the Volcker Rule."
   },
   {
    "id": "R2007Q4",
@@ -269,15 +263,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
-  },
-  {
-   "id": "K2011",
-   "published": "2012-02-28",
-   "accepted_et": "2012-02-27T16:49:37-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
-   "title": "Morgan Stanley FY2011 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q4",
@@ -288,12 +274,20 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
+   "id": "K2011",
+   "published": "2012-02-28",
+   "accepted_et": "2012-02-27T16:49:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
+   "title": "Morgan Stanley FY2011 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Item 1A, funding risk."
+  },
+  {
    "id": "K2012",
    "published": "2013-02-27",
    "accepted_et": "2013-02-26T17:13:37-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
    "title": "Morgan Stanley FY2012 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit. Executive Summary, non-GAAP reconciliation of earnings excluding the debt valuation adjustment. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary and reconciliation excluding DVA."
   },
   {
    "id": "R2009Q4",
@@ -360,5 +354,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

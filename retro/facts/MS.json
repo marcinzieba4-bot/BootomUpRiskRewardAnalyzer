@@ -56,30 +56,31 @@
     },
     "K2006": {
       "published": "2007-02-13",
+      "accepted_et": "2007-02-12T20:30:30-05:00",
       "title": "Morgan Stanley FY2006 Form 10-K",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-      "supports": "Business segments and market risks"
+      "supports": "Business segments and market risks. Business risks in Item 1A, Liquidity Risk."
     },
     "R2007Q3": {
       "published": "2007-09-19",
       "accepted_et": "2007-09-19T07:31:05-04:00",
       "title": "Q3 FY2007 results (Morgan Stanley 8-K)",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307009278/0001157523-07-009278.txt",
-      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
     },
     "R2007Q4": {
       "published": "2007-12-19",
       "accepted_et": "2007-12-19T07:31:01-05:00",
       "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
     },
     "R2008Q1": {
       "published": "2008-03-19",
       "accepted_et": "2008-03-19T07:30:31-04:00",
       "title": "Q1 FY2008 results (Morgan Stanley 8-K)",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308002338/0001157523-08-002338.txt",
-      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
     },
     "R2008Q2": {
       "published": "2008-06-18",
@@ -352,7 +353,7 @@
       "accepted_et": "2018-01-18T08:15:22-05:00",
       "title": "Q4 FY2017 results (Morgan Stanley 8-K)",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752318000071/0001157523-18-000071.txt",
-      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+      "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Net discrete tax reconciliation includes the FY2016 comparative."
     },
     "R2018Q1": {
       "published": "2018-04-18",
@@ -604,133 +605,147 @@
       "accepted_et": "2008-01-28T20:55:31-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
       "title": "Morgan Stanley FY2007 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
     },
     "K2008": {
       "published": "2009-01-29",
       "accepted_et": "2009-01-28T21:54:54-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
       "title": "Morgan Stanley FY2008 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
     },
     "K2009": {
       "published": "2010-02-26",
       "accepted_et": "2010-02-26T15:34:34-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
       "title": "Morgan Stanley FY2009 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Introduction and Discontinued Operations."
     },
     "K2010": {
       "published": "2011-03-01",
       "accepted_et": "2011-02-28T16:44:00-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
       "title": "Morgan Stanley FY2010 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Activities Restrictions under the Volcker Rule."
     },
     "K2011": {
       "published": "2012-02-28",
       "accepted_et": "2012-02-27T16:49:37-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512081807/0001193125-12-081807.txt",
       "title": "Morgan Stanley FY2011 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Item 1A, funding risk."
     },
     "K2012": {
       "published": "2013-02-27",
       "accepted_et": "2013-02-26T17:13:37-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
       "title": "Morgan Stanley FY2012 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit. Executive Summary, non-GAAP reconciliation of earnings excluding the debt valuation adjustment. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary and reconciliation excluding DVA."
     },
     "K2013": {
       "published": "2014-02-26",
       "accepted_et": "2014-02-25T16:34:54-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514067354/0001193125-14-067354.txt",
       "title": "Morgan Stanley FY2013 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Wealth Management JV."
     },
     "K2014": {
       "published": "2015-03-02",
       "accepted_et": "2015-03-02T09:16:58-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/0001193125-15-071980.txt",
       "title": "Morgan Stanley FY2014 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Legal proceedings, Civil Division."
     },
     "K2015": {
       "published": "2016-02-24",
       "accepted_et": "2016-02-23T16:13:59-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
       "title": "Morgan Stanley FY2015 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Investment Management."
     },
     "K2016": {
       "published": "2017-02-28",
       "accepted_et": "2017-02-27T17:05:04-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
       "title": "Morgan Stanley FY2016 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
     },
     "K2017": {
       "published": "2018-02-28",
       "accepted_et": "2018-02-27T16:09:47-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
       "title": "Morgan Stanley FY2017 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Executive Summary, Wealth Management."
     },
     "K2018": {
       "published": "2019-02-27",
       "accepted_et": "2019-02-26T16:12:52-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312519051943/0001193125-19-051943.txt",
       "title": "Morgan Stanley FY2018 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 7, Executive Summary, Wealth Management."
     },
     "K2019": {
       "published": "2020-02-28",
       "accepted_et": "2020-02-27T16:34:27-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542120000265/0000895421-20-000265.txt",
       "title": "Morgan Stanley FY2019 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Competition."
     },
     "K2020": {
       "published": "2021-03-01",
       "accepted_et": "2021-02-26T16:23:40-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542121000286/0000895421-21-000286.txt",
       "title": "Morgan Stanley FY2020 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 1, E*TRADE and Item 1A, acquisitions."
     },
     "K2021": {
       "published": "2022-02-25",
       "accepted_et": "2022-02-24T16:06:17-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542122000400/0000895421-22-000400.txt",
       "title": "Morgan Stanley FY2021 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Item 1, Eaton Vance and Competition."
     },
     "K2022": {
       "published": "2023-02-27",
       "accepted_et": "2023-02-24T16:05:43-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542123000284/0000895421-23-000284.txt",
       "title": "Morgan Stanley FY2022 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Wealth Management, Net Interest and Competition."
     },
     "K2023": {
       "published": "2024-02-23",
       "accepted_et": "2024-02-22T16:08:52-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542124000300/0000895421-24-000300.txt",
       "title": "Morgan Stanley FY2023 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Institutional Securities, Investment Banking and Item 1A, Competition."
     },
     "K2024": {
       "published": "2025-02-24",
       "accepted_et": "2025-02-21T16:25:14-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000304/0000895421-25-000304.txt",
       "title": "Morgan Stanley FY2024 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Wealth Management, Net Interest and Item 1A, Competition."
     },
     "K2025": {
       "published": "2026-02-20",
       "accepted_et": "2026-02-19T16:42:18-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/0000895421-26-000086.txt",
       "title": "Morgan Stanley FY2025 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Business risks in Wealth Management, Net Interest and Competition."
+    },
+    "Q3K2008": {
+      "published": "2008-10-09",
+      "accepted_et": "2008-10-09T15:46:07-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508208512/d10q.htm",
+      "title": "Morgan Stanley Q3 FY2008 Form 10-Q",
+      "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+    },
+    "Q1K2009": {
+      "published": "2009-05-07",
+      "accepted_et": "2009-05-07T11:39:57-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509102880/d10q.htm",
+      "title": "Morgan Stanley Q1 FY2009 Form 10-Q",
+      "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
     },
     "Q2K2010": {
       "published": "2010-08-09",
@@ -1023,7 +1038,6 @@
   "start": "2008-01-04",
   "end": "2026-12-11",
   "kind": "DURABLE",
-  "profile": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
   "guidance_note": "No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.",
   "prints": [
     {
@@ -1040,7 +1054,7 @@
         "pretax_income_m": 2265,
         "tax_expense_m": 772,
         "total_assets_m": 1185131,
-        "shareholders_equity_m": 40125,
+        "shareholders_equity_m": 35250,
         "diluted_shares_m": 1057.495875
       },
       "year_ago": {
@@ -1051,7 +1065,7 @@
         "tax_expense_m": 676,
         "diluted_eps": 1.5,
         "total_assets_m": 1029354,
-        "shareholders_equity_m": 37956
+        "shareholders_equity_m": 34172
       },
       "quarterly_dividend": 0.27,
       "sequential_revenue_m": 10524
@@ -1070,7 +1084,7 @@
         "pretax_income_m": -5804,
         "tax_expense_m": -2198,
         "total_assets_m": 1051678,
-        "shareholders_equity_m": 36145,
+        "shareholders_equity_m": 31269,
         "diluted_shares_m": 999.553568
       },
       "year_ago": {
@@ -1081,10 +1095,19 @@
         "tax_expense_m": 601,
         "diluted_eps": 1.87,
         "total_assets_m": 1121192,
-        "shareholders_equity_m": 40248
+        "shareholders_equity_m": 35364
       },
       "quarterly_dividend": 0.27,
-      "sequential_revenue_m": 7958
+      "sequential_revenue_m": 7958,
+      "restated": [
+        {
+          "source": "K2007",
+          "published": "2008-01-29",
+          "actual": {
+            "total_assets_m": 1045409
+          }
+        }
+      ]
     },
     {
       "fy": 2008,
@@ -1100,7 +1123,7 @@
         "pretax_income_m": 2214,
         "tax_expense_m": 665,
         "total_assets_m": 1090896,
-        "shareholders_equity_m": 43901,
+        "shareholders_equity_m": 33280,
         "diluted_shares_m": 1057.867487
       },
       "year_ago": {
@@ -1111,7 +1134,7 @@
         "tax_expense_m": 1116,
         "diluted_eps": 2.17,
         "total_assets_m": 1182061,
-        "shareholders_equity_m": 42839
+        "shareholders_equity_m": 37954
       },
       "quarterly_dividend": 0.27,
       "sequential_revenue_m": -450
@@ -1174,7 +1197,16 @@
         "shareholders_equity_m": 35250
       },
       "quarterly_dividend": 0.27,
-      "sequential_revenue_m": 6510
+      "sequential_revenue_m": 6510,
+      "restated": [
+        {
+          "source": "Q3K2008",
+          "published": "2008-10-09",
+          "actual": {
+            "total_assets_m": 987403
+          }
+        }
+      ]
     },
     {
       "fy": 2008,
@@ -1208,6 +1240,15 @@
       "ytd_revenue_m": [
         24739,
         27979
+      ],
+      "restated": [
+        {
+          "source": "K2008",
+          "published": "2009-01-29",
+          "actual": {
+            "total_assets_m": 658812
+          }
+        }
       ]
     },
     {
@@ -1238,7 +1279,18 @@
         "shareholders_equity_m": 33977
       },
       "quarterly_dividend": 0.05,
-      "sequential_revenue_m": -12825
+      "sequential_revenue_m": -12825,
+      "stub_dividend": 0.016667,
+      "restated": [
+        {
+          "source": "Q1K2009",
+          "published": "2009-05-07",
+          "actual": {
+            "total_assets_m": 626023,
+            "shareholders_equity_m": 48522
+          }
+        }
+      ]
     },
     {
       "fy": 2009,
@@ -1332,6 +1384,15 @@
       "ytd_revenue_m": [
         23358,
         18236
+      ],
+      "restated": [
+        {
+          "source": "K2009",
+          "published": "2010-02-26",
+          "actual": {
+            "total_assets_m": 771462
+          }
+        }
       ]
     },
     {
@@ -1725,7 +1786,9 @@
           "source": "K2012",
           "published": "2013-02-27",
           "actual": {
-            "tax_expense_m": 8
+            "tax_expense_m": 8,
+            "total_assets_m": 780960,
+            "shareholders_equity_m": 62109
           },
           "eps_q": 0.33
         }
@@ -2202,7 +2265,16 @@
         "shareholders_equity_m": 70900
       },
       "quarterly_dividend": 0.15,
-      "sequential_revenue_m": 7767
+      "sequential_revenue_m": 7767,
+      "restated": [
+        {
+          "source": "K2015",
+          "published": "2016-02-24",
+          "actual": {
+            "total_assets_m": 787465
+          }
+        }
+      ]
     },
     {
       "fy": 2016,
@@ -2339,7 +2411,16 @@
         "shareholders_equity_m": 75182
       },
       "quarterly_dividend": 0.2,
-      "sequential_revenue_m": 8909
+      "sequential_revenue_m": 8909,
+      "restated": [
+        {
+          "source": "K2016",
+          "published": "2017-02-28",
+          "actual": {
+            "total_assets_m": 814949
+          }
+        }
+      ]
     },
     {
       "fy": 2017,
@@ -2482,7 +2563,9 @@
           "source": "K2017",
           "published": "2018-02-28",
           "actual": {
-            "tax_expense_m": 1810
+            "tax_expense_m": 1810,
+            "total_assets_m": 851733,
+            "shareholders_equity_m": 77391
           },
           "eps_q": 0.26
         }
@@ -3796,6 +3879,32 @@
             "Global Wealth Management Group": 5.947169811320752,
             "Asset Management": -76.47915528854907
           }
+        },
+        "2007": {
+          "net_revenue_m": 27979,
+          "compensation_m": 16552,
+          "operating_expenses_m": 24585,
+          "pretax_income_m": 3394,
+          "tax_expense_m": 831,
+          "diluted_eps": 2.37,
+          "groups": [
+            [
+              "Institutional Securities",
+              16102
+            ],
+            [
+              "Global Wealth Management Group",
+              6625
+            ],
+            [
+              "Asset Management",
+              5493
+            ],
+            [
+              "Intersegment Eliminations",
+              -241
+            ]
+          ]
         }
       }
     },
@@ -3901,7 +4010,26 @@
           "diluted_eps_total": 2.9,
           "diluted_shares_m": 1024.836645,
           "total_assets_m": 1045409,
-          "shareholders_equity_m": 31269
+          "shareholders_equity_m": 31269,
+          "groups": [
+            [
+              "Institutional Securities",
+              15730
+            ],
+            [
+              "Global Wealth Management Group",
+              6625
+            ],
+            [
+              "Asset Management",
+              5493
+            ],
+            [
+              "Intersegment Eliminations",
+              -241
+            ]
+          ],
+          "group_growth": {}
         },
         "2008": {
           "fiscal_end": "2008-11-30",
@@ -3933,7 +4061,11 @@
               -194
             ]
           ],
-          "group_growth": {}
+          "group_growth": {
+            "Institutional Securities": -6.306420851875394,
+            "Global Wealth Management Group": 5.947169811320752,
+            "Asset Management": -76.53377025304934
+          }
         }
       }
     },
@@ -3972,7 +4104,8 @@
             "Institutional Securities": 15.305477844959835,
             "Global Wealth Management Group": 36.34383621315522,
             "Asset Management": 188.76889848812093
-          }
+          },
+          "comparison": "calendar year ended December 2008"
         }
       }
     },
@@ -3988,7 +4121,31 @@
           "pretax_income_m": 857,
           "diluted_eps": -0.93,
           "diluted_eps_total": -0.77,
-          "diluted_shares_m": 1185.414871
+          "diluted_shares_m": 1185.414871,
+          "groups": [
+            [
+              "Institutional Securities",
+              12777
+            ],
+            [
+              "Global Wealth Management Group",
+              9390
+            ],
+            [
+              "Asset Management",
+              1337
+            ],
+            [
+              "Intersegment Eliminations",
+              -146
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -13.305740263265031,
+            "Global Wealth Management Group": 33.77974070380396,
+            "Asset Management": 143.97810218978103
+          },
+          "comparison": "fiscal year ended November 2008"
         },
         "2008": {
           "net_revenue_m": 22111,
@@ -3998,7 +4155,30 @@
           "pretax_income_m": 1137,
           "diluted_eps": 0.88,
           "diluted_eps_total": 1.39,
-          "diluted_shares_m": 1073.496349
+          "diluted_shares_m": 1073.496349,
+          "groups": [
+            [
+              "Institutional Securities",
+              14738
+            ],
+            [
+              "Global Wealth Management Group",
+              7019
+            ],
+            [
+              "Asset Management",
+              548
+            ],
+            [
+              "Intersegment Eliminations",
+              -194
+            ]
+          ],
+          "group_growth": {
+            "Institutional Securities": -6.306420851875394,
+            "Global Wealth Management Group": 5.947169811320752,
+            "Asset Management": -87.44271310724106
+          }
         },
         "2007": {
           "net_revenue_m": 26478,
@@ -4008,7 +4188,26 @@
           "pretax_income_m": 2776,
           "diluted_eps": 1.94,
           "diluted_eps_total": 2.9,
-          "diluted_shares_m": 1024.836645
+          "diluted_shares_m": 1024.836645,
+          "groups": [
+            [
+              "Institutional Securities",
+              15730
+            ],
+            [
+              "Global Wealth Management Group",
+              6625
+            ],
+            [
+              "Asset Management",
+              4364
+            ],
+            [
+              "Intersegment Eliminations",
+              -241
+            ]
+          ],
+          "group_growth": {}
         },
         "2006": {
           "net_revenue_m": 28340,
@@ -4066,6 +4265,32 @@
             "Global Wealth Management Group": 34.56869009584664,
             "Asset Management": 103.66492146596858
           }
+        },
+        "2009": {
+          "net_revenue_m": 23434,
+          "compensation_m": 14434,
+          "operating_expenses_m": 22451,
+          "pretax_income_m": 983,
+          "tax_expense_m": -341,
+          "diluted_eps": -0.82,
+          "groups": [
+            [
+              "Institutional Securities",
+              12853
+            ],
+            [
+              "Global Wealth Management Group",
+              9390
+            ],
+            [
+              "Asset Management",
+              1337
+            ],
+            [
+              "Intersegment Eliminations",
+              -146
+            ]
+          ]
         }
       }
     },
@@ -4159,6 +4384,32 @@
             "Global Wealth Management Group": 6.22823678379234,
             "Asset Management": -29.720670391061454
           }
+        },
+        "2010": {
+          "net_revenue_m": 31387,
+          "compensation_m": 15923,
+          "operating_expenses_m": 25156,
+          "pretax_income_m": 6231,
+          "tax_expense_m": 754,
+          "diluted_eps": 2.45,
+          "groups": [
+            [
+              "Institutional Securities",
+              16169
+            ],
+            [
+              "Global Wealth Management Group",
+              12636
+            ],
+            [
+              "Asset Management",
+              2685
+            ],
+            [
+              "Intersegment Eliminations",
+              -103
+            ]
+          ]
         }
       }
     },
@@ -4254,6 +4505,32 @@
             "Global Wealth Management Group": 1.708179697494172,
             "Asset Management": 17.594064652888175
           }
+        },
+        "2011": {
+          "net_revenue_m": 32236,
+          "compensation_m": 16333,
+          "operating_expenses_m": 26137,
+          "pretax_income_m": 6099,
+          "tax_expense_m": 1410,
+          "diluted_eps": 1.26,
+          "groups": [
+            [
+              "Institutional Securities",
+              17175
+            ],
+            [
+              "Global Wealth Management Group",
+              13289
+            ],
+            [
+              "Asset Management",
+              1887
+            ],
+            [
+              "Intersegment Eliminations",
+              -115
+            ]
+          ]
         }
       }
     },
@@ -4270,7 +4547,8 @@
           "diluted_eps": 0.02,
           "diluted_eps_total": -0.02,
           "diluted_shares_m": 1918.81127,
-          "note": "FY2012 diluted EPS of $0.02 can generate extreme multiples and growth rates."
+          "note": "FY2012 continuing EPS of $0.02 can generate extreme multiples and growth rates. Own-debt marks remain in EPS as recurring items.",
+          "ex_dva_eps": 1.64
         },
         "2011": {
           "net_revenue_m": 32236,
@@ -4350,6 +4628,32 @@
             "Wealth Management": 9.053245358293704,
             "Investment Management": 34.655250112663374
           }
+        },
+        "2012": {
+          "net_revenue_m": 26102,
+          "compensation_m": 15615,
+          "operating_expenses_m": 25582,
+          "pretax_income_m": 520,
+          "tax_expense_m": -237,
+          "diluted_eps": 0.02,
+          "groups": [
+            [
+              "Institutional Securities",
+              11025
+            ],
+            [
+              "Wealth Management",
+              13034
+            ],
+            [
+              "Investment Management",
+              2219
+            ],
+            [
+              "Intersegment Eliminations",
+              -176
+            ]
+          ]
         }
       }
     },
@@ -4459,6 +4763,32 @@
             "Wealth Management": 5.267623559357992,
             "Investment Management": -11.343576332134687
           }
+        },
+        "2013": {
+          "net_revenue_m": 32493,
+          "compensation_m": 16277,
+          "operating_expenses_m": 27935,
+          "pretax_income_m": 4558,
+          "tax_expense_m": 902,
+          "diluted_eps": 1.38,
+          "groups": [
+            [
+              "Institutional Securities",
+              15519
+            ],
+            [
+              "Wealth Management",
+              14143
+            ],
+            [
+              "Investment Management",
+              3059
+            ],
+            [
+              "Intersegment Eliminations",
+              -228
+            ]
+          ]
         }
       }
     },
@@ -4581,6 +4911,32 @@
             "Wealth Management": 1.4239656098871567,
             "Investment Management": -14.638643067846612
           }
+        },
+        "2014": {
+          "net_revenue_m": 34275,
+          "compensation_m": 17824,
+          "operating_expenses_m": 30684,
+          "pretax_income_m": 3591,
+          "tax_expense_m": -90,
+          "diluted_eps": 1.61,
+          "groups": [
+            [
+              "Institutional Securities",
+              16871
+            ],
+            [
+              "Wealth Management",
+              14888
+            ],
+            [
+              "Investment Management",
+              2712
+            ],
+            [
+              "Intersegment Eliminations",
+              -196
+            ]
+          ]
         }
       }
     },
@@ -4676,6 +5032,31 @@
             "Wealth Management": 1.655629139072845,
             "Investment Management": -8.768898488120946
           }
+        },
+        "2015": {
+          "net_revenue_m": 35155,
+          "compensation_m": 16016,
+          "operating_expenses_m": 26660,
+          "pretax_income_m": 8495,
+          "tax_expense_m": 2200,
+          "groups": [
+            [
+              "Institutional Securities",
+              17953
+            ],
+            [
+              "Wealth Management",
+              15100
+            ],
+            [
+              "Investment Management",
+              2315
+            ],
+            [
+              "Intersegment Eliminations",
+              -213
+            ]
+          ]
         }
       }
     },
@@ -4743,6 +5124,33 @@
             "Investment Management": 22.443181818181813
           },
           "adjusted_eps": 3.6,
+          "adjustment": "net discrete tax items"
+        },
+        "2016": {
+          "net_revenue_m": 34631,
+          "compensation_m": 15878,
+          "operating_expenses_m": 25783,
+          "pretax_income_m": 8848,
+          "tax_expense_m": 2726,
+          "groups": [
+            [
+              "Institutional Securities",
+              17459
+            ],
+            [
+              "Wealth Management",
+              15350
+            ],
+            [
+              "Investment Management",
+              2112
+            ],
+            [
+              "Intersegment Eliminations",
+              -290
+            ]
+          ],
+          "adjusted_eps": 2.88,
           "adjustment": "net discrete tax items"
         }
       }
@@ -4812,6 +5220,31 @@
           },
           "adjusted_eps": 4.61,
           "adjustment": "net discrete tax items"
+        },
+        "2017": {
+          "net_revenue_m": 37945,
+          "compensation_m": 17166,
+          "operating_expenses_m": 27542,
+          "pretax_income_m": 10403,
+          "tax_expense_m": 4168,
+          "groups": [
+            [
+              "Institutional Securities",
+              18813
+            ],
+            [
+              "Wealth Management",
+              16836
+            ],
+            [
+              "Investment Management",
+              2586
+            ],
+            [
+              "Intersegment Eliminations",
+              -290
+            ]
+          ]
         }
       }
     },
@@ -4880,6 +5313,31 @@
           },
           "adjusted_eps": 4.98,
           "adjustment": "net discrete tax items"
+        },
+        "2018": {
+          "net_revenue_m": 40107,
+          "compensation_m": 17632,
+          "operating_expenses_m": 28870,
+          "pretax_income_m": 11237,
+          "tax_expense_m": 2350,
+          "groups": [
+            [
+              "Institutional Securities",
+              20582
+            ],
+            [
+              "Wealth Management",
+              17242
+            ],
+            [
+              "Investment Management",
+              2746
+            ],
+            [
+              "Intersegment Eliminations",
+              -463
+            ]
+          ]
         }
       }
     },
@@ -4949,6 +5407,31 @@
           "adjusted_eps": 6.58,
           "adjustment": "integration expenses",
           "integration_m": 231
+        },
+        "2019": {
+          "net_revenue_m": 41419,
+          "compensation_m": 18837,
+          "operating_expenses_m": 30118,
+          "pretax_income_m": 11301,
+          "tax_expense_m": 2064,
+          "groups": [
+            [
+              "Institutional Securities",
+              20386
+            ],
+            [
+              "Wealth Management",
+              17737
+            ],
+            [
+              "Investment Management",
+              3763
+            ],
+            [
+              "Intersegment Eliminations",
+              -467
+            ]
+          ]
         }
       }
     },
@@ -5019,6 +5502,32 @@
           "adjusted_eps": 8.22,
           "adjustment": "integration expenses",
           "integration_m": 456
+        },
+        "2020": {
+          "net_revenue_m": 48757,
+          "compensation_m": 20854,
+          "operating_expenses_m": 33578,
+          "pretax_income_m": 14418,
+          "tax_expense_m": 3239,
+          "credit_provision_m": 761,
+          "groups": [
+            [
+              "Institutional Securities",
+              26476
+            ],
+            [
+              "Wealth Management",
+              19086
+            ],
+            [
+              "Investment Management",
+              3734
+            ],
+            [
+              "Intersegment Eliminations",
+              -539
+            ]
+          ]
         }
       }
     },
@@ -5089,6 +5598,32 @@
           "adjusted_eps": 6.36,
           "adjustment": "integration expenses",
           "integration_m": 470
+        },
+        "2021": {
+          "net_revenue_m": 59755,
+          "compensation_m": 24628,
+          "operating_expenses_m": 40083,
+          "pretax_income_m": 19668,
+          "tax_expense_m": 4548,
+          "credit_provision_m": 4,
+          "groups": [
+            [
+              "Institutional Securities",
+              29833
+            ],
+            [
+              "Wealth Management",
+              24243
+            ],
+            [
+              "Investment Management",
+              6220
+            ],
+            [
+              "Intersegment Eliminations",
+              -541
+            ]
+          ]
         }
       }
     },
@@ -5156,6 +5691,32 @@
             "Wealth Management": 7.580783880083541,
             "Investment Management": -0.09302325581395099
           }
+        },
+        "2022": {
+          "net_revenue_m": 53668,
+          "compensation_m": 23053,
+          "operating_expenses_m": 39299,
+          "pretax_income_m": 14089,
+          "tax_expense_m": 2910,
+          "credit_provision_m": 280,
+          "groups": [
+            [
+              "Institutional Securities",
+              24393
+            ],
+            [
+              "Wealth Management",
+              24417
+            ],
+            [
+              "Investment Management",
+              5375
+            ],
+            [
+              "Intersegment Eliminations",
+              -517
+            ]
+          ]
         }
       }
     },
@@ -5223,6 +5784,32 @@
             "Wealth Management": 8.192477539211218,
             "Investment Management": 9.143389199255125
           }
+        },
+        "2023": {
+          "net_revenue_m": 54143,
+          "compensation_m": 24558,
+          "operating_expenses_m": 41798,
+          "pretax_income_m": 11813,
+          "tax_expense_m": 2583,
+          "credit_provision_m": 532,
+          "groups": [
+            [
+              "Institutional Securities",
+              23060
+            ],
+            [
+              "Wealth Management",
+              26268
+            ],
+            [
+              "Investment Management",
+              5370
+            ],
+            [
+              "Intersegment Eliminations",
+              -555
+            ]
+          ]
         }
       }
     },
@@ -5290,6 +5877,32 @@
             "Wealth Management": 11.731175228712164,
             "Investment Management": 11.329124722743567
           }
+        },
+        "2024": {
+          "net_revenue_m": 61761,
+          "compensation_m": 26178,
+          "operating_expenses_m": 43901,
+          "pretax_income_m": 17596,
+          "tax_expense_m": 4067,
+          "credit_provision_m": 264,
+          "groups": [
+            [
+              "Institutional Securities",
+              28080
+            ],
+            [
+              "Wealth Management",
+              28420
+            ],
+            [
+              "Investment Management",
+              5861
+            ],
+            [
+              "Intersegment Eliminations",
+              -600
+            ]
+          ]
         }
       }
     },
@@ -5348,6 +5961,185 @@
           "tax_expense_m": 4899,
           "credit_provision_m": 349
         }
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "source": "K2006",
+      "published": "2007-02-13",
+      "section": "Item 1A, Liquidity Risk",
+      "quote": "loss of access to the capital markets",
+      "risk": "The firm finances inventories and client transactions. A funding interruption could force sales into falling markets even if advisory clients stay.",
+      "monitor": "Track access to secured funding and inventory reductions."
+    },
+    {
+      "source": "K2007",
+      "published": "2008-01-29",
+      "section": "Mortgage-related writedowns and Item 1A",
+      "quote": "$7.8 billion relating to our U.S. subprime trading positions",
+      "risk": "The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer.",
+      "monitor": "Compare additional mortgage marks with available liquidity."
+    },
+    {
+      "source": "K2008",
+      "published": "2009-01-29",
+      "section": "Financial Holding Company and Item 1A",
+      "quote": "periods of high volatility accompanied by reduced liquidity",
+      "risk": "Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together.",
+      "monitor": "Track real estate marks, funding costs and equity relative to assets."
+    },
+    {
+      "source": "K2009",
+      "published": "2010-02-26",
+      "section": "Item 7, Introduction and Discontinued Operations",
+      "quote": "51% interest in Morgan Stanley Smith Barney",
+      "risk": "Consolidating the joint venture brings in brokerage and advice fees from a larger network. The change in ownership and the transfer of retail asset management to discontinued operations complicate year-over-year comparisons.",
+      "monitor": "Separate advisor and client retention from growth through consolidation."
+    },
+    {
+      "source": "K2010",
+      "published": "2011-03-01",
+      "section": "Activities Restrictions under the Volcker Rule",
+      "quote": "restructure or unwind certain relationships",
+      "risk": "Restrictions on proprietary trading and relationships with hedge funds and private equity funds could reduce trading and investment income. The impact depends on the implementing rules.",
+      "monitor": "Watch which positions have to be sold and the costs of winding them down."
+    },
+    {
+      "source": "K2011",
+      "published": "2012-02-28",
+      "section": "Item 1A, funding risk",
+      "quote": "sovereign debt crisis in Europe",
+      "risk": "Sovereign credit concerns could raise the cost of funding even if the firm's own borrowers keep paying. Marking the firm's debt to market can also move reported earnings as its credit spreads change.",
+      "monitor": "Compare funding spreads with trading results before own-debt marks."
+    },
+    {
+      "source": "K2012",
+      "published": "2013-02-27",
+      "section": "Item 7, Executive Summary and reconciliation excluding DVA",
+      "quote": "negative revenues of $4,402 million due to the impact of DVA",
+      "risk": "The debt valuation adjustment amplifies earnings swings. Continuing diluted EPS is $0.02 and the issuer shows $1.64 excluding DVA. A very small positive denominator can dominate P/E comparisons.",
+      "monitor": "Compare customer activity with the contribution from changes in own credit spreads."
+    },
+    {
+      "source": "K2013",
+      "published": "2014-02-26",
+      "section": "Wealth Management JV",
+      "quote": "purchase of the remaining 35% stake",
+      "risk": "Full ownership of the wealth joint venture increases exposure to advisor retention, client assets and associated fees. Declining markets could depress both these fees and institutional activity.",
+      "monitor": "Track client flows and wealth margins after the ownership change."
+    },
+    {
+      "source": "K2014",
+      "published": "2015-03-02",
+      "section": "Legal proceedings, Civil Division",
+      "quote": "to pay $2.6 billion to resolve certain claims",
+      "risk": "The Justice Department agreement in principle shows how costs from past mortgage activities can absorb current trading and advisory profits. Other claims may require additional reserves.",
+      "monitor": "Compare additions to litigation reserves with pre-tax profits."
+    },
+    {
+      "source": "K2015",
+      "published": "2016-02-24",
+      "section": "Item 7, Executive Summary, Investment Management",
+      "quote": "reversal of previously accrued carried interest",
+      "risk": "Performance fees can reverse and principal investments can lose value together. The investment business therefore adds market sensitivity alongside recurring management fees.",
+      "monitor": "Distinguish management fees from performance fees and investment marks."
+    },
+    {
+      "source": "K2016",
+      "published": "2017-02-28",
+      "section": "Item 7, Executive Summary, Wealth Management",
+      "quote": "growth in Net interest income",
+      "risk": "Interest income helped offset lower wealth commissions and investment banking revenue. That cushion depends on loan and deposit pricing as well as trading activity.",
+      "monitor": "Compare wealth interest income with commissions and funding costs."
+    },
+    {
+      "source": "K2017",
+      "published": "2018-02-28",
+      "section": "Item 7, Executive Summary, Wealth Management",
+      "quote": "growth in Asset management revenues and Net interest income",
+      "risk": "Wealth revenue draws on client balances and lending as well as transactions. Market declines can depress fees while competition for deposits can narrow spreads.",
+      "monitor": "Track fee-bearing assets and interest income separately from tax effects."
+    },
+    {
+      "source": "K2018",
+      "published": "2019-02-27",
+      "section": "Item 7, Executive Summary, Wealth Management",
+      "quote": "partially offset by reduced Trading revenues",
+      "risk": "Asset management growth supported wealth revenue as trading declined. Both the value of managed balances and clients' appetite to transact can fall in weaker markets.",
+      "monitor": "Separate asset inflows from market appreciation and trading revenue."
+    },
+    {
+      "source": "K2019",
+      "published": "2020-02-28",
+      "section": "Competition",
+      "quote": "intense price competition in some of our businesses",
+      "risk": "Electronic execution gives clients more ways to trade. Volume gains may fail to offset narrower spreads and lower commissions.",
+      "monitor": "Compare trading volume with commissions and execution revenue."
+    },
+    {
+      "source": "K2020",
+      "published": "2021-03-01",
+      "section": "Item 1, E*TRADE and Item 1A, acquisitions",
+      "quote": "we completed the acquisition of E*TRADE",
+      "risk": "The acquired brokerage adds self-directed clients alongside advised accounts. Integrating data systems and controls creates execution risk, particularly with employees working remotely.",
+      "monitor": "Track customer retention, integration expenses and service interruptions."
+    },
+    {
+      "source": "K2021",
+      "published": "2022-02-25",
+      "section": "Item 1, Eaton Vance and Competition",
+      "quote": "we completed the acquisition of Eaton Vance",
+      "risk": "The acquisition increases the importance of asset management fees. A fall in markets or client withdrawals can reduce fee-bearing balances while the firm still incurs integration costs.",
+      "monitor": "Watch investment flows and costs as the acquired businesses are integrated.",
+      "themes": {
+        "CRYPTO": "access to digital asset capabilities and services"
+      }
+    },
+    {
+      "source": "K2022",
+      "published": "2023-02-27",
+      "section": "Wealth Management, Net Interest and Competition",
+      "quote": "higher interest rates and growth in bank lending",
+      "risk": "Higher rates helped wealth interest income. Clients can move cash into higher-yielding alternatives, so the pace of deposit repricing matters alongside loan demand.",
+      "monitor": "Compare cash balances and the cost of deposits with lending growth.",
+      "themes": {
+        "CRYPTO": "access to digital asset capabilities and services"
+      }
+    },
+    {
+      "source": "K2023",
+      "published": "2024-02-23",
+      "section": "Institutional Securities, Investment Banking and Item 1A, Competition",
+      "quote": "Net revenues of $4,578 million in 2023 decreased 13%",
+      "risk": "Lower investment banking revenue shows the sensitivity of advice and underwriting to deal activity. A recovery in issuance could coincide with lower execution fees.",
+      "monitor": "Compare completed mandates and underwriting volume with fees earned.",
+      "themes": {
+        "CRYPTO": "access to digital asset capabilities and services",
+        "GENAI": "including generative artificial intelligence, will likely continue the pressure on revenues"
+      }
+    },
+    {
+      "source": "K2024",
+      "published": "2025-02-24",
+      "section": "Wealth Management, Net Interest and Item 1A, Competition",
+      "quote": "primarily due to lower average sweep deposits",
+      "risk": "Wealth net interest revenue fell 10% as clients changed where they held cash. Portfolio yields and loan growth only partly offset the decline.",
+      "monitor": "Track sweep balances and deposit pricing alongside wealth fee growth.",
+      "themes": {
+        "GENAI": "including generative artificial intelligence, will likely continue the pressure on revenues"
+      }
+    },
+    {
+      "source": "K2025",
+      "published": "2026-02-20",
+      "section": "Wealth Management, Net Interest and Competition",
+      "quote": "lending growth and changes in balance sheet mix",
+      "risk": "Lending and the mix of assets helped wealth interest revenue rise despite pressure from lower rates. Loan losses and funding costs can erode those gains.",
+      "monitor": "Compare growth in loan balances with provisions, spreads and funding costs.",
+      "themes": {
+        "CRYPTO": "technology innovation, such as tokenization, competing for the same clients",
+        "GENAI": "including generative artificial intelligence and tokenization, will likely continue the pressure on our revenues"
       }
     }
   ]

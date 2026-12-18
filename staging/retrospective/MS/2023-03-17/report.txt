@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   MS  ·  Morgan Stanley  ·  $84.18  ·  RETROSPECTIVE as of 2023-03-17
   Signal: ◐ WATCHLIST   Ratio B: 1.29x   Adj gap: -0.94  [OVERVALUED]
-  Point-in-time: 34 sources, latest published 2023-03-17; latest print Q4 FY2022 (2023-01-17)
+  Point-in-time: 33 sources, latest published 2023-03-17; latest print Q4 FY2022 (2023-01-17)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
@@ -24,12 +24,16 @@
   Compensation share +44.0% (+626.4bp YoY); assets-to-equity 11.8x (+0.5x YoY)
   Pre-tax margin +21.9% (-1171.2bp YoY); diluted EPS $1.26 vs $2.01
   Quarterly figures in USD millions · compensation 5,615 · expenses 9,868 · income taxes 528 · assets 1,180,231 · shareholders’ equity 100,141
-  Current and comparative quarters use the release and subsequent dated revisions where available.
+  Current and comparative quarters use the release and subsequent dated revisions where available. The annual pre-tax margin excludes $470m of integration expenses. The tax rate and quarterly signals use reported figures.
   No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.
+  FY2022 10-K (2023-02-27, Wealth Management, Net Interest and Competition) cites “higher interest rates and growth in bank lending”. Higher rates helped wealth interest income. Clients can move cash into higher-yielding alternatives, so the pace of deposit repricing matters alongside loan demand.
+  Watch CRYPTO — The FY2022 10-K identifies a competitive risk (“access to digital asset capabilities and services”). Monitor whether clients bypass brokerage and custody services through digital assets. The filing alone gives no market evidence of displacement.
 
-  FY2023E EPS check:  $47.130B × 27.1% pre-tax × (1 − 20.7%) ÷ 1.679B  =  $6.04  (No numeric EPS guide. FY2022 diluted EPS excluding integration expenses (reported basis $6.15).)
-  FY2025E BEAR check: $47.130B × 27.1% ÷ 1.629B  =  $6.23  (scenario $3.81)
-  FY2025E BULL check: $52.680B × 27.5% ÷ 1.629B  =  $7.06  (scenario $8.93)
+  Bridge checks use FY2022 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2023E EPS check:  $47.130B × 27.13% pre-tax × (1 − 20.65%) ÷ 1.6790B  ≈  $6.04
+  FY2025E BEAR check: $47.130B × 27.13% pre-tax × (1 − 20.65%) ÷ 1.6294B  ≈  $6.23  (scenario $3.81)
+  FY2025E BULL check: $52.680B × 27.53% pre-tax × (1 − 20.65%) ÷ 1.6294B  ≈  $7.06  (scenario $8.93)
   Every 1pp of pre-tax margin ≈ $0.223 EPS ≈ $2.67/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -40,10 +44,10 @@
   Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp   +14.6pp  ⚠ BEAR  █░░░
   Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +0.5x  ▲ BULL  ███░
   Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp  -1171.2bp  ⚠ BEAR  █░░░
-  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Watch CRYPTO                          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.65 / 4.00
-  Market composite:   2.54 / 4.00  (back-solved from $84.18 + 15% hurdle)
+  Market composite:   2.54 / 4.00  (closest grid fit to the 15% hurdle)
   SCA adjustment:    -0.04  ·  EPP-distance adj +0.00  →  Adj composite 1.60  →  Gap -0.94  [OVERVALUED]
 
   Structural factors:
@@ -60,22 +64,22 @@
   Expense growth less revenue          +14.6pp   +15.0pp  +0.4pp  Operating expenses do not fall as fas…
   Assets-to-equity leverage              +0.5x     +7.7x   +7.2x  Assets rise relative to shareholders’…
   Pre-tax margin change               -1171.2bp  -1230.0bp  -58.8bp  Operating expenses take more positive…
-  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+  Watch CRYPTO                          +2.0/4    +1.0/4  -1.0/4  New channels erode fee income
 
   Bear composite:  1.00  →  Bear scenario price: ~$45.80  (model)  /  $31.62 (defined)
   Bear probability (proxy model):  40.7%
 
   KEY TRIGGER: net revenue went from -12.0% (Q3 FY2022) to -12.2% YoY (Q4 FY2022), -1.8% QoQ;
-  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+  rising compensation share and balance-sheet leverage would add downside risk.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $6.36  (No numeric EPS guide. FY2022 diluted EPS excluding integration expenses (reported basis $6.15).)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 14.7x, 2014 17.7x, 2015 10.7x, 2016 7.4x, 2017 11.3x, 2018 8.0x, 2019 7.9x, 2020 4.2x, 2021 8.2x, 2022 11.5x, 2023 13.2x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 14.7x, 2014 17.7x, 2015 10.7x, 2016 7.5x, 2017 11.3x, 2018 8.0x, 2019 7.9x, 2020 4.2x, 2021 8.2x, 2022 11.5x, 2023 13.2x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $63.60/share
   Current $84.18 vs Updated EPP $63.60:  +32%  moderate distance to floor
-  Bear $31.62 vs Updated EPP $63.60:  -50%  ← bear sits below the floor (multiple-driven)
+  Bear $31.62 vs Updated EPP $63.60:  -50%  ← bear sits below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -86,32 +90,32 @@
   Expense growth less revenue                    8.0       -6.6   BASE floor (vs +14.6pp now)
   Assets-to-equity leverage                      4.3       +3.8   BASE floor (vs +0.5x now)
   Pre-tax margin change                       -630.0     +541.2   BASE floor (vs -1171.2bp now)
-  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  Watch CRYPTO                                   2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $6.36 × (1+0.0%)² = $6.36
   At 12x P/E (conservative):  $76.32/share
   + Cumul. dividends (2yr):  +$6.39/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $76.32  (▼7.86 from $84.18)
-  Conservative total return:  -2% over 2yr  = -1%/yr
+  Conservative total return:  -1.8% over 2yr  = -0.9%/yr CAGR
 
   0.0% EPS growth is what is left once the premium multiple (13.2x)
   mean-reverts to 12x. Breakeven at 12x needs FY2025E EPS of $6.48,
-  i.e. 1.0%/yr — the multiple, not the business, is the risk.
+  i.e. 1.0%/yr — a lower exit multiple raises the earnings needed to break even.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $72.05  –  $100.99  (at 42th pct of range)
+  52-week range:        $72.05  –  $100.99  (at 42% of range)
   Annual dividend:      $3.10/share  (yield 3.7%)
   Realized vol:         30% annualized (1-yr daily log returns)
   Beta vs broad market: 1.04
   1-sigma range (1yr):  $59.09  –  $109.27  ($84.18 ± 30%)
   2-sigma range (1yr):  $34.01  –  $134.35
   ────────────────────────────────────────────────────────────
-  Bear $31.62 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  Bear $31.62 is -2.1σ from the current price (1-yr volatility scale)
   An investment bank whose earnings follow capital markets: the stock is +15% off its June
   low (52 weeks) while net revenue went from -12.0% (Q3 FY2022) to -12.2% YoY (Q4 FY2022), -1.8% QoQ.
-  The rally is in the multiple, not the numbers.
+  The current multiple is 13.2x against a 10-yr median of 12.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -123,20 +127,19 @@
 
   Proxy EV (2yr): $61.92  /  Market EV: $111.33  /  Current: $84.18
   Conservative EV (2yr, ④): $76.32 + $6.39 divs = $82.71 total value
-  Downside (→ Bear $31.62): 62.4%   Upside (→ Bull $125.02): 48.5%   Ratio B 1.29x  →  ◐ WATCHLIST
-
-  To earn the 15%/yr hurdle from $84.18 the market needs $111.33 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.54 against a model
-  read of 1.60: the price asks for more than the numbers support.
+  Return to Bear $31.62 is -62.4%. Return to Bull $125.02 is +48.5%. Ratio B 1.29x  →  ◐ WATCHLIST
+  The 15%/yr hurdle requires $111.33 in two years, between the BASE and BULL cases.
+  The closest market composite is 2.54 against a model reading of 1.60.
+  At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       1.29x     +32%    -0.94  OVERVALUED / WATCHLIST
-  Multiples one band richer (p25/p75/p90/max)     0.53x     +32%    -0.62  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.52x     +32%    -0.62  OVERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     2.40x     +32%    -1.35  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.16x     +32%    -0.90  OVERVALUED / WATCHLIST
-  Scenario EPS -1.5pp/yr                          1.44x     +32%    -0.98  OVERVALUED / WATCHLIST
+  Scenario EPS × 1.015²                           1.16x     +32%    -0.90  OVERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.44x     +32%    -0.98  OVERVALUED / WATCHLIST
   Structural read +0.30 (bullish SCA)             1.29x     +32%    -0.64  OVERVALUED / WATCHLIST
   EPP P/E +3 turns (softer floor)                 1.29x      +2%    -0.94  OVERVALUED / WATCHLIST
   Hurdle 10%/yr instead of 15%                    1.29x     +32%    -0.81  OVERVALUED / WATCHLIST
@@ -145,7 +148,7 @@
   Key catalysts to watch (from the as-of date):
   (1) Next earnings report — revenue against the Q4 FY2022 net revenue: -12.2% YoY
   (2) Operating leverage — compensation share +44.0% in Q4 FY2022 (+626.4bp YoY)
-    (3) Net revenue — next quarterly comparison
+    (3) Compare cash balances and the cost of deposits with lending growth.
     (4) Balance sheet leverage — assets relative to shareholders’ equity
   (5) Capital at 13x — Annualized regular dividend $3.10 per share
   ◐ WATCHLIST  |  EPP floor $63.60  |  ADD below ~$51.71  |  TRIM above $125.02

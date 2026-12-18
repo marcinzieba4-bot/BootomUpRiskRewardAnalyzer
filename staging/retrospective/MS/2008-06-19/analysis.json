@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2007 net revenue included $16.15B in Institutional Securities, $6.62B in Global Wealth Management Group and $5.49B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2007",
+   "R2007Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.73x; +54% to EPP floor; model-vs-market gap -1.23; conservative 2yr -6%.",
+  "quality_note": "FY2007 net revenue included $16.15B in Institutional Securities, $6.62B in Global Wealth Management Group and $5.49B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.73x; +54% to EPP floor; model-vs-market gap -1.23; conservative 2yr -6%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -100,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 5.34,
    "epp_gap_pct": 54.2,
    "adj_gap": -1.2,
@@ -110,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 9.03,
    "epp_gap_pct": 54.2,
    "adj_gap": -1.27,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2008-06-19) ✕ AVOID — Ratio B 6.73x (90.0% downside to Bear $4.00 / +13.4% upside to Bull $45.57) | Adj composite 1.73 vs market 2.96: gap -1.23 [OVERVALUED] | +54% above the EPP floor $26.07 (11x FY08E $2.37) | Conservative 2-yr case: -6.0% total (-3.0%/yr) | At 17.0x FY08E the 15% hurdle price $53.15 sits above the BULL case; revenue -38.1% YoY in Q2 FY2008, forward revenues -38.1% (Q2 FY2008 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2008-06-19) ✕ AVOID — Ratio B 6.73x (90.0% downside to Bear $4.00 / +13.4% upside to Bull $45.57) | Adj composite 1.73 vs market 2.96: gap -1.23 [OVERVALUED] | +54% vs the EPP floor $26.07 (11x FY08E $2.37) | Conservative 2-yr case: -6.0% total (-3.1%/yr CAGR) | At 17.0x FY08E the 15% hurdle price $53.15 sits above the BULL case; revenue -38.1% YoY in Q2 FY2008, forward revenues -38.1% (Q2 FY2008 net revenue); no disruption theme on watch.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "R2007Q4",
@@ -236,7 +230,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q1",
@@ -244,7 +238,7 @@
    "accepted_et": "2008-03-19T07:30:31-04:00",
    "title": "Q1 FY2008 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308002338/0001157523-08-002338.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q2",
@@ -263,5 +257,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

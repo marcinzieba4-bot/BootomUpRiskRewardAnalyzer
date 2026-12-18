@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2007 net revenue included $16.15B in Institutional Securities, $6.62B in Global Wealth Management Group and $5.49B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2006 10-K (2007-02-13, Item 1A, Liquidity Risk) cites “loss of access to the capital markets”. The firm finances inventories and client transactions. A funding interruption could force sales into falling markets even if advisory clients stay. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2006",
+   "R2007Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; +86% to EPP floor; model-vs-market gap -1.76; conservative 2yr -22%.",
+  "quality_note": "FY2007 net revenue included $16.15B in Institutional Securities, $6.62B in Global Wealth Management Group and $5.49B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2006 10-K (2007-02-13, Item 1A, Liquidity Risk) cites “loss of access to the capital markets”. The firm finances inventories and client transactions. A funding interruption could force sales into falling markets even if advisory clients stay. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; +86% to EPP floor; model-vs-market gap -1.76; conservative 2yr -22%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -100,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 85.6,
    "adj_gap": -1.73,
@@ -110,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 85.6,
    "adj_gap": -1.79,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2008-01-11) ✕ AVOID — Ratio B infx (91.8% downside to Bear $3.96 / -7.7% upside to Bull $44.66) | Adj composite 1.46 vs market 3.22: gap -1.76 [OVERVALUED] | +86% above the EPP floor $26.07 (11x FY08E $2.37) | Conservative 2-yr case: -21.9% total (-11.0%/yr) | At 20.4x FY08E the 15% hurdle price $64.00 sits above the BULL case; revenue -105.7% YoY in Q4 FY2007, forward revenues -105.7% (Q4 FY2007 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2008-01-11) ✕ AVOID — Ratio B infx (91.8% downside to Bear $3.96 / -7.7% upside to Bull $44.66) | Adj composite 1.46 vs market 3.22: gap -1.76 [OVERVALUED] | +86% vs the EPP floor $26.07 (11x FY08E $2.37) | Conservative 2-yr case: -21.9% total (-11.6%/yr CAGR) | At 20.4x FY08E the 15% hurdle price $64.00 sits above the BULL case; revenue -105.7% YoY in Q4 FY2007, forward revenues -105.7% (Q4 FY2007 net revenue); no disruption theme on watch. Scenario prices are inverted. BASE at $0.00 is below BEAR at $3.96.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2007Q3",
@@ -236,7 +230,15 @@
    "accepted_et": "2007-09-19T07:31:05-04:00",
    "title": "Q3 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307009278/0001157523-07-009278.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
+  },
+  {
+   "id": "K2006",
+   "published": "2007-02-13",
+   "accepted_et": "2007-02-12T20:30:30-05:00",
+   "title": "Morgan Stanley FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
+   "supports": "Business segments and market risks. Business risks in Item 1A, Liquidity Risk."
   },
   {
    "id": "Y0",
@@ -247,5 +249,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

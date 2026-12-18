@@ -6,7 +6,7 @@
       "accepted_et": "2008-01-28T20:55:31-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
       "title": "Morgan Stanley FY2007 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2007": {
@@ -57,6 +57,11 @@
         "diluted_eps": 3.04,
         "diluted_eps_total": 3.45
       }
+    },
+    "fy": 2007,
+    "q": 4,
+    "actual": {
+      "total_assets_m": 1045409
     }
   },
   {
@@ -66,7 +71,7 @@
       "accepted_et": "2009-01-28T21:54:54-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
       "title": "Morgan Stanley FY2008 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2008": {
@@ -117,6 +122,11 @@
         "diluted_eps": 3.4,
         "diluted_eps_total": 4.06
       }
+    },
+    "fy": 2008,
+    "q": 4,
+    "actual": {
+      "total_assets_m": 658812
     }
   },
   {
@@ -126,7 +136,7 @@
       "accepted_et": "2010-02-26T15:34:34-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
       "title": "Morgan Stanley FY2009 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2009": {
@@ -137,7 +147,25 @@
         "pretax_income_m": 857,
         "diluted_eps": -0.93,
         "diluted_eps_total": -0.77,
-        "diluted_shares_m": 1185.414871
+        "diluted_shares_m": 1185.414871,
+        "groups": [
+          [
+            "Institutional Securities",
+            12777
+          ],
+          [
+            "Global Wealth Management Group",
+            9390
+          ],
+          [
+            "Asset Management",
+            1337
+          ],
+          [
+            "Intersegment Eliminations",
+            -146
+          ]
+        ]
       },
       "2008": {
         "net_revenue_m": 22111,
@@ -147,7 +175,25 @@
         "pretax_income_m": 1137,
         "diluted_eps": 0.88,
         "diluted_eps_total": 1.39,
-        "diluted_shares_m": 1073.496349
+        "diluted_shares_m": 1073.496349,
+        "groups": [
+          [
+            "Institutional Securities",
+            14738
+          ],
+          [
+            "Global Wealth Management Group",
+            7019
+          ],
+          [
+            "Asset Management",
+            548
+          ],
+          [
+            "Intersegment Eliminations",
+            -194
+          ]
+        ]
       },
       "2007": {
         "net_revenue_m": 26478,
@@ -157,7 +203,25 @@
         "pretax_income_m": 2776,
         "diluted_eps": 1.94,
         "diluted_eps_total": 2.9,
-        "diluted_shares_m": 1024.836645
+        "diluted_shares_m": 1024.836645,
+        "groups": [
+          [
+            "Institutional Securities",
+            15730
+          ],
+          [
+            "Global Wealth Management Group",
+            6625
+          ],
+          [
+            "Asset Management",
+            4364
+          ],
+          [
+            "Intersegment Eliminations",
+            -241
+          ]
+        ]
       },
       "2006": {
         "net_revenue_m": 28340,
@@ -177,6 +241,11 @@
         "diluted_eps": 3.75,
         "diluted_eps_total": 4.5
       }
+    },
+    "fy": 2009,
+    "q": 4,
+    "actual": {
+      "total_assets_m": 771462
     }
   },
   {
@@ -308,7 +377,7 @@
       "accepted_et": "2013-02-26T17:13:37-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513077191/0001193125-13-077191.txt",
       "title": "Morgan Stanley FY2012 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts and Quarterly Results with revised tax benefit. Executive Summary, non-GAAP reconciliation of earnings excluding the debt valuation adjustment. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2012": {
@@ -320,7 +389,8 @@
         "diluted_eps": 0.02,
         "diluted_eps_total": -0.02,
         "diluted_shares_m": 1918.81127,
-        "note": "FY2012 diluted EPS of $0.02 can generate extreme multiples and growth rates."
+        "note": "FY2012 continuing EPS of $0.02 can generate extreme multiples and growth rates. Own-debt marks remain in EPS as recurring items.",
+        "ex_dva_eps": 1.64
       },
       "2011": {
         "net_revenue_m": 32236,
@@ -367,7 +437,9 @@
     "q": 4,
     "actual": {
       "diluted_eps": 0.33,
-      "tax_expense_m": 8
+      "tax_expense_m": 8,
+      "total_assets_m": 780960,
+      "shareholders_equity_m": 62109
     }
   },
   {
@@ -507,7 +579,7 @@
       "accepted_et": "2016-02-23T16:13:59-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516473553/0001193125-16-473553.txt",
       "title": "Morgan Stanley FY2015 Form 10-K",
-      "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+      "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2015": {
@@ -560,6 +632,11 @@
         "diluted_eps_total": 1.23,
         "diluted_shares_m": 1675.271669
       }
+    },
+    "fy": 2015,
+    "q": 4,
+    "actual": {
+      "total_assets_m": 787465
     }
   },
   {
@@ -569,7 +646,7 @@
       "accepted_et": "2017-02-27T17:05:04-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517059212/0001193125-17-059212.txt",
       "title": "Morgan Stanley FY2016 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2014": {
@@ -593,6 +670,11 @@
         "pretax_income_m": 8848.0,
         "tax_expense_m": 2726.0
       }
+    },
+    "fy": 2016,
+    "q": 4,
+    "actual": {
+      "total_assets_m": 814949
     }
   },
   {
@@ -602,7 +684,7 @@
       "accepted_et": "2018-02-27T16:09:47-05:00",
       "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518060831/0001193125-18-060831.txt",
       "title": "Morgan Stanley FY2017 Form 10-K",
-      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision"
+      "supports": "Consolidated annual statements and comparatives from SEC CompanyFacts matched by accession and Quarterly Results with revised tax provision. Consolidated balance sheet at the fiscal year end."
     },
     "annual": {
       "2015": {
@@ -631,7 +713,9 @@
     "q": 4,
     "actual": {
       "diluted_eps": 0.26,
-      "tax_expense_m": 1810
+      "tax_expense_m": 1810,
+      "total_assets_m": 851733,
+      "shareholders_equity_m": 77391
     }
   },
   {
