@@ -1230,6 +1230,611 @@
    "file": "OIR5530.txt",
    "supports": "the 2022 net profit estimate, with PNM Resources (multi-year, display only)",
    "registered": "2020-11-05 08:44"
+  },
+  "IB125": {
+   "published": "2022-02-23",
+   "release_time": "registered with the CNMV 2022-02-23 08:36 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados 12meses 2021 (other relevant information, CNMV register no. 14208)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b863bc401-e6d8-42eb-ae3d-c743299d3d2a%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR14208.txt",
+   "supports": "the FY2021 income statement (the Q4 2021 print), its EPS of 0,584 on the year-end share count and the 2021 non-recurring items",
+   "registered": "2022-02-23 08:36"
+  },
+  "IB126": {
+   "published": "2022-02-23",
+   "release_time": "registered with the CNMV 2022-02-23 08:38 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de resultados 12 meses ejercicio 2021 (other relevant information, CNMV register no. 14209)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf1fcd5d7-616a-47bc-91f9-cfa02c33ca4f%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR14209.txt",
+   "supports": "the shareholder remuneration for 2021 (0,440 EUR/acción) and the 2022 net profit outlook of 4.000-4.200 M EUR (the FY2022 guide)",
+   "registered": "2022-02-23 08:38"
+  },
+  "IB127": {
+   "published": "2022-02-28",
+   "release_time": "the CNMV register's publication date 2022-02-25 (the date of the last substitution; no time stated) and the ESEF ZIP's file timestamps 2022-02-25 11:28: counted from the next IBE.MC trading day after 2022-02-25",
+   "title": "Iberdrola, S.A., informe financiero anual 2021, consolidado (audited annual accounts in ESEF format, CNMV register no. 19237; the consolidated report's XHTML in the register's ZIP)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=BSFMpT%2fRnpa4eOrsUT5TBOUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "19237.txt",
+   "supports": "the FY2021 history vintage: 2020 (restated) and 2021 from the consolidated statements, in millions; the theme readings"
+  },
+  "IB128": {
+   "published": "2022-04-27",
+   "release_time": "registered with the CNMV 2022-04-27 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente al primer trimestre 2022 (other relevant information, CNMV register no. 15789)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd40cb7b6-3e7b-4543-962e-8cc36030d995%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR15789.txt",
+   "supports": "the Q1 2022 income statement (the Q1 2022 print)",
+   "registered": "2022-04-27 08:16"
+  },
+  "IB129": {
+   "published": "2022-07-27",
+   "release_time": "registered with the CNMV 2022-07-27 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondientes al primer semestre de 2022 (other relevant information, CNMV register no. 17576)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b84b143a0-eede-4d07-95c3-900346ebe9bf%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR17576.txt",
+   "supports": "the H1 2022 income statement (the Q2 2022 print)",
+   "registered": "2022-07-27 08:16"
+  },
+  "IB130": {
+   "published": "2022-10-26",
+   "release_time": "registered with the CNMV 2022-10-26 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondientes a los 9 meses de 2022 (other relevant information, CNMV register no. 18844)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b7ea6ce5d-5934-4fe7-9305-43cf1799eb19%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR18844.txt",
+   "supports": "the 9M 2022 income statement (the Q3 2022 print)",
+   "registered": "2022-10-26 08:16"
+  },
+  "IB131": {
+   "published": "2023-02-22",
+   "release_time": "registered with the CNMV 2023-02-22 08:14 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente a los 12 meses de 2022 (other relevant information, CNMV register no. 20543)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b5a618103-782b-48e8-97ab-07e67a0b76fe%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR20543.txt",
+   "supports": "the FY2022 income statement (the Q4 2022 print) and its EPS of 0,652 on the year-end share count",
+   "registered": "2023-02-22 08:14"
+  },
+  "IB132": {
+   "published": "2023-02-22",
+   "release_time": "registered with the CNMV 2023-02-22 08:29 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de Resultados correspondiente a los 12 meses de 2022 (other relevant information, CNMV register no. 20546)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9cd9773a-b27e-4058-b4ad-45dbc7dbacb4%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR20546.txt",
+   "supports": "the shareholder remuneration for 2022 (0,49 EUR/acción); the 2023 outlook in words and a growth range excluding the levy on revenues in Spain",
+   "registered": "2023-02-22 08:29"
+  },
+  "IB133": {
+   "published": "2023-03-01",
+   "release_time": "the CNMV register's publication date 2023-02-28 (the date of the last substitution; no time stated) and the ESEF ZIP's file timestamps 2023-02-27 10:44: counted from the next IBE.MC trading day after 2023-02-28",
+   "title": "Iberdrola, S.A., informe financiero anual 2022, consolidado (audited annual accounts in ESEF format, CNMV register no. 19646; the consolidated report's XHTML in the register's ZIP)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=LlK3eRbKUecqgsjtLOYaMOUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "19646.txt",
+   "supports": "the FY2022 history vintage: 2021 (EPS restated) and 2022 from the consolidated statements, in millions; the theme readings"
+  },
+  "IB134": {
+   "published": "2023-04-26",
+   "release_time": "registered with the CNMV 2023-04-26 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondientes al primer trimestre de 2023 (other relevant information, CNMV register no. 22107)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba8b1ce27-d350-4bc9-a688-68c006cccf13%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR22107.txt",
+   "supports": "the Q1 2023 income statement (the Q1 2023 print)",
+   "registered": "2023-04-26 08:16"
+  },
+  "IB135": {
+   "published": "2023-07-27",
+   "release_time": "registered with the CNMV 2023-07-27 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente al primer semestre de 2023 (other relevant information, CNMV register no. 23857)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9b163167-e869-4c42-b49b-4ff510dde041%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR23857.txt",
+   "supports": "the H1 2023 income statement (the Q2 2023 print)",
+   "registered": "2023-07-27 08:15"
+  },
+  "IB136": {
+   "published": "2023-07-27",
+   "release_time": "registered with the CNMV 2023-07-27 08:29 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de Resultados correspondiente al primer semestre de 2023 (other relevant information, CNMV register no. 23859)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbcdeafd6-2058-40f7-bd82-44ebf0a9bcf2%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR23859.txt",
+   "supports": "the revised 2023 outlook in words ('High Single Digit')",
+   "registered": "2023-07-27 08:29"
+  },
+  "IB137": {
+   "published": "2023-10-26",
+   "release_time": "registered with the CNMV 2023-10-26 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente a los 9 meses de 2023 (other relevant information, CNMV register no. 25038)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b16a22f5a-ffff-40af-8e32-79630eddb607%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR25038.txt",
+   "supports": "the 9M 2023 income statement (the Q3 2023 print)",
+   "registered": "2023-10-26 08:16"
+  },
+  "IB138": {
+   "published": "2023-10-26",
+   "release_time": "registered with the CNMV 2023-10-26 08:29 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de Resultados correspondiente a los 9 meses de 2023 (other relevant information, CNMV register no. 25039)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b84bd6c20-8397-46a5-a5dc-b7fe485452d3%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR25039.txt",
+   "supports": "the revised 2023 outlook in words ('doble dígito')",
+   "registered": "2023-10-26 08:29"
+  },
+  "IB139": {
+   "published": "2024-02-22",
+   "release_time": "registered with the CNMV 2024-02-22 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite el anuncio de Presentación de Resultados correspondiente al ejercicio 2023 (other relevant information, CNMV register no. 26682)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b6ae4b477-2338-4462-b33d-302059825876%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR26682.txt",
+   "supports": "the FY2023 income statement (the Q4 2023 print) and its EPS of 0,719 on the year-end share count; registered under the title of an announcement of the results presentation",
+   "registered": "2024-02-22 08:15"
+  },
+  "IB140": {
+   "published": "2024-02-22",
+   "release_time": "registered with the CNMV 2024-02-22 08:30 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación Resultados ejercicio 2023 (other relevant information, CNMV register no. 26684)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b5431f2a3-3e1e-4c39-a51c-ba69f8bc65ab%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR26684.txt",
+   "supports": "the shareholder remuneration for 2023 (0,55 Eur/acción) and the 2024 outlook, net profit growth of 5-7% (the FY2024 guide)",
+   "registered": "2024-02-22 08:30"
+  },
+  "IB141": {
+   "published": "2024-02-26",
+   "release_time": "the CNMV register's publication date 2024-02-23 (the date of the last substitution; no time stated) and the ESEF ZIP's file timestamps 2024-02-23 11:40: counted from the next IBE.MC trading day after 2024-02-23",
+   "title": "Iberdrola, S.A., informe financiero anual 2023, consolidado (audited annual accounts in ESEF format, CNMV register no. 20050; the consolidated report's XHTML in the register's ZIP)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=37OTJhLqWYrGyyd7FsGcguUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "20050.txt",
+   "supports": "the FY2023 history vintage: 2022 (EPS restated) and 2023 from the consolidated statements, in millions; the theme readings"
+  },
+  "IB142": {
+   "published": "2024-04-24",
+   "release_time": "registered with the CNMV 2024-04-24 08:19 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite los resultados correspondiente al primer trimestre de 2024 (other relevant information, CNMV register no. 28170)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b7347831c-5c8c-4738-9ace-cd7bec2f5764%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR28170.txt",
+   "supports": "the Q1 2024 income statement (the Q1 2024 print)",
+   "registered": "2024-04-24 08:19"
+  },
+  "IB143": {
+   "published": "2024-04-24",
+   "release_time": "registered with the CNMV 2024-04-24 08:48 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite la Presentación de Resultados correspondiente al primer trimestre de 2024 (other relevant information, CNMV register no. 28171)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd419d3d4-aad3-4b21-8609-ef5bca9fcef9%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR28171.txt",
+   "supports": "the revised 2024 outlook in words ('high single digit', excluding asset-rotation gains)",
+   "registered": "2024-04-24 08:48"
+  },
+  "IB144": {
+   "published": "2024-07-24",
+   "release_time": "registered with the CNMV 2024-07-24 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite los resultados del primer semestre de 2024 (other relevant information, CNMV register no. 29838)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b54b56708-3132-435e-8fd2-8373c03d0c08%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR29838.txt",
+   "supports": "the H1 2024 income statement (the Q2 2024 print)",
+   "registered": "2024-07-24 08:16"
+  },
+  "IB145": {
+   "published": "2024-07-24",
+   "release_time": "registered with the CNMV 2024-07-24 08:45 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite la presentación de resultados del primer semestre de 2024 (other relevant information, CNMV register no. 29840)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf049359d-c7f6-4d5b-ba4d-e21651923735%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR29840.txt",
+   "supports": "the revised 2024 outlook in words ('crecimiento a doble dígito', excluding asset-rotation gains)",
+   "registered": "2024-07-24 08:45"
+  },
+  "IB146": {
+   "published": "2024-10-23",
+   "release_time": "registered with the CNMV 2024-10-23 08:16 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente a los 9 meses de 2024 (other relevant information, CNMV register no. 30982)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b21dd5812-b74e-422d-a6eb-8d4afef07351%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR30982.txt",
+   "supports": "the 9M 2024 income statement (the Q3 2024 print) and its share count at 30 September 2024",
+   "registered": "2024-10-23 08:16"
+  },
+  "IB147": {
+   "published": "2024-10-23",
+   "release_time": "registered with the CNMV 2024-10-23 08:30 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de resultados correspondiente a los 9 meses de 2024 (other relevant information, CNMV register no. 30983)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b34b6b4f1-900b-4dd3-a00d-d3545e5a6298%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR30983.txt",
+   "supports": "the 2024 net profit outlook of ~5.500 M Eur excluding asset-rotation gains",
+   "registered": "2024-10-23 08:30"
+  },
+  "IB148": {
+   "published": "2025-02-27",
+   "release_time": "registered with the CNMV 2025-02-27 08:17 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La compañía remite los resultados correspondiente al ejercicio 2024 (other relevant information, CNMV register no. 32900)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b01f463c7-b2f8-447f-b805-ef9b1b6e7fcf%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR32900.txt",
+   "supports": "the FY2024 income statement (the Q4 2024 print), its EPS of 0,841 on the year-end share count, the 2024 adjusted items and the completed Avangrid merger",
+   "registered": "2025-02-27 08:17"
+  },
+  "IB149": {
+   "published": "2025-02-27",
+   "release_time": "registered with the CNMV 2025-02-27 08:19 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La compañía remite la presentación de resultados correspondiente al ejercicio 2024 (other relevant information, CNMV register no. 32901)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b910ff0fb-2b04-4778-9792-8cb13391fef3%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR32901.txt",
+   "supports": "the shareholder remuneration for 2024 (0,635 Eur/acción) and the 2025 outlook in words",
+   "registered": "2025-02-27 08:19"
+  },
+  "IB150": {
+   "published": "2025-03-03",
+   "release_time": "the CNMV register's publication date 2025-02-28 (the date of the last substitution; no time stated) and the ESEF ZIP's file timestamps 2025-02-28 11:59: counted from the next IBE.MC trading day after 2025-02-28",
+   "title": "Iberdrola, S.A., informe financiero anual 2024, consolidado (audited annual accounts in ESEF format, CNMV register no. 20515; the consolidated report's XHTML in the register's ZIP)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=InFm9XzpazEYwfhw8%2fCSseUI3MytjNtoCr3CkuvEbTuze5HLI2BThe6mgBjw3Gx%2f",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "20515.txt",
+   "supports": "the FY2024 history vintage: 2023 (EPS restated) and 2024 from the consolidated statements, in millions; the theme readings"
+  },
+  "IB151": {
+   "published": "2025-04-30",
+   "release_time": "registered with the CNMV 2025-04-30 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente al primer trimestre de 2025 (other relevant information, CNMV register no. 34407)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7beb433d78-f207-476f-896e-7500f385080c%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR34407.txt",
+   "supports": "the Q1 2025 income statement (the Q1 2025 print)",
+   "registered": "2025-04-30 08:15"
+  },
+  "IB152": {
+   "published": "2025-07-23",
+   "release_time": "registered with the CNMV 2025-07-23 07:30 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Compañía remite los resultados correspondiente al primer semestre de 2025 (other relevant information, CNMV register no. 35954)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb644aee5-b330-478b-a3f8-618bd61dd4f9%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR35954.txt",
+   "supports": "the H1 2025 income statement (the Q2 2025 print)",
+   "registered": "2025-07-23 07:30"
+  },
+  "IB153": {
+   "published": "2025-07-23",
+   "release_time": "registered with the CNMV 2025-07-23 07:44 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Compañía remite la presentación de resultados correspondiente al primer semestre de 2025 (other relevant information, CNMV register no. 35959)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be9f6de50-fd15-4fa0-bd67-a77fccb92ca4%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR35959.txt",
+   "supports": "the 2025 outlook in words ('Double Digit Growth')",
+   "registered": "2025-07-23 07:44"
+  },
+  "IB154": {
+   "published": "2025-10-28",
+   "release_time": "registered with the CNMV 2025-10-28 08:21 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente a los nueve meses de 2025 (other relevant information, CNMV register no. 37363)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bdbd8c7ef-8697-4d76-962d-faf133ecb06e%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR37363.txt",
+   "supports": "the 9M 2025 income statement (the Q3 2025 print) and the completed purchase of Previ's Neoenergia stake",
+   "registered": "2025-10-28 08:21"
+  },
+  "IB155": {
+   "published": "2025-10-28",
+   "release_time": "registered with the CNMV 2025-10-28 08:18 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de Resultados correspondiente a los nueve meses de 2025 (other relevant information, CNMV register no. 37362)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b336af0ed-dbbe-44e7-a87c-b41ed797cca0%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR37362.txt",
+   "supports": "the 2025 adjusted net profit outlook (>6.200 M Eur, a bound, with the UK capital allowances adjusted)",
+   "registered": "2025-10-28 08:18"
+  },
+  "IB156": {
+   "published": "2026-02-25",
+   "release_time": "registered with the CNMV 2026-02-25 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de resultados correspondiente al año 2025 (other relevant information, CNMV register no. 39086)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b5a0671b8-d54e-423c-86a9-5c21e8fb7087%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR39086.txt",
+   "supports": "the FY2025 income statement (the Q4 2025 print), its EPS of 0,925 on the year-end share count and the 2025 adjusted items",
+   "registered": "2026-02-25 08:15"
+  },
+  "IB157": {
+   "published": "2026-02-25",
+   "release_time": "registered with the CNMV 2026-02-25 08:29 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite la presentación de resultados para el año 2025 (presentación) (other relevant information, CNMV register no. 39089)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b87fe107a-ec70-428b-8f13-7198788bcfec%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR39089.txt",
+   "supports": "the shareholder remuneration for 2025 (0,680 EUR/acción) and the 2026 adjusted net profit outlook (>6.600, a bound)",
+   "registered": "2026-02-25 08:29"
+  },
+  "IB158": {
+   "published": "2026-03-02",
+   "release_time": "the CNMV register's publication date 2026-02-27 (the date of the last substitution; no time stated) and the ESEF ZIP's file timestamps 2026-02-27 15:15: counted from the next IBE.MC trading day after 2026-02-27",
+   "title": "Iberdrola, S.A., informe financiero anual 2025, consolidado (audited annual accounts in ESEF format, CNMV register no. 20934; the consolidated report's XHTML in the register's ZIP)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=QoMIxzQb%2bN0EUHgZdcRm2yGw2QTM6ULZ9HZIRl%2fTkPmze5HLI2BThe6mgBjw3Gx%2f",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A-48010615",
+   "file": "20934.txt",
+   "supports": "the FY2025 history vintage: 2024 (restated, Mexico discontinued) and 2025 from the consolidated statements, in millions; the theme readings"
+  },
+  "IB159": {
+   "published": "2026-04-29",
+   "release_time": "registered with the CNMV 2026-04-29 08:15 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite los resultados correspondiente al primer trimestre de 2026 (other relevant information, CNMV register no. 40512)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b6e757cac-1a80-44d9-abc8-9065e922e216%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR40512.txt",
+   "supports": "the Q1 2026 income statement (the Q1 2026 print; Mexico in discontinued operations)",
+   "registered": "2026-04-29 08:15"
+  },
+  "IB160": {
+   "published": "2026-04-29",
+   "release_time": "registered with the CNMV 2026-04-29 08:17 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La Sociedad remite la presentación de resultados correspondiente al primer trimestre de 2026 (other relevant information, CNMV register no. 40513)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4b209459-1485-49dd-9171-c2f7612e5536%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR40513.txt",
+   "supports": "the 2026 adjusted net profit outlook (>8%, a bound)",
+   "registered": "2026-04-29 08:17"
+  },
+  "IB161": {
+   "published": "2026-07-22",
+   "release_time": "registered with the CNMV 2026-07-22 08:17 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, La compañía remite los Resultados correspondiente al primer semestre de 2026 (other relevant information, CNMV register no. 41998)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be5ee1ef8-8711-4128-a1d6-bbfa555109ad%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR41998.txt",
+   "supports": "the H1 2026 income statement (the Q2 2026 print)",
+   "registered": "2026-07-22 08:17"
+  },
+  "IB162": {
+   "published": "2026-07-22",
+   "release_time": "registered with the CNMV 2026-07-22 08:19 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de resultados correspondiente al primer semestre de 2026 (other relevant information, CNMV register no. 41999)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd5846084-4b93-4d84-bf0b-14f3b0f0af5c%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR41999.txt",
+   "supports": "the 2026 adjusted net profit outlook reaffirmed (>8%)",
+   "registered": "2026-07-22 08:19"
+  },
+  "IB163": {
+   "published": "2026-10-21",
+   "release_time": "registered with the CNMV 2026-10-21 08:19 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Resultados correspondiente a los nueve meses del ejercicio 2026 (other relevant information, CNMV register no. 43241)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbc593021-c325-41b5-b7dc-f4aeef741d49%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR43241.txt",
+   "supports": "the 9M 2026 income statement (the Q3 2026 print)",
+   "registered": "2026-10-21 08:19"
+  },
+  "IB164": {
+   "published": "2026-10-21",
+   "release_time": "registered with the CNMV 2026-10-21 08:20 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Presentación de Resultados correspondiente a los nueve meses del ejercicio 2026 (other relevant information, CNMV register no. 43243)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b53d9d9ed-b64b-4cac-a3a4-cda137e03540%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR43243.txt",
+   "supports": "the 2026 adjusted net profit outlook (>10%, a bound)",
+   "registered": "2026-10-21 08:20"
+  },
+  "IB165": {
+   "published": "2022-11-09",
+   "release_time": "registered with the CNMV 2022-11-09 09:00 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Visión Estratégica (inside information, CNMV register no. 1651)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b095e1ca3-cd48-43d6-acc0-cc640230a95c%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP1651.txt",
+   "supports": "the Perspectivas 2023-2025: 2025 net profit target (multi-year, display only)",
+   "registered": "2022-11-09 09:00"
+  },
+  "IB166": {
+   "published": "2024-03-21",
+   "release_time": "registered with the CNMV 2024-03-21 08:59 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Visión Estratégica (inside information, CNMV register no. 2173)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4b35f2ca-5a24-4661-bcd4-7a3b997160bd%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2173.txt",
+   "supports": "the Capital Markets Day 2024: 2026 net profit target (multi-year, display only)",
+   "registered": "2024-03-21 08:59"
+  },
+  "IB167": {
+   "published": "2025-09-24",
+   "release_time": "registered with the CNMV 2025-09-24 08:56 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, 1. Actualización del Plan Estratégico (inside information, CNMV register no. 2898)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9a1978aa-2586-4062-bca3-9d044312fd75%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2898.txt",
+   "supports": "the Capital Markets Day 2025: 2028 adjusted net profit target (multi-year, display only)",
+   "registered": "2025-09-24 08:56"
+  },
+  "IB168": {
+   "published": "2022-05-11",
+   "release_time": "registered with the CNMV 2022-05-10 17:38 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Lanzamiento del programa de recompra de acciones de Iberdrola, S.A. representativas de un máximo del 0,233 % del capital social para su amortización (other relevant information, CNMV register no. 16203)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9e7c8a33-4a6d-4322-a5ad-ac0149bf5bd0%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR16203.txt",
+   "supports": "a buyback programme of up to 0,233% of the share capital, for its redemption",
+   "registered": "2022-05-10 17:38"
+  },
+  "IB169": {
+   "published": "2023-04-28",
+   "release_time": "registered with the CNMV 2023-04-28 13:43 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Lanzamiento del programa de recompra de acciones de Iberdrola, S.A. representativas de un máximo del 0,652 % del capital social para su amortización (other relevant information, CNMV register no. 22261)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b60c7c049-c434-4883-93c6-149289d28a29%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR22261.txt",
+   "supports": "a buyback programme of up to 0,652% of the share capital, for its redemption",
+   "registered": "2023-04-28 13:43"
+  },
+  "IB170": {
+   "published": "2024-04-24",
+   "release_time": "registered with the CNMV 2024-04-24 08:53 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Lanzamiento del programa de recompra de acciones de “Iberdrola, S.A.” representativas de un máximo del 0,386 % del capital social para su amortización (other relevant information, CNMV register no. 28173)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b12b9186b-9a10-4d31-90e5-cfc0ec9bb49c%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR28173.txt",
+   "supports": "a buyback programme of up to 0,386% of the share capital, for its redemption",
+   "registered": "2024-04-24 08:53"
+  },
+  "IB171": {
+   "published": "2025-06-02",
+   "release_time": "registered with the CNMV 2025-05-30 17:48 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Lanzamiento del programa de recompra de acciones de “Iberdrola, S.A.” representativas de un máximo del 0,066 % del capital social para su amortización (other relevant information, CNMV register no. 35075)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b019d69e8-7785-4a39-91f8-755e799f25ac%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR35075.txt",
+   "supports": "a buyback programme of up to 0,066% of the share capital, for its redemption",
+   "registered": "2025-05-30 17:48"
+  },
+  "IB172": {
+   "published": "2026-05-29",
+   "release_time": "registered with the CNMV 2026-05-29 14:57 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Lanzamiento del programa de recompra de acciones de “Iberdrola, S.A.” representativas de un máximo del 0,081 % del capital social para su amortización (other relevant information, CNMV register no. 41149)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba7177502-ad01-4440-9a37-6cbc04ef9e73%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR41149.txt",
+   "supports": "a buyback programme of up to 0,081% of the share capital, for its redemption",
+   "registered": "2026-05-29 14:57"
+  },
+  "IB173": {
+   "published": "2025-07-23",
+   "release_time": "registered with the CNMV 2025-07-23 14:54 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Fijación del precio y volumen definitivos del aumento de capital de “Iberdrola, S.A.” mediante una colocación acelerada por importe de 5.016.556.294,20 euros (inside information, CNMV register no. 2820)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4e0b8d4b-7273-45c1-822c-fa68962f3726%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2820.txt",
+   "supports": "the price and size of the share issue by accelerated placement (5.016.556.294,20 euros), preemptive rights excluded",
+   "registered": "2025-07-23 14:54"
+  },
+  "IB174": {
+   "published": "2024-01-02",
+   "release_time": "registered with the CNMV 2024-01-02 07:42 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Extinción del acuerdo de fusión de Avangrid, Inc. y PNM Resources, Inc (other relevant information, CNMV register no. 26005)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bea96c276-a73a-4953-806f-0722c163a156%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR26005.txt",
+   "supports": "the termination of the Avangrid-PNM Resources merger agreement",
+   "registered": "2024-01-02 07:42"
+  },
+  "IB175": {
+   "published": "2023-04-05",
+   "release_time": "registered with the CNMV 2023-04-04 19:30 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Acuerdo de intenciones para la venta de activos de generación con una capacidad instalada de 8.539 MW en México (inside information, CNMV register no. 1821)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be4f765e1-b927-4778-b2e9-6286f4eb980a%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP1821.txt",
+   "supports": "the letter of intent to sell generation assets of 8.539 MW in Mexico, pending",
+   "registered": "2023-04-04 19:30"
+  },
+  "IB176": {
+   "published": "2024-02-27",
+   "release_time": "registered with the CNMV 2024-02-26 20:17 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Cierre de la venta de activos de generación de electricidad con una capacidad instalada de 8.539 MW en México (other relevant information, CNMV register no. 26759)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b03e2118c-0c64-4ed0-b6d4-f268f16bc483%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR26759.txt",
+   "supports": "the completion of the sale of the 8.539 MW of generation assets in Mexico",
+   "registered": "2024-02-26 20:17"
+  },
+  "IB177": {
+   "published": "2024-05-20",
+   "release_time": "registered with the CNMV 2024-05-17 20:28 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Anuncio del acuerdo de fusión para adquirir la totalidad de las acciones ordinarias de Avangrid que no sean propiedad de Iberdrola (inside information, CNMV register no. 2259)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb9389ba6-2fce-4252-a16b-81aa317a3303%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2259.txt",
+   "supports": "the merger agreement to acquire every Avangrid share not owned by Iberdrola, pending its conditions",
+   "registered": "2024-05-17 20:28"
+  },
+  "IB178": {
+   "published": "2024-08-02",
+   "release_time": "registered with the CNMV 2024-08-02 14:55 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Acuerdo para la adquisición de una participación de aproximadamente el 88% de Electricity North West (inside information, CNMV register no. 2364)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b270ddc6f-e4a2-476c-8312-29a927c28742%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2364.txt",
+   "supports": "the agreement to acquire about 88% of Electricity North West, pending its conditions",
+   "registered": "2024-08-02 14:55"
+  },
+  "IB179": {
+   "published": "2024-10-23",
+   "release_time": "registered with the CNMV 2024-10-22 17:38 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Cierre de la adquisición de una participación del 88% del capital social de 'Electricity North West Limited' (other relevant information, CNMV register no. 30974)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf7334d43-8c26-4beb-8fe3-82bb5b4a130b%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR30974.txt",
+   "supports": "the completion of the acquisition of 88% of Electricity North West",
+   "registered": "2024-10-22 17:38"
+  },
+  "IB180": {
+   "published": "2025-08-01",
+   "release_time": "registered with the CNMV 2025-07-31 18:13 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Acuerdo para la venta de Iberdrola México S.A. de C.V (inside information, CNMV register no. 2864)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b56f98eea-6977-43b6-bedf-cc05e03539ae%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2864.txt",
+   "supports": "the agreement to sell Iberdrola México S.A. de C.V., pending its conditions",
+   "registered": "2025-07-31 18:13"
+  },
+  "IB181": {
+   "published": "2025-09-11",
+   "release_time": "registered with the CNMV 2025-09-11 06:59 (Madrid), before the 09:00 open",
+   "title": "Iberdrola, Acuerdo para la adquisición a Previ de su participación del 30,29 % en “Neoenergia S.A.” (inside information, CNMV register no. 2884)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bac4d781a-1ce6-4e3d-828c-290907b5941d%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP2884.txt",
+   "supports": "the agreement to acquire Previ's 30,29% of Neoenergia, pending its conditions",
+   "registered": "2025-09-11 06:59"
+  },
+  "IB182": {
+   "published": "2025-11-24",
+   "release_time": "registered with the CNMV 2025-11-24 12:48 (Madrid), during the session: public by that day's close",
+   "title": "Iberdrola, Formulación de oferta pública de adquisición de las acciones de “Neoenergia S.A.” no controladas por el Grupo Iberdrola para su potencial exclusión de negociación (other relevant information, CNMV register no. 37838)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b9e81a54a-798d-4c93-aaf5-63f5f67e0370%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR37838.txt",
+   "supports": "the tender offer for the Neoenergia shares the group does not control, pending",
+   "registered": "2025-11-24 12:48"
+  },
+  "IB183": {
+   "published": "2026-04-10",
+   "release_time": "registered with the CNMV 2026-04-09 23:21 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Publicación del resultado de la oferta pública de adquisición de las acciones de “Neoenergia S.A.” no controladas por el Grupo Iberdrola para su potencial exclusión de negociación (other relevant information, CNMV register no. 40182)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbe03d2af-6269-478b-889f-f80ee1cf5182%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR40182.txt",
+   "supports": "the result of the Neoenergia tender offer",
+   "registered": "2026-04-09 23:21"
+  },
+  "IB184": {
+   "published": "2026-04-27",
+   "release_time": "registered with the CNMV 2026-04-24 20:29 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Cierre de la venta de “Iberdrola México S.A. de C.V.” a “COX Asset México, S.A. de C.V.” (other relevant information, CNMV register no. 40437)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc0646620-cc7a-44a5-8336-f5a4020f7c98%7d",
+   "listed_on": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir.aspx?nif=A-48010615",
+   "file": "OIR40437.txt",
+   "supports": "the completion of the sale of Iberdrola México S.A. de C.V.",
+   "registered": "2026-04-24 20:29"
+  },
+  "IB185": {
+   "published": "2026-07-22",
+   "release_time": "registered with the CNMV 2026-07-21 18:27 (Madrid), after the 17:30 close: counted from the next trading day",
+   "title": "Iberdrola, Acuerdo para la adquisición de una participación indirecta del 80 % en el capital social de “Caruna Oy” y “Caruna Espoo Oy” (inside information, CNMV register no. 3284)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b2336bc80-7814-4e84-9357-92acf07c7aa4%7d",
+   "listed_on": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip.aspx?nif=A-48010615",
+   "file": "IP3284.txt",
+   "supports": "the agreement to acquire an indirect 80% of Caruna Oy and Caruna Espoo Oy, pending its conditions",
+   "registered": "2026-07-21 18:27"
   }
  },
  "history_vintages": [
@@ -2686,6 +3291,566 @@
      "Iberdrola Group",
      33.145,
      -9.0
+    ]
+   ]
+  },
+  {
+   "published": "2022-02-28",
+   "source": "IB127",
+   "sources": [
+    "IB57",
+    "IB64",
+    "IB74",
+    "IB84",
+    "IB94",
+    "IB103",
+    "IB110",
+    "IB116",
+    "IB127"
+   ],
+   "fy_label": "FY21",
+   "eps_normalized": {
+    "2012": 0.43,
+    "2013": 0.396,
+    "2014": 0.359,
+    "2015": 0.368,
+    "2016": 0.423,
+    "2017": 0.458,
+    "2018": 0.455,
+    "2019": 0.52,
+    "2020": 0.536,
+    "2021": 0.585
+   },
+   "eps_published": {
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2022-02-28"
+   },
+   "eps_source": {
+    "2012": "IB57",
+    "2013": "IB64",
+    "2014": "IB74",
+    "2015": "IB84",
+    "2016": "IB94",
+    "2017": "IB103",
+    "2018": "IB110",
+    "2019": "IB116",
+    "2020": "IB127",
+    "2021": "IB127"
+   },
+   "revenue_eur_b": {
+    "2012": 34.201193,
+    "2013": 31.077112,
+    "2014": 30.03227,
+    "2015": 31.418693,
+    "2016": 28.759148,
+    "2017": 31.263262,
+    "2018": 35.075873,
+    "2019": 36.438,
+    "2020": 33.145,
+    "2021": 39.114
+   },
+   "diluted_shares_m": {
+    "2012": 6430.935246,
+    "2013": 6493.436268,
+    "2014": 6487.244422,
+    "2015": 6577.621456,
+    "2016": 6625.942701,
+    "2017": 6680.254609,
+    "2018": 6739.846883,
+    "2019": 6674.166261,
+    "2020": 6634.667371,
+    "2021": 6439.532098
+   },
+   "shares_published": {
+    "2012": "2014-02-24",
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2022-02-28"
+   },
+   "net_profit_m": {
+    "2012": 2765.093,
+    "2013": 2571.804,
+    "2014": 2326.516,
+    "2015": 2421.578,
+    "2016": 2805.646,
+    "2017": 3057.005,
+    "2018": 3065.22,
+    "2019": 3472.0,
+    "2020": 3555.0,
+    "2021": 3765.0
+   },
+   "eps_basis": "IFRS earnings per share from continuing operations (basic), each year from the latest accounts that report it (from 2016, as the FY2017 and later accounts present the discontinued operations apart; the years to 2015 as first published, when the group reported none); the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 18.77,
+   "check_pretax_margin": 16.11,
+   "tax_rate": 0.3038,
+   "prev_fy_sales_growth": 18.0,
+   "groups": [
+    [
+     "Iberdrola Group",
+     39.114,
+     18.0
+    ]
+   ]
+  },
+  {
+   "published": "2023-03-01",
+   "source": "IB133",
+   "sources": [
+    "IB64",
+    "IB74",
+    "IB84",
+    "IB94",
+    "IB103",
+    "IB110",
+    "IB116",
+    "IB127",
+    "IB133"
+   ],
+   "fy_label": "FY22",
+   "eps_normalized": {
+    "2013": 0.396,
+    "2014": 0.359,
+    "2015": 0.368,
+    "2016": 0.423,
+    "2017": 0.458,
+    "2018": 0.455,
+    "2019": 0.52,
+    "2020": 0.536,
+    "2021": 0.567,
+    "2022": 0.655
+   },
+   "eps_published": {
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2023-03-01"
+   },
+   "eps_source": {
+    "2013": "IB64",
+    "2014": "IB74",
+    "2015": "IB84",
+    "2016": "IB94",
+    "2017": "IB103",
+    "2018": "IB110",
+    "2019": "IB116",
+    "2020": "IB127",
+    "2021": "IB133",
+    "2022": "IB133"
+   },
+   "revenue_eur_b": {
+    "2013": 31.077112,
+    "2014": 30.03227,
+    "2015": 31.418693,
+    "2016": 28.759148,
+    "2017": 31.263262,
+    "2018": 35.075873,
+    "2019": 36.438,
+    "2020": 33.145,
+    "2021": 39.114,
+    "2022": 53.949
+   },
+   "diluted_shares_m": {
+    "2013": 6493.436268,
+    "2014": 6487.244422,
+    "2015": 6577.621456,
+    "2016": 6625.942701,
+    "2017": 6680.254609,
+    "2018": 6739.846883,
+    "2019": 6674.166261,
+    "2020": 6634.667371,
+    "2021": 6645.896098,
+    "2022": 6472.869744
+   },
+   "shares_published": {
+    "2013": "2015-02-23",
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2023-03-01"
+   },
+   "net_profit_m": {
+    "2013": 2571.804,
+    "2014": 2326.516,
+    "2015": 2421.578,
+    "2016": 2805.646,
+    "2017": 3057.005,
+    "2018": 3065.22,
+    "2019": 3472.0,
+    "2020": 3555.0,
+    "2021": 3765.0,
+    "2022": 4241.0
+   },
+   "eps_basis": "IFRS earnings per share from continuing operations (basic), each year from the latest accounts that report it (from 2016, as the FY2017 and later accounts present the discontinued operations apart; the years to 2015 as first published, when the group reported none); the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 14.8,
+   "check_pretax_margin": 11.66,
+   "tax_rate": 0.1845,
+   "prev_fy_sales_growth": 37.9,
+   "groups": [
+    [
+     "Iberdrola Group",
+     53.949,
+     37.9
+    ]
+   ]
+  },
+  {
+   "published": "2024-02-26",
+   "source": "IB141",
+   "sources": [
+    "IB74",
+    "IB84",
+    "IB94",
+    "IB103",
+    "IB110",
+    "IB116",
+    "IB127",
+    "IB133",
+    "IB141"
+   ],
+   "fy_label": "FY23",
+   "eps_normalized": {
+    "2014": 0.359,
+    "2015": 0.368,
+    "2016": 0.423,
+    "2017": 0.458,
+    "2018": 0.455,
+    "2019": 0.52,
+    "2020": 0.536,
+    "2021": 0.567,
+    "2022": 0.637,
+    "2023": 0.718
+   },
+   "eps_published": {
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2024-02-26",
+    "2023": "2024-02-26"
+   },
+   "eps_source": {
+    "2014": "IB74",
+    "2015": "IB84",
+    "2016": "IB94",
+    "2017": "IB103",
+    "2018": "IB110",
+    "2019": "IB116",
+    "2020": "IB127",
+    "2021": "IB133",
+    "2022": "IB141",
+    "2023": "IB141"
+   },
+   "revenue_eur_b": {
+    "2014": 30.03227,
+    "2015": 31.418693,
+    "2016": 28.759148,
+    "2017": 31.263262,
+    "2018": 35.075873,
+    "2019": 36.438,
+    "2020": 33.145,
+    "2021": 39.114,
+    "2022": 53.949,
+    "2023": 49.335
+   },
+   "diluted_shares_m": {
+    "2014": 6487.244422,
+    "2015": 6577.621456,
+    "2016": 6625.942701,
+    "2017": 6680.254609,
+    "2018": 6739.846883,
+    "2019": 6674.166261,
+    "2020": 6634.667371,
+    "2021": 6645.896098,
+    "2022": 6657.792549,
+    "2023": 6431.57645
+   },
+   "shares_published": {
+    "2014": "2016-02-29",
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2024-02-26",
+    "2023": "2024-02-26"
+   },
+   "net_profit_m": {
+    "2014": 2326.516,
+    "2015": 2421.578,
+    "2016": 2805.646,
+    "2017": 3057.005,
+    "2018": 3065.22,
+    "2019": 3472.0,
+    "2020": 3555.0,
+    "2021": 3765.0,
+    "2022": 4241.0,
+    "2023": 4621.0
+   },
+   "eps_basis": "IFRS earnings per share from continuing operations (basic), each year from the latest accounts that report it (from 2016, as the FY2017 and later accounts present the discontinued operations apart; the years to 2015 as first published, when the group reported none); the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 18.19,
+   "check_pretax_margin": 14.24,
+   "tax_rate": 0.2292,
+   "prev_fy_sales_growth": -8.6,
+   "groups": [
+    [
+     "Iberdrola Group",
+     49.335,
+     -8.6
+    ]
+   ]
+  },
+  {
+   "published": "2025-03-03",
+   "source": "IB150",
+   "sources": [
+    "IB84",
+    "IB94",
+    "IB103",
+    "IB110",
+    "IB116",
+    "IB127",
+    "IB133",
+    "IB141",
+    "IB150"
+   ],
+   "fy_label": "FY24",
+   "eps_normalized": {
+    "2015": 0.368,
+    "2016": 0.423,
+    "2017": 0.458,
+    "2018": 0.455,
+    "2019": 0.52,
+    "2020": 0.536,
+    "2021": 0.567,
+    "2022": 0.637,
+    "2023": 0.697,
+    "2024": 0.84
+   },
+   "eps_published": {
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2024-02-26",
+    "2023": "2025-03-03",
+    "2024": "2025-03-03"
+   },
+   "eps_source": {
+    "2015": "IB84",
+    "2016": "IB94",
+    "2017": "IB103",
+    "2018": "IB110",
+    "2019": "IB116",
+    "2020": "IB127",
+    "2021": "IB133",
+    "2022": "IB141",
+    "2023": "IB150",
+    "2024": "IB150"
+   },
+   "revenue_eur_b": {
+    "2015": 31.418693,
+    "2016": 28.759148,
+    "2017": 31.263262,
+    "2018": 35.075873,
+    "2019": 36.438,
+    "2020": 33.145,
+    "2021": 39.114,
+    "2022": 53.949,
+    "2023": 49.335,
+    "2024": 44.739
+   },
+   "diluted_shares_m": {
+    "2015": 6577.621456,
+    "2016": 6625.942701,
+    "2017": 6680.254609,
+    "2018": 6739.846883,
+    "2019": 6674.166261,
+    "2020": 6634.667371,
+    "2021": 6645.896098,
+    "2022": 6657.792549,
+    "2023": 6632.13745,
+    "2024": 6440.265033
+   },
+   "shares_published": {
+    "2015": "2017-02-27",
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2024-02-26",
+    "2023": "2025-03-03",
+    "2024": "2025-03-03"
+   },
+   "net_profit_m": {
+    "2015": 2421.578,
+    "2016": 2805.646,
+    "2017": 3057.005,
+    "2018": 3065.22,
+    "2019": 3472.0,
+    "2020": 3555.0,
+    "2021": 3765.0,
+    "2022": 4241.0,
+    "2023": 4621.0,
+    "2024": 5412.0
+   },
+   "eps_basis": "IFRS earnings per share from continuing operations (basic), each year from the latest accounts that report it (from 2016, as the FY2017 and later accounts present the discontinued operations apart; the years to 2015 as first published, when the group reported none); the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 21.75,
+   "check_pretax_margin": 18.14,
+   "tax_rate": 0.2649,
+   "prev_fy_sales_growth": -9.3,
+   "groups": [
+    [
+     "Iberdrola Group",
+     44.739,
+     -9.3
+    ]
+   ]
+  },
+  {
+   "published": "2026-03-02",
+   "source": "IB158",
+   "sources": [
+    "IB94",
+    "IB103",
+    "IB110",
+    "IB116",
+    "IB127",
+    "IB133",
+    "IB141",
+    "IB150",
+    "IB158"
+   ],
+   "fy_label": "FY25",
+   "eps_normalized": {
+    "2016": 0.423,
+    "2017": 0.458,
+    "2018": 0.455,
+    "2019": 0.52,
+    "2020": 0.536,
+    "2021": 0.567,
+    "2022": 0.637,
+    "2023": 0.697,
+    "2024": 0.59,
+    "2025": 0.845
+   },
+   "eps_published": {
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2024-02-26",
+    "2023": "2025-03-03",
+    "2024": "2026-03-02",
+    "2025": "2026-03-02"
+   },
+   "eps_source": {
+    "2016": "IB94",
+    "2017": "IB103",
+    "2018": "IB110",
+    "2019": "IB116",
+    "2020": "IB127",
+    "2021": "IB133",
+    "2022": "IB141",
+    "2023": "IB150",
+    "2024": "IB158",
+    "2025": "IB158"
+   },
+   "revenue_eur_b": {
+    "2016": 28.759148,
+    "2017": 31.263262,
+    "2018": 35.075873,
+    "2019": 36.438,
+    "2020": 33.145,
+    "2021": 39.114,
+    "2022": 53.949,
+    "2023": 49.335,
+    "2024": 42.988,
+    "2025": 44.076
+   },
+   "diluted_shares_m": {
+    "2016": 6625.942701,
+    "2017": 6680.254609,
+    "2018": 6739.846883,
+    "2019": 6674.166261,
+    "2020": 6634.667371,
+    "2021": 6645.896098,
+    "2022": 6657.792549,
+    "2023": 6632.13745,
+    "2024": 6626.984808,
+    "2025": 6733.657443
+   },
+   "shares_published": {
+    "2016": "2018-02-26",
+    "2017": "2019-02-25",
+    "2018": "2020-03-02",
+    "2019": "2021-03-01",
+    "2020": "2022-02-28",
+    "2021": "2023-03-01",
+    "2022": "2024-02-26",
+    "2023": "2025-03-03",
+    "2024": "2026-03-02",
+    "2025": "2026-03-02"
+   },
+   "net_profit_m": {
+    "2016": 2805.646,
+    "2017": 3057.005,
+    "2018": 3065.22,
+    "2019": 3472.0,
+    "2020": 3555.0,
+    "2021": 3765.0,
+    "2022": 4241.0,
+    "2023": 4621.0,
+    "2024": 3914.0,
+    "2025": 5691.0
+   },
+   "eps_basis": "IFRS earnings per share from continuing operations (basic), each year from the latest accounts that report it (from 2016, as the FY2017 and later accounts present the discontinued operations apart; the years to 2015 as first published, when the group reported none); the ten fiscal years to the latest one",
+   "prev_fy_op_margin": 22.13,
+   "check_pretax_margin": 18.37,
+   "tax_rate": 0.2064,
+   "prev_fy_sales_growth": 2.5,
+   "groups": [
+    [
+     "Iberdrola Group",
+     44.076,
+     2.5
     ]
    ]
   }
@@ -7122,6 +8287,1516 @@
    "ptm_bp": 52.4,
    "np_pct": 9.0,
    "next_print": "the FY2021 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-23",
+   "source": "IB125",
+   "release": "2022-02-23",
+   "release_time": "registered with the CNMV 2022-02-23 08:36 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2021 (twelve months)",
+    "source": "IB125",
+    "rev": [
+     39113.5,
+     33145.1
+    ],
+    "gm": [
+     17061.7,
+     16145.1
+    ],
+    "ebit": [
+     7342.8,
+     5564.3
+    ],
+    "pbt": [
+     6265.6,
+     5033.9
+    ],
+    "np": [
+     3884.8,
+     3610.7
+    ]
+   },
+   "derived": "Q4 2021 is FY2021 (twelve months) (IB125) less 9M 2021 (nine months) (IB119), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 11113.7,
+    "rev_prior_m": 8897.1,
+    "gm_m": 4475.8,
+    "gm_prior_m": 4303.8,
+    "ebit_m": 2561.7,
+    "ebit_prior_m": 1546.2,
+    "pbt_m": 2175.6,
+    "pbt_prior_m": 1191.3,
+    "np_m": 1476.6,
+    "np_prior_m": 929.7
+   },
+   "ytd_prev": {
+    "period": "9M 2021 (nine months)",
+    "source": "IB119",
+    "rev": [
+     27999.8,
+     24248.0
+    ],
+    "gm": [
+     12585.9,
+     11841.3
+    ],
+    "ebit": [
+     4781.1,
+     4018.1
+    ],
+    "pbt": [
+     4090.0,
+     3842.6
+    ],
+    "np": [
+     2408.2,
+     2681.0
+    ]
+   },
+   "sales_b": 11.1137,
+   "sales_pct": 24.9,
+   "gm_pct": 4.0,
+   "opm": 23.05,
+   "opm_bp": 567.1,
+   "ptm": 19.58,
+   "ptm_bp": 618.6,
+   "np_pct": 58.8,
+   "next_print": "the Q1 2022 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 0.584,
+    "revenue_eur_b": 39.1135,
+    "diluted_shares_m": 6366.088,
+    "sales_growth": 18.0,
+    "net_profit_m": 3884.8,
+    "normalization_note": "FY2021 EPS €0.584 from the Q4 2021 report (IB125), 'Beneficio por acción € 0,584 0,552 (6.366.088.000 acc. a 31/12/2021 y 6.350.061.000 acc. a 31/12/2021)': net profit over the year-end share count (6,366.088M), as the report prints it, until the FY2021 accounts' weighted-average figure from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-27",
+   "source": "IB128",
+   "release": "2022-04-27",
+   "release_time": "registered with the CNMV 2022-04-27 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2022 (three months)",
+    "source": "IB128",
+    "rev": [
+     12150.0,
+     10088.4
+    ],
+    "gm": [
+     4685.4,
+     4604.1
+    ],
+    "ebit": [
+     1747.1,
+     1712.7
+    ],
+    "pbt": [
+     1563.4,
+     1443.4
+    ],
+    "np": [
+     1058.3,
+     1025.2
+    ]
+   },
+   "derived": "Q1 2022 is the document's three months",
+   "raw": {
+    "rev_m": 12150.0,
+    "rev_prior_m": 10088.4,
+    "gm_m": 4685.4,
+    "gm_prior_m": 4604.1,
+    "ebit_m": 1747.1,
+    "ebit_prior_m": 1712.7,
+    "pbt_m": 1563.4,
+    "pbt_prior_m": 1443.4,
+    "np_m": 1058.3,
+    "np_prior_m": 1025.2
+   },
+   "sales_b": 12.15,
+   "sales_pct": 20.4,
+   "gm_pct": 1.8,
+   "opm": 14.38,
+   "opm_bp": -259.8,
+   "ptm": 12.87,
+   "ptm_bp": -144.0,
+   "np_pct": 3.2,
+   "next_print": "the H1 2022 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-27",
+   "source": "IB129",
+   "release": "2022-07-27",
+   "release_time": "registered with the CNMV 2022-07-27 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2022 (six months)",
+    "source": "IB129",
+    "rev": [
+     24430.0,
+     18752.2
+    ],
+    "gm": [
+     9868.8,
+     8506.0
+    ],
+    "ebit": [
+     3922.3,
+     3241.5
+    ],
+    "pbt": [
+     3167.4,
+     2768.0
+    ],
+    "np": [
+     2075.0,
+     1531.3
+    ]
+   },
+   "derived": "Q2 2022 is H1 2022 (six months) (IB129) less Q1 2022 (three months) (IB128), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 12280.0,
+    "rev_prior_m": 8663.8,
+    "gm_m": 5183.4,
+    "gm_prior_m": 3901.9,
+    "ebit_m": 2175.2,
+    "ebit_prior_m": 1528.8,
+    "pbt_m": 1604.0,
+    "pbt_prior_m": 1324.6,
+    "np_m": 1016.7,
+    "np_prior_m": 506.1
+   },
+   "ytd_prev": {
+    "period": "Q1 2022 (three months)",
+    "source": "IB128",
+    "rev": [
+     12150.0,
+     10088.4
+    ],
+    "gm": [
+     4685.4,
+     4604.1
+    ],
+    "ebit": [
+     1747.1,
+     1712.7
+    ],
+    "pbt": [
+     1563.4,
+     1443.4
+    ],
+    "np": [
+     1058.3,
+     1025.2
+    ]
+   },
+   "sales_b": 12.28,
+   "sales_pct": 41.7,
+   "gm_pct": 32.8,
+   "opm": 17.71,
+   "opm_bp": 6.8,
+   "ptm": 13.06,
+   "ptm_bp": -222.7,
+   "np_pct": 100.9,
+   "next_print": "the 9M 2022 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-26",
+   "source": "IB130",
+   "release": "2022-10-26",
+   "release_time": "registered with the CNMV 2022-10-26 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2022 (nine months)",
+    "source": "IB130",
+    "rev": [
+     37903.3,
+     27999.8
+    ],
+    "gm": [
+     14655.9,
+     12585.9
+    ],
+    "ebit": [
+     5663.4,
+     4781.1
+    ],
+    "pbt": [
+     4455.8,
+     4090.0
+    ],
+    "np": [
+     3103.6,
+     2408.2
+    ]
+   },
+   "derived": "Q3 2022 is 9M 2022 (nine months) (IB130) less H1 2022 (six months) (IB129), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 13473.3,
+    "rev_prior_m": 9247.6,
+    "gm_m": 4787.1,
+    "gm_prior_m": 4079.9,
+    "ebit_m": 1741.1,
+    "ebit_prior_m": 1539.6,
+    "pbt_m": 1288.4,
+    "pbt_prior_m": 1322.0,
+    "np_m": 1028.6,
+    "np_prior_m": 876.9
+   },
+   "ytd_prev": {
+    "period": "H1 2022 (six months)",
+    "source": "IB129",
+    "rev": [
+     24430.0,
+     18752.2
+    ],
+    "gm": [
+     9868.8,
+     8506.0
+    ],
+    "ebit": [
+     3922.3,
+     3241.5
+    ],
+    "pbt": [
+     3167.4,
+     2768.0
+    ],
+    "np": [
+     2075.0,
+     1531.3
+    ]
+   },
+   "sales_b": 13.4733,
+   "sales_pct": 45.7,
+   "gm_pct": 17.3,
+   "opm": 12.92,
+   "opm_bp": -372.6,
+   "ptm": 9.56,
+   "ptm_bp": -473.3,
+   "np_pct": 17.3,
+   "next_print": "the FY2022 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-22",
+   "source": "IB131",
+   "release": "2023-02-22",
+   "release_time": "registered with the CNMV 2023-02-22 08:14 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2022 (twelve months)",
+    "source": "IB131",
+    "rev": [
+     53949.4,
+     39113.5
+    ],
+    "gm": [
+     20199.4,
+     17061.7
+    ],
+    "ebit": [
+     7983.9,
+     7342.8
+    ],
+    "pbt": [
+     6220.9,
+     6265.6
+    ],
+    "np": [
+     4338.6,
+     3884.8
+    ]
+   },
+   "derived": "Q4 2022 is FY2022 (twelve months) (IB131) less 9M 2022 (nine months) (IB130), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 16046.1,
+    "rev_prior_m": 11113.7,
+    "gm_m": 5543.5,
+    "gm_prior_m": 4475.8,
+    "ebit_m": 2320.5,
+    "ebit_prior_m": 2561.7,
+    "pbt_m": 1765.1,
+    "pbt_prior_m": 2175.6,
+    "np_m": 1235.0,
+    "np_prior_m": 1476.6
+   },
+   "ytd_prev": {
+    "period": "9M 2022 (nine months)",
+    "source": "IB130",
+    "rev": [
+     37903.3,
+     27999.8
+    ],
+    "gm": [
+     14655.9,
+     12585.9
+    ],
+    "ebit": [
+     5663.4,
+     4781.1
+    ],
+    "pbt": [
+     4455.8,
+     4090.0
+    ],
+    "np": [
+     3103.6,
+     2408.2
+    ]
+   },
+   "sales_b": 16.0461,
+   "sales_pct": 44.4,
+   "gm_pct": 23.9,
+   "opm": 14.46,
+   "opm_bp": -858.8,
+   "ptm": 11.0,
+   "ptm_bp": -857.6,
+   "np_pct": -16.4,
+   "next_print": "the Q1 2023 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 0.652,
+    "revenue_eur_b": 53.9494,
+    "diluted_shares_m": 6362.094,
+    "sales_growth": 37.9,
+    "net_profit_m": 4338.6,
+    "normalization_note": "FY2022 EPS €0.652 from the Q4 2022 report (IB131), 'Beneficio por acción € 0,652 0,584 (6.362.094.000 acc. a 31/12/2022 y 6.366.088.000 acc. a 31/12/2021)': net profit over the year-end share count (6,362.094M), as the report prints it, until the FY2022 accounts' weighted-average figure from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-26",
+   "source": "IB134",
+   "release": "2023-04-26",
+   "release_time": "registered with the CNMV 2023-04-26 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2023 (three months)",
+    "source": "IB134",
+    "rev": [
+     15460.6,
+     12150.0
+    ],
+    "gm": [
+     6708.5,
+     4685.4
+    ],
+    "ebit": [
+     2738.0,
+     1747.1
+    ],
+    "pbt": [
+     2231.3,
+     1563.4
+    ],
+    "np": [
+     1485.4,
+     1058.3
+    ]
+   },
+   "derived": "Q1 2023 is the document's three months",
+   "raw": {
+    "rev_m": 15460.6,
+    "rev_prior_m": 12150.0,
+    "gm_m": 6708.5,
+    "gm_prior_m": 4685.4,
+    "ebit_m": 2738.0,
+    "ebit_prior_m": 1747.1,
+    "pbt_m": 2231.3,
+    "pbt_prior_m": 1563.4,
+    "np_m": 1485.4,
+    "np_prior_m": 1058.3
+   },
+   "sales_b": 15.4606,
+   "sales_pct": 27.2,
+   "gm_pct": 43.2,
+   "opm": 17.71,
+   "opm_bp": 333.0,
+   "ptm": 14.43,
+   "ptm_bp": 156.5,
+   "np_pct": 40.4,
+   "next_print": "the H1 2023 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-27",
+   "source": "IB135",
+   "release": "2023-07-27",
+   "release_time": "registered with the CNMV 2023-07-27 08:15 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2023 (six months)",
+    "source": "IB135",
+    "rev": [
+     26263.2,
+     24429.9
+    ],
+    "gm": [
+     12123.6,
+     9868.8
+    ],
+    "ebit": [
+     4911.0,
+     3922.3
+    ],
+    "pbt": [
+     3777.7,
+     3167.4
+    ],
+    "np": [
+     2520.7,
+     2075.0
+    ]
+   },
+   "derived": "Q2 2023 is H1 2023 (six months) (IB135) less Q1 2023 (three months) (IB134), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 10802.6,
+    "rev_prior_m": 12279.9,
+    "gm_m": 5415.1,
+    "gm_prior_m": 5183.4,
+    "ebit_m": 2173.0,
+    "ebit_prior_m": 2175.2,
+    "pbt_m": 1546.4,
+    "pbt_prior_m": 1604.0,
+    "np_m": 1035.3,
+    "np_prior_m": 1016.7
+   },
+   "ytd_prev": {
+    "period": "Q1 2023 (three months)",
+    "source": "IB134",
+    "rev": [
+     15460.6,
+     12150.0
+    ],
+    "gm": [
+     6708.5,
+     4685.4
+    ],
+    "ebit": [
+     2738.0,
+     1747.1
+    ],
+    "pbt": [
+     2231.3,
+     1563.4
+    ],
+    "np": [
+     1485.4,
+     1058.3
+    ]
+   },
+   "sales_b": 10.8026,
+   "sales_pct": -12.0,
+   "gm_pct": 4.5,
+   "opm": 20.12,
+   "opm_bp": 240.2,
+   "ptm": 14.32,
+   "ptm_bp": 125.3,
+   "np_pct": 1.8,
+   "next_print": "the 9M 2023 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-26",
+   "source": "IB137",
+   "release": "2023-10-26",
+   "release_time": "registered with the CNMV 2023-10-26 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2023 (nine months)",
+    "source": "IB137",
+    "rev": [
+     37193.0,
+     37903.3
+    ],
+    "gm": [
+     17199.7,
+     14655.9
+    ],
+    "ebit": [
+     6812.9,
+     5663.4
+    ],
+    "pbt": [
+     5359.6,
+     4455.8
+    ],
+    "np": [
+     3637.0,
+     3103.6
+    ]
+   },
+   "derived": "Q3 2023 is 9M 2023 (nine months) (IB137) less H1 2023 (six months) (IB135), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 10929.8,
+    "rev_prior_m": 13473.4,
+    "gm_m": 5076.1,
+    "gm_prior_m": 4787.1,
+    "ebit_m": 1901.9,
+    "ebit_prior_m": 1741.1,
+    "pbt_m": 1581.9,
+    "pbt_prior_m": 1288.4,
+    "np_m": 1116.3,
+    "np_prior_m": 1028.6
+   },
+   "ytd_prev": {
+    "period": "H1 2023 (six months)",
+    "source": "IB135",
+    "rev": [
+     26263.2,
+     24429.9
+    ],
+    "gm": [
+     12123.6,
+     9868.8
+    ],
+    "ebit": [
+     4911.0,
+     3922.3
+    ],
+    "pbt": [
+     3777.7,
+     3167.4
+    ],
+    "np": [
+     2520.7,
+     2075.0
+    ]
+   },
+   "sales_b": 10.9298,
+   "sales_pct": -18.9,
+   "gm_pct": 6.0,
+   "opm": 17.4,
+   "opm_bp": 447.9,
+   "ptm": 14.47,
+   "ptm_bp": 491.1,
+   "np_pct": 8.5,
+   "next_print": "the FY2023 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-22",
+   "source": "IB139",
+   "release": "2024-02-22",
+   "release_time": "registered with the CNMV 2024-02-22 08:15 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2023 (twelve months)",
+    "source": "IB139",
+    "rev": [
+     49334.9,
+     53949.4
+    ],
+    "gm": [
+     23301.5,
+     20199.4
+    ],
+    "ebit": [
+     8973.1,
+     7983.9
+    ],
+    "pbt": [
+     7004.2,
+     6220.9
+    ],
+    "np": [
+     4802.8,
+     4338.6
+    ]
+   },
+   "derived": "Q4 2023 is FY2023 (twelve months) (IB139) less 9M 2023 (nine months) (IB137), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 12141.9,
+    "rev_prior_m": 16046.1,
+    "gm_m": 6101.8,
+    "gm_prior_m": 5543.5,
+    "ebit_m": 2160.2,
+    "ebit_prior_m": 2320.5,
+    "pbt_m": 1644.6,
+    "pbt_prior_m": 1765.1,
+    "np_m": 1165.8,
+    "np_prior_m": 1235.0
+   },
+   "ytd_prev": {
+    "period": "9M 2023 (nine months)",
+    "source": "IB137",
+    "rev": [
+     37193.0,
+     37903.3
+    ],
+    "gm": [
+     17199.7,
+     14655.9
+    ],
+    "ebit": [
+     6812.9,
+     5663.4
+    ],
+    "pbt": [
+     5359.6,
+     4455.8
+    ],
+    "np": [
+     3637.0,
+     3103.6
+    ]
+   },
+   "sales_b": 12.1419,
+   "sales_pct": -24.3,
+   "gm_pct": 10.1,
+   "opm": 17.79,
+   "opm_bp": 333.0,
+   "ptm": 13.54,
+   "ptm_bp": 254.5,
+   "np_pct": -5.6,
+   "next_print": "the Q1 2024 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 0.719,
+    "revenue_eur_b": 49.3349,
+    "diluted_shares_m": 6350.278,
+    "sales_growth": -8.6,
+    "net_profit_m": 4802.8,
+    "normalization_note": "FY2023 EPS €0.719 from the Q4 2023 report (IB139), 'Beneficio por acción € 0,719 0,652 (6.350.278.000 acc. a 31/12/2023 y 6.362.094.000 acc. a 31/12/2022)': net profit over the year-end share count (6,350.278M), as the report prints it, until the FY2023 accounts' weighted-average figure from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-24",
+   "source": "IB142",
+   "release": "2024-04-24",
+   "release_time": "registered with the CNMV 2024-04-24 08:19 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2024 (three months)",
+    "source": "IB142",
+    "rev": [
+     12678.5,
+     15460.6
+    ],
+    "gm": [
+     6831.7,
+     6708.5
+    ],
+    "ebit": [
+     4500.6,
+     2738.0
+    ],
+    "pbt": [
+     3981.3,
+     2231.3
+    ],
+    "np": [
+     2759.7,
+     1485.4
+    ]
+   },
+   "derived": "Q1 2024 is the document's three months",
+   "raw": {
+    "rev_m": 12678.5,
+    "rev_prior_m": 15460.6,
+    "gm_m": 6831.7,
+    "gm_prior_m": 6708.5,
+    "ebit_m": 4500.6,
+    "ebit_prior_m": 2738.0,
+    "pbt_m": 3981.3,
+    "pbt_prior_m": 2231.3,
+    "np_m": 2759.7,
+    "np_prior_m": 1485.4
+   },
+   "sales_b": 12.6785,
+   "sales_pct": -18.0,
+   "gm_pct": 1.8,
+   "opm": 35.5,
+   "opm_bp": 1778.8,
+   "ptm": 31.4,
+   "ptm_bp": 1697.0,
+   "np_pct": 85.8,
+   "next_print": "the H1 2024 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-24",
+   "source": "IB144",
+   "release": "2024-07-24",
+   "release_time": "registered with the CNMV 2024-07-24 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2024 (six months)",
+    "source": "IB144",
+    "rev": [
+     22637.0,
+     26263.2
+    ],
+    "gm": [
+     12489.2,
+     12123.6
+    ],
+    "ebit": [
+     6859.2,
+     4911.0
+    ],
+    "pbt": [
+     6012.2,
+     3777.7
+    ],
+    "np": [
+     4133.9,
+     2520.7
+    ]
+   },
+   "derived": "Q2 2024 is H1 2024 (six months) (IB144) less Q1 2024 (three months) (IB142), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 9958.5,
+    "rev_prior_m": 10802.6,
+    "gm_m": 5657.5,
+    "gm_prior_m": 5415.1,
+    "ebit_m": 2358.6,
+    "ebit_prior_m": 2173.0,
+    "pbt_m": 2030.9,
+    "pbt_prior_m": 1546.4,
+    "np_m": 1374.2,
+    "np_prior_m": 1035.3
+   },
+   "ytd_prev": {
+    "period": "Q1 2024 (three months)",
+    "source": "IB142",
+    "rev": [
+     12678.5,
+     15460.6
+    ],
+    "gm": [
+     6831.7,
+     6708.5
+    ],
+    "ebit": [
+     4500.6,
+     2738.0
+    ],
+    "pbt": [
+     3981.3,
+     2231.3
+    ],
+    "np": [
+     2759.7,
+     1485.4
+    ]
+   },
+   "sales_b": 9.9585,
+   "sales_pct": -7.8,
+   "gm_pct": 4.5,
+   "opm": 23.68,
+   "opm_bp": 356.9,
+   "ptm": 20.39,
+   "ptm_bp": 607.9,
+   "np_pct": 32.7,
+   "next_print": "the 9M 2024 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-23",
+   "source": "IB146",
+   "release": "2024-10-23",
+   "release_time": "registered with the CNMV 2024-10-23 08:16 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2024 (nine months)",
+    "source": "IB146",
+    "rev": [
+     33116.8,
+     37193.0
+    ],
+    "gm": [
+     18045.3,
+     17199.7
+    ],
+    "ebit": [
+     9071.3,
+     6812.9
+    ],
+    "pbt": [
+     7899.5,
+     5359.6
+    ],
+    "np": [
+     5470.7,
+     3637.0
+    ]
+   },
+   "derived": "Q3 2024 is 9M 2024 (nine months) (IB146) less H1 2024 (six months) (IB144), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 10479.8,
+    "rev_prior_m": 10929.8,
+    "gm_m": 5556.1,
+    "gm_prior_m": 5076.1,
+    "ebit_m": 2212.1,
+    "ebit_prior_m": 1901.9,
+    "pbt_m": 1887.3,
+    "pbt_prior_m": 1581.9,
+    "np_m": 1336.8,
+    "np_prior_m": 1116.3
+   },
+   "ytd_prev": {
+    "period": "H1 2024 (six months)",
+    "source": "IB144",
+    "rev": [
+     22637.0,
+     26263.2
+    ],
+    "gm": [
+     12489.2,
+     12123.6
+    ],
+    "ebit": [
+     6859.2,
+     4911.0
+    ],
+    "pbt": [
+     6012.2,
+     3777.7
+    ],
+    "np": [
+     4133.9,
+     2520.7
+    ]
+   },
+   "sales_b": 10.4798,
+   "sales_pct": -4.1,
+   "gm_pct": 9.5,
+   "opm": 21.11,
+   "opm_bp": 370.7,
+   "ptm": 18.01,
+   "ptm_bp": 353.6,
+   "np_pct": 19.8,
+   "next_print": "the FY2024 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-27",
+   "source": "IB148",
+   "release": "2025-02-27",
+   "release_time": "registered with the CNMV 2025-02-27 08:17 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2024 (twelve months)",
+    "source": "IB148",
+    "rev": [
+     44739.3,
+     49334.9
+    ],
+    "gm": [
+     23876.1,
+     23301.5
+    ],
+    "ebit": [
+     9729.1,
+     8973.1
+    ],
+    "pbt": [
+     8098.1,
+     7004.2
+    ],
+    "np": [
+     5611.9,
+     4802.8
+    ]
+   },
+   "derived": "Q4 2024 is FY2024 (twelve months) (IB148) less 9M 2024 (nine months) (IB146), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 11622.5,
+    "rev_prior_m": 12141.9,
+    "gm_m": 5830.8,
+    "gm_prior_m": 6101.8,
+    "ebit_m": 657.8,
+    "ebit_prior_m": 2160.2,
+    "pbt_m": 198.6,
+    "pbt_prior_m": 1644.6,
+    "np_m": 141.2,
+    "np_prior_m": 1165.8
+   },
+   "ytd_prev": {
+    "period": "9M 2024 (nine months)",
+    "source": "IB146",
+    "rev": [
+     33116.8,
+     37193.0
+    ],
+    "gm": [
+     18045.3,
+     17199.7
+    ],
+    "ebit": [
+     9071.3,
+     6812.9
+    ],
+    "pbt": [
+     7899.5,
+     5359.6
+    ],
+    "np": [
+     5470.7,
+     3637.0
+    ]
+   },
+   "sales_b": 11.6225,
+   "sales_pct": -4.3,
+   "gm_pct": -4.4,
+   "opm": 5.66,
+   "opm_bp": -1213.2,
+   "ptm": 1.71,
+   "ptm_bp": -1183.6,
+   "np_pct": -87.9,
+   "next_print": "the Q1 2025 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 0.841,
+    "revenue_eur_b": 44.7393,
+    "diluted_shares_m": 6364.251,
+    "sales_growth": -9.3,
+    "net_profit_m": 5611.9,
+    "normalization_note": "FY2024 EPS €0.841 from the Q4 2024 report (IB148), 'Beneficio por acción € 0,841 0,719 (6.364.251.000 acc. a 31/12/2024 y 6.350.278.000 acc. a 31/12/2023)': net profit over the year-end share count (6,364.251M), as the report prints it, until the FY2024 accounts' weighted-average figure from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-30",
+   "source": "IB151",
+   "release": "2025-04-30",
+   "release_time": "registered with the CNMV 2025-04-30 08:15 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2025 (three months)",
+    "source": "IB151",
+    "rev": [
+     12864.7,
+     12678.5
+    ],
+    "gm": [
+     7201.7,
+     6831.7
+    ],
+    "ebit": [
+     3256.1,
+     4500.6
+    ],
+    "pbt": [
+     2783.9,
+     3981.3
+    ],
+    "np": [
+     2004.4,
+     2759.7
+    ]
+   },
+   "derived": "Q1 2025 is the document's three months",
+   "raw": {
+    "rev_m": 12864.7,
+    "rev_prior_m": 12678.5,
+    "gm_m": 7201.7,
+    "gm_prior_m": 6831.7,
+    "ebit_m": 3256.1,
+    "ebit_prior_m": 4500.6,
+    "pbt_m": 2783.9,
+    "pbt_prior_m": 3981.3,
+    "np_m": 2004.4,
+    "np_prior_m": 2759.7
+   },
+   "sales_b": 12.8647,
+   "sales_pct": 1.5,
+   "gm_pct": 5.4,
+   "opm": 25.31,
+   "opm_bp": -1018.8,
+   "ptm": 21.64,
+   "ptm_bp": -976.2,
+   "np_pct": -27.4,
+   "next_print": "the H1 2025 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-23",
+   "source": "IB152",
+   "release": "2025-07-23",
+   "release_time": "registered with the CNMV 2025-07-23 07:30 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2025 (six months)",
+    "source": "IB152",
+    "rev": [
+     22743.1,
+     22637.0
+    ],
+    "gm": [
+     12692.6,
+     12489.2
+    ],
+    "ebit": [
+     5466.7,
+     6859.2
+    ],
+    "pbt": [
+     4842.3,
+     6012.2
+    ],
+    "np": [
+     3562.2,
+     4133.9
+    ]
+   },
+   "derived": "Q2 2025 is H1 2025 (six months) (IB152) less Q1 2025 (three months) (IB151), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 9878.4,
+    "rev_prior_m": 9958.5,
+    "gm_m": 5490.9,
+    "gm_prior_m": 5657.5,
+    "ebit_m": 2210.6,
+    "ebit_prior_m": 2358.6,
+    "pbt_m": 2058.4,
+    "pbt_prior_m": 2030.9,
+    "np_m": 1557.8,
+    "np_prior_m": 1374.2
+   },
+   "ytd_prev": {
+    "period": "Q1 2025 (three months)",
+    "source": "IB151",
+    "rev": [
+     12864.7,
+     12678.5
+    ],
+    "gm": [
+     7201.7,
+     6831.7
+    ],
+    "ebit": [
+     3256.1,
+     4500.6
+    ],
+    "pbt": [
+     2783.9,
+     3981.3
+    ],
+    "np": [
+     2004.4,
+     2759.7
+    ]
+   },
+   "sales_b": 9.8784,
+   "sales_pct": -0.8,
+   "gm_pct": -2.9,
+   "opm": 22.38,
+   "opm_bp": -130.6,
+   "ptm": 20.84,
+   "ptm_bp": 44.4,
+   "np_pct": 13.4,
+   "next_print": "the 9M 2025 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-28",
+   "source": "IB154",
+   "release": "2025-10-28",
+   "release_time": "registered with the CNMV 2025-10-28 08:21 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2025 (nine months)",
+    "source": "IB154",
+    "rev": [
+     33863.2,
+     33116.8
+    ],
+    "gm": [
+     18406.6,
+     18045.3
+    ],
+    "ebit": [
+     8166.5,
+     9071.3
+    ],
+    "pbt": [
+     6974.7,
+     7899.5
+    ],
+    "np": [
+     5307.0,
+     5470.7
+    ]
+   },
+   "derived": "Q3 2025 is 9M 2025 (nine months) (IB154) less H1 2025 (six months) (IB152), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 11120.1,
+    "rev_prior_m": 10479.8,
+    "gm_m": 5714.0,
+    "gm_prior_m": 5556.1,
+    "ebit_m": 2699.8,
+    "ebit_prior_m": 2212.1,
+    "pbt_m": 2132.4,
+    "pbt_prior_m": 1887.3,
+    "np_m": 1744.8,
+    "np_prior_m": 1336.8
+   },
+   "ytd_prev": {
+    "period": "H1 2025 (six months)",
+    "source": "IB152",
+    "rev": [
+     22743.1,
+     22637.0
+    ],
+    "gm": [
+     12692.6,
+     12489.2
+    ],
+    "ebit": [
+     5466.7,
+     6859.2
+    ],
+    "pbt": [
+     4842.3,
+     6012.2
+    ],
+    "np": [
+     3562.2,
+     4133.9
+    ]
+   },
+   "sales_b": 11.1201,
+   "sales_pct": 6.1,
+   "gm_pct": 2.8,
+   "opm": 24.28,
+   "opm_bp": 317.0,
+   "ptm": 19.18,
+   "ptm_bp": 116.7,
+   "np_pct": 30.5,
+   "next_print": "the FY2025 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-25",
+   "source": "IB156",
+   "release": "2026-02-25",
+   "release_time": "registered with the CNMV 2026-02-25 08:15 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "FY2025 (twelve months)",
+    "source": "IB156",
+    "rev": [
+     45546.8,
+     44739.3
+    ],
+    "gm": [
+     24828.7,
+     23876.1
+    ],
+    "ebit": [
+     10276.4,
+     9729.1
+    ],
+    "pbt": [
+     8491.9,
+     8098.1
+    ],
+    "np": [
+     6285.0,
+     5611.9
+    ]
+   },
+   "derived": "Q4 2025 is FY2025 (twelve months) (IB156) less 9M 2025 (nine months) (IB154), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 11683.6,
+    "rev_prior_m": 11622.5,
+    "gm_m": 6422.1,
+    "gm_prior_m": 5830.8,
+    "ebit_m": 2109.9,
+    "ebit_prior_m": 657.8,
+    "pbt_m": 1517.2,
+    "pbt_prior_m": 198.6,
+    "np_m": 978.0,
+    "np_prior_m": 141.2
+   },
+   "ytd_prev": {
+    "period": "9M 2025 (nine months)",
+    "source": "IB154",
+    "rev": [
+     33863.2,
+     33116.8
+    ],
+    "gm": [
+     18406.6,
+     18045.3
+    ],
+    "ebit": [
+     8166.5,
+     9071.3
+    ],
+    "pbt": [
+     6974.7,
+     7899.5
+    ],
+    "np": [
+     5307.0,
+     5470.7
+    ]
+   },
+   "sales_b": 11.6836,
+   "sales_pct": 0.5,
+   "gm_pct": 10.1,
+   "opm": 18.06,
+   "opm_bp": 1239.9,
+   "ptm": 12.99,
+   "ptm_bp": 1127.7,
+   "np_pct": 592.6,
+   "next_print": "the Q1 2026 results (three months) (its date is announced by a relevant-fact notice nearer the time)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 0.925,
+    "revenue_eur_b": 45.5468,
+    "diluted_shares_m": 6681.227377,
+    "sales_growth": 1.8,
+    "net_profit_m": 6285.0,
+    "normalization_note": "FY2025 EPS €0.925 from the Q4 2025 report (IB156), 'Beneficio por acción € 0,925 0,841 (6.681.227.377 acc. a 31.12.2025 y 6.364.251.000 acc. a 31.12.2024)': net profit over the year-end share count (6,681.227M), as the report prints it, until the FY2025 accounts' weighted-average figure from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-29",
+   "source": "IB159",
+   "release": "2026-04-29",
+   "release_time": "registered with the CNMV 2026-04-29 08:15 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "Q1 2026 (three months)",
+    "source": "IB159",
+    "rev": [
+     12017.6,
+     12582.9
+    ],
+    "gm": [
+     6429.3,
+     7022.0
+    ],
+    "ebit": [
+     2591.4,
+     3145.2
+    ],
+    "pbt": [
+     2126.6,
+     2677.9
+    ],
+    "np": [
+     1711.3,
+     2004.3
+    ]
+   },
+   "derived": "Q1 2026 is the document's three months",
+   "raw": {
+    "rev_m": 12017.6,
+    "rev_prior_m": 12582.9,
+    "gm_m": 6429.3,
+    "gm_prior_m": 7022.0,
+    "ebit_m": 2591.4,
+    "ebit_prior_m": 3145.2,
+    "pbt_m": 2126.6,
+    "pbt_prior_m": 2677.9,
+    "np_m": 1711.3,
+    "np_prior_m": 2004.3
+   },
+   "sales_b": 12.0176,
+   "sales_pct": -4.5,
+   "gm_pct": -8.4,
+   "opm": 21.56,
+   "opm_bp": -343.2,
+   "ptm": 17.7,
+   "ptm_bp": -358.6,
+   "np_pct": -14.6,
+   "next_print": "the H1 2026 results (six months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-22",
+   "source": "IB161",
+   "release": "2026-07-22",
+   "release_time": "registered with the CNMV 2026-07-22 08:17 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "H1 2026 (six months)",
+    "source": "IB161",
+    "rev": [
+     22469.1,
+     22100.5
+    ],
+    "gm": [
+     12256.7,
+     12352.9
+    ],
+    "ebit": [
+     5225.6,
+     5261.0
+    ],
+    "pbt": [
+     4167.3,
+     4704.3
+    ],
+    "np": [
+     4336.4,
+     3562.2
+    ]
+   },
+   "derived": "Q2 2026 is H1 2026 (six months) (IB161) less Q1 2026 (three months) (IB159), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 10451.5,
+    "rev_prior_m": 9517.6,
+    "gm_m": 5827.4,
+    "gm_prior_m": 5330.9,
+    "ebit_m": 2634.2,
+    "ebit_prior_m": 2115.8,
+    "pbt_m": 2040.7,
+    "pbt_prior_m": 2026.4,
+    "np_m": 2625.1,
+    "np_prior_m": 1557.9
+   },
+   "ytd_prev": {
+    "period": "Q1 2026 (three months)",
+    "source": "IB159",
+    "rev": [
+     12017.6,
+     12582.9
+    ],
+    "gm": [
+     6429.3,
+     7022.0
+    ],
+    "ebit": [
+     2591.4,
+     3145.2
+    ],
+    "pbt": [
+     2126.6,
+     2677.9
+    ],
+    "np": [
+     1711.3,
+     2004.3
+    ]
+   },
+   "sales_b": 10.4515,
+   "sales_pct": 9.8,
+   "gm_pct": 9.3,
+   "opm": 25.2,
+   "opm_bp": 297.4,
+   "ptm": 19.53,
+   "ptm_bp": -176.6,
+   "np_pct": 68.5,
+   "next_print": "the 9M 2026 results (nine months) (its date is announced by a relevant-fact notice nearer the time)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-21",
+   "source": "IB163",
+   "release": "2026-10-21",
+   "release_time": "registered with the CNMV 2026-10-21 08:19 (Madrid), before the 09:00 open",
+   "ytd": {
+    "period": "9M 2026 (nine months)",
+    "source": "IB163",
+    "rev": [
+     34405.0,
+     32400.5
+    ],
+    "gm": [
+     18031.3,
+     17823.9
+    ],
+    "ebit": [
+     7645.1,
+     7783.1
+    ],
+    "pbt": [
+     6022.5,
+     6685.8
+    ],
+    "np": [
+     5816.1,
+     5307.0
+    ]
+   },
+   "derived": "Q3 2026 is 9M 2026 (nine months) (IB163) less H1 2026 (six months) (IB161), each column as its own document prints it (Iberdrola reports cumulative periods)",
+   "raw": {
+    "rev_m": 11935.9,
+    "rev_prior_m": 10300.0,
+    "gm_m": 5774.6,
+    "gm_prior_m": 5471.0,
+    "ebit_m": 2419.5,
+    "ebit_prior_m": 2522.1,
+    "pbt_m": 1855.2,
+    "pbt_prior_m": 1981.5,
+    "np_m": 1479.7,
+    "np_prior_m": 1744.8
+   },
+   "ytd_prev": {
+    "period": "H1 2026 (six months)",
+    "source": "IB161",
+    "rev": [
+     22469.1,
+     22100.5
+    ],
+    "gm": [
+     12256.7,
+     12352.9
+    ],
+    "ebit": [
+     5225.6,
+     5261.0
+    ],
+    "pbt": [
+     4167.3,
+     4704.3
+    ],
+    "np": [
+     4336.4,
+     3562.2
+    ]
+   },
+   "sales_b": 11.9359,
+   "sales_pct": 15.9,
+   "gm_pct": 5.5,
+   "opm": 20.27,
+   "opm_bp": -421.6,
+   "ptm": 15.54,
+   "ptm_bp": -369.5,
+   "np_pct": -15.2,
+   "next_print": "the FY2026 results (twelve months) (its date is announced by a relevant-fact notice nearer the time)"
   }
  ],
  "eps_guides": [
@@ -7218,6 +9893,142 @@
    "shares_source": "IB114",
    "quote": "Beneficio Neto esperado de 3.700-3.800 M EUR en 2021",
    "note": "the 2021 net profit expected, a range in euros: its midpoint over the 6,350.061M year-end shares of the Q4 2020 report (IB114), the latest print that day"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-23",
+   "source": "IB126",
+   "doc": "FY2021 results presentation",
+   "kind": "np_range",
+   "low_m": 4000.0,
+   "high_m": 4200.0,
+   "shares_m": 6366.088,
+   "shares_source": "IB125",
+   "quote": "PERMITEN REAFIRMAR PERSPECTIVAS DE BENEFICIO NETO PARA 2022 DE 4.000 – 4.200 M EUR",
+   "note": "the 2022 net profit outlook reaffirmed, a range in euros: its midpoint over the 6,366.088M year-end shares of the Q4 2021 report (IB125), the latest print that day"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-22",
+   "source": "IB132",
+   "doc": "FY2022 results presentation",
+   "kind": "no_field",
+   "quote": "EL BENEFICIO NETO 2023 CRECE “MID SINGLE-DIGIT”; CRECIMIENTO DEL 8% - 10% EXCLUYENDO LA TASA SOBRE INGRESOS EN ESPAÑA",
+   "note": "'mid single-digit' is words; the 8%-10% leaves out the levy on revenues in Spain ('~200 M EUR de contribución fiscal sobre ingresos (1,2% ventas en España)'), charged in each year it is in force, so a figure without it removes a recurring cost (no field)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-27",
+   "source": "IB136",
+   "doc": "H1 2023 presentation",
+   "kind": "no_field",
+   "quote": "Aumento en la previsión de Beneficio Neto 2023 a “High Single Digit”",
+   "note": "words: no field"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-26",
+   "source": "IB138",
+   "doc": "9M 2023 presentation",
+   "kind": "no_field",
+   "quote": "PREVISIÓN DE 2023 A CRECIMIENTO DE DOBLE DÍGITO",
+   "note": "words: no field"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-22",
+   "source": "IB140",
+   "doc": "FY2023 results presentation",
+   "kind": "np_growth_range",
+   "low_pct": 5.0,
+   "high_pct": 7.0,
+   "base_np_m": 4802.8,
+   "base_source": "IB139",
+   "shares_m": 6350.278,
+   "shares_source": "IB139",
+   "quote": "Perspectivas 2024: CRECIMIENTO DEL 5-7% EN EL BENEFICIO NETO",
+   "note": "the 2024 net profit growth range, on the reported 2023 net profit (€4,802.8M, IB139): its midpoint over the 6,350.278M year-end shares of the Q4 2023 report (IB139), the latest print that day"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-24",
+   "source": "IB143",
+   "doc": "Q1 2024 presentation",
+   "kind": "no_field",
+   "quote": "MEJORANDO NUESTRA PREVISIÓN DE BENEFICIO NETO PARA 2024 a crecimiento “HIGH SINGLE DIGIT” (sin incluir plusvalías por rotación de activos)",
+   "note": "words, which revise the 5-7% range and end it (the 2016 encoding); the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-24",
+   "source": "IB145",
+   "doc": "H1 2024 presentation",
+   "kind": "no_field",
+   "quote": "INCREMENTO DE LAS PREVISIONES PARA 2024 A “CRECIMIENTO A DOBLE DÍGITO” (excluyendo plusvalías por rotación de activos)",
+   "note": "words; the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-23",
+   "source": "IB147",
+   "doc": "9M 2024 presentation",
+   "kind": "no_field",
+   "quote": "Excluyendo plusvalías por rotación de activos, Previsión de Beneficio Neto a 2024 de ~5.500 M Eur",
+   "note": "the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-27",
+   "source": "IB149",
+   "doc": "FY2024 results presentation",
+   "kind": "no_field",
+   "quote": "PERSPECTIVAS Bº NETO 2025: CRECIMIENTO “MID TO HIGH SINGLE DIGIT” excluyendo plusvalías por rotación de activos",
+   "note": "words; the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-23",
+   "source": "IB153",
+   "doc": "H1 2025 presentation",
+   "kind": "no_field",
+   "quote": "reafirmando el guidance de Beneficio Neto para 2025 de “Double Digit Growth”",
+   "note": "words: no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-28",
+   "source": "IB155",
+   "doc": "9M 2025 presentation",
+   "kind": "no_field",
+   "quote": "Mejorando perspectivas para 2025 a “Crecimiento a Doble Dígito”: >6.200 M Eur de Beneficio Neto Ajustado (+ “Capital allowances” R. Unido)",
+   "note": "the adjusted net profit leaves out the asset-rotation gains and, from the Capital Markets Day 2025, the UK 'capital allowances', which recur, and the figure is a one-sided bound: no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-25",
+   "source": "IB157",
+   "doc": "FY2025 results presentation",
+   "kind": "no_field",
+   "quote": "Beneficio neto ajustado 2026 (Guidance): >6.600 M EUR",
+   "note": "the adjusted net profit leaves out the asset-rotation gains and, from the Capital Markets Day 2025, the UK 'capital allowances', which recur, and the figure is a one-sided bound: no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-29",
+   "source": "IB160",
+   "doc": "Q1 2026 presentation",
+   "kind": "no_field",
+   "quote": "mejora del guidance a crecimiento >8% en el Beneficio Neto Ajustado",
+   "note": "the adjusted net profit leaves out the asset-rotation gains and, from the Capital Markets Day 2025, the UK 'capital allowances', which recur, and the figure is a one-sided bound: no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-21",
+   "source": "IB164",
+   "doc": "9M 2026 presentation",
+   "kind": "no_field",
+   "quote": "Mejora del Guidance para 2026: crecimiento del Beneficio Neto Ajustado >10%",
+   "note": "the adjusted net profit leaves out the asset-rotation gains and, from the Capital Markets Day 2025, the UK 'capital allowances', which recur, and the figure is a one-sided bound: no field"
   }
  ],
  "multi_year_targets": [
@@ -7274,6 +10085,24 @@
    "source": "IB124",
    "quote": "Perspectivas 2020-2025: Beneficio Neto 2022e 4.000 – 4.200 M Eur (incluye la estimación de Iberdrola para PNM Resources)",
    "note": "the Perspectivas 2020-2025's net profit estimate for the plan's third year, with the pending PNM Resources merger (multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2022-11-09",
+   "source": "IB165",
+   "quote": "Perspectivas 2023-2025: BENEFICIO NETO DE 5.200–5.400 M EUR EN 2025, CRECIENDO 8%-10% ANUAL",
+   "note": "the Perspectivas 2023-2025's net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2024-03-21",
+   "source": "IB166",
+   "quote": "Capital Markets Day 2024: Beneficio Neto de 5.600-5.800 M Eur en 2026 (crecimiento “mid to high single digit”)",
+   "note": "the Capital Markets Day 2024's net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"
+  },
+  {
+   "published": "2025-09-24",
+   "source": "IB167",
+   "quote": "Actualización del Plan Estratégico: Beneficio neto ajustado hasta alcanzar ~7.600 M Eur en 2028",
+   "note": "the Capital Markets Day 2025's adjusted net profit target for the plan's last year (multi-year): display only (the ACN and MA rule)"
   }
  ],
  "guides": [],
@@ -7375,6 +10204,41 @@
    "published": "2021-02-24",
    "source": "IB115",
    "note": "2020: 'Remuneración Total al Accionista 2020 0,42 EUR/acción' (0,168 paid in February 2021, plus a proposed complementary 0,252 payable in July 2021)"
+  },
+  {
+   "year": 2021,
+   "annual": 0.44,
+   "published": "2022-02-23",
+   "source": "IB126",
+   "note": "2021: 'Remuneración total del accionista en 2021 0,440 EUR/acción' (0,170 paid on 1 February 2022, plus a proposed complementary 0,270 payable in July 2022)"
+  },
+  {
+   "year": 2022,
+   "annual": 0.49,
+   "published": "2023-02-22",
+   "source": "IB132",
+   "note": "2022: 'Remuneración total al accionista 2022 0,49 EUR/acción' (0,18 paid on 31 January 2023, plus a proposed complementary 0,31 payable in July 2023)"
+  },
+  {
+   "year": 2023,
+   "annual": 0.55,
+   "published": "2024-02-22",
+   "source": "IB140",
+   "note": "2023: a proposed 'aumento del 10,8% en el dividendo de 2023 hasta 0,55 Eur/acción' (interim and complementary)"
+  },
+  {
+   "year": 2024,
+   "annual": 0.635,
+   "published": "2025-02-27",
+   "source": "IB149",
+   "note": "2024: 'aumentando el dividendo total en 2024 un 15% hasta los 0,635 Eur/acción' (interim and a proposed complementary 0,404)"
+  },
+  {
+   "year": 2025,
+   "annual": 0.68,
+   "published": "2026-02-25",
+   "source": "IB157",
+   "note": "2025: 'un dividendo total 2025 de 0,680 EUR/acción' (interim and a proposed complementary 0,427)"
   }
  ],
  "splits": [
@@ -7428,6 +10292,41 @@
    "published": "2020-10-21",
    "source": "IB123",
    "note": "Avangrid, Inc. (81.5% held by Iberdrola) has agreed to merge with PNM Resources, Inc. (NYSE), subject to its conditions and regulatory approvals: text, in no figure until it closes"
+  },
+  {
+   "published": "2023-04-05",
+   "source": "IB175",
+   "note": "the agreed sale of generation assets in Mexico with 'una capacidad instalada total de 8.539 MW' (combined-cycle gas plants and a wind farm) to a trust managed by Mexico Infrastructure Partners is subject to its conditions: text until it closes"
+  },
+  {
+   "published": "2024-05-20",
+   "source": "IB177",
+   "note": "Iberdrola's merger agreement to acquire every Avangrid share it does not own (US$35.75 a share in cash) is subject to its conditions: text until it closes"
+  },
+  {
+   "published": "2024-08-02",
+   "source": "IB178",
+   "note": "the agreed acquisition of about 88% of Electricity North West, a UK electricity distributor, is subject to its conditions: text until it closes"
+  },
+  {
+   "published": "2025-08-01",
+   "source": "IB180",
+   "note": "the agreed sale of Iberdrola México S.A. de C.V. to COX ABG Group is subject to its conditions: text until it closes"
+  },
+  {
+   "published": "2025-09-11",
+   "source": "IB181",
+   "note": "the agreed purchase of Previ's 30.29% of Neoenergia (the group to hold 83.8%) is subject to its conditions: text until it closes"
+  },
+  {
+   "published": "2025-11-24",
+   "source": "IB182",
+   "note": "the tender offer for the Neoenergia shares the group does not control (about 16.2%), to delist them, is pending: text until it settles"
+  },
+  {
+   "published": "2026-07-22",
+   "source": "IB185",
+   "note": "the agreed acquisition of an indirect 80% of Caruna Oy and Caruna Espoo Oy, the main electricity distribution operator in Finland, is subject to its conditions: text until it closes"
   }
  ],
  "deal_closings": [
@@ -7460,6 +10359,50 @@
    "source": "IB122",
    "deal": "IB121",
    "note": "Iberdrola Renewables Australia took control of Infigen ('se consuma la toma de control ... y su incorporación al grupo', 2020-08-21): in the group's figures as published from then"
+  },
+  {
+   "published": "2024-02-27",
+   "source": "IB176",
+   "deal": "IB175",
+   "note": "the sale of the 8,539 MW of generation assets in Mexico closed on 26 February 2024: in the group's figures as published from then"
+  },
+  {
+   "published": "2025-02-27",
+   "source": "IB148",
+   "deal": "IB177",
+   "note": "the FY2024 report states the Avangrid merger completed, Iberdrola 'titular del 100 % del capital social de Avangrid': in the group's figures as published"
+  },
+  {
+   "published": "2024-10-23",
+   "source": "IB179",
+   "deal": "IB178",
+   "note": "the acquisition of 88% of Electricity North West closed on 22 October 2024: in the group's figures as published from then"
+  },
+  {
+   "published": "2025-11-24",
+   "source": "IB182",
+   "deal": "IB181",
+   "note": "the purchase of Previ's 30.29% of Neoenergia was 'consumada el 31 de octubre de 2025': in the group's figures as published"
+  },
+  {
+   "published": "2026-04-29",
+   "source": "IB159",
+   "deal": "IB182",
+   "note": "the Neoenergia tender offer settled on 24 April 2026 with 98% acceptance (the Q1 2026 report): in the group's figures as published"
+  },
+  {
+   "published": "2026-04-27",
+   "source": "IB184",
+   "deal": "IB180",
+   "note": "the sale of Iberdrola México S.A. de C.V. was completed on 24 April 2026 (from the Q1 2026 report a discontinued operation, the year-ago figures restated): in the group's figures as published"
+  }
+ ],
+ "deal_terminations": [
+  {
+   "published": "2024-01-02",
+   "source": "IB174",
+   "deal": "IB123",
+   "note": "Avangrid terminated its merger agreement with PNM Resources on 2 January 2024, the conditions not having been met in time: the deal ends, in no figure"
   }
  ],
  "capital_notes": [
@@ -7522,6 +10465,36 @@
    "published": "2021-05-12",
    "source": "IB120",
    "note": "a buyback programme of up to 0.234% of the share capital for its redemption, a capital reduction (2021)"
+  },
+  {
+   "published": "2022-05-11",
+   "source": "IB168",
+   "note": "a buyback programme of up to 0.233% of the share capital for its redemption, a capital reduction (2022)"
+  },
+  {
+   "published": "2023-04-28",
+   "source": "IB169",
+   "note": "a buyback programme of up to 0.652% of the share capital for its redemption, a capital reduction (2023)"
+  },
+  {
+   "published": "2024-04-24",
+   "source": "IB170",
+   "note": "a buyback programme of up to 0.386% of the share capital for its redemption, a capital reduction (2024)"
+  },
+  {
+   "published": "2025-06-02",
+   "source": "IB171",
+   "note": "a buyback programme of up to 0.066% of the share capital for its redemption, a capital reduction (2025)"
+  },
+  {
+   "published": "2026-05-29",
+   "source": "IB172",
+   "note": "a buyback programme of up to 0.081% of the share capital for its redemption, a capital reduction (2026)"
+  },
+  {
+   "published": "2025-07-23",
+   "source": "IB173",
+   "note": "a share issue of €5,016.6M by accelerated placement at €15.15 a new share, 'con exclusión del derecho de suscripción preferente' (July 2025; no rights, so no price factor)"
   }
  ],
  "theme_reads": [
@@ -7746,6 +10719,240 @@
    "published": "2021-03-01",
    "source": "IB116",
    "reading": "out of scope: no payments, banking or exchange business; the FY2020 accounts contain no crypto words, their one 'blockchain' a technology the group adopts ('introduciendo nuevas tecnologías como blockchain , big data , internet de las cosas')"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2021 accounts' 'Cloud' and 'nube' words are 'Flying Cloud Power Partners, LLC', a US wind company of the group, and 'adoptando tecnologías como inteligencia artificial (IA), internet de las cosas (IoT), la nube y Blockchain'"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2021 accounts contain no e-commerce but a director's former advisory board seat ('Mercado Eletrônico, compañía dedicada al comercio electrónico B2B')"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: an electricity utility, no television business; the FY2021 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2021 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural y otros combustibles) y derechos de emisión, cuyo precio está sometido'); 'Las últimas centrales de carbón fueron cerradas en el ejercicio 2020'"
+  },
+  {
+   "theme": "EV",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2021 accounts: 'Programa de infraestructura de recarga de vehículo eléctrico de UI'"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: no payments, banking or exchange business; the FY2021 accounts contain no crypto words, their 'blockchain' a technology the group adopts ('adoptando tecnologías como inteligencia artificial (IA), internet de las cosas (IoT), la nube y Blockchain')"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2022-02-28",
+   "source": "IB127",
+   "reading": "out of scope: an electricity utility sells no software seats, IT services, BPO hours or information products; the FY2021 accounts name artificial intelligence as a technology the group adopts and data centres as demand for its electricity ('adoptando tecnologías como inteligencia artificial (IA), internet de las cosas (IoT), la nube y Blockchain')"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2022 accounts' 'Cloud' and 'nube' words are 'Flying Cloud Power Partners, LLC', a US wind company of the group, and 'plataforma “en la nube” de gestión y visualización'"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2022 accounts contain no e-commerce but a director's former advisory board seat ('compañía dedicada al comercio electrónico B2B')"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: an electricity utility, no television business; the FY2022 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2022 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural y otros combustibles) y derechos de emisión, cuyo precio está sometido')"
+  },
+  {
+   "theme": "EV",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2022 accounts: 'Servicios de Recarga Vehículo Eléctrico (VE)'"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: no payments, banking or exchange business; the FY2022 accounts contain no crypto words, their 'blockchain' a technology the group adopts ('introduciendo nuevas tecnologías como blockchain, big data, internet de las cosas, realidad virtual, inteligencia artificial')"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: an electricity utility sells no software seats, IT services, BPO hours or information products; the FY2022 accounts name artificial intelligence as a technology the group adopts and data centres as demand for its electricity ('descarbonización de sectores como los centros de datos')"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2023-03-01",
+   "source": "IB133",
+   "reading": "out of scope: an electricity utility sells no snacks, beverages or medical devices; the FY2022 accounts name no GLP-1 drug or obesity (their 'GLP' is liquefied petroleum gas, 'En el sector de carburantes GLP Repsol y')"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2023 accounts' 'Cloud' and 'nube' words are 'Flying Cloud Power Partners, LLC', a US wind company of the group, and 'desarrollando el producto Solar Cloud'"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2023 accounts contain no e-commerce and no 'comercio electrónico'"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: an electricity utility, no television business; the FY2023 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2023 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural y otros combustibles) y derechos de emisión, cuyo precio está sometido')"
+  },
+  {
+   "theme": "EV",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2023 accounts: 'optimiza la carga del vehículo eléctrico'"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: no payments, banking or exchange business; the FY2023 accounts contain no crypto words, their 'blockchain' a technology the group adopts ('introduciendo nuevas tecnologías como blockchain, big data, internet de las cosas, realidad virtual, inteligencia artificial')"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: an electricity utility sells no software seats, IT services, BPO hours or information products; the FY2023 accounts name artificial intelligence as a technology the group adopts and data centres as demand for its electricity ('El uso de la inteligencia artificial generativa en IBERDROLA requiere por tanto de gobierno, supervisión y análisis')"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2024-02-26",
+   "source": "IB141",
+   "reading": "out of scope: an electricity utility sells no snacks, beverages or medical devices; the FY2023 accounts name no GLP-1 drug or obesity"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2024 accounts' 'Cloud' and 'nube' words are 'Flying Cloud Power Partners, LLC', a US wind company of the group, and 'Servicios de computación en la nube y de centros de datos'"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2024 accounts contain no e-commerce and no 'comercio electrónico'"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: an electricity utility, no television business; the FY2024 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2024 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural y otros combustibles) y derechos de emisión, cuyo precio está sometido')"
+  },
+  {
+   "theme": "EV",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2024 accounts: 'nuevos usos: vehículo eléctrico, bomba de calor y centros de datos'"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: no payments, banking or exchange business; the FY2024 accounts contain no crypto words, their 'blockchain' a technology the group adopts ('introduciendo nuevas tecnologías como blockchain, big data, internet de las cosas, realidad virtual, inteligencia artificial')"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: an electricity utility sells no software seats, IT services, BPO hours or information products; the FY2024 accounts name artificial intelligence as a technology the group adopts and data centres as demand for its electricity ('facilitado por la adopción acelerada de tecnologías Cloud y del uso de IA Generativa')"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2025-03-03",
+   "source": "IB150",
+   "reading": "out of scope: an electricity utility sells no snacks, beverages or medical devices; the FY2024 accounts name no GLP-1 drug or obesity"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: an electricity utility, no data-center outsourcing; the FY2025 accounts' 'Cloud' and 'nube' words are 'Flying Cloud Power Partners, LLC', a US wind company of the group, and 'análisis del efecto bloqueo mediante computación en la nube'"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: an electricity utility, no physical retail; the FY2025 accounts contain no e-commerce and no 'comercio electrónico'"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: an electricity utility, no television business; the FY2025 accounts contain no 'streaming' or 'televisión'"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: Iberdrola holds no oil, gas or coal reserves and no refinery; the FY2025 accounts name gas and other fuels among the commodities it buys ('materias primas (gas natural y otros combustibles) y derechos de emisión, cuyo precio está sometido')"
+  },
+  {
+   "theme": "EV",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: battery-electric vehicles are load for an electricity utility and a charging business of its own, not a displaced powertrain, parts or fuel-retail business; the FY2025 accounts: 'Smart Mobility: solución para recarga de vehículo eléctrico con energía 100 % renovable'"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: no payments, banking or exchange business; the FY2025 accounts contain no crypto words, their 'blockchain' a technology the group adopts ('plataforma basada en tecnología blockchain para la comercialización de certificados de generación renovable')"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: an electricity utility sells no software seats, IT services, BPO hours or information products; the FY2025 accounts name artificial intelligence as a technology the group adopts and data centres as demand for its electricity ('el incremento en la demanda debido al avance de los centros de datos')"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2026-03-02",
+   "source": "IB158",
+   "reading": "out of scope: an electricity utility sells no snacks, beverages or medical devices; the FY2025 accounts name no GLP-1 drug or obesity"
   }
  ],
  "rule_t": {
@@ -7922,5 +11129,10 @@
   }
  },
  "kind_reading": "no Iberdrola document read for these dates calls its business cyclical (the presentations, reports and accounts contain no 'cíclico'); the MU, MMM and AXP rule: a kind from the company's own words",
- "business_quote": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas"
+ "business_quote": "Iberdrola: networks, generation and renewables in Spain, the United Kingdom (ScottishPower) and the Americas",
+ "kind_reading_later": {
+  "published": "2025-03-03",
+  "source": "IB150",
+  "reading": "no Iberdrola document read for these dates calls its business cyclical: the accounts' 'cíclico' words are cyclic loads in grid design tools ('cargas cíclicas') and the 'carácter cíclico' of a monitoring calendar, not the business; the MU, MMM and AXP rule: a kind from the company's own words"
+ }
 }

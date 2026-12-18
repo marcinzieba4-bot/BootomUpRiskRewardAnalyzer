@@ -38,6 +38,10 @@ OFFSHORE, is scoped to IT services; the builder refuses any other live theme, ev
 From 2014 (retro/README.md, "IBE 2014-2017"): net profit guides as a point ('np_point') or a growth point ('np_growth_point'), each
 over the latest print's shares; the history cut to the ten fiscal years to the latest one when a Q4 report's year extends it; every
 live theme (CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION) read on Iberdrola's own filings ('theme_reads') before a date is built.
+From 2022 (retro/README.md, "IBE 2022-2026"): a guide that gives no field ('no_field', with its reason: words, bounds, figures that
+leave out recurring items) ends any earlier figure for its year; every deal agreed from 2022 is shown beside the earlier rule's one, a
+terminated deal ('deal_terminations') shows its termination until the next accounts; GENAI and GLP1 join the themes read; a later kind
+reading ('kind_reading_later') names the later accounts' 'cíclico' words.
 
 Weekly dates (--weekly START END): one per ISO week on IBE.MC's own trading days, the week's last trading day, except in a week with
 a results print, where it is the first trading day after its 'published' date.
@@ -82,7 +86,8 @@ NP_RANGE_KEYS = {"low_pct", "high_pct", "base_np_m", "base_source", "shares_m", 
 NP_POINT_KEYS = {"np_m", "shares_m", "shares_source"}                                               # (IBE 2014-2017)
 NP_GROWTH_POINT_KEYS = {"growth_pct", "base_np_m", "base_source", "shares_m", "shares_source"}       # (IBE 2014-2017)
 NP_RANGE_ABS_KEYS = {"low_m", "high_m", "shares_m", "shares_source"}                                # (IBE 2018-2021)
-THEME_ORDER = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]   # by live date (IBE 2018-2021)
+THEME_ORDER = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",   # by live date (IBE 2018-2021)
+               "GENAI", "GLP1"]                                                                       # (IBE 2022-2026)
 
 
 def trading_days(symbol):
@@ -264,7 +269,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 or (set(g) - NP_RANGE_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_range")
                 or (set(g) - NP_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_point")
                 or (set(g) - NP_GROWTH_POINT_KEYS == GUIDE_KEYS and g["kind"] == "np_growth_point")
-                or (set(g) - NP_RANGE_ABS_KEYS == GUIDE_KEYS and g["kind"] == "np_range")), (g["doc"], "a guide field with no encoding yet")
+                or (set(g) - NP_RANGE_ABS_KEYS == GUIDE_KEYS and g["kind"] == "np_range")
+                or (set(g) == GUIDE_KEYS and g["kind"] == "no_field")), (g["doc"], "a guide field with no encoding yet")
     eg = egs[-1] if egs else None
     guide_ids = [x for g in egs for x in (g["source"], g.get("base_source"), g.get("shares_source")) if x]
     if eg and eg["kind"] == "np_growth_range":
@@ -309,7 +315,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         how = None
         eps_label = f"{fy_e}: no numeric EPS guide for the year, FY{last_fy % 100:02d}'s €{money(eps_now)} stands"
-        if eg:                                   # the bound: no field, and the earlier point no longer stands
+        if eg and eg["kind"] == "no_field":     # (IBE 2022-2026) a guide with no field, with its reason; an earlier figure no longer stands
+            eps_label = (f"{fy_e}: the {eg['doc']}'s '{eg['quote']}' gives no field ({eg['note']}), so FY{last_fy % 100:02d}'s "
+                         f"€{money(eps_now)} stands")
+        elif eg:                                 # the bound: no field, and the earlier point no longer stands
             eps_label = (f"{fy_e}: the {eg['doc']}'s '{eg['quote']}' is a one-sided bound (no field), so FY{last_fy % 100:02d}'s "
                          f"€{money(eps_now)} stands")
         if eps_later:
@@ -365,13 +374,15 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── durability and themes: no disruption theme in the registry other than OFFSHORE is live in 2008-2009 ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] == THEME_ORDER[:len(live)], (as_of, "a live theme needs its reading of Iberdrola's own filings first", live)
-    why = (f"{facts['business_quote']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for "
+    kr = facts.get("kind_reading_later")   # (IBE 2022-2026) the later accounts' 'cíclico' words, read
+    kind_reading = kr["reading"] if kr and kr["published"] <= as_of else facts["kind_reading"]
+    why = (f"{facts['business_quote']}. The kind is DURABLE: {kind_reading}; no disruption theme in the registry is live for "
            f"an electricity utility on this date (OFFSHORE is scoped to '{live[0][2]}'), so the watch list is empty")
     theme_ids = []
     if len(live) > 1:   # CLOUD (live 2012-10-30), read on Iberdrola's own words (IBE 2010-2013)
         tr = [t for t in facts.get("theme_reads", []) if t["theme"] == "CLOUD" and t["published"] <= as_of]
         assert tr, (as_of, "CLOUD needs its reading of Iberdrola's own filings first")
-        why = (f"{facts['business_quote']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for "
+        why = (f"{facts['business_quote']}. The kind is DURABLE: {kind_reading}; no disruption theme in the registry is live for "
                f"an electricity utility on this date: OFFSHORE is scoped to '{live[0][2]}', and CLOUD (live {live[1][0]}) to "
                f"'{live[1][2]}', read as {tr[-1]['reading']} ({tr[-1]['source']}); so the watch list is empty")
         theme_ids = [tr[-1]["source"]]
@@ -383,7 +394,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert tr, (as_of, k, "needs its reading of Iberdrola's own filings first")
             parts.append(f"{k} (live {lf}) to '{scope}', read as {tr[-1]['reading']} ({tr[-1]['source']})")
             theme_ids.append(tr[-1]["source"])
-        why = (f"{facts['business_quote']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for "
+        why = (f"{facts['business_quote']}. The kind is DURABLE: {kind_reading}; no disruption theme in the registry is live for "
                f"an electricity utility on this date: OFFSHORE is scoped to '{live[0][2]}'; " + "; ".join(parts)
                + "; so the watch list is empty")
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
@@ -406,12 +417,23 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public by the close)"
 
     deal_text, deal_ids = "", []
+    later_text, later_ids = "", []   # (IBE 2022-2026) the deals agreed from 2022 are each shown, beside the earlier rule's one
     for d0 in [d0 for d0 in facts["pending_deals"] if d0["published"] <= as_of]:
         closes = [c for c in facts["deal_closings"] if c["deal"] == d0["source"] and c["published"] <= as_of]
-        if not closes:
+        ends = [c for c in facts.get("deal_terminations", []) if c["deal"] == d0["source"] and c["published"] <= as_of]
+        if d0["published"] >= "2022-01-01":
+            if not closes:
+                later_text, later_ids = later_text + f"; {d0['note']}", later_ids + [d0["source"]]
+            elif h["published"] < closes[-1]["published"]:
+                later_text, later_ids = later_text + f"; {closes[-1]['note']}", later_ids + [closes[-1]["source"]]
+            continue
+        if ends:   # (IBE 2022-2026) a terminated deal: its termination until the next accounts, then nothing
+            deal_text, deal_ids = (f"; {ends[-1]['note']}", [ends[-1]["source"]]) if h["published"] < ends[-1]["published"] else ("", [])
+        elif not closes:
             deal_text, deal_ids = f"; {d0['note']}", [d0["source"]]
         elif h["published"] < closes[-1]["published"]:
             deal_text, deal_ids = f"; {closes[-1]['note']}", [closes[-1]["source"]]
+    deal_text, deal_ids = deal_text + later_text, deal_ids + later_ids
     company = facts["company"]
     caps = [c for c in facts.get("capital_notes", []) if c["published"] <= as_of]   # (IBE 2010-2013)
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [pv["source"]] + [p["ytd_prev"]["source"] for p in prints if "ytd_prev" in p]
