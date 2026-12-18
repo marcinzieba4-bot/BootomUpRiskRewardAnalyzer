@@ -11,10 +11,10 @@
   "risk": 2,
   "theme_watch": [],
   "evidence": [
-   "K06",
+   "K2007",
    "Q2-2008"
   ],
-  "why": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth."
+  "why": "Insurance placements and consulting fees diversify the business. In Q2 FY2008, Risk and Insurance Services generated $1.415B and Consulting $1.374B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2007 Form 10-K, 2008-02-29. Some smaller brokers can undercut fees by retaining market service arrangements. A decline in premiums can also shrink commissions even if clients renew."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.92x; +41% to EPP floor; model-vs-market gap -1.49; conservative 2yr -3%.",
+  "quality_note": "Insurance placements and consulting fees diversify the business. In Q2 FY2008, Risk and Insurance Services generated $1.415B and Consulting $1.374B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2007 Form 10-K, 2008-02-29. Some smaller brokers can undercut fees by retaining market service arrangements. A decline in premiums can also shrink commissions even if clients renew.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.92x; +41% to EPP floor; model-vs-market gap -1.49; conservative 2yr -3%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -101,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 4.02,
    "epp_gap_pct": 41.3,
    "adj_gap": -1.47,
@@ -111,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 10.45,
    "epp_gap_pct": 41.3,
    "adj_gap": -1.49,
@@ -154,15 +154,24 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MMC (retrospective, 2008-09-26) ✕ AVOID — Ratio B 5.92x (45.7% downside to Bear $18.23 / +7.7% upside to Bull $36.16) | Adj composite 2.28 vs market 3.77: gap -1.49 [OVERVALUED] | +41% above the EPP floor $23.76 (24x FY08E $0.99) | Conservative 2-yr case: -3.3% total (-1.6%/yr) | At 33.9x FY08E the 15% hurdle price $44.40 sits above the BULL case; revenue +9.4% YoY in Q2 FY2008, forward revenues +9.4% (Q2 FY2008 revenue growth); no disruption theme has direct market evidence.",
+ "summary": "MMC (retrospective, 2008-09-26) ✕ AVOID — Ratio B 5.92x (45.7% downside to Bear $18.23 / +7.7% upside to Bull $36.16) | Adj composite 2.28 vs market 3.77: gap -1.49 [OVERVALUED] | +41% vs the EPP floor $23.76 (24x FY08E $0.99) | Conservative 2-yr case: -3.3% total (-1.7%/yr CAGR) | At 33.9x FY08E the 15% hurdle price $44.40 sits above the BULL case. Closest grid EV $38.06 (-14.3% vs target). Revenue growth of +9.4% YoY in Q2 FY2008 feeds BASE. The filings alone do not establish that investors price substitution.",
  "sources": [
+  {
+   "id": "DIV2008",
+   "title": "Quarterly cash dividend declaration",
+   "published": "2008-01-18",
+   "url": "https://www.marsh.com/en/corp/investors/stocks-dividend-information.html",
+   "filed": "Declared 2008-01-17, time unavailable. Dated the next trading day.",
+   "supports": "Dividend history, declaration date 2008-01-17, quarterly rate per common share."
+  },
   {
    "id": "K01",
    "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
    "published": "2002-03-29",
    "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
-   "filing_date": "2002-03-29"
+   "filing_date": "2002-03-29",
+   "supports": "Five-year summary for 1997. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1997."
   },
   {
    "id": "K02",
@@ -170,7 +179,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
    "published": "2003-03-26",
    "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
-   "filing_date": "2003-03-26"
+   "filing_date": "2003-03-26",
+   "supports": "Five-year summary for 1998, 1999. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1998, 1999."
   },
   {
    "id": "K04",
@@ -178,7 +188,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
    "published": "2005-03-09",
    "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
-   "filing_date": "2005-03-09"
+   "filing_date": "2005-03-09",
+   "supports": "Five-year summary for 2000. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2000, 2001, 2002."
   },
   {
    "id": "K05",
@@ -186,7 +197,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
    "published": "2006-03-02",
    "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
-   "filing_date": "2006-03-02"
+   "filing_date": "2006-03-02",
+   "supports": "Five-year summary for 2001. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2003."
   },
   {
    "id": "K06",
@@ -194,51 +206,58 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
    "published": "2007-03-02",
    "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
-   "filing_date": "2007-03-01"
+   "filing_date": "2007-03-01",
+   "supports": "Five-year summary for 2002, 2003, 2004, 2005, 2006. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2004, 2005, 2006. Business and risk disclosures. fees paid by clients and commissions paid out of premiums / the elimination of market service agreements with insurers"
+  },
+  {
+   "id": "K2007",
+   "title": "FY2007 Form 10-K, consolidated income statements",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-29 13:55 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312508043337/d10k.htm",
+   "supports": "FY2005 to FY2007 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. have not stopped using market service arrangements, and thus may have greater pricing flexibility / We have no control over premium rates"
   },
   {
    "id": "Q1-2008",
    "title": "Q1 FY2008 results (Form 8-K)",
    "published": "2008-05-07",
    "filed": "accepted 2008-05-07 07:30 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000096/ex99schs1q-08.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000096/ex99schs1q-08.htm",
+   "supports": "Q1 FY2008 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue."
   },
   {
    "id": "Q2-2008",
    "title": "Q2 FY2008 results (Form 8-K)",
    "published": "2008-08-06",
    "filed": "accepted 2008-08-06 08:14 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000166/ex99schs2q-08.htm"
-  },
-  {
-   "id": "Q4-2007",
-   "title": "Q4 FY2007 results (Form 8-K)",
-   "published": "2008-02-12",
-   "filed": "accepted 2008-02-12 07:52 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000018/ex99schs4q-07.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270908000166/ex99schs2q-08.htm",
+   "supports": "Q2 FY2008 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue."
   },
   {
    "id": "R06",
    "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
    "published": "2007-06-12",
-   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day"
+   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day",
+   "supports": "Revised 2002–2006 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2006 segment revenue in the revised presentation. Settlement and restructuring charges relative to continuing income."
   },
   {
    "id": "R07",
    "title": "Marsh & McLennan Companies FY2007 Form 8-K revised financials, Investment income and segment presentation",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312508191004/0001193125-08-191004.txt",
    "published": "2008-09-05",
-   "filed": "accepted 2008-09-05 15:08 ET (during market hours)"
+   "filed": "accepted 2008-09-05 15:08 ET (during market hours)",
+   "supports": "Revised 2003–2007 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2007 segment revenue in the revised presentation."
   },
   {
    "id": "Market",
    "title": "Yahoo Finance daily prices, MMC and S&P 500",
    "published": "2008-09-26",
    "url": "https://finance.yahoo.com/quote/MRSH/history/",
-   "supports": "Close, P/E history, range, volatility and beta through the as-of date"
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta."
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $210.55  ·  RETROSPECTIVE as of 2025-08-22
   Signal: ◐ WATCHLIST   Ratio B: 1.44x   Adj gap: +0.04  [FAIRLY VALUED]
-  Point-in-time: 20 sources, latest published 2025-08-22; latest print Q2 FY2025 (2025-07-17)
+  Point-in-time: 21 sources, latest published 2025-08-22; latest print Q2 FY2025 (2025-07-17)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
@@ -20,13 +20,14 @@
   FY2025E = FY24 $24.458B × (1 + 12.1%: reported quarterly revenue growth); split pro rata to FY2024 segment revenue
   Q2 FY2025 (2025-07-17): revenue $6.974B +12.1% YoY (-1.2% QoQ). Risk and Insurance Services $4.625B +15.0%. Consulting $2.371B +7.0%.
   Operating expenses +12.4%. Operating margin 26.23% (-16.8bp); EPS $2.45 vs $2.27
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2025E EPS check:  $27.420B × 23.8% operating × (1−24.9%) ÷ 0.495B  =  $9.90  (FY2024 GAAP diluted EPS from continuing operations carried forward)
-  FY2027E BEAR check: $27.420B × 23.8% ÷ 0.486B  =  $10.07  (scenario $5.55)
-  FY2027E BULL check: $31.610B × 24.2% ÷ 0.486B  =  $11.81  (scenario $10.44)
+  FY2025E EPS check:  $27.420B × 23.8% operating × (1−24.9%) ÷ 0.495B  =  $9.90  (model anchor $8.18)
+  FY2027E BEAR check: $27.420B × 23.8% × (1−24.9%) ÷ 0.486B  =  $10.07  (scenario $5.55)
+  FY2027E BULL check: $31.610B × 24.2% × (1−24.9%) ÷ 0.486B  =  $11.81  (scenario $10.44)
   Every 1pp of operating margin ≈ $0.416 EPS ≈ $10.57/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,17 +39,23 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp   -16.8bp  ◦ BASE  ██░░
   Generative AI                         +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.40 / 4.00
-  Market composite:   2.57 / 4.00  (back-solved from $210.55 + 15% hurdle)
+  Market composite:   2.57 / 4.00  (closest grid fit to the 15%/yr hurdle from $210.55)
   SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 2.61  →  Gap +0.04  [FAIRLY VALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 25.7x FY25E vs a 25.4x 10-yr median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
     +  Growth vs own history: Q2 FY2025 revenue growth +12.1% vs a 6.6% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  Operating margin of 26.2% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
     +  Generative AI tools may increase productivity  (+0.20 × 10%  =  +0.020)
     -  Generative AI could bring new competitors  (-0.20 × 10%  =  -0.020)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q2 FY2025, Risk and Insurance Services generated $4.625B and Consulting $2.371B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2024 Form 10-K, 2025-02-11. The acquisition of McGriff adds clients and integration risk. Internal use of LenAI may improve productivity, while competitors could use similar tools to lower fees.
+  On watch. FY2024 Form 10-K identifies generative AI as a competitive threat. The filing alone does not establish a market discount for substitution.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -74,7 +81,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $163.60/share
   Current $210.55 vs Updated EPP $163.60:  +29%  moderate distance to floor
-  Bear $103.23 vs Updated EPP $163.60:  -37%  ← bear sits below the floor (multiple-driven)
+  Bear $103.23 vs Updated EPP $163.60:  -37%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -92,22 +99,21 @@
   + Cumul. dividends (2yr):  +$7.42/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $251.81  (▲41.26 from $210.55)
-  Conservative total return:  +23% over 2yr  = +12%/yr
+  Conservative total return:  +23.1% over 2yr  = +11.0%/yr CAGR
 
-  At 25.7x the multiple is near or below its 25x median, so the conservative
-  case is a growth question: breakeven at 25x needs FY2027E EPS of $8.13,
-  i.e. -0.3%/yr in earnings growth.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 25x including dividends needs FY2027E EPS of $8.13 (-0.3%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $196.27  –  $248.00  (at 28th pct of range)
+  52-week range:        $196.27  –  $248.00  (at 28% of range)
   Annual dividend:      $3.60/share  (yield 1.7%)
   Realized vol:         18% annualized (1-yr daily log returns)
   Beta vs broad market: 0.39
   1-sigma range (1yr):  $172.23  –  $248.87  ($210.55 ± 18%)
   2-sigma range (1yr):  $133.91  –  $287.19
   ────────────────────────────────────────────────────────────
-  Bear $103.23 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  Bear $103.23 is -2.8σ from the current price (1-yr volatility scale)
   The stock is 6% above its 52-week closing low in August.
   Over the last two reports, revenue went from +9.1% (Q1 FY2025) to +12.1% YoY (Q2 FY2025), -1.2% on the quarter before.
 
@@ -124,7 +130,7 @@
   Downside (→ Bear $103.23): 51.0%   Upside (→ Bull $285.01): 35.4%   Ratio B 1.44x  →  ◐ WATCHLIST
 
   To earn the 15%/yr hurdle from $210.55 the market needs $278.45 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.57 against a model
+  between the BASE and BULL cases. The closest market composite is 2.57 against a model
   read of 2.61: price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -133,8 +139,8 @@
   Main case                                       1.44x     +29%    +0.04  FAIRLY VALUED / WATCHLIST
   Multiples one band richer (p25/p75/p90/max)     1.06x     +29%    +0.36  MODESTLY UNDERVALUED / ACCUMULATE
   Multiples one band cheaper (p5/p25/med/p75)     2.05x     +29%    -0.34  MODESTLY OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.25x     +29%    +0.17  FAIRLY VALUED / WATCHLIST
-  Scenario EPS -1.5pp/yr                          1.67x     +29%    -0.11  FAIRLY VALUED / WATCHLIST
+  Scenario EPS × 1.015²                           1.25x     +29%    +0.17  FAIRLY VALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.67x     +29%    -0.11  FAIRLY VALUED / WATCHLIST
   Structural read +0.30 (bullish SCA)             1.44x     +29%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
   EPP P/E +3 turns (softer floor)                 1.44x     +12%    +0.04  FAIRLY VALUED / WATCHLIST
   Hurdle 10%/yr instead of 15%                    1.44x     +29%    +0.42  MODESTLY UNDERVALUED / WATCHLIST
@@ -145,7 +151,7 @@
   (2) Risk and Insurance Services — compare with $4.625B in Q2 FY2025 (+15.0% YoY)
   (3) Consulting demand against +7.0% revenue growth.
   (4) Cost discipline against a +0.3pp expense growth gap.
-  (5) Capital at 26x — Quarterly dividend of $0.900 per share, annualized at $3.60.
+  (5) Capital at 26x — Quarterly dividend of $0.900 per share declared 2025-07-09, annualized at $3.60.
   ◐ WATCHLIST  |  EPP floor $163.60  |  ADD below ~$225.40  |  TRIM above $285.01
 ════════════════════════════════════════════════════════════════════════
 

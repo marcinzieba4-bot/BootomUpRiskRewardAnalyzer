@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $112.96  ·  RETROSPECTIVE as of 2020-09-25
   Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.92  [OVERVALUED]
-  Point-in-time: 23 sources, latest published 2020-09-25; latest print Q2 FY2020 (2020-07-30)
+  Point-in-time: 24 sources, latest published 2020-09-25; latest print Q2 FY2020 (2020-07-30)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
@@ -20,13 +20,14 @@
   FY2020E = FY19 $16.652B × (1 − 3.7%: reported quarterly revenue growth); split pro rata to FY2019 segment revenue
   Q2 FY2020 (2020-07-30): revenue $4.189B -3.7% YoY (-9.9% QoQ). Risk and Insurance Services $2.603B +1.1%. Consulting $1.616B -10.2%.
   Operating expenses -9.9%. Operating margin 21.13% (+549.1bp); EPS $1.12 vs $0.65
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2020E EPS check:  $16.030B × 16.1% operating × (1−27.3%) ÷ 0.511B  =  $3.67  (FY2019 GAAP diluted EPS from continuing operations carried forward)
-  FY2022E BEAR check: $16.030B × 16.1% ÷ 0.504B  =  $3.72  (scenario $2.32)
-  FY2022E BULL check: $17.740B × 16.5% ÷ 0.504B  =  $4.22  (scenario $4.03)
+  FY2020E EPS check:  $16.030B × 16.1% operating × (1−27.3%) ÷ 0.511B  =  $3.67  (model anchor $3.41)
+  FY2022E BEAR check: $16.030B × 16.1% × (1−27.3%) ÷ 0.504B  =  $3.72  (scenario $2.32)
+  FY2022E BULL check: $17.740B × 16.5% × (1−27.3%) ÷ 0.504B  =  $4.22  (scenario $4.03)
   Every 1pp of operating margin ≈ $0.228 EPS ≈ $4.24/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,15 +39,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  +549.1bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.15 / 4.00
-  Market composite:   3.77 / 4.00  (back-solved from $112.96 + 15% hurdle)
+  Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $112.96)
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.85  →  Gap -1.92  [OVERVALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 33.1x FY20E vs a 18.6x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q2 FY2020 revenue growth -3.7% vs a 5.6% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Operating margin of 21.1% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q2 FY2020, Risk and Insurance Services generated $2.603B and Consulting $1.616B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2019 Form 10-K, 2020-02-21. The completed JLT purchase adds scale. The effect on recurring earnings depends on retaining clients and realizing the expected cost savings.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -56,7 +62,7 @@
   Expense growth less revenue           -6.3pp   +45.0pp  +51.3pp  Operating expenses do not fall with r…
   Consulting revenue growth             -10.2%     -9.0%   +1.2%  Lower demand weakens project revenue
   Operating margin change             +549.1bp  -3320.0bp  -3869.1bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$45.53  (model)  /  $35.50 (defined)
   Bear probability (proxy model):  15.5%
@@ -72,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $51.15/share
   Current $112.96 vs Updated EPP $51.15:  +121%  ⚠ far above floor — large drawdown room
-  Bear $35.50 vs Updated EPP $51.15:  -31%  ← bear sits below the floor (multiple-driven)
+  Bear $35.50 vs Updated EPP $51.15:  -31%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    -0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -90,22 +96,21 @@
   + Cumul. dividends (2yr):  +$3.83/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $61.38  (▼51.58 from $112.96)
-  Conservative total return:  -42% over 2yr  = -21%/yr
+  Conservative total return:  -42.3% over 2yr  = -24.0%/yr CAGR
 
-  0.0% EPS growth is what is left once the premium multiple (33.1x)
-  mean-reverts to 18x. Breakeven at 18x needs FY2022E EPS of $6.06,
-  i.e. 33.3%/yr. The valuation is sensitive to multiple compression.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 18x including dividends needs FY2022E EPS of $6.06 (+33.3%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $74.33  –  $120.97  (at 83th pct of range)
+  52-week range:        $74.33  –  $120.97  (at 83% of range)
   Annual dividend:      $1.86/share  (yield 1.6%)
   Realized vol:         36% annualized (1-yr daily log returns)
   Beta vs broad market: 0.86
   1-sigma range (1yr):  $72.41  –  $153.51  ($112.96 ± 36%)
   2-sigma range (1yr):  $31.85  –  $194.07
   ────────────────────────────────────────────────────────────
-  Bear $35.50 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  Bear $35.50 is -1.9σ from the current price (1-yr volatility scale)
   The stock is 47% above its 52-week closing low in March.
   Over the last two reports, revenue went from +14.2% (Q1 FY2020) to -3.7% YoY (Q2 FY2020), -9.9% on the quarter before.
 
@@ -122,8 +127,9 @@
   Downside (→ Bear $35.50): 68.6%   Upside (→ Bull $100.75): -10.8%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $112.96 the market needs $149.39 in two years —
-  above the BULL case. That is a market composite of 3.77 against a model
+  above the BULL case. The closest market composite is 3.77 against a model
   read of 1.85: the price asks for more than the numbers support.
+  Implied EV differs from the hurdle target by $-21.50 (-14.4%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -131,8 +137,8 @@
   Main case                                        infx    +121%    -1.92  OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)    21.08x    +121%    -1.77  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx    +121%    -1.90  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                           infx    +121%    -1.95  OVERVALUED / AVOID
-  Scenario EPS -1.5pp/yr                           infx    +121%    -1.92  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx    +121%    -1.95  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +121%    -1.92  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)              infx    +121%    -1.62  OVERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                  infx     +84%    -1.82  OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                     infx    +121%    -1.92  OVERVALUED / AVOID
@@ -143,7 +149,7 @@
   (2) Risk and Insurance Services — compare with $2.603B in Q2 FY2020 (+1.1% YoY)
   (3) Consulting demand against -10.2% revenue growth.
   (4) Cost discipline against a -6.3pp expense growth gap.
-  (5) Capital at 33x — Quarterly dividend of $0.465 per share, annualized at $1.86.
+  (5) Capital at 33x — Quarterly dividend of $0.465 per share declared 2020-07-15, annualized at $1.86.
   ✕ AVOID  |  EPP floor $51.15  |  ADD below ~$50.75  |  TRIM above $100.75
 ════════════════════════════════════════════════════════════════════════
 
