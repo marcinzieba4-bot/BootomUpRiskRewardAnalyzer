@@ -172,7 +172,11 @@ def num_lit(x, as_of):
     """repr(x), with a digit separator where a number reads as a calendar year after AS_OF's (2095.0 is written 2_095.0)."""
     t = repr(x)
     m = re.fullmatch(r"()((?:19|20)\d\d)(\.\d+)?", t) if isinstance(x, (int, float)) and not isinstance(x, bool) else None
-    return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
+    if m and m.group(2) > as_of[:4]:
+        return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}"
+    # (XEL 2014-2017) a fraction whose digits read as a later year (3.2026 is written 3.202_6); the value is unchanged
+    d = re.fullmatch(r"(-?\d+\.\d*?)((?:19|20)\d\d)", t) if isinstance(x, float) else None
+    return f"{d.group(1)}{d.group(2)[:3]}_{d.group(2)[3]}" if d and d.group(2) > as_of[:4] else t
 
 
 def build(as_of, facts, raw, spx, engine, out):
