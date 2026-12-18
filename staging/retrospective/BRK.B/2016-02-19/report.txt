@@ -1,115 +1,127 @@
 
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
   BRK.B  ·  Berkshire Hathaway Inc.  ·  $131.05  ·  RETROSPECTIVE as of 2016-02-19
   Signal: ✕ AVOID   Ratio B: 1.94x   Adj gap: -0.11  [FAIRLY VALUED]
   Point-in-time: 23 sources, latest published 2016-02-19; latest print Q3 FY2015 (2015-11-09)
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
-  ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
-  ──────────────────────────────────────────────────────────────────────
-  Insurance premiums earned     $ 47.52  $47.52  $57.64    +0.00   +10.12
-    +12.5% revenue in FY2014
-  Other consolidated revenue    $176.74  $176.74  $214.38    +0.00   +37.64
-    +5.5% revenue in FY2014
-  ──────────────────────────────────────────────────────────────────────
+  REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Statement line                 FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Insurance premiums earned     $ 47.52  $ 47.52  $ 57.64    +0.00   +10.12
+    FY2014 revenue +12.5% YoY
+  Sales and service             $111.86  $111.86  $135.67    +0.00   +23.82
+    FY2014 revenue +4.4% YoY
+  Interest, dividends, other    $  5.79  $  5.79  $  7.02    +0.00    +1.23
+    FY2014 revenue +1.9% YoY
+  Investment gains / losses     $  4.04  $  4.04  $  4.89    +0.00    +0.86
+    FY2014 revenue -9.7% YoY
+  Rail, utilities and energy    $ 46.87  $ 46.87  $ 56.86    +0.00    +9.98
+    FY2014 revenue +17.1% YoY
+  Finance & financial products  $  8.18  $  8.18  $  9.93    +0.00    +1.74
+    FY2014 revenue -20.2% YoY
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   TOTAL                         $224.26  $224.26  $272.02    +0.00   +47.76
-  FY2015E = FY2014 $194.673B × (1 + 15.2%: Q3 FY2015 revenue YoY); split pro rata to FY2014 reported revenue components
+  FY2015E = FY2014 $194.673B × (1 + 15.2%) from Q3 FY2015 revenue YoY, split pro rata to FY2014 reported revenue components
   Q3 FY2015 (2015-11-09): consolidated revenue $58.989B, +15.2% YoY, +14.8% QoQ
   Insurance premiums earned $10.514B (-17.3% YoY), underwriting profit after tax / earned premiums +3.9% (-101bp YoY)
   After-tax insurance investment income $0.840B (+3.6% YoY)
   Net earnings attributable to shareholders $9.428B, net margin +16.0% (+696bp YoY)
-  Class B represents 1/1,500 of Class A on this date. Berkshire reports operating earnings of $4,551M for the quarter. Valuation retains recurring investment gains and losses in GAAP earnings.
+  Class B represents 1/1,500 of Class A on this date. Berkshire reports operating earnings of
+  $4,551M for the quarter. Valuation retains recurring investment gains and losses in GAAP earnings.
   No consolidated numeric guide identified. The latest full quarter supplies revenue growth, with no margin step.
+  Signals use BRK2015Q3, BRKR2015Q3. Annual figures reflect filings through 2015-03-02.
+  DURABLE (obsolescence risk 2/5). Insurance float of about $84B at FY2014 end can earn income
+  before claims fall due. Underwriting losses can offset that benefit. Diversified operations limit
+  dependence on any one business. BNSF service failures put customer retention and capital spending
+  in focus. (BRK2014Q4, PDF pp. 95 and 6)
 
-  FY2015E EPS cross-check only:  $224.260B × 10.2% net margin ÷ 2.4650B  =  $9.29  (quarterly average Class B equivalents)
-  FY2017E BEAR check: $224.260B × 10.2% ÷ 2.501B  =  $9.15  (scenario $1.15)
-  FY2017E BULL check: $272.020B × 10.6% ÷ 2.501B  =  $11.54  (scenario $10.56)
+  FY2015E EPS cross-check only:  $224.263B × 10.208% net margin ÷ 2.464974B  ≈  $9.29  (quarterly average Class B equivalents)
+  FY2017E BEAR check: $224.263B × 10.208% ÷ 2.500669B  ≈  $9.15  (scenario $1.15)
+  FY2017E BULL check: $272.018B × 10.608% ÷ 2.500669B  ≈  $11.54  (scenario $10.56)
   Every 1pp of net margin ≈ $0.910 EPS ≈ $14.28/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Consolidated revenue growth           -20.0%    ≥-1.0%    ≥19.0%    ≥78.0%    +15.2%  ◦ BASE  ██░░
   Underwriting margin change          -1910.0bp  ≥-940.0bp   ≥20.0bp  ≥1330.0bp  -100.9bp  ◦ BASE  ██░░
   Insurance investment income           -30.0%   ≥-10.0%     ≥9.0%   ≥142.0%     +3.6%  ◦ BASE  ██░░
   Earned insurance premiums             -25.0%    ≥-7.0%    ≥10.0%   ≥161.0%    -17.3%  ⚠ BEAR  █░░░
   Net margin change                   -2860.0bp  ≥-1390.0bp   ≥70.0bp  ≥810.0bp  +696.5bp  ▲ BULL  ███░
-  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.00 / 4.00
-  Market composite:   2.26 / 4.00  (back-solved from $131.05 + 15% hurdle)
+  Market composite:   2.26 / 4.00  (closest grid fit to $173.31 at the 15%/yr hurdle)
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.15  →  Gap -0.11  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: insurance and diversified operating businesses  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 16.3x FY15E vs a 15.7x 10-yr median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    -  Multiple: 16.3x FY2014 EPS vs a 15.7x 10-yr median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
     +  Growth vs own history: Q3 FY2015 revenue +15.2% vs a 12.1% 9-yr median  (+0.31 × 20%  =  +0.062)
     +  Capital retention through reinvestment of earnings  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Signal                               Current  Bear val  Move    Trigger
   Consolidated revenue growth           +15.2%    -20.0%  -35.2%  Consolidated revenue falls
   Underwriting margin change          -100.9bp  -1910.0bp  -1809.1bp  Higher claims consume earned premiums
   Insurance investment income            +3.6%    -30.0%  -33.6%  Less income from invested funds
   Earned insurance premiums             -17.3%    -25.0%   -7.7%  Premium volume declines
   Net margin change                   +696.5bp  -2860.0bp  -3556.5bp  Lower earnings per dollar of revenue
-  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+  Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  No group-wide threat identified
 
-  Bear composite:  1.00  →  Bear scenario price: ~$61.71  (model)  /  $14.72 (defined)
+  Bear composite:  1.00  →  Weighted EV at this score: ~$61.71  /  Bear price $14.72
   Bear probability (proxy model):  17.6%
 
-  KEY TRIGGER: revenue went from +3.2% (Q2 FY2015) to +15.2% YoY (Q3 FY2015), +14.8% QoQ;
-  the bear case combines weaker underwriting with falling net margins. Watch casualty claims and insurance investment income.
+  KEY TRIGGER: revenue went from +3.2% (Q2 FY2015) to +15.2% YoY (Q3 FY2015), +14.8% QoQ.
+  The bear case combines weaker underwriting with falling net margins. Watch casualty claims and insurance investment income.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $8.06  (FY2014 GAAP earnings per Class B equivalent anchor the valuation.)
-  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2006 12.0x, 2007 12.2x, 2008 24.4x, 2009 13.3x, 2010 12.3x, 2011 15.9x, 2012 12.7x, 2013 11.8x, 2014 13.5x, 2015 15.8x, 2016 15.4x]
+  Min viable P/E at panic:          13x  [median rounded down, calendar-year P/E lows: 2006 12.0x, 2007 12.2x, 2008 24.4x, 2009 13.3x, 2010 12.3x, 2011 15.9x, 2012 12.7x, 2013 11.8x, 2014 13.5x, 2015 15.8x, 2016 15.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $104.80/share
   Current $131.05 vs Updated EPP $104.80:  +25%  moderate distance to floor
-  Bear $14.72 vs Updated EPP $104.80:  -86%  ← bear sits below the floor (multiple-driven)
+  Bear $14.72 vs Updated EPP $104.80:  -86%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Signal                                Conservative  vs Current  Rationale
   Consolidated revenue growth                   -1.0      -16.2   BASE floor (vs +15.2% now)
   Underwriting margin change                  -940.0     -839.1   BASE floor (vs -100.9bp now)
   Insurance investment income                  -10.0      -13.6   BASE floor (vs +3.6% now)
   Earned insurance premiums                     -7.0      +10.3   BASE floor (vs -17.3% now)
   Net margin change                          -1390.0    -2086.5   BASE floor (vs +696.5bp now)
-  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $8.06 × (1+12.5%)² = $10.20
+  Conservative 2yr EPS:   $8.06 × (1+12.479%)² ≈ $10.20
   At 15x P/E (conservative):  $152.98/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $152.98  (▲21.93 from $131.05)
-  Conservative total return:  +17% over 2yr  = +8%/yr
-
-  At 16.3x the multiple is already near its 15x median, so the conservative
-  case is a growth question: breakeven at 15x needs FY2017E EPS of $8.74,
-  i.e. 4.1%/yr — the business, not the multiple, carries the risk.
+  Conservative 2-yr case: +16.7% total (+8.0%/yr CAGR)
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Moving from 16.3x to 15x requires FY2017E EPS of $8.74 (+4.1%/yr) to break even.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
-  ──────────────────────────────────────────────────────────────────────
-  52-week range:        $123.55  –  $149.39  (at 29th pct of range)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  52-week range:        $123.55  –  $149.39  (at 29% of range)
   Annual dividend:      $0.00/share  (yield 0.0%)
   Realized vol:         18% annualized (1-yr daily log returns)
   Beta vs broad market: 0.94
   1-sigma range (1yr):  $107.72  –  $154.38  ($131.05 ± 18%)
   2-sigma range (1yr):  $84.40  –  $177.70
   ────────────────────────────────────────────────────────────
-  Bear $14.72 requires:  ~5.0σ price move  (unusual — requires fundamental break)
-  Berkshire trades +6% above its January low (52 weeks), while revenue went from +3.2% (Q2 FY2015) to +15.2% YoY (Q3 FY2015), +14.8% QoQ.
+  Bear $14.72 is -5.0σ from the current price (1-yr volatility scale)
+  Berkshire trades 6% above its January closing low (52 weeks), while revenue went from +3.2% (Q2 FY2015) to +15.2% YoY (Q3 FY2015), +14.8% QoQ.
   Investment gains and losses can move net income independently of underwriting results.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        1.15   12.8x  $  14.72    17.6%     13.7%    +3.9pp  EPS -62.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
   BASE       10.56   15.7x  $ 165.79    61.5%     47.7%   +13.8pp  EPS +14.5%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median
@@ -118,25 +130,25 @@
 
   Proxy EV (2yr): $154.22  /  Market EV: $172.90  /  Current: $131.05
   Conservative EV (2yr, ④): $152.98 + $0.00 divs = $152.98 total value
-  Downside (→ Bear $14.72): 88.8%   Upside (→ Bull $191.14): 45.9%   Ratio B 1.94x  →  ✕ AVOID
+  Return to Bear $14.72 is -88.8%. Return to Bull $191.14 is +45.9%. Ratio B 1.94x  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $131.05 the market needs $173.31 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.26 against a model
-  read of 2.15: price and numbers roughly agree.
+  between the BASE and BULL cases. The closest market composite is 2.26 against a model
+  read of 2.15. At that level, price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       1.94x     +25%    -0.11  FAIRLY VALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     0.91x     +25%    +0.32  MODESTLY UNDERVALUED / ACCUMULATE
   Multiples one band cheaper (p5/p25/med/p75)     3.36x     +25%    -0.51  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.76x     +25%    -0.05  FAIRLY VALUED / AVOID
-  Scenario EPS -1.5pp/yr                          2.15x     +25%    -0.18  FAIRLY VALUED / AVOID
+  Scenario EPS × 1.015²                           1.76x     +25%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS × 0.985²                           2.15x     +25%    -0.18  FAIRLY VALUED / AVOID
   Structural read +0.30 (bullish SCA)             1.94x     +25%    +0.19  FAIRLY VALUED / AVOID
   EPP P/E +3 turns (softer floor)                 1.94x      +2%    -0.11  FAIRLY VALUED / AVOID
   Hurdle 10%/yr instead of 15%                    1.94x     +25%    +0.08  FAIRLY VALUED / AVOID
 
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
   (1) Next quarterly statement — revenue against the Q3 FY2015 revenue: +15.2% YoY
   (2) Underwriting margin — +3.9% after tax in Q3 FY2015 (-101bp YoY)
@@ -144,5 +156,5 @@
   (4) Insurance investment income — +3.6% year over year
   (5) Capital at 16x — No cash dividend declared
   ✕ AVOID  |  EPP floor $104.80  |  ADD below ~$140.92  |  TRIM above $191.14
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

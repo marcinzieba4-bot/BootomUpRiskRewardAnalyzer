@@ -9,7 +9,7 @@ def figures(line, count):
             for n in nums[-count:]]
 
 
-def tables(pdftext, year, quarter):
+def tables(pdftext, year, quarter, source=None):
     # Consolidated statement and after-tax earnings breakdown, with comparatives.
     s = re.sub('[. ]{2,}', ' ', pdftext.replace('\xa0', ' '))
     stmt = re.search(r'^\s*Insurance premiums earned(.*\n)([\s\S]{1,950}?)Costs and expenses'
@@ -17,6 +17,11 @@ def tables(pdftext, year, quarter):
     mda = re.search(r'^\s*Insurance[\s–-]*underwriting[.$ _\t:…]+\(?\d.*\n'
                     r'([\s\S]{1,2200}?)Net earnings.*', s, re.M | re.I)
     assert stmt and mda, (year, quarter)
+    if source is not None:
+        source['pdf_pages'] = {
+            'earnings': 1 + s.count('\f', 0, stmt.start() + len(stmt[0]) - len(stmt[0].lstrip())),
+            'after_tax_breakdown': 1 + s.count('\f', 0, mda.start() + len(mda[0]) - len(mda[0].lstrip())),
+        }
     count = {1: 2, 2: 4, 3: 4, 4: 3}[quarter]
     revenue_block = stmt[2].strip().splitlines()
     revenue = next((l for l in revenue_block if l.strip().startswith('Total revenues')), revenue_block[-1])
@@ -38,6 +43,8 @@ def tables(pdftext, year, quarter):
         assert abs(ni * 1_000_000 / shares - per_a) < 1.1, (year, quarter, cols)
     if quarter == 4 and year <= 2020:
         note = s[re.search(r'(?i)Quarterly data\s+.*?summary of revenues', s).start():][:1200]
+        if source is not None:
+            source['pdf_pages']['quarterly_data'] = 1 + s.count('\f', 0, s.index(note))
         quarters = [figures(l, 4) for l in note.splitlines() if l.strip().startswith('Revenues')]
         assert [sum(row) for row in quarters] == cols['revenue'][:2], (year, quarters, cols['revenue'])
         cols['q4_revenue'] = [row[-1] for row in quarters] + [None]
