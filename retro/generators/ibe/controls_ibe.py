@@ -14,6 +14,10 @@ up 5 points at both ends, and each capital note and CLOUD reading is changed to 
 From the 2014-2017 batch: a net profit point is raised €100M, a net profit growth point 5 points, and every theme reading (CLOUD,
 ECOMMERCE, STREAMING, ENERGY_TRANSITION) is changed to CTRL.
 From the 2018-2021 batch: a net profit range in euros is moved up €100M at both ends; the EV and CRYPTO readings are changed to CTRL.
+From the 2022-2026 batch: a guide with no field has its reason changed to CTRL; each deal termination's note and the later kind
+reading are changed to CTRL; the GENAI and GLP1 readings are changed to CTRL with the others.
+
+    python3 retro/generators/ibe/controls_ibe.py --from 2021-12-31 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11
 
     python3 retro/generators/ibe/controls_ibe.py --from 2017-12-31 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
 
@@ -83,6 +87,9 @@ def bump_guide(g):
     if g["kind"] == "np_range":          # (IBE 2018-2021) both ends +€100M
         g.update(low_m=g["low_m"] + 100.0, high_m=g["high_m"] + 100.0)
         return
+    if g["kind"] == "no_field":          # (IBE 2022-2026) its reason changed
+        g["note"] = "CTRL"
+        return
     g["growth_pct"] = g.get("growth_pct", 25.0) + 5.0
     g["kind"] = "growth_point"
 
@@ -112,10 +119,13 @@ for k, fld in (("multi_year_targets", "quote"), ("pending_deals", "note"), ("dea
     for i, x in enumerate(facts0[k]):
         if inside(x):
             cs.append((f"{k} of {x['published']}, {fld} CTRL", x["published"], lambda f, i=i, k=k, fld=fld: f[k][i].update({fld: "CTRL"})))
-for k, fld in (("capital_notes", "note"), ("theme_reads", "reading")):   # (IBE 2010-2013)
+for k, fld in (("capital_notes", "note"), ("theme_reads", "reading"), ("deal_terminations", "note")):   # (IBE 2010-2013; 2022-2026)
     for i, x in enumerate(facts0.get(k, [])):
         if inside(x):
             cs.append((f"{k} of {x['published']}, {fld} CTRL", x["published"], lambda f, i=i, k=k, fld=fld: f[k][i].update({fld: "CTRL"})))
+if "kind_reading_later" in facts0 and inside(facts0["kind_reading_later"]):   # (IBE 2022-2026)
+    cs.append(("the later kind reading, CTRL", facts0["kind_reading_later"]["published"],
+               lambda f: f["kind_reading_later"].update(reading="CTRL")))
 for i, x in enumerate(facts0["listings"]):
     if inside(x):
         cs.append((f"listing of {x['published']}, exchange CTRL", x["published"], lambda f, i=i: f["listings"][i].update(exchange="CTRL")))
