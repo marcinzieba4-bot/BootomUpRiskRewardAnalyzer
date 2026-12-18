@@ -523,3 +523,112 @@ drawdown -31.0 -19.3
 landing {'XBULL': 146, 'BULL': 31, 'BASE': 32}
 drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "reviewed": "2026-09-22", "risk": 1, "why": "Iberdrola: regulated networks + renewables co'}
 no 2-year horizon yet: 0 [] []
+
+# IBE 2022-2026: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 258 models of 2022-2026 were built, validated, firewalled, committed and
+pushed (retro/README.md, "IBE 2022-2026"), and after the 2008-2021 findings above were first opened. Hypotheses only; none may feed
+`retro/facts/IBE.json`, `retro/build_ibe.py`, the engine or any rule of any ticker. Tables: `python3 retro/generators/ibe/findings_tables.py
+2022,2023,2024,2025,2026` (2-year total returns in euros, dividends in; "call held" is `call_check_2y`; the benchmark is SPY in dollars, the
+BMW question, unadjusted). The 104 dates from 2024-12-20 on have no 2-year outcome yet (computed 2026-12-18).
+
+## What happened, in one paragraph
+
+The stock (as traded) was €10.26 on 2022-01-07, its low of the range €8.96 on 2022-03-04, €10.1-12.0 in 2023, €10.5-14.0 in 2024,
+€13.2-18.3 in 2025 and €18.4-23.8 in 2026 (€23.82 on 2026-12-04). Over two years (dividends in) the 52 dates of 2022 returned +12.5% to
++58.9%, those of 2023 +30.7% to +76.8% and the 50 of 2024 to 2024-12-13 +57.9% to +102.8%; over one year the 50 dates of 2025 with one
+returned +24.8% to +54.7% and beat SPY on 46. The models said RICH on 186 dates, CHEAP on 66 and FAIR on 6; of the 154 with a 2-year
+outcome the call held on 57 (2022: 29 of 52; 2023: 28 of 52; 2024: 0 of 50), the 15%/yr hurdle was cleared on 116 (15, 51, 50) and SPY
+beaten on 100 (12, 38, 50). By class: CHEAP held on 48 of 66, FAIR on 5 of 6, RICH on 4 of 82. Scenario landings at two years: XBULL 73,
+BASE 60, BEAR 21.
+
+## Observations (hypotheses)
+
+1. **CHEAP held where it was said, mostly for the wrong reason.** The 66 CHEAP dates (2022-02-24 to 2023-07-21) returned +12.5% to +58.9%
+   and held on 48. They rested on BASE, the latest quarter's revenue growth of +20% to +46% in 2022, which was the year's energy prices
+   passed through to revenue, not volume or margin; the price itself sat at 13.9-18.2x the standing EPS, around the window's 14.7-15.8x
+   median. As with ScottishPower and Energy East (2008) and Neoenergia (2018), a revenue jump the frozen BASE reads as growth pointed the
+   right way by accident. No hypothesis about revenue-led BASE follows; the rule's output was luck again.
+2. **RICH missed the re-rating for the third time.** From 2023-07-28 every date was RICH; of the 82 RICH dates with a 2-year outcome (9 of them
+   in 2022) 73 cleared the hurdle and 4 held, the 50 of 2024 rising +57.9% to +102.8% and all beating SPY. The stock moved from 15-18x to 22-28x the
+   standing EPS as the group turned to regulated networks (the Avangrid and Neoenergia buy-outs, Electricity North West, the €5bn share
+   issue for networks) while the ten-year window's median stayed 15.5-17.0x. As in 2014-2017 and 2018-2019, the level test against the
+   stock's own history read a regime change as expensive. Hypothesis: for a utility whose mix shifts toward regulated networks, a P/E
+   window from the old mix is a stale anchor; the five-year window moved only 18 classes here, as 2016-2021 already held higher multiples.
+3. **The no-field guides were conservative and did not decide outcomes.** After 2022 every guide gave no field, so the standing EPS was the
+   last full year's (FY22's €0.655 through 2023, FY23's €0.718 for most of 2024) while the company kept raising its outlook in words and
+   delivered: reported net profit grew +10.7% in 2023, +16.8% in 2024 and +12.0% in 2025. Reading the words as growth points moved 7
+   classes, the asset-rotation gains as one-offs 0, the levy range 0: with the price this far above the median no reasonable EPS reading
+   would have turned 2024 from RICH. Hypothesis: the 'no field' encodings cost little here; the anchor, not the EPS, decided the calls.
+4. **The Mexico restatement and the 2026 continuing-operations question did not matter** (0 classes each): the history's €0.840 for 2024
+   became €0.590 in March 2026, when the price was already 26-28x either figure.
+5. **Beating SPY and clearing the hurdle were again different questions** (the BMW benchmark question): 2022's dates cleared 15%/yr on 15
+   and beat SPY on 12 at two years, but beat SPY on 30 at one year; 2023's cleared the hurdle on 51 and beat SPY on 38; 2024's did both on
+   all 50.
+6. Profile drift: today's profile reads IBE as DURABLE, risk 1; on these dates the filings gave DURABLE, risk 2 and no live theme in scope
+   (GENAI and GLP1 read as out of scope with the others). Nothing of it enters a model.
+
+## Tables (2022-2024)
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2022-01-07 to 2022-05-27) | 8 | +20.3% | +13.5% to +27.4% | 0 | 5 | +10.1% | 3 |
+| class FAIR, legacy tier ACCUMULATE (2022-02-11 to 2022-07-01) | 6 | +26.6% | +18.4% to +28.6% | 0 | 2 | +8.8% | 5 |
+| class CHEAP, legacy tier BUY (2022-02-24 to 2022-12-30) | 31 | +31.4% | +22.4% to +58.9% | 14 | 5 | +13.9% | 19 |
+| class CHEAP, legacy tier ACCUMULATE (2022-04-08 to 2022-07-22) | 6 | +27.7% | +12.5% to +32.3% | 1 | 0 | +11.7% | 1 |
+| class RICH, legacy tier ACCUMULATE (2022-06-03 to 2022-06-03) | 1 | +22.5% | +22.5% to +22.5% | 0 | 0 | +3.7% | 1 |
+| FY21E €0.5905 (the FY2020 results presentation's net profit range) (2022-01-07 to 2022-02-18) | 7 | +24.0% | +18.1% to +27.4% | 0 | 7 | +12.5% | 2 |
+| FY22E €0.644 (the FY2021 results presentation's net profit range) (2022-02-24 to 2022-12-30) | 45 | +29.6% | +12.5% to +58.9% | 15 | 5 | +12.1% | 27 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-18) | 7 | +24.0% | +18.1% to +27.4% | 0 | 7 | +12.5% | 2 |
+| latest print Q4 2021 (2022-02-24 to 2022-04-22) | 9 | +22.7% | +12.5% to +29.6% | 0 | 5 | +13.9% | 5 |
+| latest print Q1 2022 (2022-04-28 to 2022-07-22) | 13 | +27.5% | +13.5% to +32.3% | 1 | 0 | +8.8% | 8 |
+| latest print Q2 2022 (2022-07-28 to 2022-10-21) | 13 | +34.4% | +22.6% to +58.9% | 7 | 0 | +9.0% | 7 |
+| latest print Q3 2022 (2022-10-27 to 2022-12-30) | 10 | +34.3% | +30.0% to +47.7% | 7 | 0 | +14.0% | 7 |
+3y (52 dates with one): 47 of 52 cleared, 41 beat SPY; range +46.9% to +96.9%
+1y range 1.7 24.7 excess 2y -28.9 23.4
+drawdown -19.3 -18.7
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-07-21) | 26 | +40.0% | +30.7% to +52.1% | 25 | 14 | +16.1% | 25 |
+| class CHEAP, legacy tier ACCUMULATE (2023-04-27 to 2023-06-30) | 3 | +40.0% | +37.5% to +45.6% | 3 | 2 | +12.3% | 3 |
+| class RICH, legacy tier AVOID (2023-07-28 to 2023-12-29) | 15 | +60.3% | +43.3% to +74.8% | 15 | 14 | +31.9% | 0 |
+| class RICH, legacy tier WATCHLIST (2023-08-18 to 2023-11-10) | 8 | +75.4% | +62.7% to +76.8% | 8 | 8 | +41.4% | 0 |
+| FY22E €0.644 (the FY2021 results presentation's net profit range) (2023-01-06 to 2023-02-17) | 7 | +34.0% | +30.7% to +38.3% | 6 | 0 | +14.9% | 6 |
+| FY23E €0.652 (last full year, FY22) (2023-02-23 to 2023-02-23) | 1 | +33.7% | +33.7% to +33.7% | 1 | 0 | +15.7% | 1 |
+| FY23E €0.655 (last full year, FY22) (2023-03-03 to 2023-12-29) | 44 | +53.2% | +37.5% to +76.8% | 44 | 38 | +30.6% | 21 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-17) | 7 | +34.0% | +30.7% to +38.3% | 6 | 0 | +14.9% | 6 |
+| latest print Q4 2022 (2023-02-23 to 2023-04-21) | 9 | +39.0% | +33.7% to +40.5% | 9 | 4 | +15.7% | 9 |
+| latest print Q1 2023 (2023-04-27 to 2023-07-21) | 13 | +47.1% | +37.5% to +52.1% | 13 | 12 | +16.9% | 13 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-20) | 13 | +58.0% | +43.3% to +76.2% | 13 | 12 | +33.6% | 0 |
+| latest print Q3 2023 (2023-10-27 to 2023-12-29) | 10 | +71.6% | +62.4% to +76.8% | 10 | 10 | +36.2% | 0 |
+3y (50 dates with one): 50 of 52 cleared, 49 beat SPY; range +78.7% to +133.6%
+1y range 0.1 40.3 excess 2y -22.3 23.9
+drawdown -18.7 -12.9
+
+### 2024 (50 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-13) | 21 | +68.6% | +57.9% to +87.1% | 21 | 21 | +43.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2024-02-09 to 2024-08-23) | 6 | +78.0% | +66.0% to +97.9% | 6 | 6 | +52.2% | 0 |
+| class RICH, legacy tier BUY (2024-02-23 to 2024-07-19) | 12 | +91.8% | +77.3% to +102.8% | 12 | 12 | +52.8% | 0 |
+| class RICH, legacy tier ACCUMULATE (2024-05-10 to 2024-08-09) | 11 | +81.3% | +69.6% to +90.8% | 11 | 11 | +47.8% | 0 |
+| FY23E €0.655 (last full year, FY22) (2024-01-05 to 2024-02-16) | 7 | +81.6% | +64.7% to +97.9% | 7 | 7 | +46.2% | 0 |
+| FY24E €0.8017 (the FY2023 results presentation's net profit guide) (2024-02-23 to 2024-04-19) | 9 | +91.8% | +77.3% to +102.8% | 9 | 9 | +52.8% | 0 |
+| FY24E €0.718 (last full year, FY23) (2024-04-25 to 2024-12-13) | 34 | +76.7% | +57.9% to +92.2% | 34 | 34 | +48.1% | 0 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-16) | 7 | +81.6% | +64.7% to +97.9% | 7 | 7 | +46.2% | 0 |
+| latest print Q4 2023 (2024-02-23 to 2024-04-19) | 9 | +91.8% | +77.3% to +102.8% | 9 | 9 | +52.8% | 0 |
+| latest print Q1 2024 (2024-04-25 to 2024-07-19) | 13 | +81.3% | +66.0% to +92.2% | 13 | 13 | +47.8% | 0 |
+| latest print Q2 2024 (2024-07-25 to 2024-10-18) | 13 | +65.9% | +57.9% to +85.6% | 13 | 13 | +44.9% | 0 |
+| latest print Q3 2024 (2024-10-24 to 2024-12-13) | 8 | +81.9% | +65.6% to +87.1% | 8 | 8 | +49.5% | 0 |
+3y: none yet
+1y range 17.9 41.6 excess 2y 14.7 66.2
+drawdown -12.9 -9.9
+
+landing {'BASE': 60, 'BEAR': 21, 'XBULL': 73}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "reviewed": "2026-09-22", "risk": 1, "why": "Iberdrola: regulated networks + renewables co'}
