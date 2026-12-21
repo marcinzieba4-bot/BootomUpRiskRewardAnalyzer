@@ -679545,11 +679545,11 @@
     "tr_6m": 7.9,
     "tr_1y": 18.8,
     "tr_2y": 15.9,
-    "tr_3y": 30.2,
+    "tr_3y": 26.9,
     "excess_6m": -2.8,
     "excess_1y": -3.6,
     "excess_2y": -17.8,
-    "excess_3y": -17.2,
+    "excess_3y": -20.5,
     "avg_m12_m24": 5.9,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
@@ -679577,11 +679577,11 @@
     "tr_6m": 7.8,
     "tr_1y": 15.4,
     "tr_2y": 7.9,
-    "tr_3y": 29.9,
+    "tr_3y": 21.8,
     "excess_6m": -5.3,
     "excess_1y": -8.1,
     "excess_2y": -21.5,
-    "excess_3y": -20.0,
+    "excess_3y": -28.1,
     "avg_m12_m24": 2.3,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
@@ -681208,11 +681208,11 @@
     "hindsight": true,
     "tr_6m": -4.2,
     "tr_1y": -2.5,
-    "tr_2y": 8.1,
+    "tr_2y": 7.0,
     "tr_3y": 1.9,
     "excess_6m": -8.9,
     "excess_1y": -11.9,
-    "excess_2y": -11.9,
+    "excess_2y": -13.0,
     "excess_3y": -38.0,
     "avg_m12_m24": -6.9,
     "scenario_landing_2y": "BASE",
@@ -681240,13 +681240,13 @@
     "hindsight": true,
     "tr_6m": -2.4,
     "tr_1y": -6.7,
-    "tr_2y": 10.7,
+    "tr_2y": 6.0,
     "tr_3y": -2.7,
     "excess_6m": -6.8,
     "excess_1y": -11.6,
-    "excess_2y": -10.4,
+    "excess_2y": -15.1,
     "excess_3y": -40.2,
-    "avg_m12_m24": -7.0,
+    "avg_m12_m24": -7.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681278,7 +681278,7 @@
     "excess_1y": -12.5,
     "excess_2y": -18.2,
     "excess_3y": -36.6,
-    "avg_m12_m24": -7.0,
+    "avg_m12_m24": -7.3,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681310,7 +681310,7 @@
     "excess_1y": -10.7,
     "excess_2y": -18.8,
     "excess_3y": -31.6,
-    "avg_m12_m24": -4.1,
+    "avg_m12_m24": -4.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681342,7 +681342,7 @@
     "excess_1y": -6.1,
     "excess_2y": -21.2,
     "excess_3y": -32.9,
-    "avg_m12_m24": -4.2,
+    "avg_m12_m24": -4.5,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681374,7 +681374,7 @@
     "excess_1y": -1.1,
     "excess_2y": -20.0,
     "excess_3y": -32.5,
-    "avg_m12_m24": -4.0,
+    "avg_m12_m24": -4.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681406,7 +681406,7 @@
     "excess_1y": -3.7,
     "excess_2y": -20.3,
     "excess_3y": -29.8,
-    "avg_m12_m24": -5.6,
+    "avg_m12_m24": -5.8,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681438,7 +681438,7 @@
     "excess_1y": -2.8,
     "excess_2y": -22.7,
     "excess_3y": -32.7,
-    "avg_m12_m24": -7.4,
+    "avg_m12_m24": -7.7,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681470,7 +681470,7 @@
     "excess_1y": 0.9,
     "excess_2y": -21.1,
     "excess_3y": -29.2,
-    "avg_m12_m24": -4.8,
+    "avg_m12_m24": -5.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681502,7 +681502,7 @@
     "excess_1y": 7.4,
     "excess_2y": -23.0,
     "excess_3y": -30.7,
-    "avg_m12_m24": -5.2,
+    "avg_m12_m24": -5.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681534,7 +681534,7 @@
     "excess_1y": 5.7,
     "excess_2y": -23.1,
     "excess_3y": -27.9,
-    "avg_m12_m24": -4.6,
+    "avg_m12_m24": -4.9,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681566,7 +681566,7 @@
     "excess_1y": 5.6,
     "excess_2y": -22.9,
     "excess_3y": -26.9,
-    "avg_m12_m24": -6.7,
+    "avg_m12_m24": -7.0,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681598,7 +681598,7 @@
     "excess_1y": 5.4,
     "excess_2y": -18.9,
     "excess_3y": -24.8,
-    "avg_m12_m24": -4.5,
+    "avg_m12_m24": -4.8,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681630,7 +681630,7 @@
     "excess_1y": 3.0,
     "excess_2y": -21.3,
     "excess_3y": -24.7,
-    "avg_m12_m24": -5.0,
+    "avg_m12_m24": -5.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681662,7 +681662,7 @@
     "excess_1y": -1.8,
     "excess_2y": -20.2,
     "excess_3y": -26.4,
-    "avg_m12_m24": -7.3,
+    "avg_m12_m24": -7.5,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681694,7 +681694,7 @@
     "excess_1y": -0.5,
     "excess_2y": -17.4,
     "excess_3y": -25.8,
-    "avg_m12_m24": -1.9,
+    "avg_m12_m24": -2.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681726,7 +681726,7 @@
     "excess_1y": -0.5,
     "excess_2y": -19.5,
     "excess_3y": -28.2,
-    "avg_m12_m24": 5.0,
+    "avg_m12_m24": 4.7,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681758,7 +681758,7 @@
     "excess_1y": -0.1,
     "excess_2y": -14.3,
     "excess_3y": -26.1,
-    "avg_m12_m24": 3.0,
+    "avg_m12_m24": 2.8,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681790,7 +681790,7 @@
     "excess_1y": 2.0,
     "excess_2y": -7.6,
     "excess_3y": -25.0,
-    "avg_m12_m24": 2.1,
+    "avg_m12_m24": 1.8,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -681822,7 +681822,7 @@
     "excess_1y": 2.3,
     "excess_2y": -5.0,
     "excess_3y": -22.2,
-    "avg_m12_m24": 5.4,
+    "avg_m12_m24": 5.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -681854,7 +681854,7 @@
     "excess_1y": 7.2,
     "excess_2y": 2.2,
     "excess_3y": -18.2,
-    "avg_m12_m24": 3.7,
+    "avg_m12_m24": 3.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -681886,7 +681886,7 @@
     "excess_1y": 6.4,
     "excess_2y": -9.5,
     "excess_3y": -16.9,
-    "avg_m12_m24": 2.0,
+    "avg_m12_m24": 1.7,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -681918,7 +681918,7 @@
     "excess_1y": 5.5,
     "excess_2y": -3.4,
     "excess_3y": -18.5,
-    "avg_m12_m24": 4.7,
+    "avg_m12_m24": 4.5,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -681950,7 +681950,7 @@
     "excess_1y": 1.5,
     "excess_2y": -12.7,
     "excess_3y": -19.3,
-    "avg_m12_m24": 1.2,
+    "avg_m12_m24": 1.0,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -681982,7 +681982,7 @@
     "excess_1y": -1.5,
     "excess_2y": -16.7,
     "excess_3y": -25.2,
-    "avg_m12_m24": 0.1,
+    "avg_m12_m24": -0.1,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -682014,7 +682014,7 @@
     "excess_1y": -4.5,
     "excess_2y": -21.0,
     "excess_3y": -32.9,
-    "avg_m12_m24": -4.5,
+    "avg_m12_m24": -4.7,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -682046,7 +682046,7 @@
     "excess_1y": -5.1,
     "excess_2y": -21.9,
     "excess_3y": -31.4,
-    "avg_m12_m24": -5.3,
+    "avg_m12_m24": -5.6,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -682078,7 +682078,7 @@
     "excess_1y": -8.6,
     "excess_2y": -23.4,
     "excess_3y": -36.4,
-    "avg_m12_m24": -7.7,
+    "avg_m12_m24": -8.0,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -682110,7 +682110,7 @@
     "excess_1y": -7.6,
     "excess_2y": -20.8,
     "excess_3y": -34.1,
-    "avg_m12_m24": -6.7,
+    "avg_m12_m24": -6.9,
     "scenario_landing_2y": "BEAR",
     "call_hit_2y": false
    }
@@ -682142,7 +682142,7 @@
     "excess_1y": -0.2,
     "excess_2y": -15.9,
     "excess_3y": -24.6,
-    "avg_m12_m24": -5.1,
+    "avg_m12_m24": -5.3,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682174,7 +682174,7 @@
     "excess_1y": 4.9,
     "excess_2y": -11.3,
     "excess_3y": -11.9,
-    "avg_m12_m24": 2.4,
+    "avg_m12_m24": 2.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682206,7 +682206,7 @@
     "excess_1y": 8.5,
     "excess_2y": -11.9,
     "excess_3y": -10.2,
-    "avg_m12_m24": 3.7,
+    "avg_m12_m24": 3.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682238,7 +682238,7 @@
     "excess_1y": 12.3,
     "excess_2y": -5.7,
     "excess_3y": -7.8,
-    "avg_m12_m24": 5.0,
+    "avg_m12_m24": 4.7,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682270,7 +682270,7 @@
     "excess_1y": 10.9,
     "excess_2y": -5.2,
     "excess_3y": -8.4,
-    "avg_m12_m24": 2.7,
+    "avg_m12_m24": 2.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682302,7 +682302,7 @@
     "excess_1y": 6.4,
     "excess_2y": -4.9,
     "excess_3y": -10.3,
-    "avg_m12_m24": 0.2,
+    "avg_m12_m24": -0.0,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682334,7 +682334,7 @@
     "excess_1y": 6.4,
     "excess_2y": -3.3,
     "excess_3y": -9.7,
-    "avg_m12_m24": 2.1,
+    "avg_m12_m24": 1.8,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682366,7 +682366,7 @@
     "excess_1y": 7.4,
     "excess_2y": 0.4,
     "excess_3y": -10.9,
-    "avg_m12_m24": 4.2,
+    "avg_m12_m24": 3.9,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -682398,7 +682398,7 @@
     "excess_1y": 1.2,
     "excess_2y": -5.5,
     "excess_3y": -19.5,
-    "avg_m12_m24": -0.9,
+    "avg_m12_m24": -1.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682430,7 +682430,7 @@
     "excess_1y": 2.2,
     "excess_2y": -2.0,
     "excess_3y": -12.7,
-    "avg_m12_m24": 0.4,
+    "avg_m12_m24": 0.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682462,7 +682462,7 @@
     "excess_1y": -1.1,
     "excess_2y": -0.8,
     "excess_3y": -17.1,
-    "avg_m12_m24": 0.3,
+    "avg_m12_m24": 0.0,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682494,7 +682494,7 @@
     "excess_1y": -2.8,
     "excess_2y": -4.1,
     "excess_3y": -19.9,
-    "avg_m12_m24": -1.9,
+    "avg_m12_m24": -2.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682526,7 +682526,7 @@
     "excess_1y": -0.3,
     "excess_2y": -7.7,
     "excess_3y": -20.7,
-    "avg_m12_m24": -2.0,
+    "avg_m12_m24": -2.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682558,7 +682558,7 @@
     "excess_1y": 1.7,
     "excess_2y": -2.9,
     "excess_3y": -16.3,
-    "avg_m12_m24": 1.6,
+    "avg_m12_m24": 1.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682590,7 +682590,7 @@
     "excess_1y": 5.1,
     "excess_2y": -0.5,
     "excess_3y": -10.3,
-    "avg_m12_m24": 1.4,
+    "avg_m12_m24": 1.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682622,7 +682622,7 @@
     "excess_1y": 3.6,
     "excess_2y": -5.3,
     "excess_3y": -14.4,
-    "avg_m12_m24": -1.0,
+    "avg_m12_m24": -1.2,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682654,7 +682654,7 @@
     "excess_1y": 6.0,
     "excess_2y": -4.8,
     "excess_3y": -12.7,
-    "avg_m12_m24": 1.1,
+    "avg_m12_m24": 0.8,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682686,7 +682686,7 @@
     "excess_1y": 5.9,
     "excess_2y": 1.2,
     "excess_3y": -12.4,
-    "avg_m12_m24": 4.2,
+    "avg_m12_m24": 3.9,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -682718,7 +682718,7 @@
     "excess_1y": 4.8,
     "excess_2y": 2.4,
     "excess_3y": -15.7,
-    "avg_m12_m24": 2.3,
+    "avg_m12_m24": 2.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -682750,7 +682750,7 @@
     "excess_1y": 4.4,
     "excess_2y": -1.4,
     "excess_3y": -16.6,
-    "avg_m12_m24": 0.2,
+    "avg_m12_m24": -0.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682782,7 +682782,7 @@
     "excess_1y": 5.8,
     "excess_2y": -5.3,
     "excess_3y": -15.0,
-    "avg_m12_m24": 1.7,
+    "avg_m12_m24": 1.4,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682814,7 +682814,7 @@
     "excess_1y": 4.2,
     "excess_2y": -4.8,
     "excess_3y": -18.5,
-    "avg_m12_m24": 1.4,
+    "avg_m12_m24": 1.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682846,7 +682846,7 @@
     "excess_1y": 1.4,
     "excess_2y": -16.2,
     "excess_3y": -31.9,
-    "avg_m12_m24": 1.4,
+    "avg_m12_m24": 1.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -682871,14 +682871,14 @@
    "outcome": {
     "hindsight": true,
     "tr_6m": 4.0,
-    "tr_1y": 11.4,
+    "tr_1y": 10.2,
     "tr_2y": 5.5,
     "tr_3y": 26.7,
     "excess_6m": -1.9,
-    "excess_1y": 1.5,
+    "excess_1y": 0.3,
     "excess_2y": -22.4,
     "excess_3y": -42.5,
-    "avg_m12_m24": -3.1,
+    "avg_m12_m24": -3.3,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
@@ -682903,14 +682903,14 @@
    "outcome": {
     "hindsight": true,
     "tr_6m": 8.6,
-    "tr_1y": 19.6,
+    "tr_1y": 14.2,
     "tr_2y": 6.3,
     "tr_3y": 31.4,
     "excess_6m": -3.0,
-    "excess_1y": 3.8,
+    "excess_1y": -1.5,
     "excess_2y": -25.9,
     "excess_3y": -46.8,
-    "avg_m12_m24": 0.8,
+    "avg_m12_m24": 0.6,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -683702,11 +683702,11 @@
    "generated": "2026-12-21",
    "outcome": {
     "hindsight": true,
-    "tr_6m": 7.4,
+    "tr_6m": 6.2,
     "tr_1y": -18.6,
     "tr_2y": 24.4,
     "tr_3y": 24.2,
-    "excess_6m": 3.7,
+    "excess_6m": 2.5,
     "excess_1y": -19.5,
     "excess_2y": -23.4,
     "excess_3y": -32.7,
@@ -683734,11 +683734,11 @@
    "generated": "2026-12-21",
    "outcome": {
     "hindsight": true,
-    "tr_6m": 10.6,
+    "tr_6m": 5.4,
     "tr_1y": -18.4,
     "tr_2y": 24.6,
     "tr_3y": 21.7,
-    "excess_6m": 6.8,
+    "excess_6m": 1.7,
     "excess_1y": -16.8,
     "excess_2y": -21.6,
     "excess_3y": -26.0,
@@ -684519,30 +684519,30 @@
    "ticker": "DTEGY",
    "as_of": "2019-10-18",
    "company": "Deutsche Telekom AG",
-   "price": 17.94,
+   "price": 17.74,
    "class": "COMPOUNDER AT LOW PRICE",
    "kind": "DURABLE",
    "theme": null,
    "risk": 2,
    "price_state": "CHEAP",
-   "legacy_tier": "WATCHLIST",
-   "ratio_b": 1.11,
-   "epp_gap_pct": 14.5,
-   "adj_gap": 0.68,
-   "cons_return_2yr": 18.6,
+   "legacy_tier": "ACCUMULATE",
+   "ratio_b": 1.05,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 0.88,
+   "cons_return_2yr": 19.9,
    "path": "staging/retrospective/DTEGY/2019-10-18",
    "generated": "2026-12-21",
    "outcome": {
     "hindsight": true,
-    "tr_6m": -24.2,
-    "tr_1y": -4.8,
-    "tr_2y": 14.7,
-    "tr_3y": 11.1,
-    "excess_6m": -21.4,
-    "excess_1y": -23.2,
-    "excess_2y": -39.2,
-    "excess_3y": -19.3,
-    "avg_m12_m24": 8.8,
+    "tr_6m": -23.4,
+    "tr_1y": -3.7,
+    "tr_2y": 16.0,
+    "tr_3y": 12.3,
+    "excess_6m": -20.6,
+    "excess_1y": -22.2,
+    "excess_2y": -37.9,
+    "excess_3y": -18.1,
+    "avg_m12_m24": 10.0,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -684551,30 +684551,30 @@
    "ticker": "DTEGY",
    "as_of": "2019-10-25",
    "company": "Deutsche Telekom AG",
-   "price": 18.48,
-   "class": "QUALITY, NEUTRALLY VALUED",
+   "price": 17.62,
+   "class": "COMPOUNDER AT LOW PRICE",
    "kind": "DURABLE",
    "theme": null,
    "risk": 2,
-   "price_state": "FAIR",
-   "legacy_tier": "WATCHLIST",
-   "ratio_b": 1.31,
-   "epp_gap_pct": 18.3,
-   "adj_gap": 0.31,
-   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP",
+   "legacy_tier": "ACCUMULATE",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 12.8,
+   "adj_gap": 0.92,
+   "cons_return_2yr": 20.3,
    "path": "staging/retrospective/DTEGY/2019-10-25",
    "generated": "2026-12-21",
    "outcome": {
     "hindsight": true,
-    "tr_6m": -26.2,
-    "tr_1y": -10.1,
-    "tr_2y": 9.8,
-    "tr_3y": 11.3,
-    "excess_6m": -21.0,
-    "excess_1y": -26.6,
-    "excess_2y": -45.0,
-    "excess_3y": -22.2,
-    "avg_m12_m24": 5.9,
+    "tr_6m": -22.6,
+    "tr_1y": -5.7,
+    "tr_2y": 15.2,
+    "tr_3y": 16.7,
+    "excess_6m": -17.4,
+    "excess_1y": -22.2,
+    "excess_2y": -39.7,
+    "excess_3y": -16.7,
+    "avg_m12_m24": 11.1,
     "scenario_landing_2y": "BASE",
     "call_hit_2y": false
    }
@@ -684624,7 +684624,7 @@
    "legacy_tier": "ACCUMULATE",
    "ratio_b": 0.9,
    "epp_gap_pct": 9.2,
-   "adj_gap": 1.16,
+   "adj_gap": 1.15,
    "cons_return_2yr": 19.3,
    "path": "staging/retrospective/DTEGY/2019-11-08",
    "generated": "2026-12-21",
@@ -684656,7 +684656,7 @@
    "legacy_tier": "ACCUMULATE",
    "ratio_b": 0.85,
    "epp_gap_pct": 8.0,
-   "adj_gap": 1.22,
+   "adj_gap": 1.21,
    "cons_return_2yr": 20.7,
    "path": "staging/retrospective/DTEGY/2019-11-15",
    "generated": "2026-12-21",
@@ -684816,8 +684816,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.72,
    "epp_gap_pct": 4.8,
-   "adj_gap": 1.39,
-   "cons_return_2yr": 24.3,
+   "adj_gap": 1.38,
+   "cons_return_2yr": 19.1,
    "path": "staging/retrospective/DTEGY/2019-12-20",
    "generated": "2026-12-21",
    "outcome": {
@@ -684848,8 +684848,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.73,
    "epp_gap_pct": 4.6,
-   "adj_gap": 1.38,
-   "cons_return_2yr": 24.5,
+   "adj_gap": 1.37,
+   "cons_return_2yr": 19.3,
    "path": "staging/retrospective/DTEGY/2019-12-27",
    "generated": "2026-12-21",
    "outcome": {
@@ -684880,8 +684880,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.7,
    "epp_gap_pct": 3.7,
-   "adj_gap": 1.41,
-   "cons_return_2yr": 25.6,
+   "adj_gap": 1.4,
+   "cons_return_2yr": 20.3,
    "path": "staging/retrospective/DTEGY/2020-01-03",
    "generated": "2026-12-21",
    "outcome": {
@@ -685136,7 +685136,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.55,
    "epp_gap_pct": 6.4,
-   "adj_gap": 1.8,
+   "adj_gap": 1.79,
    "cons_return_2yr": 30.1,
    "path": "staging/retrospective/DTEGY/2020-02-28",
    "generated": "2026-12-21",
@@ -685616,7 +685616,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.53,
    "epp_gap_pct": 4.5,
-   "adj_gap": 0.3,
+   "adj_gap": 0.29,
    "cons_return_2yr": 26.7,
    "path": "staging/retrospective/DTEGY/2020-06-12",
    "generated": "2026-12-21",
@@ -685936,8 +685936,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.24,
    "epp_gap_pct": 6.9,
-   "adj_gap": 1.86,
-   "cons_return_2yr": 117.3,
+   "adj_gap": 1.85,
+   "cons_return_2yr": 107.4,
    "path": "staging/retrospective/DTEGY/2020-08-21",
    "generated": "2026-12-21",
    "outcome": {
@@ -686192,7 +686192,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.2,
    "epp_gap_pct": 0.4,
-   "adj_gap": 1.91,
+   "adj_gap": 1.9,
    "cons_return_2yr": 120.9,
    "path": "staging/retrospective/DTEGY/2020-10-16",
    "generated": "2026-12-21",
@@ -686288,7 +686288,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.21,
    "epp_gap_pct": 1.8,
-   "adj_gap": 1.89,
+   "adj_gap": 1.88,
    "cons_return_2yr": 117.7,
    "path": "staging/retrospective/DTEGY/2020-11-06",
    "generated": "2026-12-21",
@@ -686576,7 +686576,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.33,
    "epp_gap_pct": 9.4,
-   "adj_gap": 1.81,
+   "adj_gap": 1.8,
    "cons_return_2yr": 86.7,
    "path": "staging/retrospective/DTEGY/2021-01-08",
    "generated": "2026-12-21",
@@ -686640,7 +686640,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.32,
    "epp_gap_pct": 8.6,
-   "adj_gap": 1.84,
+   "adj_gap": 1.83,
    "cons_return_2yr": 88.1,
    "path": "staging/retrospective/DTEGY/2021-01-22",
    "generated": "2026-12-21",
@@ -686672,8 +686672,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.29,
    "epp_gap_pct": 5.7,
-   "adj_gap": 1.92,
-   "cons_return_2yr": 93.3,
+   "adj_gap": 1.91,
+   "cons_return_2yr": 84.1,
    "path": "staging/retrospective/DTEGY/2021-01-29",
    "generated": "2026-12-21",
    "outcome": {
@@ -686704,8 +686704,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.32,
    "epp_gap_pct": 9.0,
-   "adj_gap": 1.82,
-   "cons_return_2yr": 87.6,
+   "adj_gap": 1.81,
+   "cons_return_2yr": 78.6,
    "path": "staging/retrospective/DTEGY/2021-02-05",
    "generated": "2026-12-21",
    "outcome": {
@@ -686736,8 +686736,8 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.3,
    "epp_gap_pct": 6.8,
-   "adj_gap": 1.89,
-   "cons_return_2yr": 91.3,
+   "adj_gap": 1.88,
+   "cons_return_2yr": 82.1,
    "path": "staging/retrospective/DTEGY/2021-02-12",
    "generated": "2026-12-21",
    "outcome": {
@@ -686768,7 +686768,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.29,
    "epp_gap_pct": 6.0,
-   "adj_gap": 1.91,
+   "adj_gap": 1.9,
    "cons_return_2yr": 83.6,
    "path": "staging/retrospective/DTEGY/2021-02-19",
    "generated": "2026-12-21",
@@ -686800,7 +686800,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.28,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.22,
+   "adj_gap": 2.21,
    "cons_return_2yr": 86.1,
    "path": "staging/retrospective/DTEGY/2021-02-26",
    "generated": "2026-12-21",
@@ -686879,7 +686879,7 @@
     "excess_2y": 21.6,
     "excess_3y": -5.0,
     "avg_m12_m24": -0.7,
-    "scenario_landing_2y": "BEAR",
+    "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
   },
@@ -686896,7 +686896,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.39,
    "epp_gap_pct": 10.2,
-   "adj_gap": 2.01,
+   "adj_gap": 2.0,
    "cons_return_2yr": 69.1,
    "path": "staging/retrospective/DTEGY/2021-03-19",
    "generated": "2026-12-21",
@@ -686911,7 +686911,7 @@
     "excess_2y": 20.3,
     "excess_3y": -4.9,
     "avg_m12_m24": 0.8,
-    "scenario_landing_2y": "BEAR",
+    "scenario_landing_2y": "BASE",
     "call_hit_2y": true
    }
   },
@@ -686960,7 +686960,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.48,
    "epp_gap_pct": 16.3,
-   "adj_gap": 1.9,
+   "adj_gap": 1.88,
    "cons_return_2yr": 60.2,
    "path": "staging/retrospective/DTEGY/2021-04-01",
    "generated": "2026-12-21",
@@ -686992,7 +686992,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.4,
    "epp_gap_pct": 10.5,
-   "adj_gap": 1.99,
+   "adj_gap": 1.98,
    "cons_return_2yr": 68.5,
    "path": "staging/retrospective/DTEGY/2021-04-09",
    "generated": "2026-12-21",
@@ -687024,7 +687024,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.38,
    "epp_gap_pct": 8.2,
-   "adj_gap": 2.05,
+   "adj_gap": 2.04,
    "cons_return_2yr": 72.2,
    "path": "staging/retrospective/DTEGY/2021-04-16",
    "generated": "2026-12-21",
@@ -687056,7 +687056,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.37,
    "epp_gap_pct": 8.0,
-   "adj_gap": 2.06,
+   "adj_gap": 2.05,
    "cons_return_2yr": 72.5,
    "path": "staging/retrospective/DTEGY/2021-04-23",
    "generated": "2026-12-21",
@@ -687088,7 +687088,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.35,
    "epp_gap_pct": 6.7,
-   "adj_gap": 2.1,
+   "adj_gap": 2.09,
    "cons_return_2yr": 74.7,
    "path": "staging/retrospective/DTEGY/2021-04-30",
    "generated": "2026-12-21",
@@ -687120,7 +687120,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.42,
    "epp_gap_pct": 11.6,
-   "adj_gap": 1.96,
+   "adj_gap": 1.95,
    "cons_return_2yr": 67.0,
    "path": "staging/retrospective/DTEGY/2021-05-07",
    "generated": "2026-12-21",
@@ -687216,7 +687216,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.42,
    "epp_gap_pct": 14.9,
-   "adj_gap": 1.96,
+   "adj_gap": 1.94,
    "cons_return_2yr": 69.5,
    "path": "staging/retrospective/DTEGY/2021-05-28",
    "generated": "2026-12-21",
@@ -687312,7 +687312,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.46,
    "epp_gap_pct": 17.5,
-   "adj_gap": 1.92,
+   "adj_gap": 1.9,
    "cons_return_2yr": 65.8,
    "path": "staging/retrospective/DTEGY/2021-06-18",
    "generated": "2026-12-21",
@@ -687376,7 +687376,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.51,
    "epp_gap_pct": 20.7,
-   "adj_gap": 1.86,
+   "adj_gap": 1.85,
    "cons_return_2yr": 61.4,
    "path": "staging/retrospective/DTEGY/2021-07-02",
    "generated": "2026-12-21",
@@ -687440,7 +687440,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.53,
    "epp_gap_pct": 22.5,
-   "adj_gap": 1.84,
+   "adj_gap": 1.83,
    "cons_return_2yr": 59.1,
    "path": "staging/retrospective/DTEGY/2021-07-16",
    "generated": "2026-12-21",
@@ -687472,7 +687472,7 @@
    "legacy_tier": "BUY",
    "ratio_b": 0.49,
    "epp_gap_pct": 19.6,
-   "adj_gap": 1.89,
+   "adj_gap": 1.88,
    "cons_return_2yr": 62.9,
    "path": "staging/retrospective/DTEGY/2021-07-23",
    "generated": "2026-12-21",
@@ -687632,7 +687632,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 2.55,
    "epp_gap_pct": 24.2,
-   "adj_gap": -0.84,
+   "adj_gap": -1.0,
    "cons_return_2yr": -3.3,
    "path": "staging/retrospective/DTEGY/2021-08-27",
    "generated": "2026-12-21",
@@ -687696,7 +687696,7 @@
    "legacy_tier": "WATCHLIST",
    "ratio_b": 1.59,
    "epp_gap_pct": 15.8,
-   "adj_gap": -0.45,
+   "adj_gap": -0.46,
    "cons_return_2yr": 3.6,
    "path": "staging/retrospective/DTEGY/2021-09-10",
    "generated": "2026-12-21",
@@ -687760,7 +687760,7 @@
    "legacy_tier": "WATCHLIST",
    "ratio_b": 1.69,
    "epp_gap_pct": 17.0,
-   "adj_gap": -0.5,
+   "adj_gap": -0.51,
    "cons_return_2yr": 2.6,
    "path": "staging/retrospective/DTEGY/2021-09-24",
    "generated": "2026-12-21",
@@ -687792,7 +687792,7 @@
    "legacy_tier": "WATCHLIST",
    "ratio_b": 1.66,
    "epp_gap_pct": 16.7,
-   "adj_gap": -0.48,
+   "adj_gap": -0.49,
    "cons_return_2yr": 2.9,
    "path": "staging/retrospective/DTEGY/2021-10-01",
    "generated": "2026-12-21",
@@ -688016,7 +688016,7 @@
    "legacy_tier": "WATCHLIST",
    "ratio_b": 1.23,
    "epp_gap_pct": 10.5,
-   "adj_gap": -0.61,
+   "adj_gap": -0.62,
    "cons_return_2yr": 8.6,
    "path": "staging/retrospective/DTEGY/2021-11-19",
    "generated": "2026-12-21",
@@ -688272,7 +688272,7 @@
    "legacy_tier": "ACCUMULATE",
    "ratio_b": 1.08,
    "epp_gap_pct": 7.1,
-   "adj_gap": -0.39,
+   "adj_gap": -0.4,
    "cons_return_2yr": 12.1,
    "path": "staging/retrospective/DTEGY/2022-01-14",
    "generated": "2026-12-21",
@@ -688304,7 +688304,7 @@
    "legacy_tier": "ACCUMULATE",
    "ratio_b": 1.06,
    "epp_gap_pct": 7.1,
-   "adj_gap": -0.39,
+   "adj_gap": -0.4,
    "cons_return_2yr": 12.1,
    "path": "staging/retrospective/DTEGY/2022-01-21",
    "generated": "2026-12-21",
@@ -688400,7 +688400,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 1.78,
    "epp_gap_pct": 16.6,
-   "adj_gap": -1.02,
+   "adj_gap": -1.04,
    "cons_return_2yr": 2.9,
    "path": "staging/retrospective/DTEGY/2022-02-11",
    "generated": "2026-12-21",
@@ -688496,7 +688496,7 @@
    "legacy_tier": "ACCUMULATE",
    "ratio_b": 1.0,
    "epp_gap_pct": 4.2,
-   "adj_gap": -0.44,
+   "adj_gap": -0.45,
    "cons_return_2yr": 18.9,
    "path": "staging/retrospective/DTEGY/2022-03-04",
    "generated": "2026-12-21",
@@ -688528,7 +688528,7 @@
    "legacy_tier": "WATCHLIST",
    "ratio_b": 1.14,
    "epp_gap_pct": 7.2,
-   "adj_gap": -0.7,
+   "adj_gap": -0.71,
    "cons_return_2yr": 15.6,
    "path": "staging/retrospective/DTEGY/2022-03-11",
    "generated": "2026-12-21",
@@ -688624,7 +688624,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 1.86,
    "epp_gap_pct": 16.5,
-   "adj_gap": -1.25,
+   "adj_gap": -1.26,
    "cons_return_2yr": 6.4,
    "path": "staging/retrospective/DTEGY/2022-04-01",
    "generated": "2026-12-21",
@@ -688688,7 +688688,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 1.92,
    "epp_gap_pct": 16.3,
-   "adj_gap": -1.28,
+   "adj_gap": -1.29,
    "cons_return_2yr": 6.6,
    "path": "staging/retrospective/DTEGY/2022-04-14",
    "generated": "2026-12-21",
@@ -688720,7 +688720,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 1.91,
    "epp_gap_pct": 15.9,
-   "adj_gap": -1.28,
+   "adj_gap": -1.29,
    "cons_return_2yr": 7.0,
    "path": "staging/retrospective/DTEGY/2022-04-22",
    "generated": "2026-12-21",
@@ -688816,7 +688816,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 2.88,
    "epp_gap_pct": 24.4,
-   "adj_gap": -0.15,
+   "adj_gap": -0.31,
    "cons_return_2yr": 2.4,
    "path": "staging/retrospective/DTEGY/2022-05-13",
    "generated": "2026-12-21",
@@ -688848,7 +688848,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 2.85,
    "epp_gap_pct": 23.3,
-   "adj_gap": -0.14,
+   "adj_gap": -0.17,
    "cons_return_2yr": 3.3,
    "path": "staging/retrospective/DTEGY/2022-05-20",
    "generated": "2026-12-21",
@@ -689296,7 +689296,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 3.58,
    "epp_gap_pct": 25.5,
-   "adj_gap": -1.17,
+   "adj_gap": -1.18,
    "cons_return_2yr": 1.0,
    "path": "staging/retrospective/DTEGY/2022-08-26",
    "generated": "2026-12-21",
@@ -689328,7 +689328,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 3.62,
    "epp_gap_pct": 25.8,
-   "adj_gap": -1.29,
+   "adj_gap": -1.18,
    "cons_return_2yr": 0.7,
    "path": "staging/retrospective/DTEGY/2022-09-02",
    "generated": "2026-12-21",
@@ -689360,7 +689360,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 6.28,
    "epp_gap_pct": 32.3,
-   "adj_gap": -1.36,
+   "adj_gap": -1.23,
    "cons_return_2yr": -4.2,
    "path": "staging/retrospective/DTEGY/2022-09-09",
    "generated": "2026-12-21",
@@ -689392,7 +689392,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 4.6,
    "epp_gap_pct": 29.1,
-   "adj_gap": -1.31,
+   "adj_gap": -1.2,
    "cons_return_2yr": -1.9,
    "path": "staging/retrospective/DTEGY/2022-09-16",
    "generated": "2026-12-21",
@@ -689584,8 +689584,8 @@
    "legacy_tier": "AVOID",
    "ratio_b": 5.67,
    "epp_gap_pct": 31.3,
-   "adj_gap": -1.2,
-   "cons_return_2yr": 1.2,
+   "adj_gap": -1.36,
+   "cons_return_2yr": -3.5,
    "path": "staging/retrospective/DTEGY/2022-10-28",
    "generated": "2026-12-21",
    "outcome": {
@@ -689616,8 +689616,8 @@
    "legacy_tier": "AVOID",
    "ratio_b": 8.16,
    "epp_gap_pct": 34.0,
-   "adj_gap": -1.23,
-   "cons_return_2yr": -0.8,
+   "adj_gap": -1.19,
+   "cons_return_2yr": -5.4,
    "path": "staging/retrospective/DTEGY/2022-11-04",
    "generated": "2026-12-21",
    "outcome": {
@@ -689648,8 +689648,8 @@
    "legacy_tier": "AVOID",
    "ratio_b": 2.73,
    "epp_gap_pct": 28.2,
-   "adj_gap": -1.0,
-   "cons_return_2yr": 9.2,
+   "adj_gap": -0.97,
+   "cons_return_2yr": 4.1,
    "path": "staging/retrospective/DTEGY/2022-11-11",
    "generated": "2026-12-21",
    "outcome": {
@@ -689904,7 +689904,7 @@
    "legacy_tier": "AVOID",
    "ratio_b": 4.51,
    "epp_gap_pct": 36.1,
-   "adj_gap": -1.01,
+   "adj_gap": -1.04,
    "cons_return_2yr": 2.8,
    "path": "staging/retrospective/DTEGY/2023-01-06",
    "generated": "2026-12-21",
@@ -690894,7 +690894,7 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.23,
+   "ratio_b": 0.24,
    "epp_gap_pct": -27.5,
    "adj_gap": 1.66,
    "cons_return_2yr": 62.8,
@@ -694830,7 +694830,7 @@
    "risk": 2,
    "price_state": "RICH",
    "legacy_tier": "ACCUMULATE",
-   "ratio_b": 0.89,
+   "ratio_b": 0.9,
    "epp_gap_pct": 29.4,
    "adj_gap": -0.79,
    "cons_return_2yr": 7.3,
@@ -694882,9 +694882,9 @@
    "risk": 2,
    "price_state": "RICH",
    "legacy_tier": "ACCUMULATE",
-   "ratio_b": 0.77,
+   "ratio_b": 0.78,
    "epp_gap_pct": 23.8,
-   "adj_gap": -0.68,
+   "adj_gap": -0.69,
    "cons_return_2yr": 12.2,
    "path": "staging/retrospective/DTEGY/2026-03-27",
    "generated": "2026-12-21",
@@ -694908,7 +694908,7 @@
    "risk": 2,
    "price_state": "RICH",
    "legacy_tier": "ACCUMULATE",
-   "ratio_b": 0.78,
+   "ratio_b": 0.79,
    "epp_gap_pct": 24.4,
    "adj_gap": -0.71,
    "cons_return_2yr": 11.7,
@@ -694934,7 +694934,7 @@
    "risk": 2,
    "price_state": "RICH",
    "legacy_tier": "BUY",
-   "ratio_b": 0.73,
+   "ratio_b": 0.74,
    "epp_gap_pct": 21.6,
    "adj_gap": -0.65,
    "cons_return_2yr": 14.2,
@@ -695012,7 +695012,7 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.48,
+   "ratio_b": 0.49,
    "epp_gap_pct": 7.6,
    "adj_gap": -0.37,
    "cons_return_2yr": 29.1,
@@ -695038,7 +695038,7 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.47,
+   "ratio_b": 0.48,
    "epp_gap_pct": 6.8,
    "adj_gap": -0.36,
    "cons_return_2yr": 30.0,
@@ -695090,7 +695090,7 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.62,
+   "ratio_b": 0.63,
    "epp_gap_pct": 14.8,
    "adj_gap": 0.02,
    "cons_return_2yr": 20.9,
@@ -695116,7 +695116,7 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.58,
+   "ratio_b": 0.59,
    "epp_gap_pct": 12.6,
    "adj_gap": 0.06,
    "cons_return_2yr": 23.3,
@@ -695142,7 +695142,7 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.49,
+   "ratio_b": 0.5,
    "epp_gap_pct": 7.2,
    "adj_gap": 0.17,
    "cons_return_2yr": 29.5,
@@ -695168,9 +695168,9 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.57,
+   "ratio_b": 0.58,
    "epp_gap_pct": 11.3,
-   "adj_gap": 0.08,
+   "adj_gap": 0.06,
    "cons_return_2yr": 24.7,
    "path": "staging/retrospective/DTEGY/2026-06-12",
    "generated": "2026-12-21",
@@ -695194,9 +695194,9 @@
    "risk": 2,
    "price_state": "CHEAP",
    "legacy_tier": "BUY",
-   "ratio_b": 0.47,
+   "ratio_b": 0.48,
    "epp_gap_pct": 5.1,
-   "adj_gap": 0.21,
+   "adj_gap": 0.2,
    "cons_return_2yr": 32.0,
    "path": "staging/retrospective/DTEGY/2026-06-18",
    "generated": "2026-12-21",
