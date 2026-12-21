@@ -12,6 +12,16 @@ The six series use the same r2 rules and return definitions as the other weekly 
 
 **DTEGY** follows one US ADR representing one ordinary share. Published euro earnings and the latest ECB fixing available by each US close give the dollar multiple on that date. The forecast holds the current conversion constant. The gross dividend proposal in the report differs from ADR cash in the realized return. The outcome makes no investor-specific withholding or fee adjustment.
 
+## What changed in the second review
+
+We regenerated all 5,492 reports from the same dated facts and prices. The original r2 scores, classifications, scenario prices, tiers and outcomes are unchanged. Where the model carries a past profit into the open year, the report identifies its basis. Verizon and T-Mobile include additional earlier filing references for the wireless and quarterly comparisons.
+
+**Downside checks.** The model measures downside to BEAR even when a shrinking revenue base makes BASE lower. All 144 affected reports show an alternative using the lower price. That changes the trading tier for [AT&T twice](../staging/retrospective/T/DIAGNOSTICS.md#when-base-was-below-bear) and [Electronic Arts once](../staging/retrospective/EA/2019-02-07/report.txt). Only the EA price state changes. [Take-Two](../staging/retrospective/TTWO/2014-08-07/report.txt) also suppresses the implied add level when rounding brings BASE to zero. A lower scenario remains a model estimate with no guarantee of a floor.
+
+**Operating evidence.** The weekly comparisons keep service revenue separate from equipment sales, distinguish churn definitions and isolate profit attributable to Deutsche Telekom shareholders. The publishers explain the different timing of reported revenue and bookings. Take-Two’s [recognition test](generators/ttwo/recognition.py) uses the subsequent release only in the hindsight analysis. Revenue guidance got the direction of the next quarter’s growth right in 31 of 36 pairs, compared with 23 for each of bookings and contemporaneous reported growth.
+
+The seven new sensitivity cases supplement 54 existing cases. Each of the 54 original replays produced identical dated results. Because the second review followed observation of returns, even a successful alternative needs fresh evidence before it could justify a change to the valuation method.
+
 ## Validation before scoring
 
 1. Reconstruct as-of prices, run the standard point-in-time validator and compare the engine, printed report, classification and exported metrics. Check the original publication clock independently of the quarter end. The weekly rule uses the first session strictly after a newly eligible release when one exists that week. Otherwise it takes the week's last session.
@@ -22,22 +32,22 @@ The six series use the same r2 rules and return definitions as the other weekly 
 | Series | Weeks | Ledger sources | Prints used | Quarter | Annual | Dividend | Warnings | Later-token pairs | Matches |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | TTWO | 989 | 186 | 77 | 77 | 25 | — | 242 | 1,978,953 | 1093 |
-| TMUS | 565 | 89 | 44 | 44 | 17 | 14 | 0 | 466,607 | 3 |
+| TMUS | 565 | 89 | 44 | 44 | 17 | 14 | 0 | 466,607 | 16 |
 | VZ | 989 | 308 | 77 | 77 | 48 | 77 | 0 | 1,097,068 | 0 |
-| T | 989 | 229 | 77 | 77 | 43 | 64 | 0 | 1,931,073 | 0 |
-| DTEGY | 989 | 103 | 77 | 77 | 20 | 20 | 0 | 2,202,707 | 960 |
-| EA | 971 | 173 | 76 | 76 | 39 | 24 | 55 | 1,969,643 | 94 |
+| T | 989 | 229 | 77 | 77 | 43 | 64 | 0 | 1,931,073 | 51 |
+| DTEGY | 989 | 103 | 77 | 77 | 20 | 20 | 52 | 2,202,707 | 1,074 |
+| EA | 971 | 173 | 76 | 76 | 39 | 24 | 72 | 1,969,643 | 222 |
 
 ### Sources and timing
 
 Independent checks matched 754 filing accessions in the five US ledgers to SEC submissions metadata. New York acceptance after the close moves availability to the next trading session. One market announcement precedes the eligibility of the later SEC copy. The WarnerMedia joint release is dated Friday, April 8, 2022 and the separation traded on Monday, April 11. The April 11 evening filing was available by April 12. The first affected weekly close is April 14. No weekly model relies on that filing ahead of its eligibility. The German evidence uses the company's own dated reports and ECB fixings.
 
 * [TTWO](generators/ttwo/README.md) compares 58 interim statements with the release columns. For Q1 FY2021 the 10-Q reports $91.821 million in prior marketing expense against the release's $74.833 million. Both were usable by the same weekly entry. The 10-Q determines the comparison. The 2,394 verified excerpts include the material adjustments. Calendar warnings come from fiscal labels, contemporaneous launch schedules, margins and guidance amounts. Of 1,093 matches, 775 are the magnitude of the fixed negative 1,410 bp gross margin threshold. The remainder trace to dated guidance, growth and margins, prior quotes, multiples and counts of observations.
-* [TMUS](generators/tmus/README.md) matches 967 verbatim excerpts and 360 current and comparative financial statement amounts using original-accession XBRL. The three later-token matches are counts of P/E observations, 1,164, 1,806 and 1,927.
+* [TMUS](generators/tmus/README.md) matches 967 verbatim excerpts and 360 current and comparative financial statement amounts using original-accession XBRL. Three numeric matches are P/E counts. The other 13 are a $1,085M decline in quarterly equipment sales, disclosed in July 2022 ($4,130M against $5,215M).
 * [VZ](generators/vz/README.md) verifies 4,225 excerpts and 708 statement cells across 59 quarterly reports. Each revision has its own effective date. Fiscal 2010 and 2016 have gaps between initial and adjusted EPS availability. Both the calendar and token scans were clear.
-* [T](generators/t/README.md) matches 1,295 excerpts. Dividend timing uses contemporary evidence and the issuer's payment history. The 2008 increase is dated conservatively from documented public availability. Both the calendar and token scans were clear.
-* [DTEGY](generators/dtegy/README.md) checks 97 PDF hashes, 887 page and field references and 5,619 ECB fixings. Of 960 matches, 956 come from numeric fragments in document URLs. The remainder are three translated dividends and a translated EPS amount that happen to equal later exchange rates.
-* [EA](generators/ea/README.md) verifies 2,637 source fragments. There are 57 interim release comparisons and one final 10-Q used directly. The calendar warnings concern sales, bookings and margin changes. The 94 matches arise in quarterly calculations (78), public guidance (12) and calibration thresholds (4).
+* [T](generators/t/README.md) matches 1,295 excerpts. Dividend timing uses contemporary evidence and the issuer's payment history. The 2008 increase is dated conservatively from documented public availability. The calendar scan was clear. All 51 numeric matches trace to the reported quarterly comparisons, including sales changes of $1,775M, $1,023M and $1,142M and a $2,625M change in the nonoperating balance.
+* [DTEGY](generators/dtegy/README.md) checks 97 PDF hashes, 887 page and field references and 5,619 ECB fixings. Of 1,074 numeric matches, 956 are URL fragments, four are translated dividends or EPS, and 114 are reported changes in EBIT or revenue (€1,785M, €2,356M and €3,867M). All 52 calendar warnings refer to €2,024M of FY2008 group earnings.
+* [EA](generators/ea/README.md) verifies 2,637 source fragments. There are 57 interim release comparisons and one final 10-Q used directly. The calendar warnings concern sales, bookings, margin changes and 17 counts of eligible P/E observations. The 222 numeric matches cover P/E sample sizes (128), quarterly calculations (78), public guidance (12) and calibration thresholds (4).
 
 ### EA price reconstruction
 
@@ -55,14 +65,14 @@ As-traded closes over 2,513 overlapping sessions in the Macrotrends captures for
 
 Each line compares the saved model with one alternative using only data public on the same day. The denominator includes dates on which that alternative has no effect. The five period columns count changes among CHEAP, FAIR and RICH. The remaining columns count changes over the full series. “Tier” is the legacy Ratio B recommendation. “Prices” means at least one scenario price changed. “Floor” means the EPP amount changed. Changes need not be in the same direction. Do not sum rows because the same week can change in more than one test.
 
-The two signal extremes set the five operating observations to their BEAR or XBULL cutoffs. The theme score stays fixed. Flat shares removes the historical net share change from BASE. Zero dividend removes the forecast payout while leaving entry prices untouched. A five-year window recalculates the multiple distribution, the annual lows and the current percentile. Issuer-specific variants and exclusions are defined in the linked sensitivity code.
+The two signal extremes set the five operating observations to their BEAR or XBULL cutoffs. The theme score stays fixed. Deutsche Telekom has ties at the BEAR cutoffs. The separate five-score test uses 2% sales growth and a −430 bp EBIT margin change to make all five operating signals score BEAR. The proxy moves from 1.70 at the nominal cutoffs to 1.15 under the stricter test. Flat shares removes the historical net share change from BASE. Zero dividend removes the forecast payout while leaving entry prices untouched. A five-year window recalculates the multiple distribution, the annual lows and the current percentile. Issuer-specific variants and exclusions are defined in the linked sensitivity code.
 
 ### [TTWO](generators/ttwo/sensitivity.py) · 989 starts
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR signals | 51 | 51 | 44 | 76 | 50 | 272 | 0 | 989 | 0 | 0 |
-| XBULL signals | 0 | 18 | 5 | 7 | 69 | 99 | 0 | 947 | 0 | 0 |
+| BEAR cutoffs | 51 | 51 | 44 | 76 | 50 | 272 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 0 | 18 | 5 | 7 | 69 | 99 | 0 | 947 | 0 | 0 |
 | Flat shares | 4 | 1 | 0 | 1 | 34 | 40 | 14 | 0 | 989 | 0 |
 | Five-year P/E | 27 | 11 | 75 | 43 | 61 | 217 | 215 | 0 | 989 | 807 |
 | Last positive actual EPS | 0 | 0 | 50 | 89 | 24 | 163 | 201 | 0 | 344 | 344 |
@@ -74,26 +84,30 @@ The two signal extremes set the five operating observations to their BEAR or XBU
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR signals | — | — | 3 | 93 | 94 | 190 | 0 | 565 | 0 | 0 |
-| XBULL signals | — | — | 10 | 2 | 14 | 26 | 0 | 565 | 0 | 0 |
+| BEAR cutoffs | — | — | 3 | 93 | 94 | 190 | 0 | 565 | 0 | 0 |
+| XBULL cutoffs | — | — | 10 | 2 | 14 | 26 | 0 | 565 | 0 | 0 |
 | Flat shares | — | — | 0 | 5 | 16 | 21 | 23 | 0 | 513 | 0 |
-| Zero dividend | — | — | 0 | 0 | 14 | 14 | 0 | 0 | 0 | 0 |
+| Zero forecast dividend | — | — | 0 | 0 | 14 | 14 | 0 | 0 | 0 | 0 |
 | Five-year P/E | — | — | 0 | 28 | 34 | 62 | 45 | 0 | 363 | 156 |
 | GAAP FY2017 | — | — | 0 | 61 | 62 | 123 | 11 | 0 | 462 | 455 |
 | Include FY2022 | — | — | 0 | 0 | 15 | 15 | 7 | 0 | 202 | 104 |
 | Service growth for BASE | — | — | 2 | 41 | 3 | 46 | 35 | 0 | 565 | 0 |
 | Account churn proxy | — | — | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 |
+| Trailing four quarterly EPS | — | — | 29 | 29 | 49 | 107 | 93 | 0 | 517 | 517 |
+| Flat sales across Sprint closing | — | — | 0 | 51 | 0 | 51 | 25 | 0 | 51 | 0 |
 
 ### [VZ](generators/vz/sensitivity.py) · 989 starts
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR signals | 47 | 18 | 86 | 151 | 102 | 404 | 0 | 989 | 0 | 0 |
-| XBULL signals | 27 | 21 | 47 | 33 | 26 | 154 | 0 | 989 | 0 | 0 |
+| BEAR cutoffs | 47 | 18 | 86 | 151 | 102 | 404 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 27 | 21 | 47 | 33 | 26 | 154 | 0 | 989 | 0 | 0 |
 | Flat shares | 2 | 1 | 14 | 10 | 3 | 30 | 13 | 0 | 949 | 0 |
-| Zero dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Five-year P/E | 24 | 2 | 32 | 118 | 76 | 252 | 214 | 0 | 989 | 566 |
 | Reported earnings | 42 | 127 | 133 | 45 | 57 | 404 | 427 | 0 | 989 | 817 |
+| Comparable annual EPS | 0 | 0 | 0 | 0 | 87 | 87 | 82 | 0 | 255 | 255 |
+| Quarter growth for sales floors | 0 | 0 | 8 | 0 | 0 | 8 | 0 | 0 | 52 | 0 |
 | Remove guidance | 0 | 0 | 8 | 4 | 87 | 99 | 89 | 0 | 538 | 439 |
 | Vendor P/E basis | 9 | 3 | 34 | 7 | 0 | 53 | 80 | 0 | 646 | 296 |
 | Exclude amortization | 0 | 0 | 0 | 0 | 48 | 48 | 151 | 0 | 203 | 52 |
@@ -102,25 +116,27 @@ The two signal extremes set the five operating observations to their BEAR or XBU
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR signals | 53 | 53 | 9 | 26 | 54 | 195 | 0 | 989 | 0 | 0 |
-| XBULL signals | 2 | 58 | 58 | 15 | 10 | 143 | 0 | 989 | 0 | 0 |
+| BEAR cutoffs | 53 | 53 | 9 | 26 | 54 | 195 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 2 | 58 | 58 | 15 | 10 | 143 | 0 | 989 | 0 | 0 |
 | Flat shares | 12 | 2 | 16 | 5 | 0 | 35 | 83 | 0 | 950 | 0 |
-| Zero dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Five-year P/E | 11 | 8 | 5 | 12 | 67 | 103 | 186 | 0 | 832 | 583 |
 | Positive GAAP EPS | 0 | 52 | 125 | 123 | 29 | 329 | 355 | 0 | 829 | 809 |
 | Issuer-adjusted EPS | 0 | 0 | 23 | 148 | 55 | 226 | 333 | 0 | 568 | 568 |
 | Yahoo P/E after separation | 0 | 0 | 0 | 0 | 64 | 64 | 73 | 0 | 244 | 244 |
 | Quarterly growth only | 0 | 0 | 0 | 2 | 0 | 2 | 2 | 0 | 169 | 0 |
+| Skip one-sided revenue floors | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 59 | 0 |
 | Combined growth in FY07 | 16 | 0 | 0 | 0 | 0 | 16 | 16 | 0 | 16 | 0 |
 
 ### [DTEGY](generators/dtegy/sensitivity.py) · 989 starts
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR signals | 26 | 10 | 40 | 94 | 26 | 196 | 0 | 989 | 0 | 0 |
-| XBULL signals | 14 | 3 | 18 | 22 | 25 | 82 | 0 | 977 | 0 | 0 |
+| BEAR cutoffs | 26 | 10 | 40 | 94 | 26 | 196 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 14 | 3 | 18 | 22 | 25 | 82 | 0 | 977 | 0 | 0 |
+| Five operating scores at BEAR | 38 | 10 | 40 | 131 | 90 | 309 | 0 | 989 | 0 | 0 |
 | Flat shares | 1 | 0 | 4 | 0 | 0 | 5 | 9 | 0 | 618 | 0 |
-| Zero dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Five-year P/E | 0 | 3 | 23 | 26 | 60 | 112 | 207 | 0 | 878 | 602 |
 | Current exchange rate throughout P/E history | 27 | 7 | 41 | 13 | 23 | 111 | 185 | 0 | 989 | 619 |
 | Issuer-adjusted EPS throughout | 36 | 23 | 40 | 87 | 173 | 359 | 391 | 0 | 989 | 989 |
@@ -131,17 +147,35 @@ The two signal extremes set the five operating observations to their BEAR or XBU
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR signals | 10 | 7 | 29 | 9 | 70 | 125 | 0 | 971 | 0 | 0 |
-| XBULL signals | 15 | 0 | 25 | 4 | 37 | 81 | 0 | 971 | 0 | 0 |
+| BEAR cutoffs | 10 | 7 | 29 | 9 | 70 | 125 | 0 | 971 | 0 | 0 |
+| XBULL cutoffs | 15 | 0 | 25 | 4 | 37 | 81 | 0 | 971 | 0 | 0 |
 | Flat shares | 3 | 4 | 1 | 0 | 3 | 11 | 18 | 0 | 710 | 0 |
-| Zero dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Five-year P/E | 58 | 88 | 114 | 0 | 116 | 376 | 441 | 0 | 866 | 784 |
 | All positive GAAP years | 0 | 9 | 86 | 114 | 88 | 297 | 306 | 0 | 744 | 608 |
 | Last usable EPS | 3 | 0 | 81 | 27 | 96 | 207 | 226 | 0 | 690 | 690 |
 | Reported revenue growth | 23 | 43 | 11 | 1 | 43 | 121 | 149 | 0 | 869 | 0 |
 | No margin guide | 0 | 0 | 12 | 14 | 55 | 81 | 92 | 178 | 482 | 0 |
+| Bookings growth signal | 0 | 0 | 0 | 2 | 0 | 2 | 0 | 170 | 0 | 0 |
 
 When the market-implied score reaches a flat end of the house valuation curve, several grid points can produce the same fitted price. The fixed engine selects one grid point. A boundary score should be read alongside the price residual, particularly if the observed price compounded at the hurdle lies outside the scenario range.
+
+## How much did valuation add?
+
+The linked scorecards compare each model with three simple controls, then change the P/E history from up to ten years to five. Only starts with two-year outcomes enter this table. CHEAP, FAIR and RICH show passes from assigning that label on every date. Each has a different return test. “Net” is the change in passes from the shorter valuation history. The final two columns keep only the first entry of each original price-state run.
+
+| Scorecard | Weeks | Original | CHEAP | FAIR | RICH | Five-year | Net | Openings | Net at openings |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [TTWO](../staging/retrospective/TTWO/DIAGNOSTICS.md) | 885 | 533 | 558 | 211 | 327 | 437 | -96 | 67 | -7 |
+| [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) | 461 | 224 | 328 | 256 | 131 | 203 | -21 | 17 | -2 |
+| [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) | 885 | 364 | 365 | 347 | 516 | 400 | +36 | 68 | -7 |
+| [T](../staging/retrospective/T/DIAGNOSTICS.md) | 885 | 599 | 317 | 370 | 568 | 585 | -14 | 34 | -2 |
+| [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) | 885 | 472 | 394 | 383 | 490 | 492 | +20 | 65 | +2 |
+| [EA](../staging/retrospective/EA/DIAGNOSTICS.md) | 866 | 595 | 379 | 221 | 487 | 381 | -214 | 42 | -9 |
+
+AT&T and Electronic Arts exceeded every constant label on the full weekly count. Neither exceeded a constant RICH label at run openings. Verizon’s shorter window gained 36 weekly passes but lost seven at openings. These observations overlap even at many run openings. Selecting an assumption on these results would import hindsight into the training set.
+
+The [scorecard calculation](tools/extended_scorecard.py) also compares rank correlations and rescored alternatives by entry period. Each alternative faces the same realized two-year path. The most recent period includes only completed entries. Weekly reports use dated, public evidence. All scoring against later returns stays in the findings and scorecards.
 
 ## Hindsight checks
 
@@ -183,19 +217,23 @@ A CHEAP call passes on either reaching the hurdle or beating SPY. RICH requires 
 Run from the repository root with a complete checkout. The filing ledgers describe raw downloads and reconstruction. The original market responses live in the ignored price cache. Their fingerprints below identify this run. A refreshed feed can revise old prices or corporate actions. The EA adapter records the URLs and hashes of its three inputs in the generated metadata.
 
 ```sh
+scratch=$(mktemp -d)
+python3 retro/tools/test_extended_scorecard.py
+python3 retro/generators/ttwo/recognition.py --check
 for ticker in TTWO TMUS VZ T DTEGY EA
 do
     python3 retro/tools/extended_review.py "$ticker" audit
     python3 retro/tools/extended_review.py "$ticker" replay --cache retro/.cache
-    python3 retro/tools/extended_review.py "$ticker" sensitivity --cache retro/.cache
+    python3 retro/tools/extended_review.py "$ticker" sensitivity --cache retro/.cache --details > "$scratch/$ticker.json"
     python3 retro/tools/forward_refs.py "$ticker"
     python3 retro/tools/leak_scan.py "$ticker" --show 10000
     python3 retro/tools/extended_labels.py "$ticker" --cache retro/.cache
     python3 retro/tools/extended_findings.py "$ticker" --check
+    python3 retro/tools/extended_scorecard.py "$ticker" "$scratch/$ticker.json" --check
 done
 ```
 
-The audit and findings checks can also run without price files. Run the last two commands only after the models have been frozen. The text scanners can return a finding for a legitimate match. Inspect the dated source in each case.
+The audit and findings checks can also run without price files. Run the recognition test and the final three checks inside the loop only after the models have been frozen. The detailed sensitivity file goes to a temporary directory. The text scanners can return a finding for a legitimate match. Inspect the dated source in each case.
 
 | Cache | SHA-256 |
 | --- | ---: |

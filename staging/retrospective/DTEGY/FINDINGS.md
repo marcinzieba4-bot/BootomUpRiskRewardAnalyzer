@@ -6,6 +6,14 @@ When Sprint first entered the consolidated accounts, the model overshot. For a y
 
 Across the whole history, CHEAP starts earned a median 24.3% in two years and trailed SPY by a median 5.5 percentage points. Two long stretches supplied 142 of the 152 successful CHEAP weeks. Counting only the first week of each uninterrupted CHEAP call leaves six successes in 18 completed observations.
 
+## Which signal traveled across currency and earnings cycles?
+
+[The rankings and constant-call comparisons](DIAGNOSTICS.md) show how little the pooled price alone explains. Entry price ranked the two-year dollar return at −0.951 in 2008–09 and −0.713 in 2014–17, yet only −0.054 across all 885 completed weeks. Combining years with different earnings bases and dollar exchange rates largely erased the relationship. The operating score also changed direction, from −0.339 in 2014–17 to +0.401 in 2018–21.
+
+A permanent RICH call would have passed 490 times against 472 for the original model. Among the 154 completed entries from 2022 onward it would have passed only 29 times, compared with 74 for the original model and 125 for a permanent CHEAP call. This reversal limits what a high success count under a forced bearish stress can establish.
+
+A five-year P/E history gained 32 and lost 12 out of 885 weekly tests. Across the 65 original run openings the improvement was just two, from 27 to 29 passes. The weekly difference says little about the precision of any particular euro earnings estimate.
+
 ## Reading the record
 
 The [weekly series](SERIES.md) covers 989 US trading weeks from January 4, 2008 through December 11, 2026. Each week uses the last session or, after results, the first later session that week if one exists. A release on the last session can enter at that close. The [issuer ledger and source notes](../../../retro/generators/dtegy/README.md) explain the assumption that German disclosures were public by the US close, the possibility of replacement reports and the selective coverage of interim announcements.
@@ -230,6 +238,8 @@ An entry [four days after the low](2020-03-20/outcome.json) earned 58.6%, almost
 
 **Sprint changed which companies were in the comparison.** T-Mobile US closed the combination on April 1, 2020. The [August 7 model](2020-08-07/analysis.json) still used Q1 sales growth of 2.3%. The [August 14 report](2020-08-14/report.txt) used Q2 growth of 37.5%, including Sprint only in the current quarter. The euro barely moved, from $1.1817 to $1.1813. BASE went from $20.79 to $37.80 as the model compounded earnings at 36.5% annually. The [exit price](2020-08-14/outcome.json) of $19.22 was nearest BEAR even with a 13.7% total return.
 
+The [August 14 operating figures](2020-08-14/report.txt) already gave reasons to question that extrapolation. Quarterly EBITDA rose €3,325m year over year, while operating cash fell €450m and parent profit fell €190m. Half-year sales grew 20.0%. Substituting that rate alone brought BASE down to $28.77, still $9.55 above the eventual close. Even the half-year comparison included one quarter with Sprint in only the current period.
+
 Through August 6, 2021, all 52 starts on the four quarters with unequal coverage were CHEAP. BASE exceeded the eventual close by a median $13.63 and at least $8.00. Of 43 BEAR landings, 34 still satisfied the CHEAP test. Just seven of the 52 starts cleared the hurdle. Beating SPY accounted for all 43 successful calls, including those seven.
 
 The operating score assigned BEAR an average weight of just 3.6% across those 52 weekly observations. The reverse happened in 2012–13, when XBULL received an average of 7.4% and every endpoint landed there. These are averages of the weekly Proxy percentages in the scenario tables. A nearest-price label depends on the spacing of the scenarios, and the same quarterly weights recur for weeks. The gaps illustrate how poorly the weights described these episodes. They cannot establish long-run probabilities.
@@ -320,6 +330,16 @@ The strongest result was [June 9, 2023](2023-06-09/outcome.json). The ADR rose f
 | [2026-08-07](2026-08-07/analysis.json) · Q2 2026 · FY2025 €1.97 | 13 | 0 | — | — | — | — | — | — | — | — |
 | [2026-11-06](2026-11-06/analysis.json) · Q3 2026 · FY2025 €1.97 | 6 | 0 | — | — | — | — | — | — | — | — |
 
+## What did a BEAR stress actually test?
+
+**The reference values left two operating signals above BEAR.** The [frozen thresholds](../../../retro/generators/dtegy/README.md#interpreting-the-weekly-downside-tests) give BULL for 3% revenue growth and BASE for an EBIT margin decline of 420 bp. With the adjacent-services theme fixed at 2, the five reference values produce a score of 1.70. Moving those two observations to 2% and −430 bp puts all five operating signals in BEAR and lowers the score to 1.15.
+
+On [February 10, 2023](2023-02-10/report.txt), those two scores gave weighted prices of $18.07 and $13.88 respectively. Both used the same four scenario prices, including $10.60 for BEAR. The original weekly illustration also lowered the theme to 1, producing a score of 1.55 at the reference values. That explains why its $16.63 differs from both neutral-theme tests.
+
+Against the original classifications, the reference test moved 196 of 989 weeks and the strict test moved 309. **The two tests themselves disagreed on 153 weeks.** Of the 111 disagreements with a two-year outcome, the stricter test gained 51 successes and lost 43. Both tests agreed on success or failure for the remaining 17 despite different classifications. Across all 885 completed starts, the respective totals were 584 and 592.
+
+The eight-call net advantage masks reversals. In 2009 the stricter test lost 15 successes and gained none. In 2019 it gained 19 and lost eight. On [January 25, 2019](2019-01-25/report.txt) the reference assumptions kept CHEAP, while the strict test gave RICH. The [22.7% gain](2019-01-25/outcome.json) lagged SPY by 26.2 points and missed the hurdle, favoring RICH. The same change on [July 19](2019-07-19/report.txt) failed because the [34.9% gain](2019-07-19/outcome.json) cleared the hurdle despite trailing SPY by 11.9 points. Repeated weekly starts and a fixed operating score throughout both tests limit what the comparison says about forecasting.
+
 ## Which assumptions changed the calls?
 
 The [sensitivity tests](../../../retro/generators/dtegy/sensitivity.py) replay dated inputs across all 989 starts. They measure dependence on each assumption. The archived rules and labels stay fixed.
@@ -329,6 +349,8 @@ The [sensitivity tests](../../../retro/generators/dtegy/sensitivity.py) replay d
 * **How to value past earnings.** Shortening the P/E history to five years changes 112 states. Using the entry fixing throughout the full history changes 111. The directions differ. The shorter window moves 66 CHEAP starts to FAIR or RICH. The constant-rate history moves only nine that way. They change 207 and 185 tiers respectively.
 * **How far to extrapolate sales.** Substituting cumulative growth in the forward assumption alone changes 62 states and 59 tiers. For the 52 Sprint comparisons it reduces median BASE from about $34.82 to $30.60. Every call remains CHEAP. At the [August 13, 2021 transition](2021-08-13/analysis.json) the cumulative version still projects $25.41 and classifies the stock FAIR.
 * **What cash affects.** Removing the dividend input changes no state or tier. The conservative return uses the latest full-year gross proposal, including cash equivalents of optional scrip, before fees and withholding. The cash labels also omit investor-specific fees and taxes. The [December 11, 2026 report](2026-12-11/report.txt) uses €1.00, or $1.08, while the €1.10 plan for unfinished FY2026 remains commentary. Realized cash comes separately from the market feed. It can materially change a verdict even when the assumed dividend leaves the classification unchanged.
+
+**Consolidated income can overstate earnings available to ADR holders.** The [December 11, 2026 check](2026-12-11/report.txt) applies the FY2025 group margin to estimated FY2026 revenue. The result is $3.56 per ADR. FY2025 pretax profit less tax was €14,926m, while profit attributable to the parent was €9,609m. Substituting that parent margin alone reduces the illustration to $2.29. The multiple uses $2.13, the carried FY2025 diluted EPS translated at the entry exchange rate. The higher group estimate includes income outside the parent and cannot independently validate the valuation.
 
 ## How much of the record is complete?
 

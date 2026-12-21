@@ -24,3 +24,11 @@ def variants(builder, facts, inputs, prices, spx):
     # Keep the guided earnings anchor and change operating assumptions separately.
     yield 'reported_growth', dict(FWD_GUIDE=(inputs['LATEST']['sales_pct'],)*2)
     yield 'no_margin_guide', dict(MARGIN_GUIDED=False, FY_MARGIN_BASE=inputs['PREV_FY_MARGIN'])
+    # Keep GAAP guidance, mix, expense gaps and margins. Only the 20% dashboard
+    # observation changes. No paired bookings in this release leaves r2 intact.
+    latest = inputs['LATEST']
+    override = {}
+    if latest['bookings']:
+        growth = round(builder.pct(*latest['bookings']), 1)
+        override = dict(LATEST=dict(latest, sales_pct=growth))
+    yield 'Bookings growth signal', override
