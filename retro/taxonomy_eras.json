@@ -5136,6 +5136,48 @@
     "first_seen": "2019-08-12",
     "approx": true,
     "note": "ScottishPower's offshore wind farm: the earliest title naming it in the CNMV's register of Iberdrola's relevant-fact notices (read 2026-12-17, 1660 notices to 2020-02-07; IBE 2008-2009); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Viekira",
+    "first_seen": "2015-01-30",
+    "approx": true,
+    "note": "an AbbVie hepatitis C regimen (Viekira Pak) (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001104659-15-005518; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Venclexta",
+    "first_seen": "2016-04-28",
+    "approx": true,
+    "note": "an AbbVie oncology medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001104659-16-114898; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Stemcentrx",
+    "first_seen": "2016-04-28",
+    "approx": true,
+    "note": "a company AbbVie acquired (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001104659-16-114898; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Mavyret",
+    "first_seen": "2017-08-07",
+    "approx": true,
+    "note": "an AbbVie hepatitis C medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001551152-17-000025; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Orilissa",
+    "first_seen": "2018-07-27",
+    "approx": true,
+    "note": "an AbbVie women's health medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001551152-18-000029; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Skyrizi",
+    "first_seen": "2019-04-25",
+    "approx": true,
+    "note": "an AbbVie immunology medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001551152-19-000012; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Rinvoq",
+    "first_seen": "2019-09-16",
+    "approx": true,
+    "note": "an AbbVie immunology medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001047469-19-005237; not read beyond the search result; no model of any ticker dated before it contains it"
    }
   ]
  }
