@@ -4306,6 +4306,16 @@ touching either directory.
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
+  ABBV (AbbVie Inc., NYSE: ABBV, CIK 1551152), the hundred-and-first ticker, sits in `staging/retrospective/ABBV` (2013-03-15 to 2013-12-31 so far; 2008-01-04 to 2013-03-08 refused),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the PM machinery (`build_abbv.py`
+  with its gate, `abbv_engine.py.tmpl`, `retro/generators/abbv/`); Abbott distributed AbbVie on 2013-01-01 and the stock traded regular way
+  from 2013-01-02 (Yahoo's series starts there), Abbott's history and prices never substituted, so 261 dates have no close; the information
+  statements print "N/A" historical EPS (pro forma only, unused) and no Q4 2012 release was filed, so 10 more are refused until the FY2012
+  10-K (2013-03-15, during the session) prints 2008-2012 EPS on the 1,577 million shares distributed (the PYPL and PM reading; the pro forma
+  2011 $2.03 would admit the 10, the owner's call); GAAP EPS, as the adjusted EPS removes recurring amortization and IPR&D (shown only);
+  FY12's $3.35, then the GAAP guide midpoints ($2.71, $2.69, $2.55); BASE the operational growth, no buyback, no margin step; DURABLE, no
+  theme in scope; RICH and AVOID on all 43 dates (the window is the stock's first year); no tested encoding moves a class; ABT, DHR, MRK,
+  JNJ and BSX are separate (retro/README.md, "ABBV").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
