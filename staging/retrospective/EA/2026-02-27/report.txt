@@ -18,7 +18,10 @@
   FY2026E = FY25 $7.463B × (1 + 1.0%: reported net revenue growth); split pro rata to Q3 FY2026 reported net revenue
   Q3 FY2026 (2026-02-04): revenue $1.901B +1.0% YoY (+3.4% QoQ). Gross margin 73.80% (-198.0bp).
   R&D $704M and marketing $356M. Operating margin 6.68% (-1334.1bp). EPS $0.35 vs $1.11
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $3,046M (+37.5% YoY). Only recognized revenue enters the model. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game +33  |  Live services and other -15  |  Total +18
+  Live services and other accounted for 66.8% of revenue vs 68.2% a year ago and contributed -0.8 points to total growth.
+  Net bookings were $3,046M vs $2,215M (+37.5%). The gap to GAAP revenue growth was +36.6 points.
   EA discontinued forward guidance while the acquisition is pending. With no current outlook, BASE uses the latest reported year-on-year net revenue change.
 
   FY2026E EPS check:  $7.540B × 20.4% operating × (1−30.2%) ÷ 0.253B  =  $4.24  (model anchor $4.25)
@@ -38,14 +41,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of +37.5% scores 3/4 on the sales scale. Substituting only this signal gives 1.90/4. The model scores GAAP revenue.
 
   Proxy composite:    1.70 / 4.00
   Market composite:   3.34 / 4.00  (closest grid fit to the 15%/yr hurdle from $200.57)
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.50  →  Gap -1.84  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 47.2x FY26E vs a 34.4x 10-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 50.2% of gross profit vs 42.5% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 47.2x on FY2025 GAAP EPS carried forward vs a 34.4x 10-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q3 FY2026 reported net revenue growth +1% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and short-term investments of $2,899M against $4,436M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -70,7 +74,8 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $4.25  (last usable full year, FY2025 diluted EPS carried forward)
+  Today's normalized EPS:          $4.25  (last usable full year, FY2025 GAAP EPS carried forward)
+  Of 2,515 daily multiples, 230 use FY2025 GAAP EPS carried forward. The remaining 2,285 use historical earnings.
   Min viable P/E at panic:          25x  [median of calendar-year P/E lows: 2016 18.0x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 38.8x, 2023 25.2x, 2024 27.9x, 2025 27.4x, 2026 46.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $106.25/share
@@ -142,11 +147,11 @@
 ════════════════════════════════════════════════════════════════════════
   The US antitrust waiting period has expired. Other regulatory clearances remain outstanding. The $210.00 cash price is +4.70% versus the close. Standalone scenarios exclude the timing and probability of completion.
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2026 reported net revenue growth: +1% YoY
+  (1) If EA reports again, compare revenue growth with +1.0% in Q3 FY2026.
   (2) Gross margin against 73.80% in Q3 FY2026.
   (3) Development spending growth versus sales (+15.2pp gap).
   (4) Track the conditions of the $210.00 cash offer.
-  (5) Capital at 47x — Quarterly dividend of $0.19 announced in the filing dated 2026-02-04, annualized at $0.76.
-  ✕ AVOID  |  EPP floor $106.25  |  ADD below ~$133.04  |  TRIM above $200.66
+  (5) Capital at 47.2x on FY2025 GAAP EPS carried forward — Quarterly dividend of $0.19 announced in the filing dated 2026-02-04, annualized at $0.76.
+  ✕ AVOID  |  EPP floor $106.25  |  Trading levels omitted because standalone scenarios exclude completion risk.
 ════════════════════════════════════════════════════════════════════════
 

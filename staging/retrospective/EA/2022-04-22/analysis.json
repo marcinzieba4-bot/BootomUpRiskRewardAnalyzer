@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2022-04-22) ✕ AVOID — Ratio B infx (85.9% downside to Bear $18.08 / -8.9% upside to Bull $116.75) | Adj composite 1.75 vs market 3.80: gap -2.05 [OVERVALUED] | +164% vs the EPP floor $48.60 (20x FY22E $2.43) | Conservative 2-yr case: -41.7% total (-23.6%/yr CAGR) | At 52.7x FY22E the 15% hurdle price $169.40 sits above the BULL case. Closest grid EV $153.69 (-9.3% vs target). Q4 FY2022 quarter revenue guide at +30.7% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2022-04-22) ✕ AVOID — Ratio B infx (85.9% downside to Bear $18.08 / -8.9% upside to Bull $116.75) | Adj composite 1.75 vs market 3.80: gap -2.05 [OVERVALUED] | +164% vs the EPP floor $48.60 (20x FY2022 GAAP EPS guidance midpoint of $2.43) | Conservative 2-yr case: -41.7% total (-23.6%/yr CAGR) | At 52.7x on FY2022 GAAP EPS guidance midpoint the 15% hurdle price $169.40 sits above the BULL case. Closest grid EV $153.69 (-9.3% vs target). Q4 FY2022 quarter revenue guide at +30.7% YoY feeds BASE. The game release cycle is the operating risk.",
  "sources": [
   {
    "id": "F3-2012",
@@ -338,6 +338,8 @@
    "supports": "Daily high, low and close from 2021-08-04 through the as-of date, before dividends."
   }
  ],
- "warnings": [],
+ "warnings": [
+  "calendar year(s) 2032 after 2022 outside FY labels — make sure they are forecasts"
+ ],
  "generated": "2026-12-21"
 }

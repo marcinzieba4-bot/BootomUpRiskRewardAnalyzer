@@ -164,7 +164,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2020-11-27) ◉ BUY — Ratio B 0.24x (14.6% downside to Bear $51.76 / +61.3% upside to Bull $97.69) | Adj composite 2.02 vs market 2.45: gap -0.43 [MODESTLY OVERVALUED] | +13% vs the EPP floor $53.44 (11x FY20E $4.86) | Conservative 2-yr case: +12.8% total (+6.2%/yr CAGR) | At 12.5x FY20E the 15% hurdle price $80.12 sits between the BASE and BULL cases; revenue -4.1% YoY in Q3 FY2020, forward revenues -4.1% (Q3 FY2020 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2020-11-27) ◉ BUY — Ratio B 0.24x (14.6% downside to Bear $51.76 / +61.3% upside to Bull $97.69) | Adj composite 2.02 vs market 2.45: gap -0.43 [MODESTLY OVERVALUED] | +13% vs the EPP floor $53.44 (11x FY2020 adjusted guidance $4.86) | Conservative 2-yr case: +12.8% total (+6.2%/yr CAGR) | At 12.5x on FY2020 adjusted guidance, the 15% hurdle price $80.12 sits between the BASE and BULL cases; revenue -4.1% YoY in Q3 FY2020, forward revenues -4.1% (Q3 FY2020 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -588,6 +588,14 @@
    "accepted": "accepted 2019-06-18 16:09 ET (after the close), so dated the next trading day",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000027/0000732712-19-000027.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q3_2019",
+   "published": "2019-10-25",
+   "title": "Verizon Q3 FY2019 results (earnings release)",
+   "accepted": "accepted 2019-10-25 07:08 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000059/0000732712-19-000059.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "G20201021",

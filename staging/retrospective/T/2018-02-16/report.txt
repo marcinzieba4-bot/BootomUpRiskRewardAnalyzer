@@ -19,6 +19,9 @@
   Q4 FY2017 (2018-02-01): revenue $41.676B -0.4% YoY (+5.1% QoQ). U.S. wireless service $14.342B -2.5%. Wireless subscribers 141.567M +5.0%.
   Operating expenses +9.9%. Operating margin 0.86% (-929.1bp); EPS $3.08 vs $0.39
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service -371   Other incl. eliminations +206   Total -165
+  Profit change (USD millions, YoY)   Reported operating -3,889   Net nonoperating -585   Pretax -4,474
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2018 outlook (2018-02-01): Adjusted EPS in the $3.50 range. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
   FY2008 excluded. Pension recast loss. History begins after this year.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
@@ -42,11 +45,11 @@
   Market composite:   3.75 / 4.00  (closest grid fit to the 15%/yr hurdle from $37.14)
   SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.36  →  Gap -2.39  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 17.7x FY18E vs a 13.9x 9.1-yr ex-FY17 median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 34.4% of sales (-0.8pp YoY).  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.7x FY2016 reported EPS vs a 13.9x 9.1-yr ex-FY17 median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q4 FY2017 revenue growth -0.4% vs a 1.4% 9-yr median  (-0.18 × 20%  =  -0.036)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 95.2% of carried FY2016 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.342B in Q4 FY2017. FY2016 Form 10-K, 2017-02-21, on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV.
   On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

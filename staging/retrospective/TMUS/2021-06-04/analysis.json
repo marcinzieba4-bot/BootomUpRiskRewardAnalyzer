@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "TMUS (retrospective, 2021-06-04) ◎ ACCUMULATE — Ratio B 0.83x (89.7% downside to Bear $14.92 / +107.8% upside to Bull $300.24) | Adj composite 2.40 vs market 2.07: gap +0.33 [MODESTLY UNDERVALUED] | +154% vs the EPP floor $56.88 (24x FY21E $2.37) | Conservative 2-yr case: +26.8% total (+12.6%/yr CAGR) | At 61.0x FY21E the 15% hurdle price $191.11 sits at or below the BASE case; service revenue +60.4% YoY in Q1 2021. BASE uses +77.8% (Q1 2021 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2021-06-04) ◎ ACCUMULATE — Ratio B 0.83x (89.7% downside to Bear $14.92 / +107.8% upside to Bull $300.24) | Adj composite 2.40 vs market 2.07: gap +0.33 [MODESTLY UNDERVALUED] | +154% vs the EPP floor $56.88 (24x FY2020 GAAP continuing EPS $2.37) | Conservative 2-yr case: +26.8% total (+12.6%/yr CAGR) | The stock trades at 61.0x carried FY2020 GAAP continuing EPS. The 15% hurdle price $191.11 sits at or below the BASE case. Service revenue +60.4% YoY in Q1 2021. BASE uses +77.8% (Q1 2021 total revenue growth). No live substitution theme is evidenced for wireless access. The year-ago quarter excludes Sprint.",
  "sources": [
   {
    "id": "K2013",
@@ -283,6 +283,32 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex992.htm"
+   ]
+  },
+  {
+   "id": "R2020Q2",
+   "published": "2020-08-07",
+   "title": "T-Mobile US, Inc. Q2 2020 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/tmus-20200806.htm",
+   "filed": "accepted 2020-08-06 16:04 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000161",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/ngtmus06302020ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/ngtmus06302020ex992.htm"
+   ]
+  },
+  {
+   "id": "R2020Q3",
+   "published": "2020-11-06",
+   "title": "T-Mobile US, Inc. Q3 2020 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000191/ngtmus09302020form8-k.htm",
+   "filed": "accepted 2020-11-05 16:05 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000191",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000191/ngtmus09302020ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000191/ngtmus09302020ex992.htm"
    ]
   },
   {

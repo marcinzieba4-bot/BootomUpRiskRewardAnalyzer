@@ -162,7 +162,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "VZ (retrospective, 2023-01-20) ◉ BUY — Ratio B -0.17x (-19.6% downside to Bear $47.82 / +112.3% upside to Bull $84.92) | Adj composite 2.31 vs market 1.11: gap +1.20 [UNDERVALUED] | -23% vs the EPP floor $51.75 (10x FY22E $5.17) | Conservative 2-yr case: +68.7% total (+29.9%/yr CAGR) | At 7.7x FY22E the 15% hurdle price $52.90 sits at or below the BASE case; revenue +4.0% YoY in Q3 FY2022, forward revenues +4% (Q3 FY2022 reported growth); bundled video on watch without a market read. Closest grid EV $53.84 misses the hurdle target by $0.94. Interpret the composite gap with caution.",
+ "summary": "VZ (retrospective, 2023-01-20) ◉ BUY — Ratio B -0.17x (-19.6% downside to Bear $47.82 / +112.3% upside to Bull $84.92) | Adj composite 2.31 vs market 1.11: gap +1.20 [UNDERVALUED] | -23% vs the EPP floor $51.75 (10x FY2022 adjusted guidance $5.17) | Conservative 2-yr case: +68.7% total (+29.9%/yr CAGR) | At 7.7x on FY2022 adjusted guidance, the 15% hurdle price $52.90 sits at or below the BASE case; revenue +4.0% YoY in Q3 FY2022, forward revenues +4% (Q3 FY2022 reported growth); bundled video on watch without a market read. Closest grid EV $53.84 misses the hurdle target by $0.94. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "MERGER",
@@ -586,6 +586,22 @@
    "accepted": "accepted 2021-11-23 11:01 ET (during market hours)",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312521337924/0001193125-21-337924.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q3_2021",
+   "published": "2021-10-20",
+   "title": "Verizon Q3 FY2021 results (earnings release)",
+   "accepted": "accepted 2021-10-20 07:32 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271221000050/0000732712-21-000050.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "G20220125",
+   "published": "2022-01-25",
+   "title": "Verizon FY2022 outlook filed 2022-01-25",
+   "accepted": "accepted 2022-01-25 07:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271222000004/0000732712-22-000004.txt",
+   "supports": "Issuer guidance and scope of the published target."
   },
   {
    "id": "G20220722",

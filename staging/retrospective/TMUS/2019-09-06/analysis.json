@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2019-09-06) ◉ BUY — Ratio B 0.09x (20.2% downside to Bear $63.17 / +221.6% upside to Bull $254.56) | Adj composite 2.42 vs market 1.58: gap +0.84 [UNDERVALUED] | +18% vs the EPP floor $67.20 (20x FY19E $3.36) | Conservative 2-yr case: +11.4% total (+5.5%/yr CAGR) | At 23.6x FY19E the 15% hurdle price $104.68 sits between the BASE and BULL cases; service revenue +6.2% YoY in Q2 2019. BASE uses +3.86% (Q2 2019 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2019-09-06) ◉ BUY — Ratio B 0.09x (20.2% downside to Bear $63.17 / +221.6% upside to Bull $254.56) | Adj composite 2.42 vs market 1.58: gap +0.84 [UNDERVALUED] | +18% vs the EPP floor $67.20 (20x FY2018 GAAP continuing EPS $3.36) | Conservative 2-yr case: +11.4% total (+5.5%/yr CAGR) | The stock trades at 23.6x carried FY2018 GAAP continuing EPS. The 15% hurdle price $104.68 sits between the BASE and BULL cases. Service revenue +6.2% YoY in Q2 2019. BASE uses +3.86% (Q2 2019 total revenue growth). No live substitution theme is evidenced for wireless access.",
  "sources": [
   {
    "id": "Deal",
@@ -263,6 +263,19 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000025/tmus03312018ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000025/tmus03312018ex992.htm"
+   ]
+  },
+  {
+   "id": "R2018Q3",
+   "published": "2018-10-31",
+   "title": "T-Mobile US, Inc. Q3 2018 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000059/tmus09302018form8-k.htm",
+   "filed": "accepted 2018-10-30 16:03 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-18-000059",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000059/tmus09302018ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000059/tmus09302018ex992.htm"
    ]
   },
   {

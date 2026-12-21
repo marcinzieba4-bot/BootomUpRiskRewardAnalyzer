@@ -18,7 +18,10 @@
   FY2022E = FY21 $5.629B × (1 + 23.0%: annual guide midpoint); split pro rata to Q3 FY2022 reported net revenue
   Q3 FY2022 (2022-02-02): revenue $1.789B +6.9% YoY (-2.0% QoQ). Gross margin 64.73% (+65.2bp).
   R&D $539M and marketing $293M. Operating margin 5.70% (-930.1bp). EPS $0.23 vs $0.72
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $2,577M (+7.4% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game -106  |  Live services and other +222  |  Total +116
+  Live services and other accounted for 65.6% of revenue vs 56.8% a year ago and contributed +13.3 points to total growth.
+  Net bookings were $2,577M vs $2,400M (+7.4%). The gap to GAAP revenue growth was +0.4 points.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
@@ -41,14 +44,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of +7.4% scores 2/4 on the sales scale. Substituting only this signal gives 1.85/4. The model scores GAAP revenue.
 
   Proxy composite:    1.85 / 4.00
   Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $118.05)
   SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.75  →  Gap -2.02  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 48.6x FY22E vs a 27.1x 8.1-yr ex-FY13 ex-FY14 median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 46.5% of gross profit vs 42.1% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 48.6x on FY2022 GAAP EPS guidance midpoint vs a 27.1x 8.1-yr ex-FY13 ex-FY14 median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q4 FY2022 quarter revenue guide +30.7% vs a 1.7% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Cash and short-term investments of $3,016M against $3,630M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -74,6 +78,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.43  (FY2022 GAAP diluted EPS guidance midpoint)
+  Of 2,037 daily multiples, 272 use FY2022 GAAP EPS guidance midpoint. The remaining 1,765 use historical earnings.
   Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 44.3x, 2022 48.6x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $48.60/share
@@ -149,7 +154,7 @@
   (2) Gross margin against 64.73% in Q3 FY2022.
   (3) Development spending growth versus sales (+12.6pp gap).
   (4) Marketing spending growth versus sales (+28.7pp gap).
-  (5) Capital at 49x — Quarterly dividend of $0.17 announced in the filing dated 2022-02-02, annualized at $0.68.
+  (5) Capital at 48.6x on FY2022 GAAP EPS guidance midpoint — Quarterly dividend of $0.17 announced in the filing dated 2022-02-02, annualized at $0.68.
   ✕ AVOID  |  EPP floor $48.60  |  ADD below ~$64.96  |  TRIM above $117.59
 ════════════════════════════════════════════════════════════════════════
 

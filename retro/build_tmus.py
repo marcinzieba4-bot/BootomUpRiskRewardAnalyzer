@@ -58,8 +58,8 @@ def rule_t(calibration):
     return thresholds
 
 
-def market(as_of, prices, spx, eps, fy):
-    """Calendar fiscal year. Excluded fiscal years lose P/E observations only."""
+def market(as_of, prices, spx, eps, fy, *, current_eps=None):
+    """Keep annual EPS history fixed when testing an alternative current P/E."""
     now = prices[as_of][2]
     first = minus_years(as_of, 10)
     dates = sorted(d for d in prices if first < d <= as_of and int(d[:4]) >= min(eps))
@@ -71,7 +71,7 @@ def market(as_of, prices, spx, eps, fy):
     mu, benchmark = sum(stock)/len(stock), sum(index)/len(index)
     vol = math.sqrt(sum((x-mu)**2 for x in stock) / len(stock) * 252)
     beta = sum((x-mu)*(y-benchmark) for x, y in zip(stock, index)) / sum((y-benchmark)**2 for y in index)
-    anchor = eps[max(eps)]
+    anchor = eps[max(eps)] if current_eps is None else current_eps
     pe, omitted = {}, set()
     for d in dates:
         y = int(d[:4])
@@ -113,8 +113,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert cal["published"] <= as_of
     listed = [r for r in visible("listings") if r["effective"] <= as_of]
     annual, profile = visible("history_vintages")[-1], visible("profiles")[-1]
-    previous, latest = visible("prints")[-2:]
-    assert 4*(latest["fy"]-previous["fy"]) + latest["q"]-previous["q"] == 1
+    prints = visible("prints")[-4:]
+    previous, latest = prints[-2:]
+    assert all(4*(b["fy"]-a["fy"]) + b["q"]-a["q"] == 1 for a, b in zip(prints, prints[1:]))
     year = annual["year"]
     assert year == latest["fy"]-(latest["q"] != 4)
     fy = year + 1
@@ -144,6 +145,15 @@ def build(as_of, facts, raw, spx, engine, out):
         groups.append((name, last[key]/1000, pct(last[key], prior[key]) if prior else None))
 
     cur, prior = latest["current"], latest["prior"]
+    # Display checks use the same comparative columns as the scored signals.
+    # Quarterly EPS is a sum of the originally released per-share amounts.
+    eps_quarters = [(r["quarter"], r["current"]["diluted_eps"]) for r in prints]
+    mix = {k: cur[k] - prior[k] for k in ("service", "equipment", "other")}
+    mix.update(sales_change=cur["revenue"]-prior["revenue"],
+               service_cost_change=cur["service_cost"]-prior["service_cost"],
+               prior_shares=prior["shares"], current_shares=cur["shares"],
+               sales_per_share=pct(cur["revenue"]/cur["shares"], prior["revenue"]/prior["shares"]),
+               share_change=pct(cur["shares"], prior["shares"]))
     observations = {k: round(v, 2) for k, v in compare(cur, prior).items()}
     observations.setdefault("churn_bp", None)
     if observations["churn_bp"] is None:
@@ -159,11 +169,20 @@ def build(as_of, facts, raw, spx, engine, out):
                       service_cost=round(cur["service_cost"]/cur["service"]*100, 2),
                       eps_q=cur["diluted_eps"], eps_q_prior=prior["diluted_eps"])
     forward = observations["sales_pct"]
-    ids = set(cal["sources"]) | {profile["source"], latest["source"], previous["source"], annual["source"]}
+    ids = set(cal["sources"]) | {profile["source"], annual["source"]}
+    ids.update(r["source"] for r in (prints if len(prints) == 4 else prints[-2:]))
     for group in (listed, history.values(), tests.values()):
         ids.update(x["source"] for x in group)
 
     events = {x["source"]: x for x in visible("events")}
+    # The Sprint closing 8-K is dated the first day of the first combined quarter.
+    scope_change = ""
+    if "Sprint" in events:
+        closing = date.fromisoformat(events["Sprint"]["published"])
+        gap = (latest["fy"] - closing.year)*4 + latest["q"] - ((closing.month - 1)//3 + 1)
+        if 0 <= gap < 4:
+            ids.add("Sprint")
+            scope_change = "Sprint"
     guide = latest["outlook"]
     lo, hi = guide["range_b"]
     if "Sprint" in events and latest["published"] < events["Sprint"]["published"]:
@@ -231,10 +250,12 @@ def build(as_of, facts, raw, spx, engine, out):
         REQUIRED_RETURN=.15, HORIZON_YEARS=2, RULE_T=rule_t(cal), **fields,
         EPS_NORM=eps, EPS_REPORTED=reported, EPS_EXCLUDED={y: reported[y] for y in reported if y not in eps},
         REVENUE_HIST=revenue, SHARES_HIST=shares, EPP_TODAY_EPS=eps[anchor], EPS_LABEL=eps_label,
-        FY_E=f"FY{fy}E", FY_E_S=f"FY{fy%100:02d}E", FY_H=f"FY{fy+2}E", FY_PREV=f"FY{year%100:02d}",
+        FY_E=f"FY{fy}E", PE_BASIS=f"FY{anchor} {explanation} EPS", FY_H=f"FY{fy+2}E", FY_PREV=f"FY{year%100:02d}",
         PREV_FY_MARGIN=last["op"]/last["revenue"]*100, CHECK_PRETAX_MARGIN=last["pretax"]/last["revenue"]*100,
         TAX_RATE=last["tax"]/last["pretax"], CONS_DIVIDEND=annual_div, VOL_DIVIDEND=annual_div,
-        LATEST=print_data, PREV_SALES=(pct(previous["current"]["revenue"], previous["prior"]["revenue"]), previous["quarter"]),
+        LATEST=print_data, MIX=mix, SCOPE_CHANGE=scope_change,
+        QUARTERLY_EPS=eps_quarters if len(prints) == 4 else [],
+        PREV_SALES=(pct(previous["current"]["revenue"], previous["prior"]["revenue"]), previous["quarter"]),
         FWD_GUIDE=(forward, forward), FWD_GUIDE_LABEL=f"{latest['quarter']} total revenue growth",
         FWD_BASIS_SHORT="quarterly revenue YoY", FY_REVENUE_B=revenue[year]*(1+forward/100),
         FY_REVENUE_LABEL="latest quarter total revenue growth", MARGIN_GUIDED=False,
@@ -243,7 +264,8 @@ def build(as_of, facts, raw, spx, engine, out):
         GUIDE_TEXT=display+"No consolidated revenue, EPS or margin guide applied.",
         ACCOUNTING_NOTES=notes, FILING_RISK=why, CAPITAL_RETURN=capital,
         SHARE_GAIN_TEXT=f"Recurring service revenue of ${cur['service']/1000:.3f}B supports the franchise",
-        BALANCE_TEXT="Service receipts support debt service. Financing commitments constrain flexibility.",
+        BALANCE_TEXT=(f"Operating income ${cur['op']:,}M. Financing and other nonoperating items "
+                      f"changed pretax earnings by {cur['pretax']-cur['op']:+,}M. Fixed house score."),
         THEME_FACTORS=[], THEME_SIGNAL_NAME="Substitution risk", THEME_SIGNAL_TRIGGER="A rival displaces network access",
         THEME_SUMMARY=theme, NEXT_PRINT="Next earnings release")
     directory = Path(out) / as_of

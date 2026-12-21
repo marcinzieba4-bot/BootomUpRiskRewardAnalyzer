@@ -18,7 +18,10 @@
   FY2026E = FY25 $7.463B × (1 − 2.2%: annual guide midpoint); split pro rata to Q4 FY2025 reported net revenue
   Q4 FY2025 (2025-05-07): revenue $1.895B +6.5% YoY (+0.6% QoQ). Gross margin 80.58% (+64.8bp).
   R&D $686M and marketing $234M. Operating margin 20.84% (+769.1bp). EPS $0.98 vs $0.67
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $1,799M (+8.0% YoY). Only recognized revenue enters the model. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game +104  |  Live services and other +12  |  Total +116
+  Live services and other accounted for 76.9% of revenue vs 81.3% a year ago and contributed +0.7 points to total growth.
+  Net bookings were $1,799M vs $1,666M (+8.0%). The gap to GAAP revenue growth was +1.5 points.
   Q1 FY2026 net revenue guide of $1,550 to $1,650 million compares with $1,660M in Q1 FY2025. FY2026 outlook dated 2025-05-07 gives GAAP net revenue of $7,100 to $7,500 million and diluted EPS of $3.09 to $3.79. Guided GAAP operating margin midpoint is 17.60%.
 
   FY2026E EPS check:  $7.300B × 17.6% operating × (1−30.2%) ÷ 0.259B  =  $3.46  (model anchor $3.44)
@@ -38,14 +41,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of +8.0% scores 2/4 on the sales scale. Substituting only this signal gives 2.30/4. The model scores GAAP revenue.
 
   Proxy composite:    2.30 / 4.00
   Market composite:   3.30 / 4.00  (closest grid fit to the 15%/yr hurdle from $151.54)
   SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 2.10  →  Gap -1.20  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 44.1x FY26E vs a 32.7x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 44.9% of gross profit vs 44.9% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 44.1x on FY2026 GAAP EPS guidance midpoint vs a 32.7x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
     -  Growth vs own history: Q1 FY2026 quarter revenue guide -6.6% to -0.6% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and short-term investments of $2,248M against $3,459M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -71,6 +75,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.44  (FY2026 GAAP diluted EPS guidance midpoint)
+  Of 2,516 daily multiples, 34 use FY2026 GAAP EPS guidance midpoint. The remaining 2,482 use historical earnings.
   Min viable P/E at panic:          25x  [median of calendar-year P/E lows: 2015 17.6x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 38.8x, 2023 25.2x, 2024 27.9x, 2025 27.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $86.00/share
@@ -145,7 +150,7 @@
   (2) Gross margin against 80.58% in Q4 FY2025.
   (3) Development spending growth versus sales (+1.0pp gap).
   (4) Marketing spending growth versus sales (-6.5pp gap).
-  (5) Capital at 44x — Quarterly dividend of $0.19 announced in the filing dated 2025-05-07, annualized at $0.76.
+  (5) Capital at 44.1x on FY2026 GAAP EPS guidance midpoint — Quarterly dividend of $0.19 announced in the filing dated 2025-05-07, annualized at $0.76.
   ✕ AVOID  |  EPP floor $86.00  |  ADD below ~$66.16  |  TRIM above $153.65
 ════════════════════════════════════════════════════════════════════════
 

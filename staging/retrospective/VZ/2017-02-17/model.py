@@ -39,6 +39,7 @@ LATEST = {'sales_pct': -5.587668593448935, 'da_bp': 53.70622587798479, 'interest
 PREV_SALES = (-6.698232704023166, 'Q3 FY2016')
 EPP_TODAY_EPS = 3.21
 EPS_LABEL = 'No numerical full-year EPS guide. FY2016 reported, $3.21.'
+MULTIPLE_BASIS = 'FY2016 reported EPS carried forward'
 FWD_GUIDE = (-5.6, -5.6)
 FWD_PERIOD = 'Q4 FY2016'
 FWD_GUIDE_LABEL = 'Q4 FY2016 reported growth'
@@ -53,17 +54,19 @@ SHARES_DIL_B = 4.087
 GROUPS = [('Wireless', 89.186, -2.7203315881326406), ('Wireline', 31.345, -2.3337695519411783), ('Corporate and eliminations', 5.449, None)]
 GROUPS_BASIS = 'FY2016 segment revenue weights including eliminations'
 NEXT_PRINT = 'Next quarterly release'
-SHARE_GAIN_TEXT = 'Franchise supported by wireless and fixed network access'
+SHARE_GAIN_TEXT = 'Fixed franchise score. Retail postpaid churn 1.10%'
+WIRELESS_READ = 'Retail postpaid churn 1.10% in Q4 FY2016 [Q4_2016]. +14 bp vs Q4 FY2015 [Q4_2015], +6 bp vs Q3 FY2016 [Q3_2016].'
 BALANCE_TEXT = 'Quarterly interest expense $1,137m, 3.5% of sales'
 REVENUE_TEXT = 'Diluted EPS uses the latest published figure before special items where eligible. FY2016 uses reported EPS $3.21 pending a separate eligible full-year figure. Pre-distribution prices retain FairPoint, Frontier as traded. Update available 2016-04-01. The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale.'
-QUARTER_TABLE = 'Q4 FY2016 operating margin uses the reported figure. Operating income $8,023m, depreciation and amortization $3,987m, interest $1,137m. Retail churn — “retail postpaid churn at 1.10 percent”.'
+QUARTER_TABLE = 'Q4 FY2016 operating margin uses the reported figure. Operating income $8,023m, depreciation and amortization $3,987m, interest $1,137m. [Q4_2016]'
 CAPITAL_RETURN = 'Quarterly dividend $0.5775 declared 2016-12-01, $2.31 annualized'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Watch bundled video'
 THEME_SIGNAL_TRIGGER = 'Loss of paid video subscribers'
 THEME_SUMMARY = 'bundled video on watch without a market read'
-CATALYST_3 = '  (3) Retail churn — retail postpaid churn at 1.10 percent'
-CATALYST_4 = '  (4) Compare subscriber gains with the cost of equipment.'
+CATALYST_3 = '(3) Check whether retention improves from 1.10% churn as equipment sales and prices change.'
+CATALYST_4 = '(4) Compare subscriber gains with the cost of equipment.'
+BASIS_CHECK = []
 
 
 # ═════════════════════════════════════════════════════════════════════════════
@@ -141,7 +144,7 @@ GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10))
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
-    (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
+    (f"Multiple: {PE_NOW:.1f}x {MULTIPLE_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
     ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
       f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
@@ -345,6 +348,7 @@ print(f"  D&A {L['da_pct']:.2f}% of revenue ({_now(L['da_bp'], 'bp')} YoY). "
 print(f"  Operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY). "
       f"Reported diluted EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
 print(f"  {QUARTER_TABLE}")
+print(f"  Wireless operating context (unscored)  ·  {WIRELESS_READ}")
 print(f"  {REVENUE_TEXT}")
 print(f"  {GUIDE_TEXT}")
 print(f"  {FILING_RISK}")
@@ -510,6 +514,12 @@ for name_, kw in VARIANTS:
                        "cons_return_2yr": round(cons_total_ret, 1)})
     print(f"  {name_:<44}  {r['rb']:>6.2f}x  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
 
+if BASIS_CHECK:
+    print()
+    print("  Additional sensitivity (the first line of prices uses the original assumptions)")
+    for comparison in BASIS_CHECK:
+        print(f"  {comparison}")
+
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
@@ -528,9 +538,9 @@ summary = (
     f"{TICKER} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {MULTIPLE_BASIS} ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
+    f"At {PE_NOW:.1f}x on {MULTIPLE_BASIS}, the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
     f"revenue {_now(L['sales_pct'], '%')} YoY in {L['quarter']}, forward revenues {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}); {THEME_SUMMARY}."
     + "".join(f" {message}" for message in _warnings)
 )

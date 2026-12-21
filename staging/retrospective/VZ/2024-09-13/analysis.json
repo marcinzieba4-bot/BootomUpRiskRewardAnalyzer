@@ -163,7 +163,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2024-09-13) ✕ AVOID — Ratio B 2.30x (72.5% downside to Bear $12.24 / +31.5% upside to Bull $58.42) | Adj composite 2.40 vs market 2.83: gap -0.43 [MODESTLY OVERVALUED] | -3% vs the EPP floor $46.00 (10x FY24E $4.60) | Conservative 2-yr case: +26.5% total (+12.5%/yr CAGR) | At 9.7x FY24E the 15% hurdle price $58.76 sits above the BULL case; revenue +0.6% YoY in Q2 FY2024, forward revenues +0.6% (Q2 FY2024 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2024-09-13) ✕ AVOID — Ratio B 2.30x (72.5% downside to Bear $12.24 / +31.5% upside to Bull $58.42) | Adj composite 2.40 vs market 2.83: gap -0.43 [MODESTLY OVERVALUED] | -3% vs the EPP floor $46.00 (10x FY2024 adjusted guidance $4.60) | Conservative 2-yr case: +26.5% total (+12.5%/yr CAGR) | At 9.7x on FY2024 adjusted guidance, the 15% hurdle price $58.76 sits above the BULL case; revenue +0.6% YoY in Q2 FY2024, forward revenues +0.6% (Q2 FY2024 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -595,6 +595,14 @@
    "accepted": "accepted 2024-09-05 06:56 ET (before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312524213664/0001193125-24-213664.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "G20220125",
+   "published": "2022-01-25",
+   "title": "Verizon FY2022 outlook filed 2022-01-25",
+   "accepted": "accepted 2022-01-25 07:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271222000004/0000732712-22-000004.txt",
+   "supports": "Issuer guidance and scope of the published target."
   },
   {
    "id": "G20240123",

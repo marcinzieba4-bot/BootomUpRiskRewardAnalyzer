@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TMUS (retrospective, 2022-09-02) ✕ AVOID — Ratio B 4.92x (89.1% downside to Bear $15.54 / +18.1% upside to Bull $167.67) | Adj composite 1.60 vs market 2.97: gap -1.37 [OVERVALUED] | +118% vs the EPP floor $65.07 (27x FY22E $2.41) | Conservative 2-yr case: -50.8% total (-29.8%/yr CAGR) | At 58.9x FY22E the 15% hurdle price $187.77 sits above the BULL case; service revenue +5.7% YoY in Q2 2022. BASE uses -1.25% (Q2 2022 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2022-09-02) ✕ AVOID — Ratio B 4.92x (89.1% downside to Bear $15.54 / +18.1% upside to Bull $167.67) | Adj composite 1.60 vs market 2.97: gap -1.37 [OVERVALUED] | +118% vs the EPP floor $65.07 (27x FY2021 GAAP continuing EPS $2.41) | Conservative 2-yr case: -50.8% total (-29.8%/yr CAGR) | The stock trades at 58.9x carried FY2021 GAAP continuing EPS. The 15% hurdle price $187.77 sits above the BULL case. Service revenue +5.7% YoY in Q2 2022. BASE uses -1.25% (Q2 2022 total revenue growth). No live substitution theme is evidenced for wireless access.",
  "sources": [
   {
    "id": "K2013",
@@ -304,6 +304,19 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/ng_tmus12312020ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/ng_tmus12312020ex992.htm"
+   ]
+  },
+  {
+   "id": "R2021Q3",
+   "published": "2021-11-03",
+   "title": "T-Mobile US, Inc. Q3 2021 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/tmus-20211102.htm",
+   "filed": "accepted 2021-11-02 16:02 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-21-000168",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/ng_tmus09302021ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/ng_tmus09302021ex992.htm"
    ]
   },
   {

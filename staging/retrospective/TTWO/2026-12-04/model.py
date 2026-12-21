@@ -245,6 +245,8 @@ RULE_T_SOURCES = {'1997': ['T00000145'],
  '2006': ['T07010213'],
  '2007': ['T07010213']}
 RECURRENT_REVENUE_PCT = 81
+GTA_PROFILE = (2026, 12.4)
+ANNUAL_GUIDE_GROWTH_PCT = 21.386935881257152
 LATEST_USD_M = {'revenue': 1497.0,
  'gross': 860.4,
  'marketing': 444.9,
@@ -308,7 +310,7 @@ SHARE_BASIS = 'quarterly average diluted shares'
 GROUPS = [('United States', 0.8889, -14.207122864588351), ('International', 0.6081, -17.5681171207808)]
 GROUPS_BASIS = 'Q2 FY2027 geographic mix'
 NEXT_PRINT = 'Next quarterly statement'
-SHARE_GAIN_TEXT = 'Franchise value from sequels and catalog sales'
+SHARE_GAIN_TEXT = 'Sequels and catalog sales support franchise value. The weight stays fixed across launches.'
 BALANCE_TEXT = 'Cash and equivalents of $1,545.5M at FY2026 reporting date'
 REVENUE_TEXT = 'Release excerpt on business drivers “largest contributors to GAAP net revenue were NBA 2K, the Grand Theft Auto series, Toon Blast, Match Factory!, Empires & Puzzles, the Borderlands franchise, Words With Friends, Color Block Jam, WWE 2K, the Red Dead Redemption series, and Zynga Poker…” Net Bookings $1,601.3M vs $1,960.5M (-18.3% YoY). The signals use GAAP revenue. Recurrent consumer spending accounted for 81% of quarterly GAAP net revenue. Year-end is now March 31. P/E treats November through March of the transition separately from prior October years. P/E history omits FY2023, FY2024, FY2025, FY2026. FY2026 net margin carries the loss into the bridge check. Positive EPS alone enters P/E. 2026-11-20 (T26075217X1) “Grand Theft Auto VI day one retail sales* reached $3.79 billion”. This is estimated retail sell-through. The publisher’s revenue outlook remains separate.'
 CAPITAL_RETURN = 'No regular cash dividend'
@@ -602,6 +604,43 @@ print(f"  Signals use {', '.join(SIGNAL_SOURCES)}. Annual figures reflect filing
 print(fill(f"{PIT_PROFILE['kind']} (obsolescence risk {PIT_PROFILE['risk']}/5). {PIT_PROFILE['why']}",
            width=100, initial_indent='  ', subsequent_indent='  '))
 
+# Compare the quarter feeding BASE to management's annual sales plan. Keep the
+# operating measures on their own bases and out of the frozen scoring inputs.
+print("\n  RELEASE TIMING AND PLAYER SPENDING")
+guide = GUIDE_USD_M
+quarter_sales = sum(guide['quarter']) / 2
+annual_sales = sum(guide['annual']) / 2
+print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
+print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
+if 'base' in guide:
+    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth.")
+    if ANNUAL_GUIDE_GROWTH_PCT is not None:
+        spread = ANNUAL_GUIDE_GROWTH_PCT - FWD_MID * 100
+        print(f"  Annual guidance implies {ANNUAL_GUIDE_GROWTH_PCT:+.1f}% against {FY_PREV} reported revenue, {spread:+.1f}pp from the quarter.")
+        print("  The difference can reflect launch timing and changes in the business mix.")
+    else:
+        print("  Moving one title across quarters can change this rate even when the annual total holds up.")
+else:
+    print("  Fiscal dates overlap. BASE uses growth from the last reported quarter for lack of a matching year-ago period.")
+if QUARTER_METRIC:
+    metric = QUARTER_METRIC
+    metric_growth = 100 * (metric['current'] / metric['prior'] - 1)
+    print(f"  {metric['label']} growth less GAAP revenue growth was {metric_growth-L['sales_pct']:+.1f}pp.")
+    if metric_growth * L['sales_pct'] < 0:
+        print("  The measures moved in opposite directions. Check recognition timing before inferring a demand shift.")
+if RECURRENT_REVENUE_PCT is not None:
+    recurrent_sales = LATEST_USD_M['revenue'] * RECURRENT_REVENUE_PCT / 100
+    print(f"  The rounded share implies about ${recurrent_sales:,.1f}M in revenue from recurrent spending")
+    print(f"  and ${LATEST_USD_M['revenue']-recurrent_sales:,.1f}M from other sales. Repeat purchases still depend on engagement.")
+profile_year, gta_share = GTA_PROFILE
+if gta_share is not None:
+    print(f"  At the FY{profile_year} mix, a 1% drop in Grand Theft Auto sales would require {gta_share/(100-gta_share):.2f}% growth")
+    print("  across the rest of the business to keep total sales flat.")
+    if RECURRENT_REVENUE_PCT is not None:
+        print("  The annual franchise mix and quarterly recurrent share cover different periods and can overlap.")
+else:
+    print(f"  The FY{profile_year} filing excerpt names leading titles. It gives no franchise share for this calculation.")
+
 # Cross-check uses the last full year's GAAP net income margin, losses included.
 eps_now = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
 eps_bear = tot_bear * CHECK_MARGIN["BEAR"] / SHARES_FWD_B
@@ -614,6 +653,16 @@ print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.
       f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
 print(f"  Net margin uses {FY_PREV}. Share count change adds {-BUYBACK:+.1%} per year to the bridge denominator.")
 print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
+if ANCHOR_FY != FY_E:
+    print(f"  P/E carries ${EPP_TODAY_EPS:.2f} from {ANCHOR_FY} into {FY_E}. At the {guide['basis']} sales midpoint and current")
+    print(f"  diluted share count, earning that amount again would require a {EPP_TODAY_EPS*SHARES_DIL_B/tot_now:.2%} net margin.")
+    if 'annual_eps' in guide:
+        print(f"  Management's annual GAAP range has a midpoint of {_usd(sum(guide['annual_eps']) / 2)}. The multiple uses the earlier profit.")
+if eps_bull < 0:
+    bull_margin = SCENARIOS['BULL'][0] * SHARES_FWD_B / tot_bull
+    print(f"  Even with 40bp of margin recovery the bridge shows a loss. Matching the BULL earnings on the")
+    print(f"  same sales and shares takes {bull_margin:.2%} net margin, {(bull_margin-CHECK_MARGIN['BULL'])*100:+.2f}pp from that check.")
+    print("  Any exceptional charges in the prior loss still weigh on this comparison.")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -706,6 +755,14 @@ if SCENARIOS['BASE'][2] < SCENARIOS['BEAR'][2]:
     print(f"  BASE falls below BEAR. Extrapolating {FWD_GUIDE_LABEL} gives BASE EPS growth of "
           f"{SCENARIO_CAGR['BASE']:+.1%}, below the BEAR rate of {SCENARIO_CAGR['BEAR']:+.1%}.")
     print("  The scenario labels stay fixed. Ratio B uses BEAR and can understate downside in this case.")
+    low_name = min(SCENARIOS, key=lambda k: SCENARIOS[k][2])
+    low_price = SCENARIOS[low_name][2]
+    low_down = (CURRENT_PRICE-low_price) / CURRENT_PRICE
+    low_rb = round(low_down / ev['up'], 2) if ev['up'] > 0 else float('inf')
+    print(f"  Using the lowest price ({low_name} ${low_price:.2f}, a {-low_down:+.1%} return) against the same BULL target")
+    print(f"  would give Ratio B of {low_rb:.2f}x and a legacy tier of {legacy_tier(low_rb)[0]}. This is a separate risk check.")
+    if low_price == 0:
+        print("  EPS rounds to zero before multiplication. A zero BASE price gives no usable entry level.")
 
 _band = ("above the BULL case" if market_target_ev > SCENARIOS["BULL"][2] else
          "between the BASE and BULL cases" if market_target_ev > SCENARIOS["BASE"][2] else "at or below the BASE case")
@@ -765,7 +822,9 @@ print(f"  (2) Gross margin — {L['gross']:.1f}% in {L['quarter']} ({L['gross_bp
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
 print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
-print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
+entry = (f"ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}" if SCENARIOS['BASE'][2] > 0 else
+         "No ADD level (rounded EPS is zero)")
+print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  {entry}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()
 

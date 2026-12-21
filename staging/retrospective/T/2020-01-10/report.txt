@@ -19,6 +19,11 @@
   Q3 FY2019 (2019-10-28): revenue $44.588B -2.5% YoY (-0.8% QoQ). U.S. wireless service $13.930B +0.7%. Wireless subscribers 162.300M +8.8%.
   Operating expenses -4.6%. Operating margin 17.72% (+182.8bp); EPS $0.50 vs $0.65
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service +102   Other incl. eliminations -1,253   Total -1,151
+  The rest of the business absorbed all of the wireless service gain.
+  Profit change (USD millions, YoY)   Reported operating +632   Net nonoperating -1,953   Pretax -1,321
+  Operating and pretax income moved in opposite directions.
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2019 outlook (2019-01-30): Low single-digit adjusted EPS growth. BASE uses quarterly revenue growth.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
 
@@ -45,11 +50,11 @@
   Market composite:   3.19 / 4.00  (closest grid fit to the 15%/yr hurdle from $38.57)
   SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.16  →  Gap -1.03  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 13.5x FY19E vs a 13.7x 10-yr ex-FY17 median (44th percentile of its own range)  (+0.10 × 25%  =  +0.025)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 31.2% of sales (+1.0pp YoY).  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.5x FY2018 reported EPS vs a 13.7x 10-yr ex-FY17 median (44th percentile of its own range)  (+0.10 × 25%  =  +0.025)
     -  Growth vs own history: Q3 FY2019 revenue growth -2.5% vs a 2.0% 9-yr median  (-0.45 × 20%  =  -0.090)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 73.0% of carried FY2018 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $13.930B in Q3 FY2019. FY2018 Form 10-K, 2019-02-21, on competition: “disruption of the traditional television content distribution model by OTT services”. The Time Warner acquisition adds content production and television networks.
   On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

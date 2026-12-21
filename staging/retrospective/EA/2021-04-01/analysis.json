@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2021-04-01) ✕ AVOID — Ratio B infx (76.7% downside to Bear $32.11 / -21.7% upside to Bull $108.06) | Adj composite 1.85 vs market 3.75: gap -1.90 [OVERVALUED] | +172% vs the EPP floor $50.80 (20x FY21E $2.54) | Conservative 2-yr case: -53.0% total (-31.4%/yr CAGR) | At 54.3x FY21E the 15% hurdle price $182.45 sits above the BULL case. Closest grid EV $146.66 (-19.6% vs target). Q4 FY2021 quarter revenue guide at -5.0% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2021-04-01) ✕ AVOID — Ratio B infx (76.7% downside to Bear $32.11 / -21.7% upside to Bull $108.06) | Adj composite 1.85 vs market 3.75: gap -1.90 [OVERVALUED] | +172% vs the EPP floor $50.80 (20x FY2021 GAAP EPS guidance midpoint of $2.54) | Conservative 2-yr case: -53.0% total (-31.4%/yr CAGR) | At 54.3x on FY2021 GAAP EPS guidance midpoint the 15% hurdle price $182.45 sits above the BULL case. Closest grid EV $146.66 (-19.6% vs target). Q4 FY2021 quarter revenue guide at -5.0% YoY feeds BASE. The game release cycle is the operating risk. BASE falls below BEAR. Using the lowest price ($20.91) gives 84.8% downside and Ratio B of ∞ because BULL offers no upside (AVOID). The saved tier uses BEAR.",
  "sources": [
   {
    "id": "F3-2012",

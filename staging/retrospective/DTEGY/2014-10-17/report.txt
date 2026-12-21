@@ -21,16 +21,22 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.2823 as of 2014-10-17.
   Quarter versus year ago (€m). Revenue 15,114 vs 15,157, EBITDA 4,417 vs 4,032, EBIT 1,776 vs 1,525, operating cash 3,187 vs 3,031, parent profit 711 vs 530.
   Interim summary, three-month columns as published. The accounts restate the prior loss per share from €1.22 to €1.24.
+  FY2013 sales change (€m). Group +1,963, of which international +2,356 and Germany -393 based on rounded revenue shares.
+  Q2 2014 change from a year ago (€m). EBITDA +385, EBIT +251, operating cash +156, profit attributable to the parent +181.
+  Reported sales growth was +3.7% over 6 months vs -0.3% in the quarter, both YoY.
+  Substituting cumulative growth in BASE alone gives $0.54 EPS at the horizon and $10.21 per ADR vs $9.45 at the quarterly rate.
   The annual outlook envisages slight revenue growth and adjusted EPS around €0.60. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2014 reported revenue growth in euros as the forward proxy.
   R2013Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.1bn.
   Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
   Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
 
   Bridge checks use FY2013 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2014E EPS check:  €59.950B × 3.54% pre-tax × (1 − 43.42%) ÷ 4.3700B  ≈  $0.35
-  FY2016E BEAR check: €59.950B × 3.54% pre-tax × (1 − 43.42%) ÷ 4.3780B  ≈  $0.35  (scenario $0.16)
-  FY2016E BULL check: €60.090B × 3.94% pre-tax × (1 − 43.42%) ÷ 4.3780B  ≈  $0.39  (scenario $0.50)
+  FY2013 group earnings after tax were €1,204m. The parent recorded €930m.
+  The group margin includes the €274m difference. ADR holders participate in parent earnings.
+  FY2014E EPS check:  €59.950B × 3.54% pre-tax × (1 − 43.42%) × 1.2823 USD/EUR ÷ 4.3700B  ≈  $0.35
+  FY2016E BEAR check: €59.950B × 3.54% pre-tax × (1 − 43.42%) × 1.2823 USD/EUR ÷ 4.3780B  ≈  $0.35  (scenario $0.16)
+  FY2016E BULL check: €60.090B × 3.94% pre-tax × (1 − 43.42%) × 1.2823 USD/EUR ÷ 4.3780B  ≈  $0.39  (scenario $0.50)
+  Using the parent margin instead gives $0.27 per ADR for FY2014E. The valuation carries $0.50 from FY2010.
   Every 1pp of pre-tax margin ≈ $0.100 EPS ≈ $1.88/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -49,30 +55,38 @@
 
   Structural factors:
     +  Network franchise. FY2013 international revenue 57.8% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 27.0x FY14E vs a 18.9x 9.8-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    -  Multiple: 27.0x FY2010 IFRS EPS carried into FY14E vs a 18.9x 9.8-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
     -  Growth vs own history: Q2 2014 reported revenue growth -0.3% vs a 0.5% 8-yr median  (-0.08 × 20%  =  -0.016)
     +  FY2013 net debt €39.1bn, operating cash €13.02bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     -0.3%     +3.0%   +3.3%  Customer or price pressure
-  EBITDA growth                          +9.5%    -42.0%  -51.5%  Service gross profit weakens
-  EBIT margin change                  +168.9bp  -420.0bp  -588.9bp  Operating costs outpace sales
-  Operating cash margin change        +108.9bp  -600.0bp  -708.9bp  Less cash collected per euro of sales
-  Parent net profit growth              +34.2%    -64.0%  -98.2%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     -0.3%      +3.0%     +3.3pp  Customer or price pressure
+  EBITDA growth                          +9.5%     -42.0%    -51.5pp  Service gross profit weakens
+  EBIT margin change                  +168.9bp   -420.0bp   -588.9bp  Operating costs outpace sales
+  Operating cash margin change        +108.9bp   -600.0bp   -708.9bp  Less cash collected per euro of sales
+  Parent net profit growth              +34.2%     -64.0%    -98.2pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$6.25  (model)  /  $1.84 (defined)
-  Bear probability (proxy model):  6.7%
-
-  KEY TRIGGER: net revenue went from +8.0% (Q1 2014) to -0.3% YoY (Q2 2014), +1.5% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%            $6.25
+  Reference values / 2 (neutral)                 1.70         36.7%            $7.30
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%            $4.24
+  All six scores at BEAR / 1                     1.00         72.2%            $4.24
+  Each weighted price blends all four cases. BEAR alone is $1.84.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 6.7% weight. These weights are model assumptions.
+  Net revenue went from +8.0% (Q1 2014) to -0.3% YoY (Q2 2014), +1.5% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
-  Today's normalized EPS:          $0.50  (FY2014E uses FY2010 diluted EPS €0.39 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Today's normalized EPS:          $0.50  (FY2014E uses FY2010 diluted EPS €0.39 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2013. The eligibility screen carries earnings from 3 fiscal years earlier.)
   Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2010 21.8x, 2014 26.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $9.00/share

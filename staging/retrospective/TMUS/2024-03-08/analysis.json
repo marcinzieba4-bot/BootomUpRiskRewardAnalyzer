@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2024-03-08) ◉ BUY — Ratio B 0.33x (72.7% downside to Bear $44.83 / +222.2% upside to Bull $528.35) | Adj composite 2.21 vs market 1.82: gap +0.39 [MODESTLY UNDERVALUED] | +3% vs the EPP floor $159.39 (23x FY24E $6.93) | Conservative 2-yr case: +13.1% total (+6.4%/yr CAGR) | At 23.7x FY24E the 15% hurdle price $216.88 sits between the BASE and BULL cases; service revenue +3.4% YoY in Q4 2023. BASE uses +1.01% (Q4 2023 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2024-03-08) ◉ BUY — Ratio B 0.33x (72.7% downside to Bear $44.83 / +222.2% upside to Bull $528.35) | Adj composite 2.21 vs market 1.82: gap +0.39 [MODESTLY UNDERVALUED] | +3% vs the EPP floor $159.39 (23x FY2023 GAAP continuing EPS $6.93) | Conservative 2-yr case: +13.1% total (+6.4%/yr CAGR) | The stock trades at 23.7x carried FY2023 GAAP continuing EPS. The 15% hurdle price $216.88 sits between the BASE and BULL cases. Service revenue +3.4% YoY in Q4 2023. BASE uses +1.01% (Q4 2023 total revenue growth). No live substitution theme is evidenced for wireless access.",
  "sources": [
   {
    "id": "A20230906",
@@ -364,6 +364,32 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000007/tmus12312022ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000007/tmus12312022ex992.htm"
+   ]
+  },
+  {
+   "id": "R2023Q1",
+   "published": "2023-04-28",
+   "title": "T-Mobile US, Inc. Q1 2023 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000086/tmus-20230427.htm",
+   "filed": "accepted 2023-04-27 16:03 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-23-000086",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000086/tmus03312023ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000086/tmus03312023ex992.htm"
+   ]
+  },
+  {
+   "id": "R2023Q2",
+   "published": "2023-07-28",
+   "title": "T-Mobile US, Inc. Q2 2023 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000133/tmus-20230727.htm",
+   "filed": "accepted 2023-07-27 16:07 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-23-000133",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000133/tmus06302023ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000133/tmus06302023ex992.htm"
    ]
   },
   {

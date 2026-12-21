@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $151.05  ·  RETROSPECTIVE as of 2022-11-25
   Signal: ✕ AVOID   Ratio B: 7.38x   Adj gap: -1.48  [OVERVALUED]
-  Point-in-time: 19 sources, latest published 2022-11-25; latest print Q3 2022 (2022-10-28)
+  Point-in-time: 20 sources, latest published 2022-11-25; latest print Q3 2022 (2022-10-28)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
@@ -20,8 +20,13 @@
   FY2022E = FY21 $80.118B × (1 − 0.7%: latest quarter total revenue growth); split pro rata to FY2021 revenue categories
   Q3 2022 revenue $19.477B, -0.8% YoY and -1.1% QoQ.
   Of this, service revenue was $15.361B (+4.3% YoY).
+  Year-over-year revenue change ($M)
+    Service +639   Equipment -805   Other +19   Total -147
+  Equipment and other sales outweighed the service change. BASE follows the total.
   Cost of services was 24.17% of service revenue (+13.3bp YoY).
+  Service revenue less service costs changed by +465M YoY before depreciation.
   Operating margin 6.58% (-149.5bp YoY). Diluted EPS from continuing operations $0.40 vs $0.55.
+  Diluted shares moved from 1,253.7M to 1,259.2M (+0.4% YoY). Sales per diluted share changed -1.2%.
   FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
   gains and hurricanes. Normalized EPS $2.29.
   FY2022 Core Adjusted EBITDA outlook $26.2B to $26.4B. No consolidated
@@ -62,9 +67,9 @@
 
   Structural factors:
     +  Recurring service revenue of $15.361B supports the franchise  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 62.7x FY22E vs a 32.8x 7.9-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 62.7x on FY2021 GAAP continuing EPS of $2.41 vs a 32.8x 7.9-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q3 2022 total revenue growth -0.75% vs a 11.9% 6-yr median  (-0.50 × 20%  =  -0.100)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $1,281M. Financing and other nonoperating items changed pretax earnings by -830M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -85,6 +90,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.41  (FY2021 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q4 2021 through Q3 2022), continuing diluted EPS
+    $0.34 + $0.57 + $(0.09) + $0.40 = $1.22  (123.8x at today's price)
+  Gap to annual anchor -1.19 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 16.2x, 2020 31.4x, 2021 44.3x, 2022 42.2x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $65.07/share

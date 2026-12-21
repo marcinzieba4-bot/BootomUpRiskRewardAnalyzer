@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2022-07-15) ✕ AVOID — Ratio B 1.78x (82.9% downside to Bear $21.08 / +46.6% upside to Bull $180.60) | Adj composite 2.68 vs market 2.74: gap -0.06 [FAIRLY VALUED] | +118% vs the EPP floor $56.60 (20x FY23E $2.83) | Conservative 2-yr case: -9.7% total (-5.0%/yr CAGR) | At 43.5x FY23E the 15% hurdle price $162.88 sits between the BASE and BULL cases. Q1 FY2023 quarter revenue guide at +9.6% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2022-07-15) ✕ AVOID — Ratio B 1.78x (82.9% downside to Bear $21.08 / +46.6% upside to Bull $180.60) | Adj composite 2.68 vs market 2.74: gap -0.06 [FAIRLY VALUED] | +118% vs the EPP floor $56.60 (20x FY2023 GAAP EPS guidance midpoint of $2.83) | Conservative 2-yr case: -9.7% total (-5.0%/yr CAGR) | At 43.5x on FY2023 GAAP EPS guidance midpoint the 15% hurdle price $162.88 sits between the BASE and BULL cases. Q1 FY2023 quarter revenue guide at +9.6% YoY feeds BASE. The game release cycle is the operating risk.",
  "sources": [
   {
    "id": "K2001",
@@ -330,6 +330,8 @@
    "supports": "Daily high, low and close from 2021-08-04 through the as-of date, before dividends."
   }
  ],
- "warnings": [],
+ "warnings": [
+  "calendar year(s) 2089 after 2022 outside FY labels — make sure they are forecasts"
+ ],
  "generated": "2026-12-21"
 }

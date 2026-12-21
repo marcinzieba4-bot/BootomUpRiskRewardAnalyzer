@@ -8,6 +8,7 @@ Rule T bands are calibrated solely on VZ fiscal years 1997 through 2006.
 import argparse
 import json
 import math
+import re
 from datetime import date, datetime, timezone
 from functools import lru_cache
 from pathlib import Path
@@ -281,6 +282,109 @@ def filing_profile(facts, day):
     return dict(kind=facts['kind'], risk=2, why=reason + note, theme_watch=watch, evidence=[sid]), note
 
 
+def wireless_read(public):
+    """Use only the original operating excerpt from each release. Avoid scope splices."""
+    def measure(row):
+        quote = row['quote']
+        if row['metric'] == 'Wireless':
+            return 'Postpaid phone net additions', int(re.search(r'\d[\d,]*', quote)[0].replace(',', ''))
+        level = round(float(re.search(r'(\d+\.\d+) percent', quote)[1]) * 100)
+        if row['metric'] == 'Consumer churn':
+            return 'Consumer wireless retail postpaid churn', level
+        if row['metric'] != 'Retail churn':
+            raise ValueError(f'Unrecognized wireless disclosure in {row["quarter"]}')
+        return ('Retail postpaid phone churn' if 'phone' in quote else 'Retail postpaid churn'), level
+
+    latest = public[-1]
+    scope, current = measure(latest)
+    churn = latest['metric'] != 'Wireless'
+    value = f'{current / 100:.2f}%' if churn else f'{current:,}'
+    text = [f'{scope} {value} in {latest["quarter"]} [{latest["source"]}].']
+    sources = []
+    changes = []
+    for lag in (4, 1):
+        if len(public) <= lag:
+            continue
+        prior = public[-1 - lag]
+        other, old = measure(prior)
+        if other != scope:
+            continue
+        sources.append(prior['source'])
+        delta = current - old
+        change = f'{delta:+d} bp' if churn else f'{delta:+,d}'
+        changes.append(f'{change} vs {prior["quarter"]} [{prior["source"]}]')
+    if changes:
+        text.append(', '.join(changes) + '.')
+    else:
+        text.append('The selected excerpts change scope. No comparable change is shown.')
+    if churn:
+        test = f'Check whether retention improves from {value} churn as equipment sales and prices change.'
+    else:
+        test = f'Separate new lines from disconnects behind {value} net additions before inferring retention.'
+    return ' '.join(text), test, sources, f'{scope} {value}'
+
+
+def sales_floor(guide):
+    return 'revenue_growth' in guide and any('at least' in q.lower() for q in guide['quotes'])
+
+
+def amortization_source(facts, day):
+    # The FY2022 outlook defines the change explicitly and prospectively.
+    return next((g['source'] for g in facts['guides']
+                 if g['published'] <= day and g['source'] == 'G20220125'), None)
+
+
+def quarter_sales(inputs):
+    growth = round(inputs['LATEST']['sales_pct'], 1)
+    sales = inputs['REVENUE_HIST'][max(inputs['REVENUE_HIST'])]
+    return dict(FWD_GUIDE=(growth, growth), REVENUE_BASE_B=sales, FY_REVENUE_B=sales * (1 + growth / 100))
+
+
+@lru_cache(maxsize=1)
+def valuation_code(engine):
+    core, sep, _ = engine.partition('# ── OUTPUT')
+    if not sep:
+        raise ValueError('Missing VZ report boundary')
+    return compile(core, str(ENGINE), 'exec')
+
+
+def read_case(engine, inputs):
+    """Reprice a supplementary case with the identical rules, using a fresh namespace."""
+    case = inputs.copy()
+    exec(valuation_code(engine), case)
+    state = retro_tool.price_state(case['ratio_b'], round(case['epp_gap_pct'], 1), case['adj_gap'],
+                                   round(case['cons_total_ret'], 1), case['_verdict'])
+    eps = case['EPP_TODAY_EPS']
+    return (f"{eps:.5f}".rstrip('0') if round(eps, 2) != round(eps, 5) else f'{eps:.2f}',
+            f"P/E {case['PE_NOW']:.1f}x, EPP ${case['epp_updated']:.2f}, "
+            f"BASE ${case['SCENARIOS']['BASE'][2]:.2f}, {state} / {case['signal_short']}")
+
+
+def basis_check(engine, inputs, prices, spx, amortization, floor):
+    """These supplemental comparisons never feed the weekly classification."""
+    if not (amortization or floor):
+        return []
+    label, main = read_case(engine, inputs)
+    if amortization:
+        series = inputs['EPS_NORM']
+        anchor = series[max(series)]
+        market = price_fields(inputs['AS_OF'], prices, spx, series, anchor)
+        alt_eps, alt = read_case(engine, dict(inputs, **market, EPP_TODAY_EPS=anchor))
+        return [
+            f'Adjusted guidance excludes acquisition amortization [{amortization}]. The last annual EPS retains it.',
+            f'Guidance ${label}  ·  {main}',
+            f'{inputs["FY_PREV"]} EPS ${alt_eps} carried forward  ·  {alt}',
+            'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.',
+        ]
+    change = quarter_sales(inputs)
+    _, alt = read_case(engine, dict(inputs, **change))
+    return [
+        'The issuer set a minimum sales growth rate. The estimate uses the minimum as a point.',
+        f'Annual minimum {inputs["FWD_GUIDE"][0]:+g}%  ·  {main}',
+        f'Latest reported quarter {change["FWD_GUIDE"][0]:+g}% YoY  ·  {alt}',
+    ]
+
+
 def guidance(facts, day, fy, previous, latest):
     ref = next((x for x in reversed(facts['guides']) if x['published'] <= day and x['fy'] == fy), None)
     guide = ref or {}
@@ -312,6 +416,8 @@ def guidance(facts, day, fy, previous, latest):
     return dict(
         EPP_TODAY_EPS=eps,
         EPS_LABEL=eps_label,
+        MULTIPLE_BASIS=(f'FY{fy} adjusted guidance' if 'eps_range' in guide or 'eps_growth' in guide
+                        else f'FY{fy - 1} {basis} EPS carried forward'),
         FWD_GUIDE=growth,
         FWD_PERIOD=period,
         FWD_GUIDE_LABEL=label,
@@ -319,7 +425,7 @@ def guidance(facts, day, fy, previous, latest):
         GUIDE_TEXT=note.strip(),
         FY_REVENUE_B=revenue * (1 + sum(growth) / 200),
         REVENUE_BASE_B=revenue,
-        FY_REVENUE_LABEL=label,
+        FY_REVENUE_LABEL=f'{period} minimum consolidated growth' if sales_floor(guide) else label,
     ), ref
 
 
@@ -384,13 +490,18 @@ def build(as_of, facts, raw, spx, engine, out):
     statement = (
         f'{quarter} operating margin {basis}. Operating income ${now["operating_income_m"]:,}m, '
         f'depreciation and amortization ${now["depreciation_m"]:,}m, interest ${now["interest_m"]:,}m. '
-        f'{latest["metric"]} — “{latest["quote"]}”.'
+        f'[{latest["source"]}]'
     )
+    wireless, interpretation, wireless_sources, headline = wireless_read(public)
+    amortization = amortization_source(facts, as_of) if ref and ('eps_range' in ref or 'eps_growth' in ref) else None
     source_ids = [s for r in facts['calibration'] for s in r['sources']]
     source_ids.append(facts['ownership']['source'])
     source_ids += [s for r in history.values() for s in r['sources']]
     source_ids += sources + prev_sources + [dividend['source']] + profile['evidence']
     source_ids += [x['source'] for x in distributions + events]
+    source_ids += wireless_sources
+    if amortization:
+        source_ids.append(amortization)
     if ref:
         source_ids.append(ref['source'])
     sources = [dict(id=s, **facts['sources'][s]) for s in dict.fromkeys(source_ids)]
@@ -452,7 +563,8 @@ def build(as_of, facts, raw, spx, engine, out):
         ],
         'GROUPS_BASIS': f'FY{last} segment revenue weights including eliminations',
         'NEXT_PRINT': 'Next quarterly release',
-        'SHARE_GAIN_TEXT': 'Franchise supported by wireless and fixed network access',
+        'SHARE_GAIN_TEXT': 'Fixed franchise score. ' + headline,
+        'WIRELESS_READ': wireless,
         'BALANCE_TEXT': f'Quarterly interest expense ${now["interest_m"]:,}m, {values["interest_pct"]:.1f}% of sales',
         'REVENUE_TEXT': note.strip(),
         'QUARTER_TABLE': statement,
@@ -465,10 +577,11 @@ def build(as_of, facts, raw, spx, engine, out):
         'THEME_SUMMARY': 'bundled video on watch without a market read'
         if watch
         else 'no disruption theme on watch',
-        'CATALYST_3': f'  (3) {latest["metric"]} — {latest["quote"]}',
-        'CATALYST_4': '  (4) '
+        'CATALYST_3': '(3) ' + interpretation,
+        'CATALYST_4': '(4) '
         + next(x['monitor'] for x in reversed(facts['profiles']) if x['published'] <= as_of),
     }
+    constants['BASIS_CHECK'] = basis_check(engine, constants, prices, spx, amortization, sales_floor(ref or {}))
     head = f'#!/usr/bin/env python3\n# Generated from dated Verizon facts, as of {as_of}.\n\n'
     head += ''.join(f'{key} = {value!r}\n' for key, value in constants.items())
     folder = Path(out) / as_of

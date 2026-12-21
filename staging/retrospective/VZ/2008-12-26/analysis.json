@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2008-12-26) ◎ ACCUMULATE — Ratio B 0.97x (36.0% downside to Bear $21.25 / +37.2% upside to Bull $45.54) | Adj composite 2.87 vs market 2.67: gap +0.20 [FAIRLY VALUED] | +0% vs the EPP floor $33.04 (14x FY08E $2.36) | Conservative 2-yr case: +28.7% total (+13.5%/yr CAGR) | At 14.1x FY08E the 15% hurdle price $43.89 sits between the BASE and BULL cases; revenue +4.1% YoY in Q3 FY2008, forward revenues +4.1% (Q3 FY2008 reported growth); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2008-12-26) ◎ ACCUMULATE — Ratio B 0.97x (36.0% downside to Bear $21.25 / +37.2% upside to Bull $45.54) | Adj composite 2.87 vs market 2.67: gap +0.20 [FAIRLY VALUED] | +0% vs the EPP floor $33.04 (14x FY2007 before special items EPS carried forward $2.36) | Conservative 2-yr case: +28.7% total (+13.5%/yr CAGR) | At 14.1x on FY2007 before special items EPS carried forward, the 15% hurdle price $43.89 sits between the BASE and BULL cases; revenue +4.1% YoY in Q3 FY2008, forward revenues +4.1% (Q3 FY2008 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -347,6 +347,14 @@
    "accepted": "accepted 2008-03-31 16:37 ET (after the close), so dated the next trading day",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312508071174/0001193125-08-071174.txt",
    "supports": "Completion and regular-way trading. Existing common shares continue unchanged."
+  },
+  {
+   "id": "Q3_2007",
+   "published": "2007-10-29",
+   "title": "Verizon Q3 FY2007 results (earnings release)",
+   "accepted": "accepted 2007-10-29 07:45 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312507227560/0001193125-07-227560.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "G20080313",

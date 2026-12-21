@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $45.92  ·  RETROSPECTIVE as of 2026-10-02
   Signal: ✕ AVOID   Ratio B: 2.00x   Adj gap: -0.50  [OVERVALUED]
-  Point-in-time: 56 sources, latest published 2026-10-02; latest print Q2 FY2026 (2026-07-24)
+  Point-in-time: 57 sources, latest published 2026-10-02; latest print Q2 FY2026 (2026-07-24)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
@@ -21,7 +21,8 @@
   Q2 FY2026 (2026-07-24): operating revenue $34.253B, -0.7% YoY, -0.5% QoQ. Diluted shares -1.3% YoY.
   D&A 14.62% of revenue (+118.7bp YoY). Interest 5.80% (+104.5bp YoY).
   Operating margin 20.96% (-272.5bp YoY). Reported diluted EPS $0.92 vs $1.18.
-  Q2 FY2026 operating margin uses the reported figure. Operating income $7,179m, depreciation and amortization $5,008m, interest $1,985m. Wireless — “184,000 postpaid phone net additions”.
+  Q2 FY2026 operating margin uses the reported figure. Operating income $7,179m, depreciation and amortization $5,008m, interest $1,985m. [Q2_2026]
+  Wireless operating context (unscored)  ·  Postpaid phone net additions 184,000 in Q2 FY2026 [Q2_2026]. +129,000 vs Q1 FY2026 [Q1_2026].
   Diluted EPS uses the latest published figure before special items where eligible. FY2025 retains reported EPS $4.06. The issuer’s $4.71 also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. Update available 2026-01-20. Frontier joins the business. Consolidated growth can include newly acquired fiber operations.
   Updated adjusted EPS. Service growth is a partial measure. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
   FY2025 10-K, Item 1A (2026-02-17) — “If we are unable to successfully differentiate our services and products from our competitors”. Track additional mobile lines and fiber subscriptions against promotional costs.
@@ -49,8 +50,8 @@
   SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.17  →  Gap -0.50  [OVERVALUED]
 
   Structural factors:
-    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 9.2x FY26E vs a 10.8x 10-yr median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Fixed franchise score. Postpaid phone net additions 184,000  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.2x FY2026 adjusted guidance vs a 10.8x 10-yr median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q2 FY2026 reported growth -0.7% vs a 0.8% 9-yr median  (-0.15 × 20%  =  -0.030)
     +  Quarterly interest expense $1,985m, 5.8% of sales  (+0.30 × 15%  =  +0.045)
 
@@ -142,12 +143,18 @@
   EPP P/E +3 turns (softer floor)                 2.00x     -24%    -0.30  MODESTLY OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                    2.00x      +2%    -0.21  MODESTLY OVERVALUED / AVOID
 
+  Additional sensitivity (the first line of prices uses the original assumptions)
+  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
+  Guidance $5.015  ·  P/E 9.2x, EPP $45.14, BASE $53.03, RICH / AVOID
+  FY2025 EPS $4.06 carried forward  ·  P/E 11.3x, EPP $36.54, BASE $44.86, RICH / AVOID
+  This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
+
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
   (1) Next quarterly release — revenue against the Q2 FY2026 reported growth: -0.7% YoY
   (2) Operating margin 21.0% in Q2 FY2026 (-272.5bp YoY)
-    (3) Wireless — 184,000 postpaid phone net additions
-    (4) Track additional mobile lines and fiber subscriptions against promotional costs.
+  (3) Separate new lines from disconnects behind 184,000 net additions before inferring retention.
+  (4) Track additional mobile lines and fiber subscriptions against promotional costs.
   (5) Capital at 9x — Quarterly dividend $0.7075 declared 2026-09-09, $2.83 annualized
   ✕ AVOID  |  EPP floor $45.14  |  ADD below ~$45.08  |  TRIM above $61.85
 ════════════════════════════════════════════════════════════════════════
