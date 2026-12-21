@@ -137,24 +137,34 @@ def check_model(facts, path):
     for k,target in (('shares','SHARES_HIST'),('revenue','REVENUE_HIST')):
         require(model[target] == {int(y): row[k] / 1000 for y,row in h.items()}, (day,k))
     anchor = sum(g.get('annual_eps', [0,0])) / 2
+    anchor_year = g['fy']
     if anchor <= 0:
-        anchor = model['EPS_NORM'][max(model['EPS_NORM'])]
+        anchor_year = max(model['EPS_NORM'])
+        anchor = model['EPS_NORM'][anchor_year]
     require(isclose(model['EPP_TODAY_EPS'], anchor), day)
+    # Method r4: no staged week carries an anchor more than two fiscal years old.
+    require(g['fy'] - anchor_year <= 2, day)
     require(model['MARCH_YEAR_END'] == (day >= '2010-12-17'), day)
     require(isclose(model['FY_REVENUE_B'], sum(g['annual']) / 2000), day)
-    if g['basis'] == 'GAAP' and int(max(h)) == g['fy'] - 1 and g['fy'] != 2010 and 'cut' not in g:
-        expected = 100 * (sum(g['annual']) / (2 * h[max(h)]['revenue']) - 1)
-        require(isclose(model['ANNUAL_GUIDE_GROWTH_PCT'], expected), day)
-    else:
-        require(model['ANNUAL_GUIDE_GROWTH_PCT'] is None, day)
     if 'base' in g:
-        growth = tuple(round((z/g['base']-1)*100,1) for z in g['quarter'])
+        quarter = tuple(round((z/g['base']-1)*100,1) for z in g['quarter'])
     else:
         require(g['fy'] == 2011, day)
-        growth = (round((p['actual']['revenue']/p['year_ago']['revenue']-1)*100,1),)*2
-    require(model['FWD_GUIDE'] == growth, day)
+        quarter = (round((p['actual']['revenue']/p['year_ago']['revenue']-1)*100,1),)*2
+    require(tuple(model['QUARTER_GUIDE_PCT']) == quarter, day)
+    # The r3 rule: the full-year range over the latest full year on the same measure, where it precedes the guided year.
+    year, prior = int(max(h)), None
+    if g['fy'] == year + 1 and 'cut' not in g:
+        if g['basis'] == 'GAAP':
+            prior = h[max(h)]['revenue']
+        else:
+            q4 = [x for x in facts['prints'] if x['fy'] == year and x['q'] == 4 and x['published'] <= day
+                  and x['metric'] and x['metric']['label'] == 'Non-GAAP revenue' and x['metric'].get('annual')]
+            prior = q4[0]['metric']['annual'] if q4 else None
+    growth = tuple(round((z/prior-1)*100,1) for z in g['annual']) if prior else quarter
+    require(model['BASE_FROM_ANNUAL'] == bool(prior) and model['FWD_GUIDE'] == growth, day)
     require(model['CONS_DIVIDEND'] == model['VOL_DIVIDEND'] == 0, day)
-    return g['basis'] if 'base' in g else 'quarterly fallback'
+    return ('annual ' if prior else 'quarter ') + (g['basis'] if 'base' in g else 'fallback')
 
 
 if __name__ == '__main__':
@@ -162,5 +172,6 @@ if __name__ == '__main__':
     reconcile(facts)
     path = Path(sys.argv[1]) if len(sys.argv)>1 else RETRO.parent / 'staging' / 'retrospective' / 'TTWO'
     models = sorted(path.glob('????-??-??/model.py'))
-    require(len(models)==989, path)
+    # 989 weekly dates; method r4 skips the 241 whose EPS anchor is over two fiscal years old.
+    require(len(models)==748, path)
     print(f'Checked {len(models)} weekly inputs', Counter(check_model(facts, f) for f in models))

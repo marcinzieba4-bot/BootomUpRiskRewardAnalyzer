@@ -5,7 +5,7 @@
  "as_of": "2011-05-13",
  "price_date": "2011-05-13",
  "price": 23.7,
- "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r4. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,

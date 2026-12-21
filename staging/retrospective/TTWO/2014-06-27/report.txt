@@ -28,8 +28,8 @@
   margin to it only as a check.
   Outlook (Q4 FY2014 release of 2014-05-14): Q1 FY2015 Non-GAAP revenue $120-135M against $144.303M
   a year earlier (Q1 FY2014 release of 2013-07-31), -16.8% to -6.4%. FY2015 Non-GAAP revenue
-  $1.35-1.45B against $2,413.7M in FY2014 (Q4 FY2014 release of 2014-05-14), -44.1% to -39.9%:
-  method r3 takes this full-year growth for BASE and the growth factor. Adjusted EPS $0.80 to $1.05
+  $1.35-1.45B against $2,413.7M in FY2014 (Q4 FY2014 release of 2014-05-14), -44.1% to -39.9%: the
+  r3 rule takes this full-year growth for BASE and the growth factor. Adjusted EPS $0.80 to $1.05
   for the year (not used: it excludes recurring costs).
   Signals use the Q4 FY2014 release of 2014-05-14. Annual history from the FY2014 10-K of
   2014-05-14.
@@ -43,7 +43,7 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the Non-GAAP midpoints, Q1 FY2015 accounts for 9.1% of the annual plan
   ($127.5M of $1,400.0M). The other three quarters together account for $1,272.5M.
-  The annual change of -42.0% feeds each year of BASE earnings growth (method r3).
+  The annual change of -42.0% feeds each year of BASE earnings growth (the r3 rule).
   The quarter guide implies -11.6%, +30.4pp from the year; launch timing moves the quarter more than the year.
   Non-GAAP revenue growth less GAAP revenue growth was +11.7pp.
   At the FY2014 mix, a 1% drop in Grand Theft Auto sales would require 2.22% growth

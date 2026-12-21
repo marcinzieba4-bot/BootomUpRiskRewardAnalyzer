@@ -28,6 +28,8 @@ A review of each series against method r2, the filings and the Claude-built prec
 
 **Method r3 (same day, owner decision).** After the review the owner moved TTWO and EA to method r3: where the latest release guides the full fiscal year and a full year on the same revenue measure precedes it, that full-year growth replaces the next-quarter guide in BASE and the growth factor ([rule](README.md#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base)). Against the r2 series, metrics changed on TTWO 936 dates (159 price states, 153 tiers) and EA 839 (63 states, 101 tiers). The TTWO tables in this file were re-measured on the r3 series; the EA tables could not be.
 
+**Method r4 (same day, owner decision).** The owner then capped the age of the EPS anchor: a week is built only if its anchor is the current year's guide, the latest full year, or a year carried across one excluded year ([rule](README.md#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age)). TTWO, EA and DTEGY move to r4. It drops 241 TTWO weeks, 194 EA weeks and 208 DTEGY weeks, and the remaining weeks' numbers are unchanged. VZ, T and TMUS never carry an anchor that old. The TTWO and DTEGY tables in this file were re-measured on the r4 series.
+
 ## Validation before scoring
 
 1. Reconstruct as-of prices, run the standard point-in-time validator and compare the engine, printed report, classification and exported metrics. Check the original publication clock independently of the quarter end. The weekly rule uses the first session strictly after a newly eligible release when one exists that week. Otherwise it takes the week's last session.
@@ -37,16 +39,20 @@ A review of each series against method r2, the filings and the Claude-built prec
 
 | Series | Weeks | Ledger sources | Prints used | Quarter | Annual | Dividend | Warnings | Later-token pairs | Matches |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| TTWO | 989 | 188 | 77 | 77 | 25 | — | 242 | 1,976,519 | 1,103 |
+| TTWO | 748 | 188 | 58 | 58 | 18 | — | 209 | 1,513,056 | 912 |
 | TMUS | 565 | 89 | 44 | 44 | 17 | 14 | 0 | 466,607 | 16 |
 | VZ | 989 | 310 | 77 | 77 | 48 | 77 | 0 | 1,102,631 | 0 |
 | T | 989 | 229 | 77 | 77 | 43 | 64 | 0 | 1,931,073 | 51 |
-| DTEGY | 989 | 103 | 77 | 77 | 20 | 20 | 52 | 2,243,752 | 1,074 |
-| EA | 971 | 173 | 76 | 76 | 39 | 24 | 72 | 1,974,138 | 264 |
+| DTEGY | 781 | 103 | 61 | 61 | 16 | 16 | 0 | 1,481,455 | 726 |
+| EA | 777 | 173 | 61 | — | — | — | 72 | 1,368,660 | 153 |
+
+TTWO, DTEGY and EA are counted after method r4 dropped the weeks whose EPS anchor is over two fiscal years old. Their replays also rebuild every dropped week and require the cap to reject it: 241 TTWO and 208 DTEGY weeks. EA's replay could not be re-run because its recent prices answer 403, so its response counts are omitted.
 
 ### Sources and timing
 
 Independent checks matched 754 filing accessions in the five US ledgers to SEC submissions metadata. New York acceptance after the close moves availability to the next trading session. One market announcement precedes the eligibility of the later SEC copy. The WarnerMedia joint release is dated Friday, April 8, 2022 and the separation traded on Monday, April 11. The April 11 evening filing was available by April 12. The first affected weekly close is April 14. No weekly model relies on that filing ahead of its eligibility. The German evidence uses the company's own dated reports and ECB fixings.
+
+The match and warning breakdowns in the TTWO, DTEGY and EA bullets were counted on the full series, before method r4 dropped weeks. The table above has the current totals.
 
 * [TTWO](generators/ttwo/README.md) compares 58 interim statements with the release columns. For Q1 FY2021 the 10-Q reports $91.821 million in prior marketing expense against the release's $74.833 million. Both were usable by the same weekly entry, and the 10-Q decides the comparison. The 2,404 verified excerpts include the material adjustments and the two 10-Ks added so that each Rule T change comes from one filing. Calendar warnings come from fiscal labels, launch schedules of the time, margins and guidance amounts. Of 1,103 matches, 775 are the magnitude of the fixed negative 1,410 bp gross margin threshold. Ten are the $210 million low end of the December 17, 2009 quarter guide, which BASE keeps from 2009-12-24 to 2010-02-26 because its year-ago base includes distribution; the same token already matched on 2009-12-18. The rest trace to dated guidance, growth and margins, earlier quotes, multiples and counts of observations.
 * [TMUS](generators/tmus/README.md) matches 967 verbatim excerpts and 360 current and comparative financial statement amounts using original-accession XBRL. Three numeric matches are P/E counts. The other 13 are a $1,085M decline in quarterly equipment sales, disclosed in July 2022 ($4,130M against $5,215M).
@@ -75,19 +81,19 @@ Each line compares the saved model with one alternative using only data public o
 
 The two signal extremes set the five operating observations to their BEAR or XBULL cutoffs. The theme score stays fixed. Deutsche Telekom has ties at the BEAR cutoffs. The separate five-score test uses 2% sales growth and a −430 bp EBIT margin change to make all five operating signals score BEAR. The proxy moves from 1.70 at the nominal cutoffs to 1.15 under the stricter test. Flat shares removes the historical net share change from BASE. Zero dividend removes the forecast payout while leaving entry prices untouched. A five-year window recalculates the multiple distribution, the annual lows and the current percentile. Issuer-specific variants and exclusions are defined in the linked sensitivity code.
 
-### [TTWO](generators/ttwo/sensitivity.py) · 989 starts
+### [TTWO](generators/ttwo/sensitivity.py) · 748 starts
 
-Measured on the method r3 series (2026-12-21). “Quarter revenue guide (r2)” restores r2's next-quarter input on the 936 dates where r3 takes the full-year guide; it replaces the earlier “Full-year revenue growth” row, which measured the same switch from the r2 side.
+Measured on the method r4 series (2026-12-21): r3's full-year rule, with the 241 weeks whose EPS anchor is over two fiscal years old dropped. “Quarter revenue guide (r2)” restores r2's next-quarter input on the 718 weeks where the full-year guide applies. It replaces the earlier “Full-year revenue growth” row, which measured the same switch from the r2 side.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 28 | 62 | 102 | 79 | 47 | 318 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 7 | 11 | 9 | 19 | 62 | 108 | 0 | 961 | 0 | 0 |
-| Flat shares | 8 | 0 | 4 | 1 | 35 | 48 | 24 | 0 | 989 | 0 |
-| Five-year P/E | 24 | 18 | 124 | 56 | 50 | 272 | 267 | 0 | 989 | 807 |
+| BEAR cutoffs | 11 | 27 | 74 | 79 | 5 | 196 | 0 | 748 | 0 | 0 |
+| XBULL cutoffs | 5 | 0 | 9 | 19 | 7 | 40 | 0 | 733 | 0 | 0 |
+| Flat shares | 3 | 0 | 4 | 1 | 0 | 8 | 18 | 0 | 748 | 0 |
+| Five-year P/E | 5 | 0 | 113 | 56 | 10 | 184 | 162 | 0 | 748 | 615 |
 | Last positive actual EPS | 0 | 0 | 37 | 109 | 35 | 181 | 223 | 0 | 344 | 344 |
-| Reported quarter growth | 17 | 46 | 29 | 37 | 48 | 177 | 180 | 0 | 950 | 0 |
-| Quarter revenue guide (r2) | 42 | 27 | 43 | 18 | 29 | 159 | 153 | 0 | 936 | 0 |
+| Reported quarter growth | 0 | 23 | 25 | 37 | 24 | 109 | 128 | 0 | 732 | 0 |
+| Quarter revenue guide (r2) | 5 | 10 | 26 | 18 | 7 | 66 | 74 | 0 | 718 | 0 |
 | Implied operating margin step | 0 | 0 | 0 | 9 | 0 | 9 | 41 | 0 | 272 | 0 |
 
 ### [TMUS](generators/tmus/sensitivity.py) · 565 starts
@@ -140,24 +146,26 @@ Measured on the method r3 series (2026-12-21). “Quarter revenue guide (r2)” 
 Since the Claude review (2026-12-21) the saved model itself skips one-sided revenue floors (the UNP/LOW rule), so the last row now measures only the six weeks of April–May 2014, where the helper keeps the superseded January range.
 | Combined growth in FY07 | 16 | 0 | 0 | 0 | 0 | 16 | 16 | 0 | 16 | 0 |
 
-### [DTEGY](generators/dtegy/sensitivity.py) · 989 starts
+### [DTEGY](generators/dtegy/sensitivity.py) · 781 starts
+
+Measured on the method r4 series (2026-12-21), with the 208 weeks whose EPS anchor is over two fiscal years old dropped.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 26 | 10 | 40 | 94 | 26 | 196 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 14 | 3 | 18 | 22 | 25 | 82 | 0 | 977 | 0 | 0 |
-| Five operating scores at BEAR | 38 | 10 | 40 | 131 | 90 | 309 | 0 | 989 | 0 | 0 |
-| Flat shares | 1 | 0 | 4 | 0 | 0 | 5 | 9 | 0 | 618 | 0 |
+| BEAR cutoffs | 0 | 0 | 40 | 94 | 26 | 160 | 0 | 781 | 0 | 0 |
+| XBULL cutoffs | 1 | 0 | 18 | 22 | 25 | 66 | 0 | 769 | 0 | 0 |
+| Five operating scores at BEAR | 0 | 0 | 40 | 131 | 90 | 261 | 0 | 781 | 0 | 0 |
+| Flat shares | 0 | 0 | 4 | 0 | 0 | 4 | 9 | 0 | 610 | 0 |
 | Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 0 | 3 | 23 | 26 | 60 | 112 | 207 | 0 | 878 | 602 |
-| Current exchange rate throughout P/E history | 27 | 7 | 41 | 13 | 23 | 111 | 185 | 0 | 989 | 619 |
-| Issuer-adjusted EPS throughout | 36 | 23 | 40 | 87 | 173 | 359 | 391 | 0 | 989 | 989 |
-| Issuer-adjusted EPS plus point guidance | 36 | 23 | 40 | 87 | 165 | 351 | 391 | 0 | 989 | 989 |
-| Cumulative revenue growth instead of latest quarter | 10 | 8 | 17 | 21 | 6 | 62 | 59 | 0 | 678 | 0 |
+| Five-year P/E | 0 | 0 | 23 | 26 | 60 | 109 | 205 | 0 | 721 | 497 |
+| Current exchange rate throughout P/E history | 0 | 0 | 41 | 13 | 23 | 77 | 148 | 0 | 781 | 520 |
+| Issuer-adjusted EPS throughout | 0 | 4 | 40 | 87 | 173 | 304 | 325 | 0 | 781 | 781 |
+| Issuer-adjusted EPS plus point guidance | 0 | 4 | 40 | 87 | 165 | 296 | 325 | 0 | 781 | 781 |
+| Cumulative revenue growth instead of latest quarter | 0 | 0 | 17 | 21 | 6 | 44 | 45 | 0 | 527 | 0 |
 
-### [EA](generators/ea/sensitivity.py) · 971 starts
+### [EA](generators/ea/sensitivity.py) · 777 starts (table measured on 971)
 
-**Out of date since the Claude review (2026-12-21) and the move to method r3.** Method r3 changed the main case on 839 dates. Before that, the review changed it on 417 dates (no margin step derived from guided costs; the FY2020 outlook fails the one-off test), so every row below may change. "No margin guide" now differs from the main case only on the 65 dates with an explicit margin range, and "Last usable EPS" matches it on the dates that already use last usable EPS. Re-run `python3 retro/tools/extended_review.py EA sensitivity` once the recent price source answers.
+**Out of date since the Claude review (2026-12-21) and the moves to methods r3 and r4.** Method r4 dropped 194 weeks whose EPS anchor is over two fiscal years old, so the series now has 777. Method r3 changed the main case on 839 dates. Before that, the review changed it on 417 dates (no margin step derived from guided costs; the FY2020 outlook fails the one-off test), so every row below may change. "No margin guide" now differs from the main case only on the 65 dates with an explicit margin range, and "Last usable EPS" matches it on the dates that already use last usable EPS. Re-run `python3 retro/tools/extended_review.py EA sensitivity` once the recent price source answers.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -176,7 +184,7 @@ When the market-implied score reaches a flat end of the house valuation curve, s
 
 ## How much did valuation add?
 
-> **Note (2026-12-21).** Not recomputed after the Claude review or the move of TTWO and EA to method r3: the TTWO, VZ, T and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review or the moves to methods r3 and r4: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The linked scorecards compare each model with three simple controls, then change the P/E history from up to ten years to five. Only starts with two-year outcomes enter this table. CHEAP, FAIR and RICH show passes from assigning that label on every date. Each has a different return test. “Net” is the change in passes from the shorter valuation history. The final two columns keep only the first entry of each original price-state run.
 
@@ -195,7 +203,7 @@ The [scorecard calculation](tools/extended_scorecard.py) also compares rank corr
 
 ## Hindsight checks
 
-> **Note (2026-12-21).** Not recomputed after the Claude review or the move of TTWO and EA to method r3: the TTWO, VZ, T and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review or the moves to methods r3 and r4: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The medians below use completed two-year entries. “Held” counts starts meeting the price-state test. The linked report for each stock explains the timing, repeated starts and changes in the reported business. These descriptive results do not determine the parameters above.
 

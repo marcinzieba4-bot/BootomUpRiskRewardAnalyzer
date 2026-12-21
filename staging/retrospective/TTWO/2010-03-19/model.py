@@ -7,7 +7,7 @@ COMPANY = 'Take-Two Interactive Software, Inc.'
 EXCHANGE = 'NASDAQ'
 AS_OF = '2010-03-19'
 PRICE_DATE = '2010-03-19'
-METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T'
+METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r4, Take-Two rule T'
 SOURCES = [{'id': 'T00000145',
   'published': '2000-01-27',
   'title': 'Take-Two 10-K 0000891554-00-000145',
@@ -236,7 +236,7 @@ FWD_GUIDE = (-25.1, -4.5)
 FWD_GUIDE_LABEL = 'FY2010 GAAP revenue'
 FWD_PERIOD = 'FY2010'
 FWD_BASIS_SHORT = 'FY2010 GAAP revenue'
-GUIDE_TEXT = 'Outlook (Q1 FY2010 release of 2010-03-04): Q2 FY2010 GAAP revenue $250-300M against $229.722M a year earlier (Q2 FY2009 release of 2009-05-27), +8.8% to +30.6%. FY2010 GAAP revenue $725-925M against $968.5M in FY2009, -25.1% to -4.5%: method r3 takes this full-year growth for BASE and the growth factor. Adjusted EPS $(0.60) to $(0.40) for the year (not used: it excludes recurring costs). The guide excludes the sold distribution business. The year-ago base is the published quarter, which includes it: no recast year-ago quarter is public yet.'
+GUIDE_TEXT = 'Outlook (Q1 FY2010 release of 2010-03-04): Q2 FY2010 GAAP revenue $250-300M against $229.722M a year earlier (Q2 FY2009 release of 2009-05-27), +8.8% to +30.6%. FY2010 GAAP revenue $725-925M against $968.5M in FY2009, -25.1% to -4.5%: the r3 rule takes this full-year growth for BASE and the growth factor. Adjusted EPS $(0.60) to $(0.40) for the year (not used: it excludes recurring costs). The guide excludes the sold distribution business. The year-ago base is the published quarter, which includes it: no recast year-ago quarter is public yet.'
 FY_REVENUE_B = 0.825
 FY_REVENUE_LABEL = 'FY2010 GAAP revenue midpoint'
 BASE_FROM_ANNUAL = True
@@ -267,7 +267,8 @@ CATALYST_4 = '(4) R&D growth less revenue growth — -35.5pp'
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
-# FROZEN RULES (retro method r3: r2 with the full-year revenue guide for BASE):
+# FROZEN RULES (retro method r4: r2 with the full-year revenue guide for BASE and
+# a two-year cap on the EPS anchor's age):
 # scenario inputs are derived from the facts above, never chosen by hand, so no
 # later knowledge can enter through them.
 # Take-Two uses reported quarterly net revenue, gross margin, two expense
@@ -561,13 +562,13 @@ else:
     print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
     print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
 if BASE_FROM_ANNUAL:
-    print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (method r3).")
+    print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (the r3 rule).")
     if 'base' in guide:
         quarter_mid = sum(QUARTER_GUIDE_PCT) / 200
         print(f"  The quarter guide implies {quarter_mid:+.1%}, {(quarter_mid - FWD_MID) * 100:+.1f}pp from the year; "
               "launch timing moves the quarter more than the year.")
 elif 'base' in guide:
-    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. Method r3 keeps r2's")
+    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. The r3 rule keeps r2's")
     print(f"  quarter input here: {R3_FALLBACK}.")
     print("  Moving one title across quarters can change this rate even when the annual total holds up.")
 else:

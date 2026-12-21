@@ -27,9 +27,9 @@
   history omits FY2006, FY2007, FY2009, FY2010.
   Outlook (Q3 FY2012 release of 2012-02-03): Q4 FY2012 GAAP revenue $112-162M against $182.255M a
   year earlier (Q4 FY2011 release of 2011-05-25), -38.5% to -11.1%. FY2012 GAAP revenue $790-840M
-  against $1,136.9M in FY2011, -30.5% to -26.1%: method r3 takes this full-year growth for BASE and
-  the growth factor. Adjusted EPS $(0.75) to $(0.60) for the year (not used: it excludes recurring
-  costs).
+  against $1,136.9M in FY2011, -30.5% to -26.1%: the r3 rule takes this full-year growth for BASE
+  and the growth factor. Adjusted EPS $(0.75) to $(0.60) for the year (not used: it excludes
+  recurring costs).
   Signals use the Q3 FY2012 release of 2012-02-03 and the Q3 FY2012 10-Q of 2012-02-03. Annual
   history from the FY2011 10-K of 2011-05-25.
   DURABLE (obsolescence risk 2/5). Take-Two: “Our fiscal year ended March 31, 2011 net revenue was
@@ -43,7 +43,7 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q4 FY2012 accounts for 16.8% of the annual plan
   ($137.0M of $815.0M). The other three quarters together account for $678.0M.
-  The annual change of -28.3% feeds each year of BASE earnings growth (method r3).
+  The annual change of -28.3% feeds each year of BASE earnings growth (the r3 rule).
   The quarter guide implies -24.8%, +3.5pp from the year; launch timing moves the quarter more than the year.
   The FY2011 filing excerpt names leading titles. It gives no franchise share for this calculation.
 

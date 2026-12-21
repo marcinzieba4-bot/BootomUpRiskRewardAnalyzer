@@ -25,8 +25,8 @@
   positive EPS enters P/E.
   Outlook (Q4 FY2009 release of 2009-12-18): Q1 FY2010 GAAP revenue $210-260M against $256.81M a
   year earlier (Q1 FY2009 release of 2009-03-11), -18.2% to +1.2%. FY2010 GAAP revenue $1.00-1.20B
-  against $968.5M in FY2009, +3.3% to +23.9%: method r3 takes this full-year growth for BASE and the
-  growth factor. Adjusted EPS $(0.60) to $(0.40) for the year (not used: it excludes recurring
+  against $968.5M in FY2009, +3.3% to +23.9%: the r3 rule takes this full-year growth for BASE and
+  the growth factor. Adjusted EPS $(0.60) to $(0.40) for the year (not used: it excludes recurring
   costs).
   Signals use the Q4 FY2009 release of 2009-12-18 and the Q4 FY2009 release tables (8-K/A) of
   2009-12-18. Annual history from the FY2009 10-K of 2009-12-18.
@@ -39,7 +39,7 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q1 FY2010 accounts for 21.4% of the annual plan
   ($235.0M of $1,100.0M). The other three quarters together account for $865.0M.
-  The annual change of +13.6% feeds each year of BASE earnings growth (method r3).
+  The annual change of +13.6% feeds each year of BASE earnings growth (the r3 rule).
   The quarter guide implies -8.5%, -22.1pp from the year; launch timing moves the quarter more than the year.
   At the FY2009 mix, a 1% drop in Grand Theft Auto sales would require 0.44% growth
   across the rest of the business to keep total sales flat.

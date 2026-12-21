@@ -15,7 +15,7 @@ archive/retrospective/
   index.json             one row per retrospective (outcome = hindsight, filled separately)
   <TICKER>/SERIES.md     table of one ticker's retrospectives
   <TICKER>/<AS_OF>/
-    model.py             generated signal model (house 6-section format, methodology v2, retro method r2; r3 for TTWO and EA)
+    model.py             generated signal model (house 6-section format, methodology v2, retro method r2; r4 for TTWO, EA and DTEGY)
     report.txt           its printed report
     analysis.json        point-in-time classification, metrics, rules, robustness, sources
     outcome.json         HINDSIGHT: +6m/+1y/+2y/+3y vs SPY, 15%/yr hurdle, average price m12-m24
@@ -224,8 +224,9 @@ case. ACN reached that on 14 dates in 2018, 59 in 2019-2020 and 38 in 2021-2022,
 
 ### Method r3 (frozen 2026-12-21): the full-year revenue guide for BASE
 
-Method r3 is r2 with one input changed. TTWO and EA use it, every date re-run; every other series stays on r2 until the
-owner decides to re-run it under r3. Each model's `METHODOLOGY` names its method.
+Method r3 is r2 with one input changed. TTWO and EA were re-run under it, then moved the same day to method r4 (below),
+which keeps this rule. Every other series stays on r2 until the owner decides otherwise. Each model's `METHODOLOGY` names
+its method.
 
 | Input | r2 | r3 |
 |---|---|---|
@@ -260,6 +261,49 @@ owner decides to re-run it under r3. Each model's `METHODOLOGY` names its method
     `extended_checks.md` by mistake, plus the opening of one sentence of its "What was investable" section. The rule was
     already built and measured by then.
   - Like every reviewer here, the implementer is a model that knows what happened after 2008.
+
+### Method r4 (frozen 2026-12-21): a two-year cap on the EPS anchor's age
+
+Method r4 is r3 plus one coverage rule ([`anchor_cap.py`](anchor_cap.py)). TTWO, EA and DTEGY use it, every date
+re-run. DTEGY publishes no revenue guide, so r3's rule never applies there, and r4 differs from r2 only by the cap.
+Every other series stays on r2.
+
+- **The cap.** A week is built only if the EPS that anchors its valuation is one of these:
+  - the current fiscal year's guide;
+  - the latest full year;
+  - a year carried across one excluded year.
+
+  That is, the anchor is at most two fiscal years before the current one. AVGO (FY2008 across FY2009) and XOM (FY2019
+  across FY2020) carry an anchor that far, so the cap keeps those precedents. A week with an older anchor gets no model,
+  and the series skips it. The test uses only the current fiscal year and the anchor's year, both public on the date.
+- **Why.** r2 carries the last usable EPS with no age limit. When every later year is a loss or fails the distortion
+  screen, the week values the stock on earnings from years before. Examples:
+  - EA on FY2007's $0.24 into 2014, at P/E above 100x;
+  - DTEGY on FY2006 into 2011, and on FY2010 into 2015;
+  - TTWO on FY2022 into 2026.
+
+  As training examples, those weeks teach valuation on stale earnings.
+- **Effect.**
+  - Dropped weeks: TTWO 241 of 989, DTEGY 208 of 989, EA 194 of 971. Each set equals the weeks whose committed r3 or r2
+    model carried an anchor over two years old.
+  - The remaining 2,306 weeks keep every number. Only `METHODOLOGY`, the engine's header comment and, in TTWO and EA text,
+    “method r3” (now “the r3 rule”) differ.
+  - VZ, T and TMUS never carry an anchor more than two years, so r4 would drop nothing there.
+  - A cap of one year would drop 1,294 weeks, including 156 T and 51 TMUS weeks that carry across one excluded year.
+- **Checks.**
+  - `extended_review.py <T> replay` rebuilds every missing week and requires the cap to reject it.
+  - TTWO's `verify.py` checks that each staged anchor is within the cap.
+- **Hindsight disclosure.**
+  - The 2026-12-21 review raised stale anchors as owner decision 2 with two options: cap the age or flag the dates.
+  - Later the same day, Claude proposed the value 2 from the AVGO and XOM precedents and from the age of each staged
+    week's anchor, read from model constants. The owner then chose to drop those weeks rather than keep them flagged.
+  - No cap value or treatment was compared on outcomes.
+  - Two caveats apply:
+    - The proposal came after the printing mistake disclosed under r3 above, in which Claude saw three TTWO rows of
+      return figures.
+    - TTWO's "Last positive actual EPS" and EA's "last usable EPS" sensitivities test a related choice (guide or last
+      actual, not age). Their two-year scores were in the hindsight `DIAGNOSTICS.md` files. The reviewers did not read
+      them, but the owner may have seen them.
 
 ### The 2023 pilot, harmonized (2026-10-23)
 
@@ -7466,28 +7510,33 @@ The date scan found no forward references in 318 facts. The later-fact scan iden
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
-The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
+The six series add 4,849 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,298 starts have a complete two-year path. [Method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age) drops the weeks whose EPS anchor is over two fiscal years old: 241 TTWO, 208 DTEGY and 194 EA weeks. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
 
 | Series | First | Last | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | All | Findings | Two-year tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [TTWO](../staging/retrospective/TTWO/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [TTWO](../staging/retrospective/TTWO/FINDINGS.md) | [TTWO](../staging/retrospective/TTWO/DIAGNOSTICS.md) |
+| [TTWO](../staging/retrospective/TTWO/SERIES.md) | 2008-12-19 | 2026-12-11 | 55 | 152 | 179 | 209 | 153 | 748 | [TTWO](../staging/retrospective/TTWO/FINDINGS.md) | [TTWO](../staging/retrospective/TTWO/DIAGNOSTICS.md) |
 | [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-11 | 0 | 0 | 98 | 209 | 258 | 565 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
 | [VZ](../staging/retrospective/VZ/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [VZ](../staging/retrospective/VZ/FINDINGS.md) | [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) |
 | [T](../staging/retrospective/T/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [T](../staging/retrospective/T/FINDINGS.md) | [T](../staging/retrospective/T/DIAGNOSTICS.md) |
-| [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
-| [EA](../staging/retrospective/EA/SERIES.md) | 2008-01-04 | 2026-08-04 | 105 | 209 | 208 | 209 | 240 | 971 | [EA](../staging/retrospective/EA/FINDINGS.md) | [EA](../staging/retrospective/EA/DIAGNOSTICS.md) |
+| [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-11 | 60 | 105 | 149 | 209 | 258 | 781 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
+| [EA](../staging/retrospective/EA/SERIES.md) | 2008-01-04 | 2026-08-04 | 70 | 67 | 191 | 209 | 240 | 777 | [EA](../staging/retrospective/EA/FINDINGS.md) | [EA](../staging/retrospective/EA/DIAGNOSTICS.md) |
 
 The [source and sensitivity review](extended_checks.md) covers the filing evidence, date and price checks, alternative assumptions, token matches and return verification. Use `python3 retro/tools/extended_review.py VZ audit` to check a local series without market downloads. The five period counts above follow the weekly rule in `build_acn.py`. Each issuer has a separate generator, fact sheet and frozen engine.
 
 **Second review.** The reports identify the earnings used for valuation and add operating checks. They retain the original r2 forecasts. The [two-year comparisons](extended_checks.md#how-much-did-valuation-add) test alternative assumptions against the same outcomes, compare constant calls and rank subsequent returns. Keep the scorecards and findings out of training inputs.
 
-**Claude review (2026-12-21).** Each series was audited against r2, the filings and the Claude-built precedents, then fixed where the rules allow. The data held up (no wrong value in more than 500 checked). Report text was rewritten, judgement-call lists were added, and builder deviations were corrected in TTWO, VZ, T and EA (EA moves 133 price states). [Summary, open owner decisions and hindsight disclosure](six_ticker_review.md). The owner then moved TTWO and EA to [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base). There the full-year revenue guide replaces the next-quarter guide in BASE, moving 159 and 63 price states.
+**Claude review (2026-12-21).** Each series was audited against r2, the filings and the Claude-built precedents, then fixed where the rules allow. The data held up (no wrong value in more than 500 checked). Report text was rewritten, judgement-call lists were added, and builder deviations were corrected in TTWO, VZ, T and EA (EA moves 133 price states). [Summary, open owner decisions and hindsight disclosure](six_ticker_review.md). The owner then moved TTWO and EA to [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base). There the full-year revenue guide replaces the next-quarter guide in BASE, moving 159 and 63 price states. Then TTWO, EA and DTEGY moved to [method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age), which drops the 643 weeks whose EPS anchor is over two fiscal years old.
 
 ### TTWO · Take-Two Interactive Software
 
 [Ledger and reproduction](generators/ttwo/README.md) · [Judgement calls that could carry hindsight](generators/ttwo/README.md#judgement-calls-that-could-carry-hindsight) · [Changes in the Claude review](generators/ttwo/README.md#changes-in-the-claude-review-2026-12-21) · [Dated facts](facts/TTWO.json) · [Filing manifest](generators/ttwo/filings.csv) · [Builder](build_ttwo.py) · [Engine](templates/ttwo_engine.py.tmpl)
 
-**989 weeks, January 4, 2008 to December 11, 2026.** All five periods are present, with 105, 209, 208, 209 and 258 weeks.
+**748 weeks, December 19, 2008 to December 11, 2026.** The five periods have 55, 152, 179, 209 and 153 weeks. [Method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age) drops 241 weeks whose EPS anchor is over two fiscal years old:
+- FY2005 from 2008-01-04 to 2008-12-12;
+- FY2008 at the calendar change, 2010-12-17 to 2011-05-20;
+- FY2011 from 2013-05-15 to 2014-05-09;
+- FY2014 from 2016-05-20 to 2016-07-29;
+- FY2022 from 2024-05-17 to 2026-05-15.
 
 **Sources.**
 - 311 EDGAR files were screened; 188 supply the dated ledger. The extraction verifies 2,404 strings word for word.
@@ -7502,11 +7551,11 @@ The [source and sensitivity review](extended_checks.md) covers the filing eviden
 **Rules.**
 - Five operating signals: GAAP sales growth, gross and operating margin changes, and marketing and R&D growth less revenue growth. Rule T thresholds come from the FY1998–2007 annual changes, each taken from the latest filing that reports both years.
 - DURABLE, risk 2: hit franchises can be reused, though earnings are volatile. No theme is on watch. From the FY2024 10-K the profile quotes the AI risk factor, but GENAI's taxonomy scope does not cover game publishing (as for AVGO).
-- Growth follows [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base) on 936 dates. It uses the full-year revenue guide against the latest full year on the same measure. Under r2 it used the next-quarter dollar guide against the same quarter a year earlier. Fifteen outlooks use management's deferral-adjusted revenue before the return to GAAP guidance. They are compared with the company's non-GAAP full year where one is published.
-- The next-quarter guide still sets BASE on 53 dates:
-  - Two outlooks around the calendar change have no matching prior year or quarter and use reported quarterly growth (23 dates).
-  - The FY2013 non-GAAP outlooks have no non-GAAP FY2012 to compare with (28 dates).
-  - The January 2012 Max Payne 3 notice is quoted as a $210–230m cut with no derived range (2 dates).
+- Growth follows the full-year rule of [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base), kept in r4, on 718 of the 748 weeks. It uses the full-year revenue guide against the latest full year on the same measure. Under r2 it used the next-quarter dollar guide against the same quarter a year earlier. Fifteen outlooks use management's deferral-adjusted revenue before the return to GAAP guidance. They are compared with the company's non-GAAP full year where one is published.
+- The next-quarter guide still sets BASE on 30 weeks:
+  - The FY2013 non-GAAP outlooks have no non-GAAP FY2012 to compare with (28 weeks).
+  - The January 2012 Max Payne 3 notice is quoted as a $210–230m cut with no derived range (2 weeks).
+  - The 23 calendar-change weeks, which used reported quarterly growth, are among those r4 drops.
 - In December 2009 BASE keeps the consolidated range, on the same perimeter as its comparison.
 - Bookings, recurrent spending and retail launch figures stay separate from recognized revenue. There is no operating-margin step. The display bridge splits the annual guide by the latest quarter's geography.
 
@@ -7633,7 +7682,7 @@ January range.
 
 ### DTEGY · Deutsche Telekom AG
 
-All **989 weeks** from 2008-01-04 through 2026-12-11 across the five periods. No weekly exclusions. The USD series uses the DTEGY archive for the same 1-for-1 ADR trading as **NYSE DT** through June 18, 2010 and **OTCQX DTEGY** from June 21. The Q3 2007 report establishes the share ratio, the June 11, 2010 Form 25 documents delisting and the [issuer's ADR history](https://www.telekom.com/en/investor-relations/share/adr-program) confirms the public changeover date. That date is the trading event, independent of when the current history webpage was posted. No split scaling. The OTC venue can introduce less liquid closes and wider spreads.
+**781 weeks** from 2008-01-04 through 2026-12-11 (60, 105, 149, 209 and 258 across the five periods). [Method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age) drops the 208 weeks whose EPS anchor is over two fiscal years old: FY2006's from 2009-02-27 to 2011-02-18 and FY2010's from 2013-03-01 to 2015-02-20. No other weekly exclusions. The USD series uses the DTEGY archive for the same 1-for-1 ADR trading as **NYSE DT** through June 18, 2010 and **OTCQX DTEGY** from June 21. The Q3 2007 report establishes the share ratio, the June 11, 2010 Form 25 documents delisting and the [issuer's ADR history](https://www.telekom.com/en/investor-relations/share/adr-program) confirms the public changeover date. That date is the trading event, independent of when the current history webpage was posted. No split scaling. The OTC venue can introduce less liquid closes and wider spreads.
 
 **Release ledger.** `retro/generators/dtegy/gen_dtegy.py` reproduces `retro/facts/DTEGY.json` offline from `annual.csv`, page-specific excerpts in `sources.json` and `eurusd.csv`. The inputs cover 20 annual vintages (FY06–25), 79 quarter records (Q1 2007–Q3 2026), 55 dated updates and 5,619 ECB fixings. The initial week uses FY06 and Q3 2007. Most reports come from the [issuer's results archive](https://www.telekom.com/en/investor-relations/publications/financial-results), including some German originals. The 2005 annual report via AnnualReports supplies FY03 IFRS comparatives. Quarterly dates use the dated issuer report, annual dates use the financial calendar or dated results material. Releases are assumed available by the US close on those dates. A results week takes the first later trading day in that week when one exists. Files currently served can be replacements for originals, so dates refer to underlying disclosures and cannot establish the exact bytes available on the day. Coverage of ad hoc events is selective. Examples include the April 2009 outlook cut in a 6-K and T-Mobile US 8-Ks for Sprint signing and closing. A partial update leaves the last full five-signal quarter in force.
 
@@ -7653,7 +7702,7 @@ All **989 weeks** from 2008-01-04 through 2026-12-11 across the five periods. No
 
 ### EA · Electronic Arts
 
-[Source rebuild, eligibility and Rule T](generators/ea/README.md). **971 weeks from 2008-01-04 to 2026-08-04** across the five periods (105, 209, 208, 209, 240). No missing eligible weeks. Nasdaq ERTS became EA on 2011-12-20. The [completion 8-K](https://www.sec.gov/Archives/edgar/data/712515/000114036126031157/ef20079099_8k.htm) establishes the final trading day. It arrived after the last close of $209.70, so the final model still treats closing as conditional. The 18 subsequent weeks have no public share to value. For price history see [ea_prices.py](ea_prices.py). The archived Yahoo and Stock Analysis series overlap on 342 sessions. The 2003 two-for-one split is already reflected. There are 23 cash declarations starting at $0.17 in November 2020 and rising to $0.19 in May 2022.
+[Source rebuild, eligibility and Rule T](generators/ea/README.md). **777 weeks from 2008-01-04 to 2026-08-04** across the five periods (70, 67, 191, 209, 240). [Method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age) drops the 194 weeks that carried FY2007's $0.24 more than two fiscal years: 2009-05-07 to 2011-04-29, 2012-05-09 to 2013-01-25 and 2013-05-09 to 2014-05-02. No other eligible week is missing. Nasdaq ERTS became EA on 2011-12-20. The [completion 8-K](https://www.sec.gov/Archives/edgar/data/712515/000114036126031157/ef20079099_8k.htm) establishes the final trading day. It arrived after the last close of $209.70, so the final model still treats closing as conditional. The 18 subsequent weeks have no public share to value. For price history see [ea_prices.py](ea_prices.py). The archived Yahoo and Stock Analysis series overlap on 342 sessions. The 2003 two-for-one split is already reflected. There are 23 cash declarations starting at $0.17 in November 2020 and rising to $0.19 in May 2022.
 
 The 173 cited SEC filings support 665 dated facts and 2,641 matched fragments. The 79 prints include three earlier comparisons and the final Q1 FY2027 10-Q. All 57 intervening Q1–Q3 releases agree with the corresponding 10-Qs on the quarter and year-to-date fields read. There are 39 annual vintages, 20 annual risk profiles, 142 outlook entries, six interim updates, four transaction milestones and two notes on the change to Topic 606. GAAP net revenue supplies the next-quarter guide on 839 dates and a fiscal-year guide on 91. For 41 dates after withdrawal the model uses reported growth. Net bookings appear as context from November 2017. EA's guided cost of revenue and operating expenses in dollars (August 2016 to July 2024) are shown but give no margin step. The issuer's explicit GAAP operating margin range sets it on 65 dates from July 2024.
 

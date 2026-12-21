@@ -26,6 +26,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import retro_tool
+import anchor_cap
 from build_acn import MONTHS, load_series, minus_years, weekly_dates
 
 SYMBOL = 'DTEGY'
@@ -282,6 +283,7 @@ def build(as_of, facts, raw, spx, engine, out):
             return row['revenue'] * pct_share / 100000
         groups.append((name, round(segment(current), 6), pct(segment(current), segment(prior))))
     eps_year = max(market['EPS_NORM'])
+    anchor_cap.check(as_of, fy, eps_year)
     euro_eps = market['EPS_NORM'][eps_year]
     excluded = {int(y): v['eps'] for y, v in h['eps_excluded'].items()}
     gap_text = ', '.join(f'FY{y} €{v:.2f}' for y, v in sorted(excluded.items()))
@@ -338,7 +340,7 @@ def build(as_of, facts, raw, spx, engine, out):
     constants = dict(
         TICKER=SYMBOL, LISTED_SYMBOL=venue['symbol'], EXCHANGE=venue['exchange'], COMPANY=facts['company'],
         AS_OF=as_of, PRICE_DATE=as_of,
-        METHODOLOGY='House v2, EPP distance, six sections and robustness. Retro method r2. EUR operations, USD ADR.',
+        METHODOLOGY='House v2, EPP distance, six sections and robustness. Retro method r4. EUR operations, USD ADR.',
         SOURCES=sources, PIT_PROFILE=profile_data, FILING_RISK=risk, REQUIRED_RETURN=.15, HORIZON_YEARS=2,
         **market, EPS_EXCLUDED=excluded, HISTORY_NOTE=history_note,
         REVENUE_HIST={int(y): v/1000 for y, v in h['revenue_m'].items()},
@@ -390,7 +392,10 @@ def main():
     if args.weekly:
         dates += weekly_dates(*args.weekly, sorted(raw), facts['prints'])
     for day in sorted(set(dates)):
-        print(day, build(day, facts, raw, spx, engine, args.out))
+        try:
+            print(day, build(day, facts, raw, spx, engine, args.out))
+        except anchor_cap.StaleAnchor as skipped:
+            print(day, 'skipped:', skipped)
 
 
 if __name__ == '__main__':

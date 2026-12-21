@@ -5,7 +5,7 @@
  "as_of": "2026-05-22",
  "price_date": "2026-05-22",
  "price": 200.97,
- "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r4. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "SPECIAL",
   "risk": 3,

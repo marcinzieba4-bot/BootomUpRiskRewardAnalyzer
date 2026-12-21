@@ -5,7 +5,7 @@
  "as_of": "2023-07-14",
  "price_date": "2023-07-14",
  "price": 22.26,
- "methodology": "House v2, EPP distance, six sections and robustness. Retro method r2. EUR operations, USD ADR.",
+ "methodology": "House v2, EPP distance, six sections and robustness. Retro method r4. EUR operations, USD ADR.",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,

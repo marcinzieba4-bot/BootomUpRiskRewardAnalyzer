@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build standalone Take-Two r3 models from the filing ledger and daily prices."""
+"""Build standalone Take-Two r4 models from the filing ledger and daily prices."""
 import argparse
 import json
 import math
@@ -10,6 +10,7 @@ from pprint import pformat
 from statistics import median
 
 import retro_tool
+import anchor_cap
 from build_acn import MONTHS, load_series, minus_years, weekly_dates
 
 HERE = Path(__file__).resolve().parent
@@ -249,7 +250,7 @@ def outlook(g, latest, growth, names, yearly=None):
         guide = tuple(round(pct(x, base), 1) for x in g['annual'])
         where = f" ({names[sid]})" if sid else ''
         notes.append(f"{annual} {dollars(g['annual'])} against ${base:,.1f}M in FY{g['fy'] - 1}{where}, "
-                     f"{guide[0]:+.1f}% to {guide[1]:+.1f}%: method r3 takes this full-year growth for BASE and the "
+                     f"{guide[0]:+.1f}% to {guide[1]:+.1f}%: the r3 rule takes this full-year growth for BASE and the "
                      'growth factor.')
         period, label = f"FY{g['fy']}", annual
     else:
@@ -364,6 +365,7 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         anchor, eps_now = f'FY{max(eps_hist)}', eps_hist[max(eps_hist)]
         label = f'{anchor} last positive diluted EPS. No positive annual GAAP guide.'
+    anchor_cap.check(as_of, fy, fy if gaap > 0 else max(eps_hist))
     revenues = {y: a['revenue'] / 1000 for y, a in history.items()}
     shares = {y: a['shares'] / 1000 for y, a in history.items()}
     annual = history[year]
@@ -485,7 +487,7 @@ def build(as_of, facts, raw, spx, engine, out):
     constants = {
         'TICKER': SYMBOL, 'YAHOO_SYMBOL': YAHOO_SYMBOL, 'COMPANY': facts['company'], 'EXCHANGE': facts['exchange'],
         'AS_OF': as_of, 'PRICE_DATE': as_of,
-        'METHODOLOGY': 'house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T',
+        'METHODOLOGY': 'house v2 (EPP-distance adjustment), 6-section format, retro method r4, Take-Two rule T',
         'SOURCES': sources, 'PIT_PROFILE': profile,
         'HISTORY_PUBLISHED': vintage['published'], 'HISTORY_BASIS': vintage['basis'],
         'HISTORY_SOURCES': {k: a['sources'] for k, a in history.items()},
@@ -549,7 +551,10 @@ def main():
     if args.weekly:
         dates += weekly_dates(*args.weekly, sorted(raw), facts['prints'])
     for as_of in sorted(set(dates)):
-        print(f'{as_of} | {build(as_of, facts, raw, spx, engine, args.out)}')
+        try:
+            print(f'{as_of} | {build(as_of, facts, raw, spx, engine, args.out)}')
+        except anchor_cap.StaleAnchor as skipped:
+            print(f'{as_of} | skipped: {skipped}')
 
 
 if __name__ == '__main__':

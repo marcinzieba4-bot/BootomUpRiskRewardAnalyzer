@@ -7,7 +7,7 @@ COMPANY = 'Take-Two Interactive Software, Inc.'
 EXCHANGE = 'NASDAQ'
 AS_OF = '2016-09-23'
 PRICE_DATE = '2016-09-23'
-METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T'
+METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r4, Take-Two rule T'
 SOURCES = [{'id': 'T00000145',
   'published': '2000-01-27',
   'title': 'Take-Two 10-K 0000891554-00-000145',
@@ -282,7 +282,7 @@ FWD_GUIDE = (23.8, 30.9)
 FWD_GUIDE_LABEL = 'FY2017 GAAP revenue'
 FWD_PERIOD = 'FY2017'
 FWD_BASIS_SHORT = 'FY2017 GAAP revenue'
-GUIDE_TEXT = 'Outlook (Q1 FY2017 release of 2016-08-05): Q2 FY2017 GAAP revenue $375-425M against $346.974M a year earlier (Q2 FY2016 release of 2015-11-06), +8.1% to +22.5%. FY2017 GAAP revenue $1.75-1.85B against $1,413.7M in FY2016, +23.8% to +30.9%: method r3 takes this full-year growth for BASE and the growth factor. GAAP EPS $1.98 to $2.29 for the year. Bookings, reported separately: $350-400M for the quarter, $1.50-1.60B for the year.'
+GUIDE_TEXT = 'Outlook (Q1 FY2017 release of 2016-08-05): Q2 FY2017 GAAP revenue $375-425M against $346.974M a year earlier (Q2 FY2016 release of 2015-11-06), +8.1% to +22.5%. FY2017 GAAP revenue $1.75-1.85B against $1,413.7M in FY2016, +23.8% to +30.9%: the r3 rule takes this full-year growth for BASE and the growth factor. GAAP EPS $1.98 to $2.29 for the year. Bookings, reported separately: $350-400M for the quarter, $1.50-1.60B for the year.'
 FY_REVENUE_B = 1.8
 FY_REVENUE_LABEL = 'FY2017 GAAP revenue midpoint'
 BASE_FROM_ANNUAL = True
@@ -313,7 +313,8 @@ CATALYST_4 = '(4) Recurrent consumer spending — 31% of quarterly GAAP revenue'
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
-# FROZEN RULES (retro method r3: r2 with the full-year revenue guide for BASE):
+# FROZEN RULES (retro method r4: r2 with the full-year revenue guide for BASE and
+# a two-year cap on the EPS anchor's age):
 # scenario inputs are derived from the facts above, never chosen by hand, so no
 # later knowledge can enter through them.
 # Take-Two uses reported quarterly net revenue, gross margin, two expense
@@ -607,13 +608,13 @@ else:
     print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
     print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
 if BASE_FROM_ANNUAL:
-    print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (method r3).")
+    print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (the r3 rule).")
     if 'base' in guide:
         quarter_mid = sum(QUARTER_GUIDE_PCT) / 200
         print(f"  The quarter guide implies {quarter_mid:+.1%}, {(quarter_mid - FWD_MID) * 100:+.1f}pp from the year; "
               "launch timing moves the quarter more than the year.")
 elif 'base' in guide:
-    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. Method r3 keeps r2's")
+    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. The r3 rule keeps r2's")
     print(f"  quarter input here: {R3_FALLBACK}.")
     print("  Moving one title across quarters can change this rate even when the annual total holds up.")
 else:

@@ -5,7 +5,7 @@
  "as_of": "2008-07-31",
  "price_date": "2008-07-31",
  "price": 43.18,
- "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r4. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,

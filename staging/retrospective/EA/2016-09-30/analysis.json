@@ -5,7 +5,7 @@
  "as_of": "2016-09-30",
  "price_date": "2016-09-30",
  "price": 85.4,
- "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r4. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,

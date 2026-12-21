@@ -2,7 +2,7 @@
 
 Three things make Take-Two hard to model. A launch can lift bookings well before the revenue reaches earnings. An acquisition adds revenue and new shares at the same time. A loss can leave the company without a usable P/E for years. Each weekly report therefore names the earnings basis it uses, the next-quarter comparison and the annual filing behind its history.
 
-The [builder](../../build_ttwo.py) and the [r3 template](../../templates/ttwo_engine.py.tmpl) read the [fact sheet](../../facts/TTWO.json), the shared [theme calendar](../../taxonomy_eras.json) and daily market data. The 989 weeks run from January 4, 2008 to December 11, 2026. No week is dropped for a loss. The [filing manifest](filings.csv) lists 311 accessions under CIK 946581. The fact sheet uses 188 of them directly; a blank source column marks a file that was only screened. Each SHA-256 covers the file downloaded from the recorded URL. One June 2008 10-Q uses its primary HTML, because EDGAR returned 404 for the complete submission.
+The [builder](../../build_ttwo.py) and the [r4 template](../../templates/ttwo_engine.py.tmpl) read the [fact sheet](../../facts/TTWO.json), the shared [theme calendar](../../taxonomy_eras.json) and daily market data. The 989 eligible weeks run from January 4, 2008 to December 11, 2026. No week is dropped for a loss alone. [Method r4](../../README.md#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age) (2026-12-21) drops the 241 whose EPS anchor is over two fiscal years old, so 748 are staged, from December 19, 2008. The [filing manifest](filings.csv) lists 311 accessions under CIK 946581. The fact sheet uses 188 of them directly; a blank source column marks a file that was only screened. Each SHA-256 covers the file downloaded from the recorded URL. One June 2008 10-Q uses its primary HTML, because EDGAR returned 404 for the complete submission.
 
 ## Reproduction
 
@@ -69,7 +69,7 @@ Rule T sets fixed thresholds from the FY1998–2007 annual changes in filings av
 | Operating margin change, bp | 15% | −4,320 | −2,120 | 80 | 920 |
 | Theme score, held at 2 | 15% | 1 | 2 | 3 | 4 |
 
-For the outlook, method r3 (2026-12-21) divides the full-year range by the latest full year on the same measure on 936 weeks. Where no such year precedes the guided year, as at the calendar change, the FY2013 non-GAAP outlooks and the Max Payne 3 notice (53 weeks), it falls back to r2 and divides the next-quarter dollar range by the prior comparable quarter. The figures in the rest of this paragraph count weeks with a usable guide. GAAP guidance is used in 770 weeks. The other 196 weeks with a usable guide use 15 deferral-adjusted (non-GAAP) revenue outlooks starting in October 2012, against prior adjusted revenue where it was already published; the first three use prior reported revenue. The issuer dropped that presentation in August 2016. From then on the reports show bookings or the separately labelled operating metric next to the GAAP figures. The recurrent-spending share follows the issuer's definition at each date, including advertising after Zynga. Topic 606 took effect on April 1, 2018 on a modified retrospective basis.
+For the outlook, method r3 (2026-12-21) divides the full-year range by the latest full year on the same measure on 936 of the 989 weeks. Where no such year precedes the guided year, as at the calendar change, the FY2013 non-GAAP outlooks and the Max Payne 3 notice (53 weeks), it falls back to r2 and divides the next-quarter dollar range by the prior comparable quarter. Method r4 keeps that rule; of its 748 weeks, 718 use the full-year range and 30 fall back. The figures in the rest of this paragraph count weeks with a usable guide, over all 989. GAAP guidance is used in 770 weeks. The other 196 weeks with a usable guide use 15 deferral-adjusted (non-GAAP) revenue outlooks starting in October 2012, against prior adjusted revenue where it was already published; the first three use prior reported revenue. The issuer dropped that presentation in August 2016. From then on the reports show bookings or the separately labelled operating metric next to the GAAP figures. The recurrent-spending share follows the issuer's definition at each date, including advertising after Zynga. Topic 606 took effect on April 1, 2018 on a modified retrospective basis.
 
 | Effective change | Treatment |
 |---|---|
@@ -132,3 +132,18 @@ The six Codex-built tickers were reviewed against the Claude references (XOM, MS
 - **GENAI off watch.** GENAI was on watch from 2024-05-24 (134 dates) because of the 10-K's AI risk factor. Its taxonomy scope does not cover game publishers (AVGO precedent), so it is now off watch and the profile note says why. The sentence about competing titles made at lower cost is gone, and with no theme on watch the report shows no theme factor pair. No class or tier changes.
 - **Report text.** Documents are named ("FY2020 10-K of 2020-05-26") instead of internal source IDs, which appeared on every report. The constant theme sentence is gone. The fiscal-transition note now appears only while the P/E window contains the transition (485 dates, to 2020-03-27) instead of to the end. The key trigger, the first catalyst and the franchise and capital rows now use each date's facts: the latest quarter's operating margin and spending gaps, the next release and its guide, the Grand Theft Auto share, full-year revenue, the recurrent share, diluted shares and cash. The balance row says it shows cash only. Dividend lines say the company has never paid one. A constant line about launch timing is gone. Money ranges read "$1.30–1.35B", losses read "net loss", and the quality note no longer ends in "..". A replay with the old Rule T confirmed these text changes alter no metric.
 - **Not changed.** BASE, the EPS anchor, the non-GAAP basis and the 2010 base (items 1–4 above) are owner decisions. Debt is still not in the ledger. The existing second-review stress and sensitivity lines in the reports were left as they were.
+
+## Method r4 (2026-12-21)
+
+The owner capped the age of the EPS anchor at two fiscal years ([rule](../../README.md#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age)). `build_ttwo.py` raises `anchor_cap.StaleAnchor` and writes nothing for a week whose anchor is older. The 241 dropped weeks are:
+
+- 50 on FY2005's EPS, 2008-01-04 to 2008-12-12;
+- 23 on FY2008's, at the calendar change, 2010-12-17 to 2011-05-20;
+- 52 on FY2011's, 2013-05-15 to 2014-05-09;
+- 11 on FY2014's, 2016-05-20 to 2016-07-29;
+- 105 on FY2022's, 2024-05-17 to 2026-05-15.
+
+The other 748 weeks keep every number. [verify.py](verify.py) now checks the r3 input against the ledger, checks that every staged anchor is within the cap, and expects 748 models. Before this change it still expected r2's quarter input and failed on the r3 series. `extended_review.py TTWO replay` rebuilds each dropped week from point-in-time facts and requires the cap to reject it.
+
+Validation and the sentences above that count over 989 weeks predate r4. The current totals are in [extended_checks.md](../../extended_checks.md).
+

@@ -27,8 +27,8 @@
   margin; only positive EPS enters P/E.
   Outlook (Q4 FY2012 release of 2012-05-23): Q1 FY2013 GAAP revenue $225-275M against $334.38M a
   year earlier (Q1 FY2012 release of 2011-08-09), -32.7% to -17.8%. FY2013 GAAP revenue $1.75-1.85B
-  against $825.8M in FY2012, +111.9% to +124.0%: method r3 takes this full-year growth for BASE and
-  the growth factor. Adjusted EPS $2.00 to $2.25 for the year (not used: it excludes recurring
+  against $825.8M in FY2012, +111.9% to +124.0%: the r3 rule takes this full-year growth for BASE
+  and the growth factor. Adjusted EPS $2.00 to $2.25 for the year (not used: it excludes recurring
   costs).
   Signals use the Q4 FY2012 release of 2012-05-23. Annual history from the FY2012 10-K of
   2012-05-23.
@@ -42,7 +42,7 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q1 FY2013 accounts for 13.9% of the annual plan
   ($250.0M of $1,800.0M). The other three quarters together account for $1,550.0M.
-  The annual change of +118.0% feeds each year of BASE earnings growth (method r3).
+  The annual change of +118.0% feeds each year of BASE earnings growth (the r3 rule).
   The quarter guide implies -25.2%, -143.2pp from the year; launch timing moves the quarter more than the year.
   At the FY2012 mix, a 1% drop in Grand Theft Auto sales would require 0.16% growth
   across the rest of the business to keep total sales flat.

@@ -57,7 +57,7 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 
 ## Owner decisions
 
-Decision 1 was approved and implemented as method r3 the same day; the others are open. Each of the open ones needs a
+Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4; the others are open. Each of the open ones needs a
 new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
@@ -81,6 +81,14 @@ measured by rebuilding with one change. No returns were consulted.
    - TTWO's anchor is a past year on 645 dates.
 
    *Options:* cap the anchor's age, or flag those dates in the header.
+   **Implemented as [method r4](README.md#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age).** The
+   owner chose to cap the age at two fiscal years (the AVGO and XOM precedents) and to drop the weeks beyond it.
+   - Each week's anchor must be its current year's guide, the latest full year, or a year carried across one excluded
+     year.
+   - TTWO loses 241 of 989 weeks, DTEGY 208 of 989 and EA 194 of 971. EA's FY2007 anchor stops at 2014-05-02.
+   - The remaining weeks keep every number. VZ, T and TMUS never carry an anchor over two years.
+   - EA's other part, dropping the years before the gap from the P/E history (76 classes), was not part of this
+     decision and stays open.
 3. **DTEGY Rule T on three years (FY03-06).** The bands are degenerate: revenue never scores BASE on any date.
    Deutsche Telekom's 2002-2004 20-F filings give ten pre-2008 years under HGB. The revenue band alone would move 26
    classes. This also needs a ruling on the 2002 write-down seam.
@@ -135,6 +143,19 @@ measured by rebuilding with one change. No returns were consulted.
   The reviewers did not read it, but the owner may have seen it before approving decision 1. The rule compares two
   figures from the same release and has no parameter to tune.
 
+**Method r4 (decision 2), the same day:**
+- Decision 2 as first written named no cap value. Claude proposed two fiscal years, from the AVGO and XOM precedents
+  and the anchor age of each staged week read from model constants. The owner chose between dropping the stale weeks
+  and keeping them flagged. No value or option was compared on outcomes.
+- The proposal came after the r3 slip above, so Claude had seen three TTWO rows of return figures when it chose the
+  value. The value comes from the precedents and not from those rows.
+- The 643 dropped weeks were removed with their outcome files, unread. The kept weeks' metrics did not change, so no
+  outcome was re-scored. The index, series tables and FINDINGS tables for TTWO, DTEGY and EA were regenerated unread.
+  The DIAGNOSTICS files for TTWO and DTEGY were also regenerated unread; EA's note now names r4.
+- The FINDINGS notes name r4. The hindsight tables in `extended_checks.md` were not recomputed, and their notes say so.
+- The FINDINGS prose, unread, links to dropped weeks: 24 links in TTWO's, 15 in DTEGY's and 10 in EA's (counted by path
+  only). They were left as they are, and the notes point to commit 85e267a991, which still has those reports.
+
 **Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
 justification for each change and the measured counts above, not ignorance.
 
@@ -146,9 +167,12 @@ justification for each change and the measured counts above, not ignorance.
   - EA dates from 2021-08-04 kept their staged market blocks. This method was byte-identical on 657 earlier dates.
 - **VZ:** `gen_vz.py` was updated but not re-run, because that needs the full EDGAR download. `VZ.json` was patched to
   the same layout, and its 10 new quotes were checked word for word.
-- **r3 on the other series:** only TTWO and EA use method r3. Re-running the others under it is an owner decision.
-- **EA under r3:** EA's replay, sensitivity and diagnostics were not re-run, because the recent prices answer 403.
-  The rebuild reused each date's staged market block and asserted that its market inputs were unchanged.
+- **r3 and r4 on the other series:** only TTWO and EA use r3's rule, and only TTWO, EA and DTEGY use r4. Re-running
+  the others is an owner decision.
+- **EA under r3 and r4:** EA's replay, sensitivity and diagnostics were not re-run, because the recent prices answer 403.
+  The rebuild reused each date's staged market block and asserted that its market inputs were unchanged. Under r4 the
+  194 dropped weeks were checked a different way: each raises the cap before any price is read, and the set equals the
+  weeks whose committed model carried an anchor over two years old.
 - **Price caches:** the ignored price caches were refreshed during the review, so the fingerprints in
   `extended_checks.md` no longer match the local files. Replays rebuilt every unchanged model byte for byte from the
   refreshed files.

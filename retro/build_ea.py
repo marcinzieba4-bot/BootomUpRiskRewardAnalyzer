@@ -18,6 +18,7 @@ import math
 from pathlib import Path
 from statistics import median
 
+import anchor_cap
 from build_acn import MONTHS, load_series, minus_years, weekly_dates
 import retro_tool
 
@@ -222,7 +223,7 @@ def guidance(as_of, prints, guides, updates, annual, eps, ids):
         period = f"FY{fy}"
         basis = 'fiscal-year revenue guide'
         if quarter:
-            comments.append(f"Method r3 takes the FY{fy} guide, {range_text(forward)} on FY{y}'s "
+            comments.append(f"The r3 rule takes the FY{fy} guide, {range_text(forward)} on FY{y}'s "
                             f"${last['revenue']:,.0f}M, for BASE and the growth factor; the quarter guide implies "
                             f"{range_text(quarter_pct)}.")
     elif quarter:
@@ -328,6 +329,7 @@ def build(as_of, facts, raw, spx, engine, out):
     forecast = guidance(as_of, prints, facts['guides'], facts['updates'], annual, eps, ids)
     quarter_guide, fy_guide = forecast.pop('QUARTER_GUIDE'), forecast.pop('FY_GUIDE')
     quarter_pct, quarter_period = forecast.pop('QUARTER_PCT'), forecast.pop('QUARTER_PERIOD')
+    anchor_cap.check(as_of, fy, fy if forecast['EPS_LABEL'].endswith('guidance midpoint') else max(eps))
     prices = market(as_of, raw, spx, eps, forecast['EPP_TODAY_EPS'], fy, forecast['CURRENT_USABLE'])
     groups = [(k, v[0]/1000, pct(*v)) for k, v in latest['mix'].items()]
     why = (f"The FY{profile['fy']} Form 10-K describes the '{profile['cycle_quote']}'. "
@@ -426,7 +428,7 @@ def build(as_of, facts, raw, spx, engine, out):
                       f"marketing growth {signals['marketing']:+.1f}pp relative to revenue.")
     constants = {
         'TICKER': SYMBOL, 'LISTED_SYMBOL': listed, 'EXCHANGE': 'NASDAQ', 'COMPANY': 'Electronic Arts Inc.',
-        'AS_OF': as_of, 'PRICE_DATE': as_of, 'METHODOLOGY': 'House v2, retro method r3. GAAP net revenue and diluted EPS.',
+        'AS_OF': as_of, 'PRICE_DATE': as_of, 'METHODOLOGY': 'House v2, retro method r4. GAAP net revenue and diluted EPS.',
         'SOURCES': sources, 'PIT_PROFILE': dict(kind='SPECIAL' if deal else 'CYCLICAL', risk=3 if deal else 2,
                                                theme_watch=[], evidence=evidence, why=why),
         'REQUIRED_RETURN': .15, 'HORIZON_YEARS': 2, 'RULE_T': rule_t(calibration), **prices,
@@ -476,7 +478,10 @@ def main():
     if retro_tool.split_factor(retro_tool.chart(SYMBOL), min(dates)) != 1:
         raise ValueError("Price cache has a new share basis. Reconcile before building.")
     for day in sorted(set(dates)):
-        print(day, build(day, facts, raw, spx, engine, args.out))
+        try:
+            print(day, build(day, facts, raw, spx, engine, args.out))
+        except anchor_cap.StaleAnchor as skipped:
+            print(day, 'skipped:', skipped)
 
 
 if __name__ == "__main__":

@@ -194,15 +194,29 @@ def run(ticker, mode, cache, details):
     facts = json.loads(Path(builder.FACTS).read_bytes())
     prices, spx = load_series(ticker), load_series('^GSPC')
     output['sha256'] = cache_digests(cache or rt.CACHE, (ticker, '^GSPC'))
+    # Method r4 builders skip weeks whose EPS anchor exceeds the age cap; replay proves each skipped week is stale.
+    capped = hasattr(builder, 'anchor_cap')
     eligible = [d for a, b in RANGES for d in weekly_dates(a, b, sorted(prices), facts['prints'])
-                if days[0] <= d <= days[-1]]
-    require(eligible == days, f'{ticker} calendar differs at {sorted(set(eligible) ^ set(days))[:10]}')
+                if (capped or days[0] <= d) and d <= days[-1]]
+    skipped = [d for d in eligible if d not in set(days)] if capped else []
+    require([d for d in eligible if d not in skipped] == days,
+            f'{ticker} calendar differs at {sorted(set(eligible) ^ set(days))[:10]}')
+    if capped:
+        output['capped'] = len(skipped)
     tests = {}
     if mode == 'sensitivity':
         cut = source.index('\nCONS_SIGNALS =')
         engine = [compile(s, str(builder.ENGINE), 'exec') for s in (source[:cut], source[cut:])]
         tax = rt.load_taxonomy()
     with tempfile.TemporaryDirectory() as work:
+        for day in skipped if mode == 'replay' else []:
+            try:
+                with redirect_stdout(io.StringIO()):
+                    builder.build(day, prune(facts, day), {d: v for d, v in prices.items() if d <= day},
+                                  {d: v for d, v in spx.items() if d <= day}, source, Path(work))
+            except builder.anchor_cap.StaleAnchor:
+                continue
+            require(False, f'{ticker} {day} is missing, but its EPS anchor is within the cap')
         for day, model in zip(days, models):
             limited = prune(facts, day)
             stock = {d: v for d, v in prices.items() if d <= day}
