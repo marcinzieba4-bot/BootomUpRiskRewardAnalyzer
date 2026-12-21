@@ -1,0 +1,267 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "T",
+ "company": "AT&T Inc.",
+ "as_of": "2008-10-31",
+ "price_date": "2008-10-31",
+ "price": 26.77,
+ "methodology": "House v2, retro method r2. Domestic wireless and consolidated financials.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "0000732717-08-000012/ex13.htm",
+   "0000732717-08-000072/ex99_2.htm"
+  ],
+  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $11.273B in Q3 FY2008. FY2007 Form 10-K, 2008-02-27, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $11.273B in Q3 FY2008. FY2007 Form 10-K, 2008-02-27, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.86x; -8% to EPP floor; model-vs-market gap +0.65; conservative 2yr +36%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.86,
+  "ratio_b_fmt": "0.86x",
+  "epp": 29.1,
+  "epp_gap_pct": -8.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.276,
+  "adj_composite": 2.976,
+  "market_composite": 2.33,
+  "adj_gap": 0.65,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 35.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.24,
+    "pe": 13.2,
+    "price": 16.37,
+    "desc": "EPS -20.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.85,
+    "pe": 17.6,
+    "price": 32.56,
+    "desc": "EPS -2.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.88,
+    "pe": 20.7,
+    "price": 38.92,
+    "desc": "EPS -1.6%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.65,
+    "pe": 25.4,
+    "price": 67.31,
+    "desc": "EPS +16.9%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.86,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.34,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.82,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 35.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.74,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.99,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.86,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.86,
+   "epp_gap_pct": -23.3,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.86,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 35.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "T (retrospective, 2008-10-31) ◎ ACCUMULATE — Ratio B 0.86x (38.8% downside to Bear $16.37 / +45.4% upside to Bull $38.92) | Adj composite 2.98 vs market 2.33: gap +0.65 [UNDERVALUED] | -8% vs the EPP floor $29.10 (15x FY08E $1.94) | Conservative 2-yr case: +35.5% total (+16.4%/yr CAGR) | At 13.8x FY08E the 15% hurdle price $35.40 sits between the BASE and BULL cases. The Q3 FY2008 revenue growth of +4% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "sources": [
+  {
+   "id": "0000732717-01-000019/exh13.htm",
+   "title": "SBC Communications 10-K 2001-03-12, exh13.htm",
+   "published": "2001-03-12",
+   "filed": "accepted 2001-03-12 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271701000019/exh13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-02-000013/exhibit13.htm",
+   "title": "SBC Communications 10-K 2002-02-28, exhibit13.htm",
+   "published": "2002-02-28",
+   "filed": "accepted 2002-02-28 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271702000013/exhibit13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-03-000210/exhibit13.htm",
+   "title": "SBC Communications 10-K 2003-03-14, exhibit13.htm",
+   "published": "2003-03-14",
+   "filed": "accepted 2003-03-13 17:57 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271703000210/exhibit13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-04-000205/ex13.htm",
+   "title": "SBC Communications 10-K 2004-03-11, ex13.htm",
+   "published": "2004-03-11",
+   "filed": "accepted 2004-03-11 15:48 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271704000205/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-05-000176/ex13.htm",
+   "title": "SBC Communications 10-K 2005-03-11, ex13.htm",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-11 14:52 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271705000176/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-06-000008/ex13.htm",
+   "title": "AT&T 10-K 2006-03-01, ex13.htm",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 18:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271706000008/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-07-000015/ex13.htm",
+   "title": "AT&T 10-K 2007-02-26, ex13.htm",
+   "published": "2007-02-27",
+   "filed": "accepted 2007-02-26 17:27 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271707000015/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-08-000012/ex13.htm",
+   "title": "AT&T 10-K 2008-02-27, ex13.htm",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 11:24 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271708000012/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-08-000056/ex99_2.htm",
+   "title": "AT&T 8-K 2008-07-23, ex99_2.htm",
+   "published": "2008-07-23",
+   "filed": "accepted 2008-07-23 08:00 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271708000056/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data."
+  },
+  {
+   "id": "0000732717-08-000072/ex99_1.htm",
+   "title": "AT&T 8-K 2008-10-22, ex99_1.htm",
+   "published": "2008-10-22",
+   "filed": "accepted 2008-10-22 08:01 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271708000072/ex99_1.htm",
+   "supports": "Financial outlook and basis of comparison."
+  },
+  {
+   "id": "0000732717-08-000072/ex99_2.htm",
+   "title": "AT&T 8-K 2008-10-22, ex99_2.htm",
+   "published": "2008-10-22",
+   "filed": "accepted 2008-10-22 08:01 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271708000072/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data."
+  },
+  {
+   "id": "Cash2007-12-11",
+   "title": "AT&T common cash dividend declared 2007-12-11",
+   "url": "https://investors.att.com/stock-information/historical-stock-information/historical-common-dividends/ATT-Inc",
+   "published": "2007-12-12",
+   "cash_url": "https://investors.att.com/stock-information/historical-stock-information/historical-common-dividends/ATT-Inc",
+   "supports": "Common quarterly rate, next session after announcement or confirmation. Cash amount independently matched to AT&T investor relations."
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, T and S&P 500",
+   "published": "2008-10-31",
+   "url": "https://finance.yahoo.com/quote/T/history/",
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

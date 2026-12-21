@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  NYSE: T  ·  AT&T Inc.  ·  $32.11  ·  RETROSPECTIVE as of 2018-06-29
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.76  [OVERVALUED]
+  Point-in-time: 28 sources, latest published 2018-06-29; latest print Q1 FY2018 (2018-04-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. wireless service         $ 54.65  $54.65  $57.93    +0.00    +3.28
+    share of Q1 FY2018 revenue
+  Other and eliminations        $100.44  $100.44  $106.48    +0.00    +6.04
+    share of Q1 FY2018 revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $155.09  $155.09  $164.41    +0.00    +9.32
+  FY2018E = FY17 base $160.546B × (1 -3.4% from Q1 FY2018 revenue growth), split pro rata to Q1 FY2018 revenue
+  Q1 FY2018 (2018-04-26): revenue $38.038B -3.4% YoY (-8.7% QoQ). U.S. wireless service $13.403B -7.4%. Wireless subscribers 143.832M +7.5%.
+  Operating expenses -3.6%. Operating margin 16.30% (+15.6bp); EPS $0.75 vs $0.56
+  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  FY2018 outlook (2018-02-01): Adjusted EPS in the $3.50 range. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
+  FY2008 excluded. Pension recast loss. History begins after this year.
+  FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
+
+  Operating EPS cross-check omitted. The reported effective tax rate is -97.2%.
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -27.0%   ≥-11.0%     ≥5.0%    ≥44.0%     -3.4%  ◦ BASE  ██░░
+  U.S. wireless service growth           -6.0%     ≥2.0%    ≥10.0%    ≥74.0%     -7.4%  ⚠ BEAR  █░░░
+  Expense growth less revenue          +19.0pp   ≤10.0pp    ≤1.0pp   ≤-9.0pp    -0.2pp  ▲ BULL  ███░
+  Wireless subscriber growth            -13.0%     ≥2.0%    ≥16.0%   ≥104.0%     +7.5%  ◦ BASE  ██░░
+  Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp   +15.6bp  ▲ BULL  ███░
+  Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  The expense gap and the margin change share costs. Identified items may affect them differently.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $32.11)
+  SCA adjustment:    -0.09  ·  EPP-distance adj +0.00  →  Adj composite 2.01  →  Gap -1.76  [OVERVALUED]
+
+  Structural factors:
+    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.3x FY18E vs a 14.0x 9.5-yr ex-FY17 median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    -  Growth vs own history: Q1 FY2018 revenue growth -3.4% vs a 1.4% 9-yr median  (-0.48 × 20%  =  -0.096)
+    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $13.403B in Q1 FY2018. FY2017 Form 10-K, 2018-02-21, on competition: “ongoing shift from linear video to over-the-top and other on-demand services”. The Time Warner acquisition adds content production and television networks.
+  On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -3.4%    -27.0%  -23.6%  Corporate and consumer sales weaken
+  U.S. wireless service growth           -7.4%     -6.0%   +1.4%  Price competition erodes service revenue
+  Expense growth less revenue           -0.2pp   +19.0pp  +19.2pp  Operating expenses do not fall with r…
+  Wireless subscriber growth             +7.5%    -13.0%  -20.5%  Subscriber losses exceed gross additions
+  Operating margin change              +15.6bp  -1340.0bp  -1355.6bp  Operating expenses outrun revenue
+  Streaming                             +2.0/4    +1.0/4  -1.0/4  Subscribers leave pay TV
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22.14  (model)  /  $19.63 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: revenue went from -0.4% (Q4 FY2017) to -3.4% YoY (Q1 FY2018), -8.7% on the quarter before.
+  Watch U.S. wireless service (-7.4% YoY now)
+  and wireless subscribers (+7.5% YoY). Weak subscriber growth can compound pricing pressure.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.10  (FY2016 reported diluted EPS carried forward)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2009 10.5x, 2010 10.5x, 2011 12.8x, 2012 12.6x, 2013 13.2x, 2014 12.7x, 2015 13.4x, 2016 16.0x, 2018 15.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25.20/share
+  Current $32.11 vs Updated EPP $25.20:  +27%  moderate distance to floor
+  Bear $19.63 vs Updated EPP $25.20:  -22%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -11.0       -7.6   BASE floor (vs -3 now)
+  U.S. wireless service growth                   2.0       +9.4   BASE floor (vs -7 now)
+  Expense growth less revenue                   10.0      +10.2   BASE floor (vs -0 now)
+  Wireless subscriber growth                     2.0       -5.5   BASE floor (vs +8 now)
+  Operating margin change                     -720.0     -735.6   BASE floor (vs +16 now)
+  Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.10 × (1+0.0%)² = $2.10
+  At 14x P/E (conservative):  $29.40/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $29.40  (▼2.71 from $32.11)
+  Conservative total return:  +4.4% over 2yr  = +2.2%/yr CAGR
+
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 14x including dividends needs FY2020E EPS of $2.00 (-2.4%/yr).
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $31.17  –  $39.80  (at 11% of range)
+  Annual dividend:      $2.00/share  (yield 6.2%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.70
+  1-sigma range (1yr):  $24.95  –  $39.27  ($32.11 ± 22%)
+  2-sigma range (1yr):  $17.79  –  $46.43
+  ────────────────────────────────────────────────────────────
+  Bear $19.63 is -1.7σ from the current price (1-yr volatility scale)
+  The stock is 2% above its 52-week closing low in May.
+  Over the last two reports, revenue went from -0.4% (Q4 FY2017) to -3.4% YoY (Q1 FY2018), -8.7% on the quarter before.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.65   11.9x  $  19.63    16.3%      1.2%   +15.0pp  EPS -11.4%/yr (worst year FY09-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.94   14.0x  $  27.16    56.8%      4.3%   +52.5pp  EPS -3.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 9.5-yr ex-FY17 median
+  BULL        2.11   14.8x  $  31.23    22.7%     15.0%    +7.7pp  EPS +0.2%/yr (FY09-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.46   17.7x  $  43.54     4.3%     79.5%   -75.2pp  EPS +8.3%/yr (best 2-yr run FY09-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27.56  /  Market EV: $40.69  /  Current: $32.11
+  Conservative EV (2yr, ④): $29.40 + $4.12 divs = $33.52 total value
+  Downside (→ Bear $19.63): 38.9%   Upside (→ Bull $31.23): -2.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $32.11 the market needs $42.47 in two years —
+  above the BULL case. The closest market composite is 3.77 against a model
+  read of 2.01: the price asks for more than the numbers support.
+  Implied EV differs from the hurdle target by $-1.77 (-4.2%) at the closest available probability mix.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +27%    -1.76  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.00x     +27%    -1.31  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +27%    -1.92  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                         198.00x     +27%    -1.74  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx     +27%    -1.76  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +27%    -1.46  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx      +2%    -1.76  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +27%    -1.54  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings release — revenue against the Q1 FY2018 revenue growth: -3.4% YoY
+  (2) U.S. wireless service — compare with $13.403B in Q1 FY2018 (-7.4% YoY)
+  (3) Wireless subscriber growth against +7.5%.
+  (4) Cost discipline against a -0.2pp expense growth gap.
+  (5) Capital at 15x — Quarterly rate of $0.5000 per share declared 2018-03-30, annualized at $2.00.
+  ✕ AVOID  |  EPP floor $25.20  |  ADD below ~$23.09  |  TRIM above $31.23
+════════════════════════════════════════════════════════════════════════
+
