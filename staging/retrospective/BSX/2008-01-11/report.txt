@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  BSX  ·  Boston Scientific Corporation  ·  $11.74  ·  RETROSPECTIVE as of 2008-01-11
+  Signal: ◉ BUY   Ratio B: -0.03x   Adj gap: +1.28  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2008-01-11; latest print Q3 2007 (Oct 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenues, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2007E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cardiovascular            $     6.3  $   6.3  $  10.4      +0.0      +4.1
+    +27.2% revenues in FY06
+  Endosurgery               $     1.4  $   1.4  $   2.2      +0.0      +0.8
+    +9.6% revenues in FY06
+  Neuromodulation           $     0.2  $   0.2  $   0.4      +0.0      +0.2
+    +58.1% revenues in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     7.9  $   7.9  $  13.0      +0.0      +5.1
+  FY2007E = FY06 $7.82B × (1 + 1.6%: no FY07 net sales guide in a filing: the Q4 2007 guide's growth applied to the year); split pro rata to FY06 net sales by division (FY2006 10-K, MD&A)
+  Q3 2007 (Oct 19): net sales $2.05B +1.1%; U.S. net sales -5.2%; international +11.7%; gross margin 71.92% (+302.0bp);
+  pre-tax margin -12.65% (-1516.4bp); EPS $-0.18 vs $0.05
+  U.S. and international net sales: U.S. net sales $1,207M against $1,273M, international $841M against $753M (the release's worldwide sales table); worldwide net sales +1% as reported, -1% on a constant currency basis (the worldwide sales table: 'WORLDWIDE | 2,048 | 2,026 | 1% | (1 | %)'); GAAP diluted EPS $(0.18) against $0.05
+  Guides (Q3 2007 release): Q4 2007 net sales $2.05-2.15B (-0.7% to +4.1%), GAAP EPS $(0.09)-(0.02) (a quarter: no fiscal-year field); no FY07 guide in a filing ('Since these two markets are so significant to the Company’s forecasted results of operations in 2007, the Company believes it is appropriate to provide guidance only for the first quarter.', BX15)
+
+  FY2007E EPS check:  $7.9B × -45.2% pre-tax × (1−-1.2%) ÷ 1.490B  =  $-2.43  (FY2007E: no fiscal-year GAAP EPS guide in a filing (the releases guide the next quarter), FY05's $1.82 excluding net special charges stands (FY06 excluded: GAAP losses with no figure excluding only one-offs))
+  FY2009E BEAR check: $7.9B × -45.2% ÷ 1.808B  =  $-2.00  (scenario $1.82)
+  FY2009E BULL check: $13.0B × -44.8% ÷ 1.808B  =  $-3.26  (scenario $4.31)
+  Every 1pp of pre-tax margin ≈ $0.05 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth              -29.0%   ≥-9.0%   ≥10.0%   ≥82.0%     -5.2%  ◦ BASE  ██░░
+  International net sales growth     -17.0%   ≥-1.0%   ≥15.0%   ≥37.0%    +11.7%  ◦ BASE  ██░░
+  Net sales growth                   -31.0%   ≥-6.0%   ≥19.0%   ≥62.0%     +1.1%  ◦ BASE  ██░░
+  Gross margin change               -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥470.0bp  +302.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -11470.0bp  ≥-5940.0bp  ≥-410.0bp  ≥3210.0bp  -1516.4bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $12 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.50  →  Gap +1.28  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 net sales +24.5% (U.S. net sales +25.6%, international +22.6%), Cardiovascular 80% of net sales; Q3 gross margin 71.92% (+302.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.5x FY07E vs a 22.9x 6.0-yr ex-FY06 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 2007 net sales guide -0.7% to +4.1% vs a 21.8% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY06 year-end cash and cash equivalents $1.67B, FY06 free cash flow $1.50B, dividend $0.00 a year, no dividend and no share repurchase program in the range  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth                -5.2%    -29.0%  -23.8%  Stent and defibrillator markets shrin…
+  International net sales growth      +11.7%    -17.0%  -28.7%  Price cuts, competition and currency …
+  Net sales growth                     +1.1%    -31.0%  -32.1%  Franchise declines outrun new products
+  Gross margin change               +302.0bp  -1190.0bp  -1492.0bp  Price and mix pressure raise cost of …
+  Pre-tax margin change             -1516.4bp  -11470.0bp  -9953.6bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29  (model)  /  $15 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: U.S. net sales growth went from -7.2% (Q2 2007) to -5.2% (Q3 2007);
+  the bear case needs U.S. demand losses that international growth (+11.7% now)
+  and the cost base no longer absorb. Stent and defibrillator market swings drive the decline, by the company's own account
+  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.82  (FY2007E: no fiscal-year GAAP EPS guide in a filing (the releases guide the next quarter), FY05's $1.82 excluding net special charges stands (FY06 excluded: GAAP losses with no figure excluding only one-offs))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2002 21.1x, 2003 32.0x, 2004 19.7x, 2005 12.6x, 2007 6.3x, 2008 6.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $29/share
+  Current $12 vs Updated EPP $29:  -60%  ✓ BELOW panic floor — deep-value zone
+  Bear $15 vs Updated EPP $29:  -48%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                       -9.0       -3.8   BASE floor (vs -5 now)
+  International net sales growth              -1.0      -12.7   BASE floor (vs +12 now)
+  Net sales growth                            -6.0       -7.1   BASE floor (vs +1 now)
+  Gross margin change                       -620.0     -922.0   BASE floor (vs +302 now)
+  Pre-tax margin change                    -5940.0    -4423.6   BASE floor (vs -1516 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.82 × (1+0.0%)² = $1.82
+  At 22x P/E (conservative):  $40/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $40  (▲28 from $12)
+  Conservative total return:  +241% over 2yr  = +121%/yr
+
+  At 6.5x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2009E EPS of $0.53,
+  i.e. -45.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $10.76  –  $18.69  (at 12th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 0.64
+  1-sigma range (1yr):  $8  –  $15  ($12 ± 30%)
+  2-sigma range (1yr):  $5  –  $19
+  ────────────────────────────────────────────────────────────
+  Bear $15 requires:  ~-0.9σ price move  (within normal vol range)
+  A medical device company with a 0.6 beta: the stock is +7% off its January
+  low while U.S. net sales growth went from -7.2% (Q2 2007) to -5.2% (Q3 2007).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.82   8.1x  $     15    15.5%     72.2%   -56.7pp  Flat EPS (worst year FY02-FY05, capped at 0%); P/E to its 10th pct
+  BASE        1.53  22.9x  $     35    54.1%     20.7%   +33.4pp  EPS +-8.5%/yr (Q4 2007 guide + margin + buyback); P/E at its 6.0-yr ex-FY06 median
+  BULL        4.31  31.6x  $    136    25.6%      5.9%   +19.6pp  EPS +53.8%/yr (FY02-FY05 CAGR); P/E holds its 75th pct
+  XBULL       5.93  48.2x  $    286     4.8%      1.1%    +3.7pp  EPS +80.6%/yr (best 2-yr run FY02-FY05); P/E at its 90th pct
+
+  Proxy EV (2yr): $70  /  Market EV: $29  /  Current: $12
+  Conservative EV (2yr, ④): $40 + $0.00 divs = $40 total value
+  Downside (→ Bear $15): -27.8%   Upside (→ Bull $136): 1058.4%   Ratio B -0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $12 the market needs $16 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.03x     -60%    +1.28  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.07x     -60%    +1.28  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.01x     -60%    +1.50  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.03x     -60%    +1.28  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.02x     -60%    +1.28  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.03x     -60%    +1.58  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.03x     -66%    +1.28  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.03x     -60%    +1.28  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 print — the next read on U.S. net sales (-5.2% now) and the guide
+  (2) Gross margin — +302.0bp in Q3 2007: cost of products sold against price and mix, what must hold if U.S. net sales do not
+  (3) A FY07 GAAP EPS guide in a filing — none yet (the releases guide the next quarter)
+  (4) Pre-tax margin — -12.65% in Q3 2007 (-1516.4bp): where litigation, purchased R&D, restructuring and impairment charges land
+  (5) Capital return at 6x — no dividend and no share repurchase program in the range: management's own read of the multiple
+  ◉ BUY  |  EPP floor $29  |  ADD below ~$30  |  TRIM above $136
+════════════════════════════════════════════════════════════════════════
+
