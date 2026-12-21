@@ -7,7 +7,7 @@ def variants(builder, facts, inputs, prices, spx):
     eps = inputs['EPS_NORM']
     holding = inputs['EPP_TODAY_EPS']
     prior = max(history)
-    guide = next((x for x in reversed(facts['guides']) if x['fy'] == prior + 1), {})
+    guide = next((x for x in reversed(facts['guides']) if x['published'] <= day and x['fy'] == prior + 1), {})
 
     def valuation(series, anchor, years=10, restore=True):
         quotes = builder.price_basis(prices, facts, day, years, restore)
@@ -22,13 +22,15 @@ def variants(builder, facts, inputs, prices, spx):
     gaap = {y: r['diluted_eps'] for y, r in history.items() if r['diluted_eps'] > 0}
     has_eps = bool({'eps_growth', 'eps_range'} & guide.keys())
     yield 'reported_eps', valuation(gaap, holding if has_eps else gaap[max(gaap)])
+    # Keep the sales inputs untouched while comparing guidance with the last eligible annual EPS.
+    changed_basis = has_eps and builder.amortization_source(facts, day)
+    yield 'Comparable annual EPS', valuation(eps, eps[prior]) if changed_basis else {}
+    yield 'Quarter growth for sales floors', builder.quarter_sales(inputs) if builder.sales_floor(guide) else {}
     # Forego both forms of management guidance. Continue using the latest published normalization.
     overrides = {}
     if has_eps or 'revenue_growth' in guide:
         overrides = valuation(eps, eps[prior])
-        growth = round(inputs['LATEST']['sales_pct'], 1)
-        base = inputs['REVENUE_HIST'][prior]
-        overrides.update(FWD_GUIDE=(growth, growth), REVENUE_BASE_B=base, FY_REVENUE_B=base * (1 + growth / 100))
+        overrides.update(builder.quarter_sales(inputs))
     yield 'no_guide', overrides
     # Treat a historical distribution as a price adjustment as in a chart, not an actual change in units.
     yield 'chart_pe', valuation(eps, holding, restore=False)

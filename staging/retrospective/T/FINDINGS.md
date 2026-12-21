@@ -4,6 +4,14 @@
 
 The timing matters. That uninterrupted CHEAP run began on [January 27, 2022](2022-01-27/analysis.json) and lasted 139 weeks through September 20, 2024. The first entry [earned 7.1%](2022-01-27/outcome.json) in two years and trailed SPY by 8.9 points. The run produced 91 of the 133 CHEAP hurdle successes in the archive. Across the whole history, 163 of 302 completed CHEAP starts passed. Count just the first start of each uninterrupted CHEAP run and that falls to **2 of 14**. Neither cleared the 15% annual hurdle. A weekly tally gives a long recovery many chances to count.
 
+## Would a permanent warning have done as well?
+
+[The two-year scorecard](DIAGNOSTICS.md) gives the original model 599 passes in 885 weeks, ahead of the 568 from a constant RICH label. That advantage disappears when only the 34 changes into a fresh price state count, including the first observation. The original model passed 12 times and a constant RICH call passed 26 times. Long runs account for much of the apparent advantage.
+
+The difference also varied by period. In 2018–21, RICH every week passed 201 of 209 times against 150 for the model. Among completed starts from 2022 onward, RICH passed only 63 times against 103 for the model. A low entry price was informative in the later block, with a Spearman correlation of −0.885 to the two-year total return versus −0.094 in 2018–21. The operating score’s relationship to returns was weak across the full history (+0.063).
+
+A shorter multiple history had little to offer. Five years of P/E data changed 65 completed calls, gaining 12 and losing 26. The 12 state changes in 2018–21 changed no verdicts because the return tests for different states can overlap.
+
 ## Reading the record
 
 The [weekly series](SERIES.md) covers January 4, 2008 through December 11, 2026. The 989 frozen reports draw on 77 successive quarterly results, beginning with Q3 FY2007. Filings accepted at or after 4 p.m. Eastern move to the next session. When the calendar permits, the weekly snapshot takes the first session after a new release becomes eligible. The [filing and accounting notes](../../../retro/generators/t/README.md) explain publication dates, revised accounts and the prior quarter needed for the opening comparison. Recurring network subscriptions support the DURABLE designation at risk 2 throughout. The business covered by an AT&T share changed considerably.
@@ -107,6 +115,8 @@ Compare [April 18](2008-04-18/analysis.json) with [April 23](2008-04-23/analysis
 
 The [January 28 model](2011-01-28/analysis.json) incorporated the previous day’s release, with FY2009 and FY2010 earnings of $2.07 and $2.29 excluding significant items. A 0.30 downside-to-upside ratio earned BUY. The adjusted score fell 1.44 short of the required score, enough for RICH. Thirty starts in 2011 shared that pairing, and only nine RICH checks passed. Another oddity lasted 14 weeks from [October 21](2011-10-21/report.txt). The short earnings series had no decline, so BEAR assumed flat earnings. The longer share history still contained considerable dilution. BASE assumed a 6.3% annual decline on October 21, putting its $24.72 below BEAR at $25.42.
 
+**The lower price mattered to the tier twice.** At the [October 28 close](2011-10-28/report.txt) of $29.74, the $25.42 BEAR and $35.56 BULL prices gave $4.32 of downside against $5.82 of upside. Using the lower $24.92 BASE price put $4.82 at risk and raised Ratio B from 0.74 to 0.83, enough to move BUY to ACCUMULATE. [January 6, 2012](2012-01-06/report.txt) was the other switch, from 0.72 to 0.81. All 14 starts remained RICH under this check and all lagged SPY. These weeks share one set of Q3 results.
+
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010–2013 | 209 | 209 | +25.3 | -5.5 to +63.2 | -13.8 | +13.8 | -14.0 | 64 | 73 | 173 |
@@ -129,7 +139,9 @@ The [January 28 model](2011-01-28/analysis.json) incorporated the previous day�
 
 **All 105 warnings in 2012–13 held.** Thirty-two 2012 exits still exceeded every projected price. On [July 25, 2012](2012-07-25/analysis.json) even XBULL at $33.46 was below the $35.33 close. The [exit](2012-07-25/outcome.json) was $35.54. With $3.62 cash that meant +10.8%, trailing SPY by 41.9 points. Crossing the highest scenario required very little appreciation.
 
-On [April 25, 2013](2013-04-25/report.txt) the 2% annual sales outlook applied to a $126.412 billion base excluding Advertising Solutions. The latest quarter showed a 1.5% decline. Even with the outlook, historical share growth reduced BASE earnings growth to −4.0%. Holding shares constant lifts BASE from $28.12 to $31.68 and leaves RICH unchanged at $37.28. The [exit at $34.01](2013-04-25/outcome.json) needed $3.68 of cash to make the return positive. In 45 of 53 starts the average year-two price was underwater.
+On [April 25, 2013](2013-04-25/report.txt) AT&T projected annual sales growth **above** 2% on a $126.412 billion base excluding Advertising Solutions. The latest quarter showed a 1.5% decline. Even with the outlook, historical share growth reduced BASE earnings growth to −4.0%. Holding shares constant lifts BASE from $28.12 to $31.68 and leaves RICH unchanged at $37.28. The [exit at $34.01](2013-04-25/outcome.json) left a $3.27 price loss. Dividends of $3.68 more than covered it, producing a 1.1% total return. In 45 of 53 starts the average year-two price was underwater.
+
+**How sensitive was the call to that lower bound?** AT&T supplied no midpoint. Replacing the 2% assumption with the latest quarter’s growth cuts April 25 BASE from $28.12 to $26.14. A second lower bound arrived in April 2014, when AT&T raised its 2–3% range to at least 4%. Retaining the January range instead lowers [April 24](2014-04-24/report.txt) BASE from $32.70 to $31.76. Ignoring just these open-ended updates changes BASE on all 59 affected starts, 53 under FY2013 guidance and six under FY2014. Every price state and legacy tier survives.
 
 | First start · quarter · EPS | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,6 +301,8 @@ The conservative case deserves scrutiny here. It subtracts two points from BASE 
 
 **The 2023 recovery came on old earnings.** The FY2022 loss left the [January 26 model](2023-01-26/analysis.json) using revised FY2021 EPS of $3.02. Across the 12 starts using Q2 FY2023 results, the median two-year gain was 110.2%, median excess was 64.9 points and median M12–24 was +74.0%. Each landed at BASE. The strongest start, [August 18](2023-08-18/analysis.json), illustrates the scale of that miss. An [exit at $28.92 plus $2.22 cash](2023-08-18/outcome.json) delivered 121.6%. The exit still missed BASE by $10.70. Even the best outcome needed much less earnings recovery or multiple expansion than the valuation implied.
 
+**Wireless growth hid a weaker business elsewhere.** The [July 27, 2023 report](2023-07-27/report.txt) shows a $741 million year-over-year rise in domestic wireless service revenue. A $467 million decline across other activities and eliminations left only $274 million of consolidated growth. Operating income rose $1.45 billion, but net nonoperating items deteriorated by $1.545 billion, leaving pretax income down $95 million. The gap includes financing and other items, so a change in interest expense alone cannot be inferred. Even the apparently modest 36.8% payout ratio compared $1.11 of annualized dividends with carried FY2021 earnings of $3.02. It says little about current cash left after network spending.
+
 **The floor caught up with the business in 2024.** From [January 19](2024-01-19/analysis.json) to [January 25](2024-01-25/analysis.json) the annual EPS input fell from $3.02 to FY2023’s $1.97. At the same 11 times earnings, EPP dropped from $33.22 to $21.67. BASE fell from $39.47 to $26.50. The two-year exits were just ten cents apart at [$23.49](2024-01-19/outcome.json) and [$23.59](2024-01-25/outcome.json), yet the landing moved from BEAR to BASE. Both returns exceeded 50%.
 
 Subscriber counts also changed basis. The [April 25 comparison](2024-04-25/report.txt) excluded connected devices, giving 114.513 million subscribers and 3.3% growth. Comparing that count directly to the prior quarter’s 241.532 million would invent a collapse in customers. The [October 24 report](2024-10-24/report.txt) showed wireless service up 4.0% while operating expenses grew 14.8 points faster than sales. All eight completed RICH calls starting then passed, with a median 6.3% gain and 17.8-point lag.
@@ -367,6 +381,15 @@ Taking only the first observation on each reported quarter preserves the weekly 
 | FAIR | 2 | 2 | +21.7 | +6.5 to +36.9 | -7.2 | +12.9 | -23.3 | 1 | 1 | 1 |
 | RICH | 46 | 42 | +6.8 | -23.4 to +39.0 | -15.6 | -3.5 | -26.2 | 4 | 8 | 33 |
 | All | 77 | 69 | +12.9 | -23.4 to +108.3 | -12.6 | +1.6 | -26.2 | 15 | 18 | 47 |
+
+**Did wireless service growth alone distinguish the recovery?** Use the first weekly entry for each quarter with a completed return. Set aside the two FY2007 quarters whose group comparisons predate full consolidation of Cingular. For each of the remaining 67, compare domestic service dollars and consolidated sales with the prior-year columns available at entry. The [filing ledger](../../../retro/facts/T.json) supplies both figures, including revisions public by that date.
+
+- Both rose in 27 quarters. Median two-year return was +24.7% and 11 beat SPY.
+- Service rose while group revenue fell in 19. Median return was +8.7% and only three beat SPY.
+- Service fell while group revenue rose in 12. Four beat SPY and just one cleared the hurdle.
+- Both fell in nine. All nine calls were RICH. Median return was −3.1% and none beat SPY.
+
+The last group runs from [January 2017](2017-01-27/report.txt) through [October 2020](2020-10-23/report.txt), so sector conditions and entry prices could explain the pattern. All 12 completed first entries from 2022 onward showed service growth, from a [25.5-point lag](2022-04-22/outcome.json) to a [64.4-point lead](2023-07-27/outcome.json) and back to a [29.5-point lag](2024-10-24/outcome.json). The sign of service growth could not distinguish those opportunities.
 
 Taking only the first week in each price state removes this repetition. A change of quarter, earnings anchor or legacy tier alone never resets the count. The opening week of the archive counts once. These observations can still overlap.
 

@@ -4,6 +4,14 @@
 
 Of 93 completed CHEAP starts in 2008–10, 87 met the house test and 59 beat SPY. Of 200 in 2019–22, three met the test and none beat SPY. Across the whole record, RICH had the higher median two-year total return, +21.1% against +14.2% for CHEAP. The long stretches spent in each state make that difference sensitive to which years and weeks count.
 
+## Did switching between labels add value?
+
+[The two-year comparisons](DIAGNOSTICS.md) show how much depends on the start date. From 2018 through 2021 an unconditional RICH label would have passed on 181 of 209 starts. The actual calls passed on 48. In 2008–09, RICH alone passed on just 17 of 105 against 86 for the model. Verizon’s long period of weak relative returns made a persistently negative view hard to beat across the full sample.
+
+Entry price had a stronger inverse relationship with two-year total return (Spearman −0.752) than the operating score (−0.256). Ratio B even changed sign, from −0.889 in 2010–13 to +0.746 in 2018–21. In that later period higher downside relative to modeled upside went with **higher** subsequent returns. This is a reason to question the estimated upside.
+
+A five-year P/E history improved the weekly pass count from 364 to 400. The entire net gain depended on 2018–21, when the shorter history gained 82 calls and lost 14. Across the 68 entries that began a new run of the original price label it **lost seven** on balance, 23 passes against 30. A strategy that initiates a position once per run would have experienced very different evidence.
+
 ## Reading the record
 
 The [weekly series](SERIES.md) covers all 989 eligible weeks from January 4, 2008 through December 11, 2026. The house takes the week's last session, moving to the first trading day after earnings when available in that week. The [filing guide](../../../retro/generators/vz/README.md) explains the [dated evidence](../../../retro/facts/VZ.json), including disclosure times, pension adjustments and changes in ownership. An EDGAR acceptance at or after 4 p.m. New York time rolls to the next session. Dividend declarations have dates without intraday times. Replaying all 989 models with later facts and quotes removed reproduced the frozen files.
@@ -370,6 +378,59 @@ The first start in each uninterrupted price state ignores changes in EPS, quarte
 
 The distinction matters most for CHEAP. The 82-start run beginning [January 9, 2009](2009-01-09/outcome.json) missed on its first start and held on all 81 that followed. The 173-start run beginning [December 11, 2020](2020-12-11/outcome.json) also missed first, then held only 34 times. Just one of the 22 completed CHEAP run openings cleared the hurdle. These smaller selections still overlap, and the difference between weekly CHEAP and RICH median returns reverses at run openings.
 
+### Did improving customer retention flag a better entry?
+
+First take one observation per results release. Of 69 with two-year outcomes, 57 have a retail postpaid churn reading and one for the same quarter a year earlier on the same definition in the selected excerpts. This excludes phone-only churn, the narrower Consumer segment and counts of new lines net of losses. For example, [April 25, 2018](2018-04-25/report.txt) shows 0.80% **phone** churn. Comparing it with the prior year's broader 1.15% would invent a 35 basis point improvement.
+
+Of the 25 releases with lower churn, 10 beat SPY and the median two-year excess was −11.1 points. Of the 31 with higher churn, eight beat SPY and the median was −19.7 points. [July 28, 2017](2017-07-28/report.txt) was the single unchanged reading. The apparent advantage did not persist across periods.
+
+* In 2010–13, seven of 11 improving readings beat SPY, against one of five deteriorating readings. The 11 improvements came in a single sequence from [April 2010](2010-04-23/report.txt) through [October 2012](2012-10-19/report.txt).
+* In 2014–17 the comparison reversed. Only one of six improving readings beat SPY, against six of nine deteriorating readings.
+* Among CHEAP entries across the whole sample, both groups struggled. Lower churn accompanied two wins over SPY in 12 starts, higher churn three in 20. Retention alone reveals neither the price of keeping a customer nor the return on network spending. These quarters still share much of their two-year path.
+
+<details>
+<summary>Reproduce the retention comparison from the first starts and the original release excerpts</summary>
+
+Run from the repository root. The script uses the dated ledger, saved classifications and outcome labels. The first release available in the ledger supplies an earlier comparison even though it predates the first entry.
+
+```sh
+python3 - <<'PY'
+from collections import defaultdict
+import json, re, statistics
+from pathlib import Path
+
+prints = json.loads(Path('retro/facts/VZ.json').read_text())['prints']
+groups, seen = defaultdict(list), set()
+
+def retail(p):
+    if p['metric'] == 'Retail churn' and 'phone' not in p['quote']:
+        return float(re.search(r'(\d+\.\d+) percent', p['quote'])[1])
+
+for path in sorted(Path('staging/retrospective/VZ').glob('*/outcome.json')):
+    day = path.parent.name
+    i = max(j for j, p in enumerate(prints) if p['published'] <= day)
+    if i in seen:
+        continue
+    seen.add(i)
+    horizon = json.loads(path.read_text())['horizons'].get('2y')
+    if not horizon or i < 4:
+        continue
+    now, old = retail(prints[i]), retail(prints[i-4])
+    if None in (now, old):
+        continue
+    direction = 'lower' if now < old else 'higher' if now > old else 'flat'
+    state = json.loads((path.parent / 'analysis.json').read_text())['classification']['price_state']
+    period = max(y for y in (2008, 2010, 2014, 2018, 2022) if y <= int(day[:4]))
+    for group in ('all', str(period), state):
+        groups[group, direction].append(horizon['excess_pct'])
+
+for key, data in sorted(groups.items()):
+    print(*key, len(data), sum(x > 0 for x in data), statistics.median(data))
+PY
+```
+
+</details>
+
 ## Which assumptions mattered?
 
 These one-change replays keep the valuation date and quote fixed. Counts cover all 989 snapshots unless restricted to completed starts. They measure dependence on inputs. None changes the frozen record.
@@ -379,7 +440,19 @@ These one-change replays keep the valuation date and quote fixed. Counts cover a
 - **Forecast basis.** Dropping both sales and EPS guidance changed 99 states and 89 tiers. On January 24, 2024 the $2.75 fallback brought EPP to $30.25 and the state to RICH. Separately, using the issuer's later adjusted earnings history changed 48 states and 151 tiers. On that same date it raised BEAR to $30.40 and moved WATCHLIST to BUY while leaving CHEAP intact.
 - **Shares, signals and dividends.** Holding annual shares constant changed 949 scenario sets but just 30 states and 13 tiers. Forcing the five financial signals to BEAR or XBULL with the theme unchanged moved 404 or 154 states respectively and no tiers. Removing modeled cash from the conservative case changed no states or tiers. Realized cash still enters the outcome tests.
 
-Across all nine tests, including the historical distribution treatment, 171 completed CHEAP starts stayed CHEAP every time. All 52 such entries in 2008–10 held. Of the 68 in 2019–22, only three held and all 68 finished below the full scenario range. A useful question for other carriers is whether a low multiple on adjusted guidance retains its meaning when the historical denominator and business ownership have changed. Verizon alone supplies too few independent episodes to settle it.
+Across all eleven tests, including the historical distribution treatment, 171 completed CHEAP starts stayed CHEAP every time. All 52 such entries in 2008–10 held. Of the 68 in 2019–22, only three held and all 68 finished below the full scenario range. A useful question for other carriers is whether a low multiple on adjusted guidance retains its meaning when the historical denominator and business ownership have changed. Verizon alone supplies too few independent episodes to settle it.
+
+### Which forecast assumption moved the decision?
+
+**The earnings definition changed long before it changed the price state.** Starting with the [FY2022 outlook](2022-01-26/report.txt), Verizon's adjusted guidance removed acquisition-related amortization. The alternative carries the latest annual EPS eligible under the historical rules, recomputes the P/E distribution and its annual lows, and leaves the sales outlook alone. This comparison combines the move from a forecast to an actual with the change in accounting basis. The [weekly reports](2024-01-24/report.txt) show each pair under the same entry price.
+
+* Over 104 starts using FY2022 and FY2023 guidance, changing the EPS moved scenario prices every week and changed zero states or tiers.
+* Of 151 starts using FY2024–26 guidance, **87 changed state and 82 changed tier**. The first number splits into 38, 41 and eight by forecast year. All 87 moved to RICH, 83 from CHEAP and four from FAIR. On January 24, 2024, the $4.60 outlook gave a 9.0× P/E and $46.00 floor. Carrying the impaired FY2023 figure of $2.75 gave 15.0× and $30.25. The call moved from CHEAP / WATCHLIST to RICH / AVOID.
+* Only 47 of those 151 have two-year outcomes, all in the FY2024 group. The alternative gained 17 successful calls but lost 16, finishing at 27 against 26. The [first entry](2024-01-24/outcome.json) and the weeks following it share the same impairment. The comparison offers little evidence for choosing either definition by its historical hit count.
+
+**A minimum revenue target can matter independently of EPS.** The FY2015 outlook set a floor of 4%, then 3% excluding AOL. Replacing just that minimum with reported quarterly growth changed all 52 BASE prices and moved eight RICH states to FAIR. [February 6, 2015](2015-02-06/report.txt) illustrates the difference. Using +6.8% instead of +4% lifted BASE from $53.92 to $56.96. Neither the legacy tier nor the two-year pass/fail result changed on any of the 52 dates. The same outcome can satisfy both FAIR and RICH when the stock falls short of its hurdle and trails SPY by at most 15 points.
+
+These two narrower checks overlap the earlier test that removed both forms of guidance. The [full scorecard](DIAGNOSTICS.md) uses all completed starts, including those outside the affected windows.
 
 ### Reproduce the evidence
 
