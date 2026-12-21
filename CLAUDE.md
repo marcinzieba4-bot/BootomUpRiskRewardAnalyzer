@@ -4306,6 +4306,16 @@ touching either directory.
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
+  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
+  `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
+  power quality sale); the 1998 and 2004 splits are `splits` records, Yahoo's 2010 split and 2016 and 2023 distribution factors undone (dates
+  from 2010-06-14 refused until encoded); EPS at the company's adjusted figure, which excludes only listed one-offs (the ACN rule: FY06 $3.24,
+  then $3.20 continuing, FY07 $3.83, FY08 $4.23), GAAP otherwise, no year excluded; no guide in any filing (the rollover rule), BASE the latest
+  quarter's core growth as stated; signals core growth, EPS growth, sales growth and the operating and net margin changes, rule T over
+  1997-2006; CYCLICAL on the 10-Ks' own risk factor (label only), no live theme; Fortive, Envista and Veralto join the anachronism list;
+  CHEAP 97, RICH 5, FAIR 3 of 105 dates; the signals at BEAR move 58 classes, a five-year window 25, GAAP EPS 8; any DHR profile, report or
+  root signal model is a 2026 analysis, never an input; ABBV, ABT, MRK, JNJ and BSX are separate (retro/README.md, "DHR").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
