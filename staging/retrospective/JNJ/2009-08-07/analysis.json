@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "JNJ",
+ "company": "Johnson & Johnson",
+ "as_of": "2009-08-07",
+ "price_date": "2009-08-07",
+ "price": 59.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Johnson & Johnson’s primary focus has been on products related to human health and well-being.' (FY2008 10-K); 'This Committee oversees and coordinates the activities of the Consumer, Pharmaceutical and Medical Devices and Diagnostics business segments.' (FY2008 10-K); 'Sales of the Company’s two largest products, REMICADE® (infliximab) and TOPAMAX® (topiramate), accounted for approximately 6% and 4% of Johnson & Johnson’s total revenues, respectively, for fiscal 2008.' (FY2008 10-K); 'The material patents that expired in 2007 and 2008 are related to RISPERDAL® (risperidone), which expired in the United States in December 2007, and TOPAMAX®, which expired in the United States in September 2008.' (FY2008 10-K); 'The next significant patent scheduled to expire on December 20, 2010 is for LEVAQUIN® (levofloxacin), which accounted for 2.5% of the Company’s 2008 sales.' (FY2008 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Johnson & Johnson’s primary focus has been on products related to human health and well-being.' (FY2008 10-K); 'This Committee oversees and coordinates the activities of the Consumer, Pharmaceutical and Medical Devices and Diagnostics business segments.' (FY2008 10-K); 'Sales of the Company’s two largest products, REMICADE® (infliximab) and TOPAMAX® (topiramate), accounted for approximately 6% and 4% of Johnson & Johnson’s total revenues, respectively, for fiscal 2008.' (FY2008 10-K); 'The material patents that expired in 2007 and 2008 are related to RISPERDAL® (risperidone), which expired in the United States in December 2007, and TOPAMAX®, which expired in the United States in September 2008.' (FY2008 10-K); 'The next significant patent scheduled to expire on December 20, 2010 is for LEVAQUIN® (levofloxacin), which accounted for 2.5% of the Company’s 2008 sales.' (FY2008 10-K). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.01x; -27% to EPP floor; model-vs-market gap +0.59; conservative 2yr +59%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.01,
+  "ratio_b_fmt": "-0.01x",
+  "epp": 82.26,
+  "epp_gap_pct": -27.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.6,
+  "sca": 0.15,
+  "adj_composite": 1.95,
+  "market_composite": 1.36,
+  "adj_gap": 0.59,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 59.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.33,
+    "pe": 14.1,
+    "price": 61,
+    "desc": "EPS -2.7%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.53,
+    "pe": 20.3,
+    "price": 92,
+    "desc": "EPS +-0.4%/yr (Q2 operational growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.0,
+    "pe": 27.3,
+    "price": 164,
+    "desc": "EPS +14.6%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.69,
+    "pe": 31.1,
+    "price": 208,
+    "desc": "EPS +20.9%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.11,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -37.6,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -27.2,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 59.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "JNJ (retrospective, 2009-08-07) ◉ BUY — Ratio B -0.01x (-1.8% downside to Bear $61 / +173.8% upside to Bull $164) | Adj composite 1.95 vs market 1.36: gap +0.59 [UNDERVALUED] | -27% above the EPP floor $82 (18x FY09E $4.57) | Conservative 2-yr case: +59.3% total (+29.7%/yr) | At 13.1x FY09E the 15% hurdle price $79 sits at or below the BASE case; U.S. sales -6.7% in Q2 2009, forward revenues -1.4% (no FY09 sales guide in numbers, Q2 2009 operational growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "JJ22",
+   "published": "2009-02-23",
+   "filed": "2009-02-20 16:18 ET, after the close",
+   "title": "Johnson & Johnson FY2008 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012309003187/y74152e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ21",
+   "published": "2009-01-20",
+   "filed": "2009-01-20 11:42 ET, during the session",
+   "title": "Johnson & Johnson Q4 2008 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040609000010/ninetyninefifteenfourthqtr.htm",
+   "supports": "Q4 2008: condensed consolidated statement of earnings (sales to customers $15,182M vs $15,957M, cost of products sold $4,372M, earnings before provision for taxes on income $3,517M, GAAP diluted EPS $0.97), supplementary sales data (U.S., international, worldwide operational growth -1.0%); FY2009 guide: EPS $4.45-4.55 excluding in-process R&D and other special items"
+  },
+  {
+   "id": "JJ23",
+   "published": "2009-04-14",
+   "filed": "2009-04-14 09:34 ET, during the session",
+   "title": "Johnson & Johnson Q1 2009 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040609000063/firstqtr99152009.htm",
+   "supports": "Q1 2009: condensed consolidated statement of earnings (sales to customers $15,026M vs $16,194M, cost of products sold $4,251M, earnings before provision for taxes on income $4,643M, GAAP diluted EPS $1.26), supplementary sales data (U.S., international, worldwide operational growth -1.2%); FY2009 guide: EPS $4.45-4.55 excluding in-process R&D and other special items"
+  },
+  {
+   "id": "JJ25",
+   "published": "2009-07-14",
+   "filed": "2009-07-14 14:59 ET, during the session",
+   "title": "Johnson & Johnson Q2 2009 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040609000086/verbiage.htm",
+   "supports": "Q2 2009: condensed consolidated statement of earnings (sales to customers $15,239M vs $16,450M, cost of products sold $4,450M, earnings before provision for taxes on income $4,263M, GAAP diluted EPS $1.15), supplementary sales data (U.S., international, worldwide operational growth -1.4%); FY2009 guide: EPS $4.45-4.55 excluding in-process R&D and other special items"
+  },
+  {
+   "id": "JJ24",
+   "published": "2009-05-06",
+   "filed": "2009-05-05 17:03 ET, after the close",
+   "title": "Johnson & Johnson Q1 2009 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040609000064/firstqtr10q2009.htm",
+   "supports": "the quarterly dividend rate $0.490 (declared in April, first stated here)"
+  },
+  {
+   "id": "JJ4",
+   "published": "2000-03-31",
+   "filed": "filed 2000-03-31 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012300003132/0000950123-00-003132.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ5",
+   "published": "2001-03-30",
+   "filed": "filed 2001-03-30 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012301002941/y46182e10-k405.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ6",
+   "published": "2002-03-20",
+   "filed": "filed 2002-03-20 (EDGAR gives the filing date only)",
+   "title": "Johnson & Johnson FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012302002712/y58008e10-k.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ7",
+   "published": "2003-03-19",
+   "filed": "2003-03-18 16:06 ET, after the close",
+   "title": "Johnson & Johnson FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012303002936/y83983e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ8",
+   "published": "2004-03-11",
+   "filed": "2004-03-11 08:55 ET, before the open",
+   "title": "Johnson & Johnson FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012304003155/y94471e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ9",
+   "published": "2005-03-16",
+   "filed": "2005-03-15 16:26 ET, after the close",
+   "title": "Johnson & Johnson FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012305003140/y06203e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ10",
+   "published": "2006-03-15",
+   "filed": "2006-03-14 16:15 ET, after the close",
+   "title": "Johnson & Johnson FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012306003129/y17887e10vk.htm",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ11",
+   "published": "2007-02-22",
+   "filed": "2007-02-21 17:22 ET, after the close",
+   "title": "Johnson & Johnson FY2006 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012307002542/y29901e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration; rule T (the Summary's 1996-2006 columns)"
+  },
+  {
+   "id": "JJ16",
+   "published": "2008-02-27",
+   "filed": "2008-02-26 16:39 ET, after the close",
+   "title": "Johnson & Johnson FY2007 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012308002130/y47910e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "W0",
+   "published": "2009-08-07",
+   "title": "Yahoo Finance daily prices, JNJ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/JNJ/history",
+   "supports": "close $59.90 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2010 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-21"
+}
