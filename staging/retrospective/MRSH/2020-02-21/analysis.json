@@ -11,10 +11,10 @@
   "risk": 2,
   "theme_watch": [],
   "evidence": [
-   "K06",
+   "K2019",
    "Q4-2019"
   ],
-  "why": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth."
+  "why": "Insurance placements and consulting fees diversify the business. In Q4 FY2019, Risk and Insurance Services generated $2.396B and Consulting $1.885B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2019 Form 10-K, 2020-02-21. The completed JLT purchase adds scale. The effect on recurring earnings depends on retaining clients and realizing the expected cost savings."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth.. durable franchise (obsolescence risk 2/5); price rich; +128% to EPP floor; model-vs-market gap -1.47; conservative 2yr -29%.",
+  "quality_note": "Insurance placements and consulting fees diversify the business. In Q4 FY2019, Risk and Insurance Services generated $2.396B and Consulting $1.885B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2019 Form 10-K, 2020-02-21. The completed JLT purchase adds scale. The effect on recurring earnings depends on retaining clients and realizing the expected cost savings.. durable franchise (obsolescence risk 2/5); price rich; +128% to EPP floor; model-vs-market gap -1.47; conservative 2yr -29%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -101,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 127.5,
    "adj_gap": -1.63,
@@ -111,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 127.5,
    "adj_gap": -1.47,
@@ -154,15 +154,24 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MMC (retrospective, 2020-02-21) ✕ AVOID — Ratio B infx (70.1% downside to Bear $34.80 / -19.7% upside to Bull $93.48) | Adj composite 2.30 vs market 3.77: gap -1.47 [OVERVALUED] | +127% above the EPP floor $51.15 (15x FY20E $3.41) | Conservative 2-yr case: -28.7% total (-14.4%/yr) | At 34.1x FY20E the 15% hurdle price $153.87 sits above the BULL case; revenue +14.9% YoY in Q4 FY2019, forward revenues +14.9% (Q4 FY2019 revenue growth); no disruption theme has direct market evidence.",
+ "summary": "MMC (retrospective, 2020-02-21) ✕ AVOID — Ratio B infx (70.1% downside to Bear $34.80 / -19.7% upside to Bull $93.48) | Adj composite 2.30 vs market 3.77: gap -1.47 [OVERVALUED] | +127% vs the EPP floor $51.15 (15x FY20E $3.41) | Conservative 2-yr case: -28.7% total (-15.6%/yr CAGR) | At 34.1x FY20E the 15% hurdle price $153.87 sits above the BULL case. Closest grid EV $120.60 (-21.6% vs target). Revenue growth of +14.9% YoY in Q4 FY2019 feeds BASE. The filings alone do not establish that investors price substitution.",
  "sources": [
+  {
+   "id": "DIV2019",
+   "title": "Quarterly cash dividend declaration",
+   "published": "2019-05-17",
+   "url": "https://www.marsh.com/en/corp/investors/stocks-dividend-information.html",
+   "filed": "Declared 2019-05-16, time unavailable. Dated the next trading day.",
+   "supports": "Dividend history, declaration date 2019-05-16, quarterly rate per common share."
+  },
   {
    "id": "K01",
    "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
    "published": "2002-03-29",
    "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
-   "filing_date": "2002-03-29"
+   "filing_date": "2002-03-29",
+   "supports": "Five-year summary for 1997. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1997."
   },
   {
    "id": "K02",
@@ -170,7 +179,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
    "published": "2003-03-26",
    "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
-   "filing_date": "2003-03-26"
+   "filing_date": "2003-03-26",
+   "supports": "Five-year summary for 1998, 1999. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1998, 1999."
   },
   {
    "id": "K04",
@@ -178,7 +188,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
    "published": "2005-03-09",
    "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
-   "filing_date": "2005-03-09"
+   "filing_date": "2005-03-09",
+   "supports": "Five-year summary for 2000. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2000, 2001, 2002."
   },
   {
    "id": "K05",
@@ -186,7 +197,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
    "published": "2006-03-02",
    "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
-   "filing_date": "2006-03-02"
+   "filing_date": "2006-03-02",
+   "supports": "Five-year summary for 2001. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2003."
   },
   {
    "id": "K06",
@@ -194,135 +206,146 @@
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
    "published": "2007-03-02",
    "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
-   "filing_date": "2007-03-01"
+   "filing_date": "2007-03-01",
+   "supports": "Five-year summary for 2002, 2003, 2004, 2005, 2006. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2004, 2005, 2006. Business and risk disclosures. fees paid by clients and commissions paid out of premiums / the elimination of market service agreements with insurers"
   },
   {
    "id": "K2013",
    "title": "FY2013 Form 10-K, consolidated income statements",
    "published": "2014-02-27",
    "filed": "accepted 2014-02-27 15:12 ET (during market hours)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000008/mmc-1231201310k.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000008/mmc-1231201310k.htm",
+   "supports": "FY2011 to FY2013 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. changes in their assets, property values, sales or number of employees / the use of so-called “captive” insurers"
   },
   {
    "id": "K2014",
    "title": "FY2014 Form 10-K, consolidated income statements",
    "published": "2015-02-26",
    "filed": "accepted 2015-02-26 15:14 ET (during market hours)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000005/mmc-1231201410k.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000005/mmc-1231201410k.htm",
+   "supports": "FY2012 to FY2014 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. exposed to foreign exchange fluctuations is approximately 55% of total revenue / the largest amount of revenue from renewals for the Risk & Insurance segment occurs in the first quarter"
   },
   {
    "id": "K2018",
    "title": "FY2018 Form 10-K, consolidated income statements",
    "published": "2019-02-22",
    "filed": "accepted 2019-02-21 16:24 ET (after the close), so dated the next trading day",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm",
+   "supports": "FY2016 to FY2018 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. risks related to our proposed acquisition of JLT / such as insurers, through disintermediation"
   },
   {
    "id": "K2019",
    "title": "FY2019 Form 10-K, consolidated income statements",
    "published": "2020-02-21",
    "filed": "accepted 2020-02-20 16:43 ET (after the close), so dated the next trading day",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000010/mmc1231201910k.htm"
-  },
-  {
-   "id": "Q2-2019",
-   "title": "Q2 FY2019 results (Form 8-K)",
-   "published": "2019-07-30",
-   "filed": "accepted 2019-07-30 07:18 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000033/mmc2q19ex991newsrelease.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000010/mmc1231201910k.htm",
+   "supports": "FY2017 to FY2019 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. we completed the acquisition of the Jardine Lloyd Thompson Group / achieve any expected cost savings or synergies from the integration of JLT"
   },
   {
    "id": "Q3-2019",
    "title": "Q3 FY2019 results (Form 8-K)",
    "published": "2019-10-29",
    "filed": "accepted 2019-10-29 07:27 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000041/mmc3q19ex991newsrelease.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000041/mmc3q19ex991newsrelease.htm",
+   "supports": "Q3 FY2019 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue."
   },
   {
    "id": "Q4-2011",
    "title": "Q4 FY2011 results (Form 8-K)",
    "published": "2012-02-14",
    "filed": "accepted 2012-02-14 07:30 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000011/mmc4qtrnewsreleaseex991.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000011/mmc4qtrnewsreleaseex991.htm",
+   "supports": "Q4 FY2011 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2011 and FY2010. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2012",
    "title": "Q4 FY2012 results (Form 8-K)",
    "published": "2013-02-12",
    "filed": "accepted 2013-02-12 07:18 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000002/mmc4q12newsreleaseex991.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000002/mmc4q12newsreleaseex991.htm",
+   "supports": "Q4 FY2012 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2012 and FY2011. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2013",
    "title": "Q4 FY2013 results (Form 8-K)",
    "published": "2014-02-11",
    "filed": "accepted 2014-02-11 07:25 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000005/mmc4q13newsreleaseex991.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000005/mmc4q13newsreleaseex991.htm",
+   "supports": "Q4 FY2013 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2013 and FY2012. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2014",
    "title": "Q4 FY2014 results (Form 8-K)",
    "published": "2015-02-06",
    "filed": "accepted 2015-02-06 07:19 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000003/mmc4q14newsreleaseex991.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270915000003/mmc4q14newsreleaseex991.htm",
+   "supports": "Q4 FY2014 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2014 and FY2013. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2015",
    "title": "Q4 FY2015 results (Form 8-K)",
    "published": "2016-02-04",
    "filed": "accepted 2016-02-04 07:20 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000037/a4q15ex991newsrelease.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270916000037/a4q15ex991newsrelease.htm",
+   "supports": "Q4 FY2015 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2015 and FY2014. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2016",
    "title": "Q4 FY2016 results (Form 8-K)",
    "published": "2017-02-02",
    "filed": "accepted 2017-02-02 07:28 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm",
+   "supports": "Q4 FY2016 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2016 and FY2015. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2017",
    "title": "Q4 FY2017 results (Form 8-K)",
    "published": "2018-02-01",
    "filed": "accepted 2018-02-01 07:36 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm",
+   "supports": "Q4 FY2017 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2017 and FY2016. Adjusted diluted EPS reconciliation for both years."
   },
   {
    "id": "Q4-2019",
    "title": "Q4 FY2019 results (Form 8-K)",
    "published": "2020-01-30",
    "filed": "accepted 2020-01-30 07:33 ET (before the open)",
-   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000004/a4q19ex991newsrelease.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000004/a4q19ex991newsrelease.htm",
+   "supports": "Q4 FY2019 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2019 and FY2018."
   },
   {
    "id": "R06",
    "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
    "published": "2007-06-12",
-   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day"
+   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day",
+   "supports": "Revised 2002–2006 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2006 segment revenue in the revised presentation. Settlement and restructuring charges relative to continuing income."
   },
   {
    "id": "R12",
    "title": "Marsh & McLennan Companies FY2012 Form 8-K revised financials, Corporate Benefits and Association segment transfer",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000019/0000062709-13-000019.txt",
    "published": "2013-05-13",
-   "filed": "accepted 2013-05-10 17:22 ET (after the close), so dated the next trading day"
+   "filed": "accepted 2013-05-10 17:22 ET (after the close), so dated the next trading day",
+   "supports": "Revised 2010–2012 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2012 segment revenue in the revised presentation."
   },
   {
    "id": "R17",
    "title": "Marsh & McLennan Companies FY2017 Form 8-K revised financials, ASC 715 pension cost presentation",
    "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000020/0000062709-18-000020.txt",
    "published": "2018-05-09",
-   "filed": "accepted 2018-05-09 15:46 ET (during market hours)"
+   "filed": "accepted 2018-05-09 15:46 ET (during market hours)",
+   "supports": "Revised 2013–2017 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2017 segment revenue in the revised presentation."
   },
   {
    "id": "Market",
    "title": "Yahoo Finance daily prices, MMC and S&P 500",
    "published": "2020-02-21",
    "url": "https://finance.yahoo.com/quote/MRSH/history/",
-   "supports": "Close, P/E history, range, volatility and beta through the as-of date"
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta."
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

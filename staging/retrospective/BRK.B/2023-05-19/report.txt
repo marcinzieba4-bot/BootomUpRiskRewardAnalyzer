@@ -1,148 +1,174 @@
 
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
   BRK.B  ·  Berkshire Hathaway Inc.  ·  $330.39  ·  RETROSPECTIVE as of 2023-05-19
   Signal: ◉ BUY   Ratio B: 0.45x   Adj gap: +2.29  [UNDERVALUED]
   Point-in-time: 24 sources, latest published 2023-05-19; latest print Q1 FY2023 (2023-05-08)
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
-  ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
-  ──────────────────────────────────────────────────────────────────────
-  Insurance premiums earned     $ 89.95  $89.95  $100.62    +0.00   +10.67
-    +7.4% revenue in FY2022
-  Other consolidated revenue    $274.07  $274.07  $306.58    +0.00   +32.51
-    +10.0% revenue in FY2022
-  ──────────────────────────────────────────────────────────────────────
-  TOTAL                         $364.02  $364.02  $407.20    +0.00   +43.18
-  FY2023E = FY2022 $302.089B × (1 + 20.5%: Q1 FY2023 revenue YoY); split pro rata to FY2022 reported revenue components
+  REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Statement line                 FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Insurance premiums earned     $ 89.86  $ 89.86  $100.52    +0.00   +10.66
+    FY2022 revenue +7.4% YoY
+  Sales and service             $189.81  $189.81  $212.31    +0.00   +22.51
+    FY2022 revenue +8.6% YoY
+  Interest, dividends, other    $ 12.37  $ 12.37  $ 13.83    +0.00    +1.47
+    FY2022 revenue +37.5% YoY
+  Leasing                       $  9.05  $  9.05  $ 10.13    +0.00    +1.07
+    FY2022 revenue +25.5% YoY
+  Rail freight                  $ 31.09  $ 31.09  $ 34.78    +0.00    +3.69
+    FY2022 revenue +11.3% YoY
+  Utility and energy            $ 25.33  $ 25.33  $ 28.34    +0.00    +3.00
+    FY2022 revenue +11.3% YoY
+  Service and other income      $  6.42  $  6.42  $  7.18    +0.00    +0.76
+    FY2022 revenue -13.6% YoY
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  TOTAL                         $363.93  $363.93  $407.09    +0.00   +43.15
+  FY2023E = FY2022 $302.020B × (1 + 20.5%) from Q1 FY2023 revenue YoY, split pro rata to FY2022 reported revenue components
   Q1 FY2023 (2023-05-08): consolidated revenue $85.393B, +20.5% YoY, +9.2% QoQ
   Insurance premiums earned $19.796B (+13.2% YoY), underwriting profit after tax / earned premiums +4.6% (+365bp YoY)
   After-tax insurance investment income $1.969B (+68.3% YoY)
   Net earnings attributable to shareholders $35.504B, net margin +41.6% (+3370bp YoY)
-  Class B represents 1/1,500 of Class A on this date. Berkshire reports operating earnings of $8,065M for the quarter. Valuation retains recurring investment gains and losses in GAAP earnings. Since FY2018, changes in unrealized equity gains and losses enter net earnings. This can make GAAP EPS a volatile guide to the operating businesses. EPS exclusions: FY2017 (Tax Act benefit above half of net earnings), FY2022 (GAAP loss).
+  Class B represents 1/1,500 of Class A on this date. Berkshire reports operating earnings of
+  $8,065M for the quarter. Valuation retains recurring investment gains and losses in GAAP earnings.
+  Q1 FY2023 Form 10-Q, Item 5 p. 49. ASU 2018-12 revised FY2021 and FY2022. The change in premiums
+  is the entire revenue change. The after-tax change in earnings is assigned to insurance
+  underwriting. FY2021 Class B EPS changed from $39.64 to $39.70. FY2022 Class B EPS changed from
+  ($10.36) to ($10.33). The bridge uses the FY2022 net margin. Valuation carries FY2021 EPS forward.
+  Since FY2018, changes in unrealized equity gains and losses enter net earnings. This can make GAAP
+  EPS a volatile guide to the operating businesses. EPS exclusions: FY2017 (Tax Act benefit above
+  half of net earnings), FY2022 (GAAP loss).
   No consolidated numeric guide identified. The latest full quarter supplies revenue growth, with no margin step.
+  Signals use BRK2023Q1, BRKR2023Q1. Annual figures reflect filings through 2023-05-08.
+  DURABLE (obsolescence risk 2/5). Insurance float of about $164B at FY2022 end can earn income
+  before claims fall due. Underwriting losses can offset that benefit. Diversified operations limit
+  dependence on any one business. Berkshire Hathaway Energy still plans to retire another 16 coal
+  generation units. (BRK2022Q4, PDF pp. 57 and 26)
+  Monitor ENERGY_TRANSITION (BRK2022Q4, PDF p. 26). Replacing coal generation can raise utility
+  capital spending.
+  Monitor EV (BRK2022Q4, PDF p. 40). A shift to electric vehicles could reduce Pilot’s diesel sales.
+  Berkshire also earns money from insurance, freight and manufacturing.
 
-  FY2023E EPS cross-check only:  $364.020B × -7.6% net margin ÷ 2.1847B  =  $-12.59  (quarterly average Class B equivalents)
-  FY2025E BEAR check: $364.020B × -7.6% ÷ 2.130B  =  $-12.91  (scenario $11.35)
-  FY2025E BULL check: $407.200B × -7.2% ÷ 2.130B  =  $-13.68  (scenario $59.33)
+  FY2023E EPS cross-check only:  $363.934B × -7.536% net margin ÷ 2.184657B  ≈  $(12.55)  (quarterly average Class B equivalents)
+  FY2025E BEAR check: $363.934B × -7.536% ÷ 2.130092B  ≈  $(12.87)  (scenario $11.37)
+  FY2025E BULL check: $407.085B × -7.136% ÷ 2.130092B  ≈  $(13.64)  (scenario $59.45)
   Every 1pp of net margin ≈ $1.666 EPS ≈ $23.49/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Consolidated revenue growth           -20.0%    ≥-1.0%    ≥19.0%    ≥78.0%    +20.5%  ▲ BULL  ███░
   Underwriting margin change          -1910.0bp  ≥-940.0bp   ≥20.0bp  ≥1330.0bp  +364.7bp  ▲ BULL  ███░
   Insurance investment income           -30.0%   ≥-10.0%     ≥9.0%   ≥142.0%    +68.3%  ▲ BULL  ███░
   Earned insurance premiums             -25.0%    ≥-7.0%    ≥10.0%   ≥161.0%    +13.2%  ▲ BULL  ███░
   Net margin change                   -2860.0bp  ≥-1390.0bp   ≥70.0bp  ≥810.0bp  +3370.1bp  ★ XBULL  ████
-  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Disruption risk (watch)               +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    3.00 / 4.00
-  Market composite:   1.22 / 4.00  (back-solved from $330.39 + 15% hurdle)
+  Market composite:   1.22 / 4.00  (closest grid fit to $436.94 at the 15%/yr hurdle)
   SCA adjustment:    +0.31  ·  EPP-distance adj +0.20  →  Adj composite 3.51  →  Gap +2.29  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: insurance and diversified operating businesses  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 8.3x FY23E vs a 14.1x 10-yr ex-FY17 ex-FY22 median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
+    +  Multiple: 8.3x FY2021 EPS vs a 14.1x 10-yr ex-FY17 ex-FY22 median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
     +  Growth vs own history: Q1 FY2023 revenue +20.5% vs a 5.3% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Capital retention through reinvestment of earnings  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Signal                               Current  Bear val  Move    Trigger
   Consolidated revenue growth           +20.5%    -20.0%  -40.5%  Consolidated revenue falls
   Underwriting margin change          +364.7bp  -1910.0bp  -2274.7bp  Higher claims consume earned premiums
   Insurance investment income           +68.3%    -30.0%  -98.3%  Less income from invested funds
   Earned insurance premiums             +13.2%    -25.0%  -38.2%  Premium volume declines
   Net margin change                   +3370.1bp  -2860.0bp  -6230.1bp  Lower earnings per dollar of revenue
-  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+  Disruption risk (watch)               +2.0/4    +1.0/4  -1.0/4  Pressure spreads beyond one business
 
-  Bear composite:  1.00  →  Bear scenario price: ~$857.47  (model)  /  $71.50 (defined)
+  Bear composite:  1.00  →  Weighted EV at this score: ~$858.86  /  Bear price $71.63
   Bear probability (proxy model):  4.6%
 
-  KEY TRIGGER: revenue went from +8.7% (Q4 FY2022) to +20.5% YoY (Q1 FY2023), +9.2% QoQ;
-  the bear case combines weaker underwriting with falling net margins. Watch casualty claims and insurance investment income.
+  KEY TRIGGER: revenue went from +8.7% (Q4 FY2022) to +20.5% YoY (Q1 FY2023), +9.2% QoQ.
+  The bear case combines weaker underwriting with falling net margins. Watch casualty claims and insurance investment income.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
-  ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $39.64  (FY2021 GAAP earnings per Class B equivalent anchor the valuation.)
-  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2013 14.0x, 2014 13.5x, 2015 13.1x, 2016 12.7x, 2018 113.4x, 2019 5.8x, 2020 9.1x, 2021 5.7x, 2023 7.4x]
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $39.70  (FY2021 GAAP earnings per Class B equivalent anchor the valuation.)
+  Min viable P/E at panic:          12x  [median rounded down, calendar-year P/E lows: 2013 14.0x, 2014 13.5x, 2015 13.1x, 2016 12.7x, 2018 113.4x, 2019 5.8x, 2020 9.1x, 2021 5.7x, 2023 7.4x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $475.68/share
-  Current $330.39 vs Updated EPP $475.68:  -31%  ✓ BELOW panic floor — deep-value zone
-  Bear $71.50 vs Updated EPP $475.68:  -85%  ← bear sits below the floor (multiple-driven)
+  UPDATED EPP:                     $476.43/share
+  Current $330.39 vs Updated EPP $476.43:  -31%  ✓ BELOW panic floor — deep-value zone
+  Bear $71.63 vs Updated EPP $476.43:  -85%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Signal                                Conservative  vs Current  Rationale
   Consolidated revenue growth                   -1.0      -21.5   BASE floor (vs +20.5% now)
   Underwriting margin change                  -940.0    -1304.7   BASE floor (vs +364.7bp now)
   Insurance investment income                  -10.0      -78.3   BASE floor (vs +68.3% now)
   Earned insurance premiums                     -7.0      -20.2   BASE floor (vs +13.2% now)
   Net margin change                          -1390.0    -4760.1   BASE floor (vs +3370.1bp now)
-  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  Disruption risk (watch)                        2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $39.64 × (1+19.8%)² = $56.85
-  At 14x P/E (conservative):  $795.91/share
+  Conservative 2yr EPS:   $39.70 × (1+19.757%)² ≈ $56.94
+  At 14x P/E (conservative):  $797.16/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $795.91  (▲465.52 from $330.39)
-  Conservative total return:  +141% over 2yr  = +70%/yr
-
-  At 8.3x the multiple is already near its 14x median, so the conservative
-  case is a growth question: breakeven at 14x needs FY2025E EPS of $23.60,
-  i.e. -22.8%/yr — the business, not the multiple, carries the risk.
+  Conservative 2yr price:     $797.16  (▲466.77 from $330.39)
+  Conservative 2-yr case: +141.3% total (+55.3%/yr CAGR)
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Moving from 8.3x to 14x requires FY2025E EPS of $23.60 (-22.9%/yr) to break even.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
-  ──────────────────────────────────────────────────────────────────────
-  52-week range:        $259.85  –  $333.94  (at 95th pct of range)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  52-week range:        $259.85  –  $333.94  (at 95% of range)
   Annual dividend:      $0.00/share  (yield 0.0%)
   Realized vol:         21% annualized (1-yr daily log returns)
   Beta vs broad market: 0.88
   1-sigma range (1yr):  $260.35  –  $400.43  ($330.39 ± 21%)
   2-sigma range (1yr):  $190.30  –  $470.48
   ────────────────────────────────────────────────────────────
-  Bear $71.50 requires:  ~3.7σ price move  (unusual — requires fundamental break)
-  Berkshire trades +25% above its October low (52 weeks), while revenue went from +8.7% (Q4 FY2022) to +20.5% YoY (Q1 FY2023), +9.2% QoQ.
+  Bear $71.63 is -3.7σ from the current price (1-yr volatility scale)
+  Berkshire trades 25% above its October closing low (52 weeks), while revenue went from +8.7% (Q4 FY2022) to +20.5% YoY (Q1 FY2023), +9.2% QoQ.
   Investment gains and losses can move net income independently of underwriting results.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR       11.35    6.3x  $  71.50     4.6%     72.2%   -67.7pp  EPS -46.5%/yr (worst year FY13-FY21 ex-FY17, capped at 0%); P/E to its 10th pct
-  BASE       58.77   14.1x  $ 828.66    15.9%     20.7%    -4.8pp  EPS +21.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY22 median
-  BULL       59.33   15.3x  $ 907.75    55.5%      5.9%   +49.5pp  EPS +22.3%/yr (FY13-FY21 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL     432.18  119.9x  $51,818.38    24.1%      1.1%   +23.0pp  EPS +230.2%/yr (best 2-yr run FY13-FY21 ex-FY17, at least BULL); P/E at its 90th pct
+  BEAR       11.37    6.3x  $  71.63     4.6%     72.2%   -67.7pp  EPS -46.5%/yr (worst year FY13-FY21 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE       58.86   14.1x  $ 829.93    15.9%     20.7%    -4.8pp  EPS +21.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY22 median
+  BULL       59.45   15.3x  $ 909.59    55.5%      5.9%   +49.5pp  EPS +22.4%/yr (FY13-FY21 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     432.87  119.9x  $51,901.11    24.1%      1.1%   +23.0pp  EPS +230.2%/yr (best 2-yr run FY13-FY21 ex-FY17, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $13,127.42  /  Market EV: $857.47  /  Current: $330.39
-  Conservative EV (2yr, ④): $795.91 + $0.00 divs = $795.91 total value
-  Downside (→ Bear $71.50): 78.4%   Upside (→ Bull $907.75): 174.8%   Ratio B 0.45x  →  ◉ BUY
+  Proxy EV (2yr): $13,148.59  /  Market EV: $858.86  /  Current: $330.39
+  Conservative EV (2yr, ④): $797.16 + $0.00 divs = $797.16 total value
+  Return to Bear $71.63 is -78.3%. Return to Bull $909.59 is +175.3%. Ratio B 0.45x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $330.39 the market needs $436.94 in two years —
-  at or below the BASE case. That is a market composite of 1.22 against a model
-  read of 3.51: the numbers support more than the price asks.
+  at or below the BASE case. The closest market composite is 1.22 against a model
+  read of 3.51. At that level, the numbers support more than the price asks.
+  Implied EV differs from the hurdle target by $+421.92 at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
-  ──────────────────────────────────────────────────────────────────────
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.45x     -31%    +2.29  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.04x     -31%    +2.29  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -31%    +1.95  UNDERVALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.42x     -31%    +2.29  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.47x     -31%    +2.29  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.51x     -31%    +1.95  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.42x     -31%    +2.29  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.47x     -31%    +2.29  UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.45x     -31%    +2.59  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.45x     -44%    +2.29  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.45x     -45%    +2.29  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.45x     -31%    +2.29  UNDERVALUED / BUY
 
-════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
   (1) Next quarterly statement — revenue against the Q1 FY2023 revenue: +20.5% YoY
   (2) Underwriting margin — +4.6% after tax in Q1 FY2023 (+365bp YoY)
   (3) Premiums earned — +13.2% year over year
   (4) Insurance investment income — +68.3% year over year
   (5) Capital at 8x — No cash dividend declared
-  ◉ BUY  |  EPP floor $475.68  |  ADD below ~$704.36  |  TRIM above $907.75
-════════════════════════════════════════════════════════════════════════
+  ◉ BUY  |  EPP floor $476.43  |  ADD below ~$705.44  |  TRIM above $909.59
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

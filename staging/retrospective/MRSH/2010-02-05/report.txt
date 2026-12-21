@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $22.20  ·  RETROSPECTIVE as of 2010-02-05
   Signal: ◉ BUY   Ratio B: 0.24x   Adj gap: +0.34  [MODESTLY UNDERVALUED]
-  Point-in-time: 11 sources, latest published 2010-02-05; latest print Q3 FY2009 (2009-11-04)
+  Point-in-time: 12 sources, latest published 2010-02-05; latest print Q3 FY2009 (2009-11-04)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
@@ -20,7 +20,7 @@
   FY2009E = FY08 $11.518B × (1 − 10.5%: reported quarterly revenue growth); split pro rata to FY2008 segment revenue
   Q3 FY2009 (2009-11-04): revenue $2.523B -10.5% YoY (-4.0% QoQ). Risk and Insurance Services $1.226B -3.8%. Consulting $1.144B -13.9%.
   Operating expenses -16.3%. Operating margin 8.56% (+629.1bp); EPS $0.40 vs $0.03
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
   Operating EPS cross-check omitted. The reported effective tax rate is 207.8%.
@@ -35,15 +35,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  +629.1bp  ★ XBULL  ████
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.10 / 4.00
-  Market composite:   1.91 / 4.00  (back-solved from $22.20 + 15% hurdle)
+  Market composite:   1.91 / 4.00  (closest grid fit to the 15%/yr hurdle from $22.20)
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.25  →  Gap +0.34  [MODESTLY UNDERVALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     +  Multiple: 15.9x FY09E vs a 22.9x 4.1-yr median (17th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q3 FY2009 revenue growth -10.5% vs a 5.8% 2-yr median  (-0.50 × 20%  =  -0.100)
-    +  Operating margin of 8.6% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q3 FY2009, Risk and Insurance Services generated $1.226B and Consulting $1.144B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2008 Form 10-K, 2009-02-27. Clients can spend less on advice in a downturn. Insurance companies selling directly can also bypass the broker, especially on simpler policies.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -53,7 +58,7 @@
   Expense growth less revenue           -5.8pp   +45.0pp  +50.8pp  Operating expenses do not fall with r…
   Consulting revenue growth             -13.9%     -9.0%   +4.9%  Lower demand weakens project revenue
   Operating margin change             +629.1bp  -3320.0bp  -3949.1bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$20.72  (model)  /  $15.91 (defined)
   Bear probability (proxy model):  16.3%
@@ -69,7 +74,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $21.00/share
   Current $22.20 vs Updated EPP $21.00:  +6%  moderate distance to floor
-  Bear $15.91 vs Updated EPP $21.00:  -24%  ← bear sits below the floor (multiple-driven)
+  Bear $15.91 vs Updated EPP $21.00:  -24%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -87,22 +92,21 @@
   + Cumul. dividends (2yr):  +$1.65/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $30.80  (▲8.60 from $22.20)
-  Conservative total return:  +46% over 2yr  = +23%/yr
+  Conservative total return:  +46.2% over 2yr  = +20.9%/yr CAGR
 
-  At 15.9x the multiple is near or below its 22x median, so the conservative
-  case is a growth question: breakeven at 22x needs FY2011E EPS of $0.93,
-  i.e. -18.3%/yr in earnings growth.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 22x including dividends needs FY2011E EPS of $0.93 (-18.3%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $17.18  –  $25.46  (at 61th pct of range)
+  52-week range:        $17.18  –  $25.46  (at 61% of range)
   Annual dividend:      $0.80/share  (yield 3.6%)
   Realized vol:         34% annualized (1-yr daily log returns)
   Beta vs broad market: 0.77
   1-sigma range (1yr):  $14.76  –  $29.64  ($22.20 ± 34%)
   2-sigma range (1yr):  $7.33  –  $37.07
   ────────────────────────────────────────────────────────────
-  Bear $15.91 requires:  ~0.8σ price move  (within normal vol range)
+  Bear $15.91 is -0.8σ from the current price (1-yr volatility scale)
   The stock is 25% above its 52-week closing low in March.
   Over the last two reports, revenue went from -13.3% (Q2 FY2009) to -10.5% YoY (Q3 FY2009), -4.0% on the quarter before.
 
@@ -119,7 +123,7 @@
   Downside (→ Bear $15.91): 28.3%   Upside (→ Bull $47.97): 116.1%   Ratio B 0.24x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $22.20 the market needs $29.36 in two years —
-  between the BASE and BULL cases. That is a market composite of 1.91 against a model
+  between the BASE and BULL cases. The closest market composite is 1.91 against a model
   read of 2.25: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -128,8 +132,8 @@
   Main case                                       0.24x      +6%    +0.34  MODESTLY UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.11x      +6%    +0.67  UNDERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     0.38x      +6%    -0.08  FAIRLY VALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.21x      +6%    +0.42  MODESTLY UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.28x      +6%    +0.25  MODESTLY UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.21x      +6%    +0.42  MODESTLY UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.28x      +6%    +0.25  MODESTLY UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.24x      +6%    +0.64  UNDERVALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.24x     -12%    +0.54  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.24x      +6%    +0.55  UNDERVALUED / BUY
@@ -140,7 +144,7 @@
   (2) Risk and Insurance Services — compare with $1.226B in Q3 FY2009 (-3.8% YoY)
   (3) Consulting demand against -13.9% revenue growth.
   (4) Cost discipline against a -5.8pp expense growth gap.
-  (5) Capital at 16x — Quarterly dividend of $0.200 per share, annualized at $0.80.
+  (5) Capital at 16x — Quarterly dividend of $0.200 per share declared 2008-01-17, annualized at $0.80.
   ◉ BUY  |  EPP floor $21.00  |  ADD below ~$23.75  |  TRIM above $47.97
 ════════════════════════════════════════════════════════════════════════
 

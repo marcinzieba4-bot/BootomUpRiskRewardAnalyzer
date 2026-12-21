@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2007 net revenue included $16.15B in Institutional Securities, $6.62B in Global Wealth Management Group and $5.49B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2007",
+   "R2007Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 14.97x; +62% to EPP floor; model-vs-market gap -1.58; conservative 2yr -11%.",
+  "quality_note": "FY2007 net revenue included $16.15B in Institutional Securities, $6.62B in Global Wealth Management Group and $5.49B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 14.97x; +62% to EPP floor; model-vs-market gap -1.58; conservative 2yr -11%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -100,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 9.74,
    "epp_gap_pct": 62.3,
    "adj_gap": -1.55,
@@ -110,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 31.25,
    "epp_gap_pct": 62.3,
    "adj_gap": -1.61,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2008-02-15) ✕ AVOID — Ratio B 14.97x (90.5% downside to Bear $4.00 / +6.0% upside to Bull $44.88) | Adj composite 1.50 vs market 3.08: gap -1.58 [OVERVALUED] | +62% above the EPP floor $26.07 (11x FY08E $2.37) | Conservative 2-yr case: -10.7% total (-5.4%/yr) | At 17.9x FY08E the 15% hurdle price $55.97 sits above the BULL case; revenue -105.7% YoY in Q4 FY2007, forward revenues -105.7% (Q4 FY2007 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2008-02-15) ✕ AVOID — Ratio B 14.97x (90.5% downside to Bear $4.00 / +6.0% upside to Bull $44.88) | Adj composite 1.50 vs market 3.08: gap -1.58 [OVERVALUED] | +62% vs the EPP floor $26.07 (11x FY08E $2.37) | Conservative 2-yr case: -10.7% total (-5.5%/yr CAGR) | At 17.9x FY08E the 15% hurdle price $55.97 sits above the BULL case; revenue -105.7% YoY in Q4 FY2007, forward revenues -105.7% (Q4 FY2007 net revenue); no disruption theme on watch. Scenario prices are inverted. BASE at $0.00 is below BEAR at $4.00.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "R2007Q4",
@@ -236,7 +230,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2007Q3",
@@ -244,7 +238,7 @@
    "accepted_et": "2007-09-19T07:31:05-04:00",
    "title": "Q3 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307009278/0001157523-07-009278.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "Y0",
@@ -255,5 +249,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

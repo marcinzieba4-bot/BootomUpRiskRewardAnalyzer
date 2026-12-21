@@ -1,5 +1,36 @@
 [
   {
+    "id": "Q3K2008",
+    "source": {
+      "published": "2008-10-09",
+      "accepted_et": "2008-10-09T15:46:07-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508208512/d10q.htm",
+      "title": "Morgan Stanley Q3 FY2008 Form 10-Q",
+      "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+    },
+    "fy": 2008,
+    "q": 3,
+    "actual": {
+      "total_assets_m": 987403
+    }
+  },
+  {
+    "id": "Q1K2009",
+    "source": {
+      "published": "2009-05-07",
+      "accepted_et": "2009-05-07T11:39:57-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509102880/d10q.htm",
+      "title": "Morgan Stanley Q1 FY2009 Form 10-Q",
+      "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+    },
+    "fy": 2009,
+    "q": 1,
+    "actual": {
+      "total_assets_m": 626023,
+      "shareholders_equity_m": 48522
+    }
+  },
+  {
     "id": "Q2K2010",
     "source": {
       "published": "2010-08-09",

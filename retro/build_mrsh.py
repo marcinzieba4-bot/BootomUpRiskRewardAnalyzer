@@ -48,6 +48,18 @@ def compare(current, prior):
                 margin=(operating_margin(current) - operating_margin(prior)) * 100)
 
 
+def revised(release, as_of):
+    """Keep the original earnings date. Apply later comparisons only when public."""
+    data = {k: v for k, v in release.items() if k != "restated"}
+    for update in release.get("restated", []):
+        if update["published"] <= as_of:
+            data["current"] = {**data["current"], **update["current"]}
+            data["prior"] = {**data["prior"], **update["prior"]}
+            data.update(eps_q=update["eps_q"], revised=update["published"], revision_source=update["source"],
+                        revision_note=update["note"])
+    return data
+
+
 def rule_t(calibration):
     """The nine measurable year-over-year changes in the pre-start decade."""
     yearly = []
@@ -115,7 +127,7 @@ def build(as_of, facts, raw, spx, engine, out):
         raise ValueError("Rule T baseline unavailable")
     annual = max((v for v in facts["history_vintages"] if v["published"] <= as_of), key=lambda v: v["published"])
     prints = [p for p in facts["prints"] if p["published"] <= as_of]
-    previous, latest = prints[-2:]
+    previous, latest = [revised(p, as_of) for p in prints[-2:]]
     assert 4 * (latest["fy"] - previous["fy"]) + latest["q"] - previous["q"] == 1
     current, prior = latest["current"], latest["prior"]
     signals = compare(current, prior)
@@ -138,27 +150,45 @@ def build(as_of, facts, raw, spx, engine, out):
 
     ids = [row[k] for records in [calibration["years"], calibration["continuing"], years]
            for row in records.values() for k in ("source", "segment_source") if k in row]
-    ids += [annual["source"], *annual["eps_sources"].values(), previous["source"], latest["source"], dividend["source"]]
+    profile = max((x for x in facts["profiles"] if x["published"] <= as_of), key=lambda x: x["published"])
+    evidence = [profile["source"], latest["source"]]
+    if "revision_source" in latest and latest["revision_source"] not in evidence:
+        evidence.append(latest["revision_source"])
+    ids += [annual["source"], *annual["eps_sources"].values(), previous["source"], *evidence, dividend["source"]]
+    if "revision_source" in previous:
+        ids.append(previous["revision_source"])
     if listings:
         ids.append(listings[-1]["source"])
     watch, factors = [], []
-    theme_name, trigger = "Disruption theme", "No documented substitution threat"
-    theme_summary = "no disruption theme has direct market evidence"
+    theme_name, trigger = "Disruption theme", "Clients bypass the broker"
+    theme_summary = "the filings alone do not establish that investors price substitution"
     if annual["watch"]:
         ids.append(annual["watch"])
+        assert annual["watch"] == profile["source"]
         watch = [dict(theme="GENAI", status="Company-acknowledged risk",
-                      reason="The annual filing identifies generative AI as a competitive threat. "
-                             "Evidence that investors price substitution is missing.")]
+                      reason=f"FY{profile['fy']} Form 10-K identifies generative AI as a competitive threat. "
+                             "The filing alone does not establish a market discount for substitution.")]
         factors = [("Generative AI tools may increase productivity", .2, .10),
                    ("Generative AI could bring new competitors", -.2, .10)]
         theme_name, trigger = "Generative AI", "Clients replace advisory work with tools"
         theme_summary = "generative AI is on watch following the company's own disclosure"
+    why = (f"Insurance placements and consulting fees diversify the business. In {latest['quarter']}, "
+           f"Risk and Insurance Services generated ${current['risk']/1000:.3f}B "
+           f"and Consulting ${current['consulting']/1000:.3f}B. "
+           "Repeat demand for risk advice supports durability, but fees and commissions can fall. "
+           f"FY{profile['fy']} Form 10-K, {profile['published']}. {profile['assessment']}")
+    revenue_text = "Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations."
+    if "revised" in latest:
+        revenue_text = (f"FY{latest['fy']} Form 10-K ({latest['revised']}) updates the quarterly comparison. "
+                        "Segments and shares come from the release. EPS is diluted, from continuing operations.")
     sources = [dict(id=key, **facts["sources"][key]) for key in sorted(set(ids))]
     if any(s["published"] > as_of for s in sources):
         raise ValueError(f"{as_of}: a selected source is not yet public")
     sources.append(dict(id="Market", title=f"Yahoo Finance daily prices, {listed} and S&P 500", published=as_of,
                         url=f"https://finance.yahoo.com/quote/{SYMBOL}/history/",
-                        supports="Close, P/E history, range, volatility and beta through the as-of date"))
+                        benchmark_url="https://finance.yahoo.com/quote/%5EGSPC/history/",
+                        supports="Daily high, low and close through the as-of date for valuation, range and "
+                                 "volatility. Daily S&P 500 closes on matching dates for beta."))
     latest_metrics = dict(
         quarter=latest["quarter"], release=latest["published"], revenue_m=current["revenue"],
         sales_b=current["revenue"]/1000,
@@ -168,14 +198,15 @@ def build(as_of, facts, raw, spx, engine, out):
         margin=round(operating_margin(current), 2), margin_bp=round(signals["margin"], 1),
         expense_pct=round(pct(expense(current), expense(prior)), 1), expense_gap_pp=round(signals["expense_gap"], 1),
         eps_q=latest["eps_q"], eps_q_prior=prior["eps"])
+    if "revised" in latest:
+        latest_metrics.update(revised=latest["revised"], revision_source=latest["revision_source"],
+                              revision_note=latest["revision_note"])
     basis = "issuer-adjusted" if str(year) in annual["eps_sources"] else "GAAP"
     constants = {
         "TICKER": SYMBOL, "LISTED_SYMBOL": listed, "EXCHANGE": exchange, "COMPANY": "Marsh & McLennan Companies, Inc.",
         "AS_OF": as_of, "PRICE_DATE": as_of, "METHODOLOGY": "House v2, retro method r2. Reported segment revenue and operating margin.",
         "SOURCES": sources,
-        "PIT_PROFILE": dict(kind="DURABLE", risk=2, theme_watch=watch, evidence=["K06", latest["source"]],
-                            why="Insurance broking and consulting diversify fee and commission revenue. "
-                                "Premium rates and client budgets can still pressure growth."),
+        "PIT_PROFILE": dict(kind="DURABLE", risk=2, theme_watch=watch, evidence=evidence, why=why),
         "REQUIRED_RETURN": .15, "HORIZON_YEARS": 2, "RULE_T": rule_t(calibration),
         **market(as_of, raw, spx, eps, eps[year], fy),
         "EPS_NORM": eps, "REVENUE_HIST": revenue, "SHARES_HIST": shares,
@@ -192,9 +223,9 @@ def build(as_of, facts, raw, spx, engine, out):
         "SHARES_DIL_B": current["shares"]/1000, "GROUPS": groups, "GROUPS_BASIS": f"FY{year} segment revenue",
         "NEXT_PRINT": "Next earnings release",
         "SHARE_GAIN_TEXT": "Brokerage and consulting draw on different sources of client demand.",
-        "BALANCE_TEXT": f"Operating margin of {operating_margin(current):.1f}% before financing costs.",
-        "REVENUE_TEXT": "Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.",
-        "CAPITAL_RETURN": f"Quarterly dividend of ${dividend['quarterly']:.3f} per share, annualized at ${annual_div:.2f}.",
+        "BALANCE_TEXT": "Fixed operating franchise score. Quarterly margin changes enter the dashboard.",
+        "REVENUE_TEXT": revenue_text,
+        "CAPITAL_RETURN": f"Quarterly dividend of ${dividend['quarterly']:.3f} per share declared {dividend['declared']}, annualized at ${annual_div:.2f}.",
         "THEME_FACTORS": factors, "THEME_SIGNAL_NAME": theme_name, "THEME_SIGNAL_TRIGGER": trigger,
         "THEME_SUMMARY": theme_summary, "KEY_TRIGGER_TAIL": "A simultaneous slowdown puts pressure on margins.",
         "CATALYST_3": f"(3) Consulting demand against {signals['consulting']:+.1f}% revenue growth.",
