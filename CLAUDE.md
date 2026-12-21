@@ -4306,6 +4306,16 @@ touching either directory.
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
+  BSX (Boston Scientific Corporation, NYSE: BSX, CIK 885725), the hundred-and-sixth ticker, sits in `staging/retrospective/BSX` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN machinery (`build_bsx.py`,
+  `bsx_engine.py.tmpl`, `retro/generators/bsx/`); EPS 2002-2005 at the company's EPS excluding net special charges ($0.50, $0.62, $1.63,
+  $1.82; purchased R&D read as an acquisition's one-off, the SYK reading, though booked every year: the batch's deciding call, GAAP moves 9
+  classes); 2001 a loss taking the years before it (history and window from 2002); 2006-2008 GAAP losses (the adjusted EPS removes recurring
+  amortization), each excluded as the latest year and then a gap, so FY05's $1.82 stands to the first filed fiscal-year guide (FY2009 GAAP
+  midpoints from 2009-04-21; the 2007-2008 full-year guides were call-only); BASE the next quarter's net sales guide against the year-ago
+  quarter, less the Guidant share dilution; the 8-Ks of 2009-02-26 and 2009-11-06 restate prints; DURABLE, no live theme; CHEAP 96, RICH 8,
+  FAIR 1 of 105 dates; any BSX profile in `data/business_profiles.json`, `reports/*` and `scripts/quality_classify.py` is a 2026 analysis,
+  never an input; ABBV, DHR, ABT, MRK and JNJ are separate (retro/README.md, "BSX").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
