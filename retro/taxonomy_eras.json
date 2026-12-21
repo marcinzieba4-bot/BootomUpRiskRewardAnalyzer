@@ -5136,6 +5136,60 @@
     "first_seen": "2019-08-12",
     "approx": true,
     "note": "ScottishPower's offshore wind farm: the earliest title naming it in the CNMV's register of Iberdrola's relevant-fact notices (read 2026-12-17, 1660 notices to 2020-02-07; IBE 2008-2009); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "AbbVie",
+    "first_seen": "2012-04-18",
+    "approx": true,
+    "note": "the research-based pharmaceutical company Abbott separated on 2013-01-01: the earliest filing date among EDGAR full-text search results under CIK 1800 (85 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "MitraClip",
+    "first_seen": "2010-01-27",
+    "approx": true,
+    "note": "Abbott's mitral valve repair device (from the Evalve acquisition, completed in 2009-11): the earliest filing date among EDGAR full-text search results under CIK 1800 (92 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "FreeStyle Libre",
+    "first_seen": "2014-07-16",
+    "approx": true,
+    "note": "Abbott's continuous glucose monitoring system: the earliest filing date among EDGAR full-text search results under CIK 1800 (82 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Alinity",
+    "first_seen": "2016-10-19",
+    "approx": true,
+    "note": "Abbott's diagnostics instrument family: the earliest filing date among EDGAR full-text search results under CIK 1800 (63 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "CardioMEMS",
+    "first_seen": "2016-04-28",
+    "approx": true,
+    "note": "the heart failure monitor of St. Jude Medical, acquired by Abbott in 2017: the earliest filing date among EDGAR full-text search results under CIK 1800 (34 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "BinaxNOW",
+    "first_seen": "2020-10-21",
+    "approx": true,
+    "note": "Abbott's rapid antigen test: the earliest filing date among EDGAR full-text search results under CIK 1800 (19 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Navitor",
+    "first_seen": "2021-08-04",
+    "approx": true,
+    "note": "Abbott's transcatheter aortic valve: the earliest filing date among EDGAR full-text search results under CIK 1800 (30 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Similac 360",
+    "first_seen": "2022-02-18",
+    "approx": true,
+    "note": "Abbott's infant formula line: the earliest filing date among EDGAR full-text search results under CIK 1800 (7 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Ensure Max Protein",
+    "first_seen": "2019-02-22",
+    "approx": true,
+    "note": "an Abbott adult nutrition product: the earliest filing date among EDGAR full-text search results under CIK 1800 (8 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
    }
   ]
  }
