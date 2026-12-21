@@ -1,0 +1,329 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EA",
+ "company": "Electronic Arts Inc.",
+ "as_of": "2024-03-08",
+ "price_date": "2024-03-08",
+ "price": 135.15,
+ "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K2023",
+   "Q3-2024"
+  ],
+  "why": "FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.27x; +38% to EPP floor; model-vs-market gap +0.06; conservative 2yr +5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.27,
+  "ratio_b_fmt": "1.27x",
+  "epp": 97.79,
+  "epp_gap_pct": 38.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.02,
+  "adj_composite": 2.52,
+  "market_composite": 2.46,
+  "adj_gap": 0.06,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 4.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.95,
+    "pe": 17.9,
+    "price": 34.9,
+    "desc": "EPS -33.7%/yr (worst year FY15-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.02,
+    "pe": 29.5,
+    "price": 148.09,
+    "desc": "EPS +6.3%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 5.02,
+    "pe": 42.6,
+    "price": 213.85,
+    "desc": "EPS +6.3%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.76,
+    "pe": 48.3,
+    "price": 278.21,
+    "desc": "EPS +13.9%/yr (best 2-yr run FY15-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 38.2,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.86,
+   "epp_gap_pct": 38.2,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 4.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 8.36,
+   "epp_gap_pct": 38.2,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 38.2,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 38.2,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 38.2,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 21.6,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 38.2,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "EA (retrospective, 2024-03-08) ◐ WATCHLIST — Ratio B 1.27x (74.2% downside to Bear $34.90 / +58.2% upside to Bull $213.85) | Adj composite 2.52 vs market 2.46: gap +0.06 [FAIRLY VALUED] | +38% vs the EPP floor $97.79 (22x FY24E $4.45) | Conservative 2-yr case: +4.9% total (+2.4%/yr CAGR) | At 30.4x FY24E the 15% hurdle price $178.74 sits between the BASE and BULL cases. Q4 FY2024 quarter revenue guide at -5.3% YoY feeds BASE. The game release cycle is the operating risk.",
+ "sources": [
+  {
+   "id": "K2001",
+   "title": "Electronic Arts FY2001 Form 10-K",
+   "published": "2001-06-29",
+   "filed": "accepted 2001-06-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000095000501500255/p13919-10k.txt",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2002",
+   "title": "Electronic Arts FY2002 Form 10-K",
+   "published": "2002-07-01",
+   "filed": "accepted 2002-06-28 16:36 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000101287002002877/d10k.txt",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2003",
+   "title": "Electronic Arts FY2003 Form 10-K",
+   "published": "2003-06-11",
+   "filed": "accepted 2003-06-10 17:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000089161803002939/f90122e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2004",
+   "title": "Electronic Arts FY2004 Form 10-K",
+   "published": "2004-06-07",
+   "filed": "accepted 2004-06-04 17:21 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000089161804001046/f98039e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration. Two-for-one stock split and restated per-share data."
+  },
+  {
+   "id": "K2005",
+   "title": "Electronic Arts FY2005 Form 10-K",
+   "published": "2005-06-07",
+   "filed": "accepted 2005-06-07 15:51 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000089161805000406/f07713e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration. FY2001 loss before the start of the P/E window."
+  },
+  {
+   "id": "K2006",
+   "title": "Electronic Arts FY2006 Form 10-K",
+   "published": "2006-06-12",
+   "filed": "accepted 2006-06-09 21:44 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000095013406011401/f21019e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2007",
+   "title": "Electronic Arts FY2007 Form 10-K",
+   "published": "2007-05-30",
+   "filed": "accepted 2007-05-29 21:26 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000095013407012528/f29286e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, development and marketing costs for the pre-series calibration, fiscal calendar and competitive risks. Sports franchise. Initial listing symbol and dividend history."
+  },
+  {
+   "id": "K2018",
+   "title": "Electronic Arts FY2018 Form 10-K",
+   "published": "2018-05-24",
+   "filed": "accepted 2018-05-23 16:34 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251518000024/ea3312018-q410kdoc.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise."
+  },
+  {
+   "id": "K2019",
+   "title": "Electronic Arts FY2019 Form 10-K",
+   "published": "2019-05-24",
+   "filed": "accepted 2019-05-23 20:16 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251519000019/ea3312019-q410kdoc.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise."
+  },
+  {
+   "id": "K2020",
+   "title": "Electronic Arts FY2020 Form 10-K",
+   "published": "2020-05-21",
+   "filed": "accepted 2020-05-20 16:37 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251520000019/ea-20200331.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise. Diluted EPS excluding the one-time tax benefit."
+  },
+  {
+   "id": "K2021",
+   "title": "Electronic Arts FY2021 Form 10-K",
+   "published": "2021-05-27",
+   "filed": "accepted 2021-05-26 16:16 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251521000064/ea-20210331.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise."
+  },
+  {
+   "id": "K2022",
+   "title": "Electronic Arts FY2022 Form 10-K",
+   "published": "2022-05-26",
+   "filed": "accepted 2022-05-25 16:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251522000011/ea-20220331.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise."
+  },
+  {
+   "id": "K2023",
+   "title": "Electronic Arts FY2023 Form 10-K",
+   "published": "2023-05-25",
+   "filed": "accepted 2023-05-24 16:19 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251523000028/ea-20230331.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise."
+  },
+  {
+   "id": "Q2-2024",
+   "title": "Electronic Arts Q2 FY2024 results (8-K)",
+   "published": "2023-11-02",
+   "filed": "accepted 2023-11-01 16:08 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251523000045/earningspressrelease2023_1.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately. Quarterly cash dividend."
+  },
+  {
+   "id": "Q3-2024",
+   "title": "Electronic Arts Q3 FY2024 results (8-K)",
+   "published": "2024-01-31",
+   "filed": "accepted 2024-01-30 16:10 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251524000004/earningspressrelease2024_1.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately. Quarterly cash dividend."
+  },
+  {
+   "id": "Q4-2014",
+   "title": "Electronic Arts Q4 FY2014 results (8-K)",
+   "published": "2014-05-07",
+   "filed": "accepted 2014-05-06 16:01 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251514000017/earningsrelease050614.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Full-year actuals. College football settlement expense. Geographic or product mix. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately."
+  },
+  {
+   "id": "Q4-2023",
+   "title": "Electronic Arts Q4 FY2023 results (8-K)",
+   "published": "2023-05-10",
+   "filed": "accepted 2023-05-09 16:08 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251523000021/earningspressrelease2023_0.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Full-year actuals. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately. Quarterly cash dividend."
+  },
+  {
+   "id": "Symbol",
+   "title": "NASDAQ ticker change (8-K)",
+   "published": "2011-12-16",
+   "filed": "accepted 2011-12-15 16:24 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000119312511342360/d271274dex991.htm",
+   "supports": "New trading symbol and effective date."
+  },
+  {
+   "id": "Market",
+   "title": "NASDAQ EA, archived Yahoo Finance prices",
+   "published": "2021-08-03",
+   "url": "https://www.kaggle.com/datasets/paultimothymooney/stock-market-data",
+   "supports": "Daily high, low and close in dollars on the common share basis, before cash dividends."
+  },
+  {
+   "id": "Benchmark",
+   "title": "S&P 500, Yahoo Finance",
+   "published": "2024-03-08",
+   "url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Matching daily closes for beta."
+  },
+  {
+   "id": "Recent",
+   "title": "NASDAQ EA, Stock Analysis daily history",
+   "published": "2024-03-08",
+   "url": "https://stockanalysis.com/stocks/ea/history/",
+   "supports": "Daily high, low and close from 2021-08-04 through the as-of date, before dividends."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}
