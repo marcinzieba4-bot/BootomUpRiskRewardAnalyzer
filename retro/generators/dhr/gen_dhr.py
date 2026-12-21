@@ -274,10 +274,9 @@ def main():
     norm = ("diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and "
             "the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each "
             "year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis "
-            "prints the year excluding only the items it lists as one-offs (the ACN rule: tax reserve reductions and discrete tax "
-            "benefits, the indemnity and securities gains, the Tektronix purchase-accounting charges, the 2008 restructuring), GAAP "
-            "otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL "
-            "FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one")
+            "prints the year excluding only the items it lists as one-offs (the ACN rule), GAAP otherwise (2005's adjusted $2.66 also "
+            "deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror "
+            "(one_off_tests), so the history runs the ten fiscal years to the latest one")
 
     def vintage(pub_, sids, company_src, years_eps, years_rev, years_sh, eps_pub, eps_src, sh_pub, label, rev_last, oi_last, pti, tax,
                 ocf, capex, groups, basis, div, core, core_note, why_, recast, sales_growth, extra=None):
@@ -340,8 +339,8 @@ def main():
                  pct(9466056, 7871498),
                  {"recast_note": ("the 8-K recasts Item 8 only (2004-2006 from continuing operations, the power quality business "
                                   "discontinued); 1997-2003 are carried from the FY2006 vintage with the business in, a seam as published; "
-                                  "2006 is GAAP $3.44 from continuing operations, as no filing on this basis prints FY2006's adjusted EPS "
-                                  "until the Q4 2007 release (DH14, $3.20, which restates it from 2008-01-24)")})
+                                  "2006 is GAAP $3.44 from continuing operations, as no filing on this basis public by this vintage's date "
+                                  "prints FY2006's adjusted EPS")})
     # V3: the FY2007 10-K (2003-2007 continuing)
     e, ep, es, s, sp, r = old(["1998", "1999", "2000", "2001", "2002"], None)
     v3 = vintage("2008-02-21", ["DH15", "DH14", "DH13", "DH8", "DH7", "DH6", "DH5", "DH4", "DH3", "DH1"], "DH15",
@@ -612,7 +611,10 @@ def main():
         json.dump(facts, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
     with open(os.path.join(d, "checklist_dhr.json"), "w", encoding="utf-8") as fh:
-        json.dump([{**c, "file": os.path.join(d, c["file"])} for c in CHECK], fh, ensure_ascii=False, indent=1)
+        cl = {}
+        for c in CHECK:
+            cl.setdefault(os.path.join(d, c["file"]), []).append(c["text"])
+        json.dump(cl, fh, ensure_ascii=False, indent=1)
     print(f"{OUT}: {len(vintages)} vintages, {len(prints)} prints; {len(CHECK)} quotations asserted")
     for k, t in rt.items():
         print(k, t["values"], t["thresholds"])

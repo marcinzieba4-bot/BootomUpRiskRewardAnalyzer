@@ -265,7 +265,7 @@
     "2005": "DH8",
     "2006": "DH9"
    },
-   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule: tax reserve reductions and discrete tax benefits, the indemnity and securities gains, the Tektronix purchase-accounting charges, the 2008 restructuring), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
+   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
    "revenue_usd_b": {
     "1997": 2.6191,
     "1998": 3.047061,
@@ -414,7 +414,7 @@
     "2005": "DH13",
     "2006": "DH13"
    },
-   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule: tax reserve reductions and discrete tax benefits, the indemnity and securities gains, the Tektronix purchase-accounting charges, the 2008 restructuring), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
+   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
    "revenue_usd_b": {
     "1997": 2.6191,
     "1998": 3.047061,
@@ -495,7 +495,7 @@
    "cash_return_text": "On April 21, 2005, the Company's Board of Directors authorized the repurchase of up to 10 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.",
    "pe_window_start": null,
    "recast": true,
-   "recast_note": "the 8-K recasts Item 8 only (2004-2006 from continuing operations, the power quality business discontinued); 1997-2003 are carried from the FY2006 vintage with the business in, a seam as published; 2006 is GAAP $3.44 from continuing operations, as no filing on this basis prints FY2006's adjusted EPS until the Q4 2007 release (DH14, $3.20, which restates it from 2008-01-24)"
+   "recast_note": "the 8-K recasts Item 8 only (2004-2006 from continuing operations, the power quality business discontinued); 1997-2003 are carried from the FY2006 vintage with the business in, a seam as published; 2006 is GAAP $3.44 from continuing operations, as no filing on this basis public by this vintage's date prints FY2006's adjusted EPS"
   },
   {
    "published": "2008-02-21",
@@ -562,7 +562,7 @@
     "2006": "DH14",
     "2007": "DH14"
    },
-   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule: tax reserve reductions and discrete tax benefits, the indemnity and securities gains, the Tektronix purchase-accounting charges, the 2008 restructuring), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
+   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
    "revenue_usd_b": {
     "1998": 3.047061,
     "1999": 3.197238,
@@ -714,7 +714,7 @@
     "2007": "DH19",
     "2008": "DH19"
    },
-   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule: tax reserve reductions and discrete tax benefits, the indemnity and securities gains, the Tektronix purchase-accounting charges, the 2008 restructuring), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
+   "normalization": "diluted EPS (from continuing operations once a business is discontinued; 2002 before the effect of the accounting change and the reduction of income tax reserves related to a previously discontinued operation, the company's own Item 6 line), each year from the latest filing that reports it; at the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the items it lists as one-offs (the ACN rule), GAAP otherwise (2005's adjusted $2.66 also deducts pro forma stock option expense, so 2005 stays GAAP); no year meets the AAPL FY2002 test or its mirror (one_off_tests), so the history runs the ten fiscal years to the latest one",
    "revenue_usd_b": {
     "1999": 3.197238,
     "2000": 3.777777,
