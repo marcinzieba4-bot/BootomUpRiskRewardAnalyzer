@@ -1,0 +1,168 @@
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  TTWO  ·  Take-Two Interactive Software, Inc.  ·  $17.37  ·  RETROSPECTIVE as of 2013-12-31
+  Signal: ◉ BUY   Ratio B: 0.49x   Adj gap: -0.02  [FAIRLY VALUED]
+  Point-in-time: 19 sources, latest published 2013-12-31; latest print Q2 FY2014 (2013-10-30)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Market                         FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  United States                 $  1.17  $  1.17  $  1.19    +0.00    +0.02
+    Q2 FY2014 revenue -49.4% YoY
+  International                 $  1.08  $  1.08  $  1.10    +0.00    +0.02
+    Q2 FY2014 revenue -40.5% YoY
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  TOTAL                         $  2.25  $  2.25  $  2.29    +0.00    +0.04
+  FY2014E uses the FY2014 Non-GAAP revenue midpoint split pro rata to Q2 FY2014 geographic mix.
+  Q2 FY2014 (2013-10-30) net revenue $0.149B, -45.5% YoY, +4.3% QoQ
+  Gross margin 37.9% (-409bp YoY), operating margin -79.2% (-7777bp YoY)
+  Marketing $101.3M, R&D $26.5M, net income $-124.1M
+  Release excerpt on business drivers “largest contributor to Non-GAAP net revenue in fiscal second
+  quarter 2014 was Grand Theft Auto V…” Non-GAAP revenue $1,268.6M vs $288.0M (+340.4% YoY). The
+  signals use GAAP revenue. Year-end is now March 31. P/E treats November through March of the
+  transition separately from prior October years. P/E history omits FY2006, FY2007, FY2009, FY2010,
+  FY2012, FY2013. FY2013 net margin carries the loss into the bridge check. Positive EPS alone
+  enters P/E. The revenue outlook adjusts for deferrals. The bridge compares it to GAAP geography
+  and net margin only as a check. 2013-09-20 (T13071387X1) “Grand Theft Auto V® Worldwide Sales
+  Surpass $1 Billion In First Three Days”. Retail sell-through is distinct from recognized publisher
+  revenue.
+  2013-10-30 (T13078751X1) outlook in USD millions. Q3 FY2014 Non-GAAP revenue 650 to 700. Prior-
+  year base 405.007 (T13007546X1). FY2014 Non-GAAP revenue 2200 to 2300. Full-year adjusted EPS $3.5
+  to $3.75 excludes recurring costs and is shown separately. No explicit operating margin target.
+  The margin step is zero.
+  Signals use T13078751X1, T13010066. Annual figures reflect filings through 2013-05-14.
+  DURABLE (obsolescence risk 2/5). FY2013 filing T13006006 reports “Sales of Grand Theft Auto
+  products generated approximately 11.3% of the Company's net revenue for the fiscal year ended
+  March 31, 2013”. Risk factors state “We are dependent on the future success of our Grand Theft
+  Auto products and we must continue to publish "hit" titles or sequels to such "hit" titles in
+  order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays
+  and dependence on individual hits raise earnings risk. The game publishing franchise falls outside
+  IT services (OFFSHORE), enterprise infrastructure (CLOUD).
+
+  FY2014E EPS cross-check only:  $2.250B × -2.428% net margin ÷ 0.088822B  ≈  $(0.62)  (quarterly average diluted shares)
+  FY2016E BEAR check: $2.250B × -2.428% ÷ 0.093190B  ≈  $(0.59)  (scenario $0.14)
+  FY2016E BULL check: $2.287B × -2.028% ÷ 0.093190B  ≈  $(0.50)  (scenario $1.67)
+  Net margin uses FY2013. Share count change adds +2.4% per year to the bridge denominator.
+  Every 1pp of net margin ≈ $0.253 EPS ≈ $5.93/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    -45.5%  ⚠ BEAR  █░░░
+  Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  -409.3bp  ◦ BASE  ██░░
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   +99.4pp  ⚠ BEAR  █░░░
+  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   +82.8pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  -7777.5bp  ⚠ BEAR  █░░░
+  Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   1.55 / 4.00  (closest grid fit to $22.97 at the 15%/yr hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.10  →  Adj composite 1.53  →  Gap -0.02  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise value from sequels and catalog sales  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 28.0x FY2011 EPS vs a 23.4x 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 ex-FY13 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    +  Growth vs own history: Q3 FY2014 Non-GAAP revenue +60.5-72.8% vs a -8.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and equivalents of $402.5M at FY2013 reporting date  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    -45.5%    -49.0%   -3.5%  New releases miss expectations
+  Gross margin change                 -409.3bp  -3110.0bp  -2700.7bp  Royalties or amortization rise
+  Marketing growth less revenue        +99.4pp   +63.0pp  -36.4pp  Higher spend yields fewer sales
+  R&D growth less revenue              +82.8pp  +292.0pp  +209.2pp  Development costs outpace sales
+  Operating margin change             -7777.5bp  -4320.0bp  +3457.5bp  Fixed costs overwhelm gross profit
+  Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
+
+  Bear composite:  1.00  →  Weighted EV at this score: ~$13.47  /  Bear price $2.03
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: revenue went from -36.9% (Q1 FY2014) to -45.5% YoY (Q2 FY2014), +4.3% QoQ.
+  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.62  (FY2011 last positive diluted EPS. No positive annual GAAP guide.)
+  P/E history contains 1,160 daily observations (10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 ex-FY13).
+  Min viable P/E at panic:          19x  [median rounded down, calendar-year P/E lows: 2004 20.5x, 2005 40.9x, 2007 11.9x, 2008 9.0x, 2010 13.2x, 2011 19.6x, 2013 22.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $11.78/share
+  Current $17.37 vs Updated EPP $11.78:  +47%  ⚠ far above floor — large drawdown room
+  Bear $2.03 vs Updated EPP $11.78:  -83%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -14.0      +31.5   BASE floor (vs -45.5% now)
+  Gross margin change                        -1410.0    -1000.7   BASE floor (vs -409.3bp now)
+  Marketing growth less revenue                 33.0      -66.4   BASE floor (vs +99.4pp now)
+  R&D growth less revenue                      152.0      +69.2   BASE floor (vs +82.8pp now)
+  Operating margin change                    -2120.0    +5657.5   BASE floor (vs -7777.5bp now)
+  Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $0.62 × (1+62.221%)² ≈ $1.63
+  At 23x P/E (conservative):  $37.53/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $37.53  (▲20.16 from $17.37)
+  Conservative 2-yr case: +116.0% total (+47.0%/yr CAGR)
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Moving from 28.0x to 23x requires FY2016E EPS of $0.76 (+10.4%/yr) to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  52-week range:        $11.11  –  $19.25  (at 77% of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.21
+  1-sigma range (1yr):  $11.62  –  $23.12  ($17.37 ± 33%)
+  2-sigma range (1yr):  $5.87  –  $28.87
+  ────────────────────────────────────────────────────────────
+  Bear $2.03 is -2.7σ from the current price (1-yr volatility scale)
+  Take-Two trades 51% above its January closing low (52 weeks), while revenue went from -36.9% (Q1 FY2014) to -45.5% YoY (Q2 FY2014), +4.3% QoQ.
+  Launch timing can change the revenue outlook sharply between reports.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.14   14.5x  $   2.03    53.1%     48.9%    +4.2pp  EPS -51.6%/yr (worst year FY04-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct
+  BASE        1.67   23.4x  $  39.08    35.0%     38.1%    -3.1pp  EPS +64.2%/yr (Q3 FY2014 Non-GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 ex-FY13 median
+  BULL        1.67   29.0x  $  48.43    10.0%     10.9%    -0.9pp  EPS +64.2%/yr (FY04-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.67   55.8x  $  93.19     1.9%      2.1%    -0.2pp  EPS +64.2%/yr (no 2-yr run in FY04-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $21.37  /  Market EV: $23.09  /  Current: $17.37
+  Conservative EV (2yr, ④): $37.53 + $0.00 divs = $37.53 total value
+  Return to Bear $2.03 is -88.3%. Return to Bull $48.43 is +178.8%. Ratio B 0.49x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $17.37 the market needs $22.97 in two years —
+  at or below the BASE case. The closest market composite is 1.55 against a model
+  read of 1.53. At that level, price and numbers roughly agree.
+  At the median 23.4x multiple, the hurdle requires EPS of $0.98 (+25.8% CAGR).
+  The BASE growth rate exceeds 50% in magnitude. Repeating a release cycle can inflate the two-year move.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.49x     +47%    -0.02  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.19x     +47%    +0.18  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.71x     +47%    -0.21  MODESTLY OVERVALUED / BUY
+  Scenario EPS × 1.015²                           0.47x     +47%    -0.00  FAIRLY VALUED / BUY
+  Scenario EPS × 0.985²                           0.52x     +47%    -0.04  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.49x     +47%    +0.28  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.49x     +27%    +0.08  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.49x     +47%    +0.04  FAIRLY VALUED / BUY
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly statement — revenue against the Q3 FY2014 Non-GAAP revenue: +60.5-72.8% YoY
+  (2) Gross margin — 37.9% in Q2 FY2014 (-409bp YoY)
+  (3) Marketing growth less revenue growth — +99.4pp
+  (4) R&D growth less revenue growth — +82.8pp
+  (5) Capital at 28x — No regular cash dividend
+  ◉ BUY  |  EPP floor $11.78  |  ADD below ~$33.22  |  TRIM above $48.43
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,167 @@
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  TTWO  ·  Take-Two Interactive Software, Inc.  ·  $170.56  ·  RETROSPECTIVE as of 2021-10-15
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.53  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2021-10-15; latest print Q1 FY2022 (2021-08-03)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Market                         FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  United States                 $  1.93  $  1.93  $  2.64    +0.00    +0.71
+    Q1 FY2022 revenue +4.8% YoY
+  International                 $  1.26  $  1.26  $  1.72    +0.00    +0.46
+    Q1 FY2022 revenue -11.3% YoY
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  TOTAL                         $  3.19  $  3.19  $  4.36    +0.00    +1.17
+  FY2022E uses the FY2022 GAAP revenue midpoint split pro rata to Q1 FY2022 geographic mix.
+  Q1 FY2022 (2021-08-03) net revenue $0.813B, -2.2% YoY, -3.1% QoQ
+  Gross margin 59.5% (+1680bp YoY), operating margin +21.0% (+1108bp YoY)
+  Marketing $103.9M, R&D $92.3M, net income $152.3M
+  Release excerpt on business drivers “largest contributors to GAAP net revenue were NBA® 2K21 and
+  NBA 2K20; Grand Theft Auto® Online and Grand Theft Auto V; Red Dead Redemption 2 and Red Dead
+  Online; Borderlands® 3; the WWE® series; Dragon City®; Sid Meier’s Civilization® VI; and Two
+  Dots®…” Net Bookings $711.4M vs $996.2M (-28.6% YoY). The signals use GAAP revenue. Recurrent
+  consumer spending accounted for 70% of quarterly GAAP net revenue. Year-end is now March 31. P/E
+  treats November through March of the transition separately from prior October years. P/E history
+  omits FY2012, FY2013, FY2015, FY2016.
+  2021-08-03 (T21098880X1) outlook in USD millions. Q2 FY2022 GAAP revenue 740 to 790. Prior-year
+  base 841.142 (T20121816X1). FY2022 GAAP revenue 3140 to 3240. Full-year GAAP EPS $1.95 to $2.2.
+  Net Bookings guidance is separate. Quarter 815 to 865, year 3200 to 3300. No explicit operating
+  margin target. The margin step is zero.
+  Signals use T21098880X1, T21015202. Annual figures reflect filings through 2021-05-19.
+  DURABLE (obsolescence risk 2/5). FY2021 filing T21010627 reports “Grand Theft Auto products
+  contributed 29.2% of our net revenue for the fiscal year ended March 31, 2021”. Risk factors state
+  “We are dependent on the future success of our Grand Theft Auto products, and we must continue to
+  publish "hit" titles or sequels to such "hit" titles in order to compete successfully in our
+  industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise
+  earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise
+  infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
+  (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO).
+
+  FY2022E EPS cross-check only:  $3.190B × 17.460% net margin ÷ 0.117130B  ≈  $4.76  (quarterly average diluted shares)
+  FY2024E BEAR check: $3.190B × 17.460% ÷ 0.125671B  ≈  $4.43  (scenario $2.08)
+  FY2024E BULL check: $4.361B × 17.860% ÷ 0.125671B  ≈  $6.20  (scenario $2.37)
+  Net margin uses FY2021. Share count change adds +3.6% per year to the bridge denominator.
+  Every 1pp of net margin ≈ $0.272 EPS ≈ $10.24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%     -2.2%  ◦ BASE  ██░░
+  Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +1680.4bp  ★ XBULL  ████
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   +24.7pp  ◦ BASE  ██░░
+  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   +28.4pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  +1107.8bp  ★ XBULL  ████
+  Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   2.93 / 4.00  (closest grid fit to $225.57 at the 15%/yr hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.40  →  Gap -0.53  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise value from sequels and catalog sales  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 82.2x FY2022E EPS vs a 37.6x 8.5-yr ex-FY15 ex-FY16 median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 FY2022 GAAP revenue -12% to -6.1% vs a 25.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and equivalents of $1,422.9M at FY2021 reporting date  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     -2.2%    -49.0%  -46.8%  New releases miss expectations
+  Gross margin change                 +1680.4bp  -3110.0bp  -4790.4bp  Royalties or amortization rise
+  Marketing growth less revenue        +24.7pp   +63.0pp  +38.3pp  Higher spend yields fewer sales
+  R&D growth less revenue              +28.4pp  +292.0pp  +263.6pp  Development costs outpace sales
+  Operating margin change             +1107.8bp  -4320.0bp  -5427.8bp  Fixed costs overwhelm gross profit
+  Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
+
+  Bear composite:  1.00  →  Weighted EV at this score: ~$36.62  /  Bear price $11.65
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: revenue went from +10.4% (Q4 FY2021) to -2.2% YoY (Q1 FY2022), -3.1% QoQ.
+  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.08  (FY2022E midpoint of the company’s GAAP EPS range.)
+  P/E history contains 1,650 daily observations (8.5-yr ex-FY15 ex-FY16).
+  Min viable P/E at panic:          28x  [median rounded down, calendar-year P/E lows: 2013 4.4x, 2014 5.2x, 2016 47.1x, 2017 37.4x, 2018 32.6x, 2019 25.4x, 2020 22.9x, 2021 31.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $58.10/share
+  Current $170.56 vs Updated EPP $58.10:  +194%  ⚠ far above floor — large drawdown room
+  Bear $11.65 vs Updated EPP $58.10:  -80%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -14.0      -11.8   BASE floor (vs -2.2% now)
+  Gross margin change                        -1410.0    -3090.4   BASE floor (vs +1680.4bp now)
+  Marketing growth less revenue                 33.0       +8.3   BASE floor (vs +24.7pp now)
+  R&D growth less revenue                      152.0     +123.6   BASE floor (vs +28.4pp now)
+  Operating margin change                    -2120.0    -3227.8   BASE floor (vs +1107.8bp now)
+  Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $2.08 × (1+0.000%)² ≈ $2.08
+  At 37x P/E (conservative):  $76.78/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $76.78  (▼93.78 from $170.56)
+  Conservative 2-yr case: -55.0% total (-32.9%/yr CAGR)
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Moving from 82.2x to 37x requires FY2024E EPS of $4.61 (+49.0%/yr) to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  52-week range:        $144.58  –  $214.91  (at 37% of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         30% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.69
+  1-sigma range (1yr):  $118.54  –  $222.58  ($170.56 ± 30%)
+  2-sigma range (1yr):  $66.52  –  $274.60
+  ────────────────────────────────────────────────────────────
+  Bear $11.65 is -3.1σ from the current price (1-yr volatility scale)
+  Take-Two trades 17% above its September closing low (52 weeks), while revenue went from +10.4% (Q4 FY2021) to -2.2% YoY (Q1 FY2022), -3.1% QoQ.
+  Launch timing can change the revenue outlook sharply between reports.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.08    5.6x  $  11.65     6.0%      4.8%    +1.2pp  EPS +0.0%/yr (worst year FY14-FY21 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.58   37.6x  $  59.41    20.8%     16.7%    +4.1pp  EPS -12.6%/yr (Q2 FY2022 GAAP revenue + margin + buyback); P/E at its 8.5-yr ex-FY15 ex-FY16 median
+  BULL        2.37   62.1x  $ 147.18    61.6%     58.4%    +3.2pp  EPS +6.9%/yr (FY14-FY21 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.36   76.6x  $ 640.38    11.6%     20.1%    -8.5pp  EPS +100.7%/yr (best 2-yr run FY14-FY21 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $178.15  /  Market EV: $225.10  /  Current: $170.56
+  Conservative EV (2yr, ④): $76.78 + $0.00 divs = $76.78 total value
+  Return to Bear $11.65 is -93.2%. Return to Bull $147.18 is -13.7%. Ratio B infx  →  ✕ AVOID
+  Ratio B is infinite because even the Bull price offers no upside.
+
+  To earn the 15%/yr hurdle from $170.56 the market needs $225.57 in two years —
+  above the BULL case. The closest market composite is 2.93 against a model
+  read of 2.40. At that level, the price asks for more than the numbers support.
+  At the median 37.6x multiple, the hurdle requires EPS of $6.00 (+70.0% CAGR).
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +194%    -0.53  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     9.66x    +194%    -0.32  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +194%    -0.74  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx    +194%    -0.51  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +194%    -0.56  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +194%    -0.23  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +165%    -0.53  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +194%    -0.46  MODESTLY OVERVALUED / AVOID
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly statement — revenue against the Q2 FY2022 GAAP revenue: -12% to -6.1% YoY
+  (2) Gross margin — 59.5% in Q1 FY2022 (+1680bp YoY)
+  (3) Marketing growth less revenue growth — +24.7pp
+  (4) Recurrent consumer spending — 70% of quarterly GAAP revenue
+  (5) Capital at 82x — No regular cash dividend
+  ✕ AVOID  |  EPP floor $58.10  |  ADD below ~$50.50  |  TRIM above $147.18
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
