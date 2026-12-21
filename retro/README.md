@@ -71265,7 +71265,7 @@ done
 python3 retro/retro_tool.py --archive staging/retrospective series ABBV
 python3 retro/generators/abbv/controls_abbv.py                              # 24 controls
 python3 retro/generators/abbv/sens_abbv.py <scratch>                        # the sensitivity below
-for c in 2012-06-01 2012-12-03 2013-01-03 2013-03-01 2013-03-15 2013-04-26 2013-07-26 2013-10-25 2014-01-01; do
+for c in 2012-06-01 2012-12-03 2013-01-03 2013-02-15 2013-03-01 2013-03-18 2013-04-26 2013-07-26 2013-10-25 2014-01-01; do
   python3 retro/tools/firewall.py $c ABBV; done
 ```
 
@@ -71402,7 +71402,13 @@ Controls and checks (before any outcome):
   ("in the second half of 2013 or early 2014"), a date the filing states itself. `selftext.py` reports 0 misses with "MD&A" allowed as a
   method word (the PM precedent).
 - **Years after the as-of date:** none in the 43 models and reports other than FY labels; `retro_tool run` passes on all 43.
-- **Firewall:** run after the validation outputs were committed, before any outcome (the result is recorded below this line's commit).
+- **Firewall** (run after the validation outputs were committed, before any outcome): passes at the 10 cutoffs above, each exit 0. The
+  gate test changes no refusal or pass before any cutoff (231 to 314 weekly dates), and the planted later vintage changes every refused
+  date in its 60-day control window where the real facts refuse one (9 of 9 after 2012-06-11, 10 of 10 after 2012-12-13, 9 of 9 after
+  2013-01-13, 2 of 2 after 2013-02-25; from 2013-03-11 the real facts already pass every date, 0 of 0). The model test rebuilds the 1,
+  6, 19, 32 and 43 models dated before 2013-03-18, 2013-04-26, 2013-07-26, 2013-10-25 and 2014-01-01 with every kind of fact planted
+  after the cutoff and every price times 10 from it: 0 files changed, 0 models contain planted text. The price caches parse after the
+  runs.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 43 of 43, legacy tier AVOID on all; robustness: one class across all eight variants on every date.**
