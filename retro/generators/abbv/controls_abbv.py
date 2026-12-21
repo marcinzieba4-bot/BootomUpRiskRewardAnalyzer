@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Controls for the ABBV models (retro/README.md, "ABBV"): alter one value of each dated fact, rebuild every built date into a scratch
+folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
+
+    python3 retro/generators/abbv/controls_abbv.py [--from 2008-01-01] [--to 2013-12-31] [--facts-after DATE]
+
+One control per fact: each print's U.S. net sales growth (+1 point), international growth excluding exchange (+1 point), net sales (raw,
+its derived values re-derived), its fiscal-year GAAP EPS guide (+0.10 on both ends) or, where it gives none, its reason's words, its
+adjusted EPS (display), each declared dividend (+$0.10 a year), each no-dividend intention (its quote), each repurchase program's text,
+each theme reading (effective from the theme's live date) and each vintage's last EPS (+0.10) and last revenue (+0.5B). Nothing on
+disk changes; the fact sheet is altered in memory only.
+"""
+import argparse
+import contextlib
+import copy
+import io
+import json
+import os
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RETRO = os.path.abspath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, RETRO)
+import build_abbv as B  # noqa: E402
+from build_acn import load_series  # noqa: E402
+
+
+def models(facts, dates, raw, spx, engine):
+    out = {}
+    with tempfile.TemporaryDirectory() as d:
+        for x in dates:
+            with contextlib.redirect_stdout(io.StringIO()):
+                B.build(x, facts, raw, spx, engine, d)
+            out[x] = open(os.path.join(d, x, "model.py"), encoding="utf-8").read()
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--from", dest="start", default="2008-01-01")
+    ap.add_argument("--to", dest="end", default="2013-12-31")
+    ap.add_argument("--facts-after", default="0000-00-00")
+    a = ap.parse_args()
+    facts = json.load(open(B.FACTS, encoding="utf-8"))
+    engine = open(B.ENGINE, encoding="utf-8").read()
+    raw, spx = load_series("ABBV"), load_series("^GSPC")
+    days = sorted(spx)
+    abbv = B.trading_days("ABBV")
+    weekly = B.earnings_weeks(max(a.start, "2012-12-31"), a.end, days, facts["prints"])
+    dates = [d for d in weekly if not B.gate(d, facts, {k: c for k, c in abbv.items() if k <= d})]
+    base = models(facts, dates, raw, spx, engine)
+    ctl = []
+
+    def bump_sales(x):
+        x["raw"]["ns_m"] += 500
+        x.update(B.derived(x["raw"]))
+
+    for i, p in enumerate(facts["prints"]):
+        ctl.append((f"{p['quarter']} U.S. growth", p["published"], lambda f, i=i: f["prints"][i].update(us_pct=f["prints"][i]["us_pct"] + 1)))
+        ctl.append((f"{p['quarter']} international growth excl. FX", p["published"],
+                    lambda f, i=i: f["prints"][i].update(intl_xc_pct=f["prints"][i]["intl_xc_pct"] + 1)))
+        ctl.append((f"{p['quarter']} net sales", p["published"], lambda f, i=i: bump_sales(f["prints"][i])))
+        if p["guide"]["eps"] is None:
+            ctl.append((f"{p['quarter']} no-guide words", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(none_given="CONTROL")))
+        else:
+            ctl.append((f"{p['quarter']} EPS guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(eps=[x + 0.10 for x in f["prints"][i]["guide"]["eps"]])))
+        if p.get("eps_adjusted"):
+            ctl.append((f"{p['quarter']} adjusted EPS (display)", p["published"],
+                        lambda f, i=i: f["prints"][i].update(eps_adjusted=f["prints"][i]["eps_adjusted"] + 0.10)))
+    for k, dv in enumerate(facts["dividends"]):
+        ctl.append((f"dividend of {dv['published']}", dv["published"],
+                    lambda f, k=k: f["dividends"][k].update(annual=f["dividends"][k]["annual"] + 0.10)))
+    for k, b in enumerate(facts.get("buyback_programs", [])):
+        ctl.append((f"repurchase program of {b['published']}", b["published"],
+                    lambda f, k=k: f["buyback_programs"][k].update(text="CONTROL")))
+    for k, v in enumerate(facts["history_vintages"]):
+        if not v["eps_normalized"]:
+            continue   # the information statements: no EPS (their dates are refused by the gate)
+        y = max(v["eps_normalized"], key=int)
+        ctl.append((f"{v['source']} vintage FY{y} EPS", v["published"],
+                    lambda f, k=k, y=y: f["history_vintages"][k]["eps_normalized"].update({y: f["history_vintages"][k]["eps_normalized"][y] + 0.10})))
+        y = max(v["revenue_usd_b"], key=int)
+        ctl.append((f"{v['source']} vintage FY{y} revenue", v["published"],
+                    lambda f, k=k, y=y: f["history_vintages"][k]["revenue_usd_b"].update({y: f["history_vintages"][k]["revenue_usd_b"][y] + 0.5})))
+    live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
+    for k, r in enumerate(facts.get("theme_reads", [])):
+        ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
+                    lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
+    ctl = [c for c in ctl if c[1] > a.facts_after]
+    bad = 0
+    for name, pub, fn in ctl:
+        f = copy.deepcopy(facts)
+        fn(f)
+        m = models(f, dates, raw, spx, engine)
+        changed = [d for d in dates if m[d] != base[d]]
+        early = [d for d in changed if d < pub]
+        first = next((d for d in dates if d >= pub), None)
+        inert = first is not None and first not in changed
+        ok = not early
+        bad += not ok
+        print(f"{('inert' if inert else 'ok   ') if ok else 'FAIL '}  {name:<44} published {pub}: {len(changed)} dates change "
+              f"({changed[0] if changed else '-'} .. {changed[-1] if changed else '-'}), {len(early)} before it")
+    print(f"{len(ctl)} controls on {len(dates)} dates; {bad} failed")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

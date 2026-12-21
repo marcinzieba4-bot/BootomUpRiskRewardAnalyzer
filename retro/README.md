@@ -71433,6 +71433,219 @@ restructuring only (each inert here); the ten-year window that holds 1998-2001's
 five-year window moves 14 classes); the choice of signals (the LLY and AMGN geographic set rather than the three segments' sales);
 and the 2001 split read as one basis with Yahoo's adjusted closes before it.
 
+## ABBV (AbbVie Inc.): the hundred-and-first ticker, in staging, built from 2013-03-15 to 2013-12-31 (2008-2013 requested; every date before refused)
+
+The ABBV series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/ABBV.json`, generated from the filings by `retro/generators/abbv/gen_abbv.py`), builder (`retro/build_abbv.py`, the PM
+new-listing builder with its gate) and engine (`retro/templates/abbv_engine.py.tmpl`, the PM engine with research-based pharmaceuticals
+signals). The method is still r2. No fact, parameter, outcome or finding of another ticker enters an ABBV model: Abbott Laboratories' own
+history and prices are never substituted, and the other tickers set up beside it in this batch (DHR, ABT, MRK, JNJ, BSX) are separate,
+even where their filings name each other (ABT is built separately; nothing of its fact sheet, outcomes or findings was opened here). Any
+ABBV profile in `data/business_profiles.json`, `reports/*.json` and `reports/*.md`, `scripts/quality_classify.py` and any signal model
+in the repository root or its history are 2026 analyses and were not read. Outputs go to `staging/retrospective/ABBV/`.
+
+```bash
+python3 retro/tools/edgar.py index 1551152 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1551152 <dir> --from 2012-06-01 --to 2013-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-1 S-1/A
+python3 -I retro/generators/abbv/gen_abbv.py --filings <dir>                # retro/facts/ABBV.json and <dir>/checklist_abbv.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_abbv.json                # 95/95
+python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31                  # 271 refused (2008-01-04 .. 2013-03-08), 43 built
+python3 retro/build_abbv.py --gate-md                                       # staging/retrospective/ABBV/GATE.md: 314 dates, 271 refused
+for d in staging/retrospective/ABBV/20*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series ABBV
+python3 retro/generators/abbv/controls_abbv.py                              # 24 controls
+python3 retro/generators/abbv/sens_abbv.py <scratch>                        # the sensitivity below
+for c in 2012-06-01 2012-12-03 2013-01-03 2013-02-15 2013-03-01 2013-03-18 2013-04-26 2013-07-26 2013-10-25 2014-01-01; do
+  python3 retro/tools/firewall.py $c ABBV; done
+```
+
+**What the owner asked for and what could be built.** On 2026-12-21 the coordinating session asked, for the owner, for ABBV from the
+first week of 2008 to 2013-12-31 on the same rules. Under method r2 **the first date that can be built is 2013-03-15**; this batch builds
+the 43 weekly dates to 2013-12-31. The 271 earlier weekly dates (2008-01-04 to 2013-03-08) are refused, each with its reason in
+`GATE.md`; nothing was invented to fill them (the CTVA, KMI, PYPL, PM and DOW precedents):
+
+- **2008-01-04 to 2012-12-28 (261 dates): no ABBV share traded.** "On January 1, 2013, AbbVie became an independent company as a result
+  of the distribution by Abbott Laboratories (Abbott) of 100 percent of the outstanding common stock of AbbVie to Abbott's shareholders."
+  and "AbbVie's common stock began trading "regular-way" under the ticker symbol "ABBV" on the New York Stock Exchange on January 2,
+  2013." (the FY2012 10-K). Yahoo's ABBV series starts on 2013-01-02 itself (it holds no when-issued days). Before it AbbVie was Abbott's
+  research-based pharmaceuticals business: Abbott's prices and per-share history are never substituted. Before the Form 10's first filing
+  (2012-06-04) no AbbVie filing exists at all; the gate's reason names the Form 10's last amendment (No. 6, accepted 2012-11-30 17:23 ET,
+  public 2012-12-03), the first vintage in the sheet. These 261 dates are the gate's own weekly dates (each ISO week's last trading day)
+  up to the last week wholly before the listing; from the listing week the builder's dates.
+- **2013-01-04 to 2013-03-08 (10 dates): a close, but no full year of AbbVie's own EPS.** The Form 10/A No. 6 and the final information
+  statement (exhibit 99.1 of the 8-K of 2013-01-02, accepted 17:23 ET, public 2013-01-03) print "N/A" for the earnings per share of every
+  historical period (2009-2011 and the nine months of 2012) and, beside them, pro forma figures only ("Diluted | 2.31 | N/A | N/A | 2.03 |
+  N/A | N/A | N/A": nine months of 2012 $2.31 and 2011 $2.03, with the separation's debt and agreements assumed). Pro forma per-share figures
+  are never used (the CTVA, CHTR, FANG and DOW rule), and the PM reading does not apply: PM's Form 10 printed historical net earnings over
+  Altria's share counts beside its pro forma figure, AbbVie's prints none. AbbVie filed no earnings release for Q4 2012 (its first 2.02
+  8-K is the Q1 2013 release of 2013-04-26: an unfiled press release is never read), and the S-1 and S-1/A of December 2012 (the notes
+  issued to Abbott) carry the same summary table. **The FY2012 10-K (accepted 2013-03-15 15:05 ET, during the session) is the first
+  filing that prints AbbVie's earnings per share for whole years**: "Basic and diluted earnings per common share | 3.35 | 2.18 | 2.65 |
+  2.94 | 2.57" (2012 to 2008), each "calculated using the shares distributed on January 1, 2013" (1,577 million): a company's own
+  pre-separation years on its distributed shares, as its 10-K publishes them (the PYPL and PM reading). It is public before that Friday's
+  close, so 2013-03-15 is the first built date (the weekly rule: a filing during the session on the week's last trading day dates its own
+  week). Counting the pro forma 2011 $2.03 as a year would admit the 10 dates of 2013-01-04 to 2013-03-08 (`sens_abbv.py`): the batch's
+  deciding call, the owner's to revisit.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-21 (no contact address; the owner's email was not used); EDGAR full-text search served it too. Read by the
+session's model directly, no delegated transcription: the Form 10/A No. 6 information statement (the summary historical and pro forma
+table, the pro forma statements and their notes, the MD&A's 2009-2011 sales and other income, the combined statement of earnings in
+thousands, the sales by country), the final information statement, the FY2012 10-K (Item 1's separation and patent words, Item 1A's
+headings, Item 6, Item 7's sales, gross margin, SG&A, R&D, other income and tax paragraphs, Item 8's statements and EPS note, the cash
+flows), the 10-K/A of 2013-04-05 (its explanatory note), the three 2013 earnings releases (each key product sales table, statement of
+earnings, reconciliation of specified items and full-year outlook paragraph), the three 10-Qs (the dividend and repurchase sentences)
+and every other 8-K of 2012-2013 by its item text and exhibits. The fact sheet is generated by a script from the filings' converted rows:
+each figure is read from its labelled row, every growth rate, margin, one-off test and rule-T value is computed, not typed, every
+identity asserted (the 10-K's statements against Item 6, the Form 10's sales by country against the 10-K's U.S. sales, each release's
+total sales against its statement and its reconciliation's GAAP EPS against the statement's), and 95 strings were checked with
+`verbatim.py`, each against its own filing (95/95). Source ids: `ABBV1` (the Form 10/A No. 6), `ABBV2` (the final information
+statement), `ABBV3` (the FY2012 10-K), `ABBV4`-`ABBV6` (the Q1-Q3 2013 releases). Decided on 2026-12-21, before any ABBV model was
+built or any ABBV outcome computed:
+
+- **The listing and prices.** The P/E window runs from 2013-01-02 (the listing rule), up to ten years (51 trading days on the first date,
+  252 on 2013-12-31); while the stock has traded under a year the range, realized volatility and beta are those since the listing (the
+  AVGO rule; the label says so). Yahoo records no split or distribution for ABBV (its chart events hold dividends only), so its close is
+  the price as traded; the builder refuses a factor it has no encoding for.
+- **Release timing.** The three 2013 releases were filed before the open on a Friday (07:55-07:58 ET; "AbbVie will host an investor
+  conference call today at 8:00 a.m. Central time"), so each print is dated its release day and dates its own week (2013-04-26,
+  2013-07-26, 2013-10-25); the 10-K came during Friday's session (2013-03-15).
+- **EPS: GAAP diluted EPS, each year from the latest filing that reports it.** 2008-2012 from the FY2012 10-K on the distributed shares:
+  $2.57, $2.94, $2.65, $2.18, $3.35. No filing publishes a year excluding only one-offs: the only Q4 2012 figures excluding items were in
+  the unfiled release. Every year passes the AAPL FY2002 test and its mirror on the items the filings list (pre-tax, which overstates
+  them): 2011 the $1.5 billion Depakote litigation charge with $80 million of restructuring against $3,433 million of net earnings (and
+  $410 million of prior-year tax benefits); 2012 $482 million of separation, litigation and restructuring charges and $195 million of tax
+  benefits against $5,275 million; 2010 $56 million; 2009 the $797 million derecognition of the TAP contingent liability (a benefit)
+  against $4,636 million (the Form 10's MD&A); 2008 none listed (no MD&A covers it). So no year is excluded, the history is the five
+  years the 10-K prints, and BEAR is 2010 to 2011's -17.7%/yr, XBULL 2010 to 2012's +12.4%/yr, BULL the 2008-2012 CAGR (+6.85%/yr,
+  floored at BASE).
+- **The adjusted EPS is shown only.** Every 2013 release gives "Adjusted diluted earnings per share, excluding intangible asset
+  amortization expense and other specified items" beside GAAP ($0.68, $0.82, $0.82 against $0.60, $0.66, $0.60), and its guide likewise.
+  The reconciliation removes intangible asset amortization every quarter ($135-137 million: "Intangible asset amortization reflects costs
+  recognized as a result of licensing and acquisition activities.") and from Q2 2013 acquired in-process R&D (the Alvine, then the Ablynx
+  and Galapagos upfront payments), both recurring, beside separation and restructuring costs: a figure that also removes recurring items
+  is never used (the AVGO, PFE, V, LLY and AMGN rule; the PFE, BMY and LLY treatment of pharmaceutical adjusted EPS). So GAAP stands, and
+  each print and guide carries the adjusted figure as display text with its reason (`eps_adjusted_why`, `adj_why`).
+- **Current-FY EPS: the latest fiscal-year GAAP EPS range's midpoint.** The 10-K gives no 2013 EPS figure (only "AbbVie expects that its
+  effective income tax rate in 2013 will be approximately 22 percent, excluding any discrete items." and about $300 million of net
+  interest expense: components), so on the 6 dates of 2013-03-15 to 2013-04-19 FY12's GAAP $3.35 stands (the rollover rule; `none_given`).
+  Then the releases' GAAP ranges, each published beside the adjusted one: $2.66-2.76 (Q1, "confirming"), $2.66-2.72 (Q2), $2.54-2.56 (Q3,
+  after the Ablynx and Galapagos IPR&D): midpoints $2.71, $2.69, $2.55.
+- **The first dates' print.** AbbVie filed no earnings release before its Q1 2013 results, so on 2013-03-15 to 2013-04-19 the latest
+  reported period public is the 10-K's 2012, each signal the year against 2011 (the PM "FY2007" encoding; `period_note`), and its previous
+  period is the 10-K's 2011 (U.S. net sales +8.3%).
+- **BASE.** No filing guides revenue or a margin in numbers, so BASE is the latest period's net sales growth excluding exchange (method
+  r2's local-currency fallback, the NKE, PEP and PM rule): the 10-K's 2012 "at constant currency rates" (+8%, whole percents as the MD&A
+  prints them), then each release's "operational" growth (+5.1%, +5.1%, +3.6%). Plus the net buyback: none, as AbbVie's first share
+  count of its own is 2013's and the years to 2012 carry the 1,577 million shares distributed (not a count, the PM and PYPL reading). No
+  margin step.
+- **Signals.** Five, with the house weights, each against the year-ago period as the release shows it: U.S. net sales growth (0.20; the
+  key product sales table's "U.S." column, the 10-K's millions for 2012), international net sales growth excluding exchange (0.20; the
+  "Operational" column; the 10-K's constant-currency figure for 2012), net sales growth as reported (0.15), the GAAP gross margin change
+  (0.15) and the GAAP operating margin change (0.15), on net sales; the theme slot at 2/4. A pharmaceutical franchise whose U.S. and
+  international businesses face different payers, exclusivity dates and currencies; the separation and Depakote items stay in the GAAP
+  margins as published.
+- **Thresholds by rule T over the years the filings public on 2013-03-15 report** (the Form 10's 2009 statement and sales by country, the
+  10-K's 2008-2012 selected data and 2010-2012 statements and MD&A; the bounds rule, at least two values):
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | U.S. net sales | 2010 10.67, 2011 8.26, 2012 7.44 % | 7 / 7 / 8 / 11 % |
+  | international excl. exchange | 2011 12, 2012 8 % (no filing states 2010's) | 6 / 8 / 10 / 12 % |
+  | net sales | 2009 0.25, 2010 10.02, 2011 11.55, 2012 5.37 % | -7 / 0 / 8 / 12 % |
+  | gross margin change | 2010 108.5, 2011 85.9, 2012 206.7 bp | 60 / 90 / 110 / 210 bp |
+  | operating margin change | 2010 -453.3, 2011 -941.2, 2012 1089.6 bp | -1430 / -940 / -450 / 1090 bp |
+
+  The operating margin's swings are the Depakote charge's year and its absence, as published.
+- **Durability: DURABLE, risk 2.** No AbbVie filing of the range calls the business cyclical (asserted on the 10-K). The "why" quotes the
+  10-K's own sentences: "AbbVie is a global, research-based biopharmaceutical company.", "HUMIRA generates approximately 50 percent of
+  AbbVie's sales.", "Generic competition began in November 2012 for TriCor and is expected to begin in the second half of 2013 for Niaspan
+  and in the second half of 2013 or early 2014 for TRILIPIX." and the risk factors "The expiration or loss of patent protection and
+  licenses may adversely affect AbbVie's future revenues and operating income." and "AbbVie's biologic products may become subject to
+  competition from biosimilars." The themes live by 2013-12-31 are OFFSHORE (IT services) and CLOUD (2012-10-30); no theme in the
+  registry covers patent expiries, generic entry or biosimilars, so the watch list is empty, every live theme's scope is quoted, and CLOUD
+  is read on the 10-K's words (`theme_reads`: out of scope, the 10-K containing no word "cloud").
+- **Dividends,** each rate from the first filing that states it as declared: $0.40 a quarter from the FY2012 10-K ("The board of
+  directors declared a quarterly cash dividend of $0.40 per share for stockholders of record on April 15, 2013"; the information
+  statements' "expects that it will pay a regular cash dividend at an annual rate of $1.60 per share" is an intention, unused, and no date
+  before the 10-K is built); the rate stays $0.40 in every 2013 release and 10-Q. The $1.5 billion repurchase program announced on
+  2013-02-15 is text (`buyback_programs`, from the 10-K).
+- **Adds nothing:** the Form 10 as first filed and its amendments No. 1-5 (superseded; the same "N/A"), the S-1 and S-1/A (the notes
+  issued to Abbott; the same summary table), the change-of-auditor 8-K and 8-K/A (Item 4.01), the 10-K/A of 2013-04-05 ("amends and
+  restates only the Report of Independent Registered Public Accounting Firm in Item 8": no figure changes, so no vintage), the annual
+  meeting 8-K (the 2013 Incentive Stock Program's approval), and the 10-Qs (read for the dividend and repurchase sentences; the releases
+  are the prints). The S-4 and 424B3 of June-July 2013 were not read (by their form type, a registration of securities: no print,
+  guide or dividend).
+- **Names:** "Viekira", "Venclexta", "Stemcentrx", "Mavyret", "Orilissa", "Skyrizi" and "Rinvoq" join the anachronism list (dated by EDGAR
+  full-text search of AbbVie's filings, the first page of results, not read beyond the result); no model of any ticker contains any. Names
+  that other tickers of this batch may print legitimately before AbbVie's (Imbruvica, Pharmacyclics, Allergan, Botox) are left out.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_abbv.py`): raising each print's U.S. growth, international growth excluding exchange and net sales (its derived
+  values re-derived), each GAAP EPS guide (+0.10) or the 10-K's no-guide words, each adjusted EPS (display), the declared dividend, the
+  repurchase program's text, the CLOUD reading and the 10-K vintage's last EPS and revenue changes no model dated before its publication:
+  24 of 24, each changing the first weekly date on or after it.
+- **Leak scans:** `leak_scan.py`: 2,532 (model, later token) pairs, 0 hits (positive control: the print in force shows in 43 of 43).
+  `forward_refs.py` found 3 forward references in the first draft's own words (the FY2012 print's note named "its first filed release is
+  Q1 2013's"; the Q1 2013 print's and guide's adjusted-EPS reason named "from Q2 2013 acquired IPR&D"): all 3 reworded before any outcome
+  (the models changed in text only and were re-validated), and the 1 that remains is the 10-K's own sentence on TRILIPIX's generic entry
+  ("in the second half of 2013 or early 2014"), a date the filing states itself. `selftext.py` reports 0 misses with "MD&A" allowed as a
+  method word (the PM precedent).
+- **Years after the as-of date:** none in the 43 models and reports other than FY labels; `retro_tool run` passes on all 43.
+- **Firewall** (run after the validation outputs were committed, before any outcome): passes at the 10 cutoffs above, each exit 0. The
+  gate test changes no refusal or pass before any cutoff (231 to 314 weekly dates), and the planted later vintage changes every refused
+  date in its 60-day control window where the real facts refuse one (9 of 9 after 2012-06-11, 10 of 10 after 2012-12-13, 9 of 9 after
+  2013-01-13, 2 of 2 after 2013-02-25; from 2013-03-11 the real facts already pass every date, 0 of 0). The model test rebuilds the 1,
+  6, 19, 32 and 43 models dated before 2013-03-18, 2013-04-26, 2013-07-26, 2013-10-25 and 2014-01-01 with every kind of fact planted
+  after the cutoff and every price times 10 from it: 0 files changed, 0 models contain planted text. The price caches parse after the
+  runs.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 43 of 43, legacy tier AVOID on all; robustness: one class across all eight variants on every date.**
+- **The multiple.** The window is the stock's own first year: 51 trading days on 2013-03-15, 252 on 2013-12-31, every day priced on the
+  current year's EPS (FY12's $3.35, then the guide midpoints $2.71, $2.69, $2.55, so each lower guide lifts the whole window's P/E and its
+  median: 11.1-11.2x, 13.9-15.4x, 15.7-16.1x, 17.0-17.3x). The stock rose from $35.12 on its first day to $52.81 on 2013-12-31, so the price sat
+  at the 48th-100th percentile of its own short range on every date (at the 90th or above on 26), and the EPP floor (the one calendar
+  year's lowest P/E) 15-59% below it. RICH follows from a window that is the stock's own first year of trading and a price near its top.
+- **BASE follows the growth excluding exchange:** +8.0% (FY2012), +5.1%, +5.1%, +3.6%/yr, with no buyback term; BULL is floored at BASE
+  while the 2008-2012 CAGR (+6.85%) is below it, so on 2013-03-15 to 2013-04-19 BASE and BULL coincide.
+
+Sensitivity (each call changed alone, the 43 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_abbv.py`):
+- **the information statements' pro forma 2011 EPS ($2.03) counted as a year:** 10 more dates pass the gate (2013-01-04 to 2013-03-08),
+  the batch's deciding call;
+- **the adjusted EPS guides as the FY2013 field:** no class, no tier;
+- **every signal at its BEAR value, or at its XBULL value:** no class, no tier;
+- **BASE on reported growth** (exchange in): no class, no tier;
+- **FY2011 excluded** (the Depakote charge read as distorting): no class, 3 tiers.
+The classes rest on the price against the stock's own first-year P/E range, which no encoding of this batch moves.
+
+Judgement calls that could carry hindsight:
+- the FY2012 10-K's pre-separation years on the distributed shares counted as AbbVie's own EPS history (without them no date of 2013 can
+  be built), and the information statements' pro forma EPS left out (10 dates), by a builder who knows how the stock traded;
+- the 10-K's FY2012 as the first dates' print (no filed release of AbbVie's own yet);
+- GAAP EPS and GAAP guides, the adjusted figures read as removing recurring amortization and IPR&D (no class either way);
+- BASE on the growth excluding exchange as stated (no class at reported growth);
+- the signals, chosen by a builder who knows 2013: U.S. and international sales growth, net sales growth and the GAAP gross and operating
+  margins (rule T then sets the thresholds mechanically from two to four pre-separation years);
+- no net buyback before AbbVie's own share counts span two years (the distributed shares not a count);
+- DURABLE, with no registry theme covering patent expiries or biosimilars;
+- the non-earnings 8-Ks and the 10-Qs read for guided numbers, dividends and the program only.
+
+**Ready to extend.** The fact sheet's lists are in date order and hold every key the builder reads (`restatements`, `guide_words`,
+`guides`, `dividends`, `buyback_programs`, `theme_reads`, `events`, `splits`, `distributions`, `company_names`); the builder refuses a
+print or guide field, a restatement, a guide revision, guide words, an event, a change of name, a split or distribution and a live theme
+it has no encoding for, and any date after 2013-12-31 (`LAST_BUILT`). A 2014-2017 batch starts with the Q4 2013 release of 2014-01-31
+(FY2013 GAAP EPS, the first year of AbbVie's own share count, and the 2014 guide) and the FY2013 10-K (2014-02-21), appended by a
+`gen_abbv_1417.py` that asserts this sheet unchanged; ECOMMERCE, STREAMING and ENERGY_TRANSITION go live in 2015 and need their readings.
+
+The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
