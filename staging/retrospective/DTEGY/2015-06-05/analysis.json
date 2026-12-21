@@ -14,23 +14,15 @@
   ],
   "theme_watch": [
    {
-    "theme": "OFFSHORE",
-    "evidence": [
-     "R2014Q4"
-    ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
-   },
-   {
     "theme": "CLOUD",
     "evidence": [
      "R2014Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2014 annual report (2015-02-26): 'Traditional ICT business will only grow slightly due to price competition, whereas growth in areas such as cloud services, mobility, and cyber security may even reach double digits.'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 60.1% of group revenue. R2014Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE."
+  "why": "Deutsche Telekom's FY2014 annual report (2015-02-26) says 'Competitive pressure is expected to continue, especially in the fixed network in Germany and Europe'. That is a competition and regulation risk, not an obsolescence one. International business was 60.1% of FY2014 revenue and year-end net debt was €42.5bn. CLOUD is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -40,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 60.1% of group revenue. R2014Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.59x; +58% to EPP floor; model-vs-market gap -1.43; conservative 2yr -0%.",
+  "quality_note": "Deutsche Telekom's FY2014 annual report (2015-02-26) says 'Competitive pressure is expected to continue, especially in the fixed network in Germany and Europe'. That is a competition and regulation risk, not an obsolescence one. International business was 60.1% of FY2014 revenue and year-end net debt was €42.5bn. CLOUD is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.59x; +58% to EPP floor; model-vs-market gap -1.43; conservative 2yr -0%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -170,7 +162,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2015-06-05) ✕ AVOID — Ratio B 2.59x (84.4% downside to Bear $2.69 / +32.6% upside to Bull $22.88) | Adj composite 2.09 vs market 3.52: gap -1.43 [OVERVALUED] | +58% vs the EPP floor $10.94 (15x FY15E $0.73) | Conservative 2-yr case: -0.0% total (-0.0%/yr CAGR) | At 23.7x FY15E the 15% hurdle price $22.83 sits between the BASE and BULL cases; revenue +13.1% YoY in Q1 2015, forward revenues +13.1% (Q1 2015 reported revenue growth); OFFSHORE, CLOUD on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2015-06-05) ✕ AVOID — Ratio B 2.59x (84.4% downside to Bear $2.69 / +32.6% upside to Bull $22.88) | Adj composite 2.09 vs market 3.52: gap -1.43 [OVERVALUED] | +58% vs the EPP floor $10.94 (15x FY15E $0.73) | Conservative 2-yr case: -0.0% total (-0.0%/yr CAGR) | At 23.7x FY15E the 15% hurdle price $22.83 sits between the BASE and BULL cases; revenue +13.1% YoY in Q1 2015, forward revenues +13.1% (Q1 2015 reported revenue growth); CLOUD on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

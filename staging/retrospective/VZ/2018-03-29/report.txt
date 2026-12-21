@@ -14,22 +14,21 @@
   Wireline                      $ 32.21  $32.21  $34.12    +0.00    +1.91
     +0.6% revenue in FY2017
   Corporate and eliminations    $  8.24  $ 8.24  $ 8.72    +0.00    +0.48
-    growth comparison unavailable
+    Reconciling line, not a segment: $7.84bn in FY2017 vs $6.28bn in FY2016
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $132.34  $132.34  $140.15    +0.00    +7.81
   FY2018E = FY2017 base $126.034B × (1 + 5.0%: Q4 FY2017 reported growth); split pro rata to FY2017 segment revenue weights including eliminations
   Q4 FY2017 (2018-01-23): operating revenue $33.955B, +5.0% YoY, +7.1% QoQ. Diluted shares +0.1% YoY.
   D&A 13.12% of revenue (+79.5bp YoY). Interest 3.59% (+7.4bp YoY).
   Operating margin 14.12% (-1069.3bp YoY). Reported diluted EPS $4.56 vs $1.10.
-  Q4 FY2017 operating margin uses the reported figure. Operating income $4,793m, depreciation and amortization $4,456m, interest $1,219m. [Q4_2017]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.00% in Q4 FY2017 [Q4_2017]. -10 bp vs Q4 FY2016 [Q4_2016], +3 bp vs Q3 FY2017 [Q3_2017].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2017 reported EPS $7.36, adjusted $3.74. Pre-distribution prices retain FairPoint, Frontier as traded. Update available 2016-04-01. The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. Update available 2017-07-27. The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
-  The projected tax benefit is only one part of earnings. Underlying growth guidance is qualitative. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2017 10-K, Item 1A (2018-02-23) — “could negatively affect the affordability of and demand for some of our products and services”. Track plan affordability and customer departures.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to over the top offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $4,793m (margin as reported), D&A $4,456m, interest $1,219m (Q4 FY2017 release, 2018-01-23).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.00% in Q4 FY2017 (release, 2018-01-23): -10 bp vs Q4 FY2016 and +3 bp vs Q3 FY2017 on the same measure.
+  FY2017 EPS $3.74 before special items (reported $7.36). Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
+  FY2018 outlook (Q4 FY2017 release, 2018-01-23): “Low single-digit percentage growth in adjusted EPS”. The projected tax benefit is only one part of earnings. Underlying growth guidance is qualitative. No numeric consolidated revenue outlook; BASE uses Q4 FY2017 revenue growth of +5.0%.
+  Risk factor, FY2017 10-K (2018-02-23): “…could negatively affect the affordability of and demand for some of our products and services”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2017 10-K, 2018-02-23: “shift from traditional linear video to over the top offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2017 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2017 EPS × diluted shares ÷ revenue = 12.13% net margin (BULL +40 bp).
   FY2018E EPS check:  $132.340B × 12.13% net ÷ 4.0900B  ≈  $3.93
   FY2020E BEAR check: $132.340B × 12.13% net ÷ 4.4182B  ≈  $3.63  (scenario $2.81)
   FY2020E BULL check: $140.150B × 12.53% net ÷ 4.4182B  ≈  $3.98  (scenario $4.08)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.25  ·  EPP-distance adj +0.00  →  Adj composite 2.25  →  Gap -0.26  [MODESTLY OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.00%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.00% in Q4 FY2017; FY2017 revenue $126.0bn, +0.0% on FY2016  (+0.40 × 20%  =  +0.080)
     +  Multiple: 12.8x FY2017 before special items EPS carried forward vs a 14.0x 10-yr median (24th percentile of its own range)  (+0.43 × 25%  =  +0.107)
     +  Growth vs own history: Q4 FY2017 reported growth +5% vs a 4.0% 9-yr median  (+0.10 × 20%  =  +0.020)
-    +  Quarterly interest expense $1,219m, 3.6% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2017 interest $1,219m, 3.6% of revenue (+7.4bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2017 10-K: “shift from traditional linear video to over the top offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  17.6%
 
   KEY TRIGGER: operating revenue went from +2.5% (Q3 FY2017) to +5.0% YoY (Q4 FY2017), +7.1% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 14.12% (-1069.3bp YoY, as reported).
+  BEAR's -13.3%/yr repeats the FY2009-FY2010 EPS step ($2.40 to $2.08), a change of basis: FY2010’s $2.08 also removes businesses divested in 2010, FY2009’s $2.40 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $3.74  (No numerical full-year EPS guide. FY2017 before special items, $3.74.)
+  Today's normalized EPS:          $3.74  (No FY2018 EPS guide; FY2017 EPS before special items carried forward)
   Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 12.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $44.88/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $29.94  –  $65.70
   ────────────────────────────────────────────────────────────
   Bear $33.72 is -1.6σ from the current price (1-yr volatility scale)
-  The stock is +11% off its July
-  low (52 weeks) while operating revenue went from +2.5% (Q3 FY2017) to +5.0% YoY (Q4 FY2017), +7.1% QoQ.
+  The stock is +11% above its 52-week low in July.
+  Latest print: operating revenue went from +2.5% (Q3 FY2017) to +5.0% YoY (Q4 FY2017), +7.1% QoQ.
   The current multiple is 12.8x against a 10-yr median of 14.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -145,11 +147,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2017 reported growth: +5% YoY
-  (2) Operating margin 14.1% in Q4 FY2017 (-1069.3bp YoY)
-  (3) Check whether retention improves from 1.00% churn as equipment sales and prices change.
-  (4) Track plan affordability and customer departures.
-  (5) Capital at 13x — Quarterly dividend $0.59 declared 2018-03-06, $2.36 annualized
+  (1) Q1 FY2018 release (late April) — revenue against the Q4 FY2017 reported growth: +5% YoY; no numeric FY2018 EPS guide
+  (2) Operating margin 14.1% in Q4 FY2017 (-1069.3bp YoY, as reported)
+  (3) Retail postpaid churn 1.00% in Q4 FY2017 (-10 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2017 10-K risk — track plan affordability and customer departures.
+  (5) Capital return at 13x — quarterly dividend $0.59 declared 2018-03-06, $2.36 a year
   ◉ BUY  |  EPP floor $44.88  |  ADD below ~$45.46  |  TRIM above $68.14
 ════════════════════════════════════════════════════════════════════════
 

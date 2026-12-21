@@ -15,7 +15,7 @@
    "Q2-2026",
    "M1"
   ],
-  "why": "EA signed a definitive cash acquisition agreement. Closing remains conditional. The $210.00 cash price is +5.04% versus the close. Standalone scenarios exclude the timing and probability of completion. FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'"
+  "why": "EA signed a definitive cash acquisition agreement. Closing remains conditional. The $210.00 cash price is +5.04% versus the close. Standalone scenarios exclude the timing and probability of completion. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'"
  },
  "classification": {
   "quality_class": "SPECIAL SITUATION",
@@ -25,7 +25,7 @@
   "business_kind": "SPECIAL",
   "obsolescence_risk": 3,
   "price_state": "RICH",
-  "quality_note": "EA signed a definitive cash acquisition agreement. Closing remains conditional. The $210.00 cash price is +5.04% versus the close. Standalone scenarios exclude the timing and probability of completion. FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'. special situation (obsolescence risk 3/5); price rich; +88% to EPP floor; model-vs-market gap -1.94; conservative 2yr -29%.",
+  "quality_note": "EA signed a definitive cash acquisition agreement. Closing remains conditional. The $210.00 cash price is +5.04% versus the close. Standalone scenarios exclude the timing and probability of completion. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'. special situation (obsolescence risk 3/5); price rich; +88% to EPP floor; model-vs-market gap -1.94; conservative 2yr -29%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",

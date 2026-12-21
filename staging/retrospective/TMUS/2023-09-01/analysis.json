@@ -14,7 +14,7 @@
    "K2022",
    "R2023Q2"
   ],
-  "why": "Service generated 82.0% of Q2 2023 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.77% (-3 bp YoY). FY2022 Form 10-K, 2023-02-15, states “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 82.0% of Q2 2023 revenue. FY2022 10-K (2023-02-15) risk factors: “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.”"
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Service generated 82.0% of Q2 2023 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.77% (-3 bp YoY). FY2022 Form 10-K, 2023-02-15, states “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.92x; +111% to EPP floor; model-vs-market gap -0.89; conservative 2yr -49%.",
+  "quality_note": "Service was 82.0% of Q2 2023 revenue. FY2022 10-K (2023-02-15) risk factors: “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.92x; +111% to EPP floor; model-vs-market gap -0.89; conservative 2yr -49%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TMUS (retrospective, 2023-09-01) ✕ AVOID — Ratio B 3.92x (88.7% downside to Bear $15.54 / +22.6% upside to Bull $168.36) | Adj composite 2.00 vs market 2.89: gap -0.89 [OVERVALUED] | +111% vs the EPP floor $65.07 (27x FY2021 GAAP continuing EPS $2.41) | Conservative 2-yr case: -49.1% total (-28.7%/yr CAGR) | The stock trades at 57.0x carried FY2021 GAAP continuing EPS. The 15% hurdle price $181.62 sits above the BULL case. Service revenue +2.8% YoY in Q2 2023. BASE uses -2.56% (Q2 2023 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2023-09-01) ✕ AVOID — Ratio B 3.92x (88.7% downside to Bear $15.54 / +22.6% upside to Bull $168.36) | Adj composite 2.00 vs market 2.89: gap -0.89 [OVERVALUED] | +111% vs the EPP floor $65.07 (27x FY2021 GAAP continuing EPS $2.41) | Conservative 2-yr case: -49.1% total (-28.7%/yr CAGR) | The stock trades at 57.0x carried FY2021 GAAP continuing EPS. The 15% hurdle price $181.62 sits above the BULL case. Service revenue +2.8% YoY in Q2 2023. BASE uses -2.56% (Q2 2023 total revenue growth).",
  "sources": [
   {
    "id": "A20220908",

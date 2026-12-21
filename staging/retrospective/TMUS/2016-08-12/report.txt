@@ -10,11 +10,11 @@
   Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   Service                       $ 27.99  $27.99  $27.99    +0.00    +0.00
-    growth comparison unavailable
+    no prior-year comparison (FY2015 starts the history)
   Equipment                     $  7.57  $ 7.57  $ 7.57    +0.00    +0.00
-    growth comparison unavailable
+    no prior-year comparison (FY2015 starts the history)
   Other                         $  0.58  $ 0.58  $ 0.58    +0.00    +0.00
-    growth comparison unavailable
+    no prior-year comparison (FY2015 starts the history)
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $ 36.14  $36.14  $36.14    +0.00    +0.00
   FY2016E = FY15 $32.053B × (1 + 12.7%: latest quarter total revenue growth); split pro rata to FY2015 revenue categories
@@ -23,25 +23,24 @@
   Year-over-year revenue change ($M)
     Service +744   Equipment +273   Other +26   Total +1,043
   Cost of services was 20.75% of service revenue (-199.1bp YoY).
-  Service revenue less service costs changed by +712M YoY before depreciation.
+  Service revenue less service costs changed by +$712M YoY before depreciation.
   Operating margin 8.33% (+102.9bp YoY). Diluted EPS from continuing operations $0.25 vs $0.42.
   Diluted shares moved from 821.1M to 829.8M (+1.1% YoY). Sales per diluted share changed +11.6%.
-  FY2016 Adjusted EBITDA outlook $9.8B to $10.1B. No consolidated
-  revenue, EPS or margin guide applied.
-  Service generated 74.7% of Q2 2016 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 1.27% (-5 bp YoY).
-  FY2015 Form 10-K, 2016-02-17, states “The wireless telecommunications
-  industry is highly competitive. We are the third largest provider of
-  postpaid service plans and the largest provider of prepaid service
-  plans in the U.S. as measured by customers.” “The agreements governing
-  our indebtedness impose significant operating and financial
-  restrictions on us.” Streaming can replace a pay-TV bundle. Customers
-  still need a connection. No live substitution theme is evidenced for
-  wireless access.
-  Reported share change contributes +0.00 pp to annual BASE growth.
+  Postpaid phone churn was 1.27% a month against 1.32% a year earlier
+  (-5 bp).
+  Company outlook (Q2 2016 release, 2016-07-27): FY2016 Adjusted EBITDA
+  $9.8B to $10.1B. There is no total revenue, EPS or margin guide, so
+  BASE carries Q2 2016 total revenue growth (+12.8%).
+  FY2015 10-K (2016-02-17) risk factors: “The wireless
+  telecommunications industry is highly competitive. We are the third
+  largest provider of postpaid service plans and the largest provider of
+  prepaid service plans in the U.S. as measured by customers.” “The
+  agreements governing our indebtedness impose significant operating and
+  financial restrictions on us.”
+  BASE has no share-count term: the history has one year of diluted shares (FY2015).
 
-  Bridge checks use FY15 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY15 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2016E EPS check:  $36.140B × 3.05% pre-tax × (1 − 25.05%) ÷ 0.8298B  ≈  $1.00
   FY2018E BEAR check: $36.140B × 3.05% pre-tax × (1 − 25.05%) ÷ 0.8298B  ≈  $1.00  (scenario $0.82)
   FY2018E BULL check: $36.140B × 3.45% pre-tax × (1 − 25.05%) ÷ 0.8298B  ≈  $1.13  (scenario $1.04)
@@ -62,10 +61,10 @@
   SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 2.45  →  Gap -1.32  [OVERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $6.888B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q2 2016 service revenue $6.888B (+12.1% YoY), 74.7% of revenue; postpaid phone churn 1.27% a month (-5 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 57.3x on FY2015 GAAP continuing EPS of $0.82 vs a 47.3x 1.6-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     ·  Growth vs own history: Q2 2016 total revenue growth +12.75%; no revenue change in the history (FY15 only) to compare it with  (+0.00 × 20%  =  +0.000)
-    +  Operating income $768M. Financing and other nonoperating items changed pretax earnings by -396M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q2 2016 pretax income by $396M, 52% of operating income of $768M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -80,8 +79,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$36.94  (model)  /  $31.98 (defined)
   Bear probability (proxy model):  8.4%
 
-  At the latest print, revenue growth went from +10.6% (Q1 2016) to +12.8% YoY (Q2 2016), +7.2% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +13.0% (Q1 2016) to
+  +12.1% (Q2 2016), and total revenue growth from +10.6% to +12.8%. The
+  EPS history has one year (FY2015), so BEAR holds EPS at $0.82 and cuts
+  the P/E to 39.0x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -114,9 +115,9 @@
   Conservative 2yr price:     $47.27  (▲0.32 from $46.95)
   Conservative total return:  +0.7% over 2yr  = +0.3%/yr CAGR
 
-  10.8% EPS growth is what is left once the premium multiple (57.3x)
-  mean-reverts to 47x. Breakeven at 47x needs FY2018E EPS of $1.00,
-  i.e. 10.4%/yr — a lower exit multiple raises the earnings needed to break even.
+  The conservative case grows EPS 10.8%/yr (BASE less 2 pp, not below
+  zero) and exits at 47x, against 57.3x today. Breakeven at 47x needs
+  FY2018E EPS of $1.00, +10.4%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -128,9 +129,10 @@
   2-sigma range (1yr):  $19.06  –  $74.84
   ────────────────────────────────────────────────────────────
   Bear $31.98 is -1.1σ from the current price (1-yr volatility scale)
-  The stock is +39% off its February
-  low (52 weeks) while revenue growth went from +10.6% (Q1 2016) to +12.8% YoY (Q2 2016), +7.2% QoQ.
-  The current multiple is 57.3x against a 1.6-yr median of 47.3x.
+  The stock is 39% above its 52-week closing low in February. At the
+  latest print, revenue growth went from +10.6% (Q1 2016) to +12.8% YoY
+  (Q2 2016), +7.2% QoQ. The current multiple is 57.3x against a 1.6-yr
+  median of 47.3x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -162,11 +164,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q2 2016 total revenue growth: +12.75% YoY
-  (2) Retention — Postpaid phone churn 1.27% (-5 bp YoY).
-  (3) Network cost discipline — 20.75% of service revenue in Q2 2016.
-  (4) Operating leverage — monitor the +102.9 bp change in operating margin.
-  (5) Capital at 57x — No common dividend declared.
+  (1) Q3 2016 release — service revenue (+12.1% YoY in Q2 2016) and total revenue (+12.8%), which BASE carries; company outlook FY2016 Adjusted EBITDA $9.8B to $10.1B
+  (2) Retention — postpaid phone churn 1.27% a month (-5 bp YoY)
+  (3) Network costs — cost of services 20.75% of service revenue in Q2 2016 (-199.1bp YoY)
+  (4) Operating margin — 8.33% in Q2 2016 (+102.9bp YoY); diluted EPS $0.25 vs $0.42
+  (5) Capital return at 57.3x — no common dividend; no repurchase authorization in force; diluted shares +1.1% YoY in Q2 2016
   ✕ AVOID  |  EPP floor $30.34  |  ADD below ~$41.81  |  TRIM above $51.27
 ════════════════════════════════════════════════════════════════════════
 

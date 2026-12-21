@@ -18,11 +18,11 @@
     "evidence": [
      "R2006Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2006 annual report (2007-03-01): 'T-Systems will make increasing use of off-shore and near-shore locations'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 47.1% of group revenue. R2006Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise."
+  "why": "Deutsche Telekom's FY2006 annual report (2007-03-01) says 'in our home market in Germany we were confronted with a dramatic jump in the intensity of competition and tighter regulation'. That is a competition and regulation risk, not an obsolescence one. International business was 47.1% of FY2006 revenue and year-end net debt was €39.6bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 47.1% of group revenue. R2006Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 8.67x; +15% to EPP floor; model-vs-market gap -1.55; conservative 2yr +10%.",
+  "quality_note": "Deutsche Telekom's FY2006 annual report (2007-03-01) says 'in our home market in Germany we were confronted with a dramatic jump in the intensity of competition and tighter regulation'. That is a competition and regulation risk, not an obsolescence one. International business was 47.1% of FY2006 revenue and year-end net debt was €39.6bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 8.67x; +15% to EPP floor; model-vs-market gap -1.55; conservative 2yr +10%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -162,7 +162,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DT (retrospective, 2008-02-22) ✕ AVOID — Ratio B 8.67x (79.0% downside to Bear $3.99 / +9.1% upside to Bull $20.72) | Adj composite 2.20 vs market 3.75: gap -1.55 [OVERVALUED] | +15% vs the EPP floor $16.48 (15x FY07E $1.10) | Conservative 2-yr case: +10.0% total (+4.9%/yr CAGR) | At 17.3x FY07E the 15% hurdle price $25.11 sits above the BULL case; revenue +1.4% YoY in Q3 2007, forward revenues +1.4% (Q3 2007 reported revenue growth); OFFSHORE on watch, no market attribution. Closest grid EV $20.99 misses the hurdle target by $4.13. Interpret the composite gap with caution.",
+ "summary": "DT (retrospective, 2008-02-22) ✕ AVOID — Ratio B 8.67x (79.0% downside to Bear $3.99 / +9.1% upside to Bull $20.72) | Adj composite 2.20 vs market 3.75: gap -1.55 [OVERVALUED] | +15% vs the EPP floor $16.48 (15x FY07E $1.10) | Conservative 2-yr case: +10.0% total (+4.9%/yr CAGR) | At 17.3x FY07E the 15% hurdle price $25.11 sits above the BULL case; revenue +1.4% YoY in Q3 2007, forward revenues +1.4% (Q3 2007 reported revenue growth); OFFSHORE on watch, no market read. Closest grid EV $20.99 misses the hurdle target by $4.13. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

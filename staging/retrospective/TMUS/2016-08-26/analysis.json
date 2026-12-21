@@ -14,7 +14,7 @@
    "K2015",
    "R2016Q2"
   ],
-  "why": "Service generated 74.7% of Q2 2016 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.27% (-5 bp YoY). FY2015 Form 10-K, 2016-02-17, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 74.7% of Q2 2016 revenue. FY2015 10-K (2016-02-17) risk factors: “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.”"
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Service generated 74.7% of Q2 2016 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.27% (-5 bp YoY). FY2015 Form 10-K, 2016-02-17, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.47x; +52% to EPP floor; model-vs-market gap -1.48; conservative 2yr +3%.",
+  "quality_note": "Service was 74.7% of Q2 2016 revenue. FY2015 10-K (2016-02-17) risk factors: “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.47x; +52% to EPP floor; model-vs-market gap -1.48; conservative 2yr +3%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TMUS (retrospective, 2016-08-26) ✕ AVOID — Ratio B 2.47x (30.2% downside to Bear $32.06 / +12.2% upside to Bull $51.58) | Adj composite 2.45 vs market 3.93: gap -1.48 [OVERVALUED] | +51% vs the EPP floor $30.34 (37x FY2015 GAAP continuing EPS $0.82) | Conservative 2-yr case: +2.9% total (+1.4%/yr CAGR) | The stock trades at 56.0x carried FY2015 GAAP continuing EPS. The 15% hurdle price $60.78 sits above the BULL case. Service revenue +12.1% YoY in Q2 2016. BASE uses +12.75% (Q2 2016 total revenue growth). No live substitution theme is evidenced for wireless access. Closest grid EV $53.81 misses the hurdle target by $6.97. Interpret the composite gap with caution.",
+ "summary": "TMUS (retrospective, 2016-08-26) ✕ AVOID — Ratio B 2.47x (30.2% downside to Bear $32.06 / +12.2% upside to Bull $51.58) | Adj composite 2.45 vs market 3.93: gap -1.48 [OVERVALUED] | +51% vs the EPP floor $30.34 (37x FY2015 GAAP continuing EPS $0.82) | Conservative 2-yr case: +2.9% total (+1.4%/yr CAGR) | The stock trades at 56.0x carried FY2015 GAAP continuing EPS. The 15% hurdle price $60.78 sits above the BULL case. Service revenue +12.1% YoY in Q2 2016. BASE uses +12.75% (Q2 2016 total revenue growth). Closest grid EV $53.81 misses the hurdle target by $6.97. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "K2013",

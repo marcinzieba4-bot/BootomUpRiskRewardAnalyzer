@@ -148,6 +148,43 @@ EVENTS = {
         'Verizon disclosed expected second-quarter severance charges. The notice gives no new annual EPS range.',
     ),
 }
+# Board dividend declarations carried by an 8-K accepted before the close of the declaration day (accession: quote).
+# Every other declaration has no time of day and enters the next trading session (the MRSH rule).
+DIVIDEND_FILINGS = {
+    '0001193125-17-069284': 'today declared a quarterly dividend of 57.75 cents per outstanding share',
+    '0001193125-26-030578': 'declared a quarterly dividend of $0.7075 on each outstanding share of common stock',
+}
+# FY2010 before the comparable $2.08 (2011-01-28): reported EPS and the special items Verizon listed by quarter.
+# The listed items ($1.31 a share) exceed reported EPS ($0.90), the AAPL FY2002 test of method r2.
+DISTORTED = dict(
+    fy=2010,
+    reported_eps=0.90,
+    recast=(
+        '2011-01-21',
+        [
+            'Earnings (Loss) Per Share, Reported | 0.54 | 0.58 | 0.39 | 0.22 | 0.16 | (0.42',
+            'Adjusted Earnings Per Share* | 0.60 | 0.60 | 0.56 | 0.50 | 0.55 | 0.57 | 0.55',
+        ],
+    ),
+    release=(
+        '2011-01-25',
+        [
+            'Verizon reported 90 cents in 2010 EPS',
+            '93 cents in diluted earnings per share (EPS), including 39 cents per share in net non-operational gains',
+        ],
+    ),
+    quarters=[
+        dict(quarter='Q1 FY2010', reported=0.16, before_items=0.55, source='R20110121'),
+        dict(quarter='Q2 FY2010', reported=-0.42, before_items=0.57, source='R20110121'),
+        dict(quarter='Q3 FY2010', reported=0.23, before_items=0.55, source='R20110121'),
+        dict(quarter='Q4 FY2010', reported=0.93, items=-0.39, source='Q4_2010'),
+    ],
+    note=(
+        'Reported EPS $0.90. The special items Verizon listed for the four quarters total $1.31 a share '
+        '(Q1 $0.39, Q2 $0.99, Q3 $0.32, Q4 net gains of $0.39), more than the reported figure, so the year is '
+        'distorted (the AAPL FY2002 test) until a full-year figure without them is published.'
+    ),
+)
 DISTRIBUTIONS = {
     '2006-11-17': ('2006-11-20', 'Idearc', 'includes the Idearc Stock Dividend'),
     '2008-03-31': ('2008-04-01', 'FairPoint', 'FairPoint Communications'),

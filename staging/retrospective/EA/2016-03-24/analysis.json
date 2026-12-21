@@ -14,7 +14,7 @@
    "K2015",
    "Q3-2016"
   ],
-  "why": "FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'"
  },
  "classification": {
   "quality_class": "CYCLICAL, RISK PRICED IN",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.12x; +20% to EPP floor; model-vs-market gap +0.44; conservative 2yr +11%.",
+  "quality_note": "The FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.12x; +20% to EPP floor; model-vs-market gap +0.44; conservative 2yr +11%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -155,7 +155,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "EA (retrospective, 2016-03-24) ◉ BUY — Ratio B 0.12x (95.3% downside to Bear $3.04 / +818.8% upside to Bull $590.22) | Adj composite 1.85 vs market 1.41: gap +0.44 [MODESTLY UNDERVALUED] | +20% vs the EPP floor $53.52 (24x FY2016 GAAP EPS guidance midpoint of $2.23) | Conservative 2-yr case: +11.4% total (+5.6%/yr CAGR) | At 28.8x on FY2016 GAAP EPS guidance midpoint the 15% hurdle price $84.96 sits between the BASE and BULL cases. Q4 FY2016 quarter revenue guide at +7.6% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2016-03-24) ◉ BUY — Ratio B 0.12x (95.3% downside to Bear $3.04 / +818.8% upside to Bull $590.22) | Adj composite 1.85 vs market 1.41: gap +0.44 [MODESTLY UNDERVALUED] | +20% vs the EPP floor $53.52 (24x FY2016 GAAP EPS guidance midpoint of $2.23) | Conservative 2-yr case: +11.4% total (+5.6%/yr CAGR) | At 28.8x on FY2016 GAAP EPS guidance midpoint the 15% hurdle price $84.96 sits between the BASE and BULL cases. Q4 FY2016 quarter revenue guide at +7.6% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

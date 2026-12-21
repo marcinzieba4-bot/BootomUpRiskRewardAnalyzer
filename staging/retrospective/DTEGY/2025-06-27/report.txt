@@ -23,14 +23,14 @@
   Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
   FY2024 sales change (€m). Group +3,784, of which international +2,103 and Germany +1,681 based on rounded revenue shares.
   Q1 2025 change from a year ago (€m). EBITDA +1,019, EBIT +1,080, operating cash +1,558, profit attributable to the parent +863.
-  The annual outlook envisages higher sales and adjusted EPS near €2.00. The 4% growth target is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2025 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook ~€45.0bn.
-  R2024Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €137.3bn.
-  Watch OFFSHORE — Enterprise clients are migrating from traditional outsourcing to hosted services. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — Enterprise clients are migrating from traditional outsourcing to hosted services. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
-  Watch GENAI — Enterprise clients are migrating from traditional outsourcing to hosted services. Automation could reduce the hours needed for IT and support contracts.
+  The annual outlook envisages higher sales and adjusted EPS near €2.00. The 4% growth target is a multi-year average. No target gives an IFRS EPS or operating margin step, so BASE takes Q1 2025 reported revenue growth in euros (+6.5%). The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €45.0bn.
+  Competition — FY2024 annual report (2025-02-26): 'The telecommunications industry continues to be characterized by intense competition.'
+  Watch OFFSHORE — Price pressure in IT services. FY2024 annual report (2025-02-26): 'Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro, and Accenture).'
+  Watch CLOUD — Cloud and IT outsourcing. FY2024 annual report (2025-02-26): 'Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment … cloud providers such as Amazon Web Services, Microsoft Azure, and Google Cloud'
+  Watch STREAMING — Pay TV. FY2024 annual report (2025-02-26): 'Our MagentaTV product has now been expanded throughout our entire European footprint to aggregate linear television with extensive features on the one hand, and provide access to content from the biggest video streaming services on the other.'
 
-  Bridge checks use FY2024 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2024 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2024 group earnings after tax were €17,657m. The parent recorded €11,209m.
   The group margin includes the €6,448m difference. ADR holders participate in parent earnings.
   FY2025E EPS check:  €123.290B × 19.83% pre-tax × (1 − 23.09%) × 1.1704 USD/EUR ÷ 4.9380B  ≈  $4.46
@@ -54,10 +54,12 @@
   SCA adjustment:    +0.24  ·  EPP-distance adj +0.20  →  Adj composite 3.99  →  Gap +2.20  [UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2024 international revenue 76.3% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2024 revenue +3.4% to €115.8bn, 76.3% international; Q1 2025 EBITDA +8.7% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.7x FY2024 IFRS EPS carried into FY25E vs a 18.1x 10-yr ex-FY18 ex-FY23 median (27th percentile of its own range)  (+0.38 × 25%  =  +0.095)
     +  Growth vs own history: Q1 2025 reported revenue growth +6.5% vs a 5.6% 9-yr median  (+0.09 × 20%  =  +0.018)
-    +  FY2024 net debt €137.3bn, operating cash €39.87bn  (+0.30 × 15%  =  +0.045)
+    +  FY2024 year-end net debt €137.3bn, operating cash flow €39.87bn, dividend proposal €0.90 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'Our strategic focus is on fulfilling the core customer requirements of digitalization: advisory, cloud services, and digital solutions.' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2024 annual report (2025-02-26): 'Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment … cloud providers such as Amazon Web Services, Microsoft Azure, and Google Cloud'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -81,12 +83,16 @@
   Each weighted price blends all four cases. BEAR alone is $18.94.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 2.0% weight. These weights are model assumptions.
-  Net revenue went from +5.3% (Q4 2024) to +6.5% YoY (Q1 2025), -3.8% QoQ.
+
+  KEY TRIGGER: net revenue went from +5.3% (Q4 2024) to +6.5% YoY (Q1 2025), -3.8% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY15-FY24 ex-FY18 ex-FY23,
+  and the P/E to drop to its 10th percentile (10.7x). EBITDA (+8.7%) and the EBIT margin
+  (+239.0 bp) in Q1 2025 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2018 €0.46, FY2023 €3.57.
-  Today's normalized EPS:          $2.66  (FY2025E uses FY2024 diluted EPS €2.27 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2018 €0.46, FY2023 €3.57.
+  Today's normalized EPS:          $2.66  (FY2025E carries FY2024 diluted EPS of €2.27 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2015 19.8x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.9x, 2022 9.4x, 2024 9.1x, 2025 12.7x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $42.51/share
@@ -125,8 +131,8 @@
   2-sigma range (1yr):  $20.16  –  $52.62
   ────────────────────────────────────────────────────────────
   Bear $18.94 is -2.2σ from the current price (1-yr volatility scale)
-  The ADR is +44% off its June
-  low (52 weeks) while net revenue went from +5.3% (Q4 2024) to +6.5% YoY (Q1 2025), -3.8% QoQ.
+  The ADR is 44% above its lowest close of the past 52 weeks (June)
+  while net revenue went from +5.3% (Q4 2024) to +6.5% YoY (Q1 2025), -3.8% QoQ.
   The current multiple is 13.7x against a 10-yr ex-FY18 ex-FY23 median of 18.1x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -159,11 +165,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q2 release — revenue against the Q1 2025 reported revenue growth: +6.5% YoY
-  (2) Network economics — EBIT margin +239.0 bp YoY in Q1 2025
-    (3) Operating cash generation versus sales, now +314.0 bp YoY
-    (4) Currency exposure. FY2024 international revenue 76.3% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 14x — FY2024 gross dividend proposal €0.90 per ordinary share ($1.05 per ADR at current FX, before fees and withholding)
+  (1) Q2 2025 release (a year earlier on 2024-08-08) — revenue after +6.5% YoY in Q1 2025; the FY2025 outlook envisages higher sales and adjusted EPS near €2.00. The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €45.0bn.
+  (2) Network economics — EBITDA +8.7% and EBIT margin +239.0 bp YoY in Q1 2025
+  (3) Operating cash — €11,172m vs €9,614m a year earlier in Q1 2025 (+314.0 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 76.3% of FY2024 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.1704 per € on 2025-06-27).
+  (5) Capital return at 14x — FY2024 gross dividend proposal €0.90 per ordinary share ($1.05 per ADR at current FX, before fees and withholding)
   ◉ BUY  |  EPP floor $42.51  |  ADD below ~$45.54  |  TRIM above $73.62
 ════════════════════════════════════════════════════════════════════════
 

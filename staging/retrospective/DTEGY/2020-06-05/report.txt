@@ -23,13 +23,14 @@
   Interim summary, three-month columns as published. Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.
   FY2019 sales change (€m). Group +4,875, of which international +4,674 and Germany +201 based on rounded revenue shares.
   Q1 2020 change from a year ago (€m). EBITDA +479, EBIT +253, operating cash -2,049, profit attributable to the parent +16.
-  The annual outlook envisages higher revenue. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2020 reported revenue growth in euros as the forward proxy. T-Mobile US completed its combination with Sprint. The model uses actual consolidated results as released. The Sprint merger closed after Q1. Operating results enter from Q2.
-  R2019Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn.
-  Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+  The annual outlook envisages higher revenue. No target gives an IFRS EPS or operating margin step, so BASE takes Q1 2020 reported revenue growth in euros (+2.3%). T-Mobile US completed its combination with Sprint. The model uses actual consolidated results as released. The Sprint merger closed after Q1. Operating results enter from Q2.
+  Competition — FY2019 annual report (2020-02-19): 'The telecommunications industry continues to be characterized by intense competition.'
+  Watch OFFSHORE — Price pressure in IT services. FY2019 annual report (2020-02-19): 'This effect is further intensified by providers of services rendered primarily offshore.'
+  Watch CLOUD — Cloud and IT outsourcing. FY2019 annual report (2020-02-19): 'Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition.'
+  Watch STREAMING — Pay TV. FY2019 annual report (2020-02-19): 'Our brand-new MagentaTV Netflix rate plan now gives customers the option to include Netflix in their TV package.'
 
-  Bridge checks use FY2019 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2019 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2019 group earnings after tax were €5,267m. The parent recorded €3,867m.
   The group margin includes the €1,400m difference. ADR holders participate in parent earnings.
   FY2020E EPS check:  €82.390B × 9.02% pre-tax × (1 − 27.45%) × 1.1330 USD/EUR ÷ 4.7430B  ≈  $1.29
@@ -53,10 +54,12 @@
   SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.57  →  Gap +0.21  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2019 international revenue 69.5% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2019 revenue +6.4% to €80.5bn, 69.5% international; Q1 2020 EBITDA +7.4% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 18.3x FY2019 IFRS EPS carried into FY20E vs a 21.3x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (22nd percentile of its own range)  (+0.47 × 25%  =  +0.117)
     -  Growth vs own history: Q1 2020 reported revenue growth +2.3% vs a 3.4% 9-yr median  (-0.11 × 20%  =  -0.022)
-    +  FY2019 net debt €76.0bn, operating cash €23.07bn  (+0.30 × 15%  =  +0.045)
+    +  FY2019 year-end net debt €76.0bn, operating cash flow €23.07bn, dividend proposal €0.60 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'Our ICT/cloud business was also successful in 2019' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2019 annual report (2020-02-19): 'the IT segment in particular came under price pressure from cloud providers such as Amazon Web Services, Google, and Salesforce'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -80,12 +83,16 @@
   Each weighted price blends all four cases. BEAR alone is $10.97.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 12.0% weight. These weights are model assumptions.
-  Net revenue went from +5.4% (Q4 2019) to +2.3% YoY (Q1 2020), -6.6% QoQ.
+
+  KEY TRIGGER: net revenue went from +5.4% (Q4 2019) to +2.3% YoY (Q1 2020), -6.6% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY10-FY19 ex-FY11 ex-FY12 ex-FY13 ex-FY18,
+  and the P/E to drop to its 10th percentile (17.7x). EBITDA (+7.4%) and the EBIT margin
+  (+100.4 bp) in Q1 2020 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
-  Today's normalized EPS:          $0.93  (FY2020E uses FY2019 diluted EPS €0.82 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
+  Today's normalized EPS:          $0.93  (FY2020E carries FY2019 diluted EPS of €0.82 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2010 23.1x, 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $15.79/share
@@ -124,8 +131,8 @@
   2-sigma range (1yr):  $6.67  –  $27.35
   ────────────────────────────────────────────────────────────
   Bear $10.97 is -1.2σ from the current price (1-yr volatility scale)
-  The ADR is +44% off its March
-  low (52 weeks) while net revenue went from +5.4% (Q4 2019) to +2.3% YoY (Q1 2020), -6.6% QoQ.
+  The ADR is 44% above its lowest close of the past 52 weeks (March)
+  while net revenue went from +5.4% (Q4 2019) to +2.3% YoY (Q1 2020), -6.6% QoQ.
   The current multiple is 18.3x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 21.3x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -158,11 +165,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q2 release — revenue against the Q1 2020 reported revenue growth: +2.3% YoY
-  (2) Network economics — EBIT margin +100.4 bp YoY in Q1 2020
-    (3) Operating cash generation versus sales, now -1097.8 bp YoY
-    (4) Currency exposure. FY2019 international revenue 69.5% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 18x — FY2019 gross dividend proposal €0.60 per ordinary share ($0.68 per ADR at current FX, before fees and withholding)
+  (1) Q2 2020 release (a year earlier on 2019-08-08) — revenue after +2.3% YoY in Q1 2020; the FY2020 outlook envisages higher revenue.
+  (2) Network economics — EBITDA +7.4% and EBIT margin +100.4 bp YoY in Q1 2020
+  (3) Operating cash — €3,960m vs €6,009m a year earlier in Q1 2020 (-1097.8 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 69.5% of FY2019 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.1330 per € on 2020-06-05).
+  (5) Capital return at 18x — FY2019 gross dividend proposal €0.60 per ordinary share ($0.68 per ADR at current FX, before fees and withholding)
   ◉ BUY  |  EPP floor $15.79  |  ADD below ~$17.20  |  TRIM above $27.06
 ════════════════════════════════════════════════════════════════════════
 

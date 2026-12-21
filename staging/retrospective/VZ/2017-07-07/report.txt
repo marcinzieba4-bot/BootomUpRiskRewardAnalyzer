@@ -14,22 +14,21 @@
   Wireline                      $ 29.06  $29.06  $31.05    +0.00    +1.99
     -2.3% revenue in FY2016
   Corporate and eliminations    $  5.05  $ 5.05  $ 5.40    +0.00    +0.35
-    growth comparison unavailable
+    Reconciling line, not a segment: $5.45bn in FY2016 vs $7.85bn in FY2015
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $116.79  $116.79  $124.80    +0.00    +8.01
   FY2017E = FY2016 base $125.980B × (1 − 7.3%: Q1 FY2017 reported growth); split pro rata to FY2016 segment revenue weights including eliminations
   Q1 FY2017 (2017-04-20): operating revenue $29.814B, -7.3% YoY, -7.8% QoQ. Diluted shares +0.0% YoY.
   D&A 13.61% of revenue (+112.8bp YoY). Interest 3.80% (+10.4bp YoY).
   Operating margin 24.09% (-60.1bp YoY). Reported diluted EPS $0.84 vs $1.06.
-  Q1 FY2017 operating margin uses the reported figure. Operating income $7,181m, depreciation and amortization $4,059m, interest $1,132m. [Q1_2017]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.15% in Q1 FY2017 [Q1_2017]. +19 bp vs Q1 FY2016 [Q1_2016], +5 bp vs Q4 FY2016 [Q4_2016].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2016 uses reported EPS $3.21 pending a separate eligible full-year figure. Pre-distribution prices retain FairPoint, Frontier as traded. Update available 2016-04-01. The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale.
-  Organic sales and adjusted earnings trends are qualitative. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2016 10-K, Item 1A (2017-02-21) — “delay full implementation of service offerings or reduce their use of services”. Compare wireline volume losses with new wireless connections.
-  Watch STREAMING — Verizon discusses delivery over the network. The risk to bundled video is an inference (“launch of video streaming products and services”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $7,181m (margin as reported), D&A $4,059m, interest $1,132m (Q1 FY2017 release, 2017-04-20).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.15% in Q1 FY2017 (release, 2017-04-20): +19 bp vs Q1 FY2016 and +5 bp vs Q4 FY2016 on the same measure.
+  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale.
+  FY2017 outlook (Q4 FY2016 release, 2017-01-24): “full-year 2017 consolidated adjusted EPS trends to be similar to consolidated revenue trends”. Organic sales and adjusted earnings trends are qualitative. No numeric consolidated revenue outlook; BASE uses Q1 FY2017 revenue growth of -7.3%.
+  Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”.
+  Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2016 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2016 EPS × diluted shares ÷ revenue = 10.41% net margin (BULL +40 bp).
   FY2017E EPS check:  $116.790B × 10.41% net ÷ 4.0870B  ≈  $2.98
   FY2019E BEAR check: $116.790B × 10.41% net ÷ 4.3976B  ≈  $2.76  (scenario $2.08)
   FY2019E BULL check: $124.800B × 10.81% net ÷ 4.3976B  ≈  $3.07  (scenario $3.44)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.13  ·  EPP-distance adj +0.00  →  Adj composite 2.08  →  Gap -0.72  [OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.15%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.15% in Q1 FY2017; FY2016 revenue $126.0bn, -4.3% on FY2015  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.5x FY2016 reported EPS carried forward vs a 15.2x 10-yr median (24th percentile of its own range)  (+0.43 × 25%  =  +0.107)
     -  Growth vs own history: Q1 FY2017 reported growth -7.3% vs a 4.1% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Quarterly interest expense $1,132m, 3.8% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q1 FY2017 interest $1,132m, 3.8% of revenue (+10.4bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2016 10-K: “launch of video streaming products and services”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (an inference from the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  20.2%
 
   KEY TRIGGER: operating revenue went from -5.6% (Q4 FY2016) to -7.3% YoY (Q1 FY2017), -7.8% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 24.09% (-60.1bp YoY, as reported).
+  BEAR's -19.5%/yr repeats the FY2015-FY2016 EPS step ($3.99 to $3.21), a change of basis: FY2016 is reported EPS, FY2015 is before special items.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $3.21  (No numerical full-year EPS guide. FY2016 reported, $3.21.)
+  Today's normalized EPS:          $3.21  (No FY2017 EPS guide; FY2016 EPS reported carried forward)
   Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 17.0x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $41.73/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $30.09  –  $56.87
   ────────────────────────────────────────────────────────────
   Bear $25.17 is -2.7σ from the current price (1-yr volatility scale)
-  The stock is +0% off its July
-  low (52 weeks) while operating revenue went from -5.6% (Q4 FY2016) to -7.3% YoY (Q1 FY2017), -7.8% QoQ.
+  The stock is +0% above its 52-week low in July.
+  Latest print: operating revenue went from -5.6% (Q4 FY2016) to -7.3% YoY (Q1 FY2017), -7.8% QoQ.
   The current multiple is 13.5x against a 10-yr median of 15.2x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -145,11 +147,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q1 FY2017 reported growth: -7.3% YoY
-  (2) Operating margin 24.1% in Q1 FY2017 (-60.1bp YoY)
-  (3) Check whether retention improves from 1.15% churn as equipment sales and prices change.
-  (4) Compare wireline volume losses with new wireless connections.
-  (5) Capital at 14x — Quarterly dividend $0.5775 declared 2017-06-01, $2.31 annualized
+  (1) Q2 FY2017 release (late July) — revenue against the Q1 FY2017 reported growth: -7.3% YoY; no numeric FY2017 EPS guide
+  (2) Operating margin 24.1% in Q1 FY2017 (-60.1bp YoY, as reported)
+  (3) Retail postpaid churn 1.15% in Q1 FY2017 (+19 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2016 10-K risk — compare wireline volume losses with new wireless connections.
+  (5) Capital return at 14x — quarterly dividend $0.5775 declared 2017-06-01, $2.31 a year
   ◐ WATCHLIST  |  EPP floor $41.73  |  ADD below ~$32.82  |  TRIM above $58.82
 ════════════════════════════════════════════════════════════════════════
 

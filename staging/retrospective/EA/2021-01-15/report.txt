@@ -17,17 +17,20 @@
   TOTAL                         $  5.63  $ 5.63  $ 6.20    +0.00    +0.57
   FY2021E = FY20 $5.537B × (1 + 1.6%: annual guide midpoint); split pro rata to Q2 FY2021 reported net revenue
   Q2 FY2021 (2020-11-06): revenue $1.151B -14.6% YoY (-21.1% QoQ). Gross margin 75.15% (+519.7bp).
-  R&D $421M and marketing $156M. Operating margin 12.95% (-693.6bp). EPS $0.63 vs $2.89
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2011, FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  R&D $421M and marketing $156M. Operating margin 12.95% (-693.6bp). EPS $0.63 vs $2.89.
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2011 (a GAAP loss) and FY2012-FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
   Year-on-year change in GAAP revenue ($M)   Full game -298  |  Live services and other +101  |  Total -197
   Live services and other accounted for 75.5% of revenue vs 57.0% a year ago and contributed +7.5 points to total growth.
   Net bookings were $910M vs $1,313M (-30.7%). The gap to GAAP revenue growth was -16.1 points.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q3 FY2021 net revenue guide of $1,675 million compares with $1,593M in Q3 FY2020. FY2021 outlook dated 2020-11-06 gives GAAP net revenue of $5,625 million and diluted EPS of $3.15. GAAP cost of revenue of $1,485.0M and operating expenses of $3,022.0M at the midpoints imply a 19.88% operating margin.
+  Q3 FY2021 net revenue guide of $1,675 million compares with $1,593M in Q3 FY2020. FY2021 outlook (2020-11-06): GAAP net revenue $5,625 million and diluted EPS $3.15. It also guides GAAP cost of revenue of $1,485M and operating expenses of $3,022M; no margin is derived from them.
 
-  Operating EPS cross-check omitted. The reported effective tax rate is -101.5%.
+  FY2021E EPS check:  $5.630B × 26.1% operating × (1+101.5%) ÷ 0.293B  =  $10.11  (model anchor $3.15)  [tax: FY2020's published rate, a benefit]
+  FY2023E BEAR check: $5.630B × 26.1% × (1+101.5%) ÷ 0.286B  =  $10.36  (scenario $2.44)
+  FY2023E BULL check: $6.200B × 26.5% × (1+101.5%) ÷ 0.286B  =  $11.59  (scenario $3.81)
+  Every 1pp of operating margin ≈ $0.387 EPS ≈ $9.80/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -36,10 +39,9 @@
   Gross margin change                 -930.0bp  ≥-410.0bp  ≥120.0bp  ≥590.0bp  +519.7bp  ▲ BULL  ███░
   R&D growth less revenue              +97.0pp   ≤54.0pp   ≤11.0pp  ≤-39.0pp   +23.4pp  ◦ BASE  ██░░
   Marketing growth less revenue        +32.0pp   ≤16.0pp   ≤-1.0pp   ≤-9.0pp   +17.2pp  ⚠ BEAR  █░░░
-  Guided operating margin change      -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -622.2bp  ◦ BASE  ██░░
+  Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -693.6bp  ◦ BASE  ██░░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
   Net bookings growth of -30.7% scores 1/4 on the sales scale. Substituting only this signal gives 1.85/4. The model scores GAAP revenue.
 
   Proxy composite:    1.85 / 4.00
@@ -47,12 +49,12 @@
   SCA adjustment:    -0.02  ·  EPP-distance adj -0.20  →  Adj composite 1.63  →  Gap -2.12  [OVERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 48.7% of gross profit vs 41.0% a year ago.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 44.1x on FY2021 GAAP EPS guidance midpoint vs a 25.3x 6.8-yr ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Franchise: FY2020 net revenue $5,537M (+11.9% on FY2019); Live services and other 75.5% of Q2 FY2021 revenue; R&D took 48.7% of gross profit vs 41.0% a year ago  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 44.1x on FY2021 GAAP EPS guidance midpoint vs a 25.3x 6.8-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q3 FY2021 quarter revenue guide +5.1% vs a 6.3% 9-yr median  (-0.12 × 20%  =  -0.024)
-    +  Cash and short-term investments of $6,031M against $2,485M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q2 FY2021): cash and short-term investments $6,031M against $2,485M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2020 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2020 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -61,20 +63,21 @@
   Gross margin change                 +519.7bp  -930.0bp  -1449.7bp  Price cuts and royalties hit margins
   R&D growth less revenue              +23.4pp   +97.0pp  +73.6pp  Development costs outpace sales
   Marketing growth less revenue        +17.2pp   +32.0pp  +14.8pp  Launch campaigns fail to lift sales
-  Guided operating margin change      -622.2bp  -2590.0bp  -1967.8bp  Operating expenses outrun revenue
+  Operating margin change             -693.6bp  -2590.0bp  -1896.4bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$47.38  (model)  /  $39.53 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$56.75  (model)  /  $39.53 (defined)
   Bear probability (proxy model):  26.1%
 
   KEY TRIGGER: revenue went from +20.7% (Q1 FY2021) to -14.6% YoY (Q2 FY2021), -21.1% on the quarter before.
-  Watch gross margin (75.15%) and R&D growth relative to sales (+23.4pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q2 FY2021 shows -14.6% and -694bp, with gross margin at 75.15%.
+  The next release is read against the Q3 FY2021 revenue guide of $1,675 million (+5.1% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.15  (FY2021 GAAP diluted EPS guidance midpoint)
-  Of 1,713 daily multiples, 203 use FY2021 GAAP EPS guidance midpoint. The remaining 1,510 use historical earnings.
+  203 of the window's trading days use FY2021 GAAP EPS guidance midpoint; the rest use reported annual EPS.
   Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $63.00/share
@@ -89,17 +92,16 @@
   Gross margin change                         -410.0     -929.7   BASE floor (vs +520 now)
   R&D growth less revenue                       54.0      +30.6   BASE floor (vs +23 now)
   Marketing growth less revenue                 16.0       -1.2   BASE floor (vs +17 now)
-  Guided operating margin change             -1310.0     -687.8   BASE floor (vs -622 now)
+  Operating margin change                    -1310.0     -616.4   BASE floor (vs -694 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $3.15 × (1+0.0%)² = $3.15
-  At 25x P/E (conservative):  $78.75/share
+  Conservative 2yr EPS:   $3.15 × (1+4.4%)² = $3.43
+  At 25x P/E (conservative):  $85.76/share
   + Cumul. dividends (2yr):  +$1.40/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $78.75  (▼60.25 from $139.00)
-  Conservative total return:  -42.3% over 2yr  = -24.1%/yr CAGR
+  Conservative 2yr price:     $85.76  (▼53.24 from $139.00)
+  Conservative total return:  -37.3% over 2yr  = -20.8%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 25x including dividends needs FY2023E EPS of $5.50 (+32.2%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -113,24 +115,23 @@
   ────────────────────────────────────────────────────────────
   Bear $39.53 is -1.9σ from the current price (1-yr volatility scale)
   The stock is 60% above its 52-week closing low in March.
-  Over the last two reports, revenue went from +20.7% (Q1 FY2021) to -14.6% YoY (Q2 FY2021), -21.1% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        2.44   16.2x  $  39.53    26.1%      1.2%   +24.8pp  EPS -12.0%/yr (worst year FY15-FY20, capped at 0%); P/E to its 10th pct
-  BASE        1.77   25.3x  $  44.78    55.2%      4.3%   +50.9pp  EPS -24.9%/yr (quarter revenue guide + margin + buyback); P/E at its 6.8-yr ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
+  BASE        3.56   25.3x  $  90.07    55.2%      4.3%   +50.9pp  EPS +6.4%/yr (quarter revenue guide + margin + buyback); P/E at its 6.8-yr median
   BULL        3.81   34.2x  $ 130.30    15.8%     15.0%    +0.8pp  EPS +10.0%/yr (FY15-FY20 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       4.08   39.8x  $ 162.38     3.0%     79.5%   -76.5pp  EPS +13.9%/yr (best 2-yr run FY15-FY20, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $60.44  /  Market EV: $151.00  /  Current: $139.00
-  Conservative EV (2yr, ④): $78.75 + $1.40 divs = $80.15 total value
+  Proxy EV (2yr): $85.42  /  Market EV: $152.94  /  Current: $139.00
+  Conservative EV (2yr, ④): $85.76 + $1.40 divs = $87.16 total value
   Downside (→ Bear $39.53): 71.6%   Upside (→ Bull $130.30): -6.3%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $139.00 the market needs $183.83 in two years —
   above the BULL case. The closest market composite is 3.75 against a model
   read of 1.63: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by $-32.83 (-17.9%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by -$30.88 (-16.8%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -146,11 +147,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2021 quarter revenue guide: +5.1% YoY
+  (1) Next release: revenue against the Q3 FY2021 guide of $1,675 million (+5.1% YoY).
   (2) Gross margin against 75.15% in Q2 FY2021.
-  (3) Development spending growth versus sales (+23.4pp gap).
-  (4) Marketing spending growth versus sales (+17.2pp gap).
-  (5) Capital at 44.1x on FY2021 GAAP EPS guidance midpoint — Quarterly dividend of $0.17 announced in the filing dated 2020-11-06, annualized at $0.68.
-  ✕ AVOID  |  EPP floor $63.00  |  ADD below ~$38.06  |  TRIM above $130.30
+  (3) FY2021 outlook (2020-11-06): GAAP net revenue $5,625 million and diluted EPS $3.15.
+  (4) Net bookings $910M vs $1,313M (-30.7%) against GAAP revenue -14.6% in Q2 FY2021.
+  (5) Capital return at 44.1x on FY2021 GAAP EPS guidance midpoint: a $0.17 quarterly dividend (declared 2020-11-06); diluted shares 295M in FY2020 vs 330M in FY2011.
+  ✕ AVOID  |  EPP floor $63.00  |  ADD below ~$76.56  |  TRIM above $130.30
 ════════════════════════════════════════════════════════════════════════
 

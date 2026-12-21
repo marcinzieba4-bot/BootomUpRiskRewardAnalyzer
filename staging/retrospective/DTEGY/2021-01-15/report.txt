@@ -25,13 +25,14 @@
   Q3 2020 change from a year ago (€m). EBITDA +3,301, EBIT +49, operating cash +1,414, profit attributable to the parent -551.
   Reported sales growth was +24.0% over 9 months vs +31.9% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $1.50 EPS at the horizon and $30.00 per ADR vs $34.00 at the quarterly rate.
-  The annual outlook envisages higher revenue. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2020 reported revenue growth in euros as the forward proxy. T-Mobile US completed its combination with Sprint. The model uses actual consolidated results as released. The Sprint merger closed after Q1. Operating results enter from Q2. Q2 adjusted EBITDA after leases outlook ~€34bn. Q2 revenue comparisons include Sprint only in the current quarter. Q3 adjusted EBITDA after leases outlook at least €35bn.
-  R2019Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn.
-  Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+  The annual outlook envisages higher revenue. No target gives an IFRS EPS or operating margin step, so BASE takes Q3 2020 reported revenue growth in euros (+31.9%). That growth includes Sprint, which T-Mobile US consolidated from 2020-04-01 and the year-ago quarter does not include. Method r2 keeps acquired revenue in growth. The Q2 release puts the full-year outlook for adjusted EBITDA after leases at about €34bn. The Q3 release puts the full-year outlook for adjusted EBITDA after leases at €35bn or more.
+  Competition — FY2019 annual report (2020-02-19): 'The telecommunications industry continues to be characterized by intense competition.'
+  Watch OFFSHORE — Price pressure in IT services. FY2019 annual report (2020-02-19): 'This effect is further intensified by providers of services rendered primarily offshore.'
+  Watch CLOUD — Cloud and IT outsourcing. FY2019 annual report (2020-02-19): 'Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition.'
+  Watch STREAMING — Pay TV. FY2019 annual report (2020-02-19): 'Our brand-new MagentaTV Netflix rate plan now gives customers the option to include Netflix in their TV package.'
 
-  Bridge checks use FY2019 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2019 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2019 group earnings after tax were €5,267m. The parent recorded €3,867m.
   The group margin includes the €1,400m difference. ADR holders participate in parent earnings.
   FY2020E EPS check:  €106.220B × 9.02% pre-tax × (1 − 27.45%) × 1.2123 USD/EUR ÷ 4.7430B  ≈  $1.78
@@ -55,10 +56,12 @@
   SCA adjustment:    +0.32  ·  EPP-distance adj +0.00  →  Adj composite 3.42  →  Gap +1.86  [UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2019 international revenue 69.5% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2019 revenue +6.4% to €80.5bn, 69.5% international; Q3 2020 EBITDA +45.1% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 18.3x FY2019 IFRS EPS carried into FY20E vs a 20.0x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
-    +  Growth vs own history: Q3 2020 reported revenue growth +31.9% vs a 3.4% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  FY2019 net debt €76.0bn, operating cash €23.07bn  (+0.30 × 15%  =  +0.045)
+    +  Growth vs own history: Q3 2020 reported revenue growth including Sprint +31.9% vs a 3.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY2019 year-end net debt €76.0bn, operating cash flow €23.07bn, dividend proposal €0.60 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'Our ICT/cloud business was also successful in 2019' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2019 annual report (2020-02-19): 'the IT segment in particular came under price pressure from cloud providers such as Amazon Web Services, Google, and Salesforce'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -82,12 +85,16 @@
   Each weighted price blends all four cases. BEAR alone is $11.62.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 4.2% weight. These weights are model assumptions.
-  Net revenue went from +37.5% (Q2 2020) to +31.9% YoY (Q3 2020), -2.4% QoQ.
+
+  KEY TRIGGER: net revenue went from +37.5% (Q2 2020) to +31.9% YoY (Q3 2020), -2.4% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY10-FY19 ex-FY11 ex-FY12 ex-FY13 ex-FY18,
+  and the P/E to drop to its 10th percentile (17.6x). EBITDA (+45.1%) and the EBIT margin
+  (-350.5 bp) in Q3 2020 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
-  Today's normalized EPS:          $0.99  (FY2020E uses FY2019 diluted EPS €0.82 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
+  Today's normalized EPS:          $0.99  (FY2020E carries FY2019 diluted EPS of €0.82 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.9x, 2021 18.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $16.90/share
@@ -126,8 +133,8 @@
   2-sigma range (1yr):  $5.89  –  $30.49
   ────────────────────────────────────────────────────────────
   Bear $11.62 is -1.1σ from the current price (1-yr volatility scale)
-  The ADR is +54% off its March
-  low (52 weeks) while net revenue went from +37.5% (Q2 2020) to +31.9% YoY (Q3 2020), -2.4% QoQ.
+  The ADR is 54% above its lowest close of the past 52 weeks (March)
+  while net revenue went from +37.5% (Q2 2020) to +31.9% YoY (Q3 2020), -2.4% QoQ.
   The current multiple is 18.3x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 20.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -160,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q4 release — revenue against the Q3 2020 reported revenue growth: +31.9% YoY
-  (2) Network economics — EBIT margin -350.5 bp YoY in Q3 2020
-    (3) Operating cash generation versus sales, now -179.2 bp YoY
-    (4) Currency exposure. FY2019 international revenue 69.5% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 18x — FY2019 gross dividend proposal €0.60 per ordinary share ($0.73 per ADR at current FX, before fees and withholding)
+  (1) Q4 2020 release (a year earlier on 2020-02-19) — revenue after +31.9% YoY in Q3 2020; the FY2020 outlook envisages higher revenue. The Q3 release puts the full-year outlook for adjusted EBITDA after leases at €35bn or more.
+  (2) Network economics — EBITDA +45.1% and EBIT margin -350.5 bp YoY in Q3 2020
+  (3) Operating cash — €7,338m vs €5,924m a year earlier in Q3 2020 (-179.2 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 69.5% of FY2019 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.2123 per € on 2021-01-15).
+  (5) Capital return at 18x — FY2019 gross dividend proposal €0.60 per ordinary share ($0.73 per ADR at current FX, before fees and withholding)
   ◉ BUY  |  EPP floor $16.90  |  ADD below ~$28.90  |  TRIM above $39.10
 ════════════════════════════════════════════════════════════════════════
 

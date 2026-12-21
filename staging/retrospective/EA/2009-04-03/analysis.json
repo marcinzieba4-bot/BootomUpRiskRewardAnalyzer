@@ -14,7 +14,7 @@
    "K2008",
    "Q3-2009"
   ],
-  "why": "FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; Ratio B 3.30x; +41% to EPP floor; model-vs-market gap -0.03; conservative 2yr +1%.",
+  "quality_note": "The FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 3.30x; +41% to EPP floor; model-vs-market gap -0.03; conservative 2yr +1%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -155,7 +155,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2009-04-03) ✕ AVOID — Ratio B 3.30x (97.7% downside to Bear $0.48 / +29.6% upside to Bull $26.82) | Adj composite 1.98 vs market 2.01: gap -0.03 [FAIRLY VALUED] | +41% vs the EPP floor $14.64 (61x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: +1.4% total (+0.7%/yr CAGR) | At 86.2x on FY2007 GAAP EPS carried forward the 15% hurdle price $27.38 sits above the BULL case. FY2009 fiscal-year revenue guide at +15.3% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "ERTS (retrospective, 2009-04-03) ✕ AVOID — Ratio B 3.30x (97.7% downside to Bear $0.48 / +29.6% upside to Bull $26.82) | Adj composite 1.98 vs market 2.01: gap -0.03 [FAIRLY VALUED] | +41% vs the EPP floor $14.64 (61x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: +1.4% total (+0.7%/yr CAGR) | At 86.2x on FY2007 GAAP EPS carried forward the 15% hurdle price $27.38 sits above the BULL case. FY2009 fiscal-year revenue guide at +15.3% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

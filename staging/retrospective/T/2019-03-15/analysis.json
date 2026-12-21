@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Company-acknowledged risk",
-    "reason": "Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 10.8x FY2018 EPS the stock sits at the 4th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -22,7 +22,7 @@
    "0000732717-15-000069/form8k.htm",
    "0001193125-18-194502/d609728d8k.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $13.859B in Q4 FY2018. FY2018 Form 10-K, 2019-02-21, on competition: “disruption of the traditional television content distribution model by OTT services”. The Time Warner acquisition adds content production and television networks."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $13.859B in Q4 FY2018. FY2018 10-K (2019-02-21) on competition: “disruption of the traditional television content distribution model by OTT services”. The Time Warner acquisition adds content production and television networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $13.859B in Q4 FY2018. FY2018 Form 10-K, 2019-02-21, on competition: “disruption of the traditional television content distribution model by OTT services”. The Time Warner acquisition adds content production and television networks.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.24x; -10% to EPP floor; model-vs-market gap +1.52; conservative 2yr +64%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $13.859B in Q4 FY2018. FY2018 10-K (2019-02-21) on competition: “disruption of the traditional television content distribution model by OTT services”. The Time Warner acquisition adds content production and television networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.24x; -10% to EPP floor; model-vs-market gap +1.52; conservative 2yr +64%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",

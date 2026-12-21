@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 
 from lxml import html
 
-from evidence import DISTRIBUTIONS, EVENTS, GUIDES, profile
+from evidence import DISTORTED, DISTRIBUTIONS, DIVIDEND_FILINGS, EVENTS, GUIDES, profile
 from filings import catalog, read
 from statements import annual, cells, find, number, statement, with_segments
 
@@ -158,7 +158,10 @@ def main():
     with MANIFEST.open() as stream:
         assert list(csv.reader(stream))[1:] == [list(r) for r, p in inputs], 'missing or revised filing'
     ledger = dict(
-        _doc='Verizon. USD millions and millions of diluted shares. Dated by EDGAR acceptance or board declaration.',
+        _doc=(
+            'Verizon. USD millions and millions of diluted shares. Dated by EDGAR acceptance; a board dividend '
+            'declaration with no time of day enters the next trading session.'
+        ),
         ticker='VZ',
         start='2008-01-04',
         end='2026-12-11',
@@ -177,8 +180,9 @@ def main():
     annual_history = {}
     by_q = {}
     checked = 0
+    same_day = {}
     for (day, stamp, form, acc, items, url, digest, role), path in inputs:
-        if role == 'screen':
+        if role == 'screen' and acc not in DIVIDEND_FILINGS:
             continue
         published, accepted = edgar.published(stamp, tdays)
         dt = datetime.fromisoformat(stamp.replace('Z', '+00:00')).astimezone(ET)
@@ -214,6 +218,22 @@ def main():
                     old['sources'].append(source['source'])
             ledger['history_vintages'].append(dict(**source, fiscal_years=data))
 
+        if acc in DIVIDEND_FILINGS:
+            assert published == day and dt.hour * 100 + dt.minute < 1600, acc
+            verify(DIVIDEND_FILINGS[acc])
+            # Recorded with the declaration below, so the source sits next to the dividend it dates.
+            same_day[day] = dict(
+                published=published,
+                title=f'Verizon 8-K filed {day}',
+                accepted=accepted,
+                url=url,
+                supports='Board dividend declaration public before the close of the declaration day.',
+            )
+            if role == 'screen':
+                continue
+        for when, quotes in (DISTORTED['recast'], DISTORTED['release']):
+            if day == when and role in ('recast', 'release'):
+                verify(*quotes)
         y = int(day[:4])
         q = (int(day[5:7]) - 1) // 3
         fy = y - 1 if q == 0 else y
@@ -518,13 +538,42 @@ def main():
     for day, amount in declarations:
         checklist[str(root / 'dividends.rows.txt')].append(f'{day} | {amount:g}')
         sid = 'C' + day.replace('-', '')
+        timing = {}
+        if day in same_day:
+            enters = day
+            vid = 'V' + day.replace('-', '')
+            ledger['sources'][vid] = same_day[day]
+            acc = same_day[day]['url'].rsplit('/', 1)[-1].removesuffix('.txt')
+            timing = dict(timing_source=vid, timing_quote=DIVIDEND_FILINGS[acc])
+            accepted = f'declared {day}; the same-day 8-K was {same_day[day]["accepted"]}'
+        else:
+            enters = next(t for t in tdays if t > day)
+            accepted = f'declared {day} with no time of day; enters the next trading session ({enters})'
         ledger['sources'][sid] = dict(
-            published=day,
+            published=enters,
             title='Verizon dividend declaration ' + day,
             url=DECLARATIONS,
             supports='Board declaration date and cash amount per share.',
+            declared=day,
+            accepted=accepted,
         )
-        ledger['dividends'].append(dict(published=day, source=sid, quarterly_dividend=amount))
+        ledger['dividends'].append(
+            dict(published=enters, source=sid, quarterly_dividend=amount, declared=day, **timing)
+        )
+    assert sorted(same_day) == ['2017-03-03', '2026-01-30'], same_day
+    first, second = DISTORTED['recast'], DISTORTED['release']
+    ledger['distorted_years'] = [
+        dict(
+            fy=DISTORTED['fy'],
+            published=second[0],
+            source='Q4_2010',
+            evidence=['R20110121', 'Q4_2010'],
+            reported_eps=DISTORTED['reported_eps'],
+            quarters=DISTORTED['quarters'],
+            quotes={'R20110121': first[1], 'Q4_2010': second[1]},
+            note=DISTORTED['note'],
+        )
+    ]
     for key, count in dict(
         prints=78,
         calibration=10,

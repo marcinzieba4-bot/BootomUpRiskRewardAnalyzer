@@ -14,7 +14,7 @@
    "K2021",
    "Q3-2022"
   ],
-  "why": "FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; Ratio B 42.27x; +137% to EPP floor; model-vs-market gap -1.96; conservative 2yr -35%.",
+  "quality_note": "The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.57x; +137% to EPP floor; model-vs-market gap -0.83; conservative 2yr -2%.",
   "theme": null
  },
- "legacy_signal_short": "AVOID",
- "legacy_signal": "✕ AVOID",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 42.27,
-  "ratio_b_fmt": "42.27x",
+  "ratio_b": 1.57,
+  "ratio_b_fmt": "1.57x",
   "epp": 48.6,
   "epp_gap_pct": 137.2,
   "epp_adj": -0.2,
   "proxy_composite": 1.85,
   "sca": 0.1,
   "adj_composite": 1.75,
-  "market_composite": 3.71,
-  "adj_gap": -1.96,
+  "market_composite": 2.58,
+  "adj_gap": -0.83,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -35.2,
+  "cons_return_2yr": -2.2,
   "scenarios": {
    "BEAR": {
     "eps": 1.07,
@@ -50,111 +50,112 @@
     "desc": "EPS -33.7%/yr (worst year FY15-FY21, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.82,
+    "eps": 4.25,
     "pe": 27.1,
-    "price": 76.42,
-    "desc": "EPS +7.7%/yr (quarter revenue guide + margin + buyback); P/E at its 8.1-yr ex-FY13 ex-FY14 median"
+    "price": 115.18,
+    "desc": "EPS +32.3%/yr (quarter revenue guide + margin + buyback); P/E at its 8.1-yr median"
    },
    "BULL": {
-    "eps": 2.82,
+    "eps": 4.25,
     "pe": 41.7,
-    "price": 117.59,
-    "desc": "EPS +7.7%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 177.23,
+    "desc": "EPS +32.3%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 3.15,
+    "eps": 4.25,
     "pe": 53.0,
-    "price": 166.95,
-    "desc": "EPS +13.9%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct"
+    "price": 225.25,
+    "desc": "EPS +32.3%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 42.27,
+   "ratio_b": 1.57,
    "epp_gap_pct": 137.2,
-   "adj_gap": -1.96,
+   "adj_gap": -0.83,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 2.71,
+   "ratio_b": 0.84,
    "epp_gap_pct": 137.2,
-   "adj_gap": -1.34,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
-   "price_state": "RICH"
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.2,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 137.2,
-   "adj_gap": -2.18,
+   "adj_gap": -1.8,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 16.49,
+   "ratio_b": 1.44,
    "epp_gap_pct": 137.2,
-   "adj_gap": -1.85,
+   "adj_gap": -0.77,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": Infinity,
+   "ratio_b": 1.73,
    "epp_gap_pct": 137.2,
-   "adj_gap": -2.02,
+   "adj_gap": -0.9,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 42.27,
+   "ratio_b": 1.57,
    "epp_gap_pct": 137.2,
-   "adj_gap": -1.66,
+   "adj_gap": -0.53,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 42.27,
+   "ratio_b": 1.57,
    "epp_gap_pct": 106.3,
-   "adj_gap": -1.96,
+   "adj_gap": -0.83,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 42.27,
+   "ratio_b": 1.57,
    "epp_gap_pct": 137.2,
-   "adj_gap": -1.68,
+   "adj_gap": -0.65,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -35.2,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.2,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
+  "FAIR",
   "RICH"
  ],
- "summary": "EA (retrospective, 2022-05-06) ✕ AVOID — Ratio B 42.27x (84.3% downside to Bear $18.08 / +2.0% upside to Bull $117.59) | Adj composite 1.75 vs market 3.71: gap -1.96 [OVERVALUED] | +137% vs the EPP floor $48.60 (20x FY2022 GAAP EPS guidance midpoint of $2.43) | Conservative 2-yr case: -35.2% total (-19.5%/yr CAGR) | At 47.4x on FY2022 GAAP EPS guidance midpoint the 15% hurdle price $152.47 sits above the BULL case. Q4 FY2022 quarter revenue guide at +30.7% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2022-05-06) ◐ WATCHLIST — Ratio B 1.57x (84.3% downside to Bear $18.08 / +53.7% upside to Bull $177.23) | Adj composite 1.75 vs market 2.58: gap -0.83 [OVERVALUED] | +137% vs the EPP floor $48.60 (20x FY2022 GAAP EPS guidance midpoint of $2.43) | Conservative 2-yr case: -2.2% total (-1.1%/yr CAGR) | At 47.4x on FY2022 GAAP EPS guidance midpoint the 15% hurdle price $152.47 sits between the BASE and BULL cases. Q4 FY2022 quarter revenue guide at +30.7% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

@@ -18,27 +18,27 @@
     "evidence": [
      "R2016Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2016 annual report, German edition (2017-03-02): 'Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.' (in English: 'This effect is intensified by providers of services rendered primarily offshore.')"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2016Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2016 annual report, German edition (2017-03-02): 'zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten' (in English: 'on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce')"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2016Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2016 annual report, German edition (2017-03-02): 'Durch die neuen Funktionen „Restart“ und „7 Tage Replay“ wachsen Live-Fernsehen und Video-on-Demand immer enger zusammen.' (in English: 'With the new Restart and 7-day replay functions, live television and video on demand are growing ever closer together.')"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 66.3% of group revenue. R2016Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €50.0bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION."
+  "why": "Deutsche Telekom's FY2016 annual report, German edition (2017-03-02) says 'Im Bereich der Telekommunikation (TK) prägten anhaltender Preisverfall bei den Telekommunikationsdienstleistungen und intensiver Wettbewerb das Marktumfeld' (in English: 'In telecommunications, continued price erosion in telecommunications services and intense competition shaped the market environment'). That is a competition and regulation risk, not an obsolescence one. International business was 66.3% of FY2016 revenue and year-end net debt was €50.0bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 66.3% of group revenue. R2016Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €50.0bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.37x; +13% to EPP floor; model-vs-market gap -1.19; conservative 2yr +9%.",
+  "quality_note": "Deutsche Telekom's FY2016 annual report, German edition (2017-03-02) says 'Im Bereich der Telekommunikation (TK) prägten anhaltender Preisverfall bei den Telekommunikationsdienstleistungen und intensiver Wettbewerb das Marktumfeld' (in English: 'In telecommunications, continued price erosion in telecommunications services and intense competition shaped the market environment'). That is a competition and regulation risk, not an obsolescence one. International business was 66.3% of FY2016 revenue and year-end net debt was €50.0bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.37x; +13% to EPP floor; model-vs-market gap -1.19; conservative 2yr +9%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -178,7 +178,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2018-01-19) ✕ AVOID — Ratio B 2.37x (50.6% downside to Bear $8.74 / +21.3% upside to Bull $21.46) | Adj composite 2.58 vs market 3.77: gap -1.19 [OVERVALUED] | +13% vs the EPP floor $15.64 (22x FY17E $0.71) | Conservative 2-yr case: +9.0% total (+4.4%/yr CAGR) | At 24.9x FY17E the 15% hurdle price $23.40 sits above the BULL case; revenue +0.8% YoY in Q3 2017, forward revenues +0.8% (Q3 2017 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution. Closest grid EV $21.80 misses the hurdle target by $1.60. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2018-01-19) ✕ AVOID — Ratio B 2.37x (50.6% downside to Bear $8.74 / +21.3% upside to Bull $21.46) | Adj composite 2.58 vs market 3.77: gap -1.19 [OVERVALUED] | +13% vs the EPP floor $15.64 (22x FY17E $0.71) | Conservative 2-yr case: +9.0% total (+4.4%/yr CAGR) | At 24.9x FY17E the 15% hurdle price $23.40 sits above the BULL case; revenue +0.8% YoY in Q3 2017, forward revenues +0.8% (Q3 2017 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read. Closest grid EV $21.80 misses the hurdle target by $1.60. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

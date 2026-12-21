@@ -9,12 +9,12 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION), vehicle propulsion (EV), payment networks (CRYPTO), replacement of software or information services (GENAI), food and medical devices (GLP1). Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2024 10-K, Item 1A (2025-02-12) — “it could adversely affect our competitive position and market share”. Check if bundled broadband and mobile subscriptions reduce churn.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2024 revenue $134.8bn; Consumer 76%, Business 22%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2024 10-K, 2025-02-12: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2024 10-K (2025-02-12): “…it could adversely affect our competitive position and market share”.",
   "theme_watch": [
    {
     "theme": "STREAMING",
     "status": "company evidence, no market read",
-    "reason": "Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.",
+    "reason": "Verizon names the shift away from linear video (FY2024 10-K, 2025-02-12: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.",
     "evidence": [
      "K2024"
     ]
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION), vehicle propulsion (EV), payment networks (CRYPTO), replacement of software or information services (GENAI), food and medical devices (GLP1). Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2024 10-K, Item 1A (2025-02-12) — “it could adversely affect our competitive position and market share”. Check if bundled broadband and mobile subscriptions reduce churn.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.69x; -9% to EPP floor; model-vs-market gap +0.27; conservative 2yr +34%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2024 revenue $134.8bn; Consumer 76%, Business 22%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2024 10-K, 2025-02-12: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2024 10-K (2025-02-12): “…it could adversely affect our competitive position and market share”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.69x; -9% to EPP floor; model-vs-market gap +0.27; conservative 2yr +34%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -503,10 +503,12 @@
   },
   {
    "id": "C20250606",
-   "published": "2025-06-06",
+   "published": "2025-06-09",
    "title": "Verizon dividend declaration 2025-06-06",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2025-06-06",
+   "accepted": "declared 2025-06-06 with no time of day; enters the next trading session (2025-06-09)"
   },
   {
    "id": "E20090109",

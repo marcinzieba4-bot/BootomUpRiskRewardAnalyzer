@@ -9,7 +9,7 @@ AS_OF = '2014-02-07'
 PRICE_DATE = '2014-02-07'
 METHODOLOGY = 'House v2, retro method r2. Domestic wireless and consolidated financials.'
 SOURCES = [{'id': '0000732717-01-000019/exh13.htm', 'title': 'SBC Communications 10-K 2001-03-12, exh13.htm', 'published': '2001-03-12', 'filed': 'accepted 2001-03-12 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271701000019/exh13.htm', 'supports': 'Annual financial statements and comparative financial data.'}, {'id': '0000732717-02-000013/exhibit13.htm', 'title': 'SBC Communications 10-K 2002-02-28, exhibit13.htm', 'published': '2002-02-28', 'filed': 'accepted 2002-02-28 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271702000013/exhibit13.htm', 'supports': 'Annual financial statements and comparative financial data.'}, {'id': '0000732717-03-000210/exhibit13.htm', 'title': 'SBC Communications 10-K 2003-03-14, exhibit13.htm', 'published': '2003-03-14', 'filed': 'accepted 2003-03-13 17:57 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271703000210/exhibit13.htm', 'supports': 'Annual financial statements and comparative financial data.'}, {'id': '0000732717-04-000205/ex13.htm', 'title': 'SBC Communications 10-K 2004-03-11, ex13.htm', 'published': '2004-03-11', 'filed': 'accepted 2004-03-11 15:48 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271704000205/ex13.htm', 'supports': 'Annual financial statements and comparative financial data.'}, {'id': '0000732717-05-000176/ex13.htm', 'title': 'SBC Communications 10-K 2005-03-11, ex13.htm', 'published': '2005-03-11', 'filed': 'accepted 2005-03-11 14:52 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271705000176/ex13.htm', 'supports': 'Annual financial statements and comparative financial data.'}, {'id': '0000732717-06-000008/ex13.htm', 'title': 'AT&T 10-K 2006-03-01, ex13.htm', 'published': '2006-03-01', 'filed': 'accepted 2006-02-28 18:15 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271706000008/ex13.htm', 'supports': 'Annual financial statements and comparative financial data.'}, {'id': '0000732717-07-000015/ex13.htm', 'title': 'AT&T 10-K 2007-02-26, ex13.htm', 'published': '2007-02-27', 'filed': 'accepted 2007-02-26 17:27 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271707000015/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-08-000012/ex13.htm', 'title': 'AT&T 10-K 2008-02-27, ex13.htm', 'published': '2008-02-27', 'filed': 'accepted 2008-02-27 11:24 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271708000012/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-09-000007/ex13.htm', 'title': 'AT&T 10-K 2009-02-25, ex13.htm', 'published': '2009-02-26', 'filed': 'accepted 2009-02-25 17:01 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271709000007/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-10-000013/ex13.htm', 'title': 'AT&T 10-K 2010-02-25, ex13.htm', 'published': '2010-02-26', 'filed': 'accepted 2010-02-25 17:19 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271710000013/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-11-000008/ex99_1.htm', 'title': 'AT&T 8-K 2011-01-27, ex99_1.htm', 'published': '2011-01-27', 'filed': 'accepted 2011-01-27 07:18 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271711000008/ex99_1.htm', 'supports': 'Issuer reconciliation of annual reported and adjusted EPS. Financial outlook and basis of comparison.'}, {'id': '0000732717-11-000014/ex13.htm', 'title': 'AT&T 10-K 2011-03-01, ex13.htm', 'published': '2011-03-01', 'filed': 'accepted 2011-02-28 17:53 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271711000014/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-12-000011/ex99_2.htm', 'title': 'AT&T 8-K 2012-01-26, ex99_2.htm', 'published': '2012-01-26', 'filed': 'accepted 2012-01-26 07:34 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271712000011/ex99_2.htm', 'supports': 'Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items. Issuer reconciliation of annual reported and adjusted EPS.'}, {'id': '0000732717-12-000025/ex13.htm', 'title': 'AT&T 10-K 2012-02-24, ex13.htm', 'published': '2012-02-24', 'filed': 'accepted 2012-02-24 14:34 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271712000025/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-13-000007/ex99_2.htm', 'title': 'AT&T 8-K 2013-01-24, ex99_2.htm', 'published': '2013-01-25', 'filed': 'accepted 2013-01-24 16:04 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271713000007/ex99_2.htm', 'supports': 'Consolidated income statement, domestic wireless results and operating data. Operating income and revenue excluding identified items. Issuer reconciliation of annual reported and adjusted EPS. Revenue base excluding Advertising Solutions.'}, {'id': '0000732717-13-000017/ex13.htm', 'title': 'AT&T 10-K 2013-02-22, ex13.htm', 'published': '2013-02-25', 'filed': 'accepted 2013-02-22 16:27 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271713000017/ex13.htm', 'supports': 'Annual financial statements and comparative financial data. Competitive risk in annual report.'}, {'id': '0000732717-13-000094/ex99_2.htm', 'title': 'AT&T 8-K 2013-10-23, ex99_2.htm', 'published': '2013-10-24', 'filed': 'accepted 2013-10-23 16:03 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271713000094/ex99_2.htm', 'supports': 'Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items.'}, {'id': '0000732717-14-000004/ex99_1.htm', 'title': 'AT&T 8-K 2014-01-28, ex99_1.htm', 'published': '2014-01-29', 'filed': 'accepted 2014-01-28 16:05 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271714000004/ex99_1.htm', 'supports': 'Financial outlook and basis of comparison.'}, {'id': '0000732717-14-000004/ex99_2.htm', 'title': 'AT&T 8-K 2014-01-28, ex99_2.htm', 'published': '2014-01-29', 'filed': 'accepted 2014-01-28 16:05 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732717/000073271714000004/ex99_2.htm', 'supports': 'Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items. Issuer reconciliation of annual reported and adjusted EPS.'}, {'id': 'Cash2013-12-13', 'title': 'AT&T common cash dividend declared 2013-12-13', 'url': 'https://www.dividendmax.com/united-states/nyse/telecomms/atandt-inc/dividends', 'published': '2013-12-16', 'cash_url': 'https://investors.att.com/stock-information/historical-stock-information/historical-common-dividends/ATT-Inc', 'supports': 'Common quarterly rate, next session after announcement or confirmation. Cash amount independently matched to AT&T investor relations.'}, {'id': 'Market', 'title': 'Yahoo Finance daily prices, T and S&P 500', 'published': '2014-02-07', 'url': 'https://finance.yahoo.com/quote/T/history/', 'benchmark_url': 'https://finance.yahoo.com/quote/%5EGSPC/history/', 'supports': 'Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta.'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'theme_watch': [], 'evidence': ['0000732717-13-000017/ex13.htm', '0000732717-14-000004/ex99_2.htm'], 'why': 'Network subscriptions support recurring sales. U.S. wireless service provided $15.660B in Q4 FY2013. FY2012 Form 10-K, 2013-02-25, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.'}
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'theme_watch': [], 'evidence': ['0000732717-13-000017/ex13.htm', '0000732717-14-000004/ex99_2.htm'], 'why': 'Network subscriptions support recurring sales: U.S. wireless service brought in $15.660B in Q4 FY2013. FY2012 10-K (2013-02-25) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.'}
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 RULE_T = {'revenue': (-27, -11, 5, 44), 'subscribers': (-13, 2, 16, 104), 'expense_gap': (19, 10, 1, -9), 'margin': (-1340, -720, -90, 660), 'service': (-6, 2, 10, 74)}
@@ -32,22 +32,24 @@ FY_E_S = 'FY14E'
 FY_H = 'FY2016E'
 FY_PREV = 'FY13'
 PREV_FY_MARGIN = 18.0
-CHECK_OPERATING_MARGIN = 18.0
+CHECK_PRETAX_MARGIN = 15.901391823039642
 TAX_RATE = 0.3320732980523455
+CHECK_YEAR = 2013
+CHECK_NOTE = "Check inputs are FY2013's: company-adjusted operating margin 18.0% plus reported net nonoperating items (-2.1% of revenue), and a 33.2% tax rate."
 CONS_DIVIDEND = 1.84
 VOL_DIVIDEND = 1.84
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 LATEST = {'quarter': 'Q4 FY2013', 'release': '2014-01-29', 'revenue_m': 33163, 'sales_b': 33.163, 'sales_pct': 1.8, 'seq_pct': 3.1, 'service_b': 15.66, 'service_pct': 4.8, 'subscribers_m': 110.376, 'subscribers_pct': 3.2, 'margin': 15.5, 'margin_bp': 260.0, 'expense_pct': -45.7, 'expense_gap_pp': -47.5, 'eps_q': 1.31, 'eps_q_prior': -0.68}
 PREV_SALES = (2.221939667503725, 'Q3 FY2013')
 EPP_TODAY_EPS = 2.5
-EPS_LABEL = 'FY2013 issuer-adjusted diluted EPS carried forward, reported 3.39'
-EPS_NOTES = ['FY2008 excluded. Pension recast loss. History begins after this year.', 'The operating check uses the adjusted FY2013 margin. GAAP was 23.67%.']
-EPS_BASIS = 'FY2013 issuer-adjusted EPS'
+EPS_LABEL = 'FY2013 company-adjusted diluted EPS carried forward; reported $3.39'
+EPS_NOTES = ['FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.']
+EPS_BASIS = 'FY2013 company-adjusted EPS'
 FWD_GUIDE = (2, 3)
 FWD_GUIDE_LABEL = 'FY2014 revenue outlook'
 FWD_BASIS_SHORT = 'FY guide'
 FWD_PERIOD = 'FY2014'
-GUIDE_TEXT = 'FY2014 outlook (2014-01-29): consolidated revenue growth in the 2 to 3 percent range. BASE uses the revenue outlook.'
+GUIDE_TEXT = 'FY2014 outlook (2014-01-29): “consolidated revenue growth in the 2 to 3 percent range”. BASE takes the revenue outlook.'
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = 18.0
 FY_REVENUE_B = 131.9708
@@ -55,21 +57,17 @@ FY_REVENUE_LABEL = 'FY2014 revenue outlook'
 BRIDGE_BASE = 128.752
 BRIDGE_IMPACT = 0.0
 SHARES_DIL_B = 5.283
-GROUPS = [('U.S. wireless service', 15.66, None), ('Other and eliminations', 17.503, None)]
-GROUPS_BASIS = 'Q4 FY2013 revenue'
-NEXT_PRINT = 'Next earnings release'
-OPERATING_BRIDGE = ['Sales change (USD millions, YoY)   U.S. wireless service +711   Other incl. eliminations -126   Total +585', 'The rest of the business absorbed 18% of the wireless service gain.', 'Profit change (USD millions, YoY)   Reported operating +18,196   Net nonoperating -492   Pretax +17,704', 'The nonoperating balance includes financing and other items. It cannot isolate interest expense.']
-SHARE_GAIN_TEXT = 'U.S. wireless service is 47.2% of sales (+1.3pp YoY).'
-BALANCE_TEXT = 'The annualized dividend is 73.6% of carried FY2013 EPS. Cash coverage also depends on network spending and debt service.'
-REVENUE_TEXT = 'Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated. Margin strips identified items where reported. GAAP was 36.90% vs -18.29%. Expense growth stays reported.'
-CAPITAL_RETURN = 'Quarterly rate of $0.4600 per share declared 2013-12-13, annualized at $1.84.'
+GROUPS = [('U.S. wireless service', 15.66, 4.8), ('All other revenue', 17.503, -0.7)]
+GROUPS_BASIS = 'Q4 FY2013'
+OPERATING_BRIDGE = ['Revenue change, USD M YoY: U.S. wireless service +711, all other -126, total +585.', 'The rest of the business absorbed 18% of the wireless service gain.', 'Profit change, USD M YoY: reported operating income +18,196, net nonoperating items -492, pre-tax income +17,704.']
+SHARE_GAIN_TEXT = 'Franchise: U.S. wireless service $15.660B in Q4 FY2013 (+4.8% YoY), 47.2% of revenue (+1.3pp YoY); 110.4M wireless subscribers (+3.2%)'
+BALANCE_TEXT = 'Dividend: $1.84 a year, 73.6% of FY2013 EPS ($2.50)'
+REVENUE_TEXT = 'The operating margin excludes the items AT&T identifies (reported: 36.90% vs -18.29%); expense growth is as reported.'
 THEME_FACTORS = []
-THEME_SIGNAL_NAME = 'Disruption theme'
-THEME_SIGNAL_TRIGGER = 'Users shift to rival networks'
+THEME_SIGNAL_NAME = 'Disruption theme: none live'
+THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY = 'legacy line losses and wireless competition remain operating risks'
-KEY_TRIGGER_TAIL = 'Weak subscriber growth can compound pricing pressure.'
-CATALYST_3 = '(3) Wireless subscriber growth against +3.2%.'
-CATALYST_4 = '(4) Cost discipline against a -47.5pp expense growth gap.'
+CATALYSTS = ['(1) Q1 FY2014 release (a year earlier: 2013-04-24): revenue against the FY2014 outlook of +2-3% (+1.8% YoY in Q4 FY2013)', '(2) U.S. wireless service: $15.660B in Q4 FY2013, +4.8% YoY, 47.2% of revenue', '(3) Wireless subscribers: 110.4M, +3.2% YoY', '(4) Costs: operating expenses -45.7% against revenue +1.8% (gap -47.5pp); operating margin 15.50%, +260bp YoY', '(5) Dividend: $0.4600 a quarter (declared 2013-12-13), 5.7% yield at $32.30, 74% of FY2013 EPS']
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
@@ -95,7 +93,7 @@ def _ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 def _now(v, u):
-    return "n/r" if v is None else f"{v:+.1f}{u}"
+    return "n/r" if v is None else f"{round(v, 1) or 0.0:+.1f}{u}"       # no "-0.0"
 
 def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
@@ -145,7 +143,7 @@ PE_NOW          = CURRENT_PRICE / EPP_TODAY_EPS
 VALUATION_SCORE = round(max(-0.5, min(0.5, -(PE_NOW_PCTL - 50) / 60)), 2)    # >=80th pct -0.5, median 0, <=20th +0.5
 GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
-STRUCTURAL_FACTORS = [
+CORE_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
     (f"Multiple: {PE_NOW:.1f}x {EPS_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
@@ -154,7 +152,9 @@ STRUCTURAL_FACTORS = [
      (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)}; no revenue change in the history "
       f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),
     (BALANCE_TEXT, 0.3, 0.15),
-] + [tuple(f) for f in THEME_FACTORS]
+]
+THEME_ROWS = [tuple(f) for f in THEME_FACTORS]      # the theme pair (+0.20 and -0.20 at 10%) nets to exactly 0
+STRUCTURAL_FACTORS = CORE_FACTORS + THEME_ROWS
 # R5  conservative case: base growth minus 2pp, exit at the median P/E (rounded down), signals at their BASE floor
 CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
@@ -178,14 +178,15 @@ SIGNALS = [
 WEIGHTS = [0.20, 0.20, 0.15, 0.15, 0.15, 0.15]
 CONS_SIGNALS = [(i, s[3], f"BASE floor (vs {s[6]:+.0f} now)") for i, s in enumerate(SIGNALS)]
 
-# ── SEGMENT BRIDGE (current-FY revenues split pro rata to the latest quarterly actuals; bear flat, bull at the historical revenue CAGR) ──
+# ── REVENUE SPLIT (two lines, not reported segments: current-FY revenue split pro rata to the latest quarter;
+#    bear flat, bull at the historical revenue CAGR) ──
 _basis = sum(v for _, v, _ in GROUPS)
-SEGMENTS = [(n, (f"{lc:+.1f}% revenue in {GROUPS_BASIS}" if lc is not None else      # growth omitted when unavailable
-                 f"share of {GROUPS_BASIS}"),                       # no growth to show
+SEGMENTS = [(n, (f"{lc:+.1f}% YoY in {GROUPS_BASIS}" if lc is not None else      # growth omitted when scopes differ
+                 f"{v / _basis:.0%} of {GROUPS_BASIS} revenue"),
              round(FY_REVENUE_B * v / _basis, 2),
              round(FY_REVENUE_B * v / _basis, 2), round(FY_REVENUE_B * v / _basis * (1 + REV_CAGR_10Y) ** 2, 2))
             for n, v, lc in GROUPS]
-CHECK_MARGIN = {"CUR": CHECK_OPERATING_MARGIN / 100, "BEAR": CHECK_OPERATING_MARGIN / 100, "BULL": CHECK_OPERATING_MARGIN / 100 + 0.004}
+CHECK_MARGIN = {"CUR": CHECK_PRETAX_MARGIN / 100, "BEAR": CHECK_PRETAX_MARGIN / 100, "BULL": CHECK_PRETAX_MARGIN / 100 + 0.004}
 PROJECTED_SHARES_B = SHARES_DIL_B * (1 - BUYBACK) ** 2
 
 # ── SCORING ───────────────────────────────────────────────────────────────────
@@ -255,7 +256,7 @@ def evaluate(scenarios, sca_shift=0.0, epp_pe=EPP_MIN_PE, hurdle=REQUIRED_RETURN
     """Ratio B, adj gap and verdict for one set of assumptions (main case + robustness)."""
     proxy = sum(score_signal(cv, bf, blf, xf, hib) * w
                 for (_, _, _, bf, blf, xf, cv, hib, _), w in zip(SIGNALS, WEIGHTS))
-    sca = sum(s * w for _, s, w in STRUCTURAL_FACTORS) + sca_shift
+    sca = sum(s * w for _, s, w in CORE_FACTORS) + sum(s * w for _, s, w in THEME_ROWS) + sca_shift
     epp = EPP_TODAY_EPS * epp_pe
     gap_pct = (CURRENT_PRICE - epp) / epp * 100
     e_adj = epp_adjustment(gap_pct)
@@ -321,7 +322,7 @@ ratio_b  = ev["rb"]
 signal_short, signal_full = legacy_tier(ratio_b)
 L = LATEST
 _rev_move = (f"revenue went from {PREV_SALES[0]:+.1f}% ({PREV_SALES[1]}) to {L['sales_pct']:+.1f}% YoY ({L['quarter']}), "
-             f"{L['seq_pct']:+.1f}% on the quarter before")
+             f"{L['seq_pct'] or 0.0:+.1f}% on the quarter before")
 
 # ── OUTPUT ────────────────────────────────────────────────────────────────────
 print()
@@ -331,9 +332,9 @@ print(f"  Signal: {signal_full}   Ratio B: {ratio_b:.2f}x   Adj gap: {adj_gap:+.
 print(f"  Point-in-time: {len(SOURCES)} sources, latest published {max(s['published'] for s in SOURCES)}; latest print {L['quarter']} ({L['release']})")
 print("═" * W)
 
-print(f"\n  SEGMENT REVENUE BRIDGE  ({FY_E} revenue, USD bn  →  {FY_H} BEAR / BULL)")
+print(f"\n  REVENUE SPLIT  ({FY_E} revenue, USD bn  →  {FY_H} BEAR / BULL; two lines, not AT&T's reported segments)")
 print("  " + "─" * (W-2))
-print(f"  {'Segment':<28}  {FY_E:>8}  {'Bear':>7}  {'Bull':>7}   Δ Bear   Δ Bull")
+print(f"  {'Revenue line':<28}  {FY_E:>8}  {'Bear':>7}  {'Bull':>7}   Δ Bear   Δ Bull")
 print("  " + "─" * (W-2))
 tot_now = tot_bear = tot_bull = 0.0
 for seg_name, seg_desc, s_now, s_bear, s_bull in SEGMENTS:
@@ -345,13 +346,14 @@ print("  " + "─" * (W-2))
 print(f"  {'TOTAL':<28}  {CUR}{tot_now:>6.2f}  {CUR}{tot_bear:>5.2f}  {CUR}{tot_bull:>5.2f}   "
       f"{tot_bear-tot_now:>+6.2f}   {tot_bull-tot_now:>+6.2f}")
 _impact = f" {BRIDGE_IMPACT:+.3f}B" if BRIDGE_IMPACT else ""
-print(f"  {FY_E} = {FY_PREV} base ${BRIDGE_BASE:.3f}B × (1 {FWD_MID:+.1%} from {FY_REVENUE_LABEL}){_impact}, "
-      f"split pro rata to {GROUPS_BASIS}")
-print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sales_pct']:+.1f}% YoY ({L['seq_pct']:+.1f}% QoQ). "
+print(f"  {FY_E} = {FY_PREV} base ${BRIDGE_BASE:.3f}B × (1 {'+' if FWD_MID >= 0 else '−'} {abs(FWD_MID):.1%}, {FY_REVENUE_LABEL}){_impact}, "
+      f"split by {GROUPS_BASIS} revenue")
+print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sales_pct']:+.1f}% YoY ({L['seq_pct'] or 0.0:+.1f}% QoQ). "
       f"U.S. wireless service ${L['service_b']:.3f}B {L['service_pct']:+.1f}%. Wireless subscribers {L['subscribers_m']:.3f}M {L['subscribers_pct']:+.1f}%.")
 print(f"  Operating expenses {L['expense_pct']:+.1f}%. Operating margin {L['margin']:.2f}% ({L['margin_bp']:+.1f}bp); "
       f"EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}")
-print(f"  {REVENUE_TEXT}")
+if REVENUE_TEXT:
+    print(f"  {REVENUE_TEXT}")
 if "revised" in L:
     print(f"  {L['revision_note']}")
 for line in OPERATING_BRIDGE:
@@ -360,23 +362,23 @@ print(f"  {GUIDE_TEXT}")
 for note in EPS_NOTES:
     print(f"  {note}")
 
-# The EPS arithmetic check is display only. Scenario growth uses the frozen rules above.
-if CHECK_OPERATING_MARGIN <= 0:
-    print("\n  Operating EPS cross-check omitted because the last annual operating margin was nonpositive.")
-elif not 0 <= TAX_RATE <= 1:
-    print(f"\n  Operating EPS cross-check omitted. The reported effective tax rate is {TAX_RATE * 100:.1f}%.")
+# The EPS arithmetic check is display only. Scenario growth uses the frozen rules above. It uses the pre-tax margin and
+# tax rate of the year that anchors EPS, on that anchor's basis.
+if CHECK_PRETAX_MARGIN <= 0 or not 0 <= TAX_RATE <= 1:
+    print(f"\n  EPS check omitted: FY{CHECK_YEAR}'s reported " +
+          (f"pre-tax margin is {CHECK_PRETAX_MARGIN:.1f}%." if CHECK_PRETAX_MARGIN <= 0 else f"tax rate is {TAX_RATE * 100:.1f}%."))
 else:
     eps_check = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
     eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
     eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
-    print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% operating × (1−{TAX_RATE*100:.1f}%) ÷ {SHARES_DIL_B:.3f}B"
+    print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% pre-tax × (1−{TAX_RATE*100:.1f}%) ÷ {SHARES_DIL_B:.3f}B"
           f"  =  {CUR}{eps_check:.2f}  (model anchor {CUR}{EPP_TODAY_EPS:.2f})")
     print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% × (1−{TAX_RATE*100:.1f}%) ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bear:.2f}"
           f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
     print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% × (1−{TAX_RATE*100:.1f}%) ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bull:.2f}"
           f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
-    print(f"  Every 1pp of operating margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
-    print("  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.")
+    print(f"  Every 1pp of pre-tax margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
+    print(f"  {CHECK_NOTE}")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -388,13 +390,13 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     bar   = "█" * s + "░" * (4 - s)
     print(f"  {name_:<34}  {bv_s:>8}  {f'{op}{bf:.1f}{u}':>8}  {f'{op}{blf:.1f}{u}':>8}  {f'{op}{xf:.1f}{u}':>8}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
-print("\n  The expense gap and the margin change share costs. Identified items may affect them differently.")
-print("  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.")
+print(f"\n  Costs count twice: the expense gap ({L['expense_gap_pp'] or 0.0:+.1f}pp) and the margin change ({round(L['margin_bp']) or 0:+d}bp) "
+      "carry 15% each, 30% of the proxy.")
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
 print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")
 
-print("\n  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)")
+print("\n  Structural factors:")
 for desc, score, wt in STRUCTURAL_FACTORS:
     arrow = "  +" if score > 0 else "  -" if score < 0 else "  ·"
     print(f"  {arrow}  {desc}  ({score:+.2f} × {wt*100:.0f}%  =  {score*wt:+.3f})")
@@ -413,10 +415,27 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
 
 print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,.2f} (defined)")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
+def _versus(row):
+    name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w = row
+    u = unit.split()[0]
+    return f"{name_} {cv:+.1f}{u} (BASE needs {'≥' if hib else '≤'}{bf:.1f}{u})"
+
+_operating = scored[:5]                                        # the theme score is fixed at 2/4
+_at_bear = [row for row in _operating if row[9] == 1]
+if _at_bear:
+    _weak = "At BEAR now: " + "; ".join(_versus(row) for row in _at_bear) + "."
+else:
+    _room = lambda r: (r[6] - r[3]) / (r[3] - r[2]) if r[7] else (r[3] - r[6]) / (r[2] - r[3])
+    _weak = "No operating signal is at BEAR. Closest: " + _versus(min(_operating, key=_room)) + "."
+_WORST = min(((EPS_NORM[y] / EPS_NORM[y - 1] - 1, y) for y in _FY[1:] if y - 1 in EPS_NORM), default=None)
+if SCENARIO_CAGR["BEAR"] < 0:
+    _bear_eps = (f"EPS to fall {-SCENARIO_CAGR['BEAR']:.1%} a year, as from FY{_WORST[1] - 1} to FY{_WORST[1]},")
+else:
+    _bear_eps = f"no EPS decline (none in {_SPAN}: the 0% cap),"
 print(f"""
   KEY TRIGGER: {_rev_move}.
-  Watch U.S. wireless service ({L['service_pct']:+.1f}% YoY now)
-  and wireless subscribers ({L['subscribers_pct']:+.1f}% YoY). {KEY_TRIGGER_TAIL}""")
+  {_weak}
+  The bear case needs {_bear_eps} and the P/E at {SCENARIO_PE['BEAR']}x, its {WINDOW_LABEL} 10th percentile.""")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -437,16 +456,16 @@ for idx, sval, srat in CONS_SIGNALS:
     sig = SIGNALS[idx]
     print(f"  {sig[0]:<34}  {sval:>14.1f}  {sval-sig[6]:>+9.1f}   {srat[:34]}")
 
-print(f"\n  Conservative 2yr EPS:   {CUR}{EPP_TODAY_EPS:.2f} × (1+{CONS_EPS_CAGR*100:.1f}%)² = {CUR}{cons_eps_2yr:.2f}")
-print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.2f}/share")
+print(f"\n  Conservative 2yr EPS:   {CUR}{EPP_TODAY_EPS:.2f} × (1+{CONS_EPS_CAGR*100:.1f}%)² = {CUR}{cons_eps_2yr:.2f}"
+      f"  (BASE {SCENARIO_CAGR['BASE']*100:+.1f}%/yr less 2pp, floored at 0)")
+print(f"  At {CONS_EXIT_PE:.0f}x P/E (the {PE_PCTL['median']}x median, rounded down):  {CUR}{cons_price_2yr:,.2f}/share")
 print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
 print(f"  {'─'*60}")
 print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.2f} from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  Conservative total return:  {cons_total_ret:+.1f}% over 2yr  = {cons_annual_ret:+.1f}%/yr CAGR")
 _be_eps = (CURRENT_PRICE - cons_div_2yr) / CONS_EXIT_PE
 _be_g   = ((_be_eps / EPP_TODAY_EPS) ** 0.5 - 1) * 100
-print("\n  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.")
-print(f"  Breakeven at {CONS_EXIT_PE:.0f}x including dividends needs {FY_H} EPS of {CUR}{_be_eps:.2f} ({_be_g:+.1f}%/yr).")
+print(f"\n  Breakeven at {CONS_EXIT_PE:.0f}x including dividends needs {FY_H} EPS of {CUR}{_be_eps:.2f} ({round(_be_g, 1) or 0.0:+.1f}%/yr).")
 
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
@@ -458,8 +477,7 @@ print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its 52-week closing low in {REF_LOW_LABEL}.
-  Over the last two reports, {_rev_move}.""")
+print(f"  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its 52-week closing low in {REF_LOW_LABEL}.")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
 print("  " + "─" * (W-2))
@@ -467,7 +485,7 @@ print(f"  {'Scenario':<8}  {'EPS':>6}  {'P/E':>6}  {'Price':>8}  {'Proxy%':>7}  
 for k in ["BEAR", "BASE", "BULL", "XBULL"]:
     sc = SCENARIOS[k]
     pp, mp = proxy_probs[k], mkt_probs[k]
-    print(f"  {k:<8}  {sc[0]:>6.2f}  {sc[1]:>5.1f}x  {CUR}{sc[2]:>7,.2f}  {pp*100:>6.1f}%  {mp*100:>7.1f}%  {(pp-mp)*100:>+6.1f}pp  {sc[3]}")
+    print(f"  {k:<8}  {sc[0]:>6.2f}  {sc[1]:>5.1f}x  {CUR}{sc[2]:>7,.2f}  {pp*100:>6.1f}%  {mp*100:>7.1f}%  {round((pp-mp)*100, 1) or 0.0:>+6.1f}pp  {sc[3]}")
 
 _band = ("above the BULL case" if market_target_ev > SCENARIOS["BULL"][2] else
          "between the BASE and BULL cases" if market_target_ev > SCENARIOS["BASE"][2] else "at or below the BASE case")
@@ -488,7 +506,7 @@ print(f"""
   {_band}. The closest market composite is {mkt_composite:.2f} against a model
   read of {adj_composite:.2f}: {_read}.""")
 if fit_note:
-    print(f"  Implied EV differs from the hurdle target by {CUR}{target_gap:+,.2f} "
+    print(f"  Implied EV differs from the hurdle target by {'+' if target_gap >= 0 else '-'}{CUR}{abs(target_gap):,.2f} "
           f"({target_gap / market_target_ev:+.1%}) at the closest available probability mix.")
 
 # ── ⑦ ROBUSTNESS (retrospective-only: is the verdict an artefact of one input?) ──
@@ -519,11 +537,8 @@ for name_, kw in VARIANTS:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
-print(f"  (2) U.S. wireless service — compare with ${L['service_b']:.3f}B in {L['quarter']} ({L['service_pct']:+.1f}% YoY)")
-print(f"  {CATALYST_3}")
-print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+for line in CATALYSTS:
+    print(f"  {line}")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()

@@ -19,13 +19,16 @@
   TOTAL                         $  3.77  $ 3.77  $ 4.87    +0.00    +1.10
   FY2010E = FY09 $4.212B × (1 − 10.4%: annual guide midpoint); split pro rata to Q4 FY2009 reported net revenue
   Q4 FY2009 (2009-05-06): revenue $0.860B -23.7% YoY (-48.0% QoQ). Gross margin 59.42% (+41.2bp).
-  R&D $332M and marketing $116M. Operating margin -7.21% (-392.6bp). EPS $(0.13) vs $(0.30)
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009.
+  R&D $332M and marketing $116M. Operating margin -7.21% (-392.6bp). EPS $(0.13) vs $(0.30).
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2008-FY2009 (GAAP losses).
   Year-on-year change in GAAP revenue ($M)   North America -178  |  Europe -85  |  Asia -4  |  Total -267
   North America accounted for 54.8% of revenue vs 57.6% a year ago and contributed -15.8 points to total growth.
-  FY2010 outlook dated 2009-05-06 gives GAAP net revenue of $3,700 to $3,850 million and diluted EPS of ($1.45) to ($0.85). The guidance midpoint is nonpositive, so it has no P/E. FY2007 earnings predate 2 excluded fiscal years. Check whether that profit still represents the business.
+  FY2010 outlook (2009-05-06): GAAP net revenue $3,700 to $3,850 million and diluted EPS ($1.45) to ($0.85). The guidance midpoint is nonpositive, so it has no P/E.
 
-  Operating EPS cross-check omitted. The reported effective tax rate is -27.3%.
+  FY2010E EPS check:  $3.770B × -19.6% operating × (1−47.8%) ÷ 0.322B  =  $(1.20)  (model anchor $0.24)  [tax: FY2007's rate; FY2009 had a pre-tax loss]
+  FY2012E BEAR check: $3.770B × -19.6% × (1−47.8%) ÷ 0.332B  =  $(1.16)  (scenario $0.02)
+  FY2012E BULL check: $4.870B × -19.2% × (1−47.8%) ÷ 0.332B  =  $(1.47)  (scenario $0.21)
+  Every 1pp of operating margin ≈ $0.061 EPS ≈ $4.18/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -37,19 +40,17 @@
   Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -392.6bp  ◦ BASE  ██░░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
-
   Proxy composite:    1.80 / 4.00
   Market composite:   2.24 / 4.00  (closest grid fit to the 15%/yr hurdle from $20.90)
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.60  →  Gap -0.64  [OVERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 65.0% of gross profit vs 47.5% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2009 net revenue $4,212M (+14.9% on FY2008); North America 54.8% of Q4 FY2009 revenue; R&D took 65.0% of gross profit vs 47.5% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 87.1x on FY2007 GAAP EPS carried forward vs a 68.4x 8.2-yr ex-FY08 ex-FY09 median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: FY2010 fiscal-year revenue guide -12.2% to -8.6% vs a 14.9% 7-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $2,155M against $1,136M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q4 FY2009): cash and short-term investments $2,155M against $1,136M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2009 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2009 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -65,14 +66,15 @@
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: revenue went from +10.0% (Q3 FY2009) to -23.7% YoY (Q4 FY2009), -48.0% on the quarter before.
-  Watch gross margin (59.42%) and R&D growth relative to sales (+28.8pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q4 FY2009 shows -23.7% and -393bp, with gross margin at 59.42%.
+  With no quarter guide, the next release is read against the FY2010 revenue outlook (-12.2% to -8.6% on FY2009).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $0.24  (last usable full year, FY2007 GAAP EPS carried forward)
-  Of 1,569 daily multiples, 63 use FY2007 GAAP EPS carried forward. The remaining 1,506 use historical earnings.
-  The latest qualifying annual earnings are from FY2007. Interpret the historical multiple and the floor with caution.
+  63 of the window's trading days use FY2007 GAAP EPS carried forward; the rest use reported annual EPS.
+  The EPS history ends in FY2007: FY2008-FY2009 are excluded (above).
   Min viable P/E at panic:          47x  [median of calendar-year P/E lows: 2001 61.1x, 2002 23.0x, 2003 15.3x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 200.9x, 2009 74.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $11.28/share
@@ -97,7 +99,6 @@
   Conservative 2yr price:     $16.32  (▼4.58 from $20.90)
   Conservative total return:  -21.9% over 2yr  = -11.6%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 68x including dividends needs FY2012E EPS of $0.31 (+13.2%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -107,11 +108,10 @@
   Realized vol:         71% annualized (1-yr daily log returns)
   Beta vs broad market: 1.04
   1-sigma range (1yr):  $5.98  –  $35.82  ($20.90 ± 71%)
-  2-sigma range (1yr):  $-8.95  –  $50.75
+  2-sigma range (1yr):  $0.00  –  $50.75
   ────────────────────────────────────────────────────────────
   Bear $0.48 is -1.4σ from the current price (1-yr volatility scale)
   The stock is 41% above its 52-week closing low in February.
-  Over the last two reports, revenue went from +10.0% (Q3 FY2009) to -23.7% YoY (Q4 FY2009), -48.0% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -143,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the FY2010 fiscal-year revenue guide: -12.2% to -8.6% YoY
+  (1) Next release: revenue against the FY2010 outlook (-12.2% to -8.6% on FY2009); no quarter guide.
   (2) Gross margin against 59.42% in Q4 FY2009.
-  (3) Development spending growth versus sales (+28.8pp gap).
-  (4) Marketing spending growth versus sales (+14.3pp gap).
-  (5) Capital at 87.1x on FY2007 GAAP EPS carried forward — No cash dividend declared.
+  (3) FY2010 outlook (2009-05-06): GAAP net revenue $3,700 to $3,850 million and diluted EPS ($1.45) to ($0.85).
+  (4) Spending against sales in Q4 FY2009: R&D growth +28.8pp and marketing growth +14.3pp relative to revenue.
+  (5) Capital return at 87.1x on FY2007 GAAP EPS carried forward: no cash dividend; diluted shares 320M in FY2009 vs 286M in FY2002.
   ✕ AVOID  |  EPP floor $11.28  |  Trading levels omitted because historical EPS ends in FY2007.
 ════════════════════════════════════════════════════════════════════════
 

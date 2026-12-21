@@ -18,11 +18,11 @@
     "evidence": [
      "R2008Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2008 annual report (2009-02-27): 'Deutsche Telekom has considerably expanded its offshore resources through the partnership concluded with Cognizant in March 2008.'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 53.2% of group revenue. R2008Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €38.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise."
+  "why": "Deutsche Telekom's FY2008 annual report (2009-02-27) says 'Unrelenting stiff competition and technological progress continued to depress prices for voice and data services in both fixed-network and mobile communications in 2008'. That is a competition and regulation risk, not an obsolescence one. International business was 53.2% of FY2008 revenue and year-end net debt was €38.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, NEUTRALLY VALUED",
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 53.2% of group revenue. R2008Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €38.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.47x; +13% to EPP floor; model-vs-market gap +1.01; conservative 2yr +20%.",
+  "quality_note": "Deutsche Telekom's FY2008 annual report (2009-02-27) says 'Unrelenting stiff competition and technological progress continued to depress prices for voice and data services in both fixed-network and mobile communications in 2008'. That is a competition and regulation risk, not an obsolescence one. International business was 53.2% of FY2008 revenue and year-end net debt was €38.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.47x; +13% to EPP floor; model-vs-market gap +1.01; conservative 2yr +20%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -164,7 +164,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DT (retrospective, 2010-02-05) ◐ WATCHLIST — Ratio B 1.47x (71.7% downside to Bear $3.58 / +48.9% upside to Bull $18.82) | Adj composite 3.62 vs market 2.61: gap +1.01 [UNDERVALUED] | +13% vs the EPP floor $11.14 (11x FY09E $1.01) | Conservative 2-yr case: +19.8% total (+9.5%/yr CAGR) | At 12.5x FY09E the 15% hurdle price $16.72 sits between the BASE and BULL cases; revenue +5.2% YoY in Q3 2009, forward revenues +5.2% (Q3 2009 reported revenue growth); OFFSHORE on watch, no market attribution.",
+ "summary": "DT (retrospective, 2010-02-05) ◐ WATCHLIST — Ratio B 1.47x (71.7% downside to Bear $3.58 / +48.9% upside to Bull $18.82) | Adj composite 3.62 vs market 2.61: gap +1.01 [UNDERVALUED] | +13% vs the EPP floor $11.14 (11x FY09E $1.01) | Conservative 2-yr case: +19.8% total (+9.5%/yr CAGR) | At 12.5x FY09E the 15% hurdle price $16.72 sits between the BASE and BULL cases; revenue +5.2% YoY in Q3 2009, forward revenues +5.2% (Q3 2009 reported revenue growth); OFFSHORE on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

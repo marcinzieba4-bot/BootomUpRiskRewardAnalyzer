@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2023 filing T23019851 reports “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI is live. No evidence here of players replacing paid titles with generated games.",
+  "why": "Take-Two: “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2023 10-K of 2023-05-26). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one.",
   "theme_watch": [],
   "evidence": [
    "T23019851"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2023 filing T23019851 reports “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI is live. No evidence here of players replacing paid titles with generated games.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.32x; +36% to EPP floor; model-vs-market gap -0.29; conservative 2yr -8%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2023 10-K of 2023-05-26). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.32x; +36% to EPP floor; model-vs-market gap -0.44; conservative 2yr -8%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -34,11 +34,11 @@
   "epp": 114.56,
   "epp_gap_pct": 35.6,
   "epp_adj": 0.0,
-  "proxy_composite": 2.1,
+  "proxy_composite": 1.95,
   "sca": 0.0,
-  "adj_composite": 2.1,
+  "adj_composite": 1.95,
   "market_composite": 2.39,
-  "adj_gap": -0.29,
+  "adj_gap": -0.44,
   "valuation": "MODESTLY OVERVALUED",
   "cons_return_2yr": -7.8,
   "scenarios": {
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 3.32,
    "epp_gap_pct": 35.6,
-   "adj_gap": -0.29,
+   "adj_gap": -0.44,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.99,
    "epp_gap_pct": 35.6,
-   "adj_gap": -0.02,
+   "adj_gap": -0.17,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": -7.8,
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 35.6,
-   "adj_gap": -0.65,
+   "adj_gap": -0.8,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 2.77,
    "epp_gap_pct": 35.6,
-   "adj_gap": -0.25,
+   "adj_gap": -0.4,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 4.1,
    "epp_gap_pct": 35.6,
-   "adj_gap": -0.32,
+   "adj_gap": -0.47,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 3.32,
    "epp_gap_pct": 35.6,
-   "adj_gap": 0.01,
+   "adj_gap": -0.14,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 3.32,
    "epp_gap_pct": 24.0,
-   "adj_gap": -0.29,
+   "adj_gap": -0.44,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
@@ -143,8 +143,8 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 3.32,
    "epp_gap_pct": 35.6,
-   "adj_gap": -0.18,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -7.8,
    "price_state": "RICH"
@@ -154,7 +154,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2023-12-08) ✕ AVOID — Ratio B 3.32x (-66.8% return to Bear $51.51 / +20.1% return to Bull $186.58) | Adj composite 2.10 vs market 2.39: gap -0.29 [MODESTLY OVERVALUED] | +36% vs the EPP floor $114.56 (32x FY2022 $3.58) | Conservative 2-yr case: -7.8% total (-4.0%/yr CAGR) | At 43.4x FY2022 EPS the 15% hurdle price $205.41 sits above the BULL case and requires +18.9% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -6.8% YoY in Q2 FY2024, forward revenues -8.4% to -4.8% (Q3 FY2024 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2023-12-08) ✕ AVOID — Ratio B 3.32x (-66.8% return to Bear $51.51 / +20.1% return to Bull $186.58) | Adj composite 1.95 vs market 2.39: gap -0.44 [MODESTLY OVERVALUED] | +36% vs the EPP floor $114.56 (32x FY2022 $3.58) | Conservative 2-yr case: -7.8% total (-4.0%/yr CAGR) | At 43.4x FY2022 EPS the 15% hurdle price $205.41 sits above the BULL case and requires +18.9% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -6.8% YoY in Q2 FY2024, forward revenues -8.4% to -4.8% (Q3 FY2024 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
@@ -165,11 +165,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2018 filing T18006877 reports “Grand Theft Auto products generated 39.7% of our net revenue for the fiscal year ended March 31, 2018”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION).",
+  "why": "Take-Two: “Grand Theft Auto products generated 39.7% of our net revenue for the fiscal year ended March 31, 2018” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2018 10-K of 2018-05-17). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one.",
   "theme_watch": [],
   "evidence": [
    "T18006877"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "FY2018 filing T18006877 reports “Grand Theft Auto products generated 39.7% of our net revenue for the fiscal year ended March 31, 2018”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION).. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.20x; +223% to EPP floor; model-vs-market gap +1.71; conservative 2yr +314%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products generated 39.7% of our net revenue for the fiscal year ended March 31, 2018” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2018 10-K of 2018-05-17). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.20x; +223% to EPP floor; model-vs-market gap +1.41; conservative 2yr +314%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -34,11 +34,11 @@
   "epp": 35.24,
   "epp_gap_pct": 223.3,
   "epp_adj": -0.3,
-  "proxy_composite": 2.85,
+  "proxy_composite": 2.55,
   "sca": 0.155,
-  "adj_composite": 2.705,
+  "adj_composite": 2.405,
   "market_composite": 1.0,
-  "adj_gap": 1.71,
+  "adj_gap": 1.41,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 314.1,
   "scenarios": {
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 0.2,
    "epp_gap_pct": 223.3,
-   "adj_gap": 1.71,
+   "adj_gap": 1.41,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.14,
    "epp_gap_pct": 223.3,
-   "adj_gap": 1.67,
+   "adj_gap": 1.37,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 0.28,
    "epp_gap_pct": 223.3,
-   "adj_gap": 1.05,
+   "adj_gap": 0.75,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.19,
    "epp_gap_pct": 223.3,
-   "adj_gap": 1.67,
+   "adj_gap": 1.37,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.2,
    "epp_gap_pct": 223.3,
-   "adj_gap": 1.53,
+   "adj_gap": 1.23,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.2,
    "epp_gap_pct": 223.3,
-   "adj_gap": 2.01,
+   "adj_gap": 1.71,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.2,
    "epp_gap_pct": 179.2,
-   "adj_gap": 1.8,
+   "adj_gap": 1.5,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.2,
    "epp_gap_pct": 223.3,
-   "adj_gap": 1.71,
+   "adj_gap": 1.41,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 314.1,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "FAIR"
  ],
- "summary": "TTWO (retrospective, 2018-11-16) ◉ BUY — Ratio B 0.20x (-91.2% return to Bear $9.99 / +466.9% return to Bull $645.82) | Adj composite 2.71 vs market 1.00: gap +1.71 [UNDERVALUED] | +223% vs the EPP floor $35.24 (19x FY2019E $1.85) | Conservative 2-yr case: +314.1% total (+103.5%/yr CAGR) | At 61.4x FY2019E EPS the 15% hurdle price $150.67 sits at or below the BASE case and requires +27.8% EPS CAGR at median P/E. FY2019E midpoint of the company’s GAAP EPS range. Revenue +11.1% YoY in Q2 FY2019, forward revenues +128.8-139.2% (Q3 FY2019 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2018-11-16) ◉ BUY — Ratio B 0.20x (-91.2% return to Bear $9.99 / +466.9% return to Bull $645.82) | Adj composite 2.41 vs market 1.00: gap +1.41 [UNDERVALUED] | +223% vs the EPP floor $35.24 (19x FY2019E $1.85) | Conservative 2-yr case: +314.1% total (+103.5%/yr CAGR) | At 61.4x FY2019E EPS the 15% hurdle price $150.67 sits at or below the BASE case and requires +27.8% EPS CAGR at median P/E. FY2019E midpoint of the company’s GAAP EPS range. Revenue +11.1% YoY in Q2 FY2019, forward revenues +128.8-139.2% (Q3 FY2019 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
@@ -164,11 +164,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

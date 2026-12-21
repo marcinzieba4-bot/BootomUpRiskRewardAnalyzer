@@ -2,7 +2,7 @@
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $12.41  ·  RETROSPECTIVE as of 2011-01-28
   Signal: ◉ BUY   Ratio B: 0.28x   Adj gap: +2.18  [UNDERVALUED]
-  Point-in-time: 12 sources, latest published 2011-01-28; latest print Three months to October 2010 (2010-12-17)
+  Point-in-time: 14 sources, latest published 2011-01-28; latest print Three months to October 2010 (2010-12-17)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2011E revenue, USD bn  →  FY2013E BEAR / BULL)
@@ -19,26 +19,28 @@
   Three months to October 2010 (2010-12-17) net revenue $0.374B, +32.3% YoY, +5.5% QoQ
   Gross margin 44.9% (+788bp YoY), operating margin +15.9% (+1485bp YoY)
   Marketing $60.1M, R&D $16.7M, net income $53.8M
-  Release excerpt on business drivers “strongest contributors to net revenue and profitability in
-  the three month period ended October 31, 2010 were new titles, including NBA® 2K11, Mafia® II, Red
+  The release names its drivers: “strongest contributors to net revenue and profitability in the
+  three month period ended October 31, 2010 were new titles, including NBA® 2K11, Mafia® II, Red
   Dead Redemption, Sid Meier’s Civilization® V…” The October period overlaps the March fiscal
-  calendar. The bridge excludes the five-month transition. Year-end is now March 31. P/E treats
-  November through March of the transition separately from prior October years. The transition
-  filing updates prior years for discontinued operations. P/E history omits FY2006, FY2007, FY2009,
-  FY2010. FY2009 net margin carries the loss into the bridge check. Positive EPS alone enters P/E.
-  2010-12-17 (T10063068X1) outlook in USD millions. Q3 FY2011 GAAP revenue 290 to 315. FY2011 GAAP
-  revenue 1000 to 1100. Full-year adjusted EPS $0.5 to $0.65 excludes recurring costs and is shown
-  separately. Calendar change. No matching prior quarter in the statements then available. Use the
-  reported quarterly growth rate. No explicit operating margin target. The margin step is zero.
-  Signals use T10063068X1. Annual figures reflect filings through 2010-12-20.
-  DURABLE (obsolescence risk 2/5). FY2010 filing T10010503 reports “Net revenue increased $61.9
-  million for the five months ended March 31, 2010 as compared to the same period in 2009, primarily
-  due to the releases of BioShock 2 in February 2010 and Borderlands in October 2009 and a period-
-  over-period increase in our NBA franchise”. Risk factors state “We are dependent on the future
-  success of our Grand Theft Auto products and we must continue to publish "hit" titles or sequels
-  to such "hit" titles in order to compete successfully in our industry.” Sequels can reuse
-  characters and brands. Delays and dependence on individual hits raise earnings risk. The game
-  publishing franchise falls outside IT services (OFFSHORE).
+  calendar. The bridge excludes the five-month transition. Year-end is now March 31. In the P/E
+  window, November 2009 to March 2010 forms its own period apart from the earlier October years. The
+  transition filing updates prior years for discontinued operations. P/E history omits FY2006,
+  FY2007, FY2009, FY2010. The bridge check carries the FY2009 loss margin; only positive EPS enters
+  P/E.
+  Outlook (Three months to October 2010 release of 2010-12-17): Q3 FY2011 GAAP revenue $290-315M.
+  FY2011 GAAP revenue $1.00-1.10B. Adjusted EPS $0.50 to $0.65 for the year (not used: it excludes
+  recurring costs). After the calendar change no matching year-ago quarter is published, so BASE
+  uses the latest reported growth.
+  Signals use the Three months to October 2010 release of 2010-12-17. Annual history from the
+  transition-period 10-KT of 2010-12-20.
+  DURABLE (obsolescence risk 2/5). Take-Two: “Net revenue increased $61.9 million for the five
+  months ended March 31, 2010 as compared to the same period in 2009, primarily due to the releases
+  of BioShock 2 in February 2010 and Borderlands in October 2009 and a period-over-period increase
+  in our NBA franchise” and “We are dependent on the future success of our Grand Theft Auto products
+  and we must continue to publish "hit" titles or sequels to such "hit" titles in order to compete
+  successfully in our industry.” (transition-period 10-KT of 2010-12-20). Sequels reuse its
+  characters and brands, while release delays and reliance on hits make earnings volatile: a hit-
+  driven risk, not an obsolescence one.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q3 FY2011 accounts for 28.8% of the annual plan
@@ -46,9 +48,9 @@
   Fiscal dates overlap. BASE uses growth from the last reported quarter for lack of a matching year-ago period.
   The FY2010 filing excerpt names leading titles. It gives no franchise share for this calculation.
 
-  FY2011E EPS cross-check only:  $1.050B × -20.035% net margin ÷ 0.098461B  ≈  $(2.14)  (quarterly average diluted shares)
-  FY2013E BEAR check: $1.050B × -20.035% ÷ 0.105590B  ≈  $(1.99)  (scenario $0.29)
-  FY2013E BULL check: $1.013B × -19.635% ÷ 0.105590B  ≈  $(1.88)  (scenario $2.02)
+  FY2011E EPS cross-check only:  $1.050B × -20.03% net margin ÷ 98.5M shares  ≈  $(2.14)  (quarterly average diluted shares)
+  FY2013E BEAR check: $1.050B × -20.03% ÷ 105.6M shares  ≈  $(1.99)  (scenario $0.29)
+  FY2013E BULL check: $1.013B × -19.63% ÷ 105.6M shares  ≈  $(1.88)  (scenario $2.02)
   Net margin uses FY2009. Share count change adds +3.6% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.107 EPS ≈ $1.81/share at the median P/E
   P/E carries $1.22 from FY2008 into FY2011E. At the GAAP sales midpoint and current
@@ -60,11 +62,11 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    +32.3%  ▲ BULL  ███░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%    +32.3%  ▲ BULL  ███░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +788.0bp  ★ XBULL  ████
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   -12.2pp  ▲ BULL  ███░
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   -14.6pp  ▲ BULL  ███░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  +1485.1bp  ★ XBULL  ████
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp   -12.2pp  ▲ BULL  ███░
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp   -14.6pp  ▲ BULL  ███░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  +1485.1bp  ★ XBULL  ████
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    3.20 / 4.00
@@ -72,10 +74,10 @@
   SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 3.55  →  Gap +2.18  [UNDERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: no franchise share in the transition-period 10-KT of 2010-12-20; FY2009 revenue $701.1M (-43.1%)  (+0.40 × 20%  =  +0.080)
     +  Multiple: 10.2x FY2008 EPS vs a 17.0x 9.2-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: Three months to October 2010 reported revenue +32.3% vs a -8.6% 7-yr median  (+0.50 × 20%  =  +0.100)
-    +  Cash and equivalents of $145.8M at FY2010 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $145.8M of cash and equivalents at March 31, 2010 (transition-period 10-KT of 2010-12-20); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -83,19 +85,22 @@
   Net revenue growth                    +32.3%    -49.0%  -81.3%  New releases miss expectations
   Gross margin change                 +788.0bp  -3110.0bp  -3898.0bp  Royalties or amortization rise
   Marketing growth less revenue        -12.2pp   +63.0pp  +75.2pp  Higher spend yields fewer sales
-  R&D growth less revenue              -14.6pp  +292.0pp  +306.6pp  Development costs outpace sales
+  R&D growth less revenue              -14.6pp  +298.0pp  +312.6pp  Development costs outpace sales
   Operating margin change             +1485.1bp  -4320.0bp  -5805.1bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$13.04  /  Bear price $2.61
   Bear probability (proxy model):  3.7%
 
-  KEY TRIGGER: revenue went from +273.0% (Q3 FY2010) to +32.3% YoY (Three months to October 2010), +5.5% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from +273.0% (Q3 FY2010) to +32.3% YoY (Three months to October 2010),
+  +5.5% QoQ. The bear case needs a launch to slip or sell poorly after its costs are spent. In Three
+  months to October 2010 operating margin was 15.9%, and marketing and R&D grew 12.2pp and 14.6pp
+  slower than revenue. Next read: Q3 FY2011 GAAP revenue against the $290-315M guide (no published
+  year-ago quarter, so BASE uses reported growth).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $1.22  (FY2008 last positive diluted EPS. No positive annual GAAP guide.)
+  Today's normalized EPS:          $1.22  (FY2008 last positive diluted EPS. No positive annual GAAP guide)
   P/E history contains 1,470 daily observations (9.2-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10).
   Min viable P/E at panic:          10x  [median rounded down, calendar-year P/E lows: 2001 6.9x, 2002 10.2x, 2003 9.1x, 2004 20.5x, 2005 40.9x, 2007 11.9x, 2008 9.0x, 2010 6.7x, 2011 10.0x]
   ────────────────────────────────────────────────────────────
@@ -116,7 +121,6 @@
 
   Conservative 2yr EPS:   $1.22 × (1+26.743%)² ≈ $1.96
   At 17x P/E (conservative):  $33.32/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $33.32  (▲20.91 from $12.41)
   Conservative 2-yr case: +168.5% total (+63.8%/yr CAGR)
@@ -126,15 +130,15 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $7.98  –  $13.62  (at 79% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         40% annualized (1-yr daily log returns)
   Beta vs broad market: 1.24
   1-sigma range (1yr):  $7.42  –  $17.40  ($12.41 ± 40%)
   2-sigma range (1yr):  $2.43  –  $22.39
   ────────────────────────────────────────────────────────────
   Bear $2.61 is -2.0σ from the current price (1-yr volatility scale)
-  Take-Two trades 52% above its August closing low (52 weeks), while revenue went from +273.0% (Q3 FY2010) to +32.3% YoY (Three months to October 2010), +5.5% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 52% above its August closing low (52 weeks), while revenue went from +273.0% (Q3
+  FY2010) to +32.3% YoY (Three months to October 2010), +5.5% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -145,7 +149,7 @@
   XBULL       2.02   54.3x  $ 109.69    38.2%      1.5%   +36.7pp  EPS +28.7%/yr (best 2-yr run FY02-FY08 ex-FY06 ex-FY07, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): $67.89  /  Market EV: $16.30  /  Current: $12.41
-  Conservative EV (2yr, ④): $33.32 + $0.00 divs = $33.32 total value
+  Conservative EV (2yr, ④): $33.32 (no dividends)
   Return to Bear $2.61 is -79.0%. Return to Bull $47.47 is +282.5%. Ratio B 0.28x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $12.41 the market needs $16.41 in two years —
@@ -167,11 +171,13 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Three months to October 2010 reported revenue: +32.3% YoY
+  (1) Q3 FY2011 release — GAAP revenue against the $290-315M guide (no published year-ago quarter,
+      so BASE uses reported growth)
   (2) Gross margin — 44.9% in Three months to October 2010 (+788bp YoY)
   (3) Marketing growth less revenue growth — -12.2pp
   (4) R&D growth less revenue growth — -14.6pp
-  (5) Capital at 10x — No regular cash dividend
+  (5) Capital at 10x — no dividend ever paid; diluted shares 76.8M in FY2009 vs 59.6M in FY2002;
+      cash $145.8M at March 31, 2010
   ◉ BUY  |  EPP floor $12.20  |  ADD below ~$29.19  |  TRIM above $47.47
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

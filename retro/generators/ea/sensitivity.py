@@ -9,7 +9,7 @@ def variants(builder, facts, inputs, prices, spx):
 
     def valuation(series, today, window=10):
         subset = {d: x for d, x in prices.items() if builder.minus_years(day, window) < d <= day}
-        values = builder.market(day, subset, spx, series, today, fy)
+        values = builder.market(day, subset, spx, series, today, fy, inputs.get('CURRENT_USABLE', True))
         result = {k: values[k] for k in ('PE_PCTL', 'PE_NOW_PCTL', 'YEARLY_MIN_PE')}
         return dict(result, EPS_NORM=series, EPP_TODAY_EPS=today)
 

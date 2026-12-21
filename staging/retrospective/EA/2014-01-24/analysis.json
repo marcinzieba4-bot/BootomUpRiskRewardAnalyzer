@@ -14,7 +14,7 @@
    "K2013",
    "Q2-2014"
   ],
-  "why": "FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; +44% to EPP floor; model-vs-market gap -0.82; conservative 2yr -22%.",
+  "quality_note": "The FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +44% to EPP floor; model-vs-market gap -0.82; conservative 2yr -22%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2014-01-24) ✕ AVOID — Ratio B infx (97.4% downside to Bear $0.61 / -17.2% upside to Bull $19.74) | Adj composite 2.81 vs market 3.63: gap -0.82 [OVERVALUED] | +44% vs the EPP floor $16.56 (69x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -22.5% total (-12.0%/yr CAGR) | At 99.3x on FY2007 GAAP EPS carried forward the 15% hurdle price $31.53 sits above the BULL case. Q3 FY2014 quarter revenue guide at -15.9% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2014-01-24) ✕ AVOID — Ratio B infx (97.4% downside to Bear $0.61 / -17.2% upside to Bull $19.74) | Adj composite 2.81 vs market 3.63: gap -0.82 [OVERVALUED] | +44% vs the EPP floor $16.56 (69x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -22.5% total (-12.0%/yr CAGR) | At 99.3x on FY2007 GAAP EPS carried forward the 15% hurdle price $31.53 sits above the BULL case. Q3 FY2014 quarter revenue guide at -15.9% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

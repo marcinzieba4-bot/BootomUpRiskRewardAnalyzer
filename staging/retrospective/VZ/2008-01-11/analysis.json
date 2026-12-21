@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2006 10-K, Item 1A (2007-03-01) — “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. Track price pressure as voice customers switch providers.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2006 revenue $88.1bn; Wireless 43%, Wireline 58%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2006 10-K (2007-03-01): “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”.",
   "theme_watch": [],
   "evidence": [
    "K2006"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2006 10-K, Item 1A (2007-03-01) — “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. Track price pressure as voice customers switch providers.. durable franchise (obsolescence risk 2/5); price rich; +47% to EPP floor; model-vs-market gap -0.97; conservative 2yr -9%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2006 revenue $88.1bn; Wireless 43%, Wireline 58%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2006 10-K (2007-03-01): “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. durable franchise (obsolescence risk 2/5); price rich; +47% to EPP floor; model-vs-market gap -0.97; conservative 2yr -9%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -309,10 +309,12 @@
   },
   {
    "id": "C20071206",
-   "published": "2007-12-06",
+   "published": "2007-12-07",
    "title": "Verizon dividend declaration 2007-12-06",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2007-12-06",
+   "accepted": "declared 2007-12-06 with no time of day; enters the next trading session (2007-12-07)"
   },
   {
    "id": "D2006",

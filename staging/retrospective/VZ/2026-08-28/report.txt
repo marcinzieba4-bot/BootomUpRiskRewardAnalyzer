@@ -14,26 +14,26 @@
   Business                      $ 28.87  $28.87  $29.47    +0.00    +0.60
     -1.6% revenue in FY2025
   Corporate and eliminations    $  2.30  $ 2.30  $ 2.35    +0.00    +0.05
-    growth comparison unavailable
+    Reconciling line, not a segment: $2.31bn in FY2025 vs $2.35bn in FY2024
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $137.23  $137.23  $140.08    +0.00    +2.85
   FY2026E = FY2025 base $138.191B × (1 − 0.7%: Q2 FY2026 reported growth); split pro rata to FY2025 segment revenue weights including eliminations
   Q2 FY2026 (2026-07-24): operating revenue $34.253B, -0.7% YoY, -0.5% QoQ. Diluted shares -1.3% YoY.
   D&A 14.62% of revenue (+118.7bp YoY). Interest 5.80% (+104.5bp YoY).
   Operating margin 20.96% (-272.5bp YoY). Reported diluted EPS $0.92 vs $1.18.
-  Q2 FY2026 operating margin uses the reported figure. Operating income $7,179m, depreciation and amortization $5,008m, interest $1,985m. [Q2_2026]
-  Wireless operating context (unscored)  ·  Postpaid phone net additions 184,000 in Q2 FY2026 [Q2_2026]. +129,000 vs Q1 FY2026 [Q1_2026].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2025 retains reported EPS $4.06. The issuer’s $4.71 also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. Update available 2026-01-20. Frontier joins the business. Consolidated growth can include newly acquired fiber operations.
-  Updated adjusted EPS. Service growth is a partial measure. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2025 10-K, Item 1A (2026-02-17) — “If we are unable to successfully differentiate our services and products from our competitors”. Track additional mobile lines and fiber subscriptions against promotional costs.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $7,179m (margin as reported), D&A $5,008m, interest $1,985m (Q2 FY2026 release, 2026-07-24).
+  Wireless operating context (unscored)  ·  Postpaid phone net additions 184,000 in Q2 FY2026 (release, 2026-07-24): +129,000 vs Q1 FY2026 on the same measure.
+  FY2025 EPS is reported, $4.06. The company’s $4.71 also removes recurring acquisition amortization and is not used. 8-K, 2026-01-20: Frontier joins the business. Consolidated growth can include newly acquired fiber operations.
+  FY2026 adjusted EPS outlook (Q2 FY2026 release, 2026-07-24): “$4.99 to $5.04”. The range was updated. The service revenue outlook covers only part of revenue. No numeric consolidated revenue outlook; BASE uses Q2 FY2026 revenue growth of -0.7%.
+  Risk factor, FY2025 10-K (2026-02-17): “If we are unable to successfully differentiate our services and products from our competitors”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2025 10-K, 2026-02-17: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2025 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2025 EPS × diluted shares ÷ revenue = 12.43% net margin (BULL +40 bp).
   FY2026E EPS check:  $137.230B × 12.43% net ÷ 4.1710B  ≈  $4.09
   FY2028E BEAR check: $137.230B × 12.43% net ÷ 4.2033B  ≈  $4.06  (scenario $1.48)
   FY2028E BULL check: $140.080B × 12.83% net ÷ 4.2033B  ≈  $4.28  (scenario $5.07)
   Every 1pp of net margin ≈ $0.329 EPS ≈ $3.59/share at the median P/E
+  The check is -18% from the $5.02 anchor: FY2025 EPS $4.06 is -19% from it, FY2026E revenue -0.7% on FY2025 and Q2 FY2026 diluted shares -1.4% on FY2025.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -50,10 +50,12 @@
   SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 2.16  →  Gap -0.80  [OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Postpaid phone net additions 184,000  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Postpaid phone net additions 184,000 in Q2 FY2026; FY2025 revenue $138.2bn, +2.5% on FY2024  (+0.40 × 20%  =  +0.080)
     +  Multiple: 10.0x FY2026 adjusted guidance vs a 10.9x 10-yr median (23rd percentile of its own range)  (+0.45 × 25%  =  +0.113)
     -  Growth vs own history: Q2 FY2026 reported growth -0.7% vs a 0.8% 9-yr median  (-0.15 × 20%  =  -0.030)
-    +  Quarterly interest expense $1,985m, 5.8% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q2 FY2026 interest $1,985m, 5.8% of revenue (+104.5bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2025 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +71,12 @@
   Bear probability (proxy model):  20.2%
 
   KEY TRIGGER: operating revenue went from +2.9% (Q1 FY2026) to -0.7% YoY (Q2 FY2026), -0.5% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 20.96% (-272.5bp YoY, as reported).
+  BEAR's -45.7%/yr repeats the FY2022-FY2023 EPS step ($5.06 to $2.75).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $5.02  (FY2026 adjusted EPS guidance $4.99–$5.04 midpoint.)
+  Today's normalized EPS:          $5.02  (FY2026 adjusted EPS guidance $4.99–$5.04, midpoint)
   Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2016 11.9x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.0x, 2023 11.2x, 2024 9.2x, 2025 9.3x, 2026 7.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $45.14/share
@@ -112,8 +115,8 @@
   2-sigma range (1yr):  $24.95  –  $75.25
   ────────────────────────────────────────────────────────────
   Bear $14.06 is -2.9σ from the current price (1-yr volatility scale)
-  The stock is +30% off its October
-  low (52 weeks) while operating revenue went from +2.9% (Q1 FY2026) to -0.7% YoY (Q2 FY2026), -0.5% QoQ.
+  The stock is +30% above its 52-week low in October.
+  Latest print: operating revenue went from +2.9% (Q1 FY2026) to -0.7% YoY (Q2 FY2026), -0.5% QoQ.
   The current multiple is 10.0x against a 10-yr median of 10.9x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,18 +147,18 @@
   Hurdle 10%/yr instead of 15%                    2.94x     +11%    -0.47  MODESTLY OVERVALUED / AVOID
 
   Additional sensitivity (the first line of prices uses the original assumptions)
-  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
-  Guidance $5.015  ·  P/E 10.0x, EPP $45.14, BASE $53.52, RICH / AVOID
+  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.
+  Guidance $5.02  ·  P/E 10.0x, EPP $45.14, BASE $53.52, RICH / AVOID
   FY2025 EPS $4.06 carried forward  ·  P/E 12.3x, EPP $36.54, BASE $44.86, RICH / AVOID
   This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q2 FY2026 reported growth: -0.7% YoY
-  (2) Operating margin 21.0% in Q2 FY2026 (-272.5bp YoY)
-  (3) Separate new lines from disconnects behind 184,000 net additions before inferring retention.
-  (4) Track additional mobile lines and fiber subscriptions against promotional costs.
-  (5) Capital at 10x — Quarterly dividend $0.7075 declared 2026-06-04, $2.83 annualized
+  (1) Q3 FY2026 release (late October) — revenue against the Q2 FY2026 reported growth: -0.7% YoY; adjusted EPS against FY2026 guidance of $4.99–$5.04
+  (2) Operating margin 21.0% in Q2 FY2026 (-272.5bp YoY, as reported)
+  (3) Postpaid phone net additions 184,000 in Q2 FY2026: separate new lines from disconnects before inferring retention.
+  (4) FY2025 10-K risk — track additional mobile lines and fiber subscriptions against promotional costs.
+  (5) Capital return at 10x — quarterly dividend $0.7075 declared 2026-06-04, $2.83 a year
   ✕ AVOID  |  EPP floor $45.14  |  ADD below ~$45.49  |  TRIM above $62.36
 ════════════════════════════════════════════════════════════════════════
 

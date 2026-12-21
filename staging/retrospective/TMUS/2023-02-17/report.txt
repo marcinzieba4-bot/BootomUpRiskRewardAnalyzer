@@ -24,30 +24,32 @@
     Service +555   Equipment -1,055   Other -12   Total -512
   Equipment and other sales outweighed the service change. BASE follows the total.
   Cost of services was 20.41% of service revenue (-312.3bp YoY).
-  Service revenue less service costs changed by +909M YoY before depreciation.
+  Service revenue less service costs changed by +$909M YoY before depreciation.
   Operating margin 13.55% (+843.6bp YoY). Diluted EPS from continuing operations $1.18 vs $0.34.
   Diluted shares moved from 1,254.3M to 1,246.9M (-0.6% YoY). Sales per diluted share changed -1.9%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
-  FY2022 GAAP $2.06. Exclude year. Merger costs alone exceed earnings.
-  No clean full-year EPS was published.
-  FY2023 Core Adjusted EBITDA outlook $28.7B to $29.2B. No consolidated
-  revenue, EPS or margin guide applied.
-  Service generated 76.5% of Q4 2022 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 0.92% (-18 bp YoY).
-  FY2022 Form 10-K, 2023-02-15, states “The wireless communications
+  Postpaid phone churn was 0.92% a month against 1.10% a year earlier
+  (-18 bp).
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
+  FY2022 is left out of the EPS history and the P/E window. Its
+  merger-related costs of $4,969M exceeded pretax income of $3,146M, and
+  the company published no full-year EPS excluding them (Q4 2022
+  release, 2023-02-01). GAAP diluted EPS was $2.06.
+  Company outlook (Q4 2022 release, 2023-02-01): FY2023 Core Adjusted
+  EBITDA $28.7B to $29.2B. There is no total revenue, EPS or margin
+  guide, so BASE carries Q4 2022 total revenue growth (-2.5%).
+  FY2022 10-K (2023-02-15) risk factors: “The wireless communications
   services industry is highly competitive. We are the second largest
   provider of wireless communications services in the U.S. as measured
   by our total postpaid and prepaid customers.” “Our substantial level
   of indebtedness could adversely affect our business flexibility,
   ability to service our debt, and increase our borrowing costs.”
-  Streaming can replace a pay-TV bundle. Customers still need a
-  connection. No live substitution theme is evidenced for wireless
-  access.
-  Reported share change contributes -5.86 pp to annual BASE growth.
+  BASE includes -5.86 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2022 1,255.4M.
 
-  Bridge checks use FY22 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY22 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2023E EPS check:  $77.610B × 3.95% pre-tax × (1 − 17.67%) ÷ 1.2469B  ≈  $2.03
   FY2025E BEAR check: $77.610B × 3.95% pre-tax × (1 − 17.67%) ÷ 1.3973B  ≈  $1.81  (scenario $0.84)
   FY2025E BULL check: $100.270B × 4.35% pre-tax × (1 − 17.67%) ÷ 1.3973B  ≈  $2.57  (scenario $3.45)
@@ -68,10 +70,10 @@
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.00  →  Gap -1.06  [OVERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $15.518B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q4 2022 service revenue $15.518B (+3.7% YoY), 76.5% of revenue; postpaid phone churn 0.92% a month (-18 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 62.0x on FY2021 GAAP continuing EPS of $2.41 vs a 28.0x 8.1-yr ex-FY22 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q4 2022 total revenue growth -2.46% vs a 8.3% 7-yr median  (-0.50 × 20%  =  -0.100)
-    +  Operating income $2,747M. Financing and other nonoperating items changed pretax earnings by -820M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q4 2022 pretax income by $820M, 30% of operating income of $2,747M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -86,8 +88,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$36.65  (model)  /  $15.37 (defined)
   Bear probability (proxy model):  12.9%
 
-  At the latest print, revenue growth went from -0.7% (Q3 2022) to -2.5% YoY (Q4 2022), +4.1% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +4.3% (Q3 2022) to +3.7%
+  (Q4 2022), and total revenue growth from -0.7% to -2.5%. BEAR repeats
+  the worst year in FY15-FY21, FY2020 ($4.02 to $2.37, -41.0%), for two
+  years and cuts the P/E to 18.3x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -120,9 +124,9 @@
   Conservative 2yr price:     $67.48  (▼81.87 from $149.35)
   Conservative total return:  -54.8% over 2yr  = -32.8%/yr CAGR
 
-  0.0% EPS growth is what is left once the premium multiple (62.0x)
-  mean-reverts to 28x. Breakeven at 28x needs FY2025E EPS of $5.33,
-  i.e. 48.8%/yr — a lower exit multiple raises the earnings needed to break even.
+  The conservative case grows EPS 0.0%/yr (BASE less 2 pp, not below
+  zero) and exits at 28x, against 62.0x today. Breakeven at 28x needs
+  FY2025E EPS of $5.33, +48.8%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -134,9 +138,10 @@
   2-sigma range (1yr):  $71.69  –  $227.01
   ────────────────────────────────────────────────────────────
   Bear $15.37 is -3.5σ from the current price (1-yr volatility scale)
-  The stock is +25% off its March
-  low (52 weeks) while revenue growth went from -0.7% (Q3 2022) to -2.5% YoY (Q4 2022), +4.1% QoQ.
-  The current multiple is 62.0x against a 8.1-yr ex-FY22 median of 28.0x.
+  The stock is 25% above its 52-week closing low in March. At the latest
+  print, revenue growth went from -0.7% (Q3 2022) to -2.5% YoY (Q4
+  2022), +4.1% QoQ. The current multiple is 62.0x against a 8.1-yr
+  ex-FY22 median of 28.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -168,11 +173,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 2022 total revenue growth: -2.46% YoY
-  (2) Retention — Postpaid phone churn 0.92% (-18 bp YoY).
-  (3) Network cost discipline — 20.41% of service revenue in Q4 2022.
-  (4) Operating leverage — monitor the +843.6 bp change in operating margin.
-  (5) Capital at 62x — No common dividend declared. Stock repurchase authorization up to $14B. BASE uses actual dilution or repurchases.
+  (1) Q1 2023 release — service revenue (+3.7% YoY in Q4 2022) and total revenue (-2.5%), which BASE carries; company outlook FY2023 Core Adjusted EBITDA $28.7B to $29.2B
+  (2) Retention — postpaid phone churn 0.92% a month (-18 bp YoY)
+  (3) Network costs — cost of services 20.41% of service revenue in Q4 2022 (-312.3bp YoY)
+  (4) Operating margin — 13.55% in Q4 2022 (+843.6bp YoY); diluted EPS $1.18 vs $0.34
+  (5) Capital return at 62.0x — no common dividend; stock repurchase authorization (up to $14B); diluted shares -0.6% YoY in Q4 2022
   ✕ AVOID  |  EPP floor $65.07  |  ADD below ~$48.31  |  TRIM above $163.53
 ════════════════════════════════════════════════════════════════════════
 

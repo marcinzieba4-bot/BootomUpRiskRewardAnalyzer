@@ -5,35 +5,34 @@
   Point-in-time: 31 sources, latest published 2022-06-10; latest print Q1 FY2022 (2022-04-21)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  REVENUE SPLIT  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2022E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 55.00  $55.00  $55.62    +0.00    +0.62
-    share of Q1 FY2022 revenue
-  Other and eliminations        $ 55.99  $55.99  $56.62    +0.00    +0.63
-    share of Q1 FY2022 revenue
+    +4.8% YoY in Q1 FY2022
+  All other revenue             $ 55.99  $55.99  $56.62    +0.00    +0.63
+    -31.3% YoY in Q1 FY2022
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $110.99  $110.99  $112.24    +0.00    +1.25
-  FY2022E = FY21 base $134.038B × (1 -17.2% from Q1 FY2022 revenue growth), split pro rata to Q1 FY2022 revenue
+  FY2022E = FY21 base $134.038B × (1 − 17.2%, Q1 FY2022 revenue growth), split by Q1 FY2022 revenue
   Q1 FY2022 (2022-04-21): revenue $29.713B -17.2% YoY (-4.4% QoQ). U.S. wireless service $14.724B +4.8%. Wireless subscribers 196.616M +5.6%.
   Operating expenses -15.7%. Operating margin 18.64% (-141.0bp); EPS $0.65 vs $1.02
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated. Headline revenue was USD 38.105B before the continuing operations comparison.
+  Headline revenue was USD 38.105B, WarnerMedia included; the figures above are continuing operations.
   Supplemental continuing results exclude WarnerMedia and Vrio, while diluted earnings per share in the release still include WarnerMedia.
-  Sales change (USD millions, YoY)   U.S. wireless service +676   Other incl. eliminations -6,841   Total -6,165
+  Revenue change, USD M YoY: U.S. wireless service +676, all other -6,841, total -6,165.
   The rest of the business absorbed all of the wireless service gain.
-  Profit change (USD millions, YoY)   Reported operating -1,655   Net nonoperating -1,324   Pretax -2,979
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  FY2022 outlook (2022-03-11): Adjusted EPS of $2.42 to $2.46. Pro forma outlook following the proposed separation. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
-  FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
-  FY2020 excluded. Loss year with recurring amortization excluded from the reconciliation.
-  P/E before the distribution uses the original share price. The return and range series is distribution-adjusted. Business mix differs across the separation.
+  Profit change, USD M YoY: reported operating income -1,655, net nonoperating items -1,324, pre-tax income -2,979.
+  FY2022 outlook (2022-03-11): “Adjusted EPS of $2.42 to $2.46”. Pro forma outlook following the proposed separation. Adjusted targets are on a different basis from reported EPS and are not model inputs. No revenue figure, so BASE takes Q1 FY2022 revenue growth (-17.2%).
+  FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
+  FY2020 is out of the EPS history: a reported loss of $(0.44) per share, and AT&T's adjusted EPS removes recurring amortization.
+  P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia; the EPS history is now continuing operations, so those readings mix business scopes. Range and volatility use distribution-adjusted prices.
 
-  FY2022E EPS check:  $110.990B × 19.4% operating × (1−18.4%) ÷ 7.556B  =  $2.32  (model anchor $3.05)
-  FY2024E BEAR check: $110.990B × 19.4% × (1−18.4%) ÷ 7.913B  =  $2.22  (scenario $1.34)
-  FY2024E BULL check: $112.240B × 19.8% × (1−18.4%) ÷ 7.913B  =  $2.29  (scenario $3.24)
-  Every 1pp of operating margin ≈ $0.120 EPS ≈ $1.69/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2022E EPS check:  $110.990B × 21.6% pre-tax × (1−18.4%) ÷ 7.556B  =  $2.59  (model anchor $3.05)
+  FY2024E BEAR check: $110.990B × 21.6% × (1−18.4%) ÷ 7.913B  =  $2.47  (scenario $1.34)
+  FY2024E BULL check: $112.240B × 22.0% × (1−18.4%) ÷ 7.913B  =  $2.54  (scenario $3.24)
+  Every 1pp of pre-tax margin ≈ $0.120 EPS ≈ $1.69/share at the median P/E
+  Check inputs are FY2021's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -45,21 +44,20 @@
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  -141.0bp  ◦ BASE  ██░░
   Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (+1.5pp) and the margin change (-141bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    1.80 / 4.00
   Market composite:   1.72 / 4.00  (closest grid fit to the 15%/yr hurdle from $20.69)
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.15  →  Gap +0.43  [MODESTLY UNDERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 49.6% of sales (+10.4pp YoY).  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $14.724B in Q1 FY2022 (+4.8% YoY), 49.6% of revenue (+10.4pp YoY); 196.6M wireless subscribers (+5.6%)  (+0.40 × 20%  =  +0.080)
     +  Multiple: 6.8x FY2021 reported EPS vs a 14.1x 10-yr ex-FY17 ex-FY20 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q1 FY2022 revenue growth -17.2% vs a 2.9% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  The annualized dividend is 36.4% of carried FY2021 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $1.11 a year, 36.4% of FY2021 EPS ($3.05)  (+0.30 × 15%  =  +0.045)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.724B in Q1 FY2022. FY2021 Form 10-K, 2022-02-16, on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.
-  On watch. Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $14.724B in Q1 FY2022. FY2021 10-K (2022-02-16) on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.
+  On watch. Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 6.8x FY2021 EPS the stock sits at the 1st percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -75,8 +73,8 @@
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: revenue went from -17.6% (Q4 FY2021) to -17.2% YoY (Q1 FY2022), -4.4% on the quarter before.
-  Watch U.S. wireless service (+4.8% YoY now)
-  and wireless subscribers (+5.6% YoY). Weak subscriber growth can compound pricing pressure.
+  At BEAR now: Revenue growth -17.2% (BASE needs ≥-11.0%).
+  The bear case needs EPS to fall 33.7% a year, as from FY2018 to FY2019, and the P/E at 9.0x, its 10-yr ex-FY17 ex-FY20 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -98,14 +96,13 @@
   Operating margin change                     -720.0     -579.0   BASE floor (vs -141 now)
   Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $3.05 × (1+0.0%)² = $3.05
-  At 14x P/E (conservative):  $42.70/share
+  Conservative 2yr EPS:   $3.05 × (1+0.0%)² = $3.05  (BASE -19.5%/yr less 2pp, floored at 0)
+  At 14x P/E (the 14.1x median, rounded down):  $42.70/share
   + Cumul. dividends (2yr):  +$2.29/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $42.70  (▲22.01 from $20.69)
   Conservative total return:  +117.4% over 2yr  = +47.5%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 14x including dividends needs FY2024E EPS of $1.31 (-34.3%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -119,7 +116,6 @@
   ────────────────────────────────────────────────────────────
   Bear $12.06 is -1.8σ from the current price (1-yr volatility scale)
   The stock is 24% above its 52-week closing low in December.
-  Over the last two reports, revenue went from -17.6% (Q4 FY2021) to -17.2% YoY (Q1 FY2022), -4.4% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -151,11 +147,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q1 FY2022 revenue growth: -17.2% YoY
-  (2) U.S. wireless service — compare with $14.724B in Q1 FY2022 (+4.8% YoY)
-  (3) Wireless subscriber growth against +5.6%.
-  (4) Cost discipline against a +1.5pp expense growth gap.
-  (5) Capital at 7x — Quarterly rate of $0.2775 per share declared 2022-03-25, annualized at $1.11.
+  (1) Q2 FY2022 release (a year earlier: 2021-07-22): revenue growth (-17.2% YoY in Q1 FY2022); FY2022 outlook “Adjusted EPS of $2.42 to $2.46” (company-adjusted, not the model's EPS basis)
+  (2) U.S. wireless service: $14.724B in Q1 FY2022, +4.8% YoY, 49.6% of revenue
+  (3) Wireless subscribers: 196.6M, +5.6% YoY
+  (4) Costs: operating expenses -15.7% against revenue -17.2% (gap +1.5pp); operating margin 18.64%, -141bp YoY
+  (5) Dividend: $0.2775 a quarter (declared 2022-03-25), 5.4% yield at $20.69, 36% of FY2021 EPS
   ◉ BUY  |  EPP floor $39.65  |  ADD below ~$23.61  |  TRIM above $52.16
 ════════════════════════════════════════════════════════════════════════
 

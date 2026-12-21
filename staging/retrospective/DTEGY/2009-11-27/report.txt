@@ -25,11 +25,12 @@
   Q3 2009 change from a year ago (€m). EBITDA +500, EBIT +185, operating cash +1,058, profit attributable to the parent +64.
   Reported sales growth was +6.2% over 9 months vs +5.2% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $1.24 EPS at the horizon and $15.62 per ADR vs $15.37 at the quarterly rate.
-  The annual outlook discusses fixed-line revenue pressure. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2009 reported revenue growth in euros as the forward proxy. The April update indicated first-quarter revenue up about 6% including OTE and projected a 2–4% adjusted EBITDA decline. Partial data leave the last full quarter in place. Q1 includes OTE after the shareholder agreement took effect.
-  R2008Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €38.2bn.
-  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
+  The annual outlook discusses fixed-line revenue pressure. No target gives an IFRS EPS or operating margin step, so BASE takes Q3 2009 reported revenue growth in euros (+5.2%). The April update indicated first-quarter revenue up about 6% including OTE and projected a 2–4% adjusted EBITDA decline. The model keeps the last full quarter until the Q1 report. Q1 includes OTE after the shareholder agreement took effect.
+  Competition — FY2008 annual report (2009-02-27): 'Unrelenting stiff competition and technological progress continued to depress prices for voice and data services in both fixed-network and mobile communications in 2008.'
+  Watch OFFSHORE — Price pressure in IT services. FY2008 annual report (2009-02-27): 'Deutsche Telekom has considerably expanded its offshore resources through the partnership concluded with Cognizant in March 2008.'
 
-  Bridge checks use FY2008 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2008 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2008 group earnings after tax were €2,024m. The parent recorded €1,483m.
   The group margin includes the €541m difference. ADR holders participate in parent earnings.
   FY2009E EPS check:  €64.870B × 5.60% pre-tax × (1 − 41.37%) × 1.4918 USD/EUR ÷ 4.3400B  ≈  $0.73
@@ -53,10 +54,10 @@
   SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 3.54  →  Gap +0.53  [UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2008 international revenue 53.2% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2008 revenue -1.4% to €61.7bn, 53.2% international; Q3 2009 EBITDA +10.2% YoY  (+0.40 × 20%  =  +0.080)
     -  Multiple: 13.3x FY2006 IFRS EPS carried into FY09E vs a 12.6x 4.9-yr ex-FY07 ex-FY08 median (63rd percentile of its own range)  (-0.22 × 25%  =  -0.055)
     +  Growth vs own history: Q3 2009 reported revenue growth +5.2% vs a 1.9% 3-yr median  (+0.33 × 20%  =  +0.066)
-    +  FY2008 net debt €38.2bn, operating cash €15.37bn  (+0.30 × 15%  =  +0.045)
+    +  FY2008 year-end net debt €38.2bn, operating cash flow €15.37bn, dividend proposal €0.78 a share  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -80,12 +81,16 @@
   Each weighted price blends all four cases. BEAR alone is $3.88.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 2.7% weight. These weights are model assumptions.
-  Net revenue went from +7.4% (Q2 2009) to +5.2% YoY (Q3 2009), +0.1% QoQ.
+
+  KEY TRIGGER: net revenue went from +7.4% (Q2 2009) to +5.2% YoY (Q3 2009), +0.1% QoQ.
+  The bear case needs EPS to fall 43.5% a year, as in FY2006, the worst year in FY05-FY06,
+  and the P/E to drop to its 10th percentile (11.1x). EBITDA (+10.2%) and the EBIT margin
+  (+39.4 bp) in Q3 2009 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34.
-  Today's normalized EPS:          $1.10  (FY2009E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2008. The eligibility screen carries earnings from 2 fiscal years earlier.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2007 €0.13, FY2008 €0.34.
+  Today's normalized EPS:          $1.10  (FY2009E carries FY2006 diluted EPS of €0.74 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance. FY2007 and FY2008 EPS fail the screen, so the anchor is 2 years older than the latest accounts)
   Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2009 10.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $11.04/share
@@ -124,8 +129,8 @@
   2-sigma range (1yr):  $4.01  –  $25.45
   ────────────────────────────────────────────────────────────
   Bear $3.88 is -2.0σ from the current price (1-yr volatility scale)
-  The ADR is +36% off its April
-  low (52 weeks) while net revenue went from +7.4% (Q2 2009) to +5.2% YoY (Q3 2009), +0.1% QoQ.
+  The ADR is 36% above its lowest close of the past 52 weeks (April)
+  while net revenue went from +7.4% (Q2 2009) to +5.2% YoY (Q3 2009), +0.1% QoQ.
   The current multiple is 13.3x against a 4.9-yr ex-FY07 ex-FY08 median of 12.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -158,11 +163,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q4 release — revenue against the Q3 2009 reported revenue growth: +5.2% YoY
-  (2) Network economics — EBIT margin +39.4 bp YoY in Q3 2009
-    (3) Operating cash generation versus sales, now +512.8 bp YoY
-    (4) Currency exposure. FY2008 international revenue 53.2% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 13x — FY2008 gross dividend proposal €0.78 per ordinary share ($1.16 per ADR at current FX, before fees and withholding)
+  (1) Q4 2009 release (a year earlier on 2009-02-27) — revenue after +5.2% YoY in Q3 2009; the FY2009 outlook discusses fixed-line revenue pressure.
+  (2) Network economics — EBITDA +10.2% and EBIT margin +39.4 bp YoY in Q3 2009
+  (3) Operating cash — €5,343m vs €4,285m a year earlier in Q3 2009 (+512.8 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 53.2% of FY2008 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.4918 per € on 2009-11-27).
+  (5) Capital return at 13x — FY2008 gross dividend proposal €0.78 per ordinary share ($1.16 per ADR at current FX, before fees and withholding)
   ✕ AVOID  |  EPP floor $11.04  |  ADD below ~$13.06  |  TRIM above $20.62
 ════════════════════════════════════════════════════════════════════════
 

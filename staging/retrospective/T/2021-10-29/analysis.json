@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Company-acknowledged risk",
-    "reason": "Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 13.4x FY2019 EPS the stock sits at the 18th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -23,7 +23,7 @@
    "0001193125-18-194502/d609728d8k.htm",
    "0001193125-21-233230/d188128dex991.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $14.527B in Q3 FY2021. FY2020 Form 10-K, 2021-02-26, on competition: “increased competition from streaming services”. U.S. video is now a separate venture. AT&T retains a 70% common interest in DIRECTV."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.527B in Q3 FY2021. FY2020 10-K (2021-02-26) on competition: “increased competition from streaming services”. U.S. video is now a separate venture. AT&T retains a 70% common interest in DIRECTV."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -33,7 +33,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $14.527B in Q3 FY2021. FY2020 Form 10-K, 2021-02-26, on competition: “increased competition from streaming services”. U.S. video is now a separate venture. AT&T retains a 70% common interest in DIRECTV.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.59x; +3% to EPP floor; model-vs-market gap -0.45; conservative 2yr +22%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.527B in Q3 FY2021. FY2020 10-K (2021-02-26) on competition: “increased competition from streaming services”. U.S. video is now a separate venture. AT&T retains a 70% common interest in DIRECTV. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.59x; +3% to EPP floor; model-vs-market gap -0.45; conservative 2yr +22%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",

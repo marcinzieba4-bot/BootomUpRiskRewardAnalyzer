@@ -14,22 +14,21 @@
   Business                      $ 31.88  $31.88  $33.43    +0.00    +1.55
     -0.3% revenue in FY2019
   Corporate and eliminations    $  9.50  $ 9.50  $ 9.96    +0.00    +0.46
-    growth comparison unavailable
+    Reconciling line, not a segment: $9.37bn in FY2019 vs $9.57bn in FY2018
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $133.71  $133.71  $140.20    +0.00    +6.49
   FY2020E = FY2019 base $131.868B × (1 + 1.4%: Q4 FY2019 reported growth); split pro rata to FY2019 segment revenue weights including eliminations
   Q4 FY2019 (2020-01-30): operating revenue $34.775B, +1.4% YoY, +5.7% QoQ. Diluted shares +0.0% YoY.
   D&A 11.80% of revenue (-89.1bp YoY). Interest 3.33% (-16.5bp YoY).
   Operating margin 19.09% (+1723.3bp YoY). Reported diluted EPS $1.23 vs $0.47.
-  Q4 FY2019 operating margin uses the reported figure. Operating income $6,639m, depreciation and amortization $4,105m, interest $1,159m. [Q4_2019]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.09% in Q4 FY2019 [Q4_2019]. +1 bp vs Q4 FY2018 [Q4_2018], +4 bp vs Q3 FY2019 [Q3_2019].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2019 reported EPS $4.65, adjusted $4.81. Pre-distribution prices retain Frontier as traded. Update available 2019-06-19. The new Consumer and Business groups reorganize the network businesses by customer.
-  Apply growth to prior adjusted earnings. Consolidated revenue guidance is qualitative. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2019 10-K, Item 1A (2020-02-21) — “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. Check outage costs and customer retention in both segments.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $6,639m (margin as reported), D&A $4,105m, interest $1,159m (Q4 FY2019 release, 2020-01-30).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.09% in Q4 FY2019 (release, 2020-01-30): +1 bp vs Q4 FY2018 and +4 bp vs Q3 FY2019 on the same measure.
+  FY2019 EPS $4.81 before special items (reported $4.65). Prices before the Frontier (2010-07-02) distribution are used as traded, without the vendor’s distribution adjustment. 8-K, 2019-06-19: The new Consumer and Business groups reorganize the network businesses by customer.
+  FY2020 adjusted EPS outlook (Q4 FY2019 release, 2020-01-30): “Adjusted EPS growth (non-GAAP) of 2 to 4 percent”. Growth applies to FY2019 adjusted EPS of $4.81. The revenue outlook is qualitative. No numeric consolidated revenue outlook; BASE uses Q4 FY2019 revenue growth of +1.4%.
+  Risk factor, FY2019 10-K (2020-02-21): “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2019 10-K, 2020-02-21: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2019 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2019 EPS × diluted shares ÷ revenue = 15.10% net margin (BULL +40 bp).
   FY2020E EPS check:  $133.710B × 15.10% net ÷ 4.1410B  ≈  $4.88
   FY2022E BEAR check: $133.710B × 15.10% net ÷ 4.4899B  ≈  $4.50  (scenario $4.63)
   FY2022E BULL check: $140.200B × 15.50% net ÷ 4.4899B  ≈  $4.84  (scenario $5.97)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.20  ·  EPP-distance adj +0.00  →  Adj composite 2.85  →  Gap +0.79  [UNDERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.09%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.09% in Q4 FY2019; FY2019 revenue $131.9bn, +0.8% on FY2018  (+0.40 × 20%  =  +0.080)
     +  Multiple: 11.0x FY2020 adjusted guidance vs a 13.7x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2019 reported growth +1.4% vs a 3.8% 9-yr median  (-0.24 × 20%  =  -0.048)
-    +  Quarterly interest expense $1,159m, 3.3% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2019 interest $1,159m, 3.3% of revenue (-16.5bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2019 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: operating revenue went from +0.9% (Q3 FY2019) to +1.4% YoY (Q4 FY2019), +5.7% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 19.09% (+1723.3bp YoY, as reported).
+  BEAR's -3.4%/yr repeats the FY2016-FY2017 EPS step ($3.87 to $3.74).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $4.95  (FY2020 adjusted EPS growth +2% to +4% on $4.81.)
+  Today's normalized EPS:          $4.95  (FY2020 adjusted EPS growth +2% to +4% on $4.81)
   Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $54.50/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $28.66  –  $80.74
   ────────────────────────────────────────────────────────────
   Bear $52.78 is -0.1σ from the current price (1-yr volatility scale)
-  The stock is +10% off its March
-  low (52 weeks) while operating revenue went from +0.9% (Q3 FY2019) to +1.4% YoY (Q4 FY2019), +5.7% QoQ.
+  The stock is +10% above its 52-week low in March.
+  Latest print: operating revenue went from +0.9% (Q3 FY2019) to +1.4% YoY (Q4 FY2019), +5.7% QoQ.
   The current multiple is 11.0x against a 10-yr median of 13.7x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -145,11 +147,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2019 reported growth: +1.4% YoY
-  (2) Operating margin 19.1% in Q4 FY2019 (+1723.3bp YoY)
-  (3) Check whether retention improves from 1.09% churn as equipment sales and prices change.
-  (4) Check outage costs and customer retention in both segments.
-  (5) Capital at 11x — Quarterly dividend $0.615 declared 2020-03-05, $2.46 annualized
+  (1) Q1 FY2020 release (late April) — revenue against the Q4 FY2019 reported growth: +1.4% YoY; adjusted EPS against FY2020 growth of +2% to +4% on $4.81
+  (2) Operating margin 19.1% in Q4 FY2019 (+1723.3bp YoY, as reported)
+  (3) Retail postpaid churn 1.09% in Q4 FY2019 (+1 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2019 10-K risk — check outage costs and customer retention in both segments.
+  (5) Capital return at 11x — quarterly dividend $0.615 declared 2020-03-05, $2.46 a year
   ◉ BUY  |  EPP floor $54.50  |  ADD below ~$54.61  |  TRIM above $99.70
 ════════════════════════════════════════════════════════════════════════
 

@@ -47,8 +47,8 @@
  },
  "scenario_landing_2y": "BULL",
  "call_check_2y": {
-  "expectation": "FAIR: should land within +/-15pp of the benchmark",
-  "hit": true
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
  },
  "profile_drift": {
   "then": {

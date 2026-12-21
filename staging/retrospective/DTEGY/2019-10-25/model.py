@@ -11,8 +11,8 @@ AS_OF = '2019-10-25'
 PRICE_DATE = '2019-10-25'
 METHODOLOGY = 'House v2, EPP distance, six sections and robustness. Retro method r2. EUR operations, USD ADR.'
 SOURCES = [{'id': 'R2005A', 'published': '2006-03-02', 'url': 'https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf', 'title': 'Deutsche Telekom annual report 2005', 'supports': 'FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212.'}, {'id': 'R2006Q4', 'published': '2007-03-01', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:918e499e-c91a-4972-b406-96ac426d434d/original/as/DL_2006-fy-pdf-download.data.pdf?attachment=true', 'title': 'Q4 2006 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. NYSE listing, recurring staff costs and fixed historical calibration. Net debt and workforce measures. PDF pp. 1, 9, 10, 11, 27, 65, 88, 89, 96, 101, 116, 117, 120.'}, {'id': 'R2009Q4', 'published': '2010-02-25', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:eccb5891-2e54-428e-a45b-ce7b573990ba/original/as/DL_ar-2009.data.pdf?attachment=true', 'title': 'Q4 2009 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures. PDF pp. 2, 4, 20, 31, 49, 56, 76, 80, 123, 129, 130, 185.'}, {'id': 'R2010Q4', 'published': '2011-02-25', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:2c547cb1-21f1-4881-9e9a-1c2bd27b91bc/original/as/DL_110225-annual%20report%202010-pdf.data.pdf?attachment=true', 'title': 'Q4 2010 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures. PDF pp. 2, 3, 4, 66, 72, 94, 95, 96, 123, 155, 162, 166, 216.'}, {'id': 'R2011Q4', 'published': '2012-02-23', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b2ae1ad6-7e66-4e4e-ae2f-11ba88acb571/original/as/DL_120223-ar2011-pdf.data.pdf?attachment=true', 'title': 'Q4 2011 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures. PDF pp. 2, 4, 50, 56, 70, 81, 82, 83, 84, 154, 164, 168, 218, 268.'}, {'id': 'R2012Q4', 'published': '2013-02-28', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b63f1985-2094-493b-a958-5d27da705d61/original/as/DL_130228-q4-12-pdf.data.pdf?attachment=true', 'title': 'Q4 2012 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 7, 11, 43, 79, 105, 107, 114, 195, 197, 209, 210, 266, 321.'}, {'id': 'R2013Q4', 'published': '2014-03-06', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a32506a3-294b-44b5-a7c0-fe7f3746dd7c/original/as/DL_140306-q4-13-pdf.data.pdf?attachment=true', 'title': 'Q4 2013 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 9, 10, 78, 103, 105, 110, 153, 155, 185, 186, 241, 289.'}, {'id': 'R2014Q4', 'published': '2015-02-26', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:65b2b810-03ec-492b-a4f3-b871bad81958/original/as/DL_150226-q4-14-pdf-si.pdf.data.pdf?attachment=true', 'title': 'Q4 2014 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 9, 10, 25, 27, 113, 115, 120, 167, 203, 204, 264, 313.'}, {'id': 'R2015Q4', 'published': '2016-02-25', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:2c2d6ee2-6316-4c25-8ebf-3fafeba18457/original/as/DL_160225-q4-15-pdf.data.pdf?attachment=true', 'title': 'Q4 2015 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 11, 13, 26, 85, 87, 99, 101, 106, 143, 179, 180, 239, 281.'}, {'id': 'R2016Q4', 'published': '2017-03-02', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:75be0807-80ec-4f8f-9290-ad5c03c793d6/original/as/DL_170302-q4-16-pdf.data.pdf?attachment=true', 'title': 'Q4 2016 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 4, 5, 17, 31, 33, 35, 44, 47, 52, 93, 129, 130, 191, 235.'}, {'id': 'R2017Q4', 'published': '2018-02-22', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:3edebbd7-881a-4077-8639-87083cb86c90/original/as/DL_180222-q4-17-pdf.data.pdf?attachment=true', 'title': 'Q4 2017 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 8, 20, 22, 24, 28, 40, 44, 51, 54, 59, 105, 147, 148, 217, 265.'}, {'id': 'R2018Q4', 'published': '2019-02-21', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:24b0b6a2-271a-4e3a-907b-9ca9c16c6528/original/as/DL_190221-q4-18-pdf.data.pdf?attachment=true', 'title': 'Q4 2018 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 5, 20, 22, 24, 27, 31, 37, 40, 44, 52, 54, 59, 106, 147, 148, 223, 281.'}, {'id': 'OTC', 'published': '2010-06-21', 'title': 'First OTCQX quotation of Deutsche Telekom ADRs', 'url': 'https://www.telekom.com/en/investor-relations/share/adr-program', 'supports': 'Public trading event date. Issuer listing history confirms DTEGY, 1 ADR per ordinary share.'}, {'id': 'R2007Q3', 'published': '2007-11-08', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f385de72-5b0f-4f6a-bd98-6ff646a0fb40/original/as/DL_071108-q3-pdf.data.pdf?attachment=true', 'title': 'Q3 2007 results (Deutsche Telekom interim report)', 'supports': 'At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. One ADS per share. PDF pp. 2, 70.'}, {'id': 'R2019Q2', 'published': '2019-08-08', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b8c36be1-1b68-4b7d-9b45-14313fb36b77/original/as/DL_2019_Q2_Zwischenbericht-en.data.pdf?attachment=true', 'title': 'Q2 2019 results (Deutsche Telekom interim report)', 'supports': 'At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. PDF pp. 2, 56.'}, {'id': 'R2019Q1', 'published': '2019-05-09', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:366e9c4c-012b-44c8-b83b-a90192825872/original/as/DL_2019_Q1_Zwischenbericht-en.data.pdf?attachment=true', 'title': 'Q1 2019 results (Deutsche Telekom interim report)', 'supports': 'At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report. PDF pp. 2, 54.'}, {'id': 'P2009Q4', 'published': '2010-02-25', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b24bf3f9-c9fc-4f16-9d11-7f692f781699/original/as/DL_100225-gb2009-praesentation.data.pdf?attachment=true', 'title': 'Deutsche Telekom full-year earnings FY2009 presentation', 'supports': 'Date of the investor presentation in the issuer archive. PDF pp. 1.'}, {'id': 'P2010Q4', 'published': '2011-02-25', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:907709e6-e048-4b05-9097-cae2a52fdd5c/original/as/DL_110225-praesentation.data.pdf?attachment=true', 'title': 'Deutsche Telekom full-year earnings FY2010 presentation', 'supports': 'Date of the investor presentation in the issuer archive. PDF pp. 1.'}, {'id': 'ECB', 'published': '2019-10-25', 'title': 'ECB daily euro reference exchange rates', 'url': 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip', 'supports': 'USD per EUR through this fixing. Last public rate for non-publication days.'}, {'id': 'Y0', 'published': '2019-10-25', 'title': 'Yahoo Finance ADR closes and S&P 500', 'url': 'https://finance.yahoo.com/quote/DTEGY/history', 'supports': 'ADR price, trailing high and low, volatility, beta and daily P/E through this session.'}, {'id': 'ADR19', 'published': '2019-10-25', 'title': 'Deutsche Telekom ADR trading history from Macrotrends', 'url': 'https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history', 'supports': 'Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019.'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'evidence': ['R2018Q4'], 'theme_watch': [{'theme': 'OFFSHORE', 'evidence': ['R2018Q4'], 'status': 'adjacent exposure, no pricing attribution', 'reason': 'The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.'}, {'theme': 'CLOUD', 'evidence': ['R2018Q4'], 'status': 'adjacent exposure, no pricing attribution', 'reason': 'The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.'}, {'theme': 'STREAMING', 'evidence': ['R2018Q4'], 'status': 'adjacent exposure, no pricing attribution', 'reason': 'The group also sells television services. Online video can replace a television subscription while still using the broadband line.'}], 'why': 'Mobile and fixed networks generate recurring access revenue. International business accounts for 67.8% of group revenue. R2018Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €55.4bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION.'}
-FILING_RISK = 'R2018Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €55.4bn.'
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'evidence': ['R2018Q4'], 'theme_watch': [{'theme': 'OFFSHORE', 'evidence': ['R2018Q4'], 'status': 'live, adjacent to the networks; no market read', 'reason': "Price pressure in IT services. FY2018 annual report, German edition (2019-02-21): 'Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.' (in English: 'This effect is intensified by providers of services rendered primarily offshore.')"}, {'theme': 'CLOUD', 'evidence': ['R2018Q4'], 'status': 'live, adjacent to the networks; no market read', 'reason': "Cloud and IT outsourcing. FY2018 annual report, German edition (2019-02-21): 'Zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Microsoft unter Preisdruck geraten.' (in English: 'On the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Microsoft.')"}, {'theme': 'STREAMING', 'evidence': ['R2018Q4'], 'status': 'live, adjacent to the networks; no market read', 'reason': "Pay TV. FY2018 annual report, German edition (2019-02-21): 'Das Fernsehangebot lässt sich nun auch als Over-the-Top (OTT)-Angebot und damit unabhängig von einem Internet-Zugang der Deutschen Telekom buchen.' (in English: 'The TV offering can now also be booked as an over-the-top (OTT) service, and so without a Deutsche Telekom internet line.')"}], 'why': "Deutsche Telekom's FY2018 annual report, German edition (2019-02-21) says 'Auch im Festnetz herrscht intensiver Wettbewerb' (in English: 'Competition is intense in the fixed network as well'). That is a competition and regulation risk, not an obsolescence one. International business was 67.8% of FY2018 revenue and year-end net debt was €55.4bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."}
+FILING_RISK = "Competition — FY2018 annual report, German edition (2019-02-21): 'Auch im Festnetz herrscht intensiver Wettbewerb.' (in English: 'Competition is intense in the fixed network as well.')"
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 17.62
@@ -31,7 +31,7 @@ VOL_52W_HIGH = 18.06
 REF_LOW = 15.9
 REF_LOW_LABEL = 'February'
 EPS_EXCLUDED = {2009: 0.08, 2011: 0.13, 2012: -1.24, 2013: 0.21, 2018: 0.46}
-HISTORY_NOTE = 'Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.'
+HISTORY_NOTE = 'The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.'
 REVENUE_HIST = {2009: 64.602, 2010: 62.421, 2011: 58.653, 2012: 58.169, 2013: 60.132, 2014: 62.658, 2015: 69.228, 2016: 73.095, 2017: 74.947, 2018: 75.656}
 SHARES_HIST = {2009: 4340, 2010: 4334, 2011: 4300, 2012: 4300, 2013: 4370, 2014: 4476, 2015: 4553, 2016: 4625, 2017: 4703, 2018: 4742}
 FY_E = 'FY2019E'
@@ -52,12 +52,12 @@ YTD_GROWTH = 7.9
 GROUP_AFTER_TAX_M = 3329
 PARENT_PROFIT_M = 2166
 PREV_SALES = (8.7, 'Q1 2019')
-EPS_LABEL = 'FY2019E uses FY2017 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2018. The eligibility screen carries earnings from 1 fiscal year earlier.'
+EPS_LABEL = "FY2019E carries FY2017 diluted EPS of €0.74 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance. FY2018 EPS fails the screen, so the anchor is 1 year older than the latest accounts"
 FWD_GUIDE = (7.1, 7.1)
 FWD_GUIDE_LABEL = 'Q2 2019 reported revenue growth'
 FWD_PERIOD = 'Q2 2019'
 FWD_BASIS_SHORT = 'quarterly sales growth'
-GUIDE_TEXT = 'The annual outlook envisages slight revenue growth. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2019 reported revenue growth in euros as the forward proxy. The Sprint combination is a pending transaction in the annual report. IFRS 16 changes lease accounting and the comparability of EBITDA.'
+GUIDE_TEXT = 'The annual outlook envisages slight revenue growth. No target gives an IFRS EPS or operating margin step, so BASE takes Q2 2019 reported revenue growth in euros (+7.1%). The Sprint combination is a pending transaction in the annual report. IFRS 16 changes lease accounting and the comparability of EBITDA.'
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = 10.575499629903774
 FY_REVENUE_B = 81.027576
@@ -65,18 +65,19 @@ FY_REVENUE_LABEL = 'latest reported quarter, no group sales range'
 SHARES_DIL_B = 4.742
 GROUPS = [('Germany', 24.361232, -0.9), ('International', 51.294768, 1.8)]
 GROUPS_BASIS = 'FY2018 domestic and international sales mix'
-NEXT_PRINT = 'Next Q3 release'
-SHARE_GAIN_TEXT = 'Network franchise. FY2018 international revenue 67.8% of group sales'
-BALANCE_TEXT = 'FY2018 net debt €55.4bn, operating cash €17.95bn'
+NEXT_PRINT = 'Q3 2019 release (a year earlier on 2018-11-08)'
+SHARE_GAIN_TEXT = 'Franchise: FY2018 revenue +0.9% to €75.7bn, 67.8% international; Q2 2019 EBITDA +20.6% YoY'
+BALANCE_TEXT = 'FY2018 year-end net debt €55.4bn, operating cash flow €17.95bn, dividend proposal €0.70 a share'
 REVENUE_TEXT = 'Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.'
 QUARTER_TABLE = 'Quarter versus year ago (€m). Revenue 19,664 vs 18,367, EBITDA 6,701 vs 5,556, EBIT 2,350 vs 2,352, operating cash 5,598 vs 4,392, parent profit 944 vs 495.'
 CAPITAL_RETURN = 'FY2018 gross dividend proposal €0.70 per ordinary share ($0.78 per ADR at current FX, before fees and withholding)'
-THEME_FACTORS = []
+THEME_FACTORS = [("Cloud services: 'In this environment we position ourselves as a digitalizer, a cloud transformer and an ICT operator' (our translation) — Deutsche Telekom sells them as well", 0.2, 0.1), ("Cloud competition, FY2018 annual report, German edition (2019-02-21): 'On the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Microsoft.' (our translation)", -0.2, 0.1)]
 THEME_SIGNAL_NAME = 'Adjacent service risks'
 THEME_SIGNAL_TRIGGER = 'IT or media contracts migrate'
-THEME_SUMMARY = 'OFFSHORE, CLOUD, STREAMING on watch, no market attribution'
-CATALYST_3 = '  (3) Operating cash generation versus sales, now +455.6 bp YoY'
-CATALYST_4 = '  (4) Currency exposure. FY2018 international revenue 67.8% of group sales. A weaker euro lowers translated ADR earnings.'
+THEME_SUMMARY = 'OFFSHORE, CLOUD, STREAMING on watch, no market read'
+CATALYST_1 = '(1) Q3 2019 release (a year earlier on 2018-11-08) — revenue after +7.1% YoY in Q2 2019; the FY2019 outlook envisages slight revenue growth.'
+CATALYST_3 = '(3) Operating cash — €5,598m vs €4,392m a year earlier in Q2 2019 (+455.6 bp of sales): the cash behind the network build and the dividend'
+CATALYST_4 = '(4) Currency — 67.8% of FY2018 revenue is international; a weaker euro lowers translated ADR earnings'
 
 
 # ═════════════════════════════════════════════════════════════════════════════
@@ -164,6 +165,7 @@ STRUCTURAL_FACTORS = [
       f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),
     (BALANCE_TEXT, 0.3, 0.15),
 ] + [tuple(f) for f in THEME_FACTORS]
+_CORE = len(STRUCTURAL_FACTORS) - len(THEME_FACTORS)     # the theme pair (+0.20 and -0.20 at 10%) nets to exactly zero
 # R5  conservative case: base growth minus 2pp, exit at the median P/E (rounded down), signals at their BASE floor
 CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
@@ -263,7 +265,8 @@ def evaluate(scenarios, sca_shift=0.0, epp_pe=EPP_MIN_PE, hurdle=REQUIRED_RETURN
     """Ratio B, adj gap and verdict for one set of assumptions (main case + robustness)."""
     proxy = sum(score_signal(cv, bf, blf, xf, hib) * w
                 for (_, _, _, bf, blf, xf, cv, hib, _), w in zip(SIGNALS, WEIGHTS))
-    sca = sum(s * w for _, s, w in STRUCTURAL_FACTORS) + sca_shift
+    sca = (sum(s * w for _, s, w in STRUCTURAL_FACTORS[:_CORE])
+           + sum(s * w for _, s, w in STRUCTURAL_FACTORS[_CORE:]) + sca_shift)
     epp = EPP_TODAY_EPS * epp_pe
     gap_pct = (CURRENT_PRICE - epp) / epp * 100
     e_adj = epp_adjustment(gap_pct)
@@ -323,6 +326,7 @@ adj_gap  = ev["gap"]
 _verdict = ev["verdict"]
 ratio_b  = ev["rb"]
 signal_short, signal_full = legacy_tier(ratio_b)
+_rb_txt = f"{ratio_b:.2f}x"     # house format: "infx" when the price is above the BULL case (retro/README.md)
 L = LATEST
 _rev_move = (f"net revenue went from {_now(PREV_SALES[0], '%')} ({PREV_SALES[1]}) to "
              f"{_now(L['sales_pct'], '%')} YoY ({L['quarter']}), {_now(L['seq_pct'], '%')} QoQ")
@@ -331,7 +335,7 @@ _rev_move = (f"net revenue went from {_now(PREV_SALES[0], '%')} ({PREV_SALES[1]}
 print()
 print("═" * W)
 print(f"  {LISTED_SYMBOL}  ·  {EXCHANGE}  ·  {COMPANY} ADR  ·  {CUR}{CURRENT_PRICE:,.2f}  ·  RETROSPECTIVE as of {AS_OF}")
-print(f"  Signal: {signal_full}   Ratio B: {ratio_b:.2f}x   Adj gap: {adj_gap:+.2f}  [{_verdict}]")
+print(f"  Signal: {signal_full}   Ratio B: {_rb_txt}   Adj gap: {adj_gap:+.2f}  [{_verdict}]")
 print(f"  Point-in-time: {len(SOURCES)} sources, latest published {max(s['published'] for s in SOURCES)}; latest print {L['quarter']} ({L['release']})")
 print("═" * W)
 
@@ -373,11 +377,13 @@ for theme in PIT_PROFILE["theme_watch"]:
     print(f"  Watch {theme['theme']} — {theme['reason']}")
 
 # This EPS bridge uses the prior pre-tax margin and is a display check only.
-tax_factor = f"(1 {'−' if TAX_RATE >= 0 else '+'} {abs(TAX_RATE)*100:.2f}%)"
+tax_factor = (f"(1 − {TAX_RATE*100:.2f}%)" if TAX_RATE >= 0 else
+              f"(1 + {-TAX_RATE*100:.2f}% tax credit)")      # a net tax benefit raises after-tax earnings
 eps_current = tot_now * USD_PER_EUR * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
 eps_bear = tot_bear * USD_PER_EUR * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_HORIZON_B
 eps_bull = tot_bull * USD_PER_EUR * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_HORIZON_B
-print(f"\n  Bridge checks use {FY_PREV} pre-tax margin and effective tax rate. BULL adds 40 bp to margin.")
+print(f"\n  Bridge checks (illustrative, group basis, not the valuation anchor) use the {FY_PREV} pre-tax margin")
+print(f"  and effective tax rate. BULL adds 40 bp to the margin.")
 print(f"  {FY_PREV} group earnings after tax were €{GROUP_AFTER_TAX_M:,}m. The parent recorded €{PARENT_PROFIT_M:,}m.")
 print(f"  The group margin includes the €{GROUP_AFTER_TAX_M - PARENT_PROFIT_M:,}m difference. ADR holders participate in parent earnings.")
 print(f"  {FY_E} EPS check:  €{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% pre-tax × {tax_factor} × {USD_PER_EUR:.4f} USD/EUR ÷ {SHARES_DIL_B:.4f}B"
@@ -441,7 +447,16 @@ for label, raw_score in (("Reference values / 1", bear_composite),
 print(f"  Each weighted price blends all four cases. BEAR alone is {_usd(SCENARIOS['BEAR'][2])}.")
 print("  Below the lowest model midpoint (1.25), the scenario weights stay flat.")
 print(f"  Today's proxy gives BEAR a {proxy_probs['BEAR']:.1%} weight. These weights are model assumptions.")
-print(f"  {_rev_move[0].upper() + _rev_move[1:]}.")
+_worst = min(((EPS_NORM[y] / EPS_NORM[y - 1] - 1, y) for y in _FY[1:] if y - 1 in EPS_NORM), default=None)
+print(f"\n  KEY TRIGGER: {_rev_move}.")
+if _worst and _worst[0] < 0:
+    print(f"  The bear case needs EPS to fall {-SCENARIO_CAGR['BEAR']*100:.1f}% a year, as in FY{_worst[1]}, the worst year in {_SPAN},")
+    _and = "and"
+else:
+    print(f"  The bear case keeps EPS flat (no fall in {_SPAN} to repeat)")
+    _and = "and needs"
+print(f"  {_and} the P/E to drop to its 10th percentile ({PE_PCTL['p10']:.1f}x). EBITDA ({_now(L['ebitda_pct'], '%')}) and the EBIT margin")
+print(f"  ({_now(L['ebit_bp'], ' bp')}) in {L['quarter']} are where a fall in earnings would show first.")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -493,8 +508,8 @@ print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The ADR is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
-  low (52 weeks) while {_rev_move}.
+print(f"""  The ADR is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its lowest close of the past 52 weeks ({REF_LOW_LABEL})
+  while {_rev_move}.
   The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} median of {PE_PCTL['median']:.1f}x.""")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
@@ -513,9 +528,9 @@ print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2
 print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
 print(f"  Return to Bear {CUR}{SCENARIOS['BEAR'][2]:.2f} is {-ev['down']*100:+.1f}%. "
       f"Return to Bull {CUR}{SCENARIOS['BULL'][2]:.2f} is {ev['up']*100:+.1f}%. "
-      f"Ratio B {ratio_b:.2f}x  →  {signal_full}")
+      f"Ratio B {_rb_txt}  →  {signal_full}")
 if math.isinf(ratio_b):
-    print("  Ratio B is infinite because the Bull price offers no upside.")
+    print("  Ratio B is infinite because the Bull price offers no upside; the tier treats it as AVOID.")
 print(f"  The {REQUIRED_RETURN*100:.0f}%/yr hurdle requires {CUR}{market_target_ev:,.2f} in two years, {_band}.")
 _required_eps = market_target_ev / PE_PCTL["median"]
 _required_growth = (_required_eps / EPP_TODAY_EPS) ** (1 / HORIZON_YEARS) - 1
@@ -558,23 +573,24 @@ for name_, kw in VARIANTS:
     robustness.append({"variant": name_, "ratio_b": r["rb"], "epp_gap_pct": round(r["epp_gap_pct"], 1),
                        "adj_gap": r["gap"], "verdict": r["verdict"], "legacy_tier": tier,
                        "cons_return_2yr": round(cons_total_ret, 1)})
-    print(f"  {name_:<44}  {r['rb']:>6.2f}x  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
+    _rb_cell = f"{r['rb']:>6.2f}x"
+    print(f"  {name_:<44}  {_rb_cell}  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
 
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
-print(f"  (2) Network economics — EBIT margin {L['ebit_bp']:+.1f} bp YoY in {L['quarter']}")
+print(f"  {CATALYST_1}")
+print(f"  (2) Network economics — EBITDA {_now(L['ebitda_pct'], '%')} and EBIT margin {L['ebit_bp']:+.1f} bp YoY in {L['quarter']}")
 print(f"  {CATALYST_3}")
-print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+print(f"  {CATALYST_4} (ECB ${USD_PER_EUR:.4f} per € on {FX_DATE}).")
+print(f"  (5) Capital return at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()
 
 # ── EXPORT ────────────────────────────────────────────────────────────────────
 summary = (
-    f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
+    f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {_rb_txt} ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
     f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "

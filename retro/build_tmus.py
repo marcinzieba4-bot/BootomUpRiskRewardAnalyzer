@@ -12,6 +12,7 @@ from datetime import date, datetime
 import json
 import math
 from pathlib import Path
+import re
 from statistics import median
 
 from build_acn import MONTHS, load_series, minus_years, weekly_dates
@@ -26,6 +27,40 @@ OUT = RETRO.parent / "staging" / "retrospective" / SYMBOL
 
 def pct(a, b):
     return (a/b-1)*100
+
+
+def usd(v):
+    return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"
+
+
+def cite(facts, sid):
+    """Name a filing as a reader would, with its point-in-time date."""
+    published = facts["sources"][sid]["published"]
+    if re.fullmatch(r"R\d{4}Q[1-4]", sid):
+        return f"Q{sid[-1]} {sid[1:5]} release, {published}"
+    if re.fullmatch(r"K\d{4}", sid):
+        return f"FY{sid[1:]} 10-K, {published}"
+    return f"filing of {published}"
+
+
+# Display wording for the dated events. The facts, quotes and dates stay in the ledger.
+EVENT_TEXT = {
+    "Deal": "The Sprint merger agreement ({published}) is pending. Its pro forma estimates describe a combined "
+            "business; the reported results cover T-Mobile alone.",
+    "Sprint": "The Sprint merger closed and T-Mobile withdrew its standalone guidance ({published}). The latest "
+              "reported quarter still excludes Sprint.",
+    "Update": "A June update ({published}) revised customer and cost expectations and kept the EBITDA range.",
+    "Synergies": "Multi-year service revenue targets ({published}) are not a current-year guide and are not used.",
+    "Plan": "The capital markets update ({published}) set multi-year service revenue targets. They are not a "
+            "current-year guide and are not used.",
+    "Cellular": "The UScellular asset purchase closed after the quarter, as reported on {published}. The latest "
+                "results exclude it.",
+    "UScellular": "The September estimates for UScellular ({published}) cover only the acquired business.",
+    "Service": "Capital markets update ({published}): “{quote}.” The target excludes equipment and other revenue.",
+    "Reaffirm": "The company reiterated its guidance ({published}).",
+}
+# What the published adjusted EPS leaves out, in the release's own terms.
+ADJUSTED_TEXT = {2017: "tax-reform and other net tax benefits, spectrum gains and hurricane impacts"}
 
 
 def compare(now, prior):
@@ -135,10 +170,15 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_label = f"FY{anchor} {explanation} diluted EPS carried forward"
     notes = []
     for y, x in tests.items():
-        if "adjusted_eps" in x or x["exclude"]:
-            notes.append(f"FY{y} GAAP ${reported[y]:.2f}. {x['decision']}")
-            if "adjusted_eps" in x:
-                notes[-1] += f" Normalized EPS ${eps[y]:.2f}."
+        if "adjusted_eps" in x:
+            notes.append(f"FY{y} EPS is the company's {usd(eps[y])} excluding {ADJUSTED_TEXT[y]} "
+                         f"({cite(facts, x['source'])}). GAAP diluted EPS was {usd(reported[y])}.")
+        elif x["exclude"]:
+            label, charge = max(x["listed_pretax_m"].items(), key=lambda kv: kv[1])
+            label = re.sub(r"\s*\(\d+\)", "", label).lower()
+            notes.append(f"FY{y} is left out of the EPS history and the P/E window. Its {label} of ${charge:,}M "
+                         f"exceeded pretax income of ${x['pretax']:,}M, and the company published no full-year EPS "
+                         f"excluding them ({cite(facts, x['source'])}). GAAP diluted EPS was {usd(reported[y])}.")
     groups = []
     for name, key in [("Service", "service"), ("Equipment", "equipment"), ("Other", "other")]:
         prior = history.get(year-1)
@@ -158,10 +198,16 @@ def build(as_of, facts, raw, spx, engine, out):
     observations.setdefault("churn_bp", None)
     if observations["churn_bp"] is None:
         delta = (cur["account_churn"]-prior["account_churn"])*100
-        churn = (f"Postpaid account churn {cur['account_churn']:.2f}% ({delta:+.0f} bp YoY). "
-                 "Phone churn is unavailable and scores BASE. Account churn uses a different denominator.")
+        first = next(p["quarter"] for p in visible("prints") if "phone_churn" not in p["current"])
+        churn_short = (f"postpaid account churn {cur['account_churn']:.2f}% a month ({delta:+.0f} bp YoY); "
+                       "phone churn is no longer reported")
+        churn = (f"Postpaid account churn was {cur['account_churn']:.2f}% a month against {prior['account_churn']:.2f}% "
+                 f"a year earlier ({delta:+.0f} bp). From the {first} release the company reports account churn "
+                 "instead of phone churn. The phone churn signal therefore has no reading and scores BASE.")
     else:
-        churn = f"Postpaid phone churn {cur['phone_churn']:.2f}% ({observations['churn_bp']:+.0f} bp YoY)."
+        churn_short = f"postpaid phone churn {cur['phone_churn']:.2f}% a month ({observations['churn_bp']:+.0f} bp YoY)"
+        churn = (f"Postpaid phone churn was {cur['phone_churn']:.2f}% a month against {prior['phone_churn']:.2f}% "
+                 f"a year earlier ({observations['churn_bp']:+.0f} bp).")
     print_data = dict(quarter=latest["quarter"], release=latest["published"], **observations,
                       sales_b=cur["revenue"]/1000, service_b=cur["service"]/1000,
                       seq_pct=round(pct(cur["revenue"], previous["current"]["revenue"]), 2),
@@ -186,17 +232,19 @@ def build(as_of, facts, raw, spx, engine, out):
     guide = latest["outlook"]
     lo, hi = guide["range_b"]
     if "Sprint" in events and latest["published"] < events["Sprint"]["published"]:
-        display = ""
+        outlook = ""
+        outlook_short = "no company outlook in force since the Sprint closing withdrew standalone guidance"
     else:
         period = guide["period"].strip("'")
-        display = f"{period} {guide['metric']} outlook ${lo:g}B to ${hi:g}B. "
+        outlook = f"{period} {guide['metric']} ${lo:g}B to ${hi:g}B"
+        outlook_short = f"company outlook {outlook}"
+        outlook = f"Company outlook ({cite(facts, latest['source'])}): {outlook}. "
+    display = ""
     for event in events.values():
         pending = event["source"] == "Deal" and "Sprint" not in events
         if event["published"] >= latest["published"] or event["source"] == "Service" or pending:
             ids.add(event["source"])
-            display += event["note"] + " "
-            if event["source"] == "Service":
-                display += event["quote"] + ". "
+            display += EVENT_TEXT[event["source"]].format(published=event["published"], quote=event["quote"]) + " "
     for row in visible("accounting"):
         if latest["fy"] == int(row["published"][:4]):
             notes.append(row["note"])
@@ -205,34 +253,40 @@ def build(as_of, facts, raw, spx, engine, out):
         ids.add("Sprint")
         notes.append("The Sprint merger closed April 1, after the quarter. These results still exclude Sprint.")
     if "Sprint" in events and latest["fy"] == 2021 and latest["q"] == 1:
-        ids.add("Sprint")
-        notes.append("The comparison still spans the Sprint closing. The prior quarter a year earlier excluded Sprint.")
+        ids.add("Sprint")      # the Sprint flat-sales line below states the one-sided comparison
     if "UScellular" in events and (latest["fy"], latest["q"]) in ((2025, 3), (2025, 4), (2026, 1), (2026, 2), (2026, 3)):
         ids.update(("Cellular", "UScellular"))
         notes.append("UScellular entered in August 2025. Revenue growth includes the change in scope.")
 
     dividends = visible("dividends")
     annual_div = 0.
-    capital = "No common dividend declared."
+    capital = ["no common dividend"]
     if dividends:
         d = dividends[-1]
         ids.add(d["source"])
         annual_div = round(4*d["quarterly"], 2)
-        capital = f"Common dividend ${d['quarterly']:.2f} per quarter, announced {d['declared']}."
+        capital = [f"dividend ${d['quarterly']:.2f} a quarter, declared {d['declared']}"]
     programs = visible("buybacks")
+    program = None
     if programs:
         b = programs[-1]
         through = datetime.strptime(b["quotes"]["through"], "%B %d, %Y").date().isoformat()
         if through >= as_of and not (b["source"] == "R2018Q1" and "Sprint" in events):
             ids.add(b["source"])
-            capital += f" {b['purpose']} up to ${b['cap_b']:g}B. BASE uses actual dilution or repurchases."
+            program = f"{b['purpose'][0].lower()}{b['purpose'][1:]} (up to ${b['cap_b']:g}B)"
+    capital.append(program or "no repurchase authorization in force")
+    capital.append(f"diluted shares {mix['share_change']:+.1f}% YoY in {latest['quarter']}")
+    capital = "; ".join(capital)
 
-    theme = "No live substitution theme is evidenced for wireless access."
-    scope = "Streaming can replace a pay-TV bundle. Customers still need a connection."
-    why = (f"Service generated {cur['service']/cur['revenue']*100:.1f}% of {latest['quarter']} revenue. "
-           f"Recurring connectivity demand supports durability. {churn} "
-           f"FY{profile['fy']} Form 10-K, {profile['published']}, states “{profile['quote']}” "
-           f"“{profile['debt_quote']}” {scope} {theme}")
+    share = cur["service"]/cur["revenue"]*100
+    risks = (f"FY{profile['fy']} 10-K ({profile['published']}) risk factors: “{profile['quote']}” "
+             f"“{profile['debt_quote']}”")
+    why = f"Service was {share:.1f}% of {latest['quarter']} revenue. {risks}"
+    below = cur["pretax"] - cur["op"]
+    balance = (f"Financing cost, from the income statement (this series has no balance-sheet figures): "
+               f"interest and other nonoperating items {'reduced' if below < 0 else 'added to'} {latest['quarter']} "
+               f"pretax income by ${abs(below):,}M, {abs(below)/cur['op']*100:.0f}% of operating income of ${cur['op']:,}M")
+    nfy, nq = (latest["fy"]+1, 1) if latest["q"] == 4 else (latest["fy"], latest["q"]+1)
     sources = [dict(id=k, **facts["sources"][k]) for k in sorted(ids)]
     if any(s["published"] > as_of for s in sources):
         raise ValueError("Selected an unpublished source")
@@ -256,18 +310,20 @@ def build(as_of, facts, raw, spx, engine, out):
         LATEST=print_data, MIX=mix, SCOPE_CHANGE=scope_change,
         QUARTERLY_EPS=eps_quarters if len(prints) == 4 else [],
         PREV_SALES=(pct(previous["current"]["revenue"], previous["prior"]["revenue"]), previous["quarter"]),
+        PREV_SERVICE=(pct(previous["current"]["service"], previous["prior"]["service"]), previous["quarter"]),
         FWD_GUIDE=(forward, forward), FWD_GUIDE_LABEL=f"{latest['quarter']} total revenue growth",
         FWD_BASIS_SHORT="quarterly revenue YoY", FY_REVENUE_B=revenue[year]*(1+forward/100),
         FY_REVENUE_LABEL="latest quarter total revenue growth", MARGIN_GUIDED=False,
         FY_MARGIN_BASE=last["op"]/last["revenue"]*100, SHARES_DIL_B=cur["shares"]/1000,
-        GROUPS=groups, GROUPS_BASIS=f"FY{year} revenue categories", CHURN_TEXT=churn,
-        GUIDE_TEXT=display+"No consolidated revenue, EPS or margin guide applied.",
-        ACCOUNTING_NOTES=notes, FILING_RISK=why, CAPITAL_RETURN=capital,
-        SHARE_GAIN_TEXT=f"Recurring service revenue of ${cur['service']/1000:.3f}B supports the franchise",
-        BALANCE_TEXT=(f"Operating income ${cur['op']:,}M. Financing and other nonoperating items "
-                      f"changed pretax earnings by {cur['pretax']-cur['op']:+,}M. Fixed house score."),
+        GROUPS=groups, GROUPS_BASIS=f"FY{year} revenue categories", CHURN_TEXT=churn, CHURN_SHORT=churn_short,
+        GUIDE_TEXT=(outlook + display + "There is no total revenue, EPS or margin guide, so BASE carries "
+                    f"{latest['quarter']} total revenue growth ({forward:+.1f}%)."),
+        OUTLOOK_SHORT=outlook_short, ACCOUNTING_NOTES=notes, FILING_RISK=risks, CAPITAL_RETURN=capital,
+        SHARE_GAIN_TEXT=(f"Franchise: {latest['quarter']} service revenue ${cur['service']/1000:.3f}B "
+                         f"({observations['service_pct']:+.1f}% YoY), {share:.1f}% of revenue; {churn_short}"),
+        BALANCE_TEXT=balance,
         THEME_FACTORS=[], THEME_SIGNAL_NAME="Substitution risk", THEME_SIGNAL_TRIGGER="A rival displaces network access",
-        THEME_SUMMARY=theme, NEXT_PRINT="Next earnings release")
+        NEXT_PRINT=f"Q{nq} {nfy} release")
     directory = Path(out) / as_of
     directory.mkdir(exist_ok=True, parents=True)
     header = f"#!/usr/bin/env python3\n# TMUS retrospective as of {as_of}. Generated by retro/build_tmus.py.\n\n"

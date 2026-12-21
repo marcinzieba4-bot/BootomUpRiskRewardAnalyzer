@@ -25,12 +25,12 @@
   Q2 2014 change from a year ago (€m). EBITDA +385, EBIT +251, operating cash +156, profit attributable to the parent +181.
   Reported sales growth was +3.7% over 6 months vs -0.3% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $0.53 EPS at the horizon and $9.96 per ADR vs $9.21 at the quarterly rate.
-  The annual outlook envisages slight revenue growth and adjusted EPS around €0.60. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2014 reported revenue growth in euros as the forward proxy.
-  R2013Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.1bn.
-  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
+  The annual outlook envisages slight revenue growth and adjusted EPS around €0.60. No target gives an IFRS EPS or operating margin step, so BASE takes Q2 2014 reported revenue growth in euros (-0.3%).
+  Competition — FY2013 annual report (2014-03-06): 'Competitive pressure will increase further, especially in the fixed network in Germany and Europe.'
+  Watch CLOUD — Cloud and IT outsourcing. FY2013 annual report (2014-03-06): 'Traditional ICT business will only grow slightly due to the price competition outside Europe, whereas growth in areas such as cloud services, mobility and cyber security may even reach double digits.'
 
-  Bridge checks use FY2013 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2013 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2013 group earnings after tax were €1,204m. The parent recorded €930m.
   The group margin includes the €274m difference. ADR holders participate in parent earnings.
   FY2014E EPS check:  €59.950B × 3.54% pre-tax × (1 − 43.42%) × 1.2732 USD/EUR ÷ 4.3700B  ≈  $0.35
@@ -54,10 +54,12 @@
   SCA adjustment:    -0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.53  →  Gap -1.40  [OVERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2013 international revenue 57.8% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2013 revenue +3.4% to €60.1bn, 57.8% international; Q2 2014 EBITDA +9.5% YoY  (+0.40 × 20%  =  +0.080)
     -  Multiple: 30.6x FY2010 IFRS EPS carried into FY14E vs a 18.8x 9.7-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q2 2014 reported revenue growth -0.3% vs a 0.5% 8-yr median  (-0.08 × 20%  =  -0.016)
-    +  FY2013 net debt €39.1bn, operating cash €13.02bn  (+0.30 × 15%  =  +0.045)
+    +  FY2013 year-end net debt €39.1bn, operating cash flow €13.02bn, dividend proposal €0.50 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'generating growth with scalable, cloud-based services' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2013 annual report (2014-03-06): 'Traditional ICT business will only grow slightly due to the price competition outside Europe'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -81,12 +83,16 @@
   Each weighted price blends all four cases. BEAR alone is $1.84.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 6.7% weight. These weights are model assumptions.
-  Net revenue went from +8.0% (Q1 2014) to -0.3% YoY (Q2 2014), +1.5% QoQ.
+
+  KEY TRIGGER: net revenue went from +8.0% (Q1 2014) to -0.3% YoY (Q2 2014), +1.5% QoQ.
+  The bear case needs EPS to fall 43.5% a year, as in FY2006, the worst year in FY05-FY10 ex-FY07 ex-FY08 ex-FY09,
+  and the P/E to drop to its 10th percentile (11.5x). EBITDA (+9.5%) and the EBIT margin
+  (+168.9 bp) in Q2 2014 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
-  Today's normalized EPS:          $0.50  (FY2014E uses FY2010 diluted EPS €0.39 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2013. The eligibility screen carries earnings from 3 fiscal years earlier.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
+  Today's normalized EPS:          $0.50  (FY2014E carries FY2010 diluted EPS of €0.39 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance. FY2011, FY2012 and FY2013 EPS fail the screen, so the anchor is 3 years older than the latest accounts)
   Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2010 21.8x, 2014 28.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $8.94/share
@@ -125,8 +131,8 @@
   2-sigma range (1yr):  $8.75  –  $21.63
   ────────────────────────────────────────────────────────────
   Bear $1.84 is -4.1σ from the current price (1-yr volatility scale)
-  The ADR is +4% off its September
-  low (52 weeks) while net revenue went from +8.0% (Q1 2014) to -0.3% YoY (Q2 2014), +1.5% QoQ.
+  The ADR is 4% above its lowest close of the past 52 weeks (September)
+  while net revenue went from +8.0% (Q1 2014) to -0.3% YoY (Q2 2014), +1.5% QoQ.
   The current multiple is 30.6x against a 9.7-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median of 18.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -140,7 +146,7 @@
   Proxy EV (2yr): $11.48  /  Market EV: $14.41  /  Current: $15.19
   Conservative EV (2yr, ④): $8.94 + $1.31 divs = $10.25 total value
   Return to Bear $1.84 is -87.9%. Return to Bull $12.79 is -15.8%. Ratio B infx  →  ✕ AVOID
-  Ratio B is infinite because the Bull price offers no upside.
+  Ratio B is infinite because the Bull price offers no upside; the tier treats it as AVOID.
   The 15%/yr hurdle requires $20.09 in two years, above the BULL case.
   At the median 18.8x, that target requires $1.07 per ADR or +46.7% EPS CAGR before dividends, holding FX fixed.
   The closest market composite is 3.93 against a model reading of 2.53.
@@ -160,11 +166,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q3 release — revenue against the Q2 2014 reported revenue growth: -0.3% YoY
-  (2) Network economics — EBIT margin +168.9 bp YoY in Q2 2014
-    (3) Operating cash generation versus sales, now +108.9 bp YoY
-    (4) Currency exposure. FY2013 international revenue 57.8% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 31x — FY2013 gross dividend proposal €0.50 per ordinary share ($0.64 per ADR at current FX, before fees and withholding)
+  (1) Q3 2014 release (a year earlier on 2013-11-07) — revenue after -0.3% YoY in Q2 2014; the FY2014 outlook envisages slight revenue growth and adjusted EPS around €0.60.
+  (2) Network economics — EBITDA +9.5% and EBIT margin +168.9 bp YoY in Q2 2014
+  (3) Operating cash — €3,187m vs €3,031m a year earlier in Q2 2014 (+108.9 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 57.8% of FY2013 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.2732 per € on 2014-09-26).
+  (5) Capital return at 31x — FY2013 gross dividend proposal €0.50 per ordinary share ($0.64 per ADR at current FX, before fees and withholding)
   ✕ AVOID  |  EPP floor $8.94  |  ADD below ~$7.83  |  TRIM above $12.79
 ════════════════════════════════════════════════════════════════════════
 

@@ -73,7 +73,13 @@ def fiscal_year(day):
     return y + int(day > fy_end(y))
 
 
-def market(as_of, prices, spx, eps, eps_now, current_fy):
+def window_label(duration, skipped, first_year):
+    """The span is measured from the first day used, so only excluded years inside it are named (the AVGO label)."""
+    return (('10-yr' if duration > 9.9 else f'{duration:.1f}-yr')
+            + ''.join(f' ex-FY{y%100:02d}' for y in sorted(skipped) if y > first_year))
+
+
+def market(as_of, prices, spx, eps, eps_now, current_fy, current_usable=True):
     days = sorted(day for day in prices if day <= as_of)
     close = prices[as_of][2]
     year = [day for day in days if day > minus_years(as_of, 1)]
@@ -85,8 +91,9 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
     beta = (sum((a - a_mean) * (m - m_mean) for a, m in zip(returns, market_returns))
             / sum((m - m_mean) ** 2 for m in market_returns))
 
-    history = {**eps, current_fy: eps_now}
-    # Skip unusable years. Carry current EPS past March until Q4 is out.
+    # Skip unusable years. Carry current EPS past March until Q4 is out. A guided year that fails the
+    # one-off test has no P/E, so its own days leave the window (the NKE FY2018 rule).
+    history = {**eps, current_fy: eps_now} if current_usable else dict(eps)
     start = max(minus_years(as_of, 10), fy_end(2001))
     window, skipped = {}, set()
     current_days = 0
@@ -114,8 +121,7 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
         'CURRENT_PRICE': round(close, 2), 'PE_PCTL': percentiles,
         'PE_SAMPLE': (len(window), current_days),
         'PE_NOW_PCTL': round(sum(value <= close / eps_now for value in ranked) / len(ranked) * 100),
-        'WINDOW_LABEL': ('10-yr' if duration > 9.9 else f'{duration:.1f}-yr')
-                        + ''.join(f' ex-FY{y%100:02d}' for y in sorted(skipped)),
+        'WINDOW_LABEL': window_label(duration, skipped, min(fiscal_year(min(window)), current_fy)),
         'YEARLY_MIN_PE': [(calendar_year, round(pe, 1), day) for calendar_year, (pe, day) in lows.items()],
         'VOL_ANNUAL_PCT': round(vol, 3), 'VOL_BETA': round(beta, 2),
         'VOL_52W_LOW': round(min(prices[day][1] for day in year), 2),
@@ -146,6 +152,22 @@ def money(pair, whole=False):
     return amount(pair[0]) + (f' to {amount(pair[1])}' if pair[1] != pair[0] else '')
 
 
+def years_text(years):
+    """FY2008-FY2011, FY2013 and the like, from fiscal years given as strings or integers."""
+    runs = []
+    for y in sorted(map(int, years)):
+        if runs and y == runs[-1][1] + 1:
+            runs[-1][1] = y
+        else:
+            runs.append([y, y])
+    return ', '.join(f"FY{a}" if a == b else f"FY{a}-FY{b}" for a, b in runs)
+
+
+def range_text(pair):
+    lo, hi = pair
+    return f"{lo:+.1f}%" if lo == hi else f"{lo:+.1f}% to {hi:+.1f}%"
+
+
 def operating_bridge(latest):
     """Reconcile EA's current release using both of its own comparative columns."""
     now, prior = (latest[k]['revenue'] for k in ('current', 'prior'))
@@ -166,7 +188,7 @@ def operating_bridge(latest):
         lines.append(f"Net bookings were ${current:,.0f}M vs ${previous:,.0f}M ({growth:+.1f}%)."
                      f" The gap to GAAP revenue growth was {growth - pct(now, prior):+.1f} points.")
         if (current - previous) * (now - prior) < 0:
-            lines.append("Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.")
+            lines.append("Bookings and GAAP revenue moved in opposite directions this quarter.")
     return '\n  '.join(lines)
 
 
@@ -205,25 +227,33 @@ def guidance(as_of, prints, guides, updates, annual, eps, ids):
         comments.append("With no current outlook, BASE uses the latest reported year-on-year net revenue change.")
     guide_margin = None
     midpoint = None
+    one_off = None
     if fy_guide:
         ids.add(fy_guide['source'])
         level = sum(fy_guide['revenue'])/2
         midpoint = round(sum(fy_guide['eps'])/2, 3)
-        comments.append(f"FY{fy} outlook dated {fy_guide['published']} gives GAAP net revenue of "
-                        f"{money(fy_guide['revenue'], whole=True)} million and diluted EPS of {money(fy_guide['eps'])}.")
+        comments.append(f"FY{fy} outlook ({fy_guide['published']}): GAAP net revenue "
+                        f"{money(fy_guide['revenue'], whole=True)} million and diluted EPS {money(fy_guide['eps'])}.")
         bridge = 'annual guide midpoint'
         if 'margin' in fy_guide:
             guide_margin = sum(fy_guide['margin'])/2
-            comments.append(f"Guided GAAP operating margin midpoint is {guide_margin:.2f}%.")
+            comments.append(f"Guided GAAP operating margin midpoint {guide_margin:.2f}%.")
         elif 'cost' in fy_guide:
+            # No margin is derived from guided figures (the AAPL, AVGO and MSFT rule): display only.
             cost, opex = (sum(fy_guide[k])/2 for k in ('cost', 'opex'))
-            guide_margin = 100*(1 - (cost + opex)/level)
-            comments.append(f"GAAP cost of revenue of ${cost:,.1f}M and operating expenses of ${opex:,.1f}M "
-                            f"at the midpoints imply a {guide_margin:.2f}% operating margin.")
-        if 'note' in fy_guide:
+            comments.append(f"It also guides GAAP cost of revenue of ${cost:,.0f}M and operating expenses of "
+                            f"${opex:,.0f}M; no margin is derived from them.")
+        if 'one_off_eps' in fy_guide:
+            ids.add(fy_guide.get('tax_source', fy_guide['source']))
+            benefit = fy_guide['one_off_eps']
+            comments.append(f"The EPS outlook includes a one-time tax benefit of about ${benefit:.2f} a share, "
+                            f"against ${midpoint - benefit:.2f} without it.")
+            # The one-off-benefit test of method r2 (AVGO FY2018), applied to the guided year on the
+            # outlook's own figures, as the history applies it to FY2020 from the Q4 print.
+            if benefit > midpoint - benefit:
+                one_off = benefit
+        elif 'note' in fy_guide:
             comments.append(fy_guide['note'])
-        if 'tax_source' in fy_guide:
-            ids.add(fy_guide['tax_source'])
     else:
         level = last['revenue']*(1 + sum(forward)/200)
         bridge = basis
@@ -231,27 +261,28 @@ def guidance(as_of, prints, guides, updates, annual, eps, ids):
         if latest['published'] < note['published'] <= as_of:
             ids.add(note['source'])
             comments.append(note['note'])
-    if midpoint is not None and midpoint > 0:
+    if midpoint is not None and midpoint > 0 and one_off is None:
         anchor, label = midpoint, f"FY{fy} GAAP diluted EPS guidance midpoint"
         pe_basis = f"FY{fy} GAAP EPS guidance midpoint"
     else:
-        if midpoint is not None:
-            comments.append("The guidance midpoint is nonpositive, so it has no P/E.")
         actual = max(eps)
         anchor = eps[actual]
+        if one_off is not None:
+            comments.append(f"The benefit exceeds the rest of the guided EPS and no EPS excluding only it is given, "
+                            f"so FY{fy} has no P/E: FY{actual}'s ${anchor:.2f} stands and FY{fy}'s days leave "
+                            f"the P/E window (the method's one-off-benefit test).")
+        elif midpoint is not None:
+            comments.append("The guidance midpoint is nonpositive, so it has no P/E.")
         accounting = 'GAAP' if anchor == annual['years'][str(actual)]['eps'] else 'issuer-adjusted'
         pe_basis = f"FY{actual} {accounting} EPS carried forward"
         label = f"last usable full year, {pe_basis}"
-        if actual < y:
-            years = 'year' if y - actual == 1 else 'years'
-            comments.append(f"FY{actual} earnings predate {y - actual} excluded fiscal {years}. "
-                            "Check whether that profit still represents the business.")
     return dict(EPP_TODAY_EPS=anchor, EPS_LABEL=label, PE_BASIS=pe_basis, FWD_GUIDE=forward,
                 FWD_GUIDE_LABEL=f"{period} {basis}", FWD_BASIS_SHORT=basis, FWD_PERIOD=period,
                 GUIDE_TEXT=' '.join(comments), MARGIN_GUIDED=guide_margin is not None,
                 MARGIN_SIGNAL_NAME='Guided operating margin change' if guide_margin is not None else 'Operating margin change',
                 FY_MARGIN_BASE=guide_margin if guide_margin is not None else operating_margin(last),
-                FY_REVENUE_B=level/1000, FY_REVENUE_LABEL=bridge)
+                FY_REVENUE_B=level/1000, FY_REVENUE_LABEL=bridge, CURRENT_USABLE=one_off is None,
+                QUARTER_GUIDE=quarter['revenue'] if quarter else None, FY_GUIDE=fy_guide)
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -286,14 +317,13 @@ def build(as_of, facts, raw, spx, engine, out):
     ids.update([annual['source'], *annual['supporting_sources'], previous['source'], *evidence,
                 dividend['source'], listing['source']])
     forecast = guidance(as_of, prints, facts['guides'], facts['updates'], annual, eps, ids)
-    prices = market(as_of, raw, spx, eps, forecast['EPP_TODAY_EPS'], fy)
+    quarter_guide, fy_guide = forecast.pop('QUARTER_GUIDE'), forecast.pop('FY_GUIDE')
+    prices = market(as_of, raw, spx, eps, forecast['EPP_TODAY_EPS'], fy, forecast['CURRENT_USABLE'])
     groups = [(k, v[0]/1000, pct(*v)) for k, v in latest['mix'].items()]
-    why = (f"FY{profile['fy']} Form 10-K describes the '{profile['cycle_quote']}'. "
-           f"'{profile['quote']}' Sales depend on release dates and consumer demand. "
-           "No registered substitution theme identifies a direct replacement for these games.")
+    why = (f"The FY{profile['fy']} Form 10-K describes the '{profile['cycle_quote']}'. "
+           f"'{profile['quote']}'")
     if profile.get('development_quote'):
-        why += f" The company describes its own development tools. '{profile['development_quote']}'"
-    theme_summary = 'the game release cycle is the operating risk'
+        why += f" It adds: '{profile['development_quote']}'"
     deal = available('merger')
     deal_text = ''
     if deal:
@@ -304,7 +334,6 @@ def build(as_of, facts, raw, spx, engine, out):
         deal_text = (f"{deal[-1]['note']} The ${price:.2f} cash price is {spread:+.2f}% versus the close. "
                      "Standalone scenarios exclude the timing and probability of completion.")
         why = deal_text + ' ' + why
-        theme_summary = 'the pending acquisition makes this a special situation'
     sources = [dict(id=k, **facts['sources'][k]) for k in sorted(ids)] + market_sources(as_of, listed)
     if any(s['published'] > as_of for s in sources):
         raise ValueError(f"{as_of} selected a source before its publication")
@@ -317,14 +346,74 @@ def build(as_of, facts, raw, spx, engine, out):
         marketing_gap=round(signals['marketing'], 1), bookings=latest['bookings'],
         margin=round(operating_margin(current), 2), margin_bp=round(signals['margin'], 1),
         eps_q=current['eps'], eps_q_prior=prior['eps'])
-    revenue_text = "Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix."
+    losses = [y for y, reason in annual['excluded'].items() if reason == 'GAAP loss']
+    others = [y for y in annual['excluded'] if y not in losses]
+    revenue_text = "Revenue, margins and EPS are GAAP."
     if annual['excluded']:
-        revenue_text += " EPS gaps in this history include " + ', '.join('FY'+y for y in annual['excluded']) + '.'
+        parts = ([f"{years_text(losses)} ({'a GAAP loss' if len(losses) == 1 else 'GAAP losses'})"] if losses else [])
+        parts += years_text(others).split(', ') if others else []
+        excluded = parts[0] if len(parts) == 1 else ', '.join(parts[:-1]) + ' and ' + parts[-1]
+        revenue_text += f" The EPS history excludes {excluded}."
     for y, text in annual['adjustments'].items():
         revenue_text += f" FY{y} {text}"
-    capital = (f"Quarterly dividend of ${dividend['quarterly']:.2f} announced in the filing dated "
-               f"{dividend['published']}, annualized at ${annual_div:.2f}." if annual_div else
-               "No cash dividend declared.")
+    # The latest note on a change of standard, while the latest print or the guided year compares across it.
+    standard = [n for n in facts.get('standards', []) if n['published'] <= as_of and n['fy'] in (latest['fy'], fy)]
+    if standard:
+        ids.add(standard[-1]['source'])
+        revenue_text += ' ' + standard[-1]['note']
+    # The published effective rate is the fact, a negative one included (AVGO FY2018). A pre-tax loss has no
+    # rate, so the latest earlier year with pre-tax income gives it (the AVGO FY09 rule). Display only.
+    rate_year = next(y for y in range(year, 2001, -1) if years.get(str(y), {}).get('pretax', 0) > 0)
+    tax_rate = years[str(rate_year)]['tax'] / years[str(rate_year)]['pretax']
+    dividend_text = (f"a ${dividend['quarterly']:.2f} quarterly dividend (declared {dividend['published']})"
+                     if annual_div else "no cash dividend")
+    first, final = min(shares), max(shares)
+    share_text = (f"diluted shares {shares[final]:,.0f}M in FY{final} vs {shares[first]:,.0f}M in FY{first}"
+                  if final > first else f"diluted shares {shares[final]:,.0f}M in FY{final}")
+    capital = f"{dividend_text}; {share_text}."
+    prior_year = years.get(str(year - 1))
+    annual_growth = (f" ({pct(last['revenue'], prior_year['revenue']):+.1f}% on FY{year - 1})" if prior_year else "")
+    focus = next(k for k in ('Live services and other', 'Digital', 'Service and other', 'North America')
+                 if k in latest['mix'])
+    if deal:
+        next_text = (f"While the sale is pending, the ${deal[0]['price']:.2f} cash offer anchors the price"
+                     + ("; standalone guidance is withdrawn." if not fy_guide else "."))
+        catalyst_1 = ((f"(1) Next release, if before completion: revenue against the {forecast['FWD_PERIOD']} guide of "
+                       f"{money(quarter_guide, whole=True)} million ({range_text(forecast['FWD_GUIDE'])} YoY).")
+                      if quarter_guide else
+                      (f"(1) Next release, if before completion: revenue against {signals['revenue']:+.1f}% "
+                       f"in {latest['quarter']}."))
+    elif quarter_guide:
+        next_text = (f"The next release is read against the {forecast['FWD_PERIOD']} revenue guide of "
+                     f"{money(quarter_guide, whole=True)} million ({range_text(forecast['FWD_GUIDE'])} YoY).")
+        catalyst_1 = (f"(1) Next release: revenue against the {forecast['FWD_PERIOD']} guide of "
+                      f"{money(quarter_guide, whole=True)} million ({range_text(forecast['FWD_GUIDE'])} YoY).")
+    elif fy_guide:
+        next_text = (f"With no quarter guide, the next release is read against the FY{fy} revenue outlook "
+                     f"({range_text(forecast['FWD_GUIDE'])} on FY{year}).")
+        catalyst_1 = (f"(1) Next release: revenue against the FY{fy} outlook "
+                      f"({range_text(forecast['FWD_GUIDE'])} on FY{year}); no quarter guide.")
+    else:
+        next_text = "No outlook is in force, so the next release has no guide to be read against."
+        catalyst_1 = (f"(1) Next release: revenue against {signals['revenue']:+.1f}% in {latest['quarter']}; "
+                      "no outlook in force.")
+    if fy_guide:
+        outlook = (f"(3) FY{fy} outlook ({fy_guide['published']}): GAAP net revenue "
+                   f"{money(fy_guide['revenue'], whole=True)} million and diluted EPS {money(fy_guide['eps'])}.")
+    elif deal:
+        outlook = "(3) No outlook: guidance was withdrawn while the acquisition is pending."
+    else:
+        outlook = f"(3) No FY{fy} outlook in numbers yet."
+    if deal:
+        catalyst_4 = (f"(4) The remaining conditions of the ${deal[0]['price']:.2f} cash offer "
+                      f"(latest merger filing {deal[-1]['published']}).")
+    elif latest['bookings']:
+        b_now, b_prior = latest['bookings']
+        catalyst_4 = (f"(4) Net bookings ${b_now:,.0f}M vs ${b_prior:,.0f}M ({pct(b_now, b_prior):+.1f}%) against "
+                      f"GAAP revenue {signals['revenue']:+.1f}% in {latest['quarter']}.")
+    else:
+        catalyst_4 = (f"(4) Spending against sales in {latest['quarter']}: R&D growth {signals['rd']:+.1f}pp and "
+                      f"marketing growth {signals['marketing']:+.1f}pp relative to revenue.")
     constants = {
         'TICKER': SYMBOL, 'LISTED_SYMBOL': listed, 'EXCHANGE': 'NASDAQ', 'COMPANY': 'Electronic Arts Inc.',
         'AS_OF': as_of, 'PRICE_DATE': as_of, 'METHODOLOGY': 'House v2, retro method r2. GAAP net revenue and diluted EPS.',
@@ -335,23 +424,22 @@ def build(as_of, facts, raw, spx, engine, out):
         'REVENUE_HIST': revenue, 'SHARES_HIST': shares,
         'FY_E': f'FY{fy}E', 'FY_E_S': f'FY{fy%100:02d}E', 'FY_H': f'FY{fy+2}E', 'FY_PREV': f'FY{year%100:02d}',
         'PREV_FY_MARGIN': operating_margin(last), 'CHECK_OPERATING_MARGIN': forecast['FY_MARGIN_BASE'],
-        'TAX_RATE': last['tax']/last['pretax'], 'CONS_DIVIDEND': annual_div, 'VOL_DIVIDEND': annual_div,
+        'TAX_RATE': tax_rate, 'TAX_YEAR': rate_year, 'CONS_DIVIDEND': annual_div, 'VOL_DIVIDEND': annual_div,
         'LATEST': latest_metrics, 'PREV_SALES': (pct(previous['current']['revenue'], previous['prior']['revenue']),
                                                 previous['quarter']),
         **forecast, 'SHARES_DIL_B': current['shares']/1000, 'GROUPS': groups,
         'GROUPS_BASIS': latest['quarter'] + ' reported net revenue',
-        'NEXT_PRINT': 'Next earnings release', 'DEAL_TEXT': deal_text,
-        'SHARE_GAIN_TEXT': (f"The franchise score assumes repeat demand for titles such as {profile['franchise']}. "
-                            f"R&D absorbed {current['rd']/current['gross']:.1%} of gross profit "
-                            f"vs {prior['rd']/prior['gross']:.1%} a year ago."),
-        'BALANCE_TEXT': (f"Cash and short-term investments of ${latest['liquid']:,.0f}M against "
-                         f"${latest['current_liab']:,.0f}M of current liabilities."),
+        'DEAL_TEXT': deal_text,
+        'SHARE_GAIN_TEXT': (f"Franchise: FY{year} net revenue ${last['revenue']:,.0f}M{annual_growth}; "
+                            f"{focus} {latest['mix'][focus][0] / current['revenue']:.1%} of {latest['quarter']} revenue; "
+                            f"R&D took {current['rd']/current['gross']:.1%} of gross profit vs "
+                            f"{prior['rd']/prior['gross']:.1%} a year ago"),
+        'BALANCE_TEXT': (f"Balance sheet ({latest['quarter']}): cash and short-term investments ${latest['liquid']:,.0f}M "
+                         f"against ${latest['current_liab']:,.0f}M of current liabilities"),
         'REVENUE_TEXT': revenue_text, 'OPERATING_BRIDGE': operating_bridge(latest), 'CAPITAL_RETURN': capital,
         'THEME_FACTORS': [], 'THEME_SIGNAL_NAME': 'Disruption theme', 'THEME_SIGNAL_TRIGGER': 'Players switch to substitute products',
-        'THEME_SUMMARY': theme_summary, 'KEY_TRIGGER_TAIL': 'High fixed development spending can amplify a sales miss.',
-        'CATALYST_3': f"(3) Development spending growth versus sales ({signals['rd']:+.1f}pp gap).",
-        'CATALYST_4': (f"(4) Track the conditions of the ${deal[0]['price']:.2f} cash offer." if deal else
-                       f"(4) Marketing spending growth versus sales ({signals['marketing']:+.1f}pp gap).")
+        'KEY_TRIGGER_TAIL': next_text,
+        'CATALYST_1': catalyst_1, 'CATALYST_3': outlook, 'CATALYST_4': catalyst_4,
     }
     destination = Path(out) / as_of
     destination.mkdir(parents=True, exist_ok=True)

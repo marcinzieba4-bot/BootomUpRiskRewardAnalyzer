@@ -16,14 +16,14 @@ cmp "$D/retro/facts/DTEGY.json" retro/facts/DTEGY.json
 python3 "$G/verify_sources.py"
 ```
 
-[verify_sources.py](verify_sources.py) checks exact regeneration, reference dates and the partition of annual EPS into usable and omitted years. To check upstream documents, install curl and Poppler's `pdftotext` and continue in the same shell. The first command downloads missing source files. The second runs entirely from that cache.
+[verify_sources.py](verify_sources.py) checks exact regeneration, reference dates and the split of annual EPS into usable and omitted years. To check the source documents, install curl and Poppler's `pdftotext` and continue in the same shell. The first command downloads missing files. The second runs entirely from that cache. Add `--profiles` to check only the 20 annual reports that supply the profile quotes.
 
 ```sh
 python3 "$G/verify_sources.py" --cache "$D/sources" --download
 python3 "$G/verify_sources.py" --cache "$D/sources"
 ```
 
-The original pass matched **97 PDF SHA-256 digests, 887 page and field checks and 5,619 ECB fixings**. [sources.json](sources.json) lists the document URL, release date, digest, physical PDF page and normalized lines for each excerpt. Page numbers count from the first PDF page. Some checks use the same line for several fields. Poppler version, reissued files and changed download links can affect the result. Inspect the document if a digest changes. Matching lines establishes where figures came from. Selection of columns, descriptions of management guidance and judgments about recurring costs still require review. The extra SEC and issuer HTML sources below are outside the PDF test.
+The original pass matched **97 PDF SHA-256 digests, 887 page and field checks and 5,619 ECB fixings**. The Claude review added **100 quote fragments** from the 20 annual reports. Each must appear on its cited PDF page in the `pdftotext` text, ignoring spaces, hyphens and line breaks. The `--profiles` pass on those 20 reports gives 455 page and field checks and 100 verbatim quotes. [sources.json](sources.json) lists the document URL, release date, digest, physical PDF page and normalized lines for each excerpt. Page numbers count from the first PDF page. Some checks use the same line for several fields. Poppler version, reissued files and changed download links can affect the result. Inspect the document if a digest changes. Matching lines establishes where figures came from. Selection of columns, descriptions of management guidance and judgments about recurring costs still require review. The extra SEC and issuer HTML sources below are outside the PDF test.
 
 ## Reproduce the weekly models
 
@@ -124,7 +124,22 @@ Rule T freezes the three FY2004–06 annual changes using FY2003–06 IFRS. FY20
 | Operating cash margin change, bp | −600 | −400 | −200 | 210 |
 | Parent profit growth, % | −64 | −43 | −23 | 251 |
 
-Ties leave no BASE band for sales and no BULL band for EBITDA. The small calibration sample and correlation across profit and margin signals limit interpretation. Annual disclosures on competition support a DURABLE profile at risk 2. OFFSHORE, CLOUD and GENAI concern IT contracts, STREAMING concerns television bundles. Each enters only from its eligible taxonomy date. Evidence of exposure alone does not establish that the market is pricing displacement of network access. The sixth signal stays at 2/4.
+Ties leave no BASE band for sales and no BULL band for EBITDA. The small calibration sample and correlation across profit and margin signals limit interpretation.
+
+### Profile and report text
+
+Each annual report supplies the profile in force until the next one. The profile quotes, word for word, one sentence on competition from that report. It supports a DURABLE profile at risk 2: competition and regulation, not obsolescence. A disruption theme goes on watch only when it is live in the taxonomy on the date **and** the same report has a sentence that matches it:
+
+| Theme | Business it touches | Reports with a matching sentence |
+|---|---|---|
+| OFFSHORE | Price pressure in IT services | FY2006–FY2011 and FY2015–FY2025 |
+| CLOUD | Cloud and IT outsourcing | FY2011–FY2025, from the theme's live date |
+| STREAMING | Pay TV | FY2014–FY2025, from the theme's live date |
+| GENAI | IT services | none, so never on watch |
+
+Where a report also describes Deutsche Telekom's own offer in the area, the structural factors carry a theme pair: +0.20 × 10% for the offer and −0.20 × 10% for the competitive risk, each with its quote. The pair nets to exactly zero, so the SCA, the composite and the class do not move. CLOUD has the pair from the FY2013 report on and OFFSHORE in the FY2007 and FY2009 reports. The FY2006, FY2008 and FY2010–FY2012 reports have none. The German editions (FY2015–FY2018 and FY2023) are quoted in German with our English translation. Evidence of exposure alone does not show that the market is pricing displacement of the networks, so the sixth signal stays at 2/4.
+
+The report text uses only ledger facts: the next release and its date a year earlier, the latest outlook update, network economics, operating cash, currency mix, and the dividend proposal with any planned dividend. KEY TRIGGER names the latest revenue move, the bear case's EPS fall and multiple, and the quarter's EBITDA and EBIT margin. When the latest quarter's growth includes Sprint (52 weekly dates, 2020-08-14 to 2021-08-06, +29.3% to +37.5%), the report says so.
 
 ### Interpreting the weekly downside tests
 
@@ -162,3 +177,29 @@ Save the two linked daily price pages as HTML, with the 2019 observations still 
 ```sh
 python3 -I retro/generators/dtegy/verify_quotes.py retro/.cache/DTEGY.json "$D/dtegy.html" --dt "$D/dt.html"
 ```
+
+## Judgement calls that could carry hindsight
+
+None of these changes a metric in this review. Counts are over the 989 staged weeks.
+
+1. **Rule T on three annual changes.** The bands come from the FY2004–06 IFRS changes only, so ties and odd bands follow. Net revenue growth scores BEAR on 502 weeks, BASE on 0, BULL on 15 and XBULL on 472. Growth of 2–3% scores BEAR on 47 weeks. The EBIT margin never scores BASE, and EBITDA never scores BULL. XOM and LOW calibrate on ten years (FY1997–2006) and keep accounting seams as published. *Owner proposal:* recalibrate on ten years with the HGB figures in Deutsche Telekom's 20-F filings for FY2002 (accession 0000950123-03-004374, filed 2003-04-17), FY2003 (0000950136-04-000944, 2004-03-30) and FY2004 (0001047469-05-006579, 2005-03-15). The revenue bands would be about [−2, 1, 4, 18]. Swapping in that revenue band alone changes the revenue score on 534 weeks and the price state on 26 (RICH to FAIR 9, FAIR to RICH 14, CHEAP to FAIR 2, RICH to CHEAP 1). *Open question:* the 2002 write-downs swing the HGB EBIT margin by −4,510 bp and then +4,910 bp, which would make the EBIT and profit bands very wide. Keep that seam as published, as XOM and LOW do, or start at FY2003? Either choice needs a new method version and a full re-run.
+2. **Stale EPS anchor.** Method r2 carries the latest usable EPS forward with no age limit. The anchor is older than the latest accounts on 418 weeks: one year on 210, two on 105 and three on 103. FY2006 €0.74 is carried on 156 weeks. FY2010 €0.39 is carried on 157 weeks (2012-02-24 to 2015-02-20), all RICH, with Ratio B infinite on 151. No Claude ticker has had this many years in a row fail the screen. The report now states the anchor's age on all 418 weeks. *Owner options:* cap the anchor's age in a new method version, for example no valid anchor after two failed years, or keep r2 and flag the stale weeks in the report header.
+3. **The EPS screen counts recurring staff costs.** The screen compares IFRS profit with profit before special factors, and those factors include recurring staff restructuring: €1,451m before tax in FY2013, €1,159m in FY2018 and about €2.45bn of staff and restructuring costs in FY2007. The Claude rule (the AAPL FY2002 test and its AVGO mirror) removes genuine one-offs only. A rough re-test that treats staff costs as recurring, with an assumed 30% tax shield, puts FY2013 at about 0.54 and FY2018 at about 0.58, so both would pass. FY2007 (about 0.47), FY2008, FY2009, FY2011 and FY2012 would stay out. FY2010 passes today at 0.504, by €13m. The screen is kept: it is documented and conservative. The owner should confirm it.
+4. **Short P/E history.** The window starts at FY2005, the first year of the earliest IFRS vintage (the ACN FY02 rule). It is under ten years on 360 weeks (2008–2014), and it has five or fewer calendar-year P/E lows on 522 weeks (2008–2017). BEAR falls more than 30% a year on 425 weeks (2008-01-04 to 2016-02-19), driven by the 43.5% EPS fall from FY2005 to FY2006. BULL equals BASE on 581 weeks, and XBULL equals BULL on 725. Admitting HGB-era EPS would raise the same seam question as item 1.
+5. **Release timing.** German releases are treated as public by the US close on the release date. Seven weekly dates fall on a release day: 2009-02-27, 2011-02-25, 2011-05-06, 2021-02-26, 2021-11-12, 2022-05-13 and 2024-02-23. Deutsche Telekom publishes before the Frankfurt open. No source in the ledger gives a release time, so none is recorded. The 20-F copies were filed later than the German releases they repeat.
+6. **Acquired growth.** On the 52 weeks from 2020-08-14 to 2021-08-06, BASE growth of +29.3% to +37.5% includes Sprint. Method r2 keeps acquired revenue in growth, as PEP and AVGO do, and takes the latest quarter, as UNP and XOM do. The report now says when the growth includes Sprint.
+7. **Quotes and watch themes.** The sentence chosen from each annual report for competition, for each watch theme and for the theme pair is a reading of that report alone. The English for the German editions is ours. A live theme without a matching sentence stays off watch. That removed GENAI from 211 weeks and OFFSHORE from 156 weeks (the FY2012–FY2014 reports), and it added no theme to any week. CLOUD takes the pair wherever the report supports it; otherwise OFFSHORE does.
+8. **Other inputs.** Coverage of ad hoc announcements is selective (text only; a partial update leaves the last full quarter in force). The dividend uses the current ECB rate. The outlook text summarizes management targets that have a different basis from IFRS EPS.
+
+## Changes in the Claude review (2026-12-21)
+
+There are no F1 or F3 fixes. Every metric, price state, class and tier is identical to the pre-review build on all 989 weeks: AVOID 483, BUY 317, ACCUMULATE 102 and WATCHLIST 87. The robustness rows and warnings are also identical. The changes are text only.
+
+* **Profile.** The quality note now quotes the dated annual report word for word, as in XOM and PEP. Source IDs no longer appear in prose. The list of unrelated live themes is gone. The doubled full stop was fixed in shared code.
+* **Watch lines.** Each watch line quotes the sentence in the same report that matches its theme. A theme with no such sentence is dropped. The theme pair (+0.20 × 10% and −0.20 × 10%) appears where quotes exist: CLOUD on 667 weeks and OFFSHORE on 104. The engine sums the pair separately, so the SCA stays the same.
+* **Report.** KEY TRIGGER is back. It is specific to the business and the date. The five catalysts name the next release, with its date a year earlier and the latest outlook. They also cover network economics, operating cash with figures, the currency mix and the dividend, including any planned dividend. The balance-sheet row shows net debt, operating cash flow and the dividend proposal. Catalyst indentation is fixed. Ratio B keeps the house "infx" format on its 158 infinite weeks (the archive-wide convention in retro/README.md); the report line below it explains that the Bull price offers no upside. A tax credit prints as a credit (60 weeks). The EPS bridge is labelled illustrative. The EPP line states the anchor's age. On the 52 weeks whose growth includes Sprint, the guide text, the growth row and the summary say so. The 52-week line reads "above its lowest close".
+* **Ledger.** In `sources.json` the profile fields `risk`, `it` and `tv` were replaced by verbatim `quotes`, with page numbers, which `verify_sources.py` checks. Twenty-seven terse outlook notes and two other event notes were reworded without changing their content. No figure, date or source changed.
+* **Kept as they were.** The stress table and the "Three annual changes" lines are kept for the owner to decide.
+* **Earlier text changes (A3).** The October 2019 price repair (commits 4c49ce68 and 121b6996) followed the scoring commit ff505b1f by minutes. Metrics and classes are the same between 121b6996 and the pre-review head on every week. The later Codex second-review commits changed report text only. They removed KEY TRIGGER and the "Bear composite" lines. They added the stress table, the tie lines, the parent-margin EPS line, the sales-mix and cash lines, the year-to-date substitution and the FX factor in the EPS checks. Those commits came after returns had been reviewed. They hold no outcome content and change no metric.
+
+These changes were decided without consulting outcomes. No `outcome.json`, `SERIES.md`, `FINDINGS.md` or `DIAGNOSTICS.md` was opened, and no return was computed. One subsection of the hindsight part of `retro/extended_checks.md` was printed by mistake: "Dividend units and rounding", on AT&T, VZ and TTWO dividends and the pass definitions. It says nothing about DTEGY. The allowed validation section notes that the 2019-10-25 entry moves from FAIR to CHEAP and misses its test. Neither shaped any change.

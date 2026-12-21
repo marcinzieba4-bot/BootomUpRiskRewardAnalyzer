@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD). FY2013 10-K, Item 1A (2014-02-28) — “business customers that we serve may delay purchasing decisions”. Check enterprise spending and contract renewals.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2013 revenue $120.5bn; Wireless 67%, Wireline 33%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2013 10-K (2014-02-28): “…business customers that we serve may delay purchasing decisions”.",
   "theme_watch": [],
   "evidence": [
    "K2013"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD). FY2013 10-K, Item 1A (2014-02-28) — “business customers that we serve may delay purchasing decisions”. Check enterprise spending and contract renewals.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.16x; +22% to EPP floor; model-vs-market gap -1.57; conservative 2yr +6%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2013 revenue $120.5bn; Wireless 67%, Wireline 33%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2013 10-K (2014-02-28): “…business customers that we serve may delay purchasing decisions”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.16x; +22% to EPP floor; model-vs-market gap -1.57; conservative 2yr +6%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -461,10 +461,12 @@
   },
   {
    "id": "C20140605",
-   "published": "2014-06-05",
+   "published": "2014-06-06",
    "title": "Verizon dividend declaration 2014-06-05",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2014-06-05",
+   "accepted": "declared 2014-06-05 with no time of day; enters the next trading session (2014-06-06)"
   },
   {
    "id": "D2006",

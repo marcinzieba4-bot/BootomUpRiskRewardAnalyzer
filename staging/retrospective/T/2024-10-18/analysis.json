@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Industry exposure",
-    "reason": "Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 11.1x FY2023 EPS the stock sits at the 42nd percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -25,7 +25,7 @@
    "warner_close",
    "0001193125-24-228321/d35594dex991.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $16.277B in Q2 FY2024. FY2023 Form 10-K, 2024-02-26, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. AT&T has agreed to sell its remaining DIRECTV stake."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.277B in Q2 FY2024. FY2023 10-K (2024-02-26) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. AT&T has agreed to sell its remaining DIRECTV stake."
  },
  "classification": {
   "quality_class": "QUALITY, NEUTRALLY VALUED",
@@ -35,7 +35,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $16.277B in Q2 FY2024. FY2023 Form 10-K, 2024-02-26, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. AT&T has agreed to sell its remaining DIRECTV stake.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.70x; +1% to EPP floor; model-vs-market gap -0.42; conservative 2yr +19%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.277B in Q2 FY2024. FY2023 10-K (2024-02-26) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. AT&T has agreed to sell its remaining DIRECTV stake. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.70x; +1% to EPP floor; model-vs-market gap -0.42; conservative 2yr +19%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",

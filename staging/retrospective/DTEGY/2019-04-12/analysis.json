@@ -18,27 +18,27 @@
     "evidence": [
      "R2018Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2018 annual report, German edition (2019-02-21): 'Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.' (in English: 'This effect is intensified by providers of services rendered primarily offshore.')"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2018Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2018 annual report, German edition (2019-02-21): 'Zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Microsoft unter Preisdruck geraten.' (in English: 'On the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Microsoft.')"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2018Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2018 annual report, German edition (2019-02-21): 'Das Fernsehangebot lässt sich nun auch als Over-the-Top (OTT)-Angebot und damit unabhängig von einem Internet-Zugang der Deutschen Telekom buchen.' (in English: 'The TV offering can now also be booked as an over-the-top (OTT) service, and so without a Deutsche Telekom internet line.')"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 67.8% of group revenue. R2018Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €55.4bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION."
+  "why": "Deutsche Telekom's FY2018 annual report, German edition (2019-02-21) says 'Auch im Festnetz herrscht intensiver Wettbewerb' (in English: 'Competition is intense in the fixed network as well'). That is a competition and regulation risk, not an obsolescence one. International business was 67.8% of FY2018 revenue and year-end net debt was €55.4bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 67.8% of group revenue. R2018Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €55.4bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.73x; +6% to EPP floor; model-vs-market gap +0.85; conservative 2yr +25%.",
+  "quality_note": "Deutsche Telekom's FY2018 annual report, German edition (2019-02-21) says 'Auch im Festnetz herrscht intensiver Wettbewerb' (in English: 'Competition is intense in the fixed network as well'). That is a competition and regulation risk, not an obsolescence one. International business was 67.8% of FY2018 revenue and year-end net debt was €55.4bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.73x; +6% to EPP floor; model-vs-market gap +0.85; conservative 2yr +25%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -179,7 +179,7 @@
   "CHEAP",
   "FAIR"
  ],
- "summary": "DTEGY (retrospective, 2019-04-12) ◉ BUY — Ratio B 0.73x (38.0% downside to Bear $10.42 / +51.9% upside to Bull $25.55) | Adj composite 3.26 vs market 2.41: gap +0.85 [UNDERVALUED] | +6% vs the EPP floor $15.92 (19x FY19E $0.84) | Conservative 2-yr case: +25.3% total (+11.9%/yr CAGR) | At 20.1x FY19E the 15% hurdle price $22.24 sits between the BASE and BULL cases; revenue +5.7% YoY in Q4 2018, forward revenues +5.7% (Q4 2018 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2019-04-12) ◉ BUY — Ratio B 0.73x (38.0% downside to Bear $10.42 / +51.9% upside to Bull $25.55) | Adj composite 3.26 vs market 2.41: gap +0.85 [UNDERVALUED] | +6% vs the EPP floor $15.92 (19x FY19E $0.84) | Conservative 2-yr case: +25.3% total (+11.9%/yr CAGR) | At 20.1x FY19E the 15% hurdle price $22.24 sits between the BASE and BULL cases; revenue +5.7% YoY in Q4 2018, forward revenues +5.7% (Q4 2018 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

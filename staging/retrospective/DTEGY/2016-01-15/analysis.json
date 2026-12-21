@@ -14,31 +14,23 @@
   ],
   "theme_watch": [
    {
-    "theme": "OFFSHORE",
-    "evidence": [
-     "R2014Q4"
-    ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
-   },
-   {
     "theme": "CLOUD",
     "evidence": [
      "R2014Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2014 annual report (2015-02-26): 'Traditional ICT business will only grow slightly due to price competition, whereas growth in areas such as cloud services, mobility, and cyber security may even reach double digits.'"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2014Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2014 annual report (2015-02-26): 'we were the first TV provider to include Netflix in our service'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 60.1% of group revenue. R2014Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION."
+  "why": "Deutsche Telekom's FY2014 annual report (2015-02-26) says 'Competitive pressure is expected to continue, especially in the fixed network in Germany and Europe'. That is a competition and regulation risk, not an obsolescence one. International business was 60.1% of FY2014 revenue and year-end net debt was €42.5bn. CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -48,7 +40,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 60.1% of group revenue. R2014Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.86x; +24% to EPP floor; model-vs-market gap -0.33; conservative 2yr +8%.",
+  "quality_note": "Deutsche Telekom's FY2014 annual report (2015-02-26) says 'Competitive pressure is expected to continue, especially in the fixed network in Germany and Europe'. That is a competition and regulation risk, not an obsolescence one. International business was 60.1% of FY2014 revenue and year-end net debt was €42.5bn. CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.86x; +24% to EPP floor; model-vs-market gap -0.33; conservative 2yr +8%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -178,7 +170,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2016-01-15) ✕ AVOID — Ratio B 2.86x (76.6% downside to Bear $3.93 / +26.8% upside to Bull $21.25) | Adj composite 3.44 vs market 3.77: gap -0.33 [MODESTLY OVERVALUED] | +24% vs the EPP floor $13.48 (19x FY15E $0.71) | Conservative 2-yr case: +8.4% total (+4.1%/yr CAGR) | At 23.6x FY15E the 15% hurdle price $22.17 sits above the BULL case; revenue +9.3% YoY in Q3 2015, forward revenues +9.3% (Q3 2015 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution. Closest grid EV $21.36 misses the hurdle target by $0.81. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2016-01-15) ✕ AVOID — Ratio B 2.86x (76.6% downside to Bear $3.93 / +26.8% upside to Bull $21.25) | Adj composite 3.44 vs market 3.77: gap -0.33 [MODESTLY OVERVALUED] | +24% vs the EPP floor $13.48 (19x FY15E $0.71) | Conservative 2-yr case: +8.4% total (+4.1%/yr CAGR) | At 23.6x FY15E the 15% hurdle price $22.17 sits above the BULL case; revenue +9.3% YoY in Q3 2015, forward revenues +9.3% (Q3 2015 reported revenue growth); CLOUD, STREAMING on watch, no market read. Closest grid EV $21.36 misses the hurdle target by $0.81. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

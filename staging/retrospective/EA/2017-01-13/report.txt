@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $80.35  ·  RETROSPECTIVE as of 2017-01-13
-  Signal: ◎ ACCUMULATE   Ratio B: 0.77x   Adj gap: +0.32  [MODESTLY UNDERVALUED]
+  Signal: ◎ ACCUMULATE   Ratio B: 0.77x   Adj gap: +0.27  [MODESTLY UNDERVALUED]
   Point-in-time: 22 sources, latest published 2017-01-13; latest print Q2 FY2017 (2016-11-02)
 ════════════════════════════════════════════════════════════════════════
 
@@ -17,16 +17,19 @@
   TOTAL                         $  4.77  $ 4.77  $ 5.17    +0.00    +0.40
   FY2017E = FY16 $4.396B × (1 + 8.6%: annual guide midpoint); split pro rata to Q2 FY2017 reported net revenue
   Q2 FY2017 (2016-11-02): revenue $0.898B +10.2% YoY (-29.3% QoQ). Gross margin 55.35% (+552.9bp).
-  R&D $291M and marketing $143M. Operating margin -5.46% (+914.5bp). EPS $(0.13) vs $(0.45)
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  R&D $291M and marketing $143M. Operating margin -5.46% (+914.5bp). EPS $(0.13) vs $(0.45).
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2008-FY2011 (GAAP losses) and FY2012-FY2014.
   Year-on-year change in GAAP revenue ($M)   Product -14  |  Service and other +97  |  Total +83
   Service and other accounted for 53.2% of revenue vs 46.7% a year ago and contributed +11.9 points to total growth.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q3 FY2017 net revenue guide of $1,125 million compares with $1,070M in Q3 FY2016. FY2017 outlook dated 2016-11-02 gives GAAP net revenue of $4,775 million and diluted EPS of $2.69. GAAP cost of revenue of $1,387.0M and operating expenses of $2,304.0M at the midpoints imply a 22.70% operating margin.
+  Q3 FY2017 net revenue guide of $1,125 million compares with $1,070M in Q3 FY2016. FY2017 outlook (2016-11-02): GAAP net revenue $4,775 million and diluted EPS $2.69. It also guides GAAP cost of revenue of $1,387M and operating expenses of $2,304M; no margin is derived from them.
 
-  Operating EPS cross-check omitted. The reported effective tax rate is -31.8%.
+  FY2017E EPS check:  $4.770B × 20.4% operating × (1+31.8%) ÷ 0.301B  =  $4.27  (model anchor $2.69)  [tax: FY2016's published rate, a benefit]
+  FY2019E BEAR check: $4.770B × 20.4% × (1+31.8%) ÷ 0.304B  =  $4.23  (scenario $2.69)
+  FY2019E BULL check: $5.170B × 20.8% × (1+31.8%) ÷ 0.304B  =  $4.67  (scenario $4.88)
+  Every 1pp of operating margin ≈ $0.209 EPS ≈ $4.12/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -35,22 +38,20 @@
   Gross margin change                 -930.0bp  ≥-410.0bp  ≥120.0bp  ≥590.0bp  +552.9bp  ▲ BULL  ███░
   R&D growth less revenue              +97.0pp   ≤54.0pp   ≤11.0pp  ≤-39.0pp    -0.4pp  ▲ BULL  ███░
   Marketing growth less revenue        +32.0pp   ≤16.0pp   ≤-1.0pp   ≤-9.0pp   -18.5pp  ★ XBULL  ████
-  Guided operating margin change      -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +227.4bp  ▲ BULL  ███░
+  Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +914.5bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
-
   Proxy composite:    2.80 / 4.00
-  Market composite:   2.48 / 4.00  (closest grid fit to the 15%/yr hurdle from $80.35)
-  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.80  →  Gap +0.32  [MODESTLY UNDERVALUED]
+  Market composite:   2.53 / 4.00  (closest grid fit to the 15%/yr hurdle from $80.35)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.80  →  Gap +0.27  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 58.6% of gross profit vs 65.3% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2016 net revenue $4,396M (-2.6% on FY2015); Service and other 53.2% of Q2 FY2017 revenue; R&D took 58.6% of gross profit vs 65.3% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 29.9x on FY2017 GAAP EPS guidance midpoint vs a 19.7x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q3 FY2017 quarter revenue guide +5.1% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  Cash and short-term investments of $3,266M against $2,050M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q2 FY2017): cash and short-term investments $3,266M against $2,050M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2016 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2016 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -59,20 +60,21 @@
   Gross margin change                 +552.9bp  -930.0bp  -1482.9bp  Price cuts and royalties hit margins
   R&D growth less revenue               -0.4pp   +97.0pp  +97.4pp  Development costs outpace sales
   Marketing growth less revenue        -18.5pp   +32.0pp  +50.5pp  Launch campaigns fail to lift sales
-  Guided operating margin change      +227.4bp  -2590.0bp  -2817.4bp  Operating expenses outrun revenue
+  Operating margin change             +914.5bp  -2590.0bp  -3504.5bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$49.99  (model)  /  $35.51 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$47.59  (model)  /  $35.51 (defined)
   Bear probability (proxy model):  5.2%
 
   KEY TRIGGER: revenue went from +5.7% (Q1 FY2017) to +10.2% YoY (Q2 FY2017), -29.3% on the quarter before.
-  Watch gross margin (55.35%) and R&D growth relative to sales (-0.4pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q2 FY2017 shows +10.2% and +914bp, with gross margin at 55.35%.
+  The next release is read against the Q3 FY2017 revenue guide of $1,125 million (+5.1% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.69  (FY2017 GAAP diluted EPS guidance midpoint)
-  Of 758 daily multiples, 199 use FY2017 GAAP EPS guidance midpoint. The remaining 559 use historical earnings.
+  199 of the window's trading days use FY2017 GAAP EPS guidance midpoint; the rest use reported annual EPS.
   Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2007 200.9x, 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 29.2x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $43.04/share
@@ -87,17 +89,16 @@
   Gross margin change                         -410.0     -962.9   BASE floor (vs +553 now)
   R&D growth less revenue                       54.0      +54.4   BASE floor (vs -0 now)
   Marketing growth less revenue                 16.0      +34.5   BASE floor (vs -18 now)
-  Guided operating margin change             -1310.0    -1537.4   BASE floor (vs +227 now)
+  Operating margin change                    -1310.0    -2224.5   BASE floor (vs +914 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.69 × (1+12.7%)² = $3.41
-  At 19x P/E (conservative):  $64.88/share
+  Conservative 2yr EPS:   $2.69 × (1+2.7%)² = $2.83
+  At 19x P/E (conservative):  $53.86/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $64.88  (▼15.47 from $80.35)
-  Conservative total return:  -19.2% over 2yr  = -10.1%/yr CAGR
+  Conservative 2yr price:     $53.86  (▼26.49 from $80.35)
+  Conservative total return:  -33.0% over 2yr  = -18.1%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 19x including dividends needs FY2019E EPS of $4.23 (+25.4%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -111,43 +112,42 @@
   ────────────────────────────────────────────────────────────
   Bear $35.51 is -1.9σ from the current price (1-yr volatility scale)
   The stock is 45% above its 52-week closing low in February.
-  Over the last two reports, revenue went from +5.7% (Q1 FY2017) to +10.2% YoY (Q2 FY2017), -29.3% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        2.69   13.2x  $  35.51     5.2%      9.6%    -4.5pp  EPS +0.0%/yr (worst year FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct
-  BASE        3.54   19.7x  $  69.74    18.0%     33.6%   -15.6pp  EPS +14.7%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
-  BULL        4.88   28.4x  $ 138.59    62.8%     47.7%   +15.1pp  EPS +34.7%/yr (FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       4.88   30.8x  $ 150.30    14.0%      9.0%    +5.0pp  EPS +34.7%/yr (no 2-yr run in FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14: BULL's rate); P/E at its 90th pct
+  BEAR        2.69   13.2x  $  35.51     5.2%      8.7%    -3.6pp  EPS +0.0%/yr (worst year FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE        2.95   19.7x  $  58.12    18.0%     30.5%   -12.5pp  EPS +4.7%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
+  BULL        4.88   28.4x  $ 138.59    62.8%     51.1%   +11.7pp  EPS +34.7%/yr (FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.88   30.8x  $ 150.30    14.0%      9.7%    +4.4pp  EPS +34.7%/yr (no 2-yr run in FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14: BULL's rate); P/E at its 90th pct
 
-  Proxy EV (2yr): $122.52  /  Market EV: $106.56  /  Current: $80.35
-  Conservative EV (2yr, ④): $64.88 + $0.00 divs = $64.88 total value
+  Proxy EV (2yr): $120.43  /  Market EV: $106.18  /  Current: $80.35
+  Conservative EV (2yr, ④): $53.86 + $0.00 divs = $53.86 total value
   Downside (→ Bear $35.51): 55.8%   Upside (→ Bull $138.59): 72.5%   Ratio B 0.77x  →  ◎ ACCUMULATE
 
   To earn the 15%/yr hurdle from $80.35 the market needs $106.26 in two years —
-  between the BASE and BULL cases. The closest market composite is 2.48 against a model
+  between the BASE and BULL cases. The closest market composite is 2.53 against a model
   read of 2.80: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.77x     +87%    +0.32  MODESTLY UNDERVALUED / ACCUMULATE
-  Multiples one band richer (p25/p75/p90/max)     0.51x     +87%    +1.17  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     2.93x     +87%    -0.42  MODESTLY OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           0.70x     +87%    +0.37  MODESTLY UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.85x     +87%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
-  Structural read +0.30 (bullish SCA)             0.77x     +87%    +0.62  UNDERVALUED / ACCUMULATE
-  EPP P/E +3 turns (softer floor)                 0.77x     +57%    +0.32  MODESTLY UNDERVALUED / ACCUMULATE
-  Hurdle 10%/yr instead of 15%                    0.77x     +87%    +0.46  MODESTLY UNDERVALUED / ACCUMULATE
+  Main case                                       0.77x     +87%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.51x     +87%    +1.07  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.93x     +87%    -0.45  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           0.70x     +87%    +0.31  MODESTLY UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.85x     +87%    +0.22  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.77x     +87%    +0.57  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.77x     +57%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.77x     +87%    +0.40  MODESTLY UNDERVALUED / ACCUMULATE
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2017 quarter revenue guide: +5.1% YoY
+  (1) Next release: revenue against the Q3 FY2017 guide of $1,125 million (+5.1% YoY).
   (2) Gross margin against 55.35% in Q2 FY2017.
-  (3) Development spending growth versus sales (-0.4pp gap).
-  (4) Marketing spending growth versus sales (-18.5pp gap).
-  (5) Capital at 29.9x on FY2017 GAAP EPS guidance midpoint — No cash dividend declared.
-  ◎ ACCUMULATE  |  EPP floor $43.04  |  ADD below ~$59.28  |  TRIM above $138.59
+  (3) FY2017 outlook (2016-11-02): GAAP net revenue $4,775 million and diluted EPS $2.69.
+  (4) Spending against sales in Q2 FY2017: R&D growth -0.4pp and marketing growth -18.5pp relative to revenue.
+  (5) Capital return at 29.9x on FY2017 GAAP EPS guidance midpoint: no cash dividend; diluted shares 330M in FY2016 vs 317M in FY2007.
+  ◎ ACCUMULATE  |  EPP floor $43.04  |  ADD below ~$49.40  |  TRIM above $138.59
 ════════════════════════════════════════════════════════════════════════
 

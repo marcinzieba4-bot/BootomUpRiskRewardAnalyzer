@@ -8,7 +8,7 @@ AS_OF = '2022-01-07'
 PRICE_DATE = '2022-01-07'
 METHODOLOGY = 'House v2, retro method r2. Reported wireless operations and continuing diluted EPS.'
 SOURCES = [{'id': 'K2013', 'published': '2014-02-25', 'title': 'T-Mobile US, Inc. FY2013 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369914000012/tmus12312013form10k.htm', 'filed': 'accepted 2014-02-24 21:52 ET (after the close), so dated the next trading day', 'accession': '0001283699-14-000012', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'K2014', 'published': '2015-02-19', 'title': 'T-Mobile US, Inc. FY2014 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369915000010/tmus12312014form10-k.htm', 'filed': 'accepted 2015-02-18 21:30 ET (after the close), so dated the next trading day', 'accession': '0001283699-15-000010', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'K2015', 'published': '2016-02-17', 'title': 'T-Mobile US, Inc. FY2015 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369916000073/tmus12312015form10-k.htm', 'filed': 'accepted 2016-02-17 06:09 ET (before the open)', 'accession': '0001283699-16-000073', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'K2017', 'published': '2018-02-08', 'title': 'T-Mobile US, Inc. FY2017 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369918000011/tmus12312017form10-k.htm', 'filed': 'accepted 2018-02-08 06:15 ET (before the open)', 'accession': '0001283699-18-000011', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'K2018', 'published': '2019-02-07', 'title': 'T-Mobile US, Inc. FY2018 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369919000015/tmus12312018form10-k.htm', 'filed': 'accepted 2019-02-07 07:46 ET (before the open)', 'accession': '0001283699-19-000015', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'K2019', 'published': '2020-02-07', 'title': 'T-Mobile US, Inc. FY2019 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369920000026/tmus-20191231.htm', 'filed': 'accepted 2020-02-06 16:08 ET (after the close), so dated the next trading day', 'accession': '0001283699-20-000026', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'K2020', 'published': '2021-02-24', 'title': 'T-Mobile US, Inc. FY2020 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000039/tmus-20201231.htm', 'filed': 'accepted 2021-02-23 16:08 ET (after the close), so dated the next trading day', 'accession': '0001283699-21-000039', 'supports': 'Business, risk factors, consolidated financial statements and comparative financial data.'}, {'id': 'R2015Q4', 'published': '2016-02-17', 'title': 'T-Mobile US, Inc. Q4 2015 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015form8-k.htm', 'filed': 'accepted 2016-02-16 21:50 ET (after the close), so dated the next trading day', 'accession': '0001283699-16-000071', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex992.htm']}, {'id': 'R2016Q4', 'published': '2017-02-14', 'title': 'T-Mobile US, Inc. Q4 2016 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016form8-k.htm', 'filed': 'accepted 2017-02-14 07:32 ET (before the open)', 'accession': '0001283699-17-000009', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016ex992.htm']}, {'id': 'R2017Q4', 'published': '2018-02-08', 'title': 'T-Mobile US, Inc. Q4 2017 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017form8-k.htm', 'filed': 'accepted 2018-02-08 06:07 ET (before the open)', 'accession': '0001283699-18-000010', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017ex992.htm']}, {'id': 'R2018Q4', 'published': '2019-02-07', 'title': 'T-Mobile US, Inc. Q4 2018 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018form8-k.htm', 'filed': 'accepted 2019-02-07 07:34 ET (before the open)', 'accession': '0001283699-19-000013', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018ex992.htm']}, {'id': 'R2019Q4', 'published': '2020-02-07', 'title': 'T-Mobile US, Inc. Q4 2019 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019form8-k.htm', 'filed': 'accepted 2020-02-06 16:03 ET (after the close), so dated the next trading day', 'accession': '0001283699-20-000025', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex992.htm']}, {'id': 'R2020Q4', 'published': '2021-02-05', 'title': 'T-Mobile US, Inc. Q4 2020 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/tmus-20210204.htm', 'filed': 'accepted 2021-02-04 16:03 ET (after the close), so dated the next trading day', 'accession': '0001283699-21-000011', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/ng_tmus12312020ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/ng_tmus12312020ex992.htm']}, {'id': 'R2021Q1', 'published': '2021-05-05', 'title': 'T-Mobile US, Inc. Q1 2021 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000087/tmus-20210504.htm', 'filed': 'accepted 2021-05-04 16:03 ET (after the close), so dated the next trading day', 'accession': '0001283699-21-000087', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369921000087/ng_tmus03312021ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000087/ng_tmus03312021ex992.htm']}, {'id': 'R2021Q2', 'published': '2021-07-30', 'title': 'T-Mobile US, Inc. Q2 2021 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000142/tmus-20210729.htm', 'filed': 'accepted 2021-07-29 16:03 ET (after the close), so dated the next trading day', 'accession': '0001283699-21-000142', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369921000142/ng_tmus06302021ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000142/ng_tmus06302021ex992.htm']}, {'id': 'R2021Q3', 'published': '2021-11-03', 'title': 'T-Mobile US, Inc. Q3 2021 results (Form 8-K, earnings release and financial supplement)', 'url': 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/tmus-20211102.htm', 'filed': 'accepted 2021-11-02 16:02 ET (after the close), so dated the next trading day', 'accession': '0001283699-21-000168', 'supports': 'Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.', 'exhibits': ['https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/ng_tmus09302021ex991.htm', 'https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/ng_tmus09302021ex992.htm']}, {'id': 'Market', 'title': 'Yahoo Finance daily prices, TMUS and S&P 500', 'published': '2022-01-07', 'url': 'https://finance.yahoo.com/quote/TMUS/history/', 'benchmark_url': 'https://finance.yahoo.com/quote/%5EGSPC/history/', 'supports': 'TMUS daily highs, lows and closes through 2022-01-07. 1,768 P/E observations since 2015-01-02. S&P 500 closes on common trading dates for beta.'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'theme_watch': [], 'evidence': ['K2020', 'R2021Q3'], 'why': 'Service generated 75.0% of Q3 2021 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.96% (+6 bp YoY). FY2020 Form 10-K, 2021-02-24, states “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.'}
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'theme_watch': [], 'evidence': ['K2020', 'R2021Q3'], 'why': 'Service was 75.0% of Q3 2021 revenue. FY2020 10-K (2021-02-24) risk factors: “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility and increase our borrowing costs.”'}
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 RULE_T = {'sales_pct': (-13, -4, 4, 24), 'service_pct': (-19, -7, 5, 17), 'margin_bp': (-6640, -3340, -40, 3650), 'cost_bp': (200, 60, -80, -350), 'churn_bp': (0, -10, -20, -60)}
@@ -45,6 +45,7 @@ MIX = {'service': 583, 'equipment': -293, 'other': 62, 'sales_change': 352, 'ser
 SCOPE_CHANGE = ''
 QUARTERLY_EPS = [('Q4 2020', 0.6), ('Q1 2021', 0.74), ('Q2 2021', 0.78), ('Q3 2021', 0.55)]
 PREV_SALES = (12.89683662497878, 'Q2 2021')
+PREV_SERVICE = (9.53892668178382, 'Q2 2021')
 FWD_GUIDE = (1.83, 1.83)
 FWD_GUIDE_LABEL = 'Q3 2021 total revenue growth'
 FWD_BASIS_SHORT = 'quarterly revenue YoY'
@@ -55,18 +56,19 @@ FY_MARGIN_BASE = 9.702179920171936
 SHARES_DIL_B = 1.253661245
 GROUPS = [('Service', 50.395, 46.07246376811594), ('Equipment', 17.312, 75.93495934959348), ('Other', 0.69, 4.863221884498481)]
 GROUPS_BASIS = 'FY2020 revenue categories'
-CHURN_TEXT = 'Postpaid phone churn 0.96% (+6 bp YoY).'
-GUIDE_TEXT = 'FY2021 Core Adjusted EBITDA outlook $23.4B to $23.5B. No consolidated revenue, EPS or margin guide applied.'
-ACCOUNTING_NOTES = ['FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum gains and hurricanes. Normalized EPS $2.29.']
-FILING_RISK = 'Service generated 75.0% of Q3 2021 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.96% (+6 bp YoY). FY2020 Form 10-K, 2021-02-24, states “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.'
-CAPITAL_RETURN = 'No common dividend declared.'
-SHARE_GAIN_TEXT = 'Recurring service revenue of $14.722B supports the franchise'
-BALANCE_TEXT = 'Operating income $1,584M. Financing and other nonoperating items changed pretax earnings by -896M. Fixed house score.'
+CHURN_TEXT = 'Postpaid phone churn was 0.96% a month against 0.90% a year earlier (+6 bp).'
+CHURN_SHORT = 'postpaid phone churn 0.96% a month (+6 bp YoY)'
+GUIDE_TEXT = 'Company outlook (Q3 2021 release, 2021-11-03): FY2021 Core Adjusted EBITDA $23.4B to $23.5B. There is no total revenue, EPS or margin guide, so BASE carries Q3 2021 total revenue growth (+1.8%).'
+OUTLOOK_SHORT = 'company outlook FY2021 Core Adjusted EBITDA $23.4B to $23.5B'
+ACCOUNTING_NOTES = ["FY2017 EPS is the company's $2.29 excluding tax-reform and other net tax benefits, spectrum gains and hurricane impacts (Q4 2017 release, 2018-02-08). GAAP diluted EPS was $5.20."]
+FILING_RISK = 'FY2020 10-K (2021-02-24) risk factors: “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility and increase our borrowing costs.”'
+CAPITAL_RETURN = 'no common dividend; no repurchase authorization in force; diluted shares +0.3% YoY in Q3 2021'
+SHARE_GAIN_TEXT = 'Franchise: Q3 2021 service revenue $14.722B (+4.1% YoY), 75.0% of revenue; postpaid phone churn 0.96% a month (+6 bp YoY)'
+BALANCE_TEXT = 'Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q3 2021 pretax income by $896M, 57% of operating income of $1,584M'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Substitution risk'
 THEME_SIGNAL_TRIGGER = 'A rival displaces network access'
-THEME_SUMMARY = 'No live substitution theme is evidenced for wireless access.'
-NEXT_PRINT = 'Next earnings release'
+NEXT_PRINT = 'Q4 2021 release'
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
@@ -77,6 +79,9 @@ NEXT_PRINT = 'Next earnings release'
 # ═════════════════════════════════════════════════════════════════════════════
 import math
 import textwrap
+from functools import partial
+
+_fill = partial(textwrap.fill, break_on_hyphens=False)      # keep "merger-related" and "-41.0%" whole
 
 def _cagr(a, b, years):
     return (b / a) ** (1 / years) - 1
@@ -96,6 +101,9 @@ def _now(v, u):
 
 def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
+
+def _musd(v):
+    return f"{'+' if v >= 0 else '-'}${abs(v):,}M"      # a signed change in USD millions
 
 # Where a rule cannot be measured, use its own bound: BEAR's 0% cap,
 # BULL's BASE floor, XBULL's BULL floor, no buyback, and a flat bridge.
@@ -177,7 +185,7 @@ CONS_SIGNALS = [(i, s[3], f'BASE floor (vs {_now(s[6], s[1].split()[0])} now)') 
 # ── SEGMENT BRIDGE (current-FY revenues split pro rata to the latest annual actuals; bear flat, bull at the historical revenue CAGR) ──
 _basis = sum(v for _, v, _ in GROUPS)
 SEGMENTS = [(n, (f"{lc:+.1f}% revenue in {GROUPS_BASIS.split()[0]}" if lc is not None else      # a segment new that year:
-                 f"growth comparison unavailable"),                       # no growth to show
+                 f"no prior-year comparison ({GROUPS_BASIS.split()[0]} starts the history)"),     # no growth to show
              round(FY_REVENUE_B * v / _basis, 2),
              round(FY_REVENUE_B * v / _basis, 2), round(FY_REVENUE_B * v / _basis * (1 + REV_CAGR_10Y) ** 2, 2))
             for n, v, lc in GROUPS]
@@ -348,17 +356,22 @@ print(f"    Service {MIX['service']:+,}   Equipment {MIX['equipment']:+,}   Othe
 if MIX['sales_change'] * MIX['service'] < 0:
     print("  Equipment and other sales outweighed the service change. BASE follows the total.")
 print(f"  Cost of services was {L['service_cost']:.2f}% of service revenue ({_now(L['cost_bp'], 'bp')} YoY).")
-print(f"  Service revenue less service costs changed by {MIX['service'] - MIX['service_cost_change']:+,}M YoY before depreciation.")
+print(f"  Service revenue less service costs changed by {_musd(MIX['service'] - MIX['service_cost_change'])} YoY before depreciation.")
 print(f"  Operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY). "
       f"Diluted EPS from continuing operations {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
 print(f"  Diluted shares moved from {MIX['prior_shares']:,.1f}M to {MIX['current_shares']:,.1f}M ({MIX['share_change']:+.1f}% YoY). "
       f"Sales per diluted share changed {MIX['sales_per_share']:+.1f}%.")
-for note in ACCOUNTING_NOTES + [GUIDE_TEXT, FILING_RISK]:
-    print(textwrap.fill(note, width=W, initial_indent="  ", subsequent_indent="  "))
-print(f"  Reported share change contributes {BUYBACK*100:+.2f} pp to annual BASE growth.")
+for note in [CHURN_TEXT] + ACCOUNTING_NOTES + [GUIDE_TEXT, FILING_RISK]:
+    print(_fill(note, width=W, initial_indent="  ", subsequent_indent="  "))
+if len(_SY) > 1:
+    print(_fill(f"BASE includes {BUYBACK*100:+.2f} pp/yr from the change in diluted shares, "
+                        f"FY{_SY[0]} {SHARES_HIST[_SY[0]]:,.1f}M to FY{_SY[-1]} {SHARES_HIST[_SY[-1]]:,.1f}M.",
+                        width=W, initial_indent="  ", subsequent_indent="  "))
+else:
+    print(f"  BASE has no share-count term: the history has one year of diluted shares (FY{_SY[0]}).")
 if SCOPE_CHANGE:
     flat_eps = round(EPP_TODAY_EPS * (1 + MARGIN_CONTRIB + BUYBACK)**2, 2)
-    print(textwrap.fill(
+    print(_fill(
         f"The year-ago quarter excludes {SCOPE_CHANGE}. Both growth signals count the enlarged business. "
         f"BASE compounds the reported sales increase twice. With flat sales and the same share trend, "
         f"{FY_H} EPS would be {_usd(flat_eps)} and the median multiple would give "
@@ -373,8 +386,11 @@ tax_factor = f"(1 {'−' if TAX_RATE >= 0 else '+'} {abs(TAX_RATE)*100:.2f}%)"
 eps_current = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
 eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_HORIZON_B
 eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_HORIZON_B
-print(f"\n  Bridge checks use {FY_PREV} pre-tax margin and effective tax rate. BULL adds 40 bp to margin.")
-print("  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.")
+print(f"\n  Bridge checks use the {FY_PREV} pre-tax margin and effective tax rate, before preferred dividends")
+print("  and noncontrolling interests. BULL adds 40 bp to margin.")
+if TAX_RATE < 0:
+    print(f"  {FY_PREV} shows an income tax benefit, an effective rate of {TAX_RATE*100:.1f}% as reported,")
+    print("  so these checks overstate EPS.")
 print(f"  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_DIL_B:.4f}B"
       f"  ≈  {_usd(eps_current)}")
 print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_HORIZON_B:.4f}B"
@@ -412,9 +428,23 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
 
 print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,.2f} (defined)")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
-print(f"""
-  At the latest print, {_rev_move}.
-  Higher churn or rising service costs could weaken operating leverage.""")
+_yoy = [(y, EPS_NORM[y - 1], EPS_NORM[y]) for y in _FY[1:] if y - 1 in EPS_NORM]
+if SCENARIO_CAGR["BEAR"] < 0:
+    _wy, _wa, _wb = min(_yoy, key=lambda t: t[2] / t[1])
+    _bear_txt = (f"BEAR repeats the worst year in {_SPAN}, FY{_wy} ({_usd(_wa)} to {_usd(_wb)}, "
+                 f"{(_wb / _wa - 1) * 100:+.1f}%), for two years and cuts the P/E to {SCENARIO_PE['BEAR']:.1f}x.")
+elif _yoy:
+    _bear_txt = (f"No year in {_SPAN} shows lower EPS, so BEAR holds EPS at {_usd(EPP_TODAY_EPS)} "
+                 f"and cuts the P/E to {SCENARIO_PE['BEAR']:.1f}x.")
+else:
+    _bear_txt = (f"The EPS history has one year (FY{_FY[0]}), so BEAR holds EPS at {_usd(EPP_TODAY_EPS)} "
+                 f"and cuts the P/E to {SCENARIO_PE['BEAR']:.1f}x.")
+print()
+print(_fill(
+    f"KEY TRIGGER: service revenue growth went from {_now(PREV_SERVICE[0], '%')} ({PREV_SERVICE[1]}) to "
+    f"{_now(L['service_pct'], '%')} ({L['quarter']}), and total revenue growth from {_now(PREV_SALES[0], '%')} "
+    f"to {_now(L['sales_pct'], '%')}. {_bear_txt}",
+    width=W, initial_indent="  ", subsequent_indent="  "))
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -452,16 +482,12 @@ print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if con
 print(f"  Conservative total return:  {cons_total_ret:+.1f}% over 2yr  = {cons_annual_ret:+.1f}%/yr CAGR")
 _be_eps = (CURRENT_PRICE - cons_div_2yr) / CONS_EXIT_PE
 _be_g   = ((_be_eps / EPP_TODAY_EPS) ** 0.5 - 1) * 100
-if PE_NOW > CONS_EXIT_PE * 1.10:
-    print(f"""
-  {CONS_EPS_CAGR*100:.1f}% EPS growth is what is left once the premium multiple ({PE_NOW:.1f}x)
-  mean-reverts to {CONS_EXIT_PE:.0f}x. Breakeven at {CONS_EXIT_PE:.0f}x needs {FY_H} EPS of {CUR}{_be_eps:.2f},
-  i.e. {_be_g:.1f}%/yr — a lower exit multiple raises the earnings needed to break even.""")
-else:
-    print(f"""
-  At {PE_NOW:.1f}x today, the conservative case assumes an exit at {CONS_EXIT_PE:.0f}x.
-  Breakeven at that multiple needs {FY_H} EPS of {CUR}{_be_eps:.2f},
-  or {_be_g:.1f}%/yr from the normalized EPS base.""")
+print()
+print(_fill(
+    f"The conservative case grows EPS {CONS_EPS_CAGR*100:.1f}%/yr (BASE less 2 pp, not below zero) and exits at "
+    f"{CONS_EXIT_PE:.0f}x, against {PE_NOW:.1f}x today. Breakeven at {CONS_EXIT_PE:.0f}x needs {FY_H} EPS of "
+    f"{CUR}{_be_eps:.2f}, {_be_g:+.1f}%/yr from the normalized EPS base.",
+    width=W, initial_indent="  ", subsequent_indent="  "))
 
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
@@ -473,9 +499,11 @@ print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
-  low (52 weeks) while {_rev_move}.
-  The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} median of {PE_PCTL['median']:.1f}x.""")
+print(_fill(
+    f"The stock is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its 52-week closing low in {REF_LOW_LABEL}. "
+    f"At the latest print, {_rev_move}. The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} "
+    f"median of {PE_PCTL['median']:.1f}x.",
+    width=W, initial_indent="  ", subsequent_indent="  "))
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
 print("  " + "─" * (W-2))
@@ -543,11 +571,18 @@ for name_, kw in VARIANTS:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
-print(f"  (2) Retention — {CHURN_TEXT}")
-print(f"  (3) Network cost discipline — {L['service_cost']:.2f}% of service revenue in {L['quarter']}.")
-print(f"  (4) Operating leverage — monitor the {L['margin_bp']:+.1f} bp change in operating margin.")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+_catalysts = [
+    f"{NEXT_PRINT} — service revenue ({_now(L['service_pct'], '%')} YoY in {L['quarter']}) and total revenue "
+    f"({_now(L['sales_pct'], '%')}), which BASE carries; {OUTLOOK_SHORT}",
+    f"Retention — {CHURN_SHORT}",
+    f"Network costs — cost of services {L['service_cost']:.2f}% of service revenue in {L['quarter']} "
+    f"({_now(L['cost_bp'], 'bp')} YoY)",
+    f"Operating margin — {L['margin']:.2f}% in {L['quarter']} ({_now(L['margin_bp'], 'bp')} YoY); "
+    f"diluted EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}",
+    f"Capital return at {PE_NOW:.1f}x — {CAPITAL_RETURN}",
+]
+for _i, _c in enumerate(_catalysts, 1):
+    print(f"  ({_i}) {_c}")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()
@@ -560,7 +595,7 @@ summary = (
     f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {PE_BASIS} ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
     f"The stock trades at {PE_NOW:.1f}x carried {PE_BASIS}. The 15% hurdle price ${market_target_ev:,.2f} sits {_band}. "
-    f"Service revenue {_now(L['service_pct'], '%')} YoY in {L['quarter']}. BASE uses {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}). {THEME_SUMMARY}"
+    f"Service revenue {_now(L['service_pct'], '%')} YoY in {L['quarter']}. BASE uses {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL})."
     + (f" The year-ago quarter excludes {SCOPE_CHANGE}." if SCOPE_CHANGE else "")
     + "".join(f" {message}" for message in _warnings)
 )

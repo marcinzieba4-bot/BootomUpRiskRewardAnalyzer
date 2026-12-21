@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE). FY2014 10-K, Item 1A (2015-02-23) — “delay full implementation of service offerings or reduce their use of services”. Track business usage and the cost of funding the network.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2014 revenue $127.1bn; Wireless 69%, Wireline 30%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”.",
   "theme_watch": [],
   "evidence": [
    "K2014"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE). FY2014 10-K, Item 1A (2015-02-23) — “delay full implementation of service offerings or reduce their use of services”. Track business usage and the cost of funding the network.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.77x; -1% to EPP floor; model-vs-market gap +0.33; conservative 2yr +18%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2014 revenue $127.1bn; Wireless 69%, Wireline 30%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.77x; -1% to EPP floor; model-vs-market gap +0.33; conservative 2yr +18%.",
   "theme": null
  },
  "legacy_signal_short": "ACCUMULATE",
@@ -469,10 +469,12 @@
   },
   {
    "id": "C20150604",
-   "published": "2015-06-04",
+   "published": "2015-06-05",
    "title": "Verizon dividend declaration 2015-06-04",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2015-06-04",
+   "accepted": "declared 2015-06-04 with no time of day; enters the next trading session (2015-06-05)"
   },
   {
    "id": "D2006",

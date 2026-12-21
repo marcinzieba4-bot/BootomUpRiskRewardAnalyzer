@@ -19,14 +19,17 @@
   TOTAL                         $  4.08  $ 4.08  $ 4.56    +0.00    +0.48
   FY2013E = FY12 $4.143B × (1 − 1.6%: annual guide midpoint); split pro rata to Q4 FY2012 reported net revenue
   Q4 FY2012 (2012-05-08): revenue $1.368B +25.5% YoY (+28.9% QoQ). Gross margin 72.66% (+275.3bp).
-  R&D $284M and marketing $222M. Operating margin 26.68% (+1337.9bp). EPS $1.20 vs $0.45
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012.
+  R&D $284M and marketing $222M. Operating margin 26.68% (+1337.9bp). EPS $1.20 vs $0.45.
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2008-FY2011 (GAAP losses) and FY2012.
   Year-on-year change in GAAP revenue ($M)   North America +123  |  Europe +120  |  Asia +35  |  Total +278
   North America accounted for 47.7% of revenue vs 48.6% a year ago and contributed +11.3 points to total growth.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
-  Q1 FY2013 net revenue guide of $950 million compares with $999M in Q1 FY2012. FY2013 outlook dated 2012-05-08 gives GAAP net revenue of $4,075 million and diluted EPS of ($0.36) to ($0.16). The guidance midpoint is nonpositive, so it has no P/E. FY2007 earnings predate 5 excluded fiscal years. Check whether that profit still represents the business.
+  Q1 FY2013 net revenue guide of $950 million compares with $999M in Q1 FY2012. FY2013 outlook (2012-05-08): GAAP net revenue $4,075 million and diluted EPS ($0.36) to ($0.16). The guidance midpoint is nonpositive, so it has no P/E.
 
-  Operating EPS cross-check omitted. The reported effective tax rate is -322.2%.
+  FY2013E EPS check:  $4.080B × 0.8% operating × (1+322.2%) ÷ 0.332B  =  $0.44  (model anchor $0.24)  [tax: FY2012's published rate, a benefit]
+  FY2015E BEAR check: $4.080B × 0.8% × (1+322.2%) ÷ 0.342B  =  $0.43  (scenario $0.02)
+  FY2015E BULL check: $4.560B × 1.2% × (1+322.2%) ÷ 0.342B  =  $0.70  (scenario $0.21)
+  Every 1pp of operating margin ≈ $0.519 EPS ≈ $19.30/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,19 +41,17 @@
   Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +1337.9bp  ★ XBULL  ████
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
-
   Proxy composite:    3.15 / 4.00
   Market composite:   2.43 / 4.00  (closest grid fit to the 15%/yr hurdle from $12.35)
   SCA adjustment:    +0.01  ·  EPP-distance adj -0.10  →  Adj composite 3.05  →  Gap +0.62  [UNDERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 28.6% of gross profit vs 43.0% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2012 net revenue $4,143M (+15.4% on FY2011); North America 47.7% of Q4 FY2012 revenue; R&D took 28.6% of gross profit vs 43.0% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 51.5x on FY2007 GAAP EPS carried forward vs a 37.2x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
     -  Growth vs own history: Q1 FY2013 quarter revenue guide -4.9% vs a 5.8% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $1,730M against $2,120M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q4 FY2012): cash and short-term investments $1,730M against $2,120M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2012 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2012 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -66,14 +67,15 @@
   Bear probability (proxy model):  3.9%
 
   KEY TRIGGER: revenue went from +0.8% (Q3 FY2012) to +25.5% YoY (Q4 FY2012), +28.9% on the quarter before.
-  Watch gross margin (72.66%) and R&D growth relative to sales (-38.9pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q4 FY2012 shows +25.5% and +1338bp, with gross margin at 72.66%.
+  The next release is read against the Q1 FY2013 revenue guide of $950 million (-4.9% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $0.24  (last usable full year, FY2007 GAAP EPS carried forward)
-  Of 1,259 daily multiples, 63 use FY2007 GAAP EPS carried forward. The remaining 1,196 use historical earnings.
-  The latest qualifying annual earnings are from FY2007. Interpret the historical multiple and the floor with caution.
+  63 of the window's trading days use FY2007 GAAP EPS carried forward; the rest use reported annual EPS.
+  The EPS history ends in FY2007: FY2008-FY2012 are excluded (above).
   Min viable P/E at panic:          34x  [median of calendar-year P/E lows: 2002 23.0x, 2003 15.3x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 200.9x, 2012 49.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $8.16/share
@@ -98,7 +100,6 @@
   Conservative 2yr price:     $8.88  (▼3.47 from $12.35)
   Conservative total return:  -28.1% over 2yr  = -15.2%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 37x including dividends needs FY2015E EPS of $0.33 (+17.9%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -112,7 +113,6 @@
   ────────────────────────────────────────────────────────────
   Bear $0.47 is -2.3σ from the current price (1-yr volatility scale)
   The stock is 4% above its 52-week closing low in June.
-  Over the last two reports, revenue went from +0.8% (Q3 FY2012) to +25.5% YoY (Q4 FY2012), +28.9% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -144,11 +144,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q1 FY2013 quarter revenue guide: -4.9% YoY
+  (1) Next release: revenue against the Q1 FY2013 guide of $950 million (-4.9% YoY).
   (2) Gross margin against 72.66% in Q4 FY2012.
-  (3) Development spending growth versus sales (-38.9pp gap).
-  (4) Marketing spending growth versus sales (-11.1pp gap).
-  (5) Capital at 51.5x on FY2007 GAAP EPS carried forward — No cash dividend declared.
+  (3) FY2013 outlook (2012-05-08): GAAP net revenue $4,075 million and diluted EPS ($0.36) to ($0.16).
+  (4) Spending against sales in Q4 FY2012: R&D growth -38.9pp and marketing growth -11.1pp relative to revenue.
+  (5) Capital return at 51.5x on FY2007 GAAP EPS carried forward: no cash dividend; diluted shares 336M in FY2012 vs 293M in FY2003.
   ✕ AVOID  |  EPP floor $8.16  |  Trading levels omitted because historical EPS ends in FY2007.
 ════════════════════════════════════════════════════════════════════════
 

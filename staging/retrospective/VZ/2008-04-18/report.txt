@@ -14,21 +14,20 @@
   Wireline                      $ 53.08  $53.08  $59.23    +0.00    +6.15
     -0.8% revenue in FY2007
   Corporate and eliminations    $ -0.77  $-0.77  $-0.86    +0.00    -0.09
-    growth comparison unavailable
+    Reconciling line, not a segment: -$0.73bn in FY2007 vs -$0.59bn in FY2006
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $ 98.61  $98.61  $110.03    +0.00   +11.42
   FY2008E = FY2007 base $93.469B × (1 + 5.5%: Q4 FY2007 reported growth); split pro rata to FY2007 segment revenue weights including eliminations
   Q4 FY2007 (2008-01-28): operating revenue $23.840B, +5.5% YoY, +0.3% QoQ. Diluted shares -1.0% YoY.
   D&A 15.38% of revenue (-83.5bp YoY). Interest 1.84% (-59.6bp YoY).
   Operating margin 18.15% (+197.4bp YoY). Reported diluted EPS $0.37 vs $0.48.
-  Q4 FY2007 operating margin excludes special items. Operating income $3,423m, depreciation and amortization $3,666m, interest $439m. [Q4_2007]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q4 FY2007 [Q4_2007]. -2 bp vs Q3 FY2007 [Q3_2007].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2007 reported EPS $1.90, adjusted $2.36. Pre-distribution prices retain Idearc, FairPoint as traded. Wireless sales are consolidated. Vodafone owns 45% of the venture. The earnings check uses Verizon’s share of earnings.
-  Management describes consolidated growth in words. The wireless margin target excludes wireline. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2007 10-K, Item 1A (2008-02-29) — “Accordingly, our competitors may be able to offer services at lower prices”. Compare retention with network spending as prices fall.
+  Operating income $3,423m (margin before special items), D&A $3,666m, interest $439m (Q4 FY2007 release, 2008-01-28).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q4 FY2007 (release, 2008-01-28): -2 bp vs Q3 FY2007 on the same measure.
+  FY2007 EPS $2.36 before special items (reported $1.90). Prices before the Idearc (2006-11-20) and FairPoint (2008-04-01) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share.
+  FY2008 outlook (8-K, 2008-03-14): “strong revenue growth trends in 2007 will continue”. Management describes consolidated growth in words. The wireless margin target excludes wireline. No numeric consolidated revenue outlook; BASE uses Q4 FY2007 revenue growth of +5.5%.
+  Risk factor, FY2007 10-K (2008-02-29): “Accordingly, our competitors may be able to offer services at lower prices”.
 
-  Display check using FY2007 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2007 EPS × diluted shares ÷ revenue = 7.33% net margin (BULL +40 bp).
   FY2008E EPS check:  $98.610B × 7.33% net ÷ 2.8910B  ≈  $2.50
   FY2010E BEAR check: $98.610B × 7.33% net ÷ 2.9235B  ≈  $2.47  (scenario $1.61)
   FY2010E BULL check: $110.030B × 7.73% net ÷ 2.9235B  ≈  $2.91  (scenario $2.60)
@@ -49,10 +48,10 @@
   SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 2.86  →  Gap -0.24  [MODESTLY OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 0.94%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 0.94% in Q4 FY2007; FY2007 revenue $93.5bn, +6.0% on FY2006  (+0.40 × 20%  =  +0.080)
     +  Multiple: 15.3x FY2007 before special items EPS carried forward vs a 16.5x 10-yr median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
     -  Growth vs own history: Q4 FY2007 reported growth +5.5% vs a 5.7% 9-yr median  (-0.02 × 20%  =  -0.004)
-    +  Quarterly interest expense $439m, 1.8% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2007 interest $439m, 1.8% of revenue (-59.6bp YoY)  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -68,11 +67,12 @@
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: operating revenue went from +5.8% (Q3 FY2007) to +5.5% YoY (Q4 FY2007), +0.3% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 18.15% (+197.4bp YoY, before special items).
+  BEAR's -17.5%/yr repeats the FY2004-FY2005 EPS step ($2.51 to $2.07), a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.36  (No numerical full-year EPS guide. FY2007 before special items, $2.36.)
+  Today's normalized EPS:          $2.36  (No FY2008 EPS guide; FY2007 EPS before special items carried forward)
   Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 15.4x, 1999 18.0x, 2000 13.9x, 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 14.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $33.04/share
@@ -111,8 +111,8 @@
   2-sigma range (1yr):  $18.81  –  $53.25
   ────────────────────────────────────────────────────────────
   Bear $21.74 is -1.7σ from the current price (1-yr volatility scale)
-  The stock is +7% off its March
-  low (52 weeks) while operating revenue went from +5.8% (Q3 FY2007) to +5.5% YoY (Q4 FY2007), +0.3% QoQ.
+  The stock is +7% above its 52-week low in March.
+  Latest print: operating revenue went from +5.8% (Q3 FY2007) to +5.5% YoY (Q4 FY2007), +0.3% QoQ.
   The current multiple is 15.3x against a 10-yr median of 16.5x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,11 +144,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2007 reported growth: +5.5% YoY
-  (2) Operating margin 18.2% in Q4 FY2007 (+197.4bp YoY)
-  (3) Check whether retention improves from 0.94% churn as equipment sales and prices change.
-  (4) Compare retention with network spending as prices fall.
-  (5) Capital at 15x — Quarterly dividend $0.43 declared 2008-03-06, $1.72 annualized
+  (1) Q1 FY2008 release (late April) — revenue against the Q4 FY2007 reported growth: +5.5% YoY; no numeric FY2008 EPS guide
+  (2) Operating margin 18.2% in Q4 FY2007 (+197.4bp YoY, before special items)
+  (3) Retail postpaid churn 0.94% in Q4 FY2007: check whether retention improves as equipment sales and prices change.
+  (4) FY2007 10-K risk — compare retention with network spending as prices fall.
+  (5) Capital return at 15x — quarterly dividend $0.43 declared 2008-03-06, $1.72 a year
   ◐ WATCHLIST  |  EPP floor $33.04  |  ADD below ~$36.46  |  TRIM above $47.06
 ════════════════════════════════════════════════════════════════════════
 

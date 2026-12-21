@@ -559,7 +559,8 @@ def classify(entry, profile=None):
         bits.append(f"model-vs-market gap {adj:+.2f}")
     if cons is not None:
         bits.append(f"conservative 2yr {cons:+.0f}%")
-    note = f"{why}. " + "; ".join(bits) + "."
+    # a profile text that already ends in a full stop gets no second one
+    note = f"{why}{'' if why.endswith('.') else '.'} " + "; ".join(bits) + "."
     return {
         "quality_class": key,
         "quality_label": f"{c['icon']} {key}",

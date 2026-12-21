@@ -25,11 +25,12 @@
   Q2 2008 change from a year ago (€m). EBITDA -247, EBIT -175, operating cash +532, profit attributable to the parent -210.
   Reported sales growth was -3.0% over 6 months vs -2.9% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $0.95 EPS at the horizon and $14.25 per ADR vs $14.25 at the quarterly rate.
-  The annual outlook envisages stable adjusted EBITDA and free cash flow. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2008 reported revenue growth in euros as the forward proxy.
-  R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn.
-  Watch OFFSHORE — The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing.
+  The annual outlook envisages stable adjusted EBITDA and free cash flow. No target gives an IFRS EPS or operating margin step, so BASE takes Q2 2008 reported revenue growth in euros (-2.9%).
+  Competition — FY2007 annual report (2008-02-28): 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'
+  Watch OFFSHORE — Price pressure in IT services. FY2007 annual report (2008-02-28): 'providers in this market have to buy in standardized programming services from near- and offshore countries such as Hungary, Brazil, and India in order to be competitive'
 
-  Bridge checks use FY2007 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2007 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2007 group earnings after tax were €1,078m. The parent recorded €569m.
   The group margin includes the €509m difference. ADR holders participate in parent earnings.
   FY2008E EPS check:  €60.710B × 3.92% pre-tax × (1 − 56.04%) × 1.3579 USD/EUR ÷ 4.3400B  ≈  $0.33
@@ -53,10 +54,12 @@
   SCA adjustment:    +0.12  ·  EPP-distance adj +0.00  →  Adj composite 2.37  →  Gap -0.74  [OVERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2007 international revenue 50.9% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2007 revenue +1.9% to €62.5bn, 50.9% international; Q2 2008 EBITDA -5.1% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 12.1x FY2006 IFRS EPS carried into FY08E vs a 15.0x 3.8-yr ex-FY07 median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
     -  Growth vs own history: Q2 2008 reported revenue growth -2.9% vs a 2.4% 2-yr median  (-0.50 × 20%  =  -0.100)
-    +  FY2007 net debt €37.2bn, operating cash €13.71bn  (+0.30 × 15%  =  +0.045)
+    +  FY2007 year-end net debt €37.2bn, operating cash flow €13.71bn, dividend proposal €0.78 a share  (+0.30 × 15%  =  +0.045)
+    +  Offshore delivery: 'the simultaneous continuation of the internationalization strategy in so-called near- and offshore countries' — T-Systems uses it as well  (+0.20 × 10%  =  +0.020)
+    -  Offshore price pressure, FY2007 annual report (2008-02-28): 'providers in this market have to buy in standardized programming services from near- and offshore countries such as Hungary, Brazil, and India in order to be competitive'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -80,12 +83,16 @@
   Each weighted price blends all four cases. BEAR alone is $3.62.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 13.8% weight. These weights are model assumptions.
-  Net revenue went from -3.1% (Q1 2008) to -2.9% YoY (Q2 2008), +1.0% QoQ.
+
+  KEY TRIGGER: net revenue went from -3.1% (Q1 2008) to -2.9% YoY (Q2 2008), +1.0% QoQ.
+  The bear case needs EPS to fall 43.5% a year, as in FY2006, the worst year in FY05-FY06,
+  and the P/E to drop to its 10th percentile (11.3x). EBITDA (-5.1%) and the EBIT margin
+  (-76.7 bp) in Q2 2008 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13.
-  Today's normalized EPS:          $1.00  (FY2008E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2007. The eligibility screen carries earnings from 1 fiscal year earlier.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2007 €0.13.
+  Today's normalized EPS:          $1.00  (FY2008E carries FY2006 diluted EPS of €0.74 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance. FY2007 EPS fails the screen, so the anchor is 1 year older than the latest accounts)
   Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2008 12.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $12.06/share
@@ -124,8 +131,8 @@
   2-sigma range (1yr):  $3.65  –  $20.67
   ────────────────────────────────────────────────────────────
   Bear $3.62 is -2.0σ from the current price (1-yr volatility scale)
-  The ADR is +0% off its October
-  low (52 weeks) while net revenue went from -3.1% (Q1 2008) to -2.9% YoY (Q2 2008), +1.0% QoQ.
+  The ADR is 0% above its lowest close of the past 52 weeks (October)
+  while net revenue went from -3.1% (Q1 2008) to -2.9% YoY (Q2 2008), +1.0% QoQ.
   The current multiple is 12.1x against a 3.8-yr ex-FY07 median of 15.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -158,11 +165,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q3 release — revenue against the Q2 2008 reported revenue growth: -2.9% YoY
-  (2) Network economics — EBIT margin -76.7 bp YoY in Q2 2008
-    (3) Operating cash generation versus sales, now +411.9 bp YoY
-    (4) Currency exposure. FY2007 international revenue 50.9% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 12x — FY2007 gross dividend proposal €0.78 per ordinary share ($1.06 per ADR at current FX, before fees and withholding)
+  (1) Q3 2008 release (a year earlier on 2007-11-08) — revenue after -2.9% YoY in Q2 2008; the FY2008 outlook envisages stable adjusted EBITDA and free cash flow.
+  (2) Network economics — EBITDA -5.1% and EBIT margin -76.7 bp YoY in Q2 2008
+  (3) Operating cash — €3,682m vs €3,150m a year earlier in Q2 2008 (+411.9 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 50.9% of FY2007 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.3579 per € on 2008-10-10).
+  (5) Capital return at 12x — FY2007 gross dividend proposal €0.78 per ordinary share ($1.06 per ADR at current FX, before fees and withholding)
   ✕ AVOID  |  EPP floor $12.06  |  ADD below ~$12.11  |  TRIM above $16.62
 ════════════════════════════════════════════════════════════════════════
 

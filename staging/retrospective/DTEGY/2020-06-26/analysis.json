@@ -18,27 +18,27 @@
     "evidence": [
      "R2019Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2019 annual report (2020-02-19): 'This effect is further intensified by providers of services rendered primarily offshore.'"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2019Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2019 annual report (2020-02-19): 'Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition.'"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2019Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2019 annual report (2020-02-19): 'Our brand-new MagentaTV Netflix rate plan now gives customers the option to include Netflix in their TV package.'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 69.5% of group revenue. R2019Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION, EV."
+  "why": "Deutsche Telekom's FY2019 annual report (2020-02-19) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 69.5% of FY2019 revenue and year-end net debt was €76.0bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 69.5% of group revenue. R2019Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.53x; +4% to EPP floor; model-vs-market gap +0.30; conservative 2yr +27%.",
+  "quality_note": "Deutsche Telekom's FY2019 annual report (2020-02-19) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 69.5% of FY2019 revenue and year-end net debt was €76.0bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.53x; +4% to EPP floor; model-vs-market gap +0.30; conservative 2yr +27%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -179,7 +179,7 @@
   "CHEAP",
   "FAIR"
  ],
- "summary": "DTEGY (retrospective, 2020-06-26) ◉ BUY — Ratio B 0.53x (33.5% downside to Bear $10.80 / +63.5% upside to Bull $26.57) | Adj composite 2.58 vs market 2.28: gap +0.30 [MODESTLY UNDERVALUED] | +4% vs the EPP floor $15.63 (17x FY20E $0.92) | Conservative 2-yr case: +27.4% total (+12.9%/yr CAGR) | At 17.7x FY20E the 15% hurdle price $21.49 sits between the BASE and BULL cases; revenue +2.3% YoY in Q1 2020, forward revenues +2.3% (Q1 2020 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2020-06-26) ◉ BUY — Ratio B 0.53x (33.5% downside to Bear $10.80 / +63.5% upside to Bull $26.57) | Adj composite 2.58 vs market 2.28: gap +0.30 [MODESTLY UNDERVALUED] | +4% vs the EPP floor $15.63 (17x FY20E $0.92) | Conservative 2-yr case: +27.4% total (+12.9%/yr CAGR) | At 17.7x FY20E the 15% hurdle price $21.49 sits between the BASE and BULL cases; revenue +2.3% YoY in Q1 2020, forward revenues +2.3% (Q1 2020 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

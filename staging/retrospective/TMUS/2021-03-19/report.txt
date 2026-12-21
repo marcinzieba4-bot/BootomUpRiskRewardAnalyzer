@@ -23,38 +23,40 @@
   Year-over-year revenue change ($M)
     Service +5,330   Equipment +3,098   Other +35   Total +8,463
   Cost of services was 26.99% of service revenue (+784.8bp YoY).
-  Service revenue less service costs changed by +3,197M YoY before depreciation.
+  Service revenue less service costs changed by +$3,197M YoY before depreciation.
   Operating margin 8.42% (-197.2bp YoY). Diluted EPS from continuing operations $0.60 vs $0.87.
   Diluted shares moved from 864.2M to 1,251.6M (+44.8% YoY). Sales per diluted share changed +18.2%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
+  Postpaid phone churn was 1.03% a month against 1.01% a year earlier
+  (+2 bp).
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
   Sprint enters reported operations from April 1. The year-ago
   comparison excludes Sprint.
   Advertising and search revenue moved into service revenue.
   The prepaid disposal is reported separately. EPS uses continuing
   operations.
-  FY2021 Core Adjusted EBITDA outlook $22.6B to $23.1B. The service
-  revenue target spans multiple years and covers a portion of sales. No
-  consolidated revenue, EPS or margin guide applied.
-  Service generated 69.7% of Q4 2020 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 1.03% (+2 bp YoY).
-  FY2020 Form 10-K, 2021-02-24, states “The wireless communications
+  Company outlook (Q4 2020 release, 2021-02-05): FY2021 Core Adjusted
+  EBITDA $22.6B to $23.1B. Multi-year service revenue targets
+  (2021-03-12) are not a current-year guide and are not used. There is
+  no total revenue, EPS or margin guide, so BASE carries Q4 2020 total
+  revenue growth (+71.2%).
+  FY2020 10-K (2021-02-24) risk factors: “The wireless communications
   services industry is highly competitive. We are the second largest
   provider of wireless communications services in the U.S. as measured
   by our total postpaid and prepaid customers.” “Our substantial level
   of indebtedness could adversely affect our business flexibility and
-  increase our borrowing costs.” Streaming can replace a pay-TV bundle.
-  Customers still need a connection. No live substitution theme is
-  evidenced for wireless access.
-  Reported share change contributes -6.56 pp to annual BASE growth.
+  increase our borrowing costs.”
+  BASE includes -6.56 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2020 1,154.7M.
   The year-ago quarter excludes Sprint. Both growth signals count the
   enlarged business. BASE compounds the reported sales increase twice.
   With flat sales and the same share trend, FY2023E EPS would be $2.07
   and the median multiple would give $56.51 versus BASE at $175.54. This
   stress test cannot isolate organic growth.
 
-  Bridge checks use FY20 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY20 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2021E EPS check:  $117.130B × 5.16% pre-tax × (1 − 22.27%) ÷ 1.2516B  ≈  $3.75
   FY2023E BEAR check: $117.130B × 5.16% pre-tax × (1 − 22.27%) ÷ 1.4211B  ≈  $3.31  (scenario $0.82)
   FY2023E BULL check: $157.800B × 5.56% pre-tax × (1 − 22.27%) ÷ 1.4211B  ≈  $4.80  (scenario $6.43)
@@ -75,10 +77,10 @@
   SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.40  →  Gap +0.43  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $14.180B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q4 2020 service revenue $14.180B (+60.2% YoY), 69.7% of revenue; postpaid phone churn 1.03% a month (+2 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 52.4x on FY2020 GAAP continuing EPS of $2.37 vs a 27.3x 6.2-yr median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q4 2020 total revenue growth +71.25% vs a 8.3% 5-yr median  (+0.50 × 20%  =  +0.100)
-    +  Operating income $1,712M. Financing and other nonoperating items changed pretax earnings by -891M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q4 2020 pretax income by $891M, 52% of operating income of $1,712M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -93,8 +95,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$66.25  (model)  /  $14.92 (defined)
   Bear probability (proxy model):  9.3%
 
-  At the latest print, revenue growth went from +74.2% (Q3 2020) to +71.2% YoY (Q4 2020), +5.5% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +62.3% (Q3 2020) to
+  +60.2% (Q4 2020), and total revenue growth from +74.2% to +71.2%. BEAR
+  repeats the worst year in FY15-FY20, FY2020 ($4.02 to $2.37, -41.0%),
+  for two years and cuts the P/E to 18.2x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -127,9 +131,9 @@
   Conservative 2yr price:     $169.37  (▲45.18 from $124.19)
   Conservative total return:  +36.4% over 2yr  = +16.8%/yr CAGR
 
-  62.7% EPS growth is what is left once the premium multiple (52.4x)
-  mean-reverts to 27x. Breakeven at 27x needs FY2023E EPS of $4.60,
-  i.e. 39.3%/yr — a lower exit multiple raises the earnings needed to break even.
+  The conservative case grows EPS 62.7%/yr (BASE less 2 pp, not below
+  zero) and exits at 27x, against 52.4x today. Breakeven at 27x needs
+  FY2023E EPS of $4.60, +39.3%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -141,9 +145,10 @@
   2-sigma range (1yr):  $47.19  –  $201.19
   ────────────────────────────────────────────────────────────
   Bear $14.92 is -2.8σ from the current price (1-yr volatility scale)
-  The stock is +67% off its March
-  low (52 weeks) while revenue growth went from +74.2% (Q3 2020) to +71.2% YoY (Q4 2020), +5.5% QoQ.
-  The current multiple is 52.4x against a 6.2-yr median of 27.3x.
+  The stock is 67% above its 52-week closing low in March. At the latest
+  print, revenue growth went from +74.2% (Q3 2020) to +71.2% YoY (Q4
+  2020), +5.5% QoQ. The current multiple is 52.4x against a 6.2-yr
+  median of 27.3x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -175,11 +180,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 2020 total revenue growth: +71.25% YoY
-  (2) Retention — Postpaid phone churn 1.03% (+2 bp YoY).
-  (3) Network cost discipline — 26.99% of service revenue in Q4 2020.
-  (4) Operating leverage — monitor the -197.2 bp change in operating margin.
-  (5) Capital at 52x — No common dividend declared.
+  (1) Q1 2021 release — service revenue (+60.2% YoY in Q4 2020) and total revenue (+71.2%), which BASE carries; company outlook FY2021 Core Adjusted EBITDA $22.6B to $23.1B
+  (2) Retention — postpaid phone churn 1.03% a month (+2 bp YoY)
+  (3) Network costs — cost of services 26.99% of service revenue in Q4 2020 (+784.8bp YoY)
+  (4) Operating margin — 8.42% in Q4 2020 (-197.2bp YoY); diluted EPS $0.60 vs $0.87
+  (5) Capital return at 52.4x — no common dividend; no repurchase authorization in force; diluted shares +44.8% YoY in Q4 2020
   ◎ ACCUMULATE  |  EPP floor $56.88  |  ADD below ~$149.21  |  TRIM above $261.70
 ════════════════════════════════════════════════════════════════════════
 

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $36.40  ·  RETROSPECTIVE as of 2011-01-26
-  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.82  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: 10.72x   Adj gap: -1.34  [OVERVALUED]
   Point-in-time: 34 sources, latest published 2011-01-26; latest print Q4 FY2010 (2011-01-25)
 ════════════════════════════════════════════════════════════════════════
 
@@ -14,25 +14,24 @@
   Wireline                      $ 40.16  $40.16  $44.59    +0.00    +4.43
     -2.9% revenue in FY2010
   Corporate and eliminations    $  1.88  $ 1.88  $ 2.09    +0.00    +0.21
-    growth comparison unavailable
+    Reconciling line, not a segment: $1.93bn in FY2010 vs $5.03bn in FY2009
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $103.80  $103.80  $115.26    +0.00   +11.46
   FY2011E = FY2010 base $106.565B × (1 − 2.6%: Q4 FY2010 reported growth); split pro rata to FY2010 segment revenue weights including eliminations
   Q4 FY2010 (2011-01-25): operating revenue $26.395B, -2.6% YoY, -0.3% QoQ. Diluted shares -0.4% YoY.
   D&A 15.47% of revenue (-18.9bp YoY). Interest 2.15% (-38.4bp YoY).
   Operating margin 24.29% (+1338.8bp YoY). Reported diluted EPS $0.93 vs $0.22.
-  Q4 FY2010 operating margin uses the reported figure. Operating income $6,411m, depreciation and amortization $4,083m, interest $567m. [Q4_2010]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.01% in Q4 FY2010 [Q4_2010]. -5 bp vs Q4 FY2009 [Q4_2009], -6 bp vs Q3 FY2010 [Q3_2010].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2010 uses reported EPS $0.90 pending a separate eligible full-year figure. Pre-distribution prices retain Idearc, FairPoint, Frontier as traded. Wireless sales are consolidated. Vodafone owns 45% of the venture. The earnings check uses Verizon’s share of earnings.
-  No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2009 10-K, Item 1A (2010-02-26) — “could negatively affect the affordability of and demand for some of our products and services”. Check wireless retention and demand for new connections.
+  Operating income $6,411m (margin as reported), D&A $4,083m, interest $567m (Q4 FY2010 release, 2011-01-25).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.01% in Q4 FY2010 (release, 2011-01-25): -5 bp vs Q4 FY2009 and -6 bp vs Q3 FY2010 on the same measure.
+  FY2010 reported EPS $0.90 is excluded as distorted: the special items Verizon listed for its four quarters total $1.31 a share (8-K, 2011-01-21; Q4 FY2010 release, 2011-01-25). FY2009 EPS $2.40 before special items stands. Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share.
+  No FY2011 outlook published. No numeric consolidated revenue outlook; BASE uses Q4 FY2010 revenue growth of -2.6%.
+  Risk factor, FY2009 10-K (2010-02-26): “…could negatively affect the affordability of and demand for some of our products and services”.
 
-  Display check using FY2010 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
-  FY2011E EPS check:  $103.800B × 2.39% net ÷ 2.8310B  ≈  $0.88
-  FY2013E BEAR check: $103.800B × 2.39% net ÷ 2.8543B  ≈  $0.87  (scenario $0.13)
-  FY2013E BULL check: $115.260B × 2.79% net ÷ 2.8543B  ≈  $1.13  (scenario $0.85)
-  Every 1pp of net margin ≈ $0.367 EPS ≈ $5.72/share at the median P/E
+  Display check: FY2009 EPS × diluted shares ÷ revenue = 6.32% net margin (BULL +40 bp).
+  FY2011E EPS check:  $103.800B × 6.32% net ÷ 2.8310B  ≈  $2.32
+  FY2013E BEAR check: $103.800B × 6.32% net ÷ 2.8543B  ≈  $2.30  (scenario $1.63)
+  FY2013E BULL check: $115.260B × 6.72% net ÷ 2.8543B  ≈  $2.72  (scenario $2.27)
+  Every 1pp of net margin ≈ $0.367 EPS ≈ $5.57/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -45,14 +44,14 @@
   No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.25 / 4.00
-  Market composite:   3.77 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.95  →  Gap -1.82  [OVERVALUED]
+  Market composite:   3.62 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.28  →  Gap -1.34  [OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.01%  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 40.4x FY2010 reported EPS carried forward vs a 15.6x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Franchise: Retail postpaid churn 1.01% in Q4 FY2010; FY2010 revenue $106.6bn, -1.2% on FY2009  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.2x FY2009 before special items EPS carried forward vs a 15.2x 10-yr ex-FY10 median (49th percentile of its own range)  (+0.02 × 25%  =  +0.005)
     -  Growth vs own history: Q4 FY2010 reported growth -2.6% vs a 5.7% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Quarterly interest expense $567m, 2.1% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2010 interest $567m, 2.1% of revenue (-38.4bp YoY)  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -64,21 +63,22 @@
   Operating margin change             +1338.8bp  -660.0bp  -1998.8bp  Operating costs absorb more revenue
   No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
 
-  Bear composite:  1.00  →  Bear scenario price: ~$5.17  (model)  /  $1.62 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$24.55  (model)  /  $20.21 (defined)
   Bear probability (proxy model):  13.8%
 
   KEY TRIGGER: operating revenue went from -2.9% (Q3 FY2010) to -2.6% YoY (Q4 FY2010), -0.3% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 24.29% (+1338.8bp YoY, as reported).
+  BEAR's -17.5%/yr repeats the FY2004-FY2005 EPS step ($2.51 to $2.07), a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $0.90  (No numerical full-year EPS guide. FY2010 reported, $0.90.)
-  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 29.4x, 2011 38.2x]
+  Today's normalized EPS:          $2.40  (No FY2011 EPS guide; FY2009 EPS before special items carried forward, FY2010 excluded as distorted)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2011 14.3x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $12.60/share
-  Current $36.40 vs Updated EPP $12.60:  +189%  ⚠ far above floor — large drawdown room
-  Bear $1.62 vs Updated EPP $12.60:  -87%  ← bear sits below the floor
-  EPP-distance adjustment (v2):    -0.20 on the composite
+  UPDATED EPP:                     $31.20/share
+  Current $36.40 vs Updated EPP $31.20:  +17%  moderate distance to floor
+  Bear $20.21 vs Updated EPP $31.20:  -35%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
@@ -90,16 +90,16 @@
   Operating margin change                     -340.0    -1678.8   BASE floor (vs +1338.8bp now)
   No disruption theme on watch                   2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $0.90 × (1+0.0%)² = $0.90
-  At 15x P/E (conservative):  $13.50/share
+  Conservative 2yr EPS:   $2.40 × (1+0.0%)² = $2.40
+  At 15x P/E (conservative):  $36.00/share
   + Cumul. dividends (2yr):  +$4.02/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $13.50  (▼22.90 from $36.40)
-  Conservative total return:  -51.9% over 2yr  = -30.6%/yr CAGR
+  Conservative 2yr price:     $36.00  (▼0.40 from $36.40)
+  Conservative total return:  +9.9% over 2yr  = +4.9%/yr CAGR
 
-  0.0% EPS growth is what is left once the premium multiple (40.4x)
-  mean-reverts to 15x. Breakeven at 15x needs FY2013E EPS of $2.16,
-  i.e. 54.9%/yr — a lower exit multiple raises the earnings needed to break even.
+  At 15.2x today, the conservative case assumes an exit at 15x.
+  Breakeven at that multiple needs FY2013E EPS of $2.16,
+  or -5.2%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -110,46 +110,45 @@
   1-sigma range (1yr):  $30.18  –  $42.62  ($36.40 ± 17%)
   2-sigma range (1yr):  $23.95  –  $48.85
   ────────────────────────────────────────────────────────────
-  Bear $1.62 is -5.6σ from the current price (1-yr volatility scale)
-  The stock is +37% off its July
-  low (52 weeks) while operating revenue went from -2.9% (Q3 FY2010) to -2.6% YoY (Q4 FY2010), -0.3% QoQ.
-  The current multiple is 40.4x against a 10-yr median of 15.6x.
+  Bear $20.21 is -2.6σ from the current price (1-yr volatility scale)
+  The stock is +37% above its 52-week low in July.
+  Latest print: operating revenue went from -2.9% (Q3 FY2010) to -2.6% YoY (Q4 FY2010), -0.3% QoQ.
+  The current multiple is 15.2x against a 10-yr ex-FY10 median of 15.2x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        0.13   12.5x  $   1.62    13.8%      1.2%   +12.6pp  EPS -62.5%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
-  BASE        0.85   15.6x  $  13.26    48.3%      4.3%   +44.0pp  EPS -3.0%/yr (Q4 FY2010 reported growth + margin + buyback); P/E at its 10-yr median
-  BULL        0.85   17.4x  $  14.79    31.8%     15.0%   +16.8pp  EPS -3.0%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       1.11   30.2x  $  33.52     6.0%     79.5%   -73.4pp  EPS +11.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+  BEAR        1.63   12.4x  $  20.21    13.8%      1.7%   +12.1pp  EPS -17.5%/yr (worst year FY01-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.26   15.2x  $  34.35    48.3%      6.0%   +42.3pp  EPS -3.0%/yr (Q4 FY2010 reported growth + margin + buyback); P/E at its 10-yr ex-FY10 median
+  BULL        2.27   16.7x  $  37.91    31.8%     20.8%   +11.0pp  EPS -2.8%/yr (FY01-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.96   17.9x  $  52.98     6.0%     71.5%   -65.5pp  EPS +11.0%/yr (best 2-yr run FY01-FY09, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $13.35  /  Market EV: $29.44  /  Current: $36.40
-  Conservative EV (2yr, ④): $13.50 + $4.02 divs = $17.52 total value
-  Return to Bear $1.62 is -95.5%. Return to Bull $14.79 is -59.4%. Ratio B infx  →  ✕ AVOID
-  Ratio B is infinite because the Bull price offers no upside.
+  Proxy EV (2yr): $34.65  /  Market EV: $48.17  /  Current: $36.40
+  Conservative EV (2yr, ④): $36.00 + $4.02 divs = $40.02 total value
+  Return to Bear $20.21 is -44.5%. Return to Bull $37.91 is +4.1%. Ratio B 10.72x  →  ✕ AVOID
   The 15%/yr hurdle requires $48.14 in two years, above the BULL case.
-  The closest market composite is 3.77 against a model reading of 1.95.
-  Warning — Closest grid EV $29.44 misses the hurdle target by $18.69. Interpret the composite gap with caution.
+  The closest market composite is 3.62 against a model reading of 2.28.
+  At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx    +189%    -1.82  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)      infx    +189%    -1.80  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx    +189%    -1.80  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx    +189%    -1.82  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx    +189%    -1.82  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx    +189%    -1.52  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx    +138%    -1.82  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                     infx    +189%    -1.82  OVERVALUED / AVOID
+  Main case                                      10.72x     +17%    -1.34  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.40x     +17%    -1.04  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +17%    -1.49  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           5.88x     +17%    -1.22  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                          44.18x     +17%    -1.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            10.72x     +17%    -1.04  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                10.72x      -5%    -1.14  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   10.72x     +17%    -1.03  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2010 reported growth: -2.6% YoY
-  (2) Operating margin 24.3% in Q4 FY2010 (+1338.8bp YoY)
-  (3) Check whether retention improves from 1.01% churn as equipment sales and prices change.
-  (4) Check wireless retention and demand for new connections.
-  (5) Capital at 40x — Quarterly dividend $0.4875 declared 2010-12-02, $1.95 annualized
-  ✕ AVOID  |  EPP floor $12.60  |  ADD below ~$11.27  |  TRIM above $14.79
+  (1) Q1 FY2011 release (late April) — revenue against the Q4 FY2010 reported growth: -2.6% YoY; no FY2011 outlook published
+  (2) Operating margin 24.3% in Q4 FY2010 (+1338.8bp YoY, as reported)
+  (3) Retail postpaid churn 1.01% in Q4 FY2010 (-5 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2009 10-K risk — check wireless retention and demand for new connections.
+  (5) Capital return at 15x — quarterly dividend $0.4875 declared 2010-12-02, $1.95 a year
+  ✕ AVOID  |  EPP floor $31.20  |  ADD below ~$29.20  |  TRIM above $37.91
 ════════════════════════════════════════════════════════════════════════
 

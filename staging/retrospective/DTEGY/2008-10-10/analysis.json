@@ -18,11 +18,11 @@
     "evidence": [
      "R2007Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2007 annual report (2008-02-28): 'providers in this market have to buy in standardized programming services from near- and offshore countries such as Hungary, Brazil, and India in order to be competitive'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 50.9% of group revenue. R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise."
+  "why": "Deutsche Telekom's FY2007 annual report (2008-02-28) says 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'. That is a competition and regulation risk, not an obsolescence one. International business was 50.9% of FY2007 revenue and year-end net debt was €37.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 50.9% of group revenue. R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.91x; +1% to EPP floor; model-vs-market gap -0.74; conservative 2yr +42%.",
+  "quality_note": "Deutsche Telekom's FY2007 annual report (2008-02-28) says 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'. That is a competition and regulation risk, not an obsolescence one. International business was 50.9% of FY2007 revenue and year-end net debt was €37.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.91x; +1% to EPP floor; model-vs-market gap -0.74; conservative 2yr +42%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -163,7 +163,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DT (retrospective, 2008-10-10) ✕ AVOID — Ratio B 1.91x (70.2% downside to Bear $3.62 / +36.7% upside to Bull $16.62) | Adj composite 2.37 vs market 3.11: gap -0.74 [OVERVALUED] | +1% vs the EPP floor $12.06 (12x FY08E $1.00) | Conservative 2-yr case: +41.9% total (+19.1%/yr CAGR) | At 12.1x FY08E the 15% hurdle price $16.08 sits between the BASE and BULL cases; revenue -2.9% YoY in Q2 2008, forward revenues -2.9% (Q2 2008 reported revenue growth); OFFSHORE on watch, no market attribution.",
+ "summary": "DT (retrospective, 2008-10-10) ✕ AVOID — Ratio B 1.91x (70.2% downside to Bear $3.62 / +36.7% upside to Bull $16.62) | Adj composite 2.37 vs market 3.11: gap -0.74 [OVERVALUED] | +1% vs the EPP floor $12.06 (12x FY08E $1.00) | Conservative 2-yr case: +41.9% total (+19.1%/yr CAGR) | At 12.1x FY08E the 15% hurdle price $16.08 sits between the BASE and BULL cases; revenue -2.9% YoY in Q2 2008, forward revenues -2.9% (Q2 2008 reported revenue growth); OFFSHORE on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

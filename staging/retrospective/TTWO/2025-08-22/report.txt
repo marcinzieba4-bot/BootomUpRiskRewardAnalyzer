@@ -1,8 +1,8 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $229.03  ·  RETROSPECTIVE as of 2025-08-22
-  Signal: ◎ ACCUMULATE   Ratio B: 1.02x   Adj gap: +0.68  [UNDERVALUED]
-  Point-in-time: 21 sources, latest published 2025-08-22; latest print Q1 FY2026 (2025-08-08)
+  Signal: ◎ ACCUMULATE   Ratio B: 1.02x   Adj gap: +0.38  [MODESTLY UNDERVALUED]
+  Point-in-time: 23 sources, latest published 2025-08-22; latest print Q1 FY2026 (2025-08-08)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
@@ -18,35 +18,31 @@
   FY2026E uses the FY2026 GAAP revenue midpoint split pro rata to Q1 FY2026 geographic mix.
   Q1 FY2026 (2025-08-08) net revenue $1.504B, +12.4% YoY, -5.0% QoQ
   Gross margin 62.8% (+522bp YoY), operating margin +1.4% (+1525bp YoY)
-  Marketing $408.8M, R&D $261.4M, net income $-11.9M
-  Release excerpt on business drivers “largest contributors to GAAP net revenue were NBA 2K25, Grand
+  Marketing $408.8M, R&D $261.4M, net loss $11.9M
+  The release names its drivers: “largest contributors to GAAP net revenue were NBA 2K25, Grand
   Theft Auto Online and Grand Theft Auto V, Toon Blast, Match Factory!, Color Block Jam, Empires &
   Puzzles, Red Dead Redemption 2 and Red Dead Online, and Words With Friends…” Net Bookings
   $1,423.1M vs $1,218.1M (+16.8% YoY). The signals use GAAP revenue. Recurrent consumer spending
-  accounted for 84% of quarterly GAAP net revenue. FY2025 goodwill impairment was $3,545.2M. Adding
-  back only this charge to operating income leaves -845.9M USD (-15.0% of sales). This check
-  precedes interest and taxes. The bridge keeps the published net margin. Year-end is now March 31.
-  P/E treats November through March of the transition separately from prior October years. P/E
-  history omits FY2016, FY2023, FY2024, FY2025. FY2025 net margin carries the loss into the bridge
-  check. Positive EPS alone enters P/E. 2025-05-23 (T25125066) “Company has agreed to sell 4,750,000
-  shares”. Future dilution depends on the shares actually issued.
-  2025-08-08 (T25038919X1) outlook in USD millions. Q2 FY2026 GAAP revenue 1650 to 1700. Prior-year
-  base 1353.1 (T24045720X1). FY2026 GAAP revenue 6100 to 6200. Full-year GAAP EPS $-2.4 to $-2.05.
-  Net Bookings guidance is separate. Quarter 1700 to 1750, year 6050 to 6150. No explicit operating
-  margin target. The margin step is zero.
-  Signals use T25038919X1, T25038963. Annual figures reflect filings through 2025-05-20.
-  DURABLE (obsolescence risk 2/5). FY2025 filing T25026694 reports “Grand Theft Auto products
-  contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025”. Risk factors state
-  “We are dependent on the future success of our Grand Theft Auto products, and we must continue to
-  publish hit titles or sequels to such hit titles in order to compete successfully in our
-  industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise
-  earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise
-  infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
-  (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices
-  (GLP1). GENAI watch. “The development and use of artificial intelligence (“AI”) into our products
-  may present operational and reputational risks.” Watch competing titles made at lower cost. The
-  filing alone does not establish substitution for playing games or a market repricing of this
-  stock.
+  accounted for 84% of quarterly GAAP net revenue. FY2025 includes a goodwill impairment of
+  $3,545.2M. Adding back only this charge leaves an operating loss of $845.9M (-15.0% of sales),
+  before interest and tax; the bridge keeps the published net margin. P/E history omits FY2016,
+  FY2023, FY2024, FY2025. The bridge check carries the FY2025 loss margin; only positive EPS enters
+  P/E. 8-K of 2025-05-23: “Company has agreed to sell 4,750,000 shares”.
+  Outlook (Q1 FY2026 release of 2025-08-08): Q2 FY2026 GAAP revenue $1.65-1.70B against $1,353.1M a
+  year earlier (Q2 FY2025 release of 2024-11-07), +21.9% to +25.6%. FY2026 GAAP revenue $6.10-6.20B.
+  GAAP EPS $(2.40) to $(2.05) for the year. Net Bookings, reported separately: $1.70-1.75B for the
+  quarter, $6.05-6.15B for the year.
+  Signals use the Q1 FY2026 release of 2025-08-08 and the Q1 FY2026 10-Q of 2025-08-08. Annual
+  history from the FY2025 10-K of 2025-05-20.
+  DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products contributed 12.6% of our net
+  revenue for the fiscal year ended March 31, 2025” and “We are dependent on the future success of
+  our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit
+  titles in order to compete successfully in our industry.” (FY2025 10-K of 2025-05-20). Sequels
+  reuse its characters and brands, while release delays and reliance on hits make earnings volatile:
+  a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The
+  development and use of artificial intelligence (“AI”) into our products may present operational
+  and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game
+  publishing.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q2 FY2026 accounts for 27.2% of the annual plan
@@ -61,9 +57,9 @@
   across the rest of the business to keep total sales flat.
   The annual franchise mix and quarterly recurrent share cover different periods and can overlap.
 
-  FY2026E EPS cross-check only:  $6.150B × -79.503% net margin ÷ 0.180800B  ≈  $(27.04)  (quarterly average diluted shares)
-  FY2028E BEAR check: $6.150B × -79.503% ÷ 0.210529B  ≈  $(23.22)  (scenario $1.77)
-  FY2028E BULL check: $8.362B × -79.103% ÷ 0.210529B  ≈  $(31.42)  (scenario $6.80)
+  FY2026E EPS cross-check only:  $6.150B × -79.50% net margin ÷ 180.8M shares  ≈  $(27.04)  (quarterly average diluted shares)
+  FY2028E BEAR check: $6.150B × -79.50% ÷ 210.5M shares  ≈  $(23.22)  (scenario $1.77)
+  FY2028E BULL check: $8.362B × -79.10% ÷ 210.5M shares  ≈  $(31.42)  (scenario $6.80)
   Net margin uses FY2025. Share count change adds +7.9% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.340 EPS ≈ $15.10/share at the median P/E
   P/E carries $3.58 from FY2022 into FY2026E. At the GAAP sales midpoint and current
@@ -76,22 +72,22 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    +12.4%  ◦ BASE  ██░░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%    +12.4%  ◦ BASE  ██░░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +521.9bp  ▲ BULL  ███░
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   -17.6pp  ★ XBULL  ████
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp    +6.6pp  ▲ BULL  ███░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  +1525.3bp  ★ XBULL  ████
-  GENAI watch                           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp   -17.6pp  ▲ BULL  ███░
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp    +6.6pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  +1525.3bp  ★ XBULL  ████
+  Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Proxy composite:    2.95 / 4.00
+  Proxy composite:    2.65 / 4.00
   Market composite:   2.27 / 4.00  (closest grid fit to $302.89 at the 15%/yr hurdle)
-  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.95  →  Gap +0.68  [UNDERVALUED]
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.65  →  Gap +0.38  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Grand Theft Auto 12.6% of FY2025 net revenue (FY2025 10-K of 2025-05-20); FY2025 revenue $5,633.6M (+5.3%); recurrent consumer spending 84% of Q1 FY2026 revenue  (+0.40 × 20%  =  +0.080)
     -  Multiple: 64.0x FY2022 EPS vs a 44.4x 9.4-yr ex-FY23 ex-FY24 ex-FY25 median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q2 FY2026 GAAP revenue +21.9-25.6% vs a 9.2% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  Cash and equivalents of $1,456.1M at FY2025 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $1,456.1M of cash and equivalents at March 31, 2025 (FY2025 10-K of 2025-05-20); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -99,19 +95,21 @@
   Net revenue growth                    +12.4%    -49.0%  -61.4%  New releases miss expectations
   Gross margin change                 +521.9bp  -3110.0bp  -3631.9bp  Royalties or amortization rise
   Marketing growth less revenue        -17.6pp   +63.0pp  +80.6pp  Higher spend yields fewer sales
-  R&D growth less revenue               +6.6pp  +292.0pp  +285.4pp  Development costs outpace sales
+  R&D growth less revenue               +6.6pp  +298.0pp  +291.4pp  Development costs outpace sales
   Operating margin change             +1525.3bp  -4320.0bp  -5845.3bp  Fixed costs overwhelm gross profit
-  GENAI watch                           +2.0/4    +1.0/4  -1.0/4  New tools erode title economics
+  Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$118.59  /  Bear price $54.87
-  Bear probability (proxy model):  4.7%
+  Bear probability (proxy model):  6.7%
 
-  KEY TRIGGER: revenue went from +13.1% (Q4 FY2025) to +12.4% YoY (Q1 FY2026), -5.0% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from +13.1% (Q4 FY2025) to +12.4% YoY (Q1 FY2026), -5.0% QoQ. The bear
+  case needs a launch to slip or sell poorly after its costs are spent. In Q1 FY2026 operating
+  margin was 1.4%, and marketing grew 17.6pp slower than revenue and R&D 6.6pp faster. Next read: Q2
+  FY2026 GAAP revenue against the $1.65-1.70B guide (+21.9% to +25.6% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $3.58  (FY2022 last positive diluted EPS. No positive annual GAAP guide.)
+  Today's normalized EPS:          $3.58  (FY2022 last positive diluted EPS. No positive annual GAAP guide)
   P/E history contains 1,612 daily observations (9.4-yr ex-FY23 ex-FY24 ex-FY25).
   Min viable P/E at panic:          35x  [median rounded down, calendar-year P/E lows: 2016 47.1x, 2017 37.4x, 2018 32.6x, 2019 25.4x, 2020 22.9x, 2021 31.8x, 2022 39.6x, 2025 54.4x]
   ────────────────────────────────────────────────────────────
@@ -128,11 +126,10 @@
   Marketing growth less revenue                 33.0      +50.6   BASE floor (vs -17.6pp now)
   R&D growth less revenue                      152.0     +145.4   BASE floor (vs +6.6pp now)
   Operating margin change                    -2120.0    -3645.3   BASE floor (vs +1525.3bp now)
-  GENAI watch                                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $3.58 × (1+13.841%)² ≈ $4.64
   At 44x P/E (conservative):  $204.14/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $204.14  (▼24.89 from $229.03)
   Conservative 2-yr case: -10.9% total (-5.6%/yr CAGR)
@@ -142,52 +139,54 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $146.76  –  $245.08  (at 84% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         30% annualized (1-yr daily log returns)
   Beta vs broad market: 0.66
   1-sigma range (1yr):  $161.24  –  $296.82  ($229.03 ± 30%)
   2-sigma range (1yr):  $93.44  –  $364.62
   ────────────────────────────────────────────────────────────
   Bear $54.87 is -2.6σ from the current price (1-yr volatility scale)
-  Take-Two trades 55% above its October closing low (52 weeks), while revenue went from +13.1% (Q4 FY2025) to +12.4% YoY (Q1 FY2026), -5.0% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 55% above its October closing low (52 weeks), while revenue went from +13.1% (Q4
+  FY2025) to +12.4% YoY (Q1 FY2026), -5.0% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.77   31.0x  $  54.87     4.7%     13.5%    -8.8pp  EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct
-  BASE        4.80   44.4x  $ 213.12    16.5%     47.1%   -30.6pp  EPS +15.8%/yr (Q2 FY2026 GAAP revenue + margin + buyback); P/E at its 9.4-yr ex-FY23 ex-FY24 ex-FY25 median
-  BULL        6.80   58.7x  $ 399.16    57.6%     33.2%   +24.4pp  EPS +37.8%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL      14.42   69.1x  $ 996.42    21.2%      6.3%   +14.9pp  EPS +100.7%/yr (best 2-yr run FY17-FY22, at least BULL); P/E at its 90th pct
+  BEAR        1.77   31.0x  $  54.87     6.7%     13.5%    -6.8pp  EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct
+  BASE        4.80   44.4x  $ 213.12    23.5%     47.1%   -23.6pp  EPS +15.8%/yr (Q2 FY2026 GAAP revenue + margin + buyback); P/E at its 9.4-yr ex-FY23 ex-FY24 ex-FY25 median
+  BULL        6.80   58.7x  $ 399.16    58.7%     33.2%   +25.5pp  EPS +37.8%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.42   69.1x  $ 996.42    11.1%      6.3%    +4.8pp  EPS +100.7%/yr (best 2-yr run FY17-FY22, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $478.72  /  Market EV: $302.57  /  Current: $229.03
-  Conservative EV (2yr, ④): $204.14 + $0.00 divs = $204.14 total value
+  Proxy EV (2yr): $398.56  /  Market EV: $302.57  /  Current: $229.03
+  Conservative EV (2yr, ④): $204.14 (no dividends)
   Return to Bear $54.87 is -76.0%. Return to Bull $399.16 is +74.3%. Ratio B 1.02x  →  ◎ ACCUMULATE
 
   To earn the 15%/yr hurdle from $229.03 the market needs $302.89 in two years —
   between the BASE and BULL cases. The closest market composite is 2.27 against a model
-  read of 2.95. At that level, the numbers support more than the price asks.
+  read of 2.65. At that level, the numbers support more than the price asks.
   At the median 44.4x multiple, the hurdle requires EPS of $6.82 (+38.0% CAGR).
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.02x     +83%    +0.68  UNDERVALUED / ACCUMULATE
-  Multiples one band richer (p25/p75/p90/max)     0.70x     +83%    +0.98  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     2.46x     +83%    +0.36  MODESTLY UNDERVALUED / AVOID
-  Scenario EPS × 1.015²                           0.95x     +83%    +0.71  UNDERVALUED / ACCUMULATE
-  Scenario EPS × 0.985²                           1.11x     +83%    +0.64  UNDERVALUED / WATCHLIST
-  Structural read +0.30 (bullish SCA)             1.02x     +83%    +0.98  UNDERVALUED / ACCUMULATE
-  EPP P/E +3 turns (softer floor)                 1.02x     +68%    +0.68  UNDERVALUED / ACCUMULATE
-  Hurdle 10%/yr instead of 15%                    1.02x     +83%    +0.79  UNDERVALUED / ACCUMULATE
+  Main case                                       1.02x     +83%    +0.38  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.70x     +83%    +0.68  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.46x     +83%    +0.06  FAIRLY VALUED / AVOID
+  Scenario EPS × 1.015²                           0.95x     +83%    +0.41  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS × 0.985²                           1.11x     +83%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.02x     +83%    +0.68  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.02x     +68%    +0.38  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.02x     +83%    +0.49  MODESTLY UNDERVALUED / ACCUMULATE
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Q2 FY2026 GAAP revenue: +21.9-25.6% YoY
+  (1) Q2 FY2026 release — GAAP revenue against the $1.65-1.70B guide (+21.9% to +25.6% YoY)
   (2) Gross margin — 62.8% in Q1 FY2026 (+522bp YoY)
   (3) Marketing growth less revenue growth — -17.6pp
   (4) Recurrent consumer spending — 84% of quarterly GAAP revenue
-  (5) Capital at 64x — No regular cash dividend
+  (5) Capital at 64x — no dividend ever paid; diluted shares 175.1M in FY2025 vs 83.4M in FY2016;
+      cash $1,456.1M at March 31, 2025; “Company has agreed to sell 4,750,000 shares” (8-K of
+      2025-05-23)
   ◎ ACCUMULATE  |  EPP floor $125.30  |  ADD below ~$181.15  |  TRIM above $399.16
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

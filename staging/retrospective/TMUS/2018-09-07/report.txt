@@ -23,31 +23,35 @@
   Year-over-year revenue change ($M)
     Service +486   Equipment -181   Other +53   Total +358
   Cost of services was 19.29% of service revenue (-109.8bp YoY).
-  Service revenue less service costs changed by +474M YoY before depreciation.
+  Service revenue less service costs changed by +$474M YoY before depreciation.
   Operating margin 13.72% (-14.8bp YoY). Diluted EPS from continuing operations $0.92 vs $0.67.
   Diluted shares moved from 870.5M to 852.0M (-2.1% YoY). Sales per diluted share changed +5.7%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
+  Postpaid phone churn was 0.95% a month against 1.10% a year earlier
+  (-15 bp).
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
   The new revenue standard changes this year's figures. The comparison
   uses the release as presented.
-  FY2018 Adjusted EBITDA before the new revenue standard outlook $11.5B
-  to $11.9B. The proposed deal estimates describe a combined business.
-  The reported results cover T-Mobile alone. No consolidated revenue,
-  EPS or margin guide applied.
-  Service generated 75.0% of Q2 2018 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 0.95% (-15 bp YoY).
-  FY2017 Form 10-K, 2018-02-08, states “The wireless telecommunications
-  industry is highly competitive. We are the third largest provider of
-  postpaid service plans and the largest provider of prepaid service
-  plans in the U.S. as measured by customers.” “The agreements governing
-  our indebtedness and other financing arrangements impose significant
-  operating and financial restrictions on us.” Streaming can replace a
-  pay-TV bundle. Customers still need a connection. No live substitution
-  theme is evidenced for wireless access.
-  Reported share change contributes -2.86 pp to annual BASE growth.
+  Company outlook (Q2 2018 release, 2018-08-02): FY2018 Adjusted EBITDA
+  before the new revenue standard $11.5B to $11.9B. The Sprint merger
+  agreement (2018-04-30) is pending. Its pro forma estimates describe a
+  combined business; the reported results cover T-Mobile alone. There is
+  no total revenue, EPS or margin guide, so BASE carries Q2 2018 total
+  revenue growth (+3.5%).
+  FY2017 10-K (2018-02-08) risk factors: “The wireless
+  telecommunications industry is highly competitive. We are the third
+  largest provider of postpaid service plans and the largest provider of
+  prepaid service plans in the U.S. as measured by customers.” “The
+  agreements governing our indebtedness and other financing arrangements
+  impose significant operating and financial restrictions on us.”
+  BASE includes -2.86 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2017 871.8M.
 
-  Bridge checks use FY17 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY17 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
+  FY17 shows an income tax benefit, an effective rate of -43.5% as reported,
+  so these checks overstate EPS.
   FY2018E EPS check:  $42.030B × 7.78% pre-tax × (1 + 43.50%) ÷ 0.8520B  ≈  $5.51
   FY2020E BEAR check: $42.030B × 7.78% pre-tax × (1 + 43.50%) ÷ 0.9015B  ≈  $5.21  (scenario $2.29)
   FY2020E BULL check: $52.560B × 8.18% pre-tax × (1 + 43.50%) ÷ 0.9015B  ≈  $6.85  (scenario $6.40)
@@ -68,10 +72,10 @@
   SCA adjustment:    -0.01  ·  EPP-distance adj +0.00  →  Adj composite 2.49  →  Gap +0.91  [UNDERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $7.931B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q2 2018 service revenue $7.931B (+6.5% YoY), 75.0% of revenue; postpaid phone churn 0.95% a month (-15 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 28.1x on FY2017 issuer-adjusted EPS of $2.29 vs a 27.7x 3.7-yr median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
     -  Growth vs own history: Q2 2018 total revenue growth +3.51% vs a 11.9% 2-yr median  (-0.50 × 20%  =  -0.100)
-    +  Operating income $1,450M. Financing and other nonoperating items changed pretax earnings by -382M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q2 2018 pretax income by $382M, 26% of operating income of $1,450M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -86,8 +90,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$70.77  (model)  /  $55.19 (defined)
   Bear probability (proxy model):  9.3%
 
-  At the latest print, revenue growth went from +8.8% (Q1 2018) to +3.5% YoY (Q2 2018), +1.1% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +6.5% (Q1 2018) to +6.5%
+  (Q2 2018), and total revenue growth from +8.8% to +3.5%. No year in
+  FY15-FY17 shows lower EPS, so BEAR holds EPS at $2.29 and cuts the P/E
+  to 24.1x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -120,9 +126,9 @@
   Conservative 2yr price:     $61.83  (▼2.56 from $64.39)
   Conservative total return:  -4.0% over 2yr  = -2.0%/yr CAGR
 
-  At 28.1x today, the conservative case assumes an exit at 27x.
-  Breakeven at that multiple needs FY2020E EPS of $2.38,
-  or 2.0%/yr from the normalized EPS base.
+  The conservative case grows EPS 0.0%/yr (BASE less 2 pp, not below
+  zero) and exits at 27x, against 28.1x today. Breakeven at 27x needs
+  FY2020E EPS of $2.38, +2.0%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -134,9 +140,10 @@
   2-sigma range (1yr):  $32.07  –  $96.71
   ────────────────────────────────────────────────────────────
   Bear $55.19 is -0.6σ from the current price (1-yr volatility scale)
-  The stock is +16% off its November
-  low (52 weeks) while revenue growth went from +8.8% (Q1 2018) to +3.5% YoY (Q2 2018), +1.1% QoQ.
-  The current multiple is 28.1x against a 3.7-yr median of 27.7x.
+  The stock is 16% above its 52-week closing low in November. At the
+  latest print, revenue growth went from +8.8% (Q1 2018) to +3.5% YoY
+  (Q2 2018), +1.1% QoQ. The current multiple is 28.1x against a 3.7-yr
+  median of 27.7x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -168,11 +175,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q2 2018 total revenue growth: +3.51% YoY
-  (2) Retention — Postpaid phone churn 0.95% (-15 bp YoY).
-  (3) Network cost discipline — 19.29% of service revenue in Q2 2018.
-  (4) Operating leverage — monitor the -14.8 bp change in operating margin.
-  (5) Capital at 28x — No common dividend declared. Additional repurchase authorization conditional on abandoning the Sprint agreement up to $7.5B. BASE uses actual dilution or repurchases.
+  (1) Q3 2018 release — service revenue (+6.5% YoY in Q2 2018) and total revenue (+3.5%), which BASE carries; company outlook FY2018 Adjusted EBITDA before the new revenue standard $11.5B to $11.9B
+  (2) Retention — postpaid phone churn 0.95% a month (-15 bp YoY)
+  (3) Network costs — cost of services 19.29% of service revenue in Q2 2018 (-109.8bp YoY)
+  (4) Operating margin — 13.72% in Q2 2018 (-14.8bp YoY); diluted EPS $0.92 vs $0.67
+  (5) Capital return at 28.1x — no common dividend; additional repurchase authorization conditional on abandoning the Sprint agreement (up to $7.5B); diluted shares -2.1% YoY in Q2 2018
   ◉ BUY  |  EPP floor $54.96  |  ADD below ~$54.62  |  TRIM above $239.36
 ════════════════════════════════════════════════════════════════════════
 

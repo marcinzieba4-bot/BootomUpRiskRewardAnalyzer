@@ -14,22 +14,21 @@
   Wireline                      $ 39.58  $39.58  $45.26    +0.00    +5.68
     -0.5% revenue in FY2014
   Corporate and eliminations    $  1.03  $ 1.03  $ 1.18    +0.00    +0.15
-    growth comparison unavailable
+    Reconciling line, not a segment: $1.00bn in FY2014 vs $0.90bn in FY2013
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $130.89  $130.89  $149.67    +0.00   +18.78
   FY2015E = FY2014 base $127.079B × (1 + 3.0%: FY2015 minimum consolidated growth); split pro rata to FY2014 segment revenue weights including eliminations
   Q3 FY2015 (2015-10-20): operating revenue $33.158B, +5.0% YoY, +2.9% QoQ. Diluted shares -1.9% YoY.
   D&A 12.09% of revenue (-110.2bp YoY). Interest 3.63% (-34.8bp YoY).
   Operating margin 22.72% (+91.1bp YoY). Reported diluted EPS $0.99 vs $0.89.
-  Q3 FY2015 operating margin uses the reported figure. Operating income $7,535m, depreciation and amortization $4,009m, interest $1,202m. [Q3_2015]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 0.93% in Q3 FY2015 [Q3_2015]. -7 bp vs Q3 FY2014 [Q3_2014], +3 bp vs Q2 FY2015 [Q2_2015].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2014 reported EPS $2.42, adjusted $3.35. Pre-distribution prices retain Idearc, FairPoint, Frontier as traded. Update available 2014-02-21. Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
-  Lower bound excluding AOL. The bridge applies this to the prior year. No numeric operating-margin guide. The forward step is zero.
-  FY2014 10-K, Item 1A (2015-02-23) — “delay full implementation of service offerings or reduce their use of services”. Track business usage and the cost of funding the network.
-  Watch STREAMING — Verizon discusses delivery over the network. The risk to bundled video is an inference (“the use of over-the-top video and user generated content and data accelerates”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $7,535m (margin as reported), D&A $4,009m, interest $1,202m (Q3 FY2015 release, 2015-10-20).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 0.93% in Q3 FY2015 (release, 2015-10-20): -7 bp vs Q3 FY2014 and +3 bp vs Q2 FY2015 on the same measure.
+  FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
+  FY2015 revenue outlook (Q2 FY2015 release, 2015-07-21): “consolidated revenue growth of at least 3.0 percent”. The minimum excludes AOL revenue; BASE applies it to FY2014 revenue.
+  Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”.
+  Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2014 10-K, 2015-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2014 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2014 EPS × diluted shares ÷ revenue = 10.49% net margin (BULL +40 bp).
   FY2015E EPS check:  $130.890B × 10.49% net ÷ 4.0780B  ≈  $3.37
   FY2017E BEAR check: $130.890B × 10.49% net ÷ 4.3913B  ≈  $3.13  (scenario $2.52)
   FY2017E BULL check: $149.670B × 10.89% net ÷ 4.3913B  ≈  $3.71  (scenario $3.73)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 3.07  →  Gap +0.54  [UNDERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 0.93%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 0.93% in Q3 FY2015; FY2014 revenue $127.1bn, +5.4% on FY2013  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.6x FY2014 before special items EPS carried forward vs a 15.5x 10-yr median (17th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: FY2015 consolidated growth target +3% vs a 4.5% 9-yr median  (-0.15 × 20%  =  -0.030)
-    +  Quarterly interest expense $1,202m, 3.6% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q3 FY2015 interest $1,202m, 3.6% of revenue (-34.8bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2014 10-K: “the use of over-the-top video and user generated content and data accelerates”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (an inference from the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: operating revenue went from +2.4% (Q2 FY2015) to +5.0% YoY (Q3 FY2015), +2.9% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 22.72% (+91.1bp YoY, as reported).
+  BEAR's -13.3%/yr repeats the FY2009-FY2010 EPS step ($2.40 to $2.08), a change of basis: FY2010’s $2.08 also removes businesses divested in 2010, FY2009’s $2.40 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $3.35  (No numerical full-year EPS guide. FY2014 before special items, $3.35.)
+  Today's normalized EPS:          $3.35  (No FY2015 EPS guide; FY2014 EPS before special items carried forward)
   Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 14.6x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 12.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $46.90/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $31.16  –  $59.96
   ────────────────────────────────────────────────────────────
   Bear $32.51 is -1.8σ from the current price (1-yr volatility scale)
-  The stock is +6% off its October
-  low (52 weeks) while operating revenue went from +2.4% (Q2 FY2015) to +5.0% YoY (Q3 FY2015), +2.9% QoQ.
+  The stock is +6% above its 52-week low in October.
+  Latest print: operating revenue went from +2.4% (Q2 FY2015) to +5.0% YoY (Q3 FY2015), +2.9% QoQ.
   The current multiple is 13.6x against a 10-yr median of 15.5x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -150,11 +152,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the FY2015 consolidated growth target: +3% YoY
-  (2) Operating margin 22.7% in Q3 FY2015 (+91.1bp YoY)
-  (3) Check whether retention improves from 0.93% churn as equipment sales and prices change.
-  (4) Track business usage and the cost of funding the network.
-  (5) Capital at 14x — Quarterly dividend $0.565 declared 2015-12-03, $2.26 annualized
+  (1) Q4 FY2015 release (late January) — revenue against the FY2015 consolidated growth target: +3% YoY; no numeric FY2015 EPS guide
+  (2) Operating margin 22.7% in Q3 FY2015 (+91.1bp YoY, as reported)
+  (3) Retail postpaid churn 0.93% in Q3 FY2015 (-7 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2014 10-K risk — track business usage and the cost of funding the network.
+  (5) Capital return at 14x — quarterly dividend $0.565 declared 2015-12-03, $2.26 a year
   ◉ BUY  |  EPP floor $46.90  |  ADD below ~$43.48  |  TRIM above $64.53
 ════════════════════════════════════════════════════════════════════════
 

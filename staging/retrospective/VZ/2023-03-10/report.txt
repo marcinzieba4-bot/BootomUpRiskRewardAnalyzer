@@ -14,22 +14,21 @@
   Business                      $ 32.16  $32.16  $33.08    +0.00    +0.92
     +0.1% revenue in FY2022
   Corporate and eliminations    $  2.34  $ 2.34  $ 2.40    +0.00    +0.06
-    growth comparison unavailable
+    Reconciling line, not a segment: $2.26bn in FY2022 vs $7.27bn in FY2021
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $141.63  $141.63  $145.67    +0.00    +4.04
   FY2023E = FY2022 base $136.835B × (1 + 3.5%: Q4 FY2022 reported growth); split pro rata to FY2022 segment revenue weights including eliminations
   Q4 FY2022 (2023-01-24): operating revenue $35.251B, +3.5% YoY, +2.9% QoQ. Diluted shares +0.9% YoY.
   D&A 11.97% of revenue (+7.4bp YoY). Interest 3.13% (+96.5bp YoY).
   Operating margin 20.50% (-183.7bp YoY). Reported diluted EPS $1.56 vs $1.11.
-  Q4 FY2022 operating margin uses the reported figure. Operating income $7,225m, depreciation and amortization $4,218m, interest $1,105m. [Q4_2022]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.14% in Q4 FY2022 [Q4_2022]. +13 bp vs Q4 FY2021 [Q4_2021], -3 bp vs Q3 FY2022 [Q3_2022].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2022 retains reported EPS $5.06. The issuer’s $5.18 also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. Update available 2021-11-23. TracFone expands the prepaid base. The issue of new shares enters the weighted average as reported.
-  Wireless service growth covers part of the company. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2022 10-K, Item 1A (2023-02-10) — “we could experience lower than expected revenues and earnings”. Compare wireless price increases with customer departures.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $7,225m (margin as reported), D&A $4,218m, interest $1,105m (Q4 FY2022 release, 2023-01-24).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.14% in Q4 FY2022 (release, 2023-01-24): +13 bp vs Q4 FY2021 and -3 bp vs Q3 FY2022 on the same measure.
+  FY2022 EPS is reported, $5.06. The company’s $5.18 also removes recurring acquisition amortization and is not used. 8-K, 2021-11-23: TracFone expands the prepaid base. The issue of new shares enters the weighted average as reported.
+  FY2023 adjusted EPS outlook (Q4 FY2022 release, 2023-01-24): “$4.55 to $4.85”. The revenue outlook covers wireless service revenue only, not the whole company. No numeric consolidated revenue outlook; BASE uses Q4 FY2022 revenue growth of +3.5%.
+  Risk factor, FY2022 10-K (2023-02-10): “…we could experience lower than expected revenues and earnings”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2022 10-K, 2023-02-10: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2022 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2022 EPS × diluted shares ÷ revenue = 15.55% net margin (BULL +40 bp).
   FY2023E EPS check:  $141.630B × 15.55% net ÷ 4.2070B  ≈  $5.23
   FY2025E BEAR check: $141.630B × 15.55% net ÷ 4.5624B  ≈  $4.83  (scenario $4.14)
   FY2025E BULL check: $145.670B × 15.95% net ÷ 4.5624B  ≈  $5.09  (scenario $5.34)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.27  ·  EPP-distance adj +0.20  →  Adj composite 2.47  →  Gap +1.09  [UNDERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.14%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.14% in Q4 FY2022; FY2022 revenue $136.8bn, +2.4% on FY2021  (+0.40 × 20%  =  +0.080)
     +  Multiple: 7.8x FY2023 adjusted guidance vs a 12.0x 10-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: Q4 FY2022 reported growth +3.5% vs a 2.4% 9-yr median  (+0.11 × 20%  =  +0.022)
-    +  Quarterly interest expense $1,105m, 3.1% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2022 interest $1,105m, 3.1% of revenue (+96.5bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2022 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  17.6%
 
   KEY TRIGGER: operating revenue went from +4.0% (Q3 FY2022) to +3.5% YoY (Q4 FY2022), +2.9% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 20.50% (-183.7bp YoY, as reported).
+  BEAR's -6.1%/yr repeats the FY2021-FY2022 EPS step ($5.39 to $5.06), a change of basis: FY2022 is reported EPS, FY2021 is before special items.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $4.70  (FY2023 adjusted EPS guidance $4.55–$4.85 midpoint.)
+  Today's normalized EPS:          $4.70  (FY2023 adjusted EPS guidance $4.55–$4.85, midpoint)
   Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 16.2x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.0x, 2023 7.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $47.00/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $19.59  –  $53.77
   ────────────────────────────────────────────────────────────
   Bear $41.40 is +0.6σ from the current price (1-yr volatility scale)
-  The stock is +4% off its October
-  low (52 weeks) while operating revenue went from +4.0% (Q3 FY2022) to +3.5% YoY (Q4 FY2022), +2.9% QoQ.
+  The stock is +4% above its 52-week low in October.
+  Latest print: operating revenue went from +4.0% (Q3 FY2022) to +3.5% YoY (Q4 FY2022), +2.9% QoQ.
   The current multiple is 7.8x against a 10-yr median of 12.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,18 +146,18 @@
   Hurdle 10%/yr instead of 15%                   -0.14x     -22%    +1.25  UNDERVALUED / BUY
 
   Additional sensitivity (the first line of prices uses the original assumptions)
-  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
+  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.
   Guidance $4.70  ·  P/E 7.8x, EPP $47.00, BASE $55.68, CHEAP / BUY
   FY2022 EPS $5.06 carried forward  ·  P/E 7.2x, EPP $50.60, BASE $60.00, CHEAP / BUY
   This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2022 reported growth: +3.5% YoY
-  (2) Operating margin 20.5% in Q4 FY2022 (-183.7bp YoY)
-  (3) Check whether retention improves from 1.14% churn as equipment sales and prices change.
-  (4) Compare wireless price increases with customer departures.
-  (5) Capital at 8x — Quarterly dividend $0.6525 declared 2023-03-02, $2.61 annualized
+  (1) Q1 FY2023 release (late April) — revenue against the Q4 FY2022 reported growth: +3.5% YoY; adjusted EPS against FY2023 guidance of $4.55–$4.85
+  (2) Operating margin 20.5% in Q4 FY2022 (-183.7bp YoY, as reported)
+  (3) Retail postpaid churn 1.14% in Q4 FY2022 (+13 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2022 10-K risk — compare wireless price increases with customer departures.
+  (5) Capital return at 8x — quarterly dividend $0.6525 declared 2023-03-02, $2.61 a year
   ◉ BUY  |  EPP floor $47.00  |  ADD below ~$47.33  |  TRIM above $71.02
 ════════════════════════════════════════════════════════════════════════
 

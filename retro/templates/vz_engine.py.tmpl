@@ -72,7 +72,7 @@ PE_NOW          = CURRENT_PRICE / EPP_TODAY_EPS
 VALUATION_SCORE = round(max(-0.5, min(0.5, -(PE_NOW_PCTL - 50) / 60)), 2)    # >=80th pct -0.5, median 0, <=20th +0.5
 GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
-STRUCTURAL_FACTORS = [
+_CORE_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
     (f"Multiple: {PE_NOW:.1f}x {MULTIPLE_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
@@ -81,7 +81,8 @@ STRUCTURAL_FACTORS = [
      (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)}; no revenue change in the history "
       f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),
     (BALANCE_TEXT, 0.3, 0.15),
-] + [tuple(f) for f in THEME_FACTORS]
+]
+STRUCTURAL_FACTORS = _CORE_FACTORS + [tuple(f) for f in THEME_FACTORS]   # the theme pair nets to exactly zero
 # R5  conservative case: base growth minus 2pp, exit at the median P/E (rounded down), signals at their BASE floor
 CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
@@ -106,8 +107,8 @@ CONS_SIGNALS = [(i, s[3], f'BASE floor (vs {_now(s[6], s[1].split()[0])} now)') 
 
 # ── SEGMENT BRIDGE (current-FY revenues split pro rata to the latest annual actuals; bear flat, bull at the historical revenue CAGR) ──
 _basis = sum(v for _, v, _ in GROUPS)
-SEGMENTS = [(n, (f"{lc:+.1f}% revenue in {GROUPS_BASIS.split()[0]}" if lc is not None else      # a segment new that year:
-                 f"growth comparison unavailable"),                       # no growth to show
+SEGMENTS = [(n, (lc if isinstance(lc, str) else                           # a reconciling line or a recast year: its note
+                 f"{lc:+.1f}% revenue in {GROUPS_BASIS.split()[0]}"),
              round(FY_REVENUE_B * v / _basis, 2),
              round(FY_REVENUE_B * v / _basis, 2), round(FY_REVENUE_B * v / _basis * (1 + REV_CAGR_10Y) ** 2, 2))
             for n, v, lc in GROUPS]
@@ -181,7 +182,9 @@ def evaluate(scenarios, sca_shift=0.0, epp_pe=EPP_MIN_PE, hurdle=REQUIRED_RETURN
     """Ratio B, adj gap and verdict for one set of assumptions (main case + robustness)."""
     proxy = sum(score_signal(cv, bf, blf, xf, hib) * w
                 for (_, _, _, bf, blf, xf, cv, hib, _), w in zip(SIGNALS, WEIGHTS))
-    sca = sum(s * w for _, s, w in STRUCTURAL_FACTORS) + sca_shift
+    sca = (sum(s * w for _, s, w in _CORE_FACTORS)                        # the theme pair is summed apart, so its
+           + sum(s * w for _, s, w in STRUCTURAL_FACTORS[len(_CORE_FACTORS):])  # exact zero leaves the SCA unchanged
+           + sca_shift)
     epp = EPP_TODAY_EPS * epp_pe
     gap_pct = (CURRENT_PRICE - epp) / epp * 100
     e_adj = epp_adjustment(gap_pct)
@@ -289,8 +292,7 @@ for theme in PIT_PROFILE["theme_watch"]:
 eps_current = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
 eps_bear = tot_bear * CHECK_MARGIN["BEAR"] / SHARES_HORIZON_B
 eps_bull = tot_bull * CHECK_MARGIN["BULL"] / SHARES_HORIZON_B
-print(f"\n  Display check using {FY_PREV} normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.")
-print("  Historical attribution to common shares can change when business ownership changes.")
+print(f"\n  Display check: {CHECK_FY} EPS × diluted shares ÷ revenue = {CHECK_MARGIN['CUR']*100:.2f}% net margin (BULL +40 bp).")
 print(f"  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% net ÷ {SHARES_DIL_B:.4f}B"
       f"  ≈  {_usd(eps_current)}")
 print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% net ÷ {SHARES_HORIZON_B:.4f}B"
@@ -298,6 +300,11 @@ print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.
 print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% net ÷ {SHARES_HORIZON_B:.4f}B"
       f"  ≈  {_usd(eps_bull)}  (scenario {_usd(SCENARIOS['BULL'][0])})")
 print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
+if abs(eps_current / EPP_TODAY_EPS - 1) > 0.15:      # say where a large gap to the anchor comes from
+    print(f"  The check is {(eps_current / EPP_TODAY_EPS - 1) * 100:+.0f}% from the {_usd(EPP_TODAY_EPS)} anchor: "
+          f"{CHECK_FY} EPS {_usd(CHECK_EPS)} is {(CHECK_EPS / EPP_TODAY_EPS - 1) * 100:+.0f}% from it, {FY_E} revenue "
+          f"{(tot_now / CHECK_REVENUE_B - 1) * 100:+.1f}% on {CHECK_FY} and {L['quarter']} diluted shares "
+          f"{(SHARES_DIL_B / CHECK_SHARES_B - 1) * 100:+.1f}% on {CHECK_FY}.")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -328,9 +335,19 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
 
 print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,.2f} (defined)")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
+_steps = [(EPS_NORM[y] / EPS_NORM[y - 1] - 1, y) for y in _FY[1:] if y - 1 in EPS_NORM]
+_worst = min(_steps) if _steps else None
+if _worst and _worst[0] < 0:
+    _y = _worst[1]
+    _bear_from = (f"BEAR's {SCENARIO_CAGR['BEAR']*100:+.1f}%/yr repeats the FY{_y - 1}-FY{_y} EPS step "
+                  f"({_usd(EPS_NORM[_y - 1])} to {_usd(EPS_NORM[_y])})"
+                  + (f", {EPS_STEP_NOTES[_y]}" if _y in EPS_STEP_NOTES else "") + ".")
+else:
+    _bear_from = f"BEAR is flat: no annual EPS decline in {_SPAN}."
 print(f"""
   KEY TRIGGER: {_rev_move};
-  rising depreciation and interest burdens would weaken earnings coverage.""")
+  operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY, {MARGIN_BASIS}).
+  {_bear_from}""")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -381,8 +398,8 @@ print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
-  low (52 weeks) while {_rev_move}.
+print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% above its 52-week low in {REF_LOW_LABEL}.
+  Latest print: {_rev_move}.
   The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} median of {PE_PCTL['median']:.1f}x.""")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
@@ -453,12 +470,12 @@ if BASIS_CHECK:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
+print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY{NEXT_PRINT_EPS}")
 print(f"  (2) Operating margin {L['margin']:.1f}% in {L['quarter']} "
-      f"({_now(L['margin_bp'], 'bp')} YoY)")
+      f"({_now(L['margin_bp'], 'bp')} YoY, {MARGIN_BASIS})")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+print(f"  (5) Capital return at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()

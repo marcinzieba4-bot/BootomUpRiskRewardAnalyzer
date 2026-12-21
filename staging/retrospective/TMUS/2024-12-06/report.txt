@@ -23,30 +23,33 @@
   Year-over-year revenue change ($M)
     Service +811   Equipment +131   Other -32   Total +910
   Cost of services was 16.28% of service revenue (-186.0bp YoY).
-  Service revenue less service costs changed by +975M YoY before depreciation.
+  Service revenue less service costs changed by +$975M YoY before depreciation.
   Operating margin 23.79% (+510.9bp YoY). Diluted EPS from continuing operations $2.61 vs $1.82.
   Diluted shares moved from 1,174.4M to 1,170.6M (-0.3% YoY). Sales per diluted share changed +5.1%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
-  FY2022 GAAP $2.06. Exclude year. Merger costs alone exceed earnings.
-  No clean full-year EPS was published.
-  FY2024 Core Adjusted EBITDA outlook $31.6B to $31.8B. No consolidated
-  revenue, EPS or margin guide applied.
-  Service generated 83.0% of Q3 2024 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 0.86% (-1 bp YoY).
-  FY2023 Form 10-K, 2024-02-05, states “The wireless communications
+  Postpaid phone churn was 0.86% a month against 0.87% a year earlier
+  (-1 bp).
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
+  FY2022 is left out of the EPS history and the P/E window. Its
+  merger-related costs of $4,969M exceeded pretax income of $3,146M, and
+  the company published no full-year EPS excluding them (Q4 2022
+  release, 2023-02-01). GAAP diluted EPS was $2.06.
+  Company outlook (Q3 2024 release, 2024-10-24): FY2024 Core Adjusted
+  EBITDA $31.6B to $31.8B. There is no total revenue, EPS or margin
+  guide, so BASE carries Q3 2024 total revenue growth (+4.7%).
+  FY2023 10-K (2024-02-05) risk factors: “The wireless communications
   services industry is highly competitive. As the industry reaches
   saturation with a relatively fixed pool of customers, competition will
   likely further intensify, putting pressure on pricing and margins for
   us and all our competitors.” “Our substantial level of indebtedness
   could adversely affect our business flexibility and ability to service
-  our debt, and increase our borrowing costs.” Streaming can replace a
-  pay-TV bundle. Customers still need a connection. No live substitution
-  theme is evidenced for wireless access.
-  Reported share change contributes -4.61 pp to annual BASE growth.
+  our debt, and increase our borrowing costs.”
+  BASE includes -4.61 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2023 1,200.3M.
 
-  Bridge checks use FY23 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY23 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2024E EPS check:  $82.270B × 14.00% pre-tax × (1 − 24.38%) ÷ 1.1706B  ≈  $7.44
   FY2026E BEAR check: $82.270B × 14.00% pre-tax × (1 − 24.38%) ÷ 1.2811B  ≈  $6.80  (scenario $2.41)
   FY2026E BULL check: $102.620B × 14.40% pre-tax × (1 − 24.38%) ÷ 1.2811B  ≈  $8.72  (scenario $11.82)
@@ -67,10 +70,10 @@
   SCA adjustment:    -0.01  ·  EPP-distance adj -0.10  →  Adj composite 2.44  →  Gap +0.17  [FAIRLY VALUED]
 
   Structural factors:
-    +  Recurring service revenue of $16.725B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q3 2024 service revenue $16.725B (+5.1% YoY), 83.0% of revenue; postpaid phone churn 0.86% a month (-1 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 35.2x on FY2023 GAAP continuing EPS of $6.93 vs a 26.9x 10-yr ex-FY22 median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
     -  Growth vs own history: Q3 2024 total revenue growth +4.73% vs a 7.5% 8-yr median  (-0.28 × 20%  =  -0.056)
-    +  Operating income $4,796M. Financing and other nonoperating items changed pretax earnings by -829M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q3 2024 pretax income by $829M, 17% of operating income of $4,796M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -85,8 +88,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$112.18  (model)  /  $45.07 (defined)
   Bear probability (proxy model):  8.4%
 
-  At the latest print, revenue growth went from +3.0% (Q2 2024) to +4.7% YoY (Q3 2024), +2.0% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +4.4% (Q2 2024) to +5.1%
+  (Q3 2024), and total revenue growth from +3.0% to +4.7%. BEAR repeats
+  the worst year in FY15-FY23 ex-FY22, FY2020 ($4.02 to $2.37, -41.0%),
+  for two years and cuts the P/E to 18.7x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -119,9 +124,9 @@
   Conservative 2yr price:     $180.18  (▼63.60 from $243.78)
   Conservative total return:  -23.1% over 2yr  = -12.3%/yr CAGR
 
-  0.0% EPS growth is what is left once the premium multiple (35.2x)
-  mean-reverts to 26x. Breakeven at 26x needs FY2026E EPS of $9.10,
-  i.e. 14.6%/yr — a lower exit multiple raises the earnings needed to break even.
+  The conservative case grows EPS 0.0%/yr (BASE less 2 pp, not below
+  zero) and exits at 26x, against 35.2x today. Breakeven at 26x needs
+  FY2026E EPS of $9.10, +14.6%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -133,9 +138,10 @@
   2-sigma range (1yr):  $168.21  –  $319.35
   ────────────────────────────────────────────────────────────
   Bear $45.07 is -5.3σ from the current price (1-yr volatility scale)
-  The stock is +58% off its December
-  low (52 weeks) while revenue growth went from +3.0% (Q2 2024) to +4.7% YoY (Q3 2024), +2.0% QoQ.
-  The current multiple is 35.2x against a 10-yr ex-FY22 median of 26.9x.
+  The stock is 58% above its 52-week closing low in December. At the
+  latest print, revenue growth went from +3.0% (Q2 2024) to +4.7% YoY
+  (Q3 2024), +2.0% QoQ. The current multiple is 35.2x against a 10-yr
+  ex-FY22 median of 26.9x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -167,11 +173,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 2024 total revenue growth: +4.73% YoY
-  (2) Retention — Postpaid phone churn 0.86% (-1 bp YoY).
-  (3) Network cost discipline — 16.28% of service revenue in Q3 2024.
-  (4) Operating leverage — monitor the +510.9 bp change in operating margin.
-  (5) Capital at 35x — Common dividend $0.88 per quarter, announced 2024-11-21. Dividend and repurchase authorization up to $19B. BASE uses actual dilution or repurchases.
+  (1) Q4 2024 release — service revenue (+5.1% YoY in Q3 2024) and total revenue (+4.7%), which BASE carries; company outlook FY2024 Core Adjusted EBITDA $31.6B to $31.8B
+  (2) Retention — postpaid phone churn 0.86% a month (-1 bp YoY)
+  (3) Network costs — cost of services 16.28% of service revenue in Q3 2024 (-186.0bp YoY)
+  (4) Operating margin — 23.79% in Q3 2024 (+510.9bp YoY); diluted EPS $2.61 vs $1.82
+  (5) Capital return at 35.2x — dividend $0.88 a quarter, declared 2024-11-21; dividend and repurchase authorization (up to $19B); diluted shares -0.3% YoY in Q3 2024
   ◎ ACCUMULATE  |  EPP floor $159.39  |  ADD below ~$158.91  |  TRIM above $497.62
 ════════════════════════════════════════════════════════════════════════
 

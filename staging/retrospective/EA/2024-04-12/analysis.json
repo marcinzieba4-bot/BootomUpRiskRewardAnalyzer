@@ -14,7 +14,7 @@
    "K2023",
    "Q3-2024"
   ],
-  "why": "FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'"
  },
  "classification": {
   "quality_class": "CYCLICAL, NEUTRALLY VALUED",
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.08x; +31% to EPP floor; model-vs-market gap +0.20; conservative 2yr +11%.",
+  "quality_note": "The FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.44x; +31% to EPP floor; model-vs-market gap -0.04; conservative 2yr +2%.",
   "theme": null
  },
- "legacy_signal_short": "ACCUMULATE",
- "legacy_signal": "◎ ACCUMULATE",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 1.08,
-  "ratio_b_fmt": "1.08x",
+  "ratio_b": 1.44,
+  "ratio_b_fmt": "1.44x",
   "epp": 97.79,
   "epp_gap_pct": 30.8,
   "epp_adj": 0.0,
   "proxy_composite": 2.5,
   "sca": 0.038,
   "adj_composite": 2.538,
-  "market_composite": 2.34,
-  "adj_gap": 0.2,
+  "market_composite": 2.58,
+  "adj_gap": -0.04,
   "valuation": "FAIRLY VALUED",
-  "cons_return_2yr": 10.9,
+  "cons_return_2yr": 2.0,
   "scenarios": {
    "BEAR": {
     "eps": 1.95,
@@ -50,16 +50,16 @@
     "desc": "EPS -33.7%/yr (worst year FY15-FY23, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 5.02,
+    "eps": 4.11,
     "pe": 29.6,
-    "price": 148.59,
-    "desc": "EPS +6.3%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median"
+    "price": 121.66,
+    "desc": "EPS -3.9%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
-    "eps": 5.02,
+    "eps": 4.52,
     "pe": 42.6,
-    "price": 213.85,
-    "desc": "EPS +6.3%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 192.55,
+    "desc": "EPS +0.9%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 5.76,
@@ -72,91 +72,90 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.08,
+   "ratio_b": 1.44,
    "epp_gap_pct": 30.8,
-   "adj_gap": 0.2,
+   "adj_gap": -0.04,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 10.9,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.0,
    "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.74,
+   "ratio_b": 0.94,
    "epp_gap_pct": 30.8,
-   "adj_gap": 0.75,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 10.9,
-   "price_state": "CHEAP"
+   "adj_gap": 0.44,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 2.0,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 4.86,
+   "ratio_b": 17.05,
    "epp_gap_pct": 30.8,
-   "adj_gap": -0.58,
+   "adj_gap": -0.68,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 10.9,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.99,
+   "ratio_b": 1.3,
    "epp_gap_pct": 30.8,
-   "adj_gap": 0.26,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 10.9,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.0,
    "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 1.18,
+   "ratio_b": 1.6,
    "epp_gap_pct": 30.8,
-   "adj_gap": 0.13,
+   "adj_gap": -0.1,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 10.9,
+   "cons_return_2yr": 2.0,
    "price_state": "FAIR"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.08,
+   "ratio_b": 1.44,
    "epp_gap_pct": 30.8,
-   "adj_gap": 0.5,
+   "adj_gap": 0.26,
    "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 10.9,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.0,
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.08,
+   "ratio_b": 1.44,
    "epp_gap_pct": 15.1,
-   "adj_gap": 0.2,
+   "adj_gap": -0.04,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 10.9,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.0,
    "price_state": "FAIR"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.08,
+   "ratio_b": 1.44,
    "epp_gap_pct": 30.8,
-   "adj_gap": 0.38,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 10.9,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.0,
    "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
-  "CHEAP",
   "FAIR",
   "RICH"
  ],
- "summary": "EA (retrospective, 2024-04-12) ◎ ACCUMULATE — Ratio B 1.08x (72.7% downside to Bear $34.90 / +67.2% upside to Bull $213.85) | Adj composite 2.54 vs market 2.34: gap +0.20 [FAIRLY VALUED] | +31% vs the EPP floor $97.79 (22x FY2024 GAAP EPS guidance midpoint of $4.45) | Conservative 2-yr case: +10.9% total (+5.3%/yr CAGR) | At 28.8x on FY2024 GAAP EPS guidance midpoint the 15% hurdle price $169.13 sits between the BASE and BULL cases. Q4 FY2024 quarter revenue guide at -5.3% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2024-04-12) ◐ WATCHLIST — Ratio B 1.44x (72.7% downside to Bear $34.90 / +50.6% upside to Bull $192.55) | Adj composite 2.54 vs market 2.58: gap -0.04 [FAIRLY VALUED] | +31% vs the EPP floor $97.79 (22x FY2024 GAAP EPS guidance midpoint of $4.45) | Conservative 2-yr case: +2.0% total (+1.0%/yr CAGR) | At 28.8x on FY2024 GAAP EPS guidance midpoint the 15% hurdle price $169.13 sits between the BASE and BULL cases. Q4 FY2024 quarter revenue guide at -5.3% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

@@ -14,34 +14,34 @@
    "K2023",
    "Q2-2024"
   ],
-  "why": "FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'"
  },
  "classification": {
-  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
-  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
-  "quality_color": "#60a5fa",
-  "quality_tone": "blue",
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
-  "price_state": "FAIR",
-  "quality_note": "FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price fair; Ratio B 0.85x; +44% to EPP floor; model-vs-market gap -0.08; conservative 2yr +24%.",
+  "price_state": "RICH",
+  "quality_note": "The FY2023 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.42x; +44% to EPP floor; model-vs-market gap -0.60; conservative 2yr +0%.",
   "theme": null
  },
- "legacy_signal_short": "ACCUMULATE",
- "legacy_signal": "◎ ACCUMULATE",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 0.85,
-  "ratio_b_fmt": "0.85x",
+  "ratio_b": 1.42,
+  "ratio_b_fmt": "1.42x",
   "epp": 91.98,
   "epp_gap_pct": 44.4,
   "epp_adj": -0.1,
-  "proxy_composite": 2.15,
+  "proxy_composite": 2.0,
   "sca": 0.04,
-  "adj_composite": 2.089,
-  "market_composite": 2.17,
-  "adj_gap": -0.08,
-  "valuation": "FAIRLY VALUED",
-  "cons_return_2yr": 23.6,
+  "adj_composite": 1.939,
+  "market_composite": 2.54,
+  "adj_gap": -0.6,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 0.3,
   "scenarios": {
    "BEAR": {
     "eps": 1.92,
@@ -50,113 +50,112 @@
     "desc": "EPS -33.7%/yr (worst year FY15-FY23, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 5.8,
+    "eps": 4.72,
     "pe": 29.2,
-    "price": 169.36,
-    "desc": "EPS +15.1%/yr (quarter revenue guide + margin + buyback); P/E at its 9.6-yr ex-FY14 median"
+    "price": 137.82,
+    "desc": "EPS +3.8%/yr (quarter revenue guide + margin + buyback); P/E at its 9.6-yr median"
    },
    "BULL": {
-    "eps": 5.8,
+    "eps": 4.72,
     "pe": 42.9,
-    "price": 248.82,
-    "desc": "EPS +15.1%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 202.49,
+    "desc": "EPS +3.8%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 5.8,
+    "eps": 5.68,
     "pe": 48.5,
-    "price": 281.3,
-    "desc": "EPS +15.1%/yr (best 2-yr run FY15-FY23, at least BULL); P/E at its 90th pct"
+    "price": 275.48,
+    "desc": "EPS +13.9%/yr (best 2-yr run FY15-FY23, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.85,
+   "ratio_b": 1.42,
    "epp_gap_pct": 44.4,
-   "adj_gap": -0.08,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.6,
-   "price_state": "FAIR"
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.61,
+   "ratio_b": 0.95,
    "epp_gap_pct": 44.4,
-   "adj_gap": 0.41,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 23.6,
-   "price_state": "CHEAP"
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 0.3,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 2.91,
+   "ratio_b": 21.09,
    "epp_gap_pct": 44.4,
-   "adj_gap": -0.92,
+   "adj_gap": -1.32,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 23.6,
+   "cons_return_2yr": 0.3,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.79,
+   "ratio_b": 1.29,
    "epp_gap_pct": 44.4,
-   "adj_gap": -0.01,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.6,
-   "price_state": "FAIR"
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.92,
+   "ratio_b": 1.57,
    "epp_gap_pct": 44.4,
-   "adj_gap": -0.14,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.6,
-   "price_state": "FAIR"
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.85,
+   "ratio_b": 1.42,
    "epp_gap_pct": 44.4,
-   "adj_gap": 0.22,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.6,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.3,
    "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.85,
+   "ratio_b": 1.42,
    "epp_gap_pct": 26.3,
-   "adj_gap": 0.02,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.6,
-   "price_state": "CHEAP"
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.85,
+   "ratio_b": 1.42,
    "epp_gap_pct": 44.4,
-   "adj_gap": 0.12,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.6,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.3,
    "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
-  "CHEAP",
   "FAIR",
   "RICH"
  ],
- "summary": "EA (retrospective, 2023-11-10) ◎ ACCUMULATE — Ratio B 0.85x (74.4% downside to Bear $33.98 / +87.4% upside to Bull $248.82) | Adj composite 2.09 vs market 2.17: gap -0.08 [FAIRLY VALUED] | +44% vs the EPP floor $91.98 (21x FY2024 GAAP EPS guidance midpoint of $4.38) | Conservative 2-yr case: +23.6% total (+11.2%/yr CAGR) | At 30.3x on FY2024 GAAP EPS guidance midpoint the 15% hurdle price $175.60 sits between the BASE and BULL cases. Q3 FY2024 quarter revenue guide at +2.4% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2023-11-10) ◐ WATCHLIST — Ratio B 1.42x (74.4% downside to Bear $33.98 / +52.5% upside to Bull $202.49) | Adj composite 1.94 vs market 2.54: gap -0.60 [OVERVALUED] | +44% vs the EPP floor $91.98 (21x FY2024 GAAP EPS guidance midpoint of $4.38) | Conservative 2-yr case: +0.3% total (+0.1%/yr CAGR) | At 30.3x on FY2024 GAAP EPS guidance midpoint the 15% hurdle price $175.60 sits between the BASE and BULL cases. Q3 FY2024 quarter revenue guide at +2.4% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

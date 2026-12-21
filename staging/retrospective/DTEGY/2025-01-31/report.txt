@@ -25,14 +25,14 @@
   Q3 2024 change from a year ago (€m). EBITDA +635, EBIT +708, operating cash +1,118, profit attributable to the parent +1,033.
   Reported sales growth was +2.7% over 9 months vs +3.4% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $1.72 EPS at the horizon and $31.99 per ADR vs $32.55 at the quarterly rate.
-  The annual outlook envisages higher revenue and adjusted EPS above €1.75. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2024 reported revenue growth in euros as the forward proxy. Q2 free cash flow after leases outlook ~€19bn. Q3 adjusted EBITDA after leases outlook ~€43.0bn. Q3 discusses a planned €0.90 dividend, subject to approval.
-  R2023Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €132.3bn.
-  Watch OFFSHORE — Enterprise clients are migrating from traditional outsourcing to hosted services. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — Enterprise clients are migrating from traditional outsourcing to hosted services. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
-  Watch GENAI — Enterprise clients are migrating from traditional outsourcing to hosted services. Automation could reduce the hours needed for IT and support contracts.
+  The annual outlook envisages higher revenue and adjusted EPS above €1.75. No target gives an IFRS EPS or operating margin step, so BASE takes Q3 2024 reported revenue growth in euros (+3.4%). The Q2 release puts the full-year outlook for free cash flow after leases at about €19bn. The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €43.0bn. Q3 discusses a planned €0.90 dividend, subject to approval.
+  Competition — FY2023 annual report, German edition (2024-02-23): 'Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, die konjunkturellen Unsicherheiten sowie der intensive Wettbewerb und der damit einhergehende Rentabilitätsdruck im Telekommunikationsgeschäft' (in English: 'Our main challenges are, in particular, the regulatory framework, economic uncertainty, and intense competition with the resulting pressure on profitability in the telecommunications business')
+  Watch OFFSHORE — Price pressure in IT services. FY2023 annual report, German edition (2024-02-23): 'Der Preisverfall wird verstärkt durch Anbieter von primär offshore erbrachten Leistungen (z. B. Tata Consultancy Services, Infosys, Wipro).' (in English: 'Price erosion is intensified by providers of services rendered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro).')
+  Watch CLOUD — Cloud and IT outsourcing. FY2023 annual report, German edition (2024-02-23): 'Der Wettbewerbs- und Preisdruck hält in allen Teilmärkten unseres operativen Segments Systemgeschäft an. … zum anderen Cloud-Anbieter wie Amazon Web Services, Microsoft Azure und Google Cloud' (in English: 'Competitive and price pressure persists in all submarkets of our Systems Solutions operating segment … on the other hand, cloud providers such as Amazon Web Services, Microsoft Azure and Google Cloud')
+  Watch STREAMING — Pay TV. FY2023 annual report, German edition (2024-02-23): 'Unser TV-Produkt MagentaTV haben wir in ganz Europa ausgebaut zu einem Aggregator von linearem Fernsehen mit umfangreichen Funktionalitäten einerseits und dem Zugriff auf die größten Abrufvideo-Anbieter andererseits.' (in English: 'We have expanded our TV product MagentaTV across Europe into an aggregator of linear television with extensive functions on the one hand and access to the largest video-on-demand providers on the other.')
 
-  Bridge checks use FY2023 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2023 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2023 group earnings after tax were €21,993m. The parent recorded €17,788m.
   The group margin includes the €4,205m difference. ADR holders participate in parent earnings.
   FY2024E EPS check:  €115.790B × 22.29% pre-tax × (1 − 11.88%) × 1.0393 USD/EUR ÷ 4.9760B  ≈  $4.75
@@ -56,10 +56,12 @@
   SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 3.23  →  Gap +0.57  [UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2023 international revenue 77.0% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2023 revenue -2.1% to €112.0bn, 77.0% international; Q3 2024 EBITDA +5.6% YoY  (+0.40 × 20%  =  +0.080)
     -  Multiple: 20.0x FY2022 IFRS EPS carried into FY24E vs a 18.6x 10-yr ex-FY18 ex-FY23 median (60th percentile of its own range)  (-0.17 × 25%  =  -0.043)
     -  Growth vs own history: Q3 2024 reported revenue growth +3.4% vs a 6.1% 9-yr median  (-0.27 × 20%  =  -0.054)
-    +  FY2023 net debt €132.3bn, operating cash €37.30bn  (+0.30 × 15%  =  +0.045)
+    +  FY2023 year-end net debt €132.3bn, operating cash flow €37.30bn, dividend proposal €0.77 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'Our strategic focus is on meeting core customer needs in digitalization: advisory, cloud services and digital solutions.' (our translation) — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2023 annual report, German edition (2024-02-23): 'Competitive and price pressure persists in all submarkets of our Systems Solutions operating segment … on the other hand, cloud providers such as Amazon Web Services, Microsoft Azure and Google Cloud' (our translation)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -83,12 +85,16 @@
   Each weighted price blends all four cases. BEAR alone is $13.33.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 3.7% weight. These weights are model assumptions.
-  Net revenue went from +4.3% (Q2 2024) to +3.4% YoY (Q3 2024), +0.4% QoQ.
+
+  KEY TRIGGER: net revenue went from +4.3% (Q2 2024) to +3.4% YoY (Q3 2024), +0.4% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY14-FY22 ex-FY18,
+  and the P/E to drop to its 10th percentile (11.9x). EBITDA (+5.6%) and the EBIT margin
+  (+183.1 bp) in Q3 2024 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2018 €0.46, FY2023 €3.57.
-  Today's normalized EPS:          $1.67  (FY2024E uses FY2022 diluted EPS €1.61 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2023. The eligibility screen carries earnings from 1 fiscal year earlier.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2018 €0.46, FY2023 €3.57.
+  Today's normalized EPS:          $1.67  (FY2024E carries FY2022 diluted EPS of €1.61 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance. FY2023 EPS fails the screen, so the anchor is 1 year older than the latest accounts)
   Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2015 19.8x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.9x, 2022 9.4x, 2024 12.9x, 2025 17.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $28.45/share
@@ -127,8 +133,8 @@
   2-sigma range (1yr):  $22.51  –  $44.47
   ────────────────────────────────────────────────────────────
   Bear $13.33 is -3.7σ from the current price (1-yr volatility scale)
-  The ADR is +52% off its April
-  low (52 weeks) while net revenue went from +4.3% (Q2 2024) to +3.4% YoY (Q3 2024), +0.4% QoQ.
+  The ADR is 52% above its lowest close of the past 52 weeks (April)
+  while net revenue went from +4.3% (Q2 2024) to +3.4% YoY (Q3 2024), +0.4% QoQ.
   The current multiple is 20.0x against a 10-yr ex-FY18 ex-FY23 median of 18.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -161,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q4 release — revenue against the Q3 2024 reported revenue growth: +3.4% YoY
-  (2) Network economics — EBIT margin +183.1 bp YoY in Q3 2024
-    (3) Operating cash generation versus sales, now +275.6 bp YoY
-    (4) Currency exposure. FY2023 international revenue 77.0% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 20x — FY2023 gross dividend proposal €0.77 per ordinary share ($0.80 per ADR at current FX, before fees and withholding)
+  (1) Q4 2024 release (a year earlier on 2024-02-23) — revenue after +3.4% YoY in Q3 2024; the FY2024 outlook envisages higher revenue and adjusted EPS above €1.75. The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €43.0bn.
+  (2) Network economics — EBITDA +5.6% and EBIT margin +183.1 bp YoY in Q3 2024
+  (3) Operating cash — €10,810m vs €9,692m a year earlier in Q3 2024 (+275.6 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 77.0% of FY2023 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.0393 per € on 2025-01-31).
+  (5) Capital return at 20x — FY2023 gross dividend proposal €0.77 per ordinary share ($0.80 per ADR at current FX, before fees and withholding); a planned €0.90 for FY2024, subject to approval (2024-11-14)
   ◐ WATCHLIST  |  EPP floor $28.45  |  ADD below ~$27.67  |  TRIM above $45.99
 ════════════════════════════════════════════════════════════════════════
 

@@ -1,5 +1,7 @@
 # Take-Two Interactive Software (TTWO) retrospective findings, 2008–2026
 
+> **Note (Claude review, 2026-12-21).** The tables below were recomputed after that review changed metrics on some dates ([summary](../../../retro/six_ticker_review.md)). The prose was written for the earlier series and may quote figures that no longer match the tables.
+
 **Hindsight only.** The model recognized attractive prices during Take-Two’s long advance but repeatedly called the end too early. Consider the two forecasts that meet at **$41.37 on August 5, 2016**. That price completed a [101.7% gain](2014-08-07/outcome.json) from a CHEAP entry. The closest forecast was BEAR. At the same $41.37 the new [analysis](2016-08-05/analysis.json) said RICH and put its highest case at $63.21. The next [two-year close](2016-08-05/outcome.json) was $123.41, another 198.3% higher.
 
 The valuation depends on whether a hit game produces a repeatable year of earnings. Retail sales, recognized revenue and annual profit from one launch can appear on three different dates. A subsequent loss can leave that profit in the valuation for years. When annual guidance finally turns positive again, the model can mark the stock sharply *more* expensive. In 2016 and 2026 the new profit estimates were smaller than the old profits they displaced.
@@ -20,13 +22,13 @@ The [weekly series](SERIES.md) has 989 starts from January 4, 2008 through Decem
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2008–2009 | 105 | 105 | +14.5 | -66.6 to +162.4 | -3.4 | +16.8 | -38.0 | 40 | 50 | 63 |
 | 2010–2013 | 209 | 209 | +45.6 | -15.5 to +186.3 | +12.7 | +41.2 | -38.0 | 120 | 115 | 107 |
-| 2014–2017 | 208 | 208 | +102.8 | +1.4 to +262.9 | +85.2 | +79.0 | -22.3 | 191 | 194 | 140 |
+| 2014–2017 | 208 | 208 | +102.8 | +1.4 to +262.9 | +85.2 | +79.0 | -22.3 | 191 | 194 | 126 |
 | 2018–2021 | 209 | 209 | +14.0 | -50.7 to +118.0 | -13.9 | +4.6 | -38.7 | 64 | 67 | 130 |
 | 2022–2026 | 258 | 154 | +47.7 | -10.1 to +94.0 | +4.3 | +41.3 | -27.4 | 100 | 94 | 93 |
-| All | 989 | 885 | +46.4 | -66.6 to +262.9 | +9.0 | +40.4 | -31.9 | 515 | 520 | 533 |
-| CHEAP | 434 | 434 | +70.2 | -17.1 to +262.9 | +29.6 | +50.2 | -25.4 | 334 | 320 | 346 |
-| FAIR | 116 | 104 | -4.6 | -66.6 to +157.4 | -25.8 | -19.3 | -51.5 | 36 | 35 | 15 |
-| RICH | 439 | 347 | +24.6 | -63.7 to +217.3 | -2.0 | +10.8 | -38.7 | 145 | 165 | 172 |
+| All | 989 | 885 | +46.4 | -66.6 to +262.9 | +9.0 | +40.4 | -31.9 | 515 | 520 | 519 |
+| CHEAP | 420 | 420 | +68.2 | -17.1 to +262.9 | +26.5 | +49.2 | -25.4 | 320 | 306 | 332 |
+| FAIR | 115 | 104 | -4.6 | -66.6 to +251.5 | -25.8 | -19.3 | -51.5 | 36 | 35 | 15 |
+| RICH | 454 | 361 | +26.2 | -63.7 to +225.5 | -0.4 | +13.1 | -38.7 | 159 | 179 | 172 |
 
 Every start from [April 20, 2012](2012-04-20/outcome.json) through [September 1, 2017](2017-09-01/outcome.json) cleared the hurdle and beat SPY. Those **281 consecutive observations** include 182 CHEAP, 12 FAIR and 87 RICH. Even the RICH group gained a median 79.9%. Outside this stretch CHEAP still beat SPY on 138 of 252 dates, but its median excess falls from +29.6 to +3.0 points. RICH outside the stretch had median excess of −13.2 points. CHEAP retains its lead over RICH, though the gap narrows. These dates mark the longest run of dual successes, chosen with hindsight.
 
@@ -40,9 +42,9 @@ Every start from [April 20, 2012](2012-04-20/outcome.json) through [September 1,
 
 | State | 2y | Both | Hurdle only | SPY only | Neither | TR < 0 | M12–24 < 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 434 | 308 | 26 | 12 | 88 | 29 | 17 |
+| CHEAP | 420 | 294 | 26 | 12 | 88 | 29 | 17 |
 | FAIR | 104 | 34 | 2 | 1 | 67 | 57 | 54 |
-| RICH | 347 | 135 | 10 | 30 | 172 | 91 | 119 |
+| RICH | 361 | 149 | 10 | 30 | 172 | 91 | 119 |
 | All | 885 | 477 | 38 | 43 | 327 | 177 | 190 |
 
 Only 15 of 104 FAIR calls held. Of the 34 FAIR entries that cleared both tests, 27 beat SPY by too much to count as correct. All 57 negative FAIR returns missed the band on the downside. Meanwhile 81 successful RICH warnings ended with a positive return. Calling a price expensive and predicting an outright loss would have produced different records.
@@ -169,16 +171,17 @@ The opening example begins on [August 7, 2014](2014-08-07/report.txt). Managemen
 
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2014–2017 | 208 | 208 | +102.8 | +1.4 to +262.9 | +85.2 | +79.0 | -22.3 | 191 | 194 | 140 |
-| CHEAP | 126 | 126 | +151.5 | +35.1 to +262.9 | +129.5 | +81.7 | -22.3 | 126 | 126 | 126 |
-| FAIR | 4 | 4 | +82.8 | +80.9 to +157.4 | +73.0 | +63.3 | -22.3 | 4 | 4 | 0 |
-| RICH | 78 | 78 | +65.0 | +1.4 to +217.3 | +51.3 | +74.6 | -28.4 | 61 | 64 | 14 |
+| 2014–2017 | 208 | 208 | +102.8 | +1.4 to +262.9 | +85.2 | +79.0 | -22.3 | 191 | 194 | 126 |
+| CHEAP | 112 | 112 | +132.9 | +35.1 to +262.9 | +114.6 | +76.1 | -22.3 | 112 | 112 | 112 |
+| FAIR | 4 | 4 | +82.8 | +80.9 to +251.5 | +73.0 | +63.3 | -22.3 | 4 | 4 | 0 |
+| RICH | 92 | 92 | +78.1 | +1.4 to +225.5 | +63.0 | +93.6 | -25.8 | 75 | 78 | 14 |
 | 2014 · FAIR · BUY | 3 | 3 | +82.2 | +80.9 to +83.3 | +71.2 | +60.0 | -22.3 | 3 | 3 | 0 |
 | 2014 · CHEAP · BUY | 34 | 34 | +85.2 | +58.6 to +108.4 | +72.7 | +53.0 | -22.3 | 34 | 34 | 34 |
 | 2014 · RICH · AVOID | 14 | 14 | +75.7 | +60.0 to +85.4 | +59.5 | +54.1 | -22.3 | 14 | 14 | 0 |
 | 2015 · CHEAP · BUY | 53 | 53 | +164.6 | +74.7 to +257.1 | +145.2 | +87.4 | -13.2 | 53 | 53 | 53 |
-| 2016 · CHEAP · BUY | 29 | 29 | +212.1 | +159.6 to +262.9 | +175.8 | +163.4 | -25.3 | 29 | 29 | 29 |
-| 2016 · FAIR · BUY | 1 | 1 | +157.4 | — | +125.7 | +149.2 | -23.1 | 1 | 1 | 0 |
+| 2016 · CHEAP · BUY | 15 | 15 | +212.4 | +188.7 to +262.9 | +178.9 | +163.4 | -25.3 | 15 | 15 | 15 |
+| 2016 · FAIR · BUY | 1 | 1 | +251.5 | — | +206.1 | +160.6 | -14.2 | 1 | 1 | 0 |
+| 2016 · RICH · BUY | 14 | 14 | +207.7 | +157.4 to +225.5 | +165.2 | +163.4 | -22.2 | 14 | 14 | 0 |
 | 2016 · RICH · AVOID | 22 | 22 | +178.6 | +103.2 to +217.3 | +142.2 | +151.6 | -25.3 | 22 | 22 | 0 |
 | 2017 · RICH · AVOID | 42 | 42 | +41.5 | +1.4 to +111.3 | +17.0 | +24.7 | -38.7 | 25 | 28 | 14 |
 | 2017 · CHEAP · BUY | 10 | 10 | +50.4 | +35.1 to +57.2 | +25.9 | +46.4 | -38.7 | 10 | 10 | 10 |
@@ -200,7 +203,7 @@ On [May 24, 2017](2017-05-24/report.txt), the amended release put recurrent spen
 | [2015-05-20](2015-05-20/analysis.json) · Q4 FY2015 · FY2014 $3.20 | 12 | 12 | +162.3 | +144.4 to +187.7 | +141.7 | +81.8 | -13.2 | 12 | 12 | 12 |
 | [2015-08-12](2015-08-12/analysis.json) · Q1 FY2016 · FY2014 $3.20 | 12 | 12 | +231.1 | +195.1 to +247.8 | +202.1 | +113.5 | -11.4 | 12 | 12 | 12 |
 | [2015-11-06](2015-11-06/analysis.json) · Q2 FY2016 · FY2014 $3.20 | 13 | 13 | +229.8 | +179.8 to +262.9 | +192.0 | +123.6 | -14.2 | 13 | 13 | 13 |
-| [2016-02-05](2016-02-05/analysis.json) · Q3 FY2016 · FY2014 $3.20 | 15 | 15 | +207.7 | +157.4 to +251.5 | +168.8 | +161.8 | -21.3 | 15 | 15 | 14 |
+| [2016-02-05](2016-02-05/analysis.json) · Q3 FY2016 · FY2014 $3.20 | 15 | 15 | +207.7 | +157.4 to +251.5 | +168.8 | +161.8 | -21.3 | 15 | 15 | 0 |
 | [2016-05-20](2016-05-20/analysis.json) · Q4 FY2016 · FY2014 $3.20 | 11 | 11 | +212.1 | +188.7 to +227.6 | +178.3 | +165.1 | -25.3 | 11 | 11 | 11 |
 | [2016-08-05](2016-08-05/analysis.json) · Q1 FY2017 · FY2017E $2.13 | 13 | 13 | +199.8 | +168.5 to +217.3 | +163.9 | +159.8 | -25.3 | 13 | 13 | 0 |
 | [2016-11-04](2016-11-04/analysis.json) · Q2 FY2017 · FY2017E $1.94 | 14 | 14 | +110.7 | +93.1 to +165.8 | +92.5 | +134.3 | -26.4 | 14 | 14 | 0 |
@@ -274,8 +277,8 @@ The [May 19, 2023](2023-05-19/report.txt) and [August 10](2023-08-10/report.txt)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022–2026 | 258 | 154 | +47.7 | -10.1 to +94.0 | +4.3 | +41.3 | -27.4 | 100 | 94 | 93 |
 | CHEAP | 58 | 58 | +64.2 | +17.0 to +94.0 | +21.0 | +46.3 | -25.1 | 48 | 41 | 48 |
-| FAIR | 32 | 20 | +48.0 | +16.1 to +89.1 | +5.5 | +36.7 | -27.7 | 13 | 12 | 13 |
-| RICH | 168 | 76 | +32.3 | -10.1 to +86.6 | +0.6 | +35.2 | -27.7 | 39 | 41 | 32 |
+| FAIR | 31 | 20 | +48.0 | +16.1 to +89.1 | +5.5 | +36.7 | -27.7 | 13 | 12 | 13 |
+| RICH | 169 | 76 | +32.3 | -10.1 to +86.6 | +0.6 | +35.2 | -27.7 | 39 | 41 | 32 |
 | 2022 · RICH · AVOID | 28 | 28 | +6.3 | -10.1 to +28.9 | -20.3 | +4.2 | -33.5 | 0 | 1 | 27 |
 | 2022 · FAIR · WATCHLIST | 2 | 2 | +25.2 | +20.7 to +29.8 | -2.6 | +25.7 | -31.5 | 0 | 1 | 2 |
 | 2022 · FAIR · ACCUMULATE | 1 | 1 | +30.9 | — | -2.0 | +34.1 | -31.5 | 0 | 0 | 1 |
@@ -291,9 +294,9 @@ The [May 19, 2023](2023-05-19/report.txt) and [August 10](2023-08-10/report.txt)
 | 2024 · RICH · ACCUMULATE | 6 | 4 | +22.4 | +11.6 to +25.1 | -0.4 | +18.5 | -27.7 | 0 | 2 | 2 |
 | 2025 · RICH · ACCUMULATE | 16 | 0 | — | — | — | — | — | — | — | — |
 | 2025 · FAIR · BUY | 1 | 0 | — | — | — | — | — | — | — | — |
-| 2025 · RICH · WATCHLIST | 26 | 0 | — | — | — | — | — | — | — | — |
+| 2025 · RICH · WATCHLIST | 27 | 0 | — | — | — | — | — | — | — | — |
 | 2025 · FAIR · ACCUMULATE | 7 | 0 | — | — | — | — | — | — | — | — |
-| 2025 · FAIR · WATCHLIST | 2 | 0 | — | — | — | — | — | — | — | — |
+| 2025 · FAIR · WATCHLIST | 1 | 0 | — | — | — | — | — | — | — | — |
 | 2026 · RICH · WATCHLIST | 2 | 0 | — | — | — | — | — | — | — | — |
 | 2026 · RICH · ACCUMULATE | 5 | 0 | — | — | — | — | — | — | — | — |
 | 2026 · FAIR · ACCUMULATE | 1 | 0 | — | — | — | — | — | — | — | — |
@@ -377,8 +380,8 @@ The 104 starts after December 13, 2024 appear once each below at their longest a
 
 | Longest horizon · state | First start | Last start | N | TR % | vs SPY pp | Clear | Beat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1y · FAIR | 2025-01-10 | 2025-11-21 | 10 | -1.1 | -16.6 | 1 | 1 |
-| 1y · RICH | 2024-12-20 | 2025-12-12 | 42 | -1.4 | -22.1 | 6 | 6 |
+| 1y · FAIR | 2025-01-10 | 2025-11-21 | 9 | +0.9 | -16.5 | 1 | 1 |
+| 1y · RICH | 2024-12-20 | 2025-12-12 | 43 | -1.6 | -22.3 | 6 | 6 |
 | 6m · FAIR | 2026-01-30 | 2026-03-27 | 2 | +9.2 | -5.8 | 1 | 1 |
 | 6m · RICH | 2025-12-19 | 2026-06-18 | 25 | +1.3 | -9.3 | 7 | 6 |
 | None · RICH | 2026-06-26 | 2026-12-11 | 25 | — | — | — | — |
@@ -394,19 +397,19 @@ Another approach gives each quarter one observation at its first appearance. Adj
 
 | First start per print | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 34 | 34 | +73.3 | -2.6 to +251.5 | +37.8 | +54.6 | -25.9 | 27 | 27 | 27 |
-| FAIR | 8 | 6 | +12.1 | -60.5 to +85.4 | -15.8 | +18.7 | -38.5 | 3 | 3 | 1 |
+| CHEAP | 33 | 33 | +70.2 | -2.6 to +218.4 | +37.2 | +52.6 | -26.5 | 26 | 26 | 26 |
+| FAIR | 9 | 7 | +41.5 | -60.5 to +251.5 | +9.9 | +22.3 | -25.7 | 4 | 4 | 1 |
 | RICH | 35 | 29 | +20.1 | -59.8 to +198.3 | -15.1 | +5.2 | -38.7 | 12 | 12 | 16 |
-| All | 77 | 69 | +53.4 | -60.5 to +251.5 | +13.4 | +43.1 | -32.9 | 42 | 42 | 44 |
+| All | 77 | 69 | +53.4 | -60.5 to +251.5 | +13.4 | +43.1 | -32.9 | 42 | 42 | 43 |
 
 Taking the first entry in every uninterrupted state, including the opening week, also gives 77 starts by coincidence. Changes in earnings, quarter or legacy tier alone do not restart the count. Here only 67 starts have matured.
 
 | First start per state run | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 21 | 21 | +62.1 | -10.9 to +186.3 | +21.6 | +46.0 | -27.7 | 15 | 14 | 15 |
-| FAIR | 34 | 29 | +41.5 | -60.5 to +157.4 | +4.5 | +33.9 | -27.7 | 16 | 15 | 9 |
-| RICH | 22 | 17 | +38.7 | -59.8 to +198.3 | +2.5 | +26.0 | -27.7 | 9 | 9 | 8 |
-| All | 77 | 67 | +49.1 | -60.5 to +198.3 | +9.9 | +37.1 | -27.7 | 40 | 38 | 32 |
+| CHEAP | 21 | 21 | +62.1 | -10.9 to +218.4 | +21.6 | +46.0 | -27.7 | 15 | 14 | 15 |
+| FAIR | 34 | 29 | +41.5 | -60.5 to +251.5 | +4.5 | +33.9 | -27.7 | 16 | 15 | 9 |
+| RICH | 23 | 18 | +42.3 | -59.8 to +222.1 | +4.6 | +26.8 | -27.7 | 10 | 10 | 8 |
+| All | 78 | 68 | +49.7 | -60.5 to +251.5 | +10.4 | +37.8 | -27.7 | 41 | 39 | 32 |
 
 Eight of the 21 CHEAP runs began during the long 2012–2017 stretch identified above. All eight beat SPY. Of the remaining 13, six beat it and median excess was −5.6 points. Outside that same stretch, the 20 newly reported quarters that opened CHEAP beat SPY 13 times, with median excess of +12.4 points. The distinction matters for implementation. Acting once when a state changes gives much less weight to an extended period of favorable prices across successive releases.
 

@@ -18,11 +18,11 @@
     "evidence": [
      "R2007Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2007 annual report (2008-02-28): 'providers in this market have to buy in standardized programming services from near- and offshore countries such as Hungary, Brazil, and India in order to be competitive'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 50.9% of group revenue. R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise."
+  "why": "Deutsche Telekom's FY2007 annual report (2008-02-28) says 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'. That is a competition and regulation risk, not an obsolescence one. International business was 50.9% of FY2007 revenue and year-end net debt was €37.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 50.9% of group revenue. R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 10.17x; +17% to EPP floor; model-vs-market gap -1.49; conservative 2yr +12%.",
+  "quality_note": "Deutsche Telekom's FY2007 annual report (2008-02-28) says 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'. That is a competition and regulation risk, not an obsolescence one. International business was 50.9% of FY2007 revenue and year-end net debt was €37.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 10.17x; +17% to EPP floor; model-vs-market gap -1.49; conservative 2yr +12%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -162,7 +162,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DT (retrospective, 2008-10-03) ✕ AVOID — Ratio B 10.17x (76.1% downside to Bear $3.73 / +7.5% upside to Bull $16.80) | Adj composite 2.26 vs market 3.75: gap -1.49 [OVERVALUED] | +17% vs the EPP floor $13.31 (13x FY08E $1.02) | Conservative 2-yr case: +12.5% total (+6.1%/yr CAGR) | At 15.3x FY08E the 15% hurdle price $20.67 sits above the BULL case; revenue -2.9% YoY in Q2 2008, forward revenues -2.9% (Q2 2008 reported revenue growth); OFFSHORE on watch, no market attribution. Closest grid EV $17.38 misses the hurdle target by $3.29. Interpret the composite gap with caution.",
+ "summary": "DT (retrospective, 2008-10-03) ✕ AVOID — Ratio B 10.17x (76.1% downside to Bear $3.73 / +7.5% upside to Bull $16.80) | Adj composite 2.26 vs market 3.75: gap -1.49 [OVERVALUED] | +17% vs the EPP floor $13.31 (13x FY08E $1.02) | Conservative 2-yr case: +12.5% total (+6.1%/yr CAGR) | At 15.3x FY08E the 15% hurdle price $20.67 sits above the BULL case; revenue -2.9% YoY in Q2 2008, forward revenues -2.9% (Q2 2008 reported revenue growth); OFFSHORE on watch, no market read. Closest grid EV $17.38 misses the hurdle target by $3.29. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

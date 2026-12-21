@@ -14,7 +14,7 @@
    "K2025",
    "R2026Q2"
   ],
-  "why": "Service generated 83.3% of Q2 2026 revenue. Recurring connectivity demand supports durability. Postpaid account churn 0.99% (+7 bp YoY). Phone churn is unavailable and scores BASE. Account churn uses a different denominator. FY2025 Form 10-K, 2026-02-12, states “The telecommunications industry is highly competitive. As the industry reaches saturation, competition in all market segments, including prepaid, postpaid, enterprise and government customers will likely further intensify, putting pressure on pricing and/or margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt and could increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 83.3% of Q2 2026 revenue. FY2025 10-K (2026-02-12) risk factors: “The telecommunications industry is highly competitive. As the industry reaches saturation, competition in all market segments, including prepaid, postpaid, enterprise and government customers will likely further intensify, putting pressure on pricing and/or margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt and could increase our borrowing costs.”"
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Service generated 83.3% of Q2 2026 revenue. Recurring connectivity demand supports durability. Postpaid account churn 0.99% (+7 bp YoY). Phone churn is unavailable and scores BASE. Account churn uses a different denominator. FY2025 Form 10-K, 2026-02-12, states “The telecommunications industry is highly competitive. As the industry reaches saturation, competition in all market segments, including prepaid, postpaid, enterprise and government customers will likely further intensify, putting pressure on pricing and/or margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt and could increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.46x; -6% to EPP floor; model-vs-market gap +1.17; conservative 2yr +35%.",
+  "quality_note": "Service was 83.3% of Q2 2026 revenue. FY2025 10-K (2026-02-12) risk factors: “The telecommunications industry is highly competitive. As the industry reaches saturation, competition in all market segments, including prepaid, postpaid, enterprise and government customers will likely further intensify, putting pressure on pricing and/or margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt and could increase our borrowing costs.”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.46x; -6% to EPP floor; model-vs-market gap +1.17; conservative 2yr +35%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2026-07-31) ◉ BUY — Ratio B 0.46x (65.0% downside to Bear $60.50 / +142.4% upside to Bull $418.73) | Adj composite 2.87 vs market 1.70: gap +1.17 [UNDERVALUED] | -6% vs the EPP floor $184.68 (19x FY2025 GAAP continuing EPS $9.72) | Conservative 2-yr case: +35.0% total (+16.2%/yr CAGR) | The stock trades at 17.8x carried FY2025 GAAP continuing EPS. The 15% hurdle price $228.41 sits at or below the BASE case. Service revenue +8.9% YoY in Q2 2026. BASE uses +7.85% (Q2 2026 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2026-07-31) ◉ BUY — Ratio B 0.46x (65.0% downside to Bear $60.50 / +142.4% upside to Bull $418.73) | Adj composite 2.87 vs market 1.70: gap +1.17 [UNDERVALUED] | -6% vs the EPP floor $184.68 (19x FY2025 GAAP continuing EPS $9.72) | Conservative 2-yr case: +35.0% total (+16.2%/yr CAGR) | The stock trades at 17.8x carried FY2025 GAAP continuing EPS. The 15% hurdle price $228.41 sits at or below the BASE case. Service revenue +8.9% YoY in Q2 2026. BASE uses +7.85% (Q2 2026 total revenue growth).",
  "sources": [
   {
    "id": "A20260423",

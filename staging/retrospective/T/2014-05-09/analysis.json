@@ -14,7 +14,7 @@
    "0000732717-14-000010/ex13.htm",
    "0000732717-14-000012/ex99_2.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $15.387B in Q1 FY2014. FY2013 Form 10-K, 2014-02-24, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.387B in Q1 FY2014. FY2013 10-K (2014-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $15.387B in Q1 FY2014. FY2013 Form 10-K, 2014-02-24, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.53x; +22% to EPP floor; model-vs-market gap -1.43; conservative 2yr -0%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.387B in Q1 FY2014. FY2013 10-K (2014-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.53x; +22% to EPP floor; model-vs-market gap -1.44; conservative 2yr -0%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -36,10 +36,10 @@
   "epp_gap_pct": 21.5,
   "epp_adj": 0.0,
   "proxy_composite": 2.3,
-  "sca": 0.04,
-  "adj_composite": 2.34,
+  "sca": 0.032,
+  "adj_composite": 2.332,
   "market_composite": 3.77,
-  "adj_gap": -1.43,
+  "adj_gap": -1.44,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -0.4,
   "scenarios": {
@@ -50,10 +50,10 @@
     "desc": "EPS -7.0%/yr (worst year FY09-FY13, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.44,
+    "eps": 2.42,
     "pe": 13.4,
-    "price": 32.7,
-    "desc": "EPS -1.2%/yr (FY guide + margin + buyback); P/E at its 5.3-yr median"
+    "price": 32.43,
+    "desc": "EPS -1.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 5.3-yr median"
    },
    "BULL": {
     "eps": 2.75,
@@ -74,7 +74,7 @@
    "variant": "Main case",
    "ratio_b": 4.53,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.43,
+   "adj_gap": -1.44,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -84,7 +84,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 2.13,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.43,
+   "adj_gap": -1.47,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -94,7 +94,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 30.39,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.43,
+   "adj_gap": -1.44,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -104,7 +104,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 2.92,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.59,
+   "adj_gap": -1.44,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -114,7 +114,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 8.66,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.46,
+   "adj_gap": -1.44,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -124,7 +124,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 4.53,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.13,
+   "adj_gap": -1.14,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -134,7 +134,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 4.53,
    "epp_gap_pct": -2.8,
-   "adj_gap": -1.23,
+   "adj_gap": -1.24,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -144,7 +144,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 4.53,
    "epp_gap_pct": 21.5,
-   "adj_gap": -1.43,
+   "adj_gap": -1.44,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -0.4,
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2014-05-09) ✕ AVOID — Ratio B 4.53x (32.4% downside to Bear $24.62 / +7.2% upside to Bull $39.05) | Adj composite 2.34 vs market 3.77: gap -1.43 [OVERVALUED] | +21% vs the EPP floor $30.00 (12x FY2013 issuer-adjusted EPS $2.50) | Conservative 2-yr case: -0.4% total (-0.2%/yr CAGR) | At 14.6x FY2013 issuer-adjusted EPS the 15% hurdle price $48.19 sits above the BULL case. Closest grid EV $42.26 (-12.3% vs target). The FY2014 revenue growth lower bound of +4% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2014-05-09) ✕ AVOID — Ratio B 4.53x (32.4% downside to Bear $24.62 / +7.2% upside to Bull $39.05) | Adj composite 2.33 vs market 3.77: gap -1.44 [OVERVALUED] | +21% vs the EPP floor $30.00 (12x FY2013 company-adjusted EPS $2.50) | Conservative 2-yr case: -0.4% total (-0.2%/yr CAGR) | At 14.6x FY2013 company-adjusted EPS the 15% hurdle price $48.19 sits above the BULL case. Closest grid EV $42.25 (-12.3% vs target). The Q1 FY2014 revenue growth of +3.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",

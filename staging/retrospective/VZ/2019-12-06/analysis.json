@@ -9,12 +9,12 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION). Verizon identifies migration away from linear video (“shift from traditional linear video to over-the-top offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2018 10-K, Item 1A (2019-02-15) — “The potential costs associated with these attacks could exceed the insurance coverage we maintain”. Monitor network security losses and insurance coverage.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2018 revenue $130.9bn; Consumer 69%, Business 24%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2018 10-K, 2019-02-15: “shift from traditional linear video to over-the-top offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2018 10-K (2019-02-15): “The potential costs associated with these attacks could exceed the insurance coverage we maintain”.",
   "theme_watch": [
    {
     "theme": "STREAMING",
     "status": "company evidence, no market read",
-    "reason": "Verizon identifies migration away from linear video (“shift from traditional linear video to over-the-top offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.",
+    "reason": "Verizon names the shift away from linear video (FY2018 10-K, 2019-02-15: “shift from traditional linear video to over-the-top offerings”). No dated evidence shows the market repricing Verizon for it.",
     "evidence": [
      "K2018"
     ]
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION). Verizon identifies migration away from linear video (“shift from traditional linear video to over-the-top offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2018 10-K, Item 1A (2019-02-15) — “The potential costs associated with these attacks could exceed the insurance coverage we maintain”. Monitor network security losses and insurance coverage.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +8% to EPP floor; model-vs-market gap -0.10; conservative 2yr +8%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2018 revenue $130.9bn; Consumer 69%, Business 24%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2018 10-K, 2019-02-15: “shift from traditional linear video to over-the-top offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2018 10-K (2019-02-15): “The potential costs associated with these attacks could exceed the insurance coverage we maintain”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +8% to EPP floor; model-vs-market gap -0.10; conservative 2yr +8%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -551,10 +551,12 @@
   },
   {
    "id": "C20191205",
-   "published": "2019-12-05",
+   "published": "2019-12-06",
    "title": "Verizon dividend declaration 2019-12-05",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2019-12-05",
+   "accepted": "declared 2019-12-05 with no time of day; enters the next trading session (2019-12-06)"
   },
   {
    "id": "D2010",

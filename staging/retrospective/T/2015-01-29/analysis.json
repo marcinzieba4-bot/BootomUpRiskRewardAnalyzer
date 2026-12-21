@@ -14,7 +14,7 @@
    "0000732717-14-000010/ex13.htm",
    "0000732717-15-000005/ex99_2.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $15.074B in Q4 FY2014. FY2013 Form 10-K, 2014-02-24, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.074B in Q4 FY2014. FY2013 10-K (2014-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $15.074B in Q4 FY2014. FY2013 Form 10-K, 2014-02-24, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.45x; +9% to EPP floor; model-vs-market gap -1.93; conservative 2yr +11%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.074B in Q4 FY2014. FY2013 10-K (2014-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.45x; +9% to EPP floor; model-vs-market gap -1.93; conservative 2yr +11%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2015-01-29) ◐ WATCHLIST — Ratio B 1.45x (24.3% downside to Bear $24.95 / +16.7% upside to Bull $38.48) | Adj composite 1.87 vs market 3.80: gap -1.93 [OVERVALUED] | +9% vs the EPP floor $30.12 (12x FY2014 issuer-adjusted EPS $2.51) | Conservative 2-yr case: +10.7% total (+5.2%/yr CAGR) | At 13.1x FY2014 issuer-adjusted EPS the 15% hurdle price $43.59 sits above the BULL case. Closest grid EV $42.20 (-3.2% vs target). The Q4 FY2014 revenue growth of +3.8% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2015-01-29) ◐ WATCHLIST — Ratio B 1.45x (24.3% downside to Bear $24.95 / +16.7% upside to Bull $38.48) | Adj composite 1.87 vs market 3.80: gap -1.93 [OVERVALUED] | +9% vs the EPP floor $30.12 (12x FY2014 company-adjusted EPS $2.51) | Conservative 2-yr case: +10.7% total (+5.2%/yr CAGR) | At 13.1x FY2014 company-adjusted EPS the 15% hurdle price $43.59 sits above the BULL case. Closest grid EV $42.20 (-3.2% vs target). The Q4 FY2014 revenue growth of +3.8% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",

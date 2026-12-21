@@ -19,17 +19,16 @@
   TOTAL                         $  5.02  $ 5.02  $ 6.46    +0.00    +1.44
   FY2009E = FY08 $3.665B × (1 + 37.1%: annual guide midpoint); split pro rata to Q2 FY2009 reported net revenue
   Q2 FY2009 (2008-10-31): revenue $0.894B +39.7% YoY (+11.2% QoQ). Gross margin 37.70% (-58.6bp).
-  R&D $372M and marketing $197M. Operating margin -40.72% (+209.7bp). EPS $(0.97) vs $(0.62)
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008.
+  R&D $372M and marketing $197M. Operating margin -40.72% (+209.7bp). EPS $(0.97) vs $(0.62).
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2008 (a GAAP loss).
   Year-on-year change in GAAP revenue ($M)   North America +193  |  Europe +55  |  Asia +6  |  Total +254
   North America accounted for 62.1% of revenue vs 56.6% a year ago and contributed +30.2 points to total growth.
-  FY2009 outlook dated 2008-10-31 gives GAAP net revenue of $4,900 to $5,150 million and diluted EPS of ($0.21) to $0.07. The guidance midpoint is nonpositive, so it has no P/E. FY2007 earnings predate 1 excluded fiscal year. Check whether that profit still represents the business.
+  FY2009 outlook (2008-10-31): GAAP net revenue $4,900 to $5,150 million and diluted EPS ($0.21) to $0.07. The guidance midpoint is nonpositive, so it has no P/E.
 
-  FY2009E EPS check:  $5.020B × -13.3% operating × (1−10.5%) ÷ 0.319B  =  $-1.87  (model anchor $0.24)
-  FY2011E BEAR check: $5.020B × -13.3% × (1−10.5%) ÷ 0.329B  =  $-1.82  (scenario $0.02)
-  FY2011E BULL check: $6.460B × -12.9% × (1−10.5%) ÷ 0.329B  =  $-2.27  (scenario $0.44)
-  Every 1pp of operating margin ≈ $0.141 EPS ≈ $9.91/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2009E EPS check:  $5.020B × -13.3% operating × (1−47.8%) ÷ 0.319B  =  $(1.09)  (model anchor $0.24)  [tax: FY2007's rate; FY2008 had a pre-tax loss]
+  FY2011E BEAR check: $5.020B × -13.3% × (1−47.8%) ÷ 0.329B  =  $(1.06)  (scenario $0.02)
+  FY2011E BULL check: $6.460B × -12.9% × (1−47.8%) ÷ 0.329B  =  $(1.32)  (scenario $0.44)
+  Every 1pp of operating margin ≈ $0.082 EPS ≈ $5.77/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -41,19 +40,17 @@
   Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +209.7bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
-
   Proxy composite:    2.80 / 4.00
   Market composite:   1.84 / 4.00  (closest grid fit to the 15%/yr hurdle from $23.56)
   SCA adjustment:    +0.12  ·  EPP-distance adj -0.20  →  Adj composite 2.72  →  Gap +0.88  [UNDERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 110.4% of gross profit vs 105.7% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2008 net revenue $3,665M (+18.6% on FY2007); North America 62.1% of Q2 FY2009 revenue; R&D took 110.4% of gross profit vs 105.7% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 98.2x on FY2007 GAAP EPS carried forward vs a 70.3x 7.6-yr ex-FY08 median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
-    +  Growth vs own history: FY2009 fiscal-year revenue guide +33.7-40.5% vs a 12.2% 6-yr median  (+0.50 × 20%  =  +0.100)
-    +  Cash and short-term investments of $1,825M against $1,534M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Growth vs own history: FY2009 fiscal-year revenue guide +33.7% to +40.5% vs a 12.2% 6-yr median  (+0.50 × 20%  =  +0.100)
+    +  Balance sheet (Q2 FY2009): cash and short-term investments $1,825M against $1,534M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,14 +66,15 @@
   Bear probability (proxy model):  5.2%
 
   KEY TRIGGER: revenue went from +103.5% (Q1 FY2009) to +39.7% YoY (Q2 FY2009), +11.2% on the quarter before.
-  Watch gross margin (37.70%) and R&D growth relative to sales (+3.9pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q2 FY2009 shows +39.7% and +210bp, with gross margin at 37.70%.
+  With no quarter guide, the next release is read against the FY2009 revenue outlook (+33.7% to +40.5% on FY2008).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $0.24  (last usable full year, FY2007 GAAP EPS carried forward)
-  Of 1,663 daily multiples, 157 use FY2007 GAAP EPS carried forward. The remaining 1,506 use historical earnings.
-  The latest qualifying annual earnings are from FY2007. Interpret the historical multiple and the floor with caution.
+  157 of the window's trading days use FY2007 GAAP EPS carried forward; the rest use reported annual EPS.
+  The EPS history ends in FY2007: FY2008 is excluded (above).
   Min viable P/E at panic:          47x  [median of calendar-year P/E lows: 2001 61.1x, 2002 23.0x, 2003 15.3x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 200.9x, 2008 92.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $11.28/share
@@ -101,7 +99,6 @@
   Conservative 2yr price:     $29.97  (▲6.41 from $23.56)
   Conservative total return:  +27.2% over 2yr  = +12.8%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 70x including dividends needs FY2011E EPS of $0.34 (+18.4%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -111,11 +108,10 @@
   Realized vol:         51% annualized (1-yr daily log returns)
   Beta vs broad market: 0.94
   1-sigma range (1yr):  $11.50  –  $35.62  ($23.56 ± 51%)
-  2-sigma range (1yr):  $-0.57  –  $47.69
+  2-sigma range (1yr):  $0.00  –  $47.69
   ────────────────────────────────────────────────────────────
   Bear $0.48 is -1.9σ from the current price (1-yr volatility scale)
   The stock is 6% above its 52-week closing low in November.
-  Over the last two reports, revenue went from +103.5% (Q1 FY2009) to +39.7% YoY (Q2 FY2009), +11.2% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -147,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the FY2009 fiscal-year revenue guide: +33.7-40.5% YoY
+  (1) Next release: revenue against the FY2009 outlook (+33.7% to +40.5% on FY2008); no quarter guide.
   (2) Gross margin against 37.70% in Q2 FY2009.
-  (3) Development spending growth versus sales (+3.9pp gap).
-  (4) Marketing spending growth versus sales (-19.6pp gap).
-  (5) Capital at 98.2x on FY2007 GAAP EPS carried forward — No cash dividend declared.
+  (3) FY2009 outlook (2008-10-31): GAAP net revenue $4,900 to $5,150 million and diluted EPS ($0.21) to $0.07.
+  (4) Spending against sales in Q2 FY2009: R&D growth +3.9pp and marketing growth -19.6pp relative to revenue.
+  (5) Capital return at 98.2x on FY2007 GAAP EPS carried forward: no cash dividend; diluted shares 314M in FY2008 vs 286M in FY2002.
   ◐ WATCHLIST  |  EPP floor $11.28  |  Trading levels omitted because historical EPS ends in FY2007.
 ════════════════════════════════════════════════════════════════════════
 

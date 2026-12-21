@@ -18,35 +18,27 @@
     "evidence": [
      "R2023Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "Enterprise clients are migrating from traditional outsourcing to hosted services. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2023 annual report, German edition (2024-02-23): 'Der Preisverfall wird verstärkt durch Anbieter von primär offshore erbrachten Leistungen (z. B. Tata Consultancy Services, Infosys, Wipro).' (in English: 'Price erosion is intensified by providers of services rendered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro).')"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2023Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "Enterprise clients are migrating from traditional outsourcing to hosted services. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2023 annual report, German edition (2024-02-23): 'Der Wettbewerbs- und Preisdruck hält in allen Teilmärkten unseres operativen Segments Systemgeschäft an. … zum anderen Cloud-Anbieter wie Amazon Web Services, Microsoft Azure und Google Cloud' (in English: 'Competitive and price pressure persists in all submarkets of our Systems Solutions operating segment … on the other hand, cloud providers such as Amazon Web Services, Microsoft Azure and Google Cloud')"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2023Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
-   },
-   {
-    "theme": "GENAI",
-    "evidence": [
-     "R2023Q4"
-    ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "Enterprise clients are migrating from traditional outsourcing to hosted services. Automation could reduce the hours needed for IT and support contracts."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2023 annual report, German edition (2024-02-23): 'Unser TV-Produkt MagentaTV haben wir in ganz Europa ausgebaut zu einem Aggregator von linearem Fernsehen mit umfangreichen Funktionalitäten einerseits und dem Zugriff auf die größten Abrufvideo-Anbieter andererseits.' (in English: 'We have expanded our TV product MagentaTV across Europe into an aggregator of linear television with extensive functions on the one hand and access to the largest video-on-demand providers on the other.')"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.0% of group revenue. R2023Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €132.3bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1."
+  "why": "Deutsche Telekom's FY2023 annual report, German edition (2024-02-23) says 'Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, die konjunkturellen Unsicherheiten sowie der intensive Wettbewerb und der damit einhergehende Rentabilitätsdruck im Telekommunikationsgeschäft' (in English: 'Our main challenges are, in particular, the regulatory framework, economic uncertainty, and intense competition with the resulting pressure on profitability in the telecommunications business'). That is a competition and regulation risk, not an obsolescence one. International business was 77.0% of FY2023 revenue and year-end net debt was €132.3bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -56,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.0% of group revenue. R2023Q4 on competition. Internet competitors put pressure on communications services. Year-end net debt was €132.3bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.97x; +10% to EPP floor; model-vs-market gap +1.20; conservative 2yr +10%.",
+  "quality_note": "Deutsche Telekom's FY2023 annual report, German edition (2024-02-23) says 'Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, die konjunkturellen Unsicherheiten sowie der intensive Wettbewerb und der damit einhergehende Rentabilitätsdruck im Telekommunikationsgeschäft' (in English: 'Our main challenges are, in particular, the regulatory framework, economic uncertainty, and intense competition with the resulting pressure on profitability in the telecommunications business'). That is a competition and regulation risk, not an obsolescence one. International business was 77.0% of FY2023 revenue and year-end net debt was €132.3bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.97x; +10% to EPP floor; model-vs-market gap +1.20; conservative 2yr +10%.",
   "theme": null
  },
  "legacy_signal_short": "ACCUMULATE",
@@ -187,7 +179,7 @@
   "CHEAP",
   "FAIR"
  ],
- "summary": "DTEGY (retrospective, 2024-10-18) ◎ ACCUMULATE — Ratio B 0.97x (54.6% downside to Bear $13.92 / +56.4% upside to Bull $47.96) | Adj composite 3.54 vs market 2.34: gap +1.20 [UNDERVALUED] | +10% vs the EPP floor $27.94 (16x FY24E $1.75) | Conservative 2-yr case: +10.4% total (+5.1%/yr CAGR) | At 17.6x FY24E the 15% hurdle price $40.56 sits between the BASE and BULL cases; revenue +4.3% YoY in Q2 2024, forward revenues +4.3% (Q2 2024 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2024-10-18) ◎ ACCUMULATE — Ratio B 0.97x (54.6% downside to Bear $13.92 / +56.4% upside to Bull $47.96) | Adj composite 3.54 vs market 2.34: gap +1.20 [UNDERVALUED] | +10% vs the EPP floor $27.94 (16x FY24E $1.75) | Conservative 2-yr case: +10.4% total (+5.1%/yr CAGR) | At 17.6x FY24E the 15% hurdle price $40.56 sits between the BASE and BULL cases; revenue +4.3% YoY in Q2 2024, forward revenues +4.3% (Q2 2024 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

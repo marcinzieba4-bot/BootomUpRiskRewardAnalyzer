@@ -2,7 +2,7 @@
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $134.00  ·  RETROSPECTIVE as of 2020-06-12
   Signal: ◉ BUY   Ratio B: 0.73x   Adj gap: +1.06  [UNDERVALUED]
-  Point-in-time: 17 sources, latest published 2020-06-12; latest print Q4 FY2020 (2020-05-21)
+  Point-in-time: 19 sources, latest published 2020-06-12; latest print Q4 FY2020 (2020-05-21)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
@@ -19,26 +19,23 @@
   Q4 FY2020 (2020-05-21) net revenue $0.761B, +41.1% YoY, -18.2% QoQ
   Gross margin 48.0% (-399bp YoY), operating margin +16.0% (+525bp YoY)
   Marketing $80.0M, R&D $68.7M, net income $122.7M
-  Release excerpt on business drivers “largest contributors to GAAP net revenue in fiscal fourth
-  quarter 2020 were NBA® 2K20 and NBA 2K19, Grand Theft Auto® Online and Grand Theft Auto V, Red
-  Dead Redemption 2 and Red Dead Online, Borderlands 3, Sid Meier’s Civilization® VI…” Net Bookings
+  The release names its drivers: “largest contributors to GAAP net revenue in fiscal fourth quarter
+  2020 were NBA® 2K20 and NBA 2K19, Grand Theft Auto® Online and Grand Theft Auto V, Red Dead
+  Redemption 2 and Red Dead Online, Borderlands 3, Sid Meier’s Civilization® VI…” Net Bookings
   $729.4M vs $488.4M (+49.3% YoY). The signals use GAAP revenue. Recurrent consumer spending
-  accounted for 54% of quarterly GAAP net revenue. Year-end is now March 31. P/E treats November
-  through March of the transition separately from prior October years. P/E history omits FY2012,
-  FY2013, FY2015, FY2016.
-  2020-05-21 (T20064269X1) outlook in USD millions. Q1 FY2021 GAAP revenue 775 to 825. Prior-year
-  base 540.459 (T19043930X1). FY2021 GAAP revenue 2630 to 2730. Full-year GAAP EPS $2.6 to $2.85.
-  Net Bookings guidance is separate. Quarter 800 to 850, year 2550 to 2650. No explicit operating
-  margin target. The margin step is zero.
-  Signals use T20064269X1. Annual figures reflect filings through 2020-05-26.
-  DURABLE (obsolescence risk 2/5). FY2020 filing T20008291 reports “Grand Theft Auto products
-  contributed 23.0% of our net revenue for the fiscal year ended March 31, 2020”. Risk factors state
-  “We are dependent on the future success of our Grand Theft Auto products and we must continue to
-  publish "hit" titles or sequels to such "hit" titles in order to compete successfully in our
-  industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise
-  earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise
-  infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
-  (ENERGY_TRANSITION), powertrains (EV).
+  accounted for 54% of quarterly GAAP net revenue. P/E history omits FY2012, FY2013, FY2015, FY2016.
+  Outlook (Q4 FY2020 release of 2020-05-21): Q1 FY2021 GAAP revenue $775-825M against $540.459M a
+  year earlier (Q1 FY2020 release of 2019-08-06), +43.4% to +52.6%. FY2021 GAAP revenue $2.63-2.73B.
+  GAAP EPS $2.60 to $2.85 for the year. Net Bookings, reported separately: $800-850M for the
+  quarter, $2.55-2.65B for the year.
+  Signals use the Q4 FY2020 release of 2020-05-21. Annual history from the FY2020 10-K of
+  2020-05-26.
+  DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products contributed 23.0% of our net
+  revenue for the fiscal year ended March 31, 2020” and “We are dependent on the future success of
+  our Grand Theft Auto products and we must continue to publish "hit" titles or sequels to such
+  "hit" titles in order to compete successfully in our industry.” (FY2020 10-K of 2020-05-26).
+  Sequels reuse its characters and brands, while release delays and reliance on hits make earnings
+  volatile: a hit-driven risk, not an obsolescence one.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q1 FY2021 accounts for 29.9% of the annual plan
@@ -53,20 +50,20 @@
   across the rest of the business to keep total sales flat.
   The annual franchise mix and quarterly recurrent share cover different periods and can overlap.
 
-  FY2021E EPS cross-check only:  $2.680B × 13.094% net margin ÷ 0.114400B  ≈  $3.07  (quarterly average diluted shares)
-  FY2023E BEAR check: $2.680B × 13.094% ÷ 0.121552B  ≈  $2.89  (scenario $2.73)
-  FY2023E BULL check: $3.347B × 13.494% ÷ 0.121552B  ≈  $3.72  (scenario $5.72)
+  FY2021E EPS cross-check only:  $2.680B × 13.09% net margin ÷ 114.4M shares  ≈  $3.07  (quarterly average diluted shares)
+  FY2023E BEAR check: $2.680B × 13.09% ÷ 121.6M shares  ≈  $2.89  (scenario $2.73)
+  FY2023E BULL check: $3.347B × 13.49% ÷ 121.6M shares  ≈  $3.72  (scenario $5.72)
   Net margin uses FY2020. Share count change adds +3.1% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.234 EPS ≈ $8.46/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    +41.1%  ▲ BULL  ███░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%    +41.1%  ▲ BULL  ███░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  -398.5bp  ◦ BASE  ██░░
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   -38.1pp  ★ XBULL  ████
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   -19.7pp  ▲ BULL  ███░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  +525.4bp  ▲ BULL  ███░
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp   -38.1pp  ★ XBULL  ████
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp   -19.7pp  ▲ BULL  ███░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  +525.4bp  ▲ BULL  ███░
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.80 / 4.00
@@ -74,10 +71,10 @@
   SCA adjustment:    +0.14  ·  EPP-distance adj -0.10  →  Adj composite 2.84  →  Gap +1.06  [UNDERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Grand Theft Auto 23.0% of FY2020 net revenue (FY2020 10-K of 2020-05-26); FY2020 revenue $3,089.0M (+15.8%); recurrent consumer spending 54% of Q4 FY2020 revenue  (+0.40 × 20%  =  +0.080)
     -  Multiple: 49.2x FY2021E EPS vs a 36.1x 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
     +  Growth vs own history: Q1 FY2021 GAAP revenue +43.4-52.6% vs a 25.9% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  Cash and equivalents of $1,357.7M at FY2020 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $1,357.7M of cash and equivalents at March 31, 2020 (FY2020 10-K of 2020-05-26); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -85,19 +82,21 @@
   Net revenue growth                    +41.1%    -49.0%  -90.1%  New releases miss expectations
   Gross margin change                 -398.5bp  -3110.0bp  -2711.5bp  Royalties or amortization rise
   Marketing growth less revenue        -38.1pp   +63.0pp  +101.1pp  Higher spend yields fewer sales
-  R&D growth less revenue              -19.7pp  +292.0pp  +311.7pp  Development costs outpace sales
+  R&D growth less revenue              -19.7pp  +298.0pp  +317.7pp  Development costs outpace sales
   Operating margin change             +525.4bp  -4320.0bp  -4845.4bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$79.80  /  Bear price $15.02
   Bear probability (proxy model):  5.2%
 
-  KEY TRIGGER: revenue went from -25.5% (Q3 FY2020) to +41.1% YoY (Q4 FY2020), -18.2% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from -25.5% (Q3 FY2020) to +41.1% YoY (Q4 FY2020), -18.2% QoQ. The bear
+  case needs a launch to slip or sell poorly after its costs are spent. In Q4 FY2020 operating
+  margin was 16.0%, and marketing and R&D grew 38.1pp and 19.7pp slower than revenue. Next read: Q1
+  FY2021 GAAP revenue against the $775-825M guide (+43.4% to +52.6% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.73  (FY2021E midpoint of the company’s GAAP EPS range.)
+  Today's normalized EPS:          $2.73  (FY2021E midpoint of the company’s GAAP EPS range)
   P/E history contains 1,514 daily observations (10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16).
   Min viable P/E at panic:          25x  [median rounded down, calendar-year P/E lows: 2010 13.2x, 2011 19.6x, 2013 4.4x, 2014 5.2x, 2016 47.1x, 2017 37.4x, 2018 32.6x, 2019 25.4x, 2020 28.3x]
   ────────────────────────────────────────────────────────────
@@ -118,7 +117,6 @@
 
   Conservative 2yr EPS:   $2.73 × (1+42.921%)² ≈ $5.57
   At 36x P/E (conservative):  $200.38/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $200.38  (▲66.38 from $134.00)
   Conservative 2-yr case: +49.5% total (+22.3%/yr CAGR)
@@ -128,15 +126,15 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $100.00  –  $149.28  (at 69% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         40% annualized (1-yr daily log returns)
   Beta vs broad market: 0.63
   1-sigma range (1yr):  $80.67  –  $187.33  ($134.00 ± 40%)
   2-sigma range (1yr):  $27.34  –  $240.66
   ────────────────────────────────────────────────────────────
   Bear $15.02 is -2.2σ from the current price (1-yr volatility scale)
-  Take-Two trades 34% above its March closing low (52 weeks), while revenue went from -25.5% (Q3 FY2020) to +41.1% YoY (Q4 FY2020), -18.2% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 34% above its March closing low (52 weeks), while revenue went from -25.5% (Q3
+  FY2020) to +41.1% YoY (Q4 FY2020), -18.2% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -147,7 +145,7 @@
   XBULL      10.98   69.4x  $ 762.01    14.0%      2.8%   +11.2pp  EPS +100.7%/yr (best 2-yr run FY11-FY20 ex-FY12 ex-FY13 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): $331.99  /  Market EV: $176.58  /  Current: $134.00
-  Conservative EV (2yr, ④): $200.38 + $0.00 divs = $200.38 total value
+  Conservative EV (2yr, ④): $200.38 (no dividends)
   Return to Bear $15.02 is -88.8%. Return to Bull $298.01 is +122.4%. Ratio B 0.73x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $134.00 the market needs $177.21 in two years —
@@ -169,11 +167,12 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Q1 FY2021 GAAP revenue: +43.4-52.6% YoY
+  (1) Q1 FY2021 release — GAAP revenue against the $775-825M guide (+43.4% to +52.6% YoY)
   (2) Gross margin — 48.0% in Q4 FY2020 (-399bp YoY)
   (3) Marketing growth less revenue growth — -38.1pp
   (4) Recurrent consumer spending — 54% of quarterly GAAP revenue
-  (5) Capital at 49x — No regular cash dividend
+  (5) Capital at 49x — no dividend ever paid; diluted shares 114.1M in FY2020 vs 86.1M in FY2011;
+      cash $1,357.7M at March 31, 2020
   ◉ BUY  |  EPP floor $68.12  |  ADD below ~$175.52  |  TRIM above $298.01
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

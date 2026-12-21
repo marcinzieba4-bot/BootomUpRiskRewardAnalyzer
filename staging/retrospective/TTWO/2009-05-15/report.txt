@@ -2,7 +2,7 @@
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $8.81  ·  RETROSPECTIVE as of 2009-05-15
   Signal: ◉ BUY   Ratio B: 0.21x   Adj gap: +0.29  [MODESTLY UNDERVALUED]
-  Point-in-time: 12 sources, latest published 2009-05-15; latest print Q1 FY2009 (2009-03-11)
+  Point-in-time: 14 sources, latest published 2009-05-15; latest print Q1 FY2009 (2009-03-11)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
@@ -18,21 +18,20 @@
   FY2009E uses the FY2009 GAAP revenue midpoint split pro rata to Q1 FY2009 geographic mix.
   Q1 FY2009 (2009-03-11) net revenue $0.257B, +6.8% YoY, -20.6% QoQ
   Gross margin 21.8% (-87bp YoY), operating margin -19.7% (-534bp YoY)
-  Marketing $40.8M, R&D $20.9M, net income $-50.4M
-  Release excerpt on business drivers “sales were led by Grand Theft Auto IV, Carnival Games, NBA
-  2K9 and Midnight Club: Los Angeles…” P/E history omits FY2006, FY2007.
-  2009-03-11 (T09016065X1) outlook in USD millions. Q2 FY2009 GAAP revenue 200 to 220. Prior-year
-  base 539.81 (T08038222X1). FY2009 GAAP revenue 1100 to 1250. Full-year adjusted EPS $0 to $0.2
-  excludes recurring costs and is shown separately. No explicit operating margin target. The margin
-  step is zero.
-  Signals use T09016065X1, T09002447. Annual figures reflect filings through 2008-12-19.
-  DURABLE (obsolescence risk 2/5). FY2008 filing T08013277 reports “Grand Theft Auto titles
-  accounted for 46.2%”. Risk factors state “We are dependent on the future success of our Grand
-  Theft Auto products and we must continue to publish "hit" titles or sequels to such "hit" titles
-  in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays
-  and dependence on individual hits raise earnings risk. The filing describes the industry as
-  cyclical. The durability test concerns the publisher’s own franchise. The game publishing
-  franchise falls outside IT services (OFFSHORE).
+  Marketing $40.8M, R&D $20.9M, net loss $50.4M
+  The release names its drivers: “sales were led by Grand Theft Auto IV, Carnival Games, NBA 2K9 and
+  Midnight Club: Los Angeles…” P/E history omits FY2006, FY2007.
+  Outlook (Q1 FY2009 release of 2009-03-11): Q2 FY2009 GAAP revenue $200-220M against $539.81M a
+  year earlier (Q2 FY2008 release of 2008-06-06), -62.9% to -59.2%. FY2009 GAAP revenue $1.10-1.25B.
+  Adjusted EPS $0.00 to $0.20 for the year (not used: it excludes recurring costs).
+  Signals use the Q1 FY2009 release of 2009-03-11 and the Q1 FY2009 10-Q of 2009-03-11. Annual
+  history from the FY2008 10-K of 2008-12-19.
+  DURABLE (obsolescence risk 2/5). Take-Two: “The video game industry is cyclical”, “Grand Theft
+  Auto titles accounted for 46.2%” and “We are dependent on the future success of our Grand Theft
+  Auto products and we must continue to publish "hit" titles or sequels to such "hit" titles in
+  order to compete successfully in our industry.” (FY2008 10-K of 2008-12-19). Sequels reuse its
+  characters and brands, while release delays and reliance on hits make earnings volatile: a hit-
+  driven risk, not an obsolescence one.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q2 FY2009 accounts for 17.9% of the annual plan
@@ -43,9 +42,9 @@
   At the FY2008 mix, a 1% drop in Grand Theft Auto sales would require 0.86% growth
   across the rest of the business to keep total sales flat.
 
-  FY2009E EPS cross-check only:  $1.175B × 6.315% net margin ÷ 0.076102B  ≈  $0.98  (quarterly average diluted shares)
-  FY2011E BEAR check: $1.175B × 6.315% ÷ 0.082240B  ≈  $0.90  (scenario $0.39)
-  FY2011E BULL check: $1.464B × 6.715% ÷ 0.082240B  ≈  $1.20  (scenario $1.39)
+  FY2009E EPS cross-check only:  $1.175B × 6.32% net margin ÷ 76.1M shares  ≈  $0.98  (quarterly average diluted shares)
+  FY2011E BEAR check: $1.175B × 6.32% ÷ 82.2M shares  ≈  $0.90  (scenario $0.39)
+  FY2011E BULL check: $1.464B × 6.72% ÷ 82.2M shares  ≈  $1.20  (scenario $1.39)
   Net margin uses FY2008. Share count change adds +4.0% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.154 EPS ≈ $2.72/share at the median P/E
   P/E carries $1.28 from FY2008 into FY2009E. At the GAAP sales midpoint and current
@@ -54,11 +53,11 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%     +6.8%  ◦ BASE  ██░░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%     +6.8%  ◦ BASE  ██░░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp   -86.9bp  ◦ BASE  ██░░
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   +14.1pp  ◦ BASE  ██░░
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   +25.7pp  ◦ BASE  ██░░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  -534.0bp  ◦ BASE  ██░░
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp   +14.1pp  ◦ BASE  ██░░
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp   +25.7pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  -534.0bp  ◦ BASE  ██░░
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.00 / 4.00
@@ -66,10 +65,10 @@
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.35  →  Gap +0.29  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Grand Theft Auto 46.2% of FY2008 net revenue (FY2008 10-K of 2008-12-19); FY2008 revenue $1,537.5M (+56.6%)  (+0.40 × 20%  =  +0.080)
     +  Multiple: 6.9x FY2008 EPS vs a 17.6x 7.5-yr ex-FY06 ex-FY07 median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q2 FY2009 GAAP revenue -62.9% to -59.2% vs a 7.8% 6-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and equivalents of $280.3M at FY2008 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $280.3M of cash and equivalents at October 31, 2008 (FY2008 10-K of 2008-12-19); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -77,19 +76,21 @@
   Net revenue growth                     +6.8%    -49.0%  -55.8%  New releases miss expectations
   Gross margin change                  -86.9bp  -3110.0bp  -3023.1bp  Royalties or amortization rise
   Marketing growth less revenue        +14.1pp   +63.0pp  +48.9pp  Higher spend yields fewer sales
-  R&D growth less revenue              +25.7pp  +292.0pp  +266.3pp  Development costs outpace sales
+  R&D growth less revenue              +25.7pp  +298.0pp  +272.3pp  Development costs outpace sales
   Operating margin change             -534.0bp  -4320.0bp  -3786.0bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$5.93  /  Bear price $3.63
   Bear probability (proxy model):  17.6%
 
-  KEY TRIGGER: revenue went from +10.5% (Q4 FY2008) to +6.8% YoY (Q1 FY2009), -20.6% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from +10.5% (Q4 FY2008) to +6.8% YoY (Q1 FY2009), -20.6% QoQ. The bear
+  case needs a launch to slip or sell poorly after its costs are spent. In Q1 FY2009 operating
+  margin was -19.7%, and marketing and R&D grew 14.1pp and 25.7pp faster than revenue. Next read: Q2
+  FY2009 GAAP revenue against the $200-220M guide (-62.9% to -59.2% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $1.28  (FY2008 last positive diluted EPS. No positive annual GAAP guide.)
+  Today's normalized EPS:          $1.28  (FY2008 last positive diluted EPS. No positive annual GAAP guide)
   P/E history contains 1,394 daily observations (7.5-yr ex-FY06 ex-FY07).
   Min viable P/E at panic:          9x  [median rounded down, calendar-year P/E lows: 2001 6.9x, 2002 10.2x, 2003 9.1x, 2004 20.5x, 2005 36.0x, 2007 11.3x, 2008 5.7x, 2009 4.4x]
   ────────────────────────────────────────────────────────────
@@ -110,7 +111,6 @@
 
   Conservative 2yr EPS:   $1.28 × (1+0.000%)² ≈ $1.28
   At 17x P/E (conservative):  $21.76/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $21.76  (▲12.95 from $8.81)
   Conservative 2-yr case: +147.0% total (+57.2%/yr CAGR)
@@ -120,15 +120,15 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $5.56  –  $27.95  (at 15% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         74% annualized (1-yr daily log returns)
   Beta vs broad market: 1.01
   1-sigma range (1yr):  $2.26  –  $15.36  ($8.81 ± 74%)
   2-sigma range (1yr):  $-4.30  –  $21.92
   ────────────────────────────────────────────────────────────
   Bear $3.63 is -0.8σ from the current price (1-yr volatility scale)
-  Take-Two trades 57% above its March closing low (52 weeks), while revenue went from +10.5% (Q4 FY2008) to +6.8% YoY (Q1 FY2009), -20.6% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 57% above its March closing low (52 weeks), while revenue went from +10.5% (Q4
+  FY2008) to +6.8% YoY (Q1 FY2009), -20.6% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -143,7 +143,7 @@
   would give Ratio B of 0.25x and a legacy tier of BUY. This is a separate risk check.
 
   Proxy EV (2yr): $10.46  /  Market EV: $11.71  /  Current: $8.81
-  Conservative EV (2yr, ④): $21.76 + $0.00 divs = $21.76 total value
+  Conservative EV (2yr, ④): $21.76 (no dividends)
   Return to Bear $3.63 is -58.8%. Return to Bull $33.22 is +277.1%. Ratio B 0.21x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $8.81 the market needs $11.65 in two years —
@@ -166,11 +166,12 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Q2 FY2009 GAAP revenue: -62.9% to -59.2% YoY
+  (1) Q2 FY2009 release — GAAP revenue against the $200-220M guide (-62.9% to -59.2% YoY)
   (2) Gross margin — 21.8% in Q1 FY2009 (-87bp YoY)
   (3) Marketing growth less revenue growth — +14.1pp
   (4) R&D growth less revenue growth — +25.7pp
-  (5) Capital at 7x — No regular cash dividend
+  (5) Capital at 7x — no dividend ever paid; diluted shares 75.9M in FY2008 vs 59.6M in FY2002; cash
+      $280.3M at October 31, 2008
   ◉ BUY  |  EPP floor $11.52  |  ADD below ~$2.40  |  TRIM above $33.22
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

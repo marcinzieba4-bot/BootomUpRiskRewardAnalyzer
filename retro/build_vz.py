@@ -128,6 +128,40 @@ def annual_history(facts, day):
     return {y: full[y] for y in range(last - 9, last + 1)}
 
 
+def distorted(facts, day, history):
+    """Years excluded as distorted (method r2, the AAPL FY2002 test) while no full-year figure without the items is public.
+
+    The listed special items for the year exceed its reported EPS, so reported EPS is under half the EPS without them.
+    Revenue, shares and margins stay. The year's EPS leaves the history and its own days leave the P/E window.
+    """
+    result = {}
+    for item in facts.get('distorted_years', []):
+        year = item['fy']
+        if item['published'] > day or year not in history or 'adjusted_eps' in history[year]:
+            continue
+        assert history[year]['diluted_eps'] == item['reported_eps'], year
+        items = sum(q['items'] if 'items' in q else q['before_items'] - q['reported'] for q in item['quarters'])
+        if items > item['reported_eps']:
+            result[year] = dict(item, items=round(items, 2))
+    return result
+
+
+def cite(facts, sid):
+    """A filing as a reader would cite it: document and date, never the ledger key."""
+    source = facts['sources'][sid]
+    if re.fullmatch(r'Verizon FY\d{4} outlook filed .*', source['title']):
+        # An outlook is cited as the release that carries it, when there is one.
+        same = [k for k, s in facts['sources'].items() if s['url'] == source['url'] and k.startswith('Q')]
+        return cite(facts, same[0]) if same else f'8-K, {source["published"]}'
+    title = source['title'].removeprefix('Verizon ')
+    title = re.sub(r' results \(earnings release\)$', ' release', title)
+    title = re.sub(r' filed \d{4}-\d{2}-\d{2}$', '', title)
+    title = title.replace('transaction or reorganization', '8-K')
+    if title.startswith('dividend declaration'):
+        return f'dividend declared {source.get("declared", source["published"])}'
+    return f'{title}, {source["published"]}'
+
+
 def revised(row, day):
     result = dict(row)
     ids = [row['source']]
@@ -230,56 +264,50 @@ def themes():
     return retro_tool.load_taxonomy()['themes']
 
 
-def filing_profile(facts, day):
+def filing_profile(facts, day, last, prev):
     profile = next(x for x in reversed(facts['profiles']) if x['published'] <= day)
     sid = profile['source']
-    note = (
-        f'FY{profile["fy"]} 10-K, Item 1A ({profile["published"]}) — “{profile["quote"]}”. {profile["monitor"]}'
-    )
+    doc = f'FY{profile["fy"]} 10-K'
+    quote = ('…' if profile['quote'][:1].islower() else '') + profile['quote']
+    note = f'Risk factor, {doc} ({profile["published"]}): “{quote}”.'
+    total = prev['revenue_m']
+    mix = ', '.join(f'{n} {a / total * 100:.0f}%' for n, a, _ in prev['groups'] if n != 'Corporate and eliminations')
     reason = (
-        'Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. '
-        'Price pressure and technology changes can erode margins even while customers continue buying access. '
+        f'Verizon bills wireless and fixed connections monthly (FY{last} revenue ${total / 1000:.1f}bn; {mix}); '
+        'a rival national network is costly to build, but price competition and technology shifts can compress margins. '
     )
     live = {k for k, t in themes().items() if t['live_from'] <= day}
-    others = {
-        'OFFSHORE': 'IT outsourcing',
-        'CLOUD': 'replacement of on-premise systems',
-        'ECOMMERCE': 'retail distribution',
-        'ENERGY_TRANSITION': 'fossil fuel demand',
-        'EV': 'vehicle propulsion',
-        'CRYPTO': 'payment networks',
-        'GENAI': 'replacement of software or information services',
-        'GLP1': 'food and medical devices',
-    }
-    if live - set(others) - {'STREAMING'}:
+    # Themes reviewed for the connection business; any theme going live later needs a new review.
+    reviewed = {'OFFSHORE', 'CLOUD', 'ECOMMERCE', 'ENERGY_TRANSITION', 'EV', 'CRYPTO', 'GENAI', 'GLP1', 'STREAMING'}
+    if live - reviewed:
         raise ValueError(f'{day} review newly live themes')
-    reason += (
-        'The core connection business falls outside '
-        + ', '.join(f'{v} ({k})' for k, v in others.items() if k in live)
-        + '. '
-    )
-    watch = []
+    watch, factors = [], []
     if 'STREAMING' in live:
-        quote = profile['video_quote']
-        assert quote
+        video = profile['video_quote']
+        assert video
         issue = (
-            'Verizon identifies migration away from linear video'
+            'Verizon names the shift away from linear video'
             if profile['substitution']
-            else 'Verizon discusses delivery over the network. The risk to bundled video is an inference'
+            else 'Verizon describes video carried over its networks; a risk to bundled TV is an inference'
         )
         watch.append(
             dict(
                 theme='STREAMING',
                 status='company evidence, no market read',
-                reason=(
-                    f'{issue} (“{quote}”). Track loss of video subscriptions against broadband demand. '
-                    'No cited evidence establishes repricing of the whole carrier.'
-                ),
+                reason=(f'{issue} ({doc}, {profile["published"]}: “{video}”). '
+                        'No dated evidence shows the market repricing Verizon for it.'),
                 evidence=[sid],
             )
         )
         reason += watch[0]['reason'] + ' '
-    return dict(kind=facts['kind'], risk=2, why=reason + note, theme_watch=watch, evidence=[sid]), note
+        # The Claude series' theme pair: +0.20 and -0.20 at 10% each, netting to zero.
+        factors = [
+            (f'Streaming opportunity: more video carried on Verizon’s networks ({doc}: “{video}”)', 0.2, 0.10),
+            ('Streaming risk: fewer bundled pay-TV subscribers ('
+             + ('named in' if profile['substitution'] else 'an inference from') + ' the same 10-K)', -0.2, 0.10),
+        ]
+    why = reason + note
+    return dict(kind=facts['kind'], risk=2, why=why, theme_watch=watch, evidence=[sid]), note, factors, profile
 
 
 def wireless_read(public):
@@ -299,9 +327,10 @@ def wireless_read(public):
     scope, current = measure(latest)
     churn = latest['metric'] != 'Wireless'
     value = f'{current / 100:.2f}%' if churn else f'{current:,}'
-    text = [f'{scope} {value} in {latest["quarter"]} [{latest["source"]}].']
+    text = f'{scope} {value} in {latest["quarter"]} (release, {latest["published"]})'
     sources = []
     changes = []
+    yoy = ''
     for lag in (4, 1):
         if len(public) <= lag:
             continue
@@ -312,16 +341,19 @@ def wireless_read(public):
         sources.append(prior['source'])
         delta = current - old
         change = f'{delta:+d} bp' if churn else f'{delta:+,d}'
-        changes.append(f'{change} vs {prior["quarter"]} [{prior["source"]}]')
+        changes.append(f'{change} vs {prior["quarter"]}')
+        if lag == 4:
+            yoy = f' ({change} YoY)'
     if changes:
-        text.append(', '.join(changes) + '.')
+        text += ': ' + ' and '.join(changes) + ' on the same measure.'
     else:
-        text.append('The selected excerpts change scope. No comparable change is shown.')
+        text += '. The year-ago and prior-quarter releases use a different measure, so no change is shown.'
+    lead = f'{scope} {value} in {latest["quarter"]}{yoy}: '
     if churn:
-        test = f'Check whether retention improves from {value} churn as equipment sales and prices change.'
+        test = lead + 'check whether retention improves as equipment sales and prices change.'
     else:
-        test = f'Separate new lines from disconnects behind {value} net additions before inferring retention.'
-    return ' '.join(text), test, sources, f'{scope} {value}'
+        test = lead + 'separate new lines from disconnects before inferring retention.'
+    return text, test, sources, f'{scope} {value}'
 
 
 def sales_floor(guide):
@@ -355,12 +387,12 @@ def read_case(engine, inputs):
     state = retro_tool.price_state(case['ratio_b'], round(case['epp_gap_pct'], 1), case['adj_gap'],
                                    round(case['cons_total_ret'], 1), case['_verdict'])
     eps = case['EPP_TODAY_EPS']
-    return (f"{eps:.5f}".rstrip('0') if round(eps, 2) != round(eps, 5) else f'{eps:.2f}',
+    return (f'{eps:.2f}',
             f"P/E {case['PE_NOW']:.1f}x, EPP ${case['epp_updated']:.2f}, "
             f"BASE ${case['SCENARIOS']['BASE'][2]:.2f}, {state} / {case['signal_short']}")
 
 
-def basis_check(engine, inputs, prices, spx, amortization, floor):
+def basis_check(engine, inputs, prices, spx, amortization, floor, facts):
     """These supplemental comparisons never feed the weekly classification."""
     if not (amortization or floor):
         return []
@@ -371,7 +403,8 @@ def basis_check(engine, inputs, prices, spx, amortization, floor):
         market = price_fields(inputs['AS_OF'], prices, spx, series, anchor)
         alt_eps, alt = read_case(engine, dict(inputs, **market, EPP_TODAY_EPS=anchor))
         return [
-            f'Adjusted guidance excludes acquisition amortization [{amortization}]. The last annual EPS retains it.',
+            f'Adjusted guidance excludes acquisition amortization ({cite(facts, amortization)}). '
+            'The last annual EPS retains it.',
             f'Guidance ${label}  ·  {main}',
             f'{inputs["FY_PREV"]} EPS ${alt_eps} carried forward  ·  {alt}',
             'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.',
@@ -385,21 +418,43 @@ def basis_check(engine, inputs, prices, spx, amortization, floor):
     ]
 
 
-def guidance(facts, day, fy, previous, latest):
+# Declarative wording for ledger notes written as instructions (display only; the numeric fields are unchanged).
+GUIDE_NOTES = {
+    'G20110127': ('Both ranges apply to 2010 comparable bases that exclude divested operations: '
+                  'revenue $104,426m and adjusted EPS $2.08.'),
+    'G20120124': 'The adjusted EPS range is stated in dollars.',
+    'G20150122': 'The target is a minimum; BASE uses it as a point estimate.',
+    'G20150721': 'The minimum excludes AOL revenue; BASE applies it to FY2014 revenue.',
+    'G20200130': 'Growth applies to FY2019 adjusted EPS of $4.81. The revenue outlook is qualitative.',
+    'G20220422': 'Management pointed to the lower end in words; the numeric range is unchanged.',
+    'G20250124': 'Growth applies to FY2024 adjusted EPS of $4.59, before acquisition amortization.',
+    'G20140224': 'The adjusted EBITDA margin outlook gives no operating margin.',
+    'G20210721': 'The range was raised. The revenue outlook covers service revenue only, not equipment.',
+    'G20211020': 'The range was raised. The revenue outlook covers service revenue only, not equipment.',
+    'G20220722': 'The range was cut. The wireless and service revenue outlooks exclude equipment.',
+    'G20230124': 'The revenue outlook covers wireless service revenue only, not the whole company.',
+    'G20260427': 'The range was updated.',
+    'G20260724': 'The range was updated. The service revenue outlook covers only part of revenue.',
+    'G20261026': 'The range was raised. The service revenue outlook covers only part of revenue.',
+}
+
+
+def guidance(facts, day, fy, previous, latest, eps_year, eps_row, excluded):
     ref = next((x for x in reversed(facts['guides']) if x['published'] <= day and x['fy'] == fy), None)
     guide = ref or {}
-    eps = previous.get('adjusted_eps', previous['diluted_eps'])
-    basis = 'before special items' if 'adjusted_eps' in previous else 'reported'
-    eps_label = f'No numerical full-year EPS guide. FY{fy - 1} {basis}, ${eps:.2f}.'
+    eps = eps_row.get('adjusted_eps', eps_row['diluted_eps'])
+    basis = 'before special items' if 'adjusted_eps' in eps_row else 'reported'
+    gap = ''.join(f', FY{y} excluded as distorted' for y in sorted(excluded))
+    eps_label = f'No FY{fy} EPS guide; FY{eps_year} EPS {basis} carried forward{gap}'
     if 'eps_range' in guide:
         low, high = guide['eps_range']
         eps = (low + high) / 2
-        eps_label = f'FY{fy} adjusted EPS guidance ${low:.2f}–${high:.2f} midpoint.'
+        eps_label = f'FY{fy} adjusted EPS guidance ${low:.2f}–${high:.2f}, midpoint'
     if 'eps_growth' in guide:
         low, high = guide['eps_growth']
         base = guide['eps_base']
         eps = base * (1 + (low + high) / 200)
-        eps_label = f'FY{fy} adjusted EPS growth {low:+g}% to {high:+g}% on ${base:.2f}.'
+        eps_label = f'FY{fy} adjusted EPS growth {low:+g}% to {high:+g}% on ${base:.2f}'
     growth = tuple(guide.get('revenue_growth', []))
     if growth:
         period = f'FY{fy}'
@@ -409,24 +464,63 @@ def guidance(facts, day, fy, previous, latest):
         label = f'{period} reported growth'
         growth = (round(pct(latest['actual']['revenue_m'], latest['year_ago']['revenue_m']), 1),) * 2
     revenue = guide.get('revenue_base_m', previous['revenue_m']) / 1000
-    note = guide.get('note', '') + ' '
+    if ref:
+        note = GUIDE_NOTES.get(ref['source'], ref['note'])
+        kind = ' and '.join(k for k, keys in (('revenue', ('revenue_growth',)),
+                                              ('adjusted EPS', ('eps_range', 'eps_growth')))
+                            if any(x in guide for x in keys))
+        text = f'FY{fy} {kind + " " if kind else ""}outlook ({cite(facts, ref["source"])}): “{ref["quotes"][0]}”. {note}'
+    else:
+        text = f'No FY{fy} outlook published.'
     if 'revenue_growth' not in guide:
-        note += 'No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. '
-    note += 'No numeric operating-margin guide. The forward step is zero.'
+        text += f' No numeric consolidated revenue outlook; BASE uses {period} revenue growth of {growth[0]:+.1f}%.'
     return dict(
         EPP_TODAY_EPS=eps,
         EPS_LABEL=eps_label,
         MULTIPLE_BASIS=(f'FY{fy} adjusted guidance' if 'eps_range' in guide or 'eps_growth' in guide
-                        else f'FY{fy - 1} {basis} EPS carried forward'),
+                        else f'FY{eps_year} {basis} EPS carried forward'),
         FWD_GUIDE=growth,
         FWD_PERIOD=period,
         FWD_GUIDE_LABEL=label,
         FWD_BASIS_SHORT=label,
-        GUIDE_TEXT=note.strip(),
+        GUIDE_TEXT=text,
         FY_REVENUE_B=revenue * (1 + sum(growth) / 200),
         REVENUE_BASE_B=revenue,
         FY_REVENUE_LABEL=f'{period} minimum consolidated growth' if sales_floor(guide) else label,
     ), ref
+
+
+# Annual EPS steps that join two bases (display only): the later year's figure is measured differently.
+SEAM_NOTES = {
+    2005: 'a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not',
+    2010: 'a change of basis: FY2010’s $2.08 also removes businesses divested in 2010, FY2009’s $2.40 does not',
+}
+RELEASE_MONTH = {1: 'late April', 2: 'late July', 3: 'late October', 4: 'late January'}
+
+
+def next_release(quarter):
+    q, fy = int(quarter[1]), int(quarter[-4:])
+    following = q % 4 + 1
+    return f'Q{following} FY{fy + (q == 4)} release ({RELEASE_MONTH[following]})'
+
+
+def money_bn(amount_m):
+    return f'{"-" if amount_m < 0 else ""}${abs(amount_m) / 1000:.2f}bn'
+
+
+def group_rows(groups, last):
+    rows = []
+    for name, amount, base in groups:
+        if name == 'Corporate and eliminations':
+            desc = f'Reconciling line, not a segment: {money_bn(amount)} in FY{last}'
+            if base is not None:
+                desc += f' vs {money_bn(base)} in FY{last - 1}'
+        elif base is None:
+            desc = f'FY{last} as recast; no FY{last - 1} figure on the same basis'
+        else:
+            desc = pct(amount, base)
+        rows.append((name, amount / 1000, desc))
+    return rows
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -441,18 +535,21 @@ def build(as_of, facts, raw, spx, engine, out):
     last = max(history)
     fy = last + 1
     prev = history[last]
-    eps = {y: r.get('adjusted_eps', r['diluted_eps']) for y, r in history.items()}
+    excluded = distorted(facts, as_of, history)
+    eps = {y: r.get('adjusted_eps', r['diluted_eps']) for y, r in history.items() if y not in excluded}
     assert min(eps.values()) > 0
+    eps_year = max(eps)  # the rollover rule's last full year is the last year in the EPS history
     revenues = {y: r['revenue_m'] / 1000 for y, r in history.items()}
     shares = {y: r['diluted_shares_m'] for y, r in history.items()}
-    guide, ref = guidance(facts, as_of, fy, prev, latest)
+    guide, ref = guidance(facts, as_of, fy, prev, latest, eps_year, history[eps_year], excluded)
     prices = price_basis(raw, facts, as_of)
-    market = price_fields(as_of, prices, spx, eps, guide['EPP_TODAY_EPS'])
+    # An excluded year's own days leave the P/E window (labelled ex-FY).
+    market = price_fields(as_of, prices, spx, {**eps, **dict.fromkeys(excluded)}, guide['EPP_TODAY_EPS'])
     quarter = latest['quarter']
     now, prior = latest['actual'], latest['year_ago']
     values = signals(now, prior)
     previous_growth = pct(predecessor['actual']['revenue_m'], predecessor['year_ago']['revenue_m'])
-    profile, risk = filing_profile(facts, as_of)
+    profile, risk, theme_factors, filing = filing_profile(facts, as_of, last, prev)
     watch = bool(profile['theme_watch'])
     distributions = [
         d for d in facts['distributions'] if d['published'] <= as_of and min(prices) < d['effective'] <= as_of
@@ -463,20 +560,40 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = prev['groups']
     if sum(g[1] for g in groups) != prev['revenue_m']:
         raise ValueError(f'{as_of} segment earnings tables need review')
-    note = 'Diluted EPS uses the latest published figure before special items where eligible. '
-    if 'adjusted_eps' in prev:
-        note += f'FY{last} reported EPS ${prev["diluted_eps"]:.2f}, adjusted ${eps[last]:.2f}. '
+
+    def basis_of(year):
+        return 'before special items' if 'adjusted_eps' in history[year] else 'reported'
+
+    if excluded:
+        note = ''
+        for year, item in sorted(excluded.items()):
+            note += (
+                f'FY{year} reported EPS ${item["reported_eps"]:.2f} is excluded as distorted: the special items '
+                f'Verizon listed for its four quarters total ${item["items"]:.2f} a share ('
+                + '; '.join(cite(facts, s) for s in item['evidence'])
+                + f'). FY{eps_year} EPS ${eps[eps_year]:.2f} {basis_of(eps_year)} stands. '
+            )
+    elif 'adjusted_eps' in prev:
+        scope = ' and businesses divested in 2010' if last == 2010 else ''
+        note = f'FY{last} EPS ${eps[last]:.2f} before special items{scope} (reported ${prev["diluted_eps"]:.2f}). '
     elif 'eps_ex_amortization' in prev:
-        note += (
-            f'FY{last} retains reported EPS ${eps[last]:.2f}. The issuer’s ${prev["eps_ex_amortization"]:.2f} '
-            'also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. '
+        note = (
+            f'FY{last} EPS is reported, ${eps[last]:.2f}. The company’s ${prev["eps_ex_amortization"]:.2f} '
+            'also removes recurring acquisition amortization and is not used. '
         )
     else:
-        note += f'FY{last} uses reported EPS ${eps[last]:.2f} pending a separate eligible full-year figure. '
+        note = (f'FY{last} EPS is reported, ${eps[last]:.2f}; '
+                'no full-year figure before special items has been published yet. ')
     if distributions:
-        note += 'Pre-distribution prices retain ' + ', '.join(x['name'] for x in distributions) + ' as traded. '
+        names = [f'{x["name"]} ({x["effective"]})' for x in distributions]
+        listed = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+        note += (f'Prices before the {listed} distribution{"s" if len(names) > 1 else ""} are used as traded, '
+                 'without the vendor’s distribution adjustment. ')
     if not any(e['scope'] == 'full ownership' for e in events):
-        note += facts['ownership']['note'] + ' '
+        note += (
+            f'Verizon owns 55% of Verizon Wireless and Vodafone 45% ({cite(facts, facts["ownership"]["source"])}); '
+            'wireless revenue is consolidated and EPS is Verizon’s share. '
+        )
     for e in events[-2:]:
         if e['published'] <= minus_years(as_of, 2):
             continue
@@ -484,13 +601,14 @@ def build(as_of, facts, raw, spx, engine, out):
             continue
         if e['scope'] == 'until report' and latest['published'] > e['published']:
             continue
-        note += f'Update available {e["published"]}. {e["note"]} '
+        note += f'{cite(facts, e["source"])}: {e["note"]} '
 
-    basis = 'excludes special items' if 'adjusted_op_m' in now else 'uses the reported figure'
+    margin_basis = 'before special items' if 'adjusted_op_m' in now else 'as reported'
+    restated = [r['source'] for r in latest.get('restated', []) if r['published'] <= as_of]
     statement = (
-        f'{quarter} operating margin {basis}. Operating income ${now["operating_income_m"]:,}m, '
-        f'depreciation and amortization ${now["depreciation_m"]:,}m, interest ${now["interest_m"]:,}m. '
-        f'[{latest["source"]}]'
+        f'Operating income ${now["operating_income_m"]:,}m (margin {margin_basis}), '
+        f'D&A ${now["depreciation_m"]:,}m, interest ${now["interest_m"]:,}m '
+        f'({cite(facts, (restated or [latest["source"]])[-1])}).'
     )
     wireless, interpretation, wireless_sources, headline = wireless_read(public)
     amortization = amortization_source(facts, as_of) if ref and ('eps_range' in ref or 'eps_growth' in ref) else None
@@ -498,6 +616,8 @@ def build(as_of, facts, raw, spx, engine, out):
     source_ids.append(facts['ownership']['source'])
     source_ids += [s for r in history.values() for s in r['sources']]
     source_ids += sources + prev_sources + [dividend['source']] + profile['evidence']
+    source_ids += [dividend['timing_source']] if 'timing_source' in dividend else []
+    source_ids += [s for item in excluded.values() for s in item['evidence']]
     source_ids += [x['source'] for x in distributions + events]
     source_ids += wireless_sources
     if amortization:
@@ -517,7 +637,25 @@ def build(as_of, facts, raw, spx, engine, out):
         )
     )
     op = operating_margin(prev)
-    net = eps[last] * shares[last] / prev['revenue_m'] * 100
+    net = eps[eps_year] * shares[eps_year] / history[eps_year]['revenue_m'] * 100
+    steps = {}
+    for year in eps:
+        if year - 1 not in eps:
+            continue
+        if year in SEAM_NOTES:
+            steps[year] = SEAM_NOTES[year]
+        elif basis_of(year) != basis_of(year - 1):
+            steps[year] = f'a change of basis: FY{year} is {basis_of(year)} EPS, FY{year - 1} is {basis_of(year - 1)}'
+    if ref and 'eps_range' in ref:
+        eps_read = f'; adjusted EPS against FY{fy} guidance of ${ref["eps_range"][0]:.2f}–${ref["eps_range"][1]:.2f}'
+    elif ref and 'eps_growth' in ref:
+        low, high = ref['eps_growth']
+        eps_read = f'; adjusted EPS against FY{fy} growth of {low:+g}% to {high:+g}% on ${ref["eps_base"]:.2f}'
+    elif ref:
+        eps_read = f'; no numeric FY{fy} EPS guide'
+    else:
+        eps_read = f'; no FY{fy} outlook published'
+    monitor = filing['monitor']
     constants = {
         'TICKER': SYMBOL,
         'COMPANY': 'Verizon Communications Inc.',
@@ -540,6 +678,10 @@ def build(as_of, facts, raw, spx, engine, out):
         'FY_PREV': f'FY{last}',
         'PREV_FY_MARGIN': op,
         'CHECK_NET_MARGIN': net,
+        'CHECK_FY': f'FY{eps_year}',
+        'CHECK_EPS': eps[eps_year],
+        'CHECK_REVENUE_B': revenues[eps_year],
+        'CHECK_SHARES_B': shares[eps_year] / 1000,
         'CONS_DIVIDEND': rate * 4,
         'VOL_DIVIDEND': rate * 4,
         'RULE_T': rule_t(facts),
@@ -556,20 +698,24 @@ def build(as_of, facts, raw, spx, engine, out):
         **guide,
         'MARGIN_GUIDED': False,
         'FY_MARGIN_BASE': op,
+        'MARGIN_BASIS': margin_basis,
         'SHARES_DIL_B': now['diluted_shares_m'] / 1000,
-        'GROUPS': [
-            (name, amount / 1000, pct(amount, base) if name != 'Corporate and eliminations' else None)
-            for name, amount, base in groups
-        ],
+        'GROUPS': group_rows(groups, last),
         'GROUPS_BASIS': f'FY{last} segment revenue weights including eliminations',
-        'NEXT_PRINT': 'Next quarterly release',
-        'SHARE_GAIN_TEXT': 'Fixed franchise score. ' + headline,
+        'EPS_STEP_NOTES': steps,
+        'NEXT_PRINT': next_release(quarter),
+        'NEXT_PRINT_EPS': eps_read,
+        'SHARE_GAIN_TEXT': (f'Franchise: {headline} in {quarter}; FY{last} revenue ${revenues[last]:.1f}bn, '
+                            f'{pct(revenues[last], revenues[last - 1]):+.1f}% on FY{last - 1}'),
         'WIRELESS_READ': wireless,
-        'BALANCE_TEXT': f'Quarterly interest expense ${now["interest_m"]:,}m, {values["interest_pct"]:.1f}% of sales',
+        'BALANCE_TEXT': (f'Debt service only (the fact sheet has no balance-sheet data): {quarter} interest '
+                         f'${now["interest_m"]:,}m, {values["interest_pct"]:.1f}% of revenue '
+                         f'({values["interest_bp"]:+.1f}bp YoY)'),
         'REVENUE_TEXT': note.strip(),
         'QUARTER_TABLE': statement,
-        'CAPITAL_RETURN': f'Quarterly dividend ${rate:g} declared {dividend["published"]}, ${rate * 4:g} annualized',
-        'THEME_FACTORS': [],
+        'CAPITAL_RETURN': (f'quarterly dividend ${rate:g} declared {dividend["declared"]}, '
+                           f'${rate * 4:.2f} a year'),
+        'THEME_FACTORS': theme_factors,
         'THEME_SIGNAL_NAME': 'Watch bundled video' if watch else 'No disruption theme on watch',
         'THEME_SIGNAL_TRIGGER': 'Loss of paid video subscribers'
         if watch
@@ -578,10 +724,10 @@ def build(as_of, facts, raw, spx, engine, out):
         if watch
         else 'no disruption theme on watch',
         'CATALYST_3': '(3) ' + interpretation,
-        'CATALYST_4': '(4) '
-        + next(x['monitor'] for x in reversed(facts['profiles']) if x['published'] <= as_of),
+        'CATALYST_4': f'(4) FY{filing["fy"]} 10-K risk — {monitor[:1].lower()}{monitor[1:]}',
     }
-    constants['BASIS_CHECK'] = basis_check(engine, constants, prices, spx, amortization, sales_floor(ref or {}))
+    constants['BASIS_CHECK'] = basis_check(engine, constants, prices, spx, amortization,
+                                           sales_floor(ref or {}), facts)
     head = f'#!/usr/bin/env python3\n# Generated from dated Verizon facts, as of {as_of}.\n\n'
     head += ''.join(f'{key} = {value!r}\n' for key, value in constants.items())
     folder = Path(out) / as_of

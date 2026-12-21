@@ -13,11 +13,25 @@
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000089155400000145/0000891554-00-000145.txt",
    "supports": "Annual consolidated statement for Rule T"
   },
+  "T01000221": {
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
   "T02000463": {
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  "T02003845": {
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   "T04000439": {
@@ -1311,131 +1325,193 @@
  },
  "calibration": {
   "published": "2007-12-20",
-  "annual": {
-   "1997": {
-    "revenue": 97.341225,
-    "gross": 15.861817,
-    "marketing": 8.042947,
-    "research": 1.84797,
-    "operating": -0.895199,
-    "sources": [
-     "T00000145"
-    ]
-   },
+  "changes": {
    "1998": {
-    "revenue": 194.051566,
-    "gross": 46.496394,
-    "marketing": 18.686086,
-    "research": 1.702339,
-    "operating": 10.689781,
+    "prior": {
+     "revenue": 97.341225,
+     "gross": 15.861817,
+     "marketing": 8.042947,
+     "research": 1.84797,
+     "operating": -0.895199
+    },
+    "current": {
+     "revenue": 194.051566,
+     "gross": 46.496394,
+     "marketing": 18.686086,
+     "research": 1.702339,
+     "operating": 10.689781
+    },
     "sources": [
      "T00000145"
     ]
    },
    "1999": {
-    "revenue": 304.714,
-    "gross": 90.81,
-    "marketing": 30.108,
-    "research": 5.263,
-    "operating": 27.381,
+    "prior": {
+     "revenue": 194.052,
+     "gross": 46.496,
+     "marketing": 18.686,
+     "research": 1.702,
+     "operating": 10.69
+    },
+    "current": {
+     "revenue": 305.932,
+     "gross": 90.81,
+     "marketing": 30.108,
+     "research": 5.263,
+     "operating": 27.381
+    },
     "sources": [
-     "T02000463"
+     "T01000221"
     ]
    },
    "2000": {
-    "revenue": 364.001,
-    "gross": 128.023,
-    "marketing": 42.854,
-    "research": 5.668,
-    "operating": 33.309,
+    "prior": {
+     "revenue": 304.714,
+     "gross": 90.81,
+     "marketing": 30.108,
+     "research": 5.263,
+     "operating": 27.381
+    },
+    "current": {
+     "revenue": 364.001,
+     "gross": 128.023,
+     "marketing": 42.854,
+     "research": 5.668,
+     "operating": 33.309
+    },
     "sources": [
      "T02000463"
     ]
    },
    "2001": {
-    "revenue": 451.396,
-    "gross": 145.073,
-    "marketing": 52.998,
-    "research": 6.19,
-    "operating": 28.377,
+    "prior": {
+     "revenue": 364.001,
+     "gross": 128.023,
+     "marketing": 42.854,
+     "research": 5.668,
+     "operating": 33.309
+    },
+    "current": {
+     "revenue": 448.801,
+     "gross": 142.537,
+     "marketing": 52.998,
+     "research": 6.19,
+     "operating": 25.841
+    },
+    "sources": [
+     "T02003845"
+    ]
+   },
+   "2002": {
+    "prior": {
+     "revenue": 451.396,
+     "gross": 145.073,
+     "marketing": 52.998,
+     "research": 6.19,
+     "operating": 28.377
+    },
+    "current": {
+     "revenue": 794.676,
+     "gross": 294.592,
+     "marketing": 77.99,
+     "research": 11.524,
+     "operating": 122.705
+    },
     "sources": [
      "T04000439"
     ]
    },
-   "2002": {
-    "revenue": 794.676,
-    "gross": 294.592,
-    "marketing": 84.958,
-    "research": 12.416,
-    "operating": 105.906,
-    "net": 59.667,
-    "eps": 1.0,
-    "shares": 59.614,
+   "2003": {
+    "prior": {
+     "revenue": 794.676,
+     "gross": 294.592,
+     "marketing": 84.958,
+     "research": 12.416,
+     "operating": 105.906
+    },
+    "current": {
+     "revenue": 1033.693,
+     "gross": 396.139,
+     "marketing": 106.736,
+     "research": 25.639,
+     "operating": 152.753
+    },
     "sources": [
      "T07015029"
     ]
    },
-   "2003": {
-    "revenue": 1033.693,
-    "gross": 396.139,
-    "marketing": 106.736,
-    "research": 25.639,
-    "operating": 152.753,
-    "shares": 64.81,
-    "net": 88.672,
-    "eps": 1.37,
-    "sources": [
-     "T07010213"
-    ]
-   },
    "2004": {
-    "revenue": 1127.751,
-    "gross": 378.071,
-    "marketing": 119.257,
-    "research": 43.773,
-    "operating": 97.271,
-    "shares": 68.589,
-    "net": 62.119,
-    "eps": 0.91,
+    "prior": {
+     "revenue": 1033.693,
+     "gross": 396.139,
+     "marketing": 106.736,
+     "research": 25.639,
+     "operating": 152.753
+    },
+    "current": {
+     "revenue": 1127.751,
+     "gross": 378.071,
+     "marketing": 119.257,
+     "research": 43.773,
+     "operating": 97.271
+    },
     "sources": [
      "T07010213"
     ]
    },
    "2005": {
-    "revenue": 1201.22,
-    "gross": 414.842,
-    "marketing": 156.668,
-    "research": 73.724,
-    "operating": 38.018,
-    "shares": 70.882,
-    "net": 35.314,
-    "eps": 0.5,
+    "prior": {
+     "revenue": 1127.751,
+     "gross": 378.071,
+     "marketing": 119.257,
+     "research": 43.773,
+     "operating": 97.271
+    },
+    "current": {
+     "revenue": 1201.22,
+     "gross": 414.842,
+     "marketing": 156.668,
+     "research": 73.724,
+     "operating": 38.018
+    },
     "sources": [
      "T07010213"
     ]
    },
    "2006": {
-    "revenue": 1037.84,
-    "gross": 212.364,
-    "marketing": 139.25,
-    "research": 64.258,
-    "operating": -187.166,
-    "shares": 71.012,
-    "net": -184.889,
-    "eps": -2.6,
+    "prior": {
+     "revenue": 1201.22,
+     "gross": 414.842,
+     "marketing": 156.668,
+     "research": 73.724,
+     "operating": 38.018
+    },
+    "current": {
+     "revenue": 1037.84,
+     "gross": 212.364,
+     "marketing": 139.25,
+     "research": 64.258,
+     "operating": -187.166
+    },
     "sources": [
      "T07010213"
     ]
    },
    "2007": {
-    "revenue": 981.791,
-    "gross": 246.757,
-    "marketing": 130.652,
-    "research": 48.455,
-    "operating": -126.054,
-    "shares": 71.86,
-    "net": -138.406,
-    "eps": -1.93,
+    "prior": {
+     "revenue": 1037.84,
+     "gross": 212.364,
+     "marketing": 139.25,
+     "research": 64.258,
+     "operating": -187.166
+    },
+    "current": {
+     "revenue": 981.791,
+     "gross": 246.757,
+     "marketing": 130.652,
+     "research": 48.455,
+     "operating": -126.054
+    },
     "sources": [
      "T07010213"
     ]
@@ -6001,22 +6077,36 @@
    "published": "2009-12-22",
    "basis": "GAAP",
    "quarter": [
-    90.0,
-    140.0
+    210.0,
+    260.0
    ],
    "annual": [
-    710.0,
-    910.0
+    1000.0,
+    1200.0
    ],
    "annual_non_gaap_eps": [
-    -0.68,
-    -0.48
+    -0.6,
+    -0.4
    ],
    "fy": 2010,
    "next_quarter": "Q1 FY2010",
    "base": 256.81,
    "base_source": "T09016065X1",
-   "note": "The Jack of All Games disposal removes distribution from guidance. The year-ago release includes it."
+   "continuing": {
+    "quarter": [
+     90.0,
+     140.0
+    ],
+    "annual": [
+     710.0,
+     910.0
+    ],
+    "annual_non_gaap_eps": [
+     -0.68,
+     -0.48
+    ]
+   },
+   "note": "The sale of the Jack of All Games distribution business removes distribution from the updated guidance. The year-ago quarter includes distribution, so BASE keeps the December 17 range, which the same table reprints."
   },
   {
    "source": "T10011859X1",
@@ -6196,8 +6286,8 @@
     275.0
    ],
    "annual": [
-    770.0,
-    890.0
+    1000.0,
+    1100.0
    ],
    "fy": 2012,
    "next_quarter": "Q3 FY2012",
@@ -6208,7 +6298,7 @@
     210,
     230
    ],
-   "note": "Max Payne 3 slipped. Bridge subtracts the stated annual revenue impact from the last range. The unchanged next-quarter guide predates this notice."
+   "note": "Max Payne 3 moved to May 2012. The company expects this to reduce FY2012 net revenue by $210-230 million and gave no new full-year range. The next-quarter guide is unchanged."
   },
   {
    "source": "T12006210X1",
@@ -12326,6 +12416,16 @@
     "1537": "Income (loss) from operations                                                         27,381,231      10,689,781         (895,199)"
    }
   },
+  "T01000221": {
+   "published": "2001-01-29",
+   "rows": {
+    "1346": "Net sales                                                            $ 387,006    $ 305,932   $ 194,052",
+    "1349": "Gross profit                                                  139,210       90,810      46,496",
+    "1353": "Selling and marketing                                              42,854       30,108      18,686",
+    "1355": "Research and development costs                                      5,668        5,263       1,702",
+    "1362": "Income from operations                                         45,061       27,381      10,690"
+   }
+  },
   "T02000463": {
    "published": "2002-02-12",
    "rows": {
@@ -12334,6 +12434,16 @@
     "2588": "gaming assets of $401 for the year ended October 31, 2001)                      55,253       42,854       30,108",
     "2591": "Research and development costs                                                         6,190        5,668        5,263",
     "2598": "Income from operations                                                           25,841       33,309       27,381"
+   }
+  },
+  "T02003845": {
+   "published": "2002-12-23",
+   "rows": {
+    "549": "Net sales | 793,976 | 448,801 | 364,001",
+    "555": "Gross profit | 296,034 | 142,537 | 128,023",
+    "557": "Selling and marketing | 77,990 | 52,998 | 42,854",
+    "559": "Research and development | 11,524 | 6,190 | 5,668",
+    "563": "Income from operations | 122,715 | 25,841 | 33,309"
    }
   },
   "T04000439": {

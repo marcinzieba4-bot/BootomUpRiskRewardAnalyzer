@@ -23,11 +23,12 @@
   Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
   FY2011 sales change (€m). Group -3,768, of which international -2,825 and Germany -943 based on rounded revenue shares.
   Q1 2012 change from a year ago (€m). EBITDA -346, EBIT -426, operating cash +304, profit attributable to the parent -242.
-  The annual outlook targets about €18bn of adjusted EBITDA and €6bn of free cash flow. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2012 reported revenue growth in euros as the forward proxy. The US sale agreement ended and AT&T paid compensation.
-  R2011Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €40.1bn.
-  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
+  The annual outlook targets about €18bn of adjusted EBITDA and €6bn of free cash flow. No target gives an IFRS EPS or operating margin step, so BASE takes Q1 2012 reported revenue growth in euros (-1.1%). The US sale agreement ended and AT&T paid compensation.
+  Competition — FY2011 annual report (2012-02-23): 'Competition-induced pressure, particularly in the fixed network, could increase even further, for example, if (regional) telecommunications carriers significantly expand their market coverage and the trend toward bundled products continues.'
+  Watch OFFSHORE — Price pressure in IT services. FY2011 annual report (2012-02-23): 'the roll-out and expansion of an internal nearshore and offshore delivery network'
 
-  Bridge checks use FY2011 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2011 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2011 group earnings after tax were €670m. The parent recorded €557m.
   The group margin includes the €113m difference. ADR holders participate in parent earnings.
   FY2012E EPS check:  €58.010B × 5.15% pre-tax × (1 − 77.81%) × 1.2539 USD/EUR ÷ 4.3000B  ≈  $0.19
@@ -51,10 +52,10 @@
   SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 2.15  →  Gap -1.75  [OVERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2011 international revenue 55.1% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2011 revenue -6.0% to €58.7bn, 55.1% international; Q1 2012 EBITDA -8.1% YoY  (+0.40 × 20%  =  +0.080)
     -  Multiple: 21.9x FY2010 IFRS EPS carried into FY12E vs a 18.5x 7.5-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 median (61st percentile of its own range)  (-0.18 × 25%  =  -0.045)
     -  Growth vs own history: Q1 2012 reported revenue growth -1.1% vs a 0.3% 6-yr median  (-0.14 × 20%  =  -0.028)
-    +  FY2011 net debt €40.1bn, operating cash €16.21bn  (+0.30 × 15%  =  +0.045)
+    +  FY2011 year-end net debt €40.1bn, operating cash flow €16.21bn, dividend proposal €0.70 a share  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -78,12 +79,16 @@
   Each weighted price blends all four cases. BEAR alone is $1.82.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 16.3% weight. These weights are model assumptions.
-  Net revenue went from -3.7% (Q4 2011) to -1.1% YoY (Q1 2012), -3.2% QoQ.
+
+  KEY TRIGGER: net revenue went from -3.7% (Q4 2011) to -1.1% YoY (Q1 2012), -3.2% QoQ.
+  The bear case needs EPS to fall 43.5% a year, as in FY2006, the worst year in FY05-FY10 ex-FY07 ex-FY08 ex-FY09,
+  and the P/E to drop to its 10th percentile (11.4x). EBITDA (-8.1%) and the EBIT margin
+  (-282.3 bp) in Q1 2012 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13.
-  Today's normalized EPS:          $0.49  (FY2012E uses FY2010 diluted EPS €0.39 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2011. The eligibility screen carries earnings from 1 fiscal year earlier.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13.
+  Today's normalized EPS:          $0.49  (FY2012E carries FY2010 diluted EPS of €0.39 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance. FY2011 EPS fails the screen, so the anchor is 1 year older than the latest accounts)
   Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2010 21.8x, 2012 19.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $8.31/share
@@ -122,8 +127,8 @@
   2-sigma range (1yr):  $3.06  –  $18.34
   ────────────────────────────────────────────────────────────
   Bear $1.82 is -2.3σ from the current price (1-yr volatility scale)
-  The ADR is +11% off its June
-  low (52 weeks) while net revenue went from -3.7% (Q4 2011) to -1.1% YoY (Q1 2012), -3.2% QoQ.
+  The ADR is 11% above its lowest close of the past 52 weeks (June)
+  while net revenue went from -3.7% (Q4 2011) to -1.1% YoY (Q1 2012), -3.2% QoQ.
   The current multiple is 21.9x against a 7.5-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 median of 18.5x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -156,11 +161,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q2 release — revenue against the Q1 2012 reported revenue growth: -1.1% YoY
-  (2) Network economics — EBIT margin -282.3 bp YoY in Q1 2012
-    (3) Operating cash generation versus sales, now +231.5 bp YoY
-    (4) Currency exposure. FY2011 international revenue 55.1% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 22x — FY2011 gross dividend proposal €0.70 per ordinary share ($0.88 per ADR at current FX, before fees and withholding)
+  (1) Q2 2012 release (a year earlier on 2011-08-04) — revenue after -1.1% YoY in Q1 2012; the FY2012 outlook targets about €18bn of adjusted EBITDA and €6bn of free cash flow.
+  (2) Network economics — EBITDA -8.1% and EBIT margin -282.3 bp YoY in Q1 2012
+  (3) Operating cash — €2,973m vs €2,669m a year earlier in Q1 2012 (+231.5 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 55.1% of FY2011 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.2539 per € on 2012-06-22).
+  (5) Capital return at 22x — FY2011 gross dividend proposal €0.70 per ordinary share ($0.88 per ADR at current FX, before fees and withholding)
   ✕ AVOID  |  EPP floor $8.31  |  ADD below ~$7.55  |  TRIM above $11.47
 ════════════════════════════════════════════════════════════════════════
 

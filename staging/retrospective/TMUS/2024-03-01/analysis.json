@@ -14,7 +14,7 @@
    "K2023",
    "R2023Q4"
   ],
-  "why": "Service generated 78.3% of Q4 2023 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.96% (+4 bp YoY). FY2023 Form 10-K, 2024-02-05, states “The wireless communications services industry is highly competitive. As the industry reaches saturation with a relatively fixed pool of customers, competition will likely further intensify, putting pressure on pricing and margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt, and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 78.3% of Q4 2023 revenue. FY2023 10-K (2024-02-05) risk factors: “The wireless communications services industry is highly competitive. As the industry reaches saturation with a relatively fixed pool of customers, competition will likely further intensify, putting pressure on pricing and margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt, and increase our borrowing costs.”"
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Service generated 78.3% of Q4 2023 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.96% (+4 bp YoY). FY2023 Form 10-K, 2024-02-05, states “The wireless communications services industry is highly competitive. As the industry reaches saturation with a relatively fixed pool of customers, competition will likely further intensify, putting pressure on pricing and margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt, and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; +2% to EPP floor; model-vs-market gap +0.39; conservative 2yr +14%.",
+  "quality_note": "Service was 78.3% of Q4 2023 revenue. FY2023 10-K (2024-02-05) risk factors: “The wireless communications services industry is highly competitive. As the industry reaches saturation with a relatively fixed pool of customers, competition will likely further intensify, putting pressure on pricing and margins for us and all our competitors.” “Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt, and increase our borrowing costs.”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; +2% to EPP floor; model-vs-market gap +0.39; conservative 2yr +14%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2024-03-01) ◉ BUY — Ratio B 0.32x (72.6% downside to Bear $44.83 / +223.4% upside to Bull $528.35) | Adj composite 2.21 vs market 1.82: gap +0.39 [MODESTLY UNDERVALUED] | +2% vs the EPP floor $159.39 (23x FY2023 GAAP continuing EPS $6.93) | Conservative 2-yr case: +13.6% total (+6.6%/yr CAGR) | The stock trades at 23.6x carried FY2023 GAAP continuing EPS. The 15% hurdle price $216.06 sits between the BASE and BULL cases. Service revenue +3.4% YoY in Q4 2023. BASE uses +1.01% (Q4 2023 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2024-03-01) ◉ BUY — Ratio B 0.32x (72.6% downside to Bear $44.83 / +223.4% upside to Bull $528.35) | Adj composite 2.21 vs market 1.82: gap +0.39 [MODESTLY UNDERVALUED] | +2% vs the EPP floor $159.39 (23x FY2023 GAAP continuing EPS $6.93) | Conservative 2-yr case: +13.6% total (+6.6%/yr CAGR) | The stock trades at 23.6x carried FY2023 GAAP continuing EPS. The 15% hurdle price $216.06 sits between the BASE and BULL cases. Service revenue +3.4% YoY in Q4 2023. BASE uses +1.01% (Q4 2023 total revenue growth).",
  "sources": [
   {
    "id": "A20230906",

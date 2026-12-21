@@ -23,37 +23,41 @@
   Year-over-year revenue change ($M)
     Service +1,906   Equipment +292   Other +23   Total +2,221
   Cost of services was 17.73% of service revenue (+235.8bp YoY).
-  Service revenue less service costs changed by +1,169M YoY before depreciation.
+  Service revenue less service costs changed by +$1,169M YoY before depreciation.
   Operating margin 19.46% (-352.0bp YoY). Diluted EPS from continuing operations $2.27 vs $2.58.
   Diluted shares moved from 1,144.7M to 1,102.1M (-3.7% YoY). Sales per diluted share changed +14.9%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
-  FY2022 GAAP $2.06. Exclude year. Merger costs alone exceed earnings.
-  No clean full-year EPS was published.
+  Postpaid account churn was 1.04% a month against 0.94% a year earlier
+  (+10 bp). From the Q1 2026 release the company reports account churn
+  instead of phone churn. The phone churn signal therefore has no
+  reading and scores BASE.
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
+  FY2022 is left out of the EPS history and the P/E window. Its
+  merger-related costs of $4,969M exceeded pretax income of $3,146M, and
+  the company published no full-year EPS excluding them (Q4 2022
+  release, 2023-02-01). GAAP diluted EPS was $2.06.
   UScellular entered in August 2025. Revenue growth includes the change
   in scope.
-  FY2026 Core Adjusted EBITDA outlook $37.1B to $37.5B. The service
-  revenue target omits equipment and other revenues. BASE uses reported
-  total revenue growth. Service revenues are expected to be
-  approximately $77.0 billion in 2026. No consolidated revenue, EPS or
-  margin guide applied.
-  Service generated 81.5% of Q1 2026 revenue. Recurring connectivity
-  demand supports durability. Postpaid account churn 1.04% (+10 bp YoY).
-  Phone churn is unavailable and scores BASE. Account churn uses a
-  different denominator. FY2025 Form 10-K, 2026-02-12, states “The
-  telecommunications industry is highly competitive. As the industry
-  reaches saturation, competition in all market segments, including
-  prepaid, postpaid, enterprise and government customers will likely
-  further intensify, putting pressure on pricing and/or margins for us
-  and all our competitors.” “Our substantial level of indebtedness could
-  adversely affect our business flexibility and ability to service our
-  debt and could increase our borrowing costs.” Streaming can replace a
-  pay-TV bundle. Customers still need a connection. No live substitution
-  theme is evidenced for wireless access.
-  Reported share change contributes -3.34 pp to annual BASE growth.
+  Company outlook (Q1 2026 release, 2026-04-29): FY2026 Core Adjusted
+  EBITDA $37.1B to $37.5B. Capital markets update (2026-02-11): “Service
+  revenues are expected to be approximately $77.0 billion in 2026.” The
+  target excludes equipment and other revenue. There is no total
+  revenue, EPS or margin guide, so BASE carries Q1 2026 total revenue
+  growth (+10.6%).
+  FY2025 10-K (2026-02-12) risk factors: “The telecommunications
+  industry is highly competitive. As the industry reaches saturation,
+  competition in all market segments, including prepaid, postpaid,
+  enterprise and government customers will likely further intensify,
+  putting pressure on pricing and/or margins for us and all our
+  competitors.” “Our substantial level of indebtedness could adversely
+  affect our business flexibility and ability to service our debt and
+  could increase our borrowing costs.”
+  BASE includes -3.34 pp/yr from the change in diluted shares, FY2016
+  833.1M to FY2025 1,131.1M.
 
-  Bridge checks use FY25 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY25 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2026E EPS check:  $97.700B × 16.17% pre-tax × (1 − 23.03%) ÷ 1.1021B  ≈  $11.03
   FY2028E BEAR check: $97.700B × 16.17% pre-tax × (1 − 23.03%) ÷ 1.1769B  ≈  $10.33  (scenario $3.38)
   FY2028E BULL check: $118.190B × 16.57% pre-tax × (1 − 23.03%) ÷ 1.1769B  ≈  $12.81  (scenario $14.34)
@@ -74,10 +78,10 @@
   SCA adjustment:    +0.32  ·  EPP-distance adj +0.00  →  Adj composite 2.57  →  Gap +0.80  [UNDERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $18.831B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q1 2026 service revenue $18.831B (+11.3% YoY), 81.5% of revenue; postpaid account churn 1.04% a month (+10 bp YoY); phone churn is no longer reported  (+0.40 × 20%  =  +0.080)
     +  Multiple: 19.3x on FY2025 GAAP continuing EPS of $9.72 vs a 22.6x 10-yr ex-FY22 median (23rd percentile of its own range)  (+0.45 × 25%  =  +0.113)
     +  Growth vs own history: Q1 2026 total revenue growth +10.63% vs a 6.7% 9-yr median  (+0.40 × 20%  =  +0.080)
-    +  Operating income $4,497M. Financing and other nonoperating items changed pretax earnings by -1,163M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q1 2026 pretax income by $1,163M, 26% of operating income of $4,497M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -92,8 +96,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$136.73  (model)  /  $60.50 (defined)
   Bear probability (proxy model):  13.8%
 
-  At the latest print, revenue growth went from +11.3% (Q4 2025) to +10.6% YoY (Q1 2026), -5.0% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +10.5% (Q4 2025) to
+  +11.3% (Q1 2026), and total revenue growth from +11.3% to +10.6%. BEAR
+  repeats the worst year in FY16-FY25 ex-FY22, FY2020 ($4.02 to $2.37,
+  -41.0%), for two years and cuts the P/E to 17.9x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -126,9 +132,9 @@
   Conservative 2yr price:     $237.06  (▲49.45 from $187.61)
   Conservative total return:  +30.8% over 2yr  = +14.4%/yr CAGR
 
-  At 19.3x today, the conservative case assumes an exit at 22x.
-  Breakeven at that multiple needs FY2028E EPS of $8.15,
-  or -8.5%/yr from the normalized EPS base.
+  The conservative case grows EPS 5.3%/yr (BASE less 2 pp, not below
+  zero) and exits at 22x, against 19.3x today. Breakeven at 22x needs
+  FY2028E EPS of $8.15, -8.5%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -140,9 +146,10 @@
   2-sigma range (1yr):  $90.05  –  $285.17
   ────────────────────────────────────────────────────────────
   Bear $60.50 is -2.6σ from the current price (1-yr volatility scale)
-  The stock is +12% off its June
-  low (52 weeks) while revenue growth went from +11.3% (Q4 2025) to +10.6% YoY (Q1 2026), -5.0% QoQ.
-  The current multiple is 19.3x against a 10-yr ex-FY22 median of 22.6x.
+  The stock is 12% above its 52-week closing low in June. At the latest
+  print, revenue growth went from +11.3% (Q4 2025) to +10.6% YoY (Q1
+  2026), -5.0% QoQ. The current multiple is 19.3x against a 10-yr
+  ex-FY22 median of 22.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -174,11 +181,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q1 2026 total revenue growth: +10.63% YoY
-  (2) Retention — Postpaid account churn 1.04% (+10 bp YoY). Phone churn is unavailable and scores BASE. Account churn uses a different denominator.
-  (3) Network cost discipline — 17.73% of service revenue in Q1 2026.
-  (4) Operating leverage — monitor the -352.0 bp change in operating margin.
-  (5) Capital at 19x — Common dividend $1.02 per quarter, announced 2026-06-15. Revised dividend and repurchase authorization up to $18.2B. BASE uses actual dilution or repurchases.
+  (1) Q2 2026 release — service revenue (+11.3% YoY in Q1 2026) and total revenue (+10.6%), which BASE carries; company outlook FY2026 Core Adjusted EBITDA $37.1B to $37.5B
+  (2) Retention — postpaid account churn 1.04% a month (+10 bp YoY); phone churn is no longer reported
+  (3) Network costs — cost of services 17.73% of service revenue in Q1 2026 (+235.8bp YoY)
+  (4) Operating margin — 19.46% in Q1 2026 (-352.0bp YoY); diluted EPS $2.27 vs $2.58
+  (5) Capital return at 19.3x — dividend $1.02 a quarter, declared 2026-06-15; revised dividend and repurchase authorization (up to $18.2B); diluted shares -3.7% YoY in Q1 2026
   ◉ BUY  |  EPP floor $184.68  |  ADD below ~$214.96  |  TRIM above $418.73
 ════════════════════════════════════════════════════════════════════════
 

@@ -14,22 +14,21 @@
   Business                      $ 31.07  $31.07  $32.07    +0.00    +1.00
     +0.3% revenue in FY2021
   Corporate and eliminations    $  7.28  $ 7.28  $ 7.51    +0.00    +0.23
-    growth comparison unavailable
+    Reconciling line, not a segment: $7.27bn in FY2021 vs $8.80bn in FY2020
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $133.75  $133.75  $138.05    +0.00    +4.30
   FY2022E = FY2021 base $133.613B × (1 + 0.1%: Q2 FY2022 reported growth); split pro rata to FY2021 segment revenue weights including eliminations
   Q2 FY2022 (2022-07-22): operating revenue $33.789B, +0.1% YoY, +0.7% QoQ. Diluted shares +1.4% YoY.
   D&A 12.79% of revenue (+88.2bp YoY). Interest 2.32% (-17.6bp YoY).
   Operating margin 22.35% (-183.2bp YoY). Reported diluted EPS $1.24 vs $1.40.
-  Q2 FY2022 operating margin uses the reported figure. Operating income $7,552m, depreciation and amortization $4,321m, interest $785m. [Q2_2022]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.03% in Q2 FY2022 [Q2_2022]. +9 bp vs Q2 FY2021 [Q2_2021], -1 bp vs Q1 FY2022 [Q1_2022].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2021 reported EPS $5.32, adjusted $5.39. Update available 2021-11-23. TracFone expands the prepaid base. The issue of new shares enters the weighted average as reported.
-  Reduced adjusted EPS. Wireless and service growth exclude equipment. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2021 10-K, Item 1A (2022-02-11) — “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. Watch operational disruption and the cost of restoring service.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $7,552m (margin as reported), D&A $4,321m, interest $785m (Q2 FY2022 release, 2022-07-22).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.03% in Q2 FY2022 (release, 2022-07-22): +9 bp vs Q2 FY2021 and -1 bp vs Q1 FY2022 on the same measure.
+  FY2021 EPS $5.39 before special items (reported $5.32). 8-K, 2021-11-23: TracFone expands the prepaid base. The issue of new shares enters the weighted average as reported.
+  FY2022 adjusted EPS outlook (Q2 FY2022 release, 2022-07-22): “$5.10 to $5.25”. The range was cut. The wireless and service revenue outlooks exclude equipment. No numeric consolidated revenue outlook; BASE uses Q2 FY2022 revenue growth of +0.1%.
+  Risk factor, FY2021 10-K (2022-02-11): “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2021 10-K, 2022-02-11: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2021 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2021 EPS × diluted shares ÷ revenue = 16.74% net margin (BULL +40 bp).
   FY2022E EPS check:  $133.750B × 16.74% net ÷ 4.2020B  ≈  $5.33
   FY2024E BEAR check: $133.750B × 16.74% net ÷ 4.5488B  ≈  $4.92  (scenario $4.83)
   FY2024E BULL check: $138.050B × 17.14% net ÷ 4.5488B  ≈  $5.20  (scenario $6.29)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.18  ·  EPP-distance adj +0.20  →  Adj composite 2.18  →  Gap +0.81  [UNDERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.03%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.03% in Q2 FY2022; FY2021 revenue $133.6bn, +4.1% on FY2020  (+0.40 × 20%  =  +0.080)
     +  Multiple: 8.2x FY2022 adjusted guidance vs a 12.2x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q2 FY2022 reported growth +0.1% vs a 3.6% 9-yr median  (-0.35 × 20%  =  -0.070)
-    +  Quarterly interest expense $785m, 2.3% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q2 FY2022 interest $785m, 2.3% of revenue (-17.6bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2021 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: operating revenue went from +2.1% (Q1 FY2022) to +0.1% YoY (Q2 FY2022), +0.7% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 22.35% (-183.2bp YoY, as reported).
+  BEAR's -3.4%/yr repeats the FY2016-FY2017 EPS step ($3.87 to $3.74).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $5.17  (FY2022 adjusted EPS guidance $5.10–$5.25 midpoint.)
+  Today's normalized EPS:          $5.17  (FY2022 adjusted EPS guidance $5.10–$5.25, midpoint)
   Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2012 18.5x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $56.92/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $25.18  –  $59.30
   ────────────────────────────────────────────────────────────
   Bear $49.27 is +0.8σ from the current price (1-yr volatility scale)
-  The stock is +3% off its September
-  low (52 weeks) while operating revenue went from +2.1% (Q1 FY2022) to +0.1% YoY (Q2 FY2022), +0.7% QoQ.
+  The stock is +3% above its 52-week low in September.
+  Latest print: operating revenue went from +2.1% (Q1 FY2022) to +0.1% YoY (Q2 FY2022), +0.7% QoQ.
   The current multiple is 8.2x against a 10-yr median of 12.2x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,18 +146,18 @@
   Hurdle 10%/yr instead of 15%                   -0.16x     -26%    +1.05  UNDERVALUED / BUY
 
   Additional sensitivity (the first line of prices uses the original assumptions)
-  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
-  Guidance $5.175  ·  P/E 8.2x, EPP $56.92, BASE $58.19, CHEAP / BUY
+  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.
+  Guidance $5.17  ·  P/E 8.2x, EPP $56.92, BASE $58.19, CHEAP / BUY
   FY2021 EPS $5.39 carried forward  ·  P/E 7.8x, EPP $59.29, BASE $60.63, CHEAP / BUY
   This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q2 FY2022 reported growth: +0.1% YoY
-  (2) Operating margin 22.4% in Q2 FY2022 (-183.2bp YoY)
-  (3) Check whether retention improves from 1.03% churn as equipment sales and prices change.
-  (4) Watch operational disruption and the cost of restoring service.
-  (5) Capital at 8x — Quarterly dividend $0.6525 declared 2022-09-06, $2.61 annualized
+  (1) Q3 FY2022 release (late October) — revenue against the Q2 FY2022 reported growth: +0.1% YoY; adjusted EPS against FY2022 guidance of $5.10–$5.25
+  (2) Operating margin 22.4% in Q2 FY2022 (-183.2bp YoY, as reported)
+  (3) Retail postpaid churn 1.03% in Q2 FY2022 (+9 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2021 10-K risk — watch operational disruption and the cost of restoring service.
+  (5) Capital return at 8x — quarterly dividend $0.6525 declared 2022-09-06, $2.61 a year
   ◉ BUY  |  EPP floor $56.92  |  ADD below ~$49.46  |  TRIM above $87.43
 ════════════════════════════════════════════════════════════════════════
 

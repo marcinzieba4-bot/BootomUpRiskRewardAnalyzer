@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Industry exposure",
-    "reason": "Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 5.0x FY2021 EPS the stock sits at the 3rd percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -24,7 +24,7 @@
    "0001193125-21-233230/d188128dex991.htm",
    "warner_close"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $15.745B in Q2 FY2023. FY2022 Form 10-K, 2023-02-14, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.745B in Q2 FY2023. FY2022 10-K (2023-02-14) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -34,7 +34,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $15.745B in Q2 FY2023. FY2022 Form 10-K, 2023-02-14, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; -58% to EPP floor; model-vs-market gap +1.40; conservative 2yr +175%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.745B in Q2 FY2023. FY2022 10-K (2023-02-14) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; -58% to EPP floor; model-vs-market gap +1.40; conservative 2yr +175%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",

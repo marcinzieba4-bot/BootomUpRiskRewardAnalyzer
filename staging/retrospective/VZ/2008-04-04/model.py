@@ -7,9 +7,9 @@ EXCHANGE = 'NYSE'
 AS_OF = '2008-04-04'
 PRICE_DATE = '2008-04-04'
 METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r2, Verizon rule T'
-SOURCES = [{'id': 'MERGER', 'published': '2000-09-13', 'title': 'Verizon 8-K/A filed 2000-09-13', 'accepted': 'accepted 2000-09-13 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013400007863/0000950134-00-007863.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2000', 'published': '2001-03-23', 'title': 'Verizon FY2000 10-K405', 'accepted': 'accepted 2001-03-23 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095010901000760/0000950109-01-000760.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'K2001', 'published': '2002-03-20', 'title': 'Verizon FY2001 10-K', 'accepted': 'accepted 2002-03-20 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095010902001438/0000950109-02-001438.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'K2002', 'published': '2003-03-14', 'title': 'Verizon FY2002 10-K', 'accepted': 'accepted 2003-03-14 14:12 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013403003953/0000950134-03-003953.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2000', 'published': '2001-02-01', 'title': 'Verizon 8-K filed 2001-02-01', 'accepted': 'accepted 2001-02-01 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013401000656/0000950134-01-000656.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2003', 'published': '2004-03-12', 'title': 'Verizon FY2003 10-K', 'accepted': 'accepted 2004-03-12 14:13 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312504040305/0001193125-04-040305.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2001', 'published': '2002-02-01', 'title': 'Verizon 8-K filed 2002-02-01', 'accepted': 'accepted 2002-02-01 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013402000735/0000950134-02-000735.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2004', 'published': '2005-03-14', 'title': 'Verizon FY2004 10-K', 'accepted': 'accepted 2005-03-14 12:13 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312505049044/0001193125-05-049044.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2002', 'published': '2003-01-29', 'title': 'Verizon 8-K filed 2003-01-29', 'accepted': 'accepted 2003-01-29 11:49 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013403001165/0000950134-03-001165.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2005', 'published': '2006-03-15', 'title': 'Verizon FY2005 10-K', 'accepted': 'accepted 2006-03-14 16:16 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312506053710/0001193125-06-053710.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2003', 'published': '2004-01-29', 'title': 'Verizon 8-K filed 2004-01-29', 'accepted': 'accepted 2004-01-29 07:01 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013404000836/0000950134-04-000836.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2006', 'published': '2007-03-01', 'title': 'Verizon FY2006 10-K', 'accepted': 'accepted 2007-03-01 14:23 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507044126/0001193125-07-044126.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2004', 'published': '2005-01-27', 'title': 'Verizon 8-K filed 2005-01-27', 'accepted': 'accepted 2005-01-27 08:21 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312505012767/0001193125-05-012767.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'B2005', 'published': '2006-01-26', 'title': 'Verizon 8-K filed 2006-01-26', 'accepted': 'accepted 2006-01-26 08:03 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312506012332/0001193125-06-012332.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'Q4_2006', 'published': '2007-01-29', 'title': 'Verizon Q4 FY2006 results (earnings release)', 'accepted': 'accepted 2007-01-29 07:38 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507014634/0001193125-07-014634.txt', 'supports': 'Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives.'}, {'id': 'K2007', 'published': '2008-02-29', 'title': 'Verizon FY2007 10-K', 'accepted': 'accepted 2008-02-28 17:18 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508042027/0001193125-08-042027.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'Q4_2007', 'published': '2008-01-28', 'title': 'Verizon Q4 FY2007 results (earnings release)', 'accepted': 'accepted 2008-01-28 07:56 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508012808/0001193125-08-012808.txt', 'supports': 'Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives.'}, {'id': 'Q3_2007', 'published': '2007-10-29', 'title': 'Verizon Q3 FY2007 results (earnings release)', 'accepted': 'accepted 2007-10-29 07:45 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507227560/0001193125-07-227560.txt', 'supports': 'Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives.'}, {'id': 'R3_2007', 'published': '2007-10-31', 'title': 'Verizon Q3 FY2007 10-Q', 'accepted': 'accepted 2007-10-30 16:44 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507229691/0001193125-07-229691.txt', 'supports': 'Both income statement columns checked against the earnings release.'}, {'id': 'C20080306', 'published': '2008-03-06', 'title': 'Verizon dividend declaration 2008-03-06', 'url': 'https://www.verizon.com/about/investors/dividend-history', 'supports': 'Board declaration date and cash amount per share.'}, {'id': 'D2006', 'published': '2006-11-20', 'title': 'Idearc distribution', 'accepted': 'accepted 2006-11-17 16:14 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312506238309/0001193125-06-238309.txt', 'supports': 'Completion and regular-way trading. Existing common shares continue unchanged.'}, {'id': 'D2008', 'published': '2008-04-01', 'title': 'FairPoint distribution', 'accepted': 'accepted 2008-03-31 16:37 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508071174/0001193125-08-071174.txt', 'supports': 'Completion and regular-way trading. Existing common shares continue unchanged.'}, {'id': 'G20080313', 'published': '2008-03-14', 'title': 'Verizon FY2008 outlook filed 2008-03-13', 'accepted': 'accepted 2008-03-13 17:22 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508055670/0001193125-08-055670.txt', 'supports': 'Issuer guidance and scope of the published target.'}, {'id': 'Y0', 'published': '2008-04-04', 'title': 'Yahoo Finance daily VZ and S&P 500 prices', 'url': 'https://finance.yahoo.com/quote/VZ/history', 'supports': 'Closing price, high and low, realized volatility, beta and historical P/E through the valuation date.'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'why': 'Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2007 10-K, Item 1A (2008-02-29) — “Accordingly, our competitors may be able to offer services at lower prices”. Compare retention with network spending as prices fall.', 'theme_watch': [], 'evidence': ['K2007']}
-FILING_RISK = 'FY2007 10-K, Item 1A (2008-02-29) — “Accordingly, our competitors may be able to offer services at lower prices”. Compare retention with network spending as prices fall.'
+SOURCES = [{'id': 'MERGER', 'published': '2000-09-13', 'title': 'Verizon 8-K/A filed 2000-09-13', 'accepted': 'accepted 2000-09-13 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013400007863/0000950134-00-007863.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2000', 'published': '2001-03-23', 'title': 'Verizon FY2000 10-K405', 'accepted': 'accepted 2001-03-23 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095010901000760/0000950109-01-000760.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'K2001', 'published': '2002-03-20', 'title': 'Verizon FY2001 10-K', 'accepted': 'accepted 2002-03-20 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095010902001438/0000950109-02-001438.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'K2002', 'published': '2003-03-14', 'title': 'Verizon FY2002 10-K', 'accepted': 'accepted 2003-03-14 14:12 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013403003953/0000950134-03-003953.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2000', 'published': '2001-02-01', 'title': 'Verizon 8-K filed 2001-02-01', 'accepted': 'accepted 2001-02-01 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013401000656/0000950134-01-000656.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2003', 'published': '2004-03-12', 'title': 'Verizon FY2003 10-K', 'accepted': 'accepted 2004-03-12 14:13 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312504040305/0001193125-04-040305.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2001', 'published': '2002-02-01', 'title': 'Verizon 8-K filed 2002-02-01', 'accepted': 'accepted 2002-02-01 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013402000735/0000950134-02-000735.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2004', 'published': '2005-03-14', 'title': 'Verizon FY2004 10-K', 'accepted': 'accepted 2005-03-14 12:13 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312505049044/0001193125-05-049044.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2002', 'published': '2003-01-29', 'title': 'Verizon 8-K filed 2003-01-29', 'accepted': 'accepted 2003-01-29 11:49 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013403001165/0000950134-03-001165.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2005', 'published': '2006-03-15', 'title': 'Verizon FY2005 10-K', 'accepted': 'accepted 2006-03-14 16:16 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312506053710/0001193125-06-053710.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2003', 'published': '2004-01-29', 'title': 'Verizon 8-K filed 2004-01-29', 'accepted': 'accepted 2004-01-29 07:01 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000095013404000836/0000950134-04-000836.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'K2006', 'published': '2007-03-01', 'title': 'Verizon FY2006 10-K', 'accepted': 'accepted 2007-03-01 14:23 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507044126/0001193125-07-044126.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'B2004', 'published': '2005-01-27', 'title': 'Verizon 8-K filed 2005-01-27', 'accepted': 'accepted 2005-01-27 08:21 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312505012767/0001193125-05-012767.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'B2005', 'published': '2006-01-26', 'title': 'Verizon 8-K filed 2006-01-26', 'accepted': 'accepted 2006-01-26 08:03 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312506012332/0001193125-06-012332.txt', 'supports': 'Merger-era comparative figures and issuer results before special items.'}, {'id': 'Q4_2006', 'published': '2007-01-29', 'title': 'Verizon Q4 FY2006 results (earnings release)', 'accepted': 'accepted 2007-01-29 07:38 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507014634/0001193125-07-014634.txt', 'supports': 'Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives.'}, {'id': 'K2007', 'published': '2008-02-29', 'title': 'Verizon FY2007 10-K', 'accepted': 'accepted 2008-02-28 17:18 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508042027/0001193125-08-042027.txt', 'supports': 'Annual consolidated accounts, selected data where provided and business risks.'}, {'id': 'Q4_2007', 'published': '2008-01-28', 'title': 'Verizon Q4 FY2007 results (earnings release)', 'accepted': 'accepted 2008-01-28 07:56 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508012808/0001193125-08-012808.txt', 'supports': 'Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives.'}, {'id': 'Q3_2007', 'published': '2007-10-29', 'title': 'Verizon Q3 FY2007 results (earnings release)', 'accepted': 'accepted 2007-10-29 07:45 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507227560/0001193125-07-227560.txt', 'supports': 'Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives.'}, {'id': 'R3_2007', 'published': '2007-10-31', 'title': 'Verizon Q3 FY2007 10-Q', 'accepted': 'accepted 2007-10-30 16:44 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312507229691/0001193125-07-229691.txt', 'supports': 'Both income statement columns checked against the earnings release.'}, {'id': 'C20080306', 'published': '2008-03-07', 'title': 'Verizon dividend declaration 2008-03-06', 'url': 'https://www.verizon.com/about/investors/dividend-history', 'supports': 'Board declaration date and cash amount per share.', 'declared': '2008-03-06', 'accepted': 'declared 2008-03-06 with no time of day; enters the next trading session (2008-03-07)'}, {'id': 'D2006', 'published': '2006-11-20', 'title': 'Idearc distribution', 'accepted': 'accepted 2006-11-17 16:14 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312506238309/0001193125-06-238309.txt', 'supports': 'Completion and regular-way trading. Existing common shares continue unchanged.'}, {'id': 'D2008', 'published': '2008-04-01', 'title': 'FairPoint distribution', 'accepted': 'accepted 2008-03-31 16:37 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508071174/0001193125-08-071174.txt', 'supports': 'Completion and regular-way trading. Existing common shares continue unchanged.'}, {'id': 'G20080313', 'published': '2008-03-14', 'title': 'Verizon FY2008 outlook filed 2008-03-13', 'accepted': 'accepted 2008-03-13 17:22 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/732712/000119312508055670/0001193125-08-055670.txt', 'supports': 'Issuer guidance and scope of the published target.'}, {'id': 'Y0', 'published': '2008-04-04', 'title': 'Yahoo Finance daily VZ and S&P 500 prices', 'url': 'https://finance.yahoo.com/quote/VZ/history', 'supports': 'Closing price, high and low, realized volatility, beta and historical P/E through the valuation date.'}]
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'why': 'Verizon bills wireless and fixed connections monthly (FY2007 revenue $93.5bn; Wireless 47%, Wireline 54%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2007 10-K (2008-02-29): “Accordingly, our competitors may be able to offer services at lower prices”.', 'theme_watch': [], 'evidence': ['K2007']}
+FILING_RISK = 'Risk factor, FY2007 10-K (2008-02-29): “Accordingly, our competitors may be able to offer services at lower prices”.'
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 37.34
@@ -32,40 +32,47 @@ FY_H = 'FY2010E'
 FY_PREV = 'FY2007'
 PREV_FY_MARGIN = 17.895772930062375
 CHECK_NET_MARGIN = 7.327263584717928
+CHECK_FY = 'FY2007'
+CHECK_EPS = 2.36
+CHECK_REVENUE_B = 93.469
+CHECK_SHARES_B = 2.902
 CONS_DIVIDEND = 1.72
 VOL_DIVIDEND = 1.72
 RULE_T = {'sales_pct': (-4, 1, 6, 27), 'da_bp': (410, 200, -20, -310), 'interest_bp': (220, 90, -40, -80), 'dilution_pct': (8, 4, 1, -1), 'margin_bp': (-660, -340, -10, 680)}
 LATEST = {'sales_pct': 5.458727771388117, 'da_bp': -83.49931745863053, 'interest_bp': -59.59630453873683, 'dilution_pct': -0.959232613908878, 'margin_bp': 197.42832703343112, 'margin': 18.1501677852349, 'da_pct': 15.37751677852349, 'interest_pct': 1.8414429530201342, 'quarter': 'Q4 FY2007', 'release': '2008-01-28', 'sales_b': 23.84, 'eps_q': 0.37, 'eps_q_prior': 0.48, 'seq_pct': 0.28605081608614746}
 PREV_SALES = (5.846208646867623, 'Q3 FY2007')
 EPP_TODAY_EPS = 2.36
-EPS_LABEL = 'No numerical full-year EPS guide. FY2007 before special items, $2.36.'
+EPS_LABEL = 'No FY2008 EPS guide; FY2007 EPS before special items carried forward'
 MULTIPLE_BASIS = 'FY2007 before special items EPS carried forward'
 FWD_GUIDE = (5.5, 5.5)
 FWD_PERIOD = 'Q4 FY2007'
 FWD_GUIDE_LABEL = 'Q4 FY2007 reported growth'
 FWD_BASIS_SHORT = 'Q4 FY2007 reported growth'
-GUIDE_TEXT = 'Management describes consolidated growth in words. The wireless margin target excludes wireline. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.'
+GUIDE_TEXT = 'FY2008 outlook (8-K, 2008-03-14): “strong revenue growth trends in 2007 will continue”. Management describes consolidated growth in words. The wireless margin target excludes wireline. No numeric consolidated revenue outlook; BASE uses Q4 FY2007 revenue growth of +5.5%.'
 FY_REVENUE_B = 98.60979499999999
 REVENUE_BASE_B = 93.469
 FY_REVENUE_LABEL = 'Q4 FY2007 reported growth'
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = 17.895772930062375
+MARGIN_BASIS = 'before special items'
 SHARES_DIL_B = 2.891
-GROUPS = [('Wireless', 43.882, 15.348421523013434), ('Wireline', 50.316, -0.8121747358460829), ('Corporate and eliminations', -0.729, None)]
+GROUPS = [('Wireless', 43.882, 15.348421523013434), ('Wireline', 50.316, -0.8121747358460829), ('Corporate and eliminations', -0.729, 'Reconciling line, not a segment: -$0.73bn in FY2007 vs -$0.59bn in FY2006')]
 GROUPS_BASIS = 'FY2007 segment revenue weights including eliminations'
-NEXT_PRINT = 'Next quarterly release'
-SHARE_GAIN_TEXT = 'Fixed franchise score. Retail postpaid churn 0.94%'
-WIRELESS_READ = 'Retail postpaid churn 0.94% in Q4 FY2007 [Q4_2007]. -2 bp vs Q3 FY2007 [Q3_2007].'
-BALANCE_TEXT = 'Quarterly interest expense $439m, 1.8% of sales'
-REVENUE_TEXT = 'Diluted EPS uses the latest published figure before special items where eligible. FY2007 reported EPS $1.90, adjusted $2.36. Pre-distribution prices retain Idearc, FairPoint as traded. Wireless sales are consolidated. Vodafone owns 45% of the venture. The earnings check uses Verizon’s share of earnings.'
-QUARTER_TABLE = 'Q4 FY2007 operating margin excludes special items. Operating income $3,423m, depreciation and amortization $3,666m, interest $439m. [Q4_2007]'
-CAPITAL_RETURN = 'Quarterly dividend $0.43 declared 2008-03-06, $1.72 annualized'
+EPS_STEP_NOTES = {2005: 'a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not'}
+NEXT_PRINT = 'Q1 FY2008 release (late April)'
+NEXT_PRINT_EPS = '; no numeric FY2008 EPS guide'
+SHARE_GAIN_TEXT = 'Franchise: Retail postpaid churn 0.94% in Q4 FY2007; FY2007 revenue $93.5bn, +6.0% on FY2006'
+WIRELESS_READ = 'Retail postpaid churn 0.94% in Q4 FY2007 (release, 2008-01-28): -2 bp vs Q3 FY2007 on the same measure.'
+BALANCE_TEXT = 'Debt service only (the fact sheet has no balance-sheet data): Q4 FY2007 interest $439m, 1.8% of revenue (-59.6bp YoY)'
+REVENUE_TEXT = 'FY2007 EPS $2.36 before special items (reported $1.90). Prices before the Idearc (2006-11-20) and FairPoint (2008-04-01) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share.'
+QUARTER_TABLE = 'Operating income $3,423m (margin before special items), D&A $3,666m, interest $439m (Q4 FY2007 release, 2008-01-28).'
+CAPITAL_RETURN = 'quarterly dividend $0.43 declared 2008-03-06, $1.72 a year'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'No disruption theme on watch'
 THEME_SIGNAL_TRIGGER = 'No company-specific theme on watch'
 THEME_SUMMARY = 'no disruption theme on watch'
-CATALYST_3 = '(3) Check whether retention improves from 0.94% churn as equipment sales and prices change.'
-CATALYST_4 = '(4) Compare retention with network spending as prices fall.'
+CATALYST_3 = '(3) Retail postpaid churn 0.94% in Q4 FY2007: check whether retention improves as equipment sales and prices change.'
+CATALYST_4 = '(4) FY2007 10-K risk — compare retention with network spending as prices fall.'
 BASIS_CHECK = []
 
 
@@ -142,7 +149,7 @@ PE_NOW          = CURRENT_PRICE / EPP_TODAY_EPS
 VALUATION_SCORE = round(max(-0.5, min(0.5, -(PE_NOW_PCTL - 50) / 60)), 2)    # >=80th pct -0.5, median 0, <=20th +0.5
 GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
-STRUCTURAL_FACTORS = [
+_CORE_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
     (f"Multiple: {PE_NOW:.1f}x {MULTIPLE_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
@@ -151,7 +158,8 @@ STRUCTURAL_FACTORS = [
      (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)}; no revenue change in the history "
       f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),
     (BALANCE_TEXT, 0.3, 0.15),
-] + [tuple(f) for f in THEME_FACTORS]
+]
+STRUCTURAL_FACTORS = _CORE_FACTORS + [tuple(f) for f in THEME_FACTORS]   # the theme pair nets to exactly zero
 # R5  conservative case: base growth minus 2pp, exit at the median P/E (rounded down), signals at their BASE floor
 CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
@@ -176,8 +184,8 @@ CONS_SIGNALS = [(i, s[3], f'BASE floor (vs {_now(s[6], s[1].split()[0])} now)') 
 
 # ── SEGMENT BRIDGE (current-FY revenues split pro rata to the latest annual actuals; bear flat, bull at the historical revenue CAGR) ──
 _basis = sum(v for _, v, _ in GROUPS)
-SEGMENTS = [(n, (f"{lc:+.1f}% revenue in {GROUPS_BASIS.split()[0]}" if lc is not None else      # a segment new that year:
-                 f"growth comparison unavailable"),                       # no growth to show
+SEGMENTS = [(n, (lc if isinstance(lc, str) else                           # a reconciling line or a recast year: its note
+                 f"{lc:+.1f}% revenue in {GROUPS_BASIS.split()[0]}"),
              round(FY_REVENUE_B * v / _basis, 2),
              round(FY_REVENUE_B * v / _basis, 2), round(FY_REVENUE_B * v / _basis * (1 + REV_CAGR_10Y) ** 2, 2))
             for n, v, lc in GROUPS]
@@ -251,7 +259,9 @@ def evaluate(scenarios, sca_shift=0.0, epp_pe=EPP_MIN_PE, hurdle=REQUIRED_RETURN
     """Ratio B, adj gap and verdict for one set of assumptions (main case + robustness)."""
     proxy = sum(score_signal(cv, bf, blf, xf, hib) * w
                 for (_, _, _, bf, blf, xf, cv, hib, _), w in zip(SIGNALS, WEIGHTS))
-    sca = sum(s * w for _, s, w in STRUCTURAL_FACTORS) + sca_shift
+    sca = (sum(s * w for _, s, w in _CORE_FACTORS)                        # the theme pair is summed apart, so its
+           + sum(s * w for _, s, w in STRUCTURAL_FACTORS[len(_CORE_FACTORS):])  # exact zero leaves the SCA unchanged
+           + sca_shift)
     epp = EPP_TODAY_EPS * epp_pe
     gap_pct = (CURRENT_PRICE - epp) / epp * 100
     e_adj = epp_adjustment(gap_pct)
@@ -359,8 +369,7 @@ for theme in PIT_PROFILE["theme_watch"]:
 eps_current = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
 eps_bear = tot_bear * CHECK_MARGIN["BEAR"] / SHARES_HORIZON_B
 eps_bull = tot_bull * CHECK_MARGIN["BULL"] / SHARES_HORIZON_B
-print(f"\n  Display check using {FY_PREV} normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.")
-print("  Historical attribution to common shares can change when business ownership changes.")
+print(f"\n  Display check: {CHECK_FY} EPS × diluted shares ÷ revenue = {CHECK_MARGIN['CUR']*100:.2f}% net margin (BULL +40 bp).")
 print(f"  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% net ÷ {SHARES_DIL_B:.4f}B"
       f"  ≈  {_usd(eps_current)}")
 print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% net ÷ {SHARES_HORIZON_B:.4f}B"
@@ -368,6 +377,11 @@ print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.
 print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% net ÷ {SHARES_HORIZON_B:.4f}B"
       f"  ≈  {_usd(eps_bull)}  (scenario {_usd(SCENARIOS['BULL'][0])})")
 print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
+if abs(eps_current / EPP_TODAY_EPS - 1) > 0.15:      # say where a large gap to the anchor comes from
+    print(f"  The check is {(eps_current / EPP_TODAY_EPS - 1) * 100:+.0f}% from the {_usd(EPP_TODAY_EPS)} anchor: "
+          f"{CHECK_FY} EPS {_usd(CHECK_EPS)} is {(CHECK_EPS / EPP_TODAY_EPS - 1) * 100:+.0f}% from it, {FY_E} revenue "
+          f"{(tot_now / CHECK_REVENUE_B - 1) * 100:+.1f}% on {CHECK_FY} and {L['quarter']} diluted shares "
+          f"{(SHARES_DIL_B / CHECK_SHARES_B - 1) * 100:+.1f}% on {CHECK_FY}.")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -398,9 +412,19 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
 
 print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,.2f} (defined)")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
+_steps = [(EPS_NORM[y] / EPS_NORM[y - 1] - 1, y) for y in _FY[1:] if y - 1 in EPS_NORM]
+_worst = min(_steps) if _steps else None
+if _worst and _worst[0] < 0:
+    _y = _worst[1]
+    _bear_from = (f"BEAR's {SCENARIO_CAGR['BEAR']*100:+.1f}%/yr repeats the FY{_y - 1}-FY{_y} EPS step "
+                  f"({_usd(EPS_NORM[_y - 1])} to {_usd(EPS_NORM[_y])})"
+                  + (f", {EPS_STEP_NOTES[_y]}" if _y in EPS_STEP_NOTES else "") + ".")
+else:
+    _bear_from = f"BEAR is flat: no annual EPS decline in {_SPAN}."
 print(f"""
   KEY TRIGGER: {_rev_move};
-  rising depreciation and interest burdens would weaken earnings coverage.""")
+  operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY, {MARGIN_BASIS}).
+  {_bear_from}""")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -451,8 +475,8 @@ print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
-  low (52 weeks) while {_rev_move}.
+print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% above its 52-week low in {REF_LOW_LABEL}.
+  Latest print: {_rev_move}.
   The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} median of {PE_PCTL['median']:.1f}x.""")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
@@ -523,12 +547,12 @@ if BASIS_CHECK:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
+print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY{NEXT_PRINT_EPS}")
 print(f"  (2) Operating margin {L['margin']:.1f}% in {L['quarter']} "
-      f"({_now(L['margin_bp'], 'bp')} YoY)")
+      f"({_now(L['margin_bp'], 'bp')} YoY, {MARGIN_BASIS})")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+print(f"  (5) Capital return at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()

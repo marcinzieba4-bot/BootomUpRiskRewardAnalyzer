@@ -17,16 +17,19 @@
   TOTAL                         $  4.48  $ 4.48  $ 4.62    +0.00    +0.14
   FY2015E = FY14 $3.575B × (1 + 25.5%: annual guide midpoint); split pro rata to Q3 FY2015 reported net revenue
   Q3 FY2015 (2015-01-28): revenue $1.126B +39.4% YoY (+13.7% QoQ). Gross margin 64.39% (+2837.2bp).
-  R&D $283M and marketing $169M. Operating margin 14.39% (+5052.6bp). EPS $0.44 vs $(1.00)
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  R&D $283M and marketing $169M. Operating margin 14.39% (+5052.6bp). EPS $0.44 vs $(1.00).
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2008-FY2011 (GAAP losses) and FY2012-FY2014.
   Year-on-year change in GAAP revenue ($M)   Product +121  |  Service and other +197  |  Total +318
   Service and other accounted for 46.2% of revenue vs 40.0% a year ago and contributed +24.4 points to total growth.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q4 FY2015 net revenue guide of $1,155 million compares with $1,123M in Q4 FY2014. FY2015 outlook dated 2015-01-28 gives GAAP net revenue of $4,485 million and diluted EPS of $2.57.
+  Q4 FY2015 net revenue guide of $1,155 million compares with $1,123M in Q4 FY2014. FY2015 outlook (2015-01-28): GAAP net revenue $4,485 million and diluted EPS $2.57.
 
-  Operating EPS cross-check omitted. The reported effective tax rate is -14.3%.
+  FY2015E EPS check:  $4.480B × 0.9% operating × (1+14.3%) ÷ 0.323B  =  $0.15  (model anchor $2.57)  [tax: FY2014's published rate, a benefit]
+  FY2017E BEAR check: $4.480B × 0.9% × (1+14.3%) ÷ 0.323B  =  $0.15  (scenario $0.26)
+  FY2017E BULL check: $4.620B × 1.3% × (1+14.3%) ÷ 0.323B  =  $0.22  (scenario $2.72)
+  Every 1pp of operating margin ≈ $0.159 EPS ≈ $11.63/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,19 +41,17 @@
   Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +5052.6bp  ★ XBULL  ████
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
-
   Proxy composite:    3.35 / 4.00
   Market composite:   1.00 / 4.00  (closest grid fit to the 15%/yr hurdle from $55.33)
   SCA adjustment:    +0.31  ·  EPP-distance adj +0.20  →  Adj composite 3.86  →  Gap +2.86  [UNDERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 39.0% of gross profit vs 94.5% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2014 net revenue $3,575M (-5.8% on FY2013); Service and other 46.2% of Q3 FY2015 revenue; R&D took 39.0% of gross profit vs 94.5% a year ago  (+0.40 × 20%  =  +0.080)
     +  Multiple: 21.5x on FY2015 GAAP EPS guidance midpoint vs a 73.4x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
     +  Growth vs own history: Q4 FY2015 quarter revenue guide +2.8% vs a -1.8% 9-yr median  (+0.46 × 20%  =  +0.092)
-    +  Cash and short-term investments of $2,940M against $3,069M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q3 FY2015): cash and short-term investments $2,940M against $3,069M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -66,14 +67,15 @@
   Bear probability (proxy model):  3.0%
 
   KEY TRIGGER: revenue went from +42.4% (Q2 FY2015) to +39.4% YoY (Q3 FY2015), +13.7% on the quarter before.
-  Watch gross margin (64.39%) and R&D growth relative to sales (-36.4pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q3 FY2015 shows +39.4% and +5053bp, with gross margin at 64.39%.
+  The next release is read against the Q4 FY2015 revenue guide of $1,155 million (+2.8% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.57  (FY2015 GAAP diluted EPS guidance midpoint)
-  Of 756 daily multiples, 211 use FY2015 GAAP EPS guidance midpoint. The remaining 545 use historical earnings.
-  The latest qualifying annual earnings are from FY2007. Interpret the historical multiple and the floor with caution.
+  211 of the window's trading days use FY2015 GAAP EPS guidance midpoint; the rest use reported annual EPS.
+  The EPS history ends in FY2007: FY2008-FY2014 are excluded (above).
   Min viable P/E at panic:          34x  [median of calendar-year P/E lows: 2005 34.6x, 2006 67.5x, 2007 200.9x, 2014 10.4x, 2015 17.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $87.38/share
@@ -98,7 +100,6 @@
   Conservative 2yr price:     $190.89  (▲135.56 from $55.33)
   Conservative total return:  +245.0% over 2yr  = +85.7%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 73x including dividends needs FY2017E EPS of $0.76 (-45.7%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -112,7 +113,6 @@
   ────────────────────────────────────────────────────────────
   Bear $3.59 is -2.8σ from the current price (1-yr volatility scale)
   The stock is 113% above its 52-week closing low in January.
-  Over the last two reports, revenue went from +42.4% (Q2 FY2015) to +39.4% YoY (Q3 FY2015), +13.7% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -129,7 +129,7 @@
   To earn the 15%/yr hurdle from $55.33 the market needs $73.17 in two years —
   at or below the BASE case. The closest market composite is 1.00 against a model
   read of 3.86: the numbers support more than the price asks.
-  Implied EV differs from the hurdle target by $+9.74 (+13.3%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by +$9.74 (+13.3%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -145,11 +145,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 FY2015 quarter revenue guide: +2.8% YoY
+  (1) Next release: revenue against the Q4 FY2015 guide of $1,155 million (+2.8% YoY).
   (2) Gross margin against 64.39% in Q3 FY2015.
-  (3) Development spending growth versus sales (-36.4pp gap).
-  (4) Marketing spending growth versus sales (-60.4pp gap).
-  (5) Capital at 21.5x on FY2015 GAAP EPS guidance midpoint — No cash dividend declared.
+  (3) FY2015 outlook (2015-01-28): GAAP net revenue $4,485 million and diluted EPS $2.57.
+  (4) Spending against sales in Q3 FY2015: R&D growth -36.4pp and marketing growth -60.4pp relative to revenue.
+  (5) Capital return at 21.5x on FY2015 GAAP EPS guidance midpoint: no cash dividend; diluted shares 316M in FY2014 vs 318M in FY2005.
   ◉ BUY  |  EPP floor $87.38  |  Trading levels omitted because historical EPS ends in FY2007.
 ════════════════════════════════════════════════════════════════════════
 

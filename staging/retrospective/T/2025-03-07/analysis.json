@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Industry exposure",
-    "reason": "Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 18.2x FY2024 EPS the stock sits at the 84th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -25,7 +25,7 @@
    "warner_close",
    "0001193125-24-228321/d35594dex991.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $16.563B in Q4 FY2024. FY2024 Form 10-K, 2025-02-13, on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T has agreed to sell its remaining DIRECTV stake."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.563B in Q4 FY2024. FY2024 10-K (2025-02-13) on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T has agreed to sell its remaining DIRECTV stake."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -35,7 +35,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $16.563B in Q4 FY2024. FY2024 Form 10-K, 2025-02-13, on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T has agreed to sell its remaining DIRECTV stake.. durable franchise (obsolescence risk 2/5); price rich; +52% to EPP floor; model-vs-market gap -1.25; conservative 2yr -20%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.563B in Q4 FY2024. FY2024 10-K (2025-02-13) on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T has agreed to sell its remaining DIRECTV stake. durable franchise (obsolescence risk 2/5); price rich; +52% to EPP floor; model-vs-market gap -1.25; conservative 2yr -20%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",

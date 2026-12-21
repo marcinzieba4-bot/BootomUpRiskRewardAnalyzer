@@ -14,7 +14,7 @@
    "K2022",
    "R2023Q4"
   ],
-  "why": "Service generated 78.3% of Q4 2023 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.96% (+4 bp YoY). FY2022 Form 10-K, 2023-02-15, states “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 78.3% of Q4 2023 revenue. FY2022 10-K (2023-02-15) risk factors: “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.”"
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Service generated 78.3% of Q4 2023 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.96% (+4 bp YoY). FY2022 Form 10-K, 2023-02-15, states “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; +2% to EPP floor; model-vs-market gap +0.41; conservative 2yr +19%.",
+  "quality_note": "Service was 78.3% of Q4 2023 revenue. FY2022 10-K (2023-02-15) risk factors: “The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.” “Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; +2% to EPP floor; model-vs-market gap +0.41; conservative 2yr +19%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2024-01-26) ◉ BUY — Ratio B 0.32x (72.4% downside to Bear $44.83 / +228.0% upside to Bull $531.90) | Adj composite 2.21 vs market 1.80: gap +0.41 [MODESTLY UNDERVALUED] | +2% vs the EPP floor $159.39 (23x FY2023 GAAP continuing EPS $6.93) | Conservative 2-yr case: +18.7% total (+8.9%/yr CAGR) | The stock trades at 23.4x carried FY2023 GAAP continuing EPS. The 15% hurdle price $214.46 sits between the BASE and BULL cases. Service revenue +3.4% YoY in Q4 2023. BASE uses +1.01% (Q4 2023 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2024-01-26) ◉ BUY — Ratio B 0.32x (72.4% downside to Bear $44.83 / +228.0% upside to Bull $531.90) | Adj composite 2.21 vs market 1.80: gap +0.41 [MODESTLY UNDERVALUED] | +2% vs the EPP floor $159.39 (23x FY2023 GAAP continuing EPS $6.93) | Conservative 2-yr case: +18.7% total (+8.9%/yr CAGR) | The stock trades at 23.4x carried FY2023 GAAP continuing EPS. The 15% hurdle price $214.46 sits between the BASE and BULL cases. Service revenue +3.4% YoY in Q4 2023. BASE uses +1.01% (Q4 2023 total revenue growth).",
  "sources": [
   {
    "id": "A20230906",

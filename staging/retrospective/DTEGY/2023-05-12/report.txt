@@ -23,14 +23,14 @@
   Interim summary, three-month columns as published. Changes to gross and net revenue recognition revise the prior two years. Sales and EBIT use the group view including the towers.
   FY2022 sales change (€m). Group +6,602, of which international +6,113 and Germany +489 based on rounded revenue shares.
   Q1 2023 change from a year ago (€m). EBITDA +10,954, EBIT +11,688, operating cash +200, profit attributable to the parent +11,411.
-  The annual outlook envisages slight revenue growth and adjusted EPS above €1.60. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2023 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook ~€40.9bn. The towers transaction affects the group comparison.
-  R2022Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €142.4bn.
-  Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
-  Watch GENAI — The report identifies weakness in traditional IT outsourcing. Automation could reduce the hours needed for IT and support contracts.
+  The annual outlook envisages slight revenue growth and adjusted EPS above €1.60. No target gives an IFRS EPS or operating margin step, so BASE takes Q1 2023 reported revenue growth in euros (+0.3%). The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €40.9bn. The towers transaction affects the group comparison.
+  Competition — FY2022 annual report (2023-02-23): 'The telecommunications industry continues to be characterized by intense competition.'
+  Watch OFFSHORE — Price pressure in IT services. FY2022 annual report (2023-02-23): 'Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, and Wipro).'
+  Watch CLOUD — Cloud and IT outsourcing. FY2022 annual report (2023-02-23): 'The business with “traditional” IT outsourcing services for corporate customers has been in decline for the last few years now, mainly due to intense competition on the market driven by new cloud-based services and providers.'
+  Watch STREAMING — Pay TV. FY2022 annual report (2023-02-23): 'Our MagentaTV product has been repositioned throughout our entire European footprint to aggregate linear television, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content.'
 
-  Bridge checks use FY2022 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2022 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2022 group earnings after tax were €9,482m. The parent recorded €8,001m.
   The group margin includes the €1,481m difference. ADR holders participate in parent earnings.
   FY2023E EPS check:  €114.760B × 10.23% pre-tax × (1 − 18.98%) × 1.0892 USD/EUR ÷ 4.9720B  ≈  $2.08
@@ -54,10 +54,12 @@
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 3.30  →  Gap +1.46  [UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2022 international revenue 77.9% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2022 revenue +6.1% to €114.4bn, 77.9% international; Q1 2023 EBITDA +83.7% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.4x FY2022 IFRS EPS carried into FY23E vs a 18.8x 10-yr ex-FY13 ex-FY18 median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q1 2023 reported revenue growth +0.3% vs a 6.1% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  FY2022 net debt €142.4bn, operating cash €35.82bn  (+0.30 × 15%  =  +0.045)
+    +  FY2022 year-end net debt €142.4bn, operating cash flow €35.82bn, dividend proposal €0.70 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'We focus on the core customer requirements of digitalization: advisory, cloud services, and digital solutions.' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2022 annual report (2023-02-23): 'in decline for the last few years now, mainly due to intense competition on the market driven by new cloud-based services and providers'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -81,12 +83,16 @@
   Each weighted price blends all four cases. BEAR alone is $13.92.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 4.7% weight. These weights are model assumptions.
-  Net revenue went from +4.0% (Q4 2022) to +0.3% YoY (Q1 2023), -6.6% QoQ.
+
+  KEY TRIGGER: net revenue went from +4.0% (Q4 2022) to +0.3% YoY (Q1 2023), -6.6% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY14-FY22 ex-FY18,
+  and the P/E to drop to its 10th percentile (11.9x). EBITDA (+83.7%) and the EBIT margin
+  (+4190.8 bp) in Q1 2023 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2013 €0.21, FY2018 €0.46.
-  Today's normalized EPS:          $1.75  (FY2023E uses FY2022 diluted EPS €1.61 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2013 €0.21, FY2018 €0.46.
+  Today's normalized EPS:          $1.75  (FY2023E carries FY2022 diluted EPS of €1.61 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.9x, 2022 9.4x, 2023 11.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $28.06/share
@@ -125,8 +131,8 @@
   2-sigma range (1yr):  $13.31  –  $33.73
   ────────────────────────────────────────────────────────────
   Bear $13.92 is -1.9σ from the current price (1-yr volatility scale)
-  The ADR is +38% off its September
-  low (52 weeks) while net revenue went from +4.0% (Q4 2022) to +0.3% YoY (Q1 2023), -6.6% QoQ.
+  The ADR is 38% above its lowest close of the past 52 weeks (September)
+  while net revenue went from +4.0% (Q4 2022) to +0.3% YoY (Q1 2023), -6.6% QoQ.
   The current multiple is 13.4x against a 10-yr ex-FY13 ex-FY18 median of 18.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -159,11 +165,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q2 release — revenue against the Q1 2023 reported revenue growth: +0.3% YoY
-  (2) Network economics — EBIT margin +4190.8 bp YoY in Q1 2023
-    (3) Operating cash generation versus sales, now +60.6 bp YoY
-    (4) Currency exposure. FY2022 international revenue 77.9% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 13x — FY2022 gross dividend proposal €0.70 per ordinary share ($0.76 per ADR at current FX, before fees and withholding)
+  (1) Q2 2023 release (a year earlier on 2022-08-11) — revenue after +0.3% YoY in Q1 2023; the FY2023 outlook envisages slight revenue growth and adjusted EPS above €1.60. The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €40.9bn.
+  (2) Network economics — EBITDA +83.7% and EBIT margin +4190.8 bp YoY in Q1 2023
+  (3) Operating cash — €9,558m vs €9,358m a year earlier in Q1 2023 (+60.6 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 77.9% of FY2022 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.0892 per € on 2023-05-12).
+  (5) Capital return at 13x — FY2022 gross dividend proposal €0.70 per ordinary share ($0.76 per ADR at current FX, before fees and withholding)
   ◉ BUY  |  EPP floor $28.06  |  ADD below ~$27.33  |  TRIM above $47.96
 ════════════════════════════════════════════════════════════════════════
 

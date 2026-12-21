@@ -14,7 +14,7 @@
    "K2014",
    "Q3-2015"
   ],
-  "why": "FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'"
  },
  "classification": {
   "quality_class": "CYCLICAL, RISK PRICED IN",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.11x; -36% to EPP floor; model-vs-market gap +2.85; conservative 2yr +239%.",
+  "quality_note": "The FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.11x; -36% to EPP floor; model-vs-market gap +2.85; conservative 2yr +239%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "EA (retrospective, 2015-03-06) ◉ BUY — Ratio B 0.11x (93.6% downside to Bear $3.59 / +862.3% upside to Bull $542.37) | Adj composite 3.85 vs market 1.00: gap +2.85 [UNDERVALUED] | -36% vs the EPP floor $87.38 (34x FY2015 GAAP EPS guidance midpoint of $2.57) | Conservative 2-yr case: +238.7% total (+84.0%/yr CAGR) | At 21.9x on FY2015 GAAP EPS guidance midpoint the 15% hurdle price $74.54 sits at or below the BASE case. Closest grid EV $82.92 (+11.2% vs target). Q4 FY2015 quarter revenue guide at +2.8% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2015-03-06) ◉ BUY — Ratio B 0.11x (93.6% downside to Bear $3.59 / +862.3% upside to Bull $542.37) | Adj composite 3.85 vs market 1.00: gap +2.85 [UNDERVALUED] | -36% vs the EPP floor $87.38 (34x FY2015 GAAP EPS guidance midpoint of $2.57) | Conservative 2-yr case: +238.7% total (+84.0%/yr CAGR) | At 21.9x on FY2015 GAAP EPS guidance midpoint the 15% hurdle price $74.54 sits at or below the BASE case. Closest grid EV $82.92 (+11.2% vs target). Q4 FY2015 quarter revenue guide at +2.8% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

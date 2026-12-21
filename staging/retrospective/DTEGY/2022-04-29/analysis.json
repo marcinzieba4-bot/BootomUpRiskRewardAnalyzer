@@ -18,27 +18,27 @@
     "evidence": [
      "R2021Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2021 annual report (2022-02-24): 'Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro).'"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2021Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2021 annual report (2022-02-24): 'Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition.'"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2021Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2021 annual report (2022-02-24): 'Our MagentaTV product has been repositioned throughout our entire European footprint to aggregate linear television, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content.'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.0% of group revenue. R2021Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV."
+  "why": "Deutsche Telekom's FY2021 annual report (2022-02-24) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 77.0% of FY2021 revenue and year-end net debt was €132.1bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.0% of group revenue. R2021Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.08x; +18% to EPP floor; model-vs-market gap -1.38; conservative 2yr +5%.",
+  "quality_note": "Deutsche Telekom's FY2021 annual report (2022-02-24) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 77.0% of FY2021 revenue and year-end net debt was €132.1bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.08x; +18% to EPP floor; model-vs-market gap -1.38; conservative 2yr +5%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -178,7 +178,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2022-04-29) ✕ AVOID — Ratio B 2.08x (43.5% downside to Bear $10.37 / +20.9% upside to Bull $22.20) | Adj composite 2.19 vs market 3.57: gap -1.38 [OVERVALUED] | +18% vs the EPP floor $15.59 (17x FY22E $0.92) | Conservative 2-yr case: +5.2% total (+2.6%/yr CAGR) | At 20.0x FY22E the 15% hurdle price $24.28 sits above the BULL case; revenue +4.7% YoY in Q4 2021, forward revenues +4.7% (Q4 2021 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2022-04-29) ✕ AVOID — Ratio B 2.08x (43.5% downside to Bear $10.37 / +20.9% upside to Bull $22.20) | Adj composite 2.19 vs market 3.57: gap -1.38 [OVERVALUED] | +18% vs the EPP floor $15.59 (17x FY22E $0.92) | Conservative 2-yr case: +5.2% total (+2.6%/yr CAGR) | At 20.0x FY22E the 15% hurdle price $24.28 sits above the BULL case; revenue +4.7% YoY in Q4 2021, forward revenues +4.7% (Q4 2021 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2011 filing T11005488 reports “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE).",
+  "why": "Take-Two: “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2011 10-K of 2011-05-25). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one.",
   "theme_watch": [],
   "evidence": [
    "T11005488"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2011 filing T11005488 reports “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 107.82x; +99% to EPP floor; model-vs-market gap -1.64; conservative 2yr -8%.",
+  "quality_note": "Take-Two: “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2011 10-K of 2011-05-25). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 107.82x; +99% to EPP floor; model-vs-market gap -1.64; conservative 2yr -8%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -164,11 +164,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

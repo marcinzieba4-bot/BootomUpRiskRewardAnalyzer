@@ -14,11 +14,23 @@ SOURCES = [{'id': 'T00000145',
   'filed': 'accepted 2000-01-27 (EDGAR gives the date only; treated as before the open)',
   'url': 'https://www.sec.gov/Archives/edgar/data/946581/000089155400000145/0000891554-00-000145.txt',
   'supports': 'Annual consolidated statement for Rule T'},
+ {'id': 'T01000221',
+  'published': '2001-01-29',
+  'title': 'Take-Two 10-K 0001125282-01-000221',
+  'filed': 'accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)',
+  'url': 'https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt',
+  'supports': 'Annual consolidated statement for Rule T'},
  {'id': 'T02000463',
   'published': '2002-02-12',
   'title': 'Take-Two 10-K 0001125282-02-000463',
   'filed': 'accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)',
   'url': 'https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt',
+  'supports': 'Annual consolidated statement for Rule T'},
+ {'id': 'T02003845',
+  'published': '2002-12-23',
+  'title': 'Take-Two 10-K 0001125282-02-003845',
+  'filed': 'accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day',
+  'url': 'https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm',
   'supports': 'Annual consolidated statement for Rule T'},
  {'id': 'T04000439',
   'published': '2004-02-13',
@@ -127,26 +139,16 @@ SOURCES = [{'id': 'T00000145',
               'volatility and beta'}]
 PIT_PROFILE = {'kind': 'DURABLE',
  'risk': 2,
- 'why': 'FY2026 filing T26037434 reports “Grand Theft Auto products contributed 12.4% of our net revenue for '
-        'the fiscal year ended March 31, 2026”. Risk factors state “We are dependent on the future success '
-        'of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles '
-        'or sequels to such hit titles in order to compete successfully in our industry.” Sequels can reuse '
-        'characters and brands. Delays and dependence on individual hits raise earnings risk. The game '
-        'publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), '
-        'physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), '
-        'financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development, '
-        'use, and incorporation of artificial intelligence (“AI”) into our products and within our industry '
-        'may present operational, reputational, financial, and competition risks.” Watch competing titles '
-        'made at lower cost. The filing alone does not establish substitution for playing games or a market '
-        'repricing of this stock.',
- 'theme_watch': [{'theme': 'GENAI',
-                  'status': 'live, company-acknowledged, no market read',
-                  'reason': '“The development, use, and incorporation of artificial intelligence (“AI”) into '
-                            'our products and within our industry may present operational, reputational, '
-                            'financial, and competition risks.” Watch competing titles made at lower cost. '
-                            'The filing alone does not establish substitution for playing games or a market '
-                            'repricing of this stock.',
-                  'evidence': ['T26037434']}],
+ 'why': 'Take-Two: “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended '
+        'March 31, 2026” and “We are dependent on the future success of our Grand Theft Auto products and '
+        'other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order '
+        'to compete successfully in our industry.” (FY2026 10-K of 2026-05-22). Sequels reuse its characters '
+        'and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, '
+        'not an obsolescence one. The 10-K also lists AI among its risks: “The development, use, and '
+        'incorporation of artificial intelligence (“AI”) into our products and within our industry may '
+        'present operational, reputational, financial, and competition risks.” GENAI is not on watch, '
+        'because its taxonomy scope does not cover game publishing.',
+ 'theme_watch': [],
  'evidence': ['T26037434']}
 HISTORY_PUBLISHED = '2026-05-22'
 HISTORY_BASIS = '10-K'
@@ -216,18 +218,17 @@ FY_PREV = 'FY2026'
 PREV_FY_MARGIN = -1.5654107325280933
 CONS_DIVIDEND = 0
 VOL_DIVIDEND = 0
-RULE_T = {'sales_pct': (-49, -14, 22, 99),
+RULE_T = {'sales_pct': (-49, -14, 21, 99),
  'gross_bp': (-3110, -1410, 300, 770),
- 'marketing_pp': (63, 33, 3, -16),
- 'research_pp': (292, 152, 13, -107),
- 'margin_bp': (-4320, -2120, 80, 700)}
-RULE_T_SOURCES = {'1997': ['T00000145'],
- '1998': ['T00000145'],
- '1999': ['T02000463'],
+ 'marketing_pp': (63, 33, 3, -29),
+ 'research_pp': (298, 152, 5, -107),
+ 'margin_bp': (-4320, -2120, 80, 920)}
+RULE_T_SOURCES = {'1998': ['T00000145'],
+ '1999': ['T01000221'],
  '2000': ['T02000463'],
- '2001': ['T04000439'],
- '2002': ['T07015029'],
- '2003': ['T07010213'],
+ '2001': ['T02003845'],
+ '2002': ['T04000439'],
+ '2003': ['T07015029'],
  '2004': ['T07010213'],
  '2005': ['T07010213'],
  '2006': ['T07010213'],
@@ -289,7 +290,7 @@ FWD_GUIDE = (-3.6, -0.3)
 FWD_GUIDE_LABEL = 'Q1 FY2027 GAAP revenue'
 FWD_PERIOD = 'Q1 FY2027'
 FWD_BASIS_SHORT = 'Q1 FY2027 GAAP revenue'
-GUIDE_TEXT = '2026-05-22 (T26037260X1) outlook in USD millions. Q1 FY2027 GAAP revenue 1450 to 1500. Prior-year base 1503.8 (T25038919X1). FY2027 GAAP revenue 7900 to 8100. Full-year GAAP EPS $0.55 to $0.75. Net Bookings guidance is separate. Quarter 1320 to 1370, year 8000 to 8200. No explicit operating margin target. The margin step is zero.'
+GUIDE_TEXT = 'Outlook (Q4 FY2026 release of 2026-05-22): Q1 FY2027 GAAP revenue $1.45-1.50B against $1,503.8M a year earlier (Q1 FY2026 release of 2025-08-08), -3.6% to -0.3%. FY2027 GAAP revenue $7.90-8.10B. GAAP EPS $0.55 to $0.75 for the year. Net Bookings, reported separately: $1.32-1.37B for the quarter, $8.00-8.20B for the year.'
 FY_REVENUE_B = 8.0
 FY_REVENUE_LABEL = 'FY2027 GAAP revenue midpoint'
 MARGIN_GUIDED = False
@@ -299,16 +300,18 @@ SHARES_DIL_B = 0.18530000000000002
 SHARE_BASIS = 'quarterly average diluted shares'
 GROUPS = [('United States', 0.9917, 4.819786491914169), ('International', 0.6881, 8.12382149591453)]
 GROUPS_BASIS = 'Q4 FY2026 geographic mix'
-NEXT_PRINT = 'Next quarterly statement'
-SHARE_GAIN_TEXT = 'Sequels and catalog sales support franchise value. The weight stays fixed across launches.'
-BALANCE_TEXT = 'Cash and equivalents of $1,545.5M at FY2026 reporting date'
-REVENUE_TEXT = 'Release excerpt on business drivers “largest contributors to GAAP net revenue were NBA 2K26 and NBA 2K25, Grand Theft Auto Online and Grand Theft Auto V, Toon Blast, Empires & Puzzles, Match Factory!, Color Block Jam, Red Dead Redemption 2 and Red Dead Online, Words With Friends…” Net Bookings $1,580.3M vs $1,581.5M (-0.1% YoY). The signals use GAAP revenue. Recurrent consumer spending accounted for 81% of quarterly GAAP net revenue. Year-end is now March 31. P/E treats November through March of the transition separately from prior October years. P/E history omits FY2023, FY2024, FY2025, FY2026. FY2026 net margin carries the loss into the bridge check. Positive EPS alone enters P/E.'
-CAPITAL_RETURN = 'No regular cash dividend'
+SIGNAL_DOCS = ['Q4 FY2026 release of 2026-05-22']
+HISTORY_DOC = 'FY2026 10-K of 2026-05-22'
+CATALYST_1 = '(1) Q1 FY2027 release — GAAP revenue against the $1.45-1.50B guide (-3.6% to -0.3% YoY)'
+SHARE_GAIN_TEXT = 'Franchise: Grand Theft Auto 12.4% of FY2026 net revenue (FY2026 10-K of 2026-05-22); FY2026 revenue $6,656.4M (+18.2%); recurrent consumer spending 81% of Q4 FY2026 revenue'
+BALANCE_TEXT = 'Cash only: $1,545.5M of cash and equivalents at March 31, 2026 (FY2026 10-K of 2026-05-22); debt is not tracked'
+REVENUE_TEXT = 'The release names its drivers: “largest contributors to GAAP net revenue were NBA 2K26 and NBA 2K25, Grand Theft Auto Online and Grand Theft Auto V, Toon Blast, Empires & Puzzles, Match Factory!, Color Block Jam, Red Dead Redemption 2 and Red Dead Online, Words With Friends…” Net Bookings $1,580.3M vs $1,581.5M (-0.1% YoY). The signals use GAAP revenue. Recurrent consumer spending accounted for 81% of quarterly GAAP net revenue. P/E history omits FY2023, FY2024, FY2025, FY2026. The bridge check carries the FY2026 loss margin; only positive EPS enters P/E.'
+CAPITAL_RETURN = 'no dividend ever paid; diluted shares 183.9M in FY2026 vs 92.3M in FY2017; cash $1,545.5M at March 31, 2026'
 THEME_FACTORS = []
-THEME_SIGNAL_NAME = 'GENAI watch'
-THEME_SIGNAL_TRIGGER = 'New tools erode title economics'
-THEME_SUMMARY = 'GENAI watch'
-KEY_TRIGGER_TAIL = 'Watch new releases, catalog demand and development spending.'
+THEME_SIGNAL_NAME = 'Disruption risk (neutral)'
+THEME_SIGNAL_TRIGGER = 'Franchise displacement emerges'
+THEME_SUMMARY = 'no evidence of franchise displacement'
+KEY_TRIGGER_TEXT = 'The bear case needs a launch to slip or sell poorly after its costs are spent. In Q4 FY2026 operating margin was 0.6%, and marketing and R&D grew 8.6pp and 18.0pp slower than revenue. Next read: Q1 FY2027 GAAP revenue against the $1.45-1.50B guide (-3.6% to -0.3% YoY).'
 CATALYST_3 = '(3) Marketing growth less revenue growth — -8.6pp'
 CATALYST_4 = '(4) Recurrent consumer spending — 81% of quarterly GAAP revenue'
 
@@ -587,10 +590,11 @@ print(f"  {L['quarter']} ({L['release']}) net revenue ${L['sales_b']:.3f}B, "
 print(f"  Gross margin {L['gross']:.1f}% ({L['gross_bp']:+.0f}bp YoY), "
       f"operating margin {L['margin']:+.1f}% ({L['margin_bp']:+.0f}bp YoY)")
 print(f"  Marketing ${LATEST_USD_M['marketing']:,.1f}M, R&D ${LATEST_USD_M['research']:,.1f}M, "
-      f"net income ${LATEST_USD_M['net']:,.1f}M")
+      + (f"net income ${LATEST_USD_M['net']:,.1f}M" if LATEST_USD_M['net'] >= 0 else f"net loss ${-LATEST_USD_M['net']:,.1f}M"))
 print(fill(REVENUE_TEXT, width=100, initial_indent='  ', subsequent_indent='  '))
 print(fill(GUIDE_TEXT, width=100, initial_indent='  ', subsequent_indent='  '))
-print(f"  Signals use {', '.join(SIGNAL_SOURCES)}. Annual figures reflect filings through {HISTORY_PUBLISHED}.")
+print(fill(f"Signals use the {' and the '.join(SIGNAL_DOCS)}. Annual history from the {HISTORY_DOC}.",
+           width=100, initial_indent='  ', subsequent_indent='  '))
 print(fill(f"{PIT_PROFILE['kind']} (obsolescence risk {PIT_PROFILE['risk']}/5). {PIT_PROFILE['why']}",
            width=100, initial_indent='  ', subsequent_indent='  '))
 
@@ -600,8 +604,12 @@ print("\n  RELEASE TIMING AND PLAYER SPENDING")
 guide = GUIDE_USD_M
 quarter_sales = sum(guide['quarter']) / 2
 annual_sales = sum(guide['annual']) / 2
-print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
-print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
+if 'cut' in guide:
+    print(f"  The annual range predates the Max Payne 3 notice, which lowers FY revenue by ${guide['cut'][0]}-{guide['cut'][1]}M")
+    print("  without a new range, so the quarter's share of the annual plan is not computed.")
+else:
+    print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
+    print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
 if 'base' in guide:
     print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth.")
     if ANNUAL_GUIDE_GROWTH_PCT is not None:
@@ -635,11 +643,11 @@ else:
 eps_now = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
 eps_bear = tot_bear * CHECK_MARGIN["BEAR"] / SHARES_FWD_B
 eps_bull = tot_bull * CHECK_MARGIN["BULL"] / SHARES_FWD_B
-print(f"\n  {FY_E} EPS cross-check only:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.3f}% net margin ÷ {SHARES_DIL_B:.6f}B"
+print(f"\n  {FY_E} EPS cross-check only:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% net margin ÷ {SHARES_DIL_B*1000:.1f}M shares"
       f"  ≈  {_usd(eps_now)}  ({SHARE_BASIS})")
-print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.3f}% ÷ {SHARES_FWD_B:.6f}B  ≈  {_usd(eps_bear)}"
+print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% ÷ {SHARES_FWD_B*1000:.1f}M shares  ≈  {_usd(eps_bear)}"
       f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
-print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.3f}% ÷ {SHARES_FWD_B:.6f}B  ≈  {_usd(eps_bull)}"
+print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% ÷ {SHARES_FWD_B*1000:.1f}M shares  ≈  {_usd(eps_bull)}"
       f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
 print(f"  Net margin uses {FY_PREV}. Share count change adds {-BUYBACK:+.1%} per year to the bridge denominator.")
 print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
@@ -683,13 +691,12 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
 
 print(f"\n  Bear composite:  {bear_composite:.2f}  →  Weighted EV at this score: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  /  Bear price {CUR}{SCENARIOS['BEAR'][2]:,.2f}")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
-print(f"""
-  KEY TRIGGER: {_rev_move}.
-  A delay can leave marketing and development costs uncovered. {KEY_TRIGGER_TAIL}""")
+print()
+print(fill(f"KEY TRIGGER: {_rev_move}. {KEY_TRIGGER_TEXT}", width=100, initial_indent='  ', subsequent_indent='  '))
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
-print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL})")
+print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL.rstrip('.')})")
 print(f"  P/E history contains {PE_OBSERVATIONS:,} daily observations ({WINDOW_LABEL}).")
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median rounded down, calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
@@ -710,7 +717,8 @@ for idx, sval, srat in CONS_SIGNALS:
 
 print(f"\n  Conservative 2yr EPS:   {CUR}{EPP_TODAY_EPS:.2f} × (1+{CONS_EPS_CAGR*100:.3f}%)² ≈ {CUR}{cons_eps_2yr:.2f}")
 print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.2f}/share")
-print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
+if cons_div_2yr:
+    print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
 print(f"  {'─'*60}")
 print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.2f} from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR)")
@@ -723,15 +731,16 @@ print(f"  Moving from {PE_NOW:.1f}x to {CONS_EXIT_PE:.0f}x requires {FY_H} EPS o
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
 print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100 if VOL_52W_HIGH > VOL_52W_LOW else 100:.0f}% of range)")
-print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
+print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)" if VOL_DIVIDEND else
+      "  Annual dividend:      none (the company has never paid one)")
 print(f"  Realized vol:         {VOL_ANNUAL_PCT*100:.0f}% annualized (1-yr daily log returns)")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")
 print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  Take-Two trades {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its {REF_LOW_LABEL} closing low (52 weeks), while {_rev_move}.
-  Launch timing can change the revenue outlook sharply between reports.""")
+print(fill(f"Take-Two trades {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its {REF_LOW_LABEL} closing low (52 weeks), while {_rev_move}.",
+           width=100, initial_indent='  ', subsequent_indent='  '))
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
 print("  " + "─" * (W-2))
@@ -759,7 +768,8 @@ _band = ("above the BULL case" if market_target_ev > SCENARIOS["BULL"][2] else
 _read = ("the price asks for more than the numbers support" if adj_gap < -0.20 else
          "price and numbers roughly agree" if adj_gap <= 0.20 else "the numbers support more than the price asks")
 print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2f}  /  Current: {CUR}{CURRENT_PRICE:,.2f}")
-print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
+print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value"
+      if cons_div_2yr else f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} (no dividends)")
 print(f"  Return to Bear {CUR}{SCENARIOS['BEAR'][2]:.2f} is {-ev['down']*100:+.1f}%. "
       f"Return to Bull {CUR}{SCENARIOS['BULL'][2]:.2f} is {ev['up']*100:+.1f}%. "
       f"Ratio B {ratio_b:.2f}x  →  {signal_full}")
@@ -807,11 +817,11 @@ for name_, kw in VARIANTS:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
+print(fill(CATALYST_1, width=100, initial_indent='  ', subsequent_indent='      '))
 print(f"  (2) Gross margin — {L['gross']:.1f}% in {L['quarter']} ({L['gross_bp']:+.0f}bp YoY)")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+print(fill(f"(5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}", width=100, initial_indent='  ', subsequent_indent='      '))
 entry = (f"ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}" if SCENARIOS['BASE'][2] > 0 else
          "No ADD level (rounded EPS is zero)")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  {entry}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")

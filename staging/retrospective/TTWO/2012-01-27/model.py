@@ -14,11 +14,23 @@ SOURCES = [{'id': 'T00000145',
   'filed': 'accepted 2000-01-27 (EDGAR gives the date only; treated as before the open)',
   'url': 'https://www.sec.gov/Archives/edgar/data/946581/000089155400000145/0000891554-00-000145.txt',
   'supports': 'Annual consolidated statement for Rule T'},
+ {'id': 'T01000221',
+  'published': '2001-01-29',
+  'title': 'Take-Two 10-K 0001125282-01-000221',
+  'filed': 'accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)',
+  'url': 'https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt',
+  'supports': 'Annual consolidated statement for Rule T'},
  {'id': 'T02000463',
   'published': '2002-02-12',
   'title': 'Take-Two 10-K 0001125282-02-000463',
   'filed': 'accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)',
   'url': 'https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt',
+  'supports': 'Annual consolidated statement for Rule T'},
+ {'id': 'T02003845',
+  'published': '2002-12-23',
+  'title': 'Take-Two 10-K 0001125282-02-003845',
+  'filed': 'accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day',
+  'url': 'https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm',
   'supports': 'Annual consolidated statement for Rule T'},
  {'id': 'T04000439',
   'published': '2004-02-13',
@@ -112,12 +124,12 @@ SOURCES = [{'id': 'T00000145',
               'volatility and beta'}]
 PIT_PROFILE = {'kind': 'DURABLE',
  'risk': 2,
- 'why': 'FY2011 filing T11005488 reports “Our fiscal year ended March 31, 2011 net revenue was led by titles '
-        'from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II”. Risk '
-        'factors state “We are dependent on the future success of our Grand Theft Auto products and we must '
-        'continue to publish "hit" titles or sequels to such "hit" titles in order to compete successfully '
-        'in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits '
-        'raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE).',
+ 'why': 'Take-Two: “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our '
+        'top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II” and “We are dependent on the '
+        'future success of our Grand Theft Auto products and we must continue to publish "hit" titles or '
+        'sequels to such "hit" titles in order to compete successfully in our industry.” (FY2011 10-K of '
+        '2011-05-25). Sequels reuse its characters and brands, while release delays and reliance on hits '
+        'make earnings volatile: a hit-driven risk, not an obsolescence one.',
  'theme_watch': [],
  'evidence': ['T11005488']}
 HISTORY_PUBLISHED = '2011-05-25'
@@ -189,25 +201,24 @@ FY_PREV = 'FY2011'
 PREV_FY_MARGIN = 6.785436582353748
 CONS_DIVIDEND = 0
 VOL_DIVIDEND = 0
-RULE_T = {'sales_pct': (-49, -14, 22, 99),
+RULE_T = {'sales_pct': (-49, -14, 21, 99),
  'gross_bp': (-3110, -1410, 300, 770),
- 'marketing_pp': (63, 33, 3, -16),
- 'research_pp': (292, 152, 13, -107),
- 'margin_bp': (-4320, -2120, 80, 700)}
-RULE_T_SOURCES = {'1997': ['T00000145'],
- '1998': ['T00000145'],
- '1999': ['T02000463'],
+ 'marketing_pp': (63, 33, 3, -29),
+ 'research_pp': (298, 152, 5, -107),
+ 'margin_bp': (-4320, -2120, 80, 920)}
+RULE_T_SOURCES = {'1998': ['T00000145'],
+ '1999': ['T01000221'],
  '2000': ['T02000463'],
- '2001': ['T04000439'],
- '2002': ['T07015029'],
- '2003': ['T07010213'],
+ '2001': ['T02003845'],
+ '2002': ['T04000439'],
+ '2003': ['T07015029'],
  '2004': ['T07010213'],
  '2005': ['T07010213'],
  '2006': ['T07010213'],
  '2007': ['T07010213']}
 RECURRENT_REVENUE_PCT = None
 GTA_PROFILE = (2011, None)
-ANNUAL_GUIDE_GROWTH_PCT = -26.992917433387632
+ANNUAL_GUIDE_GROWTH_PCT = None
 LATEST_USD_M = {'revenue': 107.034,
  'gross': 32.331,
  'marketing': 28.773,
@@ -245,7 +256,7 @@ GUIDE_USD_M = {'source': 'T12002191X1',
  'published': '2012-01-17',
  'basis': 'GAAP',
  'quarter': [225.0, 275.0],
- 'annual': [770.0, 890.0],
+ 'annual': [1000.0, 1100.0],
  'next_quarter': 'Q3 FY2012',
  'base': 334.259,
  'base_source': 'T11005639X1',
@@ -255,9 +266,9 @@ FWD_GUIDE = (-32.7, -17.7)
 FWD_GUIDE_LABEL = 'Q3 FY2012 GAAP revenue'
 FWD_PERIOD = 'Q3 FY2012'
 FWD_BASIS_SHORT = 'Q3 FY2012 GAAP revenue'
-GUIDE_TEXT = '2012-01-17 (T12002191X1) outlook in USD millions. Q3 FY2012 GAAP revenue 225 to 275. Prior-year base 334.259 (T11005639X1). FY2012 GAAP revenue 770 to 890. Max Payne 3 slipped. Bridge subtracts the stated annual revenue impact from the last range. The unchanged next-quarter guide predates this notice. No explicit operating margin target. The margin step is zero.'
-FY_REVENUE_B = 0.83
-FY_REVENUE_LABEL = 'FY2012 GAAP revenue midpoint'
+GUIDE_TEXT = 'Outlook (8-K of 2012-01-17): Q3 FY2012 GAAP revenue $225-275M against $334.259M a year earlier (Q3 FY2011 release of 2011-02-09), -32.7% to -17.7%. FY2012 GAAP revenue $1.00-1.10B in the Q2 FY2012 release of 2011-11-09. Max Payne 3 moved to May 2012. The company expects this to reduce FY2012 net revenue by $210-230 million and gave no new full-year range. The next-quarter guide is unchanged.'
+FY_REVENUE_B = 1.05
+FY_REVENUE_LABEL = 'FY2012 GAAP revenue midpoint (Q2 FY2012 release of 2011-11-09, before the Max Payne 3 cut)'
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = 6.785436582353748
 CHECK_NET_MARGIN = 0.04262382177123978
@@ -265,16 +276,18 @@ SHARES_DIL_B = 0.08294
 SHARE_BASIS = 'quarterly average diluted shares'
 GROUPS = [('North America', 0.05565768, -53.63261840503555), ('International', 0.05137632, -58.877797318493066)]
 GROUPS_BASIS = 'Q2 FY2012 geographic mix'
-NEXT_PRINT = 'Next quarterly statement'
-SHARE_GAIN_TEXT = 'Sequels and catalog sales support franchise value. The weight stays fixed across launches.'
-BALANCE_TEXT = 'Cash and equivalents of $280.4M at FY2011 reporting date'
-REVENUE_TEXT = 'Release excerpt on business drivers “strongest contributors to net revenue in the second quarter this year were catalog titles and digitally delivered content…” Year-end is now March 31. P/E treats November through March of the transition separately from prior October years. P/E history omits FY2006, FY2007, FY2009, FY2010.'
-CAPITAL_RETURN = 'No regular cash dividend'
+SIGNAL_DOCS = ['Q2 FY2012 release of 2011-11-09', 'Q2 FY2012 10-Q of 2011-11-09']
+HISTORY_DOC = 'FY2011 10-K of 2011-05-25'
+CATALYST_1 = '(1) Q3 FY2012 release — GAAP revenue against the $225-275M guide (-32.7% to -17.7% YoY); FY2012 revenue $210-230M lower after the Max Payne 3 move'
+SHARE_GAIN_TEXT = 'Franchise: no franchise share in the FY2011 10-K of 2011-05-25; FY2011 revenue $1,136.9M (+49.0%)'
+BALANCE_TEXT = 'Cash only: $280.4M of cash and equivalents at March 31, 2011 (FY2011 10-K of 2011-05-25); debt is not tracked'
+REVENUE_TEXT = 'The release names its drivers: “strongest contributors to net revenue in the second quarter this year were catalog titles and digitally delivered content…” Year-end is now March 31. In the P/E window, November 2009 to March 2010 forms its own period apart from the earlier October years. P/E history omits FY2006, FY2007, FY2009, FY2010.'
+CAPITAL_RETURN = 'no dividend ever paid; diluted shares 86.1M in FY2011 vs 59.6M in FY2002; cash $280.4M at March 31, 2011'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Disruption risk (neutral)'
 THEME_SIGNAL_TRIGGER = 'Franchise displacement emerges'
 THEME_SUMMARY = 'no evidence of franchise displacement'
-KEY_TRIGGER_TAIL = 'Watch new releases, catalog demand and development spending.'
+KEY_TRIGGER_TEXT = 'The bear case needs a launch to slip or sell poorly after its costs are spent. In Q2 FY2012 operating margin was -38.8%, and marketing and R&D grew 18.0pp and 44.8pp faster than revenue. Next read: Q3 FY2012 GAAP revenue against the $225-275M guide (-32.7% to -17.7% YoY); FY2012 revenue $210-230M lower after the Max Payne 3 move.'
 CATALYST_3 = '(3) Marketing growth less revenue growth — +18.0pp'
 CATALYST_4 = '(4) R&D growth less revenue growth — +44.8pp'
 
@@ -553,10 +566,11 @@ print(f"  {L['quarter']} ({L['release']}) net revenue ${L['sales_b']:.3f}B, "
 print(f"  Gross margin {L['gross']:.1f}% ({L['gross_bp']:+.0f}bp YoY), "
       f"operating margin {L['margin']:+.1f}% ({L['margin_bp']:+.0f}bp YoY)")
 print(f"  Marketing ${LATEST_USD_M['marketing']:,.1f}M, R&D ${LATEST_USD_M['research']:,.1f}M, "
-      f"net income ${LATEST_USD_M['net']:,.1f}M")
+      + (f"net income ${LATEST_USD_M['net']:,.1f}M" if LATEST_USD_M['net'] >= 0 else f"net loss ${-LATEST_USD_M['net']:,.1f}M"))
 print(fill(REVENUE_TEXT, width=100, initial_indent='  ', subsequent_indent='  '))
 print(fill(GUIDE_TEXT, width=100, initial_indent='  ', subsequent_indent='  '))
-print(f"  Signals use {', '.join(SIGNAL_SOURCES)}. Annual figures reflect filings through {HISTORY_PUBLISHED}.")
+print(fill(f"Signals use the {' and the '.join(SIGNAL_DOCS)}. Annual history from the {HISTORY_DOC}.",
+           width=100, initial_indent='  ', subsequent_indent='  '))
 print(fill(f"{PIT_PROFILE['kind']} (obsolescence risk {PIT_PROFILE['risk']}/5). {PIT_PROFILE['why']}",
            width=100, initial_indent='  ', subsequent_indent='  '))
 
@@ -566,8 +580,12 @@ print("\n  RELEASE TIMING AND PLAYER SPENDING")
 guide = GUIDE_USD_M
 quarter_sales = sum(guide['quarter']) / 2
 annual_sales = sum(guide['annual']) / 2
-print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
-print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
+if 'cut' in guide:
+    print(f"  The annual range predates the Max Payne 3 notice, which lowers FY revenue by ${guide['cut'][0]}-{guide['cut'][1]}M")
+    print("  without a new range, so the quarter's share of the annual plan is not computed.")
+else:
+    print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
+    print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
 if 'base' in guide:
     print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth.")
     if ANNUAL_GUIDE_GROWTH_PCT is not None:
@@ -601,11 +619,11 @@ else:
 eps_now = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
 eps_bear = tot_bear * CHECK_MARGIN["BEAR"] / SHARES_FWD_B
 eps_bull = tot_bull * CHECK_MARGIN["BULL"] / SHARES_FWD_B
-print(f"\n  {FY_E} EPS cross-check only:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.3f}% net margin ÷ {SHARES_DIL_B:.6f}B"
+print(f"\n  {FY_E} EPS cross-check only:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% net margin ÷ {SHARES_DIL_B*1000:.1f}M shares"
       f"  ≈  {_usd(eps_now)}  ({SHARE_BASIS})")
-print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.3f}% ÷ {SHARES_FWD_B:.6f}B  ≈  {_usd(eps_bear)}"
+print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% ÷ {SHARES_FWD_B*1000:.1f}M shares  ≈  {_usd(eps_bear)}"
       f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
-print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.3f}% ÷ {SHARES_FWD_B:.6f}B  ≈  {_usd(eps_bull)}"
+print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% ÷ {SHARES_FWD_B*1000:.1f}M shares  ≈  {_usd(eps_bull)}"
       f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
 print(f"  Net margin uses {FY_PREV}. Share count change adds {-BUYBACK:+.1%} per year to the bridge denominator.")
 print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
@@ -649,13 +667,12 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
 
 print(f"\n  Bear composite:  {bear_composite:.2f}  →  Weighted EV at this score: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  /  Bear price {CUR}{SCENARIOS['BEAR'][2]:,.2f}")
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
-print(f"""
-  KEY TRIGGER: {_rev_move}.
-  A delay can leave marketing and development costs uncovered. {KEY_TRIGGER_TAIL}""")
+print()
+print(fill(f"KEY TRIGGER: {_rev_move}. {KEY_TRIGGER_TEXT}", width=100, initial_indent='  ', subsequent_indent='  '))
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
-print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL})")
+print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL.rstrip('.')})")
 print(f"  P/E history contains {PE_OBSERVATIONS:,} daily observations ({WINDOW_LABEL}).")
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median rounded down, calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
@@ -676,7 +693,8 @@ for idx, sval, srat in CONS_SIGNALS:
 
 print(f"\n  Conservative 2yr EPS:   {CUR}{EPP_TODAY_EPS:.2f} × (1+{CONS_EPS_CAGR*100:.3f}%)² ≈ {CUR}{cons_eps_2yr:.2f}")
 print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.2f}/share")
-print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
+if cons_div_2yr:
+    print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
 print(f"  {'─'*60}")
 print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.2f} from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR)")
@@ -689,15 +707,16 @@ print(f"  Moving from {PE_NOW:.1f}x to {CONS_EXIT_PE:.0f}x requires {FY_H} EPS o
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
 print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100 if VOL_52W_HIGH > VOL_52W_LOW else 100:.0f}% of range)")
-print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
+print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)" if VOL_DIVIDEND else
+      "  Annual dividend:      none (the company has never paid one)")
 print(f"  Realized vol:         {VOL_ANNUAL_PCT*100:.0f}% annualized (1-yr daily log returns)")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")
 print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  Take-Two trades {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its {REF_LOW_LABEL} closing low (52 weeks), while {_rev_move}.
-  Launch timing can change the revenue outlook sharply between reports.""")
+print(fill(f"Take-Two trades {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its {REF_LOW_LABEL} closing low (52 weeks), while {_rev_move}.",
+           width=100, initial_indent='  ', subsequent_indent='  '))
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
 print("  " + "─" * (W-2))
@@ -725,7 +744,8 @@ _band = ("above the BULL case" if market_target_ev > SCENARIOS["BULL"][2] else
 _read = ("the price asks for more than the numbers support" if adj_gap < -0.20 else
          "price and numbers roughly agree" if adj_gap <= 0.20 else "the numbers support more than the price asks")
 print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2f}  /  Current: {CUR}{CURRENT_PRICE:,.2f}")
-print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
+print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value"
+      if cons_div_2yr else f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} (no dividends)")
 print(f"  Return to Bear {CUR}{SCENARIOS['BEAR'][2]:.2f} is {-ev['down']*100:+.1f}%. "
       f"Return to Bull {CUR}{SCENARIOS['BULL'][2]:.2f} is {ev['up']*100:+.1f}%. "
       f"Ratio B {ratio_b:.2f}x  →  {signal_full}")
@@ -773,11 +793,11 @@ for name_, kw in VARIANTS:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
+print(fill(CATALYST_1, width=100, initial_indent='  ', subsequent_indent='      '))
 print(f"  (2) Gross margin — {L['gross']:.1f}% in {L['quarter']} ({L['gross_bp']:+.0f}bp YoY)")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+print(fill(f"(5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}", width=100, initial_indent='  ', subsequent_indent='      '))
 entry = (f"ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}" if SCENARIOS['BASE'][2] > 0 else
          "No ADD level (rounded EPS is zero)")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  {entry}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")

@@ -37,11 +37,21 @@ def weekly(facts, g):
         for year, data in statement['fiscal_years'].items():
             rows[int(year)].update(data)
     last = max(rows)
-    require(g['FY_E'] == f'FY{last + 1}E' and len(g['EPS_NORM']) == 10, f'{d} fiscal rollover')
+    # A distorted year (listed items above reported EPS) leaves the EPS history until a figure without them is public.
+    excluded = set()
+    for item in known('distorted_years'):
+        items = sum(q['items'] if 'items' in q else q['before_items'] - q['reported'] for q in item['quarters'])
+        if 'adjusted_eps' not in rows[item['fy']] and items > rows[item['fy']]['diluted_eps']:
+            excluded.add(item['fy'])
+    require(g['FY_E'] == f'FY{last + 1}E' and len(g['EPS_NORM']) == 10 - len(excluded), f'{d} fiscal rollover')
+    require(not excluded & set(g['EPS_NORM']), f'{d} distorted year kept')
+    require(all(f'ex-FY{y % 100:02d}' in g['WINDOW_LABEL'] for y in excluded), f'{d} distorted days kept')
     for year in range(last - 9, last + 1):
         a = rows[year]
         equal(g['REVENUE_HIST'][year] * 1000, a['revenue_m'], f'{year} sales')
         equal(g['SHARES_HIST'][year], a['diluted_shares_m'], f'{year} diluted shares')
+        if year in excluded:
+            continue
         equal(g['EPS_NORM'][year], a.get('adjusted_eps', a['diluted_eps']), f'{year} EPS')
         if year >= 2022:
             equal(g['EPS_NORM'][year], a['diluted_eps'], f'{year} GAAP')
@@ -79,14 +89,14 @@ def weekly(facts, g):
     guide = outlook[-1] if outlook else {}
     if guide:
         require(guide['source'] in ids, f'{d} outlook')
-    anchor = g['EPS_NORM'][last]
+    anchor = g['EPS_NORM'][max(g['EPS_NORM'])]
     if 'eps_range' in guide:
         anchor = sum(guide['eps_range']) / 2
     if 'eps_growth' in guide:
         anchor = guide['eps_base'] * (1 + sum(guide['eps_growth']) / 200)
     equal(g['EPP_TODAY_EPS'], anchor, 'EPS anchor')
     guided = 'eps_range' in guide or 'eps_growth' in guide
-    fiscal = f'FY{last + int(guided)} '
+    fiscal = f'FY{last + 1} ' if guided else f'FY{max(g["EPS_NORM"])} '
     require(g['MULTIPLE_BASIS'].startswith(fiscal), f'{d} wrong P/E year')
     require(('carried forward' in g['MULTIPLE_BASIS']) == (not guided), f'{d} P/E basis')
     check = g['BASIS_CHECK']
@@ -104,11 +114,11 @@ def weekly(facts, g):
     # Quarterly restatements replace financial statements. Operating quotes stay as released.
     prints = known('prints')
     operating = prints[-1]
-    require(f'[{operating["source"]}]' in read, f'{d} missing operating source')
+    require(f'in {operating["quarter"]} (release, {operating["published"]})' in read, f'{d} missing operating source')
     for lag, prior in enumerate(reversed(prints[:-1]), 1):
         matched = (lag in (1, 4) and prior['metric'] == operating['metric']
                    and ('phone' in prior['quote']) == ('phone' in operating['quote']))
-        require((f'[{prior["source"]}]' in read) == matched, f'{d} churn scope')
+        require((f'vs {prior["quarter"]}' in read) == matched, f'{d} churn scope')
         if matched:
             require(prior['source'] in ids, f'{d} missing churn comparison source')
     target = guide.get('revenue_growth', [round(latest['sales_pct'], 1)] * 2)
@@ -120,6 +130,9 @@ def weekly(facts, g):
     )
     div = known('dividends')[-1]
     require(div['source'] in ids, f'{d} cash source')
+    # A declaration with no time of day enters the next session unless a same-day 8-K before the close carries it.
+    require(div['declared'] < d or div.get('timing_source') in ids, f'{d} same-day declaration')
+    require(div['declared'] in g['CAPITAL_RETURN'], f'{d} declaration date')
     for k in ('CONS_DIVIDEND', 'VOL_DIVIDEND'):
         equal(g[k], 4 * div['quarterly_dividend'], k)
 
@@ -131,7 +144,7 @@ def main():
         '2008-03-28': ('CURRENT_PRICE', 35.85),
         '2008-04-04': ('CURRENT_PRICE', 37.34),
         '2010-07-02': ('CURRENT_PRICE', 26.81),
-        '2011-01-26': ('EPP_TODAY_EPS', 0.90),
+        '2011-01-26': ('EPP_TODAY_EPS', 2.40),
         '2011-02-04': ('EPP_TODAY_EPS', 2.08 * 1.065),
         '2014-02-21': ('SHARES_DIL_B', 2.875),
         '2014-04-25': ('SHARES_DIL_B', 3.430),
@@ -144,7 +157,7 @@ def main():
     }
     examples = {
         '2015-02-06': ('BASIS_CHECK', ('BASE $53.92, RICH', 'BASE $56.96, FAIR')),
-        '2018-04-25': ('WIRELESS_READ', ('phone churn 0.80%', 'change scope')),
+        '2018-04-25': ('WIRELESS_READ', ('phone churn 0.80%', 'different measure')),
         '2024-01-24': ('WIRELESS_READ', ('1.18%', '+4 bp vs Q4 FY2022', '+3 bp vs Q3 FY2023')),
         '2026-12-11': ('WIRELESS_READ', ('406,000', '+222,000 vs Q2 FY2026')),
     }

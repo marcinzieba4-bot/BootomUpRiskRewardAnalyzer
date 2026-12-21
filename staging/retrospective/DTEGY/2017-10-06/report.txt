@@ -25,13 +25,14 @@
   Q2 2017 change from a year ago (€m). EBITDA +1,289, EBIT +1,284, operating cash +273, profit attributable to the parent +253.
   Reported sales growth was +5.9% over 6 months vs +6.0% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $0.75 EPS at the horizon and $18.60 per ADR vs $18.60 at the quarterly rate.
-  The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2017 reported revenue growth in euros as the forward proxy. Q2 adjusted EBITDA outlook ~€22.3bn.
-  R2016Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €50.0bn.
-  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+  The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target. No target gives an IFRS EPS or operating margin step, so BASE takes Q2 2017 reported revenue growth in euros (+6.0%). The Q2 release puts the full-year outlook for adjusted EBITDA at about €22.3bn.
+  Competition — FY2016 annual report, German edition (2017-03-02): 'Im Bereich der Telekommunikation (TK) prägten anhaltender Preisverfall bei den Telekommunikationsdienstleistungen und intensiver Wettbewerb das Marktumfeld' (in English: 'In telecommunications, continued price erosion in telecommunications services and intense competition shaped the market environment')
+  Watch OFFSHORE — Price pressure in IT services. FY2016 annual report, German edition (2017-03-02): 'Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.' (in English: 'This effect is intensified by providers of services rendered primarily offshore.')
+  Watch CLOUD — Cloud and IT outsourcing. FY2016 annual report, German edition (2017-03-02): 'zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten' (in English: 'on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce')
+  Watch STREAMING — Pay TV. FY2016 annual report, German edition (2017-03-02): 'Durch die neuen Funktionen „Restart“ und „7 Tage Replay“ wachsen Live-Fernsehen und Video-on-Demand immer enger zusammen.' (in English: 'With the new Restart and 7-day replay functions, live television and video on demand are growing ever closer together.')
 
-  Bridge checks use FY2016 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2016 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2016 group earnings after tax were €3,104m. The parent recorded €2,675m.
   The group margin includes the €429m difference. ADR holders participate in parent earnings.
   FY2017E EPS check:  €77.480B × 6.22% pre-tax × (1 − 31.74%) × 1.1707 USD/EUR ÷ 4.6250B  ≈  $0.83
@@ -55,10 +56,12 @@
   SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 3.45  →  Gap -0.30  [MODESTLY OVERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2016 international revenue 66.3% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2016 revenue +5.6% to €73.1bn, 66.3% international; Q2 2017 EBITDA +27.4% YoY  (+0.40 × 20%  =  +0.080)
     -  Multiple: 27.1x FY2016 IFRS EPS carried into FY17E vs a 24.8x 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q2 2017 reported revenue growth +6% vs a 3.4% 9-yr median  (+0.26 × 20%  =  +0.052)
-    +  FY2016 net debt €50.0bn, operating cash €15.53bn  (+0.30 × 15%  =  +0.045)
+    +  FY2016 year-end net debt €50.0bn, operating cash flow €15.53bn, dividend proposal €0.60 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'In this environment we position ourselves as a digital enabler, a cloud transformer and an ICT operator' (our translation) — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2016 annual report, German edition (2017-03-02): 'on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce' (our translation)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -82,12 +85,16 @@
   Each weighted price blends all four cases. BEAR alone is $8.33.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 2.7% weight. These weights are model assumptions.
-  Net revenue went from +5.8% (Q1 2017) to +6.0% YoY (Q2 2017), +1.3% QoQ.
+
+  KEY TRIGGER: net revenue went from +5.8% (Q1 2017) to +6.0% YoY (Q2 2017), +1.3% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY10-FY16 ex-FY11 ex-FY12 ex-FY13,
+  and the P/E to drop to its 10th percentile (18.5x). EBITDA (+27.4%) and the EBIT margin
+  (+630.4 bp) in Q2 2017 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
-  Today's normalized EPS:          $0.68  (FY2017E uses FY2016 diluted EPS €0.58 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
+  Today's normalized EPS:          $0.68  (FY2017E carries FY2016 diluted EPS of €0.58 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2010 21.8x, 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 25.6x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $14.26/share
@@ -126,8 +133,8 @@
   2-sigma range (1yr):  $12.27  –  $24.57
   ────────────────────────────────────────────────────────────
   Bear $8.33 is -3.3σ from the current price (1-yr volatility scale)
-  The ADR is +21% off its November
-  low (52 weeks) while net revenue went from +5.8% (Q1 2017) to +6.0% YoY (Q2 2017), +1.3% QoQ.
+  The ADR is 21% above its lowest close of the past 52 weeks (November)
+  while net revenue went from +5.8% (Q1 2017) to +6.0% YoY (Q2 2017), +1.3% QoQ.
   The current multiple is 27.1x against a 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median of 24.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -160,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q3 release — revenue against the Q2 2017 reported revenue growth: +6% YoY
-  (2) Network economics — EBIT margin +630.4 bp YoY in Q2 2017
-    (3) Operating cash generation versus sales, now +19.2 bp YoY
-    (4) Currency exposure. FY2016 international revenue 66.3% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 27x — FY2016 gross dividend proposal €0.60 per ordinary share ($0.70 per ADR at current FX, before fees and withholding)
+  (1) Q3 2017 release (a year earlier on 2016-11-10) — revenue after +6.0% YoY in Q2 2017; the FY2017 outlook envisages higher revenue. The Q2 release puts the full-year outlook for adjusted EBITDA at about €22.3bn.
+  (2) Network economics — EBITDA +27.4% and EBIT margin +630.4 bp YoY in Q2 2017
+  (3) Operating cash — €4,204m vs €3,931m a year earlier in Q2 2017 (+19.2 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 66.3% of FY2016 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.1707 per € on 2017-10-06).
+  (5) Capital return at 27x — FY2016 gross dividend proposal €0.60 per ordinary share ($0.70 per ADR at current FX, before fees and withholding)
   ✕ AVOID  |  EPP floor $14.26  |  ADD below ~$15.81  |  TRIM above $20.67
 ════════════════════════════════════════════════════════════════════════
 

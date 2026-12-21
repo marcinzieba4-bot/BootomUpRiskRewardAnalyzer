@@ -14,23 +14,15 @@
   ],
   "theme_watch": [
    {
-    "theme": "OFFSHORE",
-    "evidence": [
-     "R2012Q4"
-    ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
-   },
-   {
     "theme": "CLOUD",
     "evidence": [
      "R2012Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2012 annual report (2013-02-28): 'the growing success of cloud services'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 55.7% of group revenue. R2012Q4 on competition. Free online voice and text services intensify pressure on tariff revenue. Year-end net debt was €36.9bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise."
+  "why": "Deutsche Telekom's FY2012 annual report (2013-02-28) says 'Competitive pressure increased further, especially in the fixed network'. That is a competition and regulation risk, not an obsolescence one. International business was 55.7% of FY2012 revenue and year-end net debt was €36.9bn. CLOUD is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -40,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 55.7% of group revenue. R2012Q4 on competition. Free online voice and text services intensify pressure on tariff revenue. Year-end net debt was €36.9bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 11.19x; +46% to EPP floor; model-vs-market gap -1.10; conservative 2yr -7%.",
+  "quality_note": "Deutsche Telekom's FY2012 annual report (2013-02-28) says 'Competitive pressure increased further, especially in the fixed network'. That is a competition and regulation risk, not an obsolescence one. International business was 55.7% of FY2012 revenue and year-end net debt was €36.9bn. CLOUD is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 11.19x; +46% to EPP floor; model-vs-market gap -1.10; conservative 2yr -7%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -170,7 +162,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2013-08-30) ✕ AVOID — Ratio B 11.19x (85.6% downside to Bear $1.84 / +7.7% upside to Bull $13.79) | Adj composite 2.70 vs market 3.80: gap -1.10 [OVERVALUED] | +46% vs the EPP floor $8.77 (17x FY13E $0.52) | Conservative 2-yr case: -7.4% total (-3.8%/yr CAGR) | At 24.8x FY13E the 15% hurdle price $16.94 sits above the BULL case; revenue +5.4% YoY in Q2 2013, forward revenues +5.4% (Q2 2013 reported revenue growth); OFFSHORE, CLOUD on watch, no market attribution. Closest grid EV $14.19 misses the hurdle target by $2.75. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2013-08-30) ✕ AVOID — Ratio B 11.19x (85.6% downside to Bear $1.84 / +7.7% upside to Bull $13.79) | Adj composite 2.70 vs market 3.80: gap -1.10 [OVERVALUED] | +46% vs the EPP floor $8.77 (17x FY13E $0.52) | Conservative 2-yr case: -7.4% total (-3.8%/yr CAGR) | At 24.8x FY13E the 15% hurdle price $16.94 sits above the BULL case; revenue +5.4% YoY in Q2 2013, forward revenues +5.4% (Q2 2013 reported revenue growth); CLOUD on watch, no market read. Closest grid EV $14.19 misses the hurdle target by $2.75. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

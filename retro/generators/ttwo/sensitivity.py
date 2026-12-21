@@ -26,8 +26,10 @@ def variants(builder, facts, inputs, prices, spx):
 
     # Use the year instead of the quarter, provided a matching prior exists.
     # Exclude the overlapping fiscal transition and the distribution sale.
+    # Skip a notice that cuts the year without a new range: its annual range
+    # is the earlier one, and no replacement figure is derived.
     base = None
-    if guide['fy'] == latest+1 and guide['fy'] != 2010:
+    if guide['fy'] == latest+1 and guide['fy'] != 2010 and 'cut' not in guide:
         if guide['basis'] == 'GAAP':
             base = inputs['REVENUE_HIST'][latest]*1000
         else:

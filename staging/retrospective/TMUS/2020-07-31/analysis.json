@@ -14,7 +14,7 @@
    "K2019",
    "R2020Q1"
   ],
-  "why": "Service generated 78.4% of Q1 2020 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.86% (-2 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 78.4% of Q1 2020 revenue. FY2019 10-K (2020-02-07) risk factors: “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.”"
  },
  "classification": {
   "quality_class": "QUALITY, NEUTRALLY VALUED",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "Service generated 78.4% of Q1 2020 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.86% (-2 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.25x; +41% to EPP floor; model-vs-market gap +0.01; conservative 2yr -10%.",
+  "quality_note": "Service was 78.4% of Q1 2020 revenue. FY2019 10-K (2020-02-07) risk factors: “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.”. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.25x; +41% to EPP floor; model-vs-market gap +0.01; conservative 2yr -10%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "FAIR"
  ],
- "summary": "TMUS (retrospective, 2020-07-31) ◉ BUY — Ratio B 0.25x (32.6% downside to Bear $72.36 / +132.9% upside to Bull $250.09) | Adj composite 2.08 vs market 2.07: gap +0.01 [FAIRLY VALUED] | +41% vs the EPP floor $76.38 (19x FY2019 GAAP continuing EPS $4.02) | Conservative 2-yr case: -10.2% total (-5.2%/yr CAGR) | The stock trades at 26.7x carried FY2019 GAAP continuing EPS. The 15% hurdle price $142.01 sits between the BASE and BULL cases. Service revenue +5.3% YoY in Q1 2020. BASE uses +0.3% (Q1 2020 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2020-07-31) ◉ BUY — Ratio B 0.25x (32.6% downside to Bear $72.36 / +132.9% upside to Bull $250.09) | Adj composite 2.08 vs market 2.07: gap +0.01 [FAIRLY VALUED] | +41% vs the EPP floor $76.38 (19x FY2019 GAAP continuing EPS $4.02) | Conservative 2-yr case: -10.2% total (-5.2%/yr CAGR) | The stock trades at 26.7x carried FY2019 GAAP continuing EPS. The 15% hurdle price $142.01 sits between the BASE and BULL cases. Service revenue +5.3% YoY in Q1 2020. BASE uses +0.3% (Q1 2020 total revenue growth).",
  "sources": [
   {
    "id": "K2013",

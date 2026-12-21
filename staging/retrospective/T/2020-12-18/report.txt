@@ -5,31 +5,29 @@
   Point-in-time: 27 sources, latest published 2020-12-18; latest print Q3 FY2020 (2020-10-22)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  REVENUE SPLIT  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2020E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 56.44  $56.44  $61.37    +0.00    +4.93
-    share of Q3 FY2020 revenue
-  Other and eliminations        $115.69  $115.69  $125.80    +0.00   +10.11
-    share of Q3 FY2020 revenue
+    -0.3% YoY in Q3 FY2020
+  All other revenue             $115.69  $115.69  $125.80    +0.00   +10.11
+    -7.2% YoY in Q3 FY2020
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $172.13  $172.13  $187.17    +0.00   +15.04
-  FY2020E = FY19 base $181.193B × (1 -5.0% from Q3 FY2020 revenue growth), split pro rata to Q3 FY2020 revenue
+  FY2020E = FY19 base $181.193B × (1 − 5.0%, Q3 FY2020 revenue growth), split by Q3 FY2020 revenue
   Q3 FY2020 (2020-10-22): revenue $42.340B -5.0% YoY (+3.4% QoQ). U.S. wireless service $13.883B -0.3%. Wireless subscribers 176.744M +8.9%.
   Operating expenses -1.3%. Operating margin 14.48% (-323.7bp); EPS $0.39 vs $0.50
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
-  Sales change (USD millions, YoY)   U.S. wireless service -47   Other incl. eliminations -2,201   Total -2,248
-  Profit change (USD millions, YoY)   Reported operating -1,769   Net nonoperating +817   Pretax -952
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  Guidance withdrawn 2020-04-22. BASE uses quarterly revenue growth.
-  FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
+  Revenue change, USD M YoY: U.S. wireless service -47, all other -2,201, total -2,248.
+  Profit change, USD M YoY: reported operating income -1,769, net nonoperating items +817, pre-tax income -952.
+  FY2020 outlook withdrawn (2020-04-22). No revenue figure, so BASE takes Q3 FY2020 revenue growth (-5.0%).
+  FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
 
-  FY2020E EPS check:  $172.130B × 15.4% operating × (1−18.9%) ÷ 7.173B  =  $3.00  (model anchor $1.89)
-  FY2022E BEAR check: $172.130B × 15.4% × (1−18.9%) ÷ 7.513B  =  $2.87  (scenario $0.83)
-  FY2022E BULL check: $187.170B × 15.8% × (1−18.9%) ÷ 7.513B  =  $3.20  (scenario $1.81)
-  Every 1pp of operating margin ≈ $0.195 EPS ≈ $2.80/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2020E EPS check:  $172.130B × 10.2% pre-tax × (1−18.9%) ÷ 7.173B  =  $1.98  (model anchor $1.89)
+  FY2022E BEAR check: $172.130B × 10.2% × (1−18.9%) ÷ 7.513B  =  $1.89  (scenario $0.83)
+  FY2022E BULL check: $187.170B × 10.6% × (1−18.9%) ÷ 7.513B  =  $2.14  (scenario $1.81)
+  Every 1pp of pre-tax margin ≈ $0.195 EPS ≈ $2.80/share at the median P/E
+  Check inputs are FY2019's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -41,21 +39,22 @@
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  -323.7bp  ◦ BASE  ██░░
   Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (+3.7pp) and the margin change (-324bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    1.80 / 4.00
   Market composite:   3.41 / 4.00  (closest grid fit to the 15%/yr hurdle from $29.40)
   SCA adjustment:    -0.05  ·  EPP-distance adj +0.00  →  Adj composite 1.75  →  Gap -1.66  [OVERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 32.8% of sales (+1.5pp YoY).  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $13.883B in Q3 FY2020 (-0.3% YoY), 32.8% of revenue (+1.5pp YoY); 176.7M wireless subscribers (+8.9%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 15.6x FY2019 reported EPS vs a 14.4x 10-yr ex-FY17 median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
     -  Growth vs own history: Q3 FY2020 revenue growth -5% vs a 2.9% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  The annualized dividend is 110.1% of carried FY2019 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $2.08 a year, 110.1% of FY2019 EPS ($1.89); more than the carried earnings  (+0.30 × 15%  =  +0.045)
+    +  Content: the Time Warner acquisition adds content production and television networks (8-K, 2018-06-18: “Corporate Merger Sub merged with and into Time Warner”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming competition (FY2019 10-K, 2020-02-20): “increased competition from streaming services”  (-0.20 × 10%  =  -0.020)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $13.883B in Q3 FY2020. FY2019 Form 10-K, 2020-02-20, on competition: “increased competition from streaming services”. The Time Warner acquisition adds content production and television networks.
-  On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $13.883B in Q3 FY2020. FY2019 10-K (2020-02-20) on competition: “increased competition from streaming services”. The Time Warner acquisition adds content production and television networks.
+  On watch. Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 15.6x FY2019 EPS the stock sits at the 68th percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -71,8 +70,8 @@
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: revenue went from -8.9% (Q2 FY2020) to -5.0% YoY (Q3 FY2020), +3.4% on the quarter before.
-  Watch U.S. wireless service (-0.3% YoY now)
-  and wireless subscribers (+8.9% YoY). Weak subscriber growth can compound pricing pressure.
+  At BEAR now: U.S. wireless service growth -0.3% (BASE needs ≥2.0%).
+  The bear case needs EPS to fall 33.7% a year, as from FY2018 to FY2019, and the P/E at 12.8x, its 10-yr ex-FY17 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -94,14 +93,13 @@
   Operating margin change                     -720.0     -396.3   BASE floor (vs -324 now)
   Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $1.89 × (1+0.0%)² = $1.89
-  At 14x P/E (conservative):  $26.46/share
+  Conservative 2yr EPS:   $1.89 × (1+0.0%)² = $1.89  (BASE -7.3%/yr less 2pp, floored at 0)
+  At 14x P/E (the 14.4x median, rounded down):  $26.46/share
   + Cumul. dividends (2yr):  +$4.28/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $26.46  (▼2.94 from $29.40)
   Conservative total return:  +4.6% over 2yr  = +2.3%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 14x including dividends needs FY2022E EPS of $1.79 (-2.6%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -115,7 +113,6 @@
   ────────────────────────────────────────────────────────────
   Bear $10.62 is -1.8σ from the current price (1-yr volatility scale)
   The stock is 11% above its 52-week closing low in October.
-  Over the last two reports, revenue went from -8.9% (Q2 FY2020) to -5.0% YoY (Q3 FY2020), +3.4% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -147,11 +144,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2020 revenue growth: -5% YoY
-  (2) U.S. wireless service — compare with $13.883B in Q3 FY2020 (-0.3% YoY)
-  (3) Wireless subscriber growth against +8.9%.
-  (4) Cost discipline against a +3.7pp expense growth gap.
-  (5) Capital at 16x — Quarterly rate of $0.5200 per share declared 2020-12-11, annualized at $2.08.
+  (1) Q4 FY2020 release (a year earlier: 2020-01-29): revenue growth (-5.0% YoY in Q3 FY2020); the FY2020 outlook was withdrawn on 2020-04-22
+  (2) U.S. wireless service: $13.883B in Q3 FY2020, -0.3% YoY, 32.8% of revenue
+  (3) Wireless subscribers: 176.7M, +8.9% YoY
+  (4) Costs: operating expenses -1.3% against revenue -5.0% (gap +3.7pp); operating margin 14.48%, -324bp YoY
+  (5) Dividend: $0.5200 a quarter (declared 2020-12-11), 7.1% yield at $29.40, 110% of FY2019 EPS
   ✕ AVOID  |  EPP floor $24.57  |  ADD below ~$19.83  |  TRIM above $29.32
 ════════════════════════════════════════════════════════════════════════
 

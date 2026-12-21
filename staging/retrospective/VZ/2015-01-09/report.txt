@@ -14,25 +14,25 @@
   Wireline                      $ 40.79  $40.79  $46.67    +0.00    +5.88
     -1.4% revenue in FY2013
   Corporate and eliminations    $  0.32  $ 0.32  $ 0.36    +0.00    +0.04
-    growth comparison unavailable
+    Reconciling line, not a segment: $0.30bn in FY2013 vs $0.20bn in FY2012
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $125.37  $125.37  $143.45    +0.00   +18.08
   FY2014E = FY2013 base $120.550B × (1 + 4.0%: FY2014 consolidated growth target); split pro rata to FY2013 segment revenue weights including eliminations
   Q3 FY2014 (2014-10-21): operating revenue $31.586B, +4.3% YoY, +0.3% QoQ. Diluted shares +44.7% YoY.
   D&A 13.19% of revenue (-52.7bp YoY). Interest 3.97% (+214.0bp YoY).
   Operating margin 21.81% (-172.8bp YoY). Reported diluted EPS $0.89 vs $0.78.
-  Q3 FY2014 operating margin uses the reported figure. Operating income $6,890m, depreciation and amortization $4,167m, interest $1,255m. [Q3_2014]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.00% in Q3 FY2014 [Q3_2014]. +3 bp vs Q3 FY2013 [Q3_2013], +6 bp vs Q2 FY2014 [Q2_2014].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2013 reported EPS $4.00, adjusted $2.84. Pre-distribution prices retain Idearc, FairPoint, Frontier as traded. Update available 2014-02-21. Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together. Update available 2014-12-09. The company warns that holiday promotions could pressure margins and earnings.
-  Consolidated target. The adjusted EBITDA margin outlook has no numeric operating-margin step. No numeric operating-margin guide. The forward step is zero.
-  FY2013 10-K, Item 1A (2014-02-28) — “business customers that we serve may delay purchasing decisions”. Check enterprise spending and contract renewals.
+  Operating income $6,890m (margin as reported), D&A $4,167m, interest $1,255m (Q3 FY2014 release, 2014-10-21).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.00% in Q3 FY2014 (release, 2014-10-21): +3 bp vs Q3 FY2013 and +6 bp vs Q2 FY2014 on the same measure.
+  FY2013 EPS $2.84 before special items (reported $4.00). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together. 8-K, 2014-12-09: The company warns that holiday promotions could pressure margins and earnings.
+  FY2014 revenue outlook (8-K, 2014-02-24): “targeting 4 percent consolidated revenue growth”. The adjusted EBITDA margin outlook gives no operating margin.
+  Risk factor, FY2013 10-K (2014-02-28): “…business customers that we serve may delay purchasing decisions”.
 
-  Display check using FY2013 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2013 EPS × diluted shares ÷ revenue = 6.77% net margin (BULL +40 bp).
   FY2014E EPS check:  $125.370B × 6.77% net ÷ 4.1590B  ≈  $2.04
   FY2016E BEAR check: $125.370B × 6.77% net ÷ 4.1729B  ≈  $2.03  (scenario $1.93)
   FY2016E BULL check: $143.450B × 7.17% net ÷ 4.1729B  ≈  $2.47  (scenario $3.06)
   Every 1pp of net margin ≈ $0.301 EPS ≈ $5.00/share at the median P/E
+  The check is -28% from the $2.84 anchor: FY2013 EPS $2.84 is +0% from it, FY2014E revenue +4.0% on FY2013 and Q3 FY2014 diluted shares +44.7% on FY2013.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -49,10 +49,10 @@
   SCA adjustment:    +0.13  ·  EPP-distance adj +0.00  →  Adj composite 2.03  →  Gap -1.45  [OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.00%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.00% in Q3 FY2014; FY2013 revenue $120.5bn, +4.1% on FY2012  (+0.40 × 20%  =  +0.080)
     +  Multiple: 16.5x FY2013 before special items EPS carried forward vs a 16.6x 10-yr median (46th percentile of its own range)  (+0.07 × 25%  =  +0.018)
     -  Growth vs own history: FY2014 consolidated growth target +4% vs a 4.5% 9-yr median  (-0.05 × 20%  =  -0.010)
-    +  Quarterly interest expense $1,255m, 4.0% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q3 FY2014 interest $1,255m, 4.0% of revenue (+214.0bp YoY)  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -68,11 +68,12 @@
   Bear probability (proxy model):  23.0%
 
   KEY TRIGGER: operating revenue went from +5.7% (Q2 FY2014) to +4.3% YoY (Q3 FY2014), +0.3% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 21.81% (-172.8bp YoY, as reported).
+  BEAR's -17.5%/yr repeats the FY2004-FY2005 EPS step ($2.51 to $2.07), a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.84  (No numerical full-year EPS guide. FY2013 before special items, $2.84.)
+  Today's normalized EPS:          $2.84  (No FY2014 EPS guide; FY2013 EPS before special items carried forward)
   Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 16.0x, 2015 16.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $39.76/share
@@ -111,8 +112,8 @@
   2-sigma range (1yr):  $32.83  –  $60.69
   ────────────────────────────────────────────────────────────
   Bear $24.90 is -3.1σ from the current price (1-yr volatility scale)
-  The stock is +3% off its December
-  low (52 weeks) while operating revenue went from +5.7% (Q2 FY2014) to +4.3% YoY (Q3 FY2014), +0.3% QoQ.
+  The stock is +3% above its 52-week low in December.
+  Latest print: operating revenue went from +5.7% (Q2 FY2014) to +4.3% YoY (Q3 FY2014), +0.3% QoQ.
   The current multiple is 16.5x against a 10-yr median of 16.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,11 +145,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the FY2014 consolidated growth target: +4% YoY
-  (2) Operating margin 21.8% in Q3 FY2014 (-172.8bp YoY)
-  (3) Check whether retention improves from 1.00% churn as equipment sales and prices change.
-  (4) Check enterprise spending and contract renewals.
-  (5) Capital at 16x — Quarterly dividend $0.55 declared 2014-12-04, $2.2 annualized
+  (1) Q4 FY2014 release (late January) — revenue against the FY2014 consolidated growth target: +4% YoY; no numeric FY2014 EPS guide
+  (2) Operating margin 21.8% in Q3 FY2014 (-172.8bp YoY, as reported)
+  (3) Retail postpaid churn 1.00% in Q3 FY2014 (+3 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2013 10-K risk — check enterprise spending and contract renewals.
+  (5) Capital return at 16x — quarterly dividend $0.55 declared 2014-12-04, $2.20 a year
   ✕ AVOID  |  EPP floor $39.76  |  ADD below ~$43.18  |  TRIM above $53.55
 ════════════════════════════════════════════════════════════════════════
 

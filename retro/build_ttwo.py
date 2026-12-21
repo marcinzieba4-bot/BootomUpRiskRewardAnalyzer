@@ -39,10 +39,10 @@ def signals(now, prior):
                 gross=100 * now['gross'] / now['revenue'], margin=100 * now['operating'] / now['revenue'])
 
 
-def rule_t(calibration):
-    ordered = [calibration[k] for k in sorted(calibration)]
-    assert len(ordered) == 11
-    values = [signals(now, prior) for prior, now in zip(ordered, ordered[1:])]
+def rule_t(changes):
+    """Each FY1998-2007 change comes from the latest filing by 2007-12-20 that reports both years (AAPL, LOW)."""
+    assert sorted(changes) == [str(y) for y in range(1998, 2008)]
+    values = [signals(c['current'], c['prior']) for _, c in sorted(changes.items())]
     result = {}
     for key, (unit, lower) in RULES.items():
         obs = [row[key] for row in values]
@@ -118,33 +118,60 @@ def taxonomy_themes():
     return retro_tool.load_taxonomy()['themes']
 
 
-def filing_profile(doc, as_of):
-    sid, year = doc['source'], doc['fiscal_year']
-    why = [f"FY{year} filing {sid} reports “{doc['concentration']}”.",
-           f"Risk factors state “{doc['risk']}”",
-           'Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk.']
-    if doc.get('industry'):
-        why.append('The filing describes the industry as cyclical. The durability test concerns the publisher’s own franchise.')
-    live = {k for k, v in taxonomy_themes().items() if v['live_from'] <= as_of}
-    outside = {'OFFSHORE': 'IT services', 'CLOUD': 'enterprise infrastructure',
-               'ECOMMERCE': 'physical retail', 'STREAMING': 'pay TV',
-               'ENERGY_TRANSITION': 'oil and gas', 'EV': 'powertrains',
-               'CRYPTO': 'financial intermediaries', 'GLP1': 'food and medical devices'}
-    if live - set(outside) - {'GENAI'}:
-        raise ValueError(f'{as_of} needs additional filing review')
-    why.append('The game publishing franchise falls outside ' +
-               ', '.join(f'{v} ({k})' for k, v in outside.items() if k in live) + '.')
-    watches = []
-    if 'GENAI' in live:
-        if 'ai' in doc:
-            reason = (f"“{doc['ai']}” Watch competing titles made at lower cost. The filing alone does not "
-                      'establish substitution for playing games or a market repricing of this stock.')
-            watches.append(dict(theme='GENAI', status='live, company-acknowledged, no market read',
-                                reason=reason, evidence=[sid]))
-            why.append(f'GENAI watch. {reason}')
+# Theme slots reviewed for this business. GENAI is live from 2022 but its taxonomy scope (AI substituting the core
+# product: software seats, IT services, professional information, search, education content, mobility) does not
+# cover game publishing, so it stays off the watch list (the AVGO precedent). Any other theme going live needs review.
+REVIEWED_THEMES = {'OFFSHORE', 'CLOUD', 'ECOMMERCE', 'STREAMING', 'ENERGY_TRANSITION', 'EV', 'CRYPTO', 'GLP1', 'GENAI'}
+
+
+def doc_names(facts):
+    """Name each source as a reader would: 'Q4 FY2020 release of 2020-05-21', 'FY2020 10-K of 2020-05-26'."""
+    names = {}
+    for sid, src in facts['sources'].items():
+        form = src['title'].split()[1]
+        day = src['published']
+        if form in ('10-K', '10-KT'):
+            year = int(day[:4])
+            year = year if day >= '2011' or day[5:7] >= '11' else year - 1
+            names[sid] = f"{'transition-period 10-KT' if form == '10-KT' else f'FY{year} 10-K'} of {day}"
         else:
-            why.append('GENAI is live. No evidence here of players replacing paid titles with generated games.')
-    return dict(kind='DURABLE', risk=2, why=' '.join(why), theme_watch=watches, evidence=[sid])
+            names[sid] = f'{form} of {day}'
+    for p in facts['prints']:
+        for sid in p['sources']:
+            form = facts['sources'][sid]['title'].split()[1]
+            what = {'8-K': 'release', '8-K/A': 'release tables (8-K/A)'}.get(form, form)
+            names[sid] = f"{p['quarter']} {what} of {facts['sources'][sid]['published']}"
+        comp = p.get('filed_comparison')
+        if comp and facts['sources'][comp['source']]['title'].split()[1] == '10-Q':
+            names[comp['source']] = f"{p['quarter']} 10-Q of {comp['published']}"
+        fix = p.get('correction')
+        if fix:
+            names[fix['source']] = f"amended {p['quarter']} release of {fix['published']}"
+    for d in facts['profiles']:
+        if d['fiscal_year'] != 2010:
+            names[d['source']] = f"FY{d['fiscal_year']} 10-K of {d['published']}"
+    for g in facts['guides']:
+        # A year-ago base outside the release ledger (the FY2008 opening comparisons): name its quarter.
+        sid = g.get('base_source')
+        if sid and names[sid].startswith(('10-Q', '8-K')):
+            q, fy = g['next_quarter'].split()
+            names[sid] = f"{q} FY{int(fy[2:]) - 1} {names[sid]}"
+    return names
+
+
+def filing_profile(doc, as_of, names):
+    live = {k for k, v in taxonomy_themes().items() if v['live_from'] <= as_of}
+    if live - REVIEWED_THEMES:
+        raise ValueError(f'{as_of} needs additional filing review')
+    quotes = [f"“{doc['industry']}”"] if doc.get('industry') else []
+    quotes += [f"“{doc['concentration']}”", f"“{doc['risk']}”"]
+    why = [f"Take-Two: {', '.join(quotes[:-1])} and {quotes[-1]} ({names[doc['source']]}).",
+           'Sequels reuse its characters and brands, while release delays and reliance on hits make earnings '
+           'volatile: a hit-driven risk, not an obsolescence one.']
+    if 'ai' in doc and 'GENAI' in live:
+        why.append(f"The 10-K also lists AI among its risks: “{doc['ai']}” GENAI is not on watch, because its "
+                   'taxonomy scope does not cover game publishing.')
+    return dict(kind='DURABLE', risk=2, why=' '.join(why), theme_watch=[], evidence=[doc['source']])
 
 
 def band(pair, money=''):
@@ -152,33 +179,111 @@ def band(pair, money=''):
     return f'{money}{lo:g} to {money}{hi:g}'
 
 
-def outlook(g, latest, growth):
+def dollars(pair, per_share=False):
+    """'$775-825M', '$2.63-2.73B', '$2.60 to $2.85', '$(2.79) to $(2.45)'."""
+    if per_share:
+        return ' to '.join(f'${x:.2f}' if x >= 0 else f'$({-x:.2f})' for x in pair)
+    if pair[1] >= 1000:
+        def bn(x):
+            text = f'{x / 1000:.3f}'
+            return text[:-1] if text.endswith('0') else text
+        return f'${bn(pair[0])}-{bn(pair[1])}B'
+    return f'${pair[0]:,.0f}-{pair[1]:,.0f}M'
+
+
+# Reader-facing wording for the ledger's outlook notes (the ledger keeps the original text).
+NOTE_TEXT = {
+    'BioShock 2 moved out of the fourth quarter.': 'Revised after BioShock 2 moved out of the fourth quarter.',
+    'Preliminary estimates for the completed fourth quarter.': 'Preliminary estimate for the completed fourth quarter.',
+    'Distribution is discontinued. The forward comparison retains the consolidated year-ago release. Latest quarter '
+    'comparisons use the recast figures.':
+        'The guide excludes the sold distribution business. The year-ago base is the published quarter, which '
+        'includes it: no recast year-ago quarter is public yet.',
+    'Calendar change. No matching prior quarter in the statements then available. Use the reported quarterly growth '
+    'rate.': 'After the calendar change no matching year-ago quarter is published, so BASE uses the latest reported '
+             'growth.',
+    'First deferral-adjusted outlook comparisons use the year-ago reported quarter before separate reporting began.':
+        'The year-ago base is reported revenue: adjusted revenue for that quarter was not yet published.',
+    'Annual range uses the more precise dollar amounts in the outlook table.':
+        'The annual range uses the dollar amounts in the outlook table.',
+    'Standalone outlook before the proposed combination.': 'The outlook excludes Zynga.',
+    'Includes Zynga from acquisition against a standalone prior-year quarter.':
+        'The guide includes Zynga; the year-ago quarter does not.',
+    'Year-ago comparison includes just 39 days of Zynga.': 'The year-ago quarter includes only 39 days of Zynga.',
+}
+
+
+def outlook(g, latest, growth, names):
     period = g['next_quarter']
     basis = g['basis']
     label = f'{period} {basis} revenue'
-    notes = [f"{g['published']} ({g['source']}) outlook in USD millions.",
-             f"{label} {band(g['quarter'])}."]
+    quarter = f"{label} {dollars(g['quarter'])}"
     if 'base' in g:
-        notes.append(f"Prior-year base {g['base']:g} ({g['base_source']}).")
         guide = tuple(round(pct(x, g['base']), 1) for x in g['quarter'])
+        base = f"{g['base']:,.3f}".rstrip('0').rstrip('.')
+        quarter += (f" against ${base}M a year earlier ({names[g['base_source']]}), "
+                    f"{guide[0]:+.1f}% to {guide[1]:+.1f}%")
     else:
         guide = (round(growth, 1),) * 2
         period, label = latest['quarter'], latest['quarter'] + ' reported revenue'
     annual = f"FY{g['fy']} {basis} revenue"
-    notes.append(f"{annual} {band(g['annual'])}.")
+    notes = [f"Outlook ({names[g['source']]}): {quarter}."]
+    if 'cut' in g:
+        notes.append(f"{annual} {dollars(g['annual'])} in the {names[g['initial_source']]}.")
+    else:
+        notes.append(f"{annual} {dollars(g['annual'])}.")
     if 'annual_eps' in g:
-        notes.append(f"Full-year GAAP EPS {band(g['annual_eps'], '$')}.")
+        notes.append(f"GAAP EPS {dollars(g['annual_eps'], True)} for the year.")
     if 'annual_non_gaap_eps' in g:
-        notes.append(f"Full-year adjusted EPS {band(g['annual_non_gaap_eps'], '$')} excludes recurring costs and is shown separately.")
+        notes.append(f"Adjusted EPS {dollars(g['annual_non_gaap_eps'], True)} for the year (not used: it excludes "
+                     'recurring costs).')
     if 'operational' in g:
-        notes.append(f"{g['operational']} guidance is separate. Quarter {band(g['quarter_operational'])}, "
-                     f"year {band(g['annual_operational'])}.")
+        notes.append(f"{g['operational']}, reported separately: {dollars(g['quarter_operational'])} for the quarter, "
+                     f"{dollars(g['annual_operational'])} for the year.")
+    if 'continuing' in g:
+        c = g['continuing']
+        notes.append(f"Updated guide without distribution: {dollars(c['quarter'])} for {g['next_quarter']}, "
+                     f"{dollars(c['annual'])} for FY{g['fy']}, adjusted EPS {dollars(c['annual_non_gaap_eps'], True)}.")
     if 'note' in g:
-        notes.append(g['note'])
-    notes.append('No explicit operating margin target. The margin step is zero.')
+        notes.append(NOTE_TEXT.get(g['note'], g['note']))
+    fy_label = annual + ' midpoint'
+    if 'cut' in g:
+        fy_label += f" ({names[g['initial_source']]}, before the Max Payne 3 cut)"
     return dict(FWD_GUIDE=guide, FWD_GUIDE_LABEL=label, FWD_PERIOD=period, FWD_BASIS_SHORT=label,
                 GUIDE_TEXT=' '.join(notes), FY_REVENUE_B=sum(g['annual'])/2000,
-                FY_REVENUE_LABEL=annual + ' midpoint')
+                FY_REVENUE_LABEL=fy_label)
+
+
+# Reader-facing context for company notices, by publication date; an empty string prints the quote alone.
+READINGS = {
+    '2008-02-25': 'The board rejected it; the share price can carry a bid premium.',
+    '2008-03-14': 'The scenarios still value Take-Two on its own.',
+    '2008-04-22': 'The scenarios still value Take-Two on its own.',
+    '2008-09-05': '',
+    '2008-09-22': 'A one-time payment, not a dividend.',
+    '2009-07-14': '',
+    '2009-12-04': 'Preliminary figures; the full fourth-quarter statement follows.',
+    '2009-12-22': '',
+    '2010-03-04': 'Reported results now exclude distribution, and the release recasts the year-ago quarter.',
+    '2010-10-26': 'Results for the quarter to October 2010 will overlap the new calendar.',
+    '2013-02-06': '',
+    '2013-09-19': 'Retail sell-through, not Take-Two revenue.',
+    '2013-09-20': 'Retail sell-through, not Take-Two revenue.',
+    '2016-08-03': '',
+    '2018-08-03': 'Year-on-year revenue changes compare Topic 606 with the previous standard.',
+    '2020-11-11': '',
+    '2021-01-13': '',
+    '2022-01-11': 'Reported history excludes Zynga until the deal closes.',
+    '2022-05-26': 'The outlook in force still excludes Zynga.',
+    '2022-08-09': 'Year-on-year comparisons include acquired Zynga revenue and the shares issued for it.',
+    '2024-03-28': '',
+    '2024-06-12': '',
+    '2025-05-02': 'The notice gives no new revenue range.',
+    '2025-05-23': '',
+    '2025-11-07': '',
+    '2026-11-10': '',
+    '2026-11-20': 'Retail sell-through, not Take-Two revenue.',
+}
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -192,7 +297,8 @@ def build(as_of, facts, raw, spx, engine, out):
     g = public('guides')[-1]
     vintage = public('history_vintages')[-1]
     annual_doc = public('profiles')[-1]
-    profile = filing_profile(annual_doc, as_of)
+    names = doc_names(facts)
+    profile = filing_profile(annual_doc, as_of, names)
     cal = facts['calibration']
     assert cal['published'] <= as_of and latest['published'] <= g['published']
     history = {int(y): row for y, row in vintage['fiscal_years'].items()}
@@ -211,7 +317,7 @@ def build(as_of, facts, raw, spx, engine, out):
     announcements = {e['kind']: e for e in public('events')}
     march = 'calendar' in announcements and fy > 2010
     events = [e for k, e in announcements.items() if k == 'calendar' or e['published'] >= vintage['published']]
-    ids = [sid for a in cal['annual'].values() for sid in a['sources']]
+    ids = [sid for c in cal['changes'].values() for sid in c['sources']]
     ids += [cal['evidence'], vintage['source']] + profile['evidence']
     ids += [sid for a in history.values() for sid in a['sources']]
     signal_ids = list(latest['sources'])
@@ -242,7 +348,7 @@ def build(as_of, facts, raw, spx, engine, out):
     margin = 100 * annual['operating'] / annual['revenue']
     notes = []
     if latest['quote']:
-        notes.append(f"Release excerpt on business drivers “{latest['quote']}…”")
+        notes.append(f"The release names its drivers: “{latest['quote']}…”")
     metric = latest['metric']
     if metric:
         notes.append(f"{metric['label']} ${metric['current']:,.1f}M vs ${metric['prior']:,.1f}M "
@@ -251,48 +357,90 @@ def build(as_of, facts, raw, spx, engine, out):
         notes.append('The 10-Q reports prior-year marketing of $91.821M. The earnings release transposed that amount '
                      'with general and administrative expenses of $74.833M.')
     if 'shares' in filed.get('actual', {}):
-        notes.append(f"Use {current['shares']:.3f}M diluted common shares from the 10-Q EPS note "
-                     f"against {latest['actual']['shares']:.3f}M on the release.")
+        notes.append(f"Diluted common shares are {current['shares']:.3f}M from the 10-Q EPS note "
+                     f"({latest['actual']['shares']:.3f}M in the release).")
     if recurrent is not None:
         notes.append(f"Recurrent consumer spending accounted for {recurrent}% of quarterly GAAP net revenue.")
         if recurrent != latest['recurrent_pct']:
             notes.append(f"The {correction['published']} amended release replaces the original {latest['recurrent_pct']}% share.")
-    if current.get('goodwill_impairment'):
-        notes.append(f"Goodwill impairment of ${current['goodwill_impairment']:,.1f}M weighs on operating profit.")
+    if current.get('goodwill_impairment') and current['goodwill_impairment'] != annual.get('goodwill_impairment'):
+        notes.append(f"{quarter} includes a goodwill impairment of ${current['goodwill_impairment']:,.1f}M.")
     if annual.get('goodwill_impairment'):
         charge = annual['goodwill_impairment']
         remainder = annual['operating'] + charge
-        notes.append(f"FY{year} goodwill impairment was ${charge:,.1f}M. Adding back only this charge to "
-                     f"operating income leaves {remainder:+,.1f}M USD ({remainder / annual['revenue']:+.1%} of sales). "
-                     "This check precedes interest and taxes. The bridge keeps the published net margin.")
+        what = 'an operating loss' if remainder < 0 else 'operating income'
+        notes.append(f"FY{year} includes a goodwill impairment of ${charge:,.1f}M. Adding back only this charge "
+                     f"leaves {what} of ${abs(remainder):,.1f}M ({remainder / annual['revenue']:+.1%} of sales), "
+                     "before interest and tax; the bridge keeps the published net margin.")
     if quarter == 'Q4 FY2008':
-        notes.append('Annual adjusted EPS removes share compensation as well as unusual charges. The model retains GAAP EPS.')
+        notes.append('Annual adjusted EPS removes share compensation as well as unusual charges, so the model keeps GAAP EPS.')
     if quarter == 'Q1 FY2010':
         seq = None
-        notes.append('Sale of distribution alters the perimeter. Sequential growth omitted.')
+        notes.append('Distribution left the reported perimeter with its sale, so no sequential growth is shown.')
     if quarter.startswith('Three') or quarter == 'Q3 FY2011':
         if quarter == 'Q3 FY2011':
             seq = None
         notes.append('The October period overlaps the March fiscal calendar. The bridge excludes the five-month transition.')
-    if march:
-        notes.append('Year-end is now March 31. P/E treats November through March of the transition separately from prior October years.')
+    if march and minus_years(as_of, 10) < '2010-04-01':
+        # Only while the ten-year P/E window still reaches the October fiscal years.
+        notes.append('Year-end is now March 31. In the P/E window, November 2009 to March 2010 forms its own '
+                     'period apart from the earlier October years.')
     if 'stub' in vintage:
         notes.append('The transition filing updates prior years for discontinued operations.')
     if excluded:
         notes.append('P/E history omits ' + ', '.join(f'FY{y}' for y in excluded) + '.')
     if year in excluded:
-        notes.append(f'FY{year} net margin carries the loss into the bridge check. Positive EPS alone enters P/E.')
+        notes.append(f'The bridge check carries the FY{year} loss margin; only positive EPS enters P/E.')
     if g['basis'] != 'GAAP':
-        notes.append('The revenue outlook adjusts for deferrals. The bridge compares it to GAAP geography and net margin only as a check.')
+        notes.append('The revenue outlook is deferral-adjusted (non-GAAP); the bridge applies GAAP geography and net '
+                     'margin to it only as a check.')
     for e in events:
         if e['kind'] == 'calendar' and march:
             continue
-        notes.append(f"{e['published']} ({e['source']}) “{e['quote']}”. {e['reading']}")
+        reading = READINGS.get(e['published'], e['reading'])
+        doc = names[e['source']]
+        notes.append(f"{doc[:1].upper() + doc[1:]}: “{e['quote']}”." + (f' {reading}' if reading else ''))
     groups = [(name, amount / 1000, pct(amount, prior)) for name, (amount, prior) in latest['geography'].items()]
     # Keep the distribution sale and the overlapping fiscal year out of the annual comparison.
     annual_growth = None
-    if g['basis'] == 'GAAP' and fy == year + 1 and fy != 2010:
+    if g['basis'] == 'GAAP' and fy == year + 1 and fy != 2010 and 'cut' not in g:
         annual_growth = pct(sum(g['annual']) / 2, annual['revenue'])
+    # Date-specific text for the structural rows, KEY TRIGGER and catalysts, from this date's facts only.
+    doc_fy = annual_doc['fiscal_year']
+    year_end = f"{'October' if doc_fy <= 2009 else 'March'} 31, {doc_fy}"
+    share = annual_doc['franchise_share']
+    franchise = (f"Grand Theft Auto {share:.1f}% of FY{doc_fy} net revenue ({names[annual_doc['source']]})"
+                 if share is not None else f"no franchise share in the {names[annual_doc['source']]}")
+    if year - 1 in history:
+        change = pct(annual['revenue'], history[year-1]['revenue'])
+        franchise += f"; FY{year} revenue ${annual['revenue']:,.1f}M ({f'{change:+.1f}%' if abs(change) >= .05 else 'flat'})"
+    if recurrent is not None:
+        franchise += f"; recurrent consumer spending {recurrent}% of {quarter} revenue"
+    first = min(shares)
+    capital = (f"no dividend ever paid; diluted shares {shares[year]*1000:.1f}M in FY{year} vs "
+               f"{shares[first]*1000:.1f}M in FY{first}; cash ${annual_doc['cash']:,.1f}M at {year_end}")
+    for e in events:
+        if e['kind'] == 'equity':
+            capital += f"; “{e['quote']}” ({names[e['source']]})"
+    nxt = g['next_quarter']
+    if 'base' in g:
+        lo, hi = (pct(x, g['base']) for x in g['quarter'])
+        read = f"{g['basis']} revenue against the {dollars(g['quarter'])} guide ({lo:+.1f}% to {hi:+.1f}% YoY)"
+    else:
+        read = (f"{g['basis']} revenue against the {dollars(g['quarter'])} guide "
+                '(no published year-ago quarter, so BASE uses reported growth)')
+    if 'cut' in g:
+        read += f"; FY{fy} revenue {dollars(g['cut'])} lower after the Max Payne 3 move"
+    mkt, rd = sig['marketing_pp'], sig['research_pp']
+    way = lambda x: 'faster' if x > 0 else 'slower'
+    costs = (f"marketing and R&D grew {abs(mkt):.1f}pp and {abs(rd):.1f}pp {way(mkt)} than revenue" if way(mkt) == way(rd)
+             else f"marketing grew {abs(mkt):.1f}pp {way(mkt)} than revenue and R&D {abs(rd):.1f}pp {way(rd)}")
+    trigger = (f"The bear case needs a launch to slip or sell poorly after its costs are spent. In {quarter} operating "
+               f"margin was {sig['margin']:.1f}%, and {costs}. Next read: {nxt} {read}.")
+    notices = [e for e in events if e['kind'] == 'schedule']
+    if notices:
+        e = notices[-1]
+        trigger += f" Latest title notice ({names[e['source']]}): “{e['quote']}”."
     prices = price_fields(as_of, raw, spx, eps_hist, fy, eps_now, march)
     sources = []
     for sid in dict.fromkeys(ids):
@@ -304,7 +452,6 @@ def build(as_of, facts, raw, spx, engine, out):
                         url='https://finance.yahoo.com/quote/TTWO/history',
                         supports=f"Take-Two close ${prices['CURRENT_PRICE']:.2f}, {prices['WINDOW_LABEL']} P/E range, "
                                  "52-week range, volatility and beta"))
-    watch = bool(profile['theme_watch'])
     constants = {
         'TICKER': SYMBOL, 'YAHOO_SYMBOL': YAHOO_SYMBOL, 'COMPANY': facts['company'], 'EXCHANGE': facts['exchange'],
         'AS_OF': as_of, 'PRICE_DATE': as_of,
@@ -319,7 +466,7 @@ def build(as_of, facts, raw, spx, engine, out):
         'REVENUE_HIST': revenues, 'SHARES_HIST': shares,
         'FY_E': f'FY{fy}E', 'FY_E_S': f'FY{fy % 100:02d}E', 'FY_H': f'FY{fy + 2}E', 'FY_PREV': f'FY{year}',
         'PREV_FY_MARGIN': margin, 'CONS_DIVIDEND': annual_doc['dividend'], 'VOL_DIVIDEND': annual_doc['dividend'],
-        'RULE_T': rule_t(cal['annual']), 'RULE_T_SOURCES': {k: a['sources'] for k, a in cal['annual'].items()},
+        'RULE_T': rule_t(cal['changes']), 'RULE_T_SOURCES': {k: c['sources'] for k, c in cal['changes'].items()},
         'RECURRENT_REVENUE_PCT': recurrent,
         'GTA_PROFILE': (annual_doc['fiscal_year'], annual_doc['franchise_share']),
         'ANNUAL_GUIDE_GROWTH_PCT': annual_growth,
@@ -329,18 +476,21 @@ def build(as_of, facts, raw, spx, engine, out):
         'PREV_SALES': (pct(previous['actual']['revenue'], previous['year_ago']['revenue']), previous['quarter']),
         'EPP_TODAY_EPS': eps_now, 'EPS_LABEL': label, 'ANCHOR_FY': anchor,
         'GUIDE_USD_M': {k:v for k,v in g.items() if k not in ('fy', 'note')},
-        **outlook(g, latest, sig['sales_pct']),
+        **outlook(g, latest, sig['sales_pct'], names),
         'MARGIN_GUIDED': False, 'FY_MARGIN_BASE': margin, 'CHECK_NET_MARGIN': annual['net'] / annual['revenue'],
         'SHARES_DIL_B': current['shares'] / 1000, 'SHARE_BASIS': 'quarterly average diluted shares',
         'GROUPS': groups, 'GROUPS_BASIS': f'{quarter} geographic mix',
-        'NEXT_PRINT': 'Next quarterly statement',
-        'SHARE_GAIN_TEXT': 'Sequels and catalog sales support franchise value. The weight stays fixed across launches.',
-        'BALANCE_TEXT': f"Cash and equivalents of ${annual_doc['cash']:,.1f}M at FY{annual_doc['fiscal_year']} reporting date",
-        'REVENUE_TEXT': ' '.join(notes), 'CAPITAL_RETURN': 'No regular cash dividend',
-        'THEME_FACTORS': [], 'THEME_SIGNAL_NAME': 'GENAI watch' if watch else 'Disruption risk (neutral)',
-        'THEME_SIGNAL_TRIGGER': 'New tools erode title economics' if watch else 'Franchise displacement emerges',
-        'THEME_SUMMARY': 'GENAI watch' if watch else 'no evidence of franchise displacement',
-        'KEY_TRIGGER_TAIL': 'Watch new releases, catalog demand and development spending.',
+        'SIGNAL_DOCS': list(dict.fromkeys(names[sid] for sid in signal_ids)), 'HISTORY_DOC': names[vintage['source']],
+        'CATALYST_1': f"(1) {nxt} release — {read}",
+        'SHARE_GAIN_TEXT': f"Franchise: {franchise}",
+        'BALANCE_TEXT': (f"Cash only: ${annual_doc['cash']:,.1f}M of cash and equivalents at {year_end} "
+                         f"({names[annual_doc['source']]}); debt is not tracked"),
+        'REVENUE_TEXT': ' '.join(notes), 'CAPITAL_RETURN': capital,
+        # GENAI stays off watch by scope (see REVIEWED_THEMES); the theme slot is neutral and no theme pair applies.
+        'THEME_FACTORS': [], 'THEME_SIGNAL_NAME': 'Disruption risk (neutral)',
+        'THEME_SIGNAL_TRIGGER': 'Franchise displacement emerges',
+        'THEME_SUMMARY': 'no evidence of franchise displacement',
+        'KEY_TRIGGER_TEXT': trigger,
         'CATALYST_3': f"(3) Marketing growth less revenue growth — {sig['marketing_pp']:+.1f}pp",
         'CATALYST_4': (f"(4) Recurrent consumer spending — {recurrent}% of quarterly GAAP revenue" if recurrent is not None else
                        f"(4) R&D growth less revenue growth — {sig['research_pp']:+.1f}pp"),

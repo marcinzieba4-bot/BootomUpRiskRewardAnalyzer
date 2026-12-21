@@ -23,34 +23,33 @@
   Year-over-year revenue change ($M)
     Service +5,346   Equipment +3,229   Other +71   Total +8,646
   Cost of services was 23.84% of service revenue (+531.6bp YoY).
-  Service revenue less service costs changed by +3,601M YoY before depreciation.
+  Service revenue less service costs changed by +$3,601M YoY before depreciation.
   Operating margin 10.83% (-302.3bp YoY). Diluted EPS from continuing operations $0.74 vs $1.10.
   Diluted shares moved from 866.0M to 1,252.8M (+44.7% YoY). Sales per diluted share changed +22.9%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
-  The comparison still spans the Sprint closing. The prior quarter a
-  year earlier excluded Sprint.
-  FY2021 Core Adjusted EBITDA outlook $22.8B to $23.2B. No consolidated
-  revenue, EPS or margin guide applied.
-  Service generated 71.8% of Q1 2021 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 0.98% (+12 bp YoY).
-  FY2020 Form 10-K, 2021-02-24, states “The wireless communications
+  Postpaid phone churn was 0.98% a month against 0.86% a year earlier
+  (+12 bp).
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
+  Company outlook (Q1 2021 release, 2021-05-05): FY2021 Core Adjusted
+  EBITDA $22.8B to $23.2B. There is no total revenue, EPS or margin
+  guide, so BASE carries Q1 2021 total revenue growth (+77.8%).
+  FY2020 10-K (2021-02-24) risk factors: “The wireless communications
   services industry is highly competitive. We are the second largest
   provider of wireless communications services in the U.S. as measured
   by our total postpaid and prepaid customers.” “Our substantial level
   of indebtedness could adversely affect our business flexibility and
-  increase our borrowing costs.” Streaming can replace a pay-TV bundle.
-  Customers still need a connection. No live substitution theme is
-  evidenced for wireless access.
-  Reported share change contributes -6.56 pp to annual BASE growth.
+  increase our borrowing costs.”
+  BASE includes -6.56 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2020 1,154.7M.
   The year-ago quarter excludes Sprint. Both growth signals count the
   enlarged business. BASE compounds the reported sales increase twice.
   With flat sales and the same share trend, FY2023E EPS would be $2.07
   and the median multiple would give $57.13 versus BASE at $191.82. This
   stress test cannot isolate organic growth.
 
-  Bridge checks use FY20 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY20 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2021E EPS check:  $121.610B × 5.16% pre-tax × (1 − 22.27%) ÷ 1.2528B  ≈  $3.89
   FY2023E BEAR check: $121.610B × 5.16% pre-tax × (1 − 22.27%) ÷ 1.4225B  ≈  $3.43  (scenario $0.82)
   FY2023E BULL check: $163.830B × 5.56% pre-tax × (1 − 22.27%) ÷ 1.4225B  ≈  $4.98  (scenario $6.95)
@@ -71,10 +70,10 @@
   SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.40  →  Gap +0.36  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $14.192B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q1 2021 service revenue $14.192B (+60.4% YoY), 71.8% of revenue; postpaid phone churn 0.98% a month (+12 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 60.8x on FY2020 GAAP continuing EPS of $2.37 vs a 27.6x 6.6-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q1 2021 total revenue growth +77.8% vs a 8.3% 5-yr median  (+0.50 × 20%  =  +0.100)
-    +  Operating income $2,139M. Financing and other nonoperating items changed pretax earnings by -960M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q1 2021 pretax income by $960M, 45% of operating income of $2,139M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -89,8 +88,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$72.93  (model)  /  $15.01 (defined)
   Bear probability (proxy model):  9.3%
 
-  At the latest print, revenue growth went from +71.2% (Q4 2020) to +77.8% YoY (Q1 2021), -2.9% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +60.2% (Q4 2020) to
+  +60.4% (Q1 2021), and total revenue growth from +71.2% to +77.8%. BEAR
+  repeats the worst year in FY15-FY20, FY2020 ($4.02 to $2.37, -41.0%),
+  for two years and cuts the P/E to 18.3x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -123,9 +124,9 @@
   Conservative 2yr price:     $183.29  (▲39.29 from $144.00)
   Conservative total return:  +27.3% over 2yr  = +12.8%/yr CAGR
 
-  69.2% EPS growth is what is left once the premium multiple (60.8x)
-  mean-reverts to 27x. Breakeven at 27x needs FY2023E EPS of $5.33,
-  i.e. 50.0%/yr — a lower exit multiple raises the earnings needed to break even.
+  The conservative case grows EPS 69.2%/yr (BASE less 2 pp, not below
+  zero) and exits at 27x, against 60.8x today. Breakeven at 27x needs
+  FY2023E EPS of $5.33, +50.0%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -137,9 +138,10 @@
   2-sigma range (1yr):  $72.29  –  $215.71
   ────────────────────────────────────────────────────────────
   Bear $15.01 is -3.6σ from the current price (1-yr volatility scale)
-  The stock is +38% off its July
-  low (52 weeks) while revenue growth went from +71.2% (Q4 2020) to +77.8% YoY (Q1 2021), -2.9% QoQ.
-  The current multiple is 60.8x against a 6.6-yr median of 27.6x.
+  The stock is 38% above its 52-week closing low in July. At the latest
+  print, revenue growth went from +71.2% (Q4 2020) to +77.8% YoY (Q1
+  2021), -2.9% QoQ. The current multiple is 60.8x against a 6.6-yr
+  median of 27.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -171,11 +173,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q1 2021 total revenue growth: +77.8% YoY
-  (2) Retention — Postpaid phone churn 0.98% (+12 bp YoY).
-  (3) Network cost discipline — 23.84% of service revenue in Q1 2021.
-  (4) Operating leverage — monitor the -302.3 bp change in operating margin.
-  (5) Capital at 61x — No common dividend declared.
+  (1) Q2 2021 release — service revenue (+60.4% YoY in Q1 2021) and total revenue (+77.8%), which BASE carries; company outlook FY2021 Core Adjusted EBITDA $22.8B to $23.2B
+  (2) Retention — postpaid phone churn 0.98% a month (+12 bp YoY)
+  (3) Network costs — cost of services 23.84% of service revenue in Q1 2021 (+531.6bp YoY)
+  (4) Operating margin — 10.83% in Q1 2021 (-302.3bp YoY); diluted EPS $0.74 vs $1.10
+  (5) Capital return at 60.8x — no common dividend; no repurchase authorization in force; diluted shares +44.7% YoY in Q1 2021
   ◎ ACCUMULATE  |  EPP floor $56.88  |  ADD below ~$163.05  |  TRIM above $309.28
 ════════════════════════════════════════════════════════════════════════
 

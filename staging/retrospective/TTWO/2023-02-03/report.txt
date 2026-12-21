@@ -2,7 +2,7 @@
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $109.28  ·  RETROSPECTIVE as of 2023-02-03
   Signal: ◉ BUY   Ratio B: 0.30x   Adj gap: +1.02  [UNDERVALUED]
-  Point-in-time: 20 sources, latest published 2023-02-03; latest print Q2 FY2023 (2022-11-08)
+  Point-in-time: 22 sources, latest published 2023-02-03; latest print Q2 FY2023 (2022-11-08)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
@@ -18,29 +18,25 @@
   FY2023E uses the FY2023 GAAP revenue midpoint split pro rata to Q2 FY2023 geographic mix.
   Q2 FY2023 (2022-11-08) net revenue $1.393B, +62.4% YoY, +26.4% QoQ
   Gross margin 48.8% (+199bp YoY), operating margin -18.1% (-2046bp YoY)
-  Marketing $444.4M, R&D $243.2M, net income $-257.0M
-  Release excerpt on business drivers “largest contributors to GAAP net revenue were NBA® 2K22 and
-  NBA 2K23;…” Net Bookings $1,504.9M vs $984.9M (+52.8% YoY). The signals use GAAP revenue.
-  Recurrent consumer spending accounted for 79% of quarterly GAAP net revenue. Year-end is now March
-  31. P/E treats November through March of the transition separately from prior October years. P/E
-  history omits FY2013, FY2015, FY2016. 2022-08-09 (T22021573X1) “The Company completed its
-  combination with Zynga on May 23, 2022; first quarter results include Zynga for 39 days of the
-  quarter”. Acquired mobile sales and added shares affect comparisons.
-  2022-11-08 (T22028640X1) outlook in USD millions. Q3 FY2023 GAAP revenue 1430 to 1480. Prior-year
-  base 903.252 (T22001906X1). FY2023 GAAP revenue 5410 to 5510. Full-year GAAP EPS $-4.22 to $-3.95.
-  Net Bookings guidance is separate. Quarter 1410 to 1460, year 5400 to 5500. Includes Zynga from
-  acquisition against a standalone prior-year quarter. No explicit operating margin target. The
-  margin step is zero.
-  Signals use T22028640X1, T22028716. Annual figures reflect filings through 2022-05-17.
-  DURABLE (obsolescence risk 2/5). FY2022 filing T22014580 reports “Grand Theft Auto products
-  contributed 30.9% of our net revenue for the fiscal year ended March 31, 2022”. Risk factors state
-  “We are dependent on the future success of our Grand Theft Auto products, and we must continue to
-  publish "hit" titles or sequels to such "hit" titles in order to compete successfully in our
-  industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise
-  earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise
-  infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
-  (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO). GENAI is live. No
-  evidence here of players replacing paid titles with generated games.
+  Marketing $444.4M, R&D $243.2M, net loss $257.0M
+  The release names its drivers: “largest contributors to GAAP net revenue were NBA® 2K22 and NBA
+  2K23;…” Net Bookings $1,504.9M vs $984.9M (+52.8% YoY). The signals use GAAP revenue. Recurrent
+  consumer spending accounted for 79% of quarterly GAAP net revenue. P/E history omits FY2013,
+  FY2015, FY2016. Q1 FY2023 release of 2022-08-09: “The Company completed its combination with Zynga
+  on May 23, 2022; first quarter results include Zynga for 39 days of the quarter”. Year-on-year
+  comparisons include acquired Zynga revenue and the shares issued for it.
+  Outlook (Q2 FY2023 release of 2022-11-08): Q3 FY2023 GAAP revenue $1.43-1.48B against $903.252M a
+  year earlier (Q3 FY2022 release of 2022-02-08), +58.3% to +63.9%. FY2023 GAAP revenue $5.41-5.51B.
+  GAAP EPS $(4.22) to $(3.95) for the year. Net Bookings, reported separately: $1.41-1.46B for the
+  quarter, $5.40-5.50B for the year. The guide includes Zynga; the year-ago quarter does not.
+  Signals use the Q2 FY2023 release of 2022-11-08 and the Q2 FY2023 10-Q of 2022-11-08. Annual
+  history from the FY2022 10-K of 2022-05-17.
+  DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products contributed 30.9% of our net
+  revenue for the fiscal year ended March 31, 2022” and “We are dependent on the future success of
+  our Grand Theft Auto products, and we must continue to publish "hit" titles or sequels to such
+  "hit" titles in order to compete successfully in our industry.” (FY2022 10-K of 2022-05-17).
+  Sequels reuse its characters and brands, while release delays and reliance on hits make earnings
+  volatile: a hit-driven risk, not an obsolescence one.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q3 FY2023 accounts for 26.6% of the annual plan
@@ -55,9 +51,9 @@
   across the rest of the business to keep total sales flat.
   The annual franchise mix and quarterly recurrent share cover different periods and can overlap.
 
-  FY2023E EPS cross-check only:  $5.460B × 11.927% net margin ÷ 0.166900B  ≈  $3.90  (quarterly average diluted shares)
-  FY2025E BEAR check: $5.460B × 11.927% ÷ 0.178422B  ≈  $3.65  (scenario $1.77)
-  FY2025E BULL check: $6.910B × 12.327% ÷ 0.178422B  ≈  $4.77  (scenario $8.90)
+  FY2023E EPS cross-check only:  $5.460B × 11.93% net margin ÷ 166.9M shares  ≈  $3.90  (quarterly average diluted shares)
+  FY2025E BEAR check: $5.460B × 11.93% ÷ 178.4M shares  ≈  $3.65  (scenario $1.77)
+  FY2025E BULL check: $6.910B × 12.33% ÷ 178.4M shares  ≈  $4.77  (scenario $8.90)
   Net margin uses FY2022. Share count change adds +3.4% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.327 EPS ≈ $12.07/share at the median P/E
   P/E carries $3.58 from FY2022 into FY2023E. At the GAAP sales midpoint and current
@@ -67,11 +63,11 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    +62.4%  ▲ BULL  ███░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%    +62.4%  ▲ BULL  ███░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +198.5bp  ◦ BASE  ██░░
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp  +164.4pp  ⚠ BEAR  █░░░
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   +77.2pp  ◦ BASE  ██░░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  -2046.2bp  ◦ BASE  ██░░
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp  +164.4pp  ⚠ BEAR  █░░░
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp   +77.2pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  -2046.2bp  ◦ BASE  ██░░
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.05 / 4.00
@@ -79,10 +75,10 @@
   SCA adjustment:    +0.34  ·  EPP-distance adj +0.00  →  Adj composite 2.39  →  Gap +1.02  [UNDERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Grand Theft Auto 30.9% of FY2022 net revenue (FY2022 10-K of 2022-05-17); FY2022 revenue $3,504.8M (+3.9%); recurrent consumer spending 79% of Q2 FY2023 revenue  (+0.40 × 20%  =  +0.080)
     +  Multiple: 30.5x FY2022 EPS vs a 36.9x 9.8-yr ex-FY15 ex-FY16 median (23rd percentile of its own range)  (+0.45 × 25%  =  +0.113)
     +  Growth vs own history: Q3 FY2023 GAAP revenue +58.3-63.9% vs a 15.8% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  Cash and equivalents of $1,732.0M at FY2022 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $1,732.0M of cash and equivalents at March 31, 2022 (FY2022 10-K of 2022-05-17); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -90,19 +86,21 @@
   Net revenue growth                    +62.4%    -49.0%  -111.4%  New releases miss expectations
   Gross margin change                 +198.5bp  -3110.0bp  -3308.5bp  Royalties or amortization rise
   Marketing growth less revenue       +164.4pp   +63.0pp  -101.4pp  Higher spend yields fewer sales
-  R&D growth less revenue              +77.2pp  +292.0pp  +214.8pp  Development costs outpace sales
+  R&D growth less revenue              +77.2pp  +298.0pp  +220.8pp  Development costs outpace sales
   Operating margin change             -2046.2bp  -4320.0bp  -2273.8bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$112.40  /  Bear price $10.27
   Bear probability (proxy model):  17.0%
 
-  KEY TRIGGER: revenue went from +35.5% (Q1 FY2023) to +62.4% YoY (Q2 FY2023), +26.4% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from +35.5% (Q1 FY2023) to +62.4% YoY (Q2 FY2023), +26.4% QoQ. The bear
+  case needs a launch to slip or sell poorly after its costs are spent. In Q2 FY2023 operating
+  margin was -18.1%, and marketing and R&D grew 164.4pp and 77.2pp faster than revenue. Next read:
+  Q3 FY2023 GAAP revenue against the $1.43-1.48B guide (+58.3% to +63.9% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $3.58  (FY2022 last positive diluted EPS. No positive annual GAAP guide.)
+  Today's normalized EPS:          $3.58  (FY2022 last positive diluted EPS. No positive annual GAAP guide)
   P/E history contains 1,977 daily observations (9.8-yr ex-FY15 ex-FY16).
   Min viable P/E at panic:          27x  [median rounded down, calendar-year P/E lows: 2013 4.4x, 2014 5.2x, 2016 47.1x, 2017 37.4x, 2018 32.6x, 2019 25.4x, 2020 22.9x, 2021 31.8x, 2022 26.1x, 2023 28.6x]
   ────────────────────────────────────────────────────────────
@@ -123,7 +121,6 @@
 
   Conservative 2yr EPS:   $3.58 × (1+55.706%)² ≈ $8.68
   At 36x P/E (conservative):  $312.46/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $312.46  (▲203.18 from $109.28)
   Conservative 2-yr case: +185.9% total (+69.1%/yr CAGR)
@@ -133,15 +130,15 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $90.00  –  $178.50  (at 22% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         40% annualized (1-yr daily log returns)
   Beta vs broad market: 0.90
   1-sigma range (1yr):  $65.02  –  $153.54  ($109.28 ± 40%)
   2-sigma range (1yr):  $20.76  –  $197.80
   ────────────────────────────────────────────────────────────
   Bear $10.27 is -2.2σ from the current price (1-yr volatility scale)
-  Take-Two trades 17% above its November closing low (52 weeks), while revenue went from +35.5% (Q1 FY2023) to +62.4% YoY (Q2 FY2023), +26.4% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 17% above its November closing low (52 weeks), while revenue went from +35.5% (Q1
+  FY2023) to +62.4% YoY (Q2 FY2023), +26.4% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -152,7 +149,7 @@
   XBULL      14.42   67.3x  $ 970.47     3.8%      1.5%    +2.3pp  EPS +100.7%/yr (best 2-yr run FY14-FY22 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): $321.22  /  Market EV: $144.33  /  Current: $109.28
-  Conservative EV (2yr, ④): $312.46 + $0.00 divs = $312.46 total value
+  Conservative EV (2yr, ④): $312.46 (no dividends)
   Return to Bear $10.27 is -90.6%. Return to Bull $440.55 is +303.1%. Ratio B 0.30x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $109.28 the market needs $144.52 in two years —
@@ -175,11 +172,12 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Q3 FY2023 GAAP revenue: +58.3-63.9% YoY
+  (1) Q3 FY2023 release — GAAP revenue against the $1.43-1.48B guide (+58.3% to +63.9% YoY)
   (2) Gross margin — 48.8% in Q2 FY2023 (+199bp YoY)
   (3) Marketing growth less revenue growth — +164.4pp
   (4) Recurrent consumer spending — 79% of quarterly GAAP revenue
-  (5) Capital at 31x — No regular cash dividend
+  (5) Capital at 31x — no dividend ever paid; diluted shares 116.8M in FY2022 vs 85.6M in FY2013;
+      cash $1,732.0M at March 31, 2022
   ◉ BUY  |  EPP floor $96.66  |  ADD below ~$279.15  |  TRIM above $440.55
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

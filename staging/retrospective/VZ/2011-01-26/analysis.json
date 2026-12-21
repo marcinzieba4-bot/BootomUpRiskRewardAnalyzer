@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2009 10-K, Item 1A (2010-02-26) — “could negatively affect the affordability of and demand for some of our products and services”. Check wireless retention and demand for new connections.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2010 revenue $106.6bn; Wireless 60%, Wireline 39%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2009 10-K (2010-02-26): “…could negatively affect the affordability of and demand for some of our products and services”.",
   "theme_watch": [],
   "evidence": [
    "K2009"
@@ -23,137 +23,137 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2009 10-K, Item 1A (2010-02-26) — “could negatively affect the affordability of and demand for some of our products and services”. Check wireless retention and demand for new connections.. durable franchise (obsolescence risk 2/5); price rich; +189% to EPP floor; model-vs-market gap -1.82; conservative 2yr -52%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2010 revenue $106.6bn; Wireless 60%, Wireline 39%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2009 10-K (2010-02-26): “…could negatively affect the affordability of and demand for some of our products and services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 10.72x; +17% to EPP floor; model-vs-market gap -1.34; conservative 2yr +10%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": Infinity,
-  "ratio_b_fmt": "infx",
-  "epp": 12.6,
-  "epp_gap_pct": 188.9,
-  "epp_adj": -0.2,
+  "ratio_b": 10.72,
+  "ratio_b_fmt": "10.72x",
+  "epp": 31.2,
+  "epp_gap_pct": 16.7,
+  "epp_adj": 0.0,
   "proxy_composite": 2.25,
-  "sca": -0.1,
-  "adj_composite": 1.95,
-  "market_composite": 3.77,
-  "adj_gap": -1.82,
+  "sca": 0.03,
+  "adj_composite": 2.28,
+  "market_composite": 3.62,
+  "adj_gap": -1.34,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -51.9,
+  "cons_return_2yr": 9.9,
   "scenarios": {
    "BEAR": {
-    "eps": 0.13,
-    "pe": 12.5,
-    "price": 1.62,
-    "desc": "EPS -62.5%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+    "eps": 1.63,
+    "pe": 12.4,
+    "price": 20.21,
+    "desc": "EPS -17.5%/yr (worst year FY01-FY09, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.85,
-    "pe": 15.6,
-    "price": 13.26,
-    "desc": "EPS -3.0%/yr (Q4 FY2010 reported growth + margin + buyback); P/E at its 10-yr median"
+    "eps": 2.26,
+    "pe": 15.2,
+    "price": 34.35,
+    "desc": "EPS -3.0%/yr (Q4 FY2010 reported growth + margin + buyback); P/E at its 10-yr ex-FY10 median"
    },
    "BULL": {
-    "eps": 0.85,
-    "pe": 17.4,
-    "price": 14.79,
-    "desc": "EPS -3.0%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+    "eps": 2.27,
+    "pe": 16.7,
+    "price": 37.91,
+    "desc": "EPS -2.8%/yr (FY01-FY09 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 1.11,
-    "pe": 30.2,
-    "price": 33.52,
-    "desc": "EPS +11.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+    "eps": 2.96,
+    "pe": 17.9,
+    "price": 52.98,
+    "desc": "EPS +11.0%/yr (best 2-yr run FY01-FY09, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.82,
+   "ratio_b": 10.72,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.34,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.8,
+   "ratio_b": 3.4,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.04,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.8,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.49,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.82,
+   "ratio_b": 5.88,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.22,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.82,
+   "ratio_b": 44.18,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.65,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.52,
+   "ratio_b": 10.72,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.04,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 137.9,
-   "adj_gap": -1.82,
+   "ratio_b": 10.72,
+   "epp_gap_pct": -5.2,
+   "adj_gap": -1.14,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 188.9,
-   "adj_gap": -1.82,
+   "ratio_b": 10.72,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.03,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -51.9,
+   "cons_return_2yr": 9.9,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2011-01-26) ✕ AVOID — Ratio B infx (95.5% downside to Bear $1.62 / -59.4% upside to Bull $14.79) | Adj composite 1.95 vs market 3.77: gap -1.82 [OVERVALUED] | +189% vs the EPP floor $12.60 (14x FY2010 reported EPS carried forward $0.90) | Conservative 2-yr case: -51.9% total (-30.6%/yr CAGR) | At 40.4x on FY2010 reported EPS carried forward, the 15% hurdle price $48.14 sits above the BULL case; revenue -2.6% YoY in Q4 FY2010, forward revenues -2.6% (Q4 FY2010 reported growth); no disruption theme on watch. Closest grid EV $29.44 misses the hurdle target by $18.69. Interpret the composite gap with caution.",
+ "summary": "VZ (retrospective, 2011-01-26) ✕ AVOID — Ratio B 10.72x (44.5% downside to Bear $20.21 / +4.1% upside to Bull $37.91) | Adj composite 2.28 vs market 3.62: gap -1.34 [OVERVALUED] | +17% vs the EPP floor $31.20 (13x FY2009 before special items EPS carried forward $2.40) | Conservative 2-yr case: +9.9% total (+4.9%/yr CAGR) | At 15.2x on FY2009 before special items EPS carried forward, the 15% hurdle price $48.14 sits above the BULL case; revenue -2.6% YoY in Q4 FY2010, forward revenues -2.6% (Q4 FY2010 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -381,10 +381,12 @@
   },
   {
    "id": "C20101202",
-   "published": "2010-12-02",
+   "published": "2010-12-03",
    "title": "Verizon dividend declaration 2010-12-02",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2010-12-02",
+   "accepted": "declared 2010-12-02 with no time of day; enters the next trading session (2010-12-03)"
   },
   {
    "id": "D2006",

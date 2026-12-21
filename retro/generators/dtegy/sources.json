@@ -361,12 +361,19 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn.",
-      "it": "The business services operation itself uses lower-cost delivery locations.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook targets about €19bn of adjusted EBITDA.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 39.6
+      "net_debt_bn": 39.6,
+      "quotes": {
+        "competition": {
+          "page": 9,
+          "text": "in our home market in Germany we were confronted with a dramatic jump in the intensity of competition and tighter regulation"
+        },
+        "OFFSHORE": {
+          "page": 65,
+          "text": "T-Systems will make increasing use of off-shore and near-shore locations"
+        }
+      }
     }
   },
   "R2007Q1": {
@@ -557,12 +564,30 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn.",
-      "it": "The business services operation itself uses lower-cost delivery locations.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages stable adjusted EBITDA and free cash flow.",
       "basis": "The annual report updates the classification of prior operating cash flows.",
-      "net_debt_bn": 37.2
+      "net_debt_bn": 37.2,
+      "quotes": {
+        "competition": {
+          "page": 14,
+          "text": "Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year"
+        },
+        "OFFSHORE": {
+          "page": 106,
+          "text": "providers in this market have to buy in standardized programming services from near- and offshore countries such as Hungary, Brazil, and India in order to be competitive"
+        },
+        "pair": {
+          "theme": "OFFSHORE",
+          "own": {
+            "page": 91,
+            "text": "the simultaneous continuation of the internationalization strategy in so-called near- and offshore countries"
+          },
+          "risk": {
+            "page": 106,
+            "text": "providers in this market have to buy in standardized programming services from near- and offshore countries such as Hungary, Brazil, and India in order to be competitive"
+          }
+        }
+      }
     }
   },
   "R2008Q1": {
@@ -753,12 +778,19 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €38.2bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook discusses fixed-line revenue pressure.",
       "basis": "The accounts revise the prior year’s parent profit from €569m to €571m.",
-      "net_debt_bn": 38.2
+      "net_debt_bn": 38.2,
+      "quotes": {
+        "competition": {
+          "page": 101,
+          "text": "Unrelenting stiff competition and technological progress continued to depress prices for voice and data services in both fixed-network and mobile communications in 2008."
+        },
+        "OFFSHORE": {
+          "page": 59,
+          "text": "Deutsche Telekom has considerably expanded its offshore resources through the partnership concluded with Cognizant in March 2008."
+        }
+      }
     }
   },
   "R2009Q1": {
@@ -948,12 +980,30 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €40.9bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook targets about €20bn of adjusted EBITDA.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 40.9
+      "net_debt_bn": 40.9,
+      "quotes": {
+        "competition": {
+          "page": 111,
+          "text": "Competition is becoming more intense on account of cable network operators offering higher data transmission rates."
+        },
+        "OFFSHORE": {
+          "page": 111,
+          "text": "mounting cost pressure could result in greater expansion of nearshore and offshore capacity in IT outsourcing and in the Systems Integration business area"
+        },
+        "pair": {
+          "theme": "OFFSHORE",
+          "own": {
+            "page": 97,
+            "text": "the increase in offshore activities"
+          },
+          "risk": {
+            "page": 111,
+            "text": "mounting cost pressure could result in greater expansion of nearshore and offshore capacity in IT outsourcing and in the Systems Integration business area"
+          }
+        }
+      }
     }
   },
   "R2010Q1": {
@@ -1155,12 +1205,19 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €42.3bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook targets about €19.1bn of adjusted EBITDA.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 42.3
+      "net_debt_bn": 42.3,
+      "quotes": {
+        "competition": {
+          "page": 42,
+          "text": "Our business continues to be marked by intense pressure with regard to competition and prices."
+        },
+        "OFFSHORE": {
+          "page": 120,
+          "text": "the increased use of company employees from nearshore and offshore countries"
+        }
+      }
     }
   },
   "R2011Q1": {
@@ -1365,12 +1422,23 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €40.1bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook targets about €18bn of adjusted EBITDA and €6bn of free cash flow.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 40.1
+      "net_debt_bn": 40.1,
+      "quotes": {
+        "competition": {
+          "page": 138,
+          "text": "Competition-induced pressure, particularly in the fixed network, could increase even further, for example, if (regional) telecommunications carriers significantly expand their market coverage and the trend toward bundled products continues."
+        },
+        "OFFSHORE": {
+          "page": 111,
+          "text": "the roll-out and expansion of an internal nearshore and offshore delivery network"
+        },
+        "CLOUD": {
+          "page": 78,
+          "text": "the success of cloud services, the provision of IT services over the Internet"
+        }
+      }
     },
     "events": [
       "The US sale agreement ended and AT&T paid compensation."
@@ -1575,12 +1643,19 @@
       ]
     },
     "profile": {
-      "risk": "Free online voice and text services intensify pressure on tariff revenue. Year-end net debt was €36.9bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages a revenue decline before renewed growth.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 36.9
+      "net_debt_bn": 36.9,
+      "quotes": {
+        "competition": {
+          "page": 167,
+          "text": "Competitive pressure increased further, especially in the fixed network."
+        },
+        "CLOUD": {
+          "page": 101,
+          "text": "the growing success of cloud services"
+        }
+      }
     },
     "events": [
       "The annual report describes the agreement to combine the US operation with MetroPCS."
@@ -1660,7 +1735,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA outlook ~€17.5bn.",
+      "The Q2 release puts the full-year outlook for adjusted EBITDA at about €17.5bn.",
       "Q2 includes the MetroPCS combination."
     ]
   },
@@ -1806,12 +1881,30 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €39.1bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages slight revenue growth and adjusted EPS around €0.60.",
       "basis": "The accounts restate the prior loss per share from €1.22 to €1.24.",
-      "net_debt_bn": 39.1
+      "net_debt_bn": 39.1,
+      "quotes": {
+        "competition": {
+          "page": 166,
+          "text": "Competitive pressure will increase further, especially in the fixed network in Germany and Europe."
+        },
+        "CLOUD": {
+          "page": 153,
+          "text": "Traditional ICT business will only grow slightly due to the price competition outside Europe, whereas growth in areas such as cloud services, mobility and cyber security may even reach double digits."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 160,
+            "text": "generating growth with scalable, cloud-based services"
+          },
+          "risk": {
+            "page": 153,
+            "text": "Traditional ICT business will only grow slightly due to the price competition outside Europe"
+          }
+        }
+      }
     }
   },
   "R2014Q1": {
@@ -2006,12 +2099,34 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 42.5
+      "net_debt_bn": 42.5,
+      "quotes": {
+        "competition": {
+          "page": 180,
+          "text": "Competitive pressure is expected to continue, especially in the fixed network in Germany and Europe."
+        },
+        "CLOUD": {
+          "page": 164,
+          "text": "Traditional ICT business will only grow slightly due to price competition, whereas growth in areas such as cloud services, mobility, and cyber security may even reach double digits."
+        },
+        "STREAMING": {
+          "page": 92,
+          "text": "we were the first TV provider to include Netflix in our service"
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 99,
+            "text": "we will continue to focus increasingly on platform-based services and cloud services"
+          },
+          "risk": {
+            "page": 164,
+            "text": "Traditional ICT business will only grow slightly due to price competition"
+          }
+        }
+      }
     }
   },
   "R2015Q1": {
@@ -2206,12 +2321,44 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €47.6bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 47.6
+      "net_debt_bn": 47.6,
+      "quotes": {
+        "competition": {
+          "page": 149,
+          "text": "Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, der intensive Wettbewerb und der starke Preisverfall im Telekommunikationsgeschäft.",
+          "en": "Our main challenges are, in particular, the regulatory framework, intense competition and the sharp fall in prices in the telecommunications business."
+        },
+        "CLOUD": {
+          "page": 95,
+          "text": "ist v. a. letzteres durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten",
+          "en": "the latter [the IT segment] in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce"
+        },
+        "OFFSHORE": {
+          "page": 95,
+          "text": "Dies wird noch durch die Anbieter von primär „offshore“ erbrachten Leistungen weiter verstärkt.",
+          "en": "This [price pressure] is intensified further by providers of services rendered primarily offshore."
+        },
+        "STREAMING": {
+          "page": 147,
+          "text": "zum anderen kooperieren wir mit OTT-TV-Anbietern",
+          "en": "on the other hand, we cooperate with OTT TV providers"
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 52,
+            "text": "Wir sind der Spezialist für Cloud-Services.",
+            "en": "We are the specialist for cloud services."
+          },
+          "risk": {
+            "page": 95,
+            "text": "ist v. a. letzteres durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten",
+            "en": "the latter [the IT segment] in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce"
+          }
+        }
+      }
     }
   },
   "R2016Q1": {
@@ -2406,12 +2553,44 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €50.0bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 50.0
+      "net_debt_bn": 50.0,
+      "quotes": {
+        "competition": {
+          "page": 40,
+          "text": "Im Bereich der Telekommunikation (TK) prägten anhaltender Preisverfall bei den Telekommunikationsdienstleistungen und intensiver Wettbewerb das Marktumfeld",
+          "en": "In telecommunications, continued price erosion in telecommunications services and intense competition shaped the market environment"
+        },
+        "CLOUD": {
+          "page": 41,
+          "text": "zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten",
+          "en": "on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce"
+        },
+        "OFFSHORE": {
+          "page": 41,
+          "text": "Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.",
+          "en": "This effect is intensified by providers of services rendered primarily offshore."
+        },
+        "STREAMING": {
+          "page": 32,
+          "text": "Durch die neuen Funktionen „Restart“ und „7 Tage Replay“ wachsen Live-Fernsehen und Video-on-Demand immer enger zusammen.",
+          "en": "With the new Restart and 7-day replay functions, live television and video on demand are growing ever closer together."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 41,
+            "text": "Wir positionieren uns in diesem Umfeld als Digital Enabler („Ermöglicher“), als Cloud Transformer („Veränderer“) und als ICT Operator („Betreiber“)",
+            "en": "In this environment we position ourselves as a digital enabler, a cloud transformer and an ICT operator"
+          },
+          "risk": {
+            "page": 41,
+            "text": "zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten",
+            "en": "on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce"
+          }
+        }
+      }
     }
   },
   "R2017Q1": {
@@ -2484,7 +2663,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA outlook ~€22.3bn."
+      "The Q2 release puts the full-year outlook for adjusted EBITDA at about €22.3bn."
     ]
   },
   "R2017Q3": {
@@ -2528,7 +2707,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA outlook €22.4–22.5bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA at €22.4–22.5bn."
     ]
   },
   "R2017Q4": {
@@ -2624,12 +2803,44 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €50.8bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages slight revenue growth.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 50.8
+      "net_debt_bn": 50.8,
+      "quotes": {
+        "competition": {
+          "page": 103,
+          "text": "Innovativer Wandel, ein intensiver Wettbewerb, stetiger Preisverfall sowie Eingriffe der staatlichen Regulierungsbehörden werden den Gesamtumsatz im Markt voraussichtlich sinken lassen",
+          "en": "Innovative change, intense competition, steady price erosion and intervention by the regulatory authorities are expected to reduce total revenue in the market"
+        },
+        "CLOUD": {
+          "page": 46,
+          "text": "zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Salesforce unter Preisdruck geraten",
+          "en": "on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce"
+        },
+        "OFFSHORE": {
+          "page": 46,
+          "text": "Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.",
+          "en": "This effect is intensified by providers of services rendered primarily offshore."
+        },
+        "STREAMING": {
+          "page": 29,
+          "text": "Eine internationale Partnerschaft, von der all unsere internationalen Tochtergesellschaften profitieren werden, ist unsere Kooperation mit dem Streaming-Dienst Netflix.",
+          "en": "One international partnership from which all our international subsidiaries will benefit is our cooperation with the streaming service Netflix."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 46,
+            "text": "Wir positionieren uns in diesem Umfeld als Digital Enabler („Ermöglicher“), als Cloud Transformer („Veränderer“) und als ICT Operator („Betreiber“)",
+            "en": "In this environment we position ourselves as a digital enabler, a cloud transformer and an ICT operator"
+          },
+          "risk": {
+            "page": 46,
+            "text": "zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Salesforce unter Preisdruck geraten",
+            "en": "on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce"
+          }
+        }
+      }
     }
   },
   "R2018Q1": {
@@ -2673,7 +2884,7 @@
       ]
     },
     "events": [
-      "Q1 adjusted EBITDA outlook ~€23.3bn.",
+      "The Q1 release puts the full-year outlook for adjusted EBITDA at about €23.3bn.",
       "IFRS 15 changes revenue recognition."
     ]
   },
@@ -2714,7 +2925,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA outlook ~€23.4bn."
+      "The Q2 release puts the full-year outlook for adjusted EBITDA at about €23.4bn."
     ]
   },
   "R2018Q3": {
@@ -2754,7 +2965,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA outlook ~€23.6bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA at about €23.6bn."
     ]
   },
   "R2018Q4": {
@@ -2858,12 +3069,44 @@
       ]
     },
     "profile": {
-      "risk": "Internet competitors put pressure on communications services. Year-end net debt was €55.4bn.",
-      "it": "The report identifies weakness in traditional IT outsourcing.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages slight revenue growth.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 55.4
+      "net_debt_bn": 55.4,
+      "quotes": {
+        "competition": {
+          "page": 44,
+          "text": "Auch im Festnetz herrscht intensiver Wettbewerb.",
+          "en": "Competition is intense in the fixed network as well."
+        },
+        "CLOUD": {
+          "page": 47,
+          "text": "Zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Microsoft unter Preisdruck geraten.",
+          "en": "On the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Microsoft."
+        },
+        "OFFSHORE": {
+          "page": 47,
+          "text": "Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.",
+          "en": "This effect is intensified by providers of services rendered primarily offshore."
+        },
+        "STREAMING": {
+          "page": 93,
+          "text": "Das Fernsehangebot lässt sich nun auch als Over-the-Top (OTT)-Angebot und damit unabhängig von einem Internet-Zugang der Deutschen Telekom buchen.",
+          "en": "The TV offering can now also be booked as an over-the-top (OTT) service, and so without a Deutsche Telekom internet line."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 47,
+            "text": "Wir positionieren uns in diesem Umfeld als Digitalisierer, als Cloud Transformer und als ICT Operator",
+            "en": "In this environment we position ourselves as a digitalizer, a cloud transformer and an ICT operator"
+          },
+          "risk": {
+            "page": 47,
+            "text": "Zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Microsoft unter Preisdruck geraten.",
+            "en": "On the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Microsoft."
+          }
+        }
+      }
     },
     "events": [
       "The Sprint combination is a pending transaction in the annual report."
@@ -2979,7 +3222,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook ~€24.1bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €24.1bn."
     ]
   },
   "R2019Q4": {
@@ -3087,12 +3330,38 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn.",
-      "it": "The report identifies weakness in traditional IT outsourcing.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher revenue.",
       "basis": "Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.",
-      "net_debt_bn": 76.0
+      "net_debt_bn": 76.0,
+      "quotes": {
+        "competition": {
+          "page": 45,
+          "text": "The telecommunications industry continues to be characterized by intense competition."
+        },
+        "CLOUD": {
+          "page": 38,
+          "text": "Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition."
+        },
+        "OFFSHORE": {
+          "page": 47,
+          "text": "This effect is further intensified by providers of services rendered primarily offshore."
+        },
+        "STREAMING": {
+          "page": 26,
+          "text": "Our brand-new MagentaTV Netflix rate plan now gives customers the option to include Netflix in their TV package."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 71,
+            "text": "Our ICT/cloud business was also successful in 2019"
+          },
+          "risk": {
+            "page": 47,
+            "text": "the IT segment in particular came under price pressure from cloud providers such as Amazon Web Services, Google, and Salesforce"
+          }
+        }
+      }
     },
     "events": [
       "The annual report still treats the Sprint agreement as conditional."
@@ -3179,7 +3448,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA after leases outlook ~€34bn.",
+      "The Q2 release puts the full-year outlook for adjusted EBITDA after leases at about €34bn.",
       "Q2 revenue comparisons include Sprint only in the current quarter."
     ]
   },
@@ -3220,7 +3489,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook at least €35bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at €35bn or more."
     ]
   },
   "R2020Q4": {
@@ -3328,12 +3597,41 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn.",
-      "it": "The report identifies weakness in traditional IT outsourcing.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages slight revenue growth.",
       "basis": "Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.",
-      "net_debt_bn": 120.2
+      "net_debt_bn": 120.2,
+      "quotes": {
+        "competition": {
+          "page": 41,
+          "text": "The telecommunications industry continues to be characterized by intense competition."
+        },
+        "CLOUD": {
+          "page": 34,
+          "text": "Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition."
+        },
+        "OFFSHORE": {
+          "page": 44,
+          "text": "Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro)."
+        },
+        "STREAMING": {
+          "page": 33,
+          "text": "Our MagentaTV product has been repositioned to aggregate linear TV, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 112,
+            "text": "revenue growth with business customers, for example, thanks to the positive trend in IT and cloud business"
+          },
+          "risk": {
+            "page": 44,
+            "text": [
+              "Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment",
+              "cloud providers such as Amazon Web Services, Google, and Salesforce"
+            ]
+          }
+        }
+      }
     }
   },
   "R2021Q1": {
@@ -3373,7 +3671,7 @@
       ]
     },
     "events": [
-      "Q1 adjusted EBITDA after leases outlook above €37.0bn."
+      "The Q1 release puts the full-year outlook for adjusted EBITDA after leases above €37.0bn."
     ]
   },
   "R2021Q2": {
@@ -3413,7 +3711,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA after leases outlook above €37.2bn."
+      "The Q2 release puts the full-year outlook for adjusted EBITDA after leases above €37.2bn."
     ]
   },
   "R2021Q3": {
@@ -3453,7 +3751,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook ~€38bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €38bn."
     ]
   },
   "R2021Q4": {
@@ -3561,12 +3859,41 @@
       ]
     },
     "profile": {
-      "risk": "Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn.",
-      "it": "The report identifies weakness in traditional IT outsourcing.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages stable revenue. Its 1–2% growth rate is a multi-year average.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 132.1
+      "net_debt_bn": 132.1,
+      "quotes": {
+        "competition": {
+          "page": 51,
+          "text": "The telecommunications industry continues to be characterized by intense competition."
+        },
+        "CLOUD": {
+          "page": 41,
+          "text": "Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition."
+        },
+        "OFFSHORE": {
+          "page": 54,
+          "text": "Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro)."
+        },
+        "STREAMING": {
+          "page": 40,
+          "text": "Our MagentaTV product has been repositioned throughout our entire European footprint to aggregate linear television, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 36,
+            "text": "four portfolio units: Cloud Services (Public Cloud, SAP AO, Managed Infrastructure Services & Private Cloud)"
+          },
+          "risk": {
+            "page": 54,
+            "text": [
+              "Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment",
+              "cloud providers such as Amazon Web Services, Microsoft, and Google"
+            ]
+          }
+        }
+      }
     }
   },
   "R2022Q1": {
@@ -3606,7 +3933,7 @@
       ]
     },
     "events": [
-      "Q1 adjusted EBITDA after leases outlook above €36.6bn."
+      "The Q1 release puts the full-year outlook for adjusted EBITDA after leases above €36.6bn."
     ]
   },
   "R2022Q2": {
@@ -3646,7 +3973,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA after leases outlook ~€37bn."
+      "The Q2 release puts the full-year outlook for adjusted EBITDA after leases at about €37bn."
     ]
   },
   "R2022Q3": {
@@ -3694,7 +4021,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook above €37bn.",
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases above €37bn.",
       "The group changed its gross versus net revenue presentation."
     ]
   },
@@ -3819,12 +4146,38 @@
       ]
     },
     "profile": {
-      "risk": "Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €142.4bn.",
-      "it": "The report identifies weakness in traditional IT outsourcing.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages slight revenue growth and adjusted EPS above €1.60.",
       "basis": "Changes to gross and net revenue recognition revise the prior two years. Sales and EBIT use the group view including the towers.",
-      "net_debt_bn": 142.4
+      "net_debt_bn": 142.4,
+      "quotes": {
+        "competition": {
+          "page": 54,
+          "text": "The telecommunications industry continues to be characterized by intense competition."
+        },
+        "CLOUD": {
+          "page": 43,
+          "text": "The business with “traditional” IT outsourcing services for corporate customers has been in decline for the last few years now, mainly due to intense competition on the market driven by new cloud-based services and providers."
+        },
+        "OFFSHORE": {
+          "page": 56,
+          "text": "Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, and Wipro)."
+        },
+        "STREAMING": {
+          "page": 41,
+          "text": "Our MagentaTV product has been repositioned throughout our entire European footprint to aggregate linear television, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 43,
+            "text": "We focus on the core customer requirements of digitalization: advisory, cloud services, and digital solutions."
+          },
+          "risk": {
+            "page": 43,
+            "text": "in decline for the last few years now, mainly due to intense competition on the market driven by new cloud-based services and providers"
+          }
+        }
+      }
     }
   },
   "R2023Q1": {
@@ -3868,7 +4221,7 @@
       ]
     },
     "events": [
-      "Q1 adjusted EBITDA after leases outlook ~€40.9bn.",
+      "The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €40.9bn.",
       "The towers transaction affects the group comparison."
     ]
   },
@@ -3909,7 +4262,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA after leases outlook ~€41.0bn."
+      "The Q2 release puts the full-year outlook for adjusted EBITDA after leases at about €41.0bn."
     ]
   },
   "R2023Q3": {
@@ -3949,7 +4302,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook ~€41.1bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €41.1bn."
     ]
   },
   "R2023Q4": {
@@ -4053,12 +4406,50 @@
       ]
     },
     "profile": {
-      "risk": "Internet competitors put pressure on communications services. Year-end net debt was €132.3bn.",
-      "it": "Enterprise clients are migrating from traditional outsourcing to hosted services.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher revenue and adjusted EPS above €1.75.",
       "basis": "The group view includes the towers transaction. The distortion screen excludes the latest annual EPS.",
-      "net_debt_bn": 132.3
+      "net_debt_bn": 132.3,
+      "quotes": {
+        "competition": {
+          "page": 143,
+          "text": "Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, die konjunkturellen Unsicherheiten sowie der intensive Wettbewerb und der damit einhergehende Rentabilitätsdruck im Telekommunikationsgeschäft",
+          "en": "Our main challenges are, in particular, the regulatory framework, economic uncertainty, and intense competition with the resulting pressure on profitability in the telecommunications business"
+        },
+        "CLOUD": {
+          "page": 53,
+          "text": [
+            "Der Wettbewerbs- und Preisdruck hält in allen Teilmärkten unseres operativen Segments Systemgeschäft an.",
+            "zum anderen Cloud-Anbieter wie Amazon Web Services, Microsoft Azure und Google Cloud"
+          ],
+          "en": "Competitive and price pressure persists in all submarkets of our Systems Solutions operating segment … on the other hand, cloud providers such as Amazon Web Services, Microsoft Azure and Google Cloud"
+        },
+        "OFFSHORE": {
+          "page": 53,
+          "text": "Der Preisverfall wird verstärkt durch Anbieter von primär offshore erbrachten Leistungen (z. B. Tata Consultancy Services, Infosys, Wipro).",
+          "en": "Price erosion is intensified by providers of services rendered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro)."
+        },
+        "STREAMING": {
+          "page": 37,
+          "text": "Unser TV-Produkt MagentaTV haben wir in ganz Europa ausgebaut zu einem Aggregator von linearem Fernsehen mit umfangreichen Funktionalitäten einerseits und dem Zugriff auf die größten Abrufvideo-Anbieter andererseits.",
+          "en": "We have expanded our TV product MagentaTV across Europe into an aggregator of linear television with extensive functions on the one hand and access to the largest video-on-demand providers on the other."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 39,
+            "text": "Unser strategischer Schwerpunkt liegt auf der Erfüllung von Kernkundenbedarfen der Digitalisierung: Beratung, Cloud Services und digitale Lösungen.",
+            "en": "Our strategic focus is on meeting core customer needs in digitalization: advisory, cloud services and digital solutions."
+          },
+          "risk": {
+            "page": 53,
+            "text": [
+              "Der Wettbewerbs- und Preisdruck hält in allen Teilmärkten unseres operativen Segments Systemgeschäft an.",
+              "zum anderen Cloud-Anbieter wie Amazon Web Services, Microsoft Azure und Google Cloud"
+            ],
+            "en": "Competitive and price pressure persists in all submarkets of our Systems Solutions operating segment … on the other hand, cloud providers such as Amazon Web Services, Microsoft Azure and Google Cloud"
+          }
+        }
+      }
     }
   },
   "R2024Q1": {
@@ -4131,7 +4522,7 @@
       ]
     },
     "events": [
-      "Q2 free cash flow after leases outlook ~€19bn."
+      "The Q2 release puts the full-year outlook for free cash flow after leases at about €19bn."
     ]
   },
   "R2024Q3": {
@@ -4171,7 +4562,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook ~€43.0bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €43.0bn."
     ]
   },
   "R2024Q4": {
@@ -4283,12 +4674,44 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €137.3bn.",
-      "it": "Enterprise clients are migrating from traditional outsourcing to hosted services.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher sales and adjusted EPS near €2.00. The 4% growth target is a multi-year average.",
       "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
-      "net_debt_bn": 137.3
+      "net_debt_bn": 137.3,
+      "quotes": {
+        "competition": {
+          "page": 58,
+          "text": "The telecommunications industry continues to be characterized by intense competition."
+        },
+        "CLOUD": {
+          "page": 60,
+          "text": [
+            "Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment",
+            "cloud providers such as Amazon Web Services, Microsoft Azure, and Google Cloud"
+          ]
+        },
+        "OFFSHORE": {
+          "page": 60,
+          "text": "Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro, and Accenture)."
+        },
+        "STREAMING": {
+          "page": 46,
+          "text": "Our MagentaTV product has now been expanded throughout our entire European footprint to aggregate linear television with extensive features on the one hand, and provide access to content from the biggest video streaming services on the other."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 47,
+            "text": "Our strategic focus is on fulfilling the core customer requirements of digitalization: advisory, cloud services, and digital solutions."
+          },
+          "risk": {
+            "page": 60,
+            "text": [
+              "Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment",
+              "cloud providers such as Amazon Web Services, Microsoft Azure, and Google Cloud"
+            ]
+          }
+        }
+      }
     }
   },
   "R2025Q1": {
@@ -4328,7 +4751,7 @@
       ]
     },
     "events": [
-      "Q1 adjusted EBITDA after leases outlook ~€45.0bn."
+      "The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €45.0bn."
     ]
   },
   "R2025Q2": {
@@ -4372,7 +4795,7 @@
       ]
     },
     "events": [
-      "Q2 adjusted EBITDA after leases outlook above €45.0bn."
+      "The Q2 release puts the full-year outlook for adjusted EBITDA after leases above €45.0bn."
     ]
   },
   "R2025Q3": {
@@ -4416,7 +4839,7 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook ~€45.3bn.",
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €45.3bn.",
       "The group reports acquisition effects from UScellular."
     ]
   },
@@ -4525,12 +4948,38 @@
       ]
     },
     "profile": {
-      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn.",
-      "it": "The group supplies enterprise IT services as well as network access.",
-      "tv": "The group also sells television services.",
       "outlook": "The annual outlook envisages higher sales and adjusted EPS near €2.20. The 4% growth target is a multi-year average.",
       "basis": "The new geographic breakdown revises the prior international share to 77.3%.",
-      "net_debt_bn": 132.5
+      "net_debt_bn": 132.5,
+      "quotes": {
+        "competition": {
+          "page": 47,
+          "text": "The German broadband market is characterized by slow, declining growth and sustained intense competition, mainly from alternative network operators."
+        },
+        "CLOUD": {
+          "page": 64,
+          "text": "global hyperscalers Amazon Web Services, Microsoft Azure, and Google Cloud in particular added to the platform and innovation pressure in the market"
+        },
+        "OFFSHORE": {
+          "page": 64,
+          "text": "providers with largely offshore-based service models, including Tata Consultancy Services, Infosys, Wipro, and Accenture, contributed to sustained strong price competition"
+        },
+        "STREAMING": {
+          "page": 49,
+          "text": "Our MagentaTV product has been expanded throughout our entire European footprint to aggregate linear television with extensive features on the one hand, and provide access to content from the biggest video streaming services on the other."
+        },
+        "pair": {
+          "theme": "CLOUD",
+          "own": {
+            "page": 51,
+            "text": "Our focus is on fulfilling the core customer needs of advisory, cloud services, and digitalization including AI."
+          },
+          "risk": {
+            "page": 64,
+            "text": "global hyperscalers Amazon Web Services, Microsoft Azure, and Google Cloud in particular added to the platform and innovation pressure in the market"
+          }
+        }
+      }
     }
   },
   "R2026Q1": {
@@ -4574,7 +5023,7 @@
       ]
     },
     "events": [
-      "Q1 adjusted EBITDA after leases outlook ~€47.5bn."
+      "The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €47.5bn."
     ]
   },
   "R2026Q2": {
@@ -4614,7 +5063,7 @@
       ]
     },
     "events": [
-      "Q2 free cash flow after leases outlook ~€20bn."
+      "The Q2 release puts the full-year outlook for free cash flow after leases at about €20bn."
     ]
   },
   "R2026Q3": {
@@ -4666,8 +5115,8 @@
       ]
     },
     "events": [
-      "Q3 adjusted EBITDA after leases outlook ~€47.6bn.",
-      "Q3 free cash flow after leases outlook ~€20.1bn."
+      "The Q3 release puts the full-year outlook for adjusted EBITDA after leases at about €47.6bn.",
+      "The Q3 release puts the full-year outlook for free cash flow after leases at about €20.1bn."
     ]
   },
   "m2019_18": {

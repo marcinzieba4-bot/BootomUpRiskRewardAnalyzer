@@ -5,31 +5,29 @@
   Point-in-time: 26 sources, latest published 2017-04-27; latest print Q1 FY2017 (2017-04-26)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  REVENUE SPLIT  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2017E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 58.73  $58.73  $63.14    +0.00    +4.41
-    share of Q1 FY2017 revenue
-  Other and eliminations        $100.30  $100.30  $107.82    +0.00    +7.52
-    share of Q1 FY2017 revenue
+    -1.8% YoY in Q1 FY2017
+  All other revenue             $100.30  $100.30  $107.82    +0.00    +7.52
+    -3.5% YoY in Q1 FY2017
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $159.03  $159.03  $170.96    +0.00   +11.93
-  FY2017E = FY16 base $163.786B × (1 -2.9% from Q1 FY2017 revenue growth), split pro rata to Q1 FY2017 revenue
+  FY2017E = FY16 base $163.786B × (1 − 2.9%, Q1 FY2017 revenue growth), split by Q1 FY2017 revenue
   Q1 FY2017 (2017-04-26): revenue $39.365B -2.9% YoY (-5.9% QoQ). U.S. wireless service $14.538B -1.8%. Wireless subscribers 134.218M +2.9%.
   Operating expenses -2.7%. Operating margin 17.44% (-15.5bp); EPS $0.56 vs $0.61
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
-  Sales change (USD millions, YoY)   U.S. wireless service -260   Other incl. eliminations -910   Total -1,170
-  Profit change (USD millions, YoY)   Reported operating -267   Net nonoperating -362   Pretax -629
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  Guidance withdrawn 2017-04-26. BASE uses quarterly revenue growth.
-  FY2008 excluded. Pension recast loss. History begins after this year.
+  Revenue change, USD M YoY: U.S. wireless service -260, all other -910, total -1,170.
+  Profit change, USD M YoY: reported operating income -267, net nonoperating items -362, pre-tax income -629.
+  FY2017 outlook withdrawn (2017-04-26). No revenue figure, so BASE takes Q1 FY2017 revenue growth (-2.9%).
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
 
-  FY2017E EPS check:  $159.030B × 14.9% operating × (1−32.7%) ÷ 6.186B  =  $2.57  (model anchor $2.10)
-  FY2019E BEAR check: $159.030B × 14.9% × (1−32.7%) ÷ 6.190B  =  $2.57  (scenario $1.65)
-  FY2019E BULL check: $170.960B × 15.3% × (1−32.7%) ÷ 6.190B  =  $2.84  (scenario $2.11)
-  Every 1pp of operating margin ≈ $0.173 EPS ≈ $2.42/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2017E EPS check:  $159.030B × 12.1% pre-tax × (1−32.7%) ÷ 6.186B  =  $2.09  (model anchor $2.10)
+  FY2019E BEAR check: $159.030B × 12.1% × (1−32.7%) ÷ 6.190B  =  $2.09  (scenario $1.65)
+  FY2019E BULL check: $170.960B × 12.5% × (1−32.7%) ÷ 6.190B  =  $2.32  (scenario $2.11)
+  Every 1pp of pre-tax margin ≈ $0.173 EPS ≈ $2.42/share at the median P/E
+  Check inputs are FY2016's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -41,21 +39,20 @@
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp   -15.5bp  ▲ BULL  ███░
   Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (+0.2pp) and the margin change (-16bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.10 / 4.00
   Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $39.91)
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.90  →  Gap -1.87  [OVERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 36.9% of sales (+0.4pp YoY).  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $14.538B in Q1 FY2017 (-1.8% YoY), 36.9% of revenue (+0.4pp YoY); 134.2M wireless subscribers (+2.9%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 19.0x FY2016 reported EPS vs a 14.0x 8.3-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q1 FY2017 revenue growth -2.9% vs a 2.0% 9-yr median  (-0.49 × 20%  =  -0.098)
-    +  The annualized dividend is 93.3% of carried FY2016 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $1.96 a year, 93.3% of FY2016 EPS ($2.10)  (+0.30 × 15%  =  +0.045)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.538B in Q1 FY2017. FY2016 Form 10-K, 2017-02-21, on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV.
-  On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $14.538B in Q1 FY2017. FY2016 10-K (2017-02-21) on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV.
+  On watch. Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 19.0x FY2016 EPS the stock sits at the 92nd percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -71,8 +68,8 @@
   Bear probability (proxy model):  16.3%
 
   KEY TRIGGER: revenue went from -0.7% (Q4 FY2016) to -2.9% YoY (Q1 FY2017), -5.9% on the quarter before.
-  Watch U.S. wireless service (-1.8% YoY now)
-  and wireless subscribers (+2.9% YoY). Weak subscriber growth can compound pricing pressure.
+  At BEAR now: U.S. wireless service growth -1.8% (BASE needs ≥2.0%).
+  The bear case needs EPS to fall 11.4% a year, as from FY2015 to FY2016, and the P/E at 11.8x, its 8.3-yr 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -94,14 +91,13 @@
   Operating margin change                     -720.0     -704.5   BASE floor (vs -16 now)
   Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.10 × (1+0.0%)² = $2.10
-  At 14x P/E (conservative):  $29.40/share
+  Conservative 2yr EPS:   $2.10 × (1+0.0%)² = $2.10  (BASE -2.9%/yr less 2pp, floored at 0)
+  At 14x P/E (the 14.0x median, rounded down):  $29.40/share
   + Cumul. dividends (2yr):  +$4.04/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $29.40  (▼10.51 from $39.91)
   Conservative total return:  -16.2% over 2yr  = -8.5%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 14x including dividends needs FY2019E EPS of $2.56 (+10.5%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -115,7 +111,6 @@
   ────────────────────────────────────────────────────────────
   Bear $19.47 is -3.5σ from the current price (1-yr volatility scale)
   The stock is 10% above its 52-week closing low in November.
-  Over the last two reports, revenue went from -0.7% (Q4 FY2016) to -2.9% YoY (Q1 FY2017), -5.9% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -132,7 +127,7 @@
   To earn the 15%/yr hurdle from $39.91 the market needs $52.78 in two years —
   above the BULL case. The closest market composite is 3.77 against a model
   read of 1.90: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by $-10.33 (-19.6%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by -$10.33 (-19.6%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -148,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q1 FY2017 revenue growth: -2.9% YoY
-  (2) U.S. wireless service — compare with $14.538B in Q1 FY2017 (-1.8% YoY)
-  (3) Wireless subscriber growth against +2.9%.
-  (4) Cost discipline against a +0.2pp expense growth gap.
-  (5) Capital at 19x — Quarterly rate of $0.4900 per share declared 2017-03-31, annualized at $1.96.
+  (1) Q2 FY2017 release (a year earlier: 2016-07-22): revenue growth (-2.9% YoY in Q1 FY2017); the FY2017 outlook was withdrawn on 2017-04-26
+  (2) U.S. wireless service: $14.538B in Q1 FY2017, -1.8% YoY, 36.9% of revenue
+  (3) Wireless subscribers: 134.2M, +2.9% YoY
+  (4) Costs: operating expenses -2.7% against revenue -2.9% (gap +0.2pp); operating margin 17.44%, -16bp YoY
+  (5) Dividend: $0.4900 a quarter (declared 2017-03-31), 4.9% yield at $39.91, 93% of FY2016 EPS
   ✕ AVOID  |  EPP floor $25.20  |  ADD below ~$23.56  |  TRIM above $31.02
 ════════════════════════════════════════════════════════════════════════
 

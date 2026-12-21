@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Company-acknowledged risk",
-    "reason": "Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 18.6x FY2016 EPS the stock sits at the 90th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -21,7 +21,7 @@
    "0000732717-17-000047/ex99_2.htm",
    "0000732717-15-000069/form8k.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $14.538B in Q1 FY2017. FY2016 Form 10-K, 2017-02-21, on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.538B in Q1 FY2017. FY2016 10-K (2017-02-21) on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -31,7 +31,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $14.538B in Q1 FY2017. FY2016 Form 10-K, 2017-02-21, on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV.. durable franchise (obsolescence risk 2/5); price rich; +55% to EPP floor; model-vs-market gap -1.87; conservative 2yr -14%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.538B in Q1 FY2017. FY2016 10-K (2017-02-21) on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price rich; +55% to EPP floor; model-vs-market gap -1.87; conservative 2yr -14%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",

@@ -54,10 +54,10 @@
   "max_drawdown_pct": -16.1,
   "return_to_avg_price_m12_m24_pct": 13.4
  },
- "scenario_landing_2y": "BASE",
+ "scenario_landing_2y": "BULL",
  "call_check_2y": {
-  "expectation": "FAIR: should land within +/-15pp of the benchmark",
-  "hit": false
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
  },
  "profile_drift": {
   "then": {

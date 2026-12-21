@@ -14,7 +14,7 @@
    "K2025",
    "Q1-2026"
   ],
-  "why": "FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'"
+  "why": "The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'. cyclical (obsolescence risk 2/5); price rich; +99% to EPP floor; model-vs-market gap -1.71; conservative 2yr -33%.",
+  "quality_note": "The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'. cyclical (obsolescence risk 2/5); price rich; +99% to EPP floor; model-vs-market gap -1.71; conservative 2yr -33%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2025-08-22) ✕ AVOID — Ratio B infx (80.9% downside to Bear $32.77 / -9.1% upside to Bull $155.81) | Adj composite 1.80 vs market 3.51: gap -1.71 [OVERVALUED] | +99% vs the EPP floor $86.00 (25x FY2026 GAAP EPS guidance midpoint of $3.44) | Conservative 2-yr case: -32.9% total (-18.1%/yr CAGR) | At 49.8x on FY2026 GAAP EPS guidance midpoint the 15% hurdle price $226.68 sits above the BULL case. Q2 FY2026 quarter revenue guide at -11.1% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2025-08-22) ✕ AVOID — Ratio B infx (80.9% downside to Bear $32.77 / -9.1% upside to Bull $155.81) | Adj composite 1.80 vs market 3.51: gap -1.71 [OVERVALUED] | +99% vs the EPP floor $86.00 (25x FY2026 GAAP EPS guidance midpoint of $3.44) | Conservative 2-yr case: -32.9% total (-18.1%/yr CAGR) | At 49.8x on FY2026 GAAP EPS guidance midpoint the 15% hurdle price $226.68 sits above the BULL case. Q2 FY2026 quarter revenue guide at -11.1% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

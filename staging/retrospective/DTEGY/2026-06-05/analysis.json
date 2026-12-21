@@ -18,35 +18,27 @@
     "evidence": [
      "R2025Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2025 annual report (2026-02-26): 'providers with largely offshore-based service models, including Tata Consultancy Services, Infosys, Wipro, and Accenture, contributed to sustained strong price competition'"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2025Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2025 annual report (2026-02-26): 'global hyperscalers Amazon Web Services, Microsoft Azure, and Google Cloud in particular added to the platform and innovation pressure in the market'"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2025Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
-   },
-   {
-    "theme": "GENAI",
-    "evidence": [
-     "R2025Q4"
-    ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Automation could reduce the hours needed for IT and support contracts."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2025 annual report (2026-02-26): 'Our MagentaTV product has been expanded throughout our entire European footprint to aggregate linear television with extensive features on the one hand, and provide access to content from the biggest video streaming services on the other.'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 78.0% of group revenue. R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1."
+  "why": "Deutsche Telekom's FY2025 annual report (2026-02-26) says 'The German broadband market is characterized by slow, declining growth and sustained intense competition, mainly from alternative network operators'. That is a competition and regulation risk, not an obsolescence one. International business was 78.0% of FY2025 revenue and year-end net debt was €132.5bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -56,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 78.0% of group revenue. R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; +7% to EPP floor; model-vs-market gap +0.17; conservative 2yr +30%.",
+  "quality_note": "Deutsche Telekom's FY2025 annual report (2026-02-26) says 'The German broadband market is characterized by slow, declining growth and sustained intense competition, mainly from alternative network operators'. That is a competition and regulation risk, not an obsolescence one. International business was 78.0% of FY2025 revenue and year-end net debt was €132.5bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; +7% to EPP floor; model-vs-market gap +0.17; conservative 2yr +30%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -186,7 +178,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2026-06-05) ◉ BUY — Ratio B 0.50x (42.1% downside to Bear $18.51 / +83.6% upside to Bull $58.69) | Adj composite 2.26 vs market 2.09: gap +0.17 [FAIRLY VALUED] | +7% vs the EPP floor $29.81 (13x FY26E $2.29) | Conservative 2-yr case: +29.5% total (+13.8%/yr CAGR) | At 13.9x FY26E the 15% hurdle price $42.27 sits between the BASE and BULL cases; revenue +0.4% YoY in Q1 2026, forward revenues +0.4% (Q1 2026 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2026-06-05) ◉ BUY — Ratio B 0.50x (42.1% downside to Bear $18.51 / +83.6% upside to Bull $58.69) | Adj composite 2.26 vs market 2.09: gap +0.17 [FAIRLY VALUED] | +7% vs the EPP floor $29.81 (13x FY26E $2.29) | Conservative 2-yr case: +29.5% total (+13.8%/yr CAGR) | At 13.9x FY26E the 15% hurdle price $42.27 sits between the BASE and BULL cases; revenue +0.4% YoY in Q1 2026, forward revenues +0.4% (Q1 2026 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

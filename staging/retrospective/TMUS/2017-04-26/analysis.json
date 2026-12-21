@@ -14,7 +14,7 @@
    "K2016",
    "R2017Q1"
   ],
-  "why": "Service generated 76.2% of Q1 2017 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.18% (-15 bp YoY). FY2016 Form 10-K, 2017-02-14, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 76.2% of Q1 2017 revenue. FY2016 10-K (2017-02-14) risk factors: “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.”"
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Service generated 76.2% of Q1 2017 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.18% (-15 bp YoY). FY2016 Form 10-K, 2017-02-14, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.11x; +25% to EPP floor; model-vs-market gap +0.96; conservative 2yr +4%.",
+  "quality_note": "Service was 76.2% of Q1 2017 revenue. FY2016 10-K (2017-02-14) risk factors: “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.11x; +25% to EPP floor; model-vs-market gap +0.96; conservative 2yr +4%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2017-04-26) ◉ BUY — Ratio B 0.11x (42.0% downside to Bear $39.21 / +372.8% upside to Bull $319.51) | Adj composite 2.51 vs market 1.55: gap +0.96 [UNDERVALUED] | +25% vs the EPP floor $54.08 (32x FY2016 GAAP continuing EPS $1.69) | Conservative 2-yr case: +4.4% total (+2.2%/yr CAGR) | The stock trades at 40.0x carried FY2016 GAAP continuing EPS. The 15% hurdle price $89.37 sits between the BASE and BULL cases. Service revenue +11.4% YoY in Q1 2017. BASE uses +10.95% (Q1 2017 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2017-04-26) ◉ BUY — Ratio B 0.11x (42.0% downside to Bear $39.21 / +372.8% upside to Bull $319.51) | Adj composite 2.51 vs market 1.55: gap +0.96 [UNDERVALUED] | +25% vs the EPP floor $54.08 (32x FY2016 GAAP continuing EPS $1.69) | Conservative 2-yr case: +4.4% total (+2.2%/yr CAGR) | The stock trades at 40.0x carried FY2016 GAAP continuing EPS. The 15% hurdle price $89.37 sits between the BASE and BULL cases. Service revenue +11.4% YoY in Q1 2017. BASE uses +10.95% (Q1 2017 total revenue growth).",
  "sources": [
   {
    "id": "K2013",

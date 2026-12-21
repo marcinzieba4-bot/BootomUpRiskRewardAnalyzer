@@ -17,18 +17,17 @@
   TOTAL                         $  7.30  $ 7.30  $ 8.21    +0.00    +0.91
   FY2026E = FY25 $7.463B × (1 − 2.2%: annual guide midpoint); split pro rata to Q1 FY2026 reported net revenue
   Q1 FY2026 (2025-07-30): revenue $1.671B +0.7% YoY (-11.8% QoQ). Gross margin 83.30% (-85.3bp).
-  R&D $706M and marketing $214M. Operating margin 16.22% (-571.0bp). EPS $0.79 vs $1.04
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  R&D $706M and marketing $214M. Operating margin 16.22% (-571.0bp). EPS $0.79 vs $1.04.
+  Revenue, margins and EPS are GAAP. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
   Year-on-year change in GAAP revenue ($M)   Full game +39  |  Live services and other -28  |  Total +11
   Live services and other accounted for 82.7% of revenue vs 84.9% a year ago and contributed -1.7 points to total growth.
   Net bookings were $1,298M vs $1,262M (+2.9%). The gap to GAAP revenue growth was +2.2 points.
-  Q2 FY2026 net revenue guide of $1,750 to $1,850 million compares with $2,025M in Q2 FY2025. FY2026 outlook dated 2025-07-30 gives GAAP net revenue of $7,100 to $7,500 million and diluted EPS of $3.09 to $3.79. Guided GAAP operating margin midpoint is 17.60%.
+  Q2 FY2026 net revenue guide of $1,750 to $1,850 million compares with $2,025M in Q2 FY2025. FY2026 outlook (2025-07-30): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79. Guided GAAP operating margin midpoint 17.60%.
 
   FY2026E EPS check:  $7.300B × 17.6% operating × (1−30.2%) ÷ 0.254B  =  $3.53  (model anchor $3.44)
   FY2028E BEAR check: $7.300B × 17.6% × (1−30.2%) ÷ 0.241B  =  $3.72  (scenario $1.51)
   FY2028E BULL check: $8.210B × 18.0% × (1−30.2%) ÷ 0.241B  =  $4.28  (scenario $3.59)
   Every 1pp of operating margin ≈ $0.201 EPS ≈ $6.70/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -40,7 +39,6 @@
   Guided operating margin change      -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -276.7bp  ◦ BASE  ██░░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
   Net bookings growth of +2.9% scores 2/4 on the sales scale. Substituting only this signal gives 2.00/4. The model scores GAAP revenue.
 
   Proxy composite:    2.00 / 4.00
@@ -48,12 +46,12 @@
   SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 1.80  →  Gap -1.51  [OVERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 50.7% of gross profit vs 45.0% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2025 net revenue $7,463M (-1.3% on FY2024); Live services and other 82.7% of Q1 FY2026 revenue; R&D took 50.7% of gross profit vs 45.0% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 44.3x on FY2026 GAAP EPS guidance midpoint vs a 33.4x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
     -  Growth vs own history: Q2 FY2026 quarter revenue guide -13.6% to -8.6% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $1,630M against $3,040M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q1 FY2026): cash and short-term investments $1,630M against $3,040M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'
+  CYCLICAL · risk 2. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,13 +67,14 @@
   Bear probability (proxy model):  17.6%
 
   KEY TRIGGER: revenue went from +6.5% (Q4 FY2025) to +0.7% YoY (Q1 FY2026), -11.8% on the quarter before.
-  Watch gross margin (83.30%) and R&D growth relative to sales (+11.6pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q1 FY2026 shows +0.7% and -571bp, with gross margin at 83.30%.
+  The next release is read against the Q2 FY2026 revenue guide of $1,750 to $1,850 million (-13.6% to -8.6% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.44  (FY2026 GAAP diluted EPS guidance midpoint)
-  Of 2,514 daily multiples, 85 use FY2026 GAAP EPS guidance midpoint. The remaining 2,429 use historical earnings.
+  85 of the window's trading days use FY2026 GAAP EPS guidance midpoint; the rest use reported annual EPS.
   Min viable P/E at panic:          25x  [median of calendar-year P/E lows: 2015 18.1x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 38.8x, 2023 25.2x, 2024 27.9x, 2025 27.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $86.00/share
@@ -100,7 +99,6 @@
   Conservative 2yr price:     $113.52  (▼38.97 from $152.49)
   Conservative total return:  -24.5% over 2yr  = -13.1%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 33x including dividends needs FY2028E EPS of $4.57 (+15.3%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -114,7 +112,6 @@
   ────────────────────────────────────────────────────────────
   Bear $32.62 is -2.6σ from the current price (1-yr volatility scale)
   The stock is 31% above its 52-week closing low in January.
-  Over the last two reports, revenue went from +6.5% (Q4 FY2025) to +0.7% YoY (Q1 FY2026), -11.8% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -146,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q2 FY2026 quarter revenue guide: -13.6% to -8.6% YoY
+  (1) Next release: revenue against the Q2 FY2026 guide of $1,750 to $1,850 million (-13.6% to -8.6% YoY).
   (2) Gross margin against 83.30% in Q1 FY2026.
-  (3) Development spending growth versus sales (+11.6pp gap).
-  (4) Marketing spending growth versus sales (+3.7pp gap).
-  (5) Capital at 44.3x on FY2026 GAAP EPS guidance midpoint — Quarterly dividend of $0.19 announced in the filing dated 2025-07-30, annualized at $0.76.
+  (3) FY2026 outlook (2025-07-30): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79.
+  (4) Net bookings $1,298M vs $1,262M (+2.9%) against GAAP revenue +0.7% in Q1 FY2026.
+  (5) Capital return at 44.3x on FY2026 GAAP EPS guidance midpoint: a $0.19 quarterly dividend (declared 2025-07-30); diluted shares 264M in FY2025 vs 330M in FY2016.
   ✕ AVOID  |  EPP floor $86.00  |  ADD below ~$55.93  |  TRIM above $155.09
 ════════════════════════════════════════════════════════════════════════
 

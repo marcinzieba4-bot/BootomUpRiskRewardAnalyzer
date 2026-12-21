@@ -11,8 +11,8 @@ AS_OF = '2008-01-18'
 PRICE_DATE = '2008-01-18'
 METHODOLOGY = 'House v2, EPP distance, six sections and robustness. Retro method r2. EUR operations, USD ADR.'
 SOURCES = [{'id': 'R2005A', 'published': '2006-03-02', 'url': 'https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf', 'title': 'Deutsche Telekom annual report 2005', 'supports': 'FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212.'}, {'id': 'R2006Q4', 'published': '2007-03-01', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:918e499e-c91a-4972-b406-96ac426d434d/original/as/DL_2006-fy-pdf-download.data.pdf?attachment=true', 'title': 'Q4 2006 results (Deutsche Telekom annual report)', 'supports': 'Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. NYSE listing, recurring staff costs and fixed historical calibration. Net debt and workforce measures. PDF pp. 1, 9, 10, 11, 27, 65, 88, 89, 96, 101, 116, 117, 120.'}, {'id': 'R2007Q3', 'published': '2007-11-08', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f385de72-5b0f-4f6a-bd98-6ff646a0fb40/original/as/DL_071108-q3-pdf.data.pdf?attachment=true', 'title': 'Q3 2007 results (Deutsche Telekom interim report)', 'supports': 'At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. One ADS per share. PDF pp. 2, 70.'}, {'id': 'R2007Q2', 'published': '2007-08-09', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:d7847e0f-4126-4a33-bc1b-7c2265cb1292/original/as/DL_070809-h1-pdf.data.pdf?attachment=true', 'title': 'Q2 2007 results (Deutsche Telekom interim report)', 'supports': 'At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. PDF pp. 2, 72.'}, {'id': 'P2006Q4', 'published': '2007-03-01', 'url': 'https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ae5c4d70-cc9a-4b38-83bd-254ba643c3aa/original/as/DL_070301-fy-2006-presentation.data.pdf?attachment=true', 'title': 'Deutsche Telekom full-year earnings FY2006 presentation', 'supports': 'Results presentation dated 070301 by the issuer, cross-checked against the publication calendar in the prior report.'}, {'id': 'ECB', 'published': '2008-01-18', 'title': 'ECB daily euro reference exchange rates', 'url': 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip', 'supports': 'USD per EUR through this fixing. Last public rate for non-publication days.'}, {'id': 'Y0', 'published': '2008-01-18', 'title': 'Yahoo Finance ADR closes and S&P 500', 'url': 'https://finance.yahoo.com/quote/DTEGY/history', 'supports': 'ADR price, trailing high and low, volatility, beta and daily P/E through this session.'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'evidence': ['R2006Q4'], 'theme_watch': [{'theme': 'OFFSHORE', 'evidence': ['R2006Q4'], 'status': 'adjacent exposure, no pricing attribution', 'reason': 'The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing.'}], 'why': 'Mobile and fixed networks generate recurring access revenue. International business accounts for 47.1% of group revenue. R2006Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.'}
-FILING_RISK = 'R2006Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn.'
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'evidence': ['R2006Q4'], 'theme_watch': [{'theme': 'OFFSHORE', 'evidence': ['R2006Q4'], 'status': 'live, adjacent to the networks; no market read', 'reason': "Price pressure in IT services. FY2006 annual report (2007-03-01): 'T-Systems will make increasing use of off-shore and near-shore locations'"}], 'why': "Deutsche Telekom's FY2006 annual report (2007-03-01) says 'in our home market in Germany we were confronted with a dramatic jump in the intensity of competition and tighter regulation'. That is a competition and regulation risk, not an obsolescence one. International business was 47.1% of FY2006 revenue and year-end net debt was €39.6bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."}
+FILING_RISK = "Competition — FY2006 annual report (2007-03-01): 'in our home market in Germany we were confronted with a dramatic jump in the intensity of competition and tighter regulation'"
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 21.97
@@ -31,7 +31,7 @@ VOL_52W_HIGH = 23.05
 REF_LOW = 16.28
 REF_LOW_LABEL = 'March'
 EPS_EXCLUDED = {}
-HISTORY_NOTE = 'Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. The first comparable year follows the excluded FY04.'
+HISTORY_NOTE = 'The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. No year in this vintage fails it; the usable history starts after the omitted FY2004.'
 REVENUE_HIST = {2005: 59.604, 2006: 61.347}
 SHARES_HIST = {2005: 4338, 2006: 4354}
 FY_E = 'FY2007E'
@@ -52,12 +52,12 @@ YTD_GROWTH = 2.8
 GROUP_AFTER_TAX_M = 3574
 PARENT_PROFIT_M = 3165
 PREV_SALES = (2.9, 'Q2 2007')
-EPS_LABEL = 'FY2007E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance.'
+EPS_LABEL = "FY2007E carries FY2006 diluted EPS of €0.74 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance"
 FWD_GUIDE = (1.4, 1.4)
 FWD_GUIDE_LABEL = 'Q3 2007 reported revenue growth'
 FWD_PERIOD = 'Q3 2007'
 FWD_BASIS_SHORT = 'quarterly sales growth'
-GUIDE_TEXT = 'The annual outlook targets about €19bn of adjusted EBITDA. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2007 reported revenue growth in euros as the forward proxy.'
+GUIDE_TEXT = 'The annual outlook targets about €19bn of adjusted EBITDA. No target gives an IFRS EPS or operating margin step, so BASE takes Q3 2007 reported revenue growth in euros (+1.4%).'
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = 8.618188338468059
 FY_REVENUE_B = 62.205858
@@ -65,18 +65,19 @@ FY_REVENUE_LABEL = 'latest reported quarter, no group sales range'
 SHARES_DIL_B = 4.354
 GROUPS = [('Germany', 32.452563, -5.1), ('International', 28.894437, 13.8)]
 GROUPS_BASIS = 'FY2006 domestic and international sales mix'
-NEXT_PRINT = 'Next Q4 release'
-SHARE_GAIN_TEXT = 'Network franchise. FY2006 international revenue 47.1% of group sales'
-BALANCE_TEXT = 'FY2006 net debt €39.6bn, operating cash €14.20bn'
+NEXT_PRINT = 'Q4 2007 release (a year earlier on 2007-03-01)'
+SHARE_GAIN_TEXT = 'Franchise: FY2006 revenue +2.9% to €61.3bn, 47.1% international; Q3 2007 EBITDA +3.8% YoY'
+BALANCE_TEXT = 'FY2006 year-end net debt €39.6bn, operating cash flow €14.20bn, dividend proposal €0.72 a share'
 REVENUE_TEXT = 'Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.'
 QUARTER_TABLE = 'Quarter versus year ago (€m). Revenue 15,693 vs 15,480, EBITDA 4,920 vs 4,741, EBIT 1,911 vs 1,989, operating cash 5,137 vs 3,563, parent profit 259 vs 1,955.'
 CAPITAL_RETURN = 'FY2006 gross dividend proposal €0.72 per ordinary share ($1.06 per ADR at current FX, before fees and withholding)'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Adjacent service risks'
 THEME_SIGNAL_TRIGGER = 'IT or media contracts migrate'
-THEME_SUMMARY = 'OFFSHORE on watch, no market attribution'
-CATALYST_3 = '  (3) Operating cash generation versus sales, now +971.8 bp YoY'
-CATALYST_4 = '  (4) Currency exposure. FY2006 international revenue 47.1% of group sales. A weaker euro lowers translated ADR earnings.'
+THEME_SUMMARY = 'OFFSHORE on watch, no market read'
+CATALYST_1 = '(1) Q4 2007 release (a year earlier on 2007-03-01) — revenue after +1.4% YoY in Q3 2007; the FY2007 outlook targets about €19bn of adjusted EBITDA.'
+CATALYST_3 = '(3) Operating cash — €5,137m vs €3,563m a year earlier in Q3 2007 (+971.8 bp of sales): the cash behind the network build and the dividend'
+CATALYST_4 = '(4) Currency — 47.1% of FY2006 revenue is international; a weaker euro lowers translated ADR earnings'
 
 
 # ═════════════════════════════════════════════════════════════════════════════
@@ -164,6 +165,7 @@ STRUCTURAL_FACTORS = [
       f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),
     (BALANCE_TEXT, 0.3, 0.15),
 ] + [tuple(f) for f in THEME_FACTORS]
+_CORE = len(STRUCTURAL_FACTORS) - len(THEME_FACTORS)     # the theme pair (+0.20 and -0.20 at 10%) nets to exactly zero
 # R5  conservative case: base growth minus 2pp, exit at the median P/E (rounded down), signals at their BASE floor
 CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
@@ -263,7 +265,8 @@ def evaluate(scenarios, sca_shift=0.0, epp_pe=EPP_MIN_PE, hurdle=REQUIRED_RETURN
     """Ratio B, adj gap and verdict for one set of assumptions (main case + robustness)."""
     proxy = sum(score_signal(cv, bf, blf, xf, hib) * w
                 for (_, _, _, bf, blf, xf, cv, hib, _), w in zip(SIGNALS, WEIGHTS))
-    sca = sum(s * w for _, s, w in STRUCTURAL_FACTORS) + sca_shift
+    sca = (sum(s * w for _, s, w in STRUCTURAL_FACTORS[:_CORE])
+           + sum(s * w for _, s, w in STRUCTURAL_FACTORS[_CORE:]) + sca_shift)
     epp = EPP_TODAY_EPS * epp_pe
     gap_pct = (CURRENT_PRICE - epp) / epp * 100
     e_adj = epp_adjustment(gap_pct)
@@ -323,6 +326,7 @@ adj_gap  = ev["gap"]
 _verdict = ev["verdict"]
 ratio_b  = ev["rb"]
 signal_short, signal_full = legacy_tier(ratio_b)
+_rb_txt = f"{ratio_b:.2f}x"     # house format: "infx" when the price is above the BULL case (retro/README.md)
 L = LATEST
 _rev_move = (f"net revenue went from {_now(PREV_SALES[0], '%')} ({PREV_SALES[1]}) to "
              f"{_now(L['sales_pct'], '%')} YoY ({L['quarter']}), {_now(L['seq_pct'], '%')} QoQ")
@@ -331,7 +335,7 @@ _rev_move = (f"net revenue went from {_now(PREV_SALES[0], '%')} ({PREV_SALES[1]}
 print()
 print("═" * W)
 print(f"  {LISTED_SYMBOL}  ·  {EXCHANGE}  ·  {COMPANY} ADR  ·  {CUR}{CURRENT_PRICE:,.2f}  ·  RETROSPECTIVE as of {AS_OF}")
-print(f"  Signal: {signal_full}   Ratio B: {ratio_b:.2f}x   Adj gap: {adj_gap:+.2f}  [{_verdict}]")
+print(f"  Signal: {signal_full}   Ratio B: {_rb_txt}   Adj gap: {adj_gap:+.2f}  [{_verdict}]")
 print(f"  Point-in-time: {len(SOURCES)} sources, latest published {max(s['published'] for s in SOURCES)}; latest print {L['quarter']} ({L['release']})")
 print("═" * W)
 
@@ -373,11 +377,13 @@ for theme in PIT_PROFILE["theme_watch"]:
     print(f"  Watch {theme['theme']} — {theme['reason']}")
 
 # This EPS bridge uses the prior pre-tax margin and is a display check only.
-tax_factor = f"(1 {'−' if TAX_RATE >= 0 else '+'} {abs(TAX_RATE)*100:.2f}%)"
+tax_factor = (f"(1 − {TAX_RATE*100:.2f}%)" if TAX_RATE >= 0 else
+              f"(1 + {-TAX_RATE*100:.2f}% tax credit)")      # a net tax benefit raises after-tax earnings
 eps_current = tot_now * USD_PER_EUR * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
 eps_bear = tot_bear * USD_PER_EUR * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_HORIZON_B
 eps_bull = tot_bull * USD_PER_EUR * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_HORIZON_B
-print(f"\n  Bridge checks use {FY_PREV} pre-tax margin and effective tax rate. BULL adds 40 bp to margin.")
+print(f"\n  Bridge checks (illustrative, group basis, not the valuation anchor) use the {FY_PREV} pre-tax margin")
+print(f"  and effective tax rate. BULL adds 40 bp to the margin.")
 print(f"  {FY_PREV} group earnings after tax were €{GROUP_AFTER_TAX_M:,}m. The parent recorded €{PARENT_PROFIT_M:,}m.")
 print(f"  The group margin includes the €{GROUP_AFTER_TAX_M - PARENT_PROFIT_M:,}m difference. ADR holders participate in parent earnings.")
 print(f"  {FY_E} EPS check:  €{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% pre-tax × {tax_factor} × {USD_PER_EUR:.4f} USD/EUR ÷ {SHARES_DIL_B:.4f}B"
@@ -441,7 +447,16 @@ for label, raw_score in (("Reference values / 1", bear_composite),
 print(f"  Each weighted price blends all four cases. BEAR alone is {_usd(SCENARIOS['BEAR'][2])}.")
 print("  Below the lowest model midpoint (1.25), the scenario weights stay flat.")
 print(f"  Today's proxy gives BEAR a {proxy_probs['BEAR']:.1%} weight. These weights are model assumptions.")
-print(f"  {_rev_move[0].upper() + _rev_move[1:]}.")
+_worst = min(((EPS_NORM[y] / EPS_NORM[y - 1] - 1, y) for y in _FY[1:] if y - 1 in EPS_NORM), default=None)
+print(f"\n  KEY TRIGGER: {_rev_move}.")
+if _worst and _worst[0] < 0:
+    print(f"  The bear case needs EPS to fall {-SCENARIO_CAGR['BEAR']*100:.1f}% a year, as in FY{_worst[1]}, the worst year in {_SPAN},")
+    _and = "and"
+else:
+    print(f"  The bear case keeps EPS flat (no fall in {_SPAN} to repeat)")
+    _and = "and needs"
+print(f"  {_and} the P/E to drop to its 10th percentile ({PE_PCTL['p10']:.1f}x). EBITDA ({_now(L['ebitda_pct'], '%')}) and the EBIT margin")
+print(f"  ({_now(L['ebit_bp'], ' bp')}) in {L['quarter']} are where a fall in earnings would show first.")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
@@ -493,8 +508,8 @@ print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The ADR is {(CURRENT_PRICE/REF_LOW-1)*100:+.0f}% off its {REF_LOW_LABEL}
-  low (52 weeks) while {_rev_move}.
+print(f"""  The ADR is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its lowest close of the past 52 weeks ({REF_LOW_LABEL})
+  while {_rev_move}.
   The current multiple is {PE_NOW:.1f}x against a {WINDOW_LABEL} median of {PE_PCTL['median']:.1f}x.""")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
@@ -513,9 +528,9 @@ print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2
 print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
 print(f"  Return to Bear {CUR}{SCENARIOS['BEAR'][2]:.2f} is {-ev['down']*100:+.1f}%. "
       f"Return to Bull {CUR}{SCENARIOS['BULL'][2]:.2f} is {ev['up']*100:+.1f}%. "
-      f"Ratio B {ratio_b:.2f}x  →  {signal_full}")
+      f"Ratio B {_rb_txt}  →  {signal_full}")
 if math.isinf(ratio_b):
-    print("  Ratio B is infinite because the Bull price offers no upside.")
+    print("  Ratio B is infinite because the Bull price offers no upside; the tier treats it as AVOID.")
 print(f"  The {REQUIRED_RETURN*100:.0f}%/yr hurdle requires {CUR}{market_target_ev:,.2f} in two years, {_band}.")
 _required_eps = market_target_ev / PE_PCTL["median"]
 _required_growth = (_required_eps / EPP_TODAY_EPS) ** (1 / HORIZON_YEARS) - 1
@@ -558,23 +573,24 @@ for name_, kw in VARIANTS:
     robustness.append({"variant": name_, "ratio_b": r["rb"], "epp_gap_pct": round(r["epp_gap_pct"], 1),
                        "adj_gap": r["gap"], "verdict": r["verdict"], "legacy_tier": tier,
                        "cons_return_2yr": round(cons_total_ret, 1)})
-    print(f"  {name_:<44}  {r['rb']:>6.2f}x  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
+    _rb_cell = f"{r['rb']:>6.2f}x"
+    print(f"  {name_:<44}  {_rb_cell}  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
 
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
-print(f"  (2) Network economics — EBIT margin {L['ebit_bp']:+.1f} bp YoY in {L['quarter']}")
+print(f"  {CATALYST_1}")
+print(f"  (2) Network economics — EBITDA {_now(L['ebitda_pct'], '%')} and EBIT margin {L['ebit_bp']:+.1f} bp YoY in {L['quarter']}")
 print(f"  {CATALYST_3}")
-print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
+print(f"  {CATALYST_4} (ECB ${USD_PER_EUR:.4f} per € on {FX_DATE}).")
+print(f"  (5) Capital return at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
 print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()
 
 # ── EXPORT ────────────────────────────────────────────────────────────────────
 summary = (
-    f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
+    f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {_rb_txt} ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
     f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "

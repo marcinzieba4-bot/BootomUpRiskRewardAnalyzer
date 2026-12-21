@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2007 filing T07010213 reports “Grand Theft Auto titles accounted for 13.1%”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The filing describes the industry as cyclical. The durability test concerns the publisher’s own franchise. The game publishing franchise falls outside IT services (OFFSHORE).",
+  "why": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 13.1%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” (FY2007 10-K of 2007-12-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one.",
   "theme_watch": [],
   "evidence": [
    "T07010213"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2007 filing T07010213 reports “Grand Theft Auto titles accounted for 13.1%”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The filing describes the industry as cyclical. The durability test concerns the publisher’s own franchise. The game publishing franchise falls outside IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; +156% to EPP floor; model-vs-market gap -1.47; conservative 2yr -59%.",
+  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 13.1%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” (FY2007 10-K of 2007-12-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; +156% to EPP floor; model-vs-market gap -1.62; conservative 2yr -59%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -34,11 +34,11 @@
   "epp": 10.0,
   "epp_gap_pct": 155.7,
   "epp_adj": -0.2,
-  "proxy_composite": 2.6,
+  "proxy_composite": 2.45,
   "sca": -0.1,
-  "adj_composite": 2.3,
+  "adj_composite": 2.15,
   "market_composite": 3.77,
-  "adj_gap": -1.47,
+  "adj_gap": -1.62,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -58.9,
   "scenarios": {
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.47,
+   "adj_gap": -1.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.45,
+   "adj_gap": -1.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.45,
+   "adj_gap": -1.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.47,
+   "adj_gap": -1.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.47,
+   "adj_gap": -1.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.17,
+   "adj_gap": -1.32,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 122.3,
-   "adj_gap": -1.47,
+   "adj_gap": -1.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.47,
+   "adj_gap": -1.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -58.9,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2008-03-07) ✕ AVOID — Ratio B infx (-93.5% return to Bear $1.65 / -56.4% return to Bull $11.16) | Adj composite 2.30 vs market 3.77: gap -1.47 [OVERVALUED] | +156% vs the EPP floor $10.00 (20x FY2005 $0.50) | Conservative 2-yr case: -58.9% total (-35.9%/yr CAGR) | At 51.1x FY2005 EPS the 15% hurdle price $33.82 sits above the BULL case and requires +77.0% EPS CAGR at median P/E. FY2005 last positive diluted EPS. No positive annual GAAP guide. Revenue +9.8% YoY in Q4 FY2007, forward revenues -36.9% to -18.9% (Q1 FY2008 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2008-03-07) ✕ AVOID — Ratio B infx (-93.5% return to Bear $1.65 / -56.4% return to Bull $11.16) | Adj composite 2.15 vs market 3.77: gap -1.62 [OVERVALUED] | +156% vs the EPP floor $10.00 (20x FY2005 $0.50) | Conservative 2-yr case: -58.9% total (-35.9%/yr CAGR) | At 51.1x FY2005 EPS the 15% hurdle price $33.82 sits above the BULL case and requires +77.0% EPS CAGR at median P/E. FY2005 last positive diluted EPS. No positive annual GAAP guide. Revenue +9.8% YoY in Q4 FY2007, forward revenues -36.9% to -18.9% (Q1 FY2008 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
@@ -164,11 +164,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

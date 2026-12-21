@@ -9,17 +9,8 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2025 filing T25026694 reports “Grand Theft Auto products contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.",
-  "theme_watch": [
-   {
-    "theme": "GENAI",
-    "status": "live, company-acknowledged, no market read",
-    "reason": "“The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.",
-    "evidence": [
-     "T25026694"
-    ]
-   }
-  ],
+  "why": "Take-Two: “Grand Theft Auto products contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2025 10-K of 2025-05-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing.",
+  "theme_watch": [],
   "evidence": [
    "T25026694"
   ]
@@ -32,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2025 filing T25026694 reports “Grand Theft Auto products contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.36x; +109% to EPP floor; model-vs-market gap +0.44; conservative 2yr -22%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2025 10-K of 2025-05-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.36x; +109% to EPP floor; model-vs-market gap +0.14; conservative 2yr -22%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -43,12 +34,12 @@
   "epp": 125.3,
   "epp_gap_pct": 108.6,
   "epp_adj": -0.2,
-  "proxy_composite": 2.95,
+  "proxy_composite": 2.65,
   "sca": 0.1,
-  "adj_composite": 2.85,
+  "adj_composite": 2.55,
   "market_composite": 2.41,
-  "adj_gap": 0.44,
-  "valuation": "MODESTLY UNDERVALUED",
+  "adj_gap": 0.14,
+  "valuation": "FAIRLY VALUED",
   "cons_return_2yr": -21.9,
   "scenarios": {
    "BEAR": {
@@ -82,8 +73,8 @@
    "variant": "Main case",
    "ratio_b": 1.36,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.44,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -21.9,
    "price_state": "RICH"
@@ -92,18 +83,18 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.94,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.7,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": -21.9,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 4.89,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.05,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -21.9,
    "price_state": "RICH"
@@ -112,8 +103,8 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.24,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.48,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -21.9,
    "price_state": "RICH"
@@ -122,8 +113,8 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 1.49,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.4,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -21.9,
    "price_state": "RICH"
@@ -132,8 +123,8 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 1.36,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.74,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.44,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -21.9,
    "price_state": "RICH"
@@ -142,28 +133,27 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 1.36,
    "epp_gap_pct": 92.1,
-   "adj_gap": 0.54,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -21.9,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 1.36,
    "epp_gap_pct": 108.6,
-   "adj_gap": 0.55,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -21.9,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
-  "FAIR",
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2025-10-17) ◐ WATCHLIST — Ratio B 1.36x (-78.9% return to Bear $55.22 / +58.2% return to Bull $413.44) | Adj composite 2.85 vs market 2.41: gap +0.44 [MODESTLY UNDERVALUED] | +109% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -21.9% total (-11.6%/yr CAGR) | At 73.0x FY2022 EPS the 15% hurdle price $345.64 sits between the BASE and BULL cases and requires +46.8% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue +12.4% YoY in Q1 FY2026, forward revenues +21.9-25.6% (Q2 FY2026 GAAP revenue); GENAI watch.",
+ "summary": "TTWO (retrospective, 2025-10-17) ◐ WATCHLIST — Ratio B 1.36x (-78.9% return to Bear $55.22 / +58.2% return to Bull $413.44) | Adj composite 2.55 vs market 2.41: gap +0.14 [FAIRLY VALUED] | +109% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -21.9% total (-11.6%/yr CAGR) | At 73.0x FY2022 EPS the 15% hurdle price $345.64 sits between the BASE and BULL cases and requires +46.8% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue +12.4% YoY in Q1 FY2026, forward revenues +21.9-25.6% (Q2 FY2026 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
@@ -174,11 +164,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

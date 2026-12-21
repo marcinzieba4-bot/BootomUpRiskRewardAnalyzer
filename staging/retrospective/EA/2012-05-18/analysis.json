@@ -14,7 +14,7 @@
    "K2011",
    "Q4-2012"
   ],
-  "why": "FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; Ratio B 6.34x; +73% to EPP floor; model-vs-market gap +0.46; conservative 2yr -44%.",
+  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 6.34x; +73% to EPP floor; model-vs-market gap +0.46; conservative 2yr -44%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "EA (retrospective, 2012-05-18) ✕ AVOID — Ratio B 6.34x (96.7% downside to Bear $0.47 / +15.2% upside to Bull $16.25) | Adj composite 3.04 vs market 2.59: gap +0.46 [MODESTLY UNDERVALUED] | +73% vs the EPP floor $8.16 (34x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -43.8% total (-25.1%/yr CAGR) | At 58.8x on FY2007 GAAP EPS carried forward the 15% hurdle price $18.65 sits above the BULL case. Q1 FY2013 quarter revenue guide at -4.9% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2012-05-18) ✕ AVOID — Ratio B 6.34x (96.7% downside to Bear $0.47 / +15.2% upside to Bull $16.25) | Adj composite 3.04 vs market 2.59: gap +0.46 [MODESTLY UNDERVALUED] | +73% vs the EPP floor $8.16 (34x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -43.8% total (-25.1%/yr CAGR) | At 58.8x on FY2007 GAAP EPS carried forward the 15% hurdle price $18.65 sits above the BULL case. Q1 FY2013 quarter revenue guide at -4.9% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

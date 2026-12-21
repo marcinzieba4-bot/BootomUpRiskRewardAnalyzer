@@ -14,7 +14,7 @@
    "K2019",
    "R2019Q4"
   ],
-  "why": "Service generated 73.3% of Q4 2019 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.01% (+2 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 73.3% of Q4 2019 revenue. FY2019 10-K (2020-02-07) risk factors: “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.”"
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Service generated 73.3% of Q4 2019 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.01% (+2 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.09x; +15% to EPP floor; model-vs-market gap +0.69; conservative 2yr +11%.",
+  "quality_note": "Service was 73.3% of Q4 2019 revenue. FY2019 10-K (2020-02-07) risk factors: “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.09x; +15% to EPP floor; model-vs-market gap +0.69; conservative 2yr +11%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2020-03-06) ◉ BUY — Ratio B 0.09x (17.6% downside to Bear $72.36 / +190.7% upside to Bull $255.43) | Adj composite 2.28 vs market 1.59: gap +0.69 [UNDERVALUED] | +15% vs the EPP floor $76.38 (19x FY2019 GAAP continuing EPS $4.02) | Conservative 2-yr case: +11.1% total (+5.4%/yr CAGR) | The stock trades at 21.9x carried FY2019 GAAP continuing EPS. The 15% hurdle price $116.19 sits between the BASE and BULL cases. Service revenue +6.3% YoY in Q4 2019. BASE uses +3.78% (Q4 2019 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2020-03-06) ◉ BUY — Ratio B 0.09x (17.6% downside to Bear $72.36 / +190.7% upside to Bull $255.43) | Adj composite 2.28 vs market 1.59: gap +0.69 [UNDERVALUED] | +15% vs the EPP floor $76.38 (19x FY2019 GAAP continuing EPS $4.02) | Conservative 2-yr case: +11.1% total (+5.4%/yr CAGR) | The stock trades at 21.9x carried FY2019 GAAP continuing EPS. The 15% hurdle price $116.19 sits between the BASE and BULL cases. Service revenue +6.3% YoY in Q4 2019. BASE uses +3.78% (Q4 2019 total revenue growth).",
  "sources": [
   {
    "id": "Deal",

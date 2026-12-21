@@ -503,14 +503,14 @@
       "published": "2018-05-09",
       "filed": "accepted 2018-05-08 16:05 ET (after the close), so dated the next trading day",
       "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251518000016/earningsrelease050818.htm",
-      "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Full-year actuals. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately."
+      "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Full-year actuals. Adoption of Topic 606 for the FY2019 outlook. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately."
     },
     "Q1-2019": {
       "title": "Electronic Arts Q1 FY2019 results (8-K)",
       "published": "2018-07-27",
       "filed": "accepted 2018-07-26 16:05 ET (after the close), so dated the next trading day",
       "url": "https://www.sec.gov/Archives/edgar/data/712515/000071251518000038/earningsrelease072618.htm",
-      "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately."
+      "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Topic 606 adoption without restatement of prior periods. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately."
     },
     "Q2-2019": {
       "title": "Electronic Arts Q2 FY2019 results (8-K)",
@@ -11791,7 +11791,8 @@
         2746.0,
         2746.0
       ],
-      "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given."
+      "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given.",
+      "one_off_eps": 5.0
     },
     {
       "source": "Q4-2019",
@@ -11824,7 +11825,8 @@
         2746.0,
         2746.0
       ],
-      "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given."
+      "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given.",
+      "one_off_eps": 5.61
     },
     {
       "source": "Q1-2020",
@@ -11857,7 +11859,8 @@
         2746.0,
         2746.0
       ],
-      "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given."
+      "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given.",
+      "one_off_eps": 5.74
     },
     {
       "source": "Q2-2020",
@@ -11891,7 +11894,8 @@
         2730.0
       ],
       "note": "The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given.",
-      "tax_source": "Q2-2020"
+      "tax_source": "Q2-2020",
+      "one_off_eps": 5.74
     },
     {
       "source": "Q3-2020",
@@ -14535,6 +14539,8 @@
         "Net income | 607 | 566 | 1,043 | 967",
         "Diluted | 1.95 | 1.81 | 3.34 | 3.08",
         "Diluted | 311 | 312 | 312 | 314",
+        "Topic 606 significantly changes how EA recognizes and reports revenue",
+        "The business outlook for fiscal year 2019 has been prepared in accordance with Topic 606.",
         "Digital net revenue | 1,102 | 934",
         "Packaged goods and other net revenue | 480 | 593",
         "Net bookings | 1,255 | 1,092 | 5,180 | 4,942",
@@ -14565,6 +14571,7 @@
         "Net income | 293 | 644",
         "Diluted | 0.95 | 2.06",
         "Diluted | 310 | 313",
+        "Financial data for periods prior to April 1, 2018 has not been restated.",
         "Digital net revenue | 957 | 879",
         "Packaged goods and other net revenue | 180 | 570",
         "Net bookings | 749 | 775 | 5,154 | 5,035",
@@ -14758,6 +14765,7 @@
         "Total net revenue | 5,475 | — | (165) | (160) | —",
         "Cost of revenue | 1,357 | (12) | — | (160) | (3)",
         "Operating expense | 2,730 | (28) | — | — | (347)",
+        "Includes the impact of one-time tax benefits recognized in the fiscal quarters ended June 30 and September 30, 2019.",
         "• | Net revenue is expected to be approximately $1.325 billion.",
         "Fourth Quarter Fiscal Year 2020 Expectations – Ending March 31, 2020"
       ]
@@ -16533,6 +16541,20 @@
         "all regulatory approvals required to complete the Merger have been obtained",
         "Completion of the Merger remains subject to the satisfaction or waiver of the remaining customary closing conditions"
       ]
+    }
+  ],
+  "standards": [
+    {
+      "source": "Q4-2018",
+      "published": "2018-05-09",
+      "fy": 2019,
+      "note": "The FY2019 outlook is on Topic 606, which 'significantly changes how EA recognizes and reports revenue'; FY2018 is on the old standard."
+    },
+    {
+      "source": "Q1-2019",
+      "published": "2018-07-27",
+      "fy": 2019,
+      "note": "FY2019 is on Topic 606 and 'Financial data for periods prior to April 1, 2018 has not been restated', so year-on-year comparisons span two revenue standards."
     }
   ]
 }

@@ -5,33 +5,30 @@
   Point-in-time: 19 sources, latest published 2012-10-19; latest print Q2 FY2012 (2012-07-24)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  REVENUE SPLIT  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2012E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 59.44  $59.44  $75.64    +0.00   +16.20
-    share of Q2 FY2012 revenue
-  Other and eliminations        $ 67.67  $67.67  $86.12    +0.00   +18.45
-    share of Q2 FY2012 revenue
+    +4.3% YoY in Q2 FY2012
+  All other revenue             $ 67.67  $67.67  $86.12    +0.00   +18.45
+    -3.0% YoY in Q2 FY2012
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $127.11  $127.11  $161.76    +0.00   +34.65
-  FY2012E = FY11 base $126.723B × (1 +0.3% from Q2 FY2012 revenue growth), split pro rata to Q2 FY2012 revenue
+  FY2012E = FY11 base $126.723B × (1 + 0.3%, Q2 FY2012 revenue growth), split by Q2 FY2012 revenue
   Q2 FY2012 (2012-07-24): revenue $31.575B +0.3% YoY (-0.8% QoQ). U.S. wireless service $14.765B +4.3%. Wireless subscribers 105.206M +6.7%.
   Operating expenses -2.3%. Operating margin 21.59% (+201.5bp); EPS $0.66 vs $0.60
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
-  Sales change (USD millions, YoY)   U.S. wireless service +608   Other incl. eliminations -528   Total +80
+  Revenue change, USD M YoY: U.S. wireless service +608, all other -528, total +80.
   The rest of the business absorbed 87% of the wireless service gain.
-  Profit change (USD millions, YoY)   Reported operating +652   Net nonoperating -172   Pretax +480
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  FY2012 outlook (2012-01-26): expects continued consolidated revenue growth. BASE uses quarterly revenue growth.
-  FY2008 excluded. Pension recast loss. History begins after this year.
-  The operating check uses the adjusted FY2011 margin. GAAP was 7.27%.
+  Profit change, USD M YoY: reported operating income +652, net nonoperating items -172, pre-tax income +480.
+  FY2012 outlook (2012-01-26): “expects continued consolidated revenue growth”. No revenue figure, so BASE takes Q2 FY2012 revenue growth (+0.3%).
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
 
-  FY2012E EPS check:  $127.110B × 17.8% operating × (1−37.7%) ÷ 5.876B  =  $2.40  (model anchor $2.20)
-  FY2014E BEAR check: $127.110B × 17.8% × (1−37.7%) ÷ 6.626B  =  $2.13  (scenario $2.03)
-  FY2014E BULL check: $161.760B × 18.2% × (1−37.7%) ÷ 6.626B  =  $2.77  (scenario $2.34)
-  Every 1pp of operating margin ≈ $0.135 EPS ≈ $1.72/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2012E EPS check:  $127.110B × 15.8% pre-tax × (1−37.7%) ÷ 5.876B  =  $2.13  (model anchor $2.20)
+  FY2014E BEAR check: $127.110B × 15.8% × (1−37.7%) ÷ 6.626B  =  $1.89  (scenario $2.03)
+  FY2014E BULL check: $161.760B × 16.2% × (1−37.7%) ÷ 6.626B  =  $2.47  (scenario $2.34)
+  Every 1pp of pre-tax margin ≈ $0.135 EPS ≈ $1.72/share at the median P/E
+  Check inputs are FY2011's: company-adjusted operating margin 17.8% plus reported net nonoperating items (-2.0% of revenue), and a 37.7% tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -41,22 +38,21 @@
   Expense growth less revenue          +19.0pp   ≤10.0pp    ≤1.0pp   ≤-9.0pp    -2.5pp  ▲ BULL  ███░
   Wireless subscriber growth            -13.0%     ≥2.0%    ≥16.0%   ≥104.0%     +6.7%  ◦ BASE  ██░░
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  +201.5bp  ▲ BULL  ███░
-  Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (-2.5pp) and the margin change (+202bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.30 / 4.00
   Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $35.32)
   SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.17  →  Gap -1.60  [OVERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 46.8% of sales (+1.8pp YoY).  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 16.1x FY2011 issuer-adjusted EPS vs a 12.8x 3.8-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+  Structural factors:
+    +  Franchise: U.S. wireless service $14.765B in Q2 FY2012 (+4.3% YoY), 46.8% of revenue (+1.8pp YoY); 105.2M wireless subscribers (+6.7%)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.1x FY2011 company-adjusted EPS vs a 12.8x 3.8-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q2 FY2012 revenue growth +0.3% vs a 2.0% 9-yr median  (-0.17 × 20%  =  -0.034)
-    +  The annualized dividend is 80.0% of carried FY2011 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $1.76 a year, 80.0% of FY2011 EPS ($2.20)  (+0.30 × 15%  =  +0.045)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.765B in Q2 FY2012. FY2011 Form 10-K, 2012-02-24, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $14.765B in Q2 FY2012. FY2011 10-K (2012-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -66,18 +62,18 @@
   Expense growth less revenue           -2.5pp   +19.0pp  +21.5pp  Operating expenses do not fall with r…
   Wireless subscriber growth             +6.7%    -13.0%  -19.7%  Subscriber losses exceed gross additions
   Operating margin change             +201.5bp  -1340.0bp  -1541.5bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Users shift to rival networks
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
   Bear composite:  1.00  →  Bear scenario price: ~$23.92  (model)  /  $22.74 (defined)
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from +1.8% (Q1 FY2012) to +0.3% YoY (Q2 FY2012), -0.8% on the quarter before.
-  Watch U.S. wireless service (+4.3% YoY now)
-  and wireless subscribers (+6.7% YoY). Weak subscriber growth can compound pricing pressure.
+  No operating signal is at BEAR. Closest: U.S. wireless service growth +4.3% (BASE needs ≥2.0%).
+  The bear case needs EPS to fall 3.9% a year, as from FY2010 to FY2011, and the P/E at 11.2x, its 3.8-yr 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.20  (FY2011 issuer-adjusted diluted EPS carried forward, reported 0.66)
+  Today's normalized EPS:          $2.20  (FY2011 company-adjusted diluted EPS carried forward; reported $0.66)
   Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 10.5x, 2010 10.5x, 2011 12.4x, 2012 13.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $24.20/share
@@ -93,16 +89,15 @@
   Expense growth less revenue                   10.0      +12.5   BASE floor (vs -2 now)
   Wireless subscriber growth                     2.0       -4.7   BASE floor (vs +7 now)
   Operating margin change                     -720.0     -921.5   BASE floor (vs +202 now)
-  Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.20 × (1+0.0%)² = $2.20
-  At 12x P/E (conservative):  $26.40/share
+  Conservative 2yr EPS:   $2.20 × (1+0.0%)² = $2.20  (BASE -5.9%/yr less 2pp, floored at 0)
+  At 12x P/E (the 12.8x median, rounded down):  $26.40/share
   + Cumul. dividends (2yr):  +$3.63/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $26.40  (▼8.92 from $35.32)
   Conservative total return:  -15.0% over 2yr  = -7.8%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 12x including dividends needs FY2014E EPS of $2.64 (+9.6%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -116,7 +111,6 @@
   ────────────────────────────────────────────────────────────
   Bear $22.74 is -2.4σ from the current price (1-yr volatility scale)
   The stock is 29% above its 52-week closing low in November.
-  Over the last two reports, revenue went from +1.8% (Q1 FY2012) to +0.3% YoY (Q2 FY2012), -0.8% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -133,7 +127,7 @@
   To earn the 15%/yr hurdle from $35.32 the market needs $46.71 in two years —
   above the BULL case. The closest market composite is 3.77 against a model
   read of 2.17: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by $-11.69 (-25.0%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by -$11.69 (-25.0%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -149,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q2 FY2012 revenue growth: +0.3% YoY
-  (2) U.S. wireless service — compare with $14.765B in Q2 FY2012 (+4.3% YoY)
-  (3) Wireless subscriber growth against +6.7%.
-  (4) Cost discipline against a -2.5pp expense growth gap.
-  (5) Capital at 16x — Quarterly rate of $0.4400 per share declared 2012-09-28, annualized at $1.76.
+  (1) Q3 FY2012 release (a year earlier: 2011-10-20): revenue growth (+0.3% YoY in Q2 FY2012); the FY2012 outlook gives no revenue figure (“expects continued consolidated revenue growth”)
+  (2) U.S. wireless service: $14.765B in Q2 FY2012, +4.3% YoY, 46.8% of revenue
+  (3) Wireless subscribers: 105.2M, +6.7% YoY
+  (4) Costs: operating expenses -2.3% against revenue +0.3% (gap -2.5pp); operating margin 21.59%, +202bp YoY
+  (5) Dividend: $0.4400 a quarter (declared 2012-09-28), 5.0% yield at $35.32, 80% of FY2011 EPS
   ✕ AVOID  |  EPP floor $24.20  |  ADD below ~$21.22  |  TRIM above $32.29
 ════════════════════════════════════════════════════════════════════════
 

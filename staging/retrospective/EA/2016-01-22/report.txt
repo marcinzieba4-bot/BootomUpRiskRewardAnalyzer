@@ -17,20 +17,19 @@
   TOTAL                         $  4.40  $ 4.40  $ 4.84    +0.00    +0.44
   FY2016E = FY15 $4.515B × (1 − 2.5%: annual guide midpoint); split pro rata to Q2 FY2016 reported net revenue
   Q2 FY2016 (2015-10-30): revenue $0.815B -17.7% YoY (-32.3% QoQ). Gross margin 49.82% (-705.3bp).
-  R&D $265M and marketing $156M. Operating margin -14.60% (-1702.5bp). EPS $(0.45) vs $0.01
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  R&D $265M and marketing $156M. Operating margin -14.60% (-1702.5bp). EPS $(0.45) vs $0.01.
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2008-FY2011 (GAAP losses) and FY2012-FY2014.
   Year-on-year change in GAAP revenue ($M)   Product -102  |  Service and other -73  |  Total -175
   Service and other accounted for 46.7% of revenue vs 45.9% a year ago and contributed -7.4 points to total growth.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q3 FY2016 net revenue guide of $1,075 million compares with $1,126M in Q3 FY2015. FY2016 outlook dated 2015-10-30 gives GAAP net revenue of $4,400 million and diluted EPS of $2.32.
+  Q3 FY2016 net revenue guide of $1,075 million compares with $1,126M in Q3 FY2015. FY2016 outlook (2015-10-30): GAAP net revenue $4,400 million and diluted EPS $2.32.
 
   FY2016E EPS check:  $4.400B × 21.0% operating × (1−5.4%) ÷ 0.312B  =  $2.80  (model anchor $2.32)
   FY2018E BEAR check: $4.400B × 21.0% × (1−5.4%) ÷ 0.314B  =  $2.78  (scenario $0.24)
   FY2018E BULL check: $4.840B × 21.4% × (1−5.4%) ÷ 0.314B  =  $3.12  (scenario $3.08)
   Every 1pp of operating margin ≈ $0.133 EPS ≈ $3.96/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -42,19 +41,17 @@
   Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -1702.5bp  ⚠ BEAR  █░░░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
-
   Proxy composite:    1.45 / 4.00
   Market composite:   1.46 / 4.00  (closest grid fit to the 15%/yr hurdle from $69.36)
   SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 1.47  →  Gap +0.01  [FAIRLY VALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 65.3% of gross profit vs 46.4% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2015 net revenue $4,515M (+26.3% on FY2014); Service and other 46.7% of Q2 FY2016 revenue; R&D took 65.3% of gross profit vs 46.4% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 29.9x on FY2016 GAAP EPS guidance midpoint vs a 29.7x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (51st percentile of its own range)  (-0.02 × 25%  =  -0.005)
     -  Growth vs own history: Q3 FY2016 quarter revenue guide -4.5% vs a 4.7% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $2,588M against $2,525M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q2 FY2016): cash and short-term investments $2,588M against $2,525M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -70,13 +67,14 @@
   Bear probability (proxy model):  57.2%
 
   KEY TRIGGER: revenue went from -0.9% (Q1 FY2016) to -17.7% YoY (Q2 FY2016), -32.3% on the quarter before.
-  Watch gross margin (49.82%) and R&D growth relative to sales (+19.2pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q2 FY2016 shows -17.7% and -1702bp, with gross margin at 49.82%.
+  The next release is read against the Q3 FY2016 revenue guide of $1,075 million (-4.5% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.32  (FY2016 GAAP diluted EPS guidance midpoint)
-  Of 757 daily multiples, 207 use FY2016 GAAP EPS guidance midpoint. The remaining 550 use historical earnings.
+  207 of the window's trading days use FY2016 GAAP EPS guidance midpoint; the rest use reported annual EPS.
   Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2006 67.5x, 2007 200.9x, 2014 9.9x, 2015 17.1x, 2016 26.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $60.32/share
@@ -101,7 +99,6 @@
   Conservative 2yr price:     $67.28  (▼2.08 from $69.36)
   Conservative total return:  -3.0% over 2yr  = -1.5%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 29x including dividends needs FY2018E EPS of $2.39 (+1.5%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -115,7 +112,6 @@
   ────────────────────────────────────────────────────────────
   Bear $3.17 is -3.0σ from the current price (1-yr volatility scale)
   The stock is 43% above its 52-week closing low in January.
-  Over the last two reports, revenue went from -0.9% (Q1 FY2016) to -17.7% YoY (Q2 FY2016), -32.3% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -147,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2016 quarter revenue guide: -4.5% YoY
+  (1) Next release: revenue against the Q3 FY2016 guide of $1,075 million (-4.5% YoY).
   (2) Gross margin against 49.82% in Q2 FY2016.
-  (3) Development spending growth versus sales (+19.2pp gap).
-  (4) Marketing spending growth versus sales (+2.9pp gap).
-  (5) Capital at 29.9x on FY2016 GAAP EPS guidance midpoint — No cash dividend declared.
+  (3) FY2016 outlook (2015-10-30): GAAP net revenue $4,400 million and diluted EPS $2.32.
+  (4) Spending against sales in Q2 FY2016: R&D growth +19.2pp and marketing growth +2.9pp relative to revenue.
+  (5) Capital return at 29.9x on FY2016 GAAP EPS guidance midpoint: no cash dividend; diluted shares 325M in FY2015 vs 314M in FY2006.
   ◉ BUY  |  EPP floor $60.32  |  ADD below ~$53.01  |  TRIM above $614.15
 ════════════════════════════════════════════════════════════════════════
 

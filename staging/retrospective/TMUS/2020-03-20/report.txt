@@ -23,29 +23,30 @@
   Year-over-year revenue change ($M)
     Service +519   Equipment -65   Other -21   Total +433
   Cost of services was 19.45% of service revenue (-10.9bp YoY).
-  Service revenue less service costs changed by +427M YoY before depreciation.
+  Service revenue less service costs changed by +$427M YoY before depreciation.
   Operating margin 10.39% (+45.5bp YoY). Diluted EPS from continuing operations $0.87 vs $0.75.
   Diluted shares moved from 856.3M to 864.2M (+0.9% YoY). Sales per diluted share changed +2.8%.
-  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
-  gains and hurricanes. Normalized EPS $2.29.
-  FY2020 Adjusted EBITDA outlook $13.7B to $14B. The proposed deal
-  estimates describe a combined business. The reported results cover
-  T-Mobile alone. No consolidated revenue, EPS or margin guide applied.
-  Service generated 73.3% of Q4 2019 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 1.01% (+2 bp YoY).
-  FY2019 Form 10-K, 2020-02-07, states “The wireless communications
+  Postpaid phone churn was 1.01% a month against 0.99% a year earlier
+  (+2 bp).
+  FY2017 EPS is the company's $2.29 excluding tax-reform and other net
+  tax benefits, spectrum gains and hurricane impacts (Q4 2017 release,
+  2018-02-08). GAAP diluted EPS was $5.20.
+  Company outlook (Q4 2019 release, 2020-02-07): FY2020 Adjusted EBITDA
+  $13.7B to $14B. The Sprint merger agreement (2018-04-30) is pending.
+  Its pro forma estimates describe a combined business; the reported
+  results cover T-Mobile alone. There is no total revenue, EPS or margin
+  guide, so BASE carries Q4 2019 total revenue growth (+3.8%).
+  FY2019 10-K (2020-02-07) risk factors: “The wireless communications
   services industry is highly competitive. We are the third largest
   provider of postpaid service plans and the second largest provider of
   prepaid service plans in the U.S. as measured by customers.” “The
   agreements governing our indebtedness and other financing arrangements
   impose significant operating and financial restrictions on us.”
-  Streaming can replace a pay-TV bundle. Customers still need a
-  connection. No live substitution theme is evidenced for wireless
-  access.
-  Reported share change contributes -1.20 pp to annual BASE growth.
+  BASE includes -1.20 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2019 863.4M.
 
-  Bridge checks use FY19 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY19 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2020E EPS check:  $46.700B × 10.23% pre-tax × (1 − 24.66%) ÷ 0.8642B  ≈  $4.16
   FY2022E BEAR check: $46.700B × 10.23% pre-tax × (1 − 24.66%) ÷ 0.8851B  ≈  $4.07  (scenario $4.02)
   FY2022E BULL check: $54.970B × 10.63% pre-tax × (1 − 24.66%) ÷ 0.8851B  ≈  $4.97  (scenario $8.90)
@@ -66,10 +67,10 @@
   SCA adjustment:    +0.18  ·  EPP-distance adj +0.20  →  Adj composite 2.58  →  Gap +1.26  [UNDERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $8.708B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q4 2019 service revenue $8.708B (+6.3% YoY), 73.3% of revenue; postpaid phone churn 1.01% a month (+2 bp YoY)  (+0.40 × 20%  =  +0.080)
     +  Multiple: 18.5x on FY2019 GAAP continuing EPS of $4.02 vs a 24.6x 5.2-yr median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 2019 total revenue growth +3.78% vs a 7.5% 4-yr median  (-0.37 × 20%  =  -0.074)
-    +  Operating income $1,234M. Financing and other nonoperating items changed pretax earnings by -269M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q4 2019 pretax income by $269M, 22% of operating income of $1,234M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -84,8 +85,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$94.69  (model)  /  $72.36 (defined)
   Bear probability (proxy model):  14.7%
 
-  At the latest print, revenue growth went from +2.0% (Q3 2019) to +3.8% YoY (Q4 2019), +7.4% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +6.4% (Q3 2019) to +6.3%
+  (Q4 2019), and total revenue growth from +2.0% to +3.8%. No year in
+  FY15-FY19 shows lower EPS, so BEAR holds EPS at $4.02 and cuts the P/E
+  to 18.0x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -118,9 +121,9 @@
   Conservative 2yr price:     $97.60  (▲23.05 from $74.55)
   Conservative total return:  +30.9% over 2yr  = +14.4%/yr CAGR
 
-  At 18.5x today, the conservative case assumes an exit at 24x.
-  Breakeven at that multiple needs FY2022E EPS of $3.11,
-  or -12.1%/yr from the normalized EPS base.
+  The conservative case grows EPS 0.6%/yr (BASE less 2 pp, not below
+  zero) and exits at 24x, against 18.5x today. Breakeven at 24x needs
+  FY2022E EPS of $3.11, -12.1%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -132,9 +135,10 @@
   2-sigma range (1yr):  $21.92  –  $127.18
   ────────────────────────────────────────────────────────────
   Bear $72.36 is -0.1σ from the current price (1-yr volatility scale)
-  The stock is +8% off its April
-  low (52 weeks) while revenue growth went from +2.0% (Q3 2019) to +3.8% YoY (Q4 2019), +7.4% QoQ.
-  The current multiple is 18.5x against a 5.2-yr median of 24.6x.
+  The stock is 8% above its 52-week closing low in April. At the latest
+  print, revenue growth went from +2.0% (Q3 2019) to +3.8% YoY (Q4
+  2019), +7.4% QoQ. The current multiple is 18.5x against a 5.2-yr
+  median of 24.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -166,11 +170,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 2019 total revenue growth: +3.78% YoY
-  (2) Retention — Postpaid phone churn 1.01% (+2 bp YoY).
-  (3) Network cost discipline — 19.45% of service revenue in Q4 2019.
-  (4) Operating leverage — monitor the +45.5 bp change in operating margin.
-  (5) Capital at 19x — No common dividend declared. Additional repurchase authorization conditional on abandoning the Sprint agreement up to $7.5B. BASE uses actual dilution or repurchases.
+  (1) Q1 2020 release — service revenue (+6.3% YoY in Q4 2019) and total revenue (+3.8%), which BASE carries; company outlook FY2020 Adjusted EBITDA $13.7B to $14B
+  (2) Retention — postpaid phone churn 1.01% a month (+2 bp YoY)
+  (3) Network costs — cost of services 19.45% of service revenue in Q4 2019 (-10.9bp YoY)
+  (4) Operating margin — 10.39% in Q4 2019 (+45.5bp YoY); diluted EPS $0.87 vs $0.75
+  (5) Capital return at 18.5x — no common dividend; additional repurchase authorization conditional on abandoning the Sprint agreement (up to $7.5B); diluted shares +0.9% YoY in Q4 2019
   ◉ BUY  |  EPP floor $76.38  |  ADD below ~$88.45  |  TRIM above $254.54
 ════════════════════════════════════════════════════════════════════════
 

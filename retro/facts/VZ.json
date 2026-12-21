@@ -1,5 +1,5 @@
 {
-  "_doc": "Verizon. USD millions and millions of diluted shares. Dated by EDGAR acceptance or board declaration.",
+  "_doc": "Verizon. USD millions and millions of diluted shares. Dated by EDGAR acceptance; a board dividend declaration with no time of day enters the next trading session.",
   "ticker": "VZ",
   "start": "2008-01-04",
   "end": "2026-12-11",
@@ -1623,466 +1623,634 @@
       "supports": "Both income statement columns checked against the earnings release."
     },
     "C20071206": {
-      "published": "2007-12-06",
+      "published": "2007-12-07",
       "title": "Verizon dividend declaration 2007-12-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2007-12-06",
+      "accepted": "declared 2007-12-06 with no time of day; enters the next trading session (2007-12-07)"
     },
     "C20080306": {
-      "published": "2008-03-06",
+      "published": "2008-03-07",
       "title": "Verizon dividend declaration 2008-03-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2008-03-06",
+      "accepted": "declared 2008-03-06 with no time of day; enters the next trading session (2008-03-07)"
     },
     "C20080605": {
-      "published": "2008-06-05",
+      "published": "2008-06-06",
       "title": "Verizon dividend declaration 2008-06-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2008-06-05",
+      "accepted": "declared 2008-06-05 with no time of day; enters the next trading session (2008-06-06)"
     },
     "C20080904": {
-      "published": "2008-09-04",
+      "published": "2008-09-05",
       "title": "Verizon dividend declaration 2008-09-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2008-09-04",
+      "accepted": "declared 2008-09-04 with no time of day; enters the next trading session (2008-09-05)"
     },
     "C20081204": {
-      "published": "2008-12-04",
+      "published": "2008-12-05",
       "title": "Verizon dividend declaration 2008-12-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2008-12-04",
+      "accepted": "declared 2008-12-04 with no time of day; enters the next trading session (2008-12-05)"
     },
     "C20090304": {
-      "published": "2009-03-04",
+      "published": "2009-03-05",
       "title": "Verizon dividend declaration 2009-03-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2009-03-04",
+      "accepted": "declared 2009-03-04 with no time of day; enters the next trading session (2009-03-05)"
     },
     "C20090604": {
-      "published": "2009-06-04",
+      "published": "2009-06-05",
       "title": "Verizon dividend declaration 2009-06-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2009-06-04",
+      "accepted": "declared 2009-06-04 with no time of day; enters the next trading session (2009-06-05)"
     },
     "C20090903": {
-      "published": "2009-09-03",
+      "published": "2009-09-04",
       "title": "Verizon dividend declaration 2009-09-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2009-09-03",
+      "accepted": "declared 2009-09-03 with no time of day; enters the next trading session (2009-09-04)"
     },
     "C20091203": {
-      "published": "2009-12-03",
+      "published": "2009-12-04",
       "title": "Verizon dividend declaration 2009-12-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2009-12-03",
+      "accepted": "declared 2009-12-03 with no time of day; enters the next trading session (2009-12-04)"
     },
     "C20100305": {
-      "published": "2010-03-05",
+      "published": "2010-03-08",
       "title": "Verizon dividend declaration 2010-03-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2010-03-05",
+      "accepted": "declared 2010-03-05 with no time of day; enters the next trading session (2010-03-08)"
     },
     "C20100603": {
-      "published": "2010-06-03",
+      "published": "2010-06-04",
       "title": "Verizon dividend declaration 2010-06-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2010-06-03",
+      "accepted": "declared 2010-06-03 with no time of day; enters the next trading session (2010-06-04)"
     },
     "C20100902": {
-      "published": "2010-09-02",
+      "published": "2010-09-03",
       "title": "Verizon dividend declaration 2010-09-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2010-09-02",
+      "accepted": "declared 2010-09-02 with no time of day; enters the next trading session (2010-09-03)"
     },
     "C20101202": {
-      "published": "2010-12-02",
+      "published": "2010-12-03",
       "title": "Verizon dividend declaration 2010-12-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2010-12-02",
+      "accepted": "declared 2010-12-02 with no time of day; enters the next trading session (2010-12-03)"
     },
     "C20110304": {
-      "published": "2011-03-04",
+      "published": "2011-03-07",
       "title": "Verizon dividend declaration 2011-03-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2011-03-04",
+      "accepted": "declared 2011-03-04 with no time of day; enters the next trading session (2011-03-07)"
     },
     "C20110602": {
-      "published": "2011-06-02",
+      "published": "2011-06-03",
       "title": "Verizon dividend declaration 2011-06-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2011-06-02",
+      "accepted": "declared 2011-06-02 with no time of day; enters the next trading session (2011-06-03)"
     },
     "C20110901": {
-      "published": "2011-09-01",
+      "published": "2011-09-02",
       "title": "Verizon dividend declaration 2011-09-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2011-09-01",
+      "accepted": "declared 2011-09-01 with no time of day; enters the next trading session (2011-09-02)"
     },
     "C20111201": {
-      "published": "2011-12-01",
+      "published": "2011-12-02",
       "title": "Verizon dividend declaration 2011-12-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2011-12-01",
+      "accepted": "declared 2011-12-01 with no time of day; enters the next trading session (2011-12-02)"
     },
     "C20120302": {
-      "published": "2012-03-02",
+      "published": "2012-03-05",
       "title": "Verizon dividend declaration 2012-03-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2012-03-02",
+      "accepted": "declared 2012-03-02 with no time of day; enters the next trading session (2012-03-05)"
     },
     "C20120607": {
-      "published": "2012-06-07",
+      "published": "2012-06-08",
       "title": "Verizon dividend declaration 2012-06-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2012-06-07",
+      "accepted": "declared 2012-06-07 with no time of day; enters the next trading session (2012-06-08)"
     },
     "C20120906": {
-      "published": "2012-09-06",
+      "published": "2012-09-07",
       "title": "Verizon dividend declaration 2012-09-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2012-09-06",
+      "accepted": "declared 2012-09-06 with no time of day; enters the next trading session (2012-09-07)"
     },
     "C20121206": {
-      "published": "2012-12-06",
+      "published": "2012-12-07",
       "title": "Verizon dividend declaration 2012-12-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2012-12-06",
+      "accepted": "declared 2012-12-06 with no time of day; enters the next trading session (2012-12-07)"
     },
     "C20130308": {
-      "published": "2013-03-08",
+      "published": "2013-03-11",
       "title": "Verizon dividend declaration 2013-03-08",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2013-03-08",
+      "accepted": "declared 2013-03-08 with no time of day; enters the next trading session (2013-03-11)"
     },
     "C20130606": {
-      "published": "2013-06-06",
+      "published": "2013-06-07",
       "title": "Verizon dividend declaration 2013-06-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2013-06-06",
+      "accepted": "declared 2013-06-06 with no time of day; enters the next trading session (2013-06-07)"
     },
     "C20130902": {
-      "published": "2013-09-02",
+      "published": "2013-09-03",
       "title": "Verizon dividend declaration 2013-09-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2013-09-02",
+      "accepted": "declared 2013-09-02 with no time of day; enters the next trading session (2013-09-03)"
     },
     "C20131205": {
-      "published": "2013-12-05",
+      "published": "2013-12-06",
       "title": "Verizon dividend declaration 2013-12-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2013-12-05",
+      "accepted": "declared 2013-12-05 with no time of day; enters the next trading session (2013-12-06)"
     },
     "C20140307": {
-      "published": "2014-03-07",
+      "published": "2014-03-10",
       "title": "Verizon dividend declaration 2014-03-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2014-03-07",
+      "accepted": "declared 2014-03-07 with no time of day; enters the next trading session (2014-03-10)"
     },
     "C20140605": {
-      "published": "2014-06-05",
+      "published": "2014-06-06",
       "title": "Verizon dividend declaration 2014-06-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2014-06-05",
+      "accepted": "declared 2014-06-05 with no time of day; enters the next trading session (2014-06-06)"
     },
     "C20140904": {
-      "published": "2014-09-04",
+      "published": "2014-09-05",
       "title": "Verizon dividend declaration 2014-09-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2014-09-04",
+      "accepted": "declared 2014-09-04 with no time of day; enters the next trading session (2014-09-05)"
     },
     "C20141204": {
-      "published": "2014-12-04",
+      "published": "2014-12-05",
       "title": "Verizon dividend declaration 2014-12-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2014-12-04",
+      "accepted": "declared 2014-12-04 with no time of day; enters the next trading session (2014-12-05)"
     },
     "C20150306": {
-      "published": "2015-03-06",
+      "published": "2015-03-09",
       "title": "Verizon dividend declaration 2015-03-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2015-03-06",
+      "accepted": "declared 2015-03-06 with no time of day; enters the next trading session (2015-03-09)"
     },
     "C20150604": {
-      "published": "2015-06-04",
+      "published": "2015-06-05",
       "title": "Verizon dividend declaration 2015-06-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2015-06-04",
+      "accepted": "declared 2015-06-04 with no time of day; enters the next trading session (2015-06-05)"
     },
     "C20150903": {
-      "published": "2015-09-03",
+      "published": "2015-09-04",
       "title": "Verizon dividend declaration 2015-09-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2015-09-03",
+      "accepted": "declared 2015-09-03 with no time of day; enters the next trading session (2015-09-04)"
     },
     "C20151203": {
-      "published": "2015-12-03",
+      "published": "2015-12-04",
       "title": "Verizon dividend declaration 2015-12-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2015-12-03",
+      "accepted": "declared 2015-12-03 with no time of day; enters the next trading session (2015-12-04)"
     },
     "C20160304": {
-      "published": "2016-03-04",
+      "published": "2016-03-07",
       "title": "Verizon dividend declaration 2016-03-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2016-03-04",
+      "accepted": "declared 2016-03-04 with no time of day; enters the next trading session (2016-03-07)"
     },
     "C20160602": {
-      "published": "2016-06-02",
+      "published": "2016-06-03",
       "title": "Verizon dividend declaration 2016-06-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2016-06-02",
+      "accepted": "declared 2016-06-02 with no time of day; enters the next trading session (2016-06-03)"
     },
     "C20160901": {
-      "published": "2016-09-01",
+      "published": "2016-09-02",
       "title": "Verizon dividend declaration 2016-09-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2016-09-01",
+      "accepted": "declared 2016-09-01 with no time of day; enters the next trading session (2016-09-02)"
     },
     "C20161201": {
-      "published": "2016-12-01",
+      "published": "2016-12-02",
       "title": "Verizon dividend declaration 2016-12-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2016-12-01",
+      "accepted": "declared 2016-12-01 with no time of day; enters the next trading session (2016-12-02)"
+    },
+    "V20170303": {
+      "published": "2017-03-03",
+      "title": "Verizon 8-K filed 2017-03-03",
+      "accepted": "accepted 2017-03-03 12:42 ET (during market hours)",
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312517069284/0001193125-17-069284.txt",
+      "supports": "Board dividend declaration public before the close of the declaration day."
     },
     "C20170303": {
       "published": "2017-03-03",
       "title": "Verizon dividend declaration 2017-03-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2017-03-03",
+      "accepted": "declared 2017-03-03; the same-day 8-K was accepted 2017-03-03 12:42 ET (during market hours)"
     },
     "C20170601": {
-      "published": "2017-06-01",
+      "published": "2017-06-02",
       "title": "Verizon dividend declaration 2017-06-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2017-06-01",
+      "accepted": "declared 2017-06-01 with no time of day; enters the next trading session (2017-06-02)"
     },
     "C20170907": {
-      "published": "2017-09-07",
+      "published": "2017-09-08",
       "title": "Verizon dividend declaration 2017-09-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2017-09-07",
+      "accepted": "declared 2017-09-07 with no time of day; enters the next trading session (2017-09-08)"
     },
     "C20171207": {
-      "published": "2017-12-07",
+      "published": "2017-12-08",
       "title": "Verizon dividend declaration 2017-12-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2017-12-07",
+      "accepted": "declared 2017-12-07 with no time of day; enters the next trading session (2017-12-08)"
     },
     "C20180306": {
-      "published": "2018-03-06",
+      "published": "2018-03-07",
       "title": "Verizon dividend declaration 2018-03-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2018-03-06",
+      "accepted": "declared 2018-03-06 with no time of day; enters the next trading session (2018-03-07)"
     },
     "C20180607": {
-      "published": "2018-06-07",
+      "published": "2018-06-08",
       "title": "Verizon dividend declaration 2018-06-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2018-06-07",
+      "accepted": "declared 2018-06-07 with no time of day; enters the next trading session (2018-06-08)"
     },
     "C20180906": {
-      "published": "2018-09-06",
+      "published": "2018-09-07",
       "title": "Verizon dividend declaration 2018-09-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2018-09-06",
+      "accepted": "declared 2018-09-06 with no time of day; enters the next trading session (2018-09-07)"
     },
     "C20181206": {
-      "published": "2018-12-06",
+      "published": "2018-12-07",
       "title": "Verizon dividend declaration 2018-12-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2018-12-06",
+      "accepted": "declared 2018-12-06 with no time of day; enters the next trading session (2018-12-07)"
     },
     "C20190308": {
-      "published": "2019-03-08",
+      "published": "2019-03-11",
       "title": "Verizon dividend declaration 2019-03-08",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2019-03-08",
+      "accepted": "declared 2019-03-08 with no time of day; enters the next trading session (2019-03-11)"
     },
     "C20190606": {
-      "published": "2019-06-06",
+      "published": "2019-06-07",
       "title": "Verizon dividend declaration 2019-06-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2019-06-06",
+      "accepted": "declared 2019-06-06 with no time of day; enters the next trading session (2019-06-07)"
     },
     "C20190905": {
-      "published": "2019-09-05",
+      "published": "2019-09-06",
       "title": "Verizon dividend declaration 2019-09-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2019-09-05",
+      "accepted": "declared 2019-09-05 with no time of day; enters the next trading session (2019-09-06)"
     },
     "C20191205": {
-      "published": "2019-12-05",
+      "published": "2019-12-06",
       "title": "Verizon dividend declaration 2019-12-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2019-12-05",
+      "accepted": "declared 2019-12-05 with no time of day; enters the next trading session (2019-12-06)"
     },
     "C20200305": {
-      "published": "2020-03-05",
+      "published": "2020-03-06",
       "title": "Verizon dividend declaration 2020-03-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2020-03-05",
+      "accepted": "declared 2020-03-05 with no time of day; enters the next trading session (2020-03-06)"
     },
     "C20200604": {
-      "published": "2020-06-04",
+      "published": "2020-06-05",
       "title": "Verizon dividend declaration 2020-06-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2020-06-04",
+      "accepted": "declared 2020-06-04 with no time of day; enters the next trading session (2020-06-05)"
     },
     "C20200903": {
-      "published": "2020-09-03",
+      "published": "2020-09-04",
       "title": "Verizon dividend declaration 2020-09-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2020-09-03",
+      "accepted": "declared 2020-09-03 with no time of day; enters the next trading session (2020-09-04)"
     },
     "C20201203": {
-      "published": "2020-12-03",
+      "published": "2020-12-04",
       "title": "Verizon dividend declaration 2020-12-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2020-12-03",
+      "accepted": "declared 2020-12-03 with no time of day; enters the next trading session (2020-12-04)"
     },
     "C20210303": {
-      "published": "2021-03-03",
+      "published": "2021-03-04",
       "title": "Verizon dividend declaration 2021-03-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2021-03-03",
+      "accepted": "declared 2021-03-03 with no time of day; enters the next trading session (2021-03-04)"
     },
     "C20210602": {
-      "published": "2021-06-02",
+      "published": "2021-06-03",
       "title": "Verizon dividend declaration 2021-06-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2021-06-02",
+      "accepted": "declared 2021-06-02 with no time of day; enters the next trading session (2021-06-03)"
     },
     "C20210902": {
-      "published": "2021-09-02",
+      "published": "2021-09-03",
       "title": "Verizon dividend declaration 2021-09-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2021-09-02",
+      "accepted": "declared 2021-09-02 with no time of day; enters the next trading session (2021-09-03)"
     },
     "C20211202": {
-      "published": "2021-12-02",
+      "published": "2021-12-03",
       "title": "Verizon dividend declaration 2021-12-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2021-12-02",
+      "accepted": "declared 2021-12-02 with no time of day; enters the next trading session (2021-12-03)"
     },
     "C20220228": {
-      "published": "2022-02-28",
+      "published": "2022-03-01",
       "title": "Verizon dividend declaration 2022-02-28",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2022-02-28",
+      "accepted": "declared 2022-02-28 with no time of day; enters the next trading session (2022-03-01)"
     },
     "C20220531": {
-      "published": "2022-05-31",
+      "published": "2022-06-01",
       "title": "Verizon dividend declaration 2022-05-31",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2022-05-31",
+      "accepted": "declared 2022-05-31 with no time of day; enters the next trading session (2022-06-01)"
     },
     "C20220906": {
-      "published": "2022-09-06",
+      "published": "2022-09-07",
       "title": "Verizon dividend declaration 2022-09-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2022-09-06",
+      "accepted": "declared 2022-09-06 with no time of day; enters the next trading session (2022-09-07)"
     },
     "C20221201": {
-      "published": "2022-12-01",
+      "published": "2022-12-02",
       "title": "Verizon dividend declaration 2022-12-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2022-12-01",
+      "accepted": "declared 2022-12-01 with no time of day; enters the next trading session (2022-12-02)"
     },
     "C20230302": {
-      "published": "2023-03-02",
+      "published": "2023-03-03",
       "title": "Verizon dividend declaration 2023-03-02",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2023-03-02",
+      "accepted": "declared 2023-03-02 with no time of day; enters the next trading session (2023-03-03)"
     },
     "C20230601": {
-      "published": "2023-06-01",
+      "published": "2023-06-02",
       "title": "Verizon dividend declaration 2023-06-01",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2023-06-01",
+      "accepted": "declared 2023-06-01 with no time of day; enters the next trading session (2023-06-02)"
     },
     "C20230907": {
-      "published": "2023-09-07",
+      "published": "2023-09-08",
       "title": "Verizon dividend declaration 2023-09-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2023-09-07",
+      "accepted": "declared 2023-09-07 with no time of day; enters the next trading session (2023-09-08)"
     },
     "C20231207": {
-      "published": "2023-12-07",
+      "published": "2023-12-08",
       "title": "Verizon dividend declaration 2023-12-07",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2023-12-07",
+      "accepted": "declared 2023-12-07 with no time of day; enters the next trading session (2023-12-08)"
     },
     "C20240229": {
-      "published": "2024-02-29",
+      "published": "2024-03-01",
       "title": "Verizon dividend declaration 2024-02-29",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2024-02-29",
+      "accepted": "declared 2024-02-29 with no time of day; enters the next trading session (2024-03-01)"
     },
     "C20240605": {
-      "published": "2024-06-05",
+      "published": "2024-06-06",
       "title": "Verizon dividend declaration 2024-06-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2024-06-05",
+      "accepted": "declared 2024-06-05 with no time of day; enters the next trading session (2024-06-06)"
     },
     "C20240904": {
-      "published": "2024-09-04",
+      "published": "2024-09-05",
       "title": "Verizon dividend declaration 2024-09-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2024-09-04",
+      "accepted": "declared 2024-09-04 with no time of day; enters the next trading session (2024-09-05)"
     },
     "C20241205": {
-      "published": "2024-12-05",
+      "published": "2024-12-06",
       "title": "Verizon dividend declaration 2024-12-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2024-12-05",
+      "accepted": "declared 2024-12-05 with no time of day; enters the next trading session (2024-12-06)"
     },
     "C20250228": {
-      "published": "2025-02-28",
+      "published": "2025-03-03",
       "title": "Verizon dividend declaration 2025-02-28",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2025-02-28",
+      "accepted": "declared 2025-02-28 with no time of day; enters the next trading session (2025-03-03)"
     },
     "C20250606": {
-      "published": "2025-06-06",
+      "published": "2025-06-09",
       "title": "Verizon dividend declaration 2025-06-06",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2025-06-06",
+      "accepted": "declared 2025-06-06 with no time of day; enters the next trading session (2025-06-09)"
     },
     "C20250905": {
-      "published": "2025-09-05",
+      "published": "2025-09-08",
       "title": "Verizon dividend declaration 2025-09-05",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2025-09-05",
+      "accepted": "declared 2025-09-05 with no time of day; enters the next trading session (2025-09-08)"
     },
     "C20251204": {
-      "published": "2025-12-04",
+      "published": "2025-12-05",
       "title": "Verizon dividend declaration 2025-12-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2025-12-04",
+      "accepted": "declared 2025-12-04 with no time of day; enters the next trading session (2025-12-05)"
+    },
+    "V20260130": {
+      "published": "2026-01-30",
+      "title": "Verizon 8-K filed 2026-01-30",
+      "accepted": "accepted 2026-01-30 08:35 ET (before the open)",
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312526030578/0001193125-26-030578.txt",
+      "supports": "Board dividend declaration public before the close of the declaration day."
     },
     "C20260130": {
       "published": "2026-01-30",
       "title": "Verizon dividend declaration 2026-01-30",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2026-01-30",
+      "accepted": "declared 2026-01-30; the same-day 8-K was accepted 2026-01-30 08:35 ET (before the open)"
     },
     "C20260604": {
-      "published": "2026-06-04",
+      "published": "2026-06-05",
       "title": "Verizon dividend declaration 2026-06-04",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2026-06-04",
+      "accepted": "declared 2026-06-04 with no time of day; enters the next trading session (2026-06-05)"
     },
     "C20260909": {
-      "published": "2026-09-09",
+      "published": "2026-09-10",
       "title": "Verizon dividend declaration 2026-09-09",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2026-09-09",
+      "accepted": "declared 2026-09-09 with no time of day; enters the next trading session (2026-09-10)"
     },
     "C20261203": {
-      "published": "2026-12-03",
+      "published": "2026-12-04",
       "title": "Verizon dividend declaration 2026-12-03",
       "url": "https://www.verizon.com/about/investors/dividend-history",
-      "supports": "Board declaration date and cash amount per share."
+      "supports": "Board declaration date and cash amount per share.",
+      "declared": "2026-12-03",
+      "accepted": "declared 2026-12-03 with no time of day; enters the next trading session (2026-12-04)"
     }
   },
   "calibration": [
@@ -7467,389 +7635,470 @@
   ],
   "dividends": [
     {
-      "published": "2007-12-06",
+      "published": "2007-12-07",
       "source": "C20071206",
-      "quarterly_dividend": 0.43
+      "quarterly_dividend": 0.43,
+      "declared": "2007-12-06"
     },
     {
-      "published": "2008-03-06",
+      "published": "2008-03-07",
       "source": "C20080306",
-      "quarterly_dividend": 0.43
+      "quarterly_dividend": 0.43,
+      "declared": "2008-03-06"
     },
     {
-      "published": "2008-06-05",
+      "published": "2008-06-06",
       "source": "C20080605",
-      "quarterly_dividend": 0.43
+      "quarterly_dividend": 0.43,
+      "declared": "2008-06-05"
     },
     {
-      "published": "2008-09-04",
+      "published": "2008-09-05",
       "source": "C20080904",
-      "quarterly_dividend": 0.46
+      "quarterly_dividend": 0.46,
+      "declared": "2008-09-04"
     },
     {
-      "published": "2008-12-04",
+      "published": "2008-12-05",
       "source": "C20081204",
-      "quarterly_dividend": 0.46
+      "quarterly_dividend": 0.46,
+      "declared": "2008-12-04"
     },
     {
-      "published": "2009-03-04",
+      "published": "2009-03-05",
       "source": "C20090304",
-      "quarterly_dividend": 0.46
+      "quarterly_dividend": 0.46,
+      "declared": "2009-03-04"
     },
     {
-      "published": "2009-06-04",
+      "published": "2009-06-05",
       "source": "C20090604",
-      "quarterly_dividend": 0.46
+      "quarterly_dividend": 0.46,
+      "declared": "2009-06-04"
     },
     {
-      "published": "2009-09-03",
+      "published": "2009-09-04",
       "source": "C20090903",
-      "quarterly_dividend": 0.475
+      "quarterly_dividend": 0.475,
+      "declared": "2009-09-03"
     },
     {
-      "published": "2009-12-03",
+      "published": "2009-12-04",
       "source": "C20091203",
-      "quarterly_dividend": 0.475
+      "quarterly_dividend": 0.475,
+      "declared": "2009-12-03"
     },
     {
-      "published": "2010-03-05",
+      "published": "2010-03-08",
       "source": "C20100305",
-      "quarterly_dividend": 0.475
+      "quarterly_dividend": 0.475,
+      "declared": "2010-03-05"
     },
     {
-      "published": "2010-06-03",
+      "published": "2010-06-04",
       "source": "C20100603",
-      "quarterly_dividend": 0.475
+      "quarterly_dividend": 0.475,
+      "declared": "2010-06-03"
     },
     {
-      "published": "2010-09-02",
+      "published": "2010-09-03",
       "source": "C20100902",
-      "quarterly_dividend": 0.4875
+      "quarterly_dividend": 0.4875,
+      "declared": "2010-09-02"
     },
     {
-      "published": "2010-12-02",
+      "published": "2010-12-03",
       "source": "C20101202",
-      "quarterly_dividend": 0.4875
+      "quarterly_dividend": 0.4875,
+      "declared": "2010-12-02"
     },
     {
-      "published": "2011-03-04",
+      "published": "2011-03-07",
       "source": "C20110304",
-      "quarterly_dividend": 0.4875
+      "quarterly_dividend": 0.4875,
+      "declared": "2011-03-04"
     },
     {
-      "published": "2011-06-02",
+      "published": "2011-06-03",
       "source": "C20110602",
-      "quarterly_dividend": 0.4875
+      "quarterly_dividend": 0.4875,
+      "declared": "2011-06-02"
     },
     {
-      "published": "2011-09-01",
+      "published": "2011-09-02",
       "source": "C20110901",
-      "quarterly_dividend": 0.5
+      "quarterly_dividend": 0.5,
+      "declared": "2011-09-01"
     },
     {
-      "published": "2011-12-01",
+      "published": "2011-12-02",
       "source": "C20111201",
-      "quarterly_dividend": 0.5
+      "quarterly_dividend": 0.5,
+      "declared": "2011-12-01"
     },
     {
-      "published": "2012-03-02",
+      "published": "2012-03-05",
       "source": "C20120302",
-      "quarterly_dividend": 0.5
+      "quarterly_dividend": 0.5,
+      "declared": "2012-03-02"
     },
     {
-      "published": "2012-06-07",
+      "published": "2012-06-08",
       "source": "C20120607",
-      "quarterly_dividend": 0.5
+      "quarterly_dividend": 0.5,
+      "declared": "2012-06-07"
     },
     {
-      "published": "2012-09-06",
+      "published": "2012-09-07",
       "source": "C20120906",
-      "quarterly_dividend": 0.515
+      "quarterly_dividend": 0.515,
+      "declared": "2012-09-06"
     },
     {
-      "published": "2012-12-06",
+      "published": "2012-12-07",
       "source": "C20121206",
-      "quarterly_dividend": 0.515
+      "quarterly_dividend": 0.515,
+      "declared": "2012-12-06"
     },
     {
-      "published": "2013-03-08",
+      "published": "2013-03-11",
       "source": "C20130308",
-      "quarterly_dividend": 0.515
+      "quarterly_dividend": 0.515,
+      "declared": "2013-03-08"
     },
     {
-      "published": "2013-06-06",
+      "published": "2013-06-07",
       "source": "C20130606",
-      "quarterly_dividend": 0.515
+      "quarterly_dividend": 0.515,
+      "declared": "2013-06-06"
     },
     {
-      "published": "2013-09-02",
+      "published": "2013-09-03",
       "source": "C20130902",
-      "quarterly_dividend": 0.53
+      "quarterly_dividend": 0.53,
+      "declared": "2013-09-02"
     },
     {
-      "published": "2013-12-05",
+      "published": "2013-12-06",
       "source": "C20131205",
-      "quarterly_dividend": 0.53
+      "quarterly_dividend": 0.53,
+      "declared": "2013-12-05"
     },
     {
-      "published": "2014-03-07",
+      "published": "2014-03-10",
       "source": "C20140307",
-      "quarterly_dividend": 0.53
+      "quarterly_dividend": 0.53,
+      "declared": "2014-03-07"
     },
     {
-      "published": "2014-06-05",
+      "published": "2014-06-06",
       "source": "C20140605",
-      "quarterly_dividend": 0.53
+      "quarterly_dividend": 0.53,
+      "declared": "2014-06-05"
     },
     {
-      "published": "2014-09-04",
+      "published": "2014-09-05",
       "source": "C20140904",
-      "quarterly_dividend": 0.55
+      "quarterly_dividend": 0.55,
+      "declared": "2014-09-04"
     },
     {
-      "published": "2014-12-04",
+      "published": "2014-12-05",
       "source": "C20141204",
-      "quarterly_dividend": 0.55
+      "quarterly_dividend": 0.55,
+      "declared": "2014-12-04"
     },
     {
-      "published": "2015-03-06",
+      "published": "2015-03-09",
       "source": "C20150306",
-      "quarterly_dividend": 0.55
+      "quarterly_dividend": 0.55,
+      "declared": "2015-03-06"
     },
     {
-      "published": "2015-06-04",
+      "published": "2015-06-05",
       "source": "C20150604",
-      "quarterly_dividend": 0.55
+      "quarterly_dividend": 0.55,
+      "declared": "2015-06-04"
     },
     {
-      "published": "2015-09-03",
+      "published": "2015-09-04",
       "source": "C20150903",
-      "quarterly_dividend": 0.565
+      "quarterly_dividend": 0.565,
+      "declared": "2015-09-03"
     },
     {
-      "published": "2015-12-03",
+      "published": "2015-12-04",
       "source": "C20151203",
-      "quarterly_dividend": 0.565
+      "quarterly_dividend": 0.565,
+      "declared": "2015-12-03"
     },
     {
-      "published": "2016-03-04",
+      "published": "2016-03-07",
       "source": "C20160304",
-      "quarterly_dividend": 0.565
+      "quarterly_dividend": 0.565,
+      "declared": "2016-03-04"
     },
     {
-      "published": "2016-06-02",
+      "published": "2016-06-03",
       "source": "C20160602",
-      "quarterly_dividend": 0.565
+      "quarterly_dividend": 0.565,
+      "declared": "2016-06-02"
     },
     {
-      "published": "2016-09-01",
+      "published": "2016-09-02",
       "source": "C20160901",
-      "quarterly_dividend": 0.5775
+      "quarterly_dividend": 0.5775,
+      "declared": "2016-09-01"
     },
     {
-      "published": "2016-12-01",
+      "published": "2016-12-02",
       "source": "C20161201",
-      "quarterly_dividend": 0.5775
+      "quarterly_dividend": 0.5775,
+      "declared": "2016-12-01"
     },
     {
       "published": "2017-03-03",
       "source": "C20170303",
-      "quarterly_dividend": 0.5775
+      "quarterly_dividend": 0.5775,
+      "declared": "2017-03-03",
+      "timing_source": "V20170303",
+      "timing_quote": "today declared a quarterly dividend of 57.75 cents per outstanding share"
     },
     {
-      "published": "2017-06-01",
+      "published": "2017-06-02",
       "source": "C20170601",
-      "quarterly_dividend": 0.5775
+      "quarterly_dividend": 0.5775,
+      "declared": "2017-06-01"
     },
     {
-      "published": "2017-09-07",
+      "published": "2017-09-08",
       "source": "C20170907",
-      "quarterly_dividend": 0.59
+      "quarterly_dividend": 0.59,
+      "declared": "2017-09-07"
     },
     {
-      "published": "2017-12-07",
+      "published": "2017-12-08",
       "source": "C20171207",
-      "quarterly_dividend": 0.59
+      "quarterly_dividend": 0.59,
+      "declared": "2017-12-07"
     },
     {
-      "published": "2018-03-06",
+      "published": "2018-03-07",
       "source": "C20180306",
-      "quarterly_dividend": 0.59
+      "quarterly_dividend": 0.59,
+      "declared": "2018-03-06"
     },
     {
-      "published": "2018-06-07",
+      "published": "2018-06-08",
       "source": "C20180607",
-      "quarterly_dividend": 0.59
+      "quarterly_dividend": 0.59,
+      "declared": "2018-06-07"
     },
     {
-      "published": "2018-09-06",
+      "published": "2018-09-07",
       "source": "C20180906",
-      "quarterly_dividend": 0.6025
+      "quarterly_dividend": 0.6025,
+      "declared": "2018-09-06"
     },
     {
-      "published": "2018-12-06",
+      "published": "2018-12-07",
       "source": "C20181206",
-      "quarterly_dividend": 0.6025
+      "quarterly_dividend": 0.6025,
+      "declared": "2018-12-06"
     },
     {
-      "published": "2019-03-08",
+      "published": "2019-03-11",
       "source": "C20190308",
-      "quarterly_dividend": 0.6025
+      "quarterly_dividend": 0.6025,
+      "declared": "2019-03-08"
     },
     {
-      "published": "2019-06-06",
+      "published": "2019-06-07",
       "source": "C20190606",
-      "quarterly_dividend": 0.6025
+      "quarterly_dividend": 0.6025,
+      "declared": "2019-06-06"
     },
     {
-      "published": "2019-09-05",
+      "published": "2019-09-06",
       "source": "C20190905",
-      "quarterly_dividend": 0.615
+      "quarterly_dividend": 0.615,
+      "declared": "2019-09-05"
     },
     {
-      "published": "2019-12-05",
+      "published": "2019-12-06",
       "source": "C20191205",
-      "quarterly_dividend": 0.615
+      "quarterly_dividend": 0.615,
+      "declared": "2019-12-05"
     },
     {
-      "published": "2020-03-05",
+      "published": "2020-03-06",
       "source": "C20200305",
-      "quarterly_dividend": 0.615
+      "quarterly_dividend": 0.615,
+      "declared": "2020-03-05"
     },
     {
-      "published": "2020-06-04",
+      "published": "2020-06-05",
       "source": "C20200604",
-      "quarterly_dividend": 0.615
+      "quarterly_dividend": 0.615,
+      "declared": "2020-06-04"
     },
     {
-      "published": "2020-09-03",
+      "published": "2020-09-04",
       "source": "C20200903",
-      "quarterly_dividend": 0.6275
+      "quarterly_dividend": 0.6275,
+      "declared": "2020-09-03"
     },
     {
-      "published": "2020-12-03",
+      "published": "2020-12-04",
       "source": "C20201203",
-      "quarterly_dividend": 0.6275
+      "quarterly_dividend": 0.6275,
+      "declared": "2020-12-03"
     },
     {
-      "published": "2021-03-03",
+      "published": "2021-03-04",
       "source": "C20210303",
-      "quarterly_dividend": 0.6275
+      "quarterly_dividend": 0.6275,
+      "declared": "2021-03-03"
     },
     {
-      "published": "2021-06-02",
+      "published": "2021-06-03",
       "source": "C20210602",
-      "quarterly_dividend": 0.6275
+      "quarterly_dividend": 0.6275,
+      "declared": "2021-06-02"
     },
     {
-      "published": "2021-09-02",
+      "published": "2021-09-03",
       "source": "C20210902",
-      "quarterly_dividend": 0.64
+      "quarterly_dividend": 0.64,
+      "declared": "2021-09-02"
     },
     {
-      "published": "2021-12-02",
+      "published": "2021-12-03",
       "source": "C20211202",
-      "quarterly_dividend": 0.64
+      "quarterly_dividend": 0.64,
+      "declared": "2021-12-02"
     },
     {
-      "published": "2022-02-28",
+      "published": "2022-03-01",
       "source": "C20220228",
-      "quarterly_dividend": 0.64
+      "quarterly_dividend": 0.64,
+      "declared": "2022-02-28"
     },
     {
-      "published": "2022-05-31",
+      "published": "2022-06-01",
       "source": "C20220531",
-      "quarterly_dividend": 0.64
+      "quarterly_dividend": 0.64,
+      "declared": "2022-05-31"
     },
     {
-      "published": "2022-09-06",
+      "published": "2022-09-07",
       "source": "C20220906",
-      "quarterly_dividend": 0.6525
+      "quarterly_dividend": 0.6525,
+      "declared": "2022-09-06"
     },
     {
-      "published": "2022-12-01",
+      "published": "2022-12-02",
       "source": "C20221201",
-      "quarterly_dividend": 0.6525
+      "quarterly_dividend": 0.6525,
+      "declared": "2022-12-01"
     },
     {
-      "published": "2023-03-02",
+      "published": "2023-03-03",
       "source": "C20230302",
-      "quarterly_dividend": 0.6525
+      "quarterly_dividend": 0.6525,
+      "declared": "2023-03-02"
     },
     {
-      "published": "2023-06-01",
+      "published": "2023-06-02",
       "source": "C20230601",
-      "quarterly_dividend": 0.6525
+      "quarterly_dividend": 0.6525,
+      "declared": "2023-06-01"
     },
     {
-      "published": "2023-09-07",
+      "published": "2023-09-08",
       "source": "C20230907",
-      "quarterly_dividend": 0.665
+      "quarterly_dividend": 0.665,
+      "declared": "2023-09-07"
     },
     {
-      "published": "2023-12-07",
+      "published": "2023-12-08",
       "source": "C20231207",
-      "quarterly_dividend": 0.665
+      "quarterly_dividend": 0.665,
+      "declared": "2023-12-07"
     },
     {
-      "published": "2024-02-29",
+      "published": "2024-03-01",
       "source": "C20240229",
-      "quarterly_dividend": 0.665
+      "quarterly_dividend": 0.665,
+      "declared": "2024-02-29"
     },
     {
-      "published": "2024-06-05",
+      "published": "2024-06-06",
       "source": "C20240605",
-      "quarterly_dividend": 0.665
+      "quarterly_dividend": 0.665,
+      "declared": "2024-06-05"
     },
     {
-      "published": "2024-09-04",
+      "published": "2024-09-05",
       "source": "C20240904",
-      "quarterly_dividend": 0.6775
+      "quarterly_dividend": 0.6775,
+      "declared": "2024-09-04"
     },
     {
-      "published": "2024-12-05",
+      "published": "2024-12-06",
       "source": "C20241205",
-      "quarterly_dividend": 0.6775
+      "quarterly_dividend": 0.6775,
+      "declared": "2024-12-05"
     },
     {
-      "published": "2025-02-28",
+      "published": "2025-03-03",
       "source": "C20250228",
-      "quarterly_dividend": 0.6775
+      "quarterly_dividend": 0.6775,
+      "declared": "2025-02-28"
     },
     {
-      "published": "2025-06-06",
+      "published": "2025-06-09",
       "source": "C20250606",
-      "quarterly_dividend": 0.6775
+      "quarterly_dividend": 0.6775,
+      "declared": "2025-06-06"
     },
     {
-      "published": "2025-09-05",
+      "published": "2025-09-08",
       "source": "C20250905",
-      "quarterly_dividend": 0.69
+      "quarterly_dividend": 0.69,
+      "declared": "2025-09-05"
     },
     {
-      "published": "2025-12-04",
+      "published": "2025-12-05",
       "source": "C20251204",
-      "quarterly_dividend": 0.69
+      "quarterly_dividend": 0.69,
+      "declared": "2025-12-04"
     },
     {
       "published": "2026-01-30",
       "source": "C20260130",
-      "quarterly_dividend": 0.7075
+      "quarterly_dividend": 0.7075,
+      "declared": "2026-01-30",
+      "timing_source": "V20260130",
+      "timing_quote": "declared a quarterly dividend of $0.7075 on each outstanding share of common stock"
     },
     {
-      "published": "2026-06-04",
+      "published": "2026-06-05",
       "source": "C20260604",
-      "quarterly_dividend": 0.7075
+      "quarterly_dividend": 0.7075,
+      "declared": "2026-06-04"
     },
     {
-      "published": "2026-09-09",
+      "published": "2026-09-10",
       "source": "C20260909",
-      "quarterly_dividend": 0.7075
+      "quarterly_dividend": 0.7075,
+      "declared": "2026-09-09"
     },
     {
-      "published": "2026-12-03",
+      "published": "2026-12-04",
       "source": "C20261203",
-      "quarterly_dividend": 0.7075
+      "quarterly_dividend": 0.7075,
+      "declared": "2026-12-03"
     }
   ],
   "ownership": {
@@ -7880,6 +8129,55 @@
           8067
         ]
       ]
+    }
+  ],
+  "distorted_years": [
+    {
+      "fy": 2010,
+      "published": "2011-01-25",
+      "source": "Q4_2010",
+      "evidence": [
+        "R20110121",
+        "Q4_2010"
+      ],
+      "reported_eps": 0.9,
+      "quarters": [
+        {
+          "quarter": "Q1 FY2010",
+          "reported": 0.16,
+          "before_items": 0.55,
+          "source": "R20110121"
+        },
+        {
+          "quarter": "Q2 FY2010",
+          "reported": -0.42,
+          "before_items": 0.57,
+          "source": "R20110121"
+        },
+        {
+          "quarter": "Q3 FY2010",
+          "reported": 0.23,
+          "before_items": 0.55,
+          "source": "R20110121"
+        },
+        {
+          "quarter": "Q4 FY2010",
+          "reported": 0.93,
+          "items": -0.39,
+          "source": "Q4_2010"
+        }
+      ],
+      "quotes": {
+        "R20110121": [
+          "Earnings (Loss) Per Share, Reported | 0.54 | 0.58 | 0.39 | 0.22 | 0.16 | (0.42",
+          "Adjusted Earnings Per Share* | 0.60 | 0.60 | 0.56 | 0.50 | 0.55 | 0.57 | 0.55"
+        ],
+        "Q4_2010": [
+          "Verizon reported 90 cents in 2010 EPS",
+          "93 cents in diluted earnings per share (EPS), including 39 cents per share in net non-operational gains"
+        ]
+      },
+      "note": "Reported EPS $0.90. The special items Verizon listed for the four quarters total $1.31 a share (Q1 $0.39, Q2 $0.99, Q3 $0.32, Q4 net gains of $0.39), more than the reported figure, so the year is distorted (the AAPL FY2002 test) until a full-year figure without them is published."
     }
   ]
 }

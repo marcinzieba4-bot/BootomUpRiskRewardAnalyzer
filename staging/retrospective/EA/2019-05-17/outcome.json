@@ -54,10 +54,10 @@
   "max_drawdown_pct": -23.4,
   "return_to_avg_price_m12_m24_pct": 37.8
  },
- "scenario_landing_2y": "BEAR",
+ "scenario_landing_2y": "XBULL",
  "call_check_2y": {
-  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
-  "hit": true
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
  },
  "profile_drift": {
   "then": {

@@ -14,21 +14,20 @@
   Wireline                      $ 39.97  $39.97  $45.70    +0.00    +5.73
     -0.5% revenue in FY2014
   Corporate and eliminations    $  1.04  $ 1.04  $ 1.19    +0.00    +0.15
-    growth comparison unavailable
+    Reconciling line, not a segment: $1.00bn in FY2014 vs $0.90bn in FY2013
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $132.16  $132.16  $151.12    +0.00   +18.96
   FY2015E = FY2014 base $127.079B × (1 + 4.0%: FY2015 minimum consolidated growth); split pro rata to FY2014 segment revenue weights including eliminations
   Q1 FY2015 (2015-04-21): operating revenue $31.984B, +3.8% YoY, -3.6% QoQ. Diluted shares +20.1% YoY.
   D&A 12.47% of revenue (-95.2bp YoY). Interest 4.16% (+22.5bp YoY).
   Operating margin 24.89% (+165.4bp YoY). Reported diluted EPS $1.02 vs $1.15.
-  Q1 FY2015 operating margin uses the reported figure. Operating income $7,960m, depreciation and amortization $3,989m, interest $1,332m. [Q1_2015]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 1.03% in Q1 FY2015 [Q1_2015]. -4 bp vs Q1 FY2014 [Q1_2014], -11 bp vs Q4 FY2014 [Q4_2014].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2014 reported EPS $2.42, adjusted $3.35. Pre-distribution prices retain Idearc, FairPoint, Frontier as traded. Update available 2014-02-21. Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
-  The lower bound supplies a point estimate. No numeric operating-margin guide. The forward step is zero.
-  FY2014 10-K, Item 1A (2015-02-23) — “delay full implementation of service offerings or reduce their use of services”. Track business usage and the cost of funding the network.
+  Operating income $7,960m (margin as reported), D&A $3,989m, interest $1,332m (Q1 FY2015 release, 2015-04-21).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.03% in Q1 FY2015 (release, 2015-04-21): -4 bp vs Q1 FY2014 and -11 bp vs Q4 FY2014 on the same measure.
+  FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
+  FY2015 revenue outlook (Q4 FY2014 release, 2015-01-22): “Consolidated revenue growth of at least 4 percent”. The target is a minimum; BASE uses it as a point estimate.
+  Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”.
 
-  Display check using FY2014 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2014 EPS × diluted shares ÷ revenue = 10.49% net margin (BULL +40 bp).
   FY2015E EPS check:  $132.160B × 10.49% net ÷ 4.1210B  ≈  $3.37
   FY2017E BEAR check: $132.160B × 10.49% net ÷ 4.4376B  ≈  $3.13  (scenario $2.52)
   FY2017E BULL check: $151.120B × 10.89% net ÷ 4.4376B  ≈  $3.71  (scenario $3.73)
@@ -49,10 +48,10 @@
   SCA adjustment:    +0.23  ·  EPP-distance adj +0.00  →  Adj composite 2.43  →  Gap -0.20  [FAIRLY VALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 1.03%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 1.03% in Q1 FY2015; FY2014 revenue $127.1bn, +5.4% on FY2013  (+0.40 × 20%  =  +0.080)
     +  Multiple: 14.1x FY2014 before special items EPS carried forward vs a 15.7x 10-yr median (22nd percentile of its own range)  (+0.47 × 25%  =  +0.117)
     -  Growth vs own history: FY2015 consolidated growth target +4% vs a 4.5% 9-yr median  (-0.05 × 20%  =  -0.010)
-    +  Quarterly interest expense $1,332m, 4.2% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q1 FY2015 interest $1,332m, 4.2% of revenue (+22.5bp YoY)  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -68,11 +67,12 @@
   Bear probability (proxy model):  14.7%
 
   KEY TRIGGER: operating revenue went from +6.8% (Q4 FY2014) to +3.8% YoY (Q1 FY2015), -3.6% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 24.89% (+165.4bp YoY, as reported).
+  BEAR's -13.3%/yr repeats the FY2009-FY2010 EPS step ($2.40 to $2.08), a change of basis: FY2010’s $2.08 also removes businesses divested in 2010, FY2009’s $2.40 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $3.35  (No numerical full-year EPS guide. FY2014 before special items, $3.35.)
+  Today's normalized EPS:          $3.35  (No FY2015 EPS guide; FY2014 EPS before special items carried forward)
   Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 13.6x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $46.90/share
@@ -111,8 +111,8 @@
   2-sigma range (1yr):  $34.08  –  $60.32
   ────────────────────────────────────────────────────────────
   Bear $32.51 is -2.2σ from the current price (1-yr volatility scale)
-  The stock is +4% off its December
-  low (52 weeks) while operating revenue went from +6.8% (Q4 FY2014) to +3.8% YoY (Q1 FY2015), -3.6% QoQ.
+  The stock is +4% above its 52-week low in December.
+  Latest print: operating revenue went from +6.8% (Q4 FY2014) to +3.8% YoY (Q1 FY2015), -3.6% QoQ.
   The current multiple is 14.1x against a 10-yr median of 15.7x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -149,11 +149,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the FY2015 consolidated growth target: +4% YoY
-  (2) Operating margin 24.9% in Q1 FY2015 (+165.4bp YoY)
-  (3) Check whether retention improves from 1.03% churn as equipment sales and prices change.
-  (4) Track business usage and the cost of funding the network.
-  (5) Capital at 14x — Quarterly dividend $0.55 declared 2015-06-04, $2.2 annualized
+  (1) Q2 FY2015 release (late July) — revenue against the FY2015 consolidated growth target: +4% YoY; no numeric FY2015 EPS guide
+  (2) Operating margin 24.9% in Q1 FY2015 (+165.4bp YoY, as reported)
+  (3) Retail postpaid churn 1.03% in Q1 FY2015 (-4 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2014 10-K risk — track business usage and the cost of funding the network.
+  (5) Capital return at 14x — quarterly dividend $0.55 declared 2015-06-04, $2.20 a year
   ◎ ACCUMULATE  |  EPP floor $46.90  |  ADD below ~$44.97  |  TRIM above $64.53
 ════════════════════════════════════════════════════════════════════════
 

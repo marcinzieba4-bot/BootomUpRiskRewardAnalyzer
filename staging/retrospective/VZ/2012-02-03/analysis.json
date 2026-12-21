@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2010 10-K, Item 1A (2011-02-28) — “an increased number of our consumer and business customers that are unable to pay for services”. Watch collection losses and customer turnover.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2011 revenue $110.9bn; Wireless 63%, Wireline 37%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”.",
   "theme_watch": [],
   "evidence": [
    "K2010"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2010 10-K, Item 1A (2011-02-28) — “an increased number of our consumer and business customers that are unable to pay for services”. Watch collection losses and customer turnover.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.64x; +16% to EPP floor; model-vs-market gap -0.79; conservative 2yr +21%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2011 revenue $110.9bn; Wireless 63%, Wireline 37%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.64x; +16% to EPP floor; model-vs-market gap -0.79; conservative 2yr +21%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -406,10 +406,12 @@
   },
   {
    "id": "C20111201",
-   "published": "2011-12-01",
+   "published": "2011-12-02",
    "title": "Verizon dividend declaration 2011-12-01",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2011-12-01",
+   "accepted": "declared 2011-12-01 with no time of day; enters the next trading session (2011-12-02)"
   },
   {
    "id": "D2006",

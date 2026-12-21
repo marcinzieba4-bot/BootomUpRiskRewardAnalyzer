@@ -14,7 +14,7 @@
    "K2019",
    "R2020Q3"
   ],
-  "why": "Service generated 73.4% of Q3 2020 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.90% (+1 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+  "why": "Service was 73.4% of Q3 2020 revenue. FY2019 10-K (2020-02-07) risk factors: “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.”"
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Service generated 73.4% of Q3 2020 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.90% (+1 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.29x; +68% to EPP floor; model-vs-market gap +1.21; conservative 2yr +118%.",
+  "quality_note": "Service was 73.4% of Q3 2020 revenue. FY2019 10-K (2020-02-07) risk factors: “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.29x; +68% to EPP floor; model-vs-market gap +1.21; conservative 2yr +118%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2021-01-08) ◉ BUY — Ratio B 0.29x (45.8% downside to Bear $73.16 / +156.7% upside to Bull $346.75) | Adj composite 2.65 vs market 1.44: gap +1.21 [UNDERVALUED] | +68% vs the EPP floor $80.40 (20x FY2019 GAAP continuing EPS $4.02) | Conservative 2-yr case: +117.7% total (+47.5%/yr CAGR) | The stock trades at 33.6x carried FY2019 GAAP continuing EPS. The 15% hurdle price $178.62 sits at or below the BASE case. Service revenue +62.3% YoY in Q3 2020. BASE uses +74.23% (Q3 2020 total revenue growth). No live substitution theme is evidenced for wireless access. The year-ago quarter excludes Sprint.",
+ "summary": "TMUS (retrospective, 2021-01-08) ◉ BUY — Ratio B 0.29x (45.8% downside to Bear $73.16 / +156.7% upside to Bull $346.75) | Adj composite 2.65 vs market 1.44: gap +1.21 [UNDERVALUED] | +68% vs the EPP floor $80.40 (20x FY2019 GAAP continuing EPS $4.02) | Conservative 2-yr case: +117.7% total (+47.5%/yr CAGR) | The stock trades at 33.6x carried FY2019 GAAP continuing EPS. The 15% hurdle price $178.62 sits at or below the BASE case. Service revenue +62.3% YoY in Q3 2020. BASE uses +74.23% (Q3 2020 total revenue growth). The year-ago quarter excludes Sprint.",
  "sources": [
   {
    "id": "K2013",

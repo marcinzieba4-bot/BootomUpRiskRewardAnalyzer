@@ -18,27 +18,27 @@
     "evidence": [
      "R2015Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2015 annual report, German edition (2016-02-25): 'Dies wird noch durch die Anbieter von primär „offshore“ erbrachten Leistungen weiter verstärkt.' (in English: 'This [price pressure] is intensified further by providers of services rendered primarily offshore.')"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2015Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2015 annual report, German edition (2016-02-25): 'ist v. a. letzteres durch Cloud-Anbieter wie z. B. Amazon Web Services, Google und Salesforce unter Preisdruck geraten' (in English: 'the latter [the IT segment] in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce')"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2015Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2015 annual report, German edition (2016-02-25): 'zum anderen kooperieren wir mit OTT-TV-Anbietern' (in English: 'on the other hand, we cooperate with OTT TV providers')"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 63.8% of group revenue. R2015Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €47.6bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION."
+  "why": "Deutsche Telekom's FY2015 annual report, German edition (2016-02-25) says 'Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, der intensive Wettbewerb und der starke Preisverfall im Telekommunikationsgeschäft' (in English: 'Our main challenges are, in particular, the regulatory framework, intense competition and the sharp fall in prices in the telecommunications business'). That is a competition and regulation risk, not an obsolescence one. International business was 63.8% of FY2015 revenue and year-end net debt was €47.6bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, NEUTRALLY VALUED",
@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 63.8% of group revenue. R2015Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €47.6bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.09x; +19% to EPP floor; model-vs-market gap -0.35; conservative 2yr +11%.",
+  "quality_note": "Deutsche Telekom's FY2015 annual report, German edition (2016-02-25) says 'Unsere wesentlichen Herausforderungen sind insbesondere die regulatorischen Rahmenbedingungen, der intensive Wettbewerb und der starke Preisverfall im Telekommunikationsgeschäft' (in English: 'Our main challenges are, in particular, the regulatory framework, intense competition and the sharp fall in prices in the telecommunications business'). That is a competition and regulation risk, not an obsolescence one. International business was 63.8% of FY2015 revenue and year-end net debt was €47.6bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.09x; +19% to EPP floor; model-vs-market gap -0.35; conservative 2yr +11%.",
   "theme": null
  },
  "legacy_signal_short": "ACCUMULATE",
@@ -180,7 +180,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2017-02-10) ◎ ACCUMULATE — Ratio B 1.09x (19.8% downside to Bear $13.65 / +18.0% upside to Bull $20.08) | Adj composite 3.42 vs market 3.77: gap -0.35 [MODESTLY OVERVALUED] | +19% vs the EPP floor $14.34 (19x FY16E $0.75) | Conservative 2-yr case: +11.4% total (+5.6%/yr CAGR) | At 22.5x FY16E the 15% hurdle price $22.50 sits above the BULL case; revenue +5.9% YoY in Q3 2016, forward revenues +5.9% (Q3 2016 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution. Closest grid EV $21.14 misses the hurdle target by $1.36. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2017-02-10) ◎ ACCUMULATE — Ratio B 1.09x (19.8% downside to Bear $13.65 / +18.0% upside to Bull $20.08) | Adj composite 3.42 vs market 3.77: gap -0.35 [MODESTLY OVERVALUED] | +19% vs the EPP floor $14.34 (19x FY16E $0.75) | Conservative 2-yr case: +11.4% total (+5.6%/yr CAGR) | At 22.5x FY16E the 15% hurdle price $22.50 sits above the BULL case; revenue +5.9% YoY in Q3 2016, forward revenues +5.9% (Q3 2016 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read. Closest grid EV $21.14 misses the hurdle target by $1.36. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

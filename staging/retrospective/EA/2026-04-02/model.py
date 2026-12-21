@@ -9,7 +9,7 @@ AS_OF = '2026-04-02'
 PRICE_DATE = '2026-04-02'
 METHODOLOGY = 'House v2, retro method r2. GAAP net revenue and diluted EPS.'
 SOURCES = [{'id': 'K2001', 'title': 'Electronic Arts FY2001 Form 10-K', 'published': '2001-06-29', 'filed': 'accepted 2001-06-29 (EDGAR gives the date only; treated as before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000095000501500255/p13919-10k.txt', 'supports': 'Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration.'}, {'id': 'K2002', 'title': 'Electronic Arts FY2002 Form 10-K', 'published': '2002-07-01', 'filed': 'accepted 2002-06-28 16:36 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000101287002002877/d10k.txt', 'supports': 'Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration.'}, {'id': 'K2003', 'title': 'Electronic Arts FY2003 Form 10-K', 'published': '2003-06-11', 'filed': 'accepted 2003-06-10 17:15 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000089161803002939/f90122e10vk.htm', 'supports': 'Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration.'}, {'id': 'K2004', 'title': 'Electronic Arts FY2004 Form 10-K', 'published': '2004-06-07', 'filed': 'accepted 2004-06-04 17:21 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000089161804001046/f98039e10vk.htm', 'supports': 'Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration. Two-for-one stock split and restated per-share data.'}, {'id': 'K2005', 'title': 'Electronic Arts FY2005 Form 10-K', 'published': '2005-06-07', 'filed': 'accepted 2005-06-07 15:51 ET (during market hours)', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000089161805000406/f07713e10vk.htm', 'supports': 'Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration. FY2001 loss before the start of the P/E window.'}, {'id': 'K2006', 'title': 'Electronic Arts FY2006 Form 10-K', 'published': '2006-06-12', 'filed': 'accepted 2006-06-09 21:44 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000095013406011401/f21019e10vk.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, development and marketing costs for the pre-series calibration.'}, {'id': 'K2007', 'title': 'Electronic Arts FY2007 Form 10-K', 'published': '2007-05-30', 'filed': 'accepted 2007-05-29 21:26 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000095013407012528/f29286e10vk.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, development and marketing costs for the pre-series calibration, fiscal calendar and competitive risks. Sports franchise. Initial listing symbol and dividend history.'}, {'id': 'K2020', 'title': 'Electronic Arts FY2020 Form 10-K', 'published': '2020-05-21', 'filed': 'accepted 2020-05-20 16:37 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251520000019/ea-20200331.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise. Diluted EPS excluding the one-time tax benefit.'}, {'id': 'K2021', 'title': 'Electronic Arts FY2021 Form 10-K', 'published': '2021-05-27', 'filed': 'accepted 2021-05-26 16:16 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251521000064/ea-20210331.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise.'}, {'id': 'K2022', 'title': 'Electronic Arts FY2022 Form 10-K', 'published': '2022-05-26', 'filed': 'accepted 2022-05-25 16:15 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251522000011/ea-20220331.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise.'}, {'id': 'K2023', 'title': 'Electronic Arts FY2023 Form 10-K', 'published': '2023-05-25', 'filed': 'accepted 2023-05-24 16:19 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251523000028/ea-20230331.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise.'}, {'id': 'K2024', 'title': 'Electronic Arts FY2024 Form 10-K', 'published': '2024-05-23', 'filed': 'accepted 2024-05-22 16:12 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251524000023/ea-20240331.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise.'}, {'id': 'K2025', 'title': 'Electronic Arts FY2025 Form 10-K', 'published': '2025-05-14', 'filed': 'accepted 2025-05-13 16:05 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251525000022/ea-20250331.htm', 'supports': 'Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, fiscal calendar and competitive risks. Sports franchise.'}, {'id': 'M1', 'title': 'Acquisition by investor consortium (8-K)', 'published': '2025-09-29', 'filed': 'accepted 2025-09-29 08:05 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000114036125036415/ef20056167_ex99-1.htm', 'supports': 'Definitive agreement and consideration per common share.'}, {'id': 'M3', 'title': 'Merger review (8-K)', 'published': '2026-02-10', 'filed': 'accepted 2026-02-10 09:15 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000114036126004514/ef20065192_8k.htm', 'supports': 'US waiting period ended, other approvals outstanding.'}, {'id': 'Q2-2026', 'title': 'Electronic Arts Q2 FY2026 results (8-K)', 'published': '2025-10-29', 'filed': 'accepted 2025-10-28 16:07 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251525000063/earningspressrelease2025_1.htm', 'supports': 'Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Guidance discontinued. Quarterly cash dividend.'}, {'id': 'Q3-2026', 'title': 'Electronic Arts Q3 FY2026 results (8-K)', 'published': '2026-02-04', 'filed': 'accepted 2026-02-03 16:07 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000071251526000012/earningspressrelease2026_0.htm', 'supports': 'Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Net bookings. Cash including short-term investments and current liabilities. Quarterly cash dividend.'}, {'id': 'Symbol', 'title': 'NASDAQ ticker change (8-K)', 'published': '2011-12-16', 'filed': 'accepted 2011-12-15 16:24 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/712515/000119312511342360/d271274dex991.htm', 'supports': 'New trading symbol and effective date.'}, {'id': 'Market', 'title': 'NASDAQ EA, archived Yahoo Finance prices', 'published': '2021-08-03', 'url': 'https://www.kaggle.com/datasets/paultimothymooney/stock-market-data', 'supports': 'Daily high, low and close in dollars on the common share basis, before cash dividends.'}, {'id': 'Benchmark', 'title': 'S&P 500, Yahoo Finance', 'published': '2026-04-02', 'url': 'https://finance.yahoo.com/quote/%5EGSPC/history/', 'supports': 'Matching daily closes for beta.'}, {'id': 'Recent', 'title': 'NASDAQ EA, Stock Analysis daily history', 'published': '2026-04-02', 'url': 'https://stockanalysis.com/stocks/ea/history/', 'supports': 'Daily high, low and close from 2021-08-04 through the as-of date, before dividends.'}]
-PIT_PROFILE = {'kind': 'SPECIAL', 'risk': 3, 'theme_watch': [], 'evidence': ['K2025', 'Q3-2026', 'M1', 'M3'], 'why': "The US antitrust waiting period has expired. Other regulatory clearances remain outstanding. The $210.00 cash price is +3.14% versus the close. Standalone scenarios exclude the timing and probability of completion. FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'"}
+PIT_PROFILE = {'kind': 'SPECIAL', 'risk': 3, 'theme_watch': [], 'evidence': ['K2025', 'Q3-2026', 'M1', 'M3'], 'why': "The US antitrust waiting period has expired. Other regulatory clearances remain outstanding. The $210.00 cash price is +3.14% versus the close. Standalone scenarios exclude the timing and probability of completion. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'"}
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 RULE_T = {'revenue': (-31, -7, 18, 44), 'gross': (-930, -410, 120, 590), 'rd': (97, 54, 11, -39), 'marketing': (32, 16, -1, -9), 'margin': (-2590, -1310, -40, 1050)}
@@ -36,6 +36,7 @@ FY_PREV = 'FY25'
 PREV_FY_MARGIN = 20.367144579927643
 CHECK_OPERATING_MARGIN = 20.367144579927643
 TAX_RATE = 0.3015576323987539
+TAX_YEAR = 2025
 CONS_DIVIDEND = 0.76
 VOL_DIVIDEND = 0.76
 LATEST = {'quarter': 'Q3 FY2026', 'release': '2026-02-04', 'revenue_m': 1901.0, 'sales_b': 1.901, 'sales_pct': 1.0, 'seq_pct': 3.4, 'gross_margin': 73.8, 'gross_bp': -198.0, 'rd_m': 704.0, 'rd_gap': 15.2, 'marketing_m': 356.0, 'marketing_gap': 40.9, 'bookings': [3046.0, 2215.0], 'margin': 6.68, 'margin_bp': -1334.1, 'eps_q': 0.35, 'eps_q_prior': 1.11}
@@ -53,23 +54,23 @@ MARGIN_SIGNAL_NAME = 'Operating margin change'
 FY_MARGIN_BASE = 20.367144579927643
 FY_REVENUE_B = 7.53763
 FY_REVENUE_LABEL = 'reported net revenue growth'
+CURRENT_USABLE = True
 SHARES_DIL_B = 0.253
 GROUPS = [('Full game', 0.632, 5.509181969949917), ('Live services and other', 1.269, -1.1682242990654235)]
 GROUPS_BASIS = 'Q3 FY2026 reported net revenue'
-NEXT_PRINT = 'Next earnings release'
 DEAL_TEXT = 'The US antitrust waiting period has expired. Other regulatory clearances remain outstanding. The $210.00 cash price is +3.14% versus the close. Standalone scenarios exclude the timing and probability of completion.'
-SHARE_GAIN_TEXT = 'The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 50.2% of gross profit vs 42.5% a year ago.'
-BALANCE_TEXT = 'Cash and short-term investments of $2,899M against $4,436M of current liabilities.'
-REVENUE_TEXT = 'Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.'
+SHARE_GAIN_TEXT = 'Franchise: FY2025 net revenue $7,463M (-1.3% on FY2024); Live services and other 66.8% of Q3 FY2026 revenue; R&D took 50.2% of gross profit vs 42.5% a year ago'
+BALANCE_TEXT = 'Balance sheet (Q3 FY2026): cash and short-term investments $2,899M against $4,436M of current liabilities'
+REVENUE_TEXT = 'Revenue, margins and EPS are GAAP. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.'
 OPERATING_BRIDGE = 'Year-on-year change in GAAP revenue ($M)   Full game +33  |  Live services and other -15  |  Total +18\n  Live services and other accounted for 66.8% of revenue vs 68.2% a year ago and contributed -0.8 points to total growth.\n  Net bookings were $3,046M vs $2,215M (+37.5%). The gap to GAAP revenue growth was +36.6 points.'
-CAPITAL_RETURN = 'Quarterly dividend of $0.19 announced in the filing dated 2026-02-04, annualized at $0.76.'
+CAPITAL_RETURN = 'a $0.19 quarterly dividend (declared 2026-02-04); diluted shares 264M in FY2025 vs 330M in FY2016.'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Disruption theme'
 THEME_SIGNAL_TRIGGER = 'Players switch to substitute products'
-THEME_SUMMARY = 'the pending acquisition makes this a special situation'
-KEY_TRIGGER_TAIL = 'High fixed development spending can amplify a sales miss.'
-CATALYST_3 = '(3) Development spending growth versus sales (+15.2pp gap).'
-CATALYST_4 = '(4) Track the conditions of the $210.00 cash offer.'
+KEY_TRIGGER_TAIL = 'While the sale is pending, the $210.00 cash offer anchors the price; standalone guidance is withdrawn.'
+CATALYST_1 = '(1) Next release, if before completion: revenue against +1.0% in Q3 FY2026.'
+CATALYST_3 = '(3) No outlook: guidance was withdrawn while the acquisition is pending.'
+CATALYST_4 = '(4) The remaining conditions of the $210.00 cash offer (latest merger filing 2026-02-10).'
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
@@ -88,7 +89,7 @@ def _median(v):
     return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
 
 def _pct_range(lo, hi):
-    return f"{lo:+g}%" if lo == hi else f"+{lo:g}-{hi:g}%" if lo >= 0 else f"{lo:+g}% to {hi:+g}%"   # "+6%", "+6-7%", "-1% to +1%"
+    return f"{lo:+.1f}%" if lo == hi else f"{lo:+.1f}% to {hi:+.1f}%"     # "+6.0%", "+6.0% to +7.0%"
 
 def _ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
@@ -97,7 +98,7 @@ def _now(v, u):
     return "n/r" if v is None else f"{v:+.1f}{u}"
 
 def _usd(v):
-    return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
+    return f"${v:.2f}" if math.copysign(1, v) > 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it (also "(0.00)")
 
 # Short history (the bounds rule, retro/README.md "AVGO"): where a rule cannot be measured, its own bound stands: BEAR's 0% cap,
 # BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge.
@@ -359,7 +360,7 @@ print(f"  {FY_E} = {FY_PREV} ${REVENUE_HIST[max(REVENUE_HIST)]:.3f}B × (1 {'+' 
 print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sales_pct']:+.1f}% YoY ({L['seq_pct']:+.1f}% QoQ). "
       f"Gross margin {L['gross_margin']:.2f}% ({L['gross_bp']:+.1f}bp).")
 print(f"  R&D ${L['rd_m']:,.0f}M and marketing ${L['marketing_m']:,.0f}M. Operating margin {L['margin']:.2f}% ({L['margin_bp']:+.1f}bp). "
-      f"EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}")
+      f"EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
 print(f"  {REVENUE_TEXT}")
 print(f"  {OPERATING_BRIDGE}")
 for year, reason in EPS_EXCLUDED.items():
@@ -367,21 +368,22 @@ for year, reason in EPS_EXCLUDED.items():
         print(f"  FY{year} excluded. {reason}")
 print(f"  {GUIDE_TEXT}")
 
-# The EPS arithmetic check is display only. Scenario growth uses the frozen rules above.
-if not 0 <= TAX_RATE <= 1:
-    print(f"\n  Operating EPS cross-check omitted. The reported effective tax rate is {TAX_RATE * 100:.1f}%.")
-else:
-    eps_check = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
-    eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
-    eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
-    print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% operating × (1−{TAX_RATE*100:.1f}%) ÷ {SHARES_DIL_B:.3f}B"
-          f"  =  {CUR}{eps_check:.2f}  (model anchor {CUR}{EPP_TODAY_EPS:.2f})")
-    print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% × (1−{TAX_RATE*100:.1f}%) ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bear:.2f}"
-          f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
-    print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% × (1−{TAX_RATE*100:.1f}%) ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bull:.2f}"
-          f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
-    print(f"  Every 1pp of operating margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
-    print("  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.")
+# The EPS arithmetic check is display only. Scenario growth uses the frozen rules above. The tax rate is the latest
+# year's published effective rate, a benefit included (AVGO FY2018); after a pre-tax loss, the latest earlier year's (AVGO FY09).
+_tax = (f"(1−{TAX_RATE*100:.1f}%)" if TAX_RATE >= 0 else f"(1+{-TAX_RATE*100:.1f}%)")
+_tax_note = ("" if TAX_YEAR == int(FY_PREV[2:]) + 2000 and TAX_RATE >= 0 else
+             f"  [tax: FY{TAX_YEAR}'s published rate, a benefit]" if TAX_RATE < 0 else
+             f"  [tax: FY{TAX_YEAR}'s rate; FY{int(FY_PREV[2:]) + 2000} had a pre-tax loss]")
+eps_check = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
+eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
+eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
+print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% operating × {_tax} ÷ {SHARES_DIL_B:.3f}B"
+      f"  =  {_usd(eps_check)}  (model anchor {CUR}{EPP_TODAY_EPS:.2f}){_tax_note}")
+print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% × {_tax} ÷ {PROJECTED_SHARES_B:.3f}B  =  {_usd(eps_bear)}"
+      f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
+print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% × {_tax} ÷ {PROJECTED_SHARES_B:.3f}B  =  {_usd(eps_bull)}"
+      f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
+print(f"  Every 1pp of operating margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -393,13 +395,12 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     bar   = "█" * s + "░" * (4 - s)
     print(f"  {name_:<34}  {bv_s:>8}  {f'{op}{bf:.1f}{u}':>8}  {f'{op}{blf:.1f}{u}':>8}  {f'{op}{xf:.1f}{u}':>8}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
-print("\n  Development and marketing cost growth each carry 15%. Both also affect operating margin.")
 if L["bookings"]:
     now, prior = L["bookings"]
     growth = round(100 * (now / prior - 1), 1)
     alternate = score_signal(growth, *RULE_T["revenue"][1:], True)
     booking_proxy = proxy_composite + WEIGHTS[0] * (alternate - scored[0][-2])
-    print(f"  Net bookings growth of {growth:+.1f}% scores {alternate}/4 on the sales scale. "
+    print(f"\n  Net bookings growth of {growth:+.1f}% scores {alternate}/4 on the sales scale. "
           f"Substituting only this signal gives {booking_proxy:.2f}/4. The model scores GAAP revenue.")
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
 print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f})")
@@ -426,17 +427,20 @@ print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{C
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
 print(f"""
   KEY TRIGGER: {_rev_move}.
-  Watch gross margin ({L['gross_margin']:.2f}%) and R&D growth relative to sales ({L['rd_gap']:+.1f}pp).
+  BEAR needs revenue growth of {RULE_T['revenue'][0]:+.0f}% and an operating margin change of {RULE_T['margin'][0]:+.0f}bp;
+  {L['quarter']} shows {L['sales_pct']:+.1f}% and {L['margin_bp']:+.0f}bp, with gross margin at {L['gross_margin']:.2f}%.
   {KEY_TRIGGER_TAIL}""")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
 print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL})")
-print(f"  Of {PE_SAMPLE[0]:,} daily multiples, {PE_SAMPLE[1]:,} use {PE_BASIS}. "
-      f"The remaining {PE_SAMPLE[0] - PE_SAMPLE[1]:,} use historical earnings.")
+if CURRENT_USABLE:
+    print(f"  {PE_SAMPLE[1]} of the window's trading days use {PE_BASIS}; the rest use reported annual EPS.")
+else:
+    print(f"  {FY_E[:-1]}'s days are out of the P/E window: its outlook fails the one-off test.")
 if _FY[-1] < _RY[-1]:
-    print(f"  The latest qualifying annual earnings are from FY{_FY[-1]}. "
-          "Interpret the historical multiple and the floor with caution.")
+    _gap = (f"FY{_FY[-1] + 1}" if _RY[-1] == _FY[-1] + 1 else f"FY{_FY[-1] + 1}-FY{_RY[-1]}")
+    print(f"  The EPS history ends in FY{_FY[-1]}: {_gap} {'is' if _RY[-1] == _FY[-1] + 1 else 'are'} excluded (above).")
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median of calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
 print(f"  {'─'*60}")
@@ -461,8 +465,7 @@ print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if con
 print(f"  Conservative total return:  {cons_total_ret:+.1f}% over 2yr  = {cons_annual_ret:+.1f}%/yr CAGR")
 _be_eps = (CURRENT_PRICE - cons_div_2yr) / CONS_EXIT_PE
 _be_g   = ((_be_eps / EPP_TODAY_EPS) ** 0.5 - 1) * 100
-print("\n  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.")
-print(f"  Breakeven at {CONS_EXIT_PE:.0f}x including dividends needs {FY_H} EPS of {CUR}{_be_eps:.2f} ({_be_g:+.1f}%/yr).")
+print(f"\n  Breakeven at {CONS_EXIT_PE:.0f}x including dividends needs {FY_H} EPS of {CUR}{_be_eps:.2f} ({_be_g:+.1f}%/yr).")
 
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
@@ -470,12 +473,11 @@ print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH
 print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
 print(f"  Realized vol:         {VOL_ANNUAL_PCT*100:.0f}% annualized (1-yr daily log returns)")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")
-print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
-print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
+print(f"  1-sigma range (1yr):  {CUR}{max(CURRENT_PRICE - sigma_1yr, 0):,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
+print(f"  2-sigma range (1yr):  {CUR}{max(CURRENT_PRICE - 2*sigma_1yr, 0):,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
-print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its 52-week closing low in {REF_LOW_LABEL}.
-  Over the last two reports, {_rev_move}.""")
+print(f"  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its 52-week closing low in {REF_LOW_LABEL}.")
 
 print(f"\n  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)")
 print("  " + "─" * (W-2))
@@ -502,7 +504,7 @@ print(f"""
   {_band}. The closest market composite is {mkt_composite:.2f} against a model
   read of {adj_composite:.2f}: {_read}.""")
 if fit_note:
-    print(f"  Implied EV differs from the hurdle target by {CUR}{target_gap:+,.2f} "
+    print(f"  Implied EV differs from the hurdle target by {'+' if target_gap >= 0 else '-'}{CUR}{abs(target_gap):,.2f} "
           f"({target_gap / market_target_ev:+.1%}) at the closest available probability mix.")
 
 # ── ⑦ ROBUSTNESS (retrospective-only: is the verdict an artefact of one input?) ──
@@ -535,14 +537,11 @@ print("═" * W)
 if DEAL_TEXT:
     print("  " + DEAL_TEXT)
 print("  Key catalysts to watch (from the as-of date):")
-if DEAL_TEXT:
-    print(f"  (1) If EA reports again, compare revenue growth with {L['sales_pct']:+.1f}% in {L['quarter']}.")
-else:
-    print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
+print(f"  {CATALYST_1}")
 print(f"  (2) Gross margin against {L['gross_margin']:.2f}% in {L['quarter']}.")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.1f}x on {PE_BASIS} — {CAPITAL_RETURN}")
+print(f"  (5) Capital return at {PE_NOW:.1f}x on {PE_BASIS}: {CAPITAL_RETURN}")
 if inversion_note or DEAL_TEXT or _FY[-1] < _RY[-1]:
     caveat = ("BASE falls below BEAR" if inversion_note else
               "standalone scenarios exclude completion risk" if DEAL_TEXT else
@@ -561,8 +560,8 @@ summary = (
     f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {PE_BASIS} of ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
     f"At {PE_NOW:.1f}x on {PE_BASIS} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}.{fit_note} "
-    f"{FWD_GUIDE_LABEL} at {FWD_MID*100:+.1f}% YoY feeds BASE. "
-    f"{DEAL_TEXT or (THEME_SUMMARY[0].upper() + THEME_SUMMARY[1:] + '.')}"
+    f"{FWD_GUIDE_LABEL} at {FWD_MID*100:+.1f}% YoY feeds BASE."
+    + (f" {DEAL_TEXT}" if DEAL_TEXT else "")
 ) + (" " + inversion_note if inversion_note else "")
 RESULT = {
     "ticker":           TICKER,

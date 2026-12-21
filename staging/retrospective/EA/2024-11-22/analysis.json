@@ -14,7 +14,7 @@
    "K2024",
    "Q2-2025"
   ],
-  "why": "FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.39x; +86% to EPP floor; model-vs-market gap -0.60; conservative 2yr -22%.",
+  "quality_note": "The FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.39x; +86% to EPP floor; model-vs-market gap -0.60; conservative 2yr -22%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2024-11-22) ✕ AVOID — Ratio B 4.39x (78.2% downside to Bear $36.34 / +17.8% upside to Bull $196.39) | Adj composite 2.48 vs market 3.08: gap -0.60 [OVERVALUED] | +86% vs the EPP floor $89.65 (22x FY2025 GAAP EPS guidance midpoint of $4.08) | Conservative 2-yr case: -21.9% total (-11.6%/yr CAGR) | At 40.9x on FY2025 GAAP EPS guidance midpoint the 15% hurdle price $220.42 sits above the BULL case. Q3 FY2025 quarter revenue guide at +0.2% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "EA (retrospective, 2024-11-22) ✕ AVOID — Ratio B 4.39x (78.2% downside to Bear $36.34 / +17.8% upside to Bull $196.39) | Adj composite 2.48 vs market 3.08: gap -0.60 [OVERVALUED] | +86% vs the EPP floor $89.65 (22x FY2025 GAAP EPS guidance midpoint of $4.08) | Conservative 2-yr case: -21.9% total (-11.6%/yr CAGR) | At 40.9x on FY2025 GAAP EPS guidance midpoint the 15% hurdle price $220.42 sits above the BULL case. Q3 FY2025 quarter revenue guide at +0.2% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

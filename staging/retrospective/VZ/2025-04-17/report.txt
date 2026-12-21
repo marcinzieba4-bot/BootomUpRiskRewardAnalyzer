@@ -14,22 +14,21 @@
   Business                      $ 30.00  $30.00  $30.16    +0.00    +0.16
     -2.0% revenue in FY2024
   Corporate and eliminations    $  2.39  $ 2.39  $ 2.40    +0.00    +0.01
-    growth comparison unavailable
+    Reconciling line, not a segment: $2.35bn in FY2024 vs $2.23bn in FY2023
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $136.94  $136.94  $137.66    +0.00    +0.72
   FY2025E = FY2024 base $134.788B × (1 + 1.6%: Q4 FY2024 reported growth); split pro rata to FY2024 segment revenue weights including eliminations
   Q4 FY2024 (2025-01-24): operating revenue $35.681B, +1.6% YoY, +7.1% QoQ. Diluted shares +0.3% YoY.
   D&A 12.63% of revenue (-22.7bp YoY). Interest 4.61% (+5.6bp YoY).
   Operating margin 20.80% (+1909.0bp YoY). Reported diluted EPS $1.18 vs $(0.64).
-  Q4 FY2024 operating margin uses the reported figure. Operating income $7,421m, depreciation and amortization $4,506m, interest $1,644m. [Q4_2024]
-  Wireless operating context (unscored)  ·  Consumer wireless retail postpaid churn 1.12% in Q4 FY2024 [Q4_2024]. The selected excerpts change scope. No comparable change is shown.
-  Diluted EPS uses the latest published figure before special items where eligible. FY2024 retains reported EPS $4.14. The issuer’s $4.59 also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. Update available 2024-09-05. Verizon agreed to acquire Frontier and reaffirmed its outlook. Projections exclude unclosed operations.
-  Apply the outlook to adjusted EPS before acquisition amortization. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2024 10-K, Item 1A (2025-02-12) — “it could adversely affect our competitive position and market share”. Check if bundled broadband and mobile subscriptions reduce churn.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $7,421m (margin as reported), D&A $4,506m, interest $1,644m (Q4 FY2024 release, 2025-01-24).
+  Wireless operating context (unscored)  ·  Consumer wireless retail postpaid churn 1.12% in Q4 FY2024 (release, 2025-01-24). The year-ago and prior-quarter releases use a different measure, so no change is shown.
+  FY2024 EPS is reported, $4.14. The company’s $4.59 also removes recurring acquisition amortization and is not used. 8-K, 2024-09-05: Verizon agreed to acquire Frontier and reaffirmed its outlook. Projections exclude unclosed operations.
+  FY2025 adjusted EPS outlook (Q4 FY2024 release, 2025-01-24): “growth of 0 to 3.0 percent”. Growth applies to FY2024 adjusted EPS of $4.59, before acquisition amortization. No numeric consolidated revenue outlook; BASE uses Q4 FY2024 revenue growth of +1.6%.
+  Risk factor, FY2024 10-K (2025-02-12): “…it could adversely affect our competitive position and market share”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2024 10-K, 2025-02-12: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2024 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2024 EPS × diluted shares ÷ revenue = 12.97% net margin (BULL +40 bp).
   FY2025E EPS check:  $136.940B × 12.97% net ÷ 4.2270B  ≈  $4.20
   FY2027E BEAR check: $136.940B × 12.97% net ÷ 4.2564B  ≈  $4.17  (scenario $1.38)
   FY2027E BULL check: $137.660B × 13.37% net ÷ 4.2564B  ≈  $4.32  (scenario $4.78)
@@ -50,10 +49,12 @@
   SCA adjustment:    +0.27  ·  EPP-distance adj +0.20  →  Adj composite 3.12  →  Gap +0.45  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Consumer wireless retail postpaid churn 1.12%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Consumer wireless retail postpaid churn 1.12% in Q4 FY2024; FY2024 revenue $134.8bn, +0.6% on FY2023  (+0.40 × 20%  =  +0.080)
     +  Multiple: 9.5x FY2025 adjusted guidance vs a 11.6x 10-yr median (8th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: Q4 FY2024 reported growth +1.6% vs a 0.6% 9-yr median  (+0.10 × 20%  =  +0.020)
-    +  Quarterly interest expense $1,644m, 4.6% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2024 interest $1,644m, 4.6% of revenue (+5.6bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2024 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +70,12 @@
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: operating revenue went from -0.0% (Q3 FY2024) to +1.6% YoY (Q4 FY2024), +7.1% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 20.80% (+1909.0bp YoY, as reported).
+  BEAR's -45.7%/yr repeats the FY2022-FY2023 EPS step ($5.06 to $2.75).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $4.66  (FY2025 adjusted EPS growth +0% to +3% on $4.59.)
+  Today's normalized EPS:          $4.66  (FY2025 adjusted EPS growth +0% to +3% on $4.59)
   Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.0x, 2023 11.2x, 2024 9.2x, 2025 8.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $46.59/share
@@ -112,8 +114,8 @@
   2-sigma range (1yr):  $23.78  –  $64.30
   ────────────────────────────────────────────────────────────
   Bear $13.25 is -3.0σ from the current price (1-yr volatility scale)
-  The stock is +16% off its January
-  low (52 weeks) while operating revenue went from -0.0% (Q3 FY2024) to +1.6% YoY (Q4 FY2024), +7.1% QoQ.
+  The stock is +16% above its 52-week low in January.
+  Latest print: operating revenue went from -0.0% (Q3 FY2024) to +1.6% YoY (Q4 FY2024), +7.1% QoQ.
   The current multiple is 9.5x against a 10-yr median of 11.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,18 +146,18 @@
   Hurdle 10%/yr instead of 15%                    1.96x      -5%    +0.81  UNDERVALUED / AVOID
 
   Additional sensitivity (the first line of prices uses the original assumptions)
-  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
-  Guidance $4.65885  ·  P/E 9.5x, EPP $46.59, BASE $55.45, CHEAP / AVOID
+  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.
+  Guidance $4.66  ·  P/E 9.5x, EPP $46.59, BASE $55.45, CHEAP / AVOID
   FY2024 EPS $4.14 carried forward  ·  P/E 10.6x, EPP $41.40, BASE $49.18, RICH / AVOID
   This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2024 reported growth: +1.6% YoY
-  (2) Operating margin 20.8% in Q4 FY2024 (+1909.0bp YoY)
-  (3) Check whether retention improves from 1.12% churn as equipment sales and prices change.
-  (4) Check if bundled broadband and mobile subscriptions reduce churn.
-  (5) Capital at 9x — Quarterly dividend $0.6775 declared 2025-02-28, $2.71 annualized
+  (1) Q1 FY2025 release (late April) — revenue against the Q4 FY2024 reported growth: +1.6% YoY; adjusted EPS against FY2025 growth of +0% to +3% on $4.59
+  (2) Operating margin 20.8% in Q4 FY2024 (+1909.0bp YoY, as reported)
+  (3) Consumer wireless retail postpaid churn 1.12% in Q4 FY2024: check whether retention improves as equipment sales and prices change.
+  (4) FY2024 10-K risk — check if bundled broadband and mobile subscriptions reduce churn.
+  (5) Capital return at 9x — quarterly dividend $0.6775 declared 2025-02-28, $2.71 a year
   ✕ AVOID  |  EPP floor $46.59  |  ADD below ~$47.13  |  TRIM above $59.75
 ════════════════════════════════════════════════════════════════════════
 

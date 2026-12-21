@@ -5,32 +5,30 @@
   Point-in-time: 26 sources, latest published 2016-02-12; latest print Q4 FY2015 (2016-01-27)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  REVENUE SPLIT  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2016E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 63.15  $63.15  $76.34    +0.00   +13.19
-    share of Q4 FY2015 revenue
-  Other and eliminations        $116.39  $116.39  $140.70    +0.00   +24.31
-    share of Q4 FY2015 revenue
+    -1.7% YoY in Q4 FY2015
+  All other revenue             $116.39  $116.39  $140.70    +0.00   +24.31
+    +41.0% YoY in Q4 FY2015
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $179.54  $179.54  $217.04    +0.00   +37.50
-  FY2016E = FY15 base $146.801B × (1 +22.3% from Q4 FY2015 revenue growth), split pro rata to Q4 FY2015 revenue
+  FY2016E = FY15 base $146.801B × (1 + 22.3%, Q4 FY2015 revenue growth), split by Q4 FY2015 revenue
   Q4 FY2015 (2016-01-27): revenue $42.119B +22.3% YoY (+7.7% QoQ). U.S. wireless service $14.815B -1.7%. Wireless subscribers 128.640M +6.7%.
   Operating expenses -13.3%. Operating margin 17.88% (+3376.3bp); EPS $0.65 vs $(0.77)
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
-  Sales change (USD millions, YoY)   U.S. wireless service -259   Other incl. eliminations +7,939   Total +7,680
+  Revenue change, USD M YoY: U.S. wireless service -259, all other +7,939, total +7,680.
   Growth outside wireless service more than offset its decline.
-  Profit change (USD millions, YoY)   Reported operating +13,001   Net nonoperating -481   Pretax +12,520
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  FY2016 outlook (2016-01-27): Double-digit consolidated revenue growth. BASE uses quarterly revenue growth.
-  FY2008 excluded. Pension recast loss. History begins after this year.
+  Profit change, USD M YoY: reported operating income +13,001, net nonoperating items -481, pre-tax income +12,520.
+  FY2016 outlook (2016-01-27): “Double-digit consolidated revenue growth”. No revenue figure, so BASE takes Q4 FY2015 revenue growth (+22.3%).
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
 
-  FY2016E EPS check:  $179.540B × 16.9% operating × (1−33.9%) ÷ 6.187B  =  $3.24  (model anchor $2.37)
-  FY2018E BEAR check: $179.540B × 16.9% × (1−33.9%) ÷ 6.695B  =  $2.99  (scenario $2.05)
-  FY2018E BULL check: $217.040B × 17.3% × (1−33.9%) ÷ 6.695B  =  $3.71  (scenario $3.32)
-  Every 1pp of operating margin ≈ $0.192 EPS ≈ $2.63/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2016E EPS check:  $179.540B × 14.1% pre-tax × (1−33.9%) ÷ 6.187B  =  $2.71  (model anchor $2.37)
+  FY2018E BEAR check: $179.540B × 14.1% × (1−33.9%) ÷ 6.695B  =  $2.50  (scenario $2.05)
+  FY2018E BULL check: $217.040B × 14.5% × (1−33.9%) ÷ 6.695B  =  $3.11  (scenario $3.32)
+  Every 1pp of pre-tax margin ≈ $0.192 EPS ≈ $2.63/share at the median P/E
+  Check inputs are FY2015's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -42,21 +40,20 @@
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  +3376.3bp  ★ XBULL  ████
   Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (-35.6pp) and the margin change (+3376bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.60 / 4.00
   Market composite:   3.66 / 4.00  (closest grid fit to the 15%/yr hurdle from $36.47)
   SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.70  →  Gap -0.96  [OVERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 35.2% of sales (-8.6pp YoY).  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $14.815B in Q4 FY2015 (-1.7% YoY), 35.2% of revenue (-8.6pp YoY); 128.6M wireless subscribers (+6.7%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 15.4x FY2015 reported EPS vs a 13.7x 7.1-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q4 FY2015 revenue growth +22.3% vs a 2.0% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  The annualized dividend is 81.0% of carried FY2015 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $1.92 a year, 81.0% of FY2015 EPS ($2.37)  (+0.30 × 15%  =  +0.045)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.815B in Q4 FY2015. FY2014 Form 10-K, 2015-02-23, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV.
-  On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $14.815B in Q4 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV.
+  On watch. Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 15.4x FY2015 EPS the stock sits at the 96th percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -72,8 +69,8 @@
   Bear probability (proxy model):  7.5%
 
   KEY TRIGGER: revenue went from +18.6% (Q3 FY2015) to +22.3% YoY (Q4 FY2015), +7.7% on the quarter before.
-  Watch U.S. wireless service (-1.7% YoY now)
-  and wireless subscribers (+6.7% YoY). Weak subscriber growth can compound pricing pressure.
+  At BEAR now: U.S. wireless service growth -1.7% (BASE needs ≥2.0%).
+  The bear case needs EPS to fall 7.0% a year, as from FY2010 to FY2011, and the P/E at 11.7x, its 7.1-yr 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -95,14 +92,13 @@
   Operating margin change                     -720.0    -4096.3   BASE floor (vs +3376 now)
   Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.37 × (1+16.3%)² = $3.20
-  At 13x P/E (conservative):  $41.66/share
+  Conservative 2yr EPS:   $2.37 × (1+16.3%)² = $3.20  (BASE +18.3%/yr less 2pp, floored at 0)
+  At 13x P/E (the 13.7x median, rounded down):  $41.66/share
   + Cumul. dividends (2yr):  +$3.96/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $41.66  (▲5.19 from $36.47)
   Conservative total return:  +25.1% over 2yr  = +11.8%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 13x including dividends needs FY2018E EPS of $2.50 (+2.7%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -116,7 +112,6 @@
   ────────────────────────────────────────────────────────────
   Bear $23.98 is -2.1σ from the current price (1-yr volatility scale)
   The stock is 15% above its 52-week closing low in August.
-  Over the last two reports, revenue went from +18.6% (Q3 FY2015) to +22.3% YoY (Q4 FY2015), +7.7% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -148,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 FY2015 revenue growth: +22.3% YoY
-  (2) U.S. wireless service — compare with $14.815B in Q4 FY2015 (-1.7% YoY)
-  (3) Wireless subscriber growth against +6.7%.
-  (4) Cost discipline against a -35.6pp expense growth gap.
-  (5) Capital at 15x — Quarterly rate of $0.4800 per share declared 2015-12-18, annualized at $1.92.
+  (1) Q1 FY2016 release (a year earlier: 2015-04-23): revenue growth (+22.3% YoY in Q4 FY2015); the FY2016 outlook gives no revenue figure (“Double-digit consolidated revenue growth”)
+  (2) U.S. wireless service: $14.815B in Q4 FY2015, -1.7% YoY, 35.2% of revenue
+  (3) Wireless subscribers: 128.6M, +6.7% YoY
+  (4) Costs: operating expenses -13.3% against revenue +22.3% (gap -35.6pp); operating margin 17.88%, +3376bp YoY
+  (5) Dividend: $0.4800 a quarter (declared 2015-12-18), 5.3% yield at $36.47, 81% of FY2015 EPS
   ◐ WATCHLIST  |  EPP floor $28.44  |  ADD below ~$38.66  |  TRIM above $47.48
 ════════════════════════════════════════════════════════════════════════
 

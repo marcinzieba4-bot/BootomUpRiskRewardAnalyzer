@@ -164,7 +164,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2011-01-07 | $35.93 | Q3 FY2010 results | 1.95 | -1.62 | 7.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | +14.8pp | +17.1% | ✗ |
 | 2011-01-14 | $35.46 | Q3 FY2010 results | 1.95 | -1.56 | 6.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +13.3pp | +18.9% | ✗ |
 | 2011-01-21 | $34.95 | Q3 FY2010 results | 1.95 | -1.49 | 5.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.2% | +13.2pp | +20.8% | ✗ |
-| 2011-01-26 | $36.40 | Q4 FY2010 results | 2.25 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | +8.0pp | +16.2% | ✗ |
+| 2011-01-26 | $36.40 | Q4 FY2010 results | 2.25 | -1.34 | 10.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | +8.0pp | +16.2% | ✗ |
 | 2011-02-04 | $36.31 | Q4 FY2010 results | 2.25 | -1.51 | 3.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | +15.3pp | +16.9% | ✗ |
 | 2011-02-11 | $36.39 | Q4 FY2010 results | 2.25 | -1.52 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.8% | +14.5pp | +17.0% | ✗ |
 | 2011-02-18 | $36.62 | Q4 FY2010 results | 2.25 | -1.53 | 4.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +14.9pp | +16.6% | ✗ |
@@ -926,7 +926,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2025-08-15 | $44.24 | Q2 FY2025 results | 2.50 | +0.61 | 1.55x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.6% | - |
 | 2025-08-22 | $44.44 | Q2 FY2025 results | 2.50 | +0.59 | 1.58x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.9% | - |
 | 2025-08-29 | $44.23 | Q2 FY2025 results | 2.50 | +0.61 | 1.55x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.9% | - |
-| 2025-09-05 | $44.38 | Q2 FY2025 results | 2.50 | +0.60 | 1.57x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.0% | - |
+| 2025-09-05 | $44.38 | Q2 FY2025 results | 2.50 | +0.60 | 1.57x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.2% | - |
 | 2025-09-12 | $43.97 | Q2 FY2025 results | 2.50 | +0.63 | 1.53x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.6% | - |
 | 2025-09-19 | $43.48 | Q2 FY2025 results | 2.50 | +0.67 | 1.47x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +6.1% | - |
 | 2025-09-26 | $43.61 | Q2 FY2025 results | 2.50 | +0.66 | 1.48x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.7% | - |

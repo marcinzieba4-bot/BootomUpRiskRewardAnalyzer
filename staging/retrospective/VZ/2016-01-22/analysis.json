@@ -9,12 +9,12 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION). Verizon discusses delivery over the network. The risk to bundled video is an inference (“the use of over-the-top video and user generated content and data accelerates”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2014 10-K, Item 1A (2015-02-23) — “delay full implementation of service offerings or reduce their use of services”. Track business usage and the cost of funding the network.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2015 revenue $131.6bn; Wireless 70%, Wireline 29%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2014 10-K, 2015-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”.",
   "theme_watch": [
    {
     "theme": "STREAMING",
     "status": "company evidence, no market read",
-    "reason": "Verizon discusses delivery over the network. The risk to bundled video is an inference (“the use of over-the-top video and user generated content and data accelerates”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.",
+    "reason": "Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2014 10-K, 2015-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it.",
     "evidence": [
      "K2014"
     ]
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION). Verizon discusses delivery over the network. The risk to bundled video is an inference (“the use of over-the-top video and user generated content and data accelerates”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2014 10-K, Item 1A (2015-02-23) — “delay full implementation of service offerings or reduce their use of services”. Track business usage and the cost of funding the network.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.33x; -9% to EPP floor; model-vs-market gap +1.36; conservative 2yr +37%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2015 revenue $131.6bn; Wireless 70%, Wireline 29%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2014 10-K, 2015-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.33x; -9% to EPP floor; model-vs-market gap +1.36; conservative 2yr +37%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -478,10 +478,12 @@
   },
   {
    "id": "C20151203",
-   "published": "2015-12-03",
+   "published": "2015-12-04",
    "title": "Verizon dividend declaration 2015-12-03",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2015-12-03",
+   "accepted": "declared 2015-12-03 with no time of day; enters the next trading session (2015-12-04)"
   },
   {
    "id": "D2006",

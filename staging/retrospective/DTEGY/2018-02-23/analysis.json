@@ -18,27 +18,27 @@
     "evidence": [
      "R2017Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2017 annual report, German edition (2018-02-22): 'Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.' (in English: 'This effect is intensified by providers of services rendered primarily offshore.')"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2017Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2017 annual report, German edition (2018-02-22): 'zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Salesforce unter Preisdruck geraten' (in English: 'on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce')"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2017Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2017 annual report, German edition (2018-02-22): 'Eine internationale Partnerschaft, von der all unsere internationalen Tochtergesellschaften profitieren werden, ist unsere Kooperation mit dem Streaming-Dienst Netflix.' (in English: 'One international partnership from which all our international subsidiaries will benefit is our cooperation with the streaming service Netflix.')"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 67.2% of group revenue. R2017Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €50.8bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION."
+  "why": "Deutsche Telekom's FY2017 annual report, German edition (2018-02-22) says 'Innovativer Wandel, ein intensiver Wettbewerb, stetiger Preisverfall sowie Eingriffe der staatlichen Regulierungsbehörden werden den Gesamtumsatz im Markt voraussichtlich sinken lassen' (in English: 'Innovative change, intense competition, steady price erosion and intervention by the regulatory authorities are expected to reduce total revenue in the market'). That is a competition and regulation risk, not an obsolescence one. International business was 67.2% of FY2017 revenue and year-end net debt was €50.8bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 67.2% of group revenue. R2017Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €50.8bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include ECOMMERCE, ENERGY_TRANSITION.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.47x; +1% to EPP floor; model-vs-market gap +0.12; conservative 2yr +31%.",
+  "quality_note": "Deutsche Telekom's FY2017 annual report, German edition (2018-02-22) says 'Innovativer Wandel, ein intensiver Wettbewerb, stetiger Preisverfall sowie Eingriffe der staatlichen Regulierungsbehörden werden den Gesamtumsatz im Markt voraussichtlich sinken lassen' (in English: 'Innovative change, intense competition, steady price erosion and intervention by the regulatory authorities are expected to reduce total revenue in the market'). That is a competition and regulation risk, not an obsolescence one. International business was 67.2% of FY2017 revenue and year-end net debt was €50.8bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.47x; +1% to EPP floor; model-vs-market gap +0.12; conservative 2yr +31%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -178,7 +178,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2018-02-23) ◉ BUY — Ratio B 0.47x (31.6% downside to Bear $11.29 / +67.8% upside to Bull $27.69) | Adj composite 2.40 vs market 2.28: gap +0.12 [FAIRLY VALUED] | +1% vs the EPP floor $16.38 (18x FY18E $0.91) | Conservative 2-yr case: +31.3% total (+14.6%/yr CAGR) | At 18.1x FY18E the 15% hurdle price $21.82 sits between the BASE and BULL cases; revenue -2.0% YoY in Q4 2017, forward revenues -2% (Q4 2017 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2018-02-23) ◉ BUY — Ratio B 0.47x (31.6% downside to Bear $11.29 / +67.8% upside to Bull $27.69) | Adj composite 2.40 vs market 2.28: gap +0.12 [FAIRLY VALUED] | +1% vs the EPP floor $16.38 (18x FY18E $0.91) | Conservative 2-yr case: +31.3% total (+14.6%/yr CAGR) | At 18.1x FY18E the 15% hurdle price $21.82 sits between the BASE and BULL cases; revenue -2.0% YoY in Q4 2017, forward revenues -2% (Q4 2017 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

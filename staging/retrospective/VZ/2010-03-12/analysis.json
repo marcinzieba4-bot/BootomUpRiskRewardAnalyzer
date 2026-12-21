@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2009 10-K, Item 1A (2010-02-26) — “could negatively affect the affordability of and demand for some of our products and services”. Check wireless retention and demand for new connections.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2009 revenue $107.8bn; Wireless 58%, Wireline 43%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2009 10-K (2010-02-26): “…could negatively affect the affordability of and demand for some of our products and services”.",
   "theme_watch": [],
   "evidence": [
    "K2009"
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE). FY2009 10-K, Item 1A (2010-02-26) — “could negatively affect the affordability of and demand for some of our products and services”. Check wireless retention and demand for new connections.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; -5% to EPP floor; model-vs-market gap +1.01; conservative 2yr +53%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2009 revenue $107.8bn; Wireless 58%, Wireline 43%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2009 10-K (2010-02-26): “…could negatively affect the affordability of and demand for some of our products and services”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; -5% to EPP floor; model-vs-market gap +1.01; conservative 2yr +53%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -349,10 +349,12 @@
   },
   {
    "id": "C20100305",
-   "published": "2010-03-05",
+   "published": "2010-03-08",
    "title": "Verizon dividend declaration 2010-03-05",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2010-03-05",
+   "accepted": "declared 2010-03-05 with no time of day; enters the next trading session (2010-03-08)"
   },
   {
    "id": "D2006",

@@ -14,26 +14,26 @@
   Business                      $ 30.12  $30.12  $30.48    +0.00    +0.36
     -3.1% revenue in FY2023
   Corporate and eliminations    $  2.23  $ 2.23  $ 2.25    +0.00    +0.02
-    growth comparison unavailable
+    Reconciling line, not a segment: $2.23bn in FY2023 vs $2.26bn in FY2022
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $133.98  $133.98  $135.56    +0.00    +1.58
   FY2024E = FY2023 base $133.974B × (1 + 0.0%: Q3 FY2024 reported growth); split pro rata to FY2023 segment revenue weights including eliminations
   Q3 FY2024 (2024-10-22): operating revenue $33.330B, -0.0% YoY, +1.6% QoQ. Diluted shares +0.2% YoY.
   D&A 13.38% of revenue (+8.3bp YoY). Interest 5.02% (+71.8bp YoY).
   Operating margin 17.78% (-463.7bp YoY). Reported diluted EPS $0.78 vs $1.13.
-  Q3 FY2024 operating margin uses the reported figure. Operating income $5,926m, depreciation and amortization $4,458m, interest $1,672m. [Q3_2024]
-  Wireless operating context (unscored)  ·  Retail postpaid phone churn 0.89% in Q3 FY2024 [Q3_2024]. +4 bp vs Q2 FY2024 [Q2_2024].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2023 retains reported EPS $2.75. The issuer’s $4.71 also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. Update available 2024-09-05. Verizon agreed to acquire Frontier and reaffirmed its outlook. Projections exclude unclosed operations.
-  Wireless service revenue and adjusted EBITDA growth are separate targets. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2023 10-K, Item 1A (2024-02-09) — “If we are unable to compete effectively, we could experience lower than expected revenues and earnings”. Test the cost of handset promotions against retention.
-  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+  Operating income $5,926m (margin as reported), D&A $4,458m, interest $1,672m (Q3 FY2024 release, 2024-10-22).
+  Wireless operating context (unscored)  ·  Retail postpaid phone churn 0.89% in Q3 FY2024 (release, 2024-10-22): +4 bp vs Q2 FY2024 on the same measure.
+  FY2023 EPS is reported, $2.75. The company’s $4.71 also removes recurring acquisition amortization and is not used. 8-K, 2024-09-05: Verizon agreed to acquire Frontier and reaffirmed its outlook. Projections exclude unclosed operations.
+  FY2024 adjusted EPS outlook (Q4 FY2023 release, 2024-01-23): “$4.50 to $4.70”. Wireless service revenue and adjusted EBITDA growth are separate targets. No numeric consolidated revenue outlook; BASE uses Q3 FY2024 revenue growth of -0.0%.
+  Risk factor, FY2023 10-K (2024-02-09): “If we are unable to compete effectively, we could experience lower than expected revenues and earnings”.
+  Watch STREAMING — Verizon names the shift away from linear video (FY2023 10-K, 2024-02-09: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
 
-  Display check using FY2023 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2023 EPS × diluted shares ÷ revenue = 8.65% net margin (BULL +40 bp).
   FY2024E EPS check:  $133.980B × 8.65% net ÷ 4.2250B  ≈  $2.74
   FY2026E BEAR check: $133.980B × 8.65% net ÷ 4.2786B  ≈  $2.71  (scenario $1.36)
   FY2026E BULL check: $135.560B × 9.05% net ÷ 4.2786B  ≈  $2.87  (scenario $4.54)
   Every 1pp of net margin ≈ $0.317 EPS ≈ $3.74/share at the median P/E
+  The check is -40% from the $4.60 anchor: FY2023 EPS $2.75 is -40% from it, FY2024E revenue +0.0% on FY2023 and Q3 FY2024 diluted shares +0.2% on FY2023.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -50,10 +50,12 @@
   SCA adjustment:    +0.23  ·  EPP-distance adj +0.20  →  Adj composite 2.23  →  Gap -0.23  [MODESTLY OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid phone churn 0.89%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid phone churn 0.89% in Q3 FY2024; FY2023 revenue $134.0bn, -2.1% on FY2022  (+0.40 × 20%  =  +0.080)
     +  Multiple: 8.8x FY2024 adjusted guidance vs a 11.8x 10-yr median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q3 FY2024 reported growth -0% vs a 0.8% 9-yr median  (-0.08 × 20%  =  -0.016)
-    +  Quarterly interest expense $1,672m, 5.0% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q3 FY2024 interest $1,672m, 5.0% of revenue (+71.8bp YoY)  (+0.30 × 15%  =  +0.045)
+    +  Streaming opportunity: more video carried on Verizon’s networks (FY2023 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming risk: fewer bundled pay-TV subscribers (named in the same 10-K)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,11 +71,12 @@
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: operating revenue went from +0.6% (Q2 FY2024) to -0.0% YoY (Q3 FY2024), +1.6% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 17.78% (-463.7bp YoY, as reported).
+  BEAR's -45.7%/yr repeats the FY2022-FY2023 EPS step ($5.06 to $2.75).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $4.60  (FY2024 adjusted EPS guidance $4.50–$4.70 midpoint.)
+  Today's normalized EPS:          $4.60  (FY2024 adjusted EPS guidance $4.50–$4.70, midpoint)
   Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.0x, 2023 11.2x, 2024 8.2x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $46.00/share
@@ -112,8 +115,8 @@
   2-sigma range (1yr):  $23.40  –  $57.56
   ────────────────────────────────────────────────────────────
   Bear $12.24 is -3.3σ from the current price (1-yr volatility scale)
-  The stock is +14% off its November
-  low (52 weeks) while operating revenue went from +0.6% (Q2 FY2024) to -0.0% YoY (Q3 FY2024), +1.6% QoQ.
+  The stock is +14% above its 52-week low in November.
+  Latest print: operating revenue went from +0.6% (Q2 FY2024) to -0.0% YoY (Q3 FY2024), +1.6% QoQ.
   The current multiple is 8.8x against a 10-yr median of 11.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,18 +147,18 @@
   Hurdle 10%/yr instead of 15%                    1.69x     -12%    +0.12  FAIRLY VALUED / WATCHLIST
 
   Additional sensitivity (the first line of prices uses the original assumptions)
-  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
+  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.
   Guidance $4.60  ·  P/E 8.8x, EPP $46.00, BASE $53.57, CHEAP / WATCHLIST
   FY2023 EPS $2.75 carried forward  ·  P/E 14.7x, EPP $30.25, BASE $32.91, RICH / AVOID
   This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q3 FY2024 reported growth: -0% YoY
-  (2) Operating margin 17.8% in Q3 FY2024 (-463.7bp YoY)
-  (3) Check whether retention improves from 0.89% churn as equipment sales and prices change.
-  (4) Test the cost of handset promotions against retention.
-  (5) Capital at 9x — Quarterly dividend $0.6775 declared 2024-09-04, $2.71 annualized
+  (1) Q4 FY2024 release (late January) — revenue against the Q3 FY2024 reported growth: -0% YoY; adjusted EPS against FY2024 guidance of $4.50–$4.70
+  (2) Operating margin 17.8% in Q3 FY2024 (-463.7bp YoY, as reported)
+  (3) Retail postpaid phone churn 0.89% in Q3 FY2024: check whether retention improves as equipment sales and prices change.
+  (4) FY2023 10-K risk — test the cost of handset promotions against retention.
+  (5) Capital return at 9x — quarterly dividend $0.6775 declared 2024-09-04, $2.71 a year
   ◐ WATCHLIST  |  EPP floor $46.00  |  ADD below ~$45.53  |  TRIM above $57.20
 ════════════════════════════════════════════════════════════════════════
 

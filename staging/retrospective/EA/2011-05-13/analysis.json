@@ -14,7 +14,7 @@
    "K2010",
    "Q4-2011"
   ],
-  "why": "FY2010 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2010 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2010 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; +260% to EPP floor; model-vs-market gap -0.68; conservative 2yr -69%.",
+  "quality_note": "The FY2010 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +260% to EPP floor; model-vs-market gap -0.68; conservative 2yr -69%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2011-05-13) ✕ AVOID — Ratio B infx (99.0% downside to Bear $0.24 / -37.6% upside to Bull $14.78) | Adj composite 2.10 vs market 2.78: gap -0.68 [OVERVALUED] | +260% vs the EPP floor $6.58 (47x FY2012 GAAP EPS guidance midpoint of $0.14) | Conservative 2-yr case: -68.9% total (-44.3%/yr CAGR) | At 169.3x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $31.34 sits above the BULL case. Q1 FY2012 quarter revenue guide at +14.2% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "ERTS (retrospective, 2011-05-13) ✕ AVOID — Ratio B infx (99.0% downside to Bear $0.24 / -37.6% upside to Bull $14.78) | Adj composite 2.10 vs market 2.78: gap -0.68 [OVERVALUED] | +260% vs the EPP floor $6.58 (47x FY2012 GAAP EPS guidance midpoint of $0.14) | Conservative 2-yr case: -68.9% total (-44.3%/yr CAGR) | At 169.3x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $31.34 sits above the BULL case. Q1 FY2012 quarter revenue guide at +14.2% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

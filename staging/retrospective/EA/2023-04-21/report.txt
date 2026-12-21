@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $129.11  ·  RETROSPECTIVE as of 2023-04-21
-  Signal: ✕ AVOID   Ratio B: 2.88x   Adj gap: -0.85  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.14  [OVERVALUED]
   Point-in-time: 22 sources, latest published 2023-04-21; latest print Q3 FY2023 (2023-02-01)
 ════════════════════════════════════════════════════════════════════════
 
@@ -17,21 +17,20 @@
   TOTAL                         $  7.30  $ 7.30  $ 8.37    +0.00    +1.07
   FY2023E = FY22 $6.991B × (1 + 4.4%: annual guide midpoint); split pro rata to Q3 FY2023 reported net revenue
   Q3 FY2023 (2023-02-01): revenue $1.881B +5.1% YoY (-1.2% QoQ). Gross margin 69.80% (+507.4bp).
-  R&D $556M and marketing $256M. Operating margin 15.36% (+966.3bp). EPS $0.73 vs $0.23
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  R&D $556M and marketing $256M. Operating margin 15.36% (+966.3bp). EPS $0.73 vs $0.23.
+  Revenue, margins and EPS are GAAP. The EPS history excludes FY2013-FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
   Year-on-year change in GAAP revenue ($M)   Full game +6  |  Live services and other +86  |  Total +92
   Live services and other accounted for 66.9% of revenue vs 65.6% a year ago and contributed +4.8 points to total growth.
   Net bookings were $2,342M vs $2,577M (-9.1%). The gap to GAAP revenue growth was -14.3 points.
-  Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.
+  Bookings and GAAP revenue moved in opposite directions this quarter.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q4 FY2023 net revenue guide of $1,700 to $1,800 million compares with $1,825M in Q4 FY2022. FY2023 outlook dated 2023-02-01 gives GAAP net revenue of $7,252 to $7,352 million and diluted EPS of $2.97 to $3.11. GAAP cost of revenue of $1,749.0M and operating expenses of $4,131.0M at the midpoints imply a 19.47% operating margin.
+  Q4 FY2023 net revenue guide of $1,700 to $1,800 million compares with $1,825M in Q4 FY2022. FY2023 outlook (2023-02-01): GAAP net revenue $7,252 to $7,352 million and diluted EPS $2.97 to $3.11. It also guides GAAP cost of revenue of $1,749M and operating expenses of $4,131M; no margin is derived from them.
 
-  FY2023E EPS check:  $7.300B × 19.5% operating × (1−27.0%) ÷ 0.278B  =  $3.73  (model anchor $3.04)
-  FY2025E BEAR check: $7.300B × 19.5% × (1−27.0%) ÷ 0.272B  =  $3.81  (scenario $1.34)
-  FY2025E BULL check: $8.370B × 19.9% × (1−27.0%) ÷ 0.272B  =  $4.46  (scenario $3.95)
+  FY2023E EPS check:  $7.300B × 16.1% operating × (1−27.0%) ÷ 0.278B  =  $3.10  (model anchor $3.04)
+  FY2025E BEAR check: $7.300B × 16.1% × (1−27.0%) ÷ 0.272B  =  $3.16  (scenario $1.34)
+  FY2025E BULL check: $8.370B × 16.5% × (1−27.0%) ÷ 0.272B  =  $3.71  (scenario $3.06)
   Every 1pp of operating margin ≈ $0.192 EPS ≈ $5.88/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -40,23 +39,22 @@
   Gross margin change                 -930.0bp  ≥-410.0bp  ≥120.0bp  ≥590.0bp  +507.4bp  ▲ BULL  ███░
   R&D growth less revenue              +97.0pp   ≤54.0pp   ≤11.0pp  ≤-39.0pp    -2.0pp  ▲ BULL  ███░
   Marketing growth less revenue        +32.0pp   ≤16.0pp   ≤-1.0pp   ≤-9.0pp   -17.8pp  ★ XBULL  ████
-  Guided operating margin change      -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +332.5bp  ▲ BULL  ███░
+  Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  +966.3bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
   Net bookings growth of -9.1% scores 1/4 on the sales scale. Substituting only this signal gives 2.60/4. The model scores GAAP revenue.
 
   Proxy composite:    2.80 / 4.00
-  Market composite:   3.36 / 4.00  (closest grid fit to the 15%/yr hurdle from $129.11)
-  SCA adjustment:    -0.09  ·  EPP-distance adj -0.20  →  Adj composite 2.51  →  Gap -0.85  [OVERVALUED]
+  Market composite:   3.65 / 4.00  (closest grid fit to the 15%/yr hurdle from $129.11)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.20  →  Adj composite 2.51  →  Gap -1.14  [OVERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 42.3% of gross profit vs 46.5% a year ago.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 42.5x on FY2023 GAAP EPS guidance midpoint vs a 30.7x 9.1-yr ex-FY14 median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    +  Franchise: FY2022 net revenue $6,991M (+24.2% on FY2021); Live services and other 66.9% of Q3 FY2023 revenue; R&D took 42.3% of gross profit vs 46.5% a year ago  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 42.5x on FY2023 GAAP EPS guidance midpoint vs a 30.7x 9.1-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
     -  Growth vs own history: Q4 FY2023 quarter revenue guide -6.8% to -1.4% vs a 6.3% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $2,553M against $3,113M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q3 FY2023): cash and short-term investments $2,553M against $3,113M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2022 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2022 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -65,20 +63,21 @@
   Gross margin change                 +507.4bp  -930.0bp  -1437.4bp  Price cuts and royalties hit margins
   R&D growth less revenue               -2.0pp   +97.0pp  +99.0pp  Development costs outpace sales
   Marketing growth less revenue        -17.8pp   +32.0pp  +49.8pp  Launch campaigns fail to lift sales
-  Guided operating margin change      +332.5bp  -2590.0bp  -2922.5bp  Operating expenses outrun revenue
+  Operating margin change             +966.3bp  -2590.0bp  -3556.3bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$53.94  (model)  /  $23.32 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$44.73  (model)  /  $23.32 (defined)
   Bear probability (proxy model):  5.2%
 
   KEY TRIGGER: revenue went from +4.3% (Q2 FY2023) to +5.1% YoY (Q3 FY2023), -1.2% on the quarter before.
-  Watch gross margin (69.80%) and R&D growth relative to sales (-2.0pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q3 FY2023 shows +5.1% and +966bp, with gross margin at 69.80%.
+  The next release is read against the Q4 FY2023 revenue guide of $1,700 to $1,800 million (-6.8% to -1.4% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.04  (FY2023 GAAP diluted EPS guidance midpoint)
-  Of 2,282 daily multiples, 264 use FY2023 GAAP EPS guidance midpoint. The remaining 2,018 use historical earnings.
+  264 of the window's trading days use FY2023 GAAP EPS guidance midpoint; the rest use reported annual EPS.
   Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 36.7x, 2023 35.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $63.84/share
@@ -93,17 +92,16 @@
   Gross margin change                         -410.0     -917.4   BASE floor (vs +507 now)
   R&D growth less revenue                       54.0      +56.0   BASE floor (vs -2 now)
   Marketing growth less revenue                 16.0      +33.8   BASE floor (vs -18 now)
-  Guided operating margin change             -1310.0    -1642.5   BASE floor (vs +332 now)
+  Operating margin change                    -1310.0    -2276.3   BASE floor (vs +966 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $3.04 × (1+12.0%)² = $3.81
-  At 30x P/E (conservative):  $114.36/share
+  Conservative 2yr EPS:   $3.04 × (1+0.0%)² = $3.04
+  At 30x P/E (conservative):  $91.20/share
   + Cumul. dividends (2yr):  +$1.57/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $114.36  (▼14.75 from $129.11)
-  Conservative total return:  -10.2% over 2yr  = -5.2%/yr CAGR
+  Conservative 2yr price:     $91.20  (▼37.91 from $129.11)
+  Conservative total return:  -28.1% over 2yr  = -15.2%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 30x including dividends needs FY2025E EPS of $4.25 (+18.3%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -117,43 +115,42 @@
   ────────────────────────────────────────────────────────────
   Bear $23.32 is -3.2σ from the current price (1-yr volatility scale)
   The stock is 18% above its 52-week closing low in March.
-  Over the last two reports, revenue went from +4.3% (Q2 FY2023) to +5.1% YoY (Q3 FY2023), -1.2% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.34   17.4x  $  23.32     5.2%      2.9%    +2.2pp  EPS -33.7%/yr (worst year FY15-FY22, capped at 0%); P/E to its 10th pct
-  BASE        3.95   30.7x  $ 121.27    18.0%     10.2%    +7.8pp  EPS +14.0%/yr (quarter revenue guide + margin + buyback); P/E at its 9.1-yr ex-FY14 median
-  BULL        3.95   42.0x  $ 165.90    62.8%     35.6%   +27.3pp  EPS +14.0%/yr (FY15-FY22 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       3.95   48.6x  $ 191.97    14.0%     51.3%   -37.3pp  EPS +14.0%/yr (best 2-yr run FY15-FY22, at least BULL); P/E at its 90th pct
+  BEAR        1.34   17.4x  $  23.32     5.2%      1.6%    +3.6pp  EPS -33.7%/yr (worst year FY15-FY22, capped at 0%); P/E to its 10th pct
+  BASE        2.85   30.7x  $  87.50    18.0%      5.5%   +12.4pp  EPS -3.1%/yr (quarter revenue guide + margin + buyback); P/E at its 9.1-yr median
+  BULL        3.06   42.0x  $ 128.52    62.8%     19.4%   +43.5pp  EPS +0.4%/yr (FY15-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.94   48.6x  $ 191.48    14.0%     73.5%   -59.5pp  EPS +13.9%/yr (best 2-yr run FY15-FY22, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $154.17  /  Market EV: $170.57  /  Current: $129.11
-  Conservative EV (2yr, ④): $114.36 + $1.57 divs = $115.93 total value
-  Downside (→ Bear $23.32): 81.9%   Upside (→ Bull $165.90): 28.5%   Ratio B 2.88x  →  ✕ AVOID
+  Proxy EV (2yr): $124.54  /  Market EV: $170.84  /  Current: $129.11
+  Conservative EV (2yr, ④): $91.20 + $1.57 divs = $92.77 total value
+  Downside (→ Bear $23.32): 81.9%   Upside (→ Bull $128.52): -0.5%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $129.11 the market needs $170.75 in two years —
-  above the BULL case. The closest market composite is 3.36 against a model
+  above the BULL case. The closest market composite is 3.65 against a model
   read of 2.51: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       2.88x    +102%    -0.85  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.60x    +102%    +0.00  FAIRLY VALUED / WATCHLIST
+  Main case                                        infx    +102%    -1.14  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.12x    +102%    -0.79  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx    +102%    -1.26  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           2.51x    +102%    -0.72  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                           3.34x    +102%    -1.00  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             2.88x    +102%    -0.55  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                 2.88x     +77%    -0.75  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    2.88x    +102%    -0.39  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                          31.94x    +102%    -1.05  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +102%    -1.29  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +102%    -0.84  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +77%    -1.04  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +102%    -0.89  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 FY2023 quarter revenue guide: -6.8% to -1.4% YoY
+  (1) Next release: revenue against the Q4 FY2023 guide of $1,700 to $1,800 million (-6.8% to -1.4% YoY).
   (2) Gross margin against 69.80% in Q3 FY2023.
-  (3) Development spending growth versus sales (-2.0pp gap).
-  (4) Marketing spending growth versus sales (-17.8pp gap).
-  (5) Capital at 42.5x on FY2023 GAAP EPS guidance midpoint — Quarterly dividend of $0.19 announced in the filing dated 2023-02-01, annualized at $0.76.
-  ✕ AVOID  |  EPP floor $63.84  |  ADD below ~$103.08  |  TRIM above $165.90
+  (3) FY2023 outlook (2023-02-01): GAAP net revenue $7,252 to $7,352 million and diluted EPS $2.97 to $3.11.
+  (4) Net bookings $2,342M vs $2,577M (-9.1%) against GAAP revenue +5.1% in Q3 FY2023.
+  (5) Capital return at 42.5x on FY2023 GAAP EPS guidance midpoint: a $0.19 quarterly dividend (declared 2023-02-01); diluted shares 286M in FY2022 vs 313M in FY2013.
+  ✕ AVOID  |  EPP floor $63.84  |  ADD below ~$74.38  |  TRIM above $128.52
 ════════════════════════════════════════════════════════════════════════
 

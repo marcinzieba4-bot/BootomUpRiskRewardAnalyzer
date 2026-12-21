@@ -17,18 +17,17 @@
   TOTAL                         $  7.55  $ 7.55  $ 8.46    +0.00    +0.91
   FY2025E = FY24 $7.562B × (1 − 0.2%: annual guide midpoint); split pro rata to Q2 FY2025 reported net revenue
   Q2 FY2025 (2024-10-30): revenue $2.025B +5.8% YoY (+22.0% QoQ). Gross margin 77.48% (+130.6bp).
-  R&D $648M and marketing $272M. Operating margin 18.96% (-73.4bp). EPS $1.11 vs $1.47
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  R&D $648M and marketing $272M. Operating margin 18.96% (-73.4bp). EPS $1.11 vs $1.47.
+  Revenue, margins and EPS are GAAP. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
   Year-on-year change in GAAP revenue ($M)   Full game +95  |  Live services and other +16  |  Total +111
   Live services and other accounted for 64.6% of revenue vs 67.6% a year ago and contributed +0.8 points to total growth.
   Net bookings were $2,079M vs $1,820M (+14.2%). The gap to GAAP revenue growth was +8.4 points.
-  Q3 FY2025 net revenue guide of $1,875 to $2,025 million compares with $1,945M in Q3 FY2024. FY2025 outlook dated 2024-10-30 gives GAAP net revenue of $7,400 to $7,700 million and diluted EPS of $3.82 to $4.33. Guided GAAP operating margin midpoint is 20.20%.
+  Q3 FY2025 net revenue guide of $1,875 to $2,025 million compares with $1,945M in Q3 FY2024. FY2025 outlook (2024-10-30): GAAP net revenue $7,400 to $7,700 million and diluted EPS $3.82 to $4.33. Guided GAAP operating margin midpoint 20.20%.
 
   FY2025E EPS check:  $7.550B × 20.2% operating × (1−19.9%) ÷ 0.266B  =  $4.59  (model anchor $4.08)
   FY2027E BEAR check: $7.550B × 20.2% × (1−19.9%) ÷ 0.255B  =  $4.78  (scenario $1.79)
   FY2027E BULL check: $8.460B × 20.6% × (1−19.9%) ÷ 0.255B  =  $5.46  (scenario $4.61)
   Every 1pp of operating margin ≈ $0.227 EPS ≈ $7.32/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -40,7 +39,6 @@
   Guided operating margin change      -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp   +12.6bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
   Net bookings growth of +14.2% scores 2/4 on the sales scale. Substituting only this signal gives 2.65/4. The model scores GAAP revenue.
 
   Proxy composite:    2.65 / 4.00
@@ -48,12 +46,12 @@
   SCA adjustment:    -0.00  ·  EPP-distance adj +0.00  →  Adj composite 2.65  →  Gap -0.02  [FAIRLY VALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 41.3% of gross profit vs 41.3% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2024 net revenue $7,562M (+1.8% on FY2023); Live services and other 64.6% of Q2 FY2025 revenue; R&D took 41.3% of gross profit vs 41.3% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 34.8x on FY2025 GAAP EPS guidance midpoint vs a 32.2x 10-yr median (57th percentile of its own range)  (-0.12 × 25%  =  -0.030)
     -  Growth vs own history: Q3 FY2025 quarter revenue guide -3.6% to +4.1% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $2,563M against $2,787M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q2 FY2025): cash and short-term investments $2,563M against $2,787M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  CYCLICAL · risk 2. FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+  CYCLICAL · risk 2. The FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,13 +67,14 @@
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: revenue went from -13.7% (Q1 FY2025) to +5.8% YoY (Q2 FY2025), +22.0% on the quarter before.
-  Watch gross margin (77.48%) and R&D growth relative to sales (+1.8pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q2 FY2025 shows +5.8% and -73bp, with gross margin at 77.48%.
+  The next release is read against the Q3 FY2025 revenue guide of $1,875 to $2,025 million (-3.6% to +4.1% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.08  (FY2025 GAAP diluted EPS guidance midpoint)
-  Of 2,516 daily multiples, 202 use FY2025 GAAP EPS guidance midpoint. The remaining 2,314 use historical earnings.
+  202 of the window's trading days use FY2025 GAAP EPS guidance midpoint; the rest use reported annual EPS.
   Min viable P/E at panic:          25x  [median of calendar-year P/E lows: 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 38.8x, 2023 25.2x, 2024 27.9x, 2025 34.6x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $101.88/share
@@ -100,7 +99,6 @@
   Conservative 2yr price:     $132.68  (▼9.32 from $142.00)
   Conservative total return:  -5.5% over 2yr  = -2.8%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 32x including dividends needs FY2027E EPS of $4.39 (+3.8%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -114,7 +112,6 @@
   ────────────────────────────────────────────────────────────
   Bear $36.70 is -4.1σ from the current price (1-yr volatility scale)
   The stock is 13% above its 52-week closing low in May.
-  Over the last two reports, revenue went from -13.7% (Q1 FY2025) to +5.8% YoY (Q2 FY2025), +22.0% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -146,11 +143,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2025 quarter revenue guide: -3.6% to +4.1% YoY
+  (1) Next release: revenue against the Q3 FY2025 guide of $1,875 to $2,025 million (-3.6% to +4.1% YoY).
   (2) Gross margin against 77.48% in Q2 FY2025.
-  (3) Development spending growth versus sales (+1.8pp gap).
-  (4) Marketing spending growth versus sales (-8.7pp gap).
-  (5) Capital at 34.8x on FY2025 GAAP EPS guidance midpoint — Quarterly dividend of $0.19 announced in the filing dated 2024-10-30, annualized at $0.76.
+  (3) FY2025 outlook (2024-10-30): GAAP net revenue $7,400 to $7,700 million and diluted EPS $3.82 to $4.33.
+  (4) Net bookings $2,079M vs $1,820M (+14.2%) against GAAP revenue +5.8% in Q2 FY2025.
+  (5) Capital return at 34.8x on FY2025 GAAP EPS guidance midpoint: a $0.19 quarterly dividend (declared 2024-10-30); diluted shares 272M in FY2024 vs 325M in FY2015.
   ✕ AVOID  |  EPP floor $101.88  |  ADD below ~$117.96  |  TRIM above $196.39
 ════════════════════════════════════════════════════════════════════════
 

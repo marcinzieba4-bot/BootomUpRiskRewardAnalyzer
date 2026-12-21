@@ -2,7 +2,7 @@
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $14.04  ·  RETROSPECTIVE as of 2011-10-14
   Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.65  [OVERVALUED]
-  Point-in-time: 14 sources, latest published 2011-10-14; latest print Q1 FY2012 (2011-08-09)
+  Point-in-time: 16 sources, latest published 2011-10-14; latest print Q1 FY2012 (2011-08-09)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
@@ -18,23 +18,23 @@
   FY2012E uses the FY2012 GAAP revenue midpoint split pro rata to Q1 FY2012 geographic mix.
   Q1 FY2012 (2011-08-09) net revenue $0.334B, -10.9% YoY, +83.5% QoQ
   Gross margin 36.8% (+184bp YoY), operating margin -0.6% (-998bp YoY)
-  Marketing $74.7M, R&D $16.5M, net income $-8.7M
-  Release excerpt on business drivers “strongest contributors to net revenue in the first quarter
-  included new titles led by L.A…” Year-end is now March 31. P/E treats November through March of
-  the transition separately from prior October years. P/E history omits FY2006, FY2007, FY2009,
-  FY2010.
-  2011-08-09 (T11044851X1) outlook in USD millions. Q2 FY2012 GAAP revenue 70 to 85. Prior-year base
-  244.972 (T11005488). FY2012 GAAP revenue 1000 to 1100. Full-year adjusted EPS $0.1 to $0.35
-  excludes recurring costs and is shown separately. No explicit operating margin target. The margin
-  step is zero.
-  Signals use T11044851X1, T11007115. Annual figures reflect filings through 2011-05-25.
-  DURABLE (obsolescence risk 2/5). FY2011 filing T11005488 reports “Our fiscal year ended March 31,
-  2011 net revenue was led by titles from a variety of our top franchises, including Red Dead
-  Redemption, NBA 2K11 and Mafia II”. Risk factors state “We are dependent on the future success of
-  our Grand Theft Auto products and we must continue to publish "hit" titles or sequels to such
-  "hit" titles in order to compete successfully in our industry.” Sequels can reuse characters and
-  brands. Delays and dependence on individual hits raise earnings risk. The game publishing
-  franchise falls outside IT services (OFFSHORE).
+  Marketing $74.7M, R&D $16.5M, net loss $8.7M
+  The release names its drivers: “strongest contributors to net revenue in the first quarter
+  included new titles led by L.A…” Year-end is now March 31. In the P/E window, November 2009 to
+  March 2010 forms its own period apart from the earlier October years. P/E history omits FY2006,
+  FY2007, FY2009, FY2010.
+  Outlook (Q1 FY2012 release of 2011-08-09): Q2 FY2012 GAAP revenue $70-85M against $244.972M a year
+  earlier (FY2011 10-K of 2011-05-25), -71.4% to -65.3%. FY2012 GAAP revenue $1.00-1.10B. Adjusted
+  EPS $0.10 to $0.35 for the year (not used: it excludes recurring costs).
+  Signals use the Q1 FY2012 release of 2011-08-09 and the Q1 FY2012 10-Q of 2011-08-09. Annual
+  history from the FY2011 10-K of 2011-05-25.
+  DURABLE (obsolescence risk 2/5). Take-Two: “Our fiscal year ended March 31, 2011 net revenue was
+  led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and
+  Mafia II” and “We are dependent on the future success of our Grand Theft Auto products and we must
+  continue to publish "hit" titles or sequels to such "hit" titles in order to compete successfully
+  in our industry.” (FY2011 10-K of 2011-05-25). Sequels reuse its characters and brands, while
+  release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence
+  one.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q2 FY2012 accounts for 7.4% of the annual plan
@@ -44,9 +44,9 @@
   The difference can reflect launch timing and changes in the business mix.
   The FY2011 filing excerpt names leading titles. It gives no franchise share for this calculation.
 
-  FY2012E EPS cross-check only:  $1.050B × 4.262% net margin ÷ 0.082505B  ≈  $0.54  (quarterly average diluted shares)
-  FY2014E BEAR check: $1.050B × 4.262% ÷ 0.089250B  ≈  $0.50  (scenario $0.14)
-  FY2014E BULL check: $1.137B × 4.662% ÷ 0.089250B  ≈  $0.59  (scenario $0.56)
+  FY2012E EPS cross-check only:  $1.050B × 4.26% net margin ÷ 82.5M shares  ≈  $0.54  (quarterly average diluted shares)
+  FY2014E BEAR check: $1.050B × 4.26% ÷ 89.2M shares  ≈  $0.50  (scenario $0.14)
+  FY2014E BULL check: $1.137B × 4.66% ÷ 89.2M shares  ≈  $0.59  (scenario $0.56)
   Net margin uses FY2011. Share count change adds +4.0% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.127 EPS ≈ $2.49/share at the median P/E
   P/E carries $0.62 from FY2011 into FY2012E. At the GAAP sales midpoint and current
@@ -55,11 +55,11 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    -10.9%  ◦ BASE  ██░░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%    -10.9%  ◦ BASE  ██░░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +184.4bp  ◦ BASE  ██░░
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   +60.9pp  ⚠ BEAR  █░░░
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   +13.0pp  ◦ BASE  ██░░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  -998.5bp  ◦ BASE  ██░░
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp   +60.9pp  ⚠ BEAR  █░░░
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp   +13.0pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  -998.5bp  ◦ BASE  ██░░
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.85 / 4.00
@@ -67,10 +67,10 @@
   SCA adjustment:    -0.04  ·  EPP-distance adj -0.20  →  Adj composite 1.61  →  Gap -1.65  [OVERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: no franchise share in the FY2011 10-K of 2011-05-25; FY2011 revenue $1,136.9M (+49.0%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 22.6x FY2011 EPS vs a 19.6x 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median (67th percentile of its own range)  (-0.28 × 25%  =  -0.070)
     -  Growth vs own history: Q2 FY2012 GAAP revenue -71.4% to -65.3% vs a 8.8% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and equivalents of $280.4M at FY2011 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $280.4M of cash and equivalents at March 31, 2011 (FY2011 10-K of 2011-05-25); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -78,19 +78,21 @@
   Net revenue growth                    -10.9%    -49.0%  -38.1%  New releases miss expectations
   Gross margin change                 +184.4bp  -3110.0bp  -3294.4bp  Royalties or amortization rise
   Marketing growth less revenue        +60.9pp   +63.0pp  +2.1pp  Higher spend yields fewer sales
-  R&D growth less revenue              +13.0pp  +292.0pp  +279.0pp  Development costs outpace sales
+  R&D growth less revenue              +13.0pp  +298.0pp  +285.0pp  Development costs outpace sales
   Operating margin change             -998.5bp  -4320.0bp  -3321.5bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$2.51  /  Bear price $1.62
   Bear probability (proxy model):  26.1%
 
-  KEY TRIGGER: revenue went from -21.9% (Q4 FY2011) to -10.9% YoY (Q1 FY2012), +83.5% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from -21.9% (Q4 FY2011) to -10.9% YoY (Q1 FY2012), +83.5% QoQ. The bear
+  case needs a launch to slip or sell poorly after its costs are spent. In Q1 FY2012 operating
+  margin was -0.6%, and marketing and R&D grew 60.9pp and 13.0pp faster than revenue. Next read: Q2
+  FY2012 GAAP revenue against the $70-85M guide (-71.4% to -65.3% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $0.62  (FY2011 last positive diluted EPS. No positive annual GAAP guide.)
+  Today's normalized EPS:          $0.62  (FY2011 last positive diluted EPS. No positive annual GAAP guide)
   P/E history contains 1,650 daily observations (10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10).
   Min viable P/E at panic:          11x  [median rounded down, calendar-year P/E lows: 2001 6.9x, 2002 10.2x, 2003 9.1x, 2004 20.5x, 2005 40.9x, 2007 11.9x, 2008 9.0x, 2010 13.2x, 2011 17.4x]
   ────────────────────────────────────────────────────────────
@@ -111,7 +113,6 @@
 
   Conservative 2yr EPS:   $0.62 × (1+0.000%)² ≈ $0.62
   At 19x P/E (conservative):  $11.78/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $11.78  (▼2.26 from $14.04)
   Conservative 2-yr case: -16.1% total (-8.4%/yr CAGR)
@@ -121,15 +122,15 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $9.77  –  $17.58  (at 55% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         38% annualized (1-yr daily log returns)
   Beta vs broad market: 1.23
   1-sigma range (1yr):  $8.76  –  $19.32  ($14.04 ± 38%)
   2-sigma range (1yr):  $3.48  –  $24.60
   ────────────────────────────────────────────────────────────
   Bear $1.62 is -2.4σ from the current price (1-yr volatility scale)
-  Take-Two trades 42% above its October closing low (52 weeks), while revenue went from -21.9% (Q4 FY2011) to -10.9% YoY (Q1 FY2012), +83.5% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 42% above its October closing low (52 weeks), while revenue went from -21.9% (Q4
+  FY2011) to -10.9% YoY (Q1 FY2012), +83.5% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -144,7 +145,7 @@
   would give Ratio B of infx and a legacy tier of AVOID. This is a separate risk check.
 
   Proxy EV (2yr): $3.99  /  Market EV: $18.54  /  Current: $14.04
-  Conservative EV (2yr, ④): $11.78 + $0.00 divs = $11.78 total value
+  Conservative EV (2yr, ④): $11.78 (no dividends)
   Return to Bear $1.62 is -88.5%. Return to Bull $13.61 is -3.1%. Ratio B infx  →  ✕ AVOID
   Ratio B is infinite because even the Bull price offers no upside.
 
@@ -168,11 +169,12 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Q2 FY2012 GAAP revenue: -71.4% to -65.3% YoY
+  (1) Q2 FY2012 release — GAAP revenue against the $70-85M guide (-71.4% to -65.3% YoY)
   (2) Gross margin — 36.8% in Q1 FY2012 (+184bp YoY)
   (3) Marketing growth less revenue growth — +60.9pp
   (4) R&D growth less revenue growth — +13.0pp
-  (5) Capital at 23x — No regular cash dividend
+  (5) Capital at 23x — no dividend ever paid; diluted shares 86.1M in FY2011 vs 59.6M in FY2002;
+      cash $280.4M at March 31, 2011
   ✕ AVOID  |  EPP floor $6.82  |  ADD below ~$0.83  |  TRIM above $13.61
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

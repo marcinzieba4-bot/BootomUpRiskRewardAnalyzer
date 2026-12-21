@@ -5,35 +5,34 @@
   Point-in-time: 29 sources, latest published 2024-12-06; latest print Q3 FY2024 (2024-10-23)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  REVENUE SPLIT  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2024E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 66.68  $66.68  $65.53    +0.00    -1.15
-    share of Q3 FY2024 revenue
-  Other and eliminations        $ 55.13  $55.13  $54.18    +0.00    -0.95
-    share of Q3 FY2024 revenue
+    +4.0% YoY in Q3 FY2024
+  All other revenue             $ 55.13  $55.13  $54.18    +0.00    -0.95
+    -5.3% YoY in Q3 FY2024
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $121.81  $121.81  $119.71    +0.00    -2.10
-  FY2024E = FY23 base $122.428B × (1 -0.5% from Q3 FY2024 revenue growth), split pro rata to Q3 FY2024 revenue
+  FY2024E = FY23 base $122.428B × (1 − 0.5%, Q3 FY2024 revenue growth), split by Q3 FY2024 revenue
   Q3 FY2024 (2024-10-23): revenue $30.213B -0.5% YoY (+1.4% QoQ). U.S. wireless service $16.539B +4.0%. Wireless subscribers 116.066M +2.8%.
   Operating expenses +14.4%. Operating margin 7.00% (-1204.7bp); EPS $(0.03) vs $0.48
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated. The subscriber series excludes connected devices.
-  Sales change (USD millions, YoY)   U.S. wireless service +631   Other incl. eliminations -768   Total -137
+  The subscriber count excludes connected devices.
+  Revenue change, USD M YoY: U.S. wireless service +631, all other -768, total -137.
   The rest of the business absorbed all of the wireless service gain.
-  Profit change (USD millions, YoY)   Reported operating -3,666   Net nonoperating +116   Pretax -3,550
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  FY2024 outlook (2024-12-03): Adjusted EPS* of $2.20 to $2.25. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
-  FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
-  FY2020 excluded. Loss year with recurring amortization excluded from the reconciliation.
-  FY2022 excluded. Loss year with recurring amortization excluded from the reconciliation.
-  P/E before the distribution uses the original share price. The return and range series is distribution-adjusted. Business mix differs across the separation.
+  Profit change, USD M YoY: reported operating income -3,666, net nonoperating items +116, pre-tax income -3,550.
+  FY2024 outlook (2024-12-03): “Adjusted EPS* of $2.20 to $2.25”. Adjusted targets are on a different basis from reported EPS and are not model inputs. No revenue figure, so BASE takes Q3 FY2024 revenue growth (-0.5%).
+  FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
+  FY2020 is out of the EPS history: a reported loss of $(0.45) per share, and AT&T's adjusted EPS removes recurring amortization.
+  FY2022 is out of the EPS history: a reported loss of $(1.10) per share, and AT&T's adjusted EPS removes recurring amortization.
+  P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia; the EPS history is now continuing operations, so those readings mix business scopes. Range and volatility use distribution-adjusted prices.
 
-  FY2024E EPS check:  $121.810B × 19.2% operating × (1−21.3%) ÷ 7.208B  =  $2.55  (model anchor $1.97)
-  FY2026E BEAR check: $121.810B × 19.2% × (1−21.3%) ÷ 7.735B  =  $2.38  (scenario $0.87)
-  FY2026E BULL check: $119.710B × 19.6% × (1−21.3%) ÷ 7.735B  =  $2.38  (scenario $1.87)
-  Every 1pp of operating margin ≈ $0.133 EPS ≈ $1.56/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2024E EPS check:  $121.810B × 16.2% pre-tax × (1−21.3%) ÷ 7.208B  =  $2.16  (model anchor $1.97)
+  FY2026E BEAR check: $121.810B × 16.2% × (1−21.3%) ÷ 7.735B  =  $2.01  (scenario $0.87)
+  FY2026E BULL check: $119.710B × 16.6% × (1−21.3%) ÷ 7.735B  =  $2.02  (scenario $1.87)
+  Every 1pp of pre-tax margin ≈ $0.133 EPS ≈ $1.56/share at the median P/E
+  Check inputs are FY2023's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -45,21 +44,20 @@
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  -1204.7bp  ⚠ BEAR  █░░░
   Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (+14.8pp) and the margin change (-1205bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    1.70 / 4.00
   Market composite:   2.79 / 4.00  (closest grid fit to the 15%/yr hurdle from $23.88)
   SCA adjustment:    +0.08  ·  EPP-distance adj +0.00  →  Adj composite 1.78  →  Gap -1.01  [OVERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 54.7% of sales (+2.3pp YoY).  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $16.539B in Q3 FY2024 (+4.0% YoY), 54.7% of revenue (+2.3pp YoY); 116.1M wireless subscribers (+2.8%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 12.1x FY2023 reported EPS vs a 11.7x 10-yr ex-FY17 ex-FY20 ex-FY22 median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
     -  Growth vs own history: Q3 FY2024 revenue growth -0.5% vs a 1.4% 9-yr median  (-0.19 × 20%  =  -0.038)
-    +  The annualized dividend is 56.3% of carried FY2023 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $1.11 a year, 56.3% of FY2023 EPS ($1.97)  (+0.30 × 15%  =  +0.045)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $16.539B in Q3 FY2024. FY2023 Form 10-K, 2024-02-26, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. AT&T has agreed to sell its remaining DIRECTV stake.
-  On watch. Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $16.539B in Q3 FY2024. FY2023 10-K (2024-02-26) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. AT&T has agreed to sell its remaining DIRECTV stake.
+  On watch. Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 12.1x FY2023 EPS the stock sits at the 52nd percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -75,8 +73,8 @@
   Bear probability (proxy model):  36.7%
 
   KEY TRIGGER: revenue went from -0.4% (Q2 FY2024) to -0.5% YoY (Q3 FY2024), +1.4% on the quarter before.
-  Watch U.S. wireless service (+4.0% YoY now)
-  and wireless subscribers (+2.8% YoY). Weak subscriber growth can compound pricing pressure.
+  At BEAR now: Expense growth less revenue +14.8pp (BASE needs ≤10.0pp); Operating margin change -1204.7bp (BASE needs ≥-720.0bp).
+  The bear case needs EPS to fall 33.7% a year, as from FY2018 to FY2019, and the P/E at 8.3x, its 10-yr ex-FY17 ex-FY20 ex-FY22 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -98,14 +96,13 @@
   Operating margin change                     -720.0     +484.7   BASE floor (vs -1205 now)
   Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $1.97 × (1+0.0%)² = $1.97
-  At 11x P/E (conservative):  $21.67/share
+  Conservative 2yr EPS:   $1.97 × (1+0.0%)² = $1.97  (BASE -4.1%/yr less 2pp, floored at 0)
+  At 11x P/E (the 11.7x median, rounded down):  $21.67/share
   + Cumul. dividends (2yr):  +$2.29/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $21.67  (▼2.21 from $23.88)
   Conservative total return:  +0.3% over 2yr  = +0.2%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 11x including dividends needs FY2026E EPS of $1.96 (-0.2%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -119,7 +116,6 @@
   ────────────────────────────────────────────────────────────
   Bear $7.22 is -3.4σ from the current price (1-yr volatility scale)
   The stock is 48% above its 52-week closing low in April.
-  Over the last two reports, revenue went from -0.4% (Q2 FY2024) to -0.5% YoY (Q3 FY2024), +1.4% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -151,11 +147,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2024 revenue growth: -0.5% YoY
-  (2) U.S. wireless service — compare with $16.539B in Q3 FY2024 (+4.0% YoY)
-  (3) Wireless subscriber growth against +2.8%.
-  (4) Cost discipline against a +14.8pp expense growth gap.
-  (5) Capital at 12x — Quarterly rate of $0.2775 per share declared 2024-09-27, annualized at $1.11.
+  (1) Q4 FY2024 release (a year earlier: 2024-01-24): revenue growth (-0.5% YoY in Q3 FY2024); FY2024 outlook “Adjusted EPS* of $2.20 to $2.25” (company-adjusted, not the model's EPS basis)
+  (2) U.S. wireless service: $16.539B in Q3 FY2024, +4.0% YoY, 54.7% of revenue
+  (3) Wireless subscribers (excluding connected devices): 116.1M, +2.8% YoY
+  (4) Costs: operating expenses +14.4% against revenue -0.5% (gap +14.8pp); operating margin 7.00%, -1205bp YoY
+  (5) Dividend: $0.2775 a quarter (declared 2024-09-27), 4.6% yield at $23.88, 56% of FY2023 EPS; the DIRECTV stake sale agreed on 2024-09-30 has not been reported closed
   ✕ AVOID  |  EPP floor $21.67  |  ADD below ~$18.00  |  TRIM above $30.48
 ════════════════════════════════════════════════════════════════════════
 

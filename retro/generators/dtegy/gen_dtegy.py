@@ -222,11 +222,11 @@ def extract():
         for note in src.get('events', []):
             events.append(dict(published=src['published'], source=k, note=note))
     events += [dict(published=sources['SprintDeal']['published'], source='SprintDeal',
-                    note='T-Mobile US has signed a combination agreement with Sprint. No forecast synergies included.'),
+                    note='T-Mobile US has signed a combination agreement with Sprint. The model includes no forecast synergies.'),
                dict(published=sources['SprintClose']['published'], source='SprintClose',
                     note='T-Mobile US completed its combination with Sprint. The model uses actual consolidated results as released.'),
                dict(published=sources['A09']['published'], source='A09',
-                    note='The April update indicated first-quarter revenue up about 6% including OTE and projected a 2–4% adjusted EBITDA decline. Partial data leave the last full quarter in place.'),
+                    note='The April update indicated first-quarter revenue up about 6% including OTE and projected a 2–4% adjusted EBITDA decline. The model keeps the last full quarter until the Q1 report.'),
                dict(published=sources['F25']['published'], source='F25',
                     note='The company filed to end its NYSE listing.')]
     events.sort(key=lambda e: e['published'])

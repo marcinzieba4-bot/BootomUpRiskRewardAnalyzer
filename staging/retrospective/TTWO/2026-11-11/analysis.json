@@ -9,17 +9,8 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2026 filing T26037434 reports “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended March 31, 2026”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.",
-  "theme_watch": [
-   {
-    "theme": "GENAI",
-    "status": "live, company-acknowledged, no market read",
-    "reason": "“The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.",
-    "evidence": [
-     "T26037434"
-    ]
-   }
-  ],
+  "why": "Take-Two: “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended March 31, 2026” and “We are dependent on the future success of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2026 10-K of 2026-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing.",
+  "theme_watch": [],
   "evidence": [
    "T26037434"
   ]
@@ -32,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2026 filing T26037434 reports “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended March 31, 2026”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.. durable franchise (obsolescence risk 2/5); price rich; +901% to EPP floor; model-vs-market gap -1.13; conservative 2yr -57%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended March 31, 2026” and “We are dependent on the future success of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2026 10-K of 2026-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price rich; +901% to EPP floor; model-vs-market gap -1.28; conservative 2yr -57%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -43,11 +34,11 @@
   "epp": 23.1,
   "epp_gap_pct": 901.3,
   "epp_adj": -0.3,
-  "proxy_composite": 2.1,
+  "proxy_composite": 1.95,
   "sca": 0.1,
-  "adj_composite": 1.9,
+  "adj_composite": 1.75,
   "market_composite": 3.03,
-  "adj_gap": -1.13,
+  "adj_gap": -1.28,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -56.9,
   "scenarios": {
@@ -82,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 901.3,
-   "adj_gap": -1.13,
+   "adj_gap": -1.28,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -92,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.47,
    "epp_gap_pct": 901.3,
-   "adj_gap": -0.23,
+   "adj_gap": -0.38,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -56.9,
@@ -102,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 901.3,
-   "adj_gap": -1.87,
+   "adj_gap": -2.02,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -112,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 901.3,
-   "adj_gap": -1.11,
+   "adj_gap": -1.26,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -122,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 901.3,
-   "adj_gap": -1.16,
+   "adj_gap": -1.31,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -132,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 901.3,
-   "adj_gap": -0.83,
+   "adj_gap": -0.98,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -142,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 822.3,
-   "adj_gap": -1.13,
+   "adj_gap": -1.28,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -152,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 901.3,
-   "adj_gap": -1.07,
+   "adj_gap": -1.22,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -162,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2026-11-11) ✕ AVOID — Ratio B infx (-95.6% return to Bear $10.13 / -33.5% return to Bull $153.81) | Adj composite 1.90 vs market 3.03: gap -1.13 [OVERVALUED] | +901% vs the EPP floor $23.10 (35x FY2027E $0.66) | Conservative 2-yr case: -56.9% total (-34.3%/yr CAGR) | At 350.5x FY2027E EPS the 15% hurdle price $305.91 sits above the BULL case and requires +227.6% EPS CAGR at median P/E. FY2027E midpoint of the company’s GAAP EPS range. Revenue -15.6% YoY in Q2 FY2027, forward revenues +92.5-101.3% (Q3 FY2027 GAAP revenue); GENAI watch.",
+ "summary": "TTWO (retrospective, 2026-11-11) ✕ AVOID — Ratio B infx (-95.6% return to Bear $10.13 / -33.5% return to Bull $153.81) | Adj composite 1.75 vs market 3.03: gap -1.28 [OVERVALUED] | +901% vs the EPP floor $23.10 (35x FY2027E $0.66) | Conservative 2-yr case: -56.9% total (-34.3%/yr CAGR) | At 350.5x FY2027E EPS the 15% hurdle price $305.91 sits above the BULL case and requires +227.6% EPS CAGR at median P/E. FY2027E midpoint of the company’s GAAP EPS range. Revenue -15.6% YoY in Q2 FY2027, forward revenues +92.5-101.3% (Q3 FY2027 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
@@ -173,11 +164,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

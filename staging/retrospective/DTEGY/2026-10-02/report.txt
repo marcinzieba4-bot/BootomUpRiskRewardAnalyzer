@@ -25,14 +25,14 @@
   Q2 2026 change from a year ago (€m). EBITDA +412, EBIT +221, operating cash +475, profit attributable to the parent -165.
   Reported sales growth was +2.4% over 6 months vs +4.4% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $2.29 EPS at the horizon and $38.24 per ADR vs $39.75 at the quarterly rate.
-  The annual outlook envisages higher sales and adjusted EPS near €2.20. The 4% growth target is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2026 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook ~€47.5bn. Q2 free cash flow after leases outlook ~€20bn.
-  R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn.
-  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
-  Watch GENAI — The group supplies enterprise IT services as well as network access. Automation could reduce the hours needed for IT and support contracts.
+  The annual outlook envisages higher sales and adjusted EPS near €2.20. The 4% growth target is a multi-year average. No target gives an IFRS EPS or operating margin step, so BASE takes Q2 2026 reported revenue growth in euros (+4.4%). The Q1 release puts the full-year outlook for adjusted EBITDA after leases at about €47.5bn. The Q2 release puts the full-year outlook for free cash flow after leases at about €20bn.
+  Competition — FY2025 annual report (2026-02-26): 'The German broadband market is characterized by slow, declining growth and sustained intense competition, mainly from alternative network operators.'
+  Watch OFFSHORE — Price pressure in IT services. FY2025 annual report (2026-02-26): 'providers with largely offshore-based service models, including Tata Consultancy Services, Infosys, Wipro, and Accenture, contributed to sustained strong price competition'
+  Watch CLOUD — Cloud and IT outsourcing. FY2025 annual report (2026-02-26): 'global hyperscalers Amazon Web Services, Microsoft Azure, and Google Cloud in particular added to the platform and innovation pressure in the market'
+  Watch STREAMING — Pay TV. FY2025 annual report (2026-02-26): 'Our MagentaTV product has been expanded throughout our entire European footprint to aggregate linear television with extensive features on the one hand, and provide access to content from the biggest video streaming services on the other.'
 
-  Bridge checks use FY2025 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2025 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2025 group earnings after tax were €14,926m. The parent recorded €9,609m.
   The group margin includes the €5,317m difference. ADR holders participate in parent earnings.
   FY2026E EPS check:  €124.320B × 16.37% pre-tax × (1 − 23.45%) × 1.1225 USD/EUR ÷ 4.8710B  ≈  $3.59
@@ -56,10 +56,12 @@
   SCA adjustment:    +0.24  ·  EPP-distance adj +0.00  →  Adj composite 3.09  →  Gap +1.14  [UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2025 international revenue 78.0% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2025 revenue +2.9% to €119.1bn, 78.0% international; Q2 2026 EBITDA +3.3% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.5x FY2025 IFRS EPS carried into FY26E vs a 16.7x 10-yr ex-FY18 ex-FY23 median (27th percentile of its own range)  (+0.38 × 25%  =  +0.095)
     +  Growth vs own history: Q2 2026 reported revenue growth +4.4% vs a 3.4% 9-yr median  (+0.10 × 20%  =  +0.020)
-    +  FY2025 net debt €132.5bn, operating cash €40.63bn  (+0.30 × 15%  =  +0.045)
+    +  FY2025 year-end net debt €132.5bn, operating cash flow €40.63bn, dividend proposal €1.00 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'Our focus is on fulfilling the core customer needs of advisory, cloud services, and digitalization including AI.' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2025 annual report (2026-02-26): 'global hyperscalers Amazon Web Services, Microsoft Azure, and Google Cloud in particular added to the platform and innovation pressure in the market'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -83,12 +85,16 @@
   Each weighted price blends all four cases. BEAR alone is $17.87.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 5.0% weight. These weights are model assumptions.
-  Net revenue went from +0.4% (Q1 2026) to +4.4% YoY (Q2 2026), +0.2% QoQ.
+
+  KEY TRIGGER: net revenue went from +0.4% (Q1 2026) to +4.4% YoY (Q2 2026), +0.2% QoQ.
+  The bear case needs EPS to fall 13.2% a year, as in FY2025, the worst year in FY16-FY25 ex-FY18 ex-FY23,
+  and the P/E to drop to its 10th percentile (10.7x). EBITDA (+3.3%) and the EBIT margin
+  (-23.8 bp) in Q2 2026 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2018 €0.46, FY2023 €3.57.
-  Today's normalized EPS:          $2.21  (FY2026E uses FY2025 diluted EPS €1.97 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2018 €0.46, FY2023 €3.57.
+  Today's normalized EPS:          $2.21  (FY2026E carries FY2025 diluted EPS of €1.97 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2016 24.5x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.9x, 2022 9.4x, 2024 9.1x, 2025 13.4x, 2026 12.2x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $28.75/share
@@ -127,8 +133,8 @@
   2-sigma range (1yr):  $13.42  –  $46.22
   ────────────────────────────────────────────────────────────
   Bear $17.87 is -1.5σ from the current price (1-yr volatility scale)
-  The ADR is +9% off its June
-  low (52 weeks) while net revenue went from +0.4% (Q1 2026) to +4.4% YoY (Q2 2026), +0.2% QoQ.
+  The ADR is 9% above its lowest close of the past 52 weeks (June)
+  while net revenue went from +0.4% (Q1 2026) to +4.4% YoY (Q2 2026), +0.2% QoQ.
   The current multiple is 13.5x against a 10-yr ex-FY18 ex-FY23 median of 16.7x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -161,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q3 release — revenue against the Q2 2026 reported revenue growth: +4.4% YoY
-  (2) Network economics — EBIT margin -23.8 bp YoY in Q2 2026
-    (3) Operating cash generation versus sales, now +15.1 bp YoY
-    (4) Currency exposure. FY2025 international revenue 78.0% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 13x — FY2025 gross dividend proposal €1.00 per ordinary share ($1.12 per ADR at current FX, before fees and withholding)
+  (1) Q3 2026 release (a year earlier on 2025-11-13) — revenue after +4.4% YoY in Q2 2026; the FY2026 outlook envisages higher sales and adjusted EPS near €2.20. The Q2 release puts the full-year outlook for free cash flow after leases at about €20bn.
+  (2) Network economics — EBITDA +3.3% and EBIT margin -23.8 bp YoY in Q2 2026
+  (3) Operating cash — €10,242m vs €9,767m a year earlier in Q2 2026 (+15.1 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 78.0% of FY2025 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.1225 per € on 2026-10-02).
+  (5) Capital return at 13x — FY2025 gross dividend proposal €1.00 per ordinary share ($1.12 per ADR at current FX, before fees and withholding)
   ◉ BUY  |  EPP floor $28.75  |  ADD below ~$33.79  |  TRIM above $54.52
 ════════════════════════════════════════════════════════════════════════
 

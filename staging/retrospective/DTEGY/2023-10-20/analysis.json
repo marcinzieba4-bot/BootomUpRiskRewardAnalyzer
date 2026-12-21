@@ -18,35 +18,27 @@
     "evidence": [
      "R2022Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2022 annual report (2023-02-23): 'Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, and Wipro).'"
    },
    {
     "theme": "CLOUD",
     "evidence": [
      "R2022Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Cloud and IT outsourcing. FY2022 annual report (2023-02-23): 'The business with “traditional” IT outsourcing services for corporate customers has been in decline for the last few years now, mainly due to intense competition on the market driven by new cloud-based services and providers.'"
    },
    {
     "theme": "STREAMING",
     "evidence": [
      "R2022Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
-   },
-   {
-    "theme": "GENAI",
-    "evidence": [
-     "R2022Q4"
-    ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The report identifies weakness in traditional IT outsourcing. Automation could reduce the hours needed for IT and support contracts."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Pay TV. FY2022 annual report (2023-02-23): 'Our MagentaTV product has been repositioned throughout our entire European footprint to aggregate linear television, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content.'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.9% of group revenue. R2022Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €142.4bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1."
+  "why": "Deutsche Telekom's FY2022 annual report (2023-02-23) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 77.9% of FY2022 revenue and year-end net debt was €142.4bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -56,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.9% of group revenue. R2022Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €142.4bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.31x; -22% to EPP floor; model-vs-market gap +1.53; conservative 2yr +51%.",
+  "quality_note": "Deutsche Telekom's FY2022 annual report (2023-02-23) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 77.9% of FY2022 revenue and year-end net debt was €142.4bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.31x; -22% to EPP floor; model-vs-market gap +1.53; conservative 2yr +51%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -186,7 +178,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2023-10-20) ◉ BUY — Ratio B 0.31x (36.4% downside to Bear $13.57 / +117.8% upside to Bull $46.44) | Adj composite 3.30 vs market 1.77: gap +1.53 [UNDERVALUED] | -22% vs the EPP floor $27.28 (16x FY23E $1.71) | Conservative 2-yr case: +51.1% total (+22.9%/yr CAGR) | At 12.5x FY23E the 15% hurdle price $28.20 sits at or below the BASE case; revenue -2.4% YoY in Q2 2023, forward revenues -2.4% (Q2 2023 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2023-10-20) ◉ BUY — Ratio B 0.31x (36.4% downside to Bear $13.57 / +117.8% upside to Bull $46.44) | Adj composite 3.30 vs market 1.77: gap +1.53 [UNDERVALUED] | -22% vs the EPP floor $27.28 (16x FY23E $1.71) | Conservative 2-yr case: +51.1% total (+22.9%/yr CAGR) | At 12.5x FY23E the 15% hurdle price $28.20 sits at or below the BASE case; revenue -2.4% YoY in Q2 2023, forward revenues -2.4% (Q2 2023 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
    "id": "R2005A",

@@ -29,7 +29,7 @@ def reconcile(facts):
     sources = facts['sources']
     with (HERE / 'filings.csv').open() as manifest:
         entries = [x for x in csv.DictReader(manifest) if x['source']]
-    require(len(entries) == len(sources) == 186, 'filing manifest')
+    require(len(entries) == len(sources) == 188, 'filing manifest')
     for x in entries:
         s = sources[x['source']]
         require(x['accession'] in s['title'] and x['accession'].replace('-', '') in s['url'], x)
@@ -82,11 +82,25 @@ def reconcile(facts):
         require(g['annual'][0] > g['quarter'][1] and g['annual'] == sorted(g['annual']), g['source'])
         if g['basis'] == 'Non-GAAP':
             require('annual_eps' not in g and 'operational' not in g, g['source'])
-    require(public(facts['guides'], '2009-12-22')['annual'] == [710,910], 'distribution sale')
-    require(public(facts['guides'], '2012-01-17')['annual'] == [770,890], 'delayed release')
+    # The December 2009 table reprints the ranges that include distribution, like the year-ago base, beside the update.
+    sale = public(facts['guides'], '2009-12-22')
+    require(sale['quarter'] == [210,260] and sale['annual'] == [1000,1200] and sale['base'] == 256.81
+            and sale['continuing']['quarter'] == [90,140] and sale['continuing']['annual'] == [710,910], 'distribution sale')
+    # No range is derived from the Max Payne 3 cut: the November range stays beside the stated reduction.
+    delay = public(facts['guides'], '2012-01-17')
+    require(delay['annual'] == [1000,1100] and delay['cut'] == [210,230], 'delayed release')
+    # Rule T: every change pairs two years from one filing published by the calibration date.
+    cal = facts['calibration']
+    require(sorted(cal['changes']) == [str(y) for y in range(1998, 2008)], 'rule T years')
+    for c in cal['changes'].values():
+        require(len(c['sources']) == 1 and sources[c['sources'][0]]['published'] <= cal['published'], c['sources'])
     require(public(facts['guides'], '2022-05-26')['annual_eps'] == [1.90,2.15], 'standalone guidance')
     require(public(facts['guides'], '2022-08-09')['annual_eps'] == [-2.75,-2.5], 'combined guidance')
     print(f"Matched {len(entries)} accessions. Quarterly sum minus annual release above $0.11m", differences)
+
+
+RULE_T = {'sales_pct': (-49, -14, 21, 99), 'gross_bp': (-3110, -1410, 300, 770), 'marketing_pp': (63, 33, 3, -29),
+          'research_pp': (298, 152, 5, -107), 'margin_bp': (-4320, -2120, 80, 920)}
 
 
 def check_model(facts, path):
@@ -104,7 +118,9 @@ def check_model(facts, path):
     update = p.get('correction')
     recurrent = update if update and update['published'] <= day else p
     require(model['RECURRENT_REVENUE_PCT'] == recurrent['recurrent_pct'], day)
-    require(bool(model['PIT_PROFILE']['theme_watch']) == (day >= '2024-05-22'), day)
+    # GENAI's taxonomy scope does not cover game publishing: no theme is on watch on any date.
+    require(model['PIT_PROFILE']['theme_watch'] == [] and model['THEME_FACTORS'] == [], day)
+    require(model['RULE_T'] == RULE_T, day)
     a = p.get('filed_comparison', {})
     for line, name in (('actual','LATEST_USD_M'), ('year_ago','YEAR_AGO_USD_M')):
         expected = dict(p[line])
@@ -126,7 +142,7 @@ def check_model(facts, path):
     require(isclose(model['EPP_TODAY_EPS'], anchor), day)
     require(model['MARCH_YEAR_END'] == (day >= '2010-12-17'), day)
     require(isclose(model['FY_REVENUE_B'], sum(g['annual']) / 2000), day)
-    if g['basis'] == 'GAAP' and int(max(h)) == g['fy'] - 1 and g['fy'] != 2010:
+    if g['basis'] == 'GAAP' and int(max(h)) == g['fy'] - 1 and g['fy'] != 2010 and 'cut' not in g:
         expected = 100 * (sum(g['annual']) / (2 * h[max(h)]['revenue']) - 1)
         require(isclose(model['ANNUAL_GUIDE_GROWTH_PCT'], expected), day)
     else:

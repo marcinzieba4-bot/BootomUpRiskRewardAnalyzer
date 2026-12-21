@@ -3,8 +3,11 @@
 
 python3 retro/generators/dtegy/verify_sources.py
 python3 retro/generators/dtegy/verify_sources.py --cache /tmp/dtegy --download
+python3 retro/generators/dtegy/verify_sources.py --cache /tmp/dtegy --profiles
 The second command requires curl and pdftotext (Poppler). It uses the cache
 directory only for source documents. Re-run without --download to work offline.
+The PDF pass also checks every quoted profile sentence on its stated page.
+--profiles limits the PDF pass to the 20 annual reports and skips the ECB file.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -12,6 +15,7 @@ import csv
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 import subprocess
 import unicodedata
 from zipfile import ZipFile
@@ -23,7 +27,21 @@ def clean(text):
     return ' '.join(unicodedata.normalize('NFKC', text).replace('\u00ad', '').split())
 
 
-def verify(directory, download):
+def squash(text):
+    """Compare a quote with page text regardless of line breaks, spacing and hyphenation."""
+    return re.sub(r'[\s\-\u2010\u2011]', '', unicodedata.normalize('NFKC', text).replace('\u00ad', ''))
+
+
+def quotes(profile):
+    """Yield (page, text) for each verbatim quote of an annual profile, fragment by fragment."""
+    for name, quote in profile.get('quotes', {}).items():
+        for item in ([quote['own'], quote['risk']] if name == 'pair' else [quote]):
+            texts = item['text'] if isinstance(item['text'], list) else [item['text']]
+            for text in texts:
+                yield item['page'], text
+
+
+def verify(directory, download, profiles=False):
     def cached(name, url):
         path = directory / name
         if not path.exists() and download:
@@ -38,12 +56,22 @@ def verify(directory, download):
         pages = [set(map(clean, page.split('\n'))) for page in text.stdout.decode('utf-8').split('\f')]
         for field, (number, excerpt) in record['evidence'].items():
             assert excerpt in pages[number-1], (key, number, field)
-        return len(record['evidence'])
+        quoted = list(quotes(record.get('profile', {})))
+        if quoted:
+            plain = subprocess.run(['pdftotext', str(path), '-'], check=True, capture_output=True)
+            plain = plain.stdout.decode('utf-8').split('\f')
+            for number, text in quoted:
+                assert squash(text) in squash(plain[number-1]), (key, number, text[:60])
+        return len(record['evidence']), len(quoted)
 
     directory.mkdir(exist_ok=True, parents=True)
+    chosen = {k: v for k, v in SOURCES.items() if not profiles or 'profile' in v}
     with ThreadPoolExecutor(max_workers=3) as pool:
-        n = sum(pool.map(check_pdf, SOURCES.items()))
-    print(f'{len(SOURCES)} matching issuer PDFs, {n} field and page checks')
+        counts = list(pool.map(check_pdf, chosen.items()))
+    print(f'{len(chosen)} matching issuer PDFs, {sum(a for a, _ in counts)} field and page checks, '
+          f'{sum(b for _, b in counts)} verbatim profile quotes')
+    if profiles:
+        return None
     with ZipFile(cached('eurofxref-hist.zip', ECB)) as z:
         rows = csv.reader(z.read(z.namelist()[0]).decode('utf-8').splitlines())
         assert next(rows)[:2] == ['Date', 'USD']
@@ -55,6 +83,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache', type=Path)
     parser.add_argument('--download', action='store_true')
+    parser.add_argument('--profiles', action='store_true', help='check only the annual reports behind the profiles')
     args = parser.parse_args()
     if args.download and not args.cache:
         parser.error('--download requires --cache')
@@ -75,9 +104,10 @@ def main():
     print(f"{len(facts['history_vintages'])} annual vintages, {len(facts['prints'])} quarters, "
           f"{len(facts['events'])} dated updates. Ledger regenerated exactly.")
     if args.cache:
-        rates = verify(args.cache, args.download)
-        assert rates == {r['published']: r['usd_per_eur'] for r in facts['fx']}
-        print(f'{len(rates)} ECB daily USD per EUR rates verified')
+        rates = verify(args.cache, args.download, args.profiles)
+        if rates is not None:
+            assert rates == {r['published']: r['usd_per_eur'] for r in facts['fx']}
+            print(f'{len(rates)} ECB daily USD per EUR rates verified')
 
 
 if __name__ == '__main__':

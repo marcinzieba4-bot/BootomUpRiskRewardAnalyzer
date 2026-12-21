@@ -14,7 +14,7 @@
    "K2007",
    "Q3-2008"
   ],
-  "why": "FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+  "why": "The FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.'"
  },
  "classification": {
   "quality_class": "TOO MUCH CYCLE RISK",
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; Ratio B 0.72x; +345% to EPP floor; model-vs-market gap -0.53; conservative 2yr -15%.",
+  "quality_note": "The FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 0.72x; +345% to EPP floor; model-vs-market gap -0.53; conservative 2yr -15%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2008-04-11) ◉ BUY — Ratio B 0.72x (99.0% downside to Bear $0.48 / +137.3% upside to Bull $119.13) | Adj composite 1.60 vs market 2.13: gap -0.53 [OVERVALUED] | +345% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -15.1% total (-7.9%/yr CAGR) | At 209.2x on FY2007 GAAP EPS carried forward the 15% hurdle price $66.40 sits between the BASE and BULL cases. Q4 FY2008 quarter revenue guide at +61.1% YoY feeds BASE. The game release cycle is the operating risk.",
+ "summary": "ERTS (retrospective, 2008-04-11) ◉ BUY — Ratio B 0.72x (99.0% downside to Bear $0.48 / +137.3% upside to Bull $119.13) | Adj composite 1.60 vs market 2.13: gap -0.53 [OVERVALUED] | +345% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -15.1% total (-7.9%/yr CAGR) | At 209.2x on FY2007 GAAP EPS carried forward the 15% hurdle price $66.40 sits between the BASE and BULL cases. Q4 FY2008 quarter revenue guide at +61.1% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

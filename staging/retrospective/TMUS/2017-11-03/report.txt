@@ -23,27 +23,27 @@
   Year-over-year revenue change ($M)
     Service +496   Equipment +170   Other +48   Total +714
   Cost of services was 20.89% of service revenue (+76.2bp YoY).
-  Service revenue less service costs changed by +338M YoY before depreciation.
+  Service revenue less service costs changed by +$338M YoY before depreciation.
   Operating margin 13.20% (+194.2bp YoY). Diluted EPS from continuing operations $0.63 vs $0.42.
   Diluted shares moved from 832.3M to 871.4M (+4.7% YoY). Sales per diluted share changed +2.8%.
+  Postpaid phone churn was 1.23% a month against 1.32% a year earlier
+  (-9 bp).
   Installment-plan interest moved into other revenue. The print recasts
   the comparison.
-  FY2017 Adjusted EBITDA outlook $10.8B to $11B. No consolidated
-  revenue, EPS or margin guide applied.
-  Service generated 76.1% of Q3 2017 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 1.23% (-9 bp YoY).
-  FY2016 Form 10-K, 2017-02-14, states “The wireless telecommunications
-  industry is highly competitive. We are the third largest provider of
-  postpaid service plans and the largest provider of prepaid service
-  plans in the U.S. as measured by customers.” “The agreements governing
-  our indebtedness impose significant operating and financial
-  restrictions on us.” Streaming can replace a pay-TV bundle. Customers
-  still need a connection. No live substitution theme is evidenced for
-  wireless access.
-  Reported share change contributes -1.25 pp to annual BASE growth.
+  Company outlook (Q3 2017 release, 2017-10-23): FY2017 Adjusted EBITDA
+  $10.8B to $11B. There is no total revenue, EPS or margin guide, so
+  BASE carries Q3 2017 total revenue growth (+7.7%).
+  FY2016 10-K (2017-02-14) risk factors: “The wireless
+  telecommunications industry is highly competitive. We are the third
+  largest provider of postpaid service plans and the largest provider of
+  prepaid service plans in the U.S. as measured by customers.” “The
+  agreements governing our indebtedness impose significant operating and
+  financial restrictions on us.”
+  BASE includes -1.25 pp/yr from the change in diluted shares, FY2015
+  822.6M to FY2016 833.1M.
 
-  Bridge checks use FY16 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY16 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2017E EPS check:  $40.100B × 6.25% pre-tax × (1 − 37.26%) ÷ 0.8714B  ≈  $1.80
   FY2019E BEAR check: $40.100B × 6.25% pre-tax × (1 − 37.26%) ÷ 0.8934B  ≈  $1.76  (scenario $1.69)
   FY2019E BULL check: $54.130B × 6.65% pre-tax × (1 − 37.26%) ÷ 0.8934B  ≈  $2.53  (scenario $7.18)
@@ -64,10 +64,10 @@
   SCA adjustment:    +0.08  ·  EPP-distance adj +0.00  →  Adj composite 2.33  →  Gap +0.88  [UNDERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $7.629B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q3 2017 service revenue $7.629B (+7.0% YoY), 76.1% of revenue; postpaid phone churn 1.23% a month (-9 bp YoY)  (+0.40 × 20%  =  +0.080)
     +  Multiple: 34.9x on FY2016 GAAP continuing EPS of $1.69 vs a 36.9x 2.8-yr median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
     -  Growth vs own history: Q3 2017 total revenue growth +7.67% vs a 16.2% 1-yr median  (-0.50 × 20%  =  -0.100)
-    +  Operating income $1,323M. Financing and other nonoperating items changed pretax earnings by -417M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q3 2017 pretax income by $417M, 32% of operating income of $1,323M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -82,8 +82,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$64.33  (model)  /  $39.71 (defined)
   Bear probability (proxy model):  13.8%
 
-  At the latest print, revenue growth went from +10.0% (Q2 2017) to +7.7% YoY (Q3 2017), -1.9% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +8.1% (Q2 2017) to +7.0%
+  (Q3 2017), and total revenue growth from +10.0% to +7.7%. No year in
+  FY15-FY16 shows lower EPS, so BEAR holds EPS at $1.69 and cuts the P/E
+  to 23.5x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -116,9 +118,9 @@
   Conservative 2yr price:     $66.33  (▲7.42 from $58.91)
   Conservative total return:  +12.6% over 2yr  = +6.1%/yr CAGR
 
-  At 34.9x today, the conservative case assumes an exit at 36x.
-  Breakeven at that multiple needs FY2019E EPS of $1.64,
-  or -1.6%/yr from the normalized EPS base.
+  The conservative case grows EPS 4.4%/yr (BASE less 2 pp, not below
+  zero) and exits at 36x, against 34.9x today. Breakeven at 36x needs
+  FY2019E EPS of $1.64, -1.6%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -130,9 +132,10 @@
   2-sigma range (1yr):  $32.75  –  $85.07
   ────────────────────────────────────────────────────────────
   Bear $39.71 is -1.5σ from the current price (1-yr volatility scale)
-  The stock is +19% off its November
-  low (52 weeks) while revenue growth went from +10.0% (Q2 2017) to +7.7% YoY (Q3 2017), -1.9% QoQ.
-  The current multiple is 34.9x against a 2.8-yr median of 36.9x.
+  The stock is 19% above its 52-week closing low in November. At the
+  latest print, revenue growth went from +10.0% (Q2 2017) to +7.7% YoY
+  (Q3 2017), -1.9% QoQ. The current multiple is 34.9x against a 2.8-yr
+  median of 36.9x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -164,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 2017 total revenue growth: +7.67% YoY
-  (2) Retention — Postpaid phone churn 1.23% (-9 bp YoY).
-  (3) Network cost discipline — 20.89% of service revenue in Q3 2017.
-  (4) Operating leverage — monitor the +194.2 bp change in operating margin.
-  (5) Capital at 35x — No common dividend declared.
+  (1) Q4 2017 release — service revenue (+7.0% YoY in Q3 2017) and total revenue (+7.7%), which BASE carries; company outlook FY2017 Adjusted EBITDA $10.8B to $11B
+  (2) Retention — postpaid phone churn 1.23% a month (-9 bp YoY)
+  (3) Network costs — cost of services 20.89% of service revenue in Q3 2017 (+76.2bp YoY)
+  (4) Operating margin — 13.20% in Q3 2017 (+194.2bp YoY); diluted EPS $0.63 vs $0.42
+  (5) Capital return at 34.9x — no common dividend; no repurchase authorization in force; diluted shares +4.7% YoY in Q3 2017
   ◉ BUY  |  EPP floor $54.08  |  ADD below ~$59.91  |  TRIM above $290.07
 ════════════════════════════════════════════════════════════════════════
 

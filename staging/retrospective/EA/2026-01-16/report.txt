@@ -17,8 +17,8 @@
   TOTAL                         $  6.78  $ 6.78  $ 7.62    +0.00    +0.84
   FY2026E = FY25 $7.463B × (1 − 9.2%: reported net revenue growth); split pro rata to Q2 FY2026 reported net revenue
   Q2 FY2026 (2025-10-29): revenue $1.839B -9.2% YoY (+10.1% QoQ). Gross margin 75.91% (-157.1bp).
-  R&D $686M and marketing $304M. Operating margin 10.88% (-808.7bp). EPS $0.54 vs $1.11
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  R&D $686M and marketing $304M. Operating margin 10.88% (-808.7bp). EPS $0.54 vs $1.11.
+  Revenue, margins and EPS are GAAP. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
   Year-on-year change in GAAP revenue ($M)   Full game -98  |  Live services and other -88  |  Total -186
   Live services and other accounted for 66.4% of revenue vs 64.6% a year ago and contributed -4.3 points to total growth.
   Net bookings were $1,818M vs $2,079M (-12.6%). The gap to GAAP revenue growth was -3.4 points.
@@ -28,7 +28,6 @@
   FY2028E BEAR check: $6.780B × 20.4% × (1−30.2%) ÷ 0.240B  =  $4.03  (scenario $1.87)
   FY2028E BULL check: $7.620B × 20.8% × (1−30.2%) ÷ 0.240B  =  $4.61  (scenario $4.44)
   Every 1pp of operating margin ≈ $0.188 EPS ≈ $6.43/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -40,7 +39,6 @@
   Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -808.7bp  ◦ BASE  ██░░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Development and marketing cost growth each carry 15%. Both also affect operating margin.
   Net bookings growth of -12.6% scores 1/4 on the sales scale. Substituting only this signal gives 1.65/4. The model scores GAAP revenue.
 
   Proxy composite:    1.65 / 4.00
@@ -48,12 +46,12 @@
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.45  →  Gap -1.97  [OVERVALUED]
 
   Structural factors:
-    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 49.1% of gross profit vs 41.3% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2025 net revenue $7,463M (-1.3% on FY2024); Live services and other 66.4% of Q2 FY2026 revenue; R&D took 49.1% of gross profit vs 41.3% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 48.1x on FY2025 GAAP EPS carried forward vs a 34.2x 10-yr median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q2 FY2026 reported net revenue growth -9.2% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and short-term investments of $1,260M against $3,240M of current liabilities.  (+0.30 × 15%  =  +0.045)
+    +  Balance sheet (Q2 FY2026): cash and short-term investments $1,260M against $3,240M of current liabilities  (+0.30 × 15%  =  +0.045)
 
-  SPECIAL · risk 3. Shareholders approved the merger agreement. Closing remains conditional. The $210.00 cash price is +2.82% versus the close. Standalone scenarios exclude the timing and probability of completion. FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games. The company describes its own development tools. 'We are integrating artificial intelligence tools and technologies into our business and development processes.'
+  SPECIAL · risk 3. Shareholders approved the merger agreement. Closing remains conditional. The $210.00 cash price is +2.82% versus the close. Standalone scenarios exclude the timing and probability of completion. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,13 +67,14 @@
   Bear probability (proxy model):  40.7%
 
   KEY TRIGGER: revenue went from +0.7% (Q1 FY2026) to -9.2% YoY (Q2 FY2026), +10.1% on the quarter before.
-  Watch gross margin (75.91%) and R&D growth relative to sales (+15.0pp).
-  High fixed development spending can amplify a sales miss.
+  BEAR needs revenue growth of -31% and an operating margin change of -2590bp;
+  Q2 FY2026 shows -9.2% and -809bp, with gross margin at 75.91%.
+  While the sale is pending, the $210.00 cash offer anchors the price; standalone guidance is withdrawn.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.25  (last usable full year, FY2025 GAAP EPS carried forward)
-  Of 2,515 daily multiples, 202 use FY2025 GAAP EPS carried forward. The remaining 2,313 use historical earnings.
+  202 of the window's trading days use FY2025 GAAP EPS carried forward; the rest use reported annual EPS.
   Min viable P/E at panic:          25x  [median of calendar-year P/E lows: 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 38.8x, 2023 25.2x, 2024 27.9x, 2025 27.4x, 2026 48.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $106.25/share
@@ -100,7 +99,6 @@
   Conservative 2yr price:     $144.50  (▼59.75 from $204.25)
   Conservative total return:  -28.5% over 2yr  = -15.4%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 34x including dividends needs FY2028E EPS of $5.96 (+18.4%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -114,7 +112,6 @@
   ────────────────────────────────────────────────────────────
   Bear $43.01 is -2.4σ from the current price (1-yr volatility scale)
   The stock is 75% above its 52-week closing low in January.
-  Over the last two reports, revenue went from +0.7% (Q1 FY2026) to -9.2% YoY (Q2 FY2026), +10.1% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -147,11 +144,11 @@
 ════════════════════════════════════════════════════════════════════════
   Shareholders approved the merger agreement. Closing remains conditional. The $210.00 cash price is +2.82% versus the close. Standalone scenarios exclude the timing and probability of completion.
   Key catalysts to watch (from the as-of date):
-  (1) If EA reports again, compare revenue growth with -9.2% in Q2 FY2026.
+  (1) Next release, if before completion: revenue against -9.2% in Q2 FY2026.
   (2) Gross margin against 75.91% in Q2 FY2026.
-  (3) Development spending growth versus sales (+15.0pp gap).
-  (4) Track the conditions of the $210.00 cash offer.
-  (5) Capital at 48.1x on FY2025 GAAP EPS carried forward — Quarterly dividend of $0.19 announced in the filing dated 2025-10-29, annualized at $0.76.
+  (3) No outlook: guidance was withdrawn while the acquisition is pending.
+  (4) The remaining conditions of the $210.00 cash offer (latest merger filing 2025-12-24).
+  (5) Capital return at 48.1x on FY2025 GAAP EPS carried forward: a $0.19 quarterly dividend (declared 2025-10-29); diluted shares 264M in FY2025 vs 330M in FY2016.
   ✕ AVOID  |  EPP floor $106.25  |  Trading levels omitted because standalone scenarios exclude completion risk.
 ════════════════════════════════════════════════════════════════════════
 

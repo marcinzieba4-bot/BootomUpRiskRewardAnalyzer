@@ -14,7 +14,7 @@
    "0000732717-08-000012/ex13.htm",
    "0000732717-08-000056/ex99_2.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $10.951B in Q2 FY2008. FY2007 Form 10-K, 2008-02-27, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $10.951B in Q2 FY2008. FY2007 10-K (2008-02-27) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
  },
  "classification": {
   "quality_class": "QUALITY, NEUTRALLY VALUED",
@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $10.951B in Q2 FY2008. FY2007 Form 10-K, 2008-02-27, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.65x; +5% to EPP floor; model-vs-market gap +0.02; conservative 2yr +19%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $10.951B in Q2 FY2008. FY2007 10-K (2008-02-27) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.65x; +5% to EPP floor; model-vs-market gap +0.02; conservative 2yr +19%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",

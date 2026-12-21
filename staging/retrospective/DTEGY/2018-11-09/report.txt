@@ -25,18 +25,19 @@
   Q3 2018 change from a year ago (€m). EBITDA -1,444, EBIT -568, operating cash +45, profit attributable to the parent +603.
   Reported sales growth was -0.7% over 9 months vs +4.7% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $0.81 EPS at the horizon and $17.82 per ADR vs $19.80 at the quarterly rate.
-  The annual outlook envisages slight revenue growth. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2018 reported revenue growth in euros as the forward proxy. T-Mobile US has signed a combination agreement with Sprint. No forecast synergies included. Q1 adjusted EBITDA outlook ~€23.3bn. IFRS 15 changes revenue recognition. Q2 adjusted EBITDA outlook ~€23.4bn. Q3 adjusted EBITDA outlook ~€23.6bn.
-  R2017Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €50.8bn.
-  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+  The annual outlook envisages slight revenue growth. No target gives an IFRS EPS or operating margin step, so BASE takes Q3 2018 reported revenue growth in euros (+4.7%). T-Mobile US has signed a combination agreement with Sprint. The model includes no forecast synergies. The Q1 release puts the full-year outlook for adjusted EBITDA at about €23.3bn. IFRS 15 changes revenue recognition. The Q2 release puts the full-year outlook for adjusted EBITDA at about €23.4bn. The Q3 release puts the full-year outlook for adjusted EBITDA at about €23.6bn.
+  Competition — FY2017 annual report, German edition (2018-02-22): 'Innovativer Wandel, ein intensiver Wettbewerb, stetiger Preisverfall sowie Eingriffe der staatlichen Regulierungsbehörden werden den Gesamtumsatz im Markt voraussichtlich sinken lassen' (in English: 'Innovative change, intense competition, steady price erosion and intervention by the regulatory authorities are expected to reduce total revenue in the market')
+  Watch OFFSHORE — Price pressure in IT services. FY2017 annual report, German edition (2018-02-22): 'Dieser Effekt wird verstärkt durch die Anbieter von primär „offshore“ erbrachten Leistungen.' (in English: 'This effect is intensified by providers of services rendered primarily offshore.')
+  Watch CLOUD — Cloud and IT outsourcing. FY2017 annual report, German edition (2018-02-22): 'zum anderen ist v. a. das IT-Segment durch Cloud-Anbieter wie Amazon Web Services, Google und Salesforce unter Preisdruck geraten' (in English: 'on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce')
+  Watch STREAMING — Pay TV. FY2017 annual report, German edition (2018-02-22): 'Eine internationale Partnerschaft, von der all unsere internationalen Tochtergesellschaften profitieren werden, ist unsere Kooperation mit dem Streaming-Dienst Netflix.' (in English: 'One international partnership from which all our international subsidiaries will benefit is our cooperation with the streaming service Netflix.')
 
-  Bridge checks use FY2017 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2017 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2017 group earnings after tax were €5,552m. The parent recorded €3,461m.
   The group margin includes the €2,091m difference. ADR holders participate in parent earnings.
-  FY2018E EPS check:  €78.470B × 6.66% pre-tax × (1 + 11.17%) × 1.1346 USD/EUR ÷ 4.7030B  ≈  $1.40
-  FY2020E BEAR check: €78.470B × 6.66% pre-tax × (1 + 11.17%) × 1.1346 USD/EUR ÷ 4.7869B  ≈  $1.38  (scenario $0.56)
-  FY2020E BULL check: €81.950B × 7.06% pre-tax × (1 + 11.17%) × 1.1346 USD/EUR ÷ 4.7869B  ≈  $1.53  (scenario $1.01)
+  FY2018E EPS check:  €78.470B × 6.66% pre-tax × (1 + 11.17% tax credit) × 1.1346 USD/EUR ÷ 4.7030B  ≈  $1.40
+  FY2020E BEAR check: €78.470B × 6.66% pre-tax × (1 + 11.17% tax credit) × 1.1346 USD/EUR ÷ 4.7869B  ≈  $1.38  (scenario $0.56)
+  FY2020E BULL check: €81.950B × 7.06% pre-tax × (1 + 11.17% tax credit) × 1.1346 USD/EUR ÷ 4.7869B  ≈  $1.53  (scenario $1.01)
   Using the parent margin instead gives $0.87 per ADR for FY2018E. The valuation carries $0.84 from FY2017.
   Every 1pp of pre-tax margin ≈ $0.210 EPS ≈ $4.63/share at the median P/E
 
@@ -55,10 +56,12 @@
   SCA adjustment:    +0.23  ·  EPP-distance adj +0.00  →  Adj composite 2.88  →  Gap +0.41  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2017 international revenue 67.2% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2017 revenue +2.5% to €74.9bn, 67.2% international; Q3 2018 EBITDA -19.7% YoY  (+0.40 × 20%  =  +0.080)
     +  Multiple: 19.8x FY2017 IFRS EPS carried into FY18E vs a 22.0x 10-yr ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
     +  Growth vs own history: Q3 2018 reported revenue growth +4.7% vs a 3.4% 9-yr median  (+0.13 × 20%  =  +0.026)
-    +  FY2017 net debt €50.8bn, operating cash €17.20bn  (+0.30 × 15%  =  +0.045)
+    +  FY2017 year-end net debt €50.8bn, operating cash flow €17.20bn, dividend proposal €0.65 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'In this environment we position ourselves as a digital enabler, a cloud transformer and an ICT operator' (our translation) — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2017 annual report, German edition (2018-02-22): 'on the other hand, the IT segment in particular has come under price pressure from cloud providers such as Amazon Web Services, Google and Salesforce' (our translation)  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -82,12 +85,16 @@
   Each weighted price blends all four cases. BEAR alone is $10.14.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 6.7% weight. These weights are model assumptions.
-  Net revenue went from -2.8% (Q2 2018) to +4.7% YoY (Q3 2018), +4.0% QoQ.
+
+  KEY TRIGGER: net revenue went from -2.8% (Q2 2018) to +4.7% YoY (Q3 2018), +4.0% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY10-FY17 ex-FY11 ex-FY12 ex-FY13,
+  and the P/E to drop to its 10th percentile (18.1x). EBITDA (-19.7%) and the EBIT margin
+  (-373.1 bp) in Q3 2018 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
-  Today's normalized EPS:          $0.84  (FY2018E uses FY2017 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
+  Today's normalized EPS:          $0.84  (FY2018E carries FY2017 diluted EPS of €0.74 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2010 21.8x, 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2018 17.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $15.11/share
@@ -126,8 +133,8 @@
   2-sigma range (1yr):  $10.72  –  $22.58
   ────────────────────────────────────────────────────────────
   Bear $10.14 is -2.2σ from the current price (1-yr volatility scale)
-  The ADR is +10% off its May
-  low (52 weeks) while net revenue went from -2.8% (Q2 2018) to +4.7% YoY (Q3 2018), +4.0% QoQ.
+  The ADR is 10% above its lowest close of the past 52 weeks (May)
+  while net revenue went from -2.8% (Q2 2018) to +4.7% YoY (Q3 2018), +4.0% QoQ.
   The current multiple is 19.8x against a 10-yr ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median of 22.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -160,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q4 release — revenue against the Q3 2018 reported revenue growth: +4.7% YoY
-  (2) Network economics — EBIT margin -373.1 bp YoY in Q3 2018
-    (3) Operating cash generation versus sales, now -94.1 bp YoY
-    (4) Currency exposure. FY2017 international revenue 67.2% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 20x — FY2017 gross dividend proposal €0.65 per ordinary share ($0.74 per ADR at current FX, before fees and withholding)
+  (1) Q4 2018 release (a year earlier on 2018-02-22) — revenue after +4.7% YoY in Q3 2018; the FY2018 outlook envisages slight revenue growth. The Q3 release puts the full-year outlook for adjusted EBITDA at about €23.6bn.
+  (2) Network economics — EBITDA -19.7% and EBIT margin -373.1 bp YoY in Q3 2018
+  (3) Operating cash — €4,853m vs €4,808m a year earlier in Q3 2018 (-94.1 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 67.2% of FY2017 revenue is international; a weaker euro lowers translated ADR earnings (ECB $1.1346 per € on 2018-11-09).
+  (5) Capital return at 20x — FY2017 gross dividend proposal €0.65 per ordinary share ($0.74 per ADR at current FX, before fees and withholding)
   ◎ ACCUMULATE  |  EPP floor $15.11  |  ADD below ~$16.83  |  TRIM above $25.25
 ════════════════════════════════════════════════════════════════════════
 

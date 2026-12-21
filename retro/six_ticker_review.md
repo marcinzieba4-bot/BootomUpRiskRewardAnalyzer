@@ -1,0 +1,129 @@
+# Claude review of the six Codex-built series (2026-12-21)
+
+TTWO, TMUS, VZ, T, DTEGY and EA were built by Codex. This review checks them against method r2, the filings and the
+precedents set in the Claude-built series (XOM, MSFT, PEP, AAPL, UNP, NKE, LOW, AVGO). One auditor per ticker did the
+review, and then the same auditor fixed what the rules allow. No auditor, fixer or the coordinator opened an outcome
+file to decide anything (see "Hindsight disclosure").
+
+## Verdict
+
+**The data is as good as the Claude-built series:**
+- More than 500 sampled values (EPS, revenue, shares, guidance ranges, dividends, dates) were checked against the original
+  filings, and none was wrong.
+- Every filing timestamp matches EDGAR, and the after-close rule is applied correctly.
+- Point-in-time lint is clean on all 5,492 dates, and rebuilds were byte-identical before any change.
+- The second review (made after outcome scoring) changed report wording only: no metric, class or tier.
+
+**Three things were weaker:**
+1. **Report text.** Reports had internal fact IDs in the prose and builder instructions printed as text. Boilerplate
+   such as the list of themes a business "falls outside" was repeated on every date. Triggers and catalysts were
+   generic, a quality note ended in "..", and a "balance" row had no balance sheet.
+2. **Disclosure.** There was no list of judgement calls that could carry hindsight (CLAUDE.md requires one), and no
+   record that each call was decided before outcomes. Each series was frozen in a single commit just before scoring.
+3. **A few builder deviations from r2 as the Claude series apply it.** These are fixed below.
+
+The largest remaining weaknesses belong to method r2 itself, on histories it handles badly: launch-driven quarter
+guides, years of losses or distorted EPS, and merger years. Those need owner decisions and are listed below with
+measured impacts.
+
+## What changed
+
+| Ticker | Fixes that move metrics (rule or precedent) | Dates with metric changes | Price-state changes | Tier changes |
+| --- | --- | ---: | ---: | ---: |
+| TTWO | Each Rule T change is now taken from one filing (the AAPL/LOW rule). The December 2009 guide is read on the same perimeter as its base. | 264 | 16 | 0 |
+| TMUS | none (text only) | 0 | 0 | 0 |
+| VZ | FY2010 is excluded as a distorted latest year on 2011-01-26 (the AAPL FY2002 / NKE FY2018 rule). A dividend declaration with no time enters the next session (MRSH). | 2 | 0 | 0 |
+| T | A one-sided revenue floor ("exceeding 2 percent") gives no figure (the UNP/LOW rule). | 59 | 0 | 0 |
+| DTEGY | none (text only) | 0 | 0 | 0 |
+| EA | No operating-margin step is derived from guided cost and expense dollars (the AAPL "no figure derived from others" rule, and r2's "No margin guide"). The FY2020 outlook fails the one-off-benefit test that the builder already applied to FY2020 itself, so FY2019's $3.33 anchors those dates. | 417 | 133 | 144 |
+
+**Every series also got the same text and documentation changes:**
+- **Report wording:**
+  - Filings are cited by name and date, and no internal IDs remain.
+  - Builder instructions and boilerplate are gone.
+  - Triggers, catalysts and structural rows are specific to the date.
+  - When a taxonomy theme is on watch with dated evidence, the theme opportunity/risk pair is added. It nets to zero.
+- **Display bugs:** fixed.
+- **The ".." join:** fixed in `scripts/quality_classify.py`. This changes no Claude ticker, whose profile texts do not
+  end in a full stop.
+- **Theme watch:** GENAI comes off TTWO's watch list by the taxonomy's scope (the AVGO precedent). DTEGY drops a watch
+  theme on the dates where its annual report has no matching sentence (GENAI 211, OFFSHORE 156). Neither moves a class.
+- **Generator READMEs:** each now has a "Judgement calls that could carry hindsight" list with measured counts, and a
+  "Changes in the Claude review" section.
+
+Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](generators/tmus/README.md),
+[VZ](generators/vz/README.md), [T](generators/t/README.md), [DTEGY](generators/dtegy/README.md) and
+[EA](generators/ea/README.md).
+
+## Owner decisions (not implemented)
+
+Each of these needs a new method version or a change to a ticker's frozen rule. The counts are class or tier moves
+measured by rebuilding with one change. No returns were consulted.
+
+1. **BASE for game publishers.** TTWO and EA follow r2: the next-quarter revenue guide feeds BASE even when the same
+   release guides the full year. On 2020-06-05 that gives TTWO +44.9%/yr, while its own full-year guide was -13%.
+   BASE is above +25%/yr on 27% of TTWO dates and below -10% on 39%. *Proposal:* when a release guides the full year
+   on the same basis, that growth sets BASE. For TTWO this moves 144 price states and 153 tiers.
+2. **Stale or tiny EPS anchors.** r2 carries the last usable EPS with no age limit:
+   - EA carries FY2007's $0.24 on 240 dates. Dropping the years before the gap once usable years resume would move 76
+     classes.
+   - DTEGY's anchor is out of date on 418 dates, including FY2010's €0.39 on 157.
+   - TTWO's anchor is a past year on 645 dates.
+
+   *Options:* cap the anchor's age, or flag those dates in the header.
+3. **DTEGY Rule T on three years (FY03-06).** The bands are degenerate: revenue never scores BASE on any date.
+   Deutsche Telekom's 2002-2004 20-F filings give ten pre-2008 years under HGB. The revenue band alone would move 26
+   classes. This also needs a ruling on the 2002 write-down seam.
+4. **T's P/E window after the 2011 pension recast.** The recast made FY2008 a loss, and the builder starts the window
+   after it, as r2's wording says. That leaves 2 to 8 years of P/E history on 411 dates. Dropping only that year's own
+   days, as XOM, AVGO and NKE do, would move 51 classes and 98 tiers.
+5. **Merger years:**
+   - TMUS BASE includes Sprint in 2020-21: +60% to +73%/yr on 51 dates, and flat sales would change all 51.
+   - TMUS FY2021-22 at GAAP with the merger costs: the published per-share costs would move 81 classes, against the ACN
+     FY22 precedent.
+   - The TMUS start could move back 104 weeks on FY2010's predecessor EPS. Not recommended.
+   - T and VZ have Rule T bands set by merger years.
+6. **VZ and T EPS-basis seams.** VZ's BEAR step crosses a change of EPS basis on 682 dates (26 states and 133 tiers if
+   excluded). From 2022 VZ uses an adjusted anchor against a reported P/E history (87 states). T's GAAP BEAR is driven
+   by pension marks, and its pre-spin prices include WarnerMedia (6 classes, 21 tiers).
+7. **The second-review text.** Lines added to report.txt after outcome scoring (stress lines, "Additional
+   sensitivity" blocks) are point-in-time facts. But choosing which alternatives to display was done after returns were
+   seen. Keep them, as now with disclosure, or strip them from training exports.
+
+## Hindsight disclosure
+
+**Who could see what:**
+- The auditors and fixers were told never to open `outcome.json`, `SERIES.md`, `FINDINGS.md`, `DIAGNOSTICS.md` or the
+  hindsight sections of `extended_checks.md`, and never to compute returns.
+- The first brief wrongly listed `SERIES.md` as readable. Before the correction, the TTWO, VZ, EA and TMUS auditors saw
+  between 7 and 24 of its first rows (2008 only), including return columns.
+- During the fixes, three paragraphs of `extended_checks.md` were printed by mistake (one T fixer, one DTEGY fixer, one
+  TMUS fixer).
+- Each slip is recorded in its ticker's README. None shaped a fix: every fix rests on the r2 text, a filing or a
+  Claude precedent named above.
+
+**What was regenerated after the fixes, unread:**
+- `outcome.json` on the dates whose metrics changed, the staging index and the series tables. These were regenerated
+  mechanically, with their output sent to files that were not read.
+- `FINDINGS.md` for TTWO, VZ and EA: the computed tables were spliced in from `extended_findings.py`, and the prose was
+  left alone. A note at the top says that the prose describes the earlier series. `extended_findings.py --check` now
+  passes for all six tickers.
+- `DIAGNOSTICS.md` for TTWO and VZ was regenerated with `extended_review.py sensitivity --details` and
+  `extended_scorecard.py`. The same commands reproduce the unchanged TMUS file byte for byte, and T's file came out
+  unchanged. EA's could not be regenerated because its prices answered 403, so a note at its top says that it
+  describes the series before this review.
+
+**Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
+justification for each change and the measured counts above, not ignorance.
+
+## Not done
+
+- **EA:**
+  - The EA sensitivity table in `extended_checks.md` was not re-run. The recent EA price source (Stock Analysis)
+    answered 403, and the section says so.
+  - EA dates from 2021-08-04 kept their staged market blocks. This method was byte-identical on 657 earlier dates.
+- **VZ:** `gen_vz.py` was updated but not re-run, because that needs the full EDGAR download. `VZ.json` was patched to
+  the same layout, and its 10 new quotes were checked word for word.
+- **Price caches:** the ignored price caches were refreshed during the review, so the fingerprints in
+  `extended_checks.md` no longer match the local files. Replays rebuilt every unchanged model byte for byte from the
+  refreshed files.

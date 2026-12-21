@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Company-acknowledged risk",
-    "reason": "Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 6.8x FY2021 EPS the stock sits at the 1st percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -25,7 +25,7 @@
    "warner_close",
    "0000732717-22-000038/t-1q2022exhibit995.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $14.724B in Q1 FY2022. FY2021 Form 10-K, 2022-02-16, on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.724B in Q1 FY2022. FY2021 10-K (2022-02-16) on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -35,7 +35,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $14.724B in Q1 FY2022. FY2021 Form 10-K, 2022-02-16, on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.27x; -48% to EPP floor; model-vs-market gap +0.43; conservative 2yr +117%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.724B in Q1 FY2022. FY2021 10-K (2022-02-16) on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.27x; -48% to EPP floor; model-vs-market gap +0.43; conservative 2yr +117%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",

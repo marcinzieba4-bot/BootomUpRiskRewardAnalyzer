@@ -25,13 +25,14 @@
   Q2 2022 change from a year ago (€m). EBITDA -542, EBIT -1,332, operating cash +541, profit attributable to the parent -419.
   Reported sales growth was +6.1% over 6 months vs +5.9% in the quarter, both YoY.
   Substituting cumulative growth in BASE alone gives $0.95 EPS at the horizon and $18.81 per ADR vs $18.81 at the quarterly rate.
-  The annual outlook envisages stable revenue. Its 1–2% growth rate is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2022 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook above €36.6bn. Q2 adjusted EBITDA after leases outlook ~€37bn.
-  R2021Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn.
-  Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
-  Watch CLOUD — The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.
-  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+  The annual outlook envisages stable revenue. Its 1–2% growth rate is a multi-year average. No target gives an IFRS EPS or operating margin step, so BASE takes Q2 2022 reported revenue growth in euros (+5.9%). The Q1 release puts the full-year outlook for adjusted EBITDA after leases above €36.6bn. The Q2 release puts the full-year outlook for adjusted EBITDA after leases at about €37bn.
+  Competition — FY2021 annual report (2022-02-24): 'The telecommunications industry continues to be characterized by intense competition.'
+  Watch OFFSHORE — Price pressure in IT services. FY2021 annual report (2022-02-24): 'Prices were eroded further by providers of services that are delivered primarily offshore (e.g., Tata Consultancy Services, Infosys, Wipro).'
+  Watch CLOUD — Cloud and IT outsourcing. FY2021 annual report (2022-02-24): 'Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of years now, mainly due to persistent intense competition.'
+  Watch STREAMING — Pay TV. FY2021 annual report (2022-02-24): 'Our MagentaTV product has been repositioned throughout our entire European footprint to aggregate linear television, including extensive features, with access to content from the biggest video-on-demand providers, and exclusive content.'
 
-  Bridge checks use FY2021 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  Bridge checks (illustrative, group basis, not the valuation anchor) use the FY2021 pre-tax margin
+  and effective tax rate. BULL adds 40 bp to the margin.
   FY2021 group earnings after tax were €6,103m. The parent recorded €4,176m.
   The group margin includes the €1,927m difference. ADR holders participate in parent earnings.
   FY2022E EPS check:  €115.210B × 7.28% pre-tax × (1 − 22.92%) × 0.9954 USD/EUR ÷ 4.8130B  ≈  $1.34
@@ -55,10 +56,12 @@
   SCA adjustment:    +0.04  ·  EPP-distance adj +0.00  →  Adj composite 2.59  →  Gap -1.20  [OVERVALUED]
 
   Structural factors:
-    +  Network franchise. FY2021 international revenue 77.0% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Franchise: FY2021 revenue +7.7% to €108.8bn, 77.0% international; Q2 2022 EBITDA -5.2% YoY  (+0.40 × 20%  =  +0.080)
     -  Multiple: 22.0x FY2021 IFRS EPS carried into FY22E vs a 19.8x 10-yr ex-FY12 ex-FY13 ex-FY18 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
     +  Growth vs own history: Q2 2022 reported revenue growth +5.9% vs a 5.6% 9-yr median  (+0.03 × 20%  =  +0.006)
-    +  FY2021 net debt €132.1bn, operating cash €32.17bn  (+0.30 × 15%  =  +0.045)
+    +  FY2021 year-end net debt €132.1bn, operating cash flow €32.17bn, dividend proposal €0.64 a share  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: 'four portfolio units: Cloud Services (Public Cloud, SAP AO, Managed Infrastructure Services & Private Cloud)' — Deutsche Telekom sells them as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition, FY2021 annual report (2022-02-24): 'Competitive and price pressure persisted in all submarkets of our Systems Solutions operating segment … cloud providers such as Amazon Web Services, Microsoft, and Google'  (-0.20 × 10%  =  -0.020)
 
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
@@ -82,12 +85,16 @@
   Each weighted price blends all four cases. BEAR alone is $9.86.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
   Today's proxy gives BEAR a 8.4% weight. These weights are model assumptions.
-  Net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ.
+
+  KEY TRIGGER: net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ.
+  The bear case needs EPS to fall 18.3% a year, as in FY2016, the worst year in FY14-FY21 ex-FY18,
+  and the P/E to drop to its 10th percentile (17.0x). EBITDA (-5.2%) and the EBIT margin
+  (-550.4 bp) in Q2 2022 are where a fall in earnings would show first.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
-  Today's normalized EPS:          $0.87  (FY2022E uses FY2021 diluted EPS €0.87 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  The screen omits a loss year and any year whose IFRS profit is below half or above twice profit before special factors, which include recurring staff costs. Omitted in this vintage: FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
+  Today's normalized EPS:          $0.87  (FY2022E carries FY2021 diluted EPS of €0.87 at today's ECB rate; Deutsche Telekom gives no IFRS EPS guidance)
   Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.9x, 2022 17.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $14.72/share
@@ -126,8 +133,8 @@
   2-sigma range (1yr):  $9.62  –  $28.40
   ────────────────────────────────────────────────────────────
   Bear $9.86 is -1.9σ from the current price (1-yr volatility scale)
-  The ADR is +16% off its March
-  low (52 weeks) while net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ.
+  The ADR is 16% above its lowest close of the past 52 weeks (March)
+  while net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ.
   The current multiple is 22.0x against a 10-yr ex-FY12 ex-FY13 ex-FY18 median of 19.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -160,11 +167,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next Q3 release — revenue against the Q2 2022 reported revenue growth: +5.9% YoY
-  (2) Network economics — EBIT margin -550.4 bp YoY in Q2 2022
-    (3) Operating cash generation versus sales, now +22.2 bp YoY
-    (4) Currency exposure. FY2021 international revenue 77.0% of group sales. A weaker euro lowers translated ADR earnings.
-  (5) Capital at 22x — FY2021 gross dividend proposal €0.64 per ordinary share ($0.64 per ADR at current FX, before fees and withholding)
+  (1) Q3 2022 release (a year earlier on 2021-11-12) — revenue after +5.9% YoY in Q2 2022; the FY2022 outlook envisages stable revenue. The Q2 release puts the full-year outlook for adjusted EBITDA after leases at about €37bn.
+  (2) Network economics — EBITDA -5.2% and EBIT margin -550.4 bp YoY in Q2 2022
+  (3) Operating cash — €8,621m vs €8,080m a year earlier in Q2 2022 (+22.2 bp of sales): the cash behind the network build and the dividend
+  (4) Currency — 77.0% of FY2021 revenue is international; a weaker euro lowers translated ADR earnings (ECB $0.9954 per € on 2022-09-16).
+  (5) Capital return at 22x — FY2021 gross dividend proposal €0.64 per ordinary share ($0.64 per ADR at current FX, before fees and withholding)
   ✕ AVOID  |  EPP floor $14.72  |  ADD below ~$15.99  |  TRIM above $21.00
 ════════════════════════════════════════════════════════════════════════
 

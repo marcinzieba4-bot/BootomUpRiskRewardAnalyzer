@@ -175,6 +175,46 @@ def calibration(k7):
     return dict(sorted(raw.items()))
 
 
+def rule_t_changes(cal):
+    """Each FY1998-2007 change from the latest filing by 2007-12-20 that reports both years (the AAPL and LOW rule).
+
+    Restatements and reclassifications move single years between filings, so a change never pairs two vintages."""
+    fields = 'revenue gross marketing research operating'.split()
+    changes = {}
+
+    # Each statement lists the latest of three years first: the change is the middle column against the last.
+    for when, now, nums, units in [
+            ('2000-01-27', 1998, [1522, 1525, 1529, 1531, 1537], 1e6),   # FY1999 10-K
+            ('2001-01-29', 1999, [1346, 1349, 1353, 1355, 1362], 1000),  # FY2000 10-K
+            ('2002-02-12', 2000, [2579, 2583, 2588, 2591, 2598], 1000),  # FY2001 10-K
+            ('2002-12-23', 2001, [549, 555, 557, 559, 563], 1000),       # FY2002 10-K
+            ('2004-02-12', 2002, [3032, 3041, 3044, 3046, 3051], 1000)]: # FY2003 10-K
+        d = get(when)
+        d.src['supports'] = 'Annual consolidated statement for Rule T'
+        vals = {k: re.findall(r'\(?\d[\d,]*\)?', d.record(i-1))[-3:] for k, i in zip(fields, nums)}
+        changes[now] = dict(prior={k: number(v[2]) / units for k, v in vals.items()},
+                            current={k: number(v[1]) / units for k, v in vals.items()}, sources=[d.id])
+    # FY2006 10-K: FY2002 and FY2003, both restated (selected data and the restatement table).
+    k6 = get('2007-02-28')
+    restated = {}
+    for year, revenue_col, other_col in ((2003, -2, 2), (2002, -1, -1)):
+        row = {'revenue': k6.values(452, 1000)[revenue_col]}
+        for k, i in zip(fields[1:], (486, 487, 489, 492)):
+            row[k] = k6.values(i-1, 1000)[other_col]
+        restated[year] = row
+    assert all(abs(restated[2002][k] - cal[2002][k]) < 1e-9 for k in fields), restated
+    assert all(abs(restated[2003][k] - cal[2003][k]) < 1e-9 for k in fields), restated
+    changes[2003] = dict(prior=restated[2002], current=restated[2003], sources=[k6.id])
+    # FY2007 10-K: FY2003-FY2007.
+    for year in range(2004, 2008):
+        k7 = [x for s in (cal[year]['sources'], cal[year-1]['sources']) for x in s]
+        assert len(set(k7)) == 1
+        changes[year] = dict(prior={k: cal[year-1][k] for k in fields}, current={k: cal[year][k] for k in fields},
+                             sources=cal[year]['sources'])
+    assert sorted(changes) == list(range(1998, 2008))
+    return {str(y): changes[y] for y in sorted(changes)}
+
+
 def releases():
     for date, _, form, acc, _, items, _ in ROWS:
         if not ('2007-09-01' <= date <= '2026-12-11' and form.startswith('8-K')):
@@ -224,12 +264,20 @@ def guidance(d):
         fields = d.record(i).split(' | ')
         if fields[0].lower().startswith('non-gaap'):
             g['basis'] = 'Non-GAAP'
-        j = 2 if d.date == '2009-12-21' else 1
-        g['quarter'], g['annual'] = band(fields[j]), band(fields[-1])
+        g['quarter'], g['annual'] = band(fields[1]), band(fields[-1])
+        if d.date == '2009-12-21':
+            # The table reprints the December 17 ranges, which include distribution like the year-ago quarter,
+            # beside the updated continuing-operations ranges. Compare like with like; show the update separately.
+            assert len(fields) == 5, fields
+            g['annual'] = band(fields[3])
+            g['continuing'] = dict(quarter=band(fields[2]), annual=band(fields[4]))
         if d.date < '2016-08':
             fields = d.record(i+1).split(' | ')
             assert fields[0].lower().startswith('non-gaap'), (d.date, fields)
             g['annual_non_gaap_eps'] = band(fields[-1])
+            if d.date == '2009-12-21':
+                g['annual_non_gaap_eps'] = band(fields[3])
+                g['continuing']['annual_non_gaap_eps'] = band(fields[4])
             d.record(d.find('stock-based compensation', i, i+10))
         else:
             eps = d.record(d.find(r'^(GAAP )?net income per diluted share \|')).split(' | ')
@@ -529,7 +577,7 @@ def guide_ledger(prints, initial):
     for date, part, reason in [
         ('2009-07-13',1,'BioShock 2 moved out of the fourth quarter.'),
         ('2009-12-03',1,'Preliminary estimates for the completed fourth quarter.'),
-        ('2009-12-21',2,'The Jack of All Games disposal removes distribution from guidance. The year-ago release includes it.')]:
+        ('2009-12-21',2,'The sale of the Jack of All Games distribution business removes distribution from the updated guidance. The year-ago quarter includes distribution, so BASE keeps the December 17 range, which the same table reprints.')]:
         d=get(date,part)
         h=guidance(d)
         prev=max((x for x in result if x['published']<=d.pub), key=lambda x:x['published'])
@@ -544,9 +592,9 @@ def guide_ledger(prints, initial):
     prior=next(g for g in result if g['fy']==2012 and g['next_quarter']=='Q3 FY2012')
     new=copy.deepcopy(prior)
     new.pop('annual_non_gaap_eps')
+    # No figure is derived from a published amount (the AAPL rule): the November range stays, with the stated cut.
     new.update(published=d.pub, source=d.id, initial_source=prior['source'], cut=drop,
-               annual=[prior['annual'][0]-drop[1], prior['annual'][1]-drop[0]],
-               note='Max Payne 3 slipped. Bridge subtracts the stated annual revenue impact from the last range. The unchanged next-quarter guide predates this notice.')
+               note='Max Payne 3 moved to May 2012. The company expects this to reduce FY2012 net revenue by $210-230 million and gave no new full-year range. The next-quarter guide is unchanged.')
     result.append(new)
     for g in result:
         for key in ('source','base_source','initial_source','scope_source'):
@@ -643,16 +691,17 @@ def main():
         ('2022-08-08',r'Company updates outlook to include combination with Zynga'),
         ('2016-08-02',r'previously reported Non-GAAP net revenue, which was adjusted for the net effect from deferral in net revenue')]:
         get(date,1).quote(phrase)
+    changes = rule_t_changes(cal)
     summary = sorted(sources, key=lambda x:(sources[x]['published'],x))
     ledger = {k:dict(published=sources[k]['published'],rows=dict(sorted(evidence[k].items(),key=lambda x:int(x[0])))) for k in summary}
     assert len(ledger)==len(checklist)
     assert all(ledger[k]['rows'] for k in ledger)
-    stamp=max(sources[r]['published'] for row in cal.values() for r in row['sources'])
+    stamp=max(sources[r]['published'] for row in changes.values() for r in row['sources'])
     sheet = dict(ticker='TTWO', company='Take-Two Interactive Software, Inc.', exchange='NASDAQ',
                  units='USD millions and millions of diluted shares, EPS in dollars. Continuing EPS when separately stated.',
                  start='2008-01-01', end='2026-12-11',
                  sources={k:sources[k] for k in summary},
-                 calibration=dict(published=stamp, annual=cal, evidence=k5.id),
+                 calibration=dict(published=stamp, changes=changes, evidence=k5.id),
                  prints=prints, guides=outlook, profiles=profiles, history_vintages=annuals, events=events,
                  evidence=ledger)
     out = Path(sys.argv[2]) if len(sys.argv)>2 else RETRO / 'facts' / 'TTWO.json'

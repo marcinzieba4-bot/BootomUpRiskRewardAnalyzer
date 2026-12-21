@@ -1,5 +1,7 @@
 # EA | Two-year tests of the weekly calls
 
+> **Note (Claude review, 2026-12-21).** This file was not regenerated after that review changed metrics on 417 EA dates, because the recent EA price source answered 403. Its tables describe the series before the review ([summary](../../../retro/six_ticker_review.md)).
+
 **Hindsight only.** [Findings](FINDINGS.md) · [Sensitivity definitions](../../../retro/generators/ea/sensitivity.py) · [Audit](../../../retro/extended_checks.md) · [Calculation](../../../retro/tools/extended_scorecard.py)
 
 Of 971 starts, **866** from 2008-01-04 through 2024-08-01 have two-year outcomes. The remaining 105 have no verdict. Every alternative faces the same realized prices, cash payments and SPY returns. The original forecasts and labels remain fixed.

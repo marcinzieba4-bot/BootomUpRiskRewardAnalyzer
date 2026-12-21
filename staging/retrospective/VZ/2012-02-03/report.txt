@@ -14,21 +14,20 @@
   Wireline                      $ 43.81  $43.81  $50.05    +0.00    +6.24
     -1.3% revenue in FY2011
   Corporate and eliminations    $  0.04  $ 0.04  $ 0.05    +0.00    +0.01
-    growth comparison unavailable
+    Reconciling line, not a segment: $0.04bn in FY2011 vs $1.93bn in FY2010
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $119.41  $119.41  $136.41    +0.00   +17.00
   FY2012E = FY2011 base $110.875B × (1 + 7.7%: Q4 FY2011 reported growth); split pro rata to FY2011 segment revenue weights including eliminations
   Q4 FY2011 (2012-01-24): operating revenue $28.436B, +7.7% YoY, +1.9% QoQ. Diluted shares +0.1% YoY.
   D&A 14.70% of revenue (-76.9bp YoY). Interest 2.47% (+32.4bp YoY).
   Operating margin -3.91% (-2819.9bp YoY). Reported diluted EPS $(0.71) vs $0.93.
-  Q4 FY2011 operating margin uses the reported figure. Operating income $-1,112m, depreciation and amortization $4,180m, interest $703m. [Q4_2011]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q4 FY2011 [Q4_2011]. -7 bp vs Q4 FY2010 [Q4_2010], +0 bp vs Q3 FY2011 [Q3_2011].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2011 reported EPS $0.85, adjusted $2.15. Pre-distribution prices retain Idearc, FairPoint, Frontier as traded. Wireless sales are consolidated. Vodafone owns 45% of the venture. The earnings check uses Verizon’s share of earnings.
-  Use the stated adjusted EPS levels. Growth compares against a prior target. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2010 10-K, Item 1A (2011-02-28) — “an increased number of our consumer and business customers that are unable to pay for services”. Watch collection losses and customer turnover.
+  Operating income $-1,112m (margin as reported), D&A $4,180m, interest $703m (Q4 FY2011 release, 2012-01-24).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q4 FY2011 (release, 2012-01-24): -7 bp vs Q4 FY2010 and +0 bp vs Q3 FY2011 on the same measure.
+  FY2011 EPS $2.15 before special items (reported $0.85). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share.
+  FY2012 adjusted EPS outlook (8-K, 2012-01-25): “$2.40 to $2.61”. The adjusted EPS range is stated in dollars. No numeric consolidated revenue outlook; BASE uses Q4 FY2011 revenue growth of +7.7%.
+  Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”.
 
-  Display check using FY2011 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2011 EPS × diluted shares ÷ revenue = 5.51% net margin (BULL +40 bp).
   FY2012E EPS check:  $119.410B × 5.51% net ÷ 2.8350B  ≈  $2.32
   FY2014E BEAR check: $119.410B × 5.51% net ÷ 2.8462B  ≈  $2.31  (scenario $1.70)
   FY2014E BULL check: $136.410B × 5.91% net ÷ 2.8462B  ≈  $2.83  (scenario $2.89)
@@ -49,10 +48,10 @@
   SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 2.56  →  Gap -0.79  [OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 0.94%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 0.94% in Q4 FY2011; FY2011 revenue $110.9bn, +4.0% on FY2010  (+0.40 × 20%  =  +0.080)
     ·  Multiple: 15.1x FY2012 adjusted guidance vs a 15.1x 10-yr median (50th percentile of its own range)  (+0.00 × 25%  =  +0.000)
     +  Growth vs own history: Q4 FY2011 reported growth +7.7% vs a 5.7% 9-yr median  (+0.20 × 20%  =  +0.040)
-    +  Quarterly interest expense $703m, 2.5% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2011 interest $703m, 2.5% of revenue (+32.4bp YoY)  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -68,11 +67,12 @@
   Bear probability (proxy model):  11.1%
 
   KEY TRIGGER: operating revenue went from +5.4% (Q3 FY2011) to +7.7% YoY (Q4 FY2011), +1.9% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin -3.91% (-2819.9bp YoY, as reported).
+  BEAR's -17.5%/yr repeats the FY2004-FY2005 EPS step ($2.51 to $2.07), a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.50  (FY2012 adjusted EPS guidance $2.40–$2.61 midpoint.)
+  Today's normalized EPS:          $2.50  (FY2012 adjusted EPS guidance $2.40–$2.61, midpoint)
   Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 14.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $32.56/share
@@ -111,8 +111,8 @@
   2-sigma range (1yr):  $23.69  –  $51.99
   ────────────────────────────────────────────────────────────
   Bear $21.25 is -2.3σ from the current price (1-yr volatility scale)
-  The stock is +14% off its August
-  low (52 weeks) while operating revenue went from +5.4% (Q3 FY2011) to +7.7% YoY (Q4 FY2011), +1.9% QoQ.
+  The stock is +14% above its 52-week low in August.
+  Latest print: operating revenue went from +5.4% (Q3 FY2011) to +7.7% YoY (Q4 FY2011), +1.9% QoQ.
   The current multiple is 15.1x against a 10-yr median of 15.1x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,11 +144,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q4 FY2011 reported growth: +7.7% YoY
-  (2) Operating margin -3.9% in Q4 FY2011 (-2819.9bp YoY)
-  (3) Check whether retention improves from 0.94% churn as equipment sales and prices change.
-  (4) Watch collection losses and customer turnover.
-  (5) Capital at 15x — Quarterly dividend $0.5 declared 2011-12-01, $2 annualized
+  (1) Q1 FY2012 release (late April) — revenue against the Q4 FY2011 reported growth: +7.7% YoY; adjusted EPS against FY2012 guidance of $2.40–$2.61
+  (2) Operating margin -3.9% in Q4 FY2011 (-2819.9bp YoY, as reported)
+  (3) Retail postpaid churn 0.94% in Q4 FY2011 (-7 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2010 10-K risk — watch collection losses and customer turnover.
+  (5) Capital return at 15x — quarterly dividend $0.5 declared 2011-12-01, $2.00 a year
   ◐ WATCHLIST  |  EPP floor $32.56  |  ADD below ~$37.09  |  TRIM above $47.97
 ════════════════════════════════════════════════════════════════════════
 

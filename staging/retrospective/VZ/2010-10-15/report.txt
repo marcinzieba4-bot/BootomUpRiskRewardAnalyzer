@@ -10,25 +10,24 @@
   Segment                        FY2010E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   Wireless                      $ 60.14  $60.14  $67.51    +0.00    +7.37
-    growth comparison unavailable
+    FY2009 as recast; no FY2008 figure on the same basis
   Wireline                      $ 42.32  $42.32  $47.51    +0.00    +5.19
-    growth comparison unavailable
+    FY2009 as recast; no FY2008 figure on the same basis
   Corporate and eliminations    $  5.02  $ 5.02  $ 5.63    +0.00    +0.61
-    growth comparison unavailable
+    Reconciling line, not a segment: $5.03bn in FY2009
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $107.48  $107.48  $120.65    +0.00   +13.17
   FY2010E = FY2009 base $107.808B × (1 − 0.3%: Q2 FY2010 reported growth); split pro rata to FY2009 segment revenue weights including eliminations
   Q2 FY2010 (2010-07-23): operating revenue $26.773B, -0.3% YoY, -0.5% QoQ. Diluted shares -0.5% YoY.
   D&A 15.60% of revenue (+36.8bp YoY). Interest 2.54% (-39.4bp YoY).
   Operating margin 7.62% (-883.2bp YoY). Reported diluted EPS $(0.07) vs $0.52.
-  Q2 FY2010 operating margin uses the reported figure. Operating income $2,039m, depreciation and amortization $4,176m, interest $679m. [Q2_2010]
-  Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q2 FY2010 [Q2_2010]. -7 bp vs Q2 FY2009 [Q2_2009], -13 bp vs Q1 FY2010 [Q1_2010].
-  Diluted EPS uses the latest published figure before special items where eligible. FY2009 reported EPS $1.29, adjusted $2.40. Pre-distribution prices retain Idearc, FairPoint, Frontier as traded. Wireless sales are consolidated. Vodafone owns 45% of the venture. The earnings check uses Verizon’s share of earnings. Update available 2009-01-12. Alltel joins wireless. Subscriber and revenue growth can include purchased operations.
-  The outlook covers the second half on a divestiture-adjusted base. No full-year EPS range. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
-  FY2009 10-K, Item 1A (2010-02-26) — “could negatively affect the affordability of and demand for some of our products and services”. Check wireless retention and demand for new connections.
+  Operating income $2,039m (margin as reported), D&A $4,176m, interest $679m (Q2 FY2010 release, 2010-07-23).
+  Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q2 FY2010 (release, 2010-07-23): -7 bp vs Q2 FY2009 and -13 bp vs Q1 FY2010 on the same measure.
+  FY2009 EPS $2.40 before special items (reported $1.29). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share. 8-K, 2009-01-12: Alltel joins wireless. Subscriber and revenue growth can include purchased operations.
+  FY2010 outlook (8-K, 2010-07-28): “approximately 5 to 10 percent higher than the adjusted base of $1.01”. The outlook covers the second half on a divestiture-adjusted base. No full-year EPS range. No numeric consolidated revenue outlook; BASE uses Q2 FY2010 revenue growth of -0.3%.
+  Risk factor, FY2009 10-K (2010-02-26): “…could negatively affect the affordability of and demand for some of our products and services”.
 
-  Display check using FY2009 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
-  Historical attribution to common shares can change when business ownership changes.
+  Display check: FY2009 EPS × diluted shares ÷ revenue = 6.32% net margin (BULL +40 bp).
   FY2010E EPS check:  $107.480B × 6.32% net ÷ 2.8270B  ≈  $2.40
   FY2012E BEAR check: $107.480B × 6.32% net ÷ 2.8504B  ≈  $2.38  (scenario $1.63)
   FY2012E BULL check: $120.650B × 6.72% net ÷ 2.8504B  ≈  $2.85  (scenario $2.37)
@@ -49,10 +48,10 @@
   SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 1.91  →  Gap -1.23  [OVERVALUED]
 
   Structural factors:
-    +  Fixed franchise score. Retail postpaid churn 0.94%  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Retail postpaid churn 0.94% in Q2 FY2010; FY2009 revenue $107.8bn, +10.7% on FY2008  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.5x FY2009 before special items EPS carried forward vs a 15.0x 10-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
     -  Growth vs own history: Q2 FY2010 reported growth -0.3% vs a 5.7% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Quarterly interest expense $679m, 2.5% of sales  (+0.30 × 15%  =  +0.045)
+    +  Debt service only (the fact sheet has no balance-sheet data): Q2 FY2010 interest $679m, 2.5% of revenue (-39.4bp YoY)  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -68,11 +67,12 @@
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: operating revenue went from +1.2% (Q1 FY2010) to -0.3% YoY (Q2 FY2010), -0.5% QoQ;
-  rising depreciation and interest burdens would weaken earnings coverage.
+  operating margin 7.62% (-883.2bp YoY, as reported).
+  BEAR's -17.5%/yr repeats the FY2004-FY2005 EPS step ($2.51 to $2.07), a change of basis: FY2005 excludes directories, Verizon Dominicana and PRT, FY2004 does not.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.40  (No numerical full-year EPS guide. FY2009 before special items, $2.40.)
+  Today's normalized EPS:          $2.40  (No FY2010 EPS guide; FY2009 EPS before special items carried forward)
   Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2000 16.0x, 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 11.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $31.20/share
@@ -111,8 +111,8 @@
   2-sigma range (1yr):  $20.95  –  $43.91
   ────────────────────────────────────────────────────────────
   Bear $19.89 is -2.2σ from the current price (1-yr volatility scale)
-  The stock is +22% off its July
-  low (52 weeks) while operating revenue went from +1.2% (Q1 FY2010) to -0.3% YoY (Q2 FY2010), -0.5% QoQ.
+  The stock is +22% above its 52-week low in July.
+  Latest print: operating revenue went from +1.2% (Q1 FY2010) to -0.3% YoY (Q2 FY2010), -0.5% QoQ.
   The current multiple is 13.5x against a 10-yr median of 15.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
@@ -144,11 +144,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly release — revenue against the Q2 FY2010 reported growth: -0.3% YoY
-  (2) Operating margin 7.6% in Q2 FY2010 (-883.2bp YoY)
-  (3) Check whether retention improves from 0.94% churn as equipment sales and prices change.
-  (4) Check wireless retention and demand for new connections.
-  (5) Capital at 14x — Quarterly dividend $0.4875 declared 2010-09-02, $1.95 annualized
+  (1) Q3 FY2010 release (late October) — revenue against the Q2 FY2010 reported growth: -0.3% YoY; no numeric FY2010 EPS guide
+  (2) Operating margin 7.6% in Q2 FY2010 (-883.2bp YoY, as reported)
+  (3) Retail postpaid churn 0.94% in Q2 FY2010 (-7 bp YoY): check whether retention improves as equipment sales and prices change.
+  (4) FY2009 10-K risk — check wireless retention and demand for new connections.
+  (5) Capital return at 14x — quarterly dividend $0.4875 declared 2010-09-02, $1.95 a year
   ✕ AVOID  |  EPP floor $31.20  |  ADD below ~$30.22  |  TRIM above $39.58
 ════════════════════════════════════════════════════════════════════════
 

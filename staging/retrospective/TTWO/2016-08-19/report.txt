@@ -2,7 +2,7 @@
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $40.98  ·  RETROSPECTIVE as of 2016-08-19
   Signal: ✕ AVOID   Ratio B: 1.90x   Adj gap: -0.46  [MODESTLY OVERVALUED]
-  Point-in-time: 19 sources, latest published 2016-08-19; latest print Q1 FY2017 (2016-08-05)
+  Point-in-time: 21 sources, latest published 2016-08-19; latest print Q1 FY2017 (2016-08-05)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
   REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
@@ -18,29 +18,27 @@
   FY2017E uses the FY2017 GAAP revenue midpoint split pro rata to Q1 FY2017 geographic mix.
   Q1 FY2017 (2016-08-05) net revenue $0.312B, +13.2% YoY, -17.4% QoQ
   Gross margin 38.6% (+1217bp YoY), operating margin -12.5% (+1024bp YoY)
-  Marketing $71.1M, R&D $33.9M, net income $-38.6M
-  Release excerpt on business drivers “largest contributors to GAAP net revenue in fiscal first
-  quarter 2017 were Grand Theft Auto V® and Grand Theft Auto Online, NBA® 2K16 and Battleborn®…”
-  Bookings $253.4M vs $353.8M (-28.4% YoY). The signals use GAAP revenue. Recurrent consumer
-  spending accounted for 31% of quarterly GAAP net revenue. Year-end is now March 31. P/E treats
-  November through March of the transition separately from prior October years. P/E history omits
-  FY2007, FY2009, FY2010, FY2012, FY2013, FY2015, FY2016. FY2016 net margin carries the loss into
-  the bridge check. Positive EPS alone enters P/E. 2016-08-03 (T16136111X1) “The Company will
-  discontinue reporting Non-GAAP net revenue”. The accounting change affects comparisons of the
-  operating metric.
-  2016-08-05 (T16137039X1) outlook in USD millions. Q2 FY2017 GAAP revenue 375 to 425. Prior-year
-  base 346.974 (T15076249X1). FY2017 GAAP revenue 1750 to 1850. Full-year GAAP EPS $1.98 to $2.29.
-  Bookings guidance is separate. Quarter 350 to 400, year 1500 to 1600. No explicit operating margin
-  target. The margin step is zero.
-  Signals use T16137039X1, T16014693. Annual figures reflect filings through 2016-05-19.
-  DURABLE (obsolescence risk 2/5). FY2016 filing T16013278 reports “Grand Theft Auto products
-  contributed 54.5% of our net revenue for the fiscal year ended March 31, 2016”. Risk factors state
-  “We are dependent on the future success of our Grand Theft Auto products and we must continue to
-  publish "hit" titles or sequels to such "hit" titles in order to compete successfully in our
-  industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise
-  earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise
-  infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
-  (ENERGY_TRANSITION).
+  Marketing $71.1M, R&D $33.9M, net loss $38.6M
+  The release names its drivers: “largest contributors to GAAP net revenue in fiscal first quarter
+  2017 were Grand Theft Auto V® and Grand Theft Auto Online, NBA® 2K16 and Battleborn®…” Bookings
+  $253.4M vs $353.8M (-28.4% YoY). The signals use GAAP revenue. Recurrent consumer spending
+  accounted for 31% of quarterly GAAP net revenue. Year-end is now March 31. In the P/E window,
+  November 2009 to March 2010 forms its own period apart from the earlier October years. P/E history
+  omits FY2007, FY2009, FY2010, FY2012, FY2013, FY2015, FY2016. The bridge check carries the FY2016
+  loss margin; only positive EPS enters P/E. 8-K of 2016-08-03: “The Company will discontinue
+  reporting Non-GAAP net revenue”.
+  Outlook (Q1 FY2017 release of 2016-08-05): Q2 FY2017 GAAP revenue $375-425M against $346.974M a
+  year earlier (Q2 FY2016 release of 2015-11-06), +8.1% to +22.5%. FY2017 GAAP revenue $1.75-1.85B.
+  GAAP EPS $1.98 to $2.29 for the year. Bookings, reported separately: $350-400M for the quarter,
+  $1.50-1.60B for the year.
+  Signals use the Q1 FY2017 release of 2016-08-05 and the Q1 FY2017 10-Q of 2016-08-05. Annual
+  history from the FY2016 10-K of 2016-05-19.
+  DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products contributed 54.5% of our net
+  revenue for the fiscal year ended March 31, 2016” and “We are dependent on the future success of
+  our Grand Theft Auto products and we must continue to publish "hit" titles or sequels to such
+  "hit" titles in order to compete successfully in our industry.” (FY2016 10-K of 2016-05-19).
+  Sequels reuse its characters and brands, while release delays and reliance on hits make earnings
+  volatile: a hit-driven risk, not an obsolescence one.
 
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q2 FY2017 accounts for 22.2% of the annual plan
@@ -56,9 +54,9 @@
   across the rest of the business to keep total sales flat.
   The annual franchise mix and quarterly recurrent share cover different periods and can overlap.
 
-  FY2017E EPS cross-check only:  $1.800B × -0.587% net margin ÷ 0.084588B  ≈  $(0.12)  (quarterly average diluted shares)
-  FY2019E BEAR check: $1.800B × -0.587% ÷ 0.087391B  ≈  $(0.12)  (scenario $2.13)
-  FY2019E BULL check: $2.107B × -0.187% ÷ 0.087391B  ≈  $(0.05)  (scenario $2.94)
+  FY2017E EPS cross-check only:  $1.800B × -0.59% net margin ÷ 84.6M shares  ≈  $(0.12)  (quarterly average diluted shares)
+  FY2019E BEAR check: $1.800B × -0.59% ÷ 87.4M shares  ≈  $(0.12)  (scenario $2.13)
+  FY2019E BULL check: $2.107B × -0.19% ÷ 87.4M shares  ≈  $(0.05)  (scenario $2.94)
   Net margin uses FY2016. Share count change adds +1.6% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.213 EPS ≈ $3.45/share at the median P/E
   Even with 40bp of margin recovery the bridge shows a loss. Matching the BULL earnings on the
@@ -68,11 +66,11 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%    +13.2%  ◦ BASE  ██░░
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥21.0%    ≥99.0%    +13.2%  ◦ BASE  ██░░
   Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +1217.1bp  ★ XBULL  ████
-  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   +42.9pp  ⚠ BEAR  █░░░
-  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   -13.9pp  ▲ BULL  ███░
-  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  +1024.0bp  ★ XBULL  ████
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-29.0pp   +42.9pp  ⚠ BEAR  █░░░
+  R&D growth less revenue             +298.0pp  ≤152.0pp    ≤5.0pp  ≤-107.0pp   -13.9pp  ▲ BULL  ███░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥920.0bp  +1024.0bp  ★ XBULL  ████
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.70 / 4.00
@@ -80,10 +78,10 @@
   SCA adjustment:    -0.07  ·  EPP-distance adj -0.10  →  Adj composite 2.52  →  Gap -0.46  [MODESTLY OVERVALUED]
 
   Structural factors:
-    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Grand Theft Auto 54.5% of FY2016 net revenue (FY2016 10-K of 2016-05-19); FY2016 revenue $1,413.7M (+30.5%); recurrent consumer spending 31% of Q1 FY2017 revenue  (+0.40 × 20%  =  +0.080)
     -  Multiple: 19.2x FY2017E EPS vs a 16.2x 8.8-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median (74th percentile of its own range)  (-0.40 × 25%  =  -0.100)
     -  Growth vs own history: Q2 FY2017 GAAP revenue +8.1-22.5% vs a 30.5% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Cash and equivalents of $798.7M at FY2016 reporting date  (+0.30 × 15%  =  +0.045)
+    +  Cash only: $798.7M of cash and equivalents at March 31, 2016 (FY2016 10-K of 2016-05-19); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -91,19 +89,21 @@
   Net revenue growth                    +13.2%    -49.0%  -62.2%  New releases miss expectations
   Gross margin change                 +1217.1bp  -3110.0bp  -4327.1bp  Royalties or amortization rise
   Marketing growth less revenue        +42.9pp   +63.0pp  +20.1pp  Higher spend yields fewer sales
-  R&D growth less revenue              -13.9pp  +292.0pp  +305.9pp  Development costs outpace sales
+  R&D growth less revenue              -13.9pp  +298.0pp  +311.9pp  Development costs outpace sales
   Operating margin change             +1024.0bp  -4320.0bp  -5344.0bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
   Bear composite:  1.00  →  Weighted EV at this score: ~$21.33  /  Bear price $11.08
   Bear probability (proxy model):  6.0%
 
-  KEY TRIGGER: revenue went from +25.7% (Q4 FY2016) to +13.2% YoY (Q1 FY2017), -17.4% QoQ.
-  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+  KEY TRIGGER: revenue went from +25.7% (Q4 FY2016) to +13.2% YoY (Q1 FY2017), -17.4% QoQ. The bear
+  case needs a launch to slip or sell poorly after its costs are spent. In Q1 FY2017 operating
+  margin was -12.5%, and marketing grew 42.9pp faster than revenue and R&D 13.9pp slower. Next read:
+  Q2 FY2017 GAAP revenue against the $375-425M guide (+8.1% to +22.5% YoY).
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $2.13  (FY2017E midpoint of the company’s GAAP EPS range.)
+  Today's normalized EPS:          $2.13  (FY2017E midpoint of the company’s GAAP EPS range)
   P/E history contains 858 daily observations (8.8-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16).
   Min viable P/E at panic:          11x  [median rounded down, calendar-year P/E lows: 2007 11.9x, 2008 9.0x, 2010 13.2x, 2011 19.6x, 2013 4.4x, 2014 5.2x, 2016 15.9x]
   ────────────────────────────────────────────────────────────
@@ -124,7 +124,6 @@
 
   Conservative 2yr EPS:   $2.13 × (1+11.657%)² ≈ $2.66
   At 16x P/E (conservative):  $42.59/share
-  + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $42.59  (▲1.61 from $40.98)
   Conservative 2-yr case: +3.9% total (+1.9%/yr CAGR)
@@ -134,15 +133,15 @@
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   52-week range:        $25.01  –  $42.98  (at 89% of range)
-  Annual dividend:      $0.00/share  (yield 0.0%)
+  Annual dividend:      none (the company has never paid one)
   Realized vol:         29% annualized (1-yr daily log returns)
   Beta vs broad market: 1.03
   1-sigma range (1yr):  $29.18  –  $52.78  ($40.98 ± 29%)
   2-sigma range (1yr):  $17.38  –  $64.58
   ────────────────────────────────────────────────────────────
   Bear $11.08 is -2.5σ from the current price (1-yr volatility scale)
-  Take-Two trades 48% above its August closing low (52 weeks), while revenue went from +25.7% (Q4 FY2016) to +13.2% YoY (Q1 FY2017), -17.4% QoQ.
-  Launch timing can change the revenue outlook sharply between reports.
+  Take-Two trades 48% above its August closing low (52 weeks), while revenue went from +25.7% (Q4
+  FY2016) to +13.2% YoY (Q1 FY2017), -17.4% QoQ.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -153,7 +152,7 @@
   XBULL       2.94   21.5x  $  63.21    11.6%     22.9%   -11.3pp  EPS +17.4%/yr (no 2-yr run in FY08-FY14 ex-FY09 ex-FY10 ex-FY12 ex-FY13: BULL's rate); P/E at its 90th pct
 
   Proxy EV (2yr): $52.26  /  Market EV: $54.17  /  Current: $40.98
-  Conservative EV (2yr, ④): $42.59 + $0.00 divs = $42.59 total value
+  Conservative EV (2yr, ④): $42.59 (no dividends)
   Return to Bear $11.08 is -73.0%. Return to Bull $56.74 is +38.5%. Ratio B 1.90x  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $40.98 the market needs $54.20 in two years —
@@ -175,11 +174,12 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next quarterly statement — revenue against the Q2 FY2017 GAAP revenue: +8.1-22.5% YoY
+  (1) Q2 FY2017 release — GAAP revenue against the $375-425M guide (+8.1% to +22.5% YoY)
   (2) Gross margin — 38.6% in Q1 FY2017 (+1217bp YoY)
   (3) Marketing growth less revenue growth — +42.9pp
   (4) Recurrent consumer spending — 31% of quarterly GAAP revenue
-  (5) Capital at 19x — No regular cash dividend
+  (5) Capital at 19x — no dividend ever paid; diluted shares 83.4M in FY2016 vs 71.9M in FY2007;
+      cash $798.7M at March 31, 2016
   ✕ AVOID  |  EPP floor $23.48  |  ADD below ~$38.00  |  TRIM above $56.74
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

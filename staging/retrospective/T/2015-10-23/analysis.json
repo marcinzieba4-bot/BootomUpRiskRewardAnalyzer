@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Industry exposure",
-    "reason": "Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 13.4x FY2014 EPS the stock sits at the 47th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -21,7 +21,7 @@
    "0000732717-15-000116/ex99_2.htm",
    "0000732717-15-000069/form8k.htm"
   ],
-  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $15.095B in Q3 FY2015. FY2014 Form 10-K, 2015-02-23, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV."
+  "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV."
  },
  "classification": {
   "quality_class": "COMPOUNDER AT LOW PRICE",
@@ -31,7 +31,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $15.095B in Q3 FY2015. FY2014 Form 10-K, 2015-02-23, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +12% to EPP floor; model-vs-market gap -0.43; conservative 2yr +32%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +12% to EPP floor; model-vs-market gap -0.43; conservative 2yr +32%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -162,7 +162,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "T (retrospective, 2015-10-23) ◉ BUY — Ratio B 0.68x (25.4% downside to Bear $25.17 / +37.2% upside to Bull $46.29) | Adj composite 2.24 vs market 2.67: gap -0.43 [MODESTLY OVERVALUED] | +12% vs the EPP floor $30.12 (12x FY2014 issuer-adjusted EPS $2.51) | Conservative 2-yr case: +32.5% total (+15.1%/yr CAGR) | At 13.4x FY2014 issuer-adjusted EPS the 15% hurdle price $44.62 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2015-10-23) ◉ BUY — Ratio B 0.68x (25.4% downside to Bear $25.17 / +37.2% upside to Bull $46.29) | Adj composite 2.24 vs market 2.67: gap -0.43 [MODESTLY OVERVALUED] | +12% vs the EPP floor $30.12 (12x FY2014 company-adjusted EPS $2.51) | Conservative 2-yr case: +32.5% total (+15.1%/yr CAGR) | At 13.4x FY2014 company-adjusted EPS the 15% hurdle price $44.62 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",

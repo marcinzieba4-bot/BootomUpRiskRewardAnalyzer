@@ -18,11 +18,11 @@
     "evidence": [
      "R2011Q4"
     ],
-    "status": "adjacent exposure, no pricing attribution",
-    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+    "status": "live, adjacent to the networks; no market read",
+    "reason": "Price pressure in IT services. FY2011 annual report (2012-02-23): 'the roll-out and expansion of an internal nearshore and offshore delivery network'"
    }
   ],
-  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 55.1% of group revenue. R2011Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €40.1bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise."
+  "why": "Deutsche Telekom's FY2011 annual report (2012-02-23) says 'Competition-induced pressure, particularly in the fixed network, could increase even further, for example, if (regional) telecommunications carriers significantly expand their market coverage and the trend toward bundled products continues'. That is a competition and regulation risk, not an obsolescence one. International business was 55.1% of FY2011 revenue and year-end net debt was €40.1bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
   "quality_class": "QUALITY, PRICED FOR PERFECTION",
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 55.1% of group revenue. R2011Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €40.1bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise.. durable franchise (obsolescence risk 2/5); price rich; +38% to EPP floor; model-vs-market gap -1.65; conservative 2yr -8%.",
+  "quality_note": "Deutsche Telekom's FY2011 annual report (2012-02-23) says 'Competition-induced pressure, particularly in the fixed network, could increase even further, for example, if (regional) telecommunications carriers significantly expand their market coverage and the trend toward bundled products continues'. That is a competition and regulation risk, not an obsolescence one. International business was 55.1% of FY2011 revenue and year-end net debt was €40.1bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; +38% to EPP floor; model-vs-market gap -1.65; conservative 2yr -8%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -162,7 +162,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2012-07-13) ✕ AVOID — Ratio B infx (84.6% downside to Bear $1.72 / -0.4% upside to Bull $11.14) | Adj composite 2.10 vs market 3.75: gap -1.65 [OVERVALUED] | +39% vs the EPP floor $8.08 (17x FY12E $0.48) | Conservative 2-yr case: -7.9% total (-4.0%/yr CAGR) | At 23.5x FY12E the 15% hurdle price $14.80 sits above the BULL case; revenue -1.1% YoY in Q1 2012, forward revenues -1.1% (Q1 2012 reported revenue growth); OFFSHORE on watch, no market attribution. Closest grid EV $11.71 misses the hurdle target by $3.09. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2012-07-13) ✕ AVOID — Ratio B infx (84.6% downside to Bear $1.72 / -0.4% upside to Bull $11.14) | Adj composite 2.10 vs market 3.75: gap -1.65 [OVERVALUED] | +39% vs the EPP floor $8.08 (17x FY12E $0.48) | Conservative 2-yr case: -7.9% total (-4.0%/yr CAGR) | At 23.5x FY12E the 15% hurdle price $14.80 sits above the BULL case; revenue -1.1% YoY in Q1 2012, forward revenues -1.1% (Q1 2012 reported revenue growth); OFFSHORE on watch, no market read. Closest grid EV $11.71 misses the hurdle target by $3.09. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",

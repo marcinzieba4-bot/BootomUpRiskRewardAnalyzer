@@ -258,10 +258,17 @@ def guidance(doc, year, quarter):
             g.update(annual_margin(doc, sales))
             if y == 2020:
                 g['note'] = 'The fiscal-year guide includes a tax benefit. No separate EPS excluding it is given.'
+                # The per-share benefit the outlook itself states, for the one-off-benefit test on the guided year.
                 if doc.day == '2020-01-30':
+                    doc.verify('Includes the impact of one-time tax benefits recognized in the fiscal quarters ended '
+                               'June 30 and September 30, 2019.')
                     g['tax_source'] = 'Q2-2020'
+                    g['one_off_eps'] = 5.74     # verified in histories(): "$1.705 billion, or $5.74 of earnings per share"
                 else:
                     assert 'tax benefit' in eps
+                    m = re.search(r'tax benefit of approximately \$([\d.]+) per share|'
+                                  r'approximately \$([\d.]+) of which is related', eps)
+                    g['one_off_eps'] = float(m[1] or m[2])
         out.append(g)
     SOURCES[doc.id]['supports'] += ' Business outlook in GAAP dollars, with fiscal periods shown separately.'
     return out
@@ -379,6 +386,7 @@ def histories(annual, docs, verified):
     release[2013][0].verify("Gain on strategic investments | 25 | — | 39 | —")
     release[2014][0].verify("College football settlement expenses | 8 | — | 48 | —")
     extra["Q2-2020"].verify("EA has recognized an income tax benefit of $1.705 billion, or $5.74 of earnings per share")
+    # The same statement gives the Q3 FY2020 outlook's one_off_eps (5.74); see guidance().
     release[2020][0].verify("Includes the impact of one-time tax benefits recognized during the fiscal year.")
     annual[2020][0].verify("Excluding the one-time tax benefit, diluted earnings per share would have been $4.33")
     SOURCES['K2020']['supports'] += " Diluted EPS excluding the one-time tax benefit."
@@ -475,7 +483,20 @@ def main():
     dividends = [initial.fact(quarterly=0)]
     guides, notes = between_prints()
     prints = []
+    standards = []
     for doc, year, q, rows in docs:
+        if doc.id == 'Q4-2018':
+            doc.verify('Topic 606 significantly changes how EA recognizes and reports revenue')
+            doc.verify('The business outlook for fiscal year 2019 has been prepared in accordance with Topic 606.')
+            standards.append(doc.fact(fy=2019, note="The FY2019 outlook is on Topic 606, which 'significantly changes "
+                                                     "how EA recognizes and reports revenue'; FY2018 is on the old standard."))
+            SOURCES[doc.id]['supports'] += ' Adoption of Topic 606 for the FY2019 outlook.'
+        if doc.id == 'Q1-2019':
+            doc.verify('Financial data for periods prior to April 1, 2018 has not been restated.')
+            standards.append(doc.fact(fy=2019, note="FY2019 is on Topic 606 and 'Financial data for periods prior to "
+                                                     "April 1, 2018 has not been restated', so year-on-year comparisons "
+                                                     "span two revenue standards."))
+            SOURCES[doc.id]['supports'] += ' Topic 606 adoption without restatement of prior periods.'
         quarter = f'Q{q} FY{year}'
         prints.append(doc.fact(quarter=quarter, fy=year, q=q, current=rows[0], prior=rows[1],
                                **detail(doc, year, q, rows)))
@@ -506,7 +527,8 @@ def main():
         evidence.append(dict(source=sid, published=source['published'], rows=CHECK[paths[0]]))
     facts = dict(_doc='Electronic Arts consolidated GAAP data. USD millions, shares in millions, diluted EPS and quarterly dividends in USD. Guidance uses 0 for fiscal year and 1 to 4 for quarter.',
                  sources=SOURCES, rule_t=t, listings=listings, profiles=profiles, history_vintages=vintages,
-                 prints=prints, guides=guides, updates=notes, dividends=dividends, merger=cases, evidence=evidence)
+                 prints=prints, guides=guides, updates=notes, dividends=dividends, merger=cases, evidence=evidence,
+                 standards=standards)
     target = Path(sys.argv[2]) if len(sys.argv)>2 else RETRO / 'facts' / 'EA.json'
     target.write_text(json.dumps(facts, ensure_ascii=False, indent=2)+'\n')
     (DATA / 'checklist.json').write_text(json.dumps(CHECK, indent=2))

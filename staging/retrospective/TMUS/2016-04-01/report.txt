@@ -10,11 +10,11 @@
   Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   Service                       $ 25.10  $25.10  $25.10    +0.00    +0.00
-    growth comparison unavailable
+    no prior-year comparison (FY2015 starts the history)
   Equipment                     $  6.79  $ 6.79  $ 6.79    +0.00    +0.00
-    growth comparison unavailable
+    no prior-year comparison (FY2015 starts the history)
   Other                         $  0.52  $ 0.52  $ 0.52    +0.00    +0.00
-    growth comparison unavailable
+    no prior-year comparison (FY2015 starts the history)
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $ 32.41  $32.41  $32.41    +0.00    +0.00
   FY2016E = FY15 $32.053B × (1 + 1.1%: latest quarter total revenue growth); split pro rata to FY2015 revenue categories
@@ -23,25 +23,24 @@
   Year-over-year revenue change ($M)
     Service +686   Equipment -644   Other +51   Total +93
   Cost of services was 21.11% of service revenue (-245.0bp YoY).
-  Service revenue less service costs changed by +685M YoY before depreciation.
+  Service revenue less service costs changed by +$685M YoY before depreciation.
   Operating margin 10.16% (+485.1bp YoY). Diluted EPS from continuing operations $0.34 vs $0.12.
   Diluted shares moved from 821.7M to 824.7M (+0.4% YoY). Sales per diluted share changed +0.8%.
-  FY2016 Adjusted EBITDA outlook $9.1B to $9.7B. No consolidated
-  revenue, EPS or margin guide applied.
-  Service generated 79.5% of Q4 2015 revenue. Recurring connectivity
-  demand supports durability. Postpaid phone churn 1.46% (-27 bp YoY).
-  FY2015 Form 10-K, 2016-02-17, states “The wireless telecommunications
-  industry is highly competitive. We are the third largest provider of
-  postpaid service plans and the largest provider of prepaid service
-  plans in the U.S. as measured by customers.” “The agreements governing
-  our indebtedness impose significant operating and financial
-  restrictions on us.” Streaming can replace a pay-TV bundle. Customers
-  still need a connection. No live substitution theme is evidenced for
-  wireless access.
-  Reported share change contributes +0.00 pp to annual BASE growth.
+  Postpaid phone churn was 1.46% a month against 1.73% a year earlier
+  (-27 bp).
+  Company outlook (Q4 2015 release, 2016-02-17): FY2016 Adjusted EBITDA
+  $9.1B to $9.7B. There is no total revenue, EPS or margin guide, so
+  BASE carries Q4 2015 total revenue growth (+1.1%).
+  FY2015 10-K (2016-02-17) risk factors: “The wireless
+  telecommunications industry is highly competitive. We are the third
+  largest provider of postpaid service plans and the largest provider of
+  prepaid service plans in the U.S. as measured by customers.” “The
+  agreements governing our indebtedness impose significant operating and
+  financial restrictions on us.”
+  BASE has no share-count term: the history has one year of diluted shares (FY2015).
 
-  Bridge checks use FY15 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  Bridge checks use the FY15 pre-tax margin and effective tax rate, before preferred dividends
+  and noncontrolling interests. BULL adds 40 bp to margin.
   FY2016E EPS check:  $32.410B × 3.05% pre-tax × (1 − 25.05%) ÷ 0.8247B  ≈  $0.90
   FY2018E BEAR check: $32.410B × 3.05% pre-tax × (1 − 25.05%) ÷ 0.8247B  ≈  $0.90  (scenario $0.82)
   FY2018E BULL check: $32.410B × 3.45% pre-tax × (1 − 25.05%) ÷ 0.8247B  ≈  $1.02  (scenario $0.84)
@@ -62,10 +61,10 @@
   SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.67  →  Gap -1.10  [OVERVALUED]
 
   Structural factors:
-    +  Recurring service revenue of $6.556B supports the franchise  (+0.40 × 20%  =  +0.080)
+    +  Franchise: Q4 2015 service revenue $6.556B (+11.7% YoY), 79.5% of revenue; postpaid phone churn 1.46% a month (-27 bp YoY)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 48.0x on FY2015 GAAP continuing EPS of $0.82 vs a 46.2x 1.2-yr median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
     ·  Growth vs own history: Q4 2015 total revenue growth +1.14%; no revenue change in the history (FY15 only) to compare it with  (+0.00 × 20%  =  +0.000)
-    +  Operating income $838M. Financing and other nonoperating items changed pretax earnings by -357M. Fixed house score.  (+0.30 × 15%  =  +0.045)
+    +  Financing cost, from the income statement (this series has no balance-sheet figures): interest and other nonoperating items reduced Q4 2015 pretax income by $357M, 43% of operating income of $838M  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -80,8 +79,10 @@
   Bear composite:  1.00  →  Bear scenario price: ~$33.70  (model)  /  $31.57 (defined)
   Bear probability (proxy model):  6.7%
 
-  At the latest print, revenue growth went from +6.8% (Q3 2015) to +1.1% YoY (Q4 2015), +5.1% QoQ.
-  Higher churn or rising service costs could weaken operating leverage.
+  KEY TRIGGER: service revenue growth went from +10.9% (Q3 2015) to
+  +11.7% (Q4 2015), and total revenue growth from +6.8% to +1.1%. The
+  EPS history has one year (FY2015), so BEAR holds EPS at $0.82 and cuts
+  the P/E to 38.5x.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -110,9 +111,9 @@
   Conservative 2yr price:     $37.72  (▼1.64 from $39.36)
   Conservative total return:  -4.2% over 2yr  = -2.1%/yr CAGR
 
-  At 48.0x today, the conservative case assumes an exit at 46x.
-  Breakeven at that multiple needs FY2018E EPS of $0.86,
-  or 2.2%/yr from the normalized EPS base.
+  The conservative case grows EPS 0.0%/yr (BASE less 2 pp, not below
+  zero) and exits at 46x, against 48.0x today. Breakeven at 46x needs
+  FY2018E EPS of $0.86, +2.2%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -124,9 +125,10 @@
   2-sigma range (1yr):  $15.35  –  $63.37
   ────────────────────────────────────────────────────────────
   Bear $31.57 is -0.6σ from the current price (1-yr volatility scale)
-  The stock is +25% off its April
-  low (52 weeks) while revenue growth went from +6.8% (Q3 2015) to +1.1% YoY (Q4 2015), +5.1% QoQ.
-  The current multiple is 48.0x against a 1.2-yr median of 46.2x.
+  The stock is 25% above its 52-week closing low in April. At the latest
+  print, revenue growth went from +6.8% (Q3 2015) to +1.1% YoY (Q4
+  2015), +5.1% QoQ. The current multiple is 48.0x against a 1.2-yr
+  median of 46.2x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -158,11 +160,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 2015 total revenue growth: +1.14% YoY
-  (2) Retention — Postpaid phone churn 1.46% (-27 bp YoY).
-  (3) Network cost discipline — 21.11% of service revenue in Q4 2015.
-  (4) Operating leverage — monitor the +485.1 bp change in operating margin.
-  (5) Capital at 48x — No common dividend declared.
+  (1) Q1 2016 release — service revenue (+11.7% YoY in Q4 2015) and total revenue (+1.1%), which BASE carries; company outlook FY2016 Adjusted EBITDA $9.1B to $9.7B
+  (2) Retention — postpaid phone churn 1.46% a month (-27 bp YoY)
+  (3) Network costs — cost of services 21.11% of service revenue in Q4 2015 (-245.0bp YoY)
+  (4) Operating margin — 10.16% in Q4 2015 (+485.1bp YoY); diluted EPS $0.34 vs $0.12
+  (5) Capital return at 48.0x — no common dividend; no repurchase authorization in force; diluted shares +0.4% YoY in Q4 2015
   ✕ AVOID  |  EPP floor $30.34  |  ADD below ~$32.99  |  TRIM above $40.32
 ════════════════════════════════════════════════════════════════════════
 

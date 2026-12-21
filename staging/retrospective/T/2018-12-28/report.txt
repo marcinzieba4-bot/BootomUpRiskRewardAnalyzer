@@ -5,29 +5,31 @@
   Point-in-time: 29 sources, latest published 2018-12-28; latest print Q3 FY2018 (2018-10-24)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  REVENUE SPLIT  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2018E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 56.61  $56.61  $60.02    +0.00    +3.41
-    share of Q3 FY2018 revenue
-  Other and eliminations        $128.49  $128.49  $136.22    +0.00    +7.73
-    share of Q3 FY2018 revenue
+    -3.4% YoY in Q3 FY2018
+  All other revenue             $128.49  $128.49  $136.22    +0.00    +7.73
+    +26.0% YoY in Q3 FY2018
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $185.10  $185.10  $196.24    +0.00   +11.14
-  FY2018E = FY17 base $160.546B × (1 +15.3% from Q3 FY2018 revenue growth), split pro rata to Q3 FY2018 revenue
+  FY2018E = FY17 base $160.546B × (1 + 15.3%, Q3 FY2018 revenue growth), split by Q3 FY2018 revenue
   Q3 FY2018 (2018-10-24): revenue $45.739B +15.3% YoY (+17.3% QoQ). U.S. wireless service $13.989B -3.4%. Wireless subscribers 150.252M +8.5%.
   Operating expenses +13.6%. Operating margin 15.89% (+125.3bp); EPS $0.65 vs $0.49
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
-  Sales change (USD millions, YoY)   U.S. wireless service -486   Other incl. eliminations +6,557   Total +6,071
+  Revenue change, USD M YoY: U.S. wireless service -486, all other +6,557, total +6,071.
   Growth outside wireless service more than offset its decline.
-  Profit change (USD millions, YoY)   Reported operating +1,462   Net nonoperating -229   Pretax +1,233
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  FY2018 outlook (2018-07-25): Raising adjusted EPS to high end of the $3.50 range. High end in words. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
-  FY2008 excluded. Pension recast loss. History begins after this year.
-  FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
+  Profit change, USD M YoY: reported operating income +1,462, net nonoperating items -229, pre-tax income +1,233.
+  FY2018 outlook (2018-07-25): “Raising adjusted EPS to high end of the $3.50 range”. High end in words. Adjusted targets are on a different basis from reported EPS and are not model inputs. No revenue figure, so BASE takes Q3 FY2018 revenue growth (+15.3%).
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
+  FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
 
-  Operating EPS cross-check omitted. The reported effective tax rate is -97.2%.
+  FY2018E EPS check:  $185.100B × 12.1% pre-tax × (1−32.7%) ÷ 7.320B  =  $2.06  (model anchor $2.10)
+  FY2020E BEAR check: $185.100B × 12.1% × (1−32.7%) ÷ 7.380B  =  $2.04  (scenario $1.65)
+  FY2020E BULL check: $196.240B × 12.5% × (1−32.7%) ÷ 7.380B  =  $2.24  (scenario $2.77)
+  Every 1pp of pre-tax margin ≈ $0.170 EPS ≈ $2.40/share at the median P/E
+  Check inputs are FY2016's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -39,21 +41,22 @@
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  +125.3bp  ▲ BULL  ███░
   Streaming                             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (-1.7pp) and the margin change (+125bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.30 / 4.00
   Market composite:   2.22 / 4.00  (closest grid fit to the 15%/yr hurdle from $28.46)
   SCA adjustment:    +0.29  ·  EPP-distance adj +0.00  →  Adj composite 2.59  →  Gap +0.37  [MODESTLY UNDERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 30.6% of sales (-5.9pp YoY).  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $13.989B in Q3 FY2018 (-3.4% YoY), 30.6% of revenue (-5.9pp YoY); 150.3M wireless subscribers (+8.5%)  (+0.40 × 20%  =  +0.080)
     +  Multiple: 13.6x FY2016 reported EPS vs a 14.1x 10-yr ex-FY17 median (34th percentile of its own range)  (+0.27 × 25%  =  +0.068)
     +  Growth vs own history: Q3 FY2018 revenue growth +15.3% vs a 1.4% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  The annualized dividend is 97.1% of carried FY2016 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $2.04 a year, 97.1% of FY2016 EPS ($2.10)  (+0.30 × 15%  =  +0.045)
+    +  Content: the Time Warner acquisition adds content production and television networks (8-K, 2018-06-18: “Corporate Merger Sub merged with and into Time Warner”)  (+0.20 × 10%  =  +0.020)
+    -  Streaming competition (FY2017 10-K, 2018-02-21): “ongoing shift from linear video to over-the-top and other on-demand services”  (-0.20 × 10%  =  -0.020)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $13.989B in Q3 FY2018. FY2017 Form 10-K, 2018-02-21, on competition: “ongoing shift from linear video to over-the-top and other on-demand services”. The Time Warner acquisition adds content production and television networks.
-  On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $13.989B in Q3 FY2018. FY2017 10-K (2018-02-21) on competition: “ongoing shift from linear video to over-the-top and other on-demand services”. The Time Warner acquisition adds content production and television networks.
+  On watch. Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 13.6x FY2016 EPS the stock sits at the 34th percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,8 +72,8 @@
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from -2.1% (Q2 FY2018) to +15.3% YoY (Q3 FY2018), +17.3% on the quarter before.
-  Watch U.S. wireless service (-3.4% YoY now)
-  and wireless subscribers (+8.5% YoY). Weak subscriber growth can compound pricing pressure.
+  At BEAR now: U.S. wireless service growth -3.4% (BASE needs ≥2.0%).
+  The bear case needs EPS to fall 11.4% a year, as from FY2015 to FY2016, and the P/E at 11.9x, its 10-yr ex-FY17 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -92,14 +95,13 @@
   Operating margin change                     -720.0     -845.3   BASE floor (vs +125 now)
   Streaming                                      2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.10 × (1+12.9%)² = $2.68
-  At 14x P/E (conservative):  $37.47/share
+  Conservative 2yr EPS:   $2.10 × (1+12.9%)² = $2.68  (BASE +14.9%/yr less 2pp, floored at 0)
+  At 14x P/E (the 14.1x median, rounded down):  $37.47/share
   + Cumul. dividends (2yr):  +$4.20/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $37.47  (▲9.01 from $28.46)
   Conservative total return:  +46.4% over 2yr  = +21.0%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 14x including dividends needs FY2020E EPS of $1.73 (-9.2%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -113,7 +115,6 @@
   ────────────────────────────────────────────────────────────
   Bear $19.63 is -1.3σ from the current price (1-yr volatility scale)
   The stock is 4% above its 52-week closing low in December.
-  Over the last two reports, revenue went from -2.1% (Q2 FY2018) to +15.3% YoY (Q3 FY2018), +17.3% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -145,11 +146,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q3 FY2018 revenue growth: +15.3% YoY
-  (2) U.S. wireless service — compare with $13.989B in Q3 FY2018 (-3.4% YoY)
-  (3) Wireless subscriber growth against +8.5%.
-  (4) Cost discipline against a -1.7pp expense growth gap.
-  (5) Capital at 14x — Quarterly rate of $0.5100 per share declared 2018-12-13, annualized at $2.04.
+  (1) Q4 FY2018 release (a year earlier: 2018-02-01): revenue growth (+15.3% YoY in Q3 FY2018); FY2018 outlook “Raising adjusted EPS to high end of the $3.50 range” (company-adjusted, not the model's EPS basis)
+  (2) U.S. wireless service: $13.989B in Q3 FY2018, -3.4% YoY, 30.6% of revenue
+  (3) Wireless subscribers: 150.3M, +8.5% YoY
+  (4) Costs: operating expenses +13.6% against revenue +15.3% (gap -1.7pp); operating margin 15.89%, +125bp YoY
+  (5) Dividend: $0.5100 a quarter (declared 2018-12-13), 7.2% yield at $28.46, 97% of FY2016 EPS
   ◉ BUY  |  EPP floor $25.20  |  ADD below ~$33.20  |  TRIM above $41.83
 ════════════════════════════════════════════════════════════════════════
 

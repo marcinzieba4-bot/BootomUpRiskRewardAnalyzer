@@ -9,12 +9,12 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION). Verizon discusses delivery over the network. The risk to bundled video is an inference (“launch of video streaming products and services”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2016 10-K, Item 1A (2017-02-21) — “delay full implementation of service offerings or reduce their use of services”. Compare wireline volume losses with new wireless connections.",
+  "why": "Verizon bills wireless and fixed connections monthly (FY2016 revenue $126.0bn; Wireless 71%, Wireline 25%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”.",
   "theme_watch": [
    {
     "theme": "STREAMING",
     "status": "company evidence, no market read",
-    "reason": "Verizon discusses delivery over the network. The risk to bundled video is an inference (“launch of video streaming products and services”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.",
+    "reason": "Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it.",
     "evidence": [
      "K2016"
     ]
@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION). Verizon discusses delivery over the network. The risk to bundled video is an inference (“launch of video streaming products and services”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2016 10-K, Item 1A (2017-02-21) — “delay full implementation of service offerings or reduce their use of services”. Compare wireline volume losses with new wireless connections.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.88x; +20% to EPP floor; model-vs-market gap -0.91; conservative 2yr +6%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2016 revenue $126.0bn; Wireless 71%, Wireline 25%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.88x; +20% to EPP floor; model-vs-market gap -0.91; conservative 2yr +6%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -534,10 +534,12 @@
   },
   {
    "id": "C20170907",
-   "published": "2017-09-07",
+   "published": "2017-09-08",
    "title": "Verizon dividend declaration 2017-09-07",
    "url": "https://www.verizon.com/about/investors/dividend-history",
-   "supports": "Board declaration date and cash amount per share."
+   "supports": "Board declaration date and cash amount per share.",
+   "declared": "2017-09-07",
+   "accepted": "declared 2017-09-07 with no time of day; enters the next trading session (2017-09-08)"
   },
   {
    "id": "D2008",

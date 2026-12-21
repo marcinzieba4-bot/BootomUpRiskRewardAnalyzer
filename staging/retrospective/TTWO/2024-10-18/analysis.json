@@ -9,17 +9,8 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "FY2024 filing T24024623 reports “Grand Theft Auto products contributed 14.7% of our net revenue for the fiscal year ended March 31, 2024”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.",
-  "theme_watch": [
-   {
-    "theme": "GENAI",
-    "status": "live, company-acknowledged, no market read",
-    "reason": "“The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.",
-    "evidence": [
-     "T24024623"
-    ]
-   }
-  ],
+  "why": "Take-Two: “Grand Theft Auto products contributed 14.7% of our net revenue for the fiscal year ended March 31, 2024” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2024 10-K of 2024-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing.",
+  "theme_watch": [],
   "evidence": [
    "T24024623"
   ]
@@ -32,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "FY2024 filing T24024623 reports “Grand Theft Auto products contributed 14.7% of our net revenue for the fiscal year ended March 31, 2024”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI watch. “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” Watch competing titles made at lower cost. The filing alone does not establish substitution for playing games or a market repricing of this stock.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.52x; +24% to EPP floor; model-vs-market gap +0.42; conservative 2yr -3%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 14.7% of our net revenue for the fiscal year ended March 31, 2024” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2024 10-K of 2024-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.52x; +24% to EPP floor; model-vs-market gap +0.42; conservative 2yr -3%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -162,7 +153,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TTWO (retrospective, 2024-10-18) ◉ BUY — Ratio B 0.52x (-64.4% return to Bear $55.22 / +125.1% return to Bull $349.52) | Adj composite 2.52 vs market 2.10: gap +0.42 [MODESTLY UNDERVALUED] | +24% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -3.2% total (-1.6%/yr CAGR) | At 43.4x FY2022 EPS the 15% hurdle price $205.34 sits between the BASE and BULL cases and requires +15.8% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue +4.2% YoY in Q1 FY2025, forward revenues -0.7% to +3.1% (Q2 FY2025 GAAP revenue); GENAI watch.",
+ "summary": "TTWO (retrospective, 2024-10-18) ◉ BUY — Ratio B 0.52x (-64.4% return to Bear $55.22 / +125.1% return to Bull $349.52) | Adj composite 2.52 vs market 2.10: gap +0.42 [MODESTLY UNDERVALUED] | +24% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -3.2% total (-1.6%/yr CAGR) | At 43.4x FY2022 EPS the 15% hurdle price $205.34 sits between the BASE and BULL cases and requires +15.8% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue +4.2% YoY in Q1 FY2025, forward revenues -0.7% to +3.1% (Q2 FY2025 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
@@ -173,11 +164,27 @@
    "supports": "Annual consolidated statement for Rule T"
   },
   {
+   "id": "T01000221",
+   "published": "2001-01-29",
+   "title": "Take-Two 10-K 0001125282-01-000221",
+   "filed": "accepted 2001-01-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528201000221/0001.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
    "id": "T02000463",
    "published": "2002-02-12",
    "title": "Take-Two 10-K 0001125282-02-000463",
    "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02003845",
+   "published": "2002-12-23",
+   "title": "Take-Two 10-K 0001125282-02-003845",
+   "filed": "accepted 2002-12-20 19:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202003845/b320556.htm",
    "supports": "Annual consolidated statement for Rule T"
   },
   {

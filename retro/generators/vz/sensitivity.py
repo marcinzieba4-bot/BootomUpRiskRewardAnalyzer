@@ -9,9 +9,12 @@ def variants(builder, facts, inputs, prices, spx):
     prior = max(history)
     guide = next((x for x in reversed(facts['guides']) if x['published'] <= day and x['fy'] == prior + 1), {})
 
+    # A distorted year missing from the EPS history keeps its days out of the window unless a variant restores it.
+    gaps = dict.fromkeys(y for y in history if y not in eps)
+
     def valuation(series, anchor, years=10, restore=True):
         quotes = builder.price_basis(prices, facts, day, years, restore)
-        market = builder.price_fields(day, quotes, spx, series, anchor)
+        market = builder.price_fields(day, quotes, spx, {**gaps, **series}, anchor)
         assert market['CURRENT_PRICE'] == inputs['CURRENT_PRICE']
         result = {k: market[k] for k in ('PE_PCTL', 'PE_NOW_PCTL', 'YEARLY_MIN_PE')}
         return dict(result, EPS_NORM=series, EPP_TODAY_EPS=anchor)

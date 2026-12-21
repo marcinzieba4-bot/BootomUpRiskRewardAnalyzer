@@ -5,30 +5,29 @@
   Point-in-time: 12 sources, latest published 2008-02-22; latest print Q4 FY2007 (2008-01-24)
 ════════════════════════════════════════════════════════════════════════
 
-  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  REVENUE SPLIT  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL; two lines, not AT&T's reported segments)
   ──────────────────────────────────────────────────────────────────────
-  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  Revenue line                   FY2008E     Bear     Bull   Δ Bear   Δ Bull
   ──────────────────────────────────────────────────────────────────────
   U.S. wireless service         $ 76.24  $76.24  $94.05    +0.00   +17.81
-    share of Q4 FY2007 revenue
-  Other and eliminations        $150.91  $150.91  $186.16    +0.00   +35.25
-    share of Q4 FY2007 revenue
+    34% of Q4 FY2007 revenue
+  All other revenue             $150.91  $150.91  $186.16    +0.00   +35.25
+    66% of Q4 FY2007 revenue
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $227.15  $227.15  $280.21    +0.00   +53.06
-  FY2008E = FY07 base $118.928B × (1 +91.0% from Q4 FY2007 revenue growth), split pro rata to Q4 FY2007 revenue
+  FY2008E = FY07 base $118.928B × (1 + 91.0%, Q4 FY2007 revenue growth), split by Q4 FY2007 revenue
   Q4 FY2007 (2008-01-24): revenue $30.349B +91.0% YoY (+0.7% QoQ). U.S. wireless service $10.186B +15.7%. Wireless subscribers 70.052M +14.9%.
   Operating expenses +86.7%. Operating margin 18.10% (+188.6bp); EPS $0.51 vs $0.50
-  Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated. Acquisitions inflate reported growth. Including BellSouth and Cingular in both periods, the company reports pro forma growth of 2.9%.
-  U.S. wireless service changed by USD +1,383M year over year. The prior group did not consolidate Cingular, so the revenue comparison spans different businesses.
-  Profit change (USD millions, YoY)   Reported operating +2,916   Net nonoperating -938   Pretax +1,978
-  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
-  FY2008 outlook (2008-01-24): A 2008 adjusted consolidated operating income margin in the 25 percent to 26 percent range. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
+  Acquisitions inflate reported growth. With BellSouth and Cingular in both periods, AT&T reports pro forma growth of 2.9%.
+  U.S. wireless service changed by USD +1,383M year over year. The year-earlier company did not consolidate Cingular, so the revenue comparison spans different businesses.
+  Profit change, USD M YoY: reported operating income +2,916, net nonoperating items -938, pre-tax income +1,978.
+  FY2008 outlook (2008-01-24): “A 2008 adjusted consolidated operating income margin in the 25 percent to 26 percent range”. Adjusted targets are on a different basis from reported EPS and are not model inputs. No revenue figure, so BASE takes Q4 FY2007 revenue growth (+91.0%).
 
-  FY2008E EPS check:  $227.150B × 17.2% operating × (1−34.3%) ÷ 6.095B  =  $4.20  (model anchor $1.94)
-  FY2010E BEAR check: $227.150B × 17.2% × (1−34.3%) ÷ 6.881B  =  $3.72  (scenario $1.24)
-  FY2010E BULL check: $280.210B × 17.6% × (1−34.3%) ÷ 6.881B  =  $4.69  (scenario $6.62)
-  Every 1pp of operating margin ≈ $0.245 EPS ≈ $4.33/share at the median P/E
-  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+  FY2008E EPS check:  $227.150B × 15.3% pre-tax × (1−34.3%) ÷ 6.095B  =  $3.75  (model anchor $1.94)
+  FY2010E BEAR check: $227.150B × 15.3% × (1−34.3%) ÷ 6.881B  =  $3.32  (scenario $1.24)
+  FY2010E BULL check: $280.210B × 15.7% × (1−34.3%) ÷ 6.881B  =  $4.20  (scenario $6.62)
+  Every 1pp of pre-tax margin ≈ $0.245 EPS ≈ $4.33/share at the median P/E
+  Check inputs are FY2007's reported pre-tax margin and tax rate.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,22 +37,21 @@
   Expense growth less revenue          +19.0pp   ≤10.0pp    ≤1.0pp   ≤-9.0pp    -4.3pp  ▲ BULL  ███░
   Wireless subscriber growth            -13.0%     ≥2.0%    ≥16.0%   ≥104.0%    +14.9%  ◦ BASE  ██░░
   Operating margin change             -1340.0bp  ≥-720.0bp  ≥-90.0bp  ≥660.0bp  +188.6bp  ▲ BULL  ███░
-  Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  The expense gap and the margin change share costs. Identified items may affect them differently.
-  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+  Costs count twice: the expense gap (-4.3pp) and the margin change (+189bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.90 / 4.00
   Market composite:   1.02 / 4.00  (closest grid fit to the 15%/yr hurdle from $34.98)
   SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 3.11  →  Gap +2.09  [UNDERVALUED]
 
-  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
-    +  U.S. wireless service is 33.6% of sales. The prior group had a different scope.  (+0.40 × 20%  =  +0.080)
+  Structural factors:
+    +  Franchise: U.S. wireless service $10.186B in Q4 FY2007 (+15.7% YoY), 33.6% of revenue; 70.1M wireless subscribers (+14.9%). The year-earlier company did not consolidate Cingular, so its revenue mix is not comparable  (+0.40 × 20%  =  +0.080)
     -  Multiple: 18.0x FY2007 reported EPS vs a 17.7x 10-yr median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
     +  Growth vs own history: Q4 FY2007 revenue growth +91% vs a 2.7% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  The annualized dividend is 82.5% of carried FY2007 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
+    +  Dividend: $1.60 a year, 82.5% of FY2007 EPS ($1.94)  (+0.30 × 15%  =  +0.045)
 
-  DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $10.186B in Q4 FY2007. FY2006 Form 10-K, 2007-02-27, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
+  DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $10.186B in Q4 FY2007. FY2006 10-K (2007-02-27) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -63,14 +61,14 @@
   Expense growth less revenue           -4.3pp   +19.0pp  +23.3pp  Operating expenses do not fall with r…
   Wireless subscriber growth            +14.9%    -13.0%  -27.9%  Subscriber losses exceed gross additions
   Operating margin change             +188.6bp  -1340.0bp  -1528.6bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Users shift to rival networks
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
   Bear composite:  1.00  →  Bear scenario price: ~$46.18  (model)  /  $16.49 (defined)
   Bear probability (proxy model):  4.9%
 
   KEY TRIGGER: revenue went from +92.7% (Q3 FY2007) to +91.0% YoY (Q4 FY2007), +0.7% on the quarter before.
-  Watch U.S. wireless service (+15.7% YoY now)
-  and wireless subscribers (+14.9% YoY). Weak subscriber growth can compound pricing pressure.
+  No operating signal is at BEAR. Closest: Wireless subscriber growth +14.9% (BASE needs ≥2.0%).
+  The bear case needs EPS to fall 20.0% a year, as from FY2002 to FY2003, and the P/E at 13.3x, its 10-yr 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -90,16 +88,15 @@
   Expense growth less revenue                   10.0      +14.3   BASE floor (vs -4 now)
   Wireless subscriber growth                     2.0      -12.9   BASE floor (vs +15 now)
   Operating margin change                     -720.0     -908.6   BASE floor (vs +189 now)
-  Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $1.94 × (1+82.7%)² = $6.48
-  At 17x P/E (conservative):  $110.14/share
+  Conservative 2yr EPS:   $1.94 × (1+82.7%)² = $6.48  (BASE +84.7%/yr less 2pp, floored at 0)
+  At 17x P/E (the 17.7x median, rounded down):  $110.14/share
   + Cumul. dividends (2yr):  +$3.30/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $110.14  (▲75.16 from $34.98)
   Conservative total return:  +224.3% over 2yr  = +80.1%/yr CAGR
 
-  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Breakeven at 17x including dividends needs FY2010E EPS of $1.86 (-2.0%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
@@ -113,7 +110,6 @@
   ────────────────────────────────────────────────────────────
   Bear $16.49 is -2.0σ from the current price (1-yr volatility scale)
   The stock is 2% above its 52-week closing low in February.
-  Over the last two reports, revenue went from +92.7% (Q3 FY2007) to +91.0% YoY (Q4 FY2007), +0.7% on the quarter before.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -145,11 +141,11 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the Q4 FY2007 revenue growth: +91% YoY
-  (2) U.S. wireless service — compare with $10.186B in Q4 FY2007 (+15.7% YoY)
-  (3) Wireless subscriber growth against +14.9%.
-  (4) Cost discipline against a -4.3pp expense growth gap.
-  (5) Capital at 18x — Quarterly rate of $0.4000 per share declared 2007-12-11, annualized at $1.60.
+  (1) Q1 FY2008 release: revenue growth (+91.0% YoY in Q4 FY2007); the FY2008 outlook gives no revenue figure (“A 2008 adjusted consolidated operating income margin in the 25 percent to 26 percent range”)
+  (2) U.S. wireless service: $10.186B in Q4 FY2007, +15.7% YoY, 33.6% of revenue
+  (3) Wireless subscribers: 70.1M, +14.9% YoY
+  (4) Costs: operating expenses +86.7% against revenue +91.0% (gap -4.3pp); operating margin 18.10%, +189bp YoY
+  (5) Dividend: $0.4000 a quarter (declared 2007-12-11), 4.6% yield at $34.98, 82% of FY2007 EPS
   ◉ BUY  |  EPP floor $29.10  |  ADD below ~$99.59  |  TRIM above $137.03
 ════════════════════════════════════════════════════════════════════════
 
