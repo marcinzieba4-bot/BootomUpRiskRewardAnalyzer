@@ -1,0 +1,139 @@
+{
+  "K2006": {
+    "section": "Item 1A, Liquidity Risk",
+    "quote": "loss of access to the capital markets",
+    "risk": "The firm finances inventories and client transactions. A funding interruption could force sales into falling markets even if advisory clients stay.",
+    "monitor": "Track access to secured funding and inventory reductions."
+  },
+  "K2007": {
+    "section": "Mortgage-related writedowns and Item 1A",
+    "quote": "$7.8 billion relating to our U.S. subprime trading positions",
+    "risk": "The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer.",
+    "monitor": "Compare additional mortgage marks with available liquidity."
+  },
+  "K2008": {
+    "section": "Financial Holding Company and Item 1A",
+    "quote": "periods of high volatility accompanied by reduced liquidity",
+    "risk": "Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together.",
+    "monitor": "Track real estate marks, funding costs and equity relative to assets."
+  },
+  "K2009": {
+    "section": "Item 7, Introduction and Discontinued Operations",
+    "quote": "51% interest in Morgan Stanley Smith Barney",
+    "risk": "Consolidating the joint venture brings in brokerage and advice fees from a larger network. The change in ownership and the transfer of retail asset management to discontinued operations complicate year-over-year comparisons.",
+    "monitor": "Separate advisor and client retention from growth through consolidation."
+  },
+  "K2010": {
+    "section": "Activities Restrictions under the Volcker Rule",
+    "quote": "restructure or unwind certain relationships",
+    "risk": "Restrictions on proprietary trading and relationships with hedge funds and private equity funds could reduce trading and investment income. The impact depends on the implementing rules.",
+    "monitor": "Watch which positions have to be sold and the costs of winding them down."
+  },
+  "K2011": {
+    "section": "Item 1A, funding risk",
+    "quote": "sovereign debt crisis in Europe",
+    "risk": "Sovereign credit concerns could raise the cost of funding even if the firm's own borrowers keep paying. Marking the firm's debt to market can also move reported earnings as its credit spreads change.",
+    "monitor": "Compare funding spreads with trading results before own-debt marks."
+  },
+  "K2012": {
+    "section": "Item 7, Executive Summary and reconciliation excluding DVA",
+    "quote": "negative revenues of $4,402 million due to the impact of DVA",
+    "risk": "The debt valuation adjustment amplifies earnings swings. Continuing diluted EPS is $0.02 and the issuer shows $1.64 excluding DVA. A very small positive denominator can dominate P/E comparisons.",
+    "monitor": "Compare customer activity with the contribution from changes in own credit spreads."
+  },
+  "K2013": {
+    "section": "Wealth Management JV",
+    "quote": "purchase of the remaining 35% stake",
+    "risk": "Full ownership of the wealth joint venture increases exposure to advisor retention, client assets and associated fees. Declining markets could depress both these fees and institutional activity.",
+    "monitor": "Track client flows and wealth margins after the ownership change."
+  },
+  "K2014": {
+    "section": "Legal proceedings, Civil Division",
+    "quote": "to pay $2.6 billion to resolve certain claims",
+    "risk": "The Justice Department agreement in principle shows how costs from past mortgage activities can absorb current trading and advisory profits. Other claims may require additional reserves.",
+    "monitor": "Compare additions to litigation reserves with pre-tax profits."
+  },
+  "K2015": {
+    "section": "Item 7, Executive Summary, Investment Management",
+    "quote": "reversal of previously accrued carried interest",
+    "risk": "Performance fees can reverse and principal investments can lose value together. The investment business therefore adds market sensitivity alongside recurring management fees.",
+    "monitor": "Distinguish management fees from performance fees and investment marks."
+  },
+  "K2016": {
+    "section": "Item 7, Executive Summary, Wealth Management",
+    "quote": "growth in Net interest income",
+    "risk": "Interest income helped offset lower wealth commissions and investment banking revenue. That cushion depends on loan and deposit pricing as well as trading activity.",
+    "monitor": "Compare wealth interest income with commissions and funding costs."
+  },
+  "K2017": {
+    "section": "Item 7, Executive Summary, Wealth Management",
+    "quote": "growth in Asset management revenues and Net interest income",
+    "risk": "Wealth revenue draws on client balances and lending as well as transactions. Market declines can depress fees while competition for deposits can narrow spreads.",
+    "monitor": "Track fee-bearing assets and interest income separately from tax effects."
+  },
+  "K2018": {
+    "section": "Item 7, Executive Summary, Wealth Management",
+    "quote": "partially offset by reduced Trading revenues",
+    "risk": "Asset management growth supported wealth revenue as trading declined. Both the value of managed balances and clients' appetite to transact can fall in weaker markets.",
+    "monitor": "Separate asset inflows from market appreciation and trading revenue."
+  },
+  "K2019": {
+    "section": "Competition",
+    "quote": "intense price competition in some of our businesses",
+    "risk": "Electronic execution gives clients more ways to trade. Volume gains may fail to offset narrower spreads and lower commissions.",
+    "monitor": "Compare trading volume with commissions and execution revenue."
+  },
+  "K2020": {
+    "section": "Item 1, E*TRADE and Item 1A, acquisitions",
+    "quote": "we completed the acquisition of E*TRADE",
+    "risk": "The acquired brokerage adds self-directed clients alongside advised accounts. Integrating data systems and controls creates execution risk, particularly with employees working remotely.",
+    "monitor": "Track customer retention, integration expenses and service interruptions."
+  },
+  "K2021": {
+    "section": "Item 1, Eaton Vance and Competition",
+    "quote": "we completed the acquisition of Eaton Vance",
+    "risk": "The acquisition increases the importance of asset management fees. A fall in markets or client withdrawals can reduce fee-bearing balances while the firm still incurs integration costs.",
+    "monitor": "Watch investment flows and costs as the acquired businesses are integrated.",
+    "themes": {
+      "CRYPTO": "access to digital asset capabilities and services"
+    }
+  },
+  "K2022": {
+    "section": "Wealth Management, Net Interest and Competition",
+    "quote": "higher interest rates and growth in bank lending",
+    "risk": "Higher rates helped wealth interest income. Clients can move cash into higher-yielding alternatives, so the pace of deposit repricing matters alongside loan demand.",
+    "monitor": "Compare cash balances and the cost of deposits with lending growth.",
+    "themes": {
+      "CRYPTO": "access to digital asset capabilities and services"
+    }
+  },
+  "K2023": {
+    "section": "Institutional Securities, Investment Banking and Item 1A, Competition",
+    "quote": "Net revenues of $4,578 million in 2023 decreased 13%",
+    "risk": "Lower investment banking revenue shows the sensitivity of advice and underwriting to deal activity. A recovery in issuance could coincide with lower execution fees.",
+    "monitor": "Compare completed mandates and underwriting volume with fees earned.",
+    "themes": {
+      "CRYPTO": "access to digital asset capabilities and services",
+      "GENAI": "including generative artificial intelligence, will likely continue the pressure on revenues"
+    }
+  },
+  "K2024": {
+    "section": "Wealth Management, Net Interest and Item 1A, Competition",
+    "quote": "primarily due to lower average sweep deposits",
+    "risk": "Wealth net interest revenue fell 10% as clients changed where they held cash. Portfolio yields and loan growth only partly offset the decline.",
+    "monitor": "Track sweep balances and deposit pricing alongside wealth fee growth.",
+    "themes": {
+      "GENAI": "including generative artificial intelligence, will likely continue the pressure on revenues"
+    }
+  },
+  "K2025": {
+    "section": "Wealth Management, Net Interest and Competition",
+    "quote": "lending growth and changes in balance sheet mix",
+    "risk": "Lending and the mix of assets helped wealth interest revenue rise despite pressure from lower rates. Loan losses and funding costs can erode those gains.",
+    "monitor": "Compare growth in loan balances with provisions, spreads and funding costs.",
+    "themes": {
+      "CRYPTO": "technology innovation, such as tokenization, competing for the same clients",
+      "GENAI": "including generative artificial intelligence and tokenization, will likely continue the pressure on our revenues"
+    }
+  }
+}

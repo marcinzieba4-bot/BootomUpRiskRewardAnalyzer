@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MS  ·  Morgan Stanley  ·  $22.70  ·  RETROSPECTIVE as of 2013-01-25
+  Signal: ◐ WATCHLIST   Ratio B: 1.28x   Adj gap: +1.25  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2013-01-25; latest print Q4 FY2012 (2013-01-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Institutional Securities      $ 12.95  $12.95  $14.13    +0.00    +1.18
+    -38.6% revenue in FY2012
+  Global Wealth Management      $ 16.58  $16.58  $18.10    +0.00    +1.52
+    +1.7% revenue in FY2012
+  Asset Management              $  2.72  $ 2.72  $ 2.97    +0.00    +0.25
+    +17.6% revenue in FY2012
+  Intersegment Eliminations     $ -0.22  $-0.22  $-0.24    +0.00    -0.02
+    growth comparison unavailable
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 32.03  $32.03  $34.96    +0.00    +2.93
+  FY2013E = FY2012 $26.112B × (1 + 22.7%: Q4 FY2012 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2012 segment revenue weights
+  Q4 FY2012 (2013-01-18): net revenue $6.966B, +22.7% YoY, +31.9% QoQ; operating expenses -0.4% YoY
+  Compensation share +52.2% (-1466.6bp YoY); assets-to-equity 12.6x (+0.5x YoY)
+  Pre-tax margin +12.3% (+2036.7bp YoY); diluted EPS $0.28 vs $(0.13)
+  Quarterly figures in USD millions · compensation 3,633 · expenses 6,107 · income taxes 95 · assets 782,373 · shareholders’ equity 62,022
+  Current and comparative quarters use the release and subsequent dated revisions where available. P/E and EPS growth exclude FY2009 at −$0.73, FY2012 at −$0.03. Revenue and share histories retain these years. The bridge uses FY2012 operations. FY2011 supplies the positive EPS anchor.
+  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.
+  FY2011 10-K (2012-02-28, Item 1A, funding risk) cites “sovereign debt crisis in Europe”. Sovereign credit concerns could raise the cost of funding even if the firm's own borrowers keep paying. Marking the firm's debt to market can also move reported earnings as its credit spreads change.
+
+  Bridge checks use FY2012 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2013E EPS check:  $32.030B × 1.97% pre-tax × (1 + 29.51%) ÷ 1.9370B  ≈  $0.42
+  FY2015E BEAR check: $32.030B × 1.97% pre-tax × (1 + 29.51%) ÷ 2.1692B  ≈  $0.38  (scenario $0.18)
+  FY2015E BULL check: $34.960B × 2.37% pre-tax × (1 + 29.51%) ÷ 2.1692B  ≈  $0.50  (scenario $1.72)
+  Every 1pp of pre-tax margin ≈ $0.214 EPS ≈ $3.23/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -73.0%   ≥-29.0%    ≥15.0%    ≥34.0%    +22.7%  ▲ BULL  ███░
+  Compensation share of revenue       +690.0bp  ≤380.0bp   ≤80.0bp  ≤-240.0bp  -1466.6bp  ★ XBULL  ████
+  Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp   -23.1pp  ★ XBULL  ████
+  Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +0.5x  ▲ BULL  ███░
+  Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp  +2036.7bp  ★ XBULL  ████
+  No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   2.14 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj -0.10  →  Adj composite 3.40  →  Gap +1.25  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: investment banking, trading and wealth management  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.0x FY13E vs a 15.1x 10-yr ex-FY09 ex-FY12 median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    +  Growth vs own history: Q4 FY2012 net revenue +22.7% vs a 5.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Shareholders’ equity $62.02B, assets-to-equity 12.6x  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +22.7%    -73.0%  -95.7%  Markets and transaction revenues weaken
+  Compensation share of revenue       -1466.6bp  +690.0bp  +2156.6bp  Compensation absorbs more positive ne…
+  Expense growth less revenue          -23.1pp   +15.0pp  +38.1pp  Operating expenses do not fall as fas…
+  Assets-to-equity leverage              +0.5x     +7.7x   +7.2x  Assets rise relative to shareholders’…
+  Pre-tax margin change               +2036.7bp  -1230.0bp  -3266.7bp  Operating expenses take more positive…
+  No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
+
+  Bear composite:  1.00  →  Bear scenario price: ~$10.51  (model)  /  $1.98 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: net revenue went from -46.1% (Q3 FY2012) to +22.7% YoY (Q4 FY2012), +31.9% QoQ;
+  rising compensation share and balance-sheet leverage would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.26  (No numeric EPS guide. FY2011 reported diluted EPS, continuing operations where separately stated.)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2003 11.0x, 2004 13.9x, 2005 10.3x, 2006 10.2x, 2007 23.6x, 2008 9.1x, 2010 9.3x, 2011 9.9x, 2013 15.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $12.60/share
+  Current $22.70 vs Updated EPP $12.60:  +80%  ⚠ far above floor — large drawdown room
+  Bear $1.98 vs Updated EPP $12.60:  -84%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -29.0      -51.7   BASE floor (vs +22.7% now)
+  Compensation share of revenue                380.0    +1846.6   BASE floor (vs -1466.6bp now)
+  Expense growth less revenue                    8.0      +31.1   BASE floor (vs -23.1pp now)
+  Assets-to-equity leverage                      4.3       +3.8   BASE floor (vs +0.5x now)
+  Pre-tax margin change                       -630.0    -2666.7   BASE floor (vs +2036.7bp now)
+  No disruption theme on watch                   2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $1.26 × (1+14.9%)² = $1.66
+  At 15x P/E (conservative):  $24.94/share
+  + Cumul. dividends (2yr):  +$0.41/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $24.94  (▲2.24 from $22.70)
+  Conservative total return:  +11.7% over 2yr  = +5.7%/yr CAGR
+
+  14.9% EPS growth is what is left once the premium multiple (18.0x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2015E EPS of $1.49,
+  i.e. 8.6%/yr — a lower exit multiple raises the earnings needed to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $12.26  –  $23.03  (at 97% of range)
+  Annual dividend:      $0.20/share  (yield 0.9%)
+  Realized vol:         38% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.05
+  1-sigma range (1yr):  $14.05  –  $31.35  ($22.70 ± 38%)
+  2-sigma range (1yr):  $5.40  –  $40.00
+  ────────────────────────────────────────────────────────────
+  Bear $1.98 is -2.4σ from the current price (1-yr volatility scale)
+  An investment bank whose earnings follow capital markets: the stock is +84% off its June
+  low (52 weeks) while net revenue went from -46.1% (Q3 FY2012) to +22.7% YoY (Q4 FY2012), +31.9% QoQ.
+  The current multiple is 18.0x against a 10-yr ex-FY09 ex-FY12 median of 15.1x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.18   11.0x  $   1.98     3.0%     15.7%   -12.7pp  EPS -62.5%/yr (worst year FY03-FY11 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        1.72   15.1x  $  25.97    10.4%     54.7%   -44.3pp  EPS +16.9%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY12 median
+  BULL        1.72   22.6x  $  38.87    36.2%     25.0%   +11.2pp  EPS +16.9%/yr (FY03-FY11 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.06   40.7x  $ 124.54    50.5%      4.7%   +45.8pp  EPS +55.7%/yr (best 2-yr run FY03-FY11 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $79.69  /  Market EV: $30.08  /  Current: $22.70
+  Conservative EV (2yr, ④): $24.94 + $0.41 divs = $25.35 total value
+  Return to Bear $1.98 is -91.3%. Return to Bull $38.87 is +71.2%. Ratio B 1.28x  →  ◐ WATCHLIST
+  The 15%/yr hurdle requires $30.02 in two years, between the BASE and BULL cases.
+  The closest market composite is 2.14 against a model reading of 3.40.
+  At that level, the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.28x     +80%    +1.25  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.43x     +80%    +1.77  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     6.36x     +80%    +0.60  UNDERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.19x     +80%    +1.29  UNDERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.38x     +80%    +1.21  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.28x     +80%    +1.55  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.28x     +39%    +1.35  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.28x     +80%    +1.39  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings report — revenue against the Q4 FY2012 net revenue: +22.7% YoY
+  (2) Operating leverage — compensation share +52.2% in Q4 FY2012 (-1466.6bp YoY)
+    (3) Compare funding spreads with trading results before own-debt marks.
+    (4) Balance sheet leverage — assets relative to shareholders’ equity
+  (5) Capital at 18x — Annualized regular dividend $0.20 per share
+  ◐ WATCHLIST  |  EPP floor $12.60  |  ADD below ~$22.07  |  TRIM above $38.87
+════════════════════════════════════════════════════════════════════════
+

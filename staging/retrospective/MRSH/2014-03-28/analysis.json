@@ -1,0 +1,312 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRSH",
+ "company": "Marsh & McLennan Companies, Inc.",
+ "as_of": "2014-03-28",
+ "price_date": "2014-03-28",
+ "price": 48.59,
+ "methodology": "House v2, retro method r2. Reported segment revenue and operating margin.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K2013",
+   "Q4-2013"
+  ],
+  "why": "Insurance placements and consulting fees diversify the business. In Q4 FY2013, Risk and Insurance Services generated $1.633B and Consulting $1.492B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2013 Form 10-K, 2014-02-27. A client with fewer employees or less property to insure can cut coverage at renewal. A captive insurer can also retain risk that once earned a placement commission."
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "Insurance placements and consulting fees diversify the business. In Q4 FY2013, Risk and Insurance Services generated $1.633B and Consulting $1.492B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2013 Form 10-K, 2014-02-27. A client with fewer employees or less property to insure can cut coverage at renewal. A captive insurer can also retain risk that once earned a placement commission.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.56x; +40% to EPP floor; model-vs-market gap +0.19; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.56,
+  "ratio_b_fmt": "0.56x",
+  "epp": 34.72,
+  "epp_gap_pct": 39.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.076,
+  "adj_composite": 2.376,
+  "market_composite": 2.19,
+  "adj_gap": 0.19,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -11.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.57,
+    "pe": 14.0,
+    "price": 21.98,
+    "desc": "EPS -20.5%/yr (worst year FY06-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.67,
+    "pe": 16.9,
+    "price": 45.12,
+    "desc": "EPS +3.7%/yr (quarterly revenue YoY + margin + buyback); P/E at its 8.2-yr median"
+   },
+   "BULL": {
+    "eps": 3.21,
+    "pe": 29.9,
+    "price": 95.98,
+    "desc": "EPS +13.7%/yr (FY06-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.7,
+    "pe": 36.4,
+    "price": 207.48,
+    "desc": "EPS +51.7%/yr (best 2-yr run FY06-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 39.9,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 39.9,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.95,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 39.9,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 39.9,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 39.9,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 15.3,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 39.9,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MMC (retrospective, 2014-03-28) ◉ BUY — Ratio B 0.56x (54.8% downside to Bear $21.98 / +97.5% upside to Bull $95.98) | Adj composite 2.38 vs market 2.19: gap +0.19 [FAIRLY VALUED] | +40% vs the EPP floor $34.72 (14x FY14E $2.48) | Conservative 2-yr case: -11.3% total (-5.8%/yr CAGR) | At 19.6x FY14E the 15% hurdle price $64.26 sits between the BASE and BULL cases. Revenue growth of +3.8% YoY in Q4 FY2013 feeds BASE. The filings alone do not establish that investors price substitution.",
+ "sources": [
+  {
+   "id": "DIV2013",
+   "title": "Quarterly cash dividend declaration",
+   "published": "2013-05-17",
+   "url": "https://www.marsh.com/en/corp/investors/stocks-dividend-information.html",
+   "filed": "Declared 2013-05-16, time unavailable. Dated the next trading day.",
+   "supports": "Dividend history, declaration date 2013-05-16, quarterly rate per common share."
+  },
+  {
+   "id": "K01",
+   "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
+   "published": "2002-03-29",
+   "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
+   "filing_date": "2002-03-29",
+   "supports": "Five-year summary for 1997. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1997."
+  },
+  {
+   "id": "K02",
+   "title": "Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
+   "published": "2003-03-26",
+   "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
+   "filing_date": "2003-03-26",
+   "supports": "Five-year summary for 1998, 1999. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1998, 1999."
+  },
+  {
+   "id": "K04",
+   "title": "Marsh & McLennan Companies FY2004 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
+   "filing_date": "2005-03-09",
+   "supports": "Five-year summary for 2000. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2000, 2001, 2002."
+  },
+  {
+   "id": "K05",
+   "title": "Marsh & McLennan Companies FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
+   "filing_date": "2006-03-02",
+   "supports": "Five-year summary for 2001. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2003."
+  },
+  {
+   "id": "K06",
+   "title": "Marsh & McLennan Companies FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
+   "filing_date": "2007-03-01",
+   "supports": "Five-year summary for 2002, 2003, 2004, 2005, 2006. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2004, 2005, 2006. Business and risk disclosures. fees paid by clients and commissions paid out of premiums / the elimination of market service agreements with insurers"
+  },
+  {
+   "id": "K2010",
+   "title": "FY2010 Form 10-K, consolidated income statements",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 18:23 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312511047795/d10k.htm",
+   "supports": "FY2008 to FY2010 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. high client retention over the past two years / greater willingness on the part of corporations to “self-insure;”"
+  },
+  {
+   "id": "K2011",
+   "title": "FY2011 Form 10-K, consolidated income statements",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-28 16:38 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000016/mmc-1231201110k.htm",
+   "supports": "FY2009 to FY2011 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. driven by higher retention rates and new business development / a 4% increase from acquisitions and a 2% increase resulting from the impact of foreign currency translation"
+  },
+  {
+   "id": "K2013",
+   "title": "FY2013 Form 10-K, consolidated income statements",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 15:12 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000008/mmc-1231201310k.htm",
+   "supports": "FY2011 to FY2013 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. changes in their assets, property values, sales or number of employees / the use of so-called “captive” insurers"
+  },
+  {
+   "id": "Q3-2013",
+   "title": "Q3 FY2013 results (Form 8-K)",
+   "published": "2013-11-06",
+   "filed": "accepted 2013-11-06 07:26 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000035/a3q13ex991newsrelease.htm",
+   "supports": "Q3 FY2013 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue."
+  },
+  {
+   "id": "Q4-2010",
+   "title": "Q4 FY2010 results (Form 8-K)",
+   "published": "2011-02-15",
+   "filed": "accepted 2011-02-15 07:47 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270911000002/ex994q2010.htm",
+   "supports": "Q4 FY2010 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2010 and FY2009. Adjusted diluted EPS reconciliation for both years."
+  },
+  {
+   "id": "Q4-2011",
+   "title": "Q4 FY2011 results (Form 8-K)",
+   "published": "2012-02-14",
+   "filed": "accepted 2012-02-14 07:30 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270912000011/mmc4qtrnewsreleaseex991.htm",
+   "supports": "Q4 FY2011 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2011 and FY2010. Adjusted diluted EPS reconciliation for both years."
+  },
+  {
+   "id": "Q4-2012",
+   "title": "Q4 FY2012 results (Form 8-K)",
+   "published": "2013-02-12",
+   "filed": "accepted 2013-02-12 07:18 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000002/mmc4q12newsreleaseex991.htm",
+   "supports": "Q4 FY2012 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2012 and FY2011. Adjusted diluted EPS reconciliation for both years."
+  },
+  {
+   "id": "Q4-2013",
+   "title": "Q4 FY2013 results (Form 8-K)",
+   "published": "2014-02-11",
+   "filed": "accepted 2014-02-11 07:25 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270914000005/mmc4q13newsreleaseex991.htm",
+   "supports": "Q4 FY2013 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2013 and FY2012. Adjusted diluted EPS reconciliation for both years."
+  },
+  {
+   "id": "R06",
+   "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
+   "published": "2007-06-12",
+   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day",
+   "supports": "Revised 2002–2006 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2006 segment revenue in the revised presentation. Settlement and restructuring charges relative to continuing income."
+  },
+  {
+   "id": "R09",
+   "title": "Marsh & McLennan Companies FY2009 Form 8-K revised financials, Kroll discontinued",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312510203651/0001193125-10-203651.txt",
+   "published": "2010-09-02",
+   "filed": "accepted 2010-09-02 12:19 ET (during market hours)",
+   "supports": "Revised 2005–2009 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2009 segment revenue in the revised presentation."
+  },
+  {
+   "id": "R12",
+   "title": "Marsh & McLennan Companies FY2012 Form 8-K revised financials, Corporate Benefits and Association segment transfer",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270913000019/0000062709-13-000019.txt",
+   "published": "2013-05-13",
+   "filed": "accepted 2013-05-10 17:22 ET (after the close), so dated the next trading day",
+   "supports": "Revised 2010–2012 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2012 segment revenue in the revised presentation."
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, MMC and S&P 500",
+   "published": "2014-03-28",
+   "url": "https://finance.yahoo.com/quote/MRSH/history/",
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-18"
+}

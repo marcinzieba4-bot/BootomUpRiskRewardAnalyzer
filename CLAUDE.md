@@ -26,5 +26,16 @@ touching either directory.
   "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM"). The live `nke_signal_model.py`, `avgo_*.py` and `msft_signal_model.py` files
   and today's profiles in `data/business_profiles.json` are 2026 analyses: never inputs to a retrospective. AVGO did not trade
   before its IPO, so its series starts at the listing (the listing and bounds rules of method r2).
+- **MS, BRK.B and MRSH** have 989 weeks each through 2026-12-11 in staging. See retro/README.md,
+  “Weekly coverage for MS, BRK.B and MRSH”, and [retro/financial_checks.md](retro/financial_checks.md).
+  Run `python3 retro/tools/check_financial_vintages.py` offline and `python3 retro/tools/replay_staged.py TICKER --cache retro/.cache`
+  with the original Yahoo responses. Use the independent sensitivity script only for input checks.
+  MS keeps revenue and shares for loss years. Its Q4 FY2007 net revenue is negative and FY2012 diluted continuing EPS
+  reaches $0.02 in the 10-K. Both can cause extreme model values. BRK.B uses Yahoo BRK-B, with 30 Class B shares
+  per Class A equivalent before 2010-01-21 and 1,500 thereafter. It retains GAAP investment marks and skips
+  FY2017 and FY2022 for EPS. The FY2021–22 insurance recast enters on 2023-05-08. MRSH reports show MMC
+  until the ticker change in January 2026. Its P/E history starts in FY2006 after the Putnam recast. Its dividend
+  changes enter the session after declaration. Keep the two overlapping cost signals visible as a limitation.
+  The three FINDINGS.md files, their table generator and outcomes are hindsight only.
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

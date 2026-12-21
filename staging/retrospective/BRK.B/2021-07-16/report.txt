@@ -1,0 +1,166 @@
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  BRK.B  ·  Berkshire Hathaway Inc.  ·  $277.90  ·  RETROSPECTIVE as of 2021-07-16
+  Signal: ✕ AVOID   Ratio B: 2.21x   Adj gap: +1.12  [UNDERVALUED]
+  Point-in-time: 24 sources, latest published 2021-07-16; latest print Q1 FY2021 (2021-05-03)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Statement line                 FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Insurance premiums earned     $ 66.82  $ 66.82  $ 75.27    +0.00    +8.45
+    FY2020 revenue +3.8% YoY
+  Sales and service             $133.90  $133.90  $150.83    +0.00   +16.93
+    FY2020 revenue -5.9% YoY
+  Interest, dividends, other    $  8.53  $  8.53  $  9.61    +0.00    +1.08
+    FY2020 revenue -12.4% YoY
+  Leasing                       $  5.49  $  5.49  $  6.18    +0.00    +0.69
+    FY2020 revenue -11.0% YoY
+  Rail freight                  $ 21.87  $ 21.87  $ 24.64    +0.00    +2.76
+    FY2020 revenue -11.2% YoY
+  Utility and energy            $ 16.38  $ 16.38  $ 18.45    +0.00    +2.07
+    FY2020 revenue +1.2% YoY
+  Service and other income      $  5.77  $  5.77  $  6.50    +0.00    +0.73
+    FY2020 revenue +15.4% YoY
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  TOTAL                         $258.77  $258.77  $291.48    +0.00   +32.71
+  FY2021E = FY2020 $245.510B × (1 + 5.4%) from Q1 FY2021 revenue YoY, split pro rata to FY2020 reported revenue components
+  Q1 FY2021 (2021-05-03): consolidated revenue $64.599B, +5.4% YoY, +0.3% QoQ
+  Insurance premiums earned $16.424B (+4.3% YoY), underwriting profit after tax / earned premiums +4.7% (+235bp YoY)
+  After-tax insurance investment income $1.208B (-12.8% YoY)
+  Net earnings attributable to shareholders $11.711B, net margin +18.1% (+9933bp YoY)
+  Class B represents 1/1,500 of Class A on this date. Berkshire reports operating earnings of
+  $7,018M for the quarter. Valuation retains recurring investment gains and losses in GAAP earnings.
+  Since FY2018, changes in unrealized equity gains and losses enter net earnings. This can make GAAP
+  EPS a volatile guide to the operating businesses. EPS exclusions: FY2017 (Tax Act benefit above
+  half of net earnings).
+  No consolidated numeric guide identified. The latest full quarter supplies revenue growth, with no margin step.
+  Signals use BRK2021Q1, BRKR2021Q1. Annual figures reflect filings through 2021-03-01.
+  DURABLE (obsolescence risk 2/5). Insurance float of about $138B at FY2020 end can earn income
+  before claims fall due. Underwriting losses can offset that benefit. Diversified operations limit
+  dependence on any one business. BNSF coal revenue fell 28.5%. Utility plant retirements were one
+  of several causes. (BRK2020Q4, PDF pp. 61 and 63)
+  Monitor ENERGY_TRANSITION (BRK2020Q4, PDF p. 63). Lower coal demand could reduce rail traffic.
+
+  FY2021E EPS cross-check only:  $258.768B × 17.319% net margin ÷ 2.299926B  ≈  $19.49  (quarterly average Class B equivalents)
+  FY2023E BEAR check: $258.768B × 17.319% ÷ 2.282463B  ≈  $19.64  (scenario $5.09)
+  FY2023E BULL check: $291.480B × 17.719% ÷ 2.282463B  ≈  $22.63  (scenario $24.57)
+  Every 1pp of net margin ≈ $1.125 EPS ≈ $16.31/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Consolidated revenue growth           -20.0%    ≥-1.0%    ≥19.0%    ≥78.0%     +5.4%  ◦ BASE  ██░░
+  Underwriting margin change          -1910.0bp  ≥-940.0bp   ≥20.0bp  ≥1330.0bp  +234.7bp  ▲ BULL  ███░
+  Insurance investment income           -30.0%   ≥-10.0%     ≥9.0%   ≥142.0%    -12.8%  ⚠ BEAR  █░░░
+  Earned insurance premiums             -25.0%    ≥-7.0%    ≥10.0%   ≥161.0%     +4.3%  ◦ BASE  ██░░
+  Net margin change                   -2860.0bp  ≥-1390.0bp   ≥70.0bp  ≥810.0bp  +9932.7bp  ★ XBULL  ████
+  Disruption risk (watch)               +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.26 / 4.00  (closest grid fit to $367.52 at the 15%/yr hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.38  →  Gap +1.12  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: insurance and diversified operating businesses  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.6x FY2020 EPS vs a 14.5x 10-yr ex-FY17 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    +  Growth vs own history: Q1 FY2021 revenue +5.4% vs a 5.3% 9-yr median  (+0.01 × 20%  =  +0.002)
+    +  Capital retention through reinvestment of earnings  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Consolidated revenue growth            +5.4%    -20.0%  -25.4%  Consolidated revenue falls
+  Underwriting margin change          +234.7bp  -1910.0bp  -2144.7bp  Higher claims consume earned premiums
+  Insurance investment income           -12.8%    -30.0%  -17.2%  Less income from invested funds
+  Earned insurance premiums              +4.3%    -25.0%  -29.3%  Premium volume declines
+  Net margin change                   +9932.7bp  -2860.0bp  -12792.7bp  Lower earnings per dollar of revenue
+  Disruption risk (watch)               +2.0/4    +1.0/4  -1.0/4  Pressure spreads beyond one business
+
+  Bear composite:  1.00  →  Weighted EV at this score: ~$361.68  /  Bear price $33.59
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from -1.5% (Q4 FY2020) to +5.4% YoY (Q1 FY2021), +0.3% QoQ.
+  The bear case combines weaker underwriting with falling net margins. Watch casualty claims and insurance investment income.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.78  (FY2020 GAAP earnings per Class B equivalent anchor the valuation.)
+  Min viable P/E at panic:          12x  [median rounded down, calendar-year P/E lows: 2011 15.9x, 2012 12.7x, 2013 11.8x, 2014 13.5x, 2015 13.1x, 2016 12.7x, 2018 113.4x, 2019 5.8x, 2020 9.1x, 2021 12.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $213.34/share
+  Current $277.90 vs Updated EPP $213.34:  +30%  moderate distance to floor
+  Bear $33.59 vs Updated EPP $213.34:  -84%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Consolidated revenue growth                   -1.0       -6.4   BASE floor (vs +5.4% now)
+  Underwriting margin change                  -940.0    -1174.7   BASE floor (vs +234.7bp now)
+  Insurance investment income                  -10.0       +2.8   BASE floor (vs -12.8% now)
+  Earned insurance premiums                     -7.0      -11.3   BASE floor (vs +4.3% now)
+  Net margin change                          -1390.0   -11322.7   BASE floor (vs +9932.7bp now)
+  Disruption risk (watch)                        2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $17.78 × (1+3.780%)² ≈ $19.15
+  At 14x P/E (conservative):  $268.08/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $268.08  (▼9.82 from $277.90)
+  Conservative 2-yr case: -3.5% total (-1.8%/yr CAGR)
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Moving from 15.6x to 14x requires FY2023E EPS of $19.85 (+5.7%/yr) to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  52-week range:        $189.48  –  $295.08  (at 84% of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         18% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.71
+  1-sigma range (1yr):  $228.71  –  $327.09  ($277.90 ± 18%)
+  2-sigma range (1yr):  $179.52  –  $376.28
+  ────────────────────────────────────────────────────────────
+  Bear $33.59 is -5.0σ from the current price (1-yr volatility scale)
+  Berkshire trades 46% above its July closing low (52 weeks), while revenue went from -1.5% (Q4 FY2020) to +5.4% YoY (Q1 FY2021), +0.3% QoQ.
+  Investment gains and losses can move net income independently of underwriting results.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.09    6.6x  $  33.59    12.0%     71.6%   -59.5pp  EPS -46.5%/yr (worst year FY11-FY20 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE       19.89   14.5x  $ 288.41    42.0%     21.2%   +20.8pp  EPS +5.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL       24.57   15.8x  $ 388.21    38.7%      6.1%   +32.6pp  EPS +17.6%/yr (FY11-FY20 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     193.84  117.3x  $22,737.43     7.3%      1.1%    +6.2pp  EPS +230.2%/yr (best 2-yr run FY11-FY20 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,935.19  /  Market EV: $369.64  /  Current: $277.90
+  Conservative EV (2yr, ④): $268.08 + $0.00 divs = $268.08 total value
+  Return to Bear $33.59 is -87.9%. Return to Bull $388.21 is +39.7%. Ratio B 2.21x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $277.90 the market needs $367.52 in two years —
+  between the BASE and BULL cases. The closest market composite is 1.26 against a model
+  read of 2.38. At that level, the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.21x     +30%    +1.12  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.08x     +30%    +1.16  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.14x     +30%    +0.27  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.99x     +30%    +1.33  UNDERVALUED / AVOID
+  Scenario EPS × 0.985²                           2.48x     +30%    +1.11  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.21x     +30%    +1.42  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.21x      +4%    +1.12  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.21x     +30%    +1.16  UNDERVALUED / AVOID
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly statement — revenue against the Q1 FY2021 revenue: +5.4% YoY
+  (2) Underwriting margin — +4.7% after tax in Q1 FY2021 (+235bp YoY)
+  (3) Premiums earned — +4.3% year over year
+  (4) Insurance investment income — -12.8% year over year
+  (5) Capital at 16x — No cash dividend declared
+  ✕ AVOID  |  EPP floor $213.34  |  ADD below ~$245.15  |  TRIM above $388.21
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+

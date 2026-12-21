@@ -1,0 +1,190 @@
+{
+  "sources": {
+    "H97": {
+      "published": "2002-02-15",
+      "title": "Morgan Stanley Dean Witter FY2001 10-K405",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+      "supports": "Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+      "filed": "2002-02-14",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+      "shares_filed": "2000-02-25"
+    },
+    "H98": {
+      "published": "2003-02-19",
+      "title": "Morgan Stanley FY2002 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt",
+      "supports": "Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+      "filed": "2003-02-19",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+      "shares_filed": "2000-02-25"
+    },
+    "H99": {
+      "published": "2004-10-29",
+      "title": "Morgan Stanley October 2004 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+      "supports": "Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+      "filed": "2004-10-28",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+      "shares_filed": "2000-02-25"
+    },
+    "H00": {
+      "published": "2005-10-13",
+      "title": "Morgan Stanley October 2005 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt",
+      "supports": "Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.",
+      "filed": "2005-10-12",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+      "shares_filed": "2002-02-14"
+    },
+    "H01": {
+      "published": "2006-02-13",
+      "title": "Morgan Stanley FY2005 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt",
+      "supports": "Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.",
+      "filed": "2006-02-13",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+      "shares_filed": "2004-10-28"
+    },
+    "H02_06": {
+      "published": "2007-10-26",
+      "title": "Morgan Stanley October 2007 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt",
+      "supports": "Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.",
+      "filed": "2007-10-26",
+      "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+      "shares_filed": "2004-10-28"
+    }
+  },
+  "calibration": [
+    {
+      "source": "H97",
+      "fiscal_end": "1997-11-30",
+      "net_revenue_m": 14509,
+      "operating_expenses_m": 10235,
+      "compensation_m": 6019,
+      "total_assets_m": 302287,
+      "shareholders_equity_m": 13956,
+      "pretax_income_m": 4274,
+      "diluted_eps": 2.08,
+      "diluted_eps_total": 2.08,
+      "diluted_shares_m": 1212.61295
+    },
+    {
+      "source": "H98",
+      "fiscal_end": "1998-11-30",
+      "net_revenue_m": 16122,
+      "operating_expenses_m": 11402,
+      "compensation_m": 6609,
+      "total_assets_m": 317590,
+      "shareholders_equity_m": 14119,
+      "pretax_income_m": 5405,
+      "diluted_eps": 2.76,
+      "diluted_eps_total": 2.67,
+      "diluted_shares_m": 1212.58813
+    },
+    {
+      "source": "H99",
+      "fiscal_end": "1999-11-30",
+      "net_revenue_m": 21681,
+      "operating_expenses_m": 13925,
+      "compensation_m": 8365,
+      "total_assets_m": 366967,
+      "shareholders_equity_m": 17014,
+      "pretax_income_m": 7756,
+      "diluted_eps": 4.1,
+      "diluted_eps_total": 4.1,
+      "diluted_shares_m": 1159.50067
+    },
+    {
+      "source": "H00",
+      "fiscal_end": "2000-11-30",
+      "net_revenue_m": 26072,
+      "operating_expenses_m": 17576,
+      "compensation_m": 10882,
+      "total_assets_m": 421279,
+      "shareholders_equity_m": 19271,
+      "pretax_income_m": 8531,
+      "diluted_eps": 4.72,
+      "diluted_eps_total": 4.73,
+      "diluted_shares_m": 1145.011515
+    },
+    {
+      "source": "H01",
+      "fiscal_end": "2001-11-30",
+      "net_revenue_m": 22008,
+      "operating_expenses_m": 16199,
+      "compensation_m": 9352,
+      "total_assets_m": 482628,
+      "shareholders_equity_m": 20716,
+      "pretax_income_m": 5809,
+      "diluted_eps": 3.23,
+      "diluted_eps_total": 3.11,
+      "diluted_shares_m": 1121.764086
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2002-11-30",
+      "net_revenue_m": 15645,
+      "operating_expenses_m": 11976,
+      "compensation_m": 7249,
+      "total_assets_m": 529499,
+      "shareholders_equity_m": 21885,
+      "pretax_income_m": 3669,
+      "diluted_eps": 2.07,
+      "diluted_eps_total": 2.69,
+      "diluted_shares_m": 1109.637953
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2003-11-30",
+      "net_revenue_m": 17621,
+      "operating_expenses_m": 12551,
+      "compensation_m": 7892,
+      "total_assets_m": 602843,
+      "shareholders_equity_m": 24867,
+      "pretax_income_m": 5070,
+      "diluted_eps": 3.04,
+      "diluted_eps_total": 3.45,
+      "diluted_shares_m": 1099.117972
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2004-11-30",
+      "net_revenue_m": 20319,
+      "operating_expenses_m": 14802,
+      "compensation_m": 9320,
+      "total_assets_m": 747578,
+      "shareholders_equity_m": 28206,
+      "pretax_income_m": 5517,
+      "diluted_eps": 3.4,
+      "diluted_eps_total": 4.06,
+      "diluted_shares_m": 1105.18548
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2005-11-30",
+      "net_revenue_m": 23525,
+      "operating_expenses_m": 17209,
+      "compensation_m": 10749,
+      "total_assets_m": 898835,
+      "shareholders_equity_m": 29182,
+      "pretax_income_m": 6316,
+      "diluted_eps": 4.19,
+      "diluted_eps_total": 4.57,
+      "diluted_shares_m": 1079.936315
+    },
+    {
+      "source": "H02_06",
+      "fiscal_end": "2006-11-30",
+      "net_revenue_m": 29839,
+      "operating_expenses_m": 20736,
+      "compensation_m": 13986,
+      "total_assets_m": 1121192,
+      "shareholders_equity_m": 35364,
+      "pretax_income_m": 9103,
+      "diluted_eps": 5.99,
+      "diluted_eps_total": 7.07,
+      "diluted_shares_m": 1054.796062
+    }
+  ]
+}
