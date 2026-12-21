@@ -4306,6 +4306,15 @@ touching either directory.
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
+  ABT (Abbott Laboratories, NYSE: ABT, CIK 1800), the hundred-and-third ticker, sits in `staging/retrospective/ABT` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN and LLY machinery
+  (`build_abt.py`, `abt_engine.py.tmpl` with the HON bounds-rule lines, `retro/generators/abt/`); GAAP diluted EPS from continuing
+  operations, as the EPS "excluding specified items" also removes recurring in-process R&D, cost reduction and integration costs; 2001 and
+  2006 fail the one-off test, so the FY2006 vintage's history is 2002-2005 and from the Q4 2007 print the history and P/E window start
+  with 2007 (one to three years, the bounds rule); the GAAP EPS ranges' midpoints, sales guides in words (BASE the latest quarter's growth
+  ex-exchange); the Hospira spin-off a `distributions` record, the 2013 AbbVie factor undone and refused from; DURABLE, no live theme;
+  CHEAP 104, FAIR 1 of 105 dates; the signals at BEAR move 10 classes, every EPS-basis reading at most 3; any ABT profile or root model is a
+  2026 analysis, never an input; ABBV, DHR, MRK, JNJ and BSX are separate (retro/README.md, "ABT").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
