@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $18.18  ·  RETROSPECTIVE as of 2022-01-21
+  Signal: ◎ ACCUMULATE   Ratio B: 1.06x   Adj gap: -0.39  [MODESTLY OVERVALUED]
+  Point-in-time: 20 sources, latest published 2022-01-21; latest print Q3 2021 (2021-11-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, EUR bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Germany                       € 25.19  €25.19  €28.42    +0.00    +3.23
+    +0.7% revenue in FY2020
+  International                 € 77.63  €77.63  €87.59    +0.00    +9.96
+    +36.2% revenue in FY2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         €102.82  €102.82  €116.01    +0.00   +13.19
+  FY2021E = FY2020 €100.999B × (1 + 1.8%: latest reported quarter, no group sales range); split pro rata to FY2020 domestic and international sales mix
+  Q3 2021 (2021-11-12) revenue €26.877B, +1.8% YoY and +1.1% QoQ. EBITDA -1.4% YoY.
+  EBIT margin +112.4 bp YoY. Operating cash margin +655.0 bp YoY. Parent profit +8.8% YoY.
+  Each ADR represents one ordinary share. ECB USD per EUR 1.1348 as of 2022-01-21.
+  Quarter versus year ago (€m). Revenue 26,877 vs 26,393, EBITDA 10,468 vs 10,615, EBIT 3,466 vs 3,107, operating cash 9,233 vs 7,338, parent profit 889 vs 817.
+  Interim summary, three-month columns as published. Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.
+  The annual outlook envisages slight revenue growth. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2021 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook above €37.0bn. Q2 adjusted EBITDA after leases outlook above €37.2bn. Q3 adjusted EBITDA after leases outlook ~€38bn. Q3 discusses a planned €0.64 dividend, subject to approval.
+  R2020Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn.
+  Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
+  Watch CLOUD — The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.
+  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+
+  Bridge checks use FY2020 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
+  FY2021E EPS check:  €102.820B × 8.59% pre-tax × (1 − 22.23%) ÷ 4.7430B  ≈  $1.64
+  FY2023E BEAR check: €102.820B × 8.59% pre-tax × (1 − 22.23%) ÷ 4.8463B  ≈  $1.61  (scenario $0.67)
+  FY2023E BULL check: €116.010B × 8.99% pre-tax × (1 − 22.23%) ÷ 4.8463B  ≈  $1.90  (scenario $1.10)
+  Every 1pp of pre-tax margin ≈ $0.191 EPS ≈ $3.75/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%     +1.8%  ⚠ BEAR  █░░░
+  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%     -1.4%  ◦ BASE  ██░░
+  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  +112.4bp  ▲ BULL  ███░
+  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  +655.0bp  ★ XBULL  ████
+  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%     +8.8%  ▲ BULL  ███░
+  Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.95 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.56  →  Gap -0.39  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Network franchise. FY2020 international revenue 75.5% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.2x FY21E vs a 19.6x 10-yr ex-FY12 ex-FY13 ex-FY18 median (29th percentile of its own range)  (+0.35 × 25%  =  +0.087)
+    -  Growth vs own history: Q3 2021 reported revenue growth +1.8% vs a 4.2% 9-yr median  (-0.24 × 20%  =  -0.048)
+    +  FY2020 net debt €120.2bn, operating cash €23.74bn  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +1.8%     +3.0%   +1.2%  Customer or price pressure
+  EBITDA growth                          -1.4%    -42.0%  -40.6%  Service gross profit weakens
+  EBIT margin change                  +112.4bp  -420.0bp  -532.4bp  Operating costs outpace sales
+  Operating cash margin change        +655.0bp  -600.0bp  -1255.0bp  Less cash collected per euro of sales
+  Parent net profit growth               +8.8%    -64.0%  -72.8%  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+
+  Bear composite:  1.55  →  Bear scenario price: ~$16.36  (model)  /  $11.32 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: net revenue went from -1.7% (Q2 2021) to +1.8% YoY (Q3 2021), +1.1% QoQ;
+  weaker network margins or cash collection would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
+  Today's normalized EPS:          $1.00  (FY2021E uses FY2020 diluted EPS €0.88 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.7x, 2022 17.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16.98/share
+  Current $18.18 vs Updated EPP $16.98:  +7%  moderate distance to floor
+  Bear $11.32 vs Updated EPP $16.98:  -33%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                             3.0       +1.2   BASE floor (vs +1.8% now)
+  EBITDA growth                                -19.0      -17.6   BASE floor (vs -1.4% now)
+  EBIT margin change                          -420.0     -532.4   BASE floor (vs +112.4bp now)
+  Operating cash margin change                -400.0    -1055.0   BASE floor (vs +655.0bp now)
+  Parent net profit growth                     -43.0      -51.8   BASE floor (vs +8.8% now)
+  Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $1.00 × (1+0.0%)² = $1.00
+  At 19x P/E (conservative):  $18.97/share
+  + Cumul. dividends (2yr):  +$1.40/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $18.97  (▲0.79 from $18.18)
+  Conservative total return:  +12.1% over 2yr  = +5.9%/yr CAGR
+
+  At 18.2x today, the conservative case assumes an exit at 19x.
+  Breakeven at that multiple needs FY2023E EPS of $0.88,
+  or -6.0%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $17.46  –  $22.23  (at 15% of range)
+  Annual dividend:      $0.68/share  (yield 3.7%)
+  Realized vol:         20% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.57
+  1-sigma range (1yr):  $14.60  –  $21.76  ($18.18 ± 20%)
+  2-sigma range (1yr):  $11.02  –  $25.34
+  ────────────────────────────────────────────────────────────
+  Bear $11.32 is -1.9σ from the current price (1-yr volatility scale)
+  The ADR is +3% off its December
+  low (52 weeks) while net revenue went from -1.7% (Q2 2021) to +1.8% YoY (Q3 2021), +1.1% QoQ.
+  The current multiple is 18.2x against a 10-yr ex-FY12 ex-FY13 ex-FY18 median of 19.6x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.67   16.9x  $  11.32    11.1%      4.7%    +6.4pp  EPS -18.3%/yr (worst year FY14-FY20 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        1.01   19.6x  $  19.80    38.8%     16.5%   +22.3pp  EPS +0.7%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY18 median
+  BULL        1.10   22.4x  $  24.64    42.1%     57.6%   -15.4pp  EPS +5.2%/yr (FY14-FY20 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.11   25.7x  $  28.53     8.0%     21.2%   -13.2pp  EPS +5.3%/yr (best 2-yr run FY14-FY20 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $21.59  /  Market EV: $24.04  /  Current: $18.18
+  Conservative EV (2yr, ④): $18.97 + $1.40 divs = $20.38 total value
+  Return to Bear $11.32 is -37.7%. Return to Bull $24.64 is +35.5%. Ratio B 1.06x  →  ◎ ACCUMULATE
+  The 15%/yr hurdle requires $24.04 in two years, between the BASE and BULL cases.
+  At the median 19.6x, that target requires $1.23 per ADR or +10.8% EPS CAGR before dividends, holding FX fixed.
+  The closest market composite is 2.95 against a model reading of 2.56.
+  At that level, the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.06x      +7%    -0.39  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.61x      +7%    +0.23  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.11x      +7%    -1.21  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           0.90x      +7%    -0.15  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS × 0.985²                           1.25x      +7%    -0.59  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.06x      +7%    -0.09  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.06x      -9%    -0.19  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.06x      +7%    +0.09  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next Q4 release — revenue against the Q3 2021 reported revenue growth: +1.8% YoY
+  (2) Network economics — EBIT margin +112.4 bp YoY in Q3 2021
+    (3) Operating cash generation versus sales, now +655.0 bp YoY
+    (4) Currency exposure. FY2020 international revenue 75.5% of group sales. A weaker euro lowers translated ADR earnings.
+  (5) Capital at 18x — FY2020 gross dividend proposal €0.60 per ordinary share ($0.68 per ADR at current FX, before fees and withholding)
+  ◎ ACCUMULATE  |  EPP floor $16.98  |  ADD below ~$16.83  |  TRIM above $24.64
+════════════════════════════════════════════════════════════════════════
+
