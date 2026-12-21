@@ -71396,7 +71396,14 @@ Controls and checks (before any outcome):
   facts. **Self-text scan:** 2 misses in 613 tokens with `--allow BX`, both the year in the rule label "the NKE FY2018, BMY FY2015, MU and
   AMD rule" (a method name, not a fact).
 - **Regression:** the shared code is untouched but for the firewall tool's BSX entry and `taxonomy_eras.json`'s five terms.
-- **Firewall:** see below (run after the build and validation outputs were committed and pushed, before any outcome).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 14
+  cutoffs (2008-01-04, every print, vintage, guide and restating 8-K date of the range, and 2010-01-01: 0 to 105 dates each), 0 files
+  changed and no planted text. The plants: a print with absurd net sales, U.S. and international sales, margins, EPS, notes, raw
+  figures and next-quarter guide (with a stated constant-currency range), absurd full-year actuals on it, a later Q4 print excluding
+  its own year, a later restatement of every print public before the cutoff, a later vintage whose texts and figures are planted
+  (an excluded year and a window start), a later fiscal-year GAAP EPS guide and net sales range for every guided year and the cutoff's
+  year, the generic dividend and company name, and every price of BSX and the S&P 500 from the cutoff times 10. Both price caches
+  parse after the runs.
 
 Seen in the build (method behaviour, not tuned). The window holds Boston Scientific's own 2002-2005 multiples on its EPS excluding
 special charges (a median of 23-28x) and, from 2008, the 2008-2009 days at FY05's $1.82 (3-8x):
