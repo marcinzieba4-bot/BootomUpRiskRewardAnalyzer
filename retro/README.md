@@ -71449,6 +71449,8 @@ it has no encoding for, and any date after 2013-12-31 (`LAST_BUILT`). A 2014-201
 (FY2013 GAAP EPS, the first year of AbbVie's own share count, and the 2014 guide) and the FY2013 10-K (2014-02-21), appended by a
 `gen_abbv_1417.py` that asserts this sheet unchanged; ECOMMERCE, STREAMING and ENERGY_TRANSITION go live in 2015 and need their readings.
 
+The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
