@@ -1,0 +1,387 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "T",
+ "company": "AT&T Inc.",
+ "as_of": "2015-11-20",
+ "price_date": "2015-11-20",
+ "price": 33.66,
+ "methodology": "House v2, retro method r2. Domestic wireless and consolidated financials.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [
+   {
+    "theme": "STREAMING",
+    "status": "Industry exposure",
+    "reason": "Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount."
+   }
+  ],
+  "evidence": [
+   "0000732717-15-000016/ex13.htm",
+   "0000732717-15-000116/ex99_2.htm",
+   "0000732717-15-000069/form8k.htm"
+  ],
+  "why": "Network subscriptions support recurring sales. U.S. wireless service provided $15.095B in Q3 FY2015. FY2014 Form 10-K, 2015-02-23, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV."
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "Network subscriptions support recurring sales. U.S. wireless service provided $15.095B in Q3 FY2015. FY2014 Form 10-K, 2015-02-23, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.69x; +12% to EPP floor; model-vs-market gap -0.45; conservative 2yr +33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.69,
+  "ratio_b_fmt": "0.69x",
+  "epp": 30.12,
+  "epp_gap_pct": 11.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.243,
+  "adj_composite": 2.243,
+  "market_composite": 2.69,
+  "adj_gap": -0.45,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 32.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.17,
+    "pe": 11.6,
+    "price": 25.17,
+    "desc": "EPS -7.0%/yr (worst year FY09-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.26,
+    "pe": 13.5,
+    "price": 44.01,
+    "desc": "EPS +13.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 6.9-yr median"
+   },
+   "BULL": {
+    "eps": 3.26,
+    "pe": 14.1,
+    "price": 45.97,
+    "desc": "EPS +13.9%/yr (FY09-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.26,
+    "pe": 14.7,
+    "price": 47.92,
+    "desc": "EPS +13.9%/yr (best 2-yr run FY09-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.9,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": -10.6,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 11.8,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "T (retrospective, 2015-11-20) ◉ BUY — Ratio B 0.69x (25.2% downside to Bear $25.17 / +36.6% upside to Bull $45.97) | Adj composite 2.24 vs market 2.69: gap -0.45 [MODESTLY OVERVALUED] | +12% vs the EPP floor $30.12 (12x FY15E $2.51) | Conservative 2-yr case: +32.8% total (+15.3%/yr CAGR) | At 13.4x FY15E the 15% hurdle price $44.52 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
+ "sources": [
+  {
+   "id": "0000732717-01-000019/exh13.htm",
+   "title": "SBC Communications 10-K 2001-03-12, exh13.htm",
+   "published": "2001-03-12",
+   "filed": "accepted 2001-03-12 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271701000019/exh13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-02-000013/exhibit13.htm",
+   "title": "SBC Communications 10-K 2002-02-28, exhibit13.htm",
+   "published": "2002-02-28",
+   "filed": "accepted 2002-02-28 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271702000013/exhibit13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-03-000210/exhibit13.htm",
+   "title": "SBC Communications 10-K 2003-03-14, exhibit13.htm",
+   "published": "2003-03-14",
+   "filed": "accepted 2003-03-13 17:57 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271703000210/exhibit13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-04-000205/ex13.htm",
+   "title": "SBC Communications 10-K 2004-03-11, ex13.htm",
+   "published": "2004-03-11",
+   "filed": "accepted 2004-03-11 15:48 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271704000205/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-05-000176/ex13.htm",
+   "title": "SBC Communications 10-K 2005-03-11, ex13.htm",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-11 14:52 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271705000176/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-06-000008/ex13.htm",
+   "title": "AT&T 10-K 2006-03-01, ex13.htm",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 18:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271706000008/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data."
+  },
+  {
+   "id": "0000732717-07-000015/ex13.htm",
+   "title": "AT&T 10-K 2007-02-26, ex13.htm",
+   "published": "2007-02-27",
+   "filed": "accepted 2007-02-26 17:27 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271707000015/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-08-000012/ex13.htm",
+   "title": "AT&T 10-K 2008-02-27, ex13.htm",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 11:24 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271708000012/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-09-000007/ex13.htm",
+   "title": "AT&T 10-K 2009-02-25, ex13.htm",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-25 17:01 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271709000007/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-10-000013/ex13.htm",
+   "title": "AT&T 10-K 2010-02-25, ex13.htm",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 17:19 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271710000013/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-11-000008/ex99_1.htm",
+   "title": "AT&T 8-K 2011-01-27, ex99_1.htm",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-27 07:18 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271711000008/ex99_1.htm",
+   "supports": "Issuer reconciliation of annual reported and adjusted EPS. Financial outlook and basis of comparison."
+  },
+  {
+   "id": "0000732717-11-000014/ex13.htm",
+   "title": "AT&T 10-K 2011-03-01, ex13.htm",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-02-28 17:53 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271711000014/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-12-000011/ex99_2.htm",
+   "title": "AT&T 8-K 2012-01-26, ex99_2.htm",
+   "published": "2012-01-26",
+   "filed": "accepted 2012-01-26 07:34 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271712000011/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items. Issuer reconciliation of annual reported and adjusted EPS."
+  },
+  {
+   "id": "0000732717-12-000025/ex13.htm",
+   "title": "AT&T 10-K 2012-02-24, ex13.htm",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 14:34 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271712000025/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-13-000007/ex99_2.htm",
+   "title": "AT&T 8-K 2013-01-24, ex99_2.htm",
+   "published": "2013-01-25",
+   "filed": "accepted 2013-01-24 16:04 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271713000007/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data. Operating income and revenue excluding identified items. Issuer reconciliation of annual reported and adjusted EPS. Revenue base excluding Advertising Solutions."
+  },
+  {
+   "id": "0000732717-13-000017/ex13.htm",
+   "title": "AT&T 10-K 2013-02-22, ex13.htm",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:27 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271713000017/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-14-000004/ex99_2.htm",
+   "title": "AT&T 8-K 2014-01-28, ex99_2.htm",
+   "published": "2014-01-29",
+   "filed": "accepted 2014-01-28 16:05 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271714000004/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items. Issuer reconciliation of annual reported and adjusted EPS."
+  },
+  {
+   "id": "0000732717-14-000010/ex13.htm",
+   "title": "AT&T 10-K 2014-02-21, ex13.htm",
+   "published": "2014-02-24",
+   "filed": "accepted 2014-02-21 16:25 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271714000010/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-15-000005/ex99_2.htm",
+   "title": "AT&T 8-K 2015-01-27, ex99_2.htm",
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-27 16:42 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000005/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items. Issuer reconciliation of annual reported and adjusted EPS."
+  },
+  {
+   "id": "0000732717-15-000016/ex13.htm",
+   "title": "AT&T 10-K 2015-02-20, ex13.htm",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 16:23 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000016/ex13.htm",
+   "supports": "Annual financial statements and comparative financial data. Competitive risk in annual report."
+  },
+  {
+   "id": "0000732717-15-000063/ex99_2.htm",
+   "title": "AT&T 8-K 2015-07-23, ex99_2.htm",
+   "published": "2015-07-24",
+   "filed": "accepted 2015-07-23 16:04 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000063/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data. Operating margins before identified items."
+  },
+  {
+   "id": "0000732717-15-000069/form8k.htm",
+   "title": "AT&T 8-K 2015-07-24, form8k.htm",
+   "published": "2015-07-27",
+   "filed": "accepted 2015-07-24 17:03 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000069/form8k.htm",
+   "supports": "Corporate action and change in the scope of operations."
+  },
+  {
+   "id": "0000732717-15-000083/ex99_1.htm",
+   "title": "AT&T 8-K 2015-08-11, ex99_1.htm",
+   "published": "2015-08-12",
+   "filed": "accepted 2015-08-11 17:05 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000083/ex99_1.htm",
+   "supports": "The change to installation cost accounting revises the comparative operating results."
+  },
+  {
+   "id": "0000732717-15-000116/ex99_1.htm",
+   "title": "AT&T 8-K 2015-10-22, ex99_1.htm",
+   "published": "2015-10-23",
+   "filed": "accepted 2015-10-22 17:22 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000116/ex99_1.htm",
+   "supports": "Financial outlook and basis of comparison."
+  },
+  {
+   "id": "0000732717-15-000116/ex99_2.htm",
+   "title": "AT&T 8-K 2015-10-22, ex99_2.htm",
+   "published": "2015-10-23",
+   "filed": "accepted 2015-10-22 17:22 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271715000116/ex99_2.htm",
+   "supports": "Consolidated income statement, domestic wireless results and operating data."
+  },
+  {
+   "id": "Cash2015-09-25",
+   "title": "AT&T common cash dividend declared 2015-09-25",
+   "url": "https://www.dividendmax.com/united-states/nyse/telecomms/atandt-inc/dividends",
+   "published": "2015-09-28",
+   "cash_url": "https://investors.att.com/stock-information/historical-stock-information/historical-common-dividends/ATT-Inc",
+   "supports": "Common quarterly rate, next session after announcement or confirmation. Cash amount independently matched to AT&T investor relations."
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, T and S&P 500",
+   "published": "2015-11-20",
+   "url": "https://finance.yahoo.com/quote/T/history/",
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

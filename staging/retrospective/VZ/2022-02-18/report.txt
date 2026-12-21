@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  VZ  ·  Verizon Communications Inc.  ·  $53.83  ·  RETROSPECTIVE as of 2022-02-18
+  Signal: ◉ BUY   Ratio B: 0.02x   Adj gap: +0.83  [UNDERVALUED]
+  Point-in-time: 53 sources, latest published 2022-02-18; latest print Q4 FY2021 (2022-01-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Consumer                      $ 93.58  $93.58  $96.60    +0.00    +3.02
+    +7.6% revenue in FY2021
+  Business                      $ 30.48  $30.48  $31.47    +0.00    +0.99
+    +0.3% revenue in FY2021
+  Corporate and eliminations    $  7.14  $ 7.14  $ 7.37    +0.00    +0.23
+    growth comparison unavailable
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $131.20  $131.20  $135.44    +0.00    +4.24
+  FY2022E = FY2021 base $133.613B × (1 − 1.8%: Q4 FY2021 reported growth); split pro rata to FY2021 segment revenue weights including eliminations
+  Q4 FY2021 (2022-01-25): operating revenue $34.067B, -1.8% YoY, +3.5% QoQ. Diluted shares +0.6% YoY.
+  D&A 11.89% of revenue (-20.7bp YoY). Interest 2.17% (-94.4bp YoY).
+  Operating margin 22.33% (+163.6bp YoY). Reported diluted EPS $1.11 vs $1.11.
+  Q4 FY2021 operating margin uses the reported figure. Operating income $7,608m, depreciation and amortization $4,051m, interest $739m. Retail churn — “retail postpaid churn of 1.01 percent”.
+  Diluted EPS uses the latest published figure before special items where eligible. FY2021 reported EPS $5.32, adjusted $5.39. Update available 2021-11-23. TracFone expands the prepaid base. The issue of new shares enters the weighted average as reported.
+  Adjusted EPS now excludes acquisition-related amortization. Service growth excludes equipment. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
+  FY2021 10-K, Item 1A (2022-02-11) — “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. Watch operational disruption and the cost of restoring service.
+  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+
+  Display check using FY2021 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
+  Historical attribution to common shares can change when business ownership changes.
+  FY2022E EPS check:  $131.200B × 16.74% net ÷ 4.1690B  ≈  $5.27
+  FY2024E BEAR check: $131.200B × 16.74% net ÷ 4.5131B  ≈  $4.87  (scenario $5.11)
+  FY2024E BULL check: $135.440B × 17.14% net ÷ 4.5131B  ≈  $5.14  (scenario $6.65)
+  Every 1pp of net margin ≈ $0.315 EPS ≈ $3.90/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth               -4.0%     ≥1.0%     ≥6.0%    ≥27.0%     -1.8%  ⚠ BEAR  █░░░
+  D&A share of revenue                +410.0bp  ≤200.0bp  ≤-20.0bp  ≤-310.0bp   -20.7bp  ▲ BULL  ███░
+  Interest share of revenue           +220.0bp   ≤90.0bp  ≤-40.0bp  ≤-80.0bp   -94.4bp  ★ XBULL  ████
+  Diluted share growth                   +8.0%     ≤4.0%     ≤1.0%    ≤-1.0%     +0.6%  ▲ BULL  ███░
+  Operating margin change             -660.0bp  ≥-340.0bp  ≥-10.0bp  ≥680.0bp  +163.6bp  ▲ BULL  ███░
+  Watch bundled video                   +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.60 / 4.00
+  Market composite:   2.12 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.95  →  Gap +0.83  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.8x FY22E vs a 12.4x 10-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 FY2021 reported growth -1.8% vs a 3.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Quarterly interest expense $739m, 2.2% of sales  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Operating revenue growth               -1.8%     -4.0%   -2.2%  Weaker demand or pricing
+  D&A share of revenue                 -20.7bp  +410.0bp  +430.7bp  Capital costs outpace sales
+  Interest share of revenue            -94.4bp  +220.0bp  +314.4bp  Debt service absorbs more revenue
+  Diluted share growth                   +0.6%     +8.0%   +7.4%  New issuance dilutes each share
+  Operating margin change             +163.6bp  -660.0bp  -823.6bp  Operating costs absorb more revenue
+  Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
+
+  Bear composite:  1.00  →  Bear scenario price: ~$58.15  (model)  /  $53.14 (defined)
+  Bear probability (proxy model):  7.5%
+
+  KEY TRIGGER: operating revenue went from +4.3% (Q3 FY2021) to -1.8% YoY (Q4 FY2021), +3.5% QoQ;
+  rising depreciation and interest burdens would weaken earnings coverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.47  (FY2022 adjusted EPS guidance $5.40–$5.55 midpoint.)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 9.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $60.22/share
+  Current $53.83 vs Updated EPP $60.22:  -11%  ✓ BELOW panic floor — deep-value zone
+  Bear $53.14 vs Updated EPP $60.22:  -12%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Operating revenue growth                       1.0       +2.8   BASE floor (vs -1.8% now)
+  D&A share of revenue                         200.0     +220.7   BASE floor (vs -20.7bp now)
+  Interest share of revenue                     90.0     +184.4   BASE floor (vs -94.4bp now)
+  Diluted share growth                           4.0       +3.4   BASE floor (vs +0.6% now)
+  Operating margin change                     -340.0     -503.6   BASE floor (vs +163.6bp now)
+  Watch bundled video                            2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $5.47 × (1+0.0%)² = $5.47
+  At 12x P/E (conservative):  $65.70/share
+  + Cumul. dividends (2yr):  +$5.27/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $65.70  (▲11.87 from $53.83)
+  Conservative total return:  +31.8% over 2yr  = +14.8%/yr CAGR
+
+  At 9.8x today, the conservative case assumes an exit at 12x.
+  Breakeven at that multiple needs FY2024E EPS of $4.05,
+  or -14.0%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $49.69  –  $59.85  (at 41% of range)
+  Annual dividend:      $2.56/share  (yield 4.8%)
+  Realized vol:         14% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.20
+  1-sigma range (1yr):  $46.40  –  $61.26  ($53.83 ± 14%)
+  2-sigma range (1yr):  $38.97  –  $68.69
+  ────────────────────────────────────────────────────────────
+  Bear $53.14 is -0.1σ from the current price (1-yr volatility scale)
+  The stock is +8% off its December
+  low (52 weeks) while operating revenue went from +4.3% (Q3 FY2021) to -1.8% YoY (Q4 FY2021), +3.5% QoQ.
+  The current multiple is 9.8x against a 10-yr median of 12.4x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.11   10.4x  $  53.14     7.5%     16.0%    -8.4pp  EPS -3.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        4.85   12.4x  $  60.14    26.3%     55.7%   -29.4pp  EPS -5.8%/yr (Q4 FY2021 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        6.65   14.4x  $  95.76    55.7%     23.8%   +31.8pp  EPS +10.2%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.19   17.7x  $ 144.96    10.5%      4.5%    +6.0pp  EPS +22.3%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $88.36  /  Market EV: $71.32  /  Current: $53.83
+  Conservative EV (2yr, ④): $65.70 + $5.27 divs = $70.97 total value
+  Return to Bear $53.14 is -1.3%. Return to Bull $95.76 is +77.9%. Ratio B 0.02x  →  ◉ BUY
+  The 15%/yr hurdle requires $71.19 in two years, between the BASE and BULL cases.
+  The closest market composite is 2.12 against a model reading of 2.95.
+  At that level, the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.02x     -11%    +0.83  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.08x     -11%    +1.43  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.08x     -11%    +0.56  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                          -0.02x     -11%    +0.91  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.06x     -11%    +0.77  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.02x     -11%    +1.13  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.02x     -30%    +0.83  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.02x     -11%    +1.21  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly release — revenue against the Q4 FY2021 reported growth: -1.8% YoY
+  (2) Operating margin 22.3% in Q4 FY2021 (+163.6bp YoY)
+    (3) Retail churn — retail postpaid churn of 1.01 percent
+    (4) Watch operational disruption and the cost of restoring service.
+  (5) Capital at 10x — Quarterly dividend $0.64 declared 2021-12-02, $2.56 annualized
+  ◉ BUY  |  EPP floor $60.22  |  ADD below ~$51.12  |  TRIM above $95.76
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,143 @@
+# Deutsche Telekom AG · DTEGY
+
+The [ledger](../../facts/DTEGY.json) feeds the [ADR builder](../../build_dtegy.py) and [r2 engine](../../templates/dtegy_engine.py.tmpl). All 989 weekly valuations from January 4, 2008 through December 11, 2026 are eligible. The first uses FY2006 and Q3 2007, the last FY2025 and Q3 2026. **Excluded earnings years still have weekly valuations.** The builder carries the last usable diluted EPS estimate forward, which can leave the estimate several years old.
+
+## Reproduce the ledger
+
+Run from the repository root with Python 3 and assertions enabled. [gen_dtegy.py](gen_dtegy.py) writes to `retro/facts/DTEGY.json` relative to its own location. These commands keep the rebuild in a temporary directory. The CSV files, source manifest and Python standard library suffice for the offline pass.
+
+```sh
+D=$(mktemp -d)
+G=retro/generators/dtegy
+mkdir -p "$D/$G" "$D/retro/facts"
+cp "$G/gen_dtegy.py" "$G/annual.csv" "$G/eurusd.csv" "$G/sources.json" "$D/$G/"
+python3 "$D/$G/gen_dtegy.py"
+cmp "$D/retro/facts/DTEGY.json" retro/facts/DTEGY.json
+python3 "$G/verify_sources.py"
+```
+
+[verify_sources.py](verify_sources.py) checks exact regeneration, reference dates and the partition of annual EPS into usable and omitted years. To check upstream documents, install curl and Poppler's `pdftotext` and continue in the same shell. The first command downloads missing source files. The second runs entirely from that cache.
+
+```sh
+python3 "$G/verify_sources.py" --cache "$D/sources" --download
+python3 "$G/verify_sources.py" --cache "$D/sources"
+```
+
+The original pass matched **97 PDF SHA-256 digests, 887 page and field checks and 5,619 ECB fixings**. [sources.json](sources.json) lists the document URL, release date, digest, physical PDF page and normalized lines for each excerpt. Page numbers count from the first PDF page. Some checks use the same line for several fields. Poppler version, reissued files and changed download links can affect the result. Inspect the document if a digest changes. Matching lines establishes where figures came from. Selection of columns, descriptions of management guidance and judgments about recurring costs still require review. The extra SEC and issuer HTML sources below are outside the PDF test.
+
+## Reproduce the weekly models
+
+Use the original Yahoo chart responses in `retro/.cache/DTEGY.json` and `retro/.cache/_GSPC.json`. [The shared chart client](../../retro_tool.py) can populate a missing cache with `python3 retro/build_dtegy.py --out "$D/example" 2026-12-11`. That client normally refreshes files older than a day. A fresh download can differ from the original history. To preserve existing responses, go directly to the following offline build. It reads the five [house periods](../../tools/replay_staged.py), writes only under the temporary directory and compares each generated model with its staged counterpart.
+
+```sh
+python3 - "$D/models" <<'PY'
+import json
+from pathlib import Path
+import sys
+sys.path.insert(0, 'retro')
+import build_dtegy as dt
+from tools.replay_staged import RANGES, use_cache
+
+use_cache(Path('retro/.cache'))
+prices = dt.load_series('DTEGY')
+spx = dt.load_series('^GSPC')
+facts = json.loads(dt.FACTS.read_text(encoding='utf-8'))
+engine = dt.ENGINE.read_text(encoding='utf-8')
+out = Path(sys.argv[1])
+counts = []
+for start, end in RANGES:
+    days = dt.weekly_dates(start, end, sorted(prices), facts['prints'])
+    counts.append(len(days))
+    for day in days:
+        dt.build(day, facts, prices, spx, engine, out)
+        model = Path(day) / 'model.py'
+        assert (out / model).read_bytes() == (dt.OUT / model).read_bytes(), day
+assert counts == [105, 209, 208, 209, 258]
+print(sum(counts), 'matching models')
+PY
+python3 retro/tools/extended_review.py DTEGY replay --cache retro/.cache
+```
+
+The last command independently removes later observations before each rebuild and tests changes to active inputs. US trading dates determine the weekly schedule. Each ISO week takes its final session except when there is a later session in the same week after a results release. In that case the first such session is used. A release on the last session enters that day's snapshot.
+
+## Evidence and timing
+
+The [issuer archive](https://www.telekom.com/en/investor-relations/publications/financial-results) supplies annual and interim reports, presentations and one investor appendix, including several German originals. The [2005 annual report](https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf) dated March 2, 2006 is the issuer's report hosted by AnnualReports. It gives the FY2003 IFRS comparatives. The [FY2006 report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:918e499e-c91a-4972-b406-96ac426d434d/original/as/DL_2006-fy-pdf-download.data.pdf?attachment=true) released March 1, 2007 supplies FY2004–06.
+
+The ledger has 20 annual vintages and dividend proposals, 79 quarters from Q1 2007 through [Q3 2026](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true) on November 5, 2026, and 55 dated updates. Source IDs beginning with `R` indicate reports, `P` presentations and `B` an appendix. Interim release dates use the date on each report. Annual dates use issuer financial calendars and dated results material, including the FY2008 appendix dated February 27, 2009. The model assumes German releases are public by the US close on those dates. The archive can contain replacement PDFs. These dates identify the underlying disclosures and cannot establish the exact file or intraday publication time available to an investor.
+
+| Public record | Treatment |
+|---|---|
+| [April 21, 2009 Form 6-K](https://www.sec.gov/Archives/edgar/data/946770/000094677009000021/dtagadhoc.htm) | Preliminary revenue growth of about 6% including OTE and forecast adjusted EBITDA decline of 2–4%. The full Q1 figures enter May 7. |
+| [June 11, 2010 Form 25](https://www.sec.gov/Archives/edgar/data/946770/000094677010000030/form25.htm) | Notice of withdrawal from the NYSE. The ADR changes venue on June 21. |
+| [April 30, 2018 T-Mobile US 8-K](https://www.sec.gov/Archives/edgar/data/1283699/000110465918028086/a18-12444_18k.htm) | Sprint agreement. No assumed synergies enter the estimates. |
+| [April 1, 2020 T-Mobile US 8-K](https://www.sec.gov/Archives/edgar/data/1283699/000119312520093622/d886127d8k.htm) | Sprint closing. The first consolidated quarter enters on August 13, 2020. |
+
+Coverage of ad hoc announcements is selective. Partial updates leave the last full five-signal report in force. Some events first appear in the ledger when the next filed report discusses them.
+
+## ADR, FX and cash
+
+The [November 8, 2007 interim report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f385de72-5b0f-4f6a-bd98-6ff646a0fb40/original/as/DL_071108-q3-pdf.data.pdf?attachment=true) on PDF page 2 states that one ADS represents one ordinary share. [Deutsche Telekom's ADR history](https://www.telekom.com/en/investor-relations/share/adr-program) confirms the ratio and the June 21, 2010 start of OTCQX trading. The ledger dates this public trading event independently of the current webpage. The continuous [USD price archive](https://finance.yahoo.com/quote/DTEGY/history) spans NYSE DT through June 18, 2010 and OTCQX DTEGY thereafter. No split scaling is applied. OTC liquidity and spreads can make a closing price harder to realize.
+
+* [eurusd.csv](eurusd.csv) contains the USD column from the [ECB historical reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip), January 3, 2005 through December 11, 2026. Each reference rate is assumed available by the regular US close. The last published fixing carries through ECB holidays, with a six-calendar-day maximum gap. A single historical extract cannot rule out past revisions.
+* Historical P/E divides the day's USD close by the applicable euro EPS times that day's USD per EUR rate. Price observations are limited to ten trailing years and the available earnings history. Historical earnings use the vintage public on the **valuation date**. Daily multiples within that window can change at the next annual report. The latest fixing translates estimated EPS and dividends and stays constant in the scenarios. Growth remains in euros. Volatility and beta use USD returns and the S&P 500.
+* The annual cash input is the most recently reported full-year gross proposal, including cash equivalents of optional scrip, before fees and withholding. The [FY2025 report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:61d5ecdd-8be5-4026-aef7-780027d2d83f/original/as/DT%2025%20Annual%20Report.data.pdf?attachment=true) on February 26, 2026 gives €1.00. The [November 5 presentation](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:71b77ad0-2aa5-4e59-8f01-8dc85b17ce07/original/as/2026%20Q3_final.pdf?attachment=true) on page 4 proposes €1.10 for the unfinished FY2026. That remains context.
+
+## Annual earnings and guidance
+
+[annual.csv](annual.csv) transcribes consolidated amounts in € millions, weighted diluted shares in millions, dividends and EPS in euros and international mix in percent. Tax expense is positive and a benefit negative. Staff measures recur in Deutsche Telekom's special factors, for example on PDF page 115 of the [FY2014 report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:65b2b810-03ec-492b-a4f3-b871bad81958/original/as/DL_150226-q4-14-pdf-si.pdf.data.pdf?attachment=true). The baseline retains IFRS diluted EPS. It uses profit adjusted for special factors as a screen for exceptional net charges or gains. This is an imperfect proxy because it includes recurring costs and can net offsetting effects.
+
+A loss, IFRS parent profit below half adjusted profit or IFRS profit above twice adjusted profit removes that year's EPS and P/E observations once the report is public. Sales and shares remain available across later gaps.
+
+| Fiscal year | Evidence and consequence |
+|---|---|
+| 2004 | €1,594m reported vs €3,680m adjusted. The usable history starts in FY2005. |
+| 2007–09 | All three fail the charge test. FY2006 EPS of €0.74 anchors estimates until the FY2010 release. |
+| 2010 | €1,695m vs €3,364m clears the threshold by €13m of profit. The [February 25, 2011 report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:2c547cb1-21f1-4881-9e9a-1c2bd27b91bc/original/as/DL_110225-annual%20report%202010-pdf.data.pdf?attachment=true) supplies €0.39 EPS on page 66 and profits on pages 94 and 96. |
+| 2011–13 | Two charge exclusions and the FY2012 loss leave €0.39 in place until February 26, 2015, when FY2014 EPS of €0.65 enters. |
+| 2018 | €2,166m vs €4,545m excludes €0.46. FY2017 EPS of €0.74 carries until the FY2019 release. |
+| 2023 | €17,788m vs €7,940m excludes €3.57 in the year of the towers sale. FY2022 EPS of €1.61 carries until the FY2024 release on February 26, 2025. |
+
+Up to ten reported years roll forward with each annual result. BEAR uses changes between consecutive eligible years. BULL uses the span between eligible endpoints. XBULL requires endpoints exactly two years apart. Short samples can bind the house growth limits. The latest eligible EPS anchors the current fiscal year until another result is public, including the interval after December year end.
+
+The captured outlooks give no comparable single-year IFRS EPS midpoint, consolidated sales growth midpoint or operating margin step. BASE uses the latest reported quarter's revenue growth plus annualized net share shrinkage. Adjusted EBITDA after leases, free cash flow, directional forecasts and multi-year revenue growth targets of 1–2% or about 4% have different definitions or horizons.
+
+| Disclosure | Adjusted EPS evidence | Use in sensitivity |
+|---|---|---|
+| [March 6, 2014 annual report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a32506a3-294b-44b5-a7c0-fe7f3746dd7c/original/as/DL_140306-q4-13-pdf.data.pdf?attachment=true), table 043, PDF page 155 | FY2014 about €0.60, FY2015 about €0.80 | Use FY2014 only, the next fiscal year. |
+| [February 23, 2023](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:6c095f08-7cbd-4340-87d9-1bf34042dbb2/original/as/DL_Q4-Presentation.data.pdf?attachment=true), page 46 and [February 23, 2024](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f296b896-53d7-4076-9863-e2c15a4fbaba/original/as/DT%2023Q4%20Presentation.data.pdf?attachment=true), page 37 | FY2023 above €1.60, FY2024 above €1.75 | One-sided floors have no midpoint. |
+| [February 26, 2025](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ef0bc0be-abf8-4787-b001-6c932d31d892/original/as/DT%2024Q4%20Presentation.data.pdf?attachment=true), page 38 and [February 26, 2026](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:7ab73bcf-b3a7-49f3-9e62-099013efb007/original/as/DT%2025Q4%20Presentation.data.pdf?attachment=true), page 44 | FY2025 about €2.00, FY2026 about €2.20 | Use each point from its disclosure date. |
+
+## Comparative figures and signals
+
+The interim summary supplies current and comparative quarters, with the three-month columns first through FY2021 and cumulative columns first thereafter. The generator checks percentage changes where published. Q4 subtracts nine months from the full year separately for current and comparative figures. Rounding and revisions can produce small differences against a stand-alone Q4 table. The combined group view includes discontinued activities where the issuer summary does. OTE consolidation, UK equity accounting, MetroPCS, Sprint, the towers sale and UScellular all affect comparability. IFRS 15 changes revenue recognition in 2018 and IFRS 16 affects EBITDA and operating cash from 2019.
+
+The generator's `CHANGES` table applies identified comparative revisions only at the subsequent disclosure. These include cash reclassification in FY2007, profit changes in FY2008 and IAS 19 revisions in FY2013, including FY2012 EPS from −€1.22 to −€1.24. Q3 2022 flags the change in gross versus net revenue recognition. The FY2022 report revises annual FY2020 and FY2021 revenue from €100,999m and €108,794m to €100,139m and €107,811m. The FY2025 report changes FY2024 international mix from 76.3% to 77.3%. The illustrative Germany and international bridge uses rounded percentages. Its pretax check includes minority interests and has no valuation weight.
+
+Rule T freezes the three FY2004–06 annual changes using FY2003–06 IFRS. FY2003 EBITDA is €8,349m EBIT plus €10,305m depreciation, amortization and impairment. BASE, BULL and XBULL are the worst, median and best changes. BEAR extends the gap from median to worst once more. Round to whole percentage points or ten basis points. All five signals score higher for improvement. Quarterly growth uses the absolute prior amount in the denominator.
+
+| Quarterly signal, year over year | BEAR | BASE | BULL | XBULL |
+|---|---:|---:|---:|---:|
+| Net revenue growth, % | 3 | 3 | 3 | 4 |
+| EBITDA growth, % | −42 | −19 | 4 | 4 |
+| EBIT margin change, bp | −420 | −420 | −410 | 190 |
+| Operating cash margin change, bp | −600 | −400 | −200 | 210 |
+| Parent profit growth, % | −64 | −43 | −23 | 251 |
+
+Ties leave no BASE band for sales and no BULL band for EBITDA. The small calibration sample and correlation across profit and margin signals limit interpretation. Annual disclosures on competition support a DURABLE profile at risk 2. OFFSHORE, CLOUD and GENAI concern IT contracts, STREAMING concerns television bundles. Each enters only from its eligible taxonomy date. Evidence of exposure alone does not establish that the market is pricing displacement of network access. The sixth signal stays at 2/4.
+
+[sensitivity.py](sensitivity.py) tests a five-year multiple window, today's exchange rate applied across historical P/E, issuer-adjusted earnings with and without point guidance, and cumulative revenue growth in place of the latest quarter for the forward assumption only. The adjusted history fills excluded years with adjusted profit divided by diluted shares through FY2011 and issuer-adjusted EPS thereafter. The incremental guidance comparison is between those two adjusted histories. Each multiple test recalculates both percentiles and calendar lows.
+
+## October 2019 quote correction
+
+The original DTEGY feed matches the prices **and volumes of Dynatrace (DT)** on every US trading day from October 16 through October 31, 2019. The 12 open, high, low and close values match the independent [DT history](https://www.macrotrends.net/stocks/charts/DT/dynatrace/stock-price-history) within rounding as well. The two weekly entry closes were $17.74 on October 18 and $17.62 on October 25. On October 31 the ADR closed at $17.59, corroborated by the unadjusted October price on [Digrin](https://www.digrin.com/stocks/detail/DTEGY/price). The other security closed at $20.23.
+
+[The 12 dated records](adr_october_2019.csv) come from the split-only daily series on [Macrotrends for DTEGY](https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history). The volume column is rounded to thousands, expressed in millions. The aggregator supplies as-traded OHLC bars for this interval. All 2,499 other common closes in the captures agreed within half a cent plus float tolerance. The exception applies in memory on both the live and offline read paths. The original Yahoo cache remains intact. The optional vendor-adjusted total-return field is cleared on those dates. The model uses the close and the outcome calculation includes separate ex-date cash.
+
+The correction affects the quoted entry price, subsequent rolling price statistics, and earlier price paths that pass through those sessions. Only data through the as-of date enter each rebuild. No earnings inputs, decision thresholds or scenario rules changed. The previous mixed quotes are excluded from the final archive.
+
+Save the two linked daily price pages as HTML, with the 2019 observations still present, to repeat the verification. The optional DT check expects the original mixed feed. Omit that argument if the data provider has corrected the history.
+
+```sh
+python3 -I retro/generators/dtegy/verify_quotes.py retro/.cache/DTEGY.json "$D/dtegy.html" --dt "$D/dt.html"
+```

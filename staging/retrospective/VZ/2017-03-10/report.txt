@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  VZ  ·  Verizon Communications Inc.  ·  $49.35  ·  RETROSPECTIVE as of 2017-03-10
+  Signal: ✕ AVOID   Ratio B: 2.46x   Adj gap: -1.32  [OVERVALUED]
+  Point-in-time: 54 sources, latest published 2017-03-10; latest print Q4 FY2016 (2017-01-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Wireless                      $ 84.19  $84.19  $89.97    +0.00    +5.78
+    -2.7% revenue in FY2016
+  Wireline                      $ 29.59  $29.59  $31.62    +0.00    +2.03
+    -2.3% revenue in FY2016
+  Corporate and eliminations    $  5.14  $ 5.14  $ 5.50    +0.00    +0.36
+    growth comparison unavailable
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $118.92  $118.92  $127.09    +0.00    +8.17
+  FY2017E = FY2016 base $125.980B × (1 − 5.6%: Q4 FY2016 reported growth); split pro rata to FY2016 segment revenue weights including eliminations
+  Q4 FY2016 (2017-01-24): operating revenue $32.340B, -5.6% YoY, +4.5% QoQ. Diluted shares +0.1% YoY.
+  D&A 12.33% of revenue (+53.7bp YoY). Interest 3.52% (+7.7bp YoY).
+  Operating margin 24.81% (-363.8bp YoY). Reported diluted EPS $1.10 vs $1.32.
+  Q4 FY2016 operating margin uses the reported figure. Operating income $8,023m, depreciation and amortization $3,987m, interest $1,137m. Retail churn — “retail postpaid churn at 1.10 percent”.
+  Diluted EPS uses the latest published figure before special items where eligible. FY2016 uses reported EPS $3.21 pending a separate eligible full-year figure. Pre-distribution prices retain FairPoint, Frontier as traded. Update available 2016-04-01. The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale.
+  Organic sales and adjusted earnings trends are qualitative. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
+  FY2016 10-K, Item 1A (2017-02-21) — “delay full implementation of service offerings or reduce their use of services”. Compare wireline volume losses with new wireless connections.
+  Watch STREAMING — Verizon discusses delivery over the network. The risk to bundled video is an inference (“launch of video streaming products and services”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+
+  Display check using FY2016 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
+  Historical attribution to common shares can change when business ownership changes.
+  FY2017E EPS check:  $118.920B × 10.41% net ÷ 4.0870B  ≈  $3.03
+  FY2019E BEAR check: $118.920B × 10.41% net ÷ 4.3976B  ≈  $2.82  (scenario $2.08)
+  FY2019E BULL check: $127.090B × 10.81% net ÷ 4.3976B  ≈  $3.12  (scenario $3.44)
+  Every 1pp of net margin ≈ $0.291 EPS ≈ $4.48/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth               -4.0%     ≥1.0%     ≥6.0%    ≥27.0%     -5.6%  ⚠ BEAR  █░░░
+  D&A share of revenue                +410.0bp  ≤200.0bp  ≤-20.0bp  ≤-310.0bp   +53.7bp  ◦ BASE  ██░░
+  Interest share of revenue           +220.0bp   ≤90.0bp  ≤-40.0bp  ≤-80.0bp    +7.7bp  ◦ BASE  ██░░
+  Diluted share growth                   +8.0%     ≤4.0%     ≤1.0%    ≤-1.0%     +0.1%  ▲ BULL  ███░
+  Operating margin change             -660.0bp  ≥-340.0bp  ≥-10.0bp  ≥680.0bp  -363.8bp  ⚠ BEAR  █░░░
+  Watch bundled video                   +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.15 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 1.82  →  Gap -1.32  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
+    ·  Multiple: 15.4x FY17E vs a 15.4x 10-yr median (50th percentile of its own range)  (+0.00 × 25%  =  +0.000)
+    -  Growth vs own history: Q4 FY2016 reported growth -5.6% vs a 4.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Quarterly interest expense $1,137m, 3.5% of sales  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Operating revenue growth               -5.6%     -4.0%   +1.6%  Weaker demand or pricing
+  D&A share of revenue                 +53.7bp  +410.0bp  +356.3bp  Capital costs outpace sales
+  Interest share of revenue             +7.7bp  +220.0bp  +212.3bp  Debt service absorbs more revenue
+  Diluted share growth                   +0.1%     +8.0%   +7.9%  New issuance dilutes each share
+  Operating margin change             -363.8bp  -660.0bp  -296.2bp  Operating costs absorb more revenue
+  Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
+
+  Bear composite:  1.00  →  Bear scenario price: ~$31.09  (model)  /  $25.17 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: operating revenue went from -6.7% (Q3 FY2016) to -5.6% YoY (Q4 FY2016), +4.5% QoQ;
+  rising depreciation and interest burdens would weaken earnings coverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.21  (No numerical full-year EPS guide. FY2016 reported, $3.21.)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 15.3x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 15.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $41.73/share
+  Current $49.35 vs Updated EPP $41.73:  +18%  moderate distance to floor
+  Bear $25.17 vs Updated EPP $41.73:  -40%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Operating revenue growth                       1.0       +6.6   BASE floor (vs -5.6% now)
+  D&A share of revenue                         200.0     +146.3   BASE floor (vs +53.7bp now)
+  Interest share of revenue                     90.0      +82.3   BASE floor (vs +7.7bp now)
+  Diluted share growth                           4.0       +3.9   BASE floor (vs +0.1% now)
+  Operating margin change                     -340.0      +23.8   BASE floor (vs -363.8bp now)
+  Watch bundled video                            2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $3.21 × (1+0.0%)² = $3.21
+  At 15x P/E (conservative):  $48.15/share
+  + Cumul. dividends (2yr):  +$4.76/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $48.15  (▼1.20 from $49.35)
+  Conservative total return:  +7.2% over 2yr  = +3.5%/yr CAGR
+
+  At 15.4x today, the conservative case assumes an exit at 15x.
+  Breakeven at that multiple needs FY2019E EPS of $2.97,
+  or -3.8%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $46.01  –  $56.95  (at 31% of range)
+  Annual dividend:      $2.31/share  (yield 4.7%)
+  Realized vol:         16% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.55
+  1-sigma range (1yr):  $41.55  –  $57.15  ($49.35 ± 16%)
+  2-sigma range (1yr):  $33.76  –  $64.94
+  ────────────────────────────────────────────────────────────
+  Bear $25.17 is -3.1σ from the current price (1-yr volatility scale)
+  The stock is +7% off its November
+  low (52 weeks) while operating revenue went from -6.7% (Q3 FY2016) to -5.6% YoY (Q4 FY2016), +4.5% QoQ.
+  The current multiple is 15.4x against a 10-yr median of 15.4x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.08   12.1x  $  25.17    29.4%      3.9%   +25.5pp  EPS -19.5%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.64   15.4x  $  40.66    52.7%     13.7%   +38.9pp  EPS -9.3%/yr (Q4 FY2016 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        3.44   17.2x  $  59.17    15.1%     48.0%   -32.9pp  EPS +3.5%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.80   18.3x  $  87.84     2.9%     34.4%   -31.5pp  EPS +22.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $40.25  /  Market EV: $65.14  /  Current: $49.35
+  Conservative EV (2yr, ④): $48.15 + $4.76 divs = $52.91 total value
+  Return to Bear $25.17 is -49.0%. Return to Bull $59.17 is +19.9%. Ratio B 2.46x  →  ✕ AVOID
+  The 15%/yr hurdle requires $65.27 in two years, above the BULL case.
+  The closest market composite is 3.15 against a model reading of 1.82.
+  At that level, the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.46x     +18%    -1.32  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.53x     +18%    -1.07  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     6.95x     +18%    -1.53  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           2.02x     +18%    -1.26  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           3.09x     +18%    -1.41  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.46x     +18%    -1.02  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.46x      -4%    -1.12  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.46x     +18%    -1.07  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly release — revenue against the Q4 FY2016 reported growth: -5.6% YoY
+  (2) Operating margin 24.8% in Q4 FY2016 (-363.8bp YoY)
+    (3) Retail churn — retail postpaid churn at 1.10 percent
+    (4) Compare wireline volume losses with new wireless connections.
+  (5) Capital at 15x — Quarterly dividend $0.5775 declared 2017-03-03, $2.31 annualized
+  ✕ AVOID  |  EPP floor $41.73  |  ADD below ~$34.56  |  TRIM above $59.17
+════════════════════════════════════════════════════════════════════════
+

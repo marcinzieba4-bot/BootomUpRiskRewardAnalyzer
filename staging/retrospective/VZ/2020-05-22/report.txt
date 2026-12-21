@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  VZ  ·  Verizon Communications Inc.  ·  $54.10  ·  RETROSPECTIVE as of 2020-05-22
+  Signal: ◉ BUY   Ratio B: 0.07x   Adj gap: +0.05  [FAIRLY VALUED]
+  Point-in-time: 54 sources, latest published 2020-05-22; latest print Q1 FY2020 (2020-04-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Consumer                      $ 89.60  $89.60  $93.94    +0.00    +4.34
+    +1.4% revenue in FY2019
+  Business                      $ 30.94  $30.94  $32.44    +0.00    +1.50
+    -0.3% revenue in FY2019
+  Corporate and eliminations    $  9.22  $ 9.22  $ 9.67    +0.00    +0.45
+    growth comparison unavailable
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $129.76  $129.76  $136.05    +0.00    +6.29
+  FY2020E = FY2019 base $131.868B × (1 − 1.6%: Q1 FY2020 reported growth); split pro rata to FY2019 segment revenue weights including eliminations
+  Q1 FY2020 (2020-04-24): operating revenue $31.610B, -1.6% YoY, -9.1% QoQ. Diluted shares +0.0% YoY.
+  D&A 13.13% of revenue (-4.0bp YoY). Interest 3.27% (-49.5bp YoY).
+  Operating margin 20.81% (-318.2bp YoY). Reported diluted EPS $1.00 vs $1.22.
+  Q1 FY2020 operating margin uses the reported figure. Operating income $6,579m, depreciation and amortization $4,150m, interest $1,034m. Retail churn — “retail postpaid churn of 1.01 percent”.
+  Diluted EPS uses the latest published figure before special items where eligible. FY2019 reported EPS $4.65, adjusted $4.81. Pre-distribution prices retain Frontier as traded. Update available 2019-06-19. The new Consumer and Business groups reorganize the network businesses by customer.
+  Revenue outlook withdrawn. Revised adjusted EPS growth around a flat midpoint. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
+  FY2019 10-K, Item 1A (2020-02-21) — “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. Check outage costs and customer retention in both segments.
+  Watch STREAMING — Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.
+
+  Display check using FY2019 normalized EPS × diluted shares ÷ revenue. BULL adds 40 bp to this margin.
+  Historical attribution to common shares can change when business ownership changes.
+  FY2020E EPS check:  $129.760B × 15.10% net ÷ 4.1410B  ≈  $4.73
+  FY2022E BEAR check: $129.760B × 15.10% net ÷ 4.4899B  ≈  $4.36  (scenario $4.49)
+  FY2022E BULL check: $136.050B × 15.50% net ÷ 4.4899B  ≈  $4.70  (scenario $5.79)
+  Every 1pp of net margin ≈ $0.313 EPS ≈ $4.23/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth               -4.0%     ≥1.0%     ≥6.0%    ≥27.0%     -1.6%  ⚠ BEAR  █░░░
+  D&A share of revenue                +410.0bp  ≤200.0bp  ≤-20.0bp  ≤-310.0bp    -4.0bp  ◦ BASE  ██░░
+  Interest share of revenue           +220.0bp   ≤90.0bp  ≤-40.0bp  ≤-80.0bp   -49.5bp  ▲ BULL  ███░
+  Diluted share growth                   +8.0%     ≤4.0%     ≤1.0%    ≤-1.0%     +0.0%  ▲ BULL  ███░
+  Operating margin change             -660.0bp  ≥-340.0bp  ≥-10.0bp  ≥680.0bp  -318.2bp  ◦ BASE  ██░░
+  Watch bundled video                   +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   2.20 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.25  →  Gap +0.05  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.2x FY20E vs a 13.5x 10-yr median (8th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q1 FY2020 reported growth -1.6% vs a 3.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Quarterly interest expense $1,034m, 3.3% of sales  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Operating revenue growth               -1.6%     -4.0%   -2.4%  Weaker demand or pricing
+  D&A share of revenue                  -4.0bp  +410.0bp  +414.0bp  Capital costs outpace sales
+  Interest share of revenue            -49.5bp  +220.0bp  +269.5bp  Debt service absorbs more revenue
+  Diluted share growth                   +0.0%     +8.0%   +8.0%  New issuance dilutes each share
+  Operating margin change             -318.2bp  -660.0bp  -341.8bp  Operating costs absorb more revenue
+  Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
+
+  Bear composite:  1.00  →  Bear scenario price: ~$56.08  (model)  /  $51.19 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: operating revenue went from +1.4% (Q4 FY2019) to -1.6% YoY (Q1 FY2020), -9.1% QoQ;
+  rising depreciation and interest burdens would weaken earnings coverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.81  (FY2020 adjusted EPS growth -2% to +2% on $4.81.)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52.91/share
+  Current $54.10 vs Updated EPP $52.91:  +2%  moderate distance to floor
+  Bear $51.19 vs Updated EPP $52.91:  -3%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Operating revenue growth                       1.0       +2.6   BASE floor (vs -1.6% now)
+  D&A share of revenue                         200.0     +204.0   BASE floor (vs -4.0bp now)
+  Interest share of revenue                     90.0     +139.5   BASE floor (vs -49.5bp now)
+  Diluted share growth                           4.0       +4.0   BASE floor (vs +0.0% now)
+  Operating margin change                     -340.0      -21.8   BASE floor (vs -318.2bp now)
+  Watch bundled video                            2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $4.81 × (1+0.0%)² = $4.81
+  At 13x P/E (conservative):  $62.53/share
+  + Cumul. dividends (2yr):  +$5.07/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $62.53  (▲8.43 from $54.10)
+  Conservative total return:  +24.9% over 2yr  = +11.8%/yr CAGR
+
+  At 11.2x today, the conservative case assumes an exit at 13x.
+  Breakeven at that multiple needs FY2022E EPS of $3.77,
+  or -11.4%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.84  –  $62.22  (at 39% of range)
+  Annual dividend:      $2.46/share  (yield 4.5%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.54
+  1-sigma range (1yr):  $40.74  –  $67.46  ($54.10 ± 25%)
+  2-sigma range (1yr):  $27.37  –  $80.83
+  ────────────────────────────────────────────────────────────
+  Bear $51.19 is -0.2σ from the current price (1-yr volatility scale)
+  The stock is +8% off its March
+  low (52 weeks) while operating revenue went from +1.4% (Q4 FY2019) to -1.6% YoY (Q1 FY2020), -9.1% QoQ.
+  The current multiple is 11.2x against a 10-yr median of 13.5x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.49   11.4x  $  51.19    16.3%     14.7%    +1.6pp  EPS -3.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        4.27   13.5x  $  57.64    56.8%     51.3%    +5.5pp  EPS -5.7%/yr (Q1 FY2020 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        5.79   16.7x  $  96.69    22.7%     28.6%    -5.9pp  EPS +9.8%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.19   17.8x  $ 127.98     4.3%      5.4%    -1.1pp  EPS +22.3%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $68.47  /  Market EV: $71.67  /  Current: $54.10
+  Conservative EV (2yr, ④): $62.53 + $5.07 divs = $67.60 total value
+  Return to Bear $51.19 is -5.4%. Return to Bull $96.69 is +78.7%. Ratio B 0.07x  →  ◉ BUY
+  The 15%/yr hurdle requires $71.55 in two years, between the BASE and BULL cases.
+  The closest market composite is 2.20 against a model reading of 2.25.
+  At that level, price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.07x      +2%    +0.05  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x      +2%    +0.54  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.21x      +2%    -0.28  MODESTLY OVERVALUED / BUY
+  Scenario EPS × 1.015²                           0.03x      +2%    +0.12  FAIRLY VALUED / BUY
+  Scenario EPS × 0.985²                           0.11x      +2%    -0.01  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.07x      +2%    +0.35  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.07x     -20%    +0.25  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.07x      +2%    +0.28  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly release — revenue against the Q1 FY2020 reported growth: -1.6% YoY
+  (2) Operating margin 20.8% in Q1 FY2020 (-318.2bp YoY)
+    (3) Retail churn — retail postpaid churn of 1.01 percent
+    (4) Check outage costs and customer retention in both segments.
+  (5) Capital at 11x — Quarterly dividend $0.615 declared 2020-03-05, $2.46 annualized
+  ◉ BUY  |  EPP floor $52.91  |  ADD below ~$48.99  |  TRIM above $96.69
+════════════════════════════════════════════════════════════════════════
+

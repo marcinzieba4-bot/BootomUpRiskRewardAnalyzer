@@ -40,7 +40,7 @@ def use_cache(folder):
         chart = json.loads(path.read_bytes())['chart']['result'][0]
         if chart['meta']['symbol'] != symbol:
             raise ValueError(f'{path} does not contain prices for {symbol}')
-        return chart
+        return retro_tool.correct_adr_quotes(symbol, chart)
 
     retro_tool.chart = offline_chart
 

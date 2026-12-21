@@ -1,0 +1,350 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DTEGY",
+ "company": "Deutsche Telekom AG",
+ "as_of": "2026-04-17",
+ "price_date": "2026-04-17",
+ "price": 34.8,
+ "methodology": "House v2, EPP distance, six sections and robustness. Retro method r2. EUR operations, USD ADR.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "evidence": [
+   "R2025Q4"
+  ],
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "evidence": [
+     "R2025Q4"
+    ],
+    "status": "adjacent exposure, no pricing attribution",
+    "reason": "The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing."
+   },
+   {
+    "theme": "CLOUD",
+    "evidence": [
+     "R2025Q4"
+    ],
+    "status": "adjacent exposure, no pricing attribution",
+    "reason": "The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing."
+   },
+   {
+    "theme": "STREAMING",
+    "evidence": [
+     "R2025Q4"
+    ],
+    "status": "adjacent exposure, no pricing attribution",
+    "reason": "The group also sells television services. Online video can replace a television subscription while still using the broadband line."
+   },
+   {
+    "theme": "GENAI",
+    "evidence": [
+     "R2025Q4"
+    ],
+    "status": "adjacent exposure, no pricing attribution",
+    "reason": "The group supplies enterprise IT services as well as network access. Automation could reduce the hours needed for IT and support contracts."
+   }
+  ],
+  "why": "Mobile and fixed networks generate recurring access revenue. International business accounts for 78.0% of group revenue. R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1."
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 78.0% of group revenue. R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.61x; +15% to EPP floor; model-vs-market gap -0.54; conservative 2yr +21%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
+  "epp": 30.21,
+  "epp_gap_pct": 15.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": 0.184,
+  "adj_composite": 1.634,
+  "market_composite": 2.17,
+  "adj_gap": -0.54,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 20.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.75,
+    "pe": 10.7,
+    "price": 18.72,
+    "desc": "EPS -13.2%/yr (worst year FY16-FY25 ex-FY18 ex-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.42,
+    "pe": 17.1,
+    "price": 41.38,
+    "desc": "EPS +2.0%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY18 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 3.05,
+    "pe": 20.0,
+    "price": 61.0,
+    "desc": "EPS +14.6%/yr (FY16-FY25 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.25,
+    "pe": 22.8,
+    "price": 96.9,
+    "desc": "EPS +35.3%/yr (best 2-yr run FY16-FY25 ex-FY18 ex-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.34,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.01,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -6.4,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DTEGY (retrospective, 2026-04-17) ◉ BUY — Ratio B 0.61x (46.2% downside to Bear $18.72 / +75.3% upside to Bull $61.00) | Adj composite 1.63 vs market 2.17: gap -0.54 [OVERVALUED] | +15% vs the EPP floor $30.21 (13x FY26E $2.32) | Conservative 2-yr case: +20.6% total (+9.8%/yr CAGR) | At 15.0x FY26E the 15% hurdle price $46.02 sits between the BASE and BULL cases; revenue +2.6% YoY in Q4 2025, forward revenues +2.6% (Q4 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "sources": [
+  {
+   "id": "R2005A",
+   "published": "2006-03-02",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
+   "title": "Deutsche Telekom annual report 2005",
+   "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212."
+  },
+  {
+   "id": "R2006Q4",
+   "published": "2007-03-01",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:918e499e-c91a-4972-b406-96ac426d434d/original/as/DL_2006-fy-pdf-download.data.pdf?attachment=true",
+   "title": "Q4 2006 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. NYSE listing, recurring staff costs and fixed historical calibration. Net debt and workforce measures. PDF pp. 1, 9, 10, 11, 27, 65, 88, 89, 96, 101, 116, 117, 120."
+  },
+  {
+   "id": "R2016Q4",
+   "published": "2017-03-02",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:75be0807-80ec-4f8f-9290-ad5c03c793d6/original/as/DL_170302-q4-16-pdf.data.pdf?attachment=true",
+   "title": "Q4 2016 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 4, 5, 17, 31, 33, 35, 44, 47, 52, 93, 129, 130, 191, 235."
+  },
+  {
+   "id": "R2017Q4",
+   "published": "2018-02-22",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:3edebbd7-881a-4077-8639-87083cb86c90/original/as/DL_180222-q4-17-pdf.data.pdf?attachment=true",
+   "title": "Q4 2017 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 8, 20, 22, 24, 28, 40, 44, 51, 54, 59, 105, 147, 148, 217, 265."
+  },
+  {
+   "id": "R2018Q4",
+   "published": "2019-02-21",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:24b0b6a2-271a-4e3a-907b-9ca9c16c6528/original/as/DL_190221-q4-18-pdf.data.pdf?attachment=true",
+   "title": "Q4 2018 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 5, 20, 22, 24, 27, 31, 37, 40, 44, 52, 54, 59, 106, 147, 148, 223, 281."
+  },
+  {
+   "id": "R2019Q4",
+   "published": "2020-02-19",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:4463736f-5f48-4ed1-bf11-ff738659b5bc/original/as/DL_200219-q4-19-pdf.data.pdf?attachment=true",
+   "title": "Q4 2019 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 2, 20, 26, 27, 30, 33, 38, 42, 45, 53, 56, 57, 62, 105, 148, 226, 290."
+  },
+  {
+   "id": "R2020Q4",
+   "published": "2021-02-26",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f429e7d8-ffd3-4a21-9470-8fd44047f86c/original/as/DL_210222-q4-20-pdf-GB.data.pdf?attachment=true",
+   "title": "Q4 2020 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 3, 15, 18, 21, 26, 34, 38, 41, 50, 51, 52, 53, 59, 107, 151, 292."
+  },
+  {
+   "id": "R2021Q4",
+   "published": "2022-02-24",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:963a622d-0e59-4922-944b-2bcb9c727f7b/original/as/DL_2021_Gesch%C3%A4ftsbericht-EN.data.pdf?attachment=true",
+   "title": "Q4 2021 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 3, 5, 21, 26, 40, 41, 51, 60, 62, 63, 64, 70, 121, 155, 299."
+  },
+  {
+   "id": "R2022Q4",
+   "published": "2023-02-23",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:af1682b5-b8ba-4c1a-9ada-37c5f80ba95b/original/as/DL_2022_Gesch%C3%A4ftsbericht-EN.data.pdf?attachment=true",
+   "title": "Q4 2022 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 3, 22, 24, 31, 33, 37, 43, 45, 54, 63, 67, 68, 75, 133, 261, 319."
+  },
+  {
+   "id": "R2023Q4",
+   "published": "2024-02-23",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ab52e00f-a684-41cc-918e-d97b7942a4db/original/as/DT%2023Q4_Gesch%C3%A4ftsbericht.data.pdf?attachment=true",
+   "title": "Q4 2023 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 3, 6, 21, 24, 33, 34, 39, 44, 50, 58, 62, 63, 67, 69, 134, 258, 315."
+  },
+  {
+   "id": "R2024Q4",
+   "published": "2025-02-26",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:bae61565-160f-45a4-95a2-d175f8827f1f/original/as/DT%2024%20Annual%20Report.data.pdf?attachment=true",
+   "title": "Q4 2024 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 3, 6, 25, 28, 34, 41, 47, 58, 67, 71, 72, 78, 180, 376."
+  },
+  {
+   "id": "R2025Q4",
+   "published": "2026-02-26",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:61d5ecdd-8be5-4026-aef7-780027d2d83f/original/as/DT%2025%20Annual%20Report.data.pdf?attachment=true",
+   "title": "Q4 2025 results (Deutsche Telekom annual report)",
+   "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures. PDF pp. 3, 12, 26, 29, 35, 36, 62, 71, 74, 76, 83, 176, 177, 382."
+  },
+  {
+   "id": "OTC",
+   "published": "2010-06-21",
+   "title": "First OTCQX quotation of Deutsche Telekom ADRs",
+   "url": "https://www.telekom.com/en/investor-relations/share/adr-program",
+   "supports": "Public trading event date. Issuer listing history confirms DTEGY, 1 ADR per ordinary share."
+  },
+  {
+   "id": "R2007Q3",
+   "published": "2007-11-08",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f385de72-5b0f-4f6a-bd98-6ff646a0fb40/original/as/DL_071108-q3-pdf.data.pdf?attachment=true",
+   "title": "Q3 2007 results (Deutsche Telekom interim report)",
+   "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. One ADS per share. PDF pp. 2, 70."
+  },
+  {
+   "id": "R2025Q3",
+   "published": "2025-11-13",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:fc7d6084-721d-437c-9669-28b9db3000b3/original/as/DT%2025Q3%20Interim%20Report.data.pdf?attachment=true",
+   "title": "Q3 2025 results (Deutsche Telekom interim report)",
+   "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report. PDF pp. 3, 4, 38, 77."
+  },
+  {
+   "id": "P2022Q4",
+   "published": "2023-02-23",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:6c095f08-7cbd-4340-87d9-1bf34042dbb2/original/as/DL_Q4-Presentation.data.pdf?attachment=true",
+   "title": "Deutsche Telekom FY2022 presentation",
+   "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges. PDF pp. 46."
+  },
+  {
+   "id": "P2023Q4",
+   "published": "2024-02-23",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f296b896-53d7-4076-9863-e2c15a4fbaba/original/as/DT%2023Q4%20Presentation.data.pdf?attachment=true",
+   "title": "Deutsche Telekom FY2023 presentation",
+   "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges. PDF pp. 37."
+  },
+  {
+   "id": "P2024Q4",
+   "published": "2025-02-26",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ef0bc0be-abf8-4787-b001-6c932d31d892/original/as/DT%2024Q4%20Presentation.data.pdf?attachment=true",
+   "title": "Deutsche Telekom FY2024 presentation",
+   "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges. PDF pp. 38."
+  },
+  {
+   "id": "P2025Q4",
+   "published": "2026-02-26",
+   "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:7ab73bcf-b3a7-49f3-9e62-099013efb007/original/as/DT%2025Q4%20Presentation.data.pdf?attachment=true",
+   "title": "Deutsche Telekom FY2025 presentation",
+   "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges. PDF pp. 44."
+  },
+  {
+   "id": "ECB",
+   "published": "2026-04-17",
+   "title": "ECB daily euro reference exchange rates",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+   "supports": "USD per EUR through this fixing. Last public rate for non-publication days."
+  },
+  {
+   "id": "Y0",
+   "published": "2026-04-17",
+   "title": "Yahoo Finance ADR closes and S&P 500",
+   "url": "https://finance.yahoo.com/quote/DTEGY/history",
+   "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

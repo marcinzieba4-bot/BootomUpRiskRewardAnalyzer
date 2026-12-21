@@ -1,0 +1,321 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TTWO",
+ "company": "Take-Two Interactive Software, Inc.",
+ "as_of": "2024-03-22",
+ "price_date": "2024-03-22",
+ "price": 152.46,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2023 filing T23019851 reports “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI is live. No evidence here of players replacing paid titles with generated games.",
+  "theme_watch": [],
+  "evidence": [
+   "T23019851"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2023 filing T23019851 reports “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas (ENERGY_TRANSITION), powertrains (EV), financial intermediaries (CRYPTO), food and medical devices (GLP1). GENAI is live. No evidence here of players replacing paid titles with generated games.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.84x; +33% to EPP floor; model-vs-market gap +0.12; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.84,
+  "ratio_b_fmt": "2.84x",
+  "epp": 114.56,
+  "epp_gap_pct": 33.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.018,
+  "adj_composite": 2.467,
+  "market_composite": 2.35,
+  "adj_gap": 0.12,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -3.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.77,
+    "pe": 31.3,
+    "price": 55.4,
+    "desc": "EPS -29.7%/yr (worst year FY14-FY22 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.87,
+    "pe": 41.9,
+    "price": 120.25,
+    "desc": "EPS -10.5%/yr (Q4 FY2024 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 3.68,
+    "pe": 50.7,
+    "price": 186.58,
+    "desc": "EPS +1.4%/yr (FY14-FY22 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.42,
+    "pe": 68.2,
+    "price": 983.44,
+    "desc": "EPS +100.7%/yr (best 2-yr run FY14-FY22 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 33.1,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.92,
+   "epp_gap_pct": 33.1,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -3.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 59.48,
+   "epp_gap_pct": 33.1,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 2.4,
+   "epp_gap_pct": 33.1,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 33.1,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 33.1,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 21.7,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.84,
+   "epp_gap_pct": 33.1,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "TTWO (retrospective, 2024-03-22) ✕ AVOID — Ratio B 2.84x (-63.7% return to Bear $55.40 / +22.4% return to Bull $186.58) | Adj composite 2.47 vs market 2.35: gap +0.12 [FAIRLY VALUED] | +33% vs the EPP floor $114.56 (32x FY2022 $3.58) | Conservative 2-yr case: -3.7% total (-1.9%/yr CAGR) | At 42.6x FY2022 EPS the 15% hurdle price $201.63 sits above the BULL case and requires +15.9% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -2.9% YoY in Q3 FY2024, forward revenues -8.5% to -5.1% (Q4 FY2024 GAAP revenue); no evidence of franchise displacement.",
+ "sources": [
+  {
+   "id": "T00000145",
+   "published": "2000-01-27",
+   "title": "Take-Two 10-K 0000891554-00-000145",
+   "filed": "accepted 2000-01-27 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000089155400000145/0000891554-00-000145.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02000463",
+   "published": "2002-02-12",
+   "title": "Take-Two 10-K 0001125282-02-000463",
+   "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T04000439",
+   "published": "2004-02-13",
+   "title": "Take-Two 10-K 0001125282-04-000439",
+   "filed": "accepted 2004-02-12 17:24 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528204000439/b330117_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T07015029",
+   "published": "2007-03-01",
+   "title": "Take-Two 10-K 0001104659-07-015029",
+   "filed": "accepted 2007-02-28 17:16 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465907015029/a07-5041_110k.htm",
+   "supports": "FY2002 restated EPS, shares, net income and components of operations, April 2005 stock split"
+  },
+  {
+   "id": "T07010213",
+   "published": "2007-12-20",
+   "title": "Take-Two 10-K 0001047469-07-010213",
+   "filed": "accepted 2007-12-20 13:15 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746907010213/a2181758z10-k.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T06000471",
+   "published": "2006-02-01",
+   "title": "Take-Two 10-K 0001125282-06-000471",
+   "filed": "accepted 2006-01-31 17:25 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528206000471/b411065-10k.htm",
+   "supports": "FY2001 loss before the initial positive valuation history"
+  },
+  {
+   "id": "T23019851",
+   "published": "2023-05-26",
+   "title": "Take-Two 10-K 0001628280-23-019851",
+   "filed": "accepted 2023-05-25 20:05 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828023019851/ttwo-20230331.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T16013278",
+   "published": "2016-05-19",
+   "title": "Take-Two 10-K 0001047469-16-013278",
+   "filed": "accepted 2016-05-18 18:19 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746916013278/a2228643z10-k.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T17005833",
+   "published": "2017-05-24",
+   "title": "Take-Two 10-K 0001628280-17-005833",
+   "filed": "accepted 2017-05-23 20:18 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828017005833/ttwo10k03312017.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T18006877",
+   "published": "2018-05-17",
+   "title": "Take-Two 10-K 0001628280-18-006877",
+   "filed": "accepted 2018-05-16 18:45 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828018006877/ttwo10k03312018.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T19006691",
+   "published": "2019-05-14",
+   "title": "Take-Two 10-K 0001628280-19-006691",
+   "filed": "accepted 2019-05-13 19:04 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828019006691/ttwo10k03312019.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T20008291",
+   "published": "2020-05-26",
+   "title": "Take-Two 10-K 0001628280-20-008291",
+   "filed": "accepted 2020-05-22 16:30 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828020008291/ttwo-20200331.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T21010627",
+   "published": "2021-05-19",
+   "title": "Take-Two 10-K 0001628280-21-010627",
+   "filed": "accepted 2021-05-18 19:20 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828021010627/ttwo-20210331.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T22014580",
+   "published": "2022-05-17",
+   "title": "Take-Two 10-K 0001628280-22-014580",
+   "filed": "accepted 2022-05-16 20:16 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828022014580/ttwo-20220331.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T23037860X1",
+   "published": "2023-11-09",
+   "title": "Take-Two 8-K 0001628280-23-037860 exhibit",
+   "filed": "accepted 2023-11-08 16:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828023037860/ttwo2q24earningsrelease.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook, recurrent spending share of GAAP revenue"
+  },
+  {
+   "id": "T24003879X1",
+   "published": "2024-02-09",
+   "title": "Take-Two 8-K 0001628280-24-003879 exhibit",
+   "filed": "accepted 2024-02-08 16:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828024003879/ttwo3q24earningsrelease.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook, recurrent spending share of GAAP revenue"
+  },
+  {
+   "id": "T24003951",
+   "published": "2024-02-09",
+   "title": "Take-Two 10-Q 0001628280-24-003951",
+   "filed": "accepted 2024-02-08 17:54 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828024003951/ttwo-20231231.htm",
+   "supports": "Q3 FY2024 comparative statement and diluted common shares"
+  },
+  {
+   "id": "T23018699X1",
+   "published": "2023-05-18",
+   "title": "Take-Two 8-K 0001628280-23-018699 exhibit",
+   "filed": "accepted 2023-05-17 16:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828023018699/ttwo4q23earningsrelease.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook, recurrent spending share of GAAP revenue"
+  },
+  {
+   "id": "T10053523",
+   "published": "2010-10-26",
+   "title": "Take-Two 8-K 0001104659-10-053523",
+   "filed": "accepted 2010-10-25 16:31 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465910053523/a10-19838_18k.htm",
+   "supports": "Take-Two financial statements and disclosures, calendar notice"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-03-22",
+   "title": "Daily TTWO and S&P 500 prices through the as-of date",
+   "url": "https://finance.yahoo.com/quote/TTWO/history",
+   "supports": "Take-Two close $152.46, 10-yr ex-FY15 ex-FY16 ex-FY23 P/E range, 52-week range, volatility and beta"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

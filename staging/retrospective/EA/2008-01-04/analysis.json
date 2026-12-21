@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EA",
+ "company": "Electronic Arts Inc.",
+ "as_of": "2008-01-04",
+ "price_date": "2008-01-04",
+ "price": 54.51,
+ "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K2007",
+   "Q2-2008"
+  ],
+  "why": "FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games."
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.. cyclical (obsolescence risk 2/5); price rich; +383% to EPP floor; model-vs-market gap -1.65; conservative 2yr -63%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 11.28,
+  "epp_gap_pct": 383.2,
+  "epp_adj": -0.3,
+  "proxy_composite": 1.3,
+  "sca": 0.1,
+  "adj_composite": 1.1,
+  "market_composite": 2.75,
+  "adj_gap": -1.65,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -63.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.02,
+    "pe": 24.0,
+    "price": 0.48,
+    "desc": "EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.3,
+    "pe": 70.7,
+    "price": 21.21,
+    "desc": "EPS +11.2%/yr (quarter revenue guide + margin + buyback); P/E at its 6.8-yr median"
+   },
+   "BULL": {
+    "eps": 0.3,
+    "pe": 175.3,
+    "price": 52.59,
+    "desc": "EPS +11.2%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.28,
+    "pe": 222.8,
+    "price": 285.18,
+    "desc": "EPS +131.1%/yr (best 2-yr run FY02-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.37,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 354.2,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 383.2,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -63.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ERTS (retrospective, 2008-01-04) ✕ AVOID — Ratio B infx (99.1% downside to Bear $0.48 / -3.5% upside to Bull $52.59) | Adj composite 1.10 vs market 2.75: gap -1.65 [OVERVALUED] | +383% vs the EPP floor $11.28 (47x FY08E $0.24) | Conservative 2-yr case: -63.3% total (-39.4%/yr CAGR) | At 227.1x FY08E the 15% hurdle price $72.09 sits above the BULL case. Q3 FY2008 quarter revenue guide at +13.2% YoY feeds BASE. The game release cycle is the operating risk.",
+ "sources": [
+  {
+   "id": "K2001",
+   "title": "Electronic Arts FY2001 Form 10-K",
+   "published": "2001-06-29",
+   "filed": "accepted 2001-06-29 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000095000501500255/p13919-10k.txt",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2002",
+   "title": "Electronic Arts FY2002 Form 10-K",
+   "published": "2002-07-01",
+   "filed": "accepted 2002-06-28 16:36 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000101287002002877/d10k.txt",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2003",
+   "title": "Electronic Arts FY2003 Form 10-K",
+   "published": "2003-06-11",
+   "filed": "accepted 2003-06-10 17:15 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000089161803002939/f90122e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2004",
+   "title": "Electronic Arts FY2004 Form 10-K",
+   "published": "2004-06-07",
+   "filed": "accepted 2004-06-04 17:21 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000089161804001046/f98039e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration. Two-for-one stock split and restated per-share data."
+  },
+  {
+   "id": "K2005",
+   "title": "Electronic Arts FY2005 Form 10-K",
+   "published": "2005-06-07",
+   "filed": "accepted 2005-06-07 15:51 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000089161805000406/f07713e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, development and marketing costs for the pre-series calibration. FY2001 loss before the start of the P/E window."
+  },
+  {
+   "id": "K2006",
+   "title": "Electronic Arts FY2006 Form 10-K",
+   "published": "2006-06-12",
+   "filed": "accepted 2006-06-09 21:44 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000095013406011401/f21019e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, development and marketing costs for the pre-series calibration."
+  },
+  {
+   "id": "K2007",
+   "title": "Electronic Arts FY2007 Form 10-K",
+   "published": "2007-05-30",
+   "filed": "accepted 2007-05-29 21:26 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000095013407012528/f29286e10vk.htm",
+   "supports": "Annual net revenue, gross profit and operating results, net income, diluted EPS and shares, development and marketing costs for the pre-series calibration, fiscal calendar and competitive risks. Sports franchise. Initial listing symbol and dividend history."
+  },
+  {
+   "id": "Q1-2008",
+   "title": "Electronic Arts Q1 FY2008 results (8-K)",
+   "published": "2007-08-02",
+   "filed": "accepted 2007-08-01 16:25 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000119312507168118/dex991.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Cash including short-term investments and current liabilities."
+  },
+  {
+   "id": "Q2-2008",
+   "title": "Electronic Arts Q2 FY2008 results (8-K)",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-01 16:23 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000119312507232534/dex991.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Cash including short-term investments and current liabilities. Business outlook in GAAP dollars, with fiscal periods shown separately."
+  },
+  {
+   "id": "Q3-2007",
+   "title": "Electronic Arts Q3 FY2007 results (8-K)",
+   "published": "2007-02-02",
+   "filed": "accepted 2007-02-01 16:12 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/712515/000119312507018255/dex991.htm",
+   "supports": "Net revenue and costs, earnings, diluted EPS and shares for the quarter and year-earlier comparison. Geographic or product mix. Cash including short-term investments and current liabilities."
+  },
+  {
+   "id": "Market",
+   "title": "NASDAQ ERTS, archived Yahoo Finance prices",
+   "published": "2008-01-04",
+   "url": "https://www.kaggle.com/datasets/paultimothymooney/stock-market-data",
+   "supports": "Daily high, low and close in dollars on the common share basis, before cash dividends."
+  },
+  {
+   "id": "Benchmark",
+   "title": "S&P 500, Yahoo Finance",
+   "published": "2008-01-04",
+   "url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Matching daily closes for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

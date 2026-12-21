@@ -32,12 +32,18 @@ def read_row(folder):
     fields = {k: ast.literal_eval(v) for k, v in re.findall(
         r"^(EPS_LABEL|EPP_TODAY_EPS|LATEST)\s*= (.+)$", model, re.MULTILINE)}
     fy = re.search(r"FY\d{4}", fields["EPS_LABEL"]).group()
+    return observation(folder.name, a, o, fields["LATEST"]["quarter"],
+                       f"{fy} ${fields['EPP_TODAY_EPS']:.2f}")
+
+
+def observation(day, a, o, quarter, anchor):
+    """Check all matured calls and construct a row for the common tables."""
     state = a["classification"]["price_state"]
-    row = dict(day=folder.name, year=int(folder.name[:4]), state=state,
-               tier=a["legacy_signal_short"], quarter=fields["LATEST"]["quarter"],
-               anchor=f"{fy} ${fields['EPP_TODAY_EPS']:.2f}", horizons=o["horizons"])
+    row = dict(day=day, year=int(day[:4]), state=state,
+               tier=a["legacy_signal_short"], quarter=quarter,
+               anchor=anchor, horizons=o["horizons"])
     if set(o["horizons"]) != set(HORIZONS[:len(o["horizons"])]):
-        raise ValueError(f"{folder}: missing intermediate outcome")
+        raise ValueError(f"{day}: missing intermediate outcome")
     if "2y" in o["horizons"]:
         h = o["horizons"]["2y"]
         p = o["within_2y"]
@@ -51,7 +57,7 @@ def read_row(folder):
         check = o["call_check_2y"]
         if (hit != check["hit"] or not check["expectation"].startswith(state + ":")
                 or land != o["scenario_landing_2y"]):
-            raise ValueError(f"{folder}: stale outcome, recheck frozen inputs")
+            raise ValueError(f"{day}: stale outcome, recheck frozen inputs")
         row.update(tr=h["total_return_pct"], excess=excess, clear=clear,
                    beat=excess > 0, hit=hit, landing=land, dd=p["max_drawdown_pct"],
                    avg=p["return_to_avg_price_m12_m24_pct"],
@@ -158,7 +164,7 @@ def tables(rows):
 
     # Each chain is internally disjoint. The chains overlap one another.
     chains = []
-    for year in (2008, 2009):
+    for year in (rows[0]["year"], rows[0]["year"] + 1):
         eligible = [r for r in rows if r["year"] >= year and "tr" in r]
         chain = []
         for r in eligible:

@@ -1,0 +1,4721 @@
+{
+  "B2008Q4": {
+    "published": "2009-02-27",
+    "title": "Deutsche Telekom year-end investor appendix FY2008",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:8698b51d-84f2-4d37-88a8-4336cddafcde/original/as/DL_090227-annual-report-2008-presentation-backup-pdf.data.pdf?attachment=true",
+    "supports": "Issuer IR archive Q4 appendix dated 090227. Comparative net income reflects revised prior-year figures.",
+    "sha256": "3eec0557e397107e642613e0d91e94b0518a8c4edf39a9e2f65e6582f669dac5",
+    "evidence": {
+      "profit": [
+        9,
+        "Net profit (loss) -750 924 394 895 -730 571 1.483"
+      ]
+    }
+  },
+  "P2006Q4": {
+    "published": "2007-03-01",
+    "title": "Deutsche Telekom full-year earnings FY2006 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ae5c4d70-cc9a-4b38-83bd-254ba643c3aa/original/as/DL_070301-fy-2006-presentation.data.pdf?attachment=true",
+    "supports": "Results presentation dated 070301 by the issuer, cross-checked against the publication calendar in the prior report.",
+    "sha256": "dfd5860ff4e75b73b565a35b5edad252e475b2caa698ccdffd71f95df4d4b56a",
+    "evidence": {}
+  },
+  "P2007Q4": {
+    "published": "2008-02-28",
+    "title": "Deutsche Telekom full-year earnings FY2007 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:8b56a04e-776e-469a-b69b-fcf7041f655c/original/as/DL_080228-gj07-praesentation.data.pdf?attachment=true",
+    "supports": "Date of the investor presentation in the issuer archive.",
+    "sha256": "f472096822b72e3d42d239029d2bf0f21d6a453153ab7b32124771afff4d9642",
+    "evidence": {
+      "release date": [
+        1,
+        "February 28, 2008"
+      ]
+    }
+  },
+  "P2009Q4": {
+    "published": "2010-02-25",
+    "title": "Deutsche Telekom full-year earnings FY2009 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b24bf3f9-c9fc-4f16-9d11-7f692f781699/original/as/DL_100225-gb2009-praesentation.data.pdf?attachment=true",
+    "supports": "Date of the investor presentation in the issuer archive.",
+    "sha256": "6c1495a6f78e30c206470e5f904e2766f7cfdc5508c1f5bc43fdd1f16ff45063",
+    "evidence": {
+      "release date": [
+        1,
+        "February 25, 2010"
+      ]
+    }
+  },
+  "P2010Q4": {
+    "published": "2011-02-25",
+    "title": "Deutsche Telekom full-year earnings FY2010 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:907709e6-e048-4b05-9097-cae2a52fdd5c/original/as/DL_110225-praesentation.data.pdf?attachment=true",
+    "supports": "Date of the investor presentation in the issuer archive.",
+    "sha256": "c82737605876d372f9d78379d6bc552db22514ae3c3f57260303fce65579fbfc",
+    "evidence": {
+      "release date": [
+        1,
+        "February 25, 2011"
+      ]
+    }
+  },
+  "P2022Q3": {
+    "published": "2022-11-10",
+    "title": "Deutsche Telekom Q3 2022 investor presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cffb36ba-59c8-4105-8108-837b1406aac7/original/as/DT%2022Q3%20Pr%C3%A4sentation.data.pdf?attachment=true",
+    "supports": "Planned dividend for the unfinished year.",
+    "sha256": "7130d2f8ead393f659f464525ffb4028d7f3b47a1be2f69ea61b98e378d84006",
+    "evidence": {
+      "event 1": [
+        3,
+        "• Dividend proposal of 0.70€ per share1"
+      ]
+    },
+    "events": [
+      "Q3 indicates a planned €0.70 dividend for the current year, subject to approval."
+    ]
+  },
+  "P2022Q4": {
+    "published": "2023-02-23",
+    "title": "Deutsche Telekom FY2022 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:6c095f08-7cbd-4340-87d9-1bf34042dbb2/original/as/DL_Q4-Presentation.data.pdf?attachment=true",
+    "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges.",
+    "sha256": "b7c3dfb88fe395e16b7455ccdff06b5f364eee16922270ccc51d7a0f67e6f3e5",
+    "evidence": {
+      "adjusted EPS target": [
+        46,
+        "Adj. EPS >1.60 n.a. 1.58"
+      ]
+    }
+  },
+  "P2023Q3": {
+    "published": "2023-11-09",
+    "title": "Deutsche Telekom Q3 2023 investor presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:68a79313-a072-4457-98a2-35db6bf38358/original/as/DT%2023Q3%20Presentation.data.pdf?attachment=true",
+    "supports": "Planned dividend for the unfinished year.",
+    "sha256": "684010044f1c92beb9d6020757989d619149169e81b5b6e22b29442964547685",
+    "evidence": {
+      "event 1": [
+        4,
+        "• DT BoM plans to propose dividend of €0.77 per DT share and announces share"
+      ]
+    },
+    "events": [
+      "Q3 indicates a planned €0.77 dividend for the current year, subject to approval."
+    ]
+  },
+  "P2023Q4": {
+    "published": "2024-02-23",
+    "title": "Deutsche Telekom FY2023 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f296b896-53d7-4076-9863-e2c15a4fbaba/original/as/DT%2023Q4%20Presentation.data.pdf?attachment=true",
+    "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges.",
+    "sha256": "49db7cf355f467a1e07023096e798c0f72149c611f254e3ef973361ec817ab21",
+    "evidence": {
+      "adjusted EPS target": [
+        37,
+        "Adj. EPS >1.75 n.a. 1.78"
+      ]
+    }
+  },
+  "P2024Q4": {
+    "published": "2025-02-26",
+    "title": "Deutsche Telekom FY2024 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ef0bc0be-abf8-4787-b001-6c932d31d892/original/as/DT%2024Q4%20Presentation.data.pdf?attachment=true",
+    "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges.",
+    "sha256": "161ce7c54f91b506803c8459200ce9fcf95eaf01de0f788a8c7212cbc82e5f7f",
+    "evidence": {
+      "adjusted EPS target": [
+        38,
+        "Adj. EPS in € ~2.00 2.10"
+      ]
+    }
+  },
+  "P2025Q3": {
+    "published": "2025-11-13",
+    "title": "Deutsche Telekom Q3 2025 investor presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:3bb95af5-d66a-4e47-b6fc-0d390f2c4702/original/as/DT%2025Q3%20Presentation.data.pdf?attachment=true",
+    "supports": "Planned dividend for the unfinished year.",
+    "sha256": "026682ddee6a3c115408d86cc4d86a0fa6fbd79b053f08fb1e3f3ced8ebababd",
+    "evidence": {
+      "event 1": [
+        4,
+        "▪ Dividend2 of 1.00€ per share for FY 2025 planned"
+      ]
+    },
+    "events": [
+      "Q3 indicates a planned €1.00 dividend for the current year, subject to approval."
+    ]
+  },
+  "P2025Q4": {
+    "published": "2026-02-26",
+    "title": "Deutsche Telekom FY2025 presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:7ab73bcf-b3a7-49f3-9e62-099013efb007/original/as/DT%2025Q4%20Presentation.data.pdf?attachment=true",
+    "supports": "Current-year adjusted EPS outlook. Includes issuer adjustments for recurring charges.",
+    "sha256": "29c0e146e122d393c3c7a104da878368281f35fa534c10bf9912634f80e2679f",
+    "evidence": {
+      "adjusted EPS target": [
+        44,
+        "Adj. EPS in € ~2.20 2.20"
+      ]
+    }
+  },
+  "P2026Q3": {
+    "published": "2026-11-05",
+    "title": "Deutsche Telekom Q3 2026 investor presentation",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:71b77ad0-2aa5-4e59-8f01-8dc85b17ce07/original/as/2026%20Q3_final.pdf?attachment=true",
+    "supports": "Planned dividend for the unfinished year.",
+    "sha256": "e527ed6b6d5ae2a7e7909685d9f259ce57b62646fcd0c056a0de44663f941fbd",
+    "evidence": {
+      "event 1": [
+        4,
+        "• DT proposes dividend for 2026 of €1.10 and SBB of up to €2 bn in 20272. 2026 DT"
+      ]
+    },
+    "events": [
+      "Q3 indicates a planned €1.10 dividend for the current year, subject to approval."
+    ]
+  },
+  "R2005A": {
+    "published": "2006-03-02",
+    "title": "Deutsche Telekom annual report 2005",
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
+    "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar.",
+    "sha256": "12032811619dff59b6cb31ab2e288f94cfd51959bd33f61a1c9806b62150edac",
+    "evidence": {
+      "2003.revenue": [
+        107,
+        "Net revenue 1 59,604 57,353 55,596"
+      ],
+      "2003.depreciation": [
+        110,
+        "12,497 13,127 10,305"
+      ],
+      "2003.ebit": [
+        107,
+        "Profit from operations 7,622 6,265 8,349"
+      ],
+      "2003.cash": [
+        110,
+        "14,998 16,720 15,053"
+      ],
+      "2003.profit": [
+        108,
+        "Net profit (loss) 5,584 1,593 2,063"
+      ],
+      "next annual publication": [
+        212,
+        "E-Mail: Investor.Relations@telekom.de Publication of the 2006 Annual Report March 1, 2007*"
+      ],
+      "annual release": [
+        212,
+        "Phone +49 228 181–4949 and conference call March 2, 2006"
+      ]
+    }
+  },
+  "R2006Q4": {
+    "published": "2007-03-01",
+    "title": "Q4 2006 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:918e499e-c91a-4972-b406-96ac426d434d/original/as/DL_2006-fy-pdf-download.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. NYSE listing, recurring staff costs and fixed historical calibration. Net debt and workforce measures.",
+    "sha256": "7f2625349343af277666065d81e940a8563fd1d26ab8cca4048cbb7ad3ef60f3",
+    "evidence": {
+      "2004.revenue": [
+        88,
+        "Net revenue 61,347 59,604 1,743 2.9 57,353"
+      ],
+      "2004.ebitda": [
+        89,
+        "EBITDA 16,321 (3,113) 19,434 20,119 (610) 20,729 19,392 (228) 19,620"
+      ],
+      "2004.ebit": [
+        116,
+        "Profit from operations 5,287 7,622 6,265"
+      ],
+      "2004.cash": [
+        96,
+        "Net cash from operating activities 14,195 14,998 16,720"
+      ],
+      "2004.profit": [
+        89,
+        "Net profit 3,165 (685) 3,850 5,589 921 4,668 1,594 (2,086) 3,680"
+      ],
+      "2004.adjusted_profit": [
+        89,
+        "Net profit 3,165 (685) 3,850 5,589 921 4,668 1,594 (2,086) 3,680"
+      ],
+      "2004.eps": [
+        1,
+        "Enterprise Services Earnings per share/ADS (basic and diluted) in accordance with IFRS (€) b, g (43.5) 0.74 1.31 0.39 0.50"
+      ],
+      "2005.revenue": [
+        88,
+        "Net revenue 61,347 59,604 1,743 2.9 57,353"
+      ],
+      "2005.ebitda": [
+        89,
+        "EBITDA 16,321 (3,113) 19,434 20,119 (610) 20,729 19,392 (228) 19,620"
+      ],
+      "2005.ebit": [
+        116,
+        "Profit from operations 5,287 7,622 6,265"
+      ],
+      "2005.cash": [
+        96,
+        "Net cash from operating activities 14,195 14,998 16,720"
+      ],
+      "2005.profit": [
+        117,
+        "Net profit 3,165 5,589"
+      ],
+      "2005.adjusted_profit": [
+        89,
+        "Net profit 3,165 (685) 3,850 5,589 921 4,668 1,594 (2,086) 3,680"
+      ],
+      "2005.shares": [
+        1,
+        "Systems Integration Weighted average number of ordinary shares outstanding (diluted) (millions) g, h 0.4 4,354 4,338 4,328 4,307"
+      ],
+      "2005.eps": [
+        27,
+        "Earnings per share (basic and diluted) (€) 0.74 1.31"
+      ],
+      "2005.intl": [
+        1,
+        "Of which: resale d 3.2 1.6 0.2 – – Of which: international (%) 4.5 47.1 42.6 39.4 38.2"
+      ],
+      "revenue": [
+        88,
+        "Net revenue 61,347 59,604 1,743 2.9 57,353"
+      ],
+      "ebitda": [
+        89,
+        "EBITDA 16,321 (3,113) 19,434 20,119 (610) 20,729 19,392 (228) 19,620"
+      ],
+      "ebit": [
+        116,
+        "Profit from operations 5,287 7,622 6,265"
+      ],
+      "cash": [
+        96,
+        "Net cash from operating activities 14,195 14,998 16,720"
+      ],
+      "profit": [
+        117,
+        "Net profit 3,165 5,589"
+      ],
+      "adjusted_profit": [
+        89,
+        "Net profit 3,165 (685) 3,850 5,589 921 4,668 1,594 (2,086) 3,680"
+      ],
+      "shares": [
+        1,
+        "Systems Integration Weighted average number of ordinary shares outstanding (diluted) (millions) g, h 0.4 4,354 4,338 4,328 4,307"
+      ],
+      "eps": [
+        27,
+        "Earnings per share (basic and diluted) (€) 0.74 1.31"
+      ],
+      "pretax": [
+        116,
+        "Profit before income taxes 2,604 6,219 3,570"
+      ],
+      "tax": [
+        116,
+        "Income taxes 10 970 (198) (1,552)"
+      ],
+      "dividend": [
+        1,
+        "Utilization rate (%) p 80.4 79.1 77.8 74.0 71.3 Dividend per share/ADS (€) (0.0) 0.72 i 0.72 0.62 0.00"
+      ],
+      "intl": [
+        1,
+        "Of which: resale d 3.2 1.6 0.2 – – Of which: international (%) 4.5 47.1 42.6 39.4 38.2"
+      ],
+      "ADR listing": [
+        120,
+        "(NYSE) in the form of American Depositary Shares (ADSs). Deutsche this format, net revenues are compared against the expenses incurred to"
+      ],
+      "recurring": [
+        101,
+        "In addition, expenses for staff-related measures totaled approximately"
+      ],
+      "outlook": [
+        11,
+        "rise in net revenue in the current year. Adjusted EBITDA is currently set to reach approximately EUR 19 billion,"
+      ],
+      "risk": [
+        10,
+        "In the course of the year, in view of the enormous increase in competitive pressure, the Board of Management made"
+      ],
+      "it": [
+        65,
+        "will make increasing use of off-shore and near-shore locations in India,"
+      ],
+      "tv": [
+        9,
+        "business; and that we are turning Internet-based television (IPTV) coupled with our telecommunications services"
+      ],
+      "debt": [
+        1,
+        "Internet customers with a billing relationship (total) f, j, k 16.6 15.2 14.5 13.5 12.5 Net debt a, d 2.4 39.6 38.6 39.9 51.1"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn.",
+      "it": "The business services operation itself uses lower-cost delivery locations.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook targets about €19bn of adjusted EBITDA.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 39.6
+    }
+  },
+  "R2007Q1": {
+    "published": "2007-05-10",
+    "title": "Q1 2007 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0f79ef9f-4d89-491b-ac95-aad8b1ceaad8/original/as/DL_070510-q1-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "00f259f5f5e0bf52b420a2a76abd936ff053fd38d7c755b53ca8633966c39cbf",
+    "evidence": {
+      "report date": [
+        69,
+        "Bonn, May 10, 2007"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,453 14,842 611 4.1 61,347"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAc 4,543 4,888 (345) (7.1) 16,321"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 1,795 2,318 (523) (22.6) 5,287"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activitiesf 2,065 2,797 (732) (26.2) 14,222"
+      ],
+      "profit": [
+        2,
+        "Net profitb 459 1,090 (631) (57.9) 3,165"
+      ]
+    }
+  },
+  "R2007Q2": {
+    "published": "2007-08-09",
+    "title": "Q2 2007 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:d7847e0f-4126-4a33-bc1b-7c2265cb1292/original/as/DL_070809-h1-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "a57434dd0b7fcbeb3767a3b09454f2db066e796c25b8f64fb01013e0cb5f086f",
+    "evidence": {
+      "report date": [
+        72,
+        "Bonn, August 9, 2007"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,575 15,130 2.9 31,028 29,972 3.5 61,347"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAc 4,813 4,749 1.3 9,356 9,637 (2.9) 16,321"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 2,043 2,085 (2.0) 3,838 4,403 (12.8) 5,287"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activitiesf 3,150 2,898 8.7 5,215 5,695 (8.4) 14,222"
+      ],
+      "profit": [
+        2,
+        "Net profitb 608 1,018 (40.3) 1,067 2,108 (49.4) 3,165"
+      ]
+    }
+  },
+  "R2007Q3": {
+    "published": "2007-11-08",
+    "title": "Q3 2007 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f385de72-5b0f-4f6a-bd98-6ff646a0fb40/original/as/DL_071108-q3-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. One ADS per share.",
+    "sha256": "6c57313ac50b3412744a356254d4dfe7497a6d4e10e9cd46a26a10826557661c",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, November 8, 2007"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,693 15,480 1.4 46,721 45,452 2.8 61,347"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAc 4,920 4,741 3.8 14,276 14,378 (0.7) 16,321"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 1,911 1,989 (3.9) 5,749 6,392 (10.1) 5,287"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activitiesf 5,137 3,563 44.2 10,352 9,258 11.8 14,222"
+      ],
+      "profit": [
+        2,
+        "Net profitb 259 1,955 (86.8) 1,326 4,063 (67.4) 3,165"
+      ],
+      "ADR ratio": [
+        2,
+        "d One ADS (American Depositary Share) corresponds to one ordinary share of Deutsche Telekom AG."
+      ]
+    }
+  },
+  "R2007Q4": {
+    "published": "2008-02-28",
+    "title": "Q4 2007 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:3e83acd8-576b-4ce1-9069-3ba32996c43a/original/as/DL_080304-2007-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures.",
+    "sha256": "cc774f17d360527d2f62f405c0813e29e719af4caa927abdda6c9c64bb53694b",
+    "evidence": {
+      "revenue": [
+        55,
+        "Net revenue 62,516 61,347 59,604"
+      ],
+      "ebitda": [
+        55,
+        "EBITDA a 16,897 16,321 20,119"
+      ],
+      "ebit": [
+        108,
+        "Profit from operations 5,286 5,287 7,622"
+      ],
+      "cash": [
+        73,
+        "Net cash from operating activities a 13,714 14,222 15,058"
+      ],
+      "profit": [
+        109,
+        "Net profit 569 3,165"
+      ],
+      "adjusted_profit": [
+        68,
+        "Net profit (loss) 569 (2,434) 3,003 3,165 (685) 3,850"
+      ],
+      "shares": [
+        2,
+        "outstanding (diluted) (millions) h, i (0.3) 4,340 4,354 4,338 4,328 4,307"
+      ],
+      "eps": [
+        32,
+        "Earnings per share (basic and diluted) (€) 0.13 0.74"
+      ],
+      "pretax": [
+        108,
+        "Profit before income taxes 2,452 2,604 6,219"
+      ],
+      "tax": [
+        108,
+        "Income taxes 10 (1,374) 970 (198)"
+      ],
+      "dividend": [
+        2,
+        "Dividend per share/ADS (€) 8.3 0.78 j 0.72 0.72 0.62 0.00"
+      ],
+      "intl": [
+        2,
+        "Of which: international (%) 3.8 50.9 47.1 42.6 39.4 38.2"
+      ],
+      "revised_cash": [
+        73,
+        "Net cash from operating activities a 13,714 14,222 15,058"
+      ],
+      "outlook": [
+        11,
+        "and free cash flow will remain at the same level in 2008 as in the prior year. In view of the sound balance sheet, net profit and"
+      ],
+      "risk": [
+        4,
+        "tough competition and intense price pressure again impacted the ICT a full-service provider of fleet management and mobility services, and"
+      ],
+      "it": [
+        91,
+        "strategy in so-called near- and offshore countries. The Business Customers Of which: rest of Europe 8,179 9,014 9,169"
+      ],
+      "tv": [
+        40,
+        "IPTV, music)"
+      ],
+      "staff measures": [
+        67,
+        "lowered by staff-related measures // Free cash flow before dividend payments increased"
+      ],
+      "debt": [
+        2,
+        "Net debt a, c (5.9) 37.2 39.6 38.6 39.9 51.1"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn.",
+      "it": "The business services operation itself uses lower-cost delivery locations.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages stable adjusted EBITDA and free cash flow.",
+      "basis": "The annual report updates the classification of prior operating cash flows.",
+      "net_debt_bn": 37.2
+    }
+  },
+  "R2008Q1": {
+    "published": "2008-05-08",
+    "title": "Q1 2008 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:9032485b-1720-4d94-a362-db28b163e3db/original/as/DL_080508-q1-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "97893109fa9537fbbcce3f23de421dd17d4d7cce53ed288fd73d22d9c4253b53",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, May 8, 2008"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,978 15,453 (3.1) 62,516"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAb 4,955 4,543 9.1 16,897"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 2,298 1,795 28.0 5,286"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,331 2,065 61.3 13,714"
+      ],
+      "profit": [
+        2,
+        "Net profit 924 459 n.a. 569"
+      ]
+    }
+  },
+  "R2008Q2": {
+    "published": "2008-08-07",
+    "title": "Q2 2008 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:5785e3da-a18a-4f3c-a815-8301e9a5559e/original/as/DL_080807-h1-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "b7c1714989470d51e143d835cc3b99f49b77a50a3893c741a400147bda7abd35",
+    "evidence": {
+      "report date": [
+        75,
+        "Bonn, August 7, 2008"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,125 15,575 (2.9) 30,103 31,028 (3.0) 62,516"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAc 4,566 4,813 (5.1) 9,521 9,356 1.8 16,897"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 1,868 2,043 (8.6) 4,166 3,838 8.5 5,286"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,682 3,150 16.9 7,013 5,215 34.5 13,714"
+      ],
+      "profit": [
+        2,
+        "Net profit 394 604 (34.8) 1,318 1,065 23.8 571"
+      ]
+    }
+  },
+  "R2008Q3": {
+    "published": "2008-11-06",
+    "title": "Q3 2008 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:065c2014-4d09-431c-b55c-c5fdf52edc27/original/as/DL_081106-q3-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "8f33d4e16a0234ca19a3934034594ce92065c7d7648e5a32ed1d7afbcd4650a1",
+    "evidence": {
+      "report date": [
+        73,
+        "Bonn, November 6, 2008"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,454 15,693 (1.5) 45,557 46,721 (2.5) 62,516"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAc 4,894 4,920 (0.5) 14,415 14,276 1.0 16,897"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 2,313 1,911 21.0 6,479 5,749 12.7 5,286"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,285 5,137 (16.6) 11,298 10,352 9.1 13,714"
+      ],
+      "profit": [
+        2,
+        "Net profit 895 256 n.a. 2,213 1,321 67.5 571"
+      ]
+    }
+  },
+  "R2008Q4": {
+    "published": "2009-02-27",
+    "title": "Q4 2008 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:1dd99ede-989b-4793-85e7-db80d120e33e/original/as/DL_090227-2008-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures.",
+    "sha256": "0b4ba17edc65940acd881a890245e07e189be06eaba7f0331b533e7519be23e5",
+    "evidence": {
+      "revenue": [
+        57,
+        "Net revenue 61,666 62,516 61,347"
+      ],
+      "ebitda": [
+        57,
+        "EBITDA b 18,015 16,897 16,321"
+      ],
+      "ebit": [
+        114,
+        "Profit from operations 7,040 5,286 5,287"
+      ],
+      "cash": [
+        74,
+        "Net cash from operating activities 15,368 13,714 14,222"
+      ],
+      "profit": [
+        115,
+        "Net profit 1,483 571"
+      ],
+      "adjusted_profit": [
+        70,
+        "Net profit (loss) 1,483 (1,943) 3,426 571 (2,434) 3,005"
+      ],
+      "shares": [
+        2,
+        "outstanding (diluted) (millions) h, i 0.0 4,340 4,340 4,354 4,338 4,328"
+      ],
+      "eps": [
+        51,
+        "Earnings per share (basic and diluted) (€) 0.34 0.13"
+      ],
+      "pretax": [
+        114,
+        "Profit before income taxes 3,452 2,453 2,612"
+      ],
+      "tax": [
+        70,
+        "Income taxes (1,428) 461h (1,889) (1,373) 364 p (1,737)"
+      ],
+      "dividend": [
+        2,
+        "Dividend per share/ADS (€) 0.0 0.78 j 0.78 0.72 0.72 0.62"
+      ],
+      "intl": [
+        2,
+        "Of which: international (%) 2.3 53.2 50.9 47.1 42.6 39.4"
+      ],
+      "revised_profit": [
+        70,
+        "Net profit (loss) 1,483 (1,943) 3,426 571 (2,434) 3,005"
+      ],
+      "outlook": [
+        111,
+        "Against this background, Deutsche Telekom expects the negative revenue"
+      ],
+      "risk": [
+        4,
+        "experienced tough competition and intense price pressure in 2008. for operating activities that are not directly related to the core business"
+      ],
+      "it": [
+        29,
+        "terms and conditions. The overall realignment of T-Systems is bearing fruit. We have won some major new outsourcing contracts."
+      ],
+      "tv": [
+        58,
+        "As the largest provider of IPTV services in Slovakia, Slovak Telekom is able together with other companies and users, will launch the De-Mail test in"
+      ],
+      "revised prior profit": [
+        57,
+        "led to an increase in the prepay customer base since the beginning of Net profit 1,483 571 3,173"
+      ],
+      "staff measures": [
+        70,
+        "is derived from profit/loss from operations (EBIT). This measure b Mainly expenses for staff-related measures in the Broadband/ j Expenses for staff-related and restructuring measures, mainly"
+      ],
+      "debt": [
+        2,
+        "Net debt a, c 2.5 38.2 37.2 39.6 38.6 39.9"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €38.2bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook discusses fixed-line revenue pressure.",
+      "basis": "The accounts revise the prior year’s parent profit from €569m to €571m.",
+      "net_debt_bn": 38.2
+    }
+  },
+  "R2009Q1": {
+    "published": "2009-05-07",
+    "title": "Q1 2009 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:5d6e39fc-ce12-42aa-af0f-4f96900dc362/original/as/DL_090507-q1-09-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "77a2e65f7e20ed2bbf62250019d10ba371517507c37d83a001c17044f4b33554",
+    "evidence": {
+      "report date": [
+        60,
+        "Bonn, den 7. Mai 2009"
+      ],
+      "revenue": [
+        2,
+        "Konzernumsatz 15 902 14 978 6,2 61 666"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAb 4 942 4 955 (0,3) 18 015"
+      ],
+      "ebit": [
+        2,
+        "EBIT (Betriebsergebnis) 244 2 298 (89,4) 7 040"
+      ],
+      "cash": [
+        2,
+        "Cash-Flow aus Geschäftstätigkeit 2 801 3 331 (15,9) 15 368"
+      ],
+      "profit": [
+        2,
+        "Konzern (-fehlbetrag)/-überschuss (1 124) 924 n.a. 1 483"
+      ],
+      "event 1": [
+        7,
+        "Geschäftskunden von T-Systems in das operative Segment Breitband/ OTE: Umsetzung der Gesellschaftervereinbarung am 6. Februar 2009."
+      ]
+    },
+    "events": [
+      "Q1 includes OTE after the shareholder agreement took effect."
+    ]
+  },
+  "R2009Q2": {
+    "published": "2009-08-06",
+    "title": "Q2 2009 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:7851e9c6-d525-4a61-88e9-3e8a4e161838/original/as/DL_090806-h1-09-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "d8e48aa06dff16acea52b80b80874b3888795980defeb1cb7710c665bf0b576a",
+    "evidence": {
+      "report date": [
+        61,
+        "Bonn, August 6, 2009"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 16,238 15,125 7.4 32,140 30,103 6.8 61,666"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAb 5,027 4,566 10.1 9,969 9,521 4.7 18,015"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 2,012 1,868 7.7 2,256 4,166 (45.8) 7,040"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,512 3,682 (4.6) 6,478 7,013 (7.6) 15,368"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 521 394 32.2 (603) 1,318 n.a. 1,483"
+      ]
+    }
+  },
+  "R2009Q3": {
+    "published": "2009-11-05",
+    "title": "Q3 2009 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:97c6c276-e29f-4f72-a400-34490251d867/original/as/DL_091105-q3-09-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "4b0682e6b11924a9da1a9c7b02a9cf240075ee8df2c47d9e489110711eafbbe4",
+    "evidence": {
+      "report date": [
+        63,
+        "Bonn, November 5, 2009"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 16,262 15,454 5.2 48,402 45,557 6.2 61,666"
+      ],
+      "ebitda": [
+        2,
+        "EBITDAb 5,394 4,894 10.2 15,363 14,415 6.6 18,015"
+      ],
+      "ebit": [
+        2,
+        "EBIT (profit from operations) 2,498 2,313 8.0 4,754 6,479 (26.6) 7,040"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 5,343 4,285 24.7 11,821 11,298 4.6 15,368"
+      ],
+      "profit": [
+        2,
+        "Net profit 959 895 7.2 356 2,213 (83.9) 1,483"
+      ]
+    }
+  },
+  "R2009Q4": {
+    "published": "2010-02-25",
+    "title": "Q4 2009 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:eccb5891-2e54-428e-a45b-ce7b573990ba/original/as/DL_ar-2009.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures.",
+    "sha256": "88bb7a64cd820f51a5aeb33d691154d9aa047069df09ac7377c3f46e9a9256d4",
+    "evidence": {
+      "revenue": [
+        76,
+        "Net revenue 64,602 (37) b 64,639 61,666 61,666"
+      ],
+      "ebitda": [
+        76,
+        "EBITDA 19,906 (762) 20,668 18,015 (1,444) 19,459"
+      ],
+      "ebit": [
+        130,
+        "Profit from operations 6,012 7,040 5,286"
+      ],
+      "cash": [
+        80,
+        "Relative debt Net cash from operating activities 15,795 15,368 13,714"
+      ],
+      "profit": [
+        129,
+        "Net profit 353 1,483 571"
+      ],
+      "adjusted_profit": [
+        76,
+        "Net profit (loss) 353 (3,037) 3,390 1,483 (1,943) 3,426"
+      ],
+      "shares": [
+        185,
+        "Shares reserved for outstanding options (diluted) (millions) 4,340 4,340 4,340"
+      ],
+      "eps": [
+        49,
+        "Earnings per share (basic and diluted) (€) 0.08 0.34"
+      ],
+      "pretax": [
+        130,
+        "Profit before income taxes 2,655 3,452 2,453"
+      ],
+      "tax": [
+        76,
+        "Income taxes (1,782) 320 i (2,102) (1,428) 461q (1,889)"
+      ],
+      "dividend": [
+        2,
+        "Dividend per share/ADS (€) 0.0 0.78 i 0.78 0.78 0.72 0.72"
+      ],
+      "intl": [
+        2,
+        "Of which: international (%) 3.4 56.6 53.2 50.9 47.1 42.6"
+      ],
+      "outlook": [
+        123,
+        "EBITDA of approximately EUR 20 billion and free cash flow of around the fixed-network and mobile communications markets, for example"
+      ],
+      "risk": [
+        31,
+        "At the same time, we must become more efficient in those markets which will continue to be under high competitive pressure."
+      ],
+      "it": [
+        4,
+        "T-Systems won a large number of tenders for cloud services, dynamic"
+      ],
+      "tv": [
+        20,
+        "further underscores the high priority we attach means we can guarantee consistent data pro- and conditions.” Our IPTV service Entertain also"
+      ],
+      "staff measures": [
+        56,
+        "of expenses for staff-related measures and non-staff-related restructuring"
+      ],
+      "debt": [
+        2,
+        "Net debt a, c 7.2 40.9 38.2 37.2 39.6 38.6"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €40.9bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook targets about €20bn of adjusted EBITDA.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 40.9
+    }
+  },
+  "R2010Q1": {
+    "published": "2010-05-12",
+    "title": "Q1 2010 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:d17e6ac9-0ea1-4f40-87de-02acd8c531d3/original/as/DL_100512-q1-2010-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "671a066e5b17b2f5cad63fcdb315378d075b21c16f89c15ef5b7d24b7d8a002d",
+    "evidence": {
+      "report date": [
+        58,
+        "Bonn, May 12, 2010"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,812 15,902 (0.6) 64,602"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,690 4,942 (5.1) 19,906"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,029 244 n.a. 6,012"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,271 2,966 10.3 15,795"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 767 (1,124) n.a. 353"
+      ]
+    }
+  },
+  "R2010Q2": {
+    "published": "2010-08-05",
+    "title": "Q2 2010 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:fc840c8a-9df9-4c19-9f4b-918498d3b658/original/as/DL_100805-h1-2010-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "9e5322b64d95d6531c35d0eb2b86fb49512cae4e7417d78fbde896a88093143c",
+    "evidence": {
+      "report date": [
+        66,
+        "Bonn, August 5, 2010"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,531 16,238 (4.4) 31,343 32,140 (2.5) 64,602"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,479 5,027 (10.9) 9,169 9,969 (8.0) 19,906"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,711 2,012 (15.0) 3,740 2,256 65.8 6,012"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 2,142 3,512 (39.0) 5,413 6,478 (16.4) 15,795"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 475 521 (8.8) 1,242 (603) n.a. 353"
+      ],
+      "venue": [
+        8,
+        "while the share in the joint venture’s profit/loss is reported in the consolidated have been traded on the U.S. over-the-counter (OTC) market since June 21,"
+      ],
+      "event 1": [
+        8,
+        "financial position since April 1, 2010. Equally, T-Mobile UK’s income statement Delisting from the New York Stock Exchange."
+      ],
+      "uk": [
+        8,
+        "financial position since April 1, 2010. Equally, T-Mobile UK’s income statement Delisting from the New York Stock Exchange."
+      ],
+      "uk basis": [
+        8,
+        "of financial position under investments accounted for using the equity method, change (NYSE). Deutsche Telekom AG’s American Depositary Shares (ADSs)"
+      ]
+    },
+    "events": [
+      "Q2 moves the UK mobile business to equity accounting."
+    ]
+  },
+  "R2010Q3": {
+    "published": "2010-11-04",
+    "title": "Q3 2010 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:bc75dc56-f151-4884-8707-775161b69548/original/as/DL_101104-q3-2010-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "4195524dfbe7be4d5c722af88d14cc6115b59cfd4692e112577aaee9858fa166",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, November 4, 2010"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,601 16,262 (4.1) 46,944 48,402 (3.0) 64,602"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,761 5,394 (11.7) 13,930 15,363 (9.3) 19,906"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,941 2,498 (22.3) 5,681 4,754 19.5 6,012"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,843 5,343 (28.1) 9,256 11,821 (21.7) 15,795"
+      ],
+      "profit": [
+        2,
+        "Net profit 1,035 959 7.9 2,277 356 n.a. 353"
+      ]
+    }
+  },
+  "R2010Q4": {
+    "published": "2011-02-25",
+    "title": "Q4 2010 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:2c547cb1-21f1-4881-9e9a-1c2bd27b91bc/original/as/DL_110225-annual%20report%202010-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures.",
+    "sha256": "134312c00d48857715308d1ba5d1e5c9d3a84e240297e6c7173b90483f2e3143",
+    "evidence": {
+      "revenue": [
+        95,
+        "Net revenue 62,421 64,602 (2,181) (3.4) 61,666"
+      ],
+      "ebitda": [
+        96,
+        "EBITDA/EBIT 17,313 5,505 19,906 6,012 18,015 7,040"
+      ],
+      "ebit": [
+        96,
+        "EBITDA/EBIT 17,313 5,505 19,906 6,012 18,015 7,040"
+      ],
+      "cash": [
+        166,
+        "Net cash from operating activities 14,731 15,795 15,368"
+      ],
+      "profit": [
+        94,
+        "Net profit (loss) 1,744 232 1,374 1,695 353 1,483"
+      ],
+      "adjusted_profit": [
+        96,
+        "Net profit (adjusted for special factors) 3,364 3,390 3,426"
+      ],
+      "shares": [
+        216,
+        "Weighted average number of ordinary shares outstanding (diluted)\b millions 4,334 4,340 4,340"
+      ],
+      "eps": [
+        66,
+        "Earnings per share (basic and diluted) \u0007\b € 0.39 0.08"
+      ],
+      "pretax": [
+        162,
+        "Profit before income taxes 2,695 2,655 3,452"
+      ],
+      "tax": [
+        162,
+        "Income taxes 25 (935) (1,782) (1,428)"
+      ],
+      "dividend": [
+        2,
+        "Dividend per share € (10.3) 0.70 0.78 0.78 0.78 0.72"
+      ],
+      "intl": [
+        72,
+        "56.3 % International"
+      ],
+      "outlook": [
+        155,
+        "adjusted EBITDA of around EUR 19.1 billion in 2011. Similarly, we expect"
+      ],
+      "risk": [
+        123,
+        "was again marked by intense competitive and price pressure in the tele- Prepaid expenses and deferred charges 56"
+      ],
+      "it": [
+        4,
+        "demand for cloud services playing a considerable role. Our customers receive the bandwidth and Total revenue 2.9 9.1 8.8"
+      ],
+      "tv": [
+        3,
+        "mobile communications, Internet, and IPTV"
+      ],
+      "staff measures": [
+        95,
+        "staff-related measures and non-staff-related restructuring, of EUR 0.4 billion"
+      ],
+      "debt": [
+        2,
+        "Net debt a, c 3.3 42.3 40.9 38.2 37.2 39.6"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €42.3bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook targets about €19.1bn of adjusted EBITDA.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 42.3
+    }
+  },
+  "R2011Q1": {
+    "published": "2011-05-06",
+    "title": "Q1 2011 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:923b90e0-ff8e-41c3-ab86-6f45d45074bb/original/as/DL_110506-q1-2011-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "73e06087848a6330857172437d651fe1b9991e37649b7b39d758676f7db245af",
+    "evidence": {
+      "report date": [
+        68,
+        "Bonn, May 6, 2011"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,597 15,812 (7.7) 62,421"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,298 4,690 (8.4) 17,313"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,644 2,029 (19.0) 5,505"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 2,669 3,271 (18.4) 14,731"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 480 767 (37.4) 1,695"
+      ],
+      "event 1": [
+        6,
+        "operations to AT&T. Deutsche Telekom’s share price jumped 12 percent the"
+      ]
+    },
+    "events": [
+      "Q1 describes a proposed sale of the US mobile business to AT&T."
+    ]
+  },
+  "R2011Q2": {
+    "published": "2011-08-04",
+    "title": "Q2 2011 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:652c152b-8b5f-493f-98da-f103edd5a080/original/as/DL_110804-h1-2011-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "76bd84e65c67c9bae8505f857127aa6577275d47619d58d8b901a0f6dbfb94f4",
+    "evidence": {
+      "report date": [
+        71,
+        "Bonn, August 4, 2011"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,475 15,531 (6.8) 29,072 31,343 (7.2) 62,421"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 3,807 4,479 (15.0) 8,105 9,169 (11.6) 17,313"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,584 1,711 (7.4) 3,228 3,740 (13.7) 5,505"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,594 3,442 4.4 6,263 6,713 (6.7) 14,731"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 348 475 (26.7) 828 1,242 (33.3) 1,695"
+      ]
+    }
+  },
+  "R2011Q3": {
+    "published": "2011-11-10",
+    "title": "Q3 2011 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:e6dd4609-9fb9-4be7-bd6f-5f9d34c94a85/original/as/DL_111110-q3-pdf-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "5cddba5a8fac36d08bf474e035ecc8ab6bf1dd8abccc3cf74620264f294e7327",
+    "evidence": {
+      "report date": [
+        72,
+        "Bonn, November 10, 2011"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,670 15,601 (6.0) 43,742 46,944 (6.8) 62,421"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,652 4,761 (2.3) 12,757 13,930 (8.4) 17,313"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,391 1,941 23.2 5,619 5,681 (1.1) 5,505"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,744 3,843 (2.6) 10,007 10,556 (5.2) 14,731"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 1,069 933 14.6 1,897 2,209 (14.1) 1,695"
+      ],
+      "event 1": [
+        6,
+        "further with Spanish and Italian government bonds hit by widening spreads, for the sale of T-Mobile USA to AT&T on August 31, 2011. Although the Company’s"
+      ]
+    },
+    "events": [
+      "Q3 discusses the legal challenge to the proposed sale."
+    ]
+  },
+  "R2011Q4": {
+    "published": "2012-02-23",
+    "title": "Q4 2011 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b2ae1ad6-7e66-4e4e-ae2f-11ba88acb571/original/as/DL_120223-ar2011-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes management discussion of the business and competition. Net debt and workforce measures.",
+    "sha256": "2b5e0a027e5afba0eda47a5000cd98887a3050460fd0ea7907e2371e0a14b7ec",
+    "evidence": {
+      "revenue": [
+        82,
+        "Net revenue 58,653 62,421 (3,768) (6.0) 64,602"
+      ],
+      "ebitda": [
+        84,
+        "EBITDA/EBIT 20,022 5,586 17,313 5,505 19,906 6,012"
+      ],
+      "ebit": [
+        84,
+        "EBITDA/EBIT 20,022 5,586 17,313 5,505 19,906 6,012"
+      ],
+      "cash": [
+        168,
+        "Net cash from operating activities 16,214 14,731 15,795"
+      ],
+      "profit": [
+        81,
+        "Net profit (loss) 557 1,775 2,109 557 1,695 353"
+      ],
+      "adjusted_profit": [
+        81,
+        "Net profit (loss) (adjusted for special factors) 2,851 3,439 3,333 2,851 3,364 3,390"
+      ],
+      "shares": [
+        218,
+        "Weighted average number of ordinary shares outstanding (diluted)\b millions 4,300 4,334 4,340"
+      ],
+      "eps": [
+        50,
+        "Earnings per share (basic and diluted) \u0007\b € 0.13 0.39"
+      ],
+      "pretax": [
+        164,
+        "Profit before income taxes 3,019 2,695 2,655"
+      ],
+      "tax": [
+        164,
+        "Income taxes 25 (2,349) (935) (1,782)"
+      ],
+      "dividend": [
+        2,
+        "Dividend per share € 0.0 0.70 0.70 0.78 0.78 0.78 0.72 0.72"
+      ],
+      "intl": [
+        56,
+        "55.1 % International"
+      ],
+      "calendar": [
+        268,
+        "and presentation of the 2011 Annual Report February 23, 2012"
+      ],
+      "outlook": [
+        154,
+        "will result thanks to the pressure on costs and to consolidation tendencies around EUR 18 billion and a free cash flow of around EUR 6 billion. Pro-"
+      ],
+      "risk": [
+        56,
+        "to intense competitive pressure."
+      ],
+      "it": [
+        4,
+        "providing services in the cloud computing growth market. While on the one"
+      ],
+      "tv": [
+        4,
+        "our Internet television (IPTV) customer base grow by 24 percent, and the % of € of € of € of €"
+      ],
+      "staff measures": [
+        83,
+        "with staff-related measures and non-staff-related restructuring expenses"
+      ],
+      "debt": [
+        2,
+        "Net debt a, c (5.1) 40.1 42.3 40.9 38.2 37.2 39.6 38.6"
+      ],
+      "event 1": [
+        70,
+        "Our agreement for the sale of T-Mobile USA to AT&T Inc. was terminated in"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €40.1bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook targets about €18bn of adjusted EBITDA and €6bn of free cash flow.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 40.1
+    },
+    "events": [
+      "The US sale agreement ended and AT&T paid compensation."
+    ]
+  },
+  "R2012Q1": {
+    "published": "2012-05-10",
+    "title": "Q1 2012 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:907eae00-2e80-4e81-87ee-9b56ddc6787f/original/as/DL_120510-q1-12-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "53cc0e02401291ba2ce87e849670926ef244e38c5fe3f1b4f7c59e033c5113c6",
+    "evidence": {
+      "report date": [
+        37,
+        "Bonn, May 10, 2012"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,432 14,597 (1.1) 58,653"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 3,952 4,298 (8.1) 20,022"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,218 1,644 (25.9) 5,586"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 2,973 2,669 11.4 16,214"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 238 480 (50.4) 557"
+      ]
+    }
+  },
+  "R2012Q2": {
+    "published": "2012-08-09",
+    "title": "Q2 2012 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:db06501f-53e4-4c17-9908-a4421a24f157/original/as/DL_120809-h1-12-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "7d277218a44fefa8627ec3f8cb808820827b43b4ddcfa6a139bab18fdb36d89e",
+    "evidence": {
+      "report date": [
+        38,
+        "Bonn, August 9, 2012"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,379 14,475 (0.7) 28,811 29,072 (0.9) 58,653"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,409 3,807 15.8 8,361 8,105 3.2 20,022"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,609 1,584 1.6 2,827 3,228 (12.4) 5,586"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,191 3,594 (11.2) 6,164 6,263 (1.6) 16,214"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 614 348 76.4 852 828 2.9 557"
+      ]
+    }
+  },
+  "R2012Q3": {
+    "published": "2012-11-08",
+    "title": "Q3 2012 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f8877b0e-c72a-4204-a1f8-d348fb74dec4/original/as/DL_121108-q3-12-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "aadd6358dc530299ed89c62d70324066462442a4b2777617dcf21d70e1a29312",
+    "evidence": {
+      "report date": [
+        42,
+        "Bonn, November 8, 2012"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,651 14,670 (0.1) 43,462 43,742 (0.6) 58,653"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,819 4,652 3.6 13,180 12,757 3.3 20,022"
+      ],
+      "ebit": [
+        2,
+        "Profit (loss) from operations (EBIT) (8,580) 2,391 n.a. (5,753) 5,619 n.a. 5,586"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,002 3,744 6.9 10,166 10,007 1.6 16,214"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) (6,900) 1,069 n.a. (6,048) 1,897 n.a. 557"
+      ],
+      "event 1": [
+        6,
+        "Against the background of the positive development in the first nine months, September 30, 2012 had to be based on the share price of the MetroPCS"
+      ]
+    },
+    "events": [
+      "The US transaction affects the assessment of asset values."
+    ]
+  },
+  "R2012Q4": {
+    "published": "2013-02-28",
+    "title": "Q4 2012 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b63f1985-2094-493b-a958-5d27da705d61/original/as/DL_130228-q4-12-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "c83da218b8be4e739f29aaa5129ee3696ea87ab4699f2b34f10481dfeefaf8db",
+    "evidence": {
+      "revenue": [
+        105,
+        "Net revenue 58,169 58,653 (484) (0.8) 62,421 27.5 % Europe (excluding Germany)"
+      ],
+      "ebitda": [
+        107,
+        "EBITDA/EBIT 18,147 (3,810) 20,022 5,586 17,313 5,505"
+      ],
+      "ebit": [
+        107,
+        "EBITDA/EBIT 18,147 (3,810) 20,022 5,586 17,313 5,505"
+      ],
+      "cash": [
+        114,
+        "Net cash from operating activities 13,577 16,214 14,731"
+      ],
+      "profit": [
+        209,
+        "Net profit (loss) (5,255) 557"
+      ],
+      "adjusted_profit": [
+        107,
+        "Owners of the parent (net profit (loss)) (adjusted for special factors) 2,529 2,851 3,364"
+      ],
+      "shares": [
+        266,
+        "Basic earnings (diluted)\b millions 4,300 4,300 4,334"
+      ],
+      "eps": [
+        7,
+        "Earnings per share (basic and diluted) in accordance with IFRS € n.a. (1.22) 0.13 0.39"
+      ],
+      "pretax": [
+        210,
+        "Profit (loss) before income taxes (6,230) 3,019 2,695"
+      ],
+      "tax": [
+        210,
+        "Income taxes 25 1,473 (2,349) (935)"
+      ],
+      "dividend": [
+        7,
+        "Dividend per share € 0.0 0.70 0.70 0.70"
+      ],
+      "adjusted_eps": [
+        197,
+        "EPS adjusted for special factors\b € 0.59 target 2015: around 0.8"
+      ],
+      "intl": [
+        7,
+        "Of which: international a % 0.6 55.7 55.1 56.3"
+      ],
+      "calendar": [
+        321,
+        "Phone +49 (0) 228 181 4949 and presentation of the 2012 Annual Report February 28, 2013"
+      ],
+      "outlook": [
+        195,
+        "\u0007After a decline in 2013, we expect the Group’s total revenue to increase year-on-year (including MetroPCS"
+      ],
+      "risk": [
+        43,
+        "are particularly feeling the effects of price pressures and free online voice and text messaging services. By"
+      ],
+      "it": [
+        11,
+        "new deals, including in the growth area of cloud computing. Adjusted EBITDA increased by"
+      ],
+      "tv": [
+        11,
+        "to IPTV business. With a significant increase in the number of contract customers, our mobile"
+      ],
+      "staff measures": [
+        105,
+        "Wiederaufbau in the first quarter of 2012. Expenses in connection with staff-related measures and non-staff- section “Highlights in the 2012"
+      ],
+      "debt": [
+        7,
+        "Net debt a, c (8.1) 36.9 40.1 42.3"
+      ],
+      "event 1": [
+        79,
+        "Business combination of T-Mobile USA and MetroPCS agreed."
+      ]
+    },
+    "profile": {
+      "risk": "Free online voice and text services intensify pressure on tariff revenue. Year-end net debt was €36.9bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages a revenue decline before renewed growth.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 36.9
+    },
+    "events": [
+      "The annual report describes the agreement to combine the US operation with MetroPCS."
+    ]
+  },
+  "R2013Q1": {
+    "published": "2013-05-08",
+    "title": "Q1 2013 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:78652a23-742d-4141-9a18-474770440589/original/as/DL_130508-q1-13-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "88ab89699b0d05e751b90b920fdd7ddc6db93eb6b2bc6b57eeae368ccfbef763",
+    "evidence": {
+      "report date": [
+        44,
+        "Bonn, May 8, 2013"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 13,785 14,432 (4.5) 58,169"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,079 4,397 (7.2) 17,995"
+      ],
+      "ebit": [
+        2,
+        "Profit (loss) from operations (EBIT) 1,692 1,663 1.7 (3,962)"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 2,952 2,973 (0.7) 13,577"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 564 545 3.5 (5,353)"
+      ]
+    }
+  },
+  "R2013Q2": {
+    "published": "2013-08-08",
+    "title": "Q2 2013 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:8d964e6d-c641-48c6-8ced-902001e3c1c7/original/as/DL_130808-q2-13-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "e5770de4f3158df5b1a940a15e756e8b8c22dfac4c693cb569580f144c057ff1",
+    "evidence": {
+      "report date": [
+        52,
+        "Bonn, August 8, 2013"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,157 14,379 5.4 28,942 28,811 0.5 58,169"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,032 4,220 (4.5) 8,111 8,617 (5.9) 17,995"
+      ],
+      "ebit": [
+        2,
+        "Profit (loss) from operations (EBIT) 1,525 1,420 7.4 3,217 3,083 4.3 (3,962)"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,031 3,191 (5.0) 5,983 6,164 (2.9) 13,577"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 530 482 10.0 1,094 1,027 6.5 (5,353)"
+      ],
+      "event 1": [
+        32,
+        "merger of MetroPCS and T-Mobile USA. The business combination was closed to generate adjusted EBITDA of around EUR 17.5 billion and free cash flow of"
+      ],
+      "event 2": [
+        7,
+        "already approved the merger of MetroPCS and T-Mobile USA in the first quarter Corporate transactions. OTE, which is part of the Europe operating segment,"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA outlook ~€17.5bn.",
+      "Q2 includes the MetroPCS combination."
+    ]
+  },
+  "R2013Q3": {
+    "published": "2013-11-07",
+    "title": "Q3 2013 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f67a3874-bca0-46cf-99e8-7350efb28ff3/original/as/DL_131107-q3-13-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "ea5fa05a17bd91cb035340c0591cffd205ee6d83607b194d2845b7544339044a",
+    "evidence": {
+      "report date": [
+        56,
+        "Bonn, November 7, 2013"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,525 14,651 6.0 44,467 43,462 2.3 58,169"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,468 4,646 (3.8) 12,579 13,263 (5.2) 17,995"
+      ],
+      "ebit": [
+        2,
+        "Profit (loss) from operations (EBIT) 1,896 (8,753) n.a. 5,113 (5,670) n.a. (3,962)"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,640 4,002 (9.0) 9,623 10,166 (5.3) 13,577"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 588 (7,021) n.a. 1,682 (5,994) n.a. (5,353)"
+      ]
+    }
+  },
+  "R2013Q4": {
+    "published": "2014-03-06",
+    "title": "Q4 2013 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a32506a3-294b-44b5-a7c0-fe7f3746dd7c/original/as/DL_140306-q4-13-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "468fb88c19a3d2062165dad0cab5d48696c24616506d36378d413399647ce507",
+    "evidence": {
+      "revenue": [
+        103,
+        "Net revenue 60,132 58,169 1,963 3.4 % 58,653"
+      ],
+      "ebitda": [
+        105,
+        "EBITDA/EBIT 15,834 4,930 17,995 (3,962) 19,999 5,563"
+      ],
+      "ebit": [
+        105,
+        "EBITDA/EBIT 15,834 4,930 17,995 (3,962) 19,999 5,563"
+      ],
+      "cash": [
+        110,
+        "Net cash from operating activities 13,017 13,577 16,214"
+      ],
+      "profit": [
+        185,
+        "Net profit (loss) 930 (5,353) 538"
+      ],
+      "adjusted_profit": [
+        105,
+        "Owners of the parent (net profit (loss)) (adjusted for special factors) 2,755 2,537 2,879"
+      ],
+      "shares": [
+        241,
+        "outstanding (basic/diluted)\b millions 4,370 4,300 4,300"
+      ],
+      "eps": [
+        10,
+        "Earnings per share (basic and diluted)\b € n. a. 0.21 (1.24) 0.13 0.39"
+      ],
+      "pretax": [
+        186,
+        "Profit (loss) before income taxes 2,128 (6,374) 3,003"
+      ],
+      "tax": [
+        186,
+        "Income taxes 25 (924) 1,516 (2,345)"
+      ],
+      "dividend": [
+        10,
+        "Dividend per share\b € (28.6) 0.50 0.70 0.70 0.70"
+      ],
+      "adjusted_eps": [
+        155,
+        "EPS (adjusted for special factors) € 0.63 approx. 0.6 approx. 0.8"
+      ],
+      "intl": [
+        10,
+        "Of which: international a\b % 2.1 57.8 55.7 55.1 56.3"
+      ],
+      "calendar": [
+        289,
+        "53113 Bonn, Germany and publication of the 2013 Annual Report March 6, 2014"
+      ],
+      "revised_ebitda": [
+        105,
+        "EBITDA/EBIT 15,834 4,930 17,995 (3,962) 19,999 5,563"
+      ],
+      "revised_profit": [
+        185,
+        "Net profit (loss) 930 (5,353) 538"
+      ],
+      "revised_adjusted": [
+        105,
+        "Owners of the parent (net profit (loss)) (adjusted for special factors) 2,755 2,537 2,879"
+      ],
+      "revised_eps": [
+        10,
+        "Earnings per share (basic and diluted)\b € n. a. 0.21 (1.24) 0.13 0.39"
+      ],
+      "outlook": [
+        153,
+        "of 2012, we announced our goal of returning to growth from 2014. nn \u0007We expect revenue to grow slightly year-on-year in 2014, largely"
+      ],
+      "risk": [
+        78,
+        "ments and high competitive pressure. 10"
+      ],
+      "it": [
+        9,
+        "Free cash flow (before dividend payments, spectrum investment).b e.g., for cloud services, De-Mail, and intelligent networks."
+      ],
+      "tv": [
+        9,
+        "the sale of stakes (EUR 0.9 billion), and the capital increase at infrastructure, to IPTV, and to the continued migration of the existing"
+      ],
+      "cloud": [
+        9,
+        "Free cash flow (before dividend payments, spectrum investment).b e.g., for cloud services, De-Mail, and intelligent networks."
+      ],
+      "staff measures": [
+        103,
+        "net revenue generated internationally continued to increase, up from incurred in connection with staff-related measures and non-staff-related"
+      ],
+      "debt": [
+        10,
+        "Net debt d 6.1 39.1 36.9 40.1 42.3"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €39.1bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages slight revenue growth and adjusted EPS around €0.60.",
+      "basis": "The accounts restate the prior loss per share from €1.22 to €1.24.",
+      "net_debt_bn": 39.1
+    }
+  },
+  "R2014Q1": {
+    "published": "2014-05-08",
+    "title": "Q1 2014 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:84e5716c-b76b-4ba6-b31b-7b4d44e3cd33/original/as/DL_140508-q1-14-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "be19ade61d9ea45774f30ca7b1451bf5a001cb348eaac8cc59dd18e2cbbc8b0b",
+    "evidence": {
+      "report date": [
+        48,
+        "Bonn, May 8, 2014"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 14,894 13,785 8.0 % 60,132"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,638 4,079 38.2 % 15,834"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 3,142 1,692 85.7 % 4,930"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 2,962 2,952 0.3 % 13,017"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 1,817 564 n.a. 930"
+      ]
+    }
+  },
+  "R2014Q2": {
+    "published": "2014-08-07",
+    "title": "Q2 2014 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:c3fe8d32-d8e8-4b73-8503-516cc8c35cac/original/as/DL_140807-q2-14-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "27709fcc6b3859c1d351565500727a6aadb32ad805ba46e926e31306a9ae62c1",
+    "evidence": {
+      "report date": [
+        52,
+        "Bonn, August 7, 2014"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,114 15,157 (0.3) % 30,008 28,942 3.7 % 60,132"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,417 4,032 9.5 % 10,055 8,111 24.0 % 15,834"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,776 1,525 16.5 % 4,918 3,217 52.9 % 4,930"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,187 3,031 5.1 % 6,149 5,983 2.8 % 13,017"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 711 530 34.2 % 2,528 1,094 n.a. 930"
+      ]
+    }
+  },
+  "R2014Q3": {
+    "published": "2014-11-06",
+    "title": "Q3 2014 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ae31f068-6599-4169-a287-fcf50bdf4b00/original/as/DL_141106-q3-14-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "ad74b93036bac833a5b3fa2ceb375f6c0d47766f23e0df4c79f3b38c7ab3a823",
+    "evidence": {
+      "report date": [
+        54,
+        "Bonn, November 6, 2014"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 15,648 15,525 0.8 % 45,656 44,467 2.7 % 60,132"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,007 4,468 (10.3) % 14,062 12,579 11.8 % 15,834"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,358 1,896 (28.4) % 6,276 5,113 22.7 % 4,930"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,570 3,640 (1.9) % 9,719 9,623 1.0 % 13,017"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 506 588 (13.9) % 3,034 1,682 80.4 % 930"
+      ]
+    }
+  },
+  "R2014Q4": {
+    "published": "2015-02-26",
+    "title": "Q4 2014 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:65b2b810-03ec-492b-a4f3-b871bad81958/original/as/DL_150226-q4-14-pdf-si.pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "de11ae0ddb52db843cae90a2dd885f6eff0153c1f70fe8a70a00de5079a50c9e",
+    "evidence": {
+      "revenue": [
+        113,
+        "NET REVENUE 62,658 60,132 2,526 4.2 % 58,169"
+      ],
+      "ebitda": [
+        115,
+        "EBITDA/EBIT 17,821 7,247 15,834 4,930 17,995 (3,962)"
+      ],
+      "ebit": [
+        115,
+        "EBITDA/EBIT 17,821 7,247 15,834 4,930 17,995 (3,962)"
+      ],
+      "cash": [
+        120,
+        "NET CASH FROM OPERATING ACTIVITIES 13,393 13,017 13,577"
+      ],
+      "profit": [
+        203,
+        "Net profit (loss) 2,924 930"
+      ],
+      "adjusted_profit": [
+        115,
+        "(adjusted for special factors) 2,422 2,755 2,537"
+      ],
+      "shares": [
+        264,
+        "OUTSTANDING (BASIC/DILUTED) millions 4,476 4,370 4,300 PERSONNEL COSTS millions of € 14,683 15,144 14,726"
+      ],
+      "eps": [
+        10,
+        "Earnings per share (basic and diluted) € n. a. 0.65 0.21 (1.24) 0.13"
+      ],
+      "pretax": [
+        204,
+        "PROFIT (LOSS) BEFORE INCOME TAXES 4,350 2,128 (6,374)"
+      ],
+      "tax": [
+        204,
+        "Income taxes 25 (1,106) (924) 1,516"
+      ],
+      "dividend": [
+        10,
+        "Dividend per share g € n. a. 0.50 0.50 0.70 0.70"
+      ],
+      "adjusted_eps": [
+        167,
+        "EPS (adjusted for special factors) € 0.54 strong increase strong increase ≈1"
+      ],
+      "intl": [
+        10,
+        "Of which: international a % 4.0 60.1 57.8 55.7 55.1"
+      ],
+      "calendar": [
+        313,
+        "53113 Bonn, Germany and publication of the 2014 Annual Report February 26, 2015"
+      ],
+      "outlook": [
+        167,
+        "Group billions of € 62.7 62.8 increase increase CAGR 1–2 % f"
+      ],
+      "risk": [
+        27,
+        "to continuing price pressure in the industry and the transformation program"
+      ],
+      "it": [
+        27,
+        "Cloud services for ThyssenKrupp and systems integration services"
+      ],
+      "tv": [
+        9,
+        "priority was given to expanding the fiber-optic infrastructure, to IPTV,"
+      ],
+      "cloud": [
+        25,
+        "into the Cloud,"
+      ],
+      "staff measures": [
+        115,
+        "Staff-related measures (223) (223) (506) (506) (492) (492)"
+      ],
+      "debt": [
+        10,
+        "Net debt c 8.7 42.5 39.1 36.9 40.1"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 42.5
+    }
+  },
+  "R2015Q1": {
+    "published": "2015-05-13",
+    "title": "Q1 2015 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:c6a36cec-e937-4602-9a97-6441120c288a/original/as/DL_150513-q1-15-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "62bd622647c038dca5bbbda82390b1cf4d5b078b93d9192c558b672965a96b86",
+    "evidence": {
+      "report date": [
+        48,
+        "Bonn, May 13, 2015"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 16,842 14,894 13.1 % 62,658"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,160 5,638 (26.2) % 17,821"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,466 3,142 (53.3) % 7,247"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,308 2,962 11.7 % 13,393"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 787 1,817 (56.7) % 2,924"
+      ]
+    }
+  },
+  "R2015Q2": {
+    "published": "2015-08-06",
+    "title": "Q2 2015 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0845b27f-d397-493f-91b4-f7e69b981a42/original/as/DL_150806-q2-15-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "96e67c9a90455c5816326f3ee9f70c63837965032ccf8cab4ea053a131cc6efc",
+    "evidence": {
+      "report date": [
+        52,
+        "Bonn, August 6, 2015"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 17,428 15,114 15.3 % 34,270 30,008 14.2 % 62,658"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,534 4,417 2.6 % 8,694 10,055 (13.5) % 17,821"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,806 1,776 1.7 % 3,272 4,918 (33.5) % 7,247"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,871 3,187 21.5 % 7,179 6,149 16.8 % 13,393"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 712 711 0.1 % 1,499 2,528 (40.7) % 2,924"
+      ]
+    }
+  },
+  "R2015Q3": {
+    "published": "2015-11-05",
+    "title": "Q3 2015 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a0ba7a23-336f-4849-bd06-9e10b551dc31/original/as/DL_151105-q3-15-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "9b10ee47a2757e70b371434c0bf0dec0677a082cc9104951df4f3ea404e47f74",
+    "evidence": {
+      "report date": [
+        54,
+        "Bonn, den 5. November 2015"
+      ],
+      "revenue": [
+        2,
+        "Umsatzerlöse 17 099 15 648 9,3 % 51 369 45 656 12,5 % 62 658"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4 581 4 007 14,3 % 13 275 14 062 (5,6) % 17 821"
+      ],
+      "ebit": [
+        2,
+        "Betriebsergebnis (EBIT) 1 785 1 358 31,4 % 5 057 6 276 (19,4) % 7 247"
+      ],
+      "cash": [
+        2,
+        "Cashflow aus Geschäftstätigkeit 3 946 3 570 10,5 % 11 125 9 719 14,5 % 13 393"
+      ],
+      "profit": [
+        2,
+        "Konzernüberschuss/(-fehlbetrag) 809 506 59,9 % 2 308 3 034 (23,9) % 2 924"
+      ]
+    }
+  },
+  "R2015Q4": {
+    "published": "2016-02-25",
+    "title": "Q4 2015 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:2c2d6ee2-6316-4c25-8ebf-3fafeba18457/original/as/DL_160225-q4-15-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "d19129482c5420e5f7cca409270342eb7a4a10d114b4f5c08d807a49440bea86",
+    "evidence": {
+      "revenue": [
+        99,
+        "KONZERNUMSATZ 69 228 62 658 6 570 10,5 % 60 132"
+      ],
+      "ebitda": [
+        101,
+        "EBITDA/EBIT 18 388 7 028 17 821 7 247 15 834 4 930"
+      ],
+      "ebit": [
+        101,
+        "EBITDA/EBIT 18 388 7 028 17 821 7 247 15 834 4 930"
+      ],
+      "cash": [
+        106,
+        "CASHFLOW AUS GESCHÄFTSTÄTIGKEIT 14 997 13 393 13 017"
+      ],
+      "profit": [
+        179,
+        "Konzernüberschuss/(-fehlbetrag) 3 254 2 924"
+      ],
+      "adjusted_profit": [
+        101,
+        "(-fehlbetrag)) (bereinigt um Sondereinflüsse) 4 113 2 422 2 755"
+      ],
+      "shares": [
+        239,
+        "(UNVERWÄSSERT/VERWÄSSERT)\b Mio. Stück 4 553 4 476 4 370 im Inland zurückzuführen. Hierzu trugen verstärkte Personalumbaumaßnahmen"
+      ],
+      "eps": [
+        11,
+        "Ergebnis je Aktie (unverwässert und verwässert) € 9,2 0,71 0,65 0,21 (1,24)"
+      ],
+      "pretax": [
+        180,
+        "ERGEBNIS VOR ERTRAGSTEUERN 4 778 4 350 2 128"
+      ],
+      "tax": [
+        180,
+        "Ertragsteuern 25 (1 276) (1 106) (924)"
+      ],
+      "dividend": [
+        11,
+        "Dividende je Aktie e € 10,0 0,55 0,50 0,50 0,70"
+      ],
+      "adjusted_eps": [
+        143,
+        "EPS (bereinigt um Sondereinflüsse) € 0,90 starker Rückgang starker Anstieg ≈1"
+      ],
+      "intl": [
+        11,
+        "davon: Auslandsanteil a % 3,7 63,8 60,1 57,8 55,7"
+      ],
+      "calendar": [
+        281,
+        "53113 Bonn und Veröffentlichung des Geschäftsberichts 2015 25. Februar 2016"
+      ],
+      "outlook": [
+        143,
+        "Konzern Mrd. € 69,2 69,0 Anstieg Anstieg CAGR 1–2 % f"
+      ],
+      "risk": [
+        85,
+        "bei steigendem Wettbewerbsdruck – Qualitätsführer bleiben. Dabei Unsere Kunden profitieren von unserem konvergenten Produkt-Port"
+      ],
+      "it": [
+        26,
+        "aus dem Wachstumsfeld Cloud Computing gegen den starken Wettbewerb durchsetzen. In"
+      ],
+      "tv": [
+        13,
+        "TV (IPTV, Sat) Mio. 2,7 2,4 2,2"
+      ],
+      "cloud": [
+        26,
+        "gestärkt legte vor allem das Geschäft mit der Cloud, also dem Auslagern von Daten in unsere"
+      ],
+      "staff measures": [
+        87,
+        "wir insbesondere beim Wachstumsfeld „Mobiles Internet“ das ausgege- Personalumbau sowie Investitionen für ein positives Kundenerlebnis zur"
+      ],
+      "debt": [
+        11,
+        "Netto-Finanzverbindlichkeiten c 11,9 47,6 42,5 39,1 36,9"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €47.6bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 47.6
+    }
+  },
+  "R2016Q1": {
+    "published": "2016-05-04",
+    "title": "Q1 2016 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:38deae1a-f42f-44f2-a934-d9215d7560ed/original/as/DL_160504-q1-16-pdf.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "a7d981a172a6e85b0a1dc0e6092580d918b231d71f4fe84d96d55b6c319e0223",
+    "evidence": {
+      "report date": [
+        52,
+        "Bonn, May 4, 2016"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 17,630 16,842 4.7 % 69,228"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 7,667 4,160 84.3 % 18,388"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 4,525 1,466 n. a. 7,028"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,496 3,308 5.7 % 14,997"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 3,125 787 n. a. 3,254"
+      ]
+    }
+  },
+  "R2016Q2": {
+    "published": "2016-08-11",
+    "title": "Q2 2016 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:46de01f8-143c-4f27-a224-6b5d4012769e/original/as/DL_2016_Q2_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "3b1e5251ed927d9dff59ec98a21d02ba65c19740505f52b0554ce3ddb0279bb7",
+    "evidence": {
+      "report date": [
+        54,
+        "Bonn, August 11, 2016"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 17,817 17,428 2.2 % 35,447 34,270 3.4 % 69,228"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 4,697 4,534 3.6 % 12,364 8,694 42.2 % 18,388"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 1,546 1,806 (14.4) % 6,071 3,272 85.5 % 7,028"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,931 3,871 1.5 % 7,427 7,179 3.5 % 14,997"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 621 712 (12.8) % 3,746 1,499 n. a. 3,254"
+      ]
+    }
+  },
+  "R2016Q3": {
+    "published": "2016-11-10",
+    "title": "Q3 2016 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:95073a4d-8747-4913-910f-4f61b04bc35d/original/as/DL_2016_Q3_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "10bf2d7e2766d12f06d7e3102b030174f23ae32479048ce205db2315e8825eca",
+    "evidence": {
+      "report date": [
+        56,
+        "Bonn, November 10, 2016"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 18,105 17,099 5.9 % 53,552 51,369 4.2 % 69,228"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,334 4,581 16.4 % 17,698 13,275 33.3 % 18,388"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,156 1,785 20.8 % 8,227 5,057 62.7 % 7,028"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,557 3,946 15.5 % 11,984 11,125 7.7 % 14,997"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 1,053 809 30.2 % 4,799 2,308 n. a. 3,254"
+      ]
+    }
+  },
+  "R2016Q4": {
+    "published": "2017-03-02",
+    "title": "Q4 2016 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:75be0807-80ec-4f8f-9290-ad5c03c793d6/original/as/DL_170302-q4-16-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "54bb1dc3bb125382d0d46b7ec16b15695c30b2bef5e623e35a58225696772f4a",
+    "evidence": {
+      "revenue": [
+        44,
+        "& Group Services KONZERNUMSATZ 73 095 69 228 3 867 5,6 % 62 658"
+      ],
+      "ebitda": [
+        47,
+        "EBITDA/EBIT 22 544 9 164 18 388 7 028 17 821 7 247"
+      ],
+      "ebit": [
+        35,
+        "Betriebsergebnis (EBIT) 9 164 7 028"
+      ],
+      "cash": [
+        52,
+        "CASHFLOW AUS GESCHÄFTSTÄTIGKEIT 15 533 14 997 13 393"
+      ],
+      "profit": [
+        129,
+        "Konzernüberschuss/(-fehlbetrag) 2 675 3 254"
+      ],
+      "adjusted_profit": [
+        47,
+        "(-fehlbetrag)) (bereinigt um Sondereinflüsse) 4 114 4 113 2 422"
+      ],
+      "shares": [
+        191,
+        "(UNVERWÄSSERT/VERWÄSSERT)\b Mio. Stück 4 625 4 553 4 476"
+      ],
+      "eps": [
+        17,
+        "Ergebnis je Aktie (unverwässert und verwässert) € 0,58 0,71"
+      ],
+      "pretax": [
+        130,
+        "ERGEBNIS VOR ERTRAGSTEUERN 4 547 4 778 4 350"
+      ],
+      "tax": [
+        130,
+        "Ertragsteuern 26 (1 443) (1 276) (1 106)"
+      ],
+      "dividend": [
+        2,
+        "Dividende je Aktie b € 9,1 0,60 0,55 0,50 0,50 0,70 0,70 0,70 0,78"
+      ],
+      "adjusted_eps": [
+        93,
+        "EPS (bereinigt um Sondereinflüsse) € 0,89 Rückgang starker Anstieg ≈1"
+      ],
+      "intl": [
+        2,
+        "davon: Auslandsanteil % 2,5 66,3 63,8 60,1 57,8 55,7 55,1 56,3 56,6"
+      ],
+      "calendar": [
+        235,
+        "Kontakt für Medienanfragen: und Veröffentlichung des Geschäftsberichts 2016 02. März 2017"
+      ],
+      "outlook": [
+        93,
+        "Konzern Mrd. € 73,1 73,2 Anstieg Anstieg CAGR 1–2 % i"
+      ],
+      "risk": [
+        31,
+        "und – auch bei steigendem Wettbewerbsdruck – Qualitätsführer blei- von Festnetz und Mobilfunk in einem Produkt, bietet unseren Kunden"
+      ],
+      "it": [
+        4,
+        "die steigende Nachfrage nach sicheren und verlässlichen Cloud-Diensten bedienen zu können. Auch"
+      ],
+      "tv": [
+        5,
+        "land bieten wir beispielsweise seit einigen Monaten ein Fernsehprodukt, das die Vorteile aus zwei"
+      ],
+      "cloud": [
+        4,
+        "die steigende Nachfrage nach sicheren und verlässlichen Cloud-Diensten bedienen zu können. Auch"
+      ],
+      "staff measures": [
+        33,
+        "DFMG wird weiterhin einen sehr starken Fokus auf den konzerninternen verantwortungsvollen Personalumbau sowie Investitionen für ein positi-"
+      ],
+      "debt": [
+        2,
+        "Netto-Finanzverbindlichkeiten 5,0 50,0 47,6 42,5 39,1 36,9 40,1 42,3 40,9"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €50.0bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 50.0
+    }
+  },
+  "R2017Q1": {
+    "published": "2017-05-11",
+    "title": "Q1 2017 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cf6a1af6-0ee8-4376-836e-432671562e75/original/as/DL_2017_Q1_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "33e2b8eef6bbb540d0d06e4d70e73faef3d69cee1e2f447e18260013b4cb4280",
+    "evidence": {
+      "report date": [
+        49,
+        "Bonn, May 11, 2017"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 18,646 17,630 5.8 % 73,095"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,963 7,667 (22.2) % 22,544"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,771 4,525 (38.8) % 9,164"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,355 3,496 24.6 % 15,533"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 747 3,125 (76.1) % 2,675"
+      ]
+    }
+  },
+  "R2017Q2": {
+    "published": "2017-08-03",
+    "title": "Q2 2017 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:9127426a-2923-431b-8a1b-a9a4cef161bd/original/as/DL_2017_Q2_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "52181003a3730470769cbdf8e53acf517eb7916cbae3c3d2f19f9a840f7ffe72",
+    "evidence": {
+      "report date": [
+        51,
+        "Bonn, August 3, 2017"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 18,890 17,817 6.0 % 37,537 35,447 5.9 % 73,095"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,986 4,697 27.4 % 11,949 12,364 (3.4) % 22,544"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,830 1,546 83.1 % 5,601 6,071 (7.7) % 9,164"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,204 3,931 6.9 % 8,559 7,427 15.2 % 15,533"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 874 621 40.7 % 1,621 3,746 (56.7) % 2,675"
+      ],
+      "event 1": [
+        27,
+        "Adjusted EBITDA in the Group Headquarters & Group Services segment adjusted EBITDA for the 2017 financial year to reach around EUR 22.3 billion,"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA outlook ~€22.3bn."
+    ]
+  },
+  "R2017Q3": {
+    "published": "2017-11-09",
+    "title": "Q3 2017 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:938a422a-5530-4d70-b531-179d925575ee/original/as/DL_2017_Q3_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "19db5c9fc78ed1be8f1d116b419892af46ae7a81fec9496fc0665a1deb8b81f8",
+    "evidence": {
+      "report date": [
+        53,
+        "Bonn, November 9, 2017"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 18,251 18,105 0.8 % 55,787 53,552 4.2 % 73,095"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 7,318 5,334 37.2 % 19,267 17,698 8.9 % 22,544"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 3,098 2,156 43.7 % 8,699 8,227 5.7 % 9,164"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,808 4,557 5.5 % 13,367 11,984 11.5 % 15,533"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 507 1,053 (51.9) % 2,129 4,799 (55.6) % 2,675"
+      ],
+      "event 1": [
+        27,
+        "Adjusted EBITDA in the Group Headquarters & Group Services segment EBITDA for the 2017 financial year to reach between EUR 22.4 billion and"
+      ],
+      "upper": [
+        27,
+        "improved by EUR 44 million year-on-year in the reporting period. This im- EUR 22.5 billion, up from the previous forecast of around EUR 22.3 billion."
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA outlook €22.4–22.5bn."
+    ]
+  },
+  "R2017Q4": {
+    "published": "2018-02-22",
+    "title": "Q4 2017 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:3edebbd7-881a-4077-8639-87083cb86c90/original/as/DL_180222-q4-17-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "18de229eb2528281b7b2d778f291a8e9c09e14658dc6a68350411ac1dd683b77",
+    "evidence": {
+      "revenue": [
+        51,
+        "KONZERNUMSATZ 74 947 73 095 1 852 2,5 69 228"
+      ],
+      "ebitda": [
+        54,
+        "EBITDA/EBIT 23 969 9 383 22 544 9 164 18 388 7 028"
+      ],
+      "ebit": [
+        40,
+        "Betriebsergebnis (EBIT) 9 383 9 164 7 028"
+      ],
+      "cash": [
+        59,
+        "CASHFLOW AUS GESCHÄFTSTÄTIGKEIT 17 196 15 533 14 997"
+      ],
+      "profit": [
+        147,
+        "Konzernüberschuss/(-fehlbetrag) 3 461 2 675"
+      ],
+      "adjusted_profit": [
+        54,
+        "(bereinigt um Sondereinflüsse) 6 039 4 114 4 113"
+      ],
+      "shares": [
+        217,
+        "VERWÄSSERT) Mio. Stück 4 703 4 625 4 553 Vorjahresvergleich mit 0,3 Mrd. € negativ. Ebenfalls negativ wirkten gegen"
+      ],
+      "eps": [
+        20,
+        "Ergebnis je Aktie (unverwässert und verwässert) € 0,74 0,58"
+      ],
+      "pretax": [
+        148,
+        "ERGEBNIS VOR ERTRAGSTEUERN 4 994 4 547 4 778"
+      ],
+      "tax": [
+        148,
+        "Ertragsteuern 26 558 (1 443) (1 276)"
+      ],
+      "dividend": [
+        2,
+        "Dividende je Aktie b € 8,3 0,65 0,60 0,55 0,50 0,50 0,70 0,70 0,70"
+      ],
+      "adjusted_eps": [
+        105,
+        "EPS (bereinigt um Sondereinflüsse) € 1,28 Rückgang leichter Anstieg"
+      ],
+      "intl": [
+        2,
+        "davon: Auslandsanteil % 0,9 67,2 66,3 63,8 60,1 57,8 55,7 55,1 56,3"
+      ],
+      "calendar": [
+        265,
+        "22. Februar 2018 9. Mai 2018 17. Mai 2018 24./25. Mai 2018"
+      ],
+      "outlook": [
+        105,
+        "Konzern Mrd. € 74,9 74,9 leichter Anstieg Anstieg"
+      ],
+      "risk": [
+        44,
+        "der anhaltende Preisdruck. Die Nutzung von mobilen Daten wächst"
+      ],
+      "it": [
+        28,
+        "Internet der Dinge, Drohnen, 5G, Cloud Services, Virtual Reality, Smart Speaker ist ein intelligenter Assistent, der unsere Services mit"
+      ],
+      "tv": [
+        8,
+        "am Ausschreibungsverfahren zum Erwerb von Fernsehübertra- Beschluss gefasst."
+      ],
+      "cloud": [
+        22,
+        "in Kraft getreten im Januar 2016. Sie berücksichtigen erstmals Dank Produkten und Lösungen wie z. B. der Cloud können unsere"
+      ],
+      "staff measures": [
+        24,
+        "mit Personalmaßnahmen (0,6 Mrd. €) lagen um 1,1 Mrd. € unter denen"
+      ],
+      "debt": [
+        2,
+        "Netto-Finanzverbindlichkeiten 1,7 50,8 50,0 47,6 42,5 39,1 36,9 40,1 42,3"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €50.8bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages slight revenue growth.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 50.8
+    }
+  },
+  "R2018Q1": {
+    "published": "2018-05-09",
+    "title": "Q1 2018 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ce41dccf-1314-4998-9a83-308e312c4827/original/as/DL_2018_Q1_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "5cb6740f6e6635719b8dd78cd6a33d619a1449e1d1f34ff6de8bf76d59177f67",
+    "evidence": {
+      "report date": [
+        57,
+        "Bonn, May 9, 2018"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 17,924 18,646 (3.9) 74,947"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,269 5,963 (11.6) 23,969"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,171 2,771 (21.7) 9,383"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,297 4,355 (1.3) 17,196"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 992 747 32.8 3,461"
+      ],
+      "event 1": [
+        26,
+        "EUR 23.3 billion, up from the original forecast of around EUR 23.2 bil-"
+      ],
+      "event 2": [
+        2,
+        "The new accounting standards IFRS 15 “Revenue from Contracts with Customers” and IFRS 9 “Financial Instruments” took effect as of January 1, 2018. Prior-year figures were not"
+      ]
+    },
+    "events": [
+      "Q1 adjusted EBITDA outlook ~€23.3bn.",
+      "IFRS 15 changes revenue recognition."
+    ]
+  },
+  "R2018Q2": {
+    "published": "2018-08-09",
+    "title": "Q2 2018 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:7620bbe2-5355-4d8d-bc9b-30c67bc5f764/original/as/DL_2018_Q2_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "7615b507ed9cafae59a2d3b13a995d7a729eec29baec36558e85d83b6fc84306",
+    "evidence": {
+      "report date": [
+        61,
+        "Bonn, August 9, 2018"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 18,367 18,890 (2.8) 36,291 37,537 (3.3) 74,947"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,556 5,986 (7.2) 10,825 11,949 (9.4) 23,969"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,352 2,830 (16.9) 4,523 5,601 (19.2) 9,383"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,392 4,204 4.5 8,689 8,559 1.5 17,196"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 495 874 (43.4) 1,487 1,621 (8.3) 3,461"
+      ],
+      "event 1": [
+        27,
+        "the Group-wide ERP system, which do not impact on earnings at Group EUR 23.4 billion, up from the previous forecast of around EUR 23.3 bil-"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA outlook ~€23.4bn."
+    ]
+  },
+  "R2018Q3": {
+    "published": "2018-11-08",
+    "title": "Q3 2018 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:c0ff4675-8cdd-4485-8221-7697d216ce3e/original/as/DL_2018_Q3_Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "75c94754787729b96b9a5588f593cd394e3b847954f54dd0ba72b9de05468aff",
+    "evidence": {
+      "report date": [
+        63,
+        "Bonn, November 8, 2018"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 19,104 18,251 4.7 55,395 55,787 (0.7) 74,947"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 5,874 7,318 (19.7) 16,699 19,267 (13.3) 23,969"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,530 3,098 (18.3) 7,053 8,699 (18.9) 9,383"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 4,853 4,808 0.9 13,542 13,367 1.3 17,196"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 1,110 507 n. a 2,597 2,129 22.0 3,461"
+      ],
+      "event 1": [
+        29,
+        "around EUR 23.6 billion for full-year 2018. This is largely attributable models. In addition to establishing co-ownership and co-financing,"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA outlook ~€23.6bn."
+    ]
+  },
+  "R2018Q4": {
+    "published": "2019-02-21",
+    "title": "Q4 2018 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:24b0b6a2-271a-4e3a-907b-9ca9c16c6528/original/as/DL_190221-q4-18-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "b20e299bbd4a617de055e8356e3ee70965e2263de2280f16afb3c5bc77a78620",
+    "evidence": {
+      "revenue": [
+        52,
+        "KONZERNUMSATZ 75.656 74.947 709 0,9 73.095"
+      ],
+      "ebitda": [
+        54,
+        "EBITDA/EBIT 21.836 8.001 23.969 9.383 22.544 9.164"
+      ],
+      "ebit": [
+        40,
+        "Betriebsergebnis (EBIT) 8.001 9.383 9.164"
+      ],
+      "cash": [
+        59,
+        "CASHFLOW AUS GESCHÄFTSTÄTIGKEIT 17.948 17.196 15.533"
+      ],
+      "profit": [
+        147,
+        "Konzernüberschuss/(-fehlbetrag) 2.166 3.461"
+      ],
+      "adjusted_profit": [
+        54,
+        "(bereinigt um Sondereinflüsse) 4.545 6.039 4.114"
+      ],
+      "shares": [
+        223,
+        "VERWÄSSERT) Mio. Stück 4.742 4.703 4.625"
+      ],
+      "eps": [
+        20,
+        "Ergebnis je Aktie (unverwässert und verwässert) € 0,46 0,74"
+      ],
+      "pretax": [
+        148,
+        "ERGEBNIS VOR ERTRAGSTEUERN 5.153 4.994 4.547"
+      ],
+      "tax": [
+        148,
+        "Ertragsteuern 30 (1.824) 558 (1.443)"
+      ],
+      "dividend": [
+        2,
+        "Dividende je Aktie b € 7,7 0,70 0,65 0,60 0,55 0,50 0,50 0,70 0,70"
+      ],
+      "adjusted_eps": [
+        24,
+        "Das bereinigte Ergebnis je Aktie verminderte sich von 1,28 € im Vorjahr auf 0,96 €."
+      ],
+      "intl": [
+        2,
+        "davon: Auslandsanteil % 67,8 67,2 66,3 63,8 60,1 57,8 55,7 55,1"
+      ],
+      "calendar": [
+        281,
+        "21. Februar 2019 28. März 2019 9. Mai 2019"
+      ],
+      "outlook": [
+        106,
+        "Konzern Mrd. € 75,7 76,4 leichter Anstieg Anstieg"
+      ],
+      "risk": [
+        44,
+        "starke Volumenwachstum zu monetarisieren. Kommunikationsdiensten zunehmenden Wettbewerbsdruck aus."
+      ],
+      "it": [
+        27,
+        "halte Spitzengeschwindigkeiten von bis zu 250 MBit/s verfüg- Jahr 2014 ist die weltweite Nachfrage nach Cloud-Diensten"
+      ],
+      "tv": [
+        31,
+        "Breitband, Mobilfunk, Internet und Internet-basiertes Fernsehen schaften, die Netzleistungen einkaufen und an Dritte vermark-"
+      ],
+      "cloud": [
+        22,
+        "Development Goals (SDGs). Es geht u. a. darum, Armut und Cloud-Angebote zu Energieeffizienz bei unseren Kunden bei-"
+      ],
+      "migration": [
+        37,
+        "Unser Geschäft mit „klassischen“ IT-Outsourcing-Dienstleis"
+      ],
+      "staff measures": [
+        24,
+        "Personalmaßnahmen und sachbezogener Restrukturierung waren um 0,6 Mrd. € höhere nega- 10"
+      ],
+      "debt": [
+        2,
+        "Netto-Finanzverbindlichkeiten 9,1 55,4 50,8 50,0 47,6 42,5 39,1 36,9 40,1"
+      ],
+      "event 1": [
+        5,
+        "zukünftigen Geschäfts erwarten wir zudem durch die vereinbarte Fusion mit Sprint, die noch"
+      ]
+    },
+    "profile": {
+      "risk": "Internet competitors put pressure on communications services. Year-end net debt was €55.4bn.",
+      "it": "The report identifies weakness in traditional IT outsourcing.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages slight revenue growth.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 55.4
+    },
+    "events": [
+      "The Sprint combination is a pending transaction in the annual report."
+    ]
+  },
+  "R2019Q1": {
+    "published": "2019-05-09",
+    "title": "Q1 2019 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:366e9c4c-012b-44c8-b83b-a90192825872/original/as/DL_2019_Q1_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "8abc74751c98ce659dd8982636078e5b55fab4114a1691887be351ff0195512f",
+    "evidence": {
+      "report date": [
+        54,
+        "Bonn, May 9, 2019"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 19,488 17,924 8.7 75,656"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 6,461 5,269 22.6 21,836"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,258 2,171 4.0 8,001"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 6,009 4,297 39.8 17,948"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 900 992 (9.3) 2,166"
+      ],
+      "event 1": [
+        2,
+        "The new IFRS 16 “Leases” accounting standard has been applied since January 1, 2019. This led to a change in the definition of some of our financial performance indicators. Prior-year figures"
+      ]
+    },
+    "events": [
+      "IFRS 16 changes lease accounting and the comparability of EBITDA."
+    ]
+  },
+  "R2019Q2": {
+    "published": "2019-08-08",
+    "title": "Q2 2019 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b8c36be1-1b68-4b7d-9b45-14313fb36b77/original/as/DL_2019_Q2_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "0a98513eb7545a96bb7c096f2f0ed852ac8443cfc06228acaaf95058d603300b",
+    "evidence": {
+      "report date": [
+        56,
+        "Bonn, August 8, 2019"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 19,664 18,367 7.1 39,152 36,291 7.9 75,656"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 6,701 5,556 20.6 13,162 10,825 21.6 21,836"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,350 2,352 (0.1) 4,608 4,523 1.9 8,001"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 5,598 4,392 27.5 11,607 8,689 33.6 17,948"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 944 495 90.7 1,845 1,487 24.1 2,166"
+      ]
+    }
+  },
+  "R2019Q3": {
+    "published": "2019-11-07",
+    "title": "Q3 2019 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:4e410b51-57b3-4427-a7c0-4f7225b70c3f/original/as/DL_2019_Q3_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "475bff0955578a4114a0299cedcd63765028adde8e35eb89a346c747f45aa32e",
+    "evidence": {
+      "report date": [
+        57,
+        "Bonn, November 7, 2019"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 20,017 19,104 4.8 59,169 55,395 6.8 75,656"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 7,314 5,874 24.5 20,476 16,699 22.6 21,836"
+      ],
+      "ebit": [
+        2,
+        "Profit (loss) from operations (EBIT) 3,058 2,530 20.9 7,665 7,053 8.7 8,001"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 5,924 4,853 22.1 17,531 13,542 29.5 17,948"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 1,368 1,110 23.2 3,213 2,597 23.7 2,166"
+      ],
+      "event 1": [
+        30,
+        "EUR 24.1 billion in the 2019 financial year. This is largely attributable to a close after the remaining two plaintiffs withdrew their respective suits"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook ~€24.1bn."
+    ]
+  },
+  "R2019Q4": {
+    "published": "2020-02-19",
+    "title": "Q4 2019 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:4463736f-5f48-4ed1-bf11-ff738659b5bc/original/as/DL_200219-q4-19-pdf.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "64a78623acb9a1010cba1f67278fbaa2cec097119545dbd2a8ecbafed048ba2b",
+    "evidence": {
+      "revenue": [
+        53,
+        "NET REVENUE 80,531 75,656 4,875 6.4 74,947"
+      ],
+      "ebitda": [
+        42,
+        "EBITDA 27,120"
+      ],
+      "ebit": [
+        56,
+        "EBITDA AL/EBIT 23,143 9,457 21,577 8,001 n.a. 9,383"
+      ],
+      "cash": [
+        62,
+        "Net cash from operating activities 23,074 17,948 17,196"
+      ],
+      "profit": [
+        57,
+        "NET PROFIT (LOSS) 3,867 2,166 1,701 78.5 3,461"
+      ],
+      "adjusted_profit": [
+        57,
+        "ADJUSTED NET PROFIT (LOSS) 4,948 4,545 403 8.9 6,039"
+      ],
+      "shares": [
+        226,
+        "SHARES OUTSTANDING (BASIC/DILUTED) millions 4,743 4,742 4,703"
+      ],
+      "eps": [
+        20,
+        "Earnings per share (basic and diluted) € 0.82 0.46"
+      ],
+      "pretax": [
+        148,
+        "PROFIT BEFORE INCOME TAXES 7,260 5,153 4,994"
+      ],
+      "tax": [
+        148,
+        "Income taxes 31 (1,993) (1,824) 558"
+      ],
+      "dividend": [
+        2,
+        "Dividend per shareb € (14.3) 0.60 0.70 0.65 0.60 0.55 0.50 0.50 0.70"
+      ],
+      "adjusted_eps": [
+        2,
+        "Adjusted earnings per share (basic and diluted) € 8.3 1.04 0.96 1.28 0.89 0.90 0.54 0.63 0.59"
+      ],
+      "intl": [
+        2,
+        "Of which: international % 69.5 67.8 67.2 66.3 63.8 60.1 57.8 55.7"
+      ],
+      "calendar": [
+        290,
+        "February 19, 2020 March 26, 2020 May 14, 2020"
+      ],
+      "outlook": [
+        105,
+        "Revenue should increase year-on-year in 2020 and also continue to rise slightly in 2021. This forecast is based on a slight"
+      ],
+      "risk": [
+        45,
+        "intensify the competitive pressure."
+      ],
+      "it": [
+        33,
+        "adjusted capacities, and developed a new strategy for our portfolio. Ten portfolio units look after not only our traditional IT and"
+      ],
+      "tv": [
+        26,
+        "means we can offer all UEFA EURO 2024 games on our TV and streaming platforms. The matches of the German national team"
+      ],
+      "cloud": [
+        27,
+        "Top Supplier Retail 2019 Public cloud test No. 1 spot for Magenta Telekom GWA Effie Award"
+      ],
+      "migration": [
+        38,
+        "Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number of"
+      ],
+      "leases": [
+        2,
+        "The IFRS 16 “Leases” accounting standard has been applied since January 1, 2019. This led to a change in the definition of some of our financial performance indicators. Prior-year figures have"
+      ],
+      "staff measures": [
+        30,
+        "2017 2018 2019 special factors in connection with staff-related measures."
+      ],
+      "debt": [
+        2,
+        "Net debt 37.2 76.0 55.4 50.8 50.0 47.6 42.5 39.1 36.9"
+      ],
+      "event 1": [
+        33,
+        "The consummation of our Business Combination Agreement to merge with Sprint is subject to approvals by the regulatory and"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn.",
+      "it": "The report identifies weakness in traditional IT outsourcing.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher revenue.",
+      "basis": "Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.",
+      "net_debt_bn": 76.0
+    },
+    "events": [
+      "The annual report still treats the Sprint agreement as conditional."
+    ]
+  },
+  "R2020Q1": {
+    "published": "2020-05-14",
+    "title": "Q1 2020 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:6285efd8-85d8-4910-9cd2-0e2b0d8c6355/original/as/DL_2020_Q1_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "c630767dc73fdcde8e532dac8dbdcda2455e085da0324b38cae0c560727b3ccb",
+    "evidence": {
+      "report date": [
+        59,
+        "Frankfurt/Main, May 14, 2020"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 19,943 19,488 2.3 80,531"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 6,940 6,461 7.4 27,120"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 2,511 2,258 11.2 9,457"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 3,960 6,009 (34.1) 23,074"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 916 900 1.8 3,867"
+      ],
+      "event 1": [
+        10,
+        "The business combination of T‐Mobile US and Sprint was completed on April 1, 2020, forming the all-new, larger T‐Mobile US."
+      ]
+    },
+    "events": [
+      "The Sprint merger closed after Q1. Operating results enter from Q2."
+    ]
+  },
+  "R2020Q2": {
+    "published": "2020-08-13",
+    "title": "Q2 2020 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:32f41494-7ac4-4c86-a704-a1a3aa2afe19/original/as/DL_2020_Q2_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "bbd6167060765f639b902aaa4435ee7c3c38349ccab262b7bd2641c6798b1c33",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, August 13, 2020"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 27,041 19,664 37.5 46,984 39,152 20.0 80,531"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 10,026 6,701 49.6 16,966 13,162 28.9 27,120"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 3,087 2,350 31.4 5,597 4,608 21.5 9,457"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 5,148 5,598 (8.0) 9,107 11,607 (21.5) 23,074"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 754 944 (20.1) 1,670 1,845 (9.5) 3,867"
+      ],
+      "event 1": [
+        38,
+        "expected to come in at approximately EUR 34 billion, up from EUR 25.5 billion, and cash capex (before spectrum investment)"
+      ],
+      "event 2": [
+        7,
+        "Business combination of T‐Mobile US and Sprint. T‐Mobile US and Sprint combined their two businesses effective April 1, 2020"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA after leases outlook ~€34bn.",
+      "Q2 revenue comparisons include Sprint only in the current quarter."
+    ]
+  },
+  "R2020Q3": {
+    "published": "2020-11-12",
+    "title": "Q3 2020 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:c31b20e6-5fec-4e6c-a540-edfe5fc4665f/original/as/DL_2020_Q3_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "c536fc1aea08d18050a9f972a412bb91f9130d110823598464b86bd2d8f87b79",
+    "evidence": {
+      "report date": [
+        71,
+        "Bonn, November 12, 2020"
+      ],
+      "revenue": [
+        2,
+        "Net revenue 26,393 20,017 31.9 73,377 59,169 24.0 80,531"
+      ],
+      "ebitda": [
+        2,
+        "EBITDA 10,615 7,314 45.1 27,581 20,476 34.7 27,120"
+      ],
+      "ebit": [
+        2,
+        "Profit from operations (EBIT) 3,107 3,058 1.6 8,704 7,665 13.6 9,457"
+      ],
+      "cash": [
+        2,
+        "Net cash from operating activities 7,338 5,924 23.9 16,445 17,531 (6.2) 23,074"
+      ],
+      "profit": [
+        2,
+        "Net profit (loss) 817 1,368 (40.3) 2,487 3,213 (22.6) 3,867"
+      ],
+      "event 1": [
+        37,
+        "least EUR 35 billion, up from the previous forecast of around EUR 34 billion, for the 2020 financial year. This latest upward"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook at least €35bn."
+    ]
+  },
+  "R2020Q4": {
+    "published": "2021-02-26",
+    "title": "Q4 2020 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f429e7d8-ffd3-4a21-9470-8fd44047f86c/original/as/DL_210222-q4-20-pdf-GB.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "8948d6454a1ffc7aba6bf764523742754668f39d3e609dda1d1482652ad530d4",
+    "evidence": {
+      "revenue": [
+        50,
+        "Net revenue 100,999 80,531 20,468 25.4 75,656"
+      ],
+      "ebitda": [
+        51,
+        "EBITDA 38,633 27,120"
+      ],
+      "ebit": [
+        53,
+        "EBITDA AL/EBIT 33,178 12,804 23,143 9,457 21,577 8,001"
+      ],
+      "cash": [
+        59,
+        "Net cash from operating activities 23,743 23,074 17,948"
+      ],
+      "profit": [
+        52,
+        "Net profit (loss) 4,158 3,867 291 7.5 2,166"
+      ],
+      "adjusted_profit": [
+        52,
+        "Net profit (loss) (adjusted for special factors) 5,715 4,948 767 15.5 4,545"
+      ],
+      "shares": [
+        151,
+        "outstanding millions 4,743 4,743 4,742"
+      ],
+      "eps": [
+        15,
+        "Earnings per share € 0.88 0.82"
+      ],
+      "pretax": [
+        151,
+        "Profit (loss) before income taxes 8,677 7,260 5,153"
+      ],
+      "tax": [
+        151,
+        "Income taxes 31 (1,929) (1,993) (1,824)"
+      ],
+      "dividend": [
+        3,
+        "Dividend per sharec € 0.0 0.60 0.60 0.70 0.65 0.60 0.55 0.50 0.50"
+      ],
+      "adjusted_eps": [
+        3,
+        "Adjusted earnings per share € 15.4 1.20 1.04 0.96 1.28 0.89 0.90 0.54 0.63"
+      ],
+      "intl": [
+        3,
+        "Of which: international % 75.5 69.5 67.8 67.2 66.3 63.8 60.1 57.8"
+      ],
+      "calendar": [
+        292,
+        "February 26, 2021 April 1, 2021 May 12, 2021 May 20/21, 2021"
+      ],
+      "outlook": [
+        107,
+        "Revenue is likely to increase again slightly in 2021. We expect service revenue to increase."
+      ],
+      "risk": [
+        41,
+        "intensify the competitive pressure."
+      ],
+      "it": [
+        26,
+        "the decline in both traditional IT business and project business. The development of the digital"
+      ],
+      "tv": [
+        18,
+        "TV, TV streaming services, and gaming products were also extremely popular. We support our business customers during the"
+      ],
+      "cloud": [
+        18,
+        "cloud-based web conferencing facilities to provide virtual lessons. SDG 17 RELATIONSHIPS In close collaboration with SAP and"
+      ],
+      "automation": [
+        21,
+        "automation, robotics, and artificial intelligence applications."
+      ],
+      "migration": [
+        34,
+        "Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number"
+      ],
+      "leases": [
+        38,
+        "Since the start of the 2019 financial year, we have taken the effects of the first-time application of IFRS 16 “Leases” into account"
+      ],
+      "staff measures": [
+        26,
+        "the reporting year and the prior year were primarily attributable to staff-related measures."
+      ],
+      "debt": [
+        3,
+        "Net debt 58.1 120.2 76.0 55.4 50.8 50.0 47.6 42.5 39.1"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn.",
+      "it": "The report identifies weakness in traditional IT outsourcing.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages slight revenue growth.",
+      "basis": "Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.",
+      "net_debt_bn": 120.2
+    }
+  },
+  "R2021Q1": {
+    "published": "2021-05-12",
+    "title": "Q1 2021 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:d7d5a464-eec0-4c9d-8efe-cdde9ba62b26/original/as/DL_2021_Q1_Zwischenbericht-en.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "39d6c2622af3730872e414bfa26ef6ed8bb056bbb205c3eedcd72357f9cd0050",
+    "evidence": {
+      "report date": [
+        65,
+        "Bonn, May 12, 2021"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 26,390 19,943 32.3 100,999"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 10,361 6,940 49.3 38,633"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 3,519 2,511 40.1 12,804"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 8,307 3,960 n.a. 23,743"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 936 916 2.2 4,158"
+      ],
+      "event 1": [
+        32,
+        "EBITDA AL was originally expected to increase to around EUR 37.0 billion. We now expect adjusted EBITDA AL for the Group to"
+      ]
+    },
+    "events": [
+      "Q1 adjusted EBITDA after leases outlook above €37.0bn."
+    ]
+  },
+  "R2021Q2": {
+    "published": "2021-08-12",
+    "title": "Q2 2021 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:191ac311-e369-4fc6-90f1-9799ea37672a/original/as/DL_2021_Q2_Zwischenbericht-EN.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "8dc1b78a15f94b5fac14e2ed0be439079d65cd038b926ab05c4d0e7f6718638f",
+    "evidence": {
+      "report date": [
+        73,
+        "Bonn, August 12, 2021"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 26,593 27,041 (1.7) 52,983 46,984 12.8 100,999"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 10,469 10,026 4.4 20,830 16,966 22.8 38,633"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 3,688 3,087 19.5 7,207 5,597 28.8 12,804"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 8,080 5,148 57.0 16,387 9,107 79.9 23,743"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 1,879 754 n.a. 2,815 1,670 68.6 4,158"
+      ],
+      "event 1": [
+        35,
+        "to increase to over EUR 37.0 billion. We now expect adjusted EBITDA AL for the Group to grow to over EUR 37.2 billion in the"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA after leases outlook above €37.2bn."
+    ]
+  },
+  "R2021Q3": {
+    "published": "2021-11-12",
+    "title": "Q3 2021 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a2a35a76-e6d3-4e64-9da8-8e0378e90413/original/as/DL_2021_Q3_Zwischenbericht-EN.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "a5c028beb566d944d8b5ea20ade7a8126345a5cea0cb20c9740e6fed1cff81c7",
+    "evidence": {
+      "report date": [
+        80,
+        "Bonn, November 12, 2021"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 26,877 26,393 1.8 79,860 73,377 8.8 100,999"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 10,468 10,615 (1.4) 31,298 27,581 13.5 38,633"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 3,466 3,107 11.6 10,672 8,704 22.6 12,804"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 9,233 7,338 25.8 25,620 16,445 55.8 23,743"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 889 817 8.8 3,705 2,487 49.0 4,158"
+      ],
+      "event 1": [
+        39,
+        "EUR 38 billion in the 2021 financial year. This is largely attributable on the one hand to stronger-than-expected business"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook ~€38bn."
+    ]
+  },
+  "R2021Q4": {
+    "published": "2022-02-24",
+    "title": "Q4 2021 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:963a622d-0e59-4922-944b-2bcb9c727f7b/original/as/DL_2021_Gesch%C3%A4ftsbericht-EN.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "ea3540224aa84617f8226677f3d113ab999500a5f36b87a2a1bc912c68f59646",
+    "evidence": {
+      "revenue": [
+        60,
+        "Net revenue 108,794 100,999 7,795 7.7 80,531"
+      ],
+      "ebitda": [
+        62,
+        "EBITDA 40,539 38,633 1,906 4.9 27,120"
+      ],
+      "ebit": [
+        64,
+        "EBITDA AL/EBIT 33,893 13,057 33,178 12,804 23,143 9,457"
+      ],
+      "cash": [
+        70,
+        "Net cash from operating activities 32,171 23,743 8,428 35.5 23,074"
+      ],
+      "profit": [
+        63,
+        "Net profit (loss) 4,176 4,158 18 0.4 3,867"
+      ],
+      "adjusted_profit": [
+        63,
+        "Net profit (loss) (adjusted for special factors) 5,862 5,715 147 2.6 4,948"
+      ],
+      "shares": [
+        3,
+        "ordinary shares outstanding millions 1.5 4,813 4,743 4,743 4,742 4,703 4,625 4,553 4,476"
+      ],
+      "eps": [
+        21,
+        "Earnings per share € 0.87 0.88 0.82"
+      ],
+      "pretax": [
+        155,
+        "Profit (loss) before income taxes 7,918 8,677 7,260"
+      ],
+      "tax": [
+        155,
+        "Income taxes 31 (1,815) (1,929) (1,993)"
+      ],
+      "dividend": [
+        21,
+        "Dividend per sharea € 0.64 0.60 0.60"
+      ],
+      "adjusted_eps": [
+        3,
+        "Adjusted earnings per share € 1.7 1.22 1.20 1.04 0.96 1.28 0.89 0.90 0.54"
+      ],
+      "intl": [
+        3,
+        "Of which: international % 77.0 75.5 69.5 67.8 67.2 66.3 63.8 60.1"
+      ],
+      "calendar": [
+        299,
+        "February 24, 2022 April 7, 2022 May 13, 2022"
+      ],
+      "outlook": [
+        121,
+        "Net revenue is projected to remain stable year-on-year in 2022 and to increase slightly in 2023. This trend will be influenced"
+      ],
+      "risk": [
+        51,
+        "competitive pressure. Moreover, three or four mobile carriers operate in each of our markets using their own network"
+      ],
+      "it": [
+        26,
+        "augmented reality, and cloud computing. The overriding goal: to create excitement and enthusiasm for digitalization. More than"
+      ],
+      "tv": [
+        40,
+        "addition of almost 140 thousand TV customers in Germany and, on an organic basis, around 210 thousand in our European"
+      ],
+      "cloud": [
+        5,
+        "our industry is changing at a rapid pace. New competitors, like satellite provider Starlink or cloud-based telecommunications"
+      ],
+      "automation": [
+        5,
+        "operation. It is about better utilizing economies of scale. It is about integrating data analytics and artificial intelligence even"
+      ],
+      "migration": [
+        41,
+        "Our business with “traditional” IT outsourcing services for international corporate customers has been in decline for a number"
+      ],
+      "long term": [
+        121,
+        "Net revenue is expected to increase by an average of 1 to 2 %; service revenue by an average of 3 to 4 %."
+      ],
+      "staff measures": [
+        62,
+        "EUR ‐1.8 billion to EUR ‐3.4 billion. Expenses incurred in connection with staff-related measures decreased from EUR 1.3 billion"
+      ],
+      "debt": [
+        3,
+        "Net debt 9.9 132.1 120.2 76.0 55.4 50.8 50.0 47.6 42.5"
+      ]
+    },
+    "profile": {
+      "risk": "Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn.",
+      "it": "The report identifies weakness in traditional IT outsourcing.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages stable revenue. Its 1–2% growth rate is a multi-year average.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 132.1
+    }
+  },
+  "R2022Q1": {
+    "published": "2022-05-13",
+    "title": "Q1 2022 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a8fd1670-1362-42ed-9837-5d77e8bba9b0/original/as/DT%2022Q1%20Interim%20Report.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "8f4491200fa0ef3f61737ab2fa653a7e16e37b3e17f2003c7c0586a31cc4484a",
+    "evidence": {
+      "report date": [
+        66,
+        "Bonn, May 13, 2022"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 28,023 26,390 6.2 108,794"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 13,092 10,361 26.4 40,539"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 6,327 3,519 79.8 13,057"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 9,358 8,307 12.7 32,171"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 3,949 936 n.a. 4,176"
+      ],
+      "event 1": [
+        34,
+        "adjusted EBITDA AL for the Group to grow to over EUR 36.6 billion in the 2022 financial year. This is largely attributable"
+      ]
+    },
+    "events": [
+      "Q1 adjusted EBITDA after leases outlook above €36.6bn."
+    ]
+  },
+  "R2022Q2": {
+    "published": "2022-08-11",
+    "title": "Q2 2022 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:db9fb5b5-4a47-42f0-b67f-32aefb543d00/original/as/DT%2022Q2%20Interim%20Report.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "ea7761efee5d887c37d7cae2dea17759794802a82c813db91d92c631ff7e1b4f",
+    "evidence": {
+      "report date": [
+        72,
+        "Bonn, August 11, 2022"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 56,191 52,983 6.1 28,168 26,593 5.9 108,794"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 23,019 20,830 10.5 9,927 10,469 (5.2) 40,539"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 8,684 7,207 20.5 2,356 3,688 (36.1) 13,057"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 17,979 16,387 9.7 8,621 8,080 6.7 32,171"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 5,409 2,815 92.1 1,460 1,879 (22.3) 4,176"
+      ],
+      "event 1": [
+        36,
+        "EUR 37 billion in the 2022 financial year. This is largely attributable on the one hand to stronger-than-expected business"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA after leases outlook ~€37bn."
+    ]
+  },
+  "R2022Q3": {
+    "published": "2022-11-10",
+    "title": "Q3 2022 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ab1c06ef-6bf4-4fac-8c0d-ba7e3a89d5b0/original/as/DT%2022Q3%20Interim%20Report.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "65409caa0b95e903b7ab61c9d3cf284c73731af5b8f58aba5bd0c65396cdb139",
+    "evidence": {
+      "report date": [
+        81,
+        "Bonn, November 10, 2022"
+      ],
+      "revenue": [
+        3,
+        "Net revenueb 84,613 79,164 6.9 28,979 26,641 8.8 107,811"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 33,441 31,298 6.8 10,422 10,468 (0.4) 40,539"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 12,085 10,672 13.2 3,401 3,466 (1.9) 13,057"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 27,302 25,620 6.6 9,323 9,233 1.0 32,171"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 6,987 3,705 88.6 1,578 889 77.5 4,176"
+      ],
+      "event 1": [
+        42,
+        "2022 was originally expected to come in at around EUR 37 billion. We now expect adjusted EBITDA AL for the Group to grow to"
+      ],
+      "event 2": [
+        3,
+        "b The prior-year comparatives were adjusted retrospectively to take account of changes to the principal/agent policy regarding the recognition of gross and net revenues as of the third"
+      ],
+      "revision": [
+        42,
+        "more than EUR 37 billion in the 2022 financial year. This is largely attributable to stronger-than-expected business performance"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook above €37bn.",
+      "The group changed its gross versus net revenue presentation."
+    ]
+  },
+  "R2022Q4": {
+    "published": "2023-02-23",
+    "title": "Q4 2022 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:af1682b5-b8ba-4c1a-9ada-37c5f80ba95b/original/as/DL_2022_Gesch%C3%A4ftsbericht-EN.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "df492a3959db8a4b8f6ad48a5ed2f8ee186f385d55435a11e98e8aa5b1e36b40",
+    "evidence": {
+      "revenue": [
+        63,
+        "Net revenue 114,413 107,811 6,602 6.1 100,139"
+      ],
+      "ebitda": [
+        67,
+        "EBITDA 43,986 40,539 3,447 8.5 38,633"
+      ],
+      "ebit": [
+        68,
+        "EBITDA AL/EBIT 35,989 16,159 33,893 13,057 33,178 12,804"
+      ],
+      "cash": [
+        75,
+        "Net cash from operating activities 35,819 32,171 3,648 11.3 23,743"
+      ],
+      "profit": [
+        63,
+        "Net profit (loss) 8,001 4,176 3,825 91.6 4,158"
+      ],
+      "adjusted_profit": [
+        63,
+        "Net profit (loss) (adjusted for special factors) 9,081 5,862 3,219 54.9 5,715"
+      ],
+      "shares": [
+        3,
+        "of ordinary shares outstanding millions 3.3 4,972 4,813 4,743 4,743 4,742 4,703 4,625 4,553"
+      ],
+      "eps": [
+        22,
+        "Earnings per share € 1.61 0.87 0.88"
+      ],
+      "pretax": [
+        63,
+        "Profit (loss) before income taxes 11,703 7,918 3,785 47.8 8,677"
+      ],
+      "tax": [
+        261,
+        "(5,715) (522) (2,221) 298,590 211,270 37,480 1,318 35,819 (22,306) (24,114) (15,438) 211,236"
+      ],
+      "dividend": [
+        22,
+        "Dividend per sharea € 0.70 0.64 0.60"
+      ],
+      "adjusted_eps": [
+        3,
+        "Adjusted earnings per share € 50.0 1.83 1.22 1.20 1.04 0.96 1.28 0.89 0.90"
+      ],
+      "intl": [
+        3,
+        "Of which: international % 77.9 77.0 75.6 69.5 67.8 67.2 66.3 63.8"
+      ],
+      "calendar": [
+        319,
+        "February 23, 2023 April 5, 2023 May 11, 2023"
+      ],
+      "revised_revenue": [
+        63,
+        "Net revenue 114,413 107,811 6,602 6.1 100,139"
+      ],
+      "reclassification": [
+        24,
+        "b The prior-year comparatives were adjusted retrospectively to take account of changes to the principal/agent policy regarding the recognition of gross and net revenues as of the third quarter of"
+      ],
+      "outlook": [
+        133,
+        "Revenue is likely to increase slightly in 2023. We expect service revenue to increase."
+      ],
+      "risk": [
+        54,
+        "competitive pressure. Moreover, three or four mobile network operators operate in each of our markets using their own network"
+      ],
+      "it": [
+        37,
+        "have four portfolio units: Cloud Services (Public Cloud, SAP AO, Managed Infrastructure Services & Private Cloud), Digital"
+      ],
+      "tv": [
+        33,
+        "Fixed-Network Operator, and IPTV Services."
+      ],
+      "cloud": [
+        31,
+        "to the cloud, including its SAP system and all further applications. This migration to the public and private clouds will create"
+      ],
+      "automation": [
+        45,
+        "technologies like artificial intelligence. Data-based analyses are already helping us to maintain our hardware more proactively,"
+      ],
+      "migration": [
+        43,
+        "The business with “traditional” IT outsourcing services for corporate customers has been in decline for the last few years"
+      ],
+      "long term": [
+        133,
+        "Revenue is expected to increase by an average of 1 to 2 %; service revenue by an average of 3 to 4 %."
+      ],
+      "restatement reason": [
+        3,
+        "b The prior-year comparatives up to and including 2020 were adjusted retrospectively to take account of changes to the principal/agent policy regarding the recognition of gross and net"
+      ],
+      "geography revision": [
+        3,
+        "Of which: international % 77.9 77.0 75.6 69.5 67.8 67.2 66.3 63.8"
+      ],
+      "staff measures": [
+        24,
+        "Expenses for staff-related measures amounted to EUR 1.2 billion. In addition, impairment losses 15"
+      ],
+      "debt": [
+        3,
+        "Net debtf 7.8 142.4 132.1 120.2 76.0 55.4 50.8 50.0 47.6"
+      ]
+    },
+    "profile": {
+      "risk": "Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €142.4bn.",
+      "it": "The report identifies weakness in traditional IT outsourcing.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages slight revenue growth and adjusted EPS above €1.60.",
+      "basis": "Changes to gross and net revenue recognition revise the prior two years. Sales and EBIT use the group view including the towers.",
+      "net_debt_bn": 142.4
+    }
+  },
+  "R2023Q1": {
+    "published": "2023-05-11",
+    "title": "Q1 2023 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:76680b51-7ca5-4f2a-93f0-7fd2e34e67a0/original/as/DT%2023Q1%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "cca179f2444d28cd2b0e5af07136eb90741387052585e319ee2ad8887fe95d13",
+    "evidence": {
+      "report date": [
+        67,
+        "Bonn, May 11, 2023"
+      ],
+      "revenue": [
+        3,
+        "Net revenueb 27,839 27,746 0.3 114,413"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 24,046 13,092 83.7 43,986"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 18,015 6,327 n.a. 16,159"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 9,558 9,358 2.1 35,819"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 15,360 3,949 n.a. 8,001"
+      ],
+      "event 1": [
+        33,
+        "the Group to come in at around EUR 40.9 billion in the 2023 financial year. This is largely attributable to stronger-than-"
+      ],
+      "event 2": [
+        3,
+        "a The GD Towers business entity, which operated the cell tower business in Germany and Austria and was assigned to the Group Development operating segment, was recognized as a"
+      ]
+    },
+    "events": [
+      "Q1 adjusted EBITDA after leases outlook ~€40.9bn.",
+      "The towers transaction affects the group comparison."
+    ]
+  },
+  "R2023Q2": {
+    "published": "2023-08-10",
+    "title": "Q2 2023 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:bd71174b-c532-46bb-9623-6ad061390c43/original/as/DT%2023Q2%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "9fb96fad32fbe8cf7ce1c341c6c12e7f430de5f6045886360fe31cb4e89f8c37",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, August 10, 2023"
+      ],
+      "revenue": [
+        3,
+        "Net revenueb 55,060 55,634 (1.0) 27,221 27,888 (2.4) 114,413"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 35,122 23,019 52.6 11,077 9,927 11.6 43,986"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 23,222 8,684 n.a. 5,207 2,356 n.a. 16,159"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 18,864 17,979 4.9 9,306 8,621 7.9 35,819"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 16,899 5,409 n.a. 1,539 1,460 5.4 8,001"
+      ],
+      "event 1": [
+        36,
+        "EUR 40.9 billion. We now expect adjusted EBITDA AL for the Group to come in at around EUR 41.0 billion in the 2023 financial"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA after leases outlook ~€41.0bn."
+    ]
+  },
+  "R2023Q3": {
+    "published": "2023-11-09",
+    "title": "Q3 2023 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:d2910078-fe96-4224-905a-c24b3dba158e/original/as/DT%2023Q3%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "6f62d2e71fd94ce122810540378c3fa290c89aab092fcecae86d32709638b7de",
+    "evidence": {
+      "report date": [
+        75,
+        "Bonn, November 9, 2023"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 82,616 84,613 (2.4) 27,556 28,979 (4.9) 114,413"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 46,455 33,441 38.9 11,333 10,422 8.7 43,986"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 28,651 12,085 n.a. 5,429 3,401 59.6 16,159"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 28,556 27,302 4.6 9,692 9,323 4.0 35,819"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 18,823 6,987 n.a. 1,924 1,578 21.9 8,001"
+      ],
+      "event 1": [
+        40,
+        "EUR 41.0 billion. We now expect adjusted EBITDA AL for the Group to come in at around EUR 41.1 billion in the 2023 financial"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook ~€41.1bn."
+    ]
+  },
+  "R2023Q4": {
+    "published": "2024-02-23",
+    "title": "Q4 2023 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:ab52e00f-a684-41cc-918e-d97b7942a4db/original/as/DT%2023Q4_Gesch%C3%A4ftsbericht.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "59e18407605461eac9d9ecc91cc9cbbe539c22f158201ad58b14e9f2dd94c886",
+    "evidence": {
+      "revenue": [
+        58,
+        "Konzernumsatz 111.985 114.413 (2.428) (2,1) 107.811"
+      ],
+      "ebitda": [
+        62,
+        "EBITDA 57.777 43.986 13.791 31,4 40.539"
+      ],
+      "ebit": [
+        67,
+        "Betriebsergebnis (EBIT) 33.802 16.159 13.057"
+      ],
+      "cash": [
+        69,
+        "Cashflow aus Geschäftstätigkeit 37.298 35.819 1.479 4,1 32.171"
+      ],
+      "profit": [
+        58,
+        "Konzernüberschuss/(-fehlbetrag) 17.788 8.001 9.787 n.a. 4.176"
+      ],
+      "adjusted_profit": [
+        63,
+        "(bereinigt um Sondereinflüsse) 7.940 9.081 5.862"
+      ],
+      "shares": [
+        3,
+        "der ausstehenden Stammaktien Mio. Stück 0,1 4.976 4.972 4.813 4.743 4.743"
+      ],
+      "eps": [
+        21,
+        "Ergebnis je Aktie € 3,57 1,61 0,87"
+      ],
+      "pretax": [
+        58,
+        "Ergebnis vor Ertragsteuern 24.957 11.703 13.254 n.a. 7.918"
+      ],
+      "tax": [
+        258,
+        "Summe Konzern aus fortzuführenden Geschäftsbereichen und 2023 111.985 0 111.985 33.802 (23.754) (221) 861 (6.593) (2.766) (2.964) 290.305 199.068 24.220 4.605 37.298 (10.213) (17.866) (25.534) 204.856"
+      ],
+      "dividend": [
+        21,
+        "Dividende je Aktiea € 0,77 0,70 0,64"
+      ],
+      "adjusted_eps": [
+        3,
+        "Bereinigtes Ergebnis je Aktie € (12,6) 1,60 1,83 1,22 1,20 1,04"
+      ],
+      "intl": [
+        3,
+        "davon: Auslandsanteil % 77,0 77,9 77,0 75,6 69,5"
+      ],
+      "calendar": [
+        315,
+        "23. Februar 2024 10. April 2024 16. Mai 2024"
+      ],
+      "outlook": [
+        134,
+        "Unser Umsatz wird 2024 voraussichtlich ansteigen. Für den Service-Umsatz erwarten wir ebenso einen Anstieg."
+      ],
+      "risk": [
+        50,
+        "Internetunternehmen mit OTT-Kommunikationsdiensten zunehmenden Wettbewerbsdruck aus. Zudem operieren in jedem"
+      ],
+      "it": [
+        34,
+        "Beratung, Cloud Services und Digitalisierung. Datensouveränität und Sicherheitslösungen sind dabei die aus unserer Sicht"
+      ],
+      "tv": [
+        33,
+        "den Bereichen Festnetz/Breitband, Mobilfunk, Internet und internetbasiertes Fernsehen sowie Lösungen der Informations-"
+      ],
+      "cloud": [
+        24,
+        "Charging, Digital, Advisory und Cloud um 2,2 % über Vorjahresniveau, organisch um 5,3 %."
+      ],
+      "automation": [
+        6,
+        "dürfen wir uns nicht ausruhen. Wir sehen derzeit, wie rasant schnell neue Technologien wie Künstliche Intelligenz an Bedeutung"
+      ],
+      "migration": [
+        39,
+        "Das IT-Geschäft für Großkunden verändert sich von „klassischen“ IT-Outsourcing-Dienstleistungen hin zu neuen Cloud-"
+      ],
+      "staff measures": [
+        44,
+        "denabbau, einen verantwortungsvollen Personalumbau sowie Investitionen in ein nachhaltiges und positives Kundenerlebnis"
+      ],
+      "debt": [
+        3,
+        "Nettofinanzverbindlichkeitene (7,1) 132,3 142,4 132,1 120,2 76,0"
+      ]
+    },
+    "profile": {
+      "risk": "Internet competitors put pressure on communications services. Year-end net debt was €132.3bn.",
+      "it": "Enterprise clients are migrating from traditional outsourcing to hosted services.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher revenue and adjusted EPS above €1.75.",
+      "basis": "The group view includes the towers transaction. The distortion screen excludes the latest annual EPS.",
+      "net_debt_bn": 132.3
+    }
+  },
+  "R2024Q1": {
+    "published": "2024-05-16",
+    "title": "Q1 2024 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:80d8b370-daa9-4809-8adb-19267ffd0a39/original/as/DT%2024Q1%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report.",
+    "sha256": "1d7e9c0732708b45c9cf5e3d83ef2814682c05c5ad08f09afe0b430dec3a0442",
+    "evidence": {
+      "report date": [
+        62,
+        "Bonn, May 16, 2024"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 27,942 27,839 0.4 111,985"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 11,760 24,046 (51.1) 57,777"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 5,686 18,015 (68.4) 33,802"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 9,614 9,558 0.6 37,298"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 1,982 15,360 (87.1) 17,788"
+      ]
+    }
+  },
+  "R2024Q2": {
+    "published": "2024-08-08",
+    "title": "Q2 2024 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:5808da4f-76ac-4996-b577-b9a545d1fb2c/original/as/DT%2024Q2%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "605f10776c5cfaeab5d240dc1027cf16a1ae50ca718688d3b7308173796dc9e3",
+    "evidence": {
+      "report date": [
+        67,
+        "Bonn, August 8, 2024"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 56,337 55,060 2.3 28,394 27,221 4.3 111,985"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 23,736 35,122 (32.4) 11,976 11,077 8.1 57,777"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 11,666 23,222 (49.8) 5,980 5,207 14.8 33,802"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 19,894 18,864 5.5 10,280 9,306 10.5 37,298"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 4,070 16,899 (75.9) 2,088 1,539 35.6 17,788"
+      ],
+      "event 1": [
+        33,
+        "around EUR 18.9 billion. We now expect free cash flow AL to come in at around EUR 19.0 billion. A key factor driving this positive"
+      ]
+    },
+    "events": [
+      "Q2 free cash flow after leases outlook ~€19bn."
+    ]
+  },
+  "R2024Q3": {
+    "published": "2024-11-14",
+    "title": "Q3 2024 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:bbfe7676-2050-46ca-81b9-8efbe8022329/original/as/DTAG%209M24%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "f4d25e068e1b196a8dc5ba81d23a543694d418b4c793b5181eb30397e54164b5",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, November 14, 2024"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 84,838 82,616 2.7 28,501 27,556 3.4 111,985"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 35,703 46,455 (23.1) 11,968 11,333 5.6 57,777"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 17,803 28,651 (37.9) 6,137 5,429 13.1 33,802"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 30,703 28,556 7.5 10,810 9,692 11.5 37,298"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 7,027 18,823 (62.7) 2,957 1,924 53.7 17,788"
+      ],
+      "event 1": [
+        36,
+        "EUR 42.9 billion. We now expect adjusted EBITDA AL for the Group to come in at around EUR 43.0 billion in the 2024 financial"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook ~€43.0bn."
+    ]
+  },
+  "R2024Q4": {
+    "published": "2025-02-26",
+    "title": "Q4 2024 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:bae61565-160f-45a4-95a2-d175f8827f1f/original/as/DT%2024%20Annual%20Report.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "5ed29a368a57a36d0e32339fc69edb3432adaaae2de71d6294041e71c2bb4dd2",
+    "evidence": {
+      "revenue": [
+        67,
+        "Net revenue 115,769 111,985 3,784 3.4 114,413"
+      ],
+      "ebitda": [
+        71,
+        "EBITDA 50,304 57,777 (7,473) (12.9) 43,986"
+      ],
+      "ebit": [
+        72,
+        "EBITDA AL/EBIT 43,815 26,277 51,160 33,802 35,989 16,159"
+      ],
+      "cash": [
+        78,
+        "Net cash from operating activities 39,874 37,298 2,577 6.9 35,819"
+      ],
+      "profit": [
+        67,
+        "Net profit (loss) 11,209 17,788 (6,579) (37.0) 8,001"
+      ],
+      "adjusted_profit": [
+        67,
+        "Net profit (loss) (adjusted for special factors) 9,397 7,940 1,457 18.3 9,081"
+      ],
+      "shares": [
+        3,
+        "outstanding millions (0.8) 4,938 4,976 4,972 4,813 4,743"
+      ],
+      "eps": [
+        25,
+        "Earnings per share € 2.27 3.57 1.61"
+      ],
+      "pretax": [
+        67,
+        "Profit (loss) before income taxes 22,958 24,957 (1,999) (8.0) 11,703"
+      ],
+      "tax": [
+        67,
+        "Income taxes (5,301) (2,964) (2,336) (78.8) (2,221)"
+      ],
+      "dividend": [
+        25,
+        "Dividend per share a € 0.90 0.77 0.70"
+      ],
+      "adjusted_eps": [
+        3,
+        "Adjusted earnings per share € 19.3 1.90 1.60 1.83 1.22 1.20"
+      ],
+      "intl": [
+        3,
+        "Of which: international % 76.3 77.0 77.9 77.0 75.6"
+      ],
+      "calendar": [
+        376,
+        "February 26, 2025 April 9, 2025 May 15, 2025"
+      ],
+      "revised_revenue": [
+        67,
+        "Net revenue 115,769 111,985 3,784 3.4 114,413"
+      ],
+      "outlook": [
+        180,
+        "Revenue is likely to increase in 2025. We also expect service revenue to increase."
+      ],
+      "risk": [
+        58,
+        "intensifying the competitive pressure. Moreover, three or four mobile network operators operate in each of our markets using their"
+      ],
+      "it": [
+        41,
+        "the T‐Systems brand. T‐Systems primarily addresses the ICT growth areas of advisory, cloud services, and digitalization with a"
+      ],
+      "tv": [
+        34,
+        "MagentaTV 2.0. Since February 15, 2024, our refined MagentaTV in Germany has combined all relevant TV content and streaming"
+      ],
+      "cloud": [
+        28,
+        "the Digital, Cloud, and Road Charging areas."
+      ],
+      "automation": [
+        6,
+        "flywheel incorporating the additional dimensions of data and artificial intelligence, as well as global scaling. The resulting growth"
+      ],
+      "migration": [
+        47,
+        "business for corporate customers is moving away from traditional IT outsourcing services towards new cloud-based services and"
+      ],
+      "long term": [
+        180,
+        "Both revenue and service revenue are expected to grow on average by around 4 %."
+      ],
+      "staff measures": [
+        71,
+        "a Expenses for staff-related measures."
+      ],
+      "debt": [
+        3,
+        "Net debt c 3.8 137.3 132.3 142.4 132.1 120.2"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €137.3bn.",
+      "it": "Enterprise clients are migrating from traditional outsourcing to hosted services.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher sales and adjusted EPS near €2.00. The 4% growth target is a multi-year average.",
+      "basis": "The EPS screen compares parent profit with profit before the issuer’s special factors.",
+      "net_debt_bn": 137.3
+    }
+  },
+  "R2025Q1": {
+    "published": "2025-05-15",
+    "title": "Q1 2025 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:a3e5915c-37ee-4f76-87ff-6eac48b80433/original/as/DT%2025Q1%20Interim%20report.data.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "cf4b0333b41e9804cc004592058223003a0df6d1c282c2d302d3a0e677b32c2e",
+    "evidence": {
+      "report date": [
+        69,
+        "Bonn, May 15, 2025"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 29,755 27,942 6.5 115,769"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 12,779 11,760 8.7 50,304"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 6,766 5,686 19.0 26,277"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 11,172 9,614 16.2 39,874"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 2,845 1,982 43.5 11,209"
+      ],
+      "event 1": [
+        35,
+        "EUR 45.0 billion in the 2025 financial year. This is largely attributable to stronger-than-expected development of adjusted EBITDA AL"
+      ]
+    },
+    "events": [
+      "Q1 adjusted EBITDA after leases outlook ~€45.0bn."
+    ]
+  },
+  "R2025Q2": {
+    "published": "2025-08-07",
+    "title": "Q2 2025 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:40341c33-8893-4fb3-bba6-4b9aab995f7d/original/as/DT%2025Q2%20Zwischenbericht.data.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "6d61b0935605c813488bb095619dcb69cab47e55b880aacdf89e6ff013b655f9",
+    "evidence": {
+      "report date": [
+        70,
+        "Bonn, den 7. August 2025"
+      ],
+      "revenue": [
+        3,
+        "Konzernumsatz 58.427 56.337 3,7 28.671 28.394 1,0 115.769"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 25.184 23.736 6,1 12.406 11.976 3,6 50.304"
+      ],
+      "ebit": [
+        3,
+        "Betriebsergebnis (EBIT) 13.408 11.666 14,9 6.642 5.980 11,1 26.277"
+      ],
+      "cash": [
+        3,
+        "Cashflow aus Geschäftstätigkeit 20.939 19.894 5,3 9.767 10.280 (5,0) 39.874"
+      ],
+      "profit": [
+        3,
+        "Konzernüberschuss/(-fehlbetrag) 5.460 4.070 34,1 2.615 2.088 25,2 11.209"
+      ],
+      "event 1": [
+        35,
+        "Bisher gingen wir in unserer Prognose für das Jahr 2025 von einem bereinigten EBITDA AL von rund 45,0 Mrd. € aus. Nun erwarten wir,"
+      ],
+      "revision": [
+        35,
+        "dass das bereinigte EBITDA AL des Konzerns im Geschäftsjahr 2025 mehr als 45,0 Mrd. € betragen wird. Maßgeblich hierfür ist die"
+      ]
+    },
+    "events": [
+      "Q2 adjusted EBITDA after leases outlook above €45.0bn."
+    ]
+  },
+  "R2025Q3": {
+    "published": "2025-11-13",
+    "title": "Q3 2025 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:fc7d6084-721d-437c-9669-28b9db3000b3/original/as/DT%2025Q3%20Interim%20Report.data.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "db96ced4e6d4681aeb962aa39cab3fe51b50199f54a17fbc8885bb5933020fd9",
+    "evidence": {
+      "report date": [
+        77,
+        "Bonn, November 13, 2025"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 87,361 84,838 3.0 28,935 28,501 1.5 115,769"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 37,129 35,703 4.0 11,945 11,968 (0.2) 50,304"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 19,435 17,803 9.2 6,027 6,137 (1.8) 26,277"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 31,666 30,703 3.1 10,728 10,810 (0.8) 39,874"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 7,886 7,027 12.2 2,427 2,957 (17.9) 11,209"
+      ],
+      "event 1": [
+        38,
+        "EUR 45.0 billion. We now expect adjusted EBITDA AL for the Group to come in at around EUR 45.3 billion in the 2025 financial year."
+      ],
+      "event 2": [
+        4,
+        "connection with the acquisition of UScellular. Expenses incurred in connection with staff 10"
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook ~€45.3bn.",
+      "The group reports acquisition effects from UScellular."
+    ]
+  },
+  "R2025Q4": {
+    "published": "2026-02-26",
+    "title": "Q4 2025 results (Deutsche Telekom annual report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:61d5ecdd-8be5-4026-aef7-780027d2d83f/original/as/DT%2025%20Annual%20Report.data.pdf?attachment=true",
+    "supports": "Consolidated accounts, year-end summary, EPS note and reconciliation of special factors. IFRS and group KPIs, dividend proposal and geography. Results release date, issuer IR archive. Includes the strategic outlook and competition discussion. Net debt and workforce measures.",
+    "sha256": "ce439f590da2c72f089008ea54b3c795c87d4dd81e17cedf7de7de91572598cf",
+    "evidence": {
+      "revenue": [
+        71,
+        "Net revenue 119,081 115,769 3,312 2.9 111,985"
+      ],
+      "ebitda": [
+        74,
+        "EBITDA 48,831 50,304 (1,473) (2.9) 57,777"
+      ],
+      "ebit": [
+        76,
+        "EBITDA AL/EBIT 42,452 24,822 43,815 26,277 51,160 33,802"
+      ],
+      "cash": [
+        83,
+        "Net cash from operating activities 40,627 39,874 753 1.9 37,298"
+      ],
+      "profit": [
+        71,
+        "Net profit (loss) 9,609 11,209 (1,600) (14.3) 17,788"
+      ],
+      "adjusted_profit": [
+        71,
+        "Net profit (loss) (adjusted for special factors) 9,747 9,397 350 3.7 7,940"
+      ],
+      "shares": [
+        3,
+        "outstanding millions (1.4) 4,871 4,938 4,976 4,972 4,813"
+      ],
+      "eps": [
+        26,
+        "Earnings per share € 1.97 2.27 3.57"
+      ],
+      "pretax": [
+        71,
+        "Profit (loss) before income taxes 19,499 22,958 (3,458) (15.1) 24,957"
+      ],
+      "tax": [
+        71,
+        "Income taxes (4,573) (5,301) 727 13.7 (2,964)"
+      ],
+      "dividend": [
+        26,
+        "Dividend per share a € 1.00 0.90 0.77"
+      ],
+      "adjusted_eps": [
+        3,
+        "Adjusted earnings per share € 5.2 2.00 1.90 1.60 1.83 1.22"
+      ],
+      "intl": [
+        3,
+        "Of which: international a % 78.0 77.3 77.0 77.9 77.0"
+      ],
+      "calendar": [
+        382,
+        "February 26, 2026 April 1, 2026 May 13, 2026"
+      ],
+      "revised_geo": [
+        3,
+        "Of which: international a % 78.0 77.3 77.0 77.9 77.0"
+      ],
+      "outlook": [
+        177,
+        "Revenue is likely to increase in 2026. We also expect service revenue to increase."
+      ],
+      "risk": [
+        62,
+        "development in Europe continued to be dominated by intense competition and high price pressure, despite sustained major"
+      ],
+      "it": [
+        35,
+        "technologies. At the heart of the T Cloud offerings are sovereign cloud services that are provided to customers at different levels of"
+      ],
+      "tv": [
+        36,
+        "operator prepaid cards,” “fixed-network provider,” and “IPTV services.”"
+      ],
+      "cloud": [
+        29,
+        "increases and cost optimizations in the Cloud area, as well as to revenue growth in the Digital"
+      ],
+      "automation": [
+        12,
+        "the implementation of artificial intelligence in the systems."
+      ],
+      "long term": [
+        176,
+        "Both revenue and service revenue are expected to grow on average by around 4 %."
+      ],
+      "staff measures": [
+        74,
+        "a Expenses for staff-related measures."
+      ],
+      "debt": [
+        3,
+        "Net debt b (3.5) 132.5 137.3 132.3 142.4 132.1"
+      ]
+    },
+    "profile": {
+      "risk": "Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn.",
+      "it": "The group supplies enterprise IT services as well as network access.",
+      "tv": "The group also sells television services.",
+      "outlook": "The annual outlook envisages higher sales and adjusted EPS near €2.20. The 4% growth target is a multi-year average.",
+      "basis": "The new geographic breakdown revises the prior international share to 77.3%.",
+      "net_debt_bn": 132.5
+    }
+  },
+  "R2026Q1": {
+    "published": "2026-05-13",
+    "title": "Q1 2026 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:d60c5c43-d8aa-46ce-9839-155c9ad9a77f/original/as/dt-26q1-zwischenbericht.pdf?attachment=true",
+    "supports": "At a glance, Q1 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "e96b0637e71c703693d58e314ba9331839ce35ae68748cdfad2a197a9083f9aa",
+    "evidence": {
+      "report date": [
+        67,
+        "Bonn, den 13. Mai 2026"
+      ],
+      "revenue": [
+        3,
+        "Konzernumsatz 29.870 29.755 0,4 119.081"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 12.278 12.779 (3,9) 48.831"
+      ],
+      "ebit": [
+        3,
+        "Betriebsergebnis (EBIT) 5.843 6.766 (13,6) 24.822"
+      ],
+      "cash": [
+        3,
+        "Cashflow aus Geschäftstätigkeit 10.875 11.172 (2,7) 40.627"
+      ],
+      "profit": [
+        3,
+        "Konzernüberschuss/(-fehlbetrag) 2.043 2.845 (28,2) 9.609"
+      ],
+      "event 1": [
+        35,
+        "47,5 Mrd. € betragen wird. Maßgeblich hierfür ist die über unserer Erwartung liegende Entwicklung des bereinigten EBITDA AL im"
+      ],
+      "cash revision": [
+        35,
+        "in Spektrum) von mehr als 19,8 Mrd. € statt den bislang erwarteten rund 19,8 Mrd. €."
+      ]
+    },
+    "events": [
+      "Q1 adjusted EBITDA after leases outlook ~€47.5bn."
+    ]
+  },
+  "R2026Q2": {
+    "published": "2026-08-06",
+    "title": "Q2 2026 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:b3176d58-7f13-4dd0-b67b-3477e81e8997/original/as/dt-26q2-interim-report.pdf?attachment=true",
+    "supports": "At a glance, Q2 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "38dbfb3425c2593694a10f29da83c900753835a8cef858969afb1f79fc8663b9",
+    "evidence": {
+      "report date": [
+        72,
+        "Bonn, August 6, 2026"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 59,804 58,427 2.4 29,933 28,671 4.4 119,081"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 25,096 25,184 (0.4) 12,818 12,406 3.3 48,831"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 12,705 13,408 (5.2) 6,863 6,642 3.3 24,822"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 21,117 20,939 0.9 10,242 9,767 4.9 40,627"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 4,493 5,460 (17.7) 2,450 2,615 (6.3) 9,609"
+      ],
+      "event 1": [
+        39,
+        "around EUR 20.0 billion. A key factor driving this positive development is higher-than-expected net cash provided by operating"
+      ]
+    },
+    "events": [
+      "Q2 free cash flow after leases outlook ~€20bn."
+    ]
+  },
+  "R2026Q3": {
+    "published": "2026-11-05",
+    "title": "Q3 2026 results (Deutsche Telekom interim report)",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true",
+    "supports": "At a glance, Q3 and comparable period, net revenue, EBITDA, EBIT, operating cash and parent profit (€m), group view before any split of discontinued operations. Date on report. Guidance or corporate developments in the management report.",
+    "sha256": "b9074750aa86506f45874cd6c0e218e5cc71e1abb583085eb0159f6942fb7a7e",
+    "evidence": {
+      "report date": [
+        78,
+        "Bonn, November 5, 2026"
+      ],
+      "revenue": [
+        3,
+        "Net revenue 90,906 87,361 4.1 31,102 28,935 7.5 119,081"
+      ],
+      "ebitda": [
+        3,
+        "EBITDA 38,462 37,129 3.6 13,366 11,945 11.9 48,831"
+      ],
+      "ebit": [
+        3,
+        "Profit (loss) from operations (EBIT) 20,088 19,435 3.4 7,383 6,027 22.5 24,822"
+      ],
+      "cash": [
+        3,
+        "Net cash from operating activities 32,027 31,666 1.1 10,910 10,728 1.7 40,627"
+      ],
+      "profit": [
+        3,
+        "Net profit (loss) 7,255 7,886 (8.0) 2,762 2,427 13.8 9,609"
+      ],
+      "event 1": [
+        42,
+        "EUR 20.0 billion for free cash flow AL. We now expect adjusted EBITDA AL for the Group to come in at around EUR 47.6 billion. This is"
+      ],
+      "revision": [
+        42,
+        "EUR 20.0 billion for free cash flow AL. We now expect adjusted EBITDA AL for the Group to come in at around EUR 47.6 billion. This is"
+      ],
+      "cash revision": [
+        42,
+        "We now expect to post free cash flow AL of around EUR 20.1 billion. A key factor driving this positive development is higher-than-"
+      ],
+      "event 2": [
+        8,
+        "EUR 20.0 billion, we now expect to post free cash flow AL of around EUR 20.1 billion."
+      ]
+    },
+    "events": [
+      "Q3 adjusted EBITDA after leases outlook ~€47.6bn.",
+      "Q3 free cash flow after leases outlook ~€20.1bn."
+    ]
+  },
+  "m2019_18": {
+    "published": "2019-11-07",
+    "title": "Deutsche Telekom Q3 2019 media release",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:60a900dd-9b8b-463a-a1f0-2cd2597babac/original/as/DL_2019_Q3_Medieninformation.data.pdf?attachment=true",
+    "supports": "Current-year dividend plan.",
+    "sha256": "87e43f32c7b165d12c8829575eb78f3ec32e1d1d8a356a4dddd6a4590f16e92a",
+    "evidence": {
+      "event 1": [
+        1,
+        " Dividend for 2019 planned to be 0.60 euros"
+      ]
+    },
+    "events": [
+      "Q3 discusses a planned €0.60 dividend, subject to approval."
+    ]
+  },
+  "m2021_18": {
+    "published": "2021-11-12",
+    "title": "Deutsche Telekom Q3 2021 media release",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:bdc1e4a8-084f-412e-a91c-a774bf858f22/original/as/DL_2021_Q3_Medieninformation-en.data.pdf?attachment=true",
+    "supports": "Current-year dividend plan.",
+    "sha256": "c1a31603fc057986e66d2019d6d8cf84d22c63dcce52065ebb66cf2760cbc0b0",
+    "evidence": {
+      "event 1": [
+        1,
+        "Dividend to increase to 0.64 euros per share"
+      ]
+    },
+    "events": [
+      "Q3 discusses a planned €0.64 dividend, subject to approval."
+    ]
+  },
+  "m2024_21": {
+    "published": "2024-11-14",
+    "title": "Deutsche Telekom Q3 2024 media release",
+    "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f52cdb2e-1120-4c95-8d40-2cc59bec2954/original/as/DT%2024Q3%20Media%20information.data.pdf?attachment=true",
+    "supports": "Current-year dividend plan.",
+    "sha256": "4da6f45307bd7b17b2087f8fb6849f6e579afce367c0cfd91191af0bdd8513f6",
+    "evidence": {
+      "event 1": [
+        2,
+        "Markets Day. The company is set to pay out a record dividend of 90 eurocents per share in the"
+      ]
+    },
+    "events": [
+      "Q3 discusses a planned €0.90 dividend, subject to approval."
+    ]
+  }
+}
