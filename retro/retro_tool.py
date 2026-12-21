@@ -295,11 +295,35 @@ def total_return(closes, divs, start, end):
     return d1, p1, (p1 + cash) / p0 - 1, cash
 
 
+def att_cash(chart_data, divs):
+    """Match T cash to the share basis of the closes before computing returns.
+
+    The vendor reports original dollars, even before the WarnerMedia factor,
+    and rounds the later $0.2775 rate to $0.278. Keep the actual ex-dates.
+    The dividend schedule is used only when scoring the frozen reports.
+    """
+    with open(os.path.join(ROOT, "retro", "facts", "T.json"), encoding="utf-8") as fh:
+        rates = json.load(fh)["dividends"]
+    fixed = []
+    for day, amount in divs:
+        if "2008-01-01" <= day <= "2026-12-18":
+            rate = max((r for r in rates if r["published"] <= day), key=lambda r: r["published"])["quarterly"]
+            factor = split_factor(chart_data, day)
+            # Also accept a future feed that has already converted the cash.
+            if min(abs(amount - rate), abs(amount * factor - rate)) > .00051:
+                raise ValueError(f"T dividend on {day} differs from the public rate")
+            amount = rate / factor
+        fixed.append((day, amount))
+    return fixed
+
+
 def cmd_outcome(folder):
     with open(os.path.join(folder, "analysis.json"), encoding="utf-8") as fh:
         a = json.load(fh)
     g, _, _ = load_model(folder)
     closes, divs = fetch_prices(g.get("YAHOO_SYMBOL", a["ticker"]))
+    if a["ticker"] == "T":
+        divs = att_cash(chart("T"), divs)
     bc, bd = fetch_prices(g.get("BENCHMARK", "SPY"))
     as_of, today = a["as_of"], max(closes)
     # prices and dividends on the AS_OF share basis, like the model's own price (UNP 2008: x4 for two later 2:1 splits)
@@ -341,6 +365,9 @@ def cmd_outcome(folder):
                          "return_to_avg_price_m12_m24_pct": round((sum(late) / len(late) / a["price"] - 1) * 100, 1) if late else None}}
     if a["ticker"] == "EA":
         out["data_source"] = chart("EA")["meta"]["source"] + ". Benchmark SPY via Yahoo Finance."
+    if a["ticker"] == "T":
+        out["data_source"] = ("Yahoo Finance T closes and ex-dates, SPY closes and dividends. "
+                              "AT&T declared rates in the 2008-2026 ledger on the same share basis as the closes.")
     sc = a["metrics"].get("scenarios")
     if sc and "2y" in horizons:
         p2 = horizons["2y"]["price"]
@@ -425,11 +452,22 @@ def cmd_series(ticker):
            "months 12-24 (endpoint-robust), and whether the price-state call held.", "",
            "| as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |",
            "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    # Match the most recent full report by source ID. An exhibit title
+    # can omit the quarter or say "preliminary results" for the next one.
+    print_ids = {}
+    if ticker.upper() in ("TTWO", "TMUS", "VZ", "T", "DTEGY", "EA"):
+        path = os.path.join(ROOT, "retro", "facts", ticker.upper() + ".json")
+        with open(path, encoding="utf-8") as fh:
+            print_ids = {p["source"]: p["quarter"] for p in json.load(fh)["prints"]}
     for r in sorted(rows, key=lambda x: x["as_of"]):
         with open(os.path.join(ROOT, r["path"], "analysis.json"), encoding="utf-8") as fh:
             a = json.load(fh)
         results = [s for s in a["sources"] if " results " in f" {s['title']} "]
         known = max(results, key=lambda s: s["published"])["title"].split(" (")[0] if results else "-"
+        if print_ids:
+            current = max((s for s in a["sources"] if s["id"] in print_ids),
+                          key=lambda s: s["published"])
+            known = print_ids[current["id"]] + " results"
         rob = a.get("robustness") or []
         same = sum(1 for x in rob if x.get("price_state") == r["price_state"])
         o = r["outcome"] or {}

@@ -34,6 +34,28 @@ def end_date(day, months, calendar=False):
 
 def history(symbol, through):
     close, cash = rt.fetch_prices(symbol)
+    if symbol in ('T', 'VZ', 'EA', 'TMUS'):
+        start = '2016-02-18' if symbol == 'TMUS' else '2008-01-01'
+        public = json.loads((Path(rt.ROOT) / 'retro' / 'facts' / (symbol + '.json')).read_bytes())
+        declarations = sorted(public['dividends'], key=lambda x: x['published'])
+        dates = [entry['published'] for entry in declarations]
+        chart = rt.chart(symbol)
+        for i, (day, amount) in enumerate(cash):
+            if not start <= day <= through:
+                continue
+            j = bisect_right(dates, day) - 1
+            require(j >= 0, f'{symbol} missing dividend declaration on {day}')
+            row = declarations[j]
+            declared = row.get('quarterly', row.get('quarterly_dividend'))
+            if symbol == 'T':
+                # Independent check of the one 1324:1000 separation in scope.
+                scale = 1.324 if day < '2022-04-11' else 1
+                require(min(abs(amount - declared), abs(amount * scale - declared)) <= .00051,
+                        f'T cash differs on {day}')
+                cash[i] = (day, declared / scale)
+            else:
+                require(abs(amount * rt.split_factor(chart, day) - declared) <= .00051,
+                        f'{symbol} cash differs on {day}')
     days = sorted(d for d in close if d <= through)
     require(days[-1] == through, f'{symbol} missing cutoff {through}')
 
