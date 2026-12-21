@@ -15,11 +15,15 @@
     share of Q1 FY2013 revenue
   ──────────────────────────────────────────────────────────────────────
   TOTAL                         $128.94  $128.94  $166.35    +0.00   +37.41
-  FY2013E = FY12 base $126.412B × (1 +2.0% from FY2013 revenue outlook), split pro rata to Q1 FY2013 revenue
+  FY2013E = FY12 base $126.412B × (1 +2.0% from FY2013 revenue growth lower bound), split pro rata to Q1 FY2013 revenue
   Q1 FY2013 (2013-04-24): revenue $31.356B -1.5% YoY (-3.8% QoQ). U.S. wireless service $15.062B +3.4%. Wireless subscribers 107.251M +3.2%.
   Operating expenses -1.2%. Operating margin 18.94% (-22.9bp); EPS $0.67 vs $0.60
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
-  FY2013 outlook (2013-01-25): Consolidated revenue growth exceeding 2 percent. Lower bound, excluding the advertising business. BASE uses the revenue outlook.
+  Sales change (USD millions, YoY)   U.S. wireless service +496   Other incl. eliminations -962   Total -466
+  The rest of the business absorbed all of the wireless service gain.
+  Profit change (USD millions, YoY)   Reported operating -161   Net nonoperating -26   Pretax -187
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
+  FY2013 outlook (2013-01-25): Consolidated revenue growth exceeding 2 percent. Lower bound, excluding the advertising business. AT&T gave no upper bound. BASE uses 2% as a modeling assumption. The company supplied no midpoint.
   FY2008 excluded. Pension recast loss. History begins after this year.
   The operating check uses the adjusted FY2012 margin. GAAP was 10.20%.
 
@@ -46,11 +50,11 @@
   Market composite:   3.93 / 4.00  (closest grid fit to the 15%/yr hurdle from $34.99)
   SCA adjustment:    +0.00  ·  EPP-distance adj +0.00  →  Adj composite 2.30  →  Gap -1.63  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 15.1x FY13E vs a 13.2x 4.4-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    ·  Growth vs own history: FY2013 revenue outlook +2% vs a 2.0% 9-yr median  (+0.00 × 20%  =  +0.000)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 48.0% of sales (+2.3pp YoY).  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.1x FY2012 issuer-adjusted EPS vs a 13.2x 4.4-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: FY2013 revenue growth lower bound +2% vs a 2.0% 9-yr median  (+0.00 × 20%  =  +0.000)
+    +  The annualized dividend is 77.9% of carried FY2012 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $15.062B in Q1 FY2013. FY2012 Form 10-K, 2013-02-25, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
 
@@ -145,7 +149,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
-  (1) Next earnings release — revenue against the FY2013 revenue outlook: +2% YoY
+  (1) Next earnings release — revenue against the FY2013 revenue growth lower bound: +2% YoY
   (2) U.S. wireless service — compare with $15.062B in Q1 FY2013 (+3.4% YoY)
   (3) Wireless subscriber growth against +3.2%.
   (4) Cost discipline against a +0.3pp expense growth gap.

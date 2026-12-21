@@ -19,6 +19,10 @@
   Q4 FY2020 (2021-01-27): revenue $45.691B -2.4% YoY (+7.9% QoQ). U.S. wireless service $14.022B +0.5%. Wireless subscribers 182.558M +10.0%.
   Operating expenses +36.0%. Operating margin -23.52% (-3488.1bp); EPS $(1.95) vs $0.33
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service +74   Other incl. eliminations -1,204   Total -1,130
+  The rest of the business absorbed all of the wireless service gain.
+  Profit change (USD millions, YoY)   Reported operating -16,066   Net nonoperating -2,625   Pretax -18,691
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2021 outlook (2021-01-27): Consolidated revenue growth in the 1% range. BASE uses the revenue outlook.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
   FY2020 excluded. Loss year with recurring amortization excluded from the reconciliation.
@@ -42,11 +46,11 @@
   Market composite:   3.44 / 4.00  (closest grid fit to the 15%/yr hurdle from $29.81)
   SCA adjustment:    -0.01  ·  EPP-distance adj +0.00  →  Adj composite 1.49  →  Gap -1.95  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 15.8x FY21E vs a 14.3x 10-yr ex-FY17 ex-FY20 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 30.7% of sales (+0.9pp YoY).  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.8x FY2019 reported EPS vs a 14.3x 10-yr ex-FY17 ex-FY20 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
     -  Growth vs own history: FY2021 revenue outlook +1% vs a 2.9% 9-yr median  (-0.19 × 20%  =  -0.038)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 110.1% of carried FY2019 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.022B in Q4 FY2020. FY2020 Form 10-K, 2021-02-26, on competition: “increased competition from streaming services”. The Time Warner acquisition adds content production and television networks.
   On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

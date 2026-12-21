@@ -36,11 +36,21 @@
   brands. Delays and dependence on individual hits raise earnings risk. The game publishing
   franchise falls outside IT services (OFFSHORE).
 
+  RELEASE TIMING AND PLAYER SPENDING
+  At the GAAP midpoints, Q2 FY2012 accounts for 7.4% of the annual plan
+  ($77.5M of $1,050.0M). The other three quarters together account for $972.5M.
+  The quarterly change of -68.3% feeds each year of BASE earnings growth.
+  Annual guidance implies -7.6% against FY2011 reported revenue, +60.7pp from the quarter.
+  The difference can reflect launch timing and changes in the business mix.
+  The FY2011 filing excerpt names leading titles. It gives no franchise share for this calculation.
+
   FY2012E EPS cross-check only:  $1.050B × 4.262% net margin ÷ 0.082505B  ≈  $0.54  (quarterly average diluted shares)
   FY2014E BEAR check: $1.050B × 4.262% ÷ 0.089250B  ≈  $0.50  (scenario $0.14)
   FY2014E BULL check: $1.137B × 4.662% ÷ 0.089250B  ≈  $0.59  (scenario $0.56)
   Net margin uses FY2011. Share count change adds +4.0% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.127 EPS ≈ $2.47/share at the median P/E
+  P/E carries $0.62 from FY2011 into FY2012E. At the GAAP sales midpoint and current
+  diluted share count, earning that amount again would require a 4.87% net margin.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -57,7 +67,7 @@
   SCA adjustment:    +0.01  ·  EPP-distance adj -0.10  →  Adj composite 1.76  →  Gap -1.37  [OVERVALUED]
 
   Structural factors:
-    +  Franchise value from sequels and catalog sales  (+0.40 × 20%  =  +0.080)
+    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 20.3x FY2011 EPS vs a 19.4x 9.8-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median (54th percentile of its own range)  (-0.07 × 25%  =  -0.018)
     -  Growth vs own history: Q2 FY2012 GAAP revenue -71.4% to -65.3% vs a 8.8% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and equivalents of $280.4M at FY2011 reporting date  (+0.30 × 15%  =  +0.045)
@@ -130,6 +140,8 @@
   XBULL       0.56   52.9x  $  29.62     3.0%     32.9%   -29.9pp  EPS -4.6%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct
   BASE falls below BEAR. Extrapolating Q2 FY2012 GAAP revenue gives BASE EPS growth of -72.4%, below the BEAR rate of -51.6%.
   The scenario labels stay fixed. Ratio B uses BEAR and can understate downside in this case.
+  Using the lowest price (BASE $0.97, a -92.3% return) against the same BULL target
+  would give Ratio B of 11.09x and a legacy tier of AVOID. This is a separate risk check.
 
   Proxy EV (2yr): $4.00  /  Market EV: $16.64  /  Current: $12.61
   Conservative EV (2yr, ④): $11.78 + $0.00 divs = $11.78 total value

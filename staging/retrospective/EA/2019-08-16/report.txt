@@ -18,7 +18,11 @@
   FY2020E = FY19 $4.950B × (1 + 8.6%: annual guide midpoint); split pro rata to Q1 FY2020 reported net revenue
   Q1 FY2020 (2019-07-31): revenue $1.209B +6.3% YoY (-2.3% QoQ). Gross margin 84.53% (+344.2bp).
   R&D $381M and marketing $110M. Operating margin 34.33% (+794.1bp). EPS $4.75 vs $0.95
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $743M (-0.8% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2010, FY2011, FY2012, FY2013, FY2014.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2010, FY2011, FY2012, FY2013, FY2014.
+  Year-on-year change in GAAP revenue ($M)   Digital +92  |  Packaged goods and other -20  |  Total +72
+  Digital accounted for 86.8% of revenue vs 84.2% a year ago and contributed +8.1 points to total growth.
+  Net bookings were $743M vs $749M (-0.8%). The gap to GAAP revenue growth was -7.1 points.
+  Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
@@ -41,14 +45,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of -0.8% scores 2/4 on the sales scale. Substituting only this signal gives 2.80/4. The model scores GAAP revenue.
 
   Proxy composite:    2.80 / 4.00
   Market composite:   1.01 / 4.00  (closest grid fit to the 15%/yr hurdle from $89.56)
   SCA adjustment:    +0.33  ·  EPP-distance adj +0.20  →  Adj composite 3.33  →  Gap +2.32  [UNDERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 9.7x FY20E vs a 24.7x 5.4-yr ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 37.3% of gross profit vs 39.3% a year ago.  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.7x on FY2020 GAAP EPS guidance midpoint vs a 24.7x 5.4-yr ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: Q2 FY2020 quarter revenue guide +2.3% vs a -1.8% 9-yr median  (+0.41 × 20%  =  +0.082)
     +  Cash and short-term investments of $5,187M against $1,650M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -74,6 +79,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $9.22  (FY2020 GAAP diluted EPS guidance midpoint)
+  Of 1,356 daily multiples, 97 use FY2020 GAAP EPS guidance midpoint. The remaining 1,259 use historical earnings.
   Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 9.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $138.30/share
@@ -149,7 +155,7 @@
   (2) Gross margin against 84.53% in Q1 FY2020.
   (3) Development spending growth versus sales (-1.1pp gap).
   (4) Marketing spending growth versus sales (-27.8pp gap).
-  (5) Capital at 10x — No cash dividend declared.
+  (5) Capital at 9.7x on FY2020 GAAP EPS guidance midpoint — No cash dividend declared.
   ◉ BUY  |  EPP floor $138.30  |  ADD below ~$278.39  |  TRIM above $424.32
 ════════════════════════════════════════════════════════════════════════
 

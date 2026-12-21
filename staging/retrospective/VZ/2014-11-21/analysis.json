@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2014-11-21) ✕ AVOID — Ratio B 7.58x (50.4% downside to Bear $24.90 / +6.7% upside to Bull $53.55) | Adj composite 1.89 vs market 3.80: gap -1.91 [OVERVALUED] | +26% vs the EPP floor $39.76 (14x FY14E $2.84) | Conservative 2-yr case: +2.9% total (+1.4%/yr CAGR) | At 17.7x FY14E the 15% hurdle price $66.40 sits above the BULL case; revenue +4.3% YoY in Q3 FY2014, forward revenues +4% (FY2014 consolidated growth target); no disruption theme on watch. Closest grid EV $65.36 misses the hurdle target by $1.05. Interpret the composite gap with caution.",
+ "summary": "VZ (retrospective, 2014-11-21) ✕ AVOID — Ratio B 7.58x (50.4% downside to Bear $24.90 / +6.7% upside to Bull $53.55) | Adj composite 1.89 vs market 3.80: gap -1.91 [OVERVALUED] | +26% vs the EPP floor $39.76 (14x FY2013 before special items EPS carried forward $2.84) | Conservative 2-yr case: +2.9% total (+1.4%/yr CAGR) | At 17.7x on FY2013 before special items EPS carried forward, the 15% hurdle price $66.40 sits above the BULL case; revenue +4.3% YoY in Q3 FY2014, forward revenues +4% (FY2014 consolidated growth target); no disruption theme on watch. Closest grid EV $65.36 misses the hurdle target by $1.05. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "MERGER",
@@ -513,6 +513,14 @@
    "accepted": "accepted 2014-02-21 11:09 ET (during market hours)",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514062161/0001193125-14-062161.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q3_2013",
+   "published": "2013-10-17",
+   "title": "Verizon Q3 FY2013 results (earnings release)",
+   "accepted": "accepted 2013-10-17 07:45 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312513401712/0001193125-13-401712.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "G20140224",

@@ -40,6 +40,22 @@ def variants(builder, facts, inputs, prices, spx):
     yield "Issuer-adjusted EPS", valuation(adjusted) if adjusted != eps else {}
     yield "Yahoo P/E after separation", valuation(eps, adjustments=[]) if actions else {}
     yield "Quarterly growth only", {"FWD_GUIDE": (inputs["LATEST"]["sales_pct"],)*2}
+    guides = sorted((g for g in facts["guidance"]
+                     if g["fy"] == vintage["year"] + 1 and g["published"] <= day),
+                    key=lambda g: g["published"])
+    override = {}
+    if guides and builder.revenue_floor(guides[-1]):
+        # Ignore the open-ended update. Retain the last usable guidance in this
+        # fiscal year if it survived, otherwise use the latest quarter.
+        growth = (inputs["LATEST"]["sales_pct"],) * 2
+        for guide in reversed(guides[:-1]):
+            if guide.get("withdrawn"):
+                break
+            if "revenue_pct" in guide and not builder.revenue_floor(guide):
+                growth = tuple(guide["revenue_pct"])
+                break
+        override = {"FWD_GUIDE": growth}
+    yield "Skip one-sided revenue floors", override
     current = max((p for p in facts["prints"] if p["published"] <= day), key=lambda p:p["published"])
     yield "Combined growth in FY07", ({"FWD_GUIDE": (current["comparable_growth"],)*2}
                                      if "comparable_growth" in current else {})

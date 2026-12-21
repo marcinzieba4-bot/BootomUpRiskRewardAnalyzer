@@ -126,6 +126,27 @@ Rule T freezes the three FY2004–06 annual changes using FY2003–06 IFRS. FY20
 
 Ties leave no BASE band for sales and no BULL band for EBITDA. The small calibration sample and correlation across profit and margin signals limit interpretation. Annual disclosures on competition support a DURABLE profile at risk 2. OFFSHORE, CLOUD and GENAI concern IT contracts, STREAMING concerns television bundles. Each enters only from its eligible taxonomy date. Evidence of exposure alone does not establish that the market is pricing displacement of network access. The sixth signal stays at 2/4.
 
+### Interpreting the weekly downside tests
+
+The original BEAR column contains reference observations. The [engine](../../templates/dtegy_engine.py.tmpl) checks the highest qualifying band first. Sales growth of 3% therefore scores 3 and a change of −420 bp in EBIT margin scores 2. Their combined contribution exceeds two BEAR scores by 0.20 × (3 − 1) + 0.15 × (2 − 1) = **0.55**. All other operating signals score 1 at their reference values.
+
+| Operating observations | Theme | Weighted score | What this tests |
+|---|---:|---:|---|
+| Five reference values | 1 | 1.55 | Original weekly downside illustration |
+| Five reference values | 2 | 1.70 | Original sensitivity with adjacent services held neutral |
+| Sales growth 2%, EBIT margin change −430 bp, other fields at reference | 2 | 1.15 | All five operations in BEAR with the same neutral theme |
+| Same strict operating assumptions | 1 | 1.00 | All six indicators at their lowest score |
+
+The [strict operating test](../../tools/financial_sensitivity.py) moves the two ties one calibration step below their BASE cutoffs. The weekly report shows the weighted price of the four original scenarios at each score. Below 1.25, lowering the score shifts its distance to every scenario midpoint equally, so normalized weights and weighted prices stay constant. The BEAR price itself comes from EPS and the tenth percentile multiple. These illustrations never enter the original classification.
+
+### Reading through to the ADR
+
+The weekly operating comparison uses the latest annual revenue and geographic percentages for both years. It estimates the international contribution from the difference in revenue times international share, then assigns the residual to Germany. Rounded shares can swamp a small domestic change. Quarterly differences in EBITDA, EBIT, operating cash and parent profit use the same release's prior-year column. Operating cash precedes investment in the network.
+
+After Q1, the report also shows how much the BASE price would move if sales growth over the year to date replaced the quarter. At Q4 that comparison uses annual growth. Both calculations keep the diluted share trend, operating margin assumption, exchange rate and multiple fixed. For the per-ADR comparison, group income after tax equals pretax income less signed tax expense. Replacing the consolidated margin with profit attributable to the parent divided by revenue illustrates how much of the group result reaches the parent. Neither margin check changes the EPS used for P/E.
+
+**Calendar scan.** All 52 warnings from [February 27, 2009](../../../staging/retrospective/DTEGY/2009-02-27/report.txt) through [February 19, 2010](../../../staging/retrospective/DTEGY/2010-02-19/report.txt) refer to `GROUP_AFTER_TAX_M = 2024`. This is a euro amount in millions. The [FY2008 annual report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:1dd99ede-989b-4793-85e7-db80d120e33e/original/as/DL_090227-2008-pdf.data.pdf?attachment=true) supplied €3,452m of pretax income on PDF page 114 and €1,428m of tax expense on page 70. Their difference was €2,024m, of which €1,483m was attributable to the parent (page 115).
+
 [sensitivity.py](sensitivity.py) tests a five-year multiple window, today's exchange rate applied across historical P/E, issuer-adjusted earnings with and without point guidance, and cumulative revenue growth in place of the latest quarter for the forward assumption only. The adjusted history fills excluded years with adjusted profit divided by diluted shares through FY2011 and issuer-adjusted EPS thereafter. The incremental guidance comparison is between those two adjusted histories. Each multiple test recalculates both percentiles and calendar lows.
 
 ## October 2019 quote correction

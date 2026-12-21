@@ -32,7 +32,7 @@ SHARES_HIST = {2015: 822.617938, 2016: 833.054545}
 EPP_TODAY_EPS = 1.69
 EPS_LABEL = 'FY2016 GAAP continuing diluted EPS carried forward'
 FY_E = 'FY2017E'
-FY_E_S = 'FY17E'
+PE_BASIS = 'FY2016 GAAP continuing EPS'
 FY_H = 'FY2019E'
 FY_PREV = 'FY16'
 PREV_FY_MARGIN = 10.208903925675312
@@ -41,6 +41,9 @@ TAX_RATE = 0.3725827245380318
 CONS_DIVIDEND = 0.0
 VOL_DIVIDEND = 0.0
 LATEST = {'quarter': 'Q3 2017', 'release': '2017-10-23', 'sales_pct': 7.67, 'service_pct': 6.95, 'margin_bp': 194.21, 'cost_bp': 76.22, 'churn_bp': -9.0, 'sales_b': 10.019, 'service_b': 7.629, 'seq_pct': -1.9, 'margin': 13.2, 'service_cost': 20.89, 'eps_q': 0.63, 'eps_q_prior': 0.42}
+MIX = {'service': 496, 'equipment': 170, 'other': 48, 'sales_change': 714, 'service_cost_change': 158, 'prior_shares': 832.257819, 'current_shares': 871.420065, 'sales_per_share': 2.8343784682759887, 'share_change': 4.705542574181565}
+SCOPE_CHANGE = ''
+QUARTERLY_EPS = [('Q4 2016', 0.45), ('Q1 2017', 0.8), ('Q2 2017', 0.67), ('Q3 2017', 0.63)]
 PREV_SALES = (9.970927102401216, 'Q2 2017')
 FWD_GUIDE = (7.67, 7.67)
 FWD_GUIDE_LABEL = 'Q3 2017 total revenue growth'
@@ -58,7 +61,7 @@ ACCOUNTING_NOTES = ['Installment-plan interest moved into other revenue. The pri
 FILING_RISK = 'Service generated 76.1% of Q3 2017 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.23% (-9 bp YoY). FY2016 Form 10-K, 2017-02-14, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.'
 CAPITAL_RETURN = 'No common dividend declared. Stock repurchase authorization up to $1.5B. BASE uses actual dilution or repurchases.'
 SHARE_GAIN_TEXT = 'Recurring service revenue of $7.629B supports the franchise'
-BALANCE_TEXT = 'Service receipts support debt service. Financing commitments constrain flexibility.'
+BALANCE_TEXT = 'Operating income $1,323M. Financing and other nonoperating items changed pretax earnings by -417M. Fixed house score.'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Substitution risk'
 THEME_SIGNAL_TRIGGER = 'A rival displaces network access'
@@ -141,7 +144,7 @@ GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10))
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
-    (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
+    (f"Multiple: {PE_NOW:.1f}x on {PE_BASIS} of {_usd(EPP_TODAY_EPS)} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
     ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
       f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
@@ -340,12 +343,28 @@ print(f"  {FY_E} = {FY_PREV} ${REVENUE_HIST[max(REVENUE_HIST)]:.3f}B × (1 {'+' 
 print(f"  {L['quarter']} revenue ${L['sales_b']:.3f}B, "
       f"{_now(L['sales_pct'], '%')} YoY and {_now(L['seq_pct'], '%')} QoQ.")
 print(f"  Of this, service revenue was ${L['service_b']:.3f}B ({_now(L['service_pct'], '%')} YoY).")
+print("  Year-over-year revenue change ($M)")
+print(f"    Service {MIX['service']:+,}   Equipment {MIX['equipment']:+,}   Other {MIX['other']:+,}   Total {MIX['sales_change']:+,}")
+if MIX['sales_change'] * MIX['service'] < 0:
+    print("  Equipment and other sales outweighed the service change. BASE follows the total.")
 print(f"  Cost of services was {L['service_cost']:.2f}% of service revenue ({_now(L['cost_bp'], 'bp')} YoY).")
+print(f"  Service revenue less service costs changed by {MIX['service'] - MIX['service_cost_change']:+,}M YoY before depreciation.")
 print(f"  Operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY). "
       f"Diluted EPS from continuing operations {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
+print(f"  Diluted shares moved from {MIX['prior_shares']:,.1f}M to {MIX['current_shares']:,.1f}M ({MIX['share_change']:+.1f}% YoY). "
+      f"Sales per diluted share changed {MIX['sales_per_share']:+.1f}%.")
 for note in ACCOUNTING_NOTES + [GUIDE_TEXT, FILING_RISK]:
     print(textwrap.fill(note, width=W, initial_indent="  ", subsequent_indent="  "))
 print(f"  Reported share change contributes {BUYBACK*100:+.2f} pp to annual BASE growth.")
+if SCOPE_CHANGE:
+    flat_eps = round(EPP_TODAY_EPS * (1 + MARGIN_CONTRIB + BUYBACK)**2, 2)
+    print(textwrap.fill(
+        f"The year-ago quarter excludes {SCOPE_CHANGE}. Both growth signals count the enlarged business. "
+        f"BASE compounds the reported sales increase twice. With flat sales and the same share trend, "
+        f"{FY_H} EPS would be {_usd(flat_eps)} and the median multiple would give "
+        f"{_usd(flat_eps * SCENARIO_PE['BASE'])} versus BASE at {_usd(SCENARIOS['BASE'][2])}. "
+        "This stress test cannot isolate organic growth.",
+        width=W, initial_indent="  ", subsequent_indent="  "))
 for theme in PIT_PROFILE["theme_watch"]:
     print(f"  Watch {theme['theme']} — {theme['reason']}")
 
@@ -400,6 +419,14 @@ print(f"""
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
 print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL})")
+if QUARTERLY_EPS:
+    q_sum = round(sum(value for _, value in QUARTERLY_EPS), 2)
+    span = f"{QUARTERLY_EPS[0][0]} through {QUARTERLY_EPS[-1][0]}"
+    print(f"  Four reported quarters ({span}), continuing diluted EPS")
+    print("    " + " + ".join(_usd(value) for _, value in QUARTERLY_EPS) + f" = {_usd(q_sum)}"
+          + (f"  ({CURRENT_PRICE/q_sum:.1f}x at today's price)" if q_sum > 0 else "  (no positive multiple)"))
+    print(f"  Gap to annual anchor {q_sum-EPP_TODAY_EPS:+.2f} per share. This check uses each quarter's")
+    print("  share count and retains any exceptional items. The annual anchor still sets EPP.")
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median of calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
 print(f"  {'─'*60}")
@@ -530,10 +557,11 @@ summary = (
     f"{TICKER} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {PE_BASIS} ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
-    f"service revenue {_now(L['service_pct'], '%')} YoY in {L['quarter']}. BASE uses {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}). {THEME_SUMMARY}"
+    f"The stock trades at {PE_NOW:.1f}x carried {PE_BASIS}. The 15% hurdle price ${market_target_ev:,.2f} sits {_band}. "
+    f"Service revenue {_now(L['service_pct'], '%')} YoY in {L['quarter']}. BASE uses {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}). {THEME_SUMMARY}"
+    + (f" The year-ago quarter excludes {SCOPE_CHANGE}." if SCOPE_CHANGE else "")
     + "".join(f" {message}" for message in _warnings)
 )
 RESULT = {

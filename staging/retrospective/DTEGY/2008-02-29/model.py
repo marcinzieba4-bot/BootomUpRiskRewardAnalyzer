@@ -45,8 +45,14 @@ CONS_DIVIDEND = 1.183026
 VOL_DIVIDEND = 1.183026
 RULE_T = {'revenue': [3, 3, 3, 4], 'ebitda': [-42, -19, 4, 4], 'ebit': [-420, -420, -410, 190], 'cash': [-600, -400, -200, 210], 'profit': [-64, -43, -23, 251]}
 LATEST = {'quarter': 'Q4 2007', 'release': '2008-02-28', 'sales_b': 15.795, 'sales_pct': -0.6, 'seq_pct': 0.6, 'ebitda_pct': 34.9, 'ebit_bp': 402.1, 'cash_bp': -994.5, 'profit_pct': 15.7}
+SALES_MIX = 'FY2007 sales change (€m). Group +1,169, of which international +2,926 and Germany -1,757 based on rounded revenue shares.'
+CASH_BRIDGE = 'Q4 2007 change from a year ago (€m). EBITDA +678, EBIT +642, operating cash -1,602, profit attributable to the parent +141.'
+YTD_MONTHS = 12
+YTD_GROWTH = 1.9
+GROUP_AFTER_TAX_M = 1078
+PARENT_PROFIT_M = 569
 PREV_SALES = (1.4, 'Q3 2007')
-EPS_LABEL = 'FY2008E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance.'
+EPS_LABEL = 'FY2008E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2007. The eligibility screen carries earnings from 1 fiscal year earlier.'
 FWD_GUIDE = (-0.6, -0.6)
 FWD_GUIDE_LABEL = 'Q4 2007 reported revenue growth'
 FWD_PERIOD = 'Q4 2007'
@@ -149,7 +155,8 @@ GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10))
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
-    (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
+    (f"Multiple: {PE_NOW:.1f}x FY{_FY[-1]} IFRS EPS carried into {FY_E_S} vs a {PE_PCTL['median']}x "
+     f"{WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
     ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
       f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
@@ -287,7 +294,6 @@ bear_composite   = sum(score_signal(bv, bf, blf, xf, hib) * w
                        in zip(SIGNALS, WEIGHTS))
 sca              = ev["sca"]
 proxy_probs      = softmax_probs(proxy_composite)
-bear_probs       = softmax_probs(bear_composite)
 proxy_ev         = expected_price(proxy_probs, SCENARIOS)
 
 market_target_ev = CURRENT_PRICE * ((1 + REQUIRED_RETURN) ** HORIZON_YEARS)
@@ -353,6 +359,14 @@ print(f"  EBIT margin {L['ebit_bp']:+.1f} bp YoY. Operating cash margin {L['cash
 print(f"  Each ADR represents one ordinary share. ECB USD per EUR {USD_PER_EUR:.4f} as of {FX_DATE}.")
 print(f"  {QUARTER_TABLE}")
 print(f"  {REVENUE_TEXT}")
+print(f"  {SALES_MIX}")
+print(f"  {CASH_BRIDGE}")
+if YTD_MONTHS > 3:
+    _ytd_cagr = YTD_GROWTH / 100 + MARGIN_CONTRIB + BUYBACK
+    _ytd_eps = round(EPP_TODAY_EPS * (1 + _ytd_cagr) ** HORIZON_YEARS, 2)
+    print(f"  Reported sales growth was {YTD_GROWTH:+.1f}% over {YTD_MONTHS} months vs {L['sales_pct']:+.1f}% in the quarter, both YoY.")
+    print(f"  Substituting cumulative growth in BASE alone gives {_usd(_ytd_eps)} EPS at the horizon "
+          f"and {_usd(_ytd_eps * SCENARIO_PE['BASE'])} per ADR vs {_usd(SCENARIOS['BASE'][2])} at the quarterly rate.")
 print(f"  {GUIDE_TEXT}")
 print(f"  {FILING_RISK}")
 for theme in PIT_PROFILE["theme_watch"]:
@@ -364,13 +378,17 @@ eps_current = tot_now * USD_PER_EUR * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHA
 eps_bear = tot_bear * USD_PER_EUR * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_HORIZON_B
 eps_bull = tot_bull * USD_PER_EUR * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_HORIZON_B
 print(f"\n  Bridge checks use {FY_PREV} pre-tax margin and effective tax rate. BULL adds 40 bp to margin.")
-print("  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.")
-print(f"  {FY_E} EPS check:  €{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_DIL_B:.4f}B"
+print(f"  {FY_PREV} group earnings after tax were €{GROUP_AFTER_TAX_M:,}m. The parent recorded €{PARENT_PROFIT_M:,}m.")
+print(f"  The group margin includes the €{GROUP_AFTER_TAX_M - PARENT_PROFIT_M:,}m difference. ADR holders participate in parent earnings.")
+print(f"  {FY_E} EPS check:  €{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.2f}% pre-tax × {tax_factor} × {USD_PER_EUR:.4f} USD/EUR ÷ {SHARES_DIL_B:.4f}B"
       f"  ≈  {_usd(eps_current)}")
-print(f"  {FY_H} BEAR check: €{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_HORIZON_B:.4f}B"
+print(f"  {FY_H} BEAR check: €{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.2f}% pre-tax × {tax_factor} × {USD_PER_EUR:.4f} USD/EUR ÷ {SHARES_HORIZON_B:.4f}B"
       f"  ≈  {_usd(eps_bear)}  (scenario {_usd(SCENARIOS['BEAR'][0])})")
-print(f"  {FY_H} BULL check: €{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% pre-tax × {tax_factor} ÷ {SHARES_HORIZON_B:.4f}B"
+print(f"  {FY_H} BULL check: €{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.2f}% pre-tax × {tax_factor} × {USD_PER_EUR:.4f} USD/EUR ÷ {SHARES_HORIZON_B:.4f}B"
       f"  ≈  {_usd(eps_bull)}  (scenario {_usd(SCENARIOS['BULL'][0])})")
+_parent_eps = tot_now * PARENT_PROFIT_M / (REVENUE_HIST[_RY[-1]] * 1000) * USD_PER_EUR / SHARES_DIL_B
+print(f"  Using the parent margin instead gives {_usd(_parent_eps)} per ADR for {FY_E}. "
+      f"The valuation carries {_usd(EPP_TODAY_EPS)} from FY{_FY[-1]}.")
 print(f"  Every 1pp of pre-tax margin ≈ {CUR}{tot_now*USD_PER_EUR*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*USD_PER_EUR*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
 
 print(f"\n  ① SIGNAL DASHBOARD")
@@ -392,19 +410,38 @@ for desc, score, wt in STRUCTURAL_FACTORS:
     arrow = "  +" if score > 0 else "  -" if score < 0 else "  ·"
     print(f"  {arrow}  {desc}  ({score:+.2f} × {wt*100:.0f}%  =  {score*wt:+.3f})")
 
-print(f"\n  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)")
+print(f"\n  ② BEAR CASE ANATOMY  (reference values and downside tests)")
 print("  " + "─" * (W-2))
-print(f"  {'Signal':<34}  {'Current':>8}  {'Bear val':>8}  Move    Trigger")
+print(f"  {'Signal':<34}  {'Current':>8}  {'Reference':>9}  Change  Trigger")
 for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     u = unit.split()[0] if unit else ""
     trigger = narr[:40] if len(narr) <= 40 else narr[:37] + "…"
-    print(f"  {name_:<34}  {_now(cv, u):>8}  {f'{bv:+.1f}{u}':>8}  {_now(bv - cv if cv is not None else None, u):>6}  {trigger}")
+    delta_unit = 'pp' if u == '%' else u
+    print(f"  {name_:<34}  {_now(cv, u):>8}  {f'{bv:+.1f}{u}':>9}  "
+          f"{_now(bv - cv if cv is not None else None, delta_unit):>9}  {trigger}")
 
-print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{CUR}{expected_price(bear_probs, SCENARIOS):,.2f}  (model)  /  {CUR}{SCENARIOS['BEAR'][2]:,.2f} (defined)")
-print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
-print(f"""
-  KEY TRIGGER: {_rev_move};
-  weaker network margins or cash collection would add downside risk.""")
+# A reference value in a tied band can score above BEAR. These comparisons
+# keep all scenario prices fixed and vary only the raw proxy weights.
+_neutral = SIGNALS[-1][6]
+_ref_neutral = bear_composite + (_neutral - SIGNALS[-1][2]) * WEIGHTS[-1]
+_strict_neutral = sum(WEIGHTS[:-1]) + _neutral * WEIGHTS[-1]
+_strict_all = sum(WEIGHTS)
+print("\n  Three annual changes set the bands. Ties take the higher score.")
+print(f"  Sales growth of {RULE_T['revenue'][0]:+g}% scores BULL. An EBIT margin change of {RULE_T['ebit'][0]:+g} bp scores BASE.")
+print(f"  EBITDA growth of {RULE_T['ebitda'][2]:+g}% scores XBULL. Sales skip BASE and EBITDA skips BULL.")
+print(f"  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR "
+      f"and reduces the score by {_ref_neutral - _strict_neutral:.2f}.")
+print(f"  {'Stress (operating inputs / theme score)':<43}  {'Proxy':>6}  {'BEAR weight':>12}  {'Weighted price':>15}")
+for label, raw_score in (("Reference values / 1", bear_composite),
+                         ("Reference values / 2 (neutral)", _ref_neutral),
+                         ("Five BEAR scores / 2 (neutral)", _strict_neutral),
+                         ("All six scores at BEAR / 1", _strict_all)):
+    weights = softmax_probs(raw_score)
+    print(f"  {label:<43}  {raw_score:6.2f}  {weights['BEAR']:12.1%}  {_usd(expected_price(weights, SCENARIOS)):>15}")
+print(f"  Each weighted price blends all four cases. BEAR alone is {_usd(SCENARIOS['BEAR'][2])}.")
+print("  Below the lowest model midpoint (1.25), the scenario weights stay flat.")
+print(f"  Today's proxy gives BEAR a {proxy_probs['BEAR']:.1%} weight. These weights are model assumptions.")
+print(f"  {_rev_move[0].upper() + _rev_move[1:]}.")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))

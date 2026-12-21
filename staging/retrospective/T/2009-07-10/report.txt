@@ -19,6 +19,10 @@
   Q1 FY2009 (2009-04-22): revenue $30.571B -0.6% YoY (-1.6% QoQ). U.S. wireless service $11.668B +9.6%. Wireless subscribers 78.232M +9.6%.
   Operating expenses +0.3%. Operating margin 18.77% (-68.5bp); EPS $0.53 vs $0.57
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service +1,023   Other incl. eliminations -1,196   Total -173
+  The rest of the business absorbed all of the wireless service gain.
+  Profit change (USD millions, YoY)   Reported operating -243   Net nonoperating -196   Pretax -439
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2009 outlook (2009-01-28): Continued consolidated revenue growth in the low single-digit range. BASE uses quarterly revenue growth.
 
   FY2009E EPS check:  $123.280B × 18.6% operating × (1−35.4%) ÷ 5.896B  =  $2.51  (model anchor $2.16)
@@ -44,11 +48,11 @@
   Market composite:   1.85 / 4.00  (closest grid fit to the 15%/yr hurdle from $23.44)
   SCA adjustment:    +0.18  ·  EPP-distance adj +0.20  →  Adj composite 2.68  →  Gap +0.83  [UNDERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 10.9x FY09E vs a 17.0x 10-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 38.2% of sales (+3.5pp YoY).  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.9x FY2008 reported EPS vs a 17.0x 10-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q1 FY2009 revenue growth -0.6% vs a 2.7% 9-yr median  (-0.33 × 20%  =  -0.066)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 75.9% of carried FY2008 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $11.668B in Q1 FY2009. FY2008 Form 10-K, 2009-02-26, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
 

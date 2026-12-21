@@ -85,6 +85,32 @@ def weekly(facts, g):
     if 'eps_growth' in guide:
         anchor = guide['eps_base'] * (1 + sum(guide['eps_growth']) / 200)
     equal(g['EPP_TODAY_EPS'], anchor, 'EPS anchor')
+    guided = 'eps_range' in guide or 'eps_growth' in guide
+    fiscal = f'FY{last + int(guided)} '
+    require(g['MULTIPLE_BASIS'].startswith(fiscal), f'{d} wrong P/E year')
+    require(('carried forward' in g['MULTIPLE_BASIS']) == (not guided), f'{d} P/E basis')
+    check = g['BASIS_CHECK']
+    if guided and last >= 2021:
+        require('G20220125' in ids and len(check) == 4 and 'amortization' in check[0], f'{d} basis change')
+        require(check[2].startswith(f'FY{last} EPS ${g["EPS_NORM"][last]:.2f} carried forward'),
+                f'{d} annual EPS comparison')
+    elif last == 2014:
+        require(len(check) == 3 and 'minimum' in check[0], f'{d} missing sales floor')
+        require(check[2].startswith(f'Latest reported quarter {round(latest["sales_pct"], 1):+g}% YoY'),
+                f'{d} quarter alternative')
+    else:
+        require(not check, f'{d} unexpected guidance test')
+    read = g['WIRELESS_READ']
+    # Quarterly restatements replace financial statements. Operating quotes stay as released.
+    prints = known('prints')
+    operating = prints[-1]
+    require(f'[{operating["source"]}]' in read, f'{d} missing operating source')
+    for lag, prior in enumerate(reversed(prints[:-1]), 1):
+        matched = (lag in (1, 4) and prior['metric'] == operating['metric']
+                   and ('phone' in prior['quote']) == ('phone' in operating['quote']))
+        require((f'[{prior["source"]}]' in read) == matched, f'{d} churn scope')
+        if matched:
+            require(prior['source'] in ids, f'{d} missing churn comparison source')
     target = guide.get('revenue_growth', [round(latest['sales_pct'], 1)] * 2)
     require(list(g['FWD_GUIDE']) == target, f'{d} sales guide')
     equal(
@@ -116,6 +142,12 @@ def main():
         '2023-01-25': (2022, 5.06),
         '2026-12-11': ('EPP_TODAY_EPS', 5.05),
     }
+    examples = {
+        '2015-02-06': ('BASIS_CHECK', ('BASE $53.92, RICH', 'BASE $56.96, FAIR')),
+        '2018-04-25': ('WIRELESS_READ', ('phone churn 0.80%', 'change scope')),
+        '2024-01-24': ('WIRELESS_READ', ('1.18%', '+4 bp vs Q4 FY2022', '+3 bp vs Q3 FY2023')),
+        '2026-12-11': ('WIRELESS_READ', ('406,000', '+222,000 vs Q2 FY2026')),
+    }
     folder = RETRO.parent / 'staging/retrospective/VZ'
     models = sorted(folder.glob('????-??-??/model.py'))
     require(len(models) == 989, 'expected 989 weekly VZ models')
@@ -124,11 +156,18 @@ def main():
         g = constants(file.read_text())
         require(d == g['AS_OF'], f'{d} wrong model')
         weekly(facts, g)
+        if d == '2024-01-24':
+            require('EPP $46.00' in g['BASIS_CHECK'][1] and 'CHEAP / WATCHLIST' in g['BASIS_CHECK'][1]
+                    and 'EPP $30.25' in g['BASIS_CHECK'][2] and 'RICH / AVOID' in g['BASIS_CHECK'][2],
+                    'FY2023 impairment check')
+        if d in examples:
+            name, tokens = examples.pop(d)
+            require(all(token in str(g[name]) for token in tokens), f'{d} {name} example')
         if d in checks:
             key, want = checks.pop(d)
             value = (g['EPS_NORM'] if isinstance(key, int) else g)[key]
             require(isclose(value, want), f'{d} {key} {value} differs from {want}')
-    require(not checks, f'missing dates {checks}')
+    require(not checks and not examples, f'missing dates {checks} {examples}')
     print(f'VZ passed {len(models)} weekly statement, guidance, ownership and cash checks')
 
 

@@ -89,11 +89,13 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
     # Skip unusable years. Carry current EPS past March until Q4 is out.
     start = max(minus_years(as_of, 10), fy_end(2001))
     window, skipped = {}, set()
+    current_days = 0
     for day in days:
         if day > start:
             y = min(fiscal_year(day), current_fy)
             if y in history:
                 window[day] = prices[day][2] / history[y]
+                current_days += y == current_fy
             else:
                 skipped.add(y)
     assert window and min(history.values()) > 0
@@ -110,6 +112,7 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
     local_low = min(year, key=lambda day: prices[day][2])
     return {
         'CURRENT_PRICE': round(close, 2), 'PE_PCTL': percentiles,
+        'PE_SAMPLE': (len(window), current_days),
         'PE_NOW_PCTL': round(sum(value <= close / eps_now for value in ranked) / len(ranked) * 100),
         'WINDOW_LABEL': ('10-yr' if duration > 9.9 else f'{duration:.1f}-yr')
                         + ''.join(f' ex-FY{y%100:02d}' for y in sorted(skipped)),
@@ -141,6 +144,30 @@ def money(pair, whole=False):
             return f'${x:,.0f}'
         return f'(${-x:.2f})' if x < 0 else f'${x:.2f}'
     return amount(pair[0]) + (f' to {amount(pair[1])}' if pair[1] != pair[0] else '')
+
+
+def operating_bridge(latest):
+    """Reconcile EA's current release using both of its own comparative columns."""
+    now, prior = (latest[k]['revenue'] for k in ('current', 'prior'))
+    mix = latest['mix']
+    changes = [f"{name} {a - b:+,.0f}" for name, (a, b) in mix.items()]
+    # Keep geography, product type and distribution channel definitions separate.
+    focus = next(k for k in ('Live services and other', 'Digital', 'Service and other', 'North America')
+                 if k in mix)
+    a, b = mix[focus]
+    lines = [
+        f"Year-on-year change in GAAP revenue ($M)   {'  |  '.join(changes)}  |  Total {now - prior:+,.0f}",
+        f"{focus} accounted for {a / now:.1%} of revenue vs {b / prior:.1%} a year ago"
+        f" and contributed {(a - b) / prior * 100:+.1f} points to total growth."
+    ]
+    if latest['bookings']:
+        current, previous = latest['bookings']
+        growth = pct(current, previous)
+        lines.append(f"Net bookings were ${current:,.0f}M vs ${previous:,.0f}M ({growth:+.1f}%)."
+                     f" The gap to GAAP revenue growth was {growth - pct(now, prior):+.1f} points.")
+        if (current - previous) * (now - prior) < 0:
+            lines.append("Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.")
+    return '\n  '.join(lines)
 
 
 def guidance(as_of, prints, guides, updates, annual, eps, ids):
@@ -206,12 +233,20 @@ def guidance(as_of, prints, guides, updates, annual, eps, ids):
             comments.append(note['note'])
     if midpoint is not None and midpoint > 0:
         anchor, label = midpoint, f"FY{fy} GAAP diluted EPS guidance midpoint"
+        pe_basis = f"FY{fy} GAAP EPS guidance midpoint"
     else:
         if midpoint is not None:
-            comments.append("The guidance midpoint is a loss, so it has no P/E.")
-        anchor = eps[max(eps)]
-        label = f"last usable full year, FY{max(eps)} diluted EPS carried forward"
-    return dict(EPP_TODAY_EPS=anchor, EPS_LABEL=label, FWD_GUIDE=forward,
+            comments.append("The guidance midpoint is nonpositive, so it has no P/E.")
+        actual = max(eps)
+        anchor = eps[actual]
+        accounting = 'GAAP' if anchor == annual['years'][str(actual)]['eps'] else 'issuer-adjusted'
+        pe_basis = f"FY{actual} {accounting} EPS carried forward"
+        label = f"last usable full year, {pe_basis}"
+        if actual < y:
+            years = 'year' if y - actual == 1 else 'years'
+            comments.append(f"FY{actual} earnings predate {y - actual} excluded fiscal {years}. "
+                            "Check whether that profit still represents the business.")
+    return dict(EPP_TODAY_EPS=anchor, EPS_LABEL=label, PE_BASIS=pe_basis, FWD_GUIDE=forward,
                 FWD_GUIDE_LABEL=f"{period} {basis}", FWD_BASIS_SHORT=basis, FWD_PERIOD=period,
                 GUIDE_TEXT=' '.join(comments), MARGIN_GUIDED=guide_margin is not None,
                 MARGIN_SIGNAL_NAME='Guided operating margin change' if guide_margin is not None else 'Operating margin change',
@@ -283,9 +318,6 @@ def build(as_of, facts, raw, spx, engine, out):
         margin=round(operating_margin(current), 2), margin_bp=round(signals['margin'], 1),
         eps_q=current['eps'], eps_q_prior=prior['eps'])
     revenue_text = "Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix."
-    if latest['bookings']:
-        now, prev = latest['bookings']
-        revenue_text += f" Net bookings were ${now:,.0f}M ({pct(now, prev):+.1f}% YoY). Only recognized revenue enters the model."
     if annual['excluded']:
         revenue_text += " EPS gaps in this history include " + ', '.join('FY'+y for y in annual['excluded']) + '.'
     for y, text in annual['adjustments'].items():
@@ -309,10 +341,12 @@ def build(as_of, facts, raw, spx, engine, out):
         **forecast, 'SHARES_DIL_B': current['shares']/1000, 'GROUPS': groups,
         'GROUPS_BASIS': latest['quarter'] + ' reported net revenue',
         'NEXT_PRINT': 'Next earnings release', 'DEAL_TEXT': deal_text,
-        'SHARE_GAIN_TEXT': f"Recurring sports titles including {profile['franchise']} support repeat demand.",
+        'SHARE_GAIN_TEXT': (f"The franchise score assumes repeat demand for titles such as {profile['franchise']}. "
+                            f"R&D absorbed {current['rd']/current['gross']:.1%} of gross profit "
+                            f"vs {prior['rd']/prior['gross']:.1%} a year ago."),
         'BALANCE_TEXT': (f"Cash and short-term investments of ${latest['liquid']:,.0f}M against "
                          f"${latest['current_liab']:,.0f}M of current liabilities."),
-        'REVENUE_TEXT': revenue_text, 'CAPITAL_RETURN': capital,
+        'REVENUE_TEXT': revenue_text, 'OPERATING_BRIDGE': operating_bridge(latest), 'CAPITAL_RETURN': capital,
         'THEME_FACTORS': [], 'THEME_SIGNAL_NAME': 'Disruption theme', 'THEME_SIGNAL_TRIGGER': 'Players switch to substitute products',
         'THEME_SUMMARY': theme_summary, 'KEY_TRIGGER_TAIL': 'High fixed development spending can amplify a sales miss.',
         'CATALYST_3': f"(3) Development spending growth versus sales ({signals['rd']:+.1f}pp gap).",

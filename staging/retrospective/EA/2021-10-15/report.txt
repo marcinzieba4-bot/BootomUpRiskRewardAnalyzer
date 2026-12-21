@@ -18,7 +18,11 @@
   FY2022E = FY21 $5.629B × (1 + 21.7%: annual guide midpoint); split pro rata to Q1 FY2022 reported net revenue
   Q1 FY2022 (2021-08-05): revenue $1.551B +6.3% YoY (+15.2% QoQ). Gross margin 79.69% (-57.0bp).
   R&D $515M and marketing $190M. Operating margin 20.76% (-1152.2bp). EPS $0.71 vs $1.25
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $1,336M (-3.9% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game -37  |  Live services and other +129  |  Total +92
+  Live services and other accounted for 79.2% of revenue vs 75.4% a year ago and contributed +8.8 points to total growth.
+  Net bookings were $1,336M vs $1,390M (-3.9%). The gap to GAAP revenue growth was -10.2 points.
+  Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
@@ -41,14 +45,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of -3.9% scores 2/4 on the sales scale. Substituting only this signal gives 1.85/4. The model scores GAAP revenue.
 
   Proxy composite:    1.85 / 4.00
   Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $134.75)
   SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.65  →  Gap -2.12  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 85.3x FY22E vs a 26.3x 7.5-yr ex-FY12 ex-FY13 ex-FY14 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 41.7% of gross profit vs 37.4% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 85.3x on FY2022 GAAP EPS guidance midpoint vs a 26.3x 7.5-yr ex-FY12 ex-FY13 ex-FY14 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q2 FY2022 quarter revenue guide +54.2% vs a 1.7% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Cash and short-term investments of $3,719M against $2,471M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -74,6 +79,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $1.58  (FY2022 GAAP diluted EPS guidance midpoint)
+  Of 1,902 daily multiples, 137 use FY2022 GAAP EPS guidance midpoint. The remaining 1,765 use historical earnings.
   Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 44.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $31.60/share
@@ -149,7 +155,7 @@
   (2) Gross margin against 79.69% in Q1 FY2022.
   (3) Development spending growth versus sales (+11.3pp gap).
   (4) Marketing spending growth versus sales (+50.7pp gap).
-  (5) Capital at 85x — Quarterly dividend of $0.17 announced in the filing dated 2021-08-05, annualized at $0.68.
+  (5) Capital at 85.3x on FY2022 GAAP EPS guidance midpoint — Quarterly dividend of $0.17 announced in the filing dated 2021-08-05, annualized at $0.68.
   ✕ AVOID  |  EPP floor $31.60  |  ADD below ~$47.84  |  TRIM above $81.11
 ════════════════════════════════════════════════════════════════════════
 

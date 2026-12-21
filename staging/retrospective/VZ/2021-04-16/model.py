@@ -39,6 +39,7 @@ LATEST = {'sales_pct': -0.23867721063982605, 'da_bp': 29.34327784410371, 'intere
 PREV_SALES = (-4.107131999756797, 'Q3 FY2020')
 EPP_TODAY_EPS = 5.075
 EPS_LABEL = 'FY2021 adjusted EPS guidance $5.00–$5.15 midpoint.'
+MULTIPLE_BASIS = 'FY2021 adjusted guidance'
 FWD_GUIDE = (-0.2, -0.2)
 FWD_PERIOD = 'Q4 FY2020'
 FWD_GUIDE_LABEL = 'Q4 FY2020 reported growth'
@@ -53,17 +54,19 @@ SHARES_DIL_B = 4.143
 GROUPS = [('Consumer', 88.533, -2.7708223510806484), ('Business', 30.962, -1.5297522501033667), ('Corporate and eliminations', 8.797, None)]
 GROUPS_BASIS = 'FY2020 segment revenue weights including eliminations'
 NEXT_PRINT = 'Next quarterly release'
-SHARE_GAIN_TEXT = 'Franchise supported by wireless and fixed network access'
+SHARE_GAIN_TEXT = 'Fixed franchise score. Retail postpaid churn 0.96%'
+WIRELESS_READ = 'Retail postpaid churn 0.96% in Q4 FY2020 [Q4_2020]. -13 bp vs Q4 FY2019 [Q4_2019], +16 bp vs Q3 FY2020 [Q3_2020].'
 BALANCE_TEXT = 'Quarterly interest expense $1,080m, 3.1% of sales'
 REVENUE_TEXT = 'Diluted EPS uses the latest published figure before special items where eligible. FY2020 reported EPS $4.30, adjusted $4.90. Update available 2019-06-19. The new Consumer and Business groups reorganize the network businesses by customer.'
-QUARTER_TABLE = 'Q4 FY2020 operating margin uses the reported figure. Operating income $7,180m, depreciation and amortization $4,197m, interest $1,080m. Retail churn — “retail postpaid churn of 0.96 percent”.'
+QUARTER_TABLE = 'Q4 FY2020 operating margin uses the reported figure. Operating income $7,180m, depreciation and amortization $4,197m, interest $1,080m. [Q4_2020]'
 CAPITAL_RETURN = 'Quarterly dividend $0.6275 declared 2021-03-03, $2.51 annualized'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Watch bundled video'
 THEME_SIGNAL_TRIGGER = 'Loss of paid video subscribers'
 THEME_SUMMARY = 'bundled video on watch without a market read'
-CATALYST_3 = '  (3) Retail churn — retail postpaid churn of 0.96 percent'
-CATALYST_4 = '  (4) Track network protection expense and service reliability.'
+CATALYST_3 = '(3) Check whether retention improves from 0.96% churn as equipment sales and prices change.'
+CATALYST_4 = '(4) Track network protection expense and service reliability.'
+BASIS_CHECK = []
 
 
 # ═════════════════════════════════════════════════════════════════════════════
@@ -141,7 +144,7 @@ GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10))
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
-    (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
+    (f"Multiple: {PE_NOW:.1f}x {MULTIPLE_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
     ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
       f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
@@ -345,6 +348,7 @@ print(f"  D&A {L['da_pct']:.2f}% of revenue ({_now(L['da_bp'], 'bp')} YoY). "
 print(f"  Operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY). "
       f"Reported diluted EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
 print(f"  {QUARTER_TABLE}")
+print(f"  Wireless operating context (unscored)  ·  {WIRELESS_READ}")
 print(f"  {REVENUE_TEXT}")
 print(f"  {GUIDE_TEXT}")
 print(f"  {FILING_RISK}")
@@ -510,6 +514,12 @@ for name_, kw in VARIANTS:
                        "cons_return_2yr": round(cons_total_ret, 1)})
     print(f"  {name_:<44}  {r['rb']:>6.2f}x  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
 
+if BASIS_CHECK:
+    print()
+    print("  Additional sensitivity (the first line of prices uses the original assumptions)")
+    for comparison in BASIS_CHECK:
+        print(f"  {comparison}")
+
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
@@ -528,9 +538,9 @@ summary = (
     f"{TICKER} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {MULTIPLE_BASIS} ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
+    f"At {PE_NOW:.1f}x on {MULTIPLE_BASIS}, the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
     f"revenue {_now(L['sales_pct'], '%')} YoY in {L['quarter']}, forward revenues {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}); {THEME_SUMMARY}."
     + "".join(f" {message}" for message in _warnings)
 )

@@ -21,16 +21,20 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.1202 as of 2015-06-26.
   Quarter versus year ago (€m). Revenue 16,842 vs 14,894, EBITDA 4,160 vs 5,638, EBIT 1,466 vs 3,142, operating cash 3,308 vs 2,962, parent profit 787 vs 1,817.
   Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
+  FY2014 sales change (€m). Group +2,526, of which international +2,901 and Germany -375 based on rounded revenue shares.
+  Q1 2015 change from a year ago (€m). EBITDA -1,478, EBIT -1,676, operating cash +346, profit attributable to the parent -1,030.
   The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2015 reported revenue growth in euros as the forward proxy.
   R2014Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn.
   Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
   Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
 
   Bridge checks use FY2014 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2015E EPS check:  €70.870B × 6.94% pre-tax × (1 − 25.43%) ÷ 4.4760B  ≈  $0.92
-  FY2017E BEAR check: €70.870B × 6.94% pre-tax × (1 − 25.43%) ÷ 4.5071B  ≈  $0.91  (scenario $0.23)
-  FY2017E BULL check: €71.660B × 7.34% pre-tax × (1 − 25.43%) ÷ 4.5071B  ≈  $0.98  (scenario $0.93)
+  FY2014 group earnings after tax were €3,244m. The parent recorded €2,924m.
+  The group margin includes the €320m difference. ADR holders participate in parent earnings.
+  FY2015E EPS check:  €70.870B × 6.94% pre-tax × (1 − 25.43%) × 1.1202 USD/EUR ÷ 4.4760B  ≈  $0.92
+  FY2017E BEAR check: €70.870B × 6.94% pre-tax × (1 − 25.43%) × 1.1202 USD/EUR ÷ 4.5071B  ≈  $0.91  (scenario $0.23)
+  FY2017E BULL check: €71.660B × 7.34% pre-tax × (1 − 25.43%) × 1.1202 USD/EUR ÷ 4.5071B  ≈  $0.98  (scenario $0.93)
+  Using the parent margin instead gives $0.83 per ADR for FY2015E. The valuation carries $0.73 from FY2014.
   Every 1pp of pre-tax margin ≈ $0.132 EPS ≈ $2.49/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -49,25 +53,33 @@
 
   Structural factors:
     +  Network franchise. FY2014 international revenue 60.1% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 24.9x FY15E vs a 18.8x 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
+    -  Multiple: 24.9x FY2014 IFRS EPS carried into FY15E vs a 18.8x 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
     +  Growth vs own history: Q1 2015 reported revenue growth +13.1% vs a 1.9% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  FY2014 net debt €42.5bn, operating cash €13.39bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                    +13.1%     +3.0%  -10.1%  Customer or price pressure
-  EBITDA growth                         -26.2%    -42.0%  -15.8%  Service gross profit weakens
-  EBIT margin change                  -1239.1bp  -420.0bp  +819.1bp  Operating costs outpace sales
-  Operating cash margin change         -24.6bp  -600.0bp  -575.4bp  Less cash collected per euro of sales
-  Parent net profit growth              -56.7%    -64.0%   -7.3%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                    +13.1%      +3.0%    -10.1pp  Customer or price pressure
+  EBITDA growth                         -26.2%     -42.0%    -15.8pp  Service gross profit weakens
+  EBIT margin change                  -1239.1bp   -420.0bp   +819.1bp  Operating costs outpace sales
+  Operating cash margin change         -24.6bp   -600.0bp   -575.4bp  Less cash collected per euro of sales
+  Parent net profit growth              -56.7%     -64.0%     -7.3pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$11.00  (model)  /  $2.74 (defined)
-  Bear probability (proxy model):  17.0%
-
-  KEY TRIGGER: net revenue went from +8.5% (Q4 2014) to +13.1% YoY (Q1 2015), -0.9% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%           $11.00
+  Reference values / 2 (neutral)                 1.70         36.7%           $12.97
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%            $7.23
+  All six scores at BEAR / 1                     1.00         72.2%            $7.23
+  Each weighted price blends all four cases. BEAR alone is $2.74.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 17.0% weight. These weights are model assumptions.
+  Net revenue went from +8.5% (Q4 2014) to +13.1% YoY (Q1 2015), -0.9% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────

@@ -42,6 +42,7 @@ PREV_SALES = (-4.568675128828604, 'Q1 FY2020')
 EPP_TODAY_EPS = 1.89
 EPS_LABEL = 'FY2019 reported diluted EPS carried forward'
 EPS_NOTES = ['FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.']
+EPS_BASIS = 'FY2019 reported EPS'
 FWD_GUIDE = (-8.9, -8.9)
 FWD_GUIDE_LABEL = 'Q2 FY2020 revenue growth'
 FWD_BASIS_SHORT = 'quarterly revenue YoY'
@@ -57,8 +58,9 @@ SHARES_DIL_B = 7.17
 GROUPS = [('U.S. wireless service', 13.669, None), ('Other and eliminations', 27.281, None)]
 GROUPS_BASIS = 'Q2 FY2020 revenue'
 NEXT_PRINT = 'Next earnings release'
-SHARE_GAIN_TEXT = 'Network coverage and recurring subscriptions support the franchise.'
-BALANCE_TEXT = 'Fixed house score. Network investment and debt service compete for cash.'
+OPERATING_BRIDGE = ['Sales change (USD millions, YoY)   U.S. wireless service -155   Other incl. eliminations -3,852   Total -4,007', 'Profit change (USD millions, YoY)   Reported operating -3,968   Net nonoperating +1,393   Pretax -2,575', 'The nonoperating balance includes financing and other items. It cannot isolate interest expense.']
+SHARE_GAIN_TEXT = 'U.S. wireless service is 33.4% of sales (+2.6pp YoY).'
+BALANCE_TEXT = 'The annualized dividend is 110.1% of carried FY2019 EPS. Cash coverage also depends on network spending and debt service.'
 REVENUE_TEXT = 'Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.'
 CAPITAL_RETURN = 'Quarterly rate of $0.5200 per share declared 2020-06-26, annualized at $2.08.'
 THEME_FACTORS = []
@@ -145,7 +147,7 @@ GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10))
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
-    (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
+    (f"Multiple: {PE_NOW:.1f}x {EPS_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
     ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
       f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
@@ -352,6 +354,8 @@ print(f"  Operating expenses {L['expense_pct']:+.1f}%. Operating margin {L['marg
 print(f"  {REVENUE_TEXT}")
 if "revised" in L:
     print(f"  {L['revision_note']}")
+for line in OPERATING_BRIDGE:
+    print(f"  {line}")
 print(f"  {GUIDE_TEXT}")
 for note in EPS_NOTES:
     print(f"  {note}")
@@ -390,7 +394,7 @@ print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
 print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")
 
-print(f"\n  Structural factors:")
+print("\n  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)")
 for desc, score, wt in STRUCTURAL_FACTORS:
     arrow = "  +" if score > 0 else "  -" if score < 0 else "  ·"
     print(f"  {arrow}  {desc}  ({score:+.2f} × {wt*100:.0f}%  =  {score*wt:+.3f})")
@@ -472,6 +476,13 @@ _read = ("the price asks for more than the numbers support" if adj_gap < -0.20 e
 print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2f}  /  Current: {CUR}{CURRENT_PRICE:,.2f}")
 print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
 print(f"  Downside (→ Bear {CUR}{SCENARIOS['BEAR'][2]:.2f}): {ev['down']*100:.1f}%   Upside (→ Bull {CUR}{SCENARIOS['BULL'][2]:.2f}): {ev['up']*100:.1f}%   Ratio B {ratio_b:.2f}x  →  {signal_full}")
+if SCENARIOS["BASE"][2] < SCENARIOS["BEAR"][2]:
+    low = SCENARIOS["BASE"][2]
+    loss = (CURRENT_PRICE - low) / CURRENT_PRICE
+    alternate = round(loss / ev["up"], 2) if ev["up"] > 0 else math.inf
+    print(f"  Warning. BASE falls below BEAR. Projected EPS shrinks {abs(SCENARIO_CAGR['BASE']):.1%} a year in BASE.")
+    print(f"  Using the lowest scenario (${low:.2f}) gives {loss:.1%} downside and Ratio B {alternate:.2f}x "
+          f"→ {legacy_tier(alternate)[0]}. The published tier uses BEAR.")
 print(f"""
   To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f} the market needs {CUR}{market_target_ev:,.2f} in two years —
   {_band}. The closest market composite is {mkt_composite:.2f} against a model
@@ -522,9 +533,9 @@ summary = (
     f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {EPS_BASIS} ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}.{fit_note} "
+    f"At {PE_NOW:.1f}x {EPS_BASIS} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}.{fit_note} "
     f"The {FWD_GUIDE_LABEL} of {_pct_range(*FWD_GUIDE)} feeds BASE. "
     f"{THEME_SUMMARY[0].upper() + THEME_SUMMARY[1:]}."
 )

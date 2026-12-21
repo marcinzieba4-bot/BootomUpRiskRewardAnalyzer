@@ -4,6 +4,14 @@
 
 The valuation depends on whether a hit game produces a repeatable year of earnings. Retail sales, recognized revenue and annual profit from one launch can appear on three different dates. A subsequent loss can leave that profit in the valuation for years. When annual guidance finally turns positive again, the model can mark the stock sharply *more* expensive. In 2016 and 2026 the new profit estimates were smaller than the old profits they displaced.
 
+## Did valuation add information beyond the long advance?
+
+[Across the 885 completed starts](DIAGNOSTICS.md), labeling every week CHEAP would have passed 558 times against 533 for the model. The gap comes into focus in 2014–17, when a permanent CHEAP call passed 194 of 208 times and the model passed 140. In 2018–21 the order reversed to 86 against 130. The release cycle changed how much the distinction between attractive and expensive prices mattered.
+
+The conservative return estimate ranked actual two-year returns better than entry price in absolute terms (Spearman +0.452 against −0.278). Its association stayed positive at the 67 first entries into new price states (+0.435). The operating score was weakly negative across weeks (−0.137). This gives some support to the ordering of opportunities even where the dollar estimates proved unreliable.
+
+Shortening P/E history cost 96 weekly passes, of which 72 came from 2014–17. The shorter window lost 73 calls and picked up only one in that block. The effect survived counting only the 67 openings across the full history, where the model passed 32 times and the shorter window 25.
+
 ## What the calls captured
 
 The [weekly series](SERIES.md) has 989 starts from January 4, 2008 through December 11, 2026. All 434 CHEAP starts have two-year outcomes. Of the 439 RICH starts, 92 are still open. The completed sample favors CHEAP by a wide margin, but much of the advantage comes from one sustained rise.
@@ -157,6 +165,8 @@ Grand Theft Auto products contributed 68.9% of FY2014 sales. The annual profit o
 
 The opening example begins on [August 7, 2014](2014-08-07/report.txt). Management expected $95–110 million of deferral-adjusted sales in the coming quarter against $1.269 billion in the launch comparison. The model’s annual EPS growth assumption of −96.9%, repeated twice, reduced $3.20 to less than half a cent. Rounding EPS before multiplication produced **a zero BASE price** for twelve weeks. With no consecutive profitable years available in this history, BEAR used flat EPS and came to $16.96. The conservative case also floors growth at zero. Its projected return was **+149.6%** even as BASE implied a total loss.
 
+**How much downside did BEAR miss?** That quarter supplied just 7.3% of the full-year revenue midpoint. At the FY2014 mix, offsetting a 1% fall in Grand Theft Auto revenue required 2.22% growth from every other title combined. Carrying the weak quarter through two years produced the lowest scenario. At $20.51 the return to BEAR was −17.3%. Measuring downside to the zero BASE price instead raised Ratio B from 0.03× to 0.20×. The $123.75 BULL case kept the legacy tier at BUY even against a complete loss. Across all 78 inversions using the lowest scenario in Ratio B changed no tier. The confidence implied by that stability depends on very large modeled upside.
+
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014–2017 | 208 | 208 | +102.8 | +1.4 to +262.9 | +85.2 | +79.0 | -22.3 | 191 | 194 | 140 |
@@ -295,6 +305,8 @@ The [May 19, 2023](2023-05-19/report.txt) and [August 10](2023-08-10/report.txt)
 
 The [May 2, 2025 notice](2025-05-02/report.txt) moved Grand Theft Auto VI to May 2026. A [November 7 update](2025-11-07/report.txt) moved it again to November 2026. The first entry [rose 16.8% in six months](2025-05-02/outcome.json) but lost 1.6% over one year. The second [lost 7.4%](2025-11-07/outcome.json) over one year. These windows cover many other developments. Neither measures the announcement’s immediate price effect.
 
+**How much of the loss came from goodwill?** In the [May 23, 2025 report](2025-05-23/report.txt), adding $3,545.2 million of impairment back to FY2025 operating income still left a loss of $845.9 million, or 15.0% of revenue. Recovering the $3.58 used in P/E would have required a 10.55% net margin at the FY2026 sales midpoint and the latest diluted share count. The company guided to a $2.62 loss at midpoint. The opposite extreme, carrying the heavily impaired net margin into the two-year BULL bridge with just 40 basis points of improvement, gave a $31.35 loss per share. The positive $6.80 BULL scenario required a 17.16% net margin on those same sales and shares. Treat that gap as a measure of how much profit recovery the valuation assumes.
+
 **A percentile jumped before the launch.** The $3.58 figure lasted 197 weeks, including 123 completed two-year paths. All 123 finished above entry, yet 31 lagged SPY. From [May 15, 2026](2026-05-15/analysis.json) to [May 22](2026-05-22/report.txt), a positive $0.55–0.75 FY2027 outlook pushed P/E from 67.7× to 350.1× as the price fell. EPP dropped from $132.46 to $22.75. The low denominator then began to change the stock’s own P/E distribution.
 
 On [October 30](2026-10-30/report.txt), 148 of 1,512 eligible daily P/Es used FY2027 earnings. By [November 6](2026-11-06/report.txt) that count reached 153. Every one exceeded the highest multiple in the older years. The [builder](../../../retro/build_ttwo.py) selects the 153rd highest observation for the 90th percentile at this sample size. It moved from 82.4× to **292.6×**, the October 30 close of $190.17 divided by $0.65. With projected EPS unchanged at $2.62, XBULL went from $215.89 to $766.61. Five trading sessions had put the current fiscal year in control of the highest scenario.
@@ -324,6 +336,21 @@ The [November 20 notice](2026-11-20/report.txt) reported $3.79 billion in estima
 | [2026-05-22](2026-05-22/analysis.json) · Q4 FY2026 · FY2027E $0.65 | 11 | 0 | — | — | — | — | — | — | — | — |
 | [2026-08-07](2026-08-07/analysis.json) · Q1 FY2027 · FY2027E $0.65 | 14 | 0 | — | — | — | — | — | — | — | — |
 | [2026-11-11](2026-11-11/analysis.json) · Q2 FY2027 · FY2027E $0.66 | 5 | 0 | — | — | — | — | — | — | — | — |
+
+## Did bookings anticipate next quarter’s revenue?
+
+The [recognition test](../../../retro/generators/ttwo/recognition.py) uses one observation per release from Q2 FY2018, when the ledger first reports Net Bookings. For each of 36 completed pairs, compare next quarter’s actual GAAP revenue growth with three estimates available at the first release. Carry forward either reported revenue growth or net bookings growth, or use the midpoint of the company’s next-quarter GAAP revenue range against the published prior-year figure. All growth rates are year over year. This test ends with [Q2 FY2027 results](2026-11-11/report.txt). The earlier deferral-adjusted revenue, Bookings and Net Sales series stay separate.
+
+Each count measures correct directions. Parentheses give the median absolute error in percentage points. The last line isolates quarters when bookings and recognized revenue moved in opposite directions.
+
+* **Q2 FY2018–Q4 FY2022** · reported revenue 11/19 (18.3 pp), net bookings 10/19 (20.6 pp), management guidance 16/19 (7.0 pp).
+* **Q1 FY2023 onward** · reported revenue 12/17 (6.5 pp), net bookings 13/17 (7.4 pp), management guidance 15/17 (3.6 pp).
+* **All completed pairs** · reported revenue 23/36 (13.8 pp), net bookings 23/36 (11.7 pp), management guidance 31/36 (4.8 pp).
+* **Only opposing signs** · reported revenue 3/6 (13.8 pp), net bookings 3/6 (8.6 pp), management guidance 5/6 (4.1 pp).
+
+The guide was more accurate in both periods, even including the [May 2022 standalone forecast](2022-05-18/report.txt) of 2.7% growth against the [combined business’s 35.5% increase](2022-08-10/report.txt). The split uses the first reporting quarter with Zynga as the new starting point. Adjacent pairs share a release, and last year’s comparison can include a different portfolio of games.
+
+[August 2026](2026-08-07/report.txt) illustrates what bookings contributed. Sales rose 2.0% while bookings fell 2.6%. Next quarter’s revenue dropped 15.6%, closer to management’s projected 18.5% decline. Six disagreements yielded three wins apiece for bookings and revenue. The results support using guidance over a single quarter. They offer little evidence for extrapolating one quarter over two years. On [November 20](2026-11-20/report.txt), the launch quarter alone made up 41.4% of planned sales. Its implied growth of 96.9% compared with just 21.4% for the year.
 
 ## Which choices changed the conclusions?
 
@@ -390,6 +417,7 @@ An independent study could separate publishers reporting first positive guidance
 Run these commands from the repository root with the [reviewed price cache](../../../retro/extended_checks.md). The [findings script](../../../retro/tools/extended_findings.py) reads saved analyses, model literals and labels. The row export supports the additional date ranges and landing counts above. For the nearest-price error, use the minimum absolute distance from the four saved scenario prices to the two-year close, divided by that close.
 
 ```sh
+python3 -I retro/generators/ttwo/recognition.py --check
 python3 retro/tools/extended_findings.py TTWO --check
 python3 retro/tools/extended_findings.py TTWO --rows
 python3 retro/tools/extended_labels.py TTWO --cache retro/.cache

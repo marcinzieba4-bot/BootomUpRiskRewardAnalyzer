@@ -19,6 +19,9 @@
   Q3 FY2025 (2025-10-22): revenue $30.709B +1.6% YoY (-0.4% QoQ). U.S. wireless service $16.926B +2.3%. Wireless subscribers 118.982M +2.5%.
   Operating expenses -12.5%. Operating margin 19.93% (+1292.2bp); EPS $1.29 vs $(0.03)
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated. The subscriber series excludes connected devices.
+  Sales change (USD millions, YoY)   U.S. wireless service +387   Other incl. eliminations +109   Total +496
+  Profit change (USD millions, YoY)   Reported operating +4,003   Net nonoperating +5,220   Pretax +9,223
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2025 outlook (2025-10-22): Adjusted EPS* in the higher end of the $1.97 to $2.07 range. Higher end in words. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
   FY2020 excluded. Loss year with recurring amortization excluded from the reconciliation.
@@ -48,11 +51,11 @@
   Market composite:   3.22 / 4.00  (closest grid fit to the 15%/yr hurdle from $24.56)
   SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.70  →  Gap -0.52  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 16.5x FY25E vs a 13.0x 10-yr ex-FY17 ex-FY20 ex-FY22 median (64th percentile of its own range)  (-0.23 × 25%  =  -0.058)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 55.1% of sales (+0.4pp YoY).  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.5x FY2024 reported EPS vs a 13.0x 10-yr ex-FY17 ex-FY20 ex-FY22 median (64th percentile of its own range)  (-0.23 × 25%  =  -0.058)
     +  Growth vs own history: Q3 FY2025 revenue growth +1.6% vs a -0.1% 9-yr median  (+0.17 × 20%  =  +0.034)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 74.5% of carried FY2024 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $16.926B in Q3 FY2025. FY2024 Form 10-K, 2025-02-13, on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest.
 

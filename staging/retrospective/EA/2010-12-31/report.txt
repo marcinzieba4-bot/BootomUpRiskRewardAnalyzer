@@ -21,7 +21,9 @@
   Q2 FY2011 (2010-11-03): revenue $0.631B -19.9% YoY (-22.6% QoQ). Gross margin 42.47% (+1772.6bp).
   R&D $277M and marketing $173M. Operating margin -39.94% (+1298.2bp). EPS $(0.61) vs $(1.21)
   Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010.
-  Q3 FY2011 net revenue guide of $940 to $1,065 million compares with $1,243M in Q3 FY2010. FY2011 outlook dated 2010-11-03 gives GAAP net revenue of $3,350 to $3,600 million and diluted EPS of ($0.85) to ($0.55). The guidance midpoint is a loss, so it has no P/E.
+  Year-on-year change in GAAP revenue ($M)   North America -152  |  Europe -6  |  Asia +1  |  Total -157
+  North America accounted for 51.8% of revenue vs 60.8% a year ago and contributed -19.3 points to total growth.
+  Q3 FY2011 net revenue guide of $940 to $1,065 million compares with $1,243M in Q3 FY2010. FY2011 outlook dated 2010-11-03 gives GAAP net revenue of $3,350 to $3,600 million and diluted EPS of ($0.85) to ($0.55). The guidance midpoint is nonpositive, so it has no P/E. FY2007 earnings predate 3 excluded fiscal years. Check whether that profit still represents the business.
 
   FY2011E EPS check:  $3.470B × -18.8% operating × (1−4.1%) ÷ 0.329B  =  $-1.90  (model anchor $0.24)
   FY2013E BEAR check: $3.470B × -18.8% × (1−4.1%) ÷ 0.340B  =  $-1.84  (scenario $0.02)
@@ -46,8 +48,8 @@
   SCA adjustment:    +0.01  ·  EPP-distance adj -0.10  →  Adj composite 2.56  →  Gap +0.43  [MODESTLY UNDERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 68.2x FY11E vs a 66.5x 9.7-yr ex-FY08 ex-FY09 ex-FY10 median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 103.4% of gross profit vs 162.1% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 68.2x on FY2007 GAAP EPS carried forward vs a 66.5x 9.7-yr ex-FY08 ex-FY09 ex-FY10 median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
     -  Growth vs own history: Q3 FY2011 quarter revenue guide -24.4% to -14.3% vs a 10.4% 8-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and short-term investments of $1,551M against $1,568M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -72,7 +74,9 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $0.24  (last usable full year, FY2007 diluted EPS carried forward)
+  Today's normalized EPS:          $0.24  (last usable full year, FY2007 GAAP EPS carried forward)
+  Of 1,696 daily multiples, 190 use FY2007 GAAP EPS carried forward. The remaining 1,506 use historical earnings.
+  The latest qualifying annual earnings are from FY2007. Interpret the historical multiple and the floor with caution.
   Min viable P/E at panic:          47x  [median of calendar-year P/E lows: 2001 61.1x, 2002 23.0x, 2003 15.3x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 200.9x, 2010 59.7x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $11.28/share
@@ -147,7 +151,7 @@
   (2) Gross margin against 42.47% in Q2 FY2011.
   (3) Development spending growth versus sales (+7.6pp gap).
   (4) Marketing spending growth versus sales (+12.4pp gap).
-  (5) Capital at 68x — No cash dividend declared.
-  ✕ AVOID  |  EPP floor $11.28  |  ADD below ~$8.47  |  TRIM above $16.78
+  (5) Capital at 68.2x on FY2007 GAAP EPS carried forward — No cash dividend declared.
+  ✕ AVOID  |  EPP floor $11.28  |  Trading levels omitted because historical EPS ends in FY2007.
 ════════════════════════════════════════════════════════════════════════
 

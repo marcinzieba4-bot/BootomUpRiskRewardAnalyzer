@@ -21,7 +21,9 @@
   Q2 FY2008 (2007-11-02): revenue $0.640B -18.4% YoY (+62.0% QoQ). Gross margin 38.28% (-1847.9bp).
   R&D $259M and marketing $164M. Operating margin -42.81% (-4459.8bp). EPS $(0.62) vs $0.07
   Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix.
-  Q3 FY2008 net revenue guide of $1,325 to $1,575 million compares with $1,281M in Q3 FY2007. FY2008 outlook dated 2007-11-02 gives GAAP net revenue of $3,350 to $3,650 million and diluted EPS of ($1.60) to ($0.91). The guidance midpoint is a loss, so it has no P/E.
+  Year-on-year change in GAAP revenue ($M)   North America -150  |  Europe +1  |  Asia +5  |  Total -144
+  North America accounted for 56.6% of revenue vs 65.3% a year ago and contributed -19.1 points to total growth.
+  Q3 FY2008 net revenue guide of $1,325 to $1,575 million compares with $1,281M in Q3 FY2007. FY2008 outlook dated 2007-11-02 gives GAAP net revenue of $3,350 to $3,650 million and diluted EPS of ($1.60) to ($0.91). The guidance midpoint is nonpositive, so it has no P/E.
 
   FY2008E EPS check:  $3.500B × 1.3% operating × (1−47.8%) ÷ 0.313B  =  $0.07  (model anchor $0.24)
   FY2010E BEAR check: $3.500B × 1.3% × (1−47.8%) ÷ 0.326B  =  $0.07  (scenario $0.02)
@@ -46,8 +48,8 @@
   SCA adjustment:    +0.11  ·  EPP-distance adj -0.30  →  Adj composite 1.11  →  Gap -1.44  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 196.8x FY08E vs a 71.1x 6.8-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 105.7% of gross profit vs 53.5% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 196.8x on FY2007 GAAP EPS carried forward vs a 71.1x 6.8-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
     +  Growth vs own history: Q3 FY2008 quarter revenue guide +3.4-23% vs a 5.8% 5-yr median  (+0.50 × 20%  =  +0.100)
     +  Cash and short-term investments of $2,176M against $1,060M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -72,7 +74,8 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $0.24  (last usable full year, FY2007 diluted EPS carried forward)
+  Today's normalized EPS:          $0.24  (last usable full year, FY2007 GAAP EPS carried forward)
+  Of 1,713 daily multiples, 207 use FY2007 GAAP EPS carried forward. The remaining 1,506 use historical earnings.
   Min viable P/E at panic:          47x  [median of calendar-year P/E lows: 2001 61.1x, 2002 23.0x, 2003 15.3x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 194.2x, 2008 196.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $11.28/share
@@ -147,7 +150,7 @@
   (2) Gross margin against 38.28% in Q2 FY2008.
   (3) Development spending growth versus sales (+27.2pp gap).
   (4) Marketing spending growth versus sales (+70.2pp gap).
-  (5) Capital at 197x — No cash dividend declared.
+  (5) Capital at 196.8x on FY2007 GAAP EPS carried forward — No cash dividend declared.
   ✕ AVOID  |  EPP floor $11.28  |  ADD below ~$18.13  |  TRIM above $53.25
 ════════════════════════════════════════════════════════════════════════
 
