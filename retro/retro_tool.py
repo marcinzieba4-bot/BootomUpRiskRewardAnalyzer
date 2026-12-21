@@ -150,6 +150,17 @@ def pit_checks(g, src, tax):
 # ─────────────────────────────────────────────────────────────────────────────
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
+    if symbol == "EA":
+        # After the take-private Yahoo returns only the final close.
+        if __package__:
+            from .ea_prices import chart as ea_chart
+        else:
+            # Isolated CLI runs omit the script directory from sys.path.
+            here = os.path.dirname(os.path.abspath(__file__))
+            if here not in sys.path:
+                sys.path.insert(0, here)
+            from ea_prices import chart as ea_chart
+        return ea_chart(CACHE)
     os.makedirs(CACHE, exist_ok=True)
     fp = os.path.join(CACHE, f"{symbol.replace('^', '_')}.json")
     if not os.path.exists(fp) or (dt.datetime.now().timestamp() - os.path.getmtime(fp)) > 86400:
@@ -328,6 +339,8 @@ def cmd_outcome(folder):
                          "low": {"date": lo, "price": round(closes[lo], 2)},
                          "max_drawdown_pct": round(mdd * 100, 1),
                          "return_to_avg_price_m12_m24_pct": round((sum(late) / len(late) / a["price"] - 1) * 100, 1) if late else None}}
+    if a["ticker"] == "EA":
+        out["data_source"] = chart("EA")["meta"]["source"] + ". Benchmark SPY via Yahoo Finance."
     sc = a["metrics"].get("scenarios")
     if sc and "2y" in horizons:
         p2 = horizons["2y"]["price"]
