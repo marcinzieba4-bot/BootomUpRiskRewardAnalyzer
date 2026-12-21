@@ -1,0 +1,343 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRSH",
+ "company": "Marsh & McLennan Companies, Inc.",
+ "as_of": "2025-08-01",
+ "price_date": "2025-08-01",
+ "price": 197.78,
+ "methodology": "House v2, retro method r2. Reported segment revenue and operating margin.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [
+   {
+    "theme": "GENAI",
+    "status": "Company-acknowledged risk",
+    "reason": "FY2024 Form 10-K identifies generative AI as a competitive threat. The filing alone does not establish a market discount for substitution."
+   }
+  ],
+  "evidence": [
+   "K2024",
+   "Q2-2025"
+  ],
+  "why": "Insurance placements and consulting fees diversify the business. In Q2 FY2025, Risk and Insurance Services generated $4.625B and Consulting $2.371B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2024 Form 10-K, 2025-02-11. The acquisition of McGriff adds clients and integration risk. Internal use of LenAI may improve productivity, while competitors could use similar tools to lower fees."
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "Insurance placements and consulting fees diversify the business. In Q2 FY2025, Risk and Insurance Services generated $4.625B and Consulting $2.371B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2024 Form 10-K, 2025-02-11. The acquisition of McGriff adds clients and integration risk. Internal use of LenAI may improve productivity, while competitors could use similar tools to lower fees.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.08x; +21% to EPP floor; model-vs-market gap +0.38; conservative 2yr +31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.08,
+  "ratio_b_fmt": "1.08x",
+  "epp": 163.6,
+  "epp_gap_pct": 20.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.4,
+  "sca": 0.275,
+  "adj_composite": 2.675,
+  "market_composite": 2.3,
+  "adj_gap": 0.38,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 31.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.55,
+    "pe": 18.6,
+    "price": 103.23,
+    "desc": "EPS -17.6%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.44,
+    "pe": 25.4,
+    "price": 265.18,
+    "desc": "EPS +13.0%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.44,
+    "pe": 27.3,
+    "price": 285.01,
+    "desc": "EPS +13.0%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.7,
+    "pe": 28.7,
+    "price": 421.89,
+    "desc": "EPS +34.1%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 20.9,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 20.9,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.47,
+   "epp_gap_pct": 20.9,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.95,
+   "epp_gap_pct": 20.9,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 20.9,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 20.9,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 5.1,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 20.9,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "MMC (retrospective, 2025-08-01) ◎ ACCUMULATE — Ratio B 1.08x (47.8% downside to Bear $103.23 / +44.1% upside to Bull $285.01) | Adj composite 2.68 vs market 2.30: gap +0.38 [MODESTLY UNDERVALUED] | +21% vs the EPP floor $163.60 (20x FY25E $8.18) | Conservative 2-yr case: +31.1% total (+14.5%/yr CAGR) | At 24.2x FY25E the 15% hurdle price $261.56 sits at or below the BASE case. Revenue growth of +12.1% YoY in Q2 FY2025 feeds BASE. Generative AI is on watch following the company's own disclosure.",
+ "sources": [
+  {
+   "id": "DIV2025",
+   "title": "Quarterly cash dividend declaration",
+   "published": "2025-07-10",
+   "url": "https://www.marsh.com/en/corp/about/news/marsh-mclennan-increases-quarterly-cash-dividend0.html",
+   "filed": "Declared 2025-07-09, time unavailable. Dated the next trading day.",
+   "supports": "Dividend history, declaration date 2025-07-09, quarterly rate per common share.",
+   "history_url": "https://www.marsh.com/en/corp/investors/stocks-dividend-information.html"
+  },
+  {
+   "id": "K01",
+   "title": "Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt",
+   "published": "2002-03-29",
+   "filed": "accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)",
+   "filing_date": "2002-03-29",
+   "supports": "Five-year summary for 1997. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1997."
+  },
+  {
+   "id": "K02",
+   "title": "Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt",
+   "published": "2003-03-26",
+   "filed": "accepted 2003-03-26 15:17 ET (during market hours)",
+   "filing_date": "2003-03-26",
+   "supports": "Five-year summary for 1998, 1999. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1998, 1999."
+  },
+  {
+   "id": "K04",
+   "title": "Marsh & McLennan Companies FY2004 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day",
+   "filing_date": "2005-03-09",
+   "supports": "Five-year summary for 2000. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2000, 2001, 2002."
+  },
+  {
+   "id": "K05",
+   "title": "Marsh & McLennan Companies FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day",
+   "filing_date": "2006-03-02",
+   "supports": "Five-year summary for 2001. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2003."
+  },
+  {
+   "id": "K06",
+   "title": "Marsh & McLennan Companies FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day",
+   "filing_date": "2007-03-01",
+   "supports": "Five-year summary for 2002, 2003, 2004, 2005, 2006. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2004, 2005, 2006. Business and risk disclosures. fees paid by clients and commissions paid out of premiums / the elimination of market service agreements with insurers"
+  },
+  {
+   "id": "K2018",
+   "title": "FY2018 Form 10-K, consolidated income statements",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 16:24 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm",
+   "supports": "FY2016 to FY2018 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. risks related to our proposed acquisition of JLT / such as insurers, through disintermediation"
+  },
+  {
+   "id": "K2019",
+   "title": "FY2019 Form 10-K, consolidated income statements",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-20 16:43 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270920000010/mmc1231201910k.htm",
+   "supports": "FY2017 to FY2019 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. we completed the acquisition of the Jardine Lloyd Thompson Group / achieve any expected cost savings or synergies from the integration of JLT"
+  },
+  {
+   "id": "K2020",
+   "title": "FY2020 Form 10-K, consolidated income statements",
+   "published": "2021-02-18",
+   "filed": "accepted 2021-02-17 17:07 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270921000008/mmc-20201231.htm",
+   "supports": "FY2018 to FY2020 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. adverse impact to the Company’s revenue growth, primarily in our businesses that are discretionary in nature / restrictions on travel and other cost containment measures"
+  },
+  {
+   "id": "K2021",
+   "title": "FY2021 Form 10-K, consolidated income statements",
+   "published": "2022-02-17",
+   "filed": "accepted 2022-02-16 16:46 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270922000009/mmc-20211231.htm",
+   "supports": "FY2019 to FY2021 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. substantially integrated JLT into all of its business operations / such as insurers, through disintermediation"
+  },
+  {
+   "id": "K2022",
+   "title": "FY2022 Form 10-K, consolidated income statements",
+   "published": "2023-02-14",
+   "filed": "accepted 2023-02-13 17:03 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270923000014/mmc-20221231.htm",
+   "supports": "FY2020 to FY2022 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. accelerate clients’ desire to conduct a buyout or third-party risk transfer / a loss in longer term recurring revenue related to the plan"
+  },
+  {
+   "id": "K2023",
+   "title": "FY2023 Form 10-K, consolidated income statements",
+   "published": "2024-02-13",
+   "filed": "accepted 2024-02-12 17:08 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270924000016/mmc-20231231.htm",
+   "supports": "FY2021 to FY2023 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. growth in new business and renewals / an increase in fiduciary income due to higher interest rates / We are actively investing in generative AI tools. / the threat of digital disruption and other technological change such as generative AI"
+  },
+  {
+   "id": "K2024",
+   "title": "FY2024 Form 10-K, consolidated income statements",
+   "published": "2025-02-11",
+   "filed": "accepted 2025-02-10 16:05 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000015/mmc-20241231.htm",
+   "supports": "FY2022 to FY2024 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. completed the acquisition of McGriff Insurance Services / successfully integrate or achieve the intended benefits of the acquisition of McGriff / our internal generative AI tool, LenAI / the threat of digital disruption and other technological change such as generative AI"
+  },
+  {
+   "id": "Q1-2025",
+   "title": "Q1 FY2025 results (Form 8-K)",
+   "published": "2025-04-17",
+   "filed": "accepted 2025-04-17 07:07 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000024/mmc1q2025ex991newsrelease.htm",
+   "supports": "Q1 FY2025 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue."
+  },
+  {
+   "id": "Q2-2025",
+   "title": "Q2 FY2025 results (Form 8-K)",
+   "published": "2025-07-17",
+   "filed": "accepted 2025-07-17 06:34 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000067/mmc2q2025ex991newsrelease.htm",
+   "supports": "Q2 FY2025 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Quarterly dividend increase."
+  },
+  {
+   "id": "Q4-2016",
+   "title": "Q4 FY2016 results (Form 8-K)",
+   "published": "2017-02-02",
+   "filed": "accepted 2017-02-02 07:28 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm",
+   "supports": "Q4 FY2016 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2016 and FY2015. Adjusted diluted EPS reconciliation for both years."
+  },
+  {
+   "id": "Q4-2017",
+   "title": "Q4 FY2017 results (Form 8-K)",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-02-01 07:36 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm",
+   "supports": "Q4 FY2017 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2017 and FY2016. Adjusted diluted EPS reconciliation for both years."
+  },
+  {
+   "id": "Q4-2024",
+   "title": "Q4 FY2024 results (Form 8-K)",
+   "published": "2025-01-30",
+   "filed": "accepted 2025-01-30 07:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270925000006/mmc4q2024ex991newsrelease.htm",
+   "supports": "Q4 FY2024 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2024 and FY2023."
+  },
+  {
+   "id": "R06",
+   "title": "Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt",
+   "published": "2007-06-12",
+   "filed": "accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day",
+   "supports": "Revised 2002–2006 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2006 segment revenue in the revised presentation. Settlement and restructuring charges relative to continuing income."
+  },
+  {
+   "id": "R17",
+   "title": "Marsh & McLennan Companies FY2017 Form 8-K revised financials, ASC 715 pension cost presentation",
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270918000020/0000062709-18-000020.txt",
+   "published": "2018-05-09",
+   "filed": "accepted 2018-05-09 15:46 ET (during market hours)",
+   "supports": "Revised 2013–2017 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2017 segment revenue in the revised presentation."
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, MMC and S&P 500",
+   "published": "2025-08-01",
+   "url": "https://finance.yahoo.com/quote/MRSH/history/",
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-18"
+}

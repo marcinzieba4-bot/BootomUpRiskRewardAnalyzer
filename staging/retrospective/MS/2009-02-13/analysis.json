@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MS",
+ "company": "Morgan Stanley",
+ "as_of": "2009-02-13",
+ "price_date": "2009-02-13",
+ "price": 22.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2; Morgan Stanley rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together. The reporting segments have no core business in IT services (OFFSHORE).",
+  "theme_watch": [],
+  "evidence": [
+   "K2008",
+   "R2008Q4"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.95x; +35% to EPP floor; model-vs-market gap -0.38; conservative 2yr +10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.95,
+  "ratio_b_fmt": "4.95x",
+  "epp": 16.94,
+  "epp_gap_pct": 35.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.055,
+  "adj_composite": 2.355,
+  "market_composite": 2.73,
+  "adj_gap": -0.38,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 10.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.24,
+    "pe": 10.9,
+    "price": 2.62,
+    "desc": "EPS -60.4%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.22,
+    "pe": 15.8,
+    "price": 19.28,
+    "desc": "EPS -11.0%/yr (year-to-date net revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.24,
+    "pe": 21.8,
+    "price": 27.03,
+    "desc": "EPS -10.3%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.71,
+    "pe": 28.8,
+    "price": 78.05,
+    "desc": "EPS +32.7%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.95,
+   "epp_gap_pct": 35.4,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.56,
+   "epp_gap_pct": 35.4,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 10.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 35.4,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 4.11,
+   "epp_gap_pct": 35.4,
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 6.18,
+   "epp_gap_pct": 35.4,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.95,
+   "epp_gap_pct": 35.4,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.95,
+   "epp_gap_pct": 6.4,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.95,
+   "epp_gap_pct": 35.4,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MS (retrospective, 2009-02-13) ✕ AVOID — Ratio B 4.95x (88.6% downside to Bear $2.62 / +17.9% upside to Bull $27.03) | Adj composite 2.35 vs market 2.73: gap -0.38 [MODESTLY OVERVALUED] | +35% vs the EPP floor $16.94 (11x FY09E $1.54) | Conservative 2-yr case: +10.4% total (+5.1%/yr CAGR) | At 14.9x FY09E the 15% hurdle price $30.32 sits above the BULL case; revenue n/r YoY in Q4 FY2008, forward revenues -11.6% (Q4 FY2008 year-to-date net revenue); no disruption theme on watch.",
+ "sources": [
+  {
+   "id": "H97",
+   "published": "2002-02-15",
+   "title": "Morgan Stanley Dean Witter FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+   "supports": "Selected Financial Data, Item 6, FY1997. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2002-02-14",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H98",
+   "published": "2003-02-19",
+   "title": "Morgan Stanley FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000095013003001275/0000950130-03-001275.txt",
+   "supports": "Selected Financial Data, Item 6, FY1998. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2003-02-19",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H99",
+   "published": "2004-10-29",
+   "title": "Morgan Stanley October 2004 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY1999. Diluted shares from FY1999 10-K405 Exhibit 11, Jan 2000 split basis.",
+   "filed": "2004-10-28",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013000000882/0000950130-00-000882.txt",
+   "shares_filed": "2000-02-25"
+  },
+  {
+   "id": "H00",
+   "published": "2005-10-13",
+   "title": "Morgan Stanley October 2005 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312505200365/0001193125-05-200365.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY2000. Diluted shares from FY2001 10-K405, Consolidated Statements of Income.",
+   "filed": "2005-10-12",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000095013002000910/0000950130-02-000910.txt",
+   "shares_filed": "2002-02-14"
+  },
+  {
+   "id": "H01",
+   "published": "2006-02-13",
+   "title": "Morgan Stanley FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312506028736/0001193125-06-028736.txt",
+   "supports": "Selected Financial Data, Item 6, FY2001. Diluted shares from October 2004 8-K Exhibit 99.1, Consolidated Statements of Income.",
+   "filed": "2006-02-13",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "shares_filed": "2004-10-28"
+  },
+  {
+   "id": "H02_06",
+   "published": "2007-10-26",
+   "title": "Morgan Stanley October 2007 8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507226045/0001193125-07-226045.txt",
+   "supports": "Selected Financial Data, Exhibit 99.4, FY2002 to FY2006, recast after Discover spin-off. Diluted shares from October 2004 8-K Exhibit 99.1 for FY2002 and FY2003, this filing Exhibit 99.1 for FY2004 to FY2006.",
+   "filed": "2007-10-26",
+   "shares_url": "https://www.sec.gov/Archives/edgar/data/895421/000119312504180764/0001193125-04-180764.txt",
+   "shares_filed": "2004-10-28"
+  },
+  {
+   "id": "K2007",
+   "published": "2008-01-29",
+   "accepted_et": "2008-01-28T20:55:31-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
+   "title": "Morgan Stanley FY2007 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
+  },
+  {
+   "id": "K2008",
+   "published": "2009-01-29",
+   "accepted_et": "2009-01-28T21:54:54-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
+   "title": "Morgan Stanley FY2008 Form 10-K",
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
+  },
+  {
+   "id": "R2007Q4",
+   "published": "2007-12-19",
+   "accepted_et": "2007-12-19T07:31:01-05:00",
+   "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
+  },
+  {
+   "id": "R2008Q4",
+   "published": "2008-12-17",
+   "accepted_et": "2008-12-17T08:00:48-05:00",
+   "title": "Q4 FY2008 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308009902/0001157523-08-009902.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "R2008Q3",
+   "published": "2008-09-17",
+   "accepted_et": "2008-09-16T16:11:19-04:00",
+   "title": "Q3 FY2008 results (Morgan Stanley 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752308007429/0001157523-08-007429.txt",
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "Q3K2008",
+   "published": "2008-10-09",
+   "accepted_et": "2008-10-09T15:46:07-04:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508208512/d10q.htm",
+   "title": "Morgan Stanley Q3 FY2008 Form 10-Q",
+   "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-13",
+   "title": "Yahoo Finance daily MS and S&P 500 prices",
+   "url": "https://finance.yahoo.com/quote/MS/history",
+   "supports": "Prices and market statistics through this date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-18"
+}

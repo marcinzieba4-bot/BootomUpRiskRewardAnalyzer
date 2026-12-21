@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BRK.B",
+ "as_of": "2023-06-23",
+ "computed": "2026-12-18",
+ "data_source": "Yahoo Finance daily closes + dividends (BRK.B, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-12-22",
+   "price": 356.47,
+   "dividends": 0,
+   "total_return_pct": 6.3,
+   "benchmark_total_return_pct": 10.1,
+   "excess_pct": -3.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-06-21",
+   "price": 409.62,
+   "dividends": 0,
+   "total_return_pct": 22.2,
+   "benchmark_total_return_pct": 27.3,
+   "excess_pct": -5.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-06-23",
+   "price": 487.77,
+   "dividends": 0,
+   "total_return_pct": 45.5,
+   "benchmark_total_return_pct": 41.8,
+   "excess_pct": 3.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-06-23",
+   "price": 492.81,
+   "dividends": 0,
+   "total_return_pct": 47.0,
+   "benchmark_total_return_pct": 74.3,
+   "excess_pct": -27.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-05-02",
+   "price": 539.8
+  },
+  "low": {
+   "date": "2023-10-27",
+   "price": 331.71
+  },
+  "max_drawdown_pct": -10.5,
+  "return_to_avg_price_m12_m24_pct": 40.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

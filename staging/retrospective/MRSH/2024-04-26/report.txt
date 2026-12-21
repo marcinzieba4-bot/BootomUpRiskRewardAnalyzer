@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  NYSE: MMC  ·  Marsh & McLennan Companies, Inc.  ·  $197.95  ·  RETROSPECTIVE as of 2024-04-26
+  Signal: ✕ AVOID   Ratio B: 1.97x   Adj gap: -0.37  [MODESTLY OVERVALUED]
+  Point-in-time: 20 sources, latest published 2024-04-26; latest print Q1 FY2024 (2024-04-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Risk and Insurance Services   $ 15.40  $15.40  $17.45    +0.00    +2.05
+    share of FY2023 revenue
+  Consulting                    $  9.52  $ 9.52  $10.79    +0.00    +1.27
+    share of FY2023 revenue
+  Other and eliminations        $ -0.07  $-0.07  $-0.08    +0.00    -0.01
+    share of FY2023 revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.85  $24.85  $28.16    +0.00    +3.31
+  FY2024E = FY23 $22.736B × (1 + 9.3%: reported quarterly revenue growth); split pro rata to FY2023 segment revenue
+  Q1 FY2024 (2024-04-18): revenue $6.473B +9.3% YoY (+16.5% QoQ). Risk and Insurance Services $4.273B +9.4%. Consulting $2.214B +9.0%.
+  Operating expenses +8.3%. Operating margin 29.74% (+60.3bp); EPS $2.82 vs $2.47
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
+  No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
+
+  FY2024E EPS check:  $24.850B × 23.2% operating × (1−24.4%) ÷ 0.497B  =  $8.79  (model anchor $7.53)
+  FY2026E BEAR check: $24.850B × 23.2% × (1−24.4%) ÷ 0.486B  =  $8.99  (scenario $5.11)
+  FY2026E BULL check: $28.160B × 23.6% × (1−24.4%) ÷ 0.486B  =  $10.37  (scenario $9.37)
+  Every 1pp of operating margin ≈ $0.378 EPS ≈ $9.27/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -21.0%    ≥-7.0%     ≥8.0%    ≥27.0%     +9.3%  ▲ BULL  ███░
+  Risk and Insurance Services growth    -25.0%   ≥-10.0%     ≥6.0%    ≥35.0%     +9.4%  ▲ BULL  ███░
+  Expense growth less revenue          +45.0pp   ≤22.0pp   ≤-1.0pp   ≤-9.0pp    -0.9pp  ◦ BASE  ██░░
+  Consulting revenue growth              -9.0%     ≥1.0%    ≥11.0%    ≥39.0%     +9.0%  ◦ BASE  ██░░
+  Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp   +60.3bp  ◦ BASE  ██░░
+  Generative AI                         +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.87 / 4.00  (closest grid fit to the 15%/yr hurdle from $197.95)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.50  →  Gap -0.37  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.3x FY24E vs a 24.5x 10-yr median (71st percentile of its own range)  (-0.35 × 25%  =  -0.087)
+    +  Growth vs own history: Q1 FY2024 revenue growth +9.3% vs a 6.2% 9-yr median  (+0.31 × 20%  =  +0.062)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+    +  Generative AI tools may increase productivity  (+0.20 × 10%  =  +0.020)
+    -  Generative AI could bring new competitors  (-0.20 × 10%  =  -0.020)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q1 FY2024, Risk and Insurance Services generated $4.273B and Consulting $2.214B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2023 Form 10-K, 2024-02-13. The company credited renewals and new clients for growth, along with higher interest on client funds. That income can reverse. Internal generative AI tools may save time but also make routine advice easier to replicate.
+  On watch. FY2023 Form 10-K identifies generative AI as a competitive threat. The filing alone does not establish a market discount for substitution.
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +9.3%    -21.0%  -30.3%  Clients cut spending on risk and advice
+  Risk and Insurance Services growth     +9.4%    -25.0%  -34.4%  Falling premium volume cuts commissions
+  Expense growth less revenue           -0.9pp   +45.0pp  +45.9pp  Operating expenses do not fall with r…
+  Consulting revenue growth              +9.0%     -9.0%  -18.0%  Lower demand weakens project revenue
+  Operating margin change              +60.3bp  -3320.0bp  -3380.3bp  Operating expenses outrun revenue
+  Generative AI                         +2.0/4    +1.0/4  -1.0/4  Clients replace advisory work with tools
+
+  Bear composite:  1.00  →  Bear scenario price: ~$133.03  (model)  /  $93.00 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: revenue went from +10.6% (Q4 FY2023) to +9.3% YoY (Q1 FY2024), +16.5% on the quarter before.
+  Watch Risk and Insurance Services (+9.4% YoY now)
+  and Consulting (+9.0% YoY). A simultaneous slowdown puts pressure on margins.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.53  (FY2023 GAAP diluted EPS from continuing operations carried forward)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2014 17.0x, 2015 16.9x, 2016 15.0x, 2017 17.2x, 2018 23.4x, 2019 22.9x, 2020 19.5x, 2021 17.6x, 2022 23.9x, 2023 20.5x, 2024 25.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $143.07/share
+  Current $197.95 vs Updated EPP $143.07:  +38%  moderate distance to floor
+  Bear $93.00 vs Updated EPP $143.07:  -35%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0      -16.3   BASE floor (vs +9 now)
+  Risk and Insurance Services growth           -10.0      -19.4   BASE floor (vs +9 now)
+  Expense growth less revenue                   22.0      +22.9   BASE floor (vs -1 now)
+  Consulting revenue growth                      1.0       -8.0   BASE floor (vs +9 now)
+  Operating margin change                    -1610.0    -1670.3   BASE floor (vs +60 now)
+  Generative AI                                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.53 × (1+8.4%)² = $8.86
+  At 24x P/E (conservative):  $212.55/share
+  + Cumul. dividends (2yr):  +$5.85/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $212.55  (▲14.60 from $197.95)
+  Conservative total return:  +10.3% over 2yr  = +5.0%/yr CAGR
+
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 24x including dividends needs FY2026E EPS of $8.00 (+3.1%/yr).
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $171.47  –  $209.20  (at 70% of range)
+  Annual dividend:      $2.84/share  (yield 1.4%)
+  Realized vol:         15% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.43
+  1-sigma range (1yr):  $168.85  –  $227.05  ($197.95 ± 15%)
+  2-sigma range (1yr):  $139.75  –  $256.15
+  ────────────────────────────────────────────────────────────
+  Bear $93.00 is -3.6σ from the current price (1-yr volatility scale)
+  The stock is 14% above its 52-week closing low in May.
+  Over the last two reports, revenue went from +10.6% (Q4 FY2023) to +9.3% YoY (Q1 FY2024), +16.5% on the quarter before.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.11   18.2x  $  93.00    11.1%      5.0%    +6.1pp  EPS -17.6%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        9.19   24.5x  $ 225.16    38.8%     17.4%   +21.4pp  EPS +10.4%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        9.37   26.8x  $ 251.12    42.1%     60.6%   -18.4pp  EPS +11.5%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.54   28.6x  $ 387.24     8.0%     17.1%    -9.1pp  EPS +34.1%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $234.32  /  Market EV: $261.99  /  Current: $197.95
+  Conservative EV (2yr, ④): $212.55 + $5.85 divs = $218.40 total value
+  Downside (→ Bear $93.00): 53.0%   Upside (→ Bull $251.12): 26.9%   Ratio B 1.97x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $197.95 the market needs $261.79 in two years —
+  above the BULL case. The closest market composite is 2.87 against a model
+  read of 2.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.97x     +38%    -0.37  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.43x     +38%    -0.00  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     3.42x     +38%    -0.64  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.68x     +38%    -0.24  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           2.36x     +38%    -0.47  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.97x     +38%    -0.07  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.97x     +19%    -0.37  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.97x     +38%    +0.02  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings release — revenue against the Q1 FY2024 revenue growth: +9.3% YoY
+  (2) Risk and Insurance Services — compare with $4.273B in Q1 FY2024 (+9.4% YoY)
+  (3) Consulting demand against +9.0% revenue growth.
+  (4) Cost discipline against a -0.9pp expense growth gap.
+  (5) Capital at 26x — Quarterly dividend of $0.710 per share declared 2023-07-11, annualized at $2.84.
+  ✕ AVOID  |  EPP floor $143.07  |  ADD below ~$191.39  |  TRIM above $251.12
+════════════════════════════════════════════════════════════════════════
+

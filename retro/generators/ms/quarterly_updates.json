@@ -1,0 +1,283 @@
+[
+  {
+    "id": "Q3K2008",
+    "source": {
+      "published": "2008-10-09",
+      "accepted_et": "2008-10-09T15:46:07-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508208512/d10q.htm",
+      "title": "Morgan Stanley Q3 FY2008 Form 10-Q",
+      "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+    },
+    "fy": 2008,
+    "q": 3,
+    "actual": {
+      "total_assets_m": 987403
+    }
+  },
+  {
+    "id": "Q1K2009",
+    "source": {
+      "published": "2009-05-07",
+      "accepted_et": "2009-05-07T11:39:57-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509102880/d10q.htm",
+      "title": "Morgan Stanley Q1 FY2009 Form 10-Q",
+      "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+    },
+    "fy": 2009,
+    "q": 1,
+    "actual": {
+      "total_assets_m": 626023,
+      "shareholders_equity_m": 48522
+    }
+  },
+  {
+    "id": "Q2K2010",
+    "source": {
+      "published": "2010-08-09",
+      "accepted_et": "2010-08-06T20:53:16-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510181853/0001193125-10-181853.txt",
+      "title": "Morgan Stanley Q2 FY2010 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2010,
+    "q": 2,
+    "actual": {
+      "shareholders_equity_m": 51013.0
+    }
+  },
+  {
+    "id": "Q3K2010",
+    "source": {
+      "published": "2010-11-09",
+      "accepted_et": "2010-11-08T16:24:40-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510252125/0001193125-10-252125.txt",
+      "title": "Morgan Stanley Q3 FY2010 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2010,
+    "q": 3,
+    "actual": {
+      "total_assets_m": 841372.0
+    }
+  },
+  {
+    "id": "Q2K2012",
+    "source": {
+      "published": "2012-08-07",
+      "accepted_et": "2012-08-06T16:10:26-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312512337734/0001193125-12-337734.txt",
+      "title": "Morgan Stanley Q2 FY2012 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2012,
+    "q": 2,
+    "actual": {
+      "total_assets_m": 748517.0
+    }
+  },
+  {
+    "id": "Q1K2013",
+    "source": {
+      "published": "2013-05-08",
+      "accepted_et": "2013-05-07T16:16:08-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513204446/0001193125-13-204446.txt",
+      "title": "Morgan Stanley Q1 FY2013 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2013,
+    "q": 1,
+    "actual": {
+      "total_assets_m": 801383.0,
+      "shareholders_equity_m": 62704.0,
+      "pretax_income_m": 1582.0,
+      "operating_expenses_m": 6576.0,
+      "tax_expense_m": 332.0,
+      "diluted_eps": 0.49
+    }
+  },
+  {
+    "id": "Q2K2013",
+    "source": {
+      "published": "2013-08-05",
+      "accepted_et": "2013-08-02T16:08:55-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312513317186/0001193125-13-317186.txt",
+      "title": "Morgan Stanley Q2 FY2013 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2013,
+    "q": 2,
+    "actual": {
+      "total_assets_m": 802691.0,
+      "shareholders_equity_m": 63181.0
+    }
+  },
+  {
+    "id": "Q1K2014",
+    "source": {
+      "published": "2014-05-07",
+      "accepted_et": "2014-05-06T16:13:13-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514184868/0001193125-14-184868.txt",
+      "title": "Morgan Stanley Q1 FY2014 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2014,
+    "q": 1,
+    "actual": {
+      "total_assets_m": 831381.0
+    }
+  },
+  {
+    "id": "Q2K2014",
+    "source": {
+      "published": "2014-08-06",
+      "accepted_et": "2014-08-05T16:33:05-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514295874/0001193125-14-295874.txt",
+      "title": "Morgan Stanley Q2 FY2014 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2014,
+    "q": 2,
+    "actual": {
+      "total_assets_m": 826568.0,
+      "shareholders_equity_m": 70755.0,
+      "pretax_income_m": 1933.0,
+      "operating_expenses_m": 6675.0,
+      "tax_expense_m": 15.0,
+      "diluted_eps": 0.92
+    }
+  },
+  {
+    "id": "Q3K2014",
+    "source": {
+      "published": "2014-11-05",
+      "accepted_et": "2014-11-04T16:10:39-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312514396227/0001193125-14-396227.txt",
+      "title": "Morgan Stanley Q3 FY2014 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2014,
+    "q": 3,
+    "actual": {
+      "total_assets_m": 814511.0,
+      "shareholders_equity_m": 72918.0,
+      "pretax_income_m": 2220.0,
+      "operating_expenses_m": 6687.0,
+      "tax_expense_m": 463.0,
+      "diluted_eps": 0.83
+    },
+    "year_ago": {
+      "pretax_income_m": 1365.0,
+      "operating_expenses_m": 6591.0,
+      "net_revenue_m": 7956.0
+    }
+  },
+  {
+    "id": "Q2K2015",
+    "source": {
+      "published": "2015-08-05",
+      "accepted_et": "2015-08-04T16:08:50-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312515276529/0001193125-15-276529.txt",
+      "title": "Morgan Stanley Q2 FY2015 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2015,
+    "q": 2,
+    "actual": {
+      "total_assets_m": 825755.0
+    }
+  },
+  {
+    "id": "Q1K2016",
+    "source": {
+      "published": "2016-05-05",
+      "accepted_et": "2016-05-04T17:07:02-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516577875/0001193125-16-577875.txt",
+      "title": "Morgan Stanley Q1 FY2016 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2016,
+    "q": 1,
+    "actual": {
+      "total_assets_m": 807497.0
+    }
+  },
+  {
+    "id": "Q3K2016",
+    "source": {
+      "published": "2016-11-03",
+      "accepted_et": "2016-11-02T16:09:20-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312516757027/0001193125-16-757027.txt",
+      "title": "Morgan Stanley Q3 FY2016 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2016,
+    "q": 3,
+    "actual": {
+      "diluted_eps": 0.8
+    }
+  },
+  {
+    "id": "Q1K2017",
+    "source": {
+      "published": "2017-05-05",
+      "accepted_et": "2017-05-04T16:09:41-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517158668/0001193125-17-158668.txt",
+      "title": "Morgan Stanley Q1 FY2017 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2017,
+    "q": 1,
+    "actual": {
+      "diluted_eps": 1.01
+    }
+  },
+  {
+    "id": "Q3K2017",
+    "source": {
+      "published": "2017-11-03",
+      "accepted_et": "2017-11-03T07:37:45-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312517331902/0001193125-17-331902.txt",
+      "title": "Morgan Stanley Q3 FY2017 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2017,
+    "q": 3,
+    "year_ago": {
+      "diluted_eps": 0.8
+    }
+  },
+  {
+    "id": "Q1K2018",
+    "source": {
+      "published": "2018-05-07",
+      "accepted_et": "2018-05-04T16:43:45-04:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312518152899/0001193125-18-152899.txt",
+      "title": "Morgan Stanley Q1 FY2018 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2018,
+    "q": 1,
+    "actual": {
+      "total_assets_m": 858495.0,
+      "diluted_eps": 1.46
+    },
+    "year_ago": {
+      "diluted_eps": 1.01
+    }
+  },
+  {
+    "id": "Q3K2026",
+    "source": {
+      "published": "2026-11-06",
+      "accepted_et": "2026-11-05T16:21:51-05:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/0000895421-26-000293.txt",
+      "title": "Morgan Stanley Q3 FY2026 Form 10-Q",
+      "supports": "Quarterly GAAP revisions from SEC CompanyFacts, matched by accession and period"
+    },
+    "fy": 2026,
+    "q": 3,
+    "actual": {
+      "total_assets_m": 1692027.0
+    }
+  }
+]

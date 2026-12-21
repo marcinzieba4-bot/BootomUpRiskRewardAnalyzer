@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MS  ·  Morgan Stanley  ·  $43.37  ·  RETROSPECTIVE as of 2017-04-28
+  Signal: ◉ BUY   Ratio B: 0.52x   Adj gap: +2.04  [UNDERVALUED]
+  Point-in-time: 32 sources, latest published 2017-04-28; latest print Q1 FY2017 (2017-04-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Institutional Securities      $ 21.84  $21.84  $23.19    +0.00    +1.35
+    -2.8% revenue in FY2016
+  Wealth Management             $ 19.20  $19.20  $20.39    +0.00    +1.19
+    +1.7% revenue in FY2016
+  Investment Management         $  2.64  $ 2.64  $ 2.80    +0.00    +0.16
+    -8.8% revenue in FY2016
+  Intersegment Eliminations     $ -0.36  $-0.36  $-0.39    +0.00    -0.03
+    growth comparison unavailable
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 43.32  $43.32  $45.99    +0.00    +2.67
+  FY2017E = FY2016 $34.631B × (1 + 25.1%: Q1 FY2017 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2016 segment revenue weights
+  Q1 FY2017 (2017-04-19): net revenue $9.745B, +25.1% YoY, +8.0% QoQ; operating expenses +14.6% YoY
+  Compensation share +45.8% (-143.8bp YoY); assets-to-equity 10.7x (+0.1x YoY)
+  Pre-tax margin +28.8% (+651.0bp YoY); diluted EPS $1.00 vs $0.55
+  Quarterly figures in USD millions · compensation 4,466 · expenses 6,937 · income taxes 815 · assets 832,391 · shareholders’ equity 77,924
+  Current and comparative quarters use the release and subsequent dated revisions where available. P/E and EPS growth exclude FY2009 at −$0.72. Revenue and share histories retain these years. FY2012 continuing EPS of $0.02 can generate extreme multiples and growth rates. Own-debt marks remain in EPS as recurring items.
+  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step.
+  FY2016 10-K (2017-02-28, Item 7, Executive Summary, Wealth Management) cites “growth in Net interest income”. Interest income helped offset lower wealth commissions and investment banking revenue. That cushion depends on loan and deposit pricing as well as trading activity.
+
+  Bridge checks use FY2016 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2017E EPS check:  $43.320B × 25.55% pre-tax × (1 − 30.81%) ÷ 1.8420B  ≈  $4.16
+  FY2019E BEAR check: $43.320B × 25.55% pre-tax × (1 − 30.81%) ÷ 2.0915B  ≈  $3.66  (scenario $0.00)
+  FY2019E BULL check: $45.990B × 25.95% pre-tax × (1 − 30.81%) ÷ 2.0915B  ≈  $3.95  (scenario $4.10)
+  Every 1pp of pre-tax margin ≈ $0.163 EPS ≈ $2.96/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -73.0%   ≥-29.0%    ≥15.0%    ≥34.0%    +25.1%  ▲ BULL  ███░
+  Compensation share of revenue       +690.0bp  ≤380.0bp   ≤80.0bp  ≤-240.0bp  -143.8bp  ▲ BULL  ███░
+  Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp   -10.5pp  ▲ BULL  ███░
+  Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +0.1x  ▲ BULL  ███░
+  Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp  +651.0bp  ★ XBULL  ████
+  No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   1.22 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 3.26  →  Gap +2.04  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: investment banking, trading and wealth management  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.9x FY17E vs a 18.2x 10-yr ex-FY09 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Growth vs own history: Q1 FY2017 net revenue +25.1% vs a 3.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Shareholders’ equity $77.92B, assets-to-equity 10.7x  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +25.1%    -73.0%  -98.1%  Markets and transaction revenues weaken
+  Compensation share of revenue       -143.8bp  +690.0bp  +833.8bp  Compensation absorbs more positive ne…
+  Expense growth less revenue          -10.5pp   +15.0pp  +25.5pp  Operating expenses do not fall as fas…
+  Assets-to-equity leverage              +0.1x     +7.7x   +7.6x  Assets rise relative to shareholders’…
+  Pre-tax margin change               +651.0bp  -1230.0bp  -1881.0bp  Operating expenses take more positive…
+  No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1,801.54  (model)  /  $0.00 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: net revenue went from +16.6% (Q4 FY2016) to +25.1% YoY (Q1 FY2017), +8.0% QoQ;
+  rising compensation share and balance-sheet leverage would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.92  (No numeric EPS guide. FY2016 reported diluted EPS, continuing operations where separately stated.)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2007 23.6x, 2008 9.3x, 2010 9.3x, 2011 9.8x, 2012 618.0x, 2013 14.2x, 2014 17.7x, 2015 10.7x, 2016 7.4x, 2017 13.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $35.04/share
+  Current $43.37 vs Updated EPP $35.04:  +24%  moderate distance to floor
+  Bear $0.00 vs Updated EPP $35.04:  -100%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -29.0      -54.1   BASE floor (vs +25.1% now)
+  Compensation share of revenue                380.0     +523.8   BASE floor (vs -143.8bp now)
+  Expense growth less revenue                    8.0      +18.5   BASE floor (vs -10.5pp now)
+  Assets-to-equity leverage                      4.3       +4.2   BASE floor (vs +0.1x now)
+  Pre-tax margin change                       -630.0    -1281.0   BASE floor (vs +651.0bp now)
+  No disruption theme on watch                   2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $2.92 × (1+16.5%)² = $3.97
+  At 18x P/E (conservative):  $71.39/share
+  + Cumul. dividends (2yr):  +$1.65/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $71.39  (▲28.02 from $43.37)
+  Conservative total return:  +68.4% over 2yr  = +29.8%/yr CAGR
+
+  At 14.9x today, the conservative case assumes an exit at 18x.
+  Breakeven at that multiple needs FY2019E EPS of $2.32,
+  or -10.9%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $23.11  –  $47.33  (at 84% of range)
+  Annual dividend:      $0.80/share  (yield 1.8%)
+  Realized vol:         27% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.96
+  1-sigma range (1yr):  $31.62  –  $55.12  ($43.37 ± 27%)
+  2-sigma range (1yr):  $19.86  –  $66.88
+  ────────────────────────────────────────────────────────────
+  Bear $0.00 is -3.7σ from the current price (1-yr volatility scale)
+  An investment bank whose earnings follow capital markets: the stock is +84% off its June
+  low (52 weeks) while net revenue went from +16.6% (Q4 FY2016) to +25.1% YoY (Q1 FY2017), +8.0% QoQ.
+  The current multiple is 14.9x against a 10-yr ex-FY09 median of 18.2x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.00   10.4x  $   0.00     4.6%     72.2%   -67.7pp  EPS -98.4%/yr (worst year FY07-FY16 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        4.10   18.2x  $  74.62    15.9%     20.7%    -4.8pp  EPS +18.5%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL        4.10   30.8x  $ 126.28    55.5%      5.9%   +49.5pp  EPS +18.5%/yr (FY07-FY16 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     235.06  675.5x  $158,783.03    24.1%      1.1%   +23.0pp  EPS +797.2%/yr (best 2-yr run FY07-FY16 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $38,351.23  /  Market EV: $1,801.54  /  Current: $43.37
+  Conservative EV (2yr, ④): $71.39 + $1.65 divs = $73.04 total value
+  Return to Bear $0.00 is -100.0%. Return to Bull $126.28 is +191.2%. Ratio B 0.52x  →  ◉ BUY
+  The 15%/yr hurdle requires $57.36 in two years, at or below the BASE case.
+  The closest market composite is 1.22 against a model reading of 3.26.
+  Warning — Closest grid EV $1,801.54 misses the hurdle target by $1,744.18. Interpret the composite gap with caution.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.52x     +24%    +2.04  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.02x     +24%    +2.21  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.39x     +24%    +2.21  UNDERVALUED / WATCHLIST
+  Scenario EPS × 1.015²                           0.50x     +24%    +2.04  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.55x     +24%    +2.04  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.52x     +24%    +2.34  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.52x      -1%    +2.24  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.52x     +24%    +2.04  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings report — revenue against the Q1 FY2017 net revenue: +25.1% YoY
+  (2) Operating leverage — compensation share +45.8% in Q1 FY2017 (-143.8bp YoY)
+    (3) Compare wealth interest income with commissions and funding costs.
+    (4) Balance sheet leverage — assets relative to shareholders’ equity
+  (5) Capital at 15x — Annualized regular dividend $0.80 per share
+  ◉ BUY  |  EPP floor $35.04  |  ADD below ~$63.43  |  TRIM above $126.28
+════════════════════════════════════════════════════════════════════════
+
