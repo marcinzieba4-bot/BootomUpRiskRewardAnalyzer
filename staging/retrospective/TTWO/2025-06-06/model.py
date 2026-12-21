@@ -7,7 +7,7 @@ COMPANY = 'Take-Two Interactive Software, Inc.'
 EXCHANGE = 'NASDAQ'
 AS_OF = '2025-06-06'
 PRICE_DATE = '2025-06-06'
-METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T'
+METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T'
 SOURCES = [{'id': 'T00000145',
   'published': '2000-01-27',
   'title': 'Take-Two 10-K 0000891554-00-000145',
@@ -240,7 +240,6 @@ RULE_T_SOURCES = {'1998': ['T00000145'],
  '2007': ['T07010213']}
 RECURRENT_REVENUE_PCT = 76
 GTA_PROFILE = (2025, 12.6)
-ANNUAL_GUIDE_GROWTH_PCT = 6.503834138028952
 LATEST_USD_M = {'revenue': 1582.5,
  'gross': 803.3,
  'marketing': 402.1,
@@ -291,13 +290,16 @@ GUIDE_USD_M = {'source': 'T25025900X1',
  'next_quarter': 'Q1 FY2026',
  'base': 1338.2,
  'base_source': 'T24036152X1'}
-FWD_GUIDE = (0.9, 4.6)
-FWD_GUIDE_LABEL = 'Q1 FY2026 GAAP revenue'
-FWD_PERIOD = 'Q1 FY2026'
-FWD_BASIS_SHORT = 'Q1 FY2026 GAAP revenue'
-GUIDE_TEXT = 'Outlook (Q4 FY2025 release of 2025-05-16): Q1 FY2026 GAAP revenue $1.35-1.40B against $1,338.2M a year earlier (Q1 FY2025 release of 2024-08-09), +0.9% to +4.6%. FY2026 GAAP revenue $5.95-6.05B. GAAP EPS $(2.79) to $(2.45) for the year. Net Bookings, reported separately: $1.25-1.30B for the quarter, $5.90-6.00B for the year.'
+FWD_GUIDE = (5.6, 7.4)
+FWD_GUIDE_LABEL = 'FY2026 GAAP revenue'
+FWD_PERIOD = 'FY2026'
+FWD_BASIS_SHORT = 'FY2026 GAAP revenue'
+GUIDE_TEXT = 'Outlook (Q4 FY2025 release of 2025-05-16): Q1 FY2026 GAAP revenue $1.35-1.40B against $1,338.2M a year earlier (Q1 FY2025 release of 2024-08-09), +0.9% to +4.6%. FY2026 GAAP revenue $5.95-6.05B against $5,633.6M in FY2025, +5.6% to +7.4%: method r3 takes this full-year growth for BASE and the growth factor. GAAP EPS $(2.79) to $(2.45) for the year. Net Bookings, reported separately: $1.25-1.30B for the quarter, $5.90-6.00B for the year.'
 FY_REVENUE_B = 6.0
 FY_REVENUE_LABEL = 'FY2026 GAAP revenue midpoint'
+BASE_FROM_ANNUAL = True
+QUARTER_GUIDE_PCT = (0.9, 4.6)
+R3_FALLBACK = ''
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = -77.94483101391651
 CHECK_NET_MARGIN = -0.7950333712013631
@@ -323,8 +325,9 @@ CATALYST_4 = '(4) Recurrent consumer spending — 76% of quarterly GAAP revenue'
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
-# FROZEN RULES (retro method r2): scenario inputs are derived from the facts
-# above, never chosen by hand, so no later knowledge can enter through them.
+# FROZEN RULES (retro method r3: r2 with the full-year revenue guide for BASE):
+# scenario inputs are derived from the facts above, never chosen by hand, so no
+# later knowledge can enter through them.
 # Take-Two uses reported quarterly net revenue, gross margin, two expense
 # growth gaps and operating margin. Nonpositive EPS years leave P/E holes.
 # ═════════════════════════════════════════════════════════════════════════════
@@ -615,14 +618,16 @@ if 'cut' in guide:
 else:
     print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
     print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
-if 'base' in guide:
-    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth.")
-    if ANNUAL_GUIDE_GROWTH_PCT is not None:
-        spread = ANNUAL_GUIDE_GROWTH_PCT - FWD_MID * 100
-        print(f"  Annual guidance implies {ANNUAL_GUIDE_GROWTH_PCT:+.1f}% against {FY_PREV} reported revenue, {spread:+.1f}pp from the quarter.")
-        print("  The difference can reflect launch timing and changes in the business mix.")
-    else:
-        print("  Moving one title across quarters can change this rate even when the annual total holds up.")
+if BASE_FROM_ANNUAL:
+    print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (method r3).")
+    if 'base' in guide:
+        quarter_mid = sum(QUARTER_GUIDE_PCT) / 200
+        print(f"  The quarter guide implies {quarter_mid:+.1%}, {(quarter_mid - FWD_MID) * 100:+.1f}pp from the year; "
+              "launch timing moves the quarter more than the year.")
+elif 'base' in guide:
+    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. Method r3 keeps r2's")
+    print(f"  quarter input here: {R3_FALLBACK}.")
+    print("  Moving one title across quarters can change this rate even when the annual total holds up.")
 else:
     print("  Fiscal dates overlap. BASE uses growth from the last reported quarter for lack of a matching year-ago period.")
 if QUARTER_METRIC:

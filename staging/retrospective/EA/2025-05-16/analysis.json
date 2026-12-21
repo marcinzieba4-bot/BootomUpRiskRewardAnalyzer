@@ -5,7 +5,7 @@
  "as_of": "2025-05-16",
  "price_date": "2025-05-16",
  "price": 151.54,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -50,10 +50,10 @@
     "desc": "EPS -33.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.38,
+    "eps": 2.46,
     "pe": 32.7,
-    "price": 77.83,
-    "desc": "EPS -16.8%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median"
+    "price": 80.44,
+    "desc": "EPS -15.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 3.59,
@@ -84,7 +84,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 5.16,
    "epp_gap_pct": 76.2,
-   "adj_gap": -1.0,
+   "adj_gap": -0.99,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -26.3,
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2025-05-16) ✕ AVOID — Ratio B 56.65x (78.9% downside to Bear $32.01 / +1.4% upside to Bull $153.65) | Adj composite 2.10 vs market 3.30: gap -1.20 [OVERVALUED] | +76% vs the EPP floor $86.00 (25x FY2026 GAAP EPS guidance midpoint of $3.44) | Conservative 2-yr case: -26.3% total (-14.2%/yr CAGR) | At 44.1x on FY2026 GAAP EPS guidance midpoint the 15% hurdle price $200.41 sits above the BULL case. Q1 FY2026 quarter revenue guide at -3.6% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2025-05-16) ✕ AVOID — Ratio B 56.65x (78.9% downside to Bear $32.01 / +1.4% upside to Bull $153.65) | Adj composite 2.10 vs market 3.30: gap -1.20 [OVERVALUED] | +76% vs the EPP floor $86.00 (25x FY2026 GAAP EPS guidance midpoint of $3.44) | Conservative 2-yr case: -26.3% total (-14.2%/yr CAGR) | At 44.1x on FY2026 GAAP EPS guidance midpoint the 15% hurdle price $200.41 sits above the BULL case. FY2026 fiscal-year revenue guide at -2.2% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

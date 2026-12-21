@@ -5,7 +5,7 @@
  "as_of": "2022-03-11",
  "price_date": "2022-03-11",
  "price": 153.49,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,10 +49,10 @@
     "desc": "EPS +0.0%/yr (worst year FY14-FY21 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 3.08,
+    "eps": 3.04,
     "pe": 39.1,
-    "price": 120.43,
-    "desc": "EPS -1.1%/yr (Q4 FY2022 GAAP revenue + margin + buyback); P/E at its 8.9-yr ex-FY15 ex-FY16 median"
+    "price": 118.86,
+    "desc": "EPS -1.7%/yr (FY2022 GAAP revenue + margin + buyback); P/E at its 8.9-yr ex-FY15 ex-FY16 median"
    },
    "BULL": {
     "eps": 3.6,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.59,
    "epp_gap_pct": 57.2,
-   "adj_gap": 0.0,
+   "adj_gap": -0.0,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -20.0,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2022-03-11) ✕ AVOID — Ratio B 3.02x (-88.3% return to Bear $17.95 / +29.2% return to Bull $198.36) | Adj composite 2.02 vs market 2.41: gap -0.39 [MODESTLY OVERVALUED] | +57% vs the EPP floor $97.65 (31x FY2022E $3.15) | Conservative 2-yr case: -20.0% total (-10.5%/yr CAGR) | At 48.7x FY2022E EPS the 15% hurdle price $202.99 sits above the BULL case and requires +28.4% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +4.9% YoY in Q3 FY2022, forward revenues -0.5% to +5.4% (Q4 FY2022 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2022-03-11) ✕ AVOID — Ratio B 3.02x (-88.3% return to Bear $17.95 / +29.2% return to Bull $198.36) | Adj composite 2.02 vs market 2.41: gap -0.39 [MODESTLY OVERVALUED] | +57% vs the EPP floor $97.65 (31x FY2022E $3.15) | Conservative 2-yr case: -20.0% total (-10.5%/yr CAGR) | At 48.7x FY2022E EPS the 15% hurdle price $202.99 sits above the BULL case and requires +28.4% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +4.9% YoY in Q3 FY2022, forward revenues +1.1-2.6% (FY2022 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

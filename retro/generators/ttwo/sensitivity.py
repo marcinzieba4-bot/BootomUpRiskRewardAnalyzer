@@ -24,20 +24,10 @@ def variants(builder, facts, inputs, prices, spx):
     growth = round(inputs['LATEST']['sales_pct'], 1)
     yield 'Reported quarter growth', dict(FWD_GUIDE=(growth, growth))
 
-    # Use the year instead of the quarter, provided a matching prior exists.
-    # Exclude the overlapping fiscal transition and the distribution sale.
-    # Skip a notice that cuts the year without a new range: its annual range
-    # is the earlier one, and no replacement figure is derived.
-    base = None
-    if guide['fy'] == latest+1 and guide['fy'] != 2010 and 'cut' not in guide:
-        if guide['basis'] == 'GAAP':
-            base = inputs['REVENUE_HIST'][latest]*1000
-        else:
-            for p in facts['prints']:
-                if p['fy'] == latest and p['q'] == 4 and p['metric'] and p['metric']['label'] == 'Non-GAAP revenue':
-                    base = p['metric'].get('annual')
-    yield 'Full-year revenue growth', (dict(FWD_GUIDE=tuple(round(builder.pct(x, base), 1)
-                                                           for x in guide['annual'])) if base else {})
+    # Method r3 takes the full-year guide for BASE where a full year on its measure precedes it. Restore r2's
+    # next-quarter input on those dates; elsewhere the model already uses it.
+    yield 'Quarter revenue guide (r2)', (dict(FWD_GUIDE=tuple(inputs['QUARTER_GUIDE_PCT']))
+                                         if inputs['BASE_FROM_ANNUAL'] else {})
 
     # No operating margin guide. Only test an inferred operating margin
     # where both it and the preceding full-year result are positive.

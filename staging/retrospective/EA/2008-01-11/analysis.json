@@ -5,7 +5,7 @@
  "as_of": "2008-01-11",
  "price_date": "2008-01-11",
  "price": 52.86,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -53,7 +53,7 @@
     "eps": 0.3,
     "pe": 70.8,
     "price": 21.24,
-    "desc": "EPS +11.2%/yr (quarter revenue guide + margin + buyback); P/E at its 6.8-yr median"
+    "desc": "EPS +11.2%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 6.8-yr median"
    },
    "BULL": {
     "eps": 0.3,
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2008-01-11) ✕ AVOID — Ratio B 1746.00x (99.1% downside to Bear $0.48 / +0.1% upside to Bull $52.89) | Adj composite 1.10 vs market 2.69: gap -1.59 [OVERVALUED] | +369% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -62.1% total (-38.5%/yr CAGR) | At 220.2x on FY2007 GAAP EPS carried forward the 15% hurdle price $69.91 sits above the BULL case. Q3 FY2008 quarter revenue guide at +13.2% YoY feeds BASE.",
+ "summary": "ERTS (retrospective, 2008-01-11) ✕ AVOID — Ratio B 1746.00x (99.1% downside to Bear $0.48 / +0.1% upside to Bull $52.89) | Adj composite 1.10 vs market 2.69: gap -1.59 [OVERVALUED] | +369% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -62.1% total (-38.4%/yr CAGR) | At 220.2x on FY2007 GAAP EPS carried forward the 15% hurdle price $69.91 sits above the BULL case. FY2008 fiscal-year revenue guide at +13.2% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

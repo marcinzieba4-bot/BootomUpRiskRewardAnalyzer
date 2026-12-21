@@ -1,7 +1,7 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $257.68  ·  RETROSPECTIVE as of 2025-10-03
-  Signal: ◐ WATCHLIST   Ratio B: 1.36x   Adj gap: +0.15  [FAIRLY VALUED]
+  Signal: ◐ WATCHLIST   Ratio B: 1.36x   Adj gap: -0.02  [FAIRLY VALUED]
   Point-in-time: 23 sources, latest published 2025-10-03; latest print Q1 FY2026 (2025-08-08)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
@@ -29,9 +29,10 @@
   FY2023, FY2024, FY2025. The bridge check carries the FY2025 loss margin; only positive EPS enters
   P/E. 8-K of 2025-05-23: “Company has agreed to sell 4,750,000 shares”.
   Outlook (Q1 FY2026 release of 2025-08-08): Q2 FY2026 GAAP revenue $1.65-1.70B against $1,353.1M a
-  year earlier (Q2 FY2025 release of 2024-11-07), +21.9% to +25.6%. FY2026 GAAP revenue $6.10-6.20B.
-  GAAP EPS $(2.40) to $(2.05) for the year. Net Bookings, reported separately: $1.70-1.75B for the
-  quarter, $6.05-6.15B for the year.
+  year earlier (Q2 FY2025 release of 2024-11-07), +21.9% to +25.6%. FY2026 GAAP revenue $6.10-6.20B
+  against $5,633.6M in FY2025, +8.3% to +10.1%: method r3 takes this full-year growth for BASE and
+  the growth factor. GAAP EPS $(2.40) to $(2.05) for the year. Net Bookings, reported separately:
+  $1.70-1.75B for the quarter, $6.05-6.15B for the year.
   Signals use the Q1 FY2026 release of 2025-08-08 and the Q1 FY2026 10-Q of 2025-08-08. Annual
   history from the FY2025 10-K of 2025-05-20.
   DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products contributed 12.6% of our net
@@ -47,9 +48,8 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q2 FY2026 accounts for 27.2% of the annual plan
   ($1,675.0M of $6,150.0M). The other three quarters together account for $4,475.0M.
-  The quarterly change of +23.8% feeds each year of BASE earnings growth.
-  Annual guidance implies +9.2% against FY2025 reported revenue, -14.6pp from the quarter.
-  The difference can reflect launch timing and changes in the business mix.
+  The annual change of +9.2% feeds each year of BASE earnings growth (method r3).
+  The quarter guide implies +23.8%, +14.5pp from the year; launch timing moves the quarter more than the year.
   Net Bookings growth less GAAP revenue growth was +4.5pp.
   The rounded share implies about $1,263.2M in revenue from recurrent spending
   and $240.6M from other sales. Repeat purchases still depend on engagement.
@@ -80,13 +80,13 @@
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.65 / 4.00
-  Market composite:   2.40 / 4.00  (closest grid fit to $340.78 at the 15%/yr hurdle)
-  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.55  →  Gap +0.15  [FAIRLY VALUED]
+  Market composite:   2.47 / 4.00  (closest grid fit to $340.78 at the 15%/yr hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.20  →  Adj composite 2.45  →  Gap -0.02  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: Grand Theft Auto 12.6% of FY2025 net revenue (FY2025 10-K of 2025-05-20); FY2025 revenue $5,633.6M (+5.3%); recurrent consumer spending 84% of Q1 FY2026 revenue  (+0.40 × 20%  =  +0.080)
     -  Multiple: 72.0x FY2022 EPS vs a 44.7x 9.5-yr ex-FY23 ex-FY24 ex-FY25 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    +  Growth vs own history: Q2 FY2026 GAAP revenue +21.9-25.6% vs a 9.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    ·  Growth vs own history: FY2026 GAAP revenue +8.3-10.1% vs a 9.2% 9-yr median  (+0.00 × 20%  =  +0.000)
     +  Cash only: $1,456.1M of cash and equivalents at March 31, 2025 (FY2025 10-K of 2025-05-20); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
@@ -99,7 +99,7 @@
   Operating margin change             +1525.3bp  -4320.0bp  -5845.3bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
-  Bear composite:  1.00  →  Weighted EV at this score: ~$119.64  /  Bear price $55.22
+  Bear composite:  1.00  →  Weighted EV at this score: ~$109.18  /  Bear price $55.22
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: revenue went from +13.1% (Q4 FY2025) to +12.4% YoY (Q1 FY2026), -5.0% QoQ. The bear
@@ -128,11 +128,11 @@
   Operating margin change                    -2120.0    -3645.3   BASE floor (vs +1525.3bp now)
   Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $3.58 × (1+13.841%)² ≈ $4.64
-  At 44x P/E (conservative):  $204.14/share
+  Conservative 2yr EPS:   $3.58 × (1+0.000%)² ≈ $3.58
+  At 44x P/E (conservative):  $157.52/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $204.14  (▼53.54 from $257.68)
-  Conservative 2-yr case: -20.8% total (-11.0%/yr CAGR)
+  Conservative 2yr price:     $157.52  (▼100.16 from $257.68)
+  Conservative 2-yr case: -38.9% total (-21.8%/yr CAGR)
   Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Moving from 72.0x to 44x requires FY2028E EPS of $5.86 (+27.9%/yr) to break even.
 
@@ -152,31 +152,31 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.77   31.2x  $  55.22     6.7%     11.1%    -4.4pp  EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct
-  BASE        4.80   44.7x  $ 214.56    23.5%     38.8%   -15.3pp  EPS +15.8%/yr (Q2 FY2026 GAAP revenue + margin + buyback); P/E at its 9.5-yr ex-FY23 ex-FY24 ex-FY25 median
-  BULL        6.80   59.8x  $ 406.64    58.7%     42.1%   +16.6pp  EPS +37.8%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL      14.42   69.4x  $1,000.75    11.1%      8.0%    +3.1pp  EPS +100.7%/yr (best 2-yr run FY17-FY22, at least BULL); P/E at its 90th pct
+  BEAR        1.77   31.2x  $  55.22     6.7%      9.8%    -3.1pp  EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.67   44.7x  $ 164.05    23.5%     34.3%   -10.8pp  EPS +1.3%/yr (FY2026 GAAP revenue + margin + buyback); P/E at its 9.5-yr ex-FY23 ex-FY24 ex-FY25 median
+  BULL        6.80   59.8x  $ 406.64    58.7%     47.0%   +11.7pp  EPS +37.8%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.42   69.4x  $1,000.75    11.1%      8.9%    +2.2pp  EPS +100.7%/yr (best 2-yr run FY17-FY22, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $403.79  /  Market EV: $340.41  /  Current: $257.68
-  Conservative EV (2yr, ④): $204.14 (no dividends)
+  Proxy EV (2yr): $391.94  /  Market EV: $341.79  /  Current: $257.68
+  Conservative EV (2yr, ④): $157.52 (no dividends)
   Return to Bear $55.22 is -78.6%. Return to Bull $406.64 is +57.8%. Ratio B 1.36x  →  ◐ WATCHLIST
 
   To earn the 15%/yr hurdle from $257.68 the market needs $340.78 in two years —
-  between the BASE and BULL cases. The closest market composite is 2.40 against a model
-  read of 2.55. At that level, price and numbers roughly agree.
+  between the BASE and BULL cases. The closest market composite is 2.47 against a model
+  read of 2.45. At that level, price and numbers roughly agree.
   At the median 44.7x multiple, the hurdle requires EPS of $7.62 (+45.9% CAGR).
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.36x    +106%    +0.15  FAIRLY VALUED / WATCHLIST
-  Multiples one band richer (p25/p75/p90/max)     0.92x    +106%    +0.41  MODESTLY UNDERVALUED / ACCUMULATE
-  Multiples one band cheaper (p5/p25/med/p75)     4.50x    +106%    -0.23  MODESTLY OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           1.25x    +106%    +0.19  FAIRLY VALUED / WATCHLIST
-  Scenario EPS × 0.985²                           1.49x    +106%    +0.11  FAIRLY VALUED / WATCHLIST
-  Structural read +0.30 (bullish SCA)             1.36x    +106%    +0.45  MODESTLY UNDERVALUED / WATCHLIST
-  EPP P/E +3 turns (softer floor)                 1.36x     +89%    +0.25  MODESTLY UNDERVALUED / WATCHLIST
-  Hurdle 10%/yr instead of 15%                    1.36x    +106%    +0.26  MODESTLY UNDERVALUED / WATCHLIST
+  Main case                                       1.36x    +106%    -0.02  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.92x    +106%    +0.19  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.50x    +106%    -0.36  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.25x    +106%    +0.02  FAIRLY VALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.49x    +106%    -0.05  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.36x    +106%    +0.28  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.36x     +89%    +0.08  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.36x    +106%    +0.08  FAIRLY VALUED / WATCHLIST
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -187,6 +187,6 @@
   (5) Capital at 72x — no dividend ever paid; diluted shares 175.1M in FY2025 vs 83.4M in FY2016;
       cash $1,456.1M at March 31, 2025; “Company has agreed to sell 4,750,000 shares” (8-K of
       2025-05-23)
-  ◐ WATCHLIST  |  EPP floor $125.30  |  ADD below ~$182.38  |  TRIM above $406.64
+  ◐ WATCHLIST  |  EPP floor $125.30  |  ADD below ~$139.44  |  TRIM above $406.64
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

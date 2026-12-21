@@ -5,7 +5,7 @@
  "as_of": "2024-03-01",
  "price_date": "2024-03-01",
  "price": 150.34,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2023 10-K of 2023-05-26). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.64x; +31% to EPP floor; model-vs-market gap +0.13; conservative 2yr -2%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 14.6% of our net revenue for the fiscal year ended March 31, 2023” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2023 10-K of 2023-05-26). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.64x; +31% to EPP floor; model-vs-market gap +0.18; conservative 2yr -2%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -37,8 +37,8 @@
   "proxy_composite": 2.45,
   "sca": 0.025,
   "adj_composite": 2.475,
-  "market_composite": 2.34,
-  "adj_gap": 0.13,
+  "market_composite": 2.29,
+  "adj_gap": 0.18,
   "valuation": "FAIRLY VALUED",
   "cons_return_2yr": -2.4,
   "scenarios": {
@@ -49,10 +49,10 @@
     "desc": "EPS -29.7%/yr (worst year FY14-FY22 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.87,
+    "eps": 3.25,
     "pe": 41.9,
-    "price": 120.25,
-    "desc": "EPS -10.5%/yr (Q4 FY2024 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY23 median"
+    "price": 136.17,
+    "desc": "EPS -4.8%/yr (FY2024 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY23 median"
    },
    "BULL": {
     "eps": 3.68,
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 2.64,
    "epp_gap_pct": 31.2,
-   "adj_gap": 0.13,
+   "adj_gap": 0.18,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.89,
    "epp_gap_pct": 31.2,
-   "adj_gap": 0.38,
+   "adj_gap": 0.45,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": -2.4,
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 26.55,
    "epp_gap_pct": 31.2,
-   "adj_gap": -0.19,
+   "adj_gap": -0.16,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
@@ -103,8 +103,8 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 2.24,
    "epp_gap_pct": 31.2,
-   "adj_gap": 0.17,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
    "price_state": "RICH"
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 3.17,
    "epp_gap_pct": 31.2,
-   "adj_gap": 0.1,
+   "adj_gap": 0.14,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 2.64,
    "epp_gap_pct": 31.2,
-   "adj_gap": 0.44,
+   "adj_gap": 0.48,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 2.64,
    "epp_gap_pct": 20.0,
-   "adj_gap": 0.13,
+   "adj_gap": 0.18,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 2.64,
    "epp_gap_pct": 31.2,
-   "adj_gap": 0.23,
+   "adj_gap": 0.29,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.4,
@@ -154,7 +154,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2024-03-01) ✕ AVOID — Ratio B 2.64x (-63.6% return to Bear $54.69 / +24.1% return to Bull $186.58) | Adj composite 2.47 vs market 2.34: gap +0.13 [FAIRLY VALUED] | +31% vs the EPP floor $114.56 (32x FY2022 $3.58) | Conservative 2-yr case: -2.4% total (-1.2%/yr CAGR) | At 42.0x FY2022 EPS the 15% hurdle price $198.82 sits above the BULL case and requires +15.1% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -2.9% YoY in Q3 FY2024, forward revenues -8.5% to -5.1% (Q4 FY2024 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2024-03-01) ✕ AVOID — Ratio B 2.64x (-63.6% return to Bear $54.69 / +24.1% return to Bull $186.58) | Adj composite 2.47 vs market 2.29: gap +0.18 [FAIRLY VALUED] | +31% vs the EPP floor $114.56 (32x FY2022 $3.58) | Conservative 2-yr case: -2.4% total (-1.2%/yr CAGR) | At 42.0x FY2022 EPS the 15% hurdle price $198.82 sits above the BULL case and requires +15.1% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -2.9% YoY in Q3 FY2024, forward revenues -1.5% to -0.6% (FY2024 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

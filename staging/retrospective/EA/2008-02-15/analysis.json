@@ -5,7 +5,7 @@
  "as_of": "2008-02-15",
  "price_date": "2008-02-15",
  "price": 48.72,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 0.76x; +332% to EPP floor; model-vs-market gap -0.52; conservative 2yr -14%.",
+  "quality_note": "The FY2007 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Video game consoles have historically had a life cycle of four to six years, which causes the video game software market to be cyclical as well.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 7.38x; +332% to EPP floor; model-vs-market gap -0.96; conservative 2yr -58%.",
   "theme": null
  },
- "legacy_signal_short": "ACCUMULATE",
- "legacy_signal": "◎ ACCUMULATE",
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 0.76,
-  "ratio_b_fmt": "0.76x",
+  "ratio_b": 7.38,
+  "ratio_b_fmt": "7.38x",
   "epp": 11.28,
   "epp_gap_pct": 331.9,
   "epp_adj": -0.3,
   "proxy_composite": 1.8,
   "sca": 0.105,
   "adj_composite": 1.605,
-  "market_composite": 2.13,
-  "adj_gap": -0.52,
+  "market_composite": 2.57,
+  "adj_gap": -0.96,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -13.7,
+  "cons_return_2yr": -57.7,
   "scenarios": {
    "BEAR": {
     "eps": 0.02,
@@ -50,16 +50,16 @@
     "desc": "EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.61,
+    "eps": 0.3,
     "pe": 71.3,
-    "price": 43.49,
-    "desc": "EPS +59.1%/yr (quarter revenue guide + margin + buyback); P/E at its 6.9-yr median"
+    "price": 21.39,
+    "desc": "EPS +12.0%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 6.9-yr median"
    },
    "BULL": {
-    "eps": 0.61,
+    "eps": 0.3,
     "pe": 184.2,
-    "price": 112.36,
-    "desc": "EPS +59.1%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 55.26,
+    "desc": "EPS +12.0%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 1.28,
@@ -72,89 +72,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.76,
+   "ratio_b": 7.38,
    "epp_gap_pct": 331.9,
-   "adj_gap": -0.52,
+   "adj_gap": -0.96,
    "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -13.7,
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.55,
+   "ratio_b": 2.66,
    "epp_gap_pct": 331.9,
-   "adj_gap": 0.05,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": -13.7,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 331.9,
-   "adj_gap": -1.21,
+   "adj_gap": -1.35,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.7,
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.72,
+   "ratio_b": 5.87,
    "epp_gap_pct": 331.9,
-   "adj_gap": -0.5,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": -13.7,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.8,
+   "ratio_b": 9.87,
    "epp_gap_pct": 331.9,
-   "adj_gap": -0.54,
+   "adj_gap": -1.0,
    "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -13.7,
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.76,
+   "ratio_b": 7.38,
    "epp_gap_pct": 331.9,
-   "adj_gap": -0.22,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -13.7,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.76,
+   "ratio_b": 7.38,
    "epp_gap_pct": 306.0,
-   "adj_gap": -0.52,
+   "adj_gap": -0.96,
    "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -13.7,
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.76,
+   "ratio_b": 7.38,
    "epp_gap_pct": 331.9,
-   "adj_gap": -0.44,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -13.7,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -57.7,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2008-02-15) ◎ ACCUMULATE — Ratio B 0.76x (99.0% downside to Bear $0.48 / +130.6% upside to Bull $112.36) | Adj composite 1.60 vs market 2.13: gap -0.52 [OVERVALUED] | +332% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -13.7% total (-7.1%/yr CAGR) | At 203.0x on FY2007 GAAP EPS carried forward the 15% hurdle price $64.43 sits between the BASE and BULL cases. Q4 FY2008 quarter revenue guide at +61.1% YoY feeds BASE.",
+ "summary": "ERTS (retrospective, 2008-02-15) ✕ AVOID — Ratio B 7.38x (99.0% downside to Bear $0.48 / +13.4% upside to Bull $55.26) | Adj composite 1.60 vs market 2.57: gap -0.96 [OVERVALUED] | +332% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -57.7% total (-35.0%/yr CAGR) | At 203.0x on FY2007 GAAP EPS carried forward the 15% hurdle price $64.43 sits above the BULL case. FY2008 fiscal-year revenue guide at +14.0% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

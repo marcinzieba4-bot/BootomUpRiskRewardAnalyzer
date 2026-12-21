@@ -5,7 +5,7 @@
  "as_of": "2011-11-04",
  "price_date": "2011-11-04",
  "price": 25.2,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +94% to EPP floor; model-vs-market gap -0.34; conservative 2yr -34%.",
+  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 8.50x; +94% to EPP floor; model-vs-market gap -0.02; conservative 2yr -18%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": Infinity,
-  "ratio_b_fmt": "infx",
+  "ratio_b": 8.5,
+  "ratio_b_fmt": "8.50x",
   "epp": 13.01,
   "epp_gap_pct": 93.8,
   "epp_adj": -0.1,
   "proxy_composite": 2.15,
-  "sca": -0.1,
-  "adj_composite": 1.95,
-  "market_composite": 2.29,
-  "adj_gap": -0.34,
-  "valuation": "MODESTLY OVERVALUED",
-  "cons_return_2yr": -34.2,
+  "sca": 0.1,
+  "adj_composite": 2.15,
+  "market_composite": 2.17,
+  "adj_gap": -0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -18.5,
   "scenarios": {
    "BEAR": {
     "eps": 0.03,
@@ -50,16 +50,16 @@
     "desc": "EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.25,
+    "eps": 0.33,
     "pe": 65.9,
-    "price": 16.48,
-    "desc": "EPS -1.8%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
+    "price": 21.75,
+    "desc": "EPS +13.3%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
    },
    "BULL": {
-    "eps": 0.25,
+    "eps": 0.33,
     "pe": 85.1,
-    "price": 21.27,
-    "desc": "EPS -1.8%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 28.08,
+    "desc": "EPS +13.3%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 1.36,
@@ -72,89 +72,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": Infinity,
+   "ratio_b": 8.5,
    "epp_gap_pct": 93.8,
-   "adj_gap": -0.34,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.9,
+   "ratio_b": 0.56,
    "epp_gap_pct": 93.8,
-   "adj_gap": -0.04,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -34.2,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 93.8,
-   "adj_gap": -0.97,
+   "adj_gap": -0.69,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": Infinity,
+   "ratio_b": 6.56,
    "epp_gap_pct": 93.8,
-   "adj_gap": -0.31,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 93.8,
-   "adj_gap": -0.36,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
-   "price_state": "RICH"
-  },
-  {
-   "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": Infinity,
+   "ratio_b": 11.96,
    "epp_gap_pct": 93.8,
    "adj_gap": -0.04,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
+   "cons_return_2yr": -18.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 8.5,
+   "epp_gap_pct": 93.8,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": Infinity,
+   "ratio_b": 8.5,
    "epp_gap_pct": 83.0,
-   "adj_gap": -0.34,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": Infinity,
+   "ratio_b": 8.5,
    "epp_gap_pct": 93.8,
-   "adj_gap": -0.26,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -34.2,
+   "cons_return_2yr": -18.5,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2011-11-04) ✕ AVOID — Ratio B infx (97.2% downside to Bear $0.71 / -15.6% upside to Bull $21.27) | Adj composite 1.95 vs market 2.29: gap -0.34 [MODESTLY OVERVALUED] | +94% vs the EPP floor $13.01 (51x FY2012 GAAP EPS guidance midpoint of $0.26) | Conservative 2-yr case: -34.2% total (-18.9%/yr CAGR) | At 98.8x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $33.33 sits above the BULL case. Q3 FY2012 quarter revenue guide at -0.2% YoY feeds BASE.",
+ "summary": "ERTS (retrospective, 2011-11-04) ✕ AVOID — Ratio B 8.50x (97.2% downside to Bear $0.71 / +11.4% upside to Bull $28.08) | Adj composite 2.15 vs market 2.17: gap -0.02 [FAIRLY VALUED] | +94% vs the EPP floor $13.01 (51x FY2012 GAAP EPS guidance midpoint of $0.26) | Conservative 2-yr case: -18.5% total (-9.7%/yr CAGR) | At 98.8x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $33.33 sits above the BULL case. FY2012 fiscal-year revenue guide at +14.9% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

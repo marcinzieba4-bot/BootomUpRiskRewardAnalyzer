@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $36.35  ·  RETROSPECTIVE as of 2014-10-24
-  Signal: ◉ BUY   Ratio B: 0.05x   Adj gap: +2.15  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.07x   Adj gap: +2.15  [UNDERVALUED]
   Point-in-time: 21 sources, latest published 2014-10-24; latest print Q1 FY2015 (2014-07-23)
 ════════════════════════════════════════════════════════════════════════
 
@@ -24,11 +24,11 @@
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q2 FY2015 net revenue guide of $965 million compares with $695M in Q2 FY2014. FY2015 outlook (2014-07-23): GAAP net revenue $4,300 million and diluted EPS $1.78.
+  Q2 FY2015 net revenue guide of $965 million compares with $695M in Q2 FY2014. Method r3 takes the FY2015 guide, +20.3% on FY2014's $3,575M, for BASE and the growth factor; the quarter guide implies +38.8%. FY2015 outlook (2014-07-23): GAAP net revenue $4,300 million and diluted EPS $1.78.
 
   FY2015E EPS check:  $4.300B × 0.9% operating × (1+14.3%) ÷ 0.322B  =  $0.14  (model anchor $1.78)  [tax: FY2014's published rate, a benefit]
   FY2017E BEAR check: $4.300B × 0.9% × (1+14.3%) ÷ 0.322B  =  $0.14  (scenario $0.18)
-  FY2017E BULL check: $4.430B × 1.3% × (1+14.3%) ÷ 0.322B  =  $0.21  (scenario $3.43)
+  FY2017E BULL check: $4.430B × 1.3% × (1+14.3%) ÷ 0.322B  =  $0.21  (scenario $2.58)
   Every 1pp of operating margin ≈ $0.153 EPS ≈ $11.19/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -48,7 +48,7 @@
   Structural factors:
     +  Franchise: FY2014 net revenue $3,575M (-5.8% on FY2013); Service and other 37.6% of Q1 FY2015 revenue; R&D took 31.3% of gross profit vs 36.8% a year ago  (+0.40 × 20%  =  +0.080)
     +  Multiple: 20.4x on FY2015 GAAP EPS guidance midpoint vs a 73.3x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (13th percentile of its own range)  (+0.50 × 25%  =  +0.125)
-    +  Growth vs own history: Q2 FY2015 quarter revenue guide +38.8% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Growth vs own history: FY2015 fiscal-year revenue guide +20.3% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Balance sheet (Q1 FY2015): cash and short-term investments $2,316M against $1,786M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
@@ -63,7 +63,7 @@
   Operating margin change             +526.7bp  -2590.0bp  -3116.7bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$103.78  (model)  /  $3.60 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$78.71  (model)  /  $3.60 (defined)
   Bear probability (proxy model):  7.5%
 
   KEY TRIGGER: revenue went from -7.1% (Q4 FY2014) to +27.9% YoY (Q1 FY2015), +8.1% on the quarter before.
@@ -93,12 +93,12 @@
   Operating margin change                    -1310.0    -1836.7   BASE floor (vs +527 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $1.78 × (1+36.9%)² = $3.33
-  At 73x P/E (conservative):  $243.42/share
+  Conservative 2yr EPS:   $1.78 × (1+18.4%)² = $2.49
+  At 73x P/E (conservative):  $182.07/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $243.42  (▲207.07 from $36.35)
-  Conservative total return:  +569.7% over 2yr  = +158.8%/yr CAGR
+  Conservative 2yr price:     $182.07  (▲145.72 from $36.35)
+  Conservative total return:  +400.9% over 2yr  = +123.8%/yr CAGR
 
   Breakeven at 73x including dividends needs FY2017E EPS of $0.50 (-47.1%/yr).
 
@@ -118,30 +118,30 @@
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.18   20.0x  $   3.60     7.5%     72.2%   -64.7pp  EPS -68.0%/yr (worst year FY05-FY07, capped at 0%); P/E to its 10th pct
-  BASE        3.43   73.3x  $ 251.42    26.3%     20.7%    +5.6pp  EPS +38.9%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
-  BULL        3.43  199.2x  $ 683.26    55.7%      5.9%   +49.7pp  EPS +38.9%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       3.43  224.2x  $ 769.01    10.5%      1.1%    +9.4pp  EPS +38.9%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct
+  BASE        2.58   73.3x  $ 189.11    26.3%     20.7%    +5.6pp  EPS +20.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
+  BULL        2.58  199.2x  $ 513.94    55.7%      5.9%   +49.7pp  EPS +20.4%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.58  224.2x  $ 578.44    10.5%      1.1%    +9.4pp  EPS +20.4%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $527.53  /  Market EV: $103.78  /  Current: $36.35
-  Conservative EV (2yr, ④): $243.42 + $0.00 divs = $243.42 total value
-  Downside (→ Bear $3.60): 90.1%   Upside (→ Bull $683.26): 1779.7%   Ratio B 0.05x  →  ◉ BUY
+  Proxy EV (2yr): $396.87  /  Market EV: $78.71  /  Current: $36.35
+  Conservative EV (2yr, ④): $182.07 + $0.00 divs = $182.07 total value
+  Downside (→ Bear $3.60): 90.1%   Upside (→ Bull $513.94): 1313.9%   Ratio B 0.07x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $36.35 the market needs $48.07 in two years —
   at or below the BASE case. The closest market composite is 1.00 against a model
   read of 3.15: the numbers support more than the price asks.
-  Implied EV differs from the hurdle target by +$55.71 (+115.9%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by +$30.63 (+63.7%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.05x     -40%    +2.15  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.04x     -40%    +2.15  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.15x     -40%    +2.15  UNDERVALUED / BUY
-  Scenario EPS × 1.015²                           0.05x     -40%    +2.15  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.05x     -40%    +2.15  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.05x     -40%    +2.45  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.05x     -45%    +2.15  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.05x     -40%    +2.15  UNDERVALUED / BUY
+  Main case                                       0.07x     -40%    +2.15  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.05x     -40%    +2.05  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.22x     -40%    +1.80  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.07x     -40%    +1.93  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.07x     -40%    +2.15  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.07x     -40%    +2.45  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.07x     -45%    +2.15  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.07x     -40%    +2.15  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

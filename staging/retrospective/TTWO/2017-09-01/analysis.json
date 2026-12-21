@@ -5,7 +5,7 @@
  "as_of": "2017-09-01",
  "price_date": "2017-09-01",
  "price": 95.88,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,22 +49,22 @@
     "desc": "Flat EPS (no EPS change in FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 to measure: the 0% cap); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.11,
+    "eps": 0.95,
     "pe": 19.5,
-    "price": 21.65,
-    "desc": "EPS -0.8%/yr (Q2 FY2018 GAAP revenue + margin + buyback); P/E at its 9.8-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
+    "price": 18.52,
+    "desc": "EPS -8.1%/yr (FY2018 GAAP revenue + margin + buyback); P/E at its 9.8-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
    },
    "BULL": {
-    "eps": 1.11,
+    "eps": 1.0,
     "pe": 55.1,
-    "price": 61.16,
-    "desc": "EPS -0.8%/yr (FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 55.1,
+    "desc": "EPS -5.7%/yr (FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 1.11,
+    "eps": 1.0,
     "pe": 68.9,
-    "price": 76.48,
-    "desc": "EPS -0.8%/yr (no 2-yr run in FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct"
+    "price": 68.9,
+    "desc": "EPS -5.7%/yr (no 2-yr run in FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct"
    }
   }
  },
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": Infinity,
    "epp_gap_pct": 610.2,
-   "adj_gap": -0.95,
+   "adj_gap": -0.8,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -77.7,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 610.2,
-   "adj_gap": -0.82,
+   "adj_gap": -0.85,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -77.7,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 610.2,
-   "adj_gap": -0.82,
+   "adj_gap": -0.8,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -77.7,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2017-09-01) ✕ AVOID — Ratio B infx (-93.8% return to Bear $5.94 / -36.2% return to Bull $61.16) | Adj composite 2.95 vs market 3.77: gap -0.82 [OVERVALUED] | +610% vs the EPP floor $13.50 (12x FY2018E $1.12) | Conservative 2-yr case: -77.7% total (-52.8%/yr CAGR) | At 85.2x FY2018E EPS the 15% hurdle price $126.80 sits above the BULL case and requires +140.4% EPS CAGR at median P/E. FY2018E midpoint of the company’s GAAP EPS range. Revenue +34.2% YoY in Q1 FY2018, forward revenues -4.8% to +7.1% (Q2 FY2018 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2017-09-01) ✕ AVOID — Ratio B infx (-93.8% return to Bear $5.94 / -42.5% return to Bull $55.10) | Adj composite 2.95 vs market 3.77: gap -0.82 [OVERVALUED] | +610% vs the EPP floor $13.50 (12x FY2018E $1.12) | Conservative 2-yr case: -77.7% total (-52.8%/yr CAGR) | At 85.2x FY2018E EPS the 15% hurdle price $126.80 sits above the BULL case and requires +140.4% EPS CAGR at median P/E. FY2018E midpoint of the company’s GAAP EPS range. Revenue +34.2% YoY in Q1 FY2018, forward revenues -9% to -3.4% (FY2018 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

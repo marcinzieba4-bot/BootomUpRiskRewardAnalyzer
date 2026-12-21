@@ -5,7 +5,7 @@
  "as_of": "2021-06-18",
  "price_date": "2021-06-18",
  "price": 171.28,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,10 +49,10 @@
     "desc": "EPS +0.0%/yr (worst year FY14-FY21 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.58,
+    "eps": 1.72,
     "pe": 36.7,
-    "price": 57.99,
-    "desc": "EPS -12.8%/yr (Q1 FY2022 GAAP revenue + margin + buyback); P/E at its 8.2-yr ex-FY15 ex-FY16 median"
+    "price": 63.12,
+    "desc": "EPS -9.0%/yr (FY2022 GAAP revenue + margin + buyback); P/E at its 8.2-yr ex-FY15 ex-FY16 median"
    },
    "BULL": {
     "eps": 2.37,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": Infinity,
    "epp_gap_pct": 194.8,
-   "adj_gap": -0.38,
+   "adj_gap": -0.37,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.4,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 194.8,
-   "adj_gap": -0.62,
+   "adj_gap": -0.61,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.4,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2021-06-18) ✕ AVOID — Ratio B infx (-93.2% return to Bear $11.65 / -22.1% return to Bull $133.43) | Adj composite 2.40 vs market 2.99: gap -0.59 [OVERVALUED] | +195% vs the EPP floor $58.10 (28x FY2022E $2.08) | Conservative 2-yr case: -56.4% total (-34.0%/yr CAGR) | At 82.5x FY2022E EPS the 15% hurdle price $226.52 sits above the BULL case and requires +72.5% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +10.4% YoY in Q4 FY2021, forward revenues -12.2% to -6.2% (Q1 FY2022 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2021-06-18) ✕ AVOID — Ratio B infx (-93.2% return to Bear $11.65 / -22.1% return to Bull $133.43) | Adj composite 2.40 vs market 2.99: gap -0.59 [OVERVALUED] | +195% vs the EPP floor $58.10 (28x FY2022E $2.08) | Conservative 2-yr case: -56.4% total (-34.0%/yr CAGR) | At 82.5x FY2022E EPS the 15% hurdle price $226.52 sits above the BULL case and requires +72.5% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +10.4% YoY in Q4 FY2021, forward revenues -6.9% to -3.9% (FY2022 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

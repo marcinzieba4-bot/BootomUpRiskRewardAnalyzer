@@ -5,7 +5,7 @@
  "as_of": "2019-09-06",
  "price_date": "2019-09-06",
  "price": 130.76,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,24 +23,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Take-Two: “Grand Theft Auto products generated 25.7% of our net revenue for the fiscal year ended March 31, 2019” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2019 10-K of 2019-05-14). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.21x; +62% to EPP floor; model-vs-market gap +1.16; conservative 2yr +205%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products generated 25.7% of our net revenue for the fiscal year ended March 31, 2019” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2019 10-K of 2019-05-14). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.60x; +62% to EPP floor; model-vs-market gap +0.39; conservative 2yr +6%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.21,
-  "ratio_b_fmt": "0.21x",
+  "ratio_b": 0.6,
+  "ratio_b_fmt": "0.60x",
   "epp": 80.53,
   "epp_gap_pct": 62.4,
   "epp_adj": -0.1,
   "proxy_composite": 2.35,
-  "sca": 0.233,
-  "adj_composite": 2.482,
-  "market_composite": 1.32,
-  "adj_gap": 1.16,
-  "valuation": "UNDERVALUED",
-  "cons_return_2yr": 204.9,
+  "sca": 0.033,
+  "adj_composite": 2.283,
+  "market_composite": 1.89,
+  "adj_gap": 0.39,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 6.1,
   "scenarios": {
    "BEAR": {
     "eps": 3.83,
@@ -49,16 +49,16 @@
     "desc": "EPS +0.0%/yr (worst year FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 11.66,
+    "eps": 4.12,
     "pe": 35.3,
-    "price": 411.6,
-    "desc": "EPS +74.3%/yr (Q2 FY2020 GAAP revenue + margin + buyback); P/E at its 9.4-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
+    "price": 145.44,
+    "desc": "EPS +3.7%/yr (FY2020 GAAP revenue + margin + buyback); P/E at its 9.4-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
    },
    "BULL": {
-    "eps": 11.66,
+    "eps": 5.64,
     "pe": 55.8,
-    "price": 650.63,
-    "desc": "EPS +74.3%/yr (FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 314.71,
+    "desc": "EPS +21.3%/yr (FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 15.45,
@@ -71,89 +71,90 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.21,
+   "ratio_b": 0.6,
    "epp_gap_pct": 62.4,
-   "adj_gap": 1.16,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.1,
+   "ratio_b": 0.25,
    "epp_gap_pct": 62.4,
-   "adj_gap": 1.48,
+   "adj_gap": 0.81,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.4,
+   "ratio_b": 1.63,
    "epp_gap_pct": 62.4,
-   "adj_gap": 0.8,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
-   "price_state": "CHEAP"
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 6.1,
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.2,
+   "ratio_b": 0.56,
    "epp_gap_pct": 62.4,
-   "adj_gap": 1.18,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.22,
+   "ratio_b": 0.63,
    "epp_gap_pct": 62.4,
-   "adj_gap": 1.15,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.21,
+   "ratio_b": 0.6,
    "epp_gap_pct": 62.4,
-   "adj_gap": 1.46,
+   "adj_gap": 0.69,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.21,
+   "ratio_b": 0.6,
    "epp_gap_pct": 42.1,
-   "adj_gap": 1.16,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.21,
+   "ratio_b": 0.6,
    "epp_gap_pct": 62.4,
-   "adj_gap": 1.21,
+   "adj_gap": 0.5,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 204.9,
+   "cons_return_2yr": 6.1,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
-  "CHEAP"
+  "CHEAP",
+  "FAIR"
  ],
- "summary": "TTWO (retrospective, 2019-09-06) ◉ BUY — Ratio B 0.21x (-83.9% return to Bear $21.07 / +397.6% return to Bull $650.63) | Adj composite 2.48 vs market 1.32: gap +1.16 [UNDERVALUED] | +62% vs the EPP floor $80.53 (21x FY2020E $3.83) | Conservative 2-yr case: +204.9% total (+74.6%/yr CAGR) | At 34.1x FY2020E EPS the 15% hurdle price $172.93 sits at or below the BASE case and requires +13.0% EPS CAGR at median P/E. FY2020E midpoint of the company’s GAAP EPS range. Revenue +39.3% YoY in Q1 FY2020, forward revenues +73.5-83.7% (Q2 FY2020 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2019-09-06) ◉ BUY — Ratio B 0.60x (-83.9% return to Bear $21.07 / +140.7% return to Bull $314.71) | Adj composite 2.28 vs market 1.89: gap +0.39 [MODESTLY UNDERVALUED] | +62% vs the EPP floor $80.53 (21x FY2020E $3.83) | Conservative 2-yr case: +6.1% total (+3.0%/yr CAGR) | At 34.1x FY2020E EPS the 15% hurdle price $172.93 sits between the BASE and BULL cases and requires +13.0% EPS CAGR at median P/E. FY2020E midpoint of the company’s GAAP EPS range. Revenue +39.3% YoY in Q1 FY2020, forward revenues +6.1-9.8% (FY2020 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

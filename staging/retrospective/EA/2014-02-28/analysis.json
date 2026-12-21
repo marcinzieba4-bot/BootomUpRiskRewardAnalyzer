@@ -5,7 +5,7 @@
  "as_of": "2014-02-28",
  "price_date": "2014-02-28",
  "price": 28.59,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +73% to EPP floor; model-vs-market gap -2.66; conservative 2yr -34%.",
+  "quality_note": "The FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +73% to EPP floor; model-vs-market gap -2.29; conservative 2yr -34%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -38,8 +38,8 @@
   "proxy_composite": 1.45,
   "sca": -0.08,
   "adj_composite": 1.27,
-  "market_composite": 3.93,
-  "adj_gap": -2.66,
+  "market_composite": 3.56,
+  "adj_gap": -2.29,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -34.5,
   "scenarios": {
@@ -50,22 +50,22 @@
     "desc": "EPS -68.0%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.19,
+    "eps": 0.21,
     "pe": 78.2,
-    "price": 14.86,
-    "desc": "EPS -11.7%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median"
+    "price": 16.42,
+    "desc": "EPS -7.5%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median"
    },
    "BULL": {
-    "eps": 0.19,
+    "eps": 0.21,
     "pe": 118.3,
-    "price": 22.48,
-    "desc": "EPS -11.7%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 24.84,
+    "desc": "EPS -7.5%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 0.19,
+    "eps": 0.21,
     "pe": 217.7,
-    "price": 41.36,
-    "desc": "EPS -11.7%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct"
+    "price": 45.72,
+    "desc": "EPS -7.5%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -74,7 +74,7 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.6,
-   "adj_gap": -2.66,
+   "adj_gap": -2.29,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -82,11 +82,11 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 2.17,
+   "ratio_b": 1.62,
    "epp_gap_pct": 72.6,
-   "adj_gap": -1.72,
+   "adj_gap": -1.35,
    "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -34.5,
    "price_state": "RICH"
   },
@@ -94,7 +94,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.6,
-   "adj_gap": -2.5,
+   "adj_gap": -2.66,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -104,7 +104,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.6,
-   "adj_gap": -2.46,
+   "adj_gap": -2.23,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -114,7 +114,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.6,
-   "adj_gap": -2.5,
+   "adj_gap": -2.36,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -124,7 +124,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.6,
-   "adj_gap": -2.36,
+   "adj_gap": -1.99,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -134,7 +134,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 65.5,
-   "adj_gap": -2.66,
+   "adj_gap": -2.29,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -144,7 +144,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.6,
-   "adj_gap": -2.31,
+   "adj_gap": -2.12,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -34.5,
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2014-02-28) ✕ AVOID — Ratio B infx (97.8% downside to Bear $0.62 / -21.4% upside to Bull $22.48) | Adj composite 1.27 vs market 3.93: gap -2.66 [OVERVALUED] | +73% vs the EPP floor $16.56 (69x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -34.5% total (-19.1%/yr CAGR) | At 119.1x on FY2007 GAAP EPS carried forward the 15% hurdle price $37.81 sits above the BULL case. Closest grid EV $36.89 (-2.4% vs target). Q4 FY2014 quarter revenue guide at -11.5% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2014-02-28) ✕ AVOID — Ratio B infx (97.8% downside to Bear $0.62 / -13.1% upside to Bull $24.84) | Adj composite 1.27 vs market 3.56: gap -2.29 [OVERVALUED] | +73% vs the EPP floor $16.56 (69x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -34.5% total (-19.1%/yr CAGR) | At 119.1x on FY2007 GAAP EPS carried forward the 15% hurdle price $37.81 sits above the BULL case. FY2014 fiscal-year revenue guide at -7.3% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

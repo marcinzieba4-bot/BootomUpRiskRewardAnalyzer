@@ -23,7 +23,7 @@
   Service and other accounted for 29.5% of revenue vs 23.6% a year ago and contributed +2.5 points to total growth.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
-  Q1 FY2014 net revenue guide of $875 million compares with $955M in Q1 FY2013. FY2014 outlook (2013-05-08): GAAP net revenue $3,500 million and diluted EPS ($0.97). The guidance midpoint is nonpositive, so it has no P/E.
+  Q1 FY2014 net revenue guide of $875 million compares with $955M in Q1 FY2013. Method r3 takes the FY2014 guide, -7.8% on FY2013's $3,797M, for BASE and the growth factor; the quarter guide implies -8.4%. FY2014 outlook (2013-05-08): GAAP net revenue $3,500 million and diluted EPS ($0.97). The guidance midpoint is nonpositive, so it has no P/E.
 
   FY2014E EPS check:  $3.500B × 3.2% operating × (1−29.5%) ÷ 0.307B  =  $0.26  (model anchor $0.24)
   FY2016E BEAR check: $3.500B × 3.2% × (1−29.5%) ÷ 0.308B  =  $0.26  (scenario $0.02)
@@ -47,7 +47,7 @@
   Structural factors:
     +  Franchise: FY2013 net revenue $3,797M (-8.4% on FY2012); Service and other 29.5% of Q4 FY2013 revenue; R&D took 31.9% of gross profit vs 27.6% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 95.8x on FY2007 GAAP EPS carried forward vs a 69.9x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
-    -  Growth vs own history: Q1 FY2014 quarter revenue guide -8.4% vs a 4.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY2014 fiscal-year revenue guide -7.8% vs a 4.7% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Balance sheet (Q4 FY2013): cash and short-term investments $1,680M against $1,917M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2013 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
@@ -117,9 +117,9 @@
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.02   24.2x  $   0.48    15.5%      3.0%   +12.5pp  EPS -68.0%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct
-  BASE        0.20   69.9x  $  13.98    54.1%     10.4%   +43.7pp  EPS -8.6%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median
-  BULL        0.20   96.5x  $  19.30    25.6%     36.2%   -10.6pp  EPS -8.6%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       0.20  217.7x  $  43.54     4.8%     50.5%   -45.7pp  EPS -8.6%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct
+  BASE        0.20   69.9x  $  13.98    54.1%     10.4%   +43.7pp  EPS -8.0%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median
+  BULL        0.20   96.5x  $  19.30    25.6%     36.2%   -10.6pp  EPS -8.0%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.20  217.7x  $  43.54     4.8%     50.5%   -45.7pp  EPS -8.0%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): $14.67  /  Market EV: $30.43  /  Current: $22.99
   Conservative EV (2yr, ④): $16.56 + $0.00 divs = $16.56 total value

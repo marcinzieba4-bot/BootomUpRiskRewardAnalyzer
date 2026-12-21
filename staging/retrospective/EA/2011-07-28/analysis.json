@@ -5,7 +5,7 @@
  "as_of": "2011-07-28",
  "price_date": "2011-07-28",
  "price": 22.56,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +773% to EPP floor; model-vs-market gap -0.29; conservative 2yr -88%.",
+  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +773% to EPP floor; model-vs-market gap -0.32; conservative 2yr -88%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -36,12 +36,12 @@
   "epp_gap_pct": 772.7,
   "epp_adj": -0.3,
   "proxy_composite": 3.15,
-  "sca": 0.1,
-  "adj_composite": 2.95,
+  "sca": 0.07,
+  "adj_composite": 2.92,
   "market_composite": 3.24,
-  "adj_gap": -0.29,
+  "adj_gap": -0.32,
   "valuation": "MODESTLY OVERVALUED",
-  "cons_return_2yr": -87.9,
+  "cons_return_2yr": -88.3,
   "scenarios": {
    "BEAR": {
     "eps": 0.01,
@@ -50,16 +50,16 @@
     "desc": "EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.07,
+    "eps": 0.06,
     "pe": 43.7,
-    "price": 3.06,
-    "desc": "EPS +9.4%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
+    "price": 2.62,
+    "desc": "EPS +7.8%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
    },
    "BULL": {
-    "eps": 0.07,
+    "eps": 0.06,
     "pe": 84.0,
-    "price": 5.88,
-    "desc": "EPS +9.4%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 5.04,
+    "desc": "EPS +7.8%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 0.29,
@@ -74,87 +74,87 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": -0.29,
+   "adj_gap": -0.32,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": 0.14,
+   "adj_gap": 0.08,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": -0.82,
+   "adj_gap": -0.85,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": -0.27,
+   "adj_gap": -0.31,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": -0.3,
+   "adj_gap": -0.34,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": 0.01,
+   "adj_gap": -0.02,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 720.4,
-   "adj_gap": -0.29,
+   "adj_gap": -0.32,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 772.7,
-   "adj_gap": -0.23,
+   "adj_gap": -0.27,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -87.9,
+   "cons_return_2yr": -88.3,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2011-07-28) ✕ AVOID — Ratio B infx (98.9% downside to Bear $0.24 / -73.9% upside to Bull $5.88) | Adj composite 2.95 vs market 3.24: gap -0.29 [MODESTLY OVERVALUED] | +773% vs the EPP floor $2.58 (47x FY2012 GAAP EPS guidance midpoint of $0.06) | Conservative 2-yr case: -87.9% total (-65.2%/yr CAGR) | At 410.2x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $29.84 sits above the BULL case. Q2 FY2012 quarter revenue guide at +10.9% YoY feeds BASE.",
+ "summary": "ERTS (retrospective, 2011-07-28) ✕ AVOID — Ratio B infx (98.9% downside to Bear $0.24 / -77.7% upside to Bull $5.04) | Adj composite 2.92 vs market 3.24: gap -0.32 [MODESTLY OVERVALUED] | +773% vs the EPP floor $2.58 (47x FY2012 GAAP EPS guidance midpoint of $0.06) | Conservative 2-yr case: -88.3% total (-65.8%/yr CAGR) | At 410.2x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $29.84 sits above the BULL case. FY2012 fiscal-year revenue guide at +9.3% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

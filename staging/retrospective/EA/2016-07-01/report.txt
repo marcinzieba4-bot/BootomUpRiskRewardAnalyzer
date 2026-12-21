@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $75.87  ·  RETROSPECTIVE as of 2016-07-01
-  Signal: ◉ BUY   Ratio B: 0.67x   Adj gap: +0.79  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.67x   Adj gap: +0.81  [UNDERVALUED]
   Point-in-time: 22 sources, latest published 2016-07-01; latest print Q4 FY2016 (2016-05-11)
 ════════════════════════════════════════════════════════════════════════
 
@@ -24,7 +24,7 @@
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q1 FY2017 net revenue guide of $1,250 million compares with $1,203M in Q1 FY2016. FY2017 outlook (2016-05-11): GAAP net revenue $4,750 million and diluted EPS $2.53.
+  Q1 FY2017 net revenue guide of $1,250 million compares with $1,203M in Q1 FY2016. Method r3 takes the FY2017 guide, +8.1% on FY2016's $4,396M, for BASE and the growth factor; the quarter guide implies +3.9%. FY2017 outlook (2016-05-11): GAAP net revenue $4,750 million and diluted EPS $2.53.
 
   FY2017E EPS check:  $4.750B × 20.4% operating × (1+31.8%) ÷ 0.322B  =  $3.97  (model anchor $2.53)  [tax: FY2016's published rate, a benefit]
   FY2019E BEAR check: $4.750B × 20.4% × (1+31.8%) ÷ 0.325B  =  $3.94  (scenario $2.53)
@@ -42,13 +42,13 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.80 / 4.00
-  Market composite:   2.03 / 4.00  (closest grid fit to the 15%/yr hurdle from $75.87)
-  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 2.82  →  Gap +0.79  [UNDERVALUED]
+  Market composite:   2.01 / 4.00  (closest grid fit to the 15%/yr hurdle from $75.87)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 2.82  →  Gap +0.81  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: FY2016 net revenue $4,396M (-2.6% on FY2015); Service and other 46.9% of Q4 FY2016 revenue; R&D took 26.1% of gross profit vs 30.0% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 30.0x on FY2017 GAAP EPS guidance midpoint vs a 19.7x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (74th percentile of its own range)  (-0.40 × 25%  =  -0.100)
-    +  Growth vs own history: Q1 FY2017 quarter revenue guide +3.9% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Growth vs own history: FY2017 fiscal-year revenue guide +8.1% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Balance sheet (Q4 FY2016): cash and short-term investments $3,834M against $2,418M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2016 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'
@@ -63,7 +63,7 @@
   Operating margin change             +722.3bp  -2590.0bp  -3312.3bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$54.68  (model)  /  $33.40 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$55.58  (model)  /  $33.40 (defined)
   Bear probability (proxy model):  5.2%
 
   KEY TRIGGER: revenue went from -5.0% (Q3 FY2016) to +10.4% YoY (Q4 FY2016), +22.2% on the quarter before.
@@ -92,12 +92,12 @@
   Operating margin change                    -1310.0    -2032.3   BASE floor (vs +722 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.53 × (1+1.5%)² = $2.60
-  At 19x P/E (conservative):  $49.48/share
+  Conservative 2yr EPS:   $2.53 × (1+5.7%)² = $2.82
+  At 19x P/E (conservative):  $53.66/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $49.48  (▼26.39 from $75.87)
-  Conservative total return:  -34.8% over 2yr  = -19.2%/yr CAGR
+  Conservative 2yr price:     $53.66  (▼22.21 from $75.87)
+  Conservative total return:  -29.3% over 2yr  = -15.9%/yr CAGR
 
   Breakeven at 19x including dividends needs FY2019E EPS of $3.99 (+25.6%/yr).
 
@@ -116,30 +116,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        2.53   13.2x  $  33.40     5.2%     17.2%   -12.1pp  EPS +0.0%/yr (worst year FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct
-  BASE        2.71   19.7x  $  53.39    18.0%     60.1%   -42.1pp  EPS +3.5%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
-  BULL        4.59   30.3x  $ 139.08    62.8%     19.0%   +43.8pp  EPS +34.7%/yr (FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       4.59  218.8x  $1,004.29    14.0%      3.6%   +10.4pp  EPS +34.7%/yr (no 2-yr run in FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14: BULL's rate); P/E at its 90th pct
+  BEAR        2.53   13.2x  $  33.40     5.2%     17.5%   -12.3pp  EPS +0.0%/yr (worst year FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE        2.93   19.7x  $  57.72    18.0%     61.0%   -43.0pp  EPS +7.7%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median
+  BULL        4.59   30.3x  $ 139.08    62.8%     18.1%   +44.7pp  EPS +34.7%/yr (FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.59  218.8x  $1,004.29    14.0%      3.4%   +10.6pp  EPS +34.7%/yr (no 2-yr run in FY07-FY16 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14: BULL's rate); P/E at its 90th pct
 
-  Proxy EV (2yr): $239.49  /  Market EV: $100.46  /  Current: $75.87
-  Conservative EV (2yr, ④): $49.48 + $0.00 divs = $49.48 total value
+  Proxy EV (2yr): $240.27  /  Market EV: $100.49  /  Current: $75.87
+  Conservative EV (2yr, ④): $53.66 + $0.00 divs = $53.66 total value
   Downside (→ Bear $33.40): 56.0%   Upside (→ Bull $139.08): 83.3%   Ratio B 0.67x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $75.87 the market needs $100.34 in two years —
-  between the BASE and BULL cases. The closest market composite is 2.03 against a model
+  between the BASE and BULL cases. The closest market composite is 2.01 against a model
   read of 2.82: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.67x     +87%    +0.79  UNDERVALUED / BUY
+  Main case                                       0.67x     +87%    +0.81  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.04x     +87%    +1.60  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     3.01x     +87%    -0.37  MODESTLY OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           0.62x     +87%    +0.81  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.74x     +87%    +0.77  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.67x     +87%    +1.09  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.67x     +58%    +0.79  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.67x     +87%    +0.93  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.01x     +87%    -0.36  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           0.62x     +87%    +0.87  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.74x     +87%    +0.79  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.67x     +87%    +1.11  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.67x     +58%    +0.81  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.67x     +87%    +0.98  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -148,6 +148,6 @@
   (3) FY2017 outlook (2016-05-11): GAAP net revenue $4,750 million and diluted EPS $2.53.
   (4) Spending against sales in Q4 FY2016: R&D growth -11.4pp and marketing growth -17.7pp relative to revenue.
   (5) Capital return at 30.0x on FY2017 GAAP EPS guidance midpoint: no cash dividend; diluted shares 330M in FY2016 vs 317M in FY2007.
-  ◉ BUY  |  EPP floor $40.48  |  ADD below ~$45.38  |  TRIM above $139.08
+  ◉ BUY  |  EPP floor $40.48  |  ADD below ~$49.06  |  TRIM above $139.08
 ════════════════════════════════════════════════════════════════════════
 

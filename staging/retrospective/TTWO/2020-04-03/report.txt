@@ -1,7 +1,7 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $118.49  ·  RETROSPECTIVE as of 2020-04-03
-  Signal: ◉ BUY   Ratio B: 0.67x   Adj gap: +0.79  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.67x   Adj gap: +0.67  [UNDERVALUED]
   Point-in-time: 20 sources, latest published 2020-04-03; latest print Q3 FY2020 (2020-02-07)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
@@ -27,8 +27,9 @@
   FY2013, FY2015, FY2016.
   Outlook (Q3 FY2020 release of 2020-02-07): Q4 FY2020 GAAP revenue $635-685M against $539.007M a
   year earlier (Q4 FY2019 release of 2019-05-14), +17.8% to +27.1%. FY2020 GAAP revenue
-  $2.963-3.013B. GAAP EPS $3.38 to $3.58 for the year. Net Bookings, reported separately: $540-590M
-  for the quarter, $2.80-2.85B for the year.
+  $2.963-3.013B against $2,668.4M in FY2019, +11.0% to +12.9%: method r3 takes this full-year growth
+  for BASE and the growth factor. GAAP EPS $3.38 to $3.58 for the year. Net Bookings, reported
+  separately: $540-590M for the quarter, $2.80-2.85B for the year.
   Signals use the Q3 FY2020 release of 2020-02-07 and the Q3 FY2020 10-Q of 2020-02-07. Annual
   history from the FY2019 10-K of 2019-05-14.
   DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products generated 25.7% of our net
@@ -41,9 +42,8 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q4 FY2020 accounts for 22.1% of the annual plan
   ($660.0M of $2,988.0M). The other three quarters together account for $2,328.0M.
-  The quarterly change of +22.5% feeds each year of BASE earnings growth.
-  Annual guidance implies +12.0% against FY2019 reported revenue, -10.5pp from the quarter.
-  The difference can reflect launch timing and changes in the business mix.
+  The annual change of +11.9% feeds each year of BASE earnings growth (method r3).
+  The quarter guide implies +22.5%, +10.5pp from the year; launch timing moves the quarter more than the year.
   Net Bookings growth less GAAP revenue growth was -17.9pp.
   The rounded share implies about $344.1M in revenue from recurrent spending
   and $586.0M from other sales. Repeat purchases still depend on engagement.
@@ -68,13 +68,13 @@
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.50 / 4.00
-  Market composite:   1.75 / 4.00  (closest grid fit to $156.70 at the 15%/yr hurdle)
-  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 2.54  →  Gap +0.79  [UNDERVALUED]
+  Market composite:   1.87 / 4.00  (closest grid fit to $156.70 at the 15%/yr hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 2.54  →  Gap +0.67  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: Grand Theft Auto 25.7% of FY2019 net revenue (FY2019 10-K of 2019-05-14); FY2019 revenue $2,668.4M (+48.8%); recurrent consumer spending 37% of Q3 FY2020 revenue  (+0.40 × 20%  =  +0.080)
     +  Multiple: 34.0x FY2020E EPS vs a 35.4x 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median (45th percentile of its own range)  (+0.08 × 25%  =  +0.020)
-    -  Growth vs own history: Q4 FY2020 GAAP revenue +17.8-27.1% vs a 30.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY2020 GAAP revenue +11-12.9% vs a 30.5% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash only: $826.5M of cash and equivalents at March 31, 2019 (FY2019 10-K of 2019-05-14); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
@@ -87,7 +87,7 @@
   Operating margin change             +1486.5bp  -4320.0bp  -5806.5bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
-  Bear composite:  1.00  →  Weighted EV at this score: ~$76.10  /  Bear price $19.14
+  Bear composite:  1.00  →  Weighted EV at this score: ~$70.09  /  Bear price $19.14
   Bear probability (proxy model):  9.3%
 
   KEY TRIGGER: revenue went from +74.1% (Q2 FY2020) to -25.5% YoY (Q3 FY2020), +8.4% QoQ. The bear
@@ -116,11 +116,11 @@
   Operating margin change                    -2120.0    -3606.5   BASE floor (vs +1486.5bp now)
   Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $3.48 × (1+16.190%)² ≈ $4.70
-  At 35x P/E (conservative):  $164.43/share
+  Conservative 2yr EPS:   $3.48 × (1+5.690%)² ≈ $3.89
+  At 35x P/E (conservative):  $136.06/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $164.43  (▲45.94 from $118.49)
-  Conservative 2-yr case: +38.8% total (+17.8%/yr CAGR)
+  Conservative 2yr price:     $136.06  (▲17.57 from $118.49)
+  Conservative 2-yr case: +14.8% total (+7.2%/yr CAGR)
   Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Moving from 34.0x to 35x requires FY2022E EPS of $3.39 (-1.4%/yr) to break even.
 
@@ -140,31 +140,31 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        3.48    5.5x  $  19.14     9.3%     33.0%   -23.7pp  EPS +0.0%/yr (worst year FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
-  BASE        4.86   35.4x  $ 172.04    32.4%     50.0%   -17.6pp  EPS +18.2%/yr (Q4 FY2020 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median
-  BULL        5.12   51.9x  $ 265.73    49.1%     14.3%   +34.8pp  EPS +21.3%/yr (FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL      14.02   69.4x  $ 972.99     9.3%      2.7%    +6.6pp  EPS +100.7%/yr (best 2-yr run FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
+  BEAR        3.48    5.5x  $  19.14     9.3%     24.8%   -15.5pp  EPS +0.0%/yr (worst year FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        4.04   35.4x  $ 143.02    32.4%     56.1%   -23.7pp  EPS +7.7%/yr (FY2020 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median
+  BULL        5.12   51.9x  $ 265.73    49.1%     16.1%   +33.0pp  EPS +21.3%/yr (FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.02   69.4x  $ 972.99     9.3%      3.0%    +6.2pp  EPS +100.7%/yr (best 2-yr run FY11-FY19 ex-FY12 ex-FY13 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $278.12  /  Market EV: $156.73  /  Current: $118.49
-  Conservative EV (2yr, ④): $164.43 (no dividends)
+  Proxy EV (2yr): $268.73  /  Market EV: $157.23  /  Current: $118.49
+  Conservative EV (2yr, ④): $136.06 (no dividends)
   Return to Bear $19.14 is -83.8%. Return to Bull $265.73 is +124.3%. Ratio B 0.67x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $118.49 the market needs $156.70 in two years —
-  at or below the BASE case. The closest market composite is 1.75 against a model
+  between the BASE and BULL cases. The closest market composite is 1.87 against a model
   read of 2.54. At that level, the numbers support more than the price asks.
   At the median 35.4x multiple, the hurdle requires EPS of $4.43 (+12.8% CAGR).
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.67x     +36%    +0.79  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.24x     +36%    +1.16  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     1.61x     +36%    +0.23  MODESTLY UNDERVALUED / WATCHLIST
-  Scenario EPS × 1.015²                           0.64x     +36%    +0.82  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.72x     +36%    +0.76  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.67x     +36%    +1.09  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.67x     +22%    +0.79  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.67x     +36%    +0.88  UNDERVALUED / BUY
+  Main case                                       0.67x     +36%    +0.67  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.24x     +36%    +1.08  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.61x     +36%    +0.19  FAIRLY VALUED / WATCHLIST
+  Scenario EPS × 1.015²                           0.64x     +36%    +0.71  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.72x     +36%    +0.64  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.67x     +36%    +0.97  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.67x     +22%    +0.67  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.67x     +36%    +0.78  UNDERVALUED / BUY
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -174,6 +174,6 @@
   (4) Recurrent consumer spending — 37% of quarterly GAAP revenue
   (5) Capital at 34x — no dividend ever paid; diluted shares 115.2M in FY2019 vs 77.9M in FY2010;
       cash $826.5M at March 31, 2019
-  ◉ BUY  |  EPP floor $87.00  |  ADD below ~$146.23  |  TRIM above $265.73
+  ◉ BUY  |  EPP floor $87.00  |  ADD below ~$121.57  |  TRIM above $265.73
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

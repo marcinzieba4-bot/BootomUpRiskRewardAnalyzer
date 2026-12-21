@@ -1,8 +1,9 @@
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
-# FROZEN RULES (retro method r2): scenario inputs are derived from the facts
-# above, never chosen by hand, so no later knowledge can enter through them.
+# FROZEN RULES (retro method r3: r2 with the full-year revenue guide for BASE):
+# scenario inputs are derived from the facts above, never chosen by hand, so no
+# later knowledge can enter through them.
 # Interactive entertainment. Rules R1-R5, scoring and robustness are unchanged.
 # Signals cover sales, gross margin, development and marketing costs, and operating margin.
 # ═════════════════════════════════════════════════════════════════════════════
@@ -247,7 +248,7 @@ _verdict = ev["verdict"]
 ratio_b  = ev["rb"]
 signal_short, signal_full = legacy_tier(ratio_b)
 # The house ratio uses BEAR even if compounding the guide puts BASE lower.
-# Show the one-input downside check separately. Never change the r2 tier.
+# Show the one-input downside check separately. Never change the frozen tier.
 inversion_note = ""
 if SCENARIOS["BASE"][2] < SCENARIOS["BEAR"][2]:
     low = SCENARIOS["BASE"][2]

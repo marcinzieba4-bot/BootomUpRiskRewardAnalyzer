@@ -5,7 +5,7 @@
  "as_of": "2025-04-25",
  "price_date": "2025-04-25",
  "price": 146.6,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -38,7 +38,7 @@
   "proxy_composite": 2.65,
   "sca": -0.025,
   "adj_composite": 2.525,
-  "market_composite": 2.77,
+  "market_composite": 2.78,
   "adj_gap": -0.25,
   "valuation": "MODESTLY OVERVALUED",
   "cons_return_2yr": -10.0,
@@ -50,10 +50,10 @@
     "desc": "EPS -33.7%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 4.04,
+    "eps": 3.9,
     "pe": 32.9,
-    "price": 132.92,
-    "desc": "EPS -0.4%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median"
+    "price": 128.31,
+    "desc": "EPS -2.2%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 4.61,
@@ -84,7 +84,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 1.33,
    "epp_gap_pct": 43.9,
-   "adj_gap": 0.15,
+   "adj_gap": 0.11,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": -10.0,
@@ -104,7 +104,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.94,
    "epp_gap_pct": 43.9,
-   "adj_gap": -0.16,
+   "adj_gap": -0.17,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -10.0,
@@ -114,7 +114,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.51,
    "epp_gap_pct": 43.9,
-   "adj_gap": -0.33,
+   "adj_gap": -0.35,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -10.0,
@@ -124,7 +124,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 2.19,
    "epp_gap_pct": 43.9,
-   "adj_gap": 0.05,
+   "adj_gap": 0.04,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -10.0,
@@ -144,7 +144,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 2.19,
    "epp_gap_pct": 43.9,
-   "adj_gap": -0.02,
+   "adj_gap": -0.04,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -10.0,
@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "EA (retrospective, 2025-04-25) ✕ AVOID — Ratio B 2.19x (74.4% downside to Bear $37.59 / +34.0% upside to Bull $196.39) | Adj composite 2.52 vs market 2.77: gap -0.25 [MODESTLY OVERVALUED] | +44% vs the EPP floor $101.88 (25x FY2025 GAAP EPS guidance midpoint of $4.08) | Conservative 2-yr case: -10.0% total (-5.1%/yr CAGR) | At 36.0x on FY2025 GAAP EPS guidance midpoint the 15% hurdle price $193.88 sits between the BASE and BULL cases. Q4 FY2025 quarter revenue guide at -1.2% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2025-04-25) ✕ AVOID — Ratio B 2.19x (74.4% downside to Bear $37.59 / +34.0% upside to Bull $196.39) | Adj composite 2.52 vs market 2.78: gap -0.25 [MODESTLY OVERVALUED] | +44% vs the EPP floor $101.88 (25x FY2025 GAAP EPS guidance midpoint of $4.08) | Conservative 2-yr case: -10.0% total (-5.1%/yr CAGR) | At 36.0x on FY2025 GAAP EPS guidance midpoint the 15% hurdle price $193.88 sits between the BASE and BULL cases. FY2025 fiscal-year revenue guide at -3.1% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

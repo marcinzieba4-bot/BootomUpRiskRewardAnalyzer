@@ -5,7 +5,7 @@
  "as_of": "2012-04-05",
  "price_date": "2012-04-05",
  "price": 16.27,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -17,31 +17,31 @@
   "why": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'"
  },
  "classification": {
-  "quality_class": "CYCLICAL, RISK PRICED IN",
-  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
-  "quality_color": "#f0b429",
-  "quality_tone": "amber",
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
-  "price_state": "CHEAP",
-  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.76x; +30% to EPP floor; model-vs-market gap +1.17; conservative 2yr +68%.",
+  "price_state": "FAIR",
+  "quality_note": "The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.39x; +30% to EPP floor; model-vs-market gap +1.02; conservative 2yr +24%.",
   "theme": null
  },
- "legacy_signal_short": "ACCUMULATE",
- "legacy_signal": "◎ ACCUMULATE",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 0.76,
-  "ratio_b_fmt": "0.76x",
+  "ratio_b": 1.39,
+  "ratio_b_fmt": "1.39x",
   "epp": 12.5,
   "epp_gap_pct": 30.2,
   "epp_adj": 0.0,
   "proxy_composite": 2.5,
   "sca": 0.225,
   "adj_composite": 2.725,
-  "market_composite": 1.56,
-  "adj_gap": 1.17,
+  "market_composite": 1.71,
+  "adj_gap": 1.02,
   "valuation": "UNDERVALUED",
-  "cons_return_2yr": 68.0,
+  "cons_return_2yr": 24.3,
   "scenarios": {
    "BEAR": {
     "eps": 0.03,
@@ -50,16 +50,16 @@
     "desc": "EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.44,
+    "eps": 0.33,
     "pe": 64.7,
-    "price": 28.47,
-    "desc": "EPS +31.4%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
+    "price": 21.35,
+    "desc": "EPS +13.3%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median"
    },
    "BULL": {
-    "eps": 0.44,
+    "eps": 0.33,
     "pe": 83.3,
-    "price": 36.65,
-    "desc": "EPS +31.4%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 27.49,
+    "desc": "EPS +13.3%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 1.36,
@@ -72,90 +72,91 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.76,
+   "ratio_b": 1.39,
    "epp_gap_pct": 30.2,
-   "adj_gap": 1.17,
+   "adj_gap": 1.02,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 68.0,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.2,
+   "ratio_b": 0.29,
    "epp_gap_pct": 30.2,
-   "adj_gap": 1.38,
+   "adj_gap": 1.28,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 68.0,
+   "cons_return_2yr": 24.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.28,
+   "ratio_b": 3.08,
    "epp_gap_pct": 30.2,
-   "adj_gap": 0.5,
+   "adj_gap": 0.33,
    "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 68.0,
-   "price_state": "FAIR"
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 24.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.72,
+   "ratio_b": 1.29,
    "epp_gap_pct": 30.2,
-   "adj_gap": 1.18,
+   "adj_gap": 1.05,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 68.0,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.81,
+   "ratio_b": 1.5,
    "epp_gap_pct": 30.2,
-   "adj_gap": 1.15,
+   "adj_gap": 0.99,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 68.0,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.76,
+   "ratio_b": 1.39,
    "epp_gap_pct": 30.2,
-   "adj_gap": 1.46,
+   "adj_gap": 1.31,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 68.0,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.76,
+   "ratio_b": 1.39,
    "epp_gap_pct": 22.7,
-   "adj_gap": 1.17,
+   "adj_gap": 1.02,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 68.0,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.76,
+   "ratio_b": 1.39,
    "epp_gap_pct": 30.2,
-   "adj_gap": 1.22,
+   "adj_gap": 1.09,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 68.0,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.3,
+   "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
   "CHEAP",
-  "FAIR"
+  "FAIR",
+  "RICH"
  ],
- "summary": "EA (retrospective, 2012-04-05) ◎ ACCUMULATE — Ratio B 0.76x (95.6% downside to Bear $0.71 / +125.3% upside to Bull $36.65) | Adj composite 2.73 vs market 1.56: gap +1.17 [UNDERVALUED] | +30% vs the EPP floor $12.50 (49x FY2012 GAAP EPS guidance midpoint of $0.26) | Conservative 2-yr case: +68.0% total (+29.6%/yr CAGR) | At 63.8x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $21.52 sits at or below the BASE case. Q4 FY2012 quarter revenue guide at +33.0% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2012-04-05) ◐ WATCHLIST — Ratio B 1.39x (95.6% downside to Bear $0.71 / +69.0% upside to Bull $27.49) | Adj composite 2.73 vs market 1.71: gap +1.02 [UNDERVALUED] | +30% vs the EPP floor $12.50 (49x FY2012 GAAP EPS guidance midpoint of $0.26) | Conservative 2-yr case: +24.3% total (+11.5%/yr CAGR) | At 63.8x on FY2012 GAAP EPS guidance midpoint the 15% hurdle price $21.52 sits between the BASE and BULL cases. FY2012 fiscal-year revenue guide at +14.9% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

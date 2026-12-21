@@ -5,7 +5,7 @@
  "as_of": "2021-02-04",
  "price_date": "2021-02-04",
  "price": 138.63,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -41,7 +41,7 @@
   "market_composite": 3.77,
   "adj_gap": -1.92,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -53.2,
+  "cons_return_2yr": -52.9,
   "scenarios": {
    "BEAR": {
     "eps": 1.97,
@@ -50,10 +50,10 @@
     "desc": "EPS -12.0%/yr (worst year FY15-FY20, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.35,
+    "eps": 2.66,
     "pe": 25.3,
-    "price": 59.46,
-    "desc": "EPS -3.7%/yr (quarter revenue guide + margin + buyback); P/E at its 6.9-yr median"
+    "price": 67.3,
+    "desc": "EPS +2.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 6.9-yr median"
    },
    "BULL": {
     "eps": 3.07,
@@ -77,7 +77,7 @@
    "adj_gap": -1.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
@@ -87,7 +87,7 @@
    "adj_gap": -1.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
@@ -97,17 +97,17 @@
    "adj_gap": -1.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 172.9,
-   "adj_gap": -1.95,
+   "adj_gap": -2.08,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
@@ -117,7 +117,7 @@
    "adj_gap": -1.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
@@ -127,7 +127,7 @@
    "adj_gap": -1.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
@@ -137,7 +137,7 @@
    "adj_gap": -1.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   },
   {
@@ -147,14 +147,14 @@
    "adj_gap": -1.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.2,
+   "cons_return_2yr": -52.9,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2021-02-04) ✕ AVOID — Ratio B infx (77.0% downside to Bear $31.91 / -23.2% upside to Bull $106.53) | Adj composite 1.85 vs market 3.77: gap -1.92 [OVERVALUED] | +173% vs the EPP floor $50.80 (20x FY2021 GAAP EPS guidance midpoint of $2.54) | Conservative 2-yr case: -53.2% total (-31.6%/yr CAGR) | At 54.6x on FY2021 GAAP EPS guidance midpoint the 15% hurdle price $183.34 sits above the BULL case. Closest grid EV $141.02 (-23.1% vs target). Q4 FY2021 quarter revenue guide at -5.0% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2021-02-04) ✕ AVOID — Ratio B infx (77.0% downside to Bear $31.91 / -23.2% upside to Bull $106.53) | Adj composite 1.85 vs market 3.77: gap -1.92 [OVERVALUED] | +173% vs the EPP floor $50.80 (20x FY2021 GAAP EPS guidance midpoint of $2.54) | Conservative 2-yr case: -52.9% total (-31.3%/yr CAGR) | At 54.6x on FY2021 GAAP EPS guidance midpoint the 15% hurdle price $183.34 sits above the BULL case. Closest grid EV $141.36 (-22.9% vs target). FY2021 fiscal-year revenue guide at +1.1% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

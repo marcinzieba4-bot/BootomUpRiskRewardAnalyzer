@@ -5,7 +5,7 @@
  "as_of": "2022-05-12",
  "price_date": "2022-05-12",
  "price": 120.95,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.29x; +114% to EPP floor; model-vs-market gap -0.81; conservative 2yr -24%.",
+  "quality_note": "The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.00x; +114% to EPP floor; model-vs-market gap -0.78; conservative 2yr -23%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 4.29,
-  "ratio_b_fmt": "4.29x",
+  "ratio_b": 4.0,
+  "ratio_b_fmt": "4.00x",
   "epp": 56.6,
   "epp_gap_pct": 113.7,
   "epp_adj": -0.2,
   "proxy_composite": 2.8,
-  "sca": 0.084,
-  "adj_composite": 2.683,
-  "market_composite": 3.49,
-  "adj_gap": -0.81,
+  "sca": 0.096,
+  "adj_composite": 2.695,
+  "market_composite": 3.48,
+  "adj_gap": -0.78,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -24.2,
+  "cons_return_2yr": -23.4,
   "scenarios": {
    "BEAR": {
     "eps": 1.24,
@@ -50,16 +50,16 @@
     "desc": "EPS -33.7%/yr (worst year FY15-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 3.46,
+    "eps": 3.5,
     "pe": 27.2,
-    "price": 94.11,
-    "desc": "EPS +10.6%/yr (quarter revenue guide + margin + buyback); P/E at its 8.1-yr median"
+    "price": 95.2,
+    "desc": "EPS +11.2%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 8.1-yr median"
    },
    "BULL": {
-    "eps": 3.46,
+    "eps": 3.5,
     "pe": 41.7,
-    "price": 144.28,
-    "desc": "EPS +10.6%/yr (FY15-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 145.95,
+    "desc": "EPS +11.2%/yr (FY15-FY22 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 3.67,
@@ -72,89 +72,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 4.29,
+   "ratio_b": 4.0,
    "epp_gap_pct": 113.7,
-   "adj_gap": -0.81,
+   "adj_gap": -0.78,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.92,
+   "ratio_b": 1.85,
    "epp_gap_pct": 113.7,
-   "adj_gap": -0.04,
+   "adj_gap": 0.03,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 113.7,
-   "adj_gap": -1.07,
+   "adj_gap": -1.1,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 3.59,
+   "ratio_b": 3.38,
    "epp_gap_pct": 113.7,
-   "adj_gap": -0.7,
+   "adj_gap": -0.67,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 5.28,
+   "ratio_b": 4.87,
    "epp_gap_pct": 113.7,
-   "adj_gap": -0.93,
+   "adj_gap": -0.9,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 4.29,
+   "ratio_b": 4.0,
    "epp_gap_pct": 113.7,
-   "adj_gap": -0.51,
-   "verdict": "OVERVALUED",
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 4.29,
+   "ratio_b": 4.0,
    "epp_gap_pct": 85.8,
-   "adj_gap": -0.71,
+   "adj_gap": -0.68,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 4.29,
+   "ratio_b": 4.0,
    "epp_gap_pct": 113.7,
-   "adj_gap": -0.5,
+   "adj_gap": -0.46,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.2,
+   "cons_return_2yr": -23.4,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2022-05-12) ✕ AVOID — Ratio B 4.29x (82.7% downside to Bear $20.96 / +19.3% upside to Bull $144.28) | Adj composite 2.68 vs market 3.49: gap -0.81 [OVERVALUED] | +114% vs the EPP floor $56.60 (20x FY2023 GAAP EPS guidance midpoint of $2.83) | Conservative 2-yr case: -24.2% total (-12.9%/yr CAGR) | At 42.7x on FY2023 GAAP EPS guidance midpoint the 15% hurdle price $159.96 sits above the BULL case. Q1 FY2023 quarter revenue guide at +9.6% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2022-05-12) ✕ AVOID — Ratio B 4.00x (82.7% downside to Bear $20.96 / +20.7% upside to Bull $145.95) | Adj composite 2.70 vs market 3.48: gap -0.78 [OVERVALUED] | +114% vs the EPP floor $56.60 (20x FY2023 GAAP EPS guidance midpoint of $2.83) | Conservative 2-yr case: -23.4% total (-12.5%/yr CAGR) | At 42.7x on FY2023 GAAP EPS guidance midpoint the 15% hurdle price $159.96 sits above the BULL case. FY2023 fiscal-year revenue guide at +10.1% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

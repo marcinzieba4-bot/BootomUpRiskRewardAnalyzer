@@ -5,7 +5,7 @@
  "as_of": "2017-06-23",
  "price_date": "2017-06-23",
  "price": 110.87,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,14 +24,14 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2017 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 27.16x; +107% to EPP floor; model-vs-market gap -1.07; conservative 2yr -22%.",
+  "quality_note": "The FY2017 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'. cyclical (obsolescence risk 2/5); price rich; +107% to EPP floor; model-vs-market gap -1.07; conservative 2yr -32%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 27.16,
-  "ratio_b_fmt": "27.16x",
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
   "epp": 53.55,
   "epp_gap_pct": 107.0,
   "epp_adj": -0.2,
@@ -41,7 +41,7 @@
   "market_composite": 3.77,
   "adj_gap": -1.07,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -21.9,
+  "cons_return_2yr": -32.1,
   "scenarios": {
    "BEAR": {
     "eps": 2.76,
@@ -50,64 +50,64 @@
     "desc": "EPS -12.0%/yr (worst year FY15-FY17, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 4.49,
+    "eps": 3.91,
     "pe": 20.2,
-    "price": 90.7,
-    "desc": "EPS +12.1%/yr (quarter revenue guide + margin + buyback); P/E at its 3.2-yr median"
+    "price": 78.98,
+    "desc": "EPS +4.7%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 3.2-yr median"
    },
    "BULL": {
-    "eps": 4.49,
+    "eps": 4.09,
     "pe": 25.3,
-    "price": 113.6,
-    "desc": "EPS +12.1%/yr (FY15-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 103.48,
+    "desc": "EPS +7.0%/yr (FY15-FY17 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 4.49,
+    "eps": 4.09,
     "pe": 27.1,
-    "price": 121.68,
-    "desc": "EPS +12.1%/yr (best 2-yr run FY15-FY17, at least BULL); P/E at its 90th pct"
+    "price": 110.84,
+    "desc": "EPS +7.0%/yr (best 2-yr run FY15-FY17, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 27.16,
+   "ratio_b": Infinity,
    "epp_gap_pct": 107.0,
    "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 5.94,
+   "ratio_b": Infinity,
    "epp_gap_pct": 107.0,
-   "adj_gap": -1.05,
+   "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 107.0,
-   "adj_gap": -1.1,
+   "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 11.86,
+   "ratio_b": Infinity,
    "epp_gap_pct": 107.0,
-   "adj_gap": -1.1,
+   "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
@@ -117,44 +117,44 @@
    "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 27.16,
+   "ratio_b": Infinity,
    "epp_gap_pct": 107.0,
    "adj_gap": -0.77,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 27.16,
+   "ratio_b": Infinity,
    "epp_gap_pct": 72.5,
    "adj_gap": -0.97,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 27.16,
+   "ratio_b": Infinity,
    "epp_gap_pct": 107.0,
    "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -21.9,
+   "cons_return_2yr": -32.1,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2017-06-23) ✕ AVOID — Ratio B 27.16x (66.9% downside to Bear $36.71 / +2.5% upside to Bull $113.60) | Adj composite 2.70 vs market 3.77: gap -1.07 [OVERVALUED] | +107% vs the EPP floor $53.55 (15x FY2018 GAAP EPS guidance midpoint of $3.57) | Conservative 2-yr case: -21.9% total (-11.6%/yr CAGR) | At 31.1x on FY2018 GAAP EPS guidance midpoint the 15% hurdle price $146.63 sits above the BULL case. Closest grid EV $118.09 (-19.5% vs target). Q1 FY2018 quarter revenue guide at +12.1% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2017-06-23) ✕ AVOID — Ratio B infx (66.9% downside to Bear $36.71 / -6.7% upside to Bull $103.48) | Adj composite 2.70 vs market 3.77: gap -1.07 [OVERVALUED] | +107% vs the EPP floor $53.55 (15x FY2018 GAAP EPS guidance midpoint of $3.57) | Conservative 2-yr case: -32.1% total (-17.6%/yr CAGR) | At 31.1x on FY2018 GAAP EPS guidance midpoint the 15% hurdle price $146.63 sits above the BULL case. Closest grid EV $107.45 (-26.7% vs target). FY2018 fiscal-year revenue guide at +4.7% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

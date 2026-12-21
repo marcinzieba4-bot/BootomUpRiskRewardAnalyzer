@@ -5,7 +5,7 @@
  "as_of": "2025-06-13",
  "price_date": "2025-06-13",
  "price": 148.48,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -50,10 +50,10 @@
     "desc": "EPS -33.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.38,
+    "eps": 2.46,
     "pe": 33.0,
-    "price": 78.54,
-    "desc": "EPS -16.8%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median"
+    "price": 81.18,
+    "desc": "EPS -15.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 3.59,
@@ -94,7 +94,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 72.7,
-   "adj_gap": -1.4,
+   "adj_gap": -1.39,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -22.5,
@@ -104,7 +104,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 11.32,
    "epp_gap_pct": 72.7,
-   "adj_gap": -1.1,
+   "adj_gap": -1.09,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -22.5,
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2025-06-13) ✕ AVOID — Ratio B 21.03x (78.3% downside to Bear $32.16 / +3.7% upside to Bull $154.01) | Adj composite 2.12 vs market 3.26: gap -1.14 [OVERVALUED] | +73% vs the EPP floor $86.00 (25x FY2026 GAAP EPS guidance midpoint of $3.44) | Conservative 2-yr case: -22.5% total (-12.0%/yr CAGR) | At 43.2x on FY2026 GAAP EPS guidance midpoint the 15% hurdle price $196.36 sits above the BULL case. Q1 FY2026 quarter revenue guide at -3.6% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2025-06-13) ✕ AVOID — Ratio B 21.03x (78.3% downside to Bear $32.16 / +3.7% upside to Bull $154.01) | Adj composite 2.12 vs market 3.26: gap -1.14 [OVERVALUED] | +73% vs the EPP floor $86.00 (25x FY2026 GAAP EPS guidance midpoint of $3.44) | Conservative 2-yr case: -22.5% total (-12.0%/yr CAGR) | At 43.2x on FY2026 GAAP EPS guidance midpoint the 15% hurdle price $196.36 sits above the BULL case. FY2026 fiscal-year revenue guide at -2.2% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

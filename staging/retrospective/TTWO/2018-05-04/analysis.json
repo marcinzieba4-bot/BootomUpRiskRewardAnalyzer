@@ -5,7 +5,7 @@
  "as_of": "2018-05-04",
  "price_date": "2018-05-04",
  "price": 108.76,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 38.2% of our net revenue for the fiscal year ended March 31, 2017” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2017 10-K of 2017-05-24). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; +338% to EPP floor; model-vs-market gap -1.45; conservative 2yr -69%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 38.2% of our net revenue for the fiscal year ended March 31, 2017” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2017 10-K of 2017-05-24). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; +338% to EPP floor; model-vs-market gap -1.50; conservative 2yr -69%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -37,8 +37,8 @@
   "proxy_composite": 2.7,
   "sca": -0.1,
   "adj_composite": 2.3,
-  "market_composite": 3.75,
-  "adj_gap": -1.45,
+  "market_composite": 3.8,
+  "adj_gap": -1.5,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -68.6,
   "scenarios": {
@@ -49,22 +49,22 @@
     "desc": "Flat EPS (no EPS change in FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 to measure: the 0% cap); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.07,
+    "eps": 1.57,
     "pe": 22.1,
-    "price": 23.65,
-    "desc": "EPS -17.1%/yr (Q4 FY2018 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
+    "price": 34.7,
+    "desc": "EPS +0.8%/yr (FY2018 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
    },
    "BULL": {
-    "eps": 1.38,
+    "eps": 1.57,
     "pe": 62.1,
-    "price": 85.7,
-    "desc": "EPS -5.7%/yr (FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 97.5,
+    "desc": "EPS +0.8%/yr (FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 1.38,
+    "eps": 1.57,
     "pe": 70.8,
-    "price": 97.7,
-    "desc": "EPS -5.7%/yr (no 2-yr run in FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct"
+    "price": 111.16,
+    "desc": "EPS +0.8%/yr (no 2-yr run in FY08-FY17 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct"
    }
   }
  },
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 338.5,
-   "adj_gap": -1.45,
+   "adj_gap": -1.5,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -68.6,
@@ -81,7 +81,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": Infinity,
+   "ratio_b": 36.66,
    "epp_gap_pct": 338.5,
    "adj_gap": -1.47,
    "verdict": "OVERVALUED",
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 338.5,
-   "adj_gap": -1.5,
+   "adj_gap": -1.63,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -68.6,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 338.5,
-   "adj_gap": -1.15,
+   "adj_gap": -1.2,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -68.6,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 269.3,
-   "adj_gap": -1.45,
+   "adj_gap": -1.5,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -68.6,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 338.5,
-   "adj_gap": -1.45,
+   "adj_gap": -1.5,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -68.6,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2018-05-04) ✕ AVOID — Ratio B infx (-92.3% return to Bear $8.37 / -21.2% return to Bull $85.70) | Adj composite 2.30 vs market 3.75: gap -1.45 [OVERVALUED] | +339% vs the EPP floor $24.80 (16x FY2018E $1.55) | Conservative 2-yr case: -68.6% total (-44.0%/yr CAGR) | At 70.2x FY2018E EPS the 15% hurdle price $143.84 sits above the BULL case and requires +104.9% EPS CAGR at median P/E. FY2018E midpoint of the company’s GAAP EPS range. Revenue +0.9% YoY in Q3 FY2018, forward revenues -19.5% to -10.8% (Q4 FY2018 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2018-05-04) ✕ AVOID — Ratio B infx (-92.3% return to Bear $8.37 / -10.4% return to Bull $97.50) | Adj composite 2.30 vs market 3.80: gap -1.50 [OVERVALUED] | +339% vs the EPP floor $24.80 (16x FY2018E $1.55) | Conservative 2-yr case: -68.6% total (-44.0%/yr CAGR) | At 70.2x FY2018E EPS the 15% hurdle price $143.84 sits above the BULL case and requires +104.9% EPS CAGR at median P/E. FY2018E midpoint of the company’s GAAP EPS range. Revenue +0.9% YoY in Q3 FY2018, forward revenues +1.3-4.1% (FY2018 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

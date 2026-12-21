@@ -5,7 +5,7 @@
  "as_of": "2011-02-11",
  "price_date": "2011-02-11",
  "price": 18.21,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2010 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 6.98x; +29% to EPP floor; model-vs-market gap -0.44; conservative 2yr -11%.",
+  "quality_note": "The FY2010 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price rich; +29% to EPP floor; model-vs-market gap -0.50; conservative 2yr -13%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 6.98,
-  "ratio_b_fmt": "6.98x",
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
   "epp": 14.16,
   "epp_gap_pct": 28.6,
   "epp_adj": 0.0,
   "proxy_composite": 1.65,
   "sca": -0.045,
   "adj_composite": 1.605,
-  "market_composite": 2.04,
-  "adj_gap": -0.44,
-  "valuation": "MODESTLY OVERVALUED",
-  "cons_return_2yr": -11.1,
+  "market_composite": 2.11,
+  "adj_gap": -0.5,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -13.0,
   "scenarios": {
    "BEAR": {
     "eps": 0.02,
@@ -50,16 +50,16 @@
     "desc": "EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.26,
+    "eps": 0.22,
     "pe": 66.7,
-    "price": 17.34,
-    "desc": "EPS +3.1%/yr (quarter revenue guide + margin + buyback); P/E at its 9.9-yr ex-FY08 ex-FY09 ex-FY10 median"
+    "price": 14.67,
+    "desc": "EPS -5.2%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 9.9-yr ex-FY08 ex-FY09 ex-FY10 median"
    },
    "BULL": {
-    "eps": 0.26,
+    "eps": 0.22,
     "pe": 79.8,
-    "price": 20.75,
-    "desc": "EPS +3.1%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 17.56,
+    "desc": "EPS -5.2%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 1.28,
@@ -72,82 +72,82 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 6.98,
+   "ratio_b": Infinity,
    "epp_gap_pct": 28.6,
-   "adj_gap": -0.44,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.5,
+   "ratio_b": 0.65,
    "epp_gap_pct": 28.6,
-   "adj_gap": -0.05,
+   "adj_gap": -0.15,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 28.6,
-   "adj_gap": -1.1,
+   "adj_gap": -1.17,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 5.59,
+   "ratio_b": Infinity,
    "epp_gap_pct": 28.6,
-   "adj_gap": -0.4,
+   "adj_gap": -0.48,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 9.24,
+   "ratio_b": Infinity,
    "epp_gap_pct": 28.6,
-   "adj_gap": -0.46,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 6.98,
+   "ratio_b": Infinity,
    "epp_gap_pct": 28.6,
-   "adj_gap": -0.14,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 6.98,
+   "ratio_b": Infinity,
    "epp_gap_pct": 22.4,
-   "adj_gap": -0.44,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 6.98,
+   "ratio_b": Infinity,
    "epp_gap_pct": 28.6,
-   "adj_gap": -0.31,
+   "adj_gap": -0.44,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -11.1,
+   "cons_return_2yr": -13.0,
    "price_state": "RICH"
   }
  ],
@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2011-02-11) ✕ AVOID — Ratio B 6.98x (97.4% downside to Bear $0.48 / +13.9% upside to Bull $20.75) | Adj composite 1.60 vs market 2.04: gap -0.44 [MODESTLY OVERVALUED] | +29% vs the EPP floor $14.16 (59x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -11.1% total (-5.7%/yr CAGR) | At 75.9x on FY2007 GAAP EPS carried forward the 15% hurdle price $24.08 sits above the BULL case. Q4 FY2011 quarter revenue guide at +4.7% YoY feeds BASE.",
+ "summary": "ERTS (retrospective, 2011-02-11) ✕ AVOID — Ratio B infx (97.4% downside to Bear $0.48 / -3.6% upside to Bull $17.56) | Adj composite 1.60 vs market 2.11: gap -0.50 [OVERVALUED] | +29% vs the EPP floor $14.16 (59x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -13.0% total (-6.7%/yr CAGR) | At 75.9x on FY2007 GAAP EPS carried forward the 15% hurdle price $24.08 sits above the BULL case. FY2011 fiscal-year revenue guide at -3.6% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

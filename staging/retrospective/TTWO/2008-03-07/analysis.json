@@ -5,7 +5,7 @@
  "as_of": "2008-03-07",
  "price_date": "2008-03-07",
  "price": 25.57,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,24 +23,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 13.1%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” (FY2007 10-K of 2007-12-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; +156% to EPP floor; model-vs-market gap -1.62; conservative 2yr -59%.",
+  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 13.1%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” (FY2007 10-K of 2007-12-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 13.36x; +156% to EPP floor; model-vs-market gap -1.27; conservative 2yr -39%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": Infinity,
-  "ratio_b_fmt": "infx",
+  "ratio_b": 13.36,
+  "ratio_b_fmt": "13.36x",
   "epp": 10.0,
   "epp_gap_pct": 155.7,
   "epp_adj": -0.2,
   "proxy_composite": 2.45,
-  "sca": -0.1,
-  "adj_composite": 2.15,
-  "market_composite": 3.77,
-  "adj_gap": -1.62,
+  "sca": 0.1,
+  "adj_composite": 2.35,
+  "market_composite": 3.62,
+  "adj_gap": -1.27,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -58.9,
+  "cons_return_2yr": -39.2,
   "scenarios": {
    "BEAR": {
     "eps": 0.15,
@@ -49,111 +49,111 @@
     "desc": "EPS -45.1%/yr (worst year FY02-FY05, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.23,
+    "eps": 0.76,
     "pe": 21.6,
-    "price": 4.97,
-    "desc": "EPS -31.6%/yr (Q1 FY2008 GAAP revenue + margin + buyback); P/E at its 6.3-yr ex-FY06 ex-FY07 median"
+    "price": 16.42,
+    "desc": "EPS +23.6%/yr (FY2008 GAAP revenue + margin + buyback); P/E at its 6.3-yr ex-FY06 ex-FY07 median"
    },
    "BULL": {
-    "eps": 0.31,
+    "eps": 0.76,
     "pe": 36.0,
-    "price": 11.16,
-    "desc": "EPS -20.6%/yr (FY02-FY05 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 27.36,
+    "desc": "EPS +23.6%/yr (FY02-FY05 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 0.46,
+    "eps": 0.76,
     "pe": 49.9,
-    "price": 22.95,
-    "desc": "EPS -4.6%/yr (best 2-yr run FY02-FY05, at least BULL); P/E at its 90th pct"
+    "price": 37.92,
+    "desc": "EPS +23.6%/yr (best 2-yr run FY02-FY05, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": Infinity,
+   "ratio_b": 13.36,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.62,
+   "adj_gap": -1.27,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": Infinity,
+   "ratio_b": 1.91,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.6,
-   "verdict": "OVERVALUED",
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.6,
+   "adj_gap": -1.42,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": Infinity,
+   "ratio_b": 9.11,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.62,
+   "adj_gap": -1.17,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": Infinity,
+   "ratio_b": 24.46,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.62,
+   "adj_gap": -1.39,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": Infinity,
+   "ratio_b": 13.36,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.32,
+   "adj_gap": -0.97,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": Infinity,
+   "ratio_b": 13.36,
    "epp_gap_pct": 122.3,
-   "adj_gap": -1.62,
+   "adj_gap": -1.27,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": Infinity,
+   "ratio_b": 13.36,
    "epp_gap_pct": 155.7,
-   "adj_gap": -1.62,
+   "adj_gap": -1.01,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -58.9,
+   "cons_return_2yr": -39.2,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2008-03-07) ✕ AVOID — Ratio B infx (-93.5% return to Bear $1.65 / -56.4% return to Bull $11.16) | Adj composite 2.15 vs market 3.77: gap -1.62 [OVERVALUED] | +156% vs the EPP floor $10.00 (20x FY2005 $0.50) | Conservative 2-yr case: -58.9% total (-35.9%/yr CAGR) | At 51.1x FY2005 EPS the 15% hurdle price $33.82 sits above the BULL case and requires +77.0% EPS CAGR at median P/E. FY2005 last positive diluted EPS. No positive annual GAAP guide. Revenue +9.8% YoY in Q4 FY2007, forward revenues -36.9% to -18.9% (Q1 FY2008 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2008-03-07) ✕ AVOID — Ratio B 13.36x (-93.5% return to Bear $1.65 / +7.0% return to Bull $27.36) | Adj composite 2.35 vs market 3.62: gap -1.27 [OVERVALUED] | +156% vs the EPP floor $10.00 (20x FY2005 $0.50) | Conservative 2-yr case: -39.2% total (-22.1%/yr CAGR) | At 51.1x FY2005 EPS the 15% hurdle price $33.82 sits above the BULL case and requires +77.0% EPS CAGR at median P/E. FY2005 last positive diluted EPS. No positive annual GAAP guide. Revenue +9.8% YoY in Q4 FY2007, forward revenues +12-42.6% (FY2008 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

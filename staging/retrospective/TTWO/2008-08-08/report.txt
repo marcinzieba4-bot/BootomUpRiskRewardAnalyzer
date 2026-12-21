@@ -1,7 +1,7 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $24.40  ·  RETROSPECTIVE as of 2008-08-08
-  Signal: ◉ BUY   Ratio B: 0.59x   Adj gap: +1.64  [UNDERVALUED]
+  Signal: ◎ ACCUMULATE   Ratio B: 1.00x   Adj gap: +1.26  [UNDERVALUED]
   Point-in-time: 14 sources, latest published 2008-08-08; latest print Q2 FY2008 (2008-06-06)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
@@ -26,8 +26,10 @@
   per share of common stock to $25.74 per share in cash”. The scenarios still value Take-Two on its
   own.
   Outlook (Q2 FY2008 release of 2008-06-06): Q3 FY2008 GAAP revenue $325-375M against $206.415M a
-  year earlier (Q3 FY2007 release of 2007-09-14), +57.4% to +81.7%. FY2008 GAAP revenue $1.40-1.50B.
-  Adjusted EPS $1.65 to $1.85 for the year (not used: it excludes recurring costs).
+  year earlier (Q3 FY2007 release of 2007-09-14), +57.4% to +81.7%. FY2008 GAAP revenue $1.40-1.50B
+  against $981.8M in FY2007, +42.6% to +52.8%: method r3 takes this full-year growth for BASE and
+  the growth factor. Adjusted EPS $1.65 to $1.85 for the year (not used: it excludes recurring
+  costs).
   Signals use the Q2 FY2008 release of 2008-06-06 and the Q2 FY2008 10-Q of 2008-06-06. Annual
   history from the FY2007 10-K of 2007-12-20.
   DURABLE (obsolescence risk 2/5). Take-Two: “The video game industry is cyclical”, “Grand Theft
@@ -39,21 +41,20 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q3 FY2008 accounts for 24.1% of the annual plan
   ($350.0M of $1,450.0M). The other three quarters together account for $1,100.0M.
-  The quarterly change of +69.5% feeds each year of BASE earnings growth.
-  Annual guidance implies +47.7% against FY2007 reported revenue, -21.9pp from the quarter.
-  The difference can reflect launch timing and changes in the business mix.
+  The annual change of +47.7% feeds each year of BASE earnings growth (method r3).
+  The quarter guide implies +69.5%, +21.8pp from the year; launch timing moves the quarter more than the year.
   At the FY2007 mix, a 1% drop in Grand Theft Auto sales would require 0.15% growth
   across the rest of the business to keep total sales flat.
 
   FY2008E EPS cross-check only:  $1.450B × -14.10% net margin ÷ 76.0M shares  ≈  $(2.69)  (quarterly average diluted shares)
   FY2010E BEAR check: $1.450B × -14.10% ÷ 81.6M shares  ≈  $(2.50)  (scenario $0.15)
-  FY2010E BULL check: $1.578B × -13.70% ÷ 81.6M shares  ≈  $(2.65)  (scenario $1.38)
+  FY2010E BULL check: $1.578B × -13.70% ÷ 81.6M shares  ≈  $(2.65)  (scenario $1.04)
   Net margin uses FY2007. Share count change adds +3.7% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.191 EPS ≈ $4.37/share at the median P/E
   P/E carries $0.50 from FY2005 into FY2008E. At the GAAP sales midpoint and current
   diluted share count, earning that amount again would require a 2.62% net margin.
   Even with 40bp of margin recovery the bridge shows a loss. Matching the BULL earnings on the
-  same sales and shares takes 7.14% net margin, +20.84pp from that check.
+  same sales and shares takes 5.38% net margin, +19.08pp from that check.
   Any exceptional charges in the prior loss still weigh on this comparison.
 
   ① SIGNAL DASHBOARD
@@ -67,13 +68,13 @@
   Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    3.70 / 4.00
-  Market composite:   1.96 / 4.00  (closest grid fit to $32.27 at the 15%/yr hurdle)
-  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 3.60  →  Gap +1.64  [UNDERVALUED]
+  Market composite:   2.34 / 4.00  (closest grid fit to $32.27 at the 15%/yr hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 3.60  →  Gap +1.26  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: Grand Theft Auto 13.1% of FY2007 net revenue (FY2007 10-K of 2007-12-20); FY2007 revenue $981.8M (-5.4%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 48.8x FY2005 EPS vs a 22.9x 6.8-yr ex-FY06 ex-FY07 median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    +  Growth vs own history: Q3 FY2008 GAAP revenue +57.4-81.7% vs a 6.5% 5-yr median  (+0.50 × 20%  =  +0.100)
+    +  Growth vs own history: FY2008 GAAP revenue +42.6-52.8% vs a 6.5% 5-yr median  (+0.50 × 20%  =  +0.100)
     +  Cash only: $77.8M of cash and equivalents at October 31, 2007 (FY2007 10-K of 2007-12-20); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
@@ -86,7 +87,7 @@
   Operating margin change             +4380.5bp  -4320.0bp  -8700.5bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
-  Bear composite:  1.00  →  Weighted EV at this score: ~$12.27  /  Bear price $1.68
+  Bear composite:  1.00  →  Weighted EV at this score: ~$9.55  /  Bear price $1.68
   Bear probability (proxy model):  1.4%
 
   KEY TRIGGER: revenue went from -13.3% (Q1 FY2008) to +162.8% YoY (Q2 FY2008), +124.5% QoQ. The
@@ -115,11 +116,11 @@
   Operating margin change                    -2120.0    -6500.5   BASE floor (vs +4380.5bp now)
   Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $0.50 × (1+63.882%)² ≈ $1.34
-  At 22x P/E (conservative):  $29.54/share
+  Conservative 2yr EPS:   $0.50 × (1+42.032%)² ≈ $1.01
+  At 22x P/E (conservative):  $22.19/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $29.54  (▲5.14 from $24.40)
-  Conservative 2-yr case: +21.1% total (+10.0%/yr CAGR)
+  Conservative 2yr price:     $22.19  (▼2.21 from $24.40)
+  Conservative 2-yr case: -9.1% total (-4.6%/yr CAGR)
   Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Moving from 48.8x to 22x requires FY2010E EPS of $1.11 (+48.9%/yr) to break even.
 
@@ -139,32 +140,31 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        0.15   11.2x  $   1.68     1.4%     19.6%   -18.2pp  EPS -45.1%/yr (worst year FY02-FY05, capped at 0%); P/E to its 10th pct
-  BASE        1.38   22.9x  $  31.60     4.9%     60.0%   -55.1pp  EPS +65.9%/yr (Q3 FY2008 GAAP revenue + margin + buyback); P/E at its 6.8-yr ex-FY06 ex-FY07 median
-  BULL        1.38   45.4x  $  62.65    17.1%     17.2%    -0.1pp  EPS +65.9%/yr (FY02-FY05 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       1.38   52.0x  $  71.76    76.6%      3.2%   +73.4pp  EPS +65.9%/yr (best 2-yr run FY02-FY05, at least BULL); P/E at its 90th pct
+  BEAR        0.15   11.2x  $   1.68     1.4%     12.2%   -10.8pp  EPS -45.1%/yr (worst year FY02-FY05, capped at 0%); P/E to its 10th pct
+  BASE        1.04   22.9x  $  23.82     4.9%     42.7%   -37.8pp  EPS +44.0%/yr (FY2008 GAAP revenue + margin + buyback); P/E at its 6.8-yr ex-FY06 ex-FY07 median
+  BULL        1.04   45.4x  $  47.22    17.1%     38.0%   -20.9pp  EPS +44.0%/yr (FY02-FY05 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.04   52.0x  $  54.08    76.6%      7.2%   +69.4pp  EPS +44.0%/yr (best 2-yr run FY02-FY05, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $67.25  /  Market EV: $32.36  /  Current: $24.40
-  Conservative EV (2yr, ④): $29.54 (no dividends)
-  Return to Bear $1.68 is -93.1%. Return to Bull $62.65 is +156.8%. Ratio B 0.59x  →  ◉ BUY
+  Proxy EV (2yr): $50.69  /  Market EV: $32.17  /  Current: $24.40
+  Conservative EV (2yr, ④): $22.19 (no dividends)
+  Return to Bear $1.68 is -93.1%. Return to Bull $47.22 is +93.5%. Ratio B 1.00x  →  ◎ ACCUMULATE
 
   To earn the 15%/yr hurdle from $24.40 the market needs $32.27 in two years —
-  between the BASE and BULL cases. The closest market composite is 1.96 against a model
+  between the BASE and BULL cases. The closest market composite is 2.34 against a model
   read of 3.60. At that level, the numbers support more than the price asks.
   At the median 22.9x multiple, the hurdle requires EPS of $1.41 (+67.9% CAGR).
-  The BASE growth rate exceeds 50% in magnitude. Repeating a release cycle can inflate the two-year move.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.59x    +144%    +1.64  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.47x    +144%    +2.09  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     3.18x    +144%    +0.79  UNDERVALUED / AVOID
-  Scenario EPS × 1.015²                           0.56x    +144%    +1.69  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.63x    +144%    +1.59  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.59x    +144%    +1.94  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.59x    +112%    +1.64  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.59x    +144%    +1.77  UNDERVALUED / BUY
+  Main case                                       1.00x    +144%    +1.26  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.75x    +144%    +1.89  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +144%    +0.33  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS × 1.015²                           0.94x    +144%    +1.29  UNDERVALUED / ACCUMULATE
+  Scenario EPS × 0.985²                           1.06x    +144%    +1.22  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             1.00x    +144%    +1.56  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.00x    +112%    +1.26  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.00x    +144%    +1.37  UNDERVALUED / ACCUMULATE
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -174,6 +174,6 @@
   (4) R&D growth less revenue growth — -138.5pp
   (5) Capital at 49x — no dividend ever paid; diluted shares 71.9M in FY2007 vs 59.6M in FY2002;
       cash $77.8M at October 31, 2007
-  ◉ BUY  |  EPP floor $10.00  |  ADD below ~$26.86  |  TRIM above $62.65
+  ◎ ACCUMULATE  |  EPP floor $10.00  |  ADD below ~$20.25  |  TRIM above $47.22
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

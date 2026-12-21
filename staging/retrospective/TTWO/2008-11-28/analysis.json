@@ -5,7 +5,7 @@
  "as_of": "2008-11-28",
  "price_date": "2008-11-28",
  "price": 12.15,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,24 +23,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 13.1%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” (FY2007 10-K of 2007-12-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.91x; +28% to EPP floor; model-vs-market gap +1.32; conservative 2yr -5%.",
+  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 13.1%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles in order to compete successfully in our industry.” (FY2007 10-K of 2007-12-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.26x; +28% to EPP floor; model-vs-market gap +2.27; conservative 2yr +112%.",
   "theme": null
  },
- "legacy_signal_short": "ACCUMULATE",
- "legacy_signal": "◎ ACCUMULATE",
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.91,
-  "ratio_b_fmt": "0.91x",
+  "ratio_b": 0.26,
+  "ratio_b_fmt": "0.26x",
   "epp": 9.5,
   "epp_gap_pct": 27.9,
   "epp_adj": 0.0,
   "proxy_composite": 3.55,
-  "sca": 0.088,
-  "adj_composite": 3.638,
-  "market_composite": 2.32,
-  "adj_gap": 1.32,
+  "sca": 0.2,
+  "adj_composite": 3.75,
+  "market_composite": 1.48,
+  "adj_gap": 2.27,
   "valuation": "UNDERVALUED",
-  "cons_return_2yr": -4.8,
+  "cons_return_2yr": 112.1,
   "scenarios": {
    "BEAR": {
     "eps": 0.15,
@@ -49,112 +49,111 @@
     "desc": "EPS -45.1%/yr (worst year FY02-FY05, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.52,
+    "eps": 1.15,
     "pe": 23.3,
-    "price": 12.12,
-    "desc": "EPS +2.3%/yr (Q4 FY2008 GAAP revenue + margin + buyback); P/E at its 7.1-yr ex-FY06 ex-FY07 median"
+    "price": 26.79,
+    "desc": "EPS +51.7%/yr (FY2008 GAAP revenue + margin + buyback); P/E at its 7.1-yr ex-FY06 ex-FY07 median"
    },
    "BULL": {
-    "eps": 0.52,
+    "eps": 1.15,
     "pe": 45.4,
-    "price": 23.61,
-    "desc": "EPS +2.3%/yr (FY02-FY05 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 52.21,
+    "desc": "EPS +51.7%/yr (FY02-FY05 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 0.52,
+    "eps": 1.15,
     "pe": 51.6,
-    "price": 26.83,
-    "desc": "EPS +2.3%/yr (best 2-yr run FY02-FY05, at least BULL); P/E at its 90th pct"
+    "price": 59.34,
+    "desc": "EPS +51.7%/yr (best 2-yr run FY02-FY05, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.91,
+   "ratio_b": 0.26,
    "epp_gap_pct": 27.9,
-   "adj_gap": 1.32,
+   "adj_gap": 2.27,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -4.8,
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.68,
+   "ratio_b": 0.21,
    "epp_gap_pct": 27.9,
-   "adj_gap": 1.95,
+   "adj_gap": 2.65,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": -4.8,
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": Infinity,
+   "ratio_b": 0.73,
    "epp_gap_pct": 27.9,
-   "adj_gap": 0.39,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": -4.8,
-   "price_state": "RICH"
+   "adj_gap": 1.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
+   "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.85,
+   "ratio_b": 0.25,
    "epp_gap_pct": 27.9,
-   "adj_gap": 1.36,
+   "adj_gap": 2.29,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -4.8,
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.98,
+   "ratio_b": 0.27,
    "epp_gap_pct": 27.9,
-   "adj_gap": 1.27,
+   "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -4.8,
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.91,
+   "ratio_b": 0.26,
    "epp_gap_pct": 27.9,
-   "adj_gap": 1.62,
+   "adj_gap": 2.57,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -4.8,
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.91,
+   "ratio_b": 0.26,
    "epp_gap_pct": 10.5,
-   "adj_gap": 1.32,
+   "adj_gap": 2.27,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -4.8,
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.91,
+   "ratio_b": 0.26,
    "epp_gap_pct": 27.9,
-   "adj_gap": 1.44,
+   "adj_gap": 2.32,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -4.8,
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 112.1,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
-  "CHEAP",
-  "RICH"
+  "CHEAP"
  ],
- "summary": "TTWO (retrospective, 2008-11-28) ◎ ACCUMULATE — Ratio B 0.91x (-86.0% return to Bear $1.70 / +94.3% return to Bull $23.61) | Adj composite 3.64 vs market 2.32: gap +1.32 [UNDERVALUED] | +28% vs the EPP floor $9.50 (19x FY2005 $0.50) | Conservative 2-yr case: -4.8% total (-2.4%/yr CAGR) | At 24.3x FY2005 EPS the 15% hurdle price $16.07 sits between the BASE and BULL cases and requires +17.4% EPS CAGR at median P/E. FY2005 last positive diluted EPS. No positive annual GAAP guide. Revenue +110.2% YoY in Q3 FY2008, forward revenues -2.6% to +14.5% (Q4 FY2008 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2008-11-28) ◉ BUY — Ratio B 0.26x (-86.0% return to Bear $1.70 / +329.7% return to Bull $52.21) | Adj composite 3.75 vs market 1.48: gap +2.27 [UNDERVALUED] | +28% vs the EPP floor $9.50 (19x FY2005 $0.50) | Conservative 2-yr case: +112.1% total (+45.6%/yr CAGR) | At 24.3x FY2005 EPS the 15% hurdle price $16.07 sits at or below the BASE case and requires +17.4% EPS CAGR at median P/E. FY2005 last positive diluted EPS. No positive annual GAAP guide. Revenue +110.2% YoY in Q3 FY2008, forward revenues +52.8-57.9% (FY2008 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

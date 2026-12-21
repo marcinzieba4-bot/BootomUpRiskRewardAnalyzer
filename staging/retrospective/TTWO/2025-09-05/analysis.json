@@ -5,7 +5,7 @@
  "as_of": "2025-09-05",
  "price_date": "2025-09-05",
  "price": 239.68,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -16,14 +16,14 @@
   ]
  },
  "classification": {
-  "quality_class": "QUALITY, NEUTRALLY VALUED",
-  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
-  "quality_color": "#f0b429",
-  "quality_tone": "amber",
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
-  "price_state": "FAIR",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2025 10-K of 2025-05-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.15x; +91% to EPP floor; model-vs-market gap +0.33; conservative 2yr -15%.",
+  "price_state": "RICH",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 12.6% of our net revenue for the fiscal year ended March 31, 2025” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2025 10-K of 2025-05-20). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.15x; +91% to EPP floor; model-vs-market gap +0.15; conservative 2yr -34%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -35,12 +35,12 @@
   "epp_gap_pct": 91.3,
   "epp_adj": -0.1,
   "proxy_composite": 2.65,
-  "sca": 0.1,
-  "adj_composite": 2.65,
-  "market_composite": 2.32,
-  "adj_gap": 0.33,
-  "valuation": "MODESTLY UNDERVALUED",
-  "cons_return_2yr": -14.8,
+  "sca": 0.0,
+  "adj_composite": 2.55,
+  "market_composite": 2.4,
+  "adj_gap": 0.15,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -34.3,
   "scenarios": {
    "BEAR": {
     "eps": 1.77,
@@ -49,10 +49,10 @@
     "desc": "EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 4.8,
+    "eps": 3.67,
     "pe": 44.5,
-    "price": 213.6,
-    "desc": "EPS +15.8%/yr (Q2 FY2026 GAAP revenue + margin + buyback); P/E at its 9.4-yr ex-FY23 ex-FY24 ex-FY25 median"
+    "price": 163.31,
+    "desc": "EPS +1.3%/yr (FY2026 GAAP revenue + margin + buyback); P/E at its 9.4-yr ex-FY23 ex-FY24 ex-FY25 median"
    },
    "BULL": {
     "eps": 6.8,
@@ -73,88 +73,87 @@
    "variant": "Main case",
    "ratio_b": 1.15,
    "epp_gap_pct": 91.3,
-   "adj_gap": 0.33,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.78,
    "epp_gap_pct": 91.3,
-   "adj_gap": 0.6,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 3.02,
    "epp_gap_pct": 91.3,
-   "adj_gap": -0.02,
+   "adj_gap": -0.16,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -14.8,
+   "cons_return_2yr": -34.3,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.06,
    "epp_gap_pct": 91.3,
-   "adj_gap": 0.36,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 1.25,
    "epp_gap_pct": 91.3,
-   "adj_gap": 0.29,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 1.15,
    "epp_gap_pct": 91.3,
-   "adj_gap": 0.63,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 1.15,
    "epp_gap_pct": 76.2,
-   "adj_gap": 0.33,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 1.15,
    "epp_gap_pct": 91.3,
-   "adj_gap": 0.43,
+   "adj_gap": 0.24,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -14.8,
-   "price_state": "FAIR"
+   "cons_return_2yr": -34.3,
+   "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
-  "FAIR",
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2025-09-05) ◐ WATCHLIST — Ratio B 1.15x (-77.0% return to Bear $55.05 / +67.1% return to Bull $400.52) | Adj composite 2.65 vs market 2.32: gap +0.33 [MODESTLY UNDERVALUED] | +91% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -14.8% total (-7.7%/yr CAGR) | At 66.9x FY2022 EPS the 15% hurdle price $316.98 sits between the BASE and BULL cases and requires +41.1% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue +12.4% YoY in Q1 FY2026, forward revenues +21.9-25.6% (Q2 FY2026 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2025-09-05) ◐ WATCHLIST — Ratio B 1.15x (-77.0% return to Bear $55.05 / +67.1% return to Bull $400.52) | Adj composite 2.55 vs market 2.40: gap +0.15 [FAIRLY VALUED] | +91% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -34.3% total (-18.9%/yr CAGR) | At 66.9x FY2022 EPS the 15% hurdle price $316.98 sits between the BASE and BULL cases and requires +41.1% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue +12.4% YoY in Q1 FY2026, forward revenues +8.3-10.1% (FY2026 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

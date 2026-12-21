@@ -5,7 +5,7 @@
  "as_of": "2009-08-14",
  "price_date": "2009-08-14",
  "price": 10.1,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 46.2%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2008 10-K of 2008-12-19). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; -12% to EPP floor; model-vs-market gap -0.17; conservative 2yr +115%.",
+  "quality_note": "Take-Two: “The video game industry is cyclical”, “Grand Theft Auto titles accounted for 46.2%” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2008 10-K of 2008-12-19). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; -12% to EPP floor; model-vs-market gap -0.00; conservative 2yr +115%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -37,8 +37,8 @@
   "proxy_composite": 1.65,
   "sca": 0.15,
   "adj_composite": 2.0,
-  "market_composite": 2.17,
-  "adj_gap": -0.17,
+  "market_composite": 2.0,
+  "adj_gap": -0.0,
   "valuation": "FAIRLY VALUED",
   "cons_return_2yr": 115.4,
   "scenarios": {
@@ -49,10 +49,10 @@
     "desc": "EPS -45.1%/yr (worst year FY02-FY08 ex-FY06 ex-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.08,
+    "eps": 0.46,
     "pe": 17.1,
-    "price": 1.37,
-    "desc": "EPS -75.1%/yr (Q3 FY2009 GAAP revenue + margin + buyback); P/E at its 7.8-yr ex-FY06 ex-FY07 median"
+    "price": 7.87,
+    "desc": "EPS -40.3%/yr (FY2009 GAAP revenue + margin + buyback); P/E at its 7.8-yr ex-FY06 ex-FY07 median"
    },
    "BULL": {
     "eps": 1.39,
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 0.32,
    "epp_gap_pct": -12.3,
-   "adj_gap": -0.17,
+   "adj_gap": -0.0,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
@@ -83,8 +83,8 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.1,
    "epp_gap_pct": -12.3,
-   "adj_gap": 0.32,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
    "price_state": "CHEAP"
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 0.56,
    "epp_gap_pct": -12.3,
-   "adj_gap": -0.4,
+   "adj_gap": -0.31,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.3,
    "epp_gap_pct": -12.3,
-   "adj_gap": -0.16,
+   "adj_gap": 0.06,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.34,
    "epp_gap_pct": -12.3,
-   "adj_gap": -0.19,
+   "adj_gap": -0.02,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
@@ -123,8 +123,8 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.32,
    "epp_gap_pct": -12.3,
-   "adj_gap": 0.13,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
    "price_state": "CHEAP"
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.32,
    "epp_gap_pct": -34.2,
-   "adj_gap": -0.17,
+   "adj_gap": -0.0,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.32,
    "epp_gap_pct": -12.3,
-   "adj_gap": -0.13,
+   "adj_gap": 0.16,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 115.4,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TTWO (retrospective, 2009-08-14) ◉ BUY — Ratio B 0.32x (-71.4% return to Bear $2.89 / +224.8% return to Bull $32.80) | Adj composite 2.00 vs market 2.17: gap -0.17 [FAIRLY VALUED] | -12% vs the EPP floor $11.52 (9x FY2008 $1.28) | Conservative 2-yr case: +115.4% total (+46.8%/yr CAGR) | At 7.9x FY2008 EPS the 15% hurdle price $13.36 sits between the BASE and BULL cases and requires -21.9% EPS CAGR at median P/E. FY2008 last positive diluted EPS. No positive annual GAAP guide. Revenue -57.4% YoY in Q2 FY2009, forward revenues -72.3% to -70% (Q3 FY2009 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2009-08-14) ◉ BUY — Ratio B 0.32x (-71.4% return to Bear $2.89 / +224.8% return to Bull $32.80) | Adj composite 2.00 vs market 2.00: gap -0.00 [FAIRLY VALUED] | -12% vs the EPP floor $11.52 (9x FY2008 $1.28) | Conservative 2-yr case: +115.4% total (+46.8%/yr CAGR) | At 7.9x FY2008 EPS the 15% hurdle price $13.36 sits between the BASE and BULL cases and requires -21.9% EPS CAGR at median P/E. FY2008 last positive diluted EPS. No positive annual GAAP guide. Revenue -57.4% YoY in Q2 FY2009, forward revenues -37.6% to -35% (FY2009 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

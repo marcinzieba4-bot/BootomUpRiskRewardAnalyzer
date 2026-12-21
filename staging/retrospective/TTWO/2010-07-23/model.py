@@ -7,7 +7,7 @@ COMPANY = 'Take-Two Interactive Software, Inc.'
 EXCHANGE = 'NASDAQ'
 AS_OF = '2010-07-23'
 PRICE_DATE = '2010-07-23'
-METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T'
+METHODOLOGY = 'house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T'
 SOURCES = [{'id': 'T00000145',
   'published': '2000-01-27',
   'title': 'Take-Two 10-K 0000891554-00-000145',
@@ -184,7 +184,6 @@ RULE_T_SOURCES = {'1998': ['T00000145'],
  '2007': ['T07010213']}
 RECURRENT_REVENUE_PCT = None
 GTA_PROFILE = (2009, 30.6)
-ANNUAL_GUIDE_GROWTH_PCT = None
 LATEST_USD_M = {'revenue': 268.002,
  'gross': 111.223,
  'marketing': 43.476,
@@ -227,13 +226,16 @@ GUIDE_USD_M = {'source': 'T10032938X1',
  'next_quarter': 'Q3 FY2010',
  'base': 138.564,
  'base_source': 'T09052890X1'}
-FWD_GUIDE = (80.4, 116.5)
-FWD_GUIDE_LABEL = 'Q3 FY2010 GAAP revenue'
-FWD_PERIOD = 'Q3 FY2010'
-FWD_BASIS_SHORT = 'Q3 FY2010 GAAP revenue'
-GUIDE_TEXT = 'Outlook (Q2 FY2010 release of 2010-06-09): Q3 FY2010 GAAP revenue $250-300M against $138.564M a year earlier (Q3 FY2009 release of 2009-09-02), +80.4% to +116.5%. FY2010 GAAP revenue $880-980M. Adjusted EPS $(0.30) to $(0.10) for the year (not used: it excludes recurring costs). The guide excludes the sold distribution business. The year-ago base is the published quarter, which includes it: no recast year-ago quarter is public yet.'
+FWD_GUIDE = (-9.1, 1.2)
+FWD_GUIDE_LABEL = 'FY2010 GAAP revenue'
+FWD_PERIOD = 'FY2010'
+FWD_BASIS_SHORT = 'FY2010 GAAP revenue'
+GUIDE_TEXT = 'Outlook (Q2 FY2010 release of 2010-06-09): Q3 FY2010 GAAP revenue $250-300M against $138.564M a year earlier (Q3 FY2009 release of 2009-09-02), +80.4% to +116.5%. FY2010 GAAP revenue $880-980M against $968.5M in FY2009, -9.1% to +1.2%: method r3 takes this full-year growth for BASE and the growth factor. Adjusted EPS $(0.30) to $(0.10) for the year (not used: it excludes recurring costs). The guide excludes the sold distribution business. The year-ago base is the published quarter, which includes it: no recast year-ago quarter is public yet.'
 FY_REVENUE_B = 0.93
 FY_REVENUE_LABEL = 'FY2010 GAAP revenue midpoint'
+BASE_FROM_ANNUAL = True
+QUARTER_GUIDE_PCT = (80.4, 116.5)
+R3_FALLBACK = ''
 MARGIN_GUIDED = False
 FY_MARGIN_BASE = -13.445081405241984
 CHECK_NET_MARGIN = -0.14241787198189343
@@ -246,7 +248,7 @@ HISTORY_DOC = 'FY2009 10-K of 2009-12-18'
 CATALYST_1 = '(1) Q3 FY2010 release — GAAP revenue against the $250-300M guide (+80.4% to +116.5% YoY)'
 SHARE_GAIN_TEXT = 'Franchise: Grand Theft Auto 30.6% of FY2009 net revenue (FY2009 10-K of 2009-12-18); FY2009 revenue $968.5M (-37.0%)'
 BALANCE_TEXT = 'Cash only: $102.1M of cash and equivalents at October 31, 2009 (FY2009 10-K of 2009-12-18); debt is not tracked'
-REVENUE_TEXT = 'The release names its drivers: “sales were driven by the launches of BioShock® 2, Grand Theft Auto: Episodes from Liberty City on the PS3 and PC, and Major League Baseball® 2K10, along with continuing strong sales of catalog titles including NBA® 2K10 and Grand Theft Auto IV…” Diluted common shares are 78.805M from the 10-Q EPS note (85.176M in the release). P/E history omits FY2006, FY2007, FY2009. The bridge check carries the FY2009 loss margin; only positive EPS enters P/E. Q1 FY2010 release of 2010-03-04: “completed the previously announced sale of its Jack of All Games distribution business to SYNNEX Corporation”. Reported results now exclude distribution, and the release recasts the year-ago quarter.'
+REVENUE_TEXT = 'The release names its drivers: “sales were driven by the launches of BioShock® 2, Grand Theft Auto: Episodes from Liberty City on the PS3 and PC, and Major League Baseball® 2K10, along with continuing strong sales of catalog titles including NBA® 2K10 and Grand Theft Auto IV…” Diluted common shares are 78.805M from the 10-Q EPS note (85.176M in the release). P/E history omits FY2006, FY2007, FY2009. The bridge check carries the FY2009 loss margin; only positive EPS enters P/E. Q1 FY2010 release of 2010-03-04: “completed the previously announced sale of its Jack of All Games distribution business to SYNNEX Corporation”. Reported results now exclude distribution, and the release recasts the year-ago quarter. The FY2010 outlook excludes the sold distribution business and FY2009 includes it: no recast year is public yet, so the comparison is kept as published, as for the quarter.'
 CAPITAL_RETURN = 'no dividend ever paid; diluted shares 76.8M in FY2009 vs 59.6M in FY2002; cash $102.1M at October 31, 2009'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Disruption risk (neutral)'
@@ -259,8 +261,9 @@ CATALYST_4 = '(4) R&D growth less revenue growth — -66.3pp'
 
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
-# FROZEN RULES (retro method r2): scenario inputs are derived from the facts
-# above, never chosen by hand, so no later knowledge can enter through them.
+# FROZEN RULES (retro method r3: r2 with the full-year revenue guide for BASE):
+# scenario inputs are derived from the facts above, never chosen by hand, so no
+# later knowledge can enter through them.
 # Take-Two uses reported quarterly net revenue, gross margin, two expense
 # growth gaps and operating margin. Nonpositive EPS years leave P/E holes.
 # ═════════════════════════════════════════════════════════════════════════════
@@ -551,14 +554,16 @@ if 'cut' in guide:
 else:
     print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
     print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
-if 'base' in guide:
-    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth.")
-    if ANNUAL_GUIDE_GROWTH_PCT is not None:
-        spread = ANNUAL_GUIDE_GROWTH_PCT - FWD_MID * 100
-        print(f"  Annual guidance implies {ANNUAL_GUIDE_GROWTH_PCT:+.1f}% against {FY_PREV} reported revenue, {spread:+.1f}pp from the quarter.")
-        print("  The difference can reflect launch timing and changes in the business mix.")
-    else:
-        print("  Moving one title across quarters can change this rate even when the annual total holds up.")
+if BASE_FROM_ANNUAL:
+    print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (method r3).")
+    if 'base' in guide:
+        quarter_mid = sum(QUARTER_GUIDE_PCT) / 200
+        print(f"  The quarter guide implies {quarter_mid:+.1%}, {(quarter_mid - FWD_MID) * 100:+.1f}pp from the year; "
+              "launch timing moves the quarter more than the year.")
+elif 'base' in guide:
+    print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. Method r3 keeps r2's")
+    print(f"  quarter input here: {R3_FALLBACK}.")
+    print("  Moving one title across quarters can change this rate even when the annual total holds up.")
 else:
     print("  Fiscal dates overlap. BASE uses growth from the last reported quarter for lack of a matching year-ago period.")
 if QUARTER_METRIC:

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $130.44  ·  RETROSPECTIVE as of 2022-01-14
-  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.01  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.88  [OVERVALUED]
   Point-in-time: 23 sources, latest published 2022-01-14; latest print Q2 FY2022 (2021-11-04)
 ════════════════════════════════════════════════════════════════════════
 
@@ -25,11 +25,11 @@
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q3 FY2022 net revenue guide of $1,750 million compares with $1,673M in Q3 FY2021. FY2022 outlook (2021-11-04): GAAP net revenue $6,925 million and diluted EPS $2.03. It also guides GAAP cost of revenue of $1,848M and operating expenses of $4,110M; no margin is derived from them.
+  Q3 FY2022 net revenue guide of $1,750 million compares with $1,673M in Q3 FY2021. Method r3 takes the FY2022 guide, +23.0% on FY2021's $5,629M, for BASE and the growth factor; the quarter guide implies +4.6%. FY2022 outlook (2021-11-04): GAAP net revenue $6,925 million and diluted EPS $2.03. It also guides GAAP cost of revenue of $1,848M and operating expenses of $4,110M; no margin is derived from them.
 
   FY2022E EPS check:  $6.930B × 18.6% operating × (1−17.7%) ÷ 0.287B  =  $3.69  (model anchor $2.03)
   FY2024E BEAR check: $6.930B × 18.6% × (1−17.7%) ÷ 0.278B  =  $3.81  (scenario $0.89)
-  FY2024E BULL check: $7.410B × 19.0% × (1−17.7%) ÷ 0.278B  =  $4.16  (scenario $2.29)
+  FY2024E BULL check: $7.410B × 19.0% × (1−17.7%) ÷ 0.278B  =  $4.16  (scenario $3.15)
   Every 1pp of operating margin ≈ $0.199 EPS ≈ $5.31/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -45,13 +45,13 @@
   Net bookings growth of +103.4% scores 4/4 on the sales scale. Substituting only this signal gives 3.00/4. The model scores GAAP revenue.
 
   Proxy composite:    3.00 / 4.00
-  Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $130.44)
-  SCA adjustment:    +0.06  ·  EPP-distance adj -0.30  →  Adj composite 2.76  →  Gap -1.01  [OVERVALUED]
+  Market composite:   3.68 / 4.00  (closest grid fit to the 15%/yr hurdle from $130.44)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.80  →  Gap -0.88  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY2021 net revenue $5,629M (+1.7% on FY2020); Live services and other 66.2% of Q2 FY2022 revenue; R&D took 41.5% of gross profit vs 48.7% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 64.3x on FY2022 GAAP EPS guidance midpoint vs a 26.7x 7.8-yr median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    +  Growth vs own history: Q3 FY2022 quarter revenue guide +4.6% vs a 1.7% 9-yr median  (+0.29 × 20%  =  +0.058)
+    +  Growth vs own history: FY2022 fiscal-year revenue guide +23.0% vs a 1.7% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Balance sheet (Q2 FY2022): cash and short-term investments $1,972M against $2,577M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'
@@ -66,7 +66,7 @@
   Operating margin change             +567.5bp  -2590.0bp  -3157.5bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$30.62  (model)  /  $14.95 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$37.75  (model)  /  $14.95 (defined)
   Bear probability (proxy model):  4.6%
 
   KEY TRIGGER: revenue went from +6.3% (Q1 FY2022) to +58.6% YoY (Q2 FY2022), +17.7% on the quarter before.
@@ -95,12 +95,12 @@
   Operating margin change                    -1310.0    -1877.5   BASE floor (vs +568 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $2.03 × (1+4.2%)² = $2.20
-  At 26x P/E (conservative):  $57.28/share
+  Conservative 2yr EPS:   $2.03 × (1+22.6%)² = $3.05
+  At 26x P/E (conservative):  $79.30/share
   + Cumul. dividends (2yr):  +$1.40/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $57.28  (▼73.16 from $130.44)
-  Conservative total return:  -55.0% over 2yr  = -32.9%/yr CAGR
+  Conservative 2yr price:     $79.30  (▼51.14 from $130.44)
+  Conservative total return:  -38.1% over 2yr  = -21.3%/yr CAGR
 
   Breakeven at 26x including dividends needs FY2024E EPS of $4.96 (+56.4%/yr).
 
@@ -119,31 +119,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        0.89   16.8x  $  14.95     4.6%      1.2%    +3.3pp  EPS -33.7%/yr (worst year FY15-FY21, capped at 0%); P/E to its 10th pct
-  BASE        2.29   26.7x  $  61.14    15.9%      4.3%   +11.6pp  EPS +6.2%/yr (quarter revenue guide + margin + buyback); P/E at its 7.8-yr median
-  BULL        2.29   39.5x  $  90.45    55.5%     15.0%   +40.4pp  EPS +6.2%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       2.63   61.2x  $ 160.96    24.1%     79.5%   -55.4pp  EPS +13.9%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct
+  BEAR        0.89   16.8x  $  14.95     4.6%      1.5%    +3.1pp  EPS -33.7%/yr (worst year FY15-FY21, capped at 0%); P/E to its 10th pct
+  BASE        3.15   26.7x  $  84.10    15.9%      5.2%   +10.7pp  EPS +24.6%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 7.8-yr median
+  BULL        3.15   39.5x  $ 124.42    55.5%     18.0%   +37.5pp  EPS +24.6%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.15   61.2x  $ 192.78    24.1%     75.4%   -51.3pp  EPS +24.6%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $99.35  /  Market EV: $144.29  /  Current: $130.44
-  Conservative EV (2yr, ④): $57.28 + $1.40 divs = $58.68 total value
-  Downside (→ Bear $14.95): 88.5%   Upside (→ Bull $90.45): -30.7%   Ratio B infx  →  ✕ AVOID
+  Proxy EV (2yr): $129.51  /  Market EV: $172.26  /  Current: $130.44
+  Conservative EV (2yr, ④): $79.30 + $1.40 divs = $80.70 total value
+  Downside (→ Bear $14.95): 88.5%   Upside (→ Bull $124.42): -4.6%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $130.44 the market needs $172.51 in two years —
-  above the BULL case. The closest market composite is 3.77 against a model
-  read of 2.76: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by -$28.22 (-16.4%) at the closest available probability mix.
+  above the BULL case. The closest market composite is 3.68 against a model
+  read of 2.80: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx    +221%    -1.01  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)    11.53x    +221%    -0.86  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx    +221%    -1.14  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx    +221%    -1.01  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx    +221%    -1.01  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx    +221%    -0.71  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx    +179%    -0.91  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                     infx    +221%    -1.01  OVERVALUED / AVOID
+  Main case                                        infx    +221%    -0.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.80x    +221%    +0.10  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +221%    -0.97  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx    +221%    -0.79  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +221%    -1.00  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +221%    -0.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +179%    -0.78  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +221%    -0.64  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -152,6 +151,6 @@
   (3) FY2022 outlook (2021-11-04): GAAP net revenue $6,925 million and diluted EPS $2.03.
   (4) Net bookings $1,851M vs $910M (+103.4%) against GAAP revenue +58.6% in Q2 FY2022.
   (5) Capital return at 64.3x on FY2022 GAAP EPS guidance midpoint: a $0.17 quarterly dividend (declared 2021-11-04); diluted shares 292M in FY2021 vs 336M in FY2012.
-  ✕ AVOID  |  EPP floor $40.60  |  ADD below ~$51.97  |  TRIM above $90.45
+  ✕ AVOID  |  EPP floor $40.60  |  ADD below ~$71.48  |  TRIM above $124.42
 ════════════════════════════════════════════════════════════════════════
 

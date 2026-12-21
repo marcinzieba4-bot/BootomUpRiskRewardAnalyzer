@@ -1,6 +1,6 @@
 # Electronic Arts (EA) retrospective findings, 2008–2026
 
-> **Note (Claude review, 2026-12-21).** The tables below were recomputed after that review changed metrics on some dates ([summary](../../../retro/six_ticker_review.md)). The prose was written for the earlier series and may quote figures that no longer match the tables.
+> **Note (Claude review, 2026-12-21).** The tables below were recomputed after that review changed metrics on some dates and moved this series to method r3 ([summary](../../../retro/six_ticker_review.md)). The prose was written for the earlier series and may quote figures that no longer match the tables.
 
 **Hindsight only.** The model called Electronic Arts expensive for two years of its recovery, then cheap for the next two. Every one of 104 consecutive RICH starts from [May 9, 2012](2012-05-09/analysis.json) beat SPY and cleared the 15% annual hurdle over two years. So did all 105 CHEAP starts immediately following them. Between [May 2](2014-05-02/report.txt) and [May 8, 2014](2014-05-08/report.txt), the annual earnings per share (EPS) used for valuation jumped from $0.24 to $2.37 and the BASE projection from $15.41 to $278.19. The share price went from $28.50 to $34.28. Two years later the respective closes were $1.05 apart at [$62.89](2014-05-02/outcome.json) and [$63.94](2014-05-08/outcome.json).
 
@@ -27,20 +27,20 @@ The [series](SERIES.md) follows the Nasdaq shares from January 4, 2008 to the la
 | 2008–2009 | 105 | 105 | -8.5 | -69.5 to +42.0 | -51.4 | -16.2 | -38.9 | 3 | 12 | 73 |
 | 2010–2013 | 209 | 209 | +33.9 | -30.5 to +247.2 | -11.7 | +27.5 | -35.2 | 106 | 101 | 107 |
 | 2014–2017 | 208 | 208 | +63.5 | -24.3 to +190.9 | +37.3 | +49.0 | -27.7 | 144 | 141 | 163 |
-| 2018–2021 | 209 | 209 | +5.4 | -31.0 to +84.4 | -13.2 | -0.7 | -25.1 | 53 | 35 | 156 |
-| 2022–2026 | 240 | 135 | +22.7 | -7.3 to +69.1 | -14.1 | +15.5 | -30.6 | 53 | 39 | 82 |
-| All | 971 | 866 | +18.6 | -69.5 to +247.2 | -12.1 | +18.0 | -27.7 | 359 | 328 | 581 |
-| CHEAP | 148 | 148 | +68.8 | -46.4 to +145.4 | +38.8 | +44.7 | -27.7 | 131 | 132 | 132 |
-| FAIR | 62 | 55 | +28.0 | -29.5 to +96.8 | -18.8 | +40.6 | -30.6 | 26 | 21 | 7 |
-| RICH | 761 | 663 | +10.5 | -69.5 to +247.2 | -16.6 | +6.3 | -30.6 | 202 | 175 | 442 |
+| 2018–2021 | 209 | 209 | +5.4 | -31.0 to +84.4 | -13.2 | -0.7 | -25.1 | 53 | 35 | 162 |
+| 2022–2026 | 240 | 135 | +22.7 | -7.3 to +69.1 | -14.1 | +15.5 | -30.6 | 53 | 39 | 86 |
+| All | 971 | 866 | +18.6 | -69.5 to +247.2 | -12.1 | +18.0 | -27.7 | 359 | 328 | 591 |
+| CHEAP | 127 | 127 | +72.3 | -46.4 to +145.4 | +45.8 | +50.6 | -27.7 | 112 | 111 | 112 |
+| FAIR | 72 | 65 | +56.9 | +4.4 to +220.4 | +15.5 | +44.6 | -30.6 | 53 | 44 | 19 |
+| RICH | 772 | 674 | +10.3 | -69.5 to +247.2 | -17.4 | +6.9 | -30.6 | 194 | 173 | 460 |
 
 ### Why a successful call can still lag
 
 | State | 2y | Both | Hurdle only | SPY only | Neither | TR < 0 | M12–24 < 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 148 | 131 | 0 | 1 | 16 | 14 | 13 |
-| FAIR | 55 | 21 | 5 | 0 | 29 | 9 | 2 |
-| RICH | 663 | 156 | 46 | 19 | 442 | 240 | 277 |
+| CHEAP | 127 | 111 | 1 | 0 | 15 | 14 | 13 |
+| FAIR | 65 | 44 | 9 | 0 | 12 | 0 | 2 |
+| RICH | 674 | 153 | 41 | 20 | 460 | 249 | 277 |
 | All | 866 | 308 | 51 | 20 | 487 | 263 | 292 |
 
 All 20 CHEAP calls that succeeded on the hurdle alone arose during one year of tax-inflated guidance. Nineteen lagged SPY. On [June 7, 2019](2019-06-07/outcome.json) EA earned 50.8% against 50.7% for SPY, but the excess calculated before rounding came to 0.0 points at the precision used for scoring. The tie counts as neither a win nor a lag.
@@ -59,12 +59,12 @@ Each landing is the closest projected price to the actual two-year close, even o
 
 | Start | 2y | BEAR | BASE | BULL | XBULL | Below all | Above all | Below EPP at entry | Fell through |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2008–2009 | 105 | 44 | 26 | 35 | 0 | 0 | 0 | 0 | 42/105 |
-| 2010–2013 | 209 | 0 | 60 | 92 | 57 | 0 | 35 | 0 | 86/209 |
-| 2014–2017 | 208 | 52 | 105 | 34 | 17 | 0 | 17 | 87 | 4/121 |
-| 2018–2021 | 209 | 0 | 34 | 113 | 62 | 0 | 48 | 0 | 0/209 |
-| 2022–2026 | 135 | 0 | 25 | 101 | 9 | 0 | 1 | 0 | 0/135 |
-| All | 866 | 96 | 250 | 375 | 145 | 0 | 101 | 87 | 132/779 |
+| 2008–2009 | 105 | 29 | 41 | 35 | 0 | 0 | 0 | 0 | 42/105 |
+| 2010–2013 | 209 | 0 | 49 | 104 | 56 | 0 | 35 | 0 | 86/209 |
+| 2014–2017 | 208 | 52 | 92 | 47 | 17 | 0 | 17 | 87 | 4/121 |
+| 2018–2021 | 209 | 0 | 2 | 137 | 70 | 0 | 46 | 0 | 0/209 |
+| 2022–2026 | 135 | 0 | 4 | 126 | 5 | 0 | 0 | 0 | 0/135 |
+| All | 866 | 81 | 188 | 449 | 148 | 0 | 98 | 87 | 132/779 |
 
 No endpoint fell below all four projections. On [July 18, 2008](2008-07-18/analysis.json) the model put BEAR at $0.96 against a $48.46 share price. The [worst two-year loss](2008-07-18/outcome.json) in the series, 69.5%, still left a $14.79 stock.
 
@@ -82,9 +82,7 @@ The first CHEAP entry came on [October 10](2008-10-10/report.txt) at $27.99. Rep
 | CHEAP | 15 | 15 | -10.7 | -46.4 to +4.0 | -66.2 | -6.5 | -38.9 | 0 | 0 | 0 |
 | FAIR | 5 | 5 | +17.6 | +4.4 to +22.7 | -67.4 | +1.6 | -38.9 | 0 | 0 | 0 |
 | RICH | 85 | 85 | -6.4 | -69.5 to +42.0 | -49.4 | -25.1 | -38.9 | 3 | 12 | 73 |
-| 2008 · RICH · AVOID | 24 | 24 | -65.7 | -69.5 to -58.5 | -53.8 | -61.5 | -70.7 | 0 | 0 | 24 |
-| 2008 · RICH · ACCUMULATE | 8 | 8 | -64.7 | -67.0 to -61.2 | -51.4 | -63.1 | -72.8 | 0 | 0 | 8 |
-| 2008 · RICH · BUY | 7 | 7 | -62.0 | -64.9 to -60.8 | -54.0 | -59.7 | -72.8 | 0 | 0 | 7 |
+| 2008 · RICH · AVOID | 39 | 39 | -65.4 | -69.5 to -58.5 | -53.4 | -61.4 | -71.2 | 0 | 0 | 39 |
 | 2008 · RICH · WATCHLIST | 3 | 3 | -30.6 | -49.7 to -30.5 | -57.7 | -28.2 | -39.2 | 0 | 0 | 3 |
 | 2008 · CHEAP · ACCUMULATE | 7 | 7 | -22.6 | -37.0 to -8.5 | -68.9 | -16.1 | -38.9 | 0 | 0 | 0 |
 | 2008 · CHEAP · WATCHLIST | 1 | 1 | -46.4 | — | -77.5 | -42.6 | -53.9 | 0 | 0 | 0 |
@@ -120,16 +118,15 @@ On [November 27, 2009](2009-11-27/report.txt) the price, $0.24 earnings, 70.9× 
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010–2013 | 209 | 209 | +33.9 | -30.5 to +247.2 | -11.7 | +27.5 | -35.2 | 106 | 101 | 107 |
-| CHEAP | 14 | 14 | +70.3 | +35.6 to +88.5 | +31.9 | +41.0 | -36.5 | 14 | 14 | 14 |
-| FAIR | 10 | 10 | -20.6 | -29.5 to +9.3 | -48.5 | +26.0 | -52.6 | 0 | 0 | 0 |
-| RICH | 185 | 185 | +29.6 | -30.5 to +247.2 | -14.4 | +24.1 | -30.9 | 92 | 87 | 93 |
-| 2010 · RICH · AVOID | 42 | 42 | -14.0 | -30.5 to +11.5 | -38.0 | +6.9 | -56.5 | 0 | 0 | 42 |
-| 2010 · FAIR · AVOID | 6 | 6 | -21.9 | -29.5 to +9.3 | -46.5 | +21.2 | -50.2 | 0 | 0 | 0 |
-| 2010 · FAIR · WATCHLIST | 4 | 4 | -19.7 | -22.0 to -15.9 | -51.7 | +27.4 | -52.8 | 0 | 0 | 0 |
+| CHEAP | 3 | 3 | +84.7 | +84.1 to +88.5 | +46.4 | +66.5 | -31.0 | 3 | 3 | 3 |
+| FAIR | 16 | 16 | +69.8 | +24.1 to +220.4 | +29.4 | +38.1 | -37.3 | 15 | 13 | 2 |
+| RICH | 190 | 190 | +14.8 | -30.5 to +247.2 | -20.2 | +24.2 | -35.2 | 88 | 85 | 102 |
+| 2010 · RICH · AVOID | 52 | 52 | -14.9 | -30.5 to +11.5 | -40.9 | +12.8 | -52.8 | 0 | 0 | 52 |
 | 2011 · RICH · AVOID | 52 | 52 | +0.3 | -16.3 to +37.6 | -32.2 | -20.5 | -56.5 | 3 | 0 | 49 |
-| 2012 · RICH · AVOID | 38 | 38 | +185.1 | +14.5 to +247.2 | +139.4 | +120.3 | -25.1 | 36 | 34 | 2 |
-| 2012 · CHEAP · ACCUMULATE | 11 | 11 | +69.5 | +35.6 to +76.5 | +28.7 | +36.9 | -37.3 | 11 | 11 | 11 |
-| 2012 · CHEAP · BUY | 3 | 3 | +84.7 | +84.1 to +88.5 | +46.4 | +66.5 | -31.0 | 3 | 3 | 3 |
+| 2012 · RICH · AVOID | 33 | 33 | +183.9 | +14.5 to +247.2 | +138.3 | +120.0 | -25.1 | 32 | 32 | 1 |
+| 2012 · FAIR · WATCHLIST | 13 | 13 | +69.5 | +24.1 to +215.9 | +28.7 | +36.9 | -37.3 | 12 | 11 | 1 |
+| 2012 · FAIR · AVOID | 3 | 3 | +207.2 | +34.9 to +220.4 | +157.2 | +133.4 | -25.1 | 3 | 2 | 1 |
+| 2012 · CHEAP · WATCHLIST | 3 | 3 | +84.7 | +84.1 to +88.5 | +46.4 | +66.5 | -31.0 | 3 | 3 | 3 |
 | 2013 · RICH · AVOID | 53 | 53 | +196.3 | +134.3 to +238.9 | +167.9 | +121.0 | -25.1 | 53 | 53 | 0 |
 
 The 14 CHEAP starts from [February 3, 2012](2012-02-03/analysis.json) all achieved both goals. The model then abandoned that view at a lower price. Between [May 4](2012-05-04/report.txt) and [May 9](2012-05-09/report.txt), the close fell from $15.12 to $14.12. Forward sales growth changed from +33.0% to −4.9%, the median multiple from 64.7× to 33.3× and BASE from $28.47 to $6.99. The new year carried a loss forecast. FY2012 had earned $76 million, but a $58 million acquisition-related tax allowance release disqualified it. That brought back FY2007.
@@ -141,16 +138,16 @@ Of 240 weeks using FY2007 earnings, the first 150 through April 2011 had median 
 | First start · quarter · EPS | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [2010-01-08](2010-01-08/analysis.json) · Q2 FY2010 · FY2007 $0.24 | 5 | 5 | +6.9 | +5.9 to +11.5 | -15.8 | +24.5 | -30.4 | 0 | 0 | 5 |
-| [2010-02-10](2010-02-10/analysis.json) · Q3 FY2010 · FY2007 $0.24 | 13 | 13 | -9.8 | -25.5 to +9.3 | -35.6 | +14.9 | -35.2 | 0 | 0 | 12 |
-| [2010-05-13](2010-05-13/analysis.json) · Q4 FY2010 · FY2007 $0.24 | 12 | 12 | -19.7 | -29.5 to -13.9 | -46.8 | +21.7 | -51.8 | 0 | 0 | 3 |
+| [2010-02-10](2010-02-10/analysis.json) · Q3 FY2010 · FY2007 $0.24 | 13 | 13 | -9.8 | -25.5 to +9.3 | -35.6 | +14.9 | -35.2 | 0 | 0 | 13 |
+| [2010-05-13](2010-05-13/analysis.json) · Q4 FY2010 · FY2007 $0.24 | 12 | 12 | -19.7 | -29.5 to -13.9 | -46.8 | +21.7 | -51.8 | 0 | 0 | 12 |
 | [2010-08-05](2010-08-05/analysis.json) · Q1 FY2011 · FY2007 $0.24 | 13 | 13 | -17.9 | -30.5 to -12.6 | -50.9 | +4.5 | -56.5 | 0 | 0 | 13 |
 | [2010-11-04](2010-11-04/analysis.json) · Q2 FY2011 · FY2007 $0.24 | 13 | 13 | -9.5 | -18.0 to +0.3 | -27.6 | -5.1 | -56.5 | 0 | 0 | 13 |
 | [2011-02-03](2011-02-03/analysis.json) · Q3 FY2011 · FY2007 $0.24 | 13 | 13 | -10.6 | -16.3 to +3.2 | -30.6 | -26.4 | -56.5 | 0 | 0 | 13 |
 | [2011-05-06](2011-05-06/analysis.json) · Q4 FY2011 · FY2012 $0.14 | 10 | 10 | -4.5 | -15.9 to +0.9 | -33.2 | -35.0 | -56.5 | 0 | 0 | 10 |
 | [2011-07-15](2011-07-15/analysis.json) · Q4 FY2011 · FY2012 $0.11 | 2 | 2 | +1.4 | +0.3 to +2.5 | -30.0 | -30.8 | -56.5 | 0 | 0 | 2 |
 | [2011-07-28](2011-07-28/analysis.json) · Q1 FY2012 · FY2012 $0.06 | 13 | 13 | +23.2 | +0.2 to +37.6 | -22.9 | -14.2 | -56.5 | 3 | 0 | 10 |
-| [2011-10-28](2011-10-28/analysis.json) · Q2 FY2012 · FY2012 $0.26 | 14 | 14 | +9.6 | -4.8 to +34.9 | -39.7 | +2.8 | -49.4 | 2 | 0 | 12 |
-| [2012-02-03](2012-02-03/analysis.json) · Q3 FY2012 · FY2012 $0.26 | 14 | 14 | +70.3 | +35.6 to +88.5 | +31.9 | +41.0 | -36.5 | 14 | 14 | 14 |
+| [2011-10-28](2011-10-28/analysis.json) · Q2 FY2012 · FY2012 $0.26 | 14 | 14 | +9.6 | -4.8 to +34.9 | -39.7 | +2.8 | -49.4 | 2 | 0 | 13 |
+| [2012-02-03](2012-02-03/analysis.json) · Q3 FY2012 · FY2012 $0.26 | 14 | 14 | +70.3 | +35.6 to +88.5 | +31.9 | +41.0 | -36.5 | 14 | 14 | 3 |
 | [2012-05-09](2012-05-09/analysis.json) · Q4 FY2012 · FY2007 $0.24 | 12 | 12 | +188.7 | +144.3 to +220.4 | +139.6 | +117.2 | -25.1 | 12 | 12 | 0 |
 | [2012-08-02](2012-08-02/analysis.json) · Q1 FY2013 · FY2007 $0.24 | 13 | 13 | +177.3 | +156.3 to +205.2 | +134.8 | +124.2 | -25.1 | 13 | 13 | 0 |
 | [2012-11-01](2012-11-01/analysis.json) · Q2 FY2013 · FY2007 $0.24 | 13 | 13 | +217.6 | +193.5 to +247.2 | +169.0 | +141.9 | -25.1 | 13 | 13 | 0 |
@@ -226,25 +223,21 @@ The [May 9 guide](2019-05-09/report.txt) included a tax benefit and supplied no 
 
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2018–2021 | 209 | 209 | +5.4 | -31.0 to +84.4 | -13.2 | -0.7 | -25.1 | 53 | 35 | 156 |
-| CHEAP | 14 | 14 | +57.3 | +27.2 to +84.4 | +12.7 | +40.2 | -23.4 | 12 | 13 | 13 |
-| FAIR | 15 | 15 | +28.0 | +19.5 to +68.1 | -25.0 | +38.2 | -23.4 | 6 | 1 | 5 |
-| RICH | 180 | 180 | -2.4 | -31.0 to +62.8 | -14.0 | -4.8 | -25.1 | 35 | 21 | 138 |
-| 2018 · RICH · AVOID | 29 | 29 | -9.5 | -31.0 to -1.2 | -24.4 | -22.6 | -49.8 | 0 | 0 | 29 |
-| 2018 · RICH · WATCHLIST | 5 | 5 | +8.8 | +1.8 to +10.4 | -12.8 | -16.8 | -43.4 | 0 | 0 | 5 |
-| 2018 · RICH · ACCUMULATE | 6 | 6 | +12.3 | +9.8 to +24.2 | -8.0 | -1.0 | -38.0 | 0 | 0 | 6 |
-| 2018 · RICH · BUY | 2 | 2 | +25.3 | +23.4 to +27.2 | -4.5 | +11.8 | -29.1 | 0 | 0 | 2 |
-| 2018 · FAIR · BUY | 1 | 1 | +31.7 | — | -0.5 | +21.9 | -23.4 | 0 | 0 | 1 |
-| 2018 · CHEAP · WATCHLIST | 1 | 1 | +27.2 | — | +3.7 | +25.1 | -23.4 | 0 | 1 | 1 |
-| 2018 · CHEAP · ACCUMULATE | 5 | 5 | +47.4 | +31.6 to +58.8 | +7.4 | +42.2 | -23.4 | 4 | 4 | 4 |
-| 2018 · CHEAP · BUY | 3 | 3 | +77.7 | +71.8 to +84.4 | +26.9 | +53.8 | -23.4 | 3 | 3 | 3 |
-| 2019 · CHEAP · ACCUMULATE | 4 | 4 | +59.9 | +55.9 to +65.5 | +12.9 | +36.3 | -23.4 | 4 | 4 | 4 |
-| 2019 · CHEAP · WATCHLIST | 1 | 1 | +50.4 | — | +5.2 | +33.6 | -23.4 | 1 | 1 | 1 |
-| 2019 · FAIR · WATCHLIST | 11 | 11 | +28.0 | +21.1 to +68.1 | -24.3 | +40.6 | -23.4 | 5 | 1 | 4 |
-| 2019 · RICH · AVOID | 34 | 34 | +48.5 | +28.7 to +60.7 | -3.6 | +42.2 | -23.4 | 32 | 12 | 2 |
-| 2019 · RICH · WATCHLIST | 2 | 2 | +62.4 | +62.0 to +62.8 | +14.1 | +54.4 | -23.4 | 2 | 2 | 0 |
-| 2020 · FAIR · WATCHLIST | 3 | 3 | +26.7 | +19.5 to +46.4 | -26.9 | +29.5 | -23.4 | 1 | 0 | 0 |
-| 2020 · RICH · AVOID | 50 | 50 | +4.5 | -13.9 to +34.6 | -22.5 | +4.2 | -25.1 | 1 | 0 | 49 |
+| 2018–2021 | 209 | 209 | +5.4 | -31.0 to +84.4 | -13.2 | -0.7 | -25.1 | 53 | 35 | 162 |
+| CHEAP | 4 | 4 | +74.8 | +46.4 to +84.4 | +24.9 | +55.7 | -23.4 | 4 | 3 | 4 |
+| FAIR | 15 | 15 | +52.0 | +27.1 to +68.1 | -1.7 | +45.1 | -23.4 | 14 | 7 | 11 |
+| RICH | 190 | 190 | -0.3 | -31.0 to +62.8 | -14.2 | -2.3 | -25.1 | 35 | 25 | 147 |
+| 2018 · RICH · AVOID | 44 | 44 | -5.0 | -31.0 to +31.6 | -21.4 | -18.5 | -49.8 | 0 | 1 | 43 |
+| 2018 · RICH · WATCHLIST | 1 | 1 | +31.7 | — | -0.5 | +21.9 | -23.4 | 0 | 0 | 1 |
+| 2018 · FAIR · WATCHLIST | 4 | 4 | +49.7 | +38.0 to +58.8 | +10.9 | +43.2 | -23.4 | 4 | 4 | 3 |
+| 2018 · CHEAP · WATCHLIST | 2 | 2 | +74.8 | +71.8 to +77.7 | +25.2 | +52.2 | -23.4 | 2 | 2 | 2 |
+| 2018 · CHEAP · ACCUMULATE | 1 | 1 | +84.4 | — | +26.9 | +58.6 | -23.4 | 1 | 1 | 1 |
+| 2019 · FAIR · WATCHLIST | 9 | 9 | +53.5 | +42.3 to +68.1 | -1.8 | +46.2 | -23.4 | 9 | 3 | 8 |
+| 2019 · RICH · AVOID | 33 | 33 | +41.7 | +21.1 to +60.1 | -7.2 | +35.7 | -23.4 | 25 | 9 | 8 |
+| 2019 · RICH · WATCHLIST | 10 | 10 | +53.8 | +46.2 to +62.8 | +2.9 | +45.8 | -23.4 | 10 | 8 | 0 |
+| 2020 · RICH · AVOID | 50 | 50 | +4.5 | -13.9 to +29.2 | -22.5 | +4.2 | -25.1 | 0 | 0 | 50 |
+| 2020 · FAIR · WATCHLIST | 2 | 2 | +30.9 | +27.1 to +34.6 | -40.8 | +42.4 | -20.5 | 1 | 0 | 0 |
+| 2020 · CHEAP · ACCUMULATE | 1 | 1 | +46.4 | — | -52.8 | +57.6 | -20.5 | 1 | 0 | 1 |
 | 2021 · RICH · AVOID | 52 | 52 | -9.2 | -23.4 to +11.3 | -12.6 | -11.4 | -25.5 | 0 | 7 | 45 |
 
 **The 52 CHEAP calls using FY2020 guidance all landed nearest BEAR.** Every entry made money. Of 34 starts in 2019, 28 cleared the hurdle and ten beat SPY. Of 18 in 2020, two cleared and none beat SPY. The latter group gained a median 21.8% while trailing by 29.0 points. A low P/E on an exceptional benefit was compatible with a substantial opportunity cost.
@@ -259,11 +252,11 @@ On [May 7, 2020](2020-05-07/report.txt) the new $3.35 FY2021 guide replaced $9.9
 | [2018-02-01](2018-02-01/analysis.json) · Q3 FY2018 · FY2018 $3.25 | 14 | 14 | -13.8 | -31.0 to -1.2 | -21.9 | -19.1 | -49.8 | 0 | 0 | 14 |
 | [2018-05-10](2018-05-10/analysis.json) · Q4 FY2018 · FY2019 $3.55 | 11 | 11 | -9.1 | -13.7 to -4.0 | -25.2 | -26.3 | -49.8 | 0 | 0 | 11 |
 | [2018-07-27](2018-07-27/analysis.json) · Q1 FY2019 · FY2019 $3.55 | 14 | 14 | +10.9 | +1.8 to +31.7 | -9.3 | -1.5 | -38.0 | 0 | 0 | 14 |
-| [2018-11-01](2018-11-01/analysis.json) · Q2 FY2019 · FY2019 $3.11 | 14 | 14 | +57.3 | +27.2 to +84.4 | +12.7 | +40.2 | -23.4 | 12 | 13 | 13 |
+| [2018-11-01](2018-11-01/analysis.json) · Q2 FY2019 · FY2019 $3.11 | 14 | 14 | +57.3 | +27.2 to +84.4 | +12.7 | +40.2 | -23.4 | 12 | 13 | 8 |
 | [2019-02-07](2019-02-07/analysis.json) · Q3 FY2019 · FY2019 $3.20 | 13 | 13 | +41.1 | +28.7 to +68.1 | -2.1 | +30.9 | -23.4 | 11 | 5 | 2 |
 | [2019-05-09](2019-05-09/analysis.json) · Q4 FY2019 · FY2019 $3.33 | 12 | 12 | +53.4 | +41.7 to +62.8 | +2.0 | +45.3 | -23.4 | 12 | 8 | 0 |
-| [2019-08-01](2019-08-01/analysis.json) · Q1 FY2020 · FY2019 $3.33 | 13 | 13 | +48.8 | +32.5 to +56.9 | -6.3 | +44.6 | -23.4 | 13 | 2 | 1 |
-| [2019-10-31](2019-10-31/analysis.json) · Q2 FY2020 · FY2019 $3.33 | 13 | 13 | +23.5 | +16.3 to +46.2 | -26.0 | +33.3 | -23.4 | 3 | 0 | 5 |
+| [2019-08-01](2019-08-01/analysis.json) · Q1 FY2020 · FY2019 $3.33 | 13 | 13 | +48.8 | +32.5 to +56.9 | -6.3 | +44.6 | -23.4 | 13 | 2 | 7 |
+| [2019-10-31](2019-10-31/analysis.json) · Q2 FY2020 · FY2019 $3.33 | 13 | 13 | +23.5 | +16.3 to +46.2 | -26.0 | +33.3 | -23.4 | 3 | 0 | 10 |
 | [2020-01-31](2020-01-31/analysis.json) · Q3 FY2020 · FY2019 $3.33 | 14 | 14 | +22.6 | +5.1 to +46.4 | -38.4 | +27.8 | -20.5 | 2 | 0 | 12 |
 | [2020-05-07](2020-05-07/analysis.json) · Q4 FY2020 · FY2021 $3.35 | 12 | 12 | +0.1 | -10.1 to +20.0 | -31.4 | +5.9 | -25.1 | 0 | 0 | 12 |
 | [2020-07-31](2020-07-31/analysis.json) · Q1 FY2021 · FY2021 $2.97 | 14 | 14 | -5.4 | -10.8 to +8.2 | -22.1 | -0.2 | -25.1 | 0 | 0 | 14 |
@@ -283,16 +276,15 @@ The [February 2, 2023](2023-02-02/report.txt) revision cut the annual EPS midpoi
 
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2022–2026 | 240 | 135 | +22.7 | -7.3 to +69.1 | -14.1 | +15.5 | -30.6 | 53 | 39 | 82 |
-| FAIR | 15 | 8 | +57.3 | +49.5 to +61.3 | +20.5 | +40.0 | -30.6 | 8 | 8 | 2 |
-| RICH | 225 | 127 | +21.6 | -7.3 to +69.1 | -16.8 | +14.5 | -30.6 | 45 | 31 | 80 |
-| 2022 · RICH · AVOID | 50 | 50 | +12.6 | -4.5 to +34.0 | -25.0 | +4.6 | -19.2 | 1 | 2 | 47 |
-| 2022 · RICH · WATCHLIST | 2 | 2 | +12.1 | +9.6 to +14.6 | -15.8 | +11.9 | -22.8 | 0 | 0 | 2 |
-| 2023 · RICH · AVOID | 43 | 43 | +21.0 | -7.3 to +69.1 | -19.1 | +16.5 | -30.6 | 12 | 2 | 31 |
-| 2023 · RICH · WATCHLIST | 9 | 9 | +49.5 | +48.0 to +55.4 | -1.7 | +17.5 | -30.6 | 9 | 4 | 0 |
-| 2024 · RICH · WATCHLIST | 4 | 4 | +49.3 | +47.7 to +51.8 | +2.2 | +20.1 | -30.6 | 4 | 4 | 0 |
-| 2024 · RICH · AVOID | 40 | 19 | +48.4 | +41.7 to +58.9 | +6.7 | +37.8 | -30.6 | 19 | 19 | 0 |
-| 2024 · FAIR · WATCHLIST | 8 | 8 | +57.3 | +49.5 to +61.3 | +20.5 | +40.0 | -30.6 | 8 | 8 | 2 |
+| 2022–2026 | 240 | 135 | +22.7 | -7.3 to +69.1 | -14.1 | +15.5 | -30.6 | 53 | 39 | 86 |
+| FAIR | 19 | 12 | +53.4 | +43.5 to +61.3 | +15.7 | +35.0 | -30.6 | 12 | 12 | 6 |
+| RICH | 221 | 123 | +21.0 | -7.3 to +69.1 | -17.3 | +14.0 | -30.6 | 41 | 27 | 80 |
+| 2022 · RICH · AVOID | 52 | 52 | +12.6 | -4.5 to +34.0 | -24.8 | +5.0 | -19.2 | 1 | 2 | 49 |
+| 2023 · RICH · AVOID | 45 | 45 | +22.7 | -7.3 to +69.1 | -18.8 | +16.5 | -30.6 | 14 | 4 | 31 |
+| 2023 · RICH · WATCHLIST | 7 | 7 | +50.4 | +48.0 to +55.4 | -2.1 | +18.1 | -30.6 | 7 | 2 | 0 |
+| 2024 · RICH · WATCHLIST | 1 | 1 | +51.8 | — | +1.8 | +20.6 | -30.6 | 1 | 1 | 0 |
+| 2024 · RICH · AVOID | 39 | 18 | +49.3 | +41.7 to +58.9 | +6.6 | +38.0 | -30.6 | 18 | 18 | 0 |
+| 2024 · FAIR · WATCHLIST | 12 | 12 | +53.4 | +43.5 to +61.3 | +15.7 | +35.0 | -30.6 | 12 | 12 | 6 |
 | 2025 · RICH · AVOID | 45 | 0 | — | — | — | — | — | — | — | — |
 | 2025 · FAIR · ACCUMULATE | 1 | 0 | — | — | — | — | — | — | — | — |
 | 2025 · FAIR · WATCHLIST | 6 | 0 | — | — | — | — | — | — | — | — |
@@ -321,7 +313,7 @@ The October multiple of 47.0× divided the $199.92 close by the previous year's 
 | [2023-05-11](2023-05-11/analysis.json) · Q4 FY2023 · FY2024 $3.56 | 12 | 12 | +18.2 | +9.5 to +24.5 | -24.6 | +13.1 | -30.6 | 0 | 0 | 12 |
 | [2023-08-03](2023-08-03/analysis.json) · Q1 FY2024 · FY2024 $3.67 | 13 | 13 | +45.6 | +28.1 to +69.1 | -4.2 | +23.4 | -30.6 | 12 | 2 | 1 |
 | [2023-11-03](2023-11-03/analysis.json) · Q2 FY2024 · FY2024 $4.38 | 13 | 13 | +49.4 | +47.7 to +55.4 | +0.5 | +18.3 | -30.6 | 13 | 8 | 0 |
-| [2024-02-01](2024-02-01/analysis.json) · Q3 FY2024 · FY2024 $4.45 | 14 | 14 | +51.5 | +41.7 to +61.3 | +14.2 | +33.2 | -30.6 | 14 | 14 | 2 |
+| [2024-02-01](2024-02-01/analysis.json) · Q3 FY2024 · FY2024 $4.45 | 14 | 14 | +51.5 | +41.7 to +61.3 | +14.2 | +33.2 | -30.6 | 14 | 14 | 6 |
 | [2024-05-09](2024-05-09/analysis.json) · Q4 FY2024 · FY2025 $3.67 | 12 | 12 | +49.7 | +42.7 to +58.9 | +9.9 | +39.2 | -30.6 | 12 | 12 | 0 |
 | [2024-08-01](2024-08-01/analysis.json) · Q1 FY2025 · FY2025 $3.67 | 13 | 1 | +42.4 | — | +2.2 | +33.3 | -30.6 | 1 | 1 | 0 |
 | [2024-10-31](2024-10-31/analysis.json) · Q2 FY2025 · FY2025 $4.08 | 14 | 0 | — | — | — | — | — | — | — | — |
@@ -372,25 +364,25 @@ Take the first start in each indicated year and then the first start strictly af
 | First year | Entry dates | N | TR % | vs SPY pp | M12–24 % | Held |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2008 | 2008-01-04, 2010-01-08, 2012-01-13, 2014-01-17, 2016-01-22, 2018-01-26, 2020-01-31, 2022-02-03, 2024-02-09 | 9 | +23.0 | -13.0 | +21.1 | 7 |
-| 2009 | 2009-01-02, 2011-01-07, 2013-01-11, 2015-01-16, 2017-01-20, 2019-01-25, 2021-01-29, 2023-02-02 | 8 | +11.4 | -14.1 | +28.9 | 6 |
+| 2009 | 2009-01-02, 2011-01-07, 2013-01-11, 2015-01-16, 2017-01-20, 2019-01-25, 2021-01-29, 2023-02-02 | 8 | +11.4 | -14.1 | +28.9 | 5 |
 
 Another way to reduce repetition is to take only the first observation using each new quarterly report. Eight of the 13 CHEAP observations still come from the uninterrupted 2014–16 run. Neither failed CHEAP run from 2008–09 appears because both began between prints.
 
 | First start per print | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 10 | 10 | +64.2 | +27.2 to +107.2 | +37.5 | +36.3 | -27.7 | 9 | 10 | 10 |
-| FAIR | 6 | 5 | +46.2 | +9.3 to +77.1 | -8.9 | +49.2 | -23.4 | 3 | 2 | 1 |
-| RICH | 60 | 53 | +6.4 | -66.7 to +238.9 | -19.1 | +4.5 | -30.6 | 15 | 15 | 37 |
+| CHEAP | 8 | 8 | +73.8 | +50.3 to +107.2 | +41.8 | +50.9 | -27.7 | 8 | 8 | 8 |
+| FAIR | 6 | 5 | +52.7 | +14.8 to +77.1 | +4.6 | +49.2 | -23.4 | 4 | 4 | 2 |
+| RICH | 62 | 55 | +7.3 | -66.7 to +238.9 | -19.1 | +7.5 | -30.6 | 15 | 15 | 38 |
 | All | 76 | 68 | +14.7 | -66.7 to +238.9 | -12.9 | +16.5 | -27.7 | 27 | 27 | 48 |
 
 Finally, take the first date and then each change of price state, ignoring changes in tier, quarter or EPS. These windows can still overlap. The six opening CHEAP excess returns in time order were −73.7, −66.5, +1.3, +72.5, +26.9 and +1.8 points.
 
 | First start per state run | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 5 | 5 | +27.2 | -36.9 to +86.5 | +1.3 | +17.5 | -38.9 | 2 | 3 | 3 |
-| FAIR | 13 | 11 | +46.2 | -17.3 to +77.1 | -8.9 | +43.5 | -23.4 | 6 | 3 | 3 |
-| RICH | 16 | 14 | +10.6 | -66.7 to +148.7 | -25.0 | +24.9 | -30.8 | 6 | 3 | 8 |
-| All | 34 | 30 | +29.4 | -66.7 to +148.7 | -18.0 | +29.4 | -30.6 | 14 | 9 | 14 |
+| CHEAP | 6 | 6 | +59.1 | -36.9 to +86.5 | -12.6 | +54.1 | -29.5 | 4 | 3 | 4 |
+| FAIR | 17 | 15 | +48.8 | +7.6 to +207.2 | +1.4 | +43.5 | -23.4 | 11 | 9 | 6 |
+| RICH | 18 | 16 | +40.2 | -66.7 to +196.5 | -6.4 | +34.3 | -28.1 | 10 | 7 | 6 |
+| All | 41 | 37 | +46.4 | -66.7 to +207.2 | +0.2 | +41.3 | -25.6 | 25 | 19 | 16 |
 
 From [February 3, 2012](2012-02-03/outcome.json) through [August 26, 2016](2016-08-26/outcome.json), 239 consecutive starts achieved both goals. That one interval accounts for 239 of 308 such results across the entire series. Outside it, just 11 of 68 CHEAP starts beat SPY. This interval was identified from returns, so the exclusion is a concentration check. A stronger test on other publishers would define a recovery from filings alone, record the age of the last usable profit and the share of P/Es predating the losses, then follow the first call and subsequent earnings revisions separately.
 

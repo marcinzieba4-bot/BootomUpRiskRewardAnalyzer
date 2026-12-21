@@ -25,8 +25,9 @@
   window, November 2009 to March 2010 forms its own period apart from the earlier October years. P/E
   history omits FY2006, FY2007, FY2009, FY2010.
   Outlook (Q4 FY2011 release of 2011-05-25): Q1 FY2012 GAAP revenue $325-375M against $375.39M a
-  year earlier (FY2011 10-K of 2011-05-25), -13.4% to -0.1%. FY2012 GAAP revenue $1.00-1.10B.
-  Adjusted EPS $0.10 to $0.35 for the year (not used: it excludes recurring costs).
+  year earlier (FY2011 10-K of 2011-05-25), -13.4% to -0.1%. FY2012 GAAP revenue $1.00-1.10B against
+  $1,136.9M in FY2011, -12.0% to -3.2%: method r3 takes this full-year growth for BASE and the
+  growth factor. Adjusted EPS $0.10 to $0.35 for the year (not used: it excludes recurring costs).
   Signals use the Q4 FY2011 release of 2011-05-25. Annual history from the FY2011 10-K of
   2011-05-25.
   DURABLE (obsolescence risk 2/5). Take-Two: “Our fiscal year ended March 31, 2011 net revenue was
@@ -40,9 +41,8 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q1 FY2012 accounts for 33.3% of the annual plan
   ($350.0M of $1,050.0M). The other three quarters together account for $700.0M.
-  The quarterly change of -6.8% feeds each year of BASE earnings growth.
-  Annual guidance implies -7.6% against FY2011 reported revenue, -0.9pp from the quarter.
-  The difference can reflect launch timing and changes in the business mix.
+  The annual change of -7.6% feeds each year of BASE earnings growth (method r3).
+  The quarter guide implies -6.8%, +0.8pp from the year; launch timing moves the quarter more than the year.
   The FY2011 filing excerpt names leading titles. It gives no franchise share for this calculation.
 
   FY2012E EPS cross-check only:  $1.050B × 4.26% net margin ÷ 82.0M shares  ≈  $0.55  (quarterly average diluted shares)
@@ -70,7 +70,7 @@
   Structural factors:
     +  Franchise: no franchise share in the FY2011 10-K of 2011-05-25; FY2011 revenue $1,136.9M (+49.0%)  (+0.40 × 20%  =  +0.080)
     -  Multiple: 24.8x FY2011 EPS vs a 19.3x 9.7-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
-    -  Growth vs own history: Q1 FY2012 GAAP revenue -13.4% to -0.1% vs a 8.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY2012 GAAP revenue -12% to -3.2% vs a 8.8% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash only: $280.4M of cash and equivalents at March 31, 2011 (FY2011 10-K of 2011-05-25); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
@@ -83,7 +83,7 @@
   Operating margin change             -1125.3bp  -4320.0bp  -3194.7bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
-  Bear composite:  1.00  →  Weighted EV at this score: ~$4.27  /  Bear price $1.61
+  Bear composite:  1.00  →  Weighted EV at this score: ~$4.23  /  Bear price $1.61
   Bear probability (proxy model):  20.2%
 
   KEY TRIGGER: revenue went from -7.2% (Q3 FY2011) to -21.9% YoY (Q4 FY2011), -45.5% QoQ. The bear
@@ -137,11 +137,11 @@
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.14   11.5x  $   1.61    20.2%      3.2%   +16.9pp  EPS -51.6%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct
-  BASE        0.49   19.3x  $   9.46    59.6%     11.2%   +48.3pp  EPS -10.8%/yr (Q1 FY2012 GAAP revenue + margin + buyback); P/E at its 9.7-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median
+  BASE        0.48   19.3x  $   9.26    59.6%     11.2%   +48.3pp  EPS -11.6%/yr (FY2012 GAAP revenue + margin + buyback); P/E at its 9.7-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median
   BULL        0.56   24.6x  $  13.78    17.1%     39.2%   -22.2pp  EPS -5.2%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       0.56   53.4x  $  29.90     3.2%     46.3%   -43.1pp  EPS -4.6%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $9.27  /  Market EV: $20.37  /  Current: $15.36
+  Proxy EV (2yr): $9.15  /  Market EV: $20.35  /  Current: $15.36
   Conservative EV (2yr, ④): $11.78 (no dividends)
   Return to Bear $1.61 is -89.5%. Return to Bull $13.78 is -10.3%. Ratio B infx  →  ✕ AVOID
   Ratio B is infinite because even the Bull price offers no upside.
@@ -155,8 +155,8 @@
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                        infx    +125%    -1.63  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     0.92x    +125%    -0.72  OVERVALUED / ACCUMULATE
-  Multiples one band cheaper (p5/p25/med/p75)      infx    +125%    -2.13  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.92x    +125%    -0.73  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +125%    -2.10  OVERVALUED / AVOID
   Scenario EPS × 1.015²                            infx    +125%    -1.59  OVERVALUED / AVOID
   Scenario EPS × 0.985²                            infx    +125%    -1.67  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)              infx    +125%    -1.33  OVERVALUED / AVOID
@@ -171,6 +171,6 @@
   (4) R&D growth less revenue growth — +42.2pp
   (5) Capital at 25x — no dividend ever paid; diluted shares 86.1M in FY2011 vs 59.6M in FY2002;
       cash $280.4M at March 31, 2011
-  ✕ AVOID  |  EPP floor $6.82  |  ADD below ~$8.04  |  TRIM above $13.78
+  ✕ AVOID  |  EPP floor $6.82  |  ADD below ~$7.87  |  TRIM above $13.78
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

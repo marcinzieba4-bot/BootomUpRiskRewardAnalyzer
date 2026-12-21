@@ -5,7 +5,7 @@
  "as_of": "2012-10-12",
  "price_date": "2012-10-12",
  "price": 11.18,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Take-Two: “Sales of Grand Theft Auto products generated approximately 13.8% of the Company's net revenue for the fiscal year ended March 31, 2012” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2012 10-K of 2012-05-23). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +50% to EPP floor; model-vs-market gap +0.46; conservative 2yr +368%.",
+  "quality_note": "Take-Two: “Sales of Grand Theft Auto products generated approximately 13.8% of the Company's net revenue for the fiscal year ended March 31, 2012” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2012 10-K of 2012-05-23). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +50% to EPP floor; model-vs-market gap +0.46; conservative 2yr +376%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -40,7 +40,7 @@
   "market_composite": 1.0,
   "adj_gap": 0.46,
   "valuation": "MODESTLY UNDERVALUED",
-  "cons_return_2yr": 368.4,
+  "cons_return_2yr": 376.1,
   "scenarios": {
    "BEAR": {
     "eps": 0.14,
@@ -49,22 +49,22 @@
     "desc": "EPS -51.6%/yr (worst year FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.67,
+    "eps": 2.71,
     "pe": 20.1,
-    "price": 53.67,
-    "desc": "EPS +107.5%/yr (Q2 FY2013 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 median"
+    "price": 54.47,
+    "desc": "EPS +109.2%/yr (FY2013 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 median"
    },
    "BULL": {
-    "eps": 2.67,
+    "eps": 2.71,
     "pe": 24.5,
-    "price": 65.41,
-    "desc": "EPS +107.5%/yr (FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 66.39,
+    "desc": "EPS +109.2%/yr (FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 2.67,
+    "eps": 2.71,
     "pe": 55.0,
-    "price": 146.85,
-    "desc": "EPS +107.5%/yr (best 2-yr run FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct"
+    "price": 149.05,
+    "desc": "EPS +109.2%/yr (best 2-yr run FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -76,37 +76,37 @@
    "adj_gap": 0.46,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.07,
    "epp_gap_pct": 50.3,
-   "adj_gap": 0.24,
+   "adj_gap": 0.46,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.23,
+   "ratio_b": 0.22,
    "epp_gap_pct": 50.3,
    "adj_gap": 0.16,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.17,
+   "ratio_b": 0.16,
    "epp_gap_pct": 50.3,
-   "adj_gap": 0.46,
+   "adj_gap": 0.36,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
@@ -116,7 +116,7 @@
    "adj_gap": 0.46,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
@@ -126,7 +126,7 @@
    "adj_gap": 0.76,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
@@ -136,7 +136,7 @@
    "adj_gap": 0.56,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   },
   {
@@ -146,14 +146,14 @@
    "adj_gap": 0.46,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 368.4,
+   "cons_return_2yr": 376.1,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TTWO (retrospective, 2012-10-12) ◉ BUY — Ratio B 0.17x (-84.9% return to Bear $1.69 / +485.1% return to Bull $65.41) | Adj composite 1.46 vs market 1.00: gap +0.46 [MODESTLY UNDERVALUED] | +50% vs the EPP floor $7.44 (12x FY2011 $0.62) | Conservative 2-yr case: +368.4% total (+116.4%/yr CAGR) | At 18.0x FY2011 EPS the 15% hurdle price $14.79 sits at or below the BASE case and requires +8.9% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -32.4% YoY in Q1 FY2013, forward revenues +86.9-133.6% (Q2 FY2013 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2012-10-12) ◉ BUY — Ratio B 0.17x (-84.9% return to Bear $1.69 / +493.8% return to Bull $66.39) | Adj composite 1.46 vs market 1.00: gap +0.46 [MODESTLY UNDERVALUED] | +50% vs the EPP floor $7.44 (12x FY2011 $0.62) | Conservative 2-yr case: +376.1% total (+118.2%/yr CAGR) | At 18.0x FY2011 EPS the 15% hurdle price $14.79 sits at or below the BASE case and requires +8.9% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -32.4% YoY in Q1 FY2013, forward revenues +105.9-118% (FY2013 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

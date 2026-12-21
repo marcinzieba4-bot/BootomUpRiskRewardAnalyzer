@@ -5,7 +5,7 @@
  "as_of": "2021-07-30",
  "price_date": "2021-07-30",
  "price": 173.42,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 29.2% of our net revenue for the fiscal year ended March 31, 2021” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2021 10-K of 2021-05-19). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; +198% to EPP floor; model-vs-market gap -0.58; conservative 2yr -57%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 29.2% of our net revenue for the fiscal year ended March 31, 2021” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2021 10-K of 2021-05-19). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; +198% to EPP floor; model-vs-market gap -0.57; conservative 2yr -57%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -37,8 +37,8 @@
   "proxy_composite": 2.7,
   "sca": -0.1,
   "adj_composite": 2.4,
-  "market_composite": 2.98,
-  "adj_gap": -0.58,
+  "market_composite": 2.97,
+  "adj_gap": -0.57,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -56.9,
   "scenarios": {
@@ -49,10 +49,10 @@
     "desc": "EPS +0.0%/yr (worst year FY14-FY21 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.58,
+    "eps": 1.72,
     "pe": 36.9,
-    "price": 58.3,
-    "desc": "EPS -12.8%/yr (Q1 FY2022 GAAP revenue + margin + buyback); P/E at its 8.3-yr ex-FY15 ex-FY16 median"
+    "price": 63.47,
+    "desc": "EPS -9.0%/yr (FY2022 GAAP revenue + margin + buyback); P/E at its 8.3-yr ex-FY15 ex-FY16 median"
    },
    "BULL": {
     "eps": 2.37,
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 198.5,
-   "adj_gap": -0.58,
+   "adj_gap": -0.57,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 28.44,
    "epp_gap_pct": 198.5,
-   "adj_gap": -0.37,
+   "adj_gap": -0.36,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 198.5,
-   "adj_gap": -0.28,
+   "adj_gap": -0.27,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 169.6,
-   "adj_gap": -0.58,
+   "adj_gap": -0.57,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 198.5,
-   "adj_gap": -0.51,
+   "adj_gap": -0.5,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -56.9,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2021-07-30) ✕ AVOID — Ratio B infx (-93.3% return to Bear $11.65 / -20.7% return to Bull $137.46) | Adj composite 2.40 vs market 2.98: gap -0.58 [OVERVALUED] | +198% vs the EPP floor $58.10 (28x FY2022E $2.08) | Conservative 2-yr case: -56.9% total (-34.4%/yr CAGR) | At 83.6x FY2022E EPS the 15% hurdle price $229.35 sits above the BULL case and requires +73.1% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +10.4% YoY in Q4 FY2021, forward revenues -12.2% to -6.2% (Q1 FY2022 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2021-07-30) ✕ AVOID — Ratio B infx (-93.3% return to Bear $11.65 / -20.7% return to Bull $137.46) | Adj composite 2.40 vs market 2.97: gap -0.57 [OVERVALUED] | +198% vs the EPP floor $58.10 (28x FY2022E $2.08) | Conservative 2-yr case: -56.9% total (-34.4%/yr CAGR) | At 83.6x FY2022E EPS the 15% hurdle price $229.35 sits above the BULL case and requires +73.1% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +10.4% YoY in Q4 FY2021, forward revenues -6.9% to -3.9% (FY2022 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

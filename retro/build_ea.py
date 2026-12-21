@@ -206,19 +206,27 @@ def guidance(as_of, prints, guides, updates, annual, eps, ids):
         ids.add(fy_guide['source'])
         comments.append("EA discontinued forward guidance while the acquisition is pending.")
         fy_guide, quarter = None, None
+    quarter_pct = quarter_period = None
     if quarter:
         prev = next(p for p in prints if p['fy'] == fy-1 and p['q'] == nq)
         ids.update((quarter['source'], prev['source']))
         prior = prev['current']['revenue']
-        forward = tuple(round(pct(x, prior), 1) for x in quarter['revenue'])
-        period = f"Q{nq} FY{fy}"
-        basis = 'quarter revenue guide'
-        comments.append(f"{period} net revenue guide of {money(quarter['revenue'], whole=True)} million "
+        quarter_pct = tuple(round(pct(x, prior), 1) for x in quarter['revenue'])
+        quarter_period = f"Q{nq} FY{fy}"
+        comments.append(f"{quarter_period} net revenue guide of {money(quarter['revenue'], whole=True)} million "
                         f"compares with ${prior:,.0f}M in {prev['quarter']}.")
-    elif fy_guide:
+    if fy_guide:
+        # Method r3: a full-year GAAP net revenue guide in force sets BASE and the growth factor, as growth on the
+        # latest full year; the quarter guide, on the same basis, stays in the text.
         forward = tuple(round(pct(x, last['revenue']), 1) for x in fy_guide['revenue'])
         period = f"FY{fy}"
         basis = 'fiscal-year revenue guide'
+        if quarter:
+            comments.append(f"Method r3 takes the FY{fy} guide, {range_text(forward)} on FY{y}'s "
+                            f"${last['revenue']:,.0f}M, for BASE and the growth factor; the quarter guide implies "
+                            f"{range_text(quarter_pct)}.")
+    elif quarter:
+        forward, period, basis = quarter_pct, quarter_period, 'quarter revenue guide'
     else:
         sales = round(pct(latest['current']['revenue'], latest['prior']['revenue']), 1)
         forward = (sales, sales)
@@ -282,7 +290,8 @@ def guidance(as_of, prints, guides, updates, annual, eps, ids):
                 MARGIN_SIGNAL_NAME='Guided operating margin change' if guide_margin is not None else 'Operating margin change',
                 FY_MARGIN_BASE=guide_margin if guide_margin is not None else operating_margin(last),
                 FY_REVENUE_B=level/1000, FY_REVENUE_LABEL=bridge, CURRENT_USABLE=one_off is None,
-                QUARTER_GUIDE=quarter['revenue'] if quarter else None, FY_GUIDE=fy_guide)
+                QUARTER_GUIDE=quarter['revenue'] if quarter else None, FY_GUIDE=fy_guide,
+                QUARTER_PCT=quarter_pct, QUARTER_PERIOD=quarter_period)
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -318,6 +327,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 dividend['source'], listing['source']])
     forecast = guidance(as_of, prints, facts['guides'], facts['updates'], annual, eps, ids)
     quarter_guide, fy_guide = forecast.pop('QUARTER_GUIDE'), forecast.pop('FY_GUIDE')
+    quarter_pct, quarter_period = forecast.pop('QUARTER_PCT'), forecast.pop('QUARTER_PERIOD')
     prices = market(as_of, raw, spx, eps, forecast['EPP_TODAY_EPS'], fy, forecast['CURRENT_USABLE'])
     groups = [(k, v[0]/1000, pct(*v)) for k, v in latest['mix'].items()]
     why = (f"The FY{profile['fy']} Form 10-K describes the '{profile['cycle_quote']}'. "
@@ -378,16 +388,16 @@ def build(as_of, facts, raw, spx, engine, out):
     if deal:
         next_text = (f"While the sale is pending, the ${deal[0]['price']:.2f} cash offer anchors the price"
                      + ("; standalone guidance is withdrawn." if not fy_guide else "."))
-        catalyst_1 = ((f"(1) Next release, if before completion: revenue against the {forecast['FWD_PERIOD']} guide of "
-                       f"{money(quarter_guide, whole=True)} million ({range_text(forecast['FWD_GUIDE'])} YoY).")
+        catalyst_1 = ((f"(1) Next release, if before completion: revenue against the {quarter_period} guide of "
+                       f"{money(quarter_guide, whole=True)} million ({range_text(quarter_pct)} YoY).")
                       if quarter_guide else
                       (f"(1) Next release, if before completion: revenue against {signals['revenue']:+.1f}% "
                        f"in {latest['quarter']}."))
     elif quarter_guide:
-        next_text = (f"The next release is read against the {forecast['FWD_PERIOD']} revenue guide of "
-                     f"{money(quarter_guide, whole=True)} million ({range_text(forecast['FWD_GUIDE'])} YoY).")
-        catalyst_1 = (f"(1) Next release: revenue against the {forecast['FWD_PERIOD']} guide of "
-                      f"{money(quarter_guide, whole=True)} million ({range_text(forecast['FWD_GUIDE'])} YoY).")
+        next_text = (f"The next release is read against the {quarter_period} revenue guide of "
+                     f"{money(quarter_guide, whole=True)} million ({range_text(quarter_pct)} YoY).")
+        catalyst_1 = (f"(1) Next release: revenue against the {quarter_period} guide of "
+                      f"{money(quarter_guide, whole=True)} million ({range_text(quarter_pct)} YoY).")
     elif fy_guide:
         next_text = (f"With no quarter guide, the next release is read against the FY{fy} revenue outlook "
                      f"({range_text(forecast['FWD_GUIDE'])} on FY{year}).")
@@ -416,7 +426,7 @@ def build(as_of, facts, raw, spx, engine, out):
                       f"marketing growth {signals['marketing']:+.1f}pp relative to revenue.")
     constants = {
         'TICKER': SYMBOL, 'LISTED_SYMBOL': listed, 'EXCHANGE': 'NASDAQ', 'COMPANY': 'Electronic Arts Inc.',
-        'AS_OF': as_of, 'PRICE_DATE': as_of, 'METHODOLOGY': 'House v2, retro method r2. GAAP net revenue and diluted EPS.',
+        'AS_OF': as_of, 'PRICE_DATE': as_of, 'METHODOLOGY': 'House v2, retro method r3. GAAP net revenue and diluted EPS.',
         'SOURCES': sources, 'PIT_PROFILE': dict(kind='SPECIAL' if deal else 'CYCLICAL', risk=3 if deal else 2,
                                                theme_watch=[], evidence=evidence, why=why),
         'REQUIRED_RETURN': .15, 'HORIZON_YEARS': 2, 'RULE_T': rule_t(calibration), **prices,

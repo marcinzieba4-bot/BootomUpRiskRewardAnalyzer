@@ -54,7 +54,7 @@
   "max_drawdown_pct": -22.3,
   "return_to_avg_price_m12_m24_pct": 40.4
  },
- "scenario_landing_2y": "BASE",
+ "scenario_landing_2y": "BEAR",
  "call_check_2y": {
   "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
   "hit": true

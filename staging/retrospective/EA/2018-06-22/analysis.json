@@ -5,7 +5,7 @@
  "as_of": "2018-06-22",
  "price_date": "2018-06-22",
  "price": 141.26,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2018 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'. cyclical (obsolescence risk 2/5); price rich; +149% to EPP floor; model-vs-market gap -1.45; conservative 2yr -42%.",
+  "quality_note": "The FY2018 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'. cyclical (obsolescence risk 2/5); price rich; +149% to EPP floor; model-vs-market gap -1.25; conservative 2yr -34%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -36,12 +36,12 @@
   "epp_gap_pct": 148.7,
   "epp_adj": -0.2,
   "proxy_composite": 2.6,
-  "sca": -0.1,
-  "adj_composite": 2.3,
+  "sca": 0.1,
+  "adj_composite": 2.5,
   "market_composite": 3.75,
-  "adj_gap": -1.45,
+  "adj_gap": -1.25,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -42.2,
+  "cons_return_2yr": -33.8,
   "scenarios": {
    "BEAR": {
     "eps": 2.75,
@@ -50,22 +50,22 @@
     "desc": "EPS -12.0%/yr (worst year FY15-FY18, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.99,
+    "eps": 4.22,
     "pe": 23.2,
-    "price": 46.17,
-    "desc": "EPS -25.2%/yr (quarter revenue guide + margin + buyback); P/E at its 4.2-yr median"
+    "price": 97.9,
+    "desc": "EPS +9.0%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 4.2-yr median"
    },
    "BULL": {
-    "eps": 4.1,
+    "eps": 4.22,
     "pe": 31.7,
-    "price": 129.97,
-    "desc": "EPS +7.5%/yr (FY15-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 133.77,
+    "desc": "EPS +9.0%/yr (FY15-FY18 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 4.1,
+    "eps": 4.22,
     "pe": 35.3,
-    "price": 144.73,
-    "desc": "EPS +7.5%/yr (best 2-yr run FY15-FY18, at least BULL); P/E at its 90th pct"
+    "price": 148.97,
+    "desc": "EPS +9.0%/yr (best 2-yr run FY15-FY18, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -74,87 +74,87 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.45,
+   "adj_gap": -1.25,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 26.44,
+   "ratio_b": 11.9,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.45,
+   "adj_gap": -1.43,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.63,
+   "adj_gap": -1.3,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.45,
+   "adj_gap": -1.25,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.47,
+   "adj_gap": -1.27,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.15,
+   "adj_gap": -0.95,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 109.4,
-   "adj_gap": -1.45,
+   "adj_gap": -1.25,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 148.7,
-   "adj_gap": -1.45,
+   "adj_gap": -1.25,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -42.2,
+   "cons_return_2yr": -33.8,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2018-06-22) ✕ AVOID — Ratio B infx (73.5% downside to Bear $37.40 / -8.0% upside to Bull $129.97) | Adj composite 2.30 vs market 3.75: gap -1.45 [OVERVALUED] | +149% vs the EPP floor $56.80 (16x FY2019 GAAP EPS guidance midpoint of $3.55) | Conservative 2-yr case: -42.2% total (-24.0%/yr CAGR) | At 39.8x on FY2019 GAAP EPS guidance midpoint the 15% hurdle price $186.82 sits above the BULL case. Closest grid EV $136.95 (-26.7% vs target). Q1 FY2019 quarter revenue guide at -25.5% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2018-06-22) ✕ AVOID — Ratio B infx (73.5% downside to Bear $37.40 / -5.3% upside to Bull $133.77) | Adj composite 2.50 vs market 3.75: gap -1.25 [OVERVALUED] | +149% vs the EPP floor $56.80 (16x FY2019 GAAP EPS guidance midpoint of $3.55) | Conservative 2-yr case: -33.8% total (-18.7%/yr CAGR) | At 39.8x on FY2019 GAAP EPS guidance midpoint the 15% hurdle price $186.82 sits above the BULL case. Closest grid EV $143.12 (-23.4% vs target). FY2019 fiscal-year revenue guide at +8.7% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

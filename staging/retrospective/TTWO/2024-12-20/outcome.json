@@ -22,6 +22,15 @@
    "benchmark_total_return_pct": 16.4,
    "excess_pct": 19.6,
    "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-12-18",
+   "price": 210.01,
+   "dividends": 0,
+   "total_return_pct": 15.4,
+   "benchmark_total_return_pct": 25.6,
+   "excess_pct": -10.2,
+   "hurdle_pct": 32.2
   }
  },
  "within_2y": {
@@ -35,6 +44,11 @@
   },
   "max_drawdown_pct": -27.7,
   "return_to_avg_price_m12_m24_pct": 21.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
  },
  "profile_drift": {
   "then": {

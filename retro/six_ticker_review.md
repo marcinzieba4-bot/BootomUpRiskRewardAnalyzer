@@ -55,15 +55,25 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 [VZ](generators/vz/README.md), [T](generators/t/README.md), [DTEGY](generators/dtegy/README.md) and
 [EA](generators/ea/README.md).
 
-## Owner decisions (not implemented)
+## Owner decisions
 
-Each of these needs a new method version or a change to a ticker's frozen rule. The counts are class or tier moves
+Decision 1 was approved and implemented as method r3 the same day; the others are open. Each of the open ones needs a
+new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
 1. **BASE for game publishers.** TTWO and EA follow r2: the next-quarter revenue guide feeds BASE even when the same
    release guides the full year. On 2020-06-05 that gives TTWO +44.9%/yr, while its own full-year guide was -13%.
    BASE is above +25%/yr on 27% of TTWO dates and below -10% on 39%. *Proposal:* when a release guides the full year
    on the same basis, that growth sets BASE. For TTWO this moves 144 price states and 153 tiers.
+   **Implemented as [method r3](README.md#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base).**
+   - The full-year guide, as growth on the latest full year on the same measure, sets BASE and the growth factor
+     wherever it is in force. Otherwise r2's input stands, on mechanical tests.
+   - Against r2, TTWO changes on 936 of 989 dates: 159 price states and 153 tiers. The 144 above came from a draft
+     measurement.
+   - EA changes on 839 of 971 dates: 63 states and 101 tiers.
+   - TTWO's BASE-below-BEAR dates fall from 78 to 40.
+   - Every other series stays on r2 until the owner decides to re-run it under r3. **New decision:** whether to extend r3
+     to them. ACN, for one, guides both the quarter and the year in local currency.
 2. **Stale or tiny EPS anchors.** r2 carries the last usable EPS with no age limit:
    - EA carries FY2007's $0.24 on 240 dates. Dropping the years before the gap once usable years resume would move 76
      classes.
@@ -113,6 +123,18 @@ measured by rebuilding with one change. No returns were consulted.
   unchanged. EA's could not be regenerated because its prices answered 403, so a note at its top says that it
   describes the series before this review.
 
+**Method r3 (decision 1), the same day:**
+- TTWO and EA were rebuilt on every date, and the same files were regenerated unread. TTWO's `DIAGNOSTICS.md` was
+  regenerated again. EA's was not (prices 403), and its note says so. The FINDINGS notes now mention r3.
+- The hindsight tables in `extended_checks.md` ("How much did valuation add?", "Hindsight checks") were not
+  recomputed. A note under each heading says so.
+- Slip: while documenting r3, a search printed three TTWO rows of those tables (return figures, without headers) and the
+  opening of one sentence of "What was investable" (no figures). This happened after the rule was built and measured,
+  and nothing was changed because of it.
+- The r2 series carried a "Full-year revenue growth" sensitivity whose two-year scores were in TTWO's `DIAGNOSTICS.md`.
+  The reviewers did not read it, but the owner may have seen it before approving decision 1. The rule compares two
+  figures from the same release and has no parameter to tune.
+
 **Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
 justification for each change and the measured counts above, not ignorance.
 
@@ -124,6 +146,9 @@ justification for each change and the measured counts above, not ignorance.
   - EA dates from 2021-08-04 kept their staged market blocks. This method was byte-identical on 657 earlier dates.
 - **VZ:** `gen_vz.py` was updated but not re-run, because that needs the full EDGAR download. `VZ.json` was patched to
   the same layout, and its 10 new quotes were checked word for word.
+- **r3 on the other series:** only TTWO and EA use method r3. Re-running the others under it is an owner decision.
+- **EA under r3:** EA's replay, sensitivity and diagnostics were not re-run, because the recent prices answer 403.
+  The rebuild reused each date's staged market block and asserted that its market inputs were unchanged.
 - **Price caches:** the ignored price caches were refreshed during the review, so the fingerprints in
   `extended_checks.md` no longer match the local files. Replays rebuilt every unchanged model byte for byte from the
   refreshed files.

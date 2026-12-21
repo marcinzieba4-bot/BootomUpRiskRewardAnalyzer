@@ -5,7 +5,7 @@
  "as_of": "2024-05-24",
  "price_date": "2024-05-24",
  "price": 154.6,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 14.7% of our net revenue for the fiscal year ended March 31, 2024” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2024 10-K of 2024-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; +23% to EPP floor; model-vs-market gap +0.20; conservative 2yr -3%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 14.7% of our net revenue for the fiscal year ended March 31, 2024” and “We are dependent on the future success of our Grand Theft Auto products, and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2024 10-K of 2024-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development and use of artificial intelligence (“AI”) into our products may present operational and reputational risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; +23% to EPP floor; model-vs-market gap +0.21; conservative 2yr -3%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -37,8 +37,8 @@
   "proxy_composite": 2.25,
   "sca": 0.02,
   "adj_composite": 2.27,
-  "market_composite": 2.07,
-  "adj_gap": 0.2,
+  "market_composite": 2.06,
+  "adj_gap": 0.21,
   "valuation": "MODESTLY UNDERVALUED",
   "cons_return_2yr": -2.7,
   "scenarios": {
@@ -49,10 +49,10 @@
     "desc": "EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 3.24,
+    "eps": 3.37,
     "pe": 42.6,
-    "price": 138.02,
-    "desc": "EPS -4.8%/yr (Q1 FY2025 GAAP revenue + margin + buyback); P/E at its 8.1-yr ex-FY23 ex-FY24 median"
+    "price": 143.56,
+    "desc": "EPS -2.9%/yr (FY2025 GAAP revenue + margin + buyback); P/E at its 8.1-yr ex-FY23 ex-FY24 median"
    },
    "BULL": {
     "eps": 6.8,
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 0.5,
    "epp_gap_pct": 23.4,
-   "adj_gap": 0.2,
+   "adj_gap": 0.21,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.3,
    "epp_gap_pct": 23.4,
-   "adj_gap": 0.52,
+   "adj_gap": 0.54,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 0.78,
    "epp_gap_pct": 23.4,
-   "adj_gap": -0.01,
+   "adj_gap": 0.0,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": -2.7,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.47,
    "epp_gap_pct": 23.4,
-   "adj_gap": 0.23,
+   "adj_gap": 0.24,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.54,
    "epp_gap_pct": 23.4,
-   "adj_gap": 0.17,
+   "adj_gap": 0.18,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
@@ -123,8 +123,8 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.5,
    "epp_gap_pct": 23.4,
-   "adj_gap": 0.5,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
    "price_state": "CHEAP"
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.5,
    "epp_gap_pct": 13.6,
-   "adj_gap": 0.2,
+   "adj_gap": 0.21,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.5,
    "epp_gap_pct": 23.4,
-   "adj_gap": 0.3,
+   "adj_gap": 0.34,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.7,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TTWO (retrospective, 2024-05-24) ◉ BUY — Ratio B 0.50x (-64.6% return to Bear $54.69 / +128.3% return to Bull $352.92) | Adj composite 2.27 vs market 2.07: gap +0.20 [MODESTLY UNDERVALUED] | +23% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -2.7% total (-1.4%/yr CAGR) | At 43.2x FY2022 EPS the 15% hurdle price $204.46 sits between the BASE and BULL cases and requires +15.8% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -3.2% YoY in Q4 FY2024, forward revenues +1.2-5.1% (Q1 FY2025 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2024-05-24) ◉ BUY — Ratio B 0.50x (-64.6% return to Bear $54.69 / +128.3% return to Bull $352.92) | Adj composite 2.27 vs market 2.06: gap +0.21 [MODESTLY UNDERVALUED] | +23% vs the EPP floor $125.30 (35x FY2022 $3.58) | Conservative 2-yr case: -2.7% total (-1.4%/yr CAGR) | At 43.2x FY2022 EPS the 15% hurdle price $204.46 sits between the BASE and BULL cases and requires +15.8% EPS CAGR at median P/E. FY2022 last positive diluted EPS. No positive annual GAAP guide. Revenue -3.2% YoY in Q4 FY2024, forward revenues +4.1-6% (FY2025 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

@@ -5,7 +5,7 @@
  "as_of": "2011-01-28",
  "price_date": "2011-01-28",
  "price": 12.41,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,

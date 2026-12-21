@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build standalone Take-Two r2 models from the filing ledger and daily prices."""
+"""Build standalone Take-Two r3 models from the filing ledger and daily prices."""
 import argparse
 import json
 import math
@@ -213,7 +213,20 @@ NOTE_TEXT = {
 }
 
 
-def outlook(g, latest, growth, names):
+def annual_base(g, year, annual, prints, as_of):
+    """Method r3: the latest full year on the guide's revenue measure, as (revenue, its source or None), or None when
+    r2's quarter input stands: the guided year is not the one after the history's latest year (the calendar change), a
+    notice lowers the year without a new range (no figure is derived), or no full year on that measure is published."""
+    if g['fy'] != year + 1 or 'cut' in g:
+        return None
+    if g['basis'] == 'GAAP':
+        return annual['revenue'], None
+    q4 = next((p for p in prints if p['fy'] == year and p['q'] == 4 and p['published'] <= as_of and p['metric']
+               and p['metric']['label'] == 'Non-GAAP revenue' and p['metric'].get('annual')), None)
+    return (q4['metric']['annual'], q4['sources'][0]) if q4 else None
+
+
+def outlook(g, latest, growth, names, yearly=None):
     period = g['next_quarter']
     basis = g['basis']
     label = f'{period} {basis} revenue'
@@ -228,8 +241,17 @@ def outlook(g, latest, growth, names):
         period, label = latest['quarter'], latest['quarter'] + ' reported revenue'
     annual = f"FY{g['fy']} {basis} revenue"
     notes = [f"Outlook ({names[g['source']]}): {quarter}."]
+    quarter_guide = guide
     if 'cut' in g:
         notes.append(f"{annual} {dollars(g['annual'])} in the {names[g['initial_source']]}.")
+    elif yearly:
+        base, sid = yearly
+        guide = tuple(round(pct(x, base), 1) for x in g['annual'])
+        where = f" ({names[sid]})" if sid else ''
+        notes.append(f"{annual} {dollars(g['annual'])} against ${base:,.1f}M in FY{g['fy'] - 1}{where}, "
+                     f"{guide[0]:+.1f}% to {guide[1]:+.1f}%: method r3 takes this full-year growth for BASE and the "
+                     'growth factor.')
+        period, label = f"FY{g['fy']}", annual
     else:
         notes.append(f"{annual} {dollars(g['annual'])}.")
     if 'annual_eps' in g:
@@ -251,7 +273,7 @@ def outlook(g, latest, growth, names):
         fy_label += f" ({names[g['initial_source']]}, before the Max Payne 3 cut)"
     return dict(FWD_GUIDE=guide, FWD_GUIDE_LABEL=label, FWD_PERIOD=period, FWD_BASIS_SHORT=label,
                 GUIDE_TEXT=' '.join(notes), FY_REVENUE_B=sum(g['annual'])/2000,
-                FY_REVENUE_LABEL=fy_label)
+                FY_REVENUE_LABEL=fy_label, BASE_FROM_ANNUAL=bool(yearly), QUARTER_GUIDE_PCT=quarter_guide)
 
 
 # Reader-facing context for company notices, by publication date; an empty string prints the quote alone.
@@ -401,10 +423,18 @@ def build(as_of, facts, raw, spx, engine, out):
         doc = names[e['source']]
         notes.append(f"{doc[:1].upper() + doc[1:]}: “{e['quote']}”." + (f' {reading}' if reading else ''))
     groups = [(name, amount / 1000, pct(amount, prior)) for name, (amount, prior) in latest['geography'].items()]
-    # Keep the distribution sale and the overlapping fiscal year out of the annual comparison.
-    annual_growth = None
-    if g['basis'] == 'GAAP' and fy == year + 1 and fy != 2010 and 'cut' not in g:
-        annual_growth = pct(sum(g['annual']) / 2, annual['revenue'])
+    # Method r3: the full-year guide feeds BASE when a full year on its revenue measure precedes it.
+    yearly = annual_base(g, year, annual, public('prints'), as_of)
+    if yearly and yearly[1]:
+        ids.append(yearly[1])
+    fallback = ('' if yearly else
+                'the Max Payne 3 notice lowers the year without a new range, and no figure is derived' if 'cut' in g else
+                f'FY{fy} does not follow FY{year}, the latest full year in the history' if fy != year + 1 else
+                f'no FY{year} {g["basis"]} revenue is published to compare the annual range with')
+    # From March 2010 the outlook excludes distribution (the December 2009 table reprints the consolidated range).
+    if yearly and g.get('note', '').startswith('Distribution is discontinued'):
+        notes.append(f'The FY{fy} outlook excludes the sold distribution business and FY{year} includes it: no recast '
+                     'year is public yet, so the comparison is kept as published, as for the quarter.')
     # Date-specific text for the structural rows, KEY TRIGGER and catalysts, from this date's facts only.
     doc_fy = annual_doc['fiscal_year']
     year_end = f"{'October' if doc_fy <= 2009 else 'March'} 31, {doc_fy}"
@@ -455,7 +485,7 @@ def build(as_of, facts, raw, spx, engine, out):
     constants = {
         'TICKER': SYMBOL, 'YAHOO_SYMBOL': YAHOO_SYMBOL, 'COMPANY': facts['company'], 'EXCHANGE': facts['exchange'],
         'AS_OF': as_of, 'PRICE_DATE': as_of,
-        'METHODOLOGY': 'house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T',
+        'METHODOLOGY': 'house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T',
         'SOURCES': sources, 'PIT_PROFILE': profile,
         'HISTORY_PUBLISHED': vintage['published'], 'HISTORY_BASIS': vintage['basis'],
         'HISTORY_SOURCES': {k: a['sources'] for k, a in history.items()},
@@ -469,14 +499,13 @@ def build(as_of, facts, raw, spx, engine, out):
         'RULE_T': rule_t(cal['changes']), 'RULE_T_SOURCES': {k: c['sources'] for k, c in cal['changes'].items()},
         'RECURRENT_REVENUE_PCT': recurrent,
         'GTA_PROFILE': (annual_doc['fiscal_year'], annual_doc['franchise_share']),
-        'ANNUAL_GUIDE_GROWTH_PCT': annual_growth,
         'LATEST_USD_M': current, 'YEAR_AGO_USD_M': prior, 'QUARTER_METRIC': metric,
         'LATEST': dict(sig, quarter=quarter, release=latest['published'], sales_b=current['revenue'] / 1000,
                        net_b=current['net'] / 1000, seq_pct=seq),
         'PREV_SALES': (pct(previous['actual']['revenue'], previous['year_ago']['revenue']), previous['quarter']),
         'EPP_TODAY_EPS': eps_now, 'EPS_LABEL': label, 'ANCHOR_FY': anchor,
         'GUIDE_USD_M': {k:v for k,v in g.items() if k not in ('fy', 'note')},
-        **outlook(g, latest, sig['sales_pct'], names),
+        **outlook(g, latest, sig['sales_pct'], names, yearly), 'R3_FALLBACK': fallback,
         'MARGIN_GUIDED': False, 'FY_MARGIN_BASE': margin, 'CHECK_NET_MARGIN': annual['net'] / annual['revenue'],
         'SHARES_DIL_B': current['shares'] / 1000, 'SHARE_BASIS': 'quarterly average diluted shares',
         'GROUPS': groups, 'GROUPS_BASIS': f'{quarter} geographic mix',

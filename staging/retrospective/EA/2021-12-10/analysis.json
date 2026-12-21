@@ -5,7 +5,7 @@
  "as_of": "2021-12-10",
  "price_date": "2021-12-10",
  "price": 125.64,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; +210% to EPP floor; model-vs-market gap -1.17; conservative 2yr -53%.",
+  "quality_note": "The FY2021 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'. cyclical (obsolescence risk 2/5); price rich; +210% to EPP floor; model-vs-market gap -1.13; conservative 2yr -36%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -36,12 +36,12 @@
   "epp_gap_pct": 209.5,
   "epp_adj": -0.3,
   "proxy_composite": 3.0,
-  "sca": 0.058,
-  "adj_composite": 2.758,
+  "sca": 0.1,
+  "adj_composite": 2.8,
   "market_composite": 3.93,
-  "adj_gap": -1.17,
+  "adj_gap": -1.13,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -53.3,
+  "cons_return_2yr": -35.8,
   "scenarios": {
    "BEAR": {
     "eps": 0.89,
@@ -50,22 +50,22 @@
     "desc": "EPS -33.7%/yr (worst year FY15-FY21, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.29,
+    "eps": 3.15,
     "pe": 26.5,
-    "price": 60.69,
-    "desc": "EPS +6.2%/yr (quarter revenue guide + margin + buyback); P/E at its 7.7-yr median"
+    "price": 83.47,
+    "desc": "EPS +24.6%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 7.7-yr median"
    },
    "BULL": {
-    "eps": 2.29,
+    "eps": 3.15,
     "pe": 38.7,
-    "price": 88.62,
-    "desc": "EPS +6.2%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 121.91,
+    "desc": "EPS +24.6%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 2.63,
+    "eps": 3.15,
     "pe": 50.4,
-    "price": 132.55,
-    "desc": "EPS +13.9%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct"
+    "price": 158.76,
+    "desc": "EPS +24.6%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -74,87 +74,87 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 209.5,
-   "adj_gap": -1.17,
+   "adj_gap": -1.13,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": Infinity,
+   "ratio_b": 3.23,
    "epp_gap_pct": 209.5,
-   "adj_gap": -0.84,
-   "verdict": "OVERVALUED",
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 209.5,
-   "adj_gap": -0.99,
+   "adj_gap": -0.95,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 209.5,
-   "adj_gap": -1.17,
+   "adj_gap": -0.97,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 209.5,
-   "adj_gap": -1.01,
+   "adj_gap": -0.97,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 209.5,
-   "adj_gap": -0.87,
+   "adj_gap": -0.83,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 169.1,
-   "adj_gap": -1.07,
+   "adj_gap": -1.03,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 209.5,
-   "adj_gap": -1.17,
+   "adj_gap": -1.13,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -53.3,
+   "cons_return_2yr": -35.8,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2021-12-10) ✕ AVOID — Ratio B infx (88.1% downside to Bear $14.95 / -29.5% upside to Bull $88.62) | Adj composite 2.76 vs market 3.93: gap -1.17 [OVERVALUED] | +209% vs the EPP floor $40.60 (20x FY2022 GAAP EPS guidance midpoint of $2.03) | Conservative 2-yr case: -53.3% total (-31.7%/yr CAGR) | At 61.9x on FY2022 GAAP EPS guidance midpoint the 15% hurdle price $166.16 sits above the BULL case. Closest grid EV $121.42 (-26.9% vs target). Q3 FY2022 quarter revenue guide at +4.6% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2021-12-10) ✕ AVOID — Ratio B infx (88.1% downside to Bear $14.95 / -3.0% upside to Bull $121.91) | Adj composite 2.80 vs market 3.93: gap -1.13 [OVERVALUED] | +209% vs the EPP floor $40.60 (20x FY2022 GAAP EPS guidance midpoint of $2.03) | Conservative 2-yr case: -35.8% total (-19.9%/yr CAGR) | At 61.9x on FY2022 GAAP EPS guidance midpoint the 15% hurdle price $166.16 sits above the BULL case. Closest grid EV $148.22 (-10.8% vs target). FY2022 fiscal-year revenue guide at +23.0% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

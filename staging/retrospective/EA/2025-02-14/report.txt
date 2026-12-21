@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $129.40  ·  RETROSPECTIVE as of 2025-02-14
-  Signal: ◐ WATCHLIST   Ratio B: 1.38x   Adj gap: +0.20  [FAIRLY VALUED]
+  Signal: ◐ WATCHLIST   Ratio B: 1.38x   Adj gap: +0.18  [FAIRLY VALUED]
   Point-in-time: 20 sources, latest published 2025-02-14; latest print Q3 FY2025 (2025-02-05)
 ════════════════════════════════════════════════════════════════════════
 
@@ -22,7 +22,7 @@
   Year-on-year change in GAAP revenue ($M)   Full game -19  |  Live services and other -43  |  Total -62
   Live services and other accounted for 68.2% of revenue vs 68.2% a year ago and contributed -2.2 points to total growth.
   Net bookings were $2,215M vs $2,366M (-6.4%). The gap to GAAP revenue growth was -3.2 points.
-  Q4 FY2025 net revenue guide of $1,682 to $1,832 million compares with $1,779M in Q4 FY2024. FY2025 outlook (2025-02-05): GAAP net revenue $7,250 to $7,400 million and diluted EPS $3.90 to $4.25. Guided GAAP operating margin midpoint 19.85%.
+  Q4 FY2025 net revenue guide of $1,682 to $1,832 million compares with $1,779M in Q4 FY2024. Method r3 takes the FY2025 guide, -4.1% to -2.1% on FY2024's $7,562M, for BASE and the growth factor; the quarter guide implies -5.5% to +3.0%. FY2025 outlook (2025-02-05): GAAP net revenue $7,250 to $7,400 million and diluted EPS $3.90 to $4.25. Guided GAAP operating margin midpoint 19.85%.
 
   FY2025E EPS check:  $7.320B × 19.9% operating × (1−19.9%) ÷ 0.265B  =  $4.39  (model anchor $4.08)
   FY2027E BEAR check: $7.320B × 19.9% × (1−19.9%) ÷ 0.255B  =  $4.57  (scenario $1.79)
@@ -42,13 +42,13 @@
   Net bookings growth of -6.4% scores 2/4 on the sales scale. Substituting only this signal gives 2.65/4. The model scores GAAP revenue.
 
   Proxy composite:    2.65 / 4.00
-  Market composite:   2.48 / 4.00  (closest grid fit to the 15%/yr hurdle from $129.40)
-  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.68  →  Gap +0.20  [FAIRLY VALUED]
+  Market composite:   2.50 / 4.00  (closest grid fit to the 15%/yr hurdle from $129.40)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.68  →  Gap +0.18  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: FY2024 net revenue $7,562M (+1.8% on FY2023); Live services and other 68.2% of Q3 FY2025 revenue; R&D took 42.5% of gross profit vs 41.2% a year ago  (+0.40 × 20%  =  +0.080)
     +  Multiple: 31.8x on FY2025 GAAP EPS guidance midpoint vs a 32.2x 10-yr median (49th percentile of its own range)  (+0.02 × 25%  =  +0.005)
-    -  Growth vs own history: Q4 FY2025 quarter revenue guide -5.5% to +3.0% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY2025 fiscal-year revenue guide -4.1% to -2.1% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Balance sheet (Q3 FY2025): cash and short-term investments $3,155M against $3,104M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2024 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.'
@@ -63,7 +63,7 @@
   Guided operating margin change       -22.4bp  -2590.0bp  -2567.6bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$69.08  (model)  /  $37.05 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$68.15  (model)  /  $37.05 (defined)
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: revenue went from +5.8% (Q2 FY2025) to -3.2% YoY (Q3 FY2025), -7.0% on the quarter before.
@@ -116,30 +116,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.79   20.7x  $  37.05     6.7%      9.6%    -2.9pp  EPS -33.7%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
-  BASE        4.04   32.2x  $ 130.09    23.5%     33.6%   -10.2pp  EPS -0.4%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median
-  BULL        4.61   42.6x  $ 196.39    58.7%     47.7%   +11.0pp  EPS +6.3%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       6.91   48.3x  $ 333.75    11.1%      9.0%    +2.1pp  EPS +30.2%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+  BEAR        1.79   20.7x  $  37.05     6.7%      9.3%    -2.5pp  EPS -33.7%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        3.90   32.2x  $ 125.58    23.5%     32.4%    -8.9pp  EPS -2.2%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.61   42.6x  $ 196.39    58.7%     49.1%    +9.6pp  EPS +6.3%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.91   48.3x  $ 333.75    11.1%      9.3%    +1.8pp  EPS +30.2%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $185.34  /  Market EV: $171.12  /  Current: $129.40
+  Proxy EV (2yr): $184.28  /  Market EV: $171.44  /  Current: $129.40
   Conservative EV (2yr, ④): $130.40 + $1.57 divs = $131.97 total value
   Downside (→ Bear $37.05): 71.4%   Upside (→ Bull $196.39): 51.8%   Ratio B 1.38x  →  ◐ WATCHLIST
 
   To earn the 15%/yr hurdle from $129.40 the market needs $171.13 in two years —
-  between the BASE and BULL cases. The closest market composite is 2.48 against a model
+  between the BASE and BULL cases. The closest market composite is 2.50 against a model
   read of 2.68: price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.38x     +27%    +0.20  FAIRLY VALUED / WATCHLIST
-  Multiples one band richer (p25/p75/p90/max)     0.90x     +27%    +0.59  UNDERVALUED / ACCUMULATE
-  Multiples one band cheaper (p5/p25/med/p75)     5.01x     +27%    -0.32  MODESTLY OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           1.25x     +27%    +0.26  MODESTLY UNDERVALUED / WATCHLIST
-  Scenario EPS × 0.985²                           1.53x     +27%    +0.14  FAIRLY VALUED / WATCHLIST
-  Structural read +0.30 (bullish SCA)             1.38x     +27%    +0.50  MODESTLY UNDERVALUED / WATCHLIST
-  EPP P/E +3 turns (softer floor)                 1.38x     +13%    +0.20  FAIRLY VALUED / WATCHLIST
-  Hurdle 10%/yr instead of 15%                    1.38x     +27%    +0.36  MODESTLY UNDERVALUED / WATCHLIST
+  Main case                                       1.38x     +27%    +0.18  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.90x     +27%    +0.54  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     5.01x     +27%    -0.33  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.25x     +27%    +0.24  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.53x     +27%    +0.12  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.38x     +27%    +0.48  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.38x     +13%    +0.18  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.38x     +27%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -148,6 +148,6 @@
   (3) FY2025 outlook (2025-02-05): GAAP net revenue $7,250 to $7,400 million and diluted EPS $3.90 to $4.25.
   (4) Net bookings $2,215M vs $2,366M (-6.4%) against GAAP revenue -3.2% in Q3 FY2025.
   (5) Capital return at 31.8x on FY2025 GAAP EPS guidance midpoint: a $0.19 quarterly dividend (declared 2025-02-05); diluted shares 272M in FY2024 vs 325M in FY2015.
-  ◐ WATCHLIST  |  EPP floor $101.88  |  ADD below ~$110.58  |  TRIM above $196.39
+  ◐ WATCHLIST  |  EPP floor $101.88  |  ADD below ~$106.74  |  TRIM above $196.39
 ════════════════════════════════════════════════════════════════════════
 

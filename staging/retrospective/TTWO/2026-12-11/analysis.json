@@ -5,7 +5,7 @@
  "as_of": "2026-12-11",
  "price_date": "2026-12-11",
  "price": 231.96,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended March 31, 2026” and “We are dependent on the future success of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2026 10-K of 2026-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price rich; +904% to EPP floor; model-vs-market gap -1.26; conservative 2yr -57%.",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 12.4% of our net revenue for the fiscal year ended March 31, 2026” and “We are dependent on the future success of our Grand Theft Auto products and other hit titles, and we must continue to publish hit titles or sequels to such hit titles in order to compete successfully in our industry.” (FY2026 10-K of 2026-05-22). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. The 10-K also lists AI among its risks: “The development, use, and incorporation of artificial intelligence (“AI”) into our products and within our industry may present operational, reputational, financial, and competition risks.” GENAI is not on watch, because its taxonomy scope does not cover game publishing. durable franchise (obsolescence risk 2/5); price rich; +904% to EPP floor; model-vs-market gap -1.36; conservative 2yr -85%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -37,10 +37,10 @@
   "proxy_composite": 1.95,
   "sca": 0.1,
   "adj_composite": 1.75,
-  "market_composite": 3.01,
-  "adj_gap": -1.26,
+  "market_composite": 3.11,
+  "adj_gap": -1.36,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -57.0,
+  "cons_return_2yr": -84.6,
   "scenarios": {
    "BEAR": {
     "eps": 0.33,
@@ -49,16 +49,16 @@
     "desc": "EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.37,
+    "eps": 0.86,
     "pe": 43.2,
-    "price": 102.38,
-    "desc": "EPS +89.5%/yr (Q3 FY2027 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY23 ex-FY24 ex-FY25 ex-FY26 median"
+    "price": 37.15,
+    "desc": "EPS +14.0%/yr (FY2027 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY23 ex-FY24 ex-FY25 ex-FY26 median"
    },
    "BULL": {
-    "eps": 2.37,
+    "eps": 1.25,
     "pe": 65.5,
-    "price": 155.24,
-    "desc": "EPS +89.5%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 81.88,
+    "desc": "EPS +37.8%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 2.66,
@@ -73,20 +73,20 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 904.2,
-   "adj_gap": -1.26,
+   "adj_gap": -1.36,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.44,
+   "ratio_b": 1.44,
    "epp_gap_pct": 904.2,
-   "adj_gap": -0.36,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": -57.0,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
@@ -96,64 +96,64 @@
    "adj_gap": -2.0,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 904.2,
-   "adj_gap": -1.24,
+   "adj_gap": -1.35,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 904.2,
-   "adj_gap": -1.29,
+   "adj_gap": -1.38,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 904.2,
-   "adj_gap": -0.96,
+   "adj_gap": -1.06,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 824.9,
-   "adj_gap": -1.26,
+   "adj_gap": -1.36,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 904.2,
-   "adj_gap": -1.2,
+   "adj_gap": -1.31,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -57.0,
+   "cons_return_2yr": -84.6,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2026-12-11) ✕ AVOID — Ratio B infx (-95.6% return to Bear $10.13 / -33.1% return to Bull $155.24) | Adj composite 1.75 vs market 3.01: gap -1.26 [OVERVALUED] | +904% vs the EPP floor $23.10 (35x FY2027E $0.66) | Conservative 2-yr case: -57.0% total (-34.4%/yr CAGR) | At 351.5x FY2027E EPS the 15% hurdle price $306.77 sits above the BULL case and requires +228.0% EPS CAGR at median P/E. FY2027E midpoint of the company’s GAAP EPS range. Revenue -15.6% YoY in Q2 FY2027, forward revenues +92.5-101.3% (Q3 FY2027 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2026-12-11) ✕ AVOID — Ratio B infx (-95.6% return to Bear $10.13 / -64.7% return to Bull $81.88) | Adj composite 1.75 vs market 3.11: gap -1.36 [OVERVALUED] | +904% vs the EPP floor $23.10 (35x FY2027E $0.66) | Conservative 2-yr case: -84.6% total (-60.8%/yr CAGR) | At 351.5x FY2027E EPS the 15% hurdle price $306.77 sits above the BULL case and requires +228.0% EPS CAGR at median P/E. FY2027E midpoint of the company’s GAAP EPS range. Revenue -15.6% YoY in Q2 FY2027, forward revenues +19.9-22.9% (FY2027 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

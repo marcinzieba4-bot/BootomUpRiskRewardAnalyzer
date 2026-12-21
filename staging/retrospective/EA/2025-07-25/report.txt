@@ -22,7 +22,7 @@
   Year-on-year change in GAAP revenue ($M)   Full game +104  |  Live services and other +12  |  Total +116
   Live services and other accounted for 76.9% of revenue vs 81.3% a year ago and contributed +0.7 points to total growth.
   Net bookings were $1,799M vs $1,666M (+8.0%). The gap to GAAP revenue growth was +1.5 points.
-  Q1 FY2026 net revenue guide of $1,550 to $1,650 million compares with $1,660M in Q1 FY2025. FY2026 outlook (2025-05-07): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79. Guided GAAP operating margin midpoint 17.60%.
+  Q1 FY2026 net revenue guide of $1,550 to $1,650 million compares with $1,660M in Q1 FY2025. Method r3 takes the FY2026 guide, -4.9% to +0.5% on FY2025's $7,463M, for BASE and the growth factor; the quarter guide implies -6.6% to -0.6%. FY2026 outlook (2025-05-07): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79. Guided GAAP operating margin midpoint 17.60%.
 
   FY2026E EPS check:  $7.300B × 17.6% operating × (1−30.2%) ÷ 0.259B  =  $3.46  (model anchor $3.44)
   FY2028E BEAR check: $7.300B × 17.6% × (1−30.2%) ÷ 0.246B  =  $3.65  (scenario $1.51)
@@ -48,7 +48,7 @@
   Structural factors:
     +  Franchise: FY2025 net revenue $7,463M (-1.3% on FY2024); Live services and other 76.9% of Q4 FY2025 revenue; R&D took 44.9% of gross profit vs 44.9% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 44.1x on FY2026 GAAP EPS guidance midpoint vs a 33.4x 10-yr median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
-    -  Growth vs own history: Q1 FY2026 quarter revenue guide -6.6% to -0.6% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY2026 fiscal-year revenue guide -4.9% to +0.5% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Balance sheet (Q4 FY2025): cash and short-term investments $2,248M against $3,459M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'
@@ -63,7 +63,7 @@
   Guided operating margin change      -276.7bp  -2590.0bp  -2313.3bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$52.27  (model)  /  $32.47 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$52.82  (model)  /  $32.47 (defined)
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from -3.2% (Q3 FY2025) to +6.5% YoY (Q4 FY2025), +0.6% on the quarter before.
@@ -117,11 +117,11 @@
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        1.51   21.5x  $  32.47    12.9%      3.3%    +9.7pp  EPS -33.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
-  BASE        2.38   33.4x  $  79.49    45.2%     11.4%   +33.8pp  EPS -16.8%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median
+  BASE        2.46   33.4x  $  82.16    45.2%     11.4%   +33.8pp  EPS -15.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr median
   BULL        3.59   43.2x  $ 155.09    35.2%     39.8%    -4.6pp  EPS +2.2%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       5.83   48.3x  $ 281.59     6.6%     45.5%   -38.9pp  EPS +30.2%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $113.45  /  Market EV: $200.02  /  Current: $151.68
+  Proxy EV (2yr): $114.66  /  Market EV: $200.32  /  Current: $151.68
   Conservative EV (2yr, ④): $113.52 + $1.57 divs = $115.09 total value
   Downside (→ Bear $32.47): 78.6%   Upside (→ Bull $155.09): 2.2%   Ratio B 34.96x  →  ✕ AVOID
 
@@ -135,7 +135,7 @@
   Main case                                      34.96x     +76%    -1.18  OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     5.18x     +76%    -0.99  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx     +76%    -1.43  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                          14.60x     +76%    -1.14  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                          14.60x     +76%    -1.13  OVERVALUED / AVOID
   Scenario EPS × 0.985²                            infx     +76%    -1.23  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)            34.96x     +76%    -0.88  OVERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                34.96x     +57%    -1.18  OVERVALUED / AVOID
@@ -148,6 +148,6 @@
   (3) FY2026 outlook (2025-05-07): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79.
   (4) Net bookings $1,799M vs $1,666M (+8.0%) against GAAP revenue +6.5% in Q4 FY2025.
   (5) Capital return at 44.1x on FY2026 GAAP EPS guidance midpoint: a $0.19 quarterly dividend (declared 2025-05-07); diluted shares 264M in FY2025 vs 330M in FY2016.
-  ✕ AVOID  |  EPP floor $86.00  |  ADD below ~$67.57  |  TRIM above $155.09
+  ✕ AVOID  |  EPP floor $86.00  |  ADD below ~$69.84  |  TRIM above $155.09
 ════════════════════════════════════════════════════════════════════════
 

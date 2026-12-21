@@ -16,7 +16,7 @@ The six series use the same r2 rules and return definitions as the other weekly 
 
 We regenerated all 5,492 reports from the same dated facts and prices. The original r2 scores, classifications, scenario prices, tiers and outcomes are unchanged. Where the model carries a past profit into the open year, the report identifies its basis. Verizon and T-Mobile include additional earlier filing references for the wireless and quarterly comparisons.
 
-**Downside checks.** The model measures downside to BEAR even when a shrinking revenue base makes BASE lower. All affected reports show an alternative using the lower price: 144 in the second review, 92 since the Claude review (TTWO 78, T 14; EA's 52 all came from margin steps derived from guided costs, which that review removed). The alternative changes the trading tier for [AT&T twice](../staging/retrospective/T/DIAGNOSTICS.md#when-base-was-below-bear). [Take-Two](../staging/retrospective/TTWO/2014-08-07/report.txt) also suppresses the implied add level when rounding brings BASE to zero. A lower scenario remains a model estimate with no guarantee of a floor.
+**Downside checks.** The model measures downside to BEAR even when a shrinking revenue base makes BASE lower. All affected reports show an alternative using the lower price: 144 in the second review, 92 after the Claude review's fixes (TTWO 78, T 14; EA's 52 all came from margin steps derived from guided costs, which that review removed) and 54 since TTWO moved to method r3 (TTWO 40, T 14). The alternative changes the trading tier for [AT&T twice](../staging/retrospective/T/DIAGNOSTICS.md#when-base-was-below-bear). Under r2, Take-Two's 2014-08-07 report also suppressed the implied add level because rounding brought BASE to zero; no r3 date does. A lower scenario remains a model estimate with no guarantee of a floor.
 
 **Operating evidence.** The weekly comparisons keep service revenue separate from equipment sales, distinguish churn definitions and isolate profit attributable to Deutsche Telekom shareholders. The publishers explain the different timing of reported revenue and bookings. Take-Two’s [recognition test](generators/ttwo/recognition.py) uses the subsequent release only in the hindsight analysis. Revenue guidance got the direction of the next quarter’s growth right in 31 of 36 pairs, compared with 23 for each of bookings and contemporaneous reported growth.
 
@@ -25,6 +25,8 @@ The seven new sensitivity cases supplement 54 existing cases. Each of the 54 ori
 ## What changed in the Claude review (2026-12-21)
 
 A review of each series against method r2, the filings and the Claude-built precedents ([summary](six_ticker_review.md)) left the facts unchanged except for VZ dividend timing, two TTWO 10-Ks added for Rule T and quote fields. It fixed the builder deviations below and rewrote the report text. Metrics changed on TTWO 264 dates (16 price states, 0 tiers), VZ 2 (0, 0), T 59 (0, 0) and EA 417 (133 states, 144 tiers). TMUS and DTEGY changed in wording only. The tables in this file that follow from the main case were re-measured where the price data allowed; the EA sensitivity table could not be (see its note).
+
+**Method r3 (same day, owner decision).** After the review the owner moved TTWO and EA to method r3: where the latest release guides the full fiscal year and a full year on the same revenue measure precedes it, that full-year growth replaces the next-quarter guide in BASE and the growth factor ([rule](README.md#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base)). Against the r2 series, metrics changed on TTWO 936 dates (159 price states, 153 tiers) and EA 839 (63 states, 101 tiers). The TTWO tables in this file were re-measured on the r3 series; the EA tables could not be.
 
 ## Validation before scoring
 
@@ -75,16 +77,18 @@ The two signal extremes set the five operating observations to their BEAR or XBU
 
 ### [TTWO](generators/ttwo/sensitivity.py) · 989 starts
 
+Measured on the method r3 series (2026-12-21). “Quarter revenue guide (r2)” restores r2's next-quarter input on the 936 dates where r3 takes the full-year guide; it replaces the earlier “Full-year revenue growth” row, which measured the same switch from the r2 side.
+
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 49 | 43 | 30 | 76 | 49 | 247 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 0 | 18 | 20 | 7 | 70 | 115 | 0 | 961 | 0 | 0 |
-| Flat shares | 4 | 1 | 2 | 1 | 28 | 36 | 14 | 0 | 989 | 0 |
-| Five-year P/E | 27 | 11 | 61 | 43 | 61 | 203 | 215 | 0 | 989 | 807 |
-| Last positive actual EPS | 0 | 0 | 52 | 89 | 24 | 165 | 201 | 0 | 344 | 344 |
-| Reported quarter growth | 25 | 47 | 25 | 43 | 56 | 196 | 148 | 0 | 966 | 0 |
-| Full-year revenue growth | 42 | 27 | 43 | 18 | 29 | 159 | 153 | 0 | 884 | 0 |
-| Implied operating margin step | 0 | 0 | 0 | 4 | 0 | 4 | 7 | 0 | 272 | 0 |
+| BEAR cutoffs | 28 | 62 | 102 | 79 | 47 | 318 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 7 | 11 | 9 | 19 | 62 | 108 | 0 | 961 | 0 | 0 |
+| Flat shares | 8 | 0 | 4 | 1 | 35 | 48 | 24 | 0 | 989 | 0 |
+| Five-year P/E | 24 | 18 | 124 | 56 | 50 | 272 | 267 | 0 | 989 | 807 |
+| Last positive actual EPS | 0 | 0 | 37 | 109 | 35 | 181 | 223 | 0 | 344 | 344 |
+| Reported quarter growth | 17 | 46 | 29 | 37 | 48 | 177 | 180 | 0 | 950 | 0 |
+| Quarter revenue guide (r2) | 42 | 27 | 43 | 18 | 29 | 159 | 153 | 0 | 936 | 0 |
+| Implied operating margin step | 0 | 0 | 0 | 9 | 0 | 9 | 41 | 0 | 272 | 0 |
 
 ### [TMUS](generators/tmus/sensitivity.py) · 565 starts
 
@@ -153,7 +157,7 @@ Since the Claude review (2026-12-21) the saved model itself skips one-sided reve
 
 ### [EA](generators/ea/sensitivity.py) · 971 starts
 
-**Out of date since the Claude review (2026-12-21).** The main case changed on 417 dates (no margin step derived from guided costs; the FY2020 outlook fails the one-off test), so every row below may change. "No margin guide" now differs from the main case only on the 65 dates with an explicit margin range, and "Last usable EPS" matches it on the dates that already use last usable EPS. Re-run `python3 retro/tools/extended_review.py EA sensitivity` once the recent price source answers.
+**Out of date since the Claude review (2026-12-21) and the move to method r3.** Method r3 changed the main case on 839 dates. Before that, the review changed it on 417 dates (no margin step derived from guided costs; the FY2020 outlook fails the one-off test), so every row below may change. "No margin guide" now differs from the main case only on the 65 dates with an explicit margin range, and "Last usable EPS" matches it on the dates that already use last usable EPS. Re-run `python3 retro/tools/extended_review.py EA sensitivity` once the recent price source answers.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -172,6 +176,8 @@ When the market-implied score reaches a flat end of the house valuation curve, s
 
 ## How much did valuation add?
 
+> **Note (2026-12-21).** Not recomputed after the Claude review or the move of TTWO and EA to method r3: the TTWO, VZ, T and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+
 The linked scorecards compare each model with three simple controls, then change the P/E history from up to ten years to five. Only starts with two-year outcomes enter this table. CHEAP, FAIR and RICH show passes from assigning that label on every date. Each has a different return test. “Net” is the change in passes from the shorter valuation history. The final two columns keep only the first entry of each original price-state run.
 
 | Scorecard | Weeks | Original | CHEAP | FAIR | RICH | Five-year | Net | Openings | Net at openings |
@@ -188,6 +194,8 @@ AT&T and Electronic Arts exceeded every constant label on the full weekly count.
 The [scorecard calculation](tools/extended_scorecard.py) also compares rank correlations and rescored alternatives by entry period. Each alternative faces the same realized two-year path. The most recent period includes only completed entries. Weekly reports use dated, public evidence. All scoring against later returns stays in the findings and scorecards.
 
 ## Hindsight checks
+
+> **Note (2026-12-21).** Not recomputed after the Claude review or the move of TTWO and EA to method r3: the TTWO, VZ, T and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The medians below use completed two-year entries. “Held” counts starts meeting the price-state test. The linked report for each stock explains the timing, repeated starts and changes in the reported business. These descriptive results do not determine the parameters above.
 

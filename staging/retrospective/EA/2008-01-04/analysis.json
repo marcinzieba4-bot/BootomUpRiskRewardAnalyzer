@@ -5,7 +5,7 @@
  "as_of": "2008-01-04",
  "price_date": "2008-01-04",
  "price": 54.51,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -41,7 +41,7 @@
   "market_composite": 2.75,
   "adj_gap": -1.65,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -63.3,
+  "cons_return_2yr": -63.2,
   "scenarios": {
    "BEAR": {
     "eps": 0.02,
@@ -53,7 +53,7 @@
     "eps": 0.3,
     "pe": 70.7,
     "price": 21.21,
-    "desc": "EPS +11.2%/yr (quarter revenue guide + margin + buyback); P/E at its 6.8-yr median"
+    "desc": "EPS +11.2%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 6.8-yr median"
    },
    "BULL": {
     "eps": 0.3,
@@ -77,7 +77,7 @@
    "adj_gap": -1.65,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -87,7 +87,7 @@
    "adj_gap": -1.25,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -97,7 +97,7 @@
    "adj_gap": -1.94,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -107,7 +107,7 @@
    "adj_gap": -1.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -117,7 +117,7 @@
    "adj_gap": -1.67,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -127,7 +127,7 @@
    "adj_gap": -1.35,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -137,7 +137,7 @@
    "adj_gap": -1.65,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   },
   {
@@ -147,14 +147,14 @@
    "adj_gap": -1.52,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -63.3,
+   "cons_return_2yr": -63.2,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "ERTS (retrospective, 2008-01-04) ✕ AVOID — Ratio B infx (99.1% downside to Bear $0.48 / -3.5% upside to Bull $52.59) | Adj composite 1.10 vs market 2.75: gap -1.65 [OVERVALUED] | +383% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -63.3% total (-39.4%/yr CAGR) | At 227.1x on FY2007 GAAP EPS carried forward the 15% hurdle price $72.09 sits above the BULL case. Q3 FY2008 quarter revenue guide at +13.2% YoY feeds BASE.",
+ "summary": "ERTS (retrospective, 2008-01-04) ✕ AVOID — Ratio B infx (99.1% downside to Bear $0.48 / -3.5% upside to Bull $52.59) | Adj composite 1.10 vs market 2.75: gap -1.65 [OVERVALUED] | +383% vs the EPP floor $11.28 (47x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -63.2% total (-39.4%/yr CAGR) | At 227.1x on FY2007 GAAP EPS carried forward the 15% hurdle price $72.09 sits above the BULL case. FY2008 fiscal-year revenue guide at +13.2% YoY feeds BASE.",
  "sources": [
   {
    "id": "K2001",

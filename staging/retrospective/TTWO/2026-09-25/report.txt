@@ -1,7 +1,7 @@
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   TTWO  ·  Take-Two Interactive Software, Inc.  ·  $201.44  ·  RETROSPECTIVE as of 2026-09-25
-  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.87  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.67  [OVERVALUED]
   Point-in-time: 22 sources, latest published 2026-09-25; latest print Q1 FY2027 (2026-08-07)
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
@@ -26,9 +26,10 @@
   accounted for 84% of quarterly GAAP net revenue. P/E history omits FY2023, FY2024, FY2025, FY2026.
   The bridge check carries the FY2026 loss margin; only positive EPS enters P/E.
   Outlook (Q1 FY2027 release of 2026-08-07): Q2 FY2027 GAAP revenue $1.42-1.47B against $1,773.8M a
-  year earlier (Q2 FY2026 release of 2025-11-07), -19.9% to -17.1%. FY2027 GAAP revenue $7.90-8.10B.
-  GAAP EPS $0.55 to $0.75 for the year. Net Bookings, reported separately: $1.62-1.67B for the
-  quarter, $8.00-8.20B for the year.
+  year earlier (Q2 FY2026 release of 2025-11-07), -19.9% to -17.1%. FY2027 GAAP revenue $7.90-8.10B
+  against $6,656.4M in FY2026, +18.7% to +21.7%: method r3 takes this full-year growth for BASE and
+  the growth factor. GAAP EPS $0.55 to $0.75 for the year. Net Bookings, reported separately:
+  $1.62-1.67B for the quarter, $8.00-8.20B for the year.
   Signals use the Q1 FY2027 release of 2026-08-07 and the Q1 FY2027 10-Q of 2026-08-10. Annual
   history from the FY2026 10-K of 2026-05-22.
   DURABLE (obsolescence risk 2/5). Take-Two: “Grand Theft Auto products contributed 12.4% of our net
@@ -44,9 +45,8 @@
   RELEASE TIMING AND PLAYER SPENDING
   At the GAAP midpoints, Q2 FY2027 accounts for 18.1% of the annual plan
   ($1,445.0M of $8,000.0M). The other three quarters together account for $6,555.0M.
-  The quarterly change of -18.5% feeds each year of BASE earnings growth.
-  Annual guidance implies +20.2% against FY2026 reported revenue, +38.7pp from the quarter.
-  The difference can reflect launch timing and changes in the business mix.
+  The annual change of +20.2% feeds each year of BASE earnings growth (method r3).
+  The quarter guide implies -18.5%, -38.7pp from the year; launch timing moves the quarter more than the year.
   Net Bookings growth less GAAP revenue growth was -4.6pp.
   The measures moved in opposite directions. Check recognition timing before inferring a demand shift.
   The rounded share implies about $1,288.5M in revenue from recurrent spending
@@ -76,12 +76,12 @@
 
   Proxy composite:    2.30 / 4.00
   Market composite:   3.77 / 4.00  (closest grid fit to $266.40 at the 15%/yr hurdle)
-  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.90  →  Gap -1.87  [OVERVALUED]
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.10  →  Gap -1.67  [OVERVALUED]
 
   Structural factors:
     +  Franchise: Grand Theft Auto 12.4% of FY2026 net revenue (FY2026 10-K of 2026-05-22); FY2026 revenue $6,656.4M (+18.2%); recurrent consumer spending 84% of Q1 FY2027 revenue  (+0.40 × 20%  =  +0.080)
     -  Multiple: 309.9x FY2027E EPS vs a 43.2x 10-yr ex-FY23 ex-FY24 ex-FY25 ex-FY26 median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    -  Growth vs own history: Q2 FY2027 GAAP revenue -19.9% to -17.1% vs a 9.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Growth vs own history: FY2027 GAAP revenue +18.7-21.7% vs a 9.2% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Cash only: $1,545.5M of cash and equivalents at March 31, 2026 (FY2026 10-K of 2026-05-22); debt is not tracked  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
@@ -94,7 +94,7 @@
   Operating margin change             -375.1bp  -4320.0bp  -3944.9bp  Fixed costs overwhelm gross profit
   Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
 
-  Bear composite:  1.00  →  Weighted EV at this score: ~$17.25  /  Bear price $9.82
+  Bear composite:  1.00  →  Weighted EV at this score: ~$21.45  /  Bear price $9.82
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from +6.1% (Q4 FY2026) to +2.0% YoY (Q1 FY2027), -8.7% QoQ. The bear
@@ -123,11 +123,11 @@
   Operating margin change                    -2120.0    -1744.9   BASE floor (vs -375.1bp now)
   Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $0.65 × (1+0.000%)² ≈ $0.65
-  At 43x P/E (conservative):  $27.95/share
+  Conservative 2yr EPS:   $0.65 × (1+10.830%)² ≈ $0.80
+  At 43x P/E (conservative):  $34.33/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $27.95  (▼173.49 from $201.44)
-  Conservative 2-yr case: -86.1% total (-62.8%/yr CAGR)
+  Conservative 2yr price:     $34.33  (▼167.11 from $201.44)
+  Conservative 2-yr case: -83.0% total (-58.7%/yr CAGR)
   Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
   Moving from 309.9x to 43x requires FY2029E EPS of $4.68 (+168.5%/yr) to break even.
 
@@ -148,32 +148,32 @@
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.32   30.7x  $   9.82    12.9%      1.2%   +11.7pp  EPS -29.7%/yr (worst year FY17-FY22, capped at 0%); P/E to its 10th pct
-  BASE        0.36   43.2x  $  15.55    45.2%      4.3%   +40.9pp  EPS -25.9%/yr (Q2 FY2027 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY23 ex-FY24 ex-FY25 ex-FY26 median
+  BASE        0.83   43.2x  $  35.86    45.2%      4.3%   +40.9pp  EPS +12.8%/yr (FY2027 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY23 ex-FY24 ex-FY25 ex-FY26 median
   BULL        1.23   62.7x  $  77.12    35.2%     15.0%   +20.2pp  EPS +37.8%/yr (FY17-FY22 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       2.62   80.4x  $ 210.65     6.6%     79.5%   -72.8pp  EPS +100.7%/yr (best 2-yr run FY17-FY22, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $49.45  /  Market EV: $179.75  /  Current: $201.44
-  Conservative EV (2yr, ④): $27.95 (no dividends)
+  Proxy EV (2yr): $58.63  /  Market EV: $180.62  /  Current: $201.44
+  Conservative EV (2yr, ④): $34.33 (no dividends)
   Return to Bear $9.82 is -95.1%. Return to Bull $77.12 is -61.7%. Ratio B infx  →  ✕ AVOID
   Ratio B is infinite because even the Bull price offers no upside.
 
   To earn the 15%/yr hurdle from $201.44 the market needs $266.40 in two years —
   above the BULL case. The closest market composite is 3.77 against a model
-  read of 1.90. At that level, the price asks for more than the numbers support.
+  read of 2.10. At that level, the price asks for more than the numbers support.
   At the median 43.2x multiple, the hurdle requires EPS of $6.17 (+208.0% CAGR).
-  Implied EV differs from the hurdle target by $-86.66 at the closest available probability mix. Treat the implied weights cautiously.
+  Implied EV differs from the hurdle target by $-85.78 at the closest available probability mix. Treat the implied weights cautiously.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ─────────────────────────────────────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx    +785%    -1.87  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)      infx    +785%    -1.02  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx    +785%    -1.87  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx    +785%    -1.85  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx    +785%    -1.85  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx    +785%    -1.57  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx    +716%    -1.87  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                     infx    +785%    -1.87  OVERVALUED / AVOID
+  Main case                                        infx    +785%    -1.67  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +785%    -0.81  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +785%    -1.67  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx    +785%    -1.65  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +785%    -1.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +785%    -1.37  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +716%    -1.67  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +785%    -1.67  OVERVALUED / AVOID
 
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -183,6 +183,6 @@
   (4) Recurrent consumer spending — 84% of quarterly GAAP revenue
   (5) Capital at 310x — no dividend ever paid; diluted shares 183.9M in FY2026 vs 92.3M in FY2017;
       cash $1,545.5M at March 31, 2026
-  ✕ AVOID  |  EPP floor $22.75  |  ADD below ~$13.22  |  TRIM above $77.12
+  ✕ AVOID  |  EPP floor $22.75  |  ADD below ~$30.48  |  TRIM above $77.12
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 

@@ -5,7 +5,7 @@
  "as_of": "2020-06-12",
  "price_date": "2020-06-12",
  "price": 134.0,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -16,31 +16,31 @@
   ]
  },
  "classification": {
-  "quality_class": "COMPOUNDER AT LOW PRICE",
-  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
-  "quality_color": "#4ade80",
-  "quality_tone": "green",
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
-  "price_state": "CHEAP",
-  "quality_note": "Take-Two: “Grand Theft Auto products contributed 23.0% of our net revenue for the fiscal year ended March 31, 2020” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2020 10-K of 2020-05-26). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.73x; +97% to EPP floor; model-vs-market gap +1.06; conservative 2yr +50%.",
+  "price_state": "RICH",
+  "quality_note": "Take-Two: “Grand Theft Auto products contributed 23.0% of our net revenue for the fiscal year ended March 31, 2020” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2020 10-K of 2020-05-26). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.59x; +97% to EPP floor; model-vs-market gap +0.24; conservative 2yr -27%.",
   "theme": null
  },
- "legacy_signal_short": "BUY",
- "legacy_signal": "◉ BUY",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 0.73,
-  "ratio_b_fmt": "0.73x",
+  "ratio_b": 1.59,
+  "ratio_b_fmt": "1.59x",
   "epp": 68.12,
   "epp_gap_pct": 96.7,
   "epp_adj": -0.1,
   "proxy_composite": 2.8,
-  "sca": 0.143,
-  "adj_composite": 2.842,
-  "market_composite": 1.78,
-  "adj_gap": 1.06,
-  "valuation": "UNDERVALUED",
-  "cons_return_2yr": 49.5,
+  "sca": -0.057,
+  "adj_composite": 2.642,
+  "market_composite": 2.4,
+  "adj_gap": 0.24,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": -26.8,
   "scenarios": {
    "BEAR": {
     "eps": 2.73,
@@ -49,16 +49,16 @@
     "desc": "EPS +0.0%/yr (worst year FY11-FY20 ex-FY12 ex-FY13 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 5.72,
+    "eps": 1.91,
     "pe": 36.1,
-    "price": 206.49,
-    "desc": "EPS +44.9%/yr (Q1 FY2021 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
+    "price": 68.95,
+    "desc": "EPS -16.3%/yr (FY2021 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
    },
    "BULL": {
-    "eps": 5.72,
+    "eps": 4.01,
     "pe": 52.1,
-    "price": 298.01,
-    "desc": "EPS +44.9%/yr (FY11-FY20 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 208.92,
+    "desc": "EPS +21.4%/yr (FY11-FY20 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 10.98,
@@ -71,90 +71,90 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.73,
+   "ratio_b": 1.59,
    "epp_gap_pct": 96.7,
-   "adj_gap": 1.06,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.31,
+   "ratio_b": 0.56,
    "epp_gap_pct": 96.7,
-   "adj_gap": 1.39,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.66,
+   "ratio_b": 11.16,
    "epp_gap_pct": 96.7,
-   "adj_gap": 0.44,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 49.5,
-   "price_state": "FAIR"
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.69,
+   "ratio_b": 1.46,
    "epp_gap_pct": 96.7,
-   "adj_gap": 1.09,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.77,
+   "ratio_b": 1.74,
    "epp_gap_pct": 96.7,
-   "adj_gap": 1.02,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.73,
+   "ratio_b": 1.59,
    "epp_gap_pct": 96.7,
-   "adj_gap": 1.36,
+   "adj_gap": 0.54,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.8,
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.73,
+   "ratio_b": 1.59,
    "epp_gap_pct": 75.6,
-   "adj_gap": 1.06,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.73,
+   "ratio_b": 1.59,
    "epp_gap_pct": 96.7,
-   "adj_gap": 1.14,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 49.5,
-   "price_state": "CHEAP"
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -26.8,
+   "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
-  "CHEAP",
-  "FAIR"
+  "FAIR",
+  "RICH"
  ],
- "summary": "TTWO (retrospective, 2020-06-12) ◉ BUY — Ratio B 0.73x (-88.8% return to Bear $15.02 / +122.4% return to Bull $298.01) | Adj composite 2.84 vs market 1.78: gap +1.06 [UNDERVALUED] | +97% vs the EPP floor $68.12 (25x FY2021E $2.73) | Conservative 2-yr case: +49.5% total (+22.3%/yr CAGR) | At 49.2x FY2021E EPS the 15% hurdle price $177.21 sits at or below the BASE case and requires +34.2% EPS CAGR at median P/E. FY2021E midpoint of the company’s GAAP EPS range. Revenue +41.1% YoY in Q4 FY2020, forward revenues +43.4-52.6% (Q1 FY2021 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2020-06-12) ◐ WATCHLIST — Ratio B 1.59x (-88.8% return to Bear $15.02 / +55.9% return to Bull $208.92) | Adj composite 2.64 vs market 2.40: gap +0.24 [MODESTLY UNDERVALUED] | +97% vs the EPP floor $68.12 (25x FY2021E $2.73) | Conservative 2-yr case: -26.8% total (-14.4%/yr CAGR) | At 49.2x FY2021E EPS the 15% hurdle price $177.21 sits between the BASE and BULL cases and requires +34.2% EPS CAGR at median P/E. FY2021E midpoint of the company’s GAAP EPS range. Revenue +41.1% YoY in Q4 FY2020, forward revenues -14.9% to -11.6% (FY2021 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

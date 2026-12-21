@@ -5,7 +5,7 @@
  "as_of": "2015-01-23",
  "price_date": "2015-01-23",
  "price": 49.79,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,24 +24,24 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "The FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.06x; -29% to EPP floor; model-vs-market gap +2.92; conservative 2yr +444%.",
+  "quality_note": "The FY2014 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.08x; -29% to EPP floor; model-vs-market gap +3.02; conservative 2yr +338%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.06,
-  "ratio_b_fmt": "0.06x",
+  "ratio_b": 0.08,
+  "ratio_b_fmt": "0.08x",
   "epp": 70.04,
   "epp_gap_pct": -28.9,
   "epp_adj": 0.2,
   "proxy_composite": 3.5,
   "sca": 0.32,
   "adj_composite": 4.02,
-  "market_composite": 1.1,
-  "adj_gap": 2.92,
+  "market_composite": 1.0,
+  "adj_gap": 3.02,
   "valuation": "UNDERVALUED",
-  "cons_return_2yr": 443.7,
+  "cons_return_2yr": 338.3,
   "scenarios": {
    "BEAR": {
     "eps": 0.21,
@@ -50,111 +50,111 @@
     "desc": "EPS -68.0%/yr (worst year FY05-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 3.82,
+    "eps": 3.09,
     "pe": 73.4,
-    "price": 280.39,
-    "desc": "EPS +36.2%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median"
+    "price": 226.81,
+    "desc": "EPS +22.5%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median"
    },
    "BULL": {
-    "eps": 3.82,
+    "eps": 3.09,
     "pe": 199.4,
-    "price": 761.71,
-    "desc": "EPS +36.2%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 616.15,
+    "desc": "EPS +22.5%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 3.82,
+    "eps": 3.09,
     "pe": 224.2,
-    "price": 856.44,
-    "desc": "EPS +36.2%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct"
+    "price": 692.78,
+    "desc": "EPS +22.5%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.06,
+   "ratio_b": 0.08,
    "epp_gap_pct": -28.9,
-   "adj_gap": 2.92,
+   "adj_gap": 3.02,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
+   "cons_return_2yr": 338.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.06,
-   "epp_gap_pct": -28.9,
-   "adj_gap": 3.02,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.2,
-   "epp_gap_pct": -28.9,
-   "adj_gap": 2.59,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.06,
-   "epp_gap_pct": -28.9,
-   "adj_gap": 3.02,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.07,
    "epp_gap_pct": -28.9,
    "adj_gap": 3.02,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
+   "cons_return_2yr": 338.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -28.9,
+   "adj_gap": 2.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -28.9,
+   "adj_gap": 3.02,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -28.9,
+   "adj_gap": 3.02,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 338.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.06,
+   "ratio_b": 0.08,
    "epp_gap_pct": -28.9,
-   "adj_gap": 3.22,
+   "adj_gap": 3.32,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
+   "cons_return_2yr": 338.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.06,
+   "ratio_b": 0.08,
    "epp_gap_pct": -34.7,
-   "adj_gap": 2.92,
+   "adj_gap": 3.02,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
+   "cons_return_2yr": 338.3,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.06,
+   "ratio_b": 0.08,
    "epp_gap_pct": -28.9,
-   "adj_gap": 2.92,
+   "adj_gap": 3.02,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 443.7,
+   "cons_return_2yr": 338.3,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "EA (retrospective, 2015-01-23) ◉ BUY — Ratio B 0.06x (92.7% downside to Bear $3.61 / +1429.8% upside to Bull $761.71) | Adj composite 4.02 vs market 1.10: gap +2.92 [UNDERVALUED] | -29% vs the EPP floor $70.04 (34x FY2015 GAAP EPS guidance midpoint of $2.06) | Conservative 2-yr case: +443.7% total (+133.2%/yr CAGR) | At 24.2x on FY2015 GAAP EPS guidance midpoint the 15% hurdle price $65.85 sits at or below the BASE case. Closest grid EV $115.42 (+75.3% vs target). Q3 FY2015 quarter revenue guide at +36.1% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2015-01-23) ◉ BUY — Ratio B 0.08x (92.7% downside to Bear $3.61 / +1137.5% upside to Bull $616.15) | Adj composite 4.02 vs market 1.00: gap +3.02 [UNDERVALUED] | -29% vs the EPP floor $70.04 (34x FY2015 GAAP EPS guidance midpoint of $2.06) | Conservative 2-yr case: +338.3% total (+109.4%/yr CAGR) | At 24.2x on FY2015 GAAP EPS guidance midpoint the 15% hurdle price $65.85 sits at or below the BASE case. Closest grid EV $93.86 (+42.5% vs target). FY2015 fiscal-year revenue guide at +22.4% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

@@ -5,7 +5,7 @@
  "as_of": "2011-10-07",
  "price_date": "2011-10-07",
  "price": 13.56,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Take-Two: “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2011 10-K of 2011-05-25). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 238.80x; +99% to EPP floor; model-vs-market gap -1.50; conservative 2yr -13%.",
+  "quality_note": "Take-Two: “Our fiscal year ended March 31, 2011 net revenue was led by titles from a variety of our top franchises, including Red Dead Redemption, NBA 2K11 and Mafia II” and “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” (FY2011 10-K of 2011-05-25). Sequels reuse its characters and brands, while release delays and reliance on hits make earnings volatile: a hit-driven risk, not an obsolescence one. durable franchise (obsolescence risk 2/5); price rich; Ratio B 238.80x; +99% to EPP floor; model-vs-market gap -1.42; conservative 2yr -13%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -37,8 +37,8 @@
   "proxy_composite": 1.85,
   "sca": -0.03,
   "adj_composite": 1.72,
-  "market_composite": 3.22,
-  "adj_gap": -1.5,
+  "market_composite": 3.14,
+  "adj_gap": -1.42,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -13.1,
   "scenarios": {
@@ -49,10 +49,10 @@
     "desc": "EPS -51.6%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.05,
+    "eps": 0.48,
     "pe": 19.5,
-    "price": 0.98,
-    "desc": "EPS -72.4%/yr (Q2 FY2012 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median"
+    "price": 9.36,
+    "desc": "EPS -11.6%/yr (FY2012 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median"
    },
    "BULL": {
     "eps": 0.56,
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 238.8,
    "epp_gap_pct": 98.8,
-   "adj_gap": -1.5,
+   "adj_gap": -1.42,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -13.1,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.73,
    "epp_gap_pct": 98.8,
-   "adj_gap": -0.76,
+   "adj_gap": -0.55,
    "verdict": "OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -13.1,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 25.85,
    "epp_gap_pct": 98.8,
-   "adj_gap": -1.47,
+   "adj_gap": -1.38,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -13.1,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 98.8,
-   "adj_gap": -1.54,
+   "adj_gap": -1.46,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -13.1,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 238.8,
    "epp_gap_pct": 98.8,
-   "adj_gap": -1.2,
+   "adj_gap": -1.12,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -13.1,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 238.8,
    "epp_gap_pct": 56.2,
-   "adj_gap": -1.5,
+   "adj_gap": -1.42,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -13.1,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 238.8,
    "epp_gap_pct": 98.8,
-   "adj_gap": -1.4,
+   "adj_gap": -1.3,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -13.1,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2011-10-07) ✕ AVOID — Ratio B 238.80x (-88.1% return to Bear $1.62 / +0.4% return to Bull $13.61) | Adj composite 1.72 vs market 3.22: gap -1.50 [OVERVALUED] | +99% vs the EPP floor $6.82 (11x FY2011 $0.62) | Conservative 2-yr case: -13.1% total (-6.8%/yr CAGR) | At 21.9x FY2011 EPS the 15% hurdle price $17.93 sits above the BULL case and requires +21.8% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -10.9% YoY in Q1 FY2012, forward revenues -71.4% to -65.3% (Q2 FY2012 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2011-10-07) ✕ AVOID — Ratio B 238.80x (-88.1% return to Bear $1.62 / +0.4% return to Bull $13.61) | Adj composite 1.72 vs market 3.14: gap -1.42 [OVERVALUED] | +99% vs the EPP floor $6.82 (11x FY2011 $0.62) | Conservative 2-yr case: -13.1% total (-6.8%/yr CAGR) | At 21.9x FY2011 EPS the 15% hurdle price $17.93 sits above the BULL case and requires +21.8% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -10.9% YoY in Q1 FY2012, forward revenues -12% to -3.2% (FY2012 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

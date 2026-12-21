@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $200.02  ·  RETROSPECTIVE as of 2025-10-10
-  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.07  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.23  [OVERVALUED]
   Point-in-time: 21 sources, latest published 2025-10-10; latest print Q1 FY2026 (2025-07-30)
 ════════════════════════════════════════════════════════════════════════
 
@@ -22,7 +22,7 @@
   Year-on-year change in GAAP revenue ($M)   Full game +39  |  Live services and other -28  |  Total +11
   Live services and other accounted for 82.7% of revenue vs 84.9% a year ago and contributed -1.7 points to total growth.
   Net bookings were $1,298M vs $1,262M (+2.9%). The gap to GAAP revenue growth was +2.2 points.
-  Q2 FY2026 net revenue guide of $1,750 to $1,850 million compares with $2,025M in Q2 FY2025. FY2026 outlook (2025-07-30): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79. Guided GAAP operating margin midpoint 17.60%.
+  Q2 FY2026 net revenue guide of $1,750 to $1,850 million compares with $2,025M in Q2 FY2025. Method r3 takes the FY2026 guide, -4.9% to +0.5% on FY2025's $7,463M, for BASE and the growth factor; the quarter guide implies -13.6% to -8.6%. FY2026 outlook (2025-07-30): GAAP net revenue $7,100 to $7,500 million and diluted EPS $3.09 to $3.79. Guided GAAP operating margin midpoint 17.60%.
 
   FY2026E EPS check:  $7.300B × 17.6% operating × (1−30.2%) ÷ 0.254B  =  $3.53  (model anchor $3.44)
   FY2028E BEAR check: $7.300B × 17.6% × (1−30.2%) ÷ 0.241B  =  $3.72  (scenario $1.51)
@@ -42,13 +42,13 @@
   Net bookings growth of +2.9% scores 2/4 on the sales scale. Substituting only this signal gives 2.00/4. The model scores GAAP revenue.
 
   Proxy composite:    2.00 / 4.00
-  Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $200.02)
-  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.70  →  Gap -2.07  [OVERVALUED]
+  Market composite:   3.93 / 4.00  (closest grid fit to the 15%/yr hurdle from $200.02)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.70  →  Gap -2.23  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY2025 net revenue $7,463M (-1.3% on FY2024); Live services and other 82.7% of Q1 FY2026 revenue; R&D took 50.7% of gross profit vs 45.0% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 58.1x on FY2026 GAAP EPS guidance midpoint vs a 33.9x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    -  Growth vs own history: Q2 FY2026 quarter revenue guide -13.6% to -8.6% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    -  Growth vs own history: FY2026 fiscal-year revenue guide -4.9% to +0.5% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Balance sheet (Q1 FY2026): cash and short-term investments $1,630M against $3,040M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   SPECIAL · risk 3. EA signed a definitive cash acquisition agreement. Closing remains conditional. The $210.00 cash price is +4.99% versus the close. Standalone scenarios exclude the timing and probability of completion. The FY2025 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products, business models and distribution channels are introduced.' It adds: 'We are integrating artificial intelligence tools and technologies into our business and development processes.'
@@ -63,7 +63,7 @@
   Guided operating margin change      -276.7bp  -2590.0bp  -2313.3bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$50.46  (model)  /  $33.37 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$53.90  (model)  /  $33.37 (defined)
   Bear probability (proxy model):  17.6%
 
   KEY TRIGGER: revenue went from +6.5% (Q4 FY2025) to +0.7% YoY (Q1 FY2026), -11.8% on the quarter before.
@@ -117,29 +117,29 @@
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        1.51   22.1x  $  33.37    17.6%      1.2%   +16.4pp  EPS -33.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
-  BASE        1.97   33.9x  $  66.78    61.5%      4.3%   +57.2pp  EPS -24.3%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr median
+  BASE        2.46   33.9x  $  83.39    61.5%      4.3%   +57.2pp  EPS -15.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr median
   BULL        3.59   43.8x  $ 157.24    17.6%     15.0%    +2.6pp  EPS +2.2%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       5.83   49.0x  $ 285.67     3.3%     79.5%   -76.1pp  EPS +30.2%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $84.11  /  Market EV: $253.87  /  Current: $200.02
+  Proxy EV (2yr): $94.31  /  Market EV: $254.59  /  Current: $200.02
   Conservative EV (2yr, ④): $113.52 + $1.57 divs = $115.09 total value
   Downside (→ Bear $33.37): 83.3%   Upside (→ Bull $157.24): -21.4%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $200.02 the market needs $264.53 in two years —
-  above the BULL case. The closest market composite is 3.77 against a model
+  above the BULL case. The closest market composite is 3.93 against a model
   read of 1.70: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by -$10.65 (-4.0%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by -$9.94 (-3.8%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx    +133%    -2.07  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)      infx    +133%    -1.76  OVERVALUED / AVOID
+  Main case                                        infx    +133%    -2.23  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +133%    -1.75  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx    +133%    -2.07  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx    +133%    -2.23  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx    +133%    -2.23  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx    +133%    -1.77  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx    +108%    -2.07  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx    +133%    -2.07  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +133%    -2.07  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +133%    -1.93  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +108%    -2.23  OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                     infx    +133%    -1.92  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: EA  ·  Electronic Arts Inc.  ·  $93.32  ·  RETROSPECTIVE as of 2019-05-09
-  Signal: ✕ AVOID   Ratio B: 2.09x   Adj gap: -2.06  [OVERVALUED]
+  Signal: ◐ WATCHLIST   Ratio B: 1.58x   Adj gap: -1.57  [OVERVALUED]
   Point-in-time: 21 sources, latest published 2019-05-09; latest print Q4 FY2019 (2019-05-08)
 ════════════════════════════════════════════════════════════════════════
 
@@ -26,11 +26,11 @@
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
-  Q1 FY2020 net revenue guide of $1,130 million compares with $1,137M in Q1 FY2019. FY2020 outlook (2019-05-08): GAAP net revenue $5,375 million and diluted EPS $8.56. It also guides GAAP cost of revenue of $1,327M and operating expenses of $2,746M; no margin is derived from them. The EPS outlook includes a one-time tax benefit of about $5.00 a share, against $3.56 without it. The benefit exceeds the rest of the guided EPS and no EPS excluding only it is given, so FY2020 has no P/E: FY2019's $3.33 stands and FY2020's days leave the P/E window (the method's one-off-benefit test).
+  Q1 FY2020 net revenue guide of $1,130 million compares with $1,137M in Q1 FY2019. Method r3 takes the FY2020 guide, +8.6% on FY2019's $4,950M, for BASE and the growth factor; the quarter guide implies -0.6%. FY2020 outlook (2019-05-08): GAAP net revenue $5,375 million and diluted EPS $8.56. It also guides GAAP cost of revenue of $1,327M and operating expenses of $2,746M; no margin is derived from them. The EPS outlook includes a one-time tax benefit of about $5.00 a share, against $3.56 without it. The benefit exceeds the rest of the guided EPS and no EPS excluding only it is given, so FY2020 has no P/E: FY2019's $3.33 stands and FY2020's days leave the P/E window (the method's one-off-benefit test).
 
   FY2020E EPS check:  $5.370B × 20.1% operating × (1−5.6%) ÷ 0.301B  =  $3.39  (model anchor $3.33)
   FY2022E BEAR check: $5.370B × 20.1% × (1−5.6%) ÷ 0.297B  =  $3.44  (scenario $2.58)
-  FY2022E BULL check: $5.750B × 20.5% × (1−5.6%) ÷ 0.297B  =  $3.75  (scenario $3.71)
+  FY2022E BULL check: $5.750B × 20.5% × (1−5.6%) ÷ 0.297B  =  $3.75  (scenario $3.98)
   Every 1pp of operating margin ≈ $0.168 EPS ≈ $4.26/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -46,13 +46,13 @@
   Net bookings growth of +8.7% scores 2/4 on the sales scale. Substituting only this signal gives 1.50/4. The model scores GAAP revenue.
 
   Proxy composite:    1.30 / 4.00
-  Market composite:   3.35 / 4.00  (closest grid fit to the 15%/yr hurdle from $93.32)
-  SCA adjustment:    +0.09  ·  EPP-distance adj -0.10  →  Adj composite 1.29  →  Gap -2.06  [OVERVALUED]
+  Market composite:   2.94 / 4.00  (closest grid fit to the 15%/yr hurdle from $93.32)
+  SCA adjustment:    +0.17  ·  EPP-distance adj -0.10  →  Adj composite 1.37  →  Gap -1.57  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY2019 net revenue $4,950M (-3.9% on FY2018); Digital 86.0% of Q4 FY2019 revenue; R&D took 41.4% of gross profit vs 24.8% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 28.0x on FY2019 GAAP EPS carried forward vs a 25.3x 5.1-yr ex-FY20 median (64th percentile of its own range)  (-0.23 × 25%  =  -0.058)
-    +  Growth vs own history: Q1 FY2020 quarter revenue guide -0.6% vs a -1.8% 9-yr median  (+0.12 × 20%  =  +0.024)
+    +  Growth vs own history: FY2020 fiscal-year revenue guide +8.6% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  Balance sheet (Q4 FY2019): cash and short-term investments $5,445M against $2,265M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2018 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'
@@ -67,7 +67,7 @@
   Operating margin change             -3176.6bp  -2590.0bp  +586.6bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$51.88  (model)  /  $35.60 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$55.88  (model)  /  $35.60 (defined)
   Bear probability (proxy model):  68.8%
 
   KEY TRIGGER: revenue went from +11.1% (Q3 FY2019) to -21.7% YoY (Q4 FY2019), -4.0% on the quarter before.
@@ -96,12 +96,12 @@
   Operating margin change                    -1310.0    +1866.6   BASE floor (vs -3177 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $3.33 × (1+0.0%)² = $3.33
-  At 25x P/E (conservative):  $83.25/share
+  Conservative 2yr EPS:   $3.33 × (1+7.3%)² = $3.83
+  At 25x P/E (conservative):  $95.80/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $83.25  (▼10.07 from $93.32)
-  Conservative total return:  -10.8% over 2yr  = -5.5%/yr CAGR
+  Conservative 2yr price:     $95.80  (▲2.48 from $93.32)
+  Conservative total return:  +2.7% over 2yr  = +1.3%/yr CAGR
 
   Breakeven at 25x including dividends needs FY2022E EPS of $3.73 (+5.9%/yr).
 
@@ -120,30 +120,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        2.58   13.8x  $  35.60    68.8%      3.0%   +65.8pp  EPS -12.0%/yr (worst year FY15-FY19, capped at 0%); P/E to its 10th pct
-  BASE        3.33   25.3x  $  84.25    23.3%     10.4%   +12.9pp  EPS +0.1%/yr (quarter revenue guide + margin + buyback); P/E at its 5.1-yr ex-FY20 median
-  BULL        3.71   32.6x  $ 120.95     6.7%     36.2%   -29.5pp  EPS +5.5%/yr (FY15-FY19 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       3.81   36.3x  $ 138.30     1.3%     50.5%   -49.2pp  EPS +7.0%/yr (best 2-yr run FY15-FY19, at least BULL); P/E at its 90th pct
+  BEAR        2.58   13.8x  $  35.60    68.8%      4.8%   +64.0pp  EPS -12.0%/yr (worst year FY15-FY19, capped at 0%); P/E to its 10th pct
+  BASE        3.98   25.3x  $ 100.69    23.3%     16.6%    +6.7pp  EPS +9.3%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 5.1-yr ex-FY20 median
+  BULL        3.98   32.6x  $ 129.75     6.7%     58.0%   -51.3pp  EPS +9.3%/yr (FY15-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.98   36.3x  $ 144.47     1.3%     20.6%   -19.4pp  EPS +9.3%/yr (best 2-yr run FY15-FY19, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $53.91  /  Market EV: $123.37  /  Current: $93.32
-  Conservative EV (2yr, ④): $83.25 + $0.00 divs = $83.25 total value
-  Downside (→ Bear $35.60): 61.9%   Upside (→ Bull $120.95): 29.6%   Ratio B 2.09x  →  ✕ AVOID
+  Proxy EV (2yr): $58.41  /  Market EV: $123.48  /  Current: $93.32
+  Conservative EV (2yr, ④): $95.80 + $0.00 divs = $95.80 total value
+  Downside (→ Bear $35.60): 61.9%   Upside (→ Bull $129.75): 39.0%   Ratio B 1.58x  →  ◐ WATCHLIST
 
   To earn the 15%/yr hurdle from $93.32 the market needs $123.42 in two years —
-  above the BULL case. The closest market composite is 3.35 against a model
-  read of 1.29: the price asks for more than the numbers support.
+  between the BASE and BULL cases. The closest market composite is 2.94 against a model
+  read of 1.37: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       2.09x     +47%    -2.06  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.09x     +47%    -1.26  OVERVALUED / ACCUMULATE
-  Multiples one band cheaper (p5/p25/med/p75)   110.70x     +47%    -2.48  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           1.81x     +47%    -1.92  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                           2.45x     +47%    -2.22  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             2.09x     +47%    -1.76  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                 2.09x     +27%    -1.96  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    2.09x     +47%    -1.55  OVERVALUED / AVOID
+  Main case                                       1.58x     +47%    -1.57  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.88x     +47%    -0.79  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     8.11x     +47%    -2.43  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.40x     +47%    -1.33  OVERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.81x     +47%    -1.78  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.58x     +47%    -1.27  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.58x     +27%    -1.47  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.58x     +47%    -1.13  OVERVALUED / WATCHLIST
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -152,6 +152,6 @@
   (3) FY2020 outlook (2019-05-08): GAAP net revenue $5,375 million and diluted EPS $8.56.
   (4) Net bookings $1,364M vs $1,255M (+8.7%) against GAAP revenue -21.7% in Q4 FY2019.
   (5) Capital return at 28.0x on FY2019 GAAP EPS carried forward: no cash dividend; diluted shares 306M in FY2019 vs 325M in FY2010.
-  ✕ AVOID  |  EPP floor $63.27  |  ADD below ~$71.61  |  TRIM above $120.95
+  ◐ WATCHLIST  |  EPP floor $63.27  |  ADD below ~$85.59  |  TRIM above $129.75
 ════════════════════════════════════════════════════════════════════════
 

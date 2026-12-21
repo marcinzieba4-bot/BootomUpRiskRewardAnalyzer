@@ -5,7 +5,7 @@
  "as_of": "2020-08-14",
  "price_date": "2020-08-14",
  "price": 173.41,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,10 +49,10 @@
     "desc": "EPS +0.0%/yr (worst year FY11-FY20 ex-FY12 ex-FY13 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.41,
+    "eps": 2.52,
     "pe": 37.0,
-    "price": 89.17,
-    "desc": "EPS -12.7%/yr (Q2 FY2021 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
+    "price": 93.24,
+    "desc": "EPS -10.8%/yr (FY2021 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median"
    },
    "BULL": {
     "eps": 4.67,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.64,
    "epp_gap_pct": 118.8,
-   "adj_gap": 0.16,
+   "adj_gap": 0.17,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -32.4,
@@ -93,8 +93,8 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 118.8,
-   "adj_gap": -0.5,
-   "verdict": "OVERVALUED",
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -32.4,
    "price_state": "RICH"
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 2.15,
    "epp_gap_pct": 118.8,
-   "adj_gap": -0.03,
+   "adj_gap": -0.02,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -32.4,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2020-08-14) ✕ AVOID — Ratio B 2.15x (-89.9% return to Bear $17.43 / +41.9% return to Bull $246.11) | Adj composite 2.37 vs market 2.48: gap -0.11 [FAIRLY VALUED] | +119% vs the EPP floor $79.25 (25x FY2021E $3.17) | Conservative 2-yr case: -32.4% total (-17.8%/yr CAGR) | At 54.7x FY2021E EPS the 15% hurdle price $229.33 sits between the BASE and BULL cases and requires +39.8% EPS CAGR at median P/E. FY2021E midpoint of the company’s GAAP EPS range. Revenue +53.8% YoY in Q1 FY2021, forward revenues -12.6% to -6.7% (Q2 FY2021 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2020-08-14) ✕ AVOID — Ratio B 2.15x (-89.9% return to Bear $17.43 / +41.9% return to Bull $246.11) | Adj composite 2.37 vs market 2.48: gap -0.11 [FAIRLY VALUED] | +119% vs the EPP floor $79.25 (25x FY2021E $3.17) | Conservative 2-yr case: -32.4% total (-17.8%/yr CAGR) | At 54.7x FY2021E EPS the 15% hurdle price $229.33 sits between the BASE and BULL cases and requires +39.8% EPS CAGR at median P/E. FY2021E midpoint of the company’s GAAP EPS range. Revenue +53.8% YoY in Q1 FY2021, forward revenues -9.4% to -6.1% (FY2021 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

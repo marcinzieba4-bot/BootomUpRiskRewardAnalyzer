@@ -5,7 +5,7 @@
  "as_of": "2012-05-04",
  "price_date": "2012-05-04",
  "price": 13.41,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,10 +49,10 @@
     "desc": "EPS -51.6%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 0.31,
+    "eps": 0.28,
     "pe": 21.2,
-    "price": 6.57,
-    "desc": "EPS -28.8%/yr (Q4 FY2012 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median"
+    "price": 5.94,
+    "desc": "EPS -32.3%/yr (FY2012 GAAP revenue + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 median"
    },
    "BULL": {
     "eps": 0.56,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.7,
    "epp_gap_pct": 66.4,
-   "adj_gap": -0.64,
+   "adj_gap": -0.66,
    "verdict": "OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": -2.9,
@@ -93,7 +93,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 66.4,
-   "adj_gap": -2.22,
+   "adj_gap": -2.06,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.9,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 22.06,
    "epp_gap_pct": 66.4,
-   "adj_gap": -1.31,
+   "adj_gap": -1.32,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -2.9,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2012-05-04) ✕ AVOID — Ratio B 22.06x (-87.2% return to Bear $1.72 / +4.0% return to Bull $13.94) | Adj composite 1.71 vs market 3.15: gap -1.44 [OVERVALUED] | +66% vs the EPP floor $8.06 (13x FY2011 $0.62) | Conservative 2-yr case: -2.9% total (-1.5%/yr CAGR) | At 21.6x FY2011 EPS the 15% hurdle price $17.73 sits above the BULL case and requires +16.2% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -29.3% YoY in Q3 FY2012, forward revenues -38.5% to -11.1% (Q4 FY2012 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2012-05-04) ✕ AVOID — Ratio B 22.06x (-87.2% return to Bear $1.72 / +4.0% return to Bull $13.94) | Adj composite 1.71 vs market 3.15: gap -1.44 [OVERVALUED] | +66% vs the EPP floor $8.06 (13x FY2011 $0.62) | Conservative 2-yr case: -2.9% total (-1.5%/yr CAGR) | At 21.6x FY2011 EPS the 15% hurdle price $17.73 sits above the BULL case and requires +16.2% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -29.3% YoY in Q3 FY2012, forward revenues -30.5% to -26.1% (FY2012 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

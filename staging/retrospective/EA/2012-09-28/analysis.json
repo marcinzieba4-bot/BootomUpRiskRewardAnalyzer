@@ -5,7 +5,7 @@
  "as_of": "2012-09-28",
  "price_date": "2012-09-28",
  "price": 12.69,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -53,13 +53,13 @@
     "eps": 0.21,
     "pe": 47.3,
     "price": 9.93,
-    "desc": "EPS -7.1%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 median"
+    "desc": "EPS -5.6%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 median"
    },
    "BULL": {
     "eps": 0.21,
     "pe": 77.4,
     "price": 16.25,
-    "desc": "EPS -7.1%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+    "desc": "EPS -5.6%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 0.35,
@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "EA (retrospective, 2012-09-28) ✕ AVOID — Ratio B 3.43x (96.3% downside to Bear $0.47 / +28.1% upside to Bull $16.25) | Adj composite 2.41 vs market 2.41: gap +0.00 [FAIRLY VALUED] | +56% vs the EPP floor $8.16 (34x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -11.1% total (-5.7%/yr CAGR) | At 52.9x on FY2007 GAAP EPS carried forward the 15% hurdle price $16.78 sits above the BULL case. Q2 FY2013 quarter revenue guide at -5.6% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2012-09-28) ✕ AVOID — Ratio B 3.43x (96.3% downside to Bear $0.47 / +28.1% upside to Bull $16.25) | Adj composite 2.41 vs market 2.41: gap +0.00 [FAIRLY VALUED] | +56% vs the EPP floor $8.16 (34x FY2007 GAAP EPS carried forward of $0.24) | Conservative 2-yr case: -11.1% total (-5.7%/yr CAGR) | At 52.9x on FY2007 GAAP EPS carried forward the 15% hurdle price $16.78 sits above the BULL case. FY2013 fiscal-year revenue guide at -4.1% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

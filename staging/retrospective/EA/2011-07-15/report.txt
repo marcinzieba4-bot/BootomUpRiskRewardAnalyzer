@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NASDAQ: ERTS  ·  Electronic Arts Inc.  ·  $23.60  ·  RETROSPECTIVE as of 2011-07-15
-  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.80  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.90  [OVERVALUED]
   Point-in-time: 17 sources, latest published 2011-07-15; latest print Q4 FY2011 (2011-05-05)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,11 +23,11 @@
   Revenue, margins and EPS are GAAP. The EPS history excludes FY2008-FY2011 (GAAP losses).
   Year-on-year change in GAAP revenue ($M)   North America +20  |  Europe +89  |  Asia +2  |  Total +111
   North America accounted for 48.6% of revenue vs 52.1% a year ago and contributed +2.0 points to total growth.
-  Q1 FY2012 net revenue guide of $910 to $950 million compares with $815M in Q1 FY2011. FY2012 outlook (2011-07-13): GAAP net revenue $3,725 to $3,950 million and diluted EPS ($0.04) to $0.26. EA updated the fiscal-year outlook with its PopCap announcement. The preliminary quarter is not an earnings print.
+  Q1 FY2012 net revenue guide of $910 to $950 million compares with $815M in Q1 FY2011. Method r3 takes the FY2012 guide, +3.8% to +10.1% on FY2011's $3,589M, for BASE and the growth factor; the quarter guide implies +11.7% to +16.6%. FY2012 outlook (2011-07-13): GAAP net revenue $3,725 to $3,950 million and diluted EPS ($0.04) to $0.26. EA updated the fiscal-year outlook with its PopCap announcement. The preliminary quarter is not an earnings print.
 
   FY2012E EPS check:  $3.840B × -8.7% operating × (1−47.8%) ÷ 0.336B  =  $(0.52)  (model anchor $0.11)  [tax: FY2007's rate; FY2011 had a pre-tax loss]
   FY2014E BEAR check: $3.840B × -8.7% × (1−47.8%) ÷ 0.347B  =  $(0.50)  (scenario $0.01)
-  FY2014E BULL check: $4.520B × -8.3% × (1−47.8%) ÷ 0.347B  =  $(0.56)  (scenario $0.14)
+  FY2014E BULL check: $4.520B × -8.3% × (1−47.8%) ÷ 0.347B  =  $(0.56)  (scenario $0.12)
   Every 1pp of operating margin ≈ $0.060 EPS ≈ $2.61/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -41,13 +41,13 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.30 / 4.00
-  Market composite:   2.90 / 4.00  (closest grid fit to the 15%/yr hurdle from $23.60)
-  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.10  →  Gap -0.80  [OVERVALUED]
+  Market composite:   2.92 / 4.00  (closest grid fit to the 15%/yr hurdle from $23.60)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.30  →  Adj composite 2.02  →  Gap -0.90  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY2011 net revenue $3,589M (-1.8% on FY2010); North America 48.6% of Q4 FY2011 revenue; R&D took 43.0% of gross profit vs 45.7% a year ago  (+0.40 × 20%  =  +0.080)
     -  Multiple: 214.5x on FY2012 GAAP EPS guidance midpoint vs a 43.7x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
-    +  Growth vs own history: Q1 FY2012 quarter revenue guide +11.7% to +16.6% vs a 5.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Growth vs own history: FY2012 fiscal-year revenue guide +3.8% to +10.1% vs a 5.8% 9-yr median  (+0.11 × 20%  =  +0.022)
     +  Balance sheet (Q4 FY2011): cash and short-term investments $2,076M against $2,001M of current liabilities  (+0.30 × 15%  =  +0.045)
 
   CYCLICAL · risk 2. The FY2011 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'
@@ -62,7 +62,7 @@
   Operating margin change             +482.5bp  -2590.0bp  -3072.5bp  Operating expenses outrun revenue
   Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
 
-  Bear composite:  1.00  →  Bear scenario price: ~$3.53  (model)  /  $0.24 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$3.25  (model)  /  $0.24 (defined)
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from -15.3% (Q3 FY2011) to +11.3% YoY (Q4 FY2011), +3.5% on the quarter before.
@@ -92,12 +92,12 @@
   Operating margin change                    -1310.0    -1792.5   BASE floor (vs +482 now)
   Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $0.11 × (1+10.6%)² = $0.13
-  At 43x P/E (conservative):  $5.78/share
+  Conservative 2yr EPS:   $0.11 × (1+3.4%)² = $0.12
+  At 43x P/E (conservative):  $5.05/share
   + Cumul. dividends (2yr):  +$0.00/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $5.78  (▼17.82 from $23.60)
-  Conservative total return:  -75.5% over 2yr  = -50.5%/yr CAGR
+  Conservative 2yr price:     $5.05  (▼18.55 from $23.60)
+  Conservative total return:  -78.6% over 2yr  = -53.7%/yr CAGR
 
   Breakeven at 43x including dividends needs FY2014E EPS of $0.55 (+123.4%/yr).
 
@@ -116,30 +116,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        0.01   23.8x  $   0.24    12.9%      4.9%    +8.1pp  EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct
-  BASE        0.14   43.7x  $   6.12    45.2%     17.1%   +28.1pp  EPS +12.6%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median
-  BULL        0.14   83.1x  $  11.63    35.2%     59.5%   -24.3pp  EPS +12.6%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       0.59  211.9x  $ 125.02     6.6%     18.5%   -11.9pp  EPS +131.1%/yr (best 2-yr run FY02-FY07, at least BULL); P/E at its 90th pct
+  BEAR        0.01   23.8x  $   0.24    12.9%      4.8%    +8.1pp  EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct
+  BASE        0.12   43.7x  $   5.24    45.2%     16.8%   +28.4pp  EPS +5.4%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median
+  BULL        0.12   83.1x  $   9.97    35.2%     58.8%   -23.6pp  EPS +5.4%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.59  211.9x  $ 125.02     6.6%     19.6%   -12.9pp  EPS +131.1%/yr (best 2-yr run FY02-FY07, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $15.20  /  Market EV: $31.15  /  Current: $23.60
-  Conservative EV (2yr, ④): $5.78 + $0.00 divs = $5.78 total value
-  Downside (→ Bear $0.24): 99.0%   Upside (→ Bull $11.63): -50.7%   Ratio B infx  →  ✕ AVOID
+  Proxy EV (2yr): $14.22  /  Market EV: $31.21  /  Current: $23.60
+  Conservative EV (2yr, ④): $5.05 + $0.00 divs = $5.05 total value
+  Downside (→ Bear $0.24): 99.0%   Upside (→ Bull $9.97): -57.8%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $23.60 the market needs $31.21 in two years —
-  above the BULL case. The closest market composite is 2.90 against a model
-  read of 2.10: the price asks for more than the numbers support.
+  above the BULL case. The closest market composite is 2.92 against a model
+  read of 2.02: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx    +356%    -0.80  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     3.84x    +356%    -0.38  MODESTLY OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx    +356%    -1.36  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx    +356%    -0.78  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx    +356%    -0.82  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx    +356%    -0.50  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx    +329%    -0.80  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                     infx    +356%    -0.75  OVERVALUED / AVOID
+  Main case                                        infx    +356%    -0.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    12.74x    +356%    -0.55  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +356%    -1.45  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx    +356%    -0.88  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx    +356%    -0.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +356%    -0.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +329%    -0.90  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +356%    -0.85  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

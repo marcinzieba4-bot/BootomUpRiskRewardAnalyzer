@@ -5,7 +5,7 @@
  "as_of": "2021-10-15",
  "price_date": "2021-10-15",
  "price": 170.56,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,10 +49,10 @@
     "desc": "EPS +0.0%/yr (worst year FY14-FY21 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.58,
+    "eps": 1.72,
     "pe": 37.6,
-    "price": 59.41,
-    "desc": "EPS -12.6%/yr (Q2 FY2022 GAAP revenue + margin + buyback); P/E at its 8.5-yr ex-FY15 ex-FY16 median"
+    "price": 64.67,
+    "desc": "EPS -9.0%/yr (FY2022 GAAP revenue + margin + buyback); P/E at its 8.5-yr ex-FY15 ex-FY16 median"
    },
    "BULL": {
     "eps": 2.37,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 9.66,
    "epp_gap_pct": 193.6,
-   "adj_gap": -0.32,
+   "adj_gap": -0.3,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -55.0,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 193.6,
-   "adj_gap": -0.51,
+   "adj_gap": -0.5,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -55.0,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 193.6,
-   "adj_gap": -0.56,
+   "adj_gap": -0.55,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -55.0,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 193.6,
-   "adj_gap": -0.46,
+   "adj_gap": -0.45,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -55.0,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2021-10-15) ✕ AVOID — Ratio B infx (-93.2% return to Bear $11.65 / -13.7% return to Bull $147.18) | Adj composite 2.40 vs market 2.93: gap -0.53 [OVERVALUED] | +194% vs the EPP floor $58.10 (28x FY2022E $2.08) | Conservative 2-yr case: -55.0% total (-32.9%/yr CAGR) | At 82.2x FY2022E EPS the 15% hurdle price $225.57 sits above the BULL case and requires +70.0% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue -2.2% YoY in Q1 FY2022, forward revenues -12% to -6.1% (Q2 FY2022 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2021-10-15) ✕ AVOID — Ratio B infx (-93.2% return to Bear $11.65 / -13.7% return to Bull $147.18) | Adj composite 2.40 vs market 2.93: gap -0.53 [OVERVALUED] | +194% vs the EPP floor $58.10 (28x FY2022E $2.08) | Conservative 2-yr case: -55.0% total (-32.9%/yr CAGR) | At 82.2x FY2022E EPS the 15% hurdle price $225.57 sits above the BULL case and requires +70.0% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue -2.2% YoY in Q1 FY2022, forward revenues -6.9% to -3.9% (FY2022 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",

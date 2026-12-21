@@ -15,7 +15,7 @@ archive/retrospective/
   index.json             one row per retrospective (outcome = hindsight, filled separately)
   <TICKER>/SERIES.md     table of one ticker's retrospectives
   <TICKER>/<AS_OF>/
-    model.py             generated signal model (house 6-section format, methodology v2, retro method r2)
+    model.py             generated signal model (house 6-section format, methodology v2, retro method r2; r3 for TTWO and EA)
     report.txt           its printed report
     analysis.json        point-in-time classification, metrics, rules, robustness, sources
     outcome.json         HINDSIGHT: +6m/+1y/+2y/+3y vs SPY, 15%/yr hurdle, average price m12-m24
@@ -221,6 +221,45 @@ into every model, so it is left for an explicit engine revision.
 Ratio B is `inf` (printed `infx`) when the price is above the BULL scenario price: there is no upside even in the bull
 case. ACN reached that on 14 dates in 2018, 59 in 2019-2020 and 38 in 2021-2022, and on none from 2023 on. `analysis.json` stores it as
 `Infinity`, which Python's json reads.
+
+### Method r3 (frozen 2026-12-21): the full-year revenue guide for BASE
+
+Method r3 is r2 with one input changed. TTWO and EA use it, every date re-run; every other series stays on r2 until the
+owner decides to re-run it under r3. Each model's `METHODOLOGY` names its method.
+
+| Input | r2 | r3 |
+|---|---|---|
+| BASE revenue growth and the growth factor | The latest next-quarter revenue guide midpoint (fallbacks above) | The latest full-year revenue guide, as growth on the latest full year on the same revenue measure, when the guide gives a full-year range and that year directly precedes the guided year. Otherwise r2's input. |
+
+- **Same measure:** GAAP guides are compared with the history's GAAP revenue. Non-GAAP guides are compared with the
+  company's own non-GAAP full year, from the release that published it. Perimeter changes are noted, not adjusted, as r2
+  does for the quarter. Examples: TTWO's FY2010 outlook excludes the sold distribution business from March 2010 while FY2009
+  includes it; TTWO's FY2023 outlook includes Zynga.
+- **Where r2's input stands (tests on facts public on the date):**
+  - The guided year does not follow the latest full year in the history. TTWO's calendar change: the FY2011 outlooks of
+    2010-12-17 and 2011-02-09 against FY2009, 23 dates.
+  - No full year on the guide's measure is published. TTWO's FY2013 non-GAAP outlooks: FY2012 has no non-GAAP revenue, 28 dates.
+  - A notice lowers the year without a new range. TTWO's Max Payne 3 notice of 2012-01-17, 2 dates: no figure is derived
+    (the AAPL 2008 rule).
+  - No full-year guide is in force. EA's withdrawn outlook and its years without one fall back as in r2.
+- **Why.** A release-driven publisher's next quarter moves with one title's launch date. r2 carried that one quarter's
+  change into both years of BASE EPS growth even when the same release guided the year. Example: TTWO on 2020-06-05.
+  The Q4 FY2020 release guides Q1 FY2021 at +43.4% to +52.6% and FY2021 at −14.9% to −11.6%. BASE was
+  +44.9%/yr under r2 and is −16.3%/yr under r3.
+  The rule compares two figures in the same filing and has no parameter. Nothing was tuned.
+- **Effect against the r2 series** (class and tier moves only, no returns consulted):
+  - TTWO: metrics change on 936 of 989 dates, with 159 price states and 153 tiers. BASE below BEAR falls from 78 dates to 40.
+  - EA: metrics change on 839 of 971 dates, with 63 price states and 101 tiers. EA had no BASE-below-BEAR dates either way.
+  - The other 91 EA dates already used the full-year guide (r2's fallback, no quarter guide).
+- **Hindsight disclosure.**
+  - The change was proposed in the 2026-12-21 review ([summary](six_ticker_review.md), owner decision 1) on point-in-time
+    grounds, then approved by the owner.
+  - The r2 series carried a "Full-year revenue growth" sensitivity whose two-year scores were in TTWO's hindsight
+    `DIAGNOSTICS.md` before this change. The reviewers did not read that file, but the owner may have seen it.
+  - While documenting the change, the implementer printed three TTWO rows of the hindsight tables in
+    `extended_checks.md` by mistake, plus the opening of one sentence of its "What was investable" section. The rule was
+    already built and measured by then.
+  - Like every reviewer here, the implementer is a model that knows what happened after 2008.
 
 ### The 2023 pilot, harmonized (2026-10-23)
 
@@ -7442,7 +7481,7 @@ The [source and sensitivity review](extended_checks.md) covers the filing eviden
 
 **Second review.** The reports identify the earnings used for valuation and add operating checks. They retain the original r2 forecasts. The [two-year comparisons](extended_checks.md#how-much-did-valuation-add) test alternative assumptions against the same outcomes, compare constant calls and rank subsequent returns. Keep the scorecards and findings out of training inputs.
 
-**Claude review (2026-12-21).** Each series was audited against r2, the filings and the Claude-built precedents, then fixed where the rules allow. The data held up (no wrong value in more than 500 checked). Report text was rewritten, judgement-call lists were added, and builder deviations were corrected in TTWO, VZ, T and EA (EA moves 133 price states). [Summary, open owner decisions and hindsight disclosure](six_ticker_review.md).
+**Claude review (2026-12-21).** Each series was audited against r2, the filings and the Claude-built precedents, then fixed where the rules allow. The data held up (no wrong value in more than 500 checked). Report text was rewritten, judgement-call lists were added, and builder deviations were corrected in TTWO, VZ, T and EA (EA moves 133 price states). [Summary, open owner decisions and hindsight disclosure](six_ticker_review.md). The owner then moved TTWO and EA to [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base). There the full-year revenue guide replaces the next-quarter guide in BASE, moving 159 and 63 price states.
 
 ### TTWO · Take-Two Interactive Software
 
@@ -7463,12 +7502,17 @@ The [source and sensitivity review](extended_checks.md) covers the filing eviden
 **Rules.**
 - Five operating signals: GAAP sales growth, gross and operating margin changes, and marketing and R&D growth less revenue growth. Rule T thresholds come from the FY1998–2007 annual changes, each taken from the latest filing that reports both years.
 - DURABLE, risk 2: hit franchises can be reused, though earnings are volatile. No theme is on watch. From the FY2024 10-K the profile quotes the AI risk factor, but GENAI's taxonomy scope does not cover game publishing (as for AVGO).
-- Growth uses the next-quarter dollar revenue guide against the same quarter a year earlier. Fifteen outlooks use management's deferral-adjusted revenue before the return to GAAP guidance. Two outlooks around the calendar change have no matching prior quarter and use reported quarterly growth. In December 2009 BASE keeps the range on the same perimeter as its year-ago base. The January 2012 Max Payne 3 notice is quoted as a $210–230m cut with no derived range.
+- Growth follows [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base) on 936 dates. It uses the full-year revenue guide against the latest full year on the same measure. Under r2 it used the next-quarter dollar guide against the same quarter a year earlier. Fifteen outlooks use management's deferral-adjusted revenue before the return to GAAP guidance. They are compared with the company's non-GAAP full year where one is published.
+- The next-quarter guide still sets BASE on 53 dates:
+  - Two outlooks around the calendar change have no matching prior year or quarter and use reported quarterly growth (23 dates).
+  - The FY2013 non-GAAP outlooks have no non-GAAP FY2012 to compare with (28 dates).
+  - The January 2012 Max Payne 3 notice is quoted as a $210–230m cut with no derived range (2 dates).
+- In December 2009 BASE keeps the consolidated range, on the same perimeter as its comparison.
 - Bookings, recurrent spending and retail launch figures stay separate from recognized revenue. There is no operating-margin step. The display bridge splits the annual guide by the latest quarter's geography.
 
-**Limits.** Launch delays, deferrals, acquisitions and broken comparisons can distort a single quarter. BASE follows one quarter's guide and is often extreme; the EPS anchor can be several years old or very small; the 2010 guides exclude distribution while the year-ago base includes it. These are listed with counts and owner proposals in the [judgement calls](generators/ttwo/README.md#judgement-calls-that-could-carry-hindsight).
+**Limits.** Launch delays, deferrals, acquisitions and broken comparisons can distort a single quarter. Under r2, BASE followed one quarter's guide and was often extreme; r3 uses the year. The EPS anchor can be several years old or very small; the 2010 guides exclude distribution while the year-ago base includes it. These are listed with counts and owner proposals in the [judgement calls](generators/ttwo/README.md#judgement-calls-that-could-carry-hindsight).
 
-The issuer sensitivities test a five-year P/E, the last positive actual EPS instead of the guide, reported quarterly growth, full-year growth on comparable bases, and an operating-margin step inferred from cost ranges only when both margins are positive. A separate [recognition test](generators/ttwo/recognition.py) compares guidance, sales and bookings with next-quarter GAAP growth after the forecast dates; it uses hindsight and is not an input.
+The issuer sensitivities test a five-year P/E, the last positive actual EPS instead of the guide, reported quarterly growth, r2's next-quarter guide, and an operating-margin step inferred from cost ranges only when both margins are positive. A separate [recognition test](generators/ttwo/recognition.py) compares guidance, sales and bookings with next-quarter GAAP growth after the forecast dates; it uses hindsight and is not an input.
 
 ### TMUS · T-Mobile US
 
@@ -7617,7 +7661,7 @@ The fiscal year closes on the Saturday nearest March 31 from FY2006 onward. P/E 
 
 Rule T uses FY1998–2007 annual comparisons for revenue growth, gross margin change, development and marketing growth gaps to sales, and operating margin change. These measures overlap. Faster development spending may support future releases. The annual evidence supports CYCLICAL risk 2 for 926 weeks. SPECIAL risk 3 applies for the last 45 weeks from the September 2025 cash agreement. The spread to $210 sits alongside the standalone valuation, which cannot price completion risk. Sensitivities cover five-year multiples, positive GAAP EPS including the distorted years, last usable EPS, reported growth and no forward margin step. Where EA supplies paired bookings, the added comparison substitutes bookings growth in the dashboard alone. It leaves recognized sales and BASE unchanged.
 
-The [Claude review of 2026-12-21](generators/ea/README.md#changes-in-the-claude-review-2026-12-21) removed the margin derived from guided dollars and applied the one-off-benefit test to the FY2020 outlook. Together these change 133 price states and 144 tiers on 417 dates between 2016-08-04 and 2024-07-26. It also rewrote the report text from each date's own facts. It was decided without outcomes. Dates from 2021-08-04 kept their staged prices because the recent price source refused requests.
+The [Claude review of 2026-12-21](generators/ea/README.md#changes-in-the-claude-review-2026-12-21) removed the margin derived from guided dollars and applied the one-off-benefit test to the FY2020 outlook. Together these change 133 price states and 144 tiers on 417 dates between 2016-08-04 and 2024-07-26. It also rewrote the report text from each date's own facts. It was decided without outcomes. The owner then moved EA to [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base). Where a full-year GAAP net revenue guide is in force, it sets BASE and the growth factor in place of the next-quarter guide. That changes the metrics on 839 dates, with 63 price states and 101 tiers. The quarter guide stays in the text as the next release's yardstick. The EA dates were rebuilt with their staged market blocks, because the recent price source answers 403. r3 leaves every market input unchanged, and this was asserted on each date. Dates from 2021-08-04 kept their staged prices because the recent price source refused requests.
 
 ## Categories change with the era
 

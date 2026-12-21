@@ -5,7 +5,7 @@
  "as_of": "2017-06-02",
  "price_date": "2017-06-02",
  "price": 114.52,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "The FY2017 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'. cyclical (obsolescence risk 2/5); price rich; +114% to EPP floor; model-vs-market gap -1.23; conservative 2yr -24%.",
+  "quality_note": "The FY2017 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'The market for interactive entertainment is intensely competitive and changes rapidly as new products and platforms are introduced.'. cyclical (obsolescence risk 2/5); price rich; +114% to EPP floor; model-vs-market gap -1.05; conservative 2yr -34%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -38,10 +38,10 @@
   "proxy_composite": 2.8,
   "sca": 0.1,
   "adj_composite": 2.7,
-  "market_composite": 3.93,
-  "adj_gap": -1.23,
+  "market_composite": 3.75,
+  "adj_gap": -1.05,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -24.4,
+  "cons_return_2yr": -34.2,
   "scenarios": {
    "BEAR": {
     "eps": 2.76,
@@ -50,22 +50,22 @@
     "desc": "EPS -12.0%/yr (worst year FY15-FY17, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 4.49,
+    "eps": 3.91,
     "pe": 20.1,
-    "price": 90.25,
-    "desc": "EPS +12.1%/yr (quarter revenue guide + margin + buyback); P/E at its 3.2-yr median"
+    "price": 78.59,
+    "desc": "EPS +4.7%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 3.2-yr median"
    },
    "BULL": {
-    "eps": 4.49,
+    "eps": 4.09,
     "pe": 25.1,
-    "price": 112.7,
-    "desc": "EPS +12.1%/yr (FY15-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 102.66,
+    "desc": "EPS +7.0%/yr (FY15-FY17 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 4.49,
+    "eps": 4.09,
     "pe": 26.9,
-    "price": 120.78,
-    "desc": "EPS +12.1%/yr (best 2-yr run FY15-FY17, at least BULL); P/E at its 90th pct"
+    "price": 110.02,
+    "desc": "EPS +7.0%/yr (best 2-yr run FY15-FY17, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -74,87 +74,87 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
-   "adj_gap": -1.23,
+   "adj_gap": -1.05,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 10.84,
+   "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
-   "adj_gap": -1.05,
+   "adj_gap": -1.23,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
-   "adj_gap": -1.05,
+   "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 48.24,
+   "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
    "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
-   "adj_gap": -1.23,
+   "adj_gap": -1.07,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
-   "adj_gap": -0.93,
+   "adj_gap": -0.75,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 78.2,
-   "adj_gap": -1.13,
+   "adj_gap": -0.95,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 113.9,
-   "adj_gap": -1.23,
+   "adj_gap": -1.05,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -24.4,
+   "cons_return_2yr": -34.2,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "EA (retrospective, 2017-06-02) ✕ AVOID — Ratio B infx (67.9% downside to Bear $36.71 / -1.6% upside to Bull $112.70) | Adj composite 2.70 vs market 3.93: gap -1.23 [OVERVALUED] | +114% vs the EPP floor $53.55 (15x FY2018 GAAP EPS guidance midpoint of $3.57) | Conservative 2-yr case: -24.4% total (-13.1%/yr CAGR) | At 32.1x on FY2018 GAAP EPS guidance midpoint the 15% hurdle price $151.45 sits above the BULL case. Closest grid EV $117.22 (-22.6% vs target). Q1 FY2018 quarter revenue guide at +12.1% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2017-06-02) ✕ AVOID — Ratio B infx (67.9% downside to Bear $36.71 / -10.4% upside to Bull $102.66) | Adj composite 2.70 vs market 3.75: gap -1.05 [OVERVALUED] | +114% vs the EPP floor $53.55 (15x FY2018 GAAP EPS guidance midpoint of $3.57) | Conservative 2-yr case: -34.2% total (-18.9%/yr CAGR) | At 32.1x on FY2018 GAAP EPS guidance midpoint the 15% hurdle price $151.45 sits above the BULL case. Closest grid EV $106.66 (-29.6% vs target). FY2018 fiscal-year revenue guide at +4.7% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

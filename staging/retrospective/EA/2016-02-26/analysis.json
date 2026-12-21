@@ -5,7 +5,7 @@
  "as_of": "2016-02-26",
  "price_date": "2016-02-26",
  "price": 64.45,
- "methodology": "House v2, retro method r2. GAAP net revenue and diluted EPS.",
+ "methodology": "House v2, retro method r3. GAAP net revenue and diluted EPS.",
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
@@ -24,7 +24,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "The FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.12x; +20% to EPP floor; model-vs-market gap +0.45; conservative 2yr +15%.",
+  "quality_note": "The FY2015 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our business is intensely competitive and “hit” driven.'. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.12x; +20% to EPP floor; model-vs-market gap +0.26; conservative 2yr +4%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -36,12 +36,12 @@
   "epp_gap_pct": 20.4,
   "epp_adj": 0.0,
   "proxy_composite": 1.65,
-  "sca": 0.208,
-  "adj_composite": 1.858,
-  "market_composite": 1.41,
-  "adj_gap": 0.45,
+  "sca": 0.05,
+  "adj_composite": 1.7,
+  "market_composite": 1.44,
+  "adj_gap": 0.26,
   "valuation": "MODESTLY UNDERVALUED",
-  "cons_return_2yr": 14.9,
+  "cons_return_2yr": 3.8,
   "scenarios": {
    "BEAR": {
     "eps": 0.23,
@@ -50,10 +50,10 @@
     "desc": "EPS -68.0%/yr (worst year FY06-FY15 ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.56,
+    "eps": 2.06,
     "pe": 30.5,
-    "price": 78.08,
-    "desc": "EPS +7.2%/yr (quarter revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median"
+    "price": 62.83,
+    "desc": "EPS -3.8%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median"
    },
    "BULL": {
     "eps": 2.96,
@@ -74,80 +74,80 @@
    "variant": "Main case",
    "ratio_b": 0.12,
    "epp_gap_pct": 20.4,
-   "adj_gap": 0.45,
+   "adj_gap": 0.26,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.1,
    "epp_gap_pct": 20.4,
-   "adj_gap": 0.86,
+   "adj_gap": 0.7,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 2.38,
    "epp_gap_pct": 20.4,
-   "adj_gap": -0.38,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.11,
    "epp_gap_pct": 20.4,
-   "adj_gap": 0.47,
+   "adj_gap": 0.28,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.12,
    "epp_gap_pct": 20.4,
-   "adj_gap": 0.44,
+   "adj_gap": 0.25,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.12,
    "epp_gap_pct": 20.4,
-   "adj_gap": 0.75,
+   "adj_gap": 0.56,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.12,
    "epp_gap_pct": 7.0,
-   "adj_gap": 0.45,
+   "adj_gap": 0.26,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.12,
    "epp_gap_pct": 20.4,
-   "adj_gap": 0.5,
+   "adj_gap": 0.31,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 14.9,
+   "cons_return_2yr": 3.8,
    "price_state": "CHEAP"
   }
  ],
@@ -155,7 +155,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "EA (retrospective, 2016-02-26) ◉ BUY — Ratio B 0.12x (95.3% downside to Bear $3.04 / +815.8% upside to Bull $590.22) | Adj composite 1.86 vs market 1.41: gap +0.45 [MODESTLY UNDERVALUED] | +20% vs the EPP floor $53.52 (24x FY2016 GAAP EPS guidance midpoint of $2.23) | Conservative 2-yr case: +14.9% total (+7.2%/yr CAGR) | At 28.9x on FY2016 GAAP EPS guidance midpoint the 15% hurdle price $85.24 sits between the BASE and BULL cases. Q4 FY2016 quarter revenue guide at +7.6% YoY feeds BASE.",
+ "summary": "EA (retrospective, 2016-02-26) ◉ BUY — Ratio B 0.12x (95.3% downside to Bear $3.04 / +815.8% upside to Bull $590.22) | Adj composite 1.70 vs market 1.44: gap +0.26 [MODESTLY UNDERVALUED] | +20% vs the EPP floor $53.52 (24x FY2016 GAAP EPS guidance midpoint of $2.23) | Conservative 2-yr case: +3.8% total (+1.9%/yr CAGR) | At 28.9x on FY2016 GAAP EPS guidance midpoint the 15% hurdle price $85.24 sits between the BASE and BULL cases. FY2016 fiscal-year revenue guide at -3.4% YoY feeds BASE.",
  "sources": [
   {
    "id": "F3-2012",

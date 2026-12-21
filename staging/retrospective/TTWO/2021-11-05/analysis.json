@@ -5,7 +5,7 @@
  "as_of": "2021-11-05",
  "price_date": "2021-11-05",
  "price": 187.2,
- "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r3, Take-Two rule T",
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
@@ -49,10 +49,10 @@
     "desc": "EPS +0.0%/yr (worst year FY14-FY21 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 2.7,
+    "eps": 2.72,
     "pe": 37.9,
-    "price": 102.33,
-    "desc": "EPS -3.1%/yr (Q3 FY2022 GAAP revenue + margin + buyback); P/E at its 8.6-yr ex-FY15 ex-FY16 median"
+    "price": 103.09,
+    "desc": "EPS -2.8%/yr (FY2022 GAAP revenue + margin + buyback); P/E at its 8.6-yr ex-FY15 ex-FY16 median"
    },
    "BULL": {
     "eps": 3.28,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TTWO (retrospective, 2021-11-05) ✕ AVOID — Ratio B 42.55x (-91.4% return to Bear $16.13 / +2.1% return to Bull $191.22) | Adj composite 1.70 vs market 2.79: gap -1.09 [OVERVALUED] | +133% vs the EPP floor $80.50 (28x FY2022E $2.88) | Conservative 2-yr case: -43.2% total (-24.6%/yr CAGR) | At 65.1x FY2022E EPS the 15% hurdle price $247.57 sits above the BULL case and requires +50.7% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +2.0% YoY in Q2 FY2022, forward revenues -2.4% to +3.4% (Q3 FY2022 GAAP revenue); no evidence of franchise displacement.",
+ "summary": "TTWO (retrospective, 2021-11-05) ✕ AVOID — Ratio B 42.55x (-91.4% return to Bear $16.13 / +2.1% return to Bull $191.22) | Adj composite 1.70 vs market 2.79: gap -1.09 [OVERVALUED] | +133% vs the EPP floor $80.50 (28x FY2022E $2.88) | Conservative 2-yr case: -43.2% total (-24.6%/yr CAGR) | At 65.1x FY2022E EPS the 15% hurdle price $247.57 sits above the BULL case and requires +50.7% EPS CAGR at median P/E. FY2022E midpoint of the company’s GAAP EPS range. Revenue +2.0% YoY in Q2 FY2022, forward revenues -0.7% to +2.3% (FY2022 GAAP revenue); no evidence of franchise displacement.",
  "sources": [
   {
    "id": "T00000145",
