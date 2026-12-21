@@ -325,8 +325,9 @@ v_k = {"published": k_day, "source": "ABBV3", "kind": "10-K", "fy_label": "FY12"
        "lipid_quote": lipid_q, "one_off_quotes": [q_sep, q_sga, q_rd, q_sol, q_tax, q_tap]}
 
 # ── the prints: the 10-K's FY2012 (no earnings release was filed for Q4 2012), then the Q1-Q3 2013 releases ───────────────────
-ADJ_WHY = ("the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, "
-           "which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule)")
+ADJ_WHY = "the adjusted figure excludes intangible asset amortization, which recurs every quarter: unused (the AVGO, PFE, V, LLY and AMGN rule)"
+ADJ_WHY_IPRD = ("the adjusted figure excludes intangible asset amortization, which recurs every quarter, and acquired IPR&D, which "
+                "recurs too: unused (the AVGO, PFE, V, LLY and AMGN rule)")
 
 
 def derived(r):
@@ -347,8 +348,8 @@ rfy = {"ns_m": st["ns"][2012], "ns_prior_m": st["ns"][2011], "cos_m": st["cos"][
        "us_m": us[2012], "us_prior_m": us[2011], "intl_m": intl[2012], "intl_prior_m": intl[2011]}
 prints.append({"quarter": "FY2012", "fy": 2012, "q": 4, "published": k_day, "source": "ABBV3", "release": k_day,
                "release_time": SOURCES["ABBV3"]["filed"] + " (the 10-K: no Q4 2012 earnings release was filed)",
-               "period_note": ("AbbVie filed no earnings release for Q4 2012 or the year (its first filed release is Q1 2013's): the "
-                               "latest reported period public is the 10-K's 2012, each signal the year against 2011"),
+               "period_note": ("AbbVie filed no earnings release for Q4 2012 or the year: the latest reported period public is the "
+                               "10-K's 2012, each signal the year against 2011"),
                "raw": rfy, **derived(rfy),
                "us_pct": pct(us[2011], us[2012]), "intl_pct": pct(intl[2011], intl[2012]), "intl_xc_pct": in_p[2],
                "sales_xc_pct": tot_p[2],
@@ -424,11 +425,11 @@ for sid, acc, quarter, qn, qhead in RELEASES:
           "raw": r, **d, "us_pct": tp[0], "intl_pct": tp[2], "intl_xc_pct": tp[1], "sales_xc_pct": tp[3],
           "xc_note": f"operational (excluding exchange rate fluctuations) as the release states it ({tp[3]:+.1f}%; reported {tp[4]:+.1f}%)",
           "shares_note": "average diluted shares outstanding (the year-ago quarter on the shares distributed)",
-          "eps_adjusted": adj_eps, "eps_adjusted_why": ADJ_WHY + f": '{amort}'",
+          "eps_adjusted": adj_eps, "eps_adjusted_why": (ADJ_WHY if qn == 1 else ADJ_WHY_IPRD) + f": '{amort}'",
           "next_print": f"Q{qn + 1} 2013 results (the release date was not yet public)" if qn < 3 else
                         "Q4 2013 results (the release date was not yet public)",
           "guide": {"fy": 2013, "eps": gaap, "basis": "diluted", "eps_adjusted": adj, "quotes": [quote(p, gq)],
-                    "adj_quote": quote(p, aq), "adj_why": ADJ_WHY}}
+                    "adj_quote": quote(p, aq), "adj_why": ADJ_WHY if qn == 1 else ADJ_WHY_IPRD}}
     prints.append(pr)
 assert [p["us_pct"] for p in prints] == [7.4, -0.4, 2.3, -1.8], [p["us_pct"] for p in prints]
 assert [p["intl_xc_pct"] for p in prints] == [8.0, 10.7, 8.9, 11.6], [p["intl_xc_pct"] for p in prints]

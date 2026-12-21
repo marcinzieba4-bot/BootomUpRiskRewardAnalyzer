@@ -98,6 +98,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 PM           # PM 2022-2026: also a planted margin step guide, volume and excise notes and the GENAI and GLP1 readings
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
     python3 retro/tools/firewall.py 2024-09-12 DOW          # DOW 2022-2026: also a planted revenue level and the vintages' theme words
+    python3 retro/tools/firewall.py 2013-03-01 ABBV         # the ABBV gate, and from 2013-03-15 its models (AbbVie Inc.; retro/README.md, "ABBV")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2018-01-01 PG           # PG 2014-2017: also planted theme readings, a diluted-only growth range and organic sales words
     python3 retro/tools/firewall.py 2022-01-01 PG           # PG 2018-2021: also planted EV and CRYPTO readings on the later vintage
@@ -497,7 +498,7 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "IBM": "staging/retrospective/IBM",
           "ADBE": "staging/retrospective/ADBE",
           "PM": "staging/retrospective/PM",
-          "DOW": "staging/retrospective/DOW",
+          "DOW": "staging/retrospective/DOW", "ABBV": "staging/retrospective/ABBV",
           "PG": "staging/retrospective/PG",
           "MNST": "staging/retrospective/MNST",
           "SBUX": "staging/retrospective/SBUX",
@@ -1502,6 +1503,93 @@ if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023", "VST 2024-202
         git("checkout", "--", OUTDIR)
     sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 
+if TICKER == "ABBV":   # (retro/README.md, "ABBV") the gate's test (the DOW and PM encoding): in memory, a later history vintage with a
+                       # positive kept year; every weekly date before CUTOFF must keep its exact refusal or pass, and the planted vintage
+                       # must change the gate's result on the dates after it that the real facts refuse (none, where they already pass).
+                       # Then the models: on disk, every kind of fact the builder reads planted after the cutoff with absurd values (a print
+                       # with a guide, stated growth and an adjusted EPS, a history vintage, a dividend, a no-dividend intention, a
+                       # repurchase program, a theme reading, and the lists the builder refuses until encoded: a guide, guide words, a
+                       # restatement, an event and a name), and every price of ABBV and the S&P 500 from the cutoff on times 10; every
+                       # model dated before the cutoff must rebuild byte for byte with no planted text
+    sys.path.insert(0, os.path.join(ROOT, "retro"))
+    import build_abbv
+    with open(FACTS, encoding="utf-8") as fh:
+        f0 = json.load(fh)
+    f1 = copy.deepcopy(f0)
+    abbvp, spx = build_abbv.trading_days("ABBV"), build_abbv.trading_days("^GSPC")
+    g = lambda d, f: build_abbv.gate(d, f, {k: c for k, c in abbvp.items() if k <= d})
+    v_plant = copy.deepcopy(f0["history_vintages"][-1])
+    v_plant.update(published=later, source="PLANTED", fy_label="FY99", eps_normalized={"2099": 99.99}, revenue_usd_b={"2099": 0.01},
+                   periods={"2099": {"issuer": "PLANTED", "start": "2099-01-01", "end": "2099-12-31", "months": 12, "revenue_m": 0.01,
+                                     "net_income_m": 99.99, "eps_diluted": 99.99, "eps_pro_forma": None}})
+    f1["history_vintages"].append(v_plant)
+    before = build_abbv.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+    after = [d for d in build_abbv.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
+             if g(d, f0)]                                       # the dates the real facts refuse
+    changed = [d for d in before if g(d, f0) != g(d, f1)]
+    moved = [d for d in after if g(d, f0) != g(d, f1)]
+    print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
+          f"control: {len(moved)} of {len(after)} refused dates after {later} changed")
+    gate_bad = bool(changed) or len(moved) != len(after)
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        r = {"ns_m": 5.0, "ns_prior_m": 400.0, "cos_m": 3.0, "cos_prior_m": 1.0, "oi_m": -99.0, "oi_prior_m": 99.0, "pti_m": -99.0,
+             "pti_prior_m": 99.0, "ni_m": -99.0, "eps_q": 0.01, "eps_q_prior": 9.99, "dil_sh_m": 1.0, "us_m": 1.0, "us_prior_m": None,
+             "intl_m": 4.0, "intl_prior_m": None}
+        last.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q4 2099", fy=2099, q=4, raw=r,
+                    next_print="PLANTED", xc_note="PLANTED", shares_note="PLANTED", us_pct=-99.0, intl_pct=-99.0, intl_xc_pct=-99.0,
+                    sales_xc_pct=-99.0, eps_adjusted=9.99, eps_adjusted_why="PLANTED", **build_abbv.derived(r),
+                    guide={"fy": 2100, "eps": [0.01, 0.02], "basis": "diluted", "quotes": ["PLANTED"], "eps_adjusted": [0.03, 0.04],
+                           "adj_quote": "PLANTED", "adj_why": "PLANTED"})
+        f["prints"].append(last)
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
+        v.update(published=later, source=last["source"], fy_label="FY99", eps_normalized={k: 0.01 for k in v["eps_normalized"]},
+                 revenue_usd_b={k: 0.01 for k in v.get("revenue_usd_b", {})}, groups=[["PLANTED", 1, -99]],
+                 **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "business_quote", "humira_quote",
+                                            "patent_quote", "biosimilar_quote", "lipid_quote", "groups_basis", "fcf_label")},
+                 **{k: -99.0 for k in ("prev_fy_op_margin", "check_pretax_margin", "tax_rate", "fcf_b", "prev_fy_sales_growth")})
+        f["history_vintages"].append(v)
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED",
+                               "note": "PLANTED"})
+        f["no_dividend"].append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
+        f["theme_reads"].append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED"})
+        for k in ("guides", "guide_words", "restatements", "events", "company_names"):
+            f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            rr = d["chart"]["result"][0]
+            for blk in rr["indicators"].get("quote", []) + rr["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(rr["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 if TICKER == "DOW":    # (retro/README.md, "DOW") the gate's test (the MRNA encoding): in memory, a later history vintage with a positive
                        # kept year where the real facts refuse the dates after the plant (none, where they already pass: then it must
                        # leave them passing), and a later gate document; every weekly date before CUTOFF must keep its exact refusal or

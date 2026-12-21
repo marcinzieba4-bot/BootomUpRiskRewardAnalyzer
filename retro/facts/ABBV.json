@@ -380,7 +380,7 @@
    "source": "ABBV3",
    "release": "2013-03-15",
    "release_time": "2013-03-15 15:05 ET (during the session) (the 10-K: no Q4 2012 earnings release was filed)",
-   "period_note": "AbbVie filed no earnings release for Q4 2012 or the year (its first filed release is Q1 2013's): the latest reported period public is the 10-K's 2012, each signal the year against 2011",
+   "period_note": "AbbVie filed no earnings release for Q4 2012 or the year: the latest reported period public is the 10-K's 2012, each signal the year against 2011",
    "raw": {
     "ns_m": 18380.0,
     "ns_prior_m": 17444.0,
@@ -462,7 +462,7 @@
    "xc_note": "operational (excluding exchange rate fluctuations) as the release states it (+5.1%; reported +3.7%)",
    "shares_note": "average diluted shares outstanding (the year-ago quarter on the shares distributed)",
    "eps_adjusted": 0.68,
-   "eps_adjusted_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.'",
+   "eps_adjusted_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter: unused (the AVGO, PFE, V, LLY and AMGN rule): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.'",
    "next_print": "Q2 2013 results (the release date was not yet public)",
    "guide": {
     "fy": 2013,
@@ -479,7 +479,7 @@
      "AbbVie is confirming its diluted earnings-per-share guidance for the full-year 2013 of $2.66 to $2.76 on a GAAP basis, or $3.03 to $3.13 on an adjusted basis."
     ],
     "adj_quote": "The company’s 2013 adjusted diluted earnings-per-share guidance excludes $0.37 per share of intangible asset amortization expense and other specified items, primarily associated with certain separation-related costs and previously announced ongoing restructuring activities.",
-    "adj_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule)"
+    "adj_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter: unused (the AVGO, PFE, V, LLY and AMGN rule)"
    }
   },
   {
@@ -521,7 +521,7 @@
    "xc_note": "operational (excluding exchange rate fluctuations) as the release states it (+5.1%; reported +4.4%)",
    "shares_note": "average diluted shares outstanding (the year-ago quarter on the shares distributed)",
    "eps_adjusted": 0.82,
-   "eps_adjusted_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.'",
+   "eps_adjusted_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter, and acquired IPR&D, which recurs too: unused (the AVGO, PFE, V, LLY and AMGN rule): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.'",
    "next_print": "Q3 2013 results (the release date was not yet public)",
    "guide": {
     "fy": 2013,
@@ -538,7 +538,7 @@
      "AbbVie is raising its diluted earnings-per-share guidance for the full-year 2013 to $3.07 to $3.13 (from $3.03 to $3.13) on an adjusted basis, or $2.66 to $2.72 on a GAAP basis."
     ],
     "adj_quote": "The company’s 2013 adjusted diluted earnings-per-share guidance excludes $0.41 per share of intangible asset amortization expense, acquired in-process research and development, and other specified items primarily associated with certain separation-related costs and ongoing restructuring activities.",
-    "adj_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule)"
+    "adj_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter, and acquired IPR&D, which recurs too: unused (the AVGO, PFE, V, LLY and AMGN rule)"
    }
   },
   {
@@ -580,7 +580,7 @@
    "xc_note": "operational (excluding exchange rate fluctuations) as the release states it (+3.6%; reported +3.3%)",
    "shares_note": "average diluted shares outstanding (the year-ago quarter on the shares distributed)",
    "eps_adjusted": 0.82,
-   "eps_adjusted_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.'",
+   "eps_adjusted_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter, and acquired IPR&D, which recurs too: unused (the AVGO, PFE, V, LLY and AMGN rule): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.'",
    "next_print": "Q4 2013 results (the release date was not yet public)",
    "guide": {
     "fy": 2013,
@@ -597,7 +597,7 @@
      "AbbVie is raising its diluted earnings-per-share guidance for the full-year 2013 to $3.11 to $3.13 (from $3.07 to $3.13) on an adjusted basis, or $2.54 to $2.56 on a GAAP basis."
     ],
     "adj_quote": "The company’s 2013 adjusted diluted earnings-per-share guidance excludes $0.57 per share of intangible asset amortization expense, acquired in-process research and development, and other specified items primarily associated with certain separation-related costs and ongoing restructuring activities.",
-    "adj_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter (and from Q2 2013 acquired IPR&D, which recurs too): unused (the AVGO, PFE, V, LLY and AMGN rule)"
+    "adj_why": "the adjusted figure excludes intangible asset amortization, which recurs every quarter, and acquired IPR&D, which recurs too: unused (the AVGO, PFE, V, LLY and AMGN rule)"
    }
   }
  ],
