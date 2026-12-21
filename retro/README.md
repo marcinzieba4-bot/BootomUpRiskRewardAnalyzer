@@ -71411,7 +71411,12 @@ Controls and checks (before any outcome):
   ids). A scan of every model for a four-digit year after its as-of year finds none.
 - **Regression:** the shared code is untouched but for the firewall tool's DHR entry and `taxonomy_eras.json`'s three terms; no other
   ticker's model contains the three words.
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 12 cutoffs (2008-01-11, every print and vintage date of the range, and 2010-01-01: 1 to 105 dates each), 0 files changed and no
+  planted text. The plants: a print with absurd sales, core growth, margins, EPS, notes and raw figures and absurd full-year actuals that
+  restate every year of the history; a later vintage whose texts, figures, groups, window start, adjusted-year notes and kind are planted; a
+  later guide and dividend (both refused by the builder if public); a later listing, company name and split (ratio 10 on Yahoo's 2010-06-14
+  date); prices from the cutoff multiplied by 10.
 
 Seen in the build (method behaviour, not tuned). The window holds Danaher's own 1998-2009 days on the history's EPS; its median falls
 slowly from 22.5x to 20.4x and its 10th percentile from 19.1x to 16.0x as the 1998-2000 days (25-40x) leave it:
