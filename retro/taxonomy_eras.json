@@ -5136,6 +5136,24 @@
     "first_seen": "2019-08-12",
     "approx": true,
     "note": "ScottishPower's offshore wind farm: the earliest title naming it in the CNMV's register of Iberdrola's relevant-fact notices (read 2026-12-17, 1660 notices to 2020-02-07; IBE 2008-2009); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Fortive",
+    "first_seen": "2016-01-26",
+    "approx": true,
+    "note": "the industrial businesses Danaher separated in 2016 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 74 hits): the 8-K 0000313616-16-000132 filed 2016-01-26; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Envista",
+    "first_seen": "2019-07-18",
+    "approx": true,
+    "note": "the dental business Danaher separated in 2019 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 42 hits): the 10-Q 0000313616-19-000127 filed 2019-07-18; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Veralto",
+    "first_seen": "2023-04-25",
+    "approx": true,
+    "note": "the environmental and applied solutions business Danaher separated in 2023 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 41 hits): the 10-Q 0000313616-23-000125 filed 2023-04-25; not read beyond the search result; no model of any ticker contains the word"
    }
   ]
  }
