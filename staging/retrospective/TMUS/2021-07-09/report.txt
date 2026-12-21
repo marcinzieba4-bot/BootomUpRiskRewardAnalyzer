@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $146.01  ·  RETROSPECTIVE as of 2021-07-09
   Signal: ◎ ACCUMULATE   Ratio B: 0.81x   Adj gap: +0.33  [MODESTLY UNDERVALUED]
-  Point-in-time: 16 sources, latest published 2021-07-09; latest print Q1 2021 (2021-05-05)
+  Point-in-time: 18 sources, latest published 2021-07-09; latest print Q1 2021 (2021-05-05)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
@@ -20,8 +20,12 @@
   FY2021E = FY20 $68.397B × (1 + 77.8%: latest quarter total revenue growth); split pro rata to FY2020 revenue categories
   Q1 2021 revenue $19.759B, +77.8% YoY and -2.9% QoQ.
   Of this, service revenue was $14.192B (+60.4% YoY).
+  Year-over-year revenue change ($M)
+    Service +5,346   Equipment +3,229   Other +71   Total +8,646
   Cost of services was 23.84% of service revenue (+531.6bp YoY).
+  Service revenue less service costs changed by +3,601M YoY before depreciation.
   Operating margin 10.83% (-302.3bp YoY). Diluted EPS from continuing operations $0.74 vs $1.10.
+  Diluted shares moved from 866.0M to 1,252.8M (+44.7% YoY). Sales per diluted share changed +22.9%.
   FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
   gains and hurricanes. Normalized EPS $2.29.
   The comparison still spans the Sprint closing. The prior quarter a
@@ -39,6 +43,11 @@
   Customers still need a connection. No live substitution theme is
   evidenced for wireless access.
   Reported share change contributes -6.56 pp to annual BASE growth.
+  The year-ago quarter excludes Sprint. Both growth signals count the
+  enlarged business. BASE compounds the reported sales increase twice.
+  With flat sales and the same share trend, FY2023E EPS would be $2.07
+  and the median multiple would give $57.13 versus BASE at $191.82. This
+  stress test cannot isolate organic growth.
 
   Bridge checks use FY20 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
   These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
@@ -63,9 +72,9 @@
 
   Structural factors:
     +  Recurring service revenue of $14.192B supports the franchise  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 61.6x FY21E vs a 27.6x 6.5-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 61.6x on FY2020 GAAP continuing EPS of $2.37 vs a 27.6x 6.5-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q1 2021 total revenue growth +77.8% vs a 8.3% 5-yr median  (+0.50 × 20%  =  +0.100)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $2,139M. Financing and other nonoperating items changed pretax earnings by -960M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -86,6 +95,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.37  (FY2020 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q2 2020 through Q1 2021), continuing diluted EPS
+    $(0.17) + $1.00 + $0.60 + $0.74 = $2.17  (67.3x at today's price)
+  Gap to annual anchor -0.20 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 16.2x, 2020 31.4x, 2021 49.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $56.88/share

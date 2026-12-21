@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2011-11-25) ✕ AVOID — Ratio B 3.19x (46.6% downside to Bear $18.88 / +14.6% upside to Bull $40.51) | Adj composite 2.56 vs market 3.75: gap -1.19 [OVERVALUED] | +23% vs the EPP floor $28.80 (13x FY11E $2.22) | Conservative 2-yr case: +12.5% total (+6.1%/yr CAGR) | At 16.0x FY11E the 15% hurdle price $46.75 sits above the BULL case; revenue +5.4% YoY in Q3 FY2011, forward revenues +4-8% (FY2011 consolidated growth target); no disruption theme on watch. Closest grid EV $45.66 misses the hurdle target by $1.09. Interpret the composite gap with caution.",
+ "summary": "VZ (retrospective, 2011-11-25) ✕ AVOID — Ratio B 3.19x (46.6% downside to Bear $18.88 / +14.6% upside to Bull $40.51) | Adj composite 2.56 vs market 3.75: gap -1.19 [OVERVALUED] | +23% vs the EPP floor $28.80 (13x FY2011 adjusted guidance $2.22) | Conservative 2-yr case: +12.5% total (+6.1%/yr CAGR) | At 16.0x on FY2011 adjusted guidance, the 15% hurdle price $46.75 sits above the BULL case; revenue +5.4% YoY in Q3 FY2011, forward revenues +4-8% (FY2011 consolidated growth target); no disruption theme on watch. Closest grid EV $45.66 misses the hurdle target by $1.09. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "MERGER",
@@ -449,6 +449,14 @@
    "accepted": "accepted 2009-01-09 16:39 ET (after the close), so dated the next trading day",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312509004119/0001193125-09-004119.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q3_2010",
+   "published": "2010-10-22",
+   "title": "Verizon Q3 FY2010 results (earnings release)",
+   "accepted": "accepted 2010-10-22 07:44 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312510234169/0001193125-10-234169.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "Y0",

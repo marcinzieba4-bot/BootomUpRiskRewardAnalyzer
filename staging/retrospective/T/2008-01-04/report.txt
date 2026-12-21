@@ -19,6 +19,9 @@
   Q3 FY2007 (2007-10-23): revenue $30.132B +92.7% YoY (+2.2% QoQ). U.S. wireless service $9.860B +13.7%. Wireless subscribers 65.666M +11.9%.
   Operating expenses +95.2%. Operating margin 17.60% (-105.1bp); EPS $0.50 vs $0.56
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated. Acquisitions inflate reported growth. Including BellSouth and Cingular in both periods, the company reports pro forma growth of 3.2%.
+  U.S. wireless service changed by USD +1,190M year over year. The prior group did not consolidate Cingular, so the revenue comparison spans different businesses.
+  Profit change (USD millions, YoY)   Reported operating +2,387   Net nonoperating -1,058   Pretax +1,329
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2007 outlook (2007-07-24): a 2007 adjusted operating income margin range of 23 percent to 24 percent. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
 
   FY2007E EPS check:  $121.510B × 16.3% operating × (1−32.4%) ÷ 6.129B  =  $2.19  (model anchor $1.89)
@@ -44,11 +47,11 @@
   Market composite:   1.33 / 4.00  (closest grid fit to the 15%/yr hurdle from $40.89)
   SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.60  →  Gap +1.27  [UNDERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 21.6x FY07E vs a 17.6x 10-yr median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 32.7% of sales. The prior group had a different scope.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.6x FY2006 reported EPS vs a 17.6x 10-yr median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q3 FY2007 revenue growth +92.7% vs a 2.7% 9-yr median  (+0.50 × 20%  =  +0.100)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 84.7% of carried FY2006 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $9.860B in Q3 FY2007. FY2006 Form 10-K, 2007-02-27, on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”.
 

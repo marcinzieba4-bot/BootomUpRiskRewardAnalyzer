@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $162.16  ·  RETROSPECTIVE as of 2024-01-26
   Signal: ◉ BUY   Ratio B: 0.32x   Adj gap: +0.41  [MODESTLY UNDERVALUED]
-  Point-in-time: 22 sources, latest published 2024-01-26; latest print Q4 2023 (2024-01-26)
+  Point-in-time: 24 sources, latest published 2024-01-26; latest print Q4 2023 (2024-01-26)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
@@ -20,8 +20,12 @@
   FY2024E = FY23 $78.558B × (1 + 1.0%: latest quarter total revenue growth); split pro rata to FY2023 revenue categories
   Q4 2023 revenue $20.478B, +1.0% YoY and +6.4% QoQ.
   Of this, service revenue was $16.043B (+3.4% YoY).
+  Year-over-year revenue change ($M)
+    Service +525   Equipment -277   Other -43   Total +205
   Cost of services was 17.40% of service revenue (-300.5bp YoY).
+  Service revenue less service costs changed by +900M YoY before depreciation.
   Operating margin 16.99% (+344.4bp YoY). Diluted EPS from continuing operations $1.67 vs $1.18.
+  Diluted shares moved from 1,246.9M to 1,205.0M (-3.4% YoY). Sales per diluted share changed +4.5%.
   FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
   gains and hurricanes. Normalized EPS $2.29.
   FY2022 GAAP $2.06. Exclude year. Merger costs alone exceed earnings.
@@ -64,9 +68,9 @@
 
   Structural factors:
     +  Recurring service revenue of $16.043B supports the franchise  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 23.4x FY24E vs a 27.0x 9.1-yr ex-FY22 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Multiple: 23.4x on FY2023 GAAP continuing EPS of $6.93 vs a 27.0x 9.1-yr ex-FY22 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
     -  Growth vs own history: Q4 2023 total revenue growth +1.01% vs a 7.5% 8-yr median  (-0.50 × 20%  =  -0.100)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $3,480M. Financing and other nonoperating items changed pretax earnings by -837M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -87,6 +91,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $6.93  (FY2023 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q1 2023 through Q4 2023), continuing diluted EPS
+    $1.58 + $1.86 + $1.82 + $1.67 = $6.93  (23.4x at today's price)
+  Gap to annual anchor +0.00 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 16.2x, 2020 31.4x, 2021 44.3x, 2023 18.3x, 2024 23.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $159.39/share

@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $115.09  ·  RETROSPECTIVE as of 2020-08-07
   Signal: ◉ BUY   Ratio B: 0.25x   Adj gap: +1.09  [UNDERVALUED]
-  Point-in-time: 15 sources, latest published 2020-08-07; latest print Q2 2020 (2020-08-07)
+  Point-in-time: 17 sources, latest published 2020-08-07; latest print Q2 2020 (2020-08-07)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
@@ -20,8 +20,12 @@
   FY2020E = FY19 $44.998B × (1 + 61.0%: latest quarter total revenue growth); split pro rata to FY2019 revenue categories
   Q2 2020 revenue $17.671B, +61.0% YoY and +59.0% QoQ.
   Of this, service revenue was $13.230B (+54.8% YoY).
+  Year-over-year revenue change ($M)
+    Service +4,684   Equipment +2,006   Other +2   Total +6,692
   Cost of services was 23.42% of service revenue (+412.1bp YoY).
+  Service revenue less service costs changed by +3,235M YoY before depreciation.
   Operating margin 4.64% (-939.5bp YoY). Diluted EPS from continuing operations $(0.17) vs $1.09.
+  Diluted shares moved from 860.1M to 1,236.5M (+43.8% YoY). Sales per diluted share changed +12.0%.
   FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
   gains and hurricanes. Normalized EPS $2.29.
   Sprint enters reported operations from April 1. The year-ago
@@ -43,6 +47,11 @@
   connection. No live substitution theme is evidenced for wireless
   access.
   Reported share change contributes -1.20 pp to annual BASE growth.
+  The year-ago quarter excludes Sprint. Both growth signals count the
+  enlarged business. BASE compounds the reported sales increase twice.
+  With flat sales and the same share trend, FY2022E EPS would be $3.92
+  and the median multiple would give $96.82 versus BASE at $253.42. This
+  stress test cannot isolate organic growth.
 
   Bridge checks use FY19 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
   These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
@@ -67,9 +76,9 @@
 
   Structural factors:
     +  Recurring service revenue of $13.230B supports the franchise  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 28.6x FY20E vs a 24.7x 5.6-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    -  Multiple: 28.6x on FY2019 GAAP continuing EPS of $4.02 vs a 24.7x 5.6-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
     +  Growth vs own history: Q2 2020 total revenue growth +60.95% vs a 7.5% 4-yr median  (+0.50 × 20%  =  +0.100)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $820M. Financing and other nonoperating items changed pretax earnings by -1,028M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -90,6 +99,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.02  (FY2019 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q3 2019 through Q2 2020), continuing diluted EPS
+    $1.01 + $0.87 + $1.10 + $(0.17) = $2.81  (41.0x at today's price)
+  Gap to annual anchor -1.21 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 16.2x, 2020 18.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $76.38/share

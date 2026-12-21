@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "FAIR"
  ],
- "summary": "TMUS (retrospective, 2025-02-14) ◉ BUY — Ratio B 0.49x (77.7% downside to Bear $60.48 / +159.1% upside to Bull $701.82) | Adj composite 2.62 vs market 2.06: gap +0.56 [UNDERVALUED] | +34% vs the EPP floor $202.86 (21x FY25E $9.66) | Conservative 2-yr case: -10.1% total (-5.2%/yr CAGR) | At 28.0x FY25E the 15% hurdle price $358.16 sits between the BASE and BULL cases; service revenue +5.5% YoY in Q4 2024. BASE uses +6.81% (Q4 2024 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2025-02-14) ◉ BUY — Ratio B 0.49x (77.7% downside to Bear $60.48 / +159.1% upside to Bull $701.82) | Adj composite 2.62 vs market 2.06: gap +0.56 [UNDERVALUED] | +34% vs the EPP floor $202.86 (21x FY2024 GAAP continuing EPS $9.66) | Conservative 2-yr case: -10.1% total (-5.2%/yr CAGR) | The stock trades at 28.0x carried FY2024 GAAP continuing EPS. The 15% hurdle price $358.16 sits between the BASE and BULL cases. Service revenue +5.5% YoY in Q4 2024. BASE uses +6.81% (Q4 2024 total revenue growth). No live substitution theme is evidenced for wireless access.",
  "sources": [
   {
    "id": "A20241213",
@@ -386,6 +386,32 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000004/tmus12312023ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000004/tmus12312023ex992.htm"
+   ]
+  },
+  {
+   "id": "R2024Q1",
+   "published": "2024-04-26",
+   "title": "T-Mobile US, Inc. Q1 2024 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000062/tmus-20240425.htm",
+   "filed": "accepted 2024-04-25 16:06 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-24-000062",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000062/tmus03312024ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000062/tmus03312024ex992.htm"
+   ]
+  },
+  {
+   "id": "R2024Q2",
+   "published": "2024-07-31",
+   "title": "T-Mobile US, Inc. Q2 2024 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000109/tmus-20240731.htm",
+   "filed": "accepted 2024-07-31 07:00 ET (before the open)",
+   "accession": "0001283699-24-000109",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000109/tmus06302024ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000109/tmus06302024ex992.htm"
    ]
   },
   {

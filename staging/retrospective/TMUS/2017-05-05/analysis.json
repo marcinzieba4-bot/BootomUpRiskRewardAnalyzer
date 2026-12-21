@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "TMUS (retrospective, 2017-05-05) ◉ BUY — Ratio B 0.11x (41.0% downside to Bear $39.21 / +377.3% upside to Bull $317.36) | Adj composite 2.52 vs market 1.53: gap +0.99 [UNDERVALUED] | +23% vs the EPP floor $54.08 (32x FY17E $1.69) | Conservative 2-yr case: +6.1% total (+3.0%/yr CAGR) | At 39.3x FY17E the 15% hurdle price $87.93 sits between the BASE and BULL cases; service revenue +11.4% YoY in Q1 2017. BASE uses +10.95% (Q1 2017 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2017-05-05) ◉ BUY — Ratio B 0.11x (41.0% downside to Bear $39.21 / +377.3% upside to Bull $317.36) | Adj composite 2.52 vs market 1.53: gap +0.99 [UNDERVALUED] | +23% vs the EPP floor $54.08 (32x FY2016 GAAP continuing EPS $1.69) | Conservative 2-yr case: +6.1% total (+3.0%/yr CAGR) | The stock trades at 39.3x carried FY2016 GAAP continuing EPS. The 15% hurdle price $87.93 sits between the BASE and BULL cases. Service revenue +11.4% YoY in Q1 2017. BASE uses +10.95% (Q1 2017 total revenue growth). No live substitution theme is evidenced for wireless access.",
  "sources": [
   {
    "id": "K2013",
@@ -203,6 +203,32 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex992.htm"
+   ]
+  },
+  {
+   "id": "R2016Q2",
+   "published": "2016-07-27",
+   "title": "T-Mobile US, Inc. Q2 2016 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000098/tmus06302016form8-k.htm",
+   "filed": "accepted 2016-07-27 07:34 ET (before the open)",
+   "accession": "0001283699-16-000098",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000098/tmus06302016ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000098/tmus06302016ex992.htm"
+   ]
+  },
+  {
+   "id": "R2016Q3",
+   "published": "2016-10-24",
+   "title": "T-Mobile US, Inc. Q3 2016 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000114/tmus09302016form8-k.htm",
+   "filed": "accepted 2016-10-24 07:31 ET (before the open)",
+   "accession": "0001283699-16-000114",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000114/tmus09302016ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000114/tmus09302016ex992.htm"
    ]
   },
   {

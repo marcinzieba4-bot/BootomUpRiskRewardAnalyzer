@@ -99,6 +99,11 @@ def check_model(facts, path):
     require(model['LATEST']['quarter'] == p['quarter'] and model['AS_OF'] == day, day)
     require(model['HISTORY_PUBLISHED'] == v['published'], day)
     require(model['PIT_PROFILE']['evidence'] == [profile['source']], day)
+    require(model['GTA_PROFILE'] == (profile['fiscal_year'], profile['franchise_share']), day)
+    require(model['QUARTER_METRIC'] == p['metric'], day)
+    update = p.get('correction')
+    recurrent = update if update and update['published'] <= day else p
+    require(model['RECURRENT_REVENUE_PCT'] == recurrent['recurrent_pct'], day)
     require(bool(model['PIT_PROFILE']['theme_watch']) == (day >= '2024-05-22'), day)
     a = p.get('filed_comparison', {})
     for line, name in (('actual','LATEST_USD_M'), ('year_ago','YEAR_AGO_USD_M')):
@@ -121,6 +126,11 @@ def check_model(facts, path):
     require(isclose(model['EPP_TODAY_EPS'], anchor), day)
     require(model['MARCH_YEAR_END'] == (day >= '2010-12-17'), day)
     require(isclose(model['FY_REVENUE_B'], sum(g['annual']) / 2000), day)
+    if g['basis'] == 'GAAP' and int(max(h)) == g['fy'] - 1 and g['fy'] != 2010:
+        expected = 100 * (sum(g['annual']) / (2 * h[max(h)]['revenue']) - 1)
+        require(isclose(model['ANNUAL_GUIDE_GROWTH_PCT'], expected), day)
+    else:
+        require(model['ANNUAL_GUIDE_GROWTH_PCT'] is None, day)
     if 'base' in g:
         growth = tuple(round((z/g['base']-1)*100,1) for z in g['quarter'])
     else:

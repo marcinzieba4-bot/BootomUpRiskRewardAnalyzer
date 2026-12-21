@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $47.42  ·  RETROSPECTIVE as of 2017-11-03
   Signal: ✕ AVOID   Ratio B: 2.08x   Adj gap: -0.64  [OVERVALUED]
-  Point-in-time: 57 sources, latest published 2017-11-03; latest print Q3 FY2017 (2017-10-19)
+  Point-in-time: 58 sources, latest published 2017-11-03; latest print Q3 FY2017 (2017-10-19)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
@@ -21,7 +21,8 @@
   Q3 FY2017 (2017-10-19): operating revenue $31.717B, +2.5% YoY, +3.8% QoQ. Diluted shares +0.1% YoY.
   D&A 13.47% of revenue (+72.7bp YoY). Interest 3.67% (+31.5bp YoY).
   Operating margin 22.73% (+158.6bp YoY). Reported diluted EPS $0.89 vs $0.89.
-  Q3 FY2017 operating margin uses the reported figure. Operating income $7,208m, depreciation and amortization $4,272m, interest $1,164m. Retail churn — “retail postpaid churn of 0.97 percent”.
+  Q3 FY2017 operating margin uses the reported figure. Operating income $7,208m, depreciation and amortization $4,272m, interest $1,164m. [Q3_2017]
+  Wireless operating context (unscored)  ·  Retail postpaid churn 0.97% in Q3 FY2017 [Q3_2017]. -7 bp vs Q3 FY2016 [Q3_2016], +3 bp vs Q2 FY2017 [Q2_2017].
   Diluted EPS uses the latest published figure before special items where eligible. FY2016 uses reported EPS $3.21 pending a separate eligible full-year figure. Pre-distribution prices retain FairPoint, Frontier as traded. Update available 2016-04-01. The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. Update available 2017-07-27. The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
   Organic sales and adjusted earnings trends are qualitative. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
   FY2016 10-K, Item 1A (2017-02-21) — “delay full implementation of service offerings or reduce their use of services”. Compare wireline volume losses with new wireless connections.
@@ -49,8 +50,8 @@
   SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 2.41  →  Gap -0.64  [OVERVALUED]
 
   Structural factors:
-    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 14.8x FY17E vs a 15.0x 10-yr median (45th percentile of its own range)  (+0.08 × 25%  =  +0.020)
+    +  Fixed franchise score. Retail postpaid churn 0.97%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.8x FY2016 reported EPS carried forward vs a 15.0x 10-yr median (45th percentile of its own range)  (+0.08 × 25%  =  +0.020)
     -  Growth vs own history: Q3 FY2017 reported growth +2.5% vs a 4.1% 9-yr median  (-0.16 × 20%  =  -0.032)
     +  Quarterly interest expense $1,164m, 3.7% of sales  (+0.30 × 15%  =  +0.045)
 
@@ -146,8 +147,8 @@
   Key catalysts to watch (from the as-of date):
   (1) Next quarterly release — revenue against the Q3 FY2017 reported growth: +2.5% YoY
   (2) Operating margin 22.7% in Q3 FY2017 (+158.6bp YoY)
-    (3) Retail churn — retail postpaid churn of 0.97 percent
-    (4) Compare wireline volume losses with new wireless connections.
+  (3) Check whether retention improves from 0.97% churn as equipment sales and prices change.
+  (4) Compare wireline volume losses with new wireless connections.
   (5) Capital at 15x — Quarterly dividend $0.59 declared 2017-09-07, $2.36 annualized
   ✕ AVOID  |  EPP floor $41.73  |  ADD below ~$39.91  |  TRIM above $58.14
 ════════════════════════════════════════════════════════════════════════

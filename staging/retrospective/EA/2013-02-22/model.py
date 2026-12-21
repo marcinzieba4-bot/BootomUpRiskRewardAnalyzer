@@ -15,6 +15,7 @@ HORIZON_YEARS = 2
 RULE_T = {'revenue': (-31, -7, 18, 44), 'gross': (-930, -410, 120, 590), 'rd': (97, 54, 11, -39), 'marketing': (32, 16, -1, -9), 'margin': (-2590, -1310, -40, 1050)}
 CURRENT_PRICE = 17.81
 PE_PCTL = {'p5': 20.2, 'p10': 23.8, 'p25': 30.0, 'median': 48.9, 'p75': 77.4, 'p90': 211.8, 'max': 246.9}
+PE_SAMPLE = (1257, 224)
 PE_NOW_PCTL = 60
 WINDOW_LABEL = '10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12'
 YEARLY_MIN_PE = [('2003', 15.3, '2003-04-09'), ('2004', 23.6, '2004-02-05'), ('2005', 34.6, '2005-03-23'), ('2006', 67.5, '2006-03-10'), ('2007', 200.9, '2007-01-26'), ('2012', 39.1, '2012-07-26'), ('2013', 48.9, '2013-01-09')]
@@ -41,6 +42,7 @@ LATEST = {'quarter': 'Q3 FY2013', 'release': '2013-01-31', 'revenue_m': 922.0, '
 PREV_SALES = (-0.5594405594405605, 'Q2 FY2013')
 EPP_TODAY_EPS = 0.28
 EPS_LABEL = 'FY2013 GAAP diluted EPS guidance midpoint'
+PE_BASIS = 'FY2013 GAAP EPS guidance midpoint'
 FWD_GUIDE = (-18.5, -11.2)
 FWD_GUIDE_LABEL = 'Q4 FY2013 quarter revenue guide'
 FWD_BASIS_SHORT = 'quarter revenue guide'
@@ -56,9 +58,10 @@ GROUPS = [('Product', 0.703, -20.47511312217195), ('Service and other', 0.219, 2
 GROUPS_BASIS = 'Q3 FY2013 reported net revenue'
 NEXT_PRINT = 'Next earnings release'
 DEAL_TEXT = ''
-SHARE_GAIN_TEXT = 'Recurring sports titles including Madden NFL support repeat demand.'
+SHARE_GAIN_TEXT = 'The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 58.0% of gross profit vs 63.9% a year ago.'
 BALANCE_TEXT = 'Cash and short-term investments of $1,433M against $2,146M of current liabilities.'
 REVENUE_TEXT = 'Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012.'
+OPERATING_BRIDGE = 'Year-on-year change in GAAP revenue ($M)   Product -181  |  Service and other +42  |  Total -139\n  Service and other accounted for 23.8% of revenue vs 16.7% a year ago and contributed +4.0 points to total growth.'
 CAPITAL_RETURN = 'No cash dividend declared.'
 THEME_FACTORS = []
 THEME_SIGNAL_NAME = 'Disruption theme'
@@ -143,7 +146,7 @@ GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10))
                    if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
-    (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
+    (f"Multiple: {PE_NOW:.1f}x on {PE_BASIS} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
     ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
       f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
@@ -315,6 +318,16 @@ adj_gap  = ev["gap"]
 _verdict = ev["verdict"]
 ratio_b  = ev["rb"]
 signal_short, signal_full = legacy_tier(ratio_b)
+# The house ratio uses BEAR even if compounding the guide puts BASE lower.
+# Show the one-input downside check separately. Never change the r2 tier.
+inversion_note = ""
+if SCENARIOS["BASE"][2] < SCENARIOS["BEAR"][2]:
+    low = SCENARIOS["BASE"][2]
+    loss = (CURRENT_PRICE - low) / CURRENT_PRICE
+    stress_rb = round(loss / ev["up"], 2) if ev["up"] > 0 else float("inf")
+    ratio_text = (f"{stress_rb:.2f}x" if ev["up"] > 0 else "∞ because BULL offers no upside")
+    inversion_note = (f"BASE falls below BEAR. Using the lowest price (${low:,.2f}) gives {loss:.1%} downside "
+                      f"and Ratio B of {ratio_text} ({legacy_tier(stress_rb)[0]}). The saved tier uses BEAR.")
 L = LATEST
 _rev_move = (f"revenue went from {PREV_SALES[0]:+.1f}% ({PREV_SALES[1]}) to {L['sales_pct']:+.1f}% YoY ({L['quarter']}), "
              f"{L['seq_pct']:+.1f}% on the quarter before")
@@ -348,6 +361,7 @@ print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sale
 print(f"  R&D ${L['rd_m']:,.0f}M and marketing ${L['marketing_m']:,.0f}M. Operating margin {L['margin']:.2f}% ({L['margin_bp']:+.1f}bp). "
       f"EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}")
 print(f"  {REVENUE_TEXT}")
+print(f"  {OPERATING_BRIDGE}")
 for year, reason in EPS_EXCLUDED.items():
     if reason != 'GAAP loss':
         print(f"  FY{year} excluded. {reason}")
@@ -380,6 +394,13 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     print(f"  {name_:<34}  {bv_s:>8}  {f'{op}{bf:.1f}{u}':>8}  {f'{op}{blf:.1f}{u}':>8}  {f'{op}{xf:.1f}{u}':>8}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
 print("\n  Development and marketing cost growth each carry 15%. Both also affect operating margin.")
+if L["bookings"]:
+    now, prior = L["bookings"]
+    growth = round(100 * (now / prior - 1), 1)
+    alternate = score_signal(growth, *RULE_T["revenue"][1:], True)
+    booking_proxy = proxy_composite + WEIGHTS[0] * (alternate - scored[0][-2])
+    print(f"  Net bookings growth of {growth:+.1f}% scores {alternate}/4 on the sales scale. "
+          f"Substituting only this signal gives {booking_proxy:.2f}/4. The model scores GAAP revenue.")
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
 print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")
@@ -411,6 +432,11 @@ print(f"""
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
 print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL})")
+print(f"  Of {PE_SAMPLE[0]:,} daily multiples, {PE_SAMPLE[1]:,} use {PE_BASIS}. "
+      f"The remaining {PE_SAMPLE[0] - PE_SAMPLE[1]:,} use historical earnings.")
+if _FY[-1] < _RY[-1]:
+    print(f"  The latest qualifying annual earnings are from FY{_FY[-1]}. "
+          "Interpret the historical multiple and the floor with caution.")
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median of calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
 print(f"  {'─'*60}")
@@ -466,6 +492,11 @@ _read = ("the price asks for more than the numbers support" if adj_gap < -0.20 e
 print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2f}  /  Current: {CUR}{CURRENT_PRICE:,.2f}")
 print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
 print(f"  Downside (→ Bear {CUR}{SCENARIOS['BEAR'][2]:.2f}): {ev['down']*100:.1f}%   Upside (→ Bull {CUR}{SCENARIOS['BULL'][2]:.2f}): {ev['up']*100:.1f}%   Ratio B {ratio_b:.2f}x  →  {signal_full}")
+if inversion_note:
+    print(f"  WARNING   {inversion_note}")
+    print(f"  BASE compounds {SCENARIO_CAGR['BASE']:+.1%} a year vs {SCENARIO_CAGR['BEAR']:+.1%} for BEAR. "
+          f"Sales contribute {FWD_MID * 100:+.1f} points, margin {MARGIN_CONTRIB * 100:+.1f} "
+          f"and share count {BUYBACK * 100:+.1f}.")
 print(f"""
   To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f} the market needs {CUR}{market_target_ev:,.2f} in two years —
   {_band}. The closest market composite is {mkt_composite:.2f} against a model
@@ -504,12 +535,21 @@ print("═" * W)
 if DEAL_TEXT:
     print("  " + DEAL_TEXT)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
+if DEAL_TEXT:
+    print(f"  (1) If EA reports again, compare revenue growth with {L['sales_pct']:+.1f}% in {L['quarter']}.")
+else:
+    print(f"  (1) {NEXT_PRINT} — revenue against the {FWD_GUIDE_LABEL}: {_pct_range(*FWD_GUIDE)} YoY")
 print(f"  (2) Gross margin against {L['gross_margin']:.2f}% in {L['quarter']}.")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")
-print(f"  (5) Capital at {PE_NOW:.0f}x — {CAPITAL_RETURN}")
-print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
+print(f"  (5) Capital at {PE_NOW:.1f}x on {PE_BASIS} — {CAPITAL_RETURN}")
+if inversion_note or DEAL_TEXT or _FY[-1] < _RY[-1]:
+    caveat = ("BASE falls below BEAR" if inversion_note else
+              "standalone scenarios exclude completion risk" if DEAL_TEXT else
+              f"historical EPS ends in FY{_FY[-1]}")
+    print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  Trading levels omitted because {caveat}.")
+else:
+    print(f"  {signal_full}  |  EPP floor {CUR}{epp_updated:,.2f}  |  ADD below ~{CUR}{SCENARIOS['BASE'][2]*0.85:,.2f}  |  TRIM above {CUR}{SCENARIOS['BULL'][2]:,.2f}")
 print("═" * W)
 print()
 
@@ -518,12 +558,12 @@ summary = (
     f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {PE_BASIS} of ${EPP_TODAY_EPS:.2f}) | "
     f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}.{fit_note} "
+    f"At {PE_NOW:.1f}x on {PE_BASIS} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}.{fit_note} "
     f"{FWD_GUIDE_LABEL} at {FWD_MID*100:+.1f}% YoY feeds BASE. "
     f"{DEAL_TEXT or (THEME_SUMMARY[0].upper() + THEME_SUMMARY[1:] + '.')}"
-)
+) + (" " + inversion_note if inversion_note else "")
 RESULT = {
     "ticker":           TICKER,
     "company":          COMPANY,

@@ -19,6 +19,10 @@
   Q4 FY2022 (2023-01-25): revenue $31.343B +0.8% YoY (+4.3% QoQ). U.S. wireless service $15.434B +5.2%. Wireless subscribers 217.397M +7.7%.
   Operating expenses +100.1%. Operating margin -67.29% (-8303.3bp); EPS $(3.20) vs $0.66
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service +765   Other incl. eliminations -517   Total +248
+  The rest of the business absorbed 68% of the wireless service gain.
+  Profit change (USD millions, YoY)   Reported operating -25,986   Net nonoperating -3,352   Pretax -29,338
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2023 outlook (2023-01-25): Adjusted EPS* of $2.35 to $2.45. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
   FY2020 excluded. Loss year with recurring amortization excluded from the reconciliation.
@@ -44,11 +48,11 @@
   Market composite:   1.42 / 4.00  (closest grid fit to the 15%/yr hurdle from $19.44)
   SCA adjustment:    +0.21  ·  EPP-distance adj +0.20  →  Adj composite 2.11  →  Gap +0.69  [UNDERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 6.4x FY23E vs a 14.1x 10-yr ex-FY17 ex-FY20 ex-FY22 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 49.2% of sales (+2.1pp YoY).  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.4x FY2021 reported EPS vs a 14.1x 10-yr ex-FY17 ex-FY20 ex-FY22 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2022 revenue growth +0.8% vs a 2.9% 9-yr median  (-0.21 × 20%  =  -0.042)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 36.8% of carried FY2021 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $15.434B in Q4 FY2022. FY2022 Form 10-K, 2023-02-14, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.
   On watch. Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

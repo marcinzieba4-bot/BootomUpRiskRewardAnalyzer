@@ -18,7 +18,11 @@
   FY2023E = FY22 $6.991B × (1 + 9.4%: annual guide midpoint); split pro rata to Q2 FY2023 reported net revenue
   Q2 FY2023 (2022-11-02): revenue $1.904B +4.3% YoY (+7.8% QoQ). Gross margin 75.74% (+278.9bp).
   R&D $565M and marketing $233M. Operating margin 22.43% (+380.7bp). EPS $1.07 vs $1.02
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $1,754M (-5.2% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game -15  |  Live services and other +93  |  Total +78
+  Live services and other accounted for 68.4% of revenue vs 66.2% a year ago and contributed +5.1 points to total growth.
+  Net bookings were $1,754M vs $1,851M (-5.2%). The gap to GAAP revenue growth was -9.5 points.
+  Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
   Q3 FY2023 net revenue guide of $1,825 to $1,925 million compares with $1,789M in Q3 FY2022. FY2023 outlook dated 2022-11-02 gives GAAP net revenue of $7,550 to $7,750 million and diluted EPS of $3.11 to $3.34. GAAP cost of revenue of $1,867.5M and operating expenses of $4,270.0M at the midpoints imply a 19.77% operating margin.
@@ -40,14 +44,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of -5.2% scores 2/4 on the sales scale. Substituting only this signal gives 2.65/4. The model scores GAAP revenue.
 
   Proxy composite:    2.65 / 4.00
   Market composite:   2.41 / 4.00  (closest grid fit to the 15%/yr hurdle from $123.89)
   SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.57  →  Gap +0.16  [FAIRLY VALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 38.4x FY23E vs a 29.1x 8.8-yr ex-FY13 ex-FY14 median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 39.2% of gross profit vs 41.5% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 38.4x on FY2023 GAAP EPS guidance midpoint vs a 29.1x 8.8-yr ex-FY13 ex-FY14 median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
     -  Growth vs own history: Q3 FY2023 quarter revenue guide +2-7.6% vs a 6.3% 9-yr median  (-0.15 × 20%  =  -0.030)
     +  Cash and short-term investments of $1,874M against $2,561M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -73,6 +78,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.23  (FY2023 GAAP diluted EPS guidance midpoint)
+  Of 2,210 daily multiples, 192 use FY2023 GAAP EPS guidance midpoint. The remaining 2,018 use historical earnings.
   Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 34.6x, 2023 38.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $67.73/share
@@ -147,7 +153,7 @@
   (2) Gross margin against 75.74% in Q2 FY2023.
   (3) Development spending growth versus sales (-2.1pp gap).
   (4) Marketing spending growth versus sales (-4.3pp gap).
-  (5) Capital at 38x — Quarterly dividend of $0.19 announced in the filing dated 2022-11-02, annualized at $0.76.
+  (5) Capital at 38.4x on FY2023 GAAP EPS guidance midpoint — Quarterly dividend of $0.19 announced in the filing dated 2022-11-02, annualized at $0.76.
   ◐ WATCHLIST  |  EPP floor $67.73  |  ADD below ~$122.94  |  TRIM above $201.78
 ════════════════════════════════════════════════════════════════════════
 

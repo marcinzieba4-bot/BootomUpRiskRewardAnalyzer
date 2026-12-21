@@ -19,6 +19,9 @@
   Q2 FY2020 (2020-07-23): revenue $40.950B -8.9% YoY (-4.3% QoQ). U.S. wireless service $13.669B -1.1%. Wireless subscribers 171.407M +8.1%.
   Operating expenses -0.1%. Operating margin 8.63% (-805.7bp); EPS $0.17 vs $0.51
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service -155   Other incl. eliminations -3,852   Total -4,007
+  Profit change (USD millions, YoY)   Reported operating -3,968   Net nonoperating +1,393   Pretax -2,575
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   Guidance withdrawn 2020-04-22. BASE uses quarterly revenue growth.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
 
@@ -45,11 +48,11 @@
   Market composite:   3.47 / 4.00  (closest grid fit to the 15%/yr hurdle from $30.04)
   SCA adjustment:    -0.07  ·  EPP-distance adj +0.00  →  Adj composite 1.58  →  Gap -1.89  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 15.9x FY20E vs a 14.3x 10-yr ex-FY17 median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 33.4% of sales (+2.6pp YoY).  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.9x FY2019 reported EPS vs a 14.3x 10-yr ex-FY17 median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
     -  Growth vs own history: Q2 FY2020 revenue growth -8.9% vs a 2.9% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 110.1% of carried FY2019 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $13.669B in Q2 FY2020. FY2019 Form 10-K, 2020-02-20, on competition: “increased competition from streaming services”. The Time Warner acquisition adds content production and television networks.
   On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

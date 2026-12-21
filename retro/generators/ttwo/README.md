@@ -82,6 +82,18 @@ The May 2022 guide was standalone. The company reported the Zynga close in a fil
 
 Launch notices affect the narrative as filed. The [November 2026 sell-through disclosure](https://www.sec.gov/Archives/edgar/data/946581/000162828026075217/exhibit9918k.htm) enters on November 20. A retail launch estimate does not replace publisher revenue guidance. The bridge splits the full-year midpoint by the latest quarter's geography. Early releases supply rounded geographic percentages. The bridge EPS check retains the last full-year GAAP net margin through losses. The issuer does not explicitly target operating margin in these outlooks. The main margin step is zero.
 
+## Interpreting the weekly checks
+
+The release comparison divides the quarter’s midpoint by the full-year midpoint on the same revenue basis. The remaining three quarters include any already reported results. Annual growth uses consecutive fiscal years on GAAP revenue, excluding the distribution sale and calendar break. A deal can still make year-over-year growth unrepresentative. The difference between the quarterly and annual growth rates measures the risk of projecting a launch quarter into both forecast years.
+
+Recurrent revenue is approximate because the issuer rounds the percentage. Multiply the current quarter’s GAAP revenue by that share. For annual Grand Theft Auto exposure `s` expressed as a fraction of sales, a 1% shortfall requires growth of `s / (1 − s)` percent elsewhere to offset it. This uses the mix in the latest available annual filing. No percentage is imputed for the two filings that supply only narrative evidence.
+
+When earnings roll forward from an earlier profitable year, multiply that EPS by the current diluted share count and divide by midpoint sales to see the net margin it requires. A negative BULL bridge gets a similar test with BULL EPS, projected shares and BULL revenue. Both are approximations, especially on deferral-adjusted sales. Adding back goodwill impairment alone measures the remaining operating loss before interest and tax. It leaves the reported net margin and the P/E history intact.
+
+If BASE falls below BEAR, the report also measures downside to the lowest price against the original BULL upside. The usual tier cutoffs apply to this second ratio. A rounded zero leaves no usable add level. These display checks leave r2 scores, classifications and scenario prices unchanged.
+
+The separate [recognition test](recognition.py) checks, in hindsight, whether bookings, revenue or management’s outlook better anticipated the next release. Run `python3 -I retro/generators/ttwo/recognition.py --check` from the repository root to verify the [published results](../../../staging/retrospective/TTWO/FINDINGS.md#did-bookings-anticipate-next-quarters-revenue). Add `--details` to print each pair. The builder never imports this test.
+
 ## P/E, durability and checks
 
 The April 2005 3-for-2 split precedes every snapshot. Restated figures and Yahoo history share the same basis. FY2001 had a loss, so the first positive EPS observation here is FY2002. The 2008 [rights redemption](https://www.sec.gov/Archives/edgar/data/946581/000110465908059700/a08-23903_18k.htm) paid $0.0001 per right. The vendor shows $0.001. No regular annual cash dividend enters valuation. A vendor cash event in a separate total-return calculation can therefore differ from the contractual amount.

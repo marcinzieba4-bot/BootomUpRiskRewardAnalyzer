@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2012-05-18) ✕ AVOID — Ratio B 5.35x (48.8% downside to Bear $21.25 / +9.1% upside to Bull $45.32) | Adj composite 2.50 vs market 3.77: gap -1.27 [OVERVALUED] | +28% vs the EPP floor $32.56 (13x FY12E $2.50) | Conservative 2-yr case: +4.8% total (+2.4%/yr CAGR) | At 16.6x FY12E the 15% hurdle price $54.92 sits above the BULL case; revenue +4.6% YoY in Q1 FY2012, forward revenues +4.6% (Q1 FY2012 reported growth); no disruption theme on watch. Closest grid EV $52.06 misses the hurdle target by $2.87. Interpret the composite gap with caution.",
+ "summary": "VZ (retrospective, 2012-05-18) ✕ AVOID — Ratio B 5.35x (48.8% downside to Bear $21.25 / +9.1% upside to Bull $45.32) | Adj composite 2.50 vs market 3.77: gap -1.27 [OVERVALUED] | +28% vs the EPP floor $32.56 (13x FY2012 adjusted guidance $2.50) | Conservative 2-yr case: +4.8% total (+2.4%/yr CAGR) | At 16.6x on FY2012 adjusted guidance, the 15% hurdle price $54.92 sits above the BULL case; revenue +4.6% YoY in Q1 FY2012, forward revenues +4.6% (Q1 FY2012 reported growth); no disruption theme on watch. Closest grid EV $52.06 misses the hurdle target by $2.87. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "MERGER",
@@ -449,6 +449,14 @@
    "accepted": "accepted 2009-01-09 16:39 ET (after the close), so dated the next trading day",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312509004119/0001193125-09-004119.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q1_2011",
+   "published": "2011-04-21",
+   "title": "Verizon Q1 FY2011 results (earnings release)",
+   "accepted": "accepted 2011-04-21 07:58 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312511104504/0001193125-11-104504.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "G20120124",

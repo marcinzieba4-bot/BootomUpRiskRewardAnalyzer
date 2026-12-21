@@ -21,15 +21,21 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.3244 as of 2010-12-10.
   Quarter versus year ago (€m). Revenue 15,601 vs 16,262, EBITDA 4,761 vs 5,394, EBIT 1,941 vs 2,498, operating cash 3,843 vs 5,343, parent profit 1,035 vs 959.
   Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
+  FY2009 sales change (€m). Group +2,936, of which international +3,758 and Germany -822 based on rounded revenue shares.
+  Q3 2010 change from a year ago (€m). EBITDA -633, EBIT -557, operating cash -1,500, profit attributable to the parent +76.
+  Reported sales growth was -3.0% over 9 months vs -4.1% in the quarter, both YoY.
+  Substituting cumulative growth in BASE alone gives $0.92 EPS at the horizon and $12.33 per ADR vs $12.06 at the quarterly rate.
   The annual outlook targets about €20bn of adjusted EBITDA. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2010 reported revenue growth in euros as the forward proxy. The company filed to end its NYSE listing. Q2 moves the UK mobile business to equity accounting.
   R2009Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €40.9bn.
   Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
 
   Bridge checks use FY2009 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2010E EPS check:  €61.960B × 4.11% pre-tax × (1 − 67.12%) ÷ 4.3400B  ≈  $0.26
-  FY2012E BEAR check: €61.960B × 4.11% pre-tax × (1 − 67.12%) ÷ 4.3410B  ≈  $0.26  (scenario $0.31)
-  FY2012E BULL check: €64.500B × 4.51% pre-tax × (1 − 67.12%) ÷ 4.3410B  ≈  $0.29  (scenario $0.90)
+  FY2009 group earnings after tax were €873m. The parent recorded €353m.
+  The group margin includes the €520m difference. ADR holders participate in parent earnings.
+  FY2010E EPS check:  €61.960B × 4.11% pre-tax × (1 − 67.12%) × 1.3244 USD/EUR ÷ 4.3400B  ≈  $0.26
+  FY2012E BEAR check: €61.960B × 4.11% pre-tax × (1 − 67.12%) × 1.3244 USD/EUR ÷ 4.3410B  ≈  $0.26  (scenario $0.31)
+  FY2012E BULL check: €64.500B × 4.51% pre-tax × (1 − 67.12%) × 1.3244 USD/EUR ÷ 4.3410B  ≈  $0.29  (scenario $0.90)
+  Using the parent margin instead gives $0.10 per ADR for FY2010E. The valuation carries $0.98 from FY2006.
   Every 1pp of pre-tax margin ≈ $0.062 EPS ≈ $0.83/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -48,30 +54,38 @@
 
   Structural factors:
     +  Network franchise. FY2009 international revenue 56.6% of group sales  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 13.3x FY10E vs a 13.4x 5.9-yr ex-FY07 ex-FY08 ex-FY09 median (46th percentile of its own range)  (+0.07 × 25%  =  +0.018)
+    +  Multiple: 13.3x FY2006 IFRS EPS carried into FY10E vs a 13.4x 5.9-yr ex-FY07 ex-FY08 ex-FY09 median (46th percentile of its own range)  (+0.07 × 25%  =  +0.018)
     -  Growth vs own history: Q3 2010 reported revenue growth -4.1% vs a 2.4% 4-yr median  (-0.50 × 20%  =  -0.100)
     +  FY2009 net debt €40.9bn, operating cash €15.79bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     -4.1%     +3.0%   +7.1%  Customer or price pressure
-  EBITDA growth                         -11.7%    -42.0%  -30.3%  Service gross profit weakens
-  EBIT margin change                  -291.9bp  -420.0bp  -128.1bp  Operating costs outpace sales
-  Operating cash margin change        -822.3bp  -600.0bp  +222.3bp  Less cash collected per euro of sales
-  Parent net profit growth               +7.9%    -64.0%  -71.9%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     -4.1%      +3.0%     +7.1pp  Customer or price pressure
+  EBITDA growth                         -11.7%     -42.0%    -30.3pp  Service gross profit weakens
+  EBIT margin change                  -291.9bp   -420.0bp   -128.1bp  Operating costs outpace sales
+  Operating cash margin change        -822.3bp   -600.0bp   +222.3bp  Less cash collected per euro of sales
+  Parent net profit growth               +7.9%     -64.0%    -71.9pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$8.32  (model)  /  $3.53 (defined)
-  Bear probability (proxy model):  20.2%
-
-  KEY TRIGGER: net revenue went from -4.4% (Q2 2010) to -4.1% YoY (Q3 2010), +0.5% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%            $8.32
+  Reference values / 2 (neutral)                 1.70         36.7%            $9.47
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%            $6.13
+  All six scores at BEAR / 1                     1.00         72.2%            $6.13
+  Each weighted price blends all four cases. BEAR alone is $3.53.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 20.2% weight. These weights are model assumptions.
+  Net revenue went from -4.4% (Q2 2010) to -4.1% YoY (Q3 2010), +0.5% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08.
-  Today's normalized EPS:          $0.98  (FY2010E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Today's normalized EPS:          $0.98  (FY2010E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2009. The eligibility screen carries earnings from 3 fiscal years earlier.)
   Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2010 11.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $10.78/share

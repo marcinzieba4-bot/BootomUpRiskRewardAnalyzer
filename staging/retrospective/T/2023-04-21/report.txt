@@ -19,6 +19,11 @@
   Q1 FY2023 (2023-04-20): revenue $30.139B +1.4% YoY (-3.8% QoQ). U.S. wireless service $15.483B +5.2%. Wireless subscribers 222.839M +13.3%.
   Operating expenses -0.2%. Operating margin 19.91% (+127.9bp); EPS $0.57 vs $0.65
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service +759   Other incl. eliminations -332   Total +427
+  The rest of the business absorbed 44% of the wireless service gain.
+  Profit change (USD millions, YoY)   Reported operating +465   Net nonoperating -1,287   Pretax -822
+  Operating and pretax income moved in opposite directions.
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   FY2023 outlook (2023-01-25): Adjusted EPS* of $2.35 to $2.45. Adjusted targets are on a different basis from reported earnings and do not enter valuation. BASE uses quarterly revenue growth.
   FY2017 excluded. Tax reform benefit exceeds half the reported EPS and the reconciliation removes amortization too.
   FY2020 excluded. Loss year with recurring amortization excluded from the reconciliation.
@@ -44,11 +49,11 @@
   Market composite:   1.37 / 4.00  (closest grid fit to the 15%/yr hurdle from $18.22)
   SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.72  →  Gap +1.35  [UNDERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 6.0x FY23E vs a 14.0x 10-yr ex-FY17 ex-FY20 ex-FY22 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 51.4% of sales (+1.8pp YoY).  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.0x FY2021 reported EPS vs a 14.0x 10-yr ex-FY17 ex-FY20 ex-FY22 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q1 FY2023 revenue growth +1.4% vs a 2.9% 9-yr median  (-0.15 × 20%  =  -0.030)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 36.8% of carried FY2021 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $15.483B in Q1 FY2023. FY2022 Form 10-K, 2023-02-14, on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.
   On watch. Equity exposure via DIRECTV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

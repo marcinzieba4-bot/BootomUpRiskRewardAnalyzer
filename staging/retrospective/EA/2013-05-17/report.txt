@@ -19,9 +19,11 @@
   Q4 FY2013 (2013-05-08): revenue $1.209B -11.6% YoY (+31.1% QoQ). Gross margin 74.44% (+178.1bp).
   R&D $287M and marketing $198M. Operating margin 25.56% (-112.3bp). EPS $1.05 vs $1.20
   Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012, FY2013.
+  Year-on-year change in GAAP revenue ($M)   Product -193  |  Service and other +34  |  Total -159
+  Service and other accounted for 29.5% of revenue vs 23.6% a year ago and contributed +2.5 points to total growth.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
-  Q1 FY2014 net revenue guide of $875 million compares with $955M in Q1 FY2013. FY2014 outlook dated 2013-05-08 gives GAAP net revenue of $3,500 million and diluted EPS of ($0.97). The guidance midpoint is a loss, so it has no P/E.
+  Q1 FY2014 net revenue guide of $875 million compares with $955M in Q1 FY2013. FY2014 outlook dated 2013-05-08 gives GAAP net revenue of $3,500 million and diluted EPS of ($0.97). The guidance midpoint is nonpositive, so it has no P/E. FY2007 earnings predate 6 excluded fiscal years. Check whether that profit still represents the business.
 
   FY2014E EPS check:  $3.500B × 3.2% operating × (1−29.5%) ÷ 0.307B  =  $0.26  (model anchor $0.24)
   FY2016E BEAR check: $3.500B × 3.2% × (1−29.5%) ÷ 0.308B  =  $0.26  (scenario $0.02)
@@ -46,8 +48,8 @@
   SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 1.97  →  Gap -1.34  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 92.5x FY14E vs a 69.6x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 31.9% of gross profit vs 27.6% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 92.5x on FY2007 GAAP EPS carried forward vs a 69.6x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
     -  Growth vs own history: Q1 FY2014 quarter revenue guide -8.4% vs a 4.7% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and short-term investments of $1,680M against $1,917M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -72,7 +74,9 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $0.24  (last usable full year, FY2007 diluted EPS carried forward)
+  Today's normalized EPS:          $0.24  (last usable full year, FY2007 GAAP EPS carried forward)
+  Of 1,009 daily multiples, 35 use FY2007 GAAP EPS carried forward. The remaining 974 use historical earnings.
+  The latest qualifying annual earnings are from FY2007. Interpret the historical multiple and the floor with caution.
   Min viable P/E at panic:          51x  [median of calendar-year P/E lows: 2003 16.1x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 200.9x, 2013 70.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $12.24/share
@@ -147,7 +151,7 @@
   (2) Gross margin against 74.44% in Q4 FY2013.
   (3) Development spending growth versus sales (+16.4pp gap).
   (4) Marketing spending growth versus sales (-1.9pp gap).
-  (5) Capital at 93x — No cash dividend declared.
-  ✕ AVOID  |  EPP floor $12.24  |  ADD below ~$11.83  |  TRIM above $18.68
+  (5) Capital at 92.5x on FY2007 GAAP EPS carried forward — No cash dividend declared.
+  ✕ AVOID  |  EPP floor $12.24  |  Trading levels omitted because historical EPS ends in FY2007.
 ════════════════════════════════════════════════════════════════════════
 

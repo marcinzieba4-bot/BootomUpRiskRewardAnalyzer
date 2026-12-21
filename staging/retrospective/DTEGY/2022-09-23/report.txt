@@ -21,6 +21,10 @@
   Each ADR represents one ordinary share. ECB USD per EUR 0.9754 as of 2022-09-23.
   Quarter versus year ago (€m). Revenue 28,168 vs 26,593, EBITDA 9,927 vs 10,469, EBIT 2,356 vs 3,688, operating cash 8,621 vs 8,080, parent profit 1,460 vs 1,879.
   Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
+  FY2021 sales change (€m). Group +7,795, of which international +7,517 and Germany +278 based on rounded revenue shares.
+  Q2 2022 change from a year ago (€m). EBITDA -542, EBIT -1,332, operating cash +541, profit attributable to the parent -419.
+  Reported sales growth was +6.1% over 6 months vs +5.9% in the quarter, both YoY.
+  Substituting cumulative growth in BASE alone gives $0.93 EPS at the horizon and $18.51 per ADR vs $18.51 at the quarterly rate.
   The annual outlook envisages stable revenue. Its 1–2% growth rate is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2022 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook above €36.6bn. Q2 adjusted EBITDA after leases outlook ~€37bn.
   R2021Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn.
   Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
@@ -28,10 +32,12 @@
   Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
 
   Bridge checks use FY2021 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2022E EPS check:  €115.210B × 7.28% pre-tax × (1 − 22.92%) ÷ 4.8130B  ≈  $1.31
-  FY2024E BEAR check: €115.210B × 7.28% pre-tax × (1 − 22.92%) ÷ 4.9335B  ≈  $1.28  (scenario $0.57)
-  FY2024E BULL check: €132.410B × 7.68% pre-tax × (1 − 22.92%) ÷ 4.9335B  ≈  $1.55  (scenario $0.93)
+  FY2021 group earnings after tax were €6,103m. The parent recorded €4,176m.
+  The group margin includes the €1,927m difference. ADR holders participate in parent earnings.
+  FY2022E EPS check:  €115.210B × 7.28% pre-tax × (1 − 22.92%) × 0.9754 USD/EUR ÷ 4.8130B  ≈  $1.31
+  FY2024E BEAR check: €115.210B × 7.28% pre-tax × (1 − 22.92%) × 0.9754 USD/EUR ÷ 4.9335B  ≈  $1.28  (scenario $0.57)
+  FY2024E BULL check: €132.410B × 7.68% pre-tax × (1 − 22.92%) × 0.9754 USD/EUR ÷ 4.9335B  ≈  $1.55  (scenario $0.93)
+  Using the parent margin instead gives $0.90 per ADR for FY2022E. The valuation carries $0.85 from FY2021.
   Every 1pp of pre-tax margin ≈ $0.180 EPS ≈ $3.58/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -50,25 +56,33 @@
 
   Structural factors:
     +  Network franchise. FY2021 international revenue 77.0% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 21.0x FY22E vs a 19.9x 10-yr ex-FY12 ex-FY13 ex-FY18 median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
+    -  Multiple: 21.0x FY2021 IFRS EPS carried into FY22E vs a 19.9x 10-yr ex-FY12 ex-FY13 ex-FY18 median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
     +  Growth vs own history: Q2 2022 reported revenue growth +5.9% vs a 5.6% 9-yr median  (+0.03 × 20%  =  +0.006)
     +  FY2021 net debt €132.1bn, operating cash €32.17bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     +5.9%     +3.0%   -2.9%  Customer or price pressure
-  EBITDA growth                          -5.2%    -42.0%  -36.8%  Service gross profit weakens
-  EBIT margin change                  -550.4bp  -420.0bp  +130.4bp  Operating costs outpace sales
-  Operating cash margin change         +22.2bp  -600.0bp  -622.2bp  Less cash collected per euro of sales
-  Parent net profit growth              -22.3%    -64.0%  -41.7%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     +5.9%      +3.0%     -2.9pp  Customer or price pressure
+  EBITDA growth                          -5.2%     -42.0%    -36.8pp  Service gross profit weakens
+  EBIT margin change                  -550.4bp   -420.0bp   +130.4bp  Operating costs outpace sales
+  Operating cash margin change         +22.2bp   -600.0bp   -622.2bp  Less cash collected per euro of sales
+  Parent net profit growth              -22.3%     -64.0%    -41.7pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$14.53  (model)  /  $9.69 (defined)
-  Bear probability (proxy model):  8.4%
-
-  KEY TRIGGER: net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%           $14.53
+  Reference values / 2 (neutral)                 1.70         36.7%           $15.68
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%           $12.32
+  All six scores at BEAR / 1                     1.00         72.2%           $12.32
+  Each weighted price blends all four cases. BEAR alone is $9.69.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 8.4% weight. These weights are model assumptions.
+  Net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────

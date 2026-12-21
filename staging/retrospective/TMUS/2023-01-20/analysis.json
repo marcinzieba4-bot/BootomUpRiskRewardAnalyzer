@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TMUS (retrospective, 2023-01-20) ✕ AVOID — Ratio B 4.98x (89.2% downside to Bear $15.62 / +17.9% upside to Bull $171.12) | Adj composite 1.65 vs market 2.95: gap -1.30 [OVERVALUED] | +94% vs the EPP floor $74.71 (31x FY22E $2.41) | Conservative 2-yr case: -45.2% total (-26.0%/yr CAGR) | At 60.2x FY22E the 15% hurdle price $191.92 sits above the BULL case; service revenue +4.3% YoY in Q3 2022. BASE uses -0.75% (Q3 2022 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "summary": "TMUS (retrospective, 2023-01-20) ✕ AVOID — Ratio B 4.98x (89.2% downside to Bear $15.62 / +17.9% upside to Bull $171.12) | Adj composite 1.65 vs market 2.95: gap -1.30 [OVERVALUED] | +94% vs the EPP floor $74.71 (31x FY2021 GAAP continuing EPS $2.41) | Conservative 2-yr case: -45.2% total (-26.0%/yr CAGR) | The stock trades at 60.2x carried FY2021 GAAP continuing EPS. The 15% hurdle price $191.92 sits above the BULL case. Service revenue +4.3% YoY in Q3 2022. BASE uses -0.75% (Q3 2022 total revenue growth). No live substitution theme is evidenced for wireless access.",
  "sources": [
   {
    "id": "A20220908",
@@ -326,6 +326,19 @@
    "exhibits": [
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000009/tmus12312021ex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000009/tmus12312021ex992.htm"
+   ]
+  },
+  {
+   "id": "R2022Q1",
+   "published": "2022-04-27",
+   "title": "T-Mobile US, Inc. Q1 2022 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000077/tmus-20220427.htm",
+   "filed": "accepted 2022-04-27 06:58 ET (before the open)",
+   "accession": "0001283699-22-000077",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000077/tmus03312022ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000077/tmus03312022ex992.htm"
    ]
   },
   {

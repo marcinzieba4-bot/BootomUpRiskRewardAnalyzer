@@ -51,6 +51,44 @@ def compare(current, prior):
                 margin=(signal_margin(current) - signal_margin(prior)) * 100)
 
 
+def operating_bridge(latest):
+    """Reconcile the same filing's dollar changes. Keep segment and group scopes distinct."""
+    current, prior = latest["current"], latest["prior"]
+    service = current["service"] - prior["service"]
+    sales = current["revenue"] - prior["revenue"]
+    mix = current["service"] / current["revenue"] * 100
+    change = mix - prior["service"] / prior["revenue"] * 100
+    lines = []
+    if "comparable_growth" in latest:
+        # Cingular was not consolidated in the group comparator.
+        franchise = f"U.S. wireless service is {mix:.1f}% of sales. The prior group had a different scope."
+        lines.append(f"U.S. wireless service changed by USD {service:+,}M year over year. The prior group "
+                     "did not consolidate Cingular, so the revenue comparison spans different businesses.")
+    else:
+        franchise = f"U.S. wireless service is {mix:.1f}% of sales ({change:+.1f}pp YoY)."
+        lines.append(f"Sales change (USD millions, YoY)   U.S. wireless service {service:+,}   "
+                     f"Other incl. eliminations {sales-service:+,}   Total {sales:+,}")
+        if service > 0 and sales < service:
+            lines.append("The rest of the business absorbed " +
+                         ("all of the wireless service gain." if sales <= 0 else
+                          f"{(service-sales)/service:.0%} of the wireless service gain."))
+        elif service < 0 and sales > 0:
+            lines.append("Growth outside wireless service more than offset its decline.")
+    op = current["op"] - prior["op"]
+    pretax = current["pretax"] - prior["pretax"]
+    lines.append(f"Profit change (USD millions, YoY)   Reported operating {op:+,}   "
+                 f"Net nonoperating {pretax-op:+,}   Pretax {pretax:+,}")
+    if op * pretax < 0:
+        lines.append("Operating and pretax income moved in opposite directions.")
+    lines.append("The nonoperating balance includes financing and other items. It cannot isolate interest expense.")
+    return franchise, lines
+
+
+def revenue_floor(guide):
+    """Only explicit lower bounds. A point estimate can also have equal endpoints."""
+    return "revenue_pct" in guide and guide["note"].startswith("Lower bound")
+
+
 def revised(release, as_of):
     """Keep the original earnings date. Apply later comparisons only when public."""
     data = {k: v for k, v in release.items() if k != "restated"}
@@ -163,6 +201,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert 4 * (latest["fy"] - previous["fy"]) + latest["q"] - previous["q"] == 1
     current, prior = latest["current"], latest["prior"]
     signals = compare(current, prior)
+    franchise, bridge = operating_bridge(latest)
     forward = round(signals["revenue"], 1)
     year, years = annual["year"], annual["years"]
     assert year == latest["fy"] - (latest["q"] != 4)
@@ -232,6 +271,8 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd = tuple(guide.get("revenue_pct", (forward, forward)))
     guided = "revenue_pct" in guide
     label = f"FY{fy} revenue outlook" if guided else f"{latest['quarter']} revenue growth"
+    if revenue_floor(guide):
+        label = f"FY{fy} revenue growth lower bound"
     guide_text = ""
     if guide:
         ids.append(guide["source"])
@@ -247,7 +288,11 @@ def build(as_of, facts, raw, spx, engine, out):
                 guide_text += guide["note"] + " "
             if "adjusted_eps" in guide or "adjusted_margin_pct" in guide:
                 guide_text += "Adjusted targets are on a different basis from reported earnings and do not enter valuation. "
-    guide_text += ("BASE uses the revenue outlook." if guided else "BASE uses quarterly revenue growth.")
+    if revenue_floor(guide):
+        guide_text += (f"AT&T gave no upper bound. BASE uses {fwd[0]:g}% as a modeling assumption. "
+                       "The company supplied no midpoint.")
+    else:
+        guide_text += ("BASE uses the revenue outlook." if guided else "BASE uses quarterly revenue growth.")
     base = guide.get("base_m", last["revenue"])/1000
     impact = guide.get("impact_m", 0)/1000
     anchor_year = max(eps)
@@ -295,6 +340,7 @@ def build(as_of, facts, raw, spx, engine, out):
         "CONS_DIVIDEND": annual_div, "VOL_DIVIDEND": annual_div, "MARGIN_SIGNAL_NAME": "Operating margin change",
         "LATEST": latest_metrics, "PREV_SALES": (pct(previous["current"]["revenue"], previous["prior"]["revenue"]), previous["quarter"]),
         "EPP_TODAY_EPS": eps[anchor_year], "EPS_LABEL": eps_label, "EPS_NOTES": eps_notes,
+        "EPS_BASIS": f"FY{anchor_year} {basis} EPS",
         "FWD_GUIDE": fwd, "FWD_GUIDE_LABEL": label, "FWD_BASIS_SHORT": "FY guide" if guided else "quarterly revenue YoY",
         "FWD_PERIOD": f"FY{fy}" if guided else latest["quarter"], "GUIDE_TEXT": guide_text,
         "MARGIN_GUIDED": False, "FY_MARGIN_BASE": margin,
@@ -302,8 +348,10 @@ def build(as_of, facts, raw, spx, engine, out):
         "BRIDGE_BASE": base, "BRIDGE_IMPACT": impact,
         "SHARES_DIL_B": current["shares"]/1000, "GROUPS": groups, "GROUPS_BASIS": f"{latest['quarter']} revenue",
         "NEXT_PRINT": "Next earnings release",
-        "SHARE_GAIN_TEXT": "Network coverage and recurring subscriptions support the franchise.",
-        "BALANCE_TEXT": "Fixed house score. Network investment and debt service compete for cash.",
+        "OPERATING_BRIDGE": bridge,
+        "SHARE_GAIN_TEXT": franchise,
+        "BALANCE_TEXT": (f"The annualized dividend is {annual_div/eps[anchor_year]:.1%} of carried "
+                         f"FY{anchor_year} EPS. Cash coverage also depends on network spending and debt service."),
         "REVENUE_TEXT": revenue_text,
         "CAPITAL_RETURN": f"Quarterly rate of ${dividend['quarterly']:.4f} per share {dividend['when']} {dividend['declared']}, annualized at ${annual_div:.2f}.",
         "THEME_FACTORS": [], "THEME_SIGNAL_NAME": theme_name, "THEME_SIGNAL_TRIGGER": trigger,

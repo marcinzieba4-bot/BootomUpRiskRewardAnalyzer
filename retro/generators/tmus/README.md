@@ -62,6 +62,17 @@ Impairments and the MetroPCS combination widen the margin and growth bands. The 
 
 The [sensitivity helper](sensitivity.py) shortens the multiple window alone to five years, restores GAAP FY2017, retains FY2022, substitutes service growth for BASE, and tests account churn against phone thresholds. Each EPS test recalculates both the anchor and multiples when applicable. The last two tests measure the effect of using imperfect substitutes without changing baseline inputs.
 
+## Reading the operating and earnings checks
+
+The weekly report reconciles the year-over-year dollar movement in sales across service, equipment and other revenue. It subtracts the change in service costs from the movement in service revenue to show the dollars left before depreciation and other expenses. The two columns of the current quarter's release supply all six revenue values and both share counts. Revenue per diluted share divides each quarter's consolidated sales by its own weighted average diluted shares. It measures the effect of share issuance or repurchases on the comparison. Neither customer growth nor organic revenue growth can be inferred from that ratio alone.
+
+The multiple alongside the structural score names the fiscal year and basis of the EPS carried forward. The earnings check sums the last four consecutive releases' originally reported diluted EPS from continuing operations, including any exceptional items. Each release has its own share count and rounds its own EPS. This sum can differ from a full year's diluted EPS even at year-end. Four releases are available from the Q2 2016 print onward. Earlier reports omit the check.
+
+Two additional tests separate the acquisition comparison from earnings timing. Neither changes the r2 forecast.
+
+* **Flat sales across Sprint closing.** For Q2 2020 through Q1 2021 the current quarter includes Sprint and the prior-year quarter excludes it. The test sets projected consolidated revenue growth to zero, including the growth factor and revenue bridge. It keeps both observed growth signals, the annual share contribution and all earnings inputs. The weekly report shows the resulting BASE EPS and price. A flat path provides a reference point without estimating how the combined business would have performed a year earlier.
+* **Trailing four quarterly EPS.** With four releases and a positive sum, the test substitutes the sum for the earnings carried into the open fiscal year. It recomputes that period's P/E observations, the entire distribution, current percentile and annual lows. Prior-year earnings, excluded years and the historical EPS growth rates stay fixed. Otherwise the baseline stands. A change can reflect special items or dilution as well as a shift in profitability.
+
 ## Reproduction
 
 Run from the repository root with the usual retro price caches. Keep the downloaded corpus outside the repository. The direct links in the ledger identify the underlying documents. Investor relations URLs and markup may change.
@@ -94,3 +105,5 @@ python3 retro/tools/leak_scan.py TMUS
 ```
 
 The last two commands check the staged archive. When reviewing numeric matches, the market citation reports a count of eligible P/E observations. Counts such as 1,164 on August 16, 2019, 1,806 on March 4, 2022 and 1,927 on August 26, 2022 coincide with later accounting figures. They are reproducible using that day's price history and then-public EPS alone.
+
+The other 13 matches, July 28 through October 21, 2022, are the equipment revenue change of −$1,085 million. Both $4,130 million and the prior $5,215 million appear in the [July 27 financial supplement](https://www.sec.gov/Archives/edgar/data/1283699/000128369922000111/tmus06302022ex992.htm). The absolute difference happens to match a Q3 2026 tax figure. Rebuilding with all subsequent releases removed reproduces each change.
