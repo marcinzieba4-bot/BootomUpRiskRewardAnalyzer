@@ -21,15 +21,18 @@
   TOTAL                         $ 21.86  $21.86  $22.52    +0.00    +0.66
   FY2009E = FY2008 $24.739B × (1 − 11.6%: Q4 FY2008 year-to-date net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2008 segment revenue weights
   Q4 FY2008 (2008-12-17): net revenue $1.829B, n/r YoY, -77.3% QoQ; operating expenses -3.3% YoY
-  Compensation share +86.4% (n/r YoY); assets-to-equity 12.9x (-20.5x YoY)
+  Compensation share +86.4% (n/r YoY); assets-to-equity 13.0x (-20.5x YoY)
   Pre-tax margin -183.2% (n/r YoY); diluted EPS $(2.24) vs $(3.61)
-  Quarterly figures in USD millions · compensation 1,580 · expenses 5,179 · income taxes -1,155 · assets 657,978 · shareholders’ equity 50,831
-  Current and comparative quarters use the release and subsequent dated revisions where available.
-  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step. The comparable quarter had nonpositive revenue. Use the same release’s year-to-date growth.
+  Quarterly figures in USD millions · compensation 1,580 · expenses 5,179 · income taxes -1,155 · assets 658,812 · shareholders’ equity 50,831
+  Current and comparative quarters use the release and subsequent dated revisions where available. Updated through 2009-01-29.
+  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step. The comparable quarter had nonpositive revenue. The same release compares year-to-date revenue of $24,739m with $27,979m.
+  FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together.
 
-  FY2009E EPS check:  $21.860B × 9.2% pre-tax × (1 − 21.0%) ÷ 1.011B  =  $1.58  (No numeric EPS guide. FY2008 reported diluted EPS, continuing operations where separately stated.)
-  FY2011E BEAR check: $21.860B × 9.2% ÷ 0.999B  =  $1.60  (scenario $0.24)
-  FY2011E BULL check: $22.520B × 9.6% ÷ 0.999B  =  $1.72  (scenario $1.24)
+  Bridge checks use FY2008 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2009E EPS check:  $21.860B × 9.24% pre-tax × (1 − 20.99%) ÷ 1.0112B  ≈  $1.58
+  FY2011E BEAR check: $21.860B × 9.24% pre-tax × (1 − 20.99%) ÷ 0.9985B  ≈  $1.60  (scenario $0.24)
+  FY2011E BULL check: $22.520B × 9.64% pre-tax × (1 − 20.99%) ÷ 0.9985B  ≈  $1.72  (scenario $1.24)
   Every 1pp of pre-tax margin ≈ $0.171 EPS ≈ $2.70/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -40,17 +43,17 @@
   Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp       n/r  ◦ BASE  ██░░
   Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x    -20.5x  ★ XBULL  ████
   Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp       n/r  ◦ BASE  ██░░
-  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.30 / 4.00
-  Market composite:   2.23 / 4.00  (back-solved from $17.18 + 15% hurdle)
+  Market composite:   2.23 / 4.00  (closest grid fit to the 15% hurdle)
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.45  →  Gap +0.22  [MODESTLY UNDERVALUED]
 
   Structural factors:
     +  Franchise: investment banking, trading and wealth management  (+0.40 × 20%  =  +0.080)
     +  Multiple: 11.2x FY09E vs a 15.8x 10-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2008 year-to-date net revenue -11.6% vs a 12.6% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Shareholders’ equity $50.83B, assets-to-equity 12.9x  (+0.30 × 15%  =  +0.045)
+    +  Shareholders’ equity $50.83B, assets-to-equity 13.0x  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -60,13 +63,13 @@
   Expense growth less revenue              n/r   +15.0pp     n/r  Operating expenses do not fall as fas…
   Assets-to-equity leverage             -20.5x     +7.7x  +28.2x  Assets rise relative to shareholders’…
   Pre-tax margin change                    n/r  -1230.0bp     n/r  Operating expenses take more positive…
-  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+  No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
 
   Bear composite:  1.00  →  Bear scenario price: ~$8.38  (model)  /  $2.64 (defined)
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: net revenue went from +1.1% (Q3 FY2008) to n/r YoY (Q4 FY2008), -77.3% QoQ;
-  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+  rising compensation share and balance-sheet leverage would add downside risk.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -75,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $16.94/share
   Current $17.18 vs Updated EPP $16.94:  +1%  moderate distance to floor
-  Bear $2.64 vs Updated EPP $16.94:  -84%  ← bear sits below the floor (multiple-driven)
+  Bear $2.64 vs Updated EPP $16.94:  -84%  ← bear sits below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -86,32 +89,32 @@
   Expense growth less revenue                    8.0        n/r   BASE floor (vs n/r now)
   Assets-to-equity leverage                      4.3      +24.8   BASE floor (vs -20.5x now)
   Pre-tax margin change                       -630.0        n/r   BASE floor (vs n/r now)
-  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  No disruption theme on watch                   2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $1.54 × (1+0.0%)² = $1.54
   At 15x P/E (conservative):  $23.10/share
   + Cumul. dividends (2yr):  +$2.22/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $23.10  (▲5.92 from $17.18)
-  Conservative total return:  +47% over 2yr  = +24%/yr
+  Conservative total return:  +47.4% over 2yr  = +21.4%/yr CAGR
 
-  At 11.2x the multiple is already near its 15x median, so the conservative
-  case is a growth question: breakeven at 15x needs FY2011E EPS of $1.00,
-  i.e. -19.5%/yr — the business, not the multiple, carries the risk.
+  At 11.2x today, the conservative case assumes an exit at 15x.
+  Breakeven at that multiple needs FY2011E EPS of $1.00,
+  or -19.5%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $6.71  –  $51.80  (at 23th pct of range)
+  52-week range:        $6.71  –  $51.80  (at 23% of range)
   Annual dividend:      $1.08/share  (yield 6.3%)
   Realized vol:         137% annualized (1-yr daily log returns)
   Beta vs broad market: 2.46
   1-sigma range (1yr):  $-6.36  –  $40.72  ($17.18 ± 137%)
   2-sigma range (1yr):  $-29.89  –  $64.25
   ────────────────────────────────────────────────────────────
-  Bear $2.64 requires:  ~0.6σ price move  (within normal vol range)
+  Bear $2.64 is -0.6σ from the current price (1-yr volatility scale)
   An investment bank whose earnings follow capital markets: the stock is +87% off its November
   low (52 weeks) while net revenue went from +1.1% (Q3 FY2008) to n/r YoY (Q4 FY2008), -77.3% QoQ.
-  The rally is in the multiple, not the numbers.
+  The current multiple is 11.2x against a 10-yr median of 15.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -123,11 +126,10 @@
 
   Proxy EV (2yr): $23.76  /  Market EV: $22.68  /  Current: $17.18
   Conservative EV (2yr, ④): $23.10 + $2.22 divs = $25.32 total value
-  Downside (→ Bear $2.64): 84.6%   Upside (→ Bull $27.03): 57.3%   Ratio B 1.48x  →  ◐ WATCHLIST
-
-  To earn the 15%/yr hurdle from $17.18 the market needs $22.72 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.23 against a model
-  read of 2.45: the numbers support more than the price asks.
+  Return to Bear $2.64 is -84.6%. Return to Bull $27.03 is +57.3%. Ratio B 1.48x  →  ◐ WATCHLIST
+  The 15%/yr hurdle requires $22.72 in two years, between the BASE and BULL cases.
+  The closest market composite is 2.23 against a model reading of 2.45.
+  At that level, the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -135,8 +137,8 @@
   Main case                                       1.48x      +1%    +0.22  MODESTLY UNDERVALUED / WATCHLIST
   Multiples one band richer (p25/p75/p90/max)     0.76x      +1%    +0.67  UNDERVALUED / ACCUMULATE
   Multiples one band cheaper (p5/p25/med/p75)     6.12x      +1%    -0.30  MODESTLY OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.36x      +1%    +0.26  MODESTLY UNDERVALUED / WATCHLIST
-  Scenario EPS -1.5pp/yr                          1.62x      +1%    +0.17  FAIRLY VALUED / WATCHLIST
+  Scenario EPS × 1.015²                           1.36x      +1%    +0.26  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.62x      +1%    +0.17  FAIRLY VALUED / WATCHLIST
   Structural read +0.30 (bullish SCA)             1.48x      +1%    +0.52  UNDERVALUED / WATCHLIST
   EPP P/E +3 turns (softer floor)                 1.48x     -20%    +0.42  MODESTLY UNDERVALUED / WATCHLIST
   Hurdle 10%/yr instead of 15%                    1.48x      +1%    +0.36  MODESTLY UNDERVALUED / WATCHLIST
@@ -145,7 +147,7 @@
   Key catalysts to watch (from the as-of date):
   (1) Next earnings report — revenue against the Q4 FY2008 year-to-date net revenue: -11.6% YoY
   (2) Operating leverage — compensation share +86.4% in Q4 FY2008 (n/r YoY)
-    (3) Net revenue — next quarterly comparison
+    (3) Track real estate marks, funding costs and equity relative to assets.
     (4) Balance sheet leverage — assets relative to shareholders’ equity
   (5) Capital at 11x — Annualized regular dividend $1.08 per share
   ◐ WATCHLIST  |  EPP floor $16.94  |  ADD below ~$16.39  |  TRIM above $27.03

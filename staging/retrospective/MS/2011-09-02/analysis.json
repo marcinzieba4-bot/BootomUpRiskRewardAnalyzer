@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2010 net revenue included $16.37B in Institutional Securities, $12.64B in Global Wealth Management Group and $2.72B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2010 10-K (2011-03-01, Activities Restrictions under the Volcker Rule) cites “restructure or unwind certain relationships”. Restrictions on proprietary trading and relationships with hedge funds and private equity funds could reduce trading and investment income. The impact depends on the implementing rules. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2010",
+   "R2010Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.22x; -35% to EPP floor; model-vs-market gap +1.77; conservative 2yr +191%.",
+  "quality_note": "FY2010 net revenue included $16.37B in Institutional Securities, $12.64B in Global Wealth Management Group and $2.72B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2010 10-K (2011-03-01, Activities Restrictions under the Volcker Rule) cites “restructure or unwind certain relationships”. Restrictions on proprietary trading and relationships with hedge funds and private equity funds could reduce trading and investment income. The impact depends on the implementing rules. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.22x; -35% to EPP floor; model-vs-market gap +1.77; conservative 2yr +191%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -52,7 +53,7 @@
     "eps": 3.18,
     "pe": 15.1,
     "price": 48.02,
-    "desc": "EPS +14.1%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median"
+    "desc": "EPS +14.1%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
    },
    "BULL": {
     "eps": 3.18,
@@ -100,7 +101,7 @@
    "price_state": "CHEAP"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.21,
    "epp_gap_pct": -34.6,
    "adj_gap": 1.78,
@@ -110,7 +111,7 @@
    "price_state": "CHEAP"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.23,
    "epp_gap_pct": -34.6,
    "adj_gap": 1.75,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "MS (retrospective, 2011-09-02) ◉ BUY — Ratio B 0.22x (79.2% downside to Bear $3.32 / +366.2% upside to Bull $74.41) | Adj composite 3.05 vs market 1.28: gap +1.77 [UNDERVALUED] | -35% above the EPP floor $24.40 (10x FY11E $2.44) | Conservative 2-yr case: +190.7% total (+95.3%/yr) | At 6.5x FY11E the 15% hurdle price $21.11 sits at or below the BASE case; revenue +16.6% YoY in Q2 FY2011, forward revenues +16.6% (Q2 FY2011 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2011-09-02) ◉ BUY — Ratio B 0.22x (79.2% downside to Bear $3.32 / +366.2% upside to Bull $74.41) | Adj composite 3.05 vs market 1.28: gap +1.77 [UNDERVALUED] | -35% vs the EPP floor $24.40 (10x FY11E $2.44) | Conservative 2-yr case: +190.7% total (+70.5%/yr CAGR) | At 6.5x FY11E the 15% hurdle price $21.11 sits at or below the BASE case; revenue +16.6% YoY in Q2 FY2011, forward revenues +16.6% (Q2 FY2011 net revenue); no disruption theme on watch.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "K2008",
@@ -236,7 +230,7 @@
    "accepted_et": "2009-01-28T21:54:54-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
    "title": "Morgan Stanley FY2008 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
   },
   {
    "id": "AUG09",
@@ -253,7 +247,7 @@
    "accepted_et": "2010-02-26T15:34:34-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
    "title": "Morgan Stanley FY2009 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Introduction and Discontinued Operations."
   },
   {
    "id": "K2010",
@@ -261,7 +255,7 @@
    "accepted_et": "2011-02-28T16:44:00-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312511050049/0001193125-11-050049.txt",
    "title": "Morgan Stanley FY2010 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Business risks in Activities Restrictions under the Volcker Rule."
   },
   {
    "id": "R2007Q4",
@@ -269,7 +263,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q4",
@@ -320,5 +314,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

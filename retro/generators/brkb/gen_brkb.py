@@ -16,6 +16,7 @@ import subprocess
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+from annual import annual_operating, opening_operating, profile, revenue_groups, revise_long_duration
 from gen_early import ledger
 from statements import figures, tables
 
@@ -105,7 +106,8 @@ def early_disclosures(root, sources):
             op = figures(re.search('Operating earnings .*', text)[0], 2)[0]
             net = figures(re.search('Net earnings .*', text)[0], 2)[0]
             note = f'Preliminary Q1 after-tax operating earnings of ${op:,}M and net earnings of ${net:,}M were announced.'
-        sources[source] = dict(published=published, title=f'Berkshire preliminary Q1 FY{year} figures', url=url)
+        sources[source] = dict(published=published, title=f'Berkshire preliminary Q1 FY{year} figures',
+                               url=url, supports=note + ' Display only pending the complete statement.')
         entries.append(dict(source=source, published=published, note=note))
     return entries
 
@@ -127,12 +129,23 @@ def generate(root):
         assert row['accessionNumber'] in source['title']
         source['published'], eastern = effective_date(row, days)
         source['accepted_et'] = eastern.isoformat()
+        detail = ', '.join('FY' + y for y in initial if min(int(y) + 2, 2006) == year)
+        summary = ', '.join('FY' + y for y in initial if min(int(y) + 4, 2006) == year)
+        source['supports'] = (f'{detail} average equivalent Class A shares and after-tax insurance results '
+                              'for the initial rule T calibration.')
+        if summary:
+            source['supports'] += (f' Five-year table for {summary} consolidated revenue, premiums earned, '
+                                   'net earnings, investment gains and EPS.')
+        if year == 2005:
+            source['supports'] += ' The attack-loss footnote supports the opening EPS exclusion.'
     sources['BRKS'] = dict(published='2010-01-21', title='Berkshire Class B split and conversion ratio',
-                            url=BASE + 'news/' + NEWS['split'])
+                            url=BASE + 'news/' + NEWS['split'], release_date='2010-01-20',
+                            supports='Class B split 50 for 1 at the next open. Each A share converts to 1,500 new B shares.')
     split = (root / 'rsplit.txt').read_text()
     assert '50-for-1' in split and '1,500 shares of New Class B' in split
     preliminary = early_disclosures(root, sources)
-    prints, vintages = [], []
+    prints, vintages, profiles = [], [], []
+    operating = opening_operating(initial, sources)
     history = {int(y): dict(r) for y, r in initial.items()}
     for year, q in PERIODS:
         key = f'{year}q{q}'
@@ -143,7 +156,14 @@ def generate(root):
         sources[source] = dict(title=f"{title} ({row['form']} {row['accessionNumber']})",
                                url=report_url(year, q), published=published, accepted_et=eastern.isoformat())
         text = (root / f'{key}.txt').read_text()
-        cols = tables(text, year, q)
+        cols = tables(text, year, q, sources[source])
+        pages = sources[source]['pdf_pages']
+        span = 'Annual and comparative' if q == 4 else 'Quarter and comparative'
+        sources[source]['supports'] = (
+            f"{span} revenue, premiums, Class A EPS and shares on PDF p. {pages['earnings']}. "
+            f"After-tax underwriting, investment income and attributable earnings on PDF p. {pages['after_tax_breakdown']}.")
+        if q == 3:
+            sources[source]['supports'] += ' Nine-month comparatives also support the fourth-quarter calculation.'
         ids = [source]
         release = ''
         if key in NEWS:
@@ -152,7 +172,16 @@ def generate(root):
             sources[release_id] = dict(title=f'{title} (Berkshire news release)',
                                        url=BASE + 'news/' + NEWS[key], published=published)
             ids.append(release_id)
+            scope = 'Full-year and Q4' if q == 4 else f'Q{q}'
+            sources[release_id]['supports'] = (
+                f'{scope} operating earnings for FY{year}. The release also reports net earnings, '
+                'insurance underwriting and investment income.')
+            if q == 4:
+                sources[release_id]['supports'] += ' Annual and quarterly equivalent Class A share counts.'
+            if key == '2017q4':
+                sources[release_id]['supports'] += ' The Tax Act benefit is shown separately from investment gains.'
             if key == '2018q1':
+                sources[release_id]['supports'] += ' Unrealized equity gains and losses enter net earnings.'
                 assert 'unrealized gains/losses of our equity security investments' in ' '.join(release.split())
                 accounting = dict(source=release_id, published=published,
                                   note='Since FY2018, changes in unrealized equity gains and losses enter net earnings. '
@@ -160,13 +189,33 @@ def generate(root):
             # Guard against a mistyped URL or a release arriving after the filing.
             dated = re.search(r'([A-Z][a-z]+ \d{1,2}, 20\d\d)', release)
             stamp = dt.datetime.strptime(dated[1], '%B %d, %Y').date()
+            sources[release_id]['release_date'] = stamp.isoformat()
             assert 0 <= (dt.date.fromisoformat(published) - stamp).days <= 4, key
+        if key == '2023q1':
+            sources[source]['title'] += ', Item 5 pp. 48–49 (annual revisions)'
+            sources[source]['supports'] += ' Item 5 revises FY2021 and FY2022 premiums, earnings and EPS.'
+            vintages.append(revise_long_duration(text, vintages[-1], published, source))
         if q == 3:
             nine = cols
         if q != 4:
             actual, prior = cols[:2]
         else:
             assert 'Berkshire has not declared a cash dividend since 1967' in ' '.join(text.split())
+            groups = revenue_groups(text, year, cols)
+            profiles.append(profile(text, year, source, published))
+            evidence = profiles[-1]
+            sources[source]['supports'] += (
+                f" Revenue components, dividend history and annual risk assessment. Group float on PDF p. "
+                f"{evidence['float_pdf_page']}, operating context on PDF p. {evidence['pdf_page']}.")
+            if 'quarterly_data' in pages:
+                sources[source]['supports'] += f" Q4 revenue on PDF p. {pages['quarterly_data']}."
+
+            operating[str(year)] = annual_operating(text, release, cols[0], year, published, ids)
+            if year == 2023:
+                # A cross-check only. Nothing here enters the earlier vintage.
+                for i in [1, 2]:
+                    revised = vintages[-1]['fiscal_years'][str(year-i)]
+                    assert all(cols[i][k] == revised[k] for k in ('net', 'eps', 'shares', 'uw', 'ii', 'revenue', 'premiums'))
             for i, a in enumerate(cols):
                 history[year-i] = {k: v for k, v in a.items() if k != 'q4_revenue'}
                 history[year-i]['sources'] = [source]
@@ -174,6 +223,8 @@ def generate(root):
                 # The five-year table revises two more years of total revenue.
                 clean = re.sub('[. ]{2,}', ' ', text.replace('\xa0', ' '))
                 selected = list(re.finditer('selected financial data', clean, re.I))[-1]
+                sources[source]['pdf_pages']['selected_data'] = 1 + clean.count('\f', 0, selected.start())
+                sources[source]['supports'] += f" Additional revenue comparatives on PDF p. {pages['selected_data']}."
                 block = clean[selected.start():][:2400]
                 totals = figures(re.search(r'Total revenues.*', block)[0], 5)
                 assert totals[:3] == [r['revenue'] for r in cols]
@@ -196,7 +247,7 @@ def generate(root):
                 elif a['eps'] <= 0:
                     a['exclude_eps'] = 'GAAP loss'
                 annual[str(y)] = a
-            vintages.append(dict(published=published, source=source, fiscal_years=annual, dividend=0))
+            vintages.append(dict(published=published, source=source, fiscal_years=annual, groups=groups, dividend=0))
             if year == 2006:
                 continue
             actual, prior = q4_rows(cols, nine, release)
@@ -205,18 +256,41 @@ def generate(root):
             continue
         if release:
             op = re.search(r'^\s*Operating earnings[.$ \t]+[\d,]+.*', release, re.M | re.I)
-            actual['operating_earnings'] = figures(op[0], 2 if q == 1 else 4)[0]
+            count = 2 if q == 1 else 4
+            actual['operating_earnings'] = figures(op[0], count)[0]
+            # Independent release checks on every available quarter. For Q4
+            # this tests annual-minus-nine-months AND both statement years.
+            for field, pattern in [('uw', r'Insurance[- –]+underwriting'),
+                                   ('ii', r'Insurance[- –]+investment income'), ('net', 'Net earnings')]:
+                line = next(l for l in release.splitlines()
+                            if re.match(pattern, l.strip(), re.I) and re.search(r'[0-9]', l))
+                expected = [r[field] for r in (actual, prior)]
+                if q == 4:
+                    expected.extend(r[field] for r in cols[:2])
+                assert figures(line, count)[:len(expected)] == expected, (key, field, line, expected)
         prints.append(dict(quarter=f'Q{q} FY{year}', published=published, sources=ids, actual=actual, year_ago=prior))
-    assert len(prints) == 78 and len(vintages) == 20
+    assert len(prints) == 78 and len(vintages) == 21 and len(profiles) == 20
+    assert len(operating) == 24
+    assert all(src['supports'] for src in sources.values())
+    for op in operating.values():
+        assert op['published'] == max(sources[s]['published'] for s in op['sources'])
+        assert op['operating_earnings'] == op['net'] - op['investment_gains'] - op['other_exclusions']
+    for v in vintages:
+        for i, y in enumerate(sorted(v['fiscal_years'], reverse=True)[:2]):
+            assert sum(g[i] for g in v['groups'].values()) == v['fiscal_years'][y]['revenue']
+        assert all(operating[y]['published'] <= v['published'] for y in v['fiscal_years'])
     return dict(
         _doc='Berkshire Hathaway. USD millions except GAAP EPS and share counts on an equivalent Class A basis. '
              'After-tax insurance underwriting (uw) and investment income (ii) come from the MD&A. '
-             'Published is the effective US trading date. Q4 is the year less nine months except for direct quarterly disclosures.',
+             'Published is the effective US trading date. Q4 is the year less nine months except for direct quarterly disclosures. '
+             'Groups list the current and prior fiscal year from one statement. PDF pages count the cover. '
+             'Operating earnings use the original annual basis for a separate sensitivity only.',
         ticker='BRK.B', start='2008-01-04', end='2026-12-11',
         business='Berkshire combines insurance and reinsurance with a diversified group of operating businesses.',
         history_note='The opening EPS history starts after FY2001. The FY2005 five-year table reports a $1.5B after-tax attack loss against $795M of net earnings.',
         old_ratio=30, split=dict(published='2010-01-21', source='BRKS', factor=50),
-        sources=sources, accounting=accounting, calibration=initial, history_vintages=vintages, prints=prints, preliminary=preliminary)
+        sources=sources, accounting=accounting, calibration=initial, history_vintages=vintages,
+        operating_earnings=operating, profiles=profiles, prints=prints, preliminary=preliminary)
 
 
 if __name__ == '__main__':

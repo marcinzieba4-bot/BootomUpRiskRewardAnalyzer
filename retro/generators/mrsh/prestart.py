@@ -159,6 +159,12 @@ def main():
         if actual != expected or year == 2006 and (record["pretax"], record["tax"]) != (1219, 388):
             raise ValueError(f"Check FY{year} against source: {record}")
         years[year] = record
+    for key, src in sources.items():
+        fy = [str(y) for y, row in years.items() if row["source"] == key]
+        segments = [str(y) for y, row in years.items() if row.get("segment_source", row["source"]) == key]
+        src["supports"] = (f"Five-year summary for {', '.join(fy)}. Revenue, operating income, taxes, "
+                           f"diluted EPS and shares. Risk and Insurance Services and Consulting revenue "
+                           f"for {', '.join(segments)}.")
     for name, result in (("prestart.json", {"sources": sources, "years": years}),
                          ("prestart_verbatim.json", checks)):
         (directory / name).write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

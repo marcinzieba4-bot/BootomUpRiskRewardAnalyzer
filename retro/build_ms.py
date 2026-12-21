@@ -9,6 +9,7 @@ import bisect
 import json
 import math
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 from statistics import median
 
@@ -91,6 +92,7 @@ def price_fields(as_of, prices, spx, ends, eps_history, eps_now):
 
     boundaries, years = zip(*ends)
     window = {}
+    omitted = set()
     for d in days:
         if d <= max(boundaries[0], minus_years(as_of, 10)):
             continue
@@ -98,6 +100,8 @@ def price_fields(as_of, prices, spx, ends, eps_history, eps_now):
         eps = eps_history.get(years[i]) if i < len(years) else eps_now
         if eps is not None:
             window[d] = prices[d][2] / eps
+        else:
+            omitted.add(years[i])
     multiples = sorted(window.values())
     percentiles = {
         name: round(multiples[int(level * (len(multiples) - 1))], 1)
@@ -109,11 +113,12 @@ def price_fields(as_of, prices, spx, ends, eps_history, eps_now):
         if d[:4] not in annual_lows or pe < annual_lows[d[:4]][0]:
             annual_lows[d[:4]] = (pe, d)
     span = (date.fromisoformat(as_of) - date.fromisoformat(next(iter(window)))).days / 365.25
+    label = '10-yr' if span > 9.9 else f'{span:.1f}-yr'
     return {
         'CURRENT_PRICE': round(prices[as_of][2], 2),
         'PE_PCTL': percentiles,
         'PE_NOW_PCTL': round(sum(x <= prices[as_of][2] / eps_now for x in multiples) / len(multiples) * 100),
-        'WINDOW_LABEL': '10-yr' if span > 9.9 else f'{span:.1f}-yr',
+        'WINDOW_LABEL': label + ''.join(f' ex-FY{y % 100:02d}' for y in sorted(omitted)),
         'YEARLY_MIN_PE': [(y, round(pe, 1), d) for y, (pe, d) in annual_lows.items()],
         'VOL_ANNUAL_PCT': round(vol, 3),
         'VOL_BETA': round(beta, 2),
@@ -148,8 +153,74 @@ def annual_history(facts, as_of):
             continue
         for year, row in vintage['fiscal_years'].items():
             old = history.get(int(year), {})
-            history[int(year)] = dict(old, **row, sources=old.get('sources', []) + [vintage['source']])
+            updated = dict(old, **row, sources=old.get('sources', []) + [vintage['source']])
+            # A recast total without a new segment split invalidates the old
+            # split. A partially restated segment keeps the unchanged lines.
+            if 'investment_management_revenue_m' in row:
+                updated['groups'] = [
+                    [name, row['investment_management_revenue_m'] if name == 'Investment Management' else value]
+                    for name, value in old['groups']]
+                updated['group_growth'] = dict(old['group_growth'])
+                prior = vintage['fiscal_years'].get(str(int(year)-1), {})
+                if 'investment_management_revenue_m' in prior:
+                    updated['group_growth']['Investment Management'] = pct(
+                        row['investment_management_revenue_m'], prior['investment_management_revenue_m'])
+                else:
+                    updated['group_growth'].pop('Investment Management', None)
+            elif 'groups' in row:
+                updated['group_growth'] = row.get('group_growth', {})
+            elif updated['net_revenue_m'] != old.get('net_revenue_m'):
+                updated.pop('groups', None)
+                updated.pop('group_growth', None)
+            if 'groups' in updated and sum(v for n, v in updated['groups']) != updated['net_revenue_m']:
+                raise ValueError(f"{vintage['source']}: FY{year} segments do not reconcile")
+            history[int(year)] = updated
     return history
+
+
+@lru_cache(maxsize=1)
+def taxonomy_themes():
+    return retro_tool.load_taxonomy()['themes']
+
+
+def filing_profile(facts, as_of, fy, annual):
+    """Replace filing language with each 10-K. Watch-list items carry no score change."""
+    doc = max((p for p in facts['profiles'] if p['published'] <= as_of), key=lambda p: p['published'])
+    sid = doc['source']
+    title = f"FY{sid[1:]} 10-K"
+    inst, wealth, managed, _ = annual['groups']
+    mix = (f"FY{fy} net revenue included ${inst[1]/1000:.2f}B in {inst[0]}, "
+           f"${wealth[1]/1000:.2f}B in {wealth[0]} and ${managed[1]/1000:.2f}B in {managed[0]} before eliminations.")
+    note = f"{title} ({doc['published']}, {doc['section']}) cites “{doc['quote']}”. {doc['risk']}"
+    why = [mix, 'Client relationships and management fees diversify the franchise beyond trading and underwriting. '
+           'That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets.', note]
+    live = {k for k, t in taxonomy_themes().items() if t['live_from'] <= as_of}
+    outside = {'OFFSHORE': 'IT services', 'CLOUD': 'on-premise technology', 'ECOMMERCE': 'retail distribution',
+               'STREAMING': 'pay TV', 'ENERGY_TRANSITION': 'fossil fuel production', 'EV': 'combustion vehicles',
+               'GLP1': 'food and medical devices'}
+    if live - set(outside) - {'CRYPTO', 'GENAI'}:
+        raise ValueError(f'{as_of}: a newly live theme requires a filing review')
+    why.append('The reporting segments have no core business in ' +
+               ', '.join(f'{v} ({k})' for k, v in outside.items() if k in live) + '.')
+    watches = []
+    for theme in ('CRYPTO', 'GENAI'):
+        if theme not in live:
+            continue
+        quote = doc.get('themes', {}).get(theme)
+        if not quote:
+            why.append(f'{theme} is live. The {title} does not identify it as a competitive threat to this franchise.')
+            continue
+        risk = ('Monitor whether clients bypass brokerage and custody services through digital assets.'
+                if theme == 'CRYPTO' else
+                'Monitor execution pricing and whether clients replace paid advice or trading services with automation.')
+        reason = (f'The {title} identifies a competitive risk (“{quote}”). {risk} '
+                  'The filing alone gives no market evidence of displacement.')
+        watches.append(dict(theme=theme, status='live, company-acknowledged, no market read', reason=reason,
+                            evidence=[sid]))
+        why.append(f'{theme} watch. {reason}')
+    profile = dict(kind=facts['kind'], risk=2, why=' '.join(why), theme_watch=watches,
+                   evidence=list(dict.fromkeys([sid] + annual['sources'])))
+    return profile, note, doc['monitor']
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -170,11 +241,14 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_hist = {y: row.get('adjusted_eps', row['diluted_eps']) for y, row in history.items()}
     excluded = {y: v for y, v in eps_hist.items() if v <= 0}
     eps_hist = {y: v for y, v in eps_hist.items() if v > 0}
-    revenues = {y: history[y]['net_revenue_m'] / 1000 for y in eps_hist}
-    shares = {y: history[y]['diluted_shares_m'] for y in eps_hist}
-    last_year = max(eps_hist)
-    prev_year = history[last_year]
-    last_eps = eps_hist[last_year]
+    # Loss years still provide actual revenue, shares, margin, tax and segment
+    # weights. Only the EPS-based rules roll back to the last positive year.
+    revenues = {y: row['net_revenue_m'] / 1000 for y, row in history.items()}
+    shares = {y: row['diluted_shares_m'] for y, row in history.items()}
+    eps_year = max(eps_hist)
+    eps_row = history[eps_year]
+    prev_year = history[last_fy]
+    last_eps = eps_hist[eps_year]
     quarter = latest['quarter']
     values = signals(latest['actual'], latest['year_ago'])
     prior_values = signals(predecessor['actual'], predecessor['year_ago'])
@@ -186,22 +260,22 @@ def build(as_of, facts, raw, spx, engine, out):
         sales_growth = pct(*latest['ytd_revenue_m'])
         forward_label = f'{quarter} year-to-date net revenue'
         forward_short = 'year-to-date net revenue YoY'
-        guide_text += ' The comparable quarter had nonpositive revenue. Use the same release’s year-to-date growth.'
+        current, previous = latest['ytd_revenue_m']
+        guide_text += (f' The comparable quarter had nonpositive revenue. The same release compares '
+                       f'year-to-date revenue of ${current:,}m with ${previous:,}m.')
     if sales_growth < -100:
-        guide_text += ' Revenue turned negative. The mechanical extrapolation below −100% has limited economic meaning.'
-    source_ids = ['K2006'] + [r['source'] for r in facts['calibration']]
+        guide_text += (' Revenue turned negative. The two-year formula squares a negative growth factor, '
+                       'so positive projected EPS here has limited economic meaning.')
+    profile, risk_note, monitor = filing_profile(facts, as_of, last_fy, prev_year)
+    watch = [t['theme'] for t in profile['theme_watch']]
+    source_ids = [r['source'] for r in facts['calibration']]
     source_ids += [sid for y in range(fy-11, fy) for sid in full[y]['sources']]
-    source_ids += prior_ids + latest_ids
+    source_ids += prior_ids + latest_ids + profile['evidence']
     sources = public_sources(facts, source_ids, as_of)
     sources.append({'id': 'Y0', 'published': as_of, 'title': 'Yahoo Finance daily MS and S&P 500 prices',
                     'url': 'https://finance.yahoo.com/quote/MS/history', 'supports': 'Prices and market statistics through this date'})
     groups = prev_year['groups']
     group_growth = prev_year['group_growth']
-    if 'investment_management_revenue_m' in prev_year:
-        groups = [(n, prev_year['investment_management_revenue_m'] if n == 'Investment Management' else amount)
-                  for n, amount in groups]
-        old_amount = history[last_year-1]['investment_management_revenue_m']
-        group_growth = dict(group_growth, **{'Investment Management': pct(prev_year['investment_management_revenue_m'], old_amount)})
     pretax_margin = (prev_year['pretax_income_m'] + prev_year.get('integration_m', 0)) / prev_year['net_revenue_m'] * 100
     tax_rate = prev_year['tax_expense_m'] / prev_year['pretax_income_m']
     cap = latest['actual']['shareholders_equity_m']
@@ -209,18 +283,29 @@ def build(as_of, facts, raw, spx, engine, out):
     annual_growth = round(sales_growth, 1)
     methodology = 'house v2 (EPP-distance adjustment), 6-section format; retro method r2; Morgan Stanley rule T'
     eps_basis = 'reported diluted EPS, continuing operations where separately stated'
-    if 'adjusted_eps' in prev_year:
-        eps_basis = (f"diluted EPS excluding {prev_year['adjustment']} "
-                     f"(reported basis ${prev_year['diluted_eps']:.2f})")
+    if 'adjusted_eps' in eps_row:
+        eps_basis = (f"diluted EPS excluding {eps_row['adjustment']} "
+                     f"(reported basis ${eps_row['diluted_eps']:.2f})")
     filing_note = 'Current and comparative quarters use the release and subsequent dated revisions where available.'
     row = latest['actual']
-    statement = (f"Quarterly figures in USD millions · compensation {row['compensation_m']:,} · "
-                 f"expenses {row['operating_expenses_m']:,} · income taxes {row['tax_expense_m']:,} · "
-                 f"assets {row['total_assets_m']:,} · shareholders’ equity {row['shareholders_equity_m']:,}")
+    statement = (f"Quarterly figures in USD millions · compensation {row['compensation_m']:,.0f} · "
+                 f"expenses {row['operating_expenses_m']:,.0f} · income taxes {row['tax_expense_m']:,.0f} · "
+                 f"assets {row['total_assets_m']:,.0f} · shareholders’ equity {row['shareholders_equity_m']:,.0f}")
     if len(latest_ids) > 1:
         filing_note += ' Updated through ' + facts['sources'][latest_ids[-1]]['published'] + '.'
     if excluded:
-        filing_note += ' Nonpositive EPS excluded from P/E and growth: ' + ', '.join(f'FY{y}' for y in excluded) + '.'
+        filing_note += ' P/E and EPS growth exclude ' + ', '.join(
+            f'FY{y} at −${abs(v):.2f}' for y, v in excluded.items()) + '. Revenue and share histories retain these years.'
+    if eps_year != last_fy:
+        filing_note += f' The bridge uses FY{last_fy} operations. FY{eps_year} supplies the positive EPS anchor.'
+    if 'comparison' in prev_year:
+        filing_note += ' Segment growth compares with the ' + prev_year['comparison'] + '.'
+    if 'integration_m' in prev_year:
+        filing_note += (f" The annual pre-tax margin excludes ${prev_year['integration_m']}m of integration expenses. "
+                        "The tax rate and quarterly signals use reported figures.")
+    if 'stub_dividend' in latest:
+        filing_note += (f" The annual dividend uses the regular ${latest['quarterly_dividend']:.2f} quarterly rate. "
+                        f"The ${latest['stub_dividend']:.6f} December transition payment is separate.")
     if 'DOJ14' in prev_year['sources'] and 'K2014' not in prev_year['sources']:
         filing_note += ' The settlement revised annual EPS. Exact revised operating figures remain unavailable.'
     if 'NOV26' in latest_ids:
@@ -237,7 +322,8 @@ def build(as_of, facts, raw, spx, engine, out):
         'PRICE_DATE': as_of,
         'METHODOLOGY': methodology,
         'SOURCES': sources,
-        'PIT_PROFILE': {'kind': facts['kind'], 'risk': 2, 'why': facts['profile'], 'theme_watch': [], 'evidence': ['K2006']},
+        'PIT_PROFILE': profile,
+        'FILING_RISK': risk_note,
         'REQUIRED_RETURN': 0.15,
         'HORIZON_YEARS': 2,
         **price_fields(as_of, raw, spx, fiscal_ends, eps_hist, last_eps),
@@ -248,7 +334,7 @@ def build(as_of, facts, raw, spx, engine, out):
         'FY_E': f'FY{fy}E',
         'FY_E_S': f'FY{fy % 100:02d}E',
         'FY_H': f'FY{fy + 2}E',
-        'FY_PREV': f'FY{last_year}',
+        'FY_PREV': f'FY{last_fy}',
         'PREV_FY_MARGIN': pretax_margin,
         'CHECK_PRETAX_MARGIN': pretax_margin,
         'TAX_RATE': tax_rate,
@@ -260,7 +346,7 @@ def build(as_of, facts, raw, spx, engine, out):
                        seq_pct=pct(latest['actual']['net_revenue_m'], latest['sequential_revenue_m'])),
         'PREV_SALES': (prior_values['sales_pct'], predecessor['quarter']),
         'EPP_TODAY_EPS': last_eps,
-        'EPS_LABEL': f'No numeric EPS guide. FY{last_year} {eps_basis}.',
+        'EPS_LABEL': f'No numeric EPS guide. FY{eps_year} {eps_basis}.',
         'FWD_GUIDE': (annual_growth, annual_growth),
         'FWD_GUIDE_LABEL': forward_label,
         'FWD_PERIOD': quarter,
@@ -268,11 +354,11 @@ def build(as_of, facts, raw, spx, engine, out):
         'GUIDE_TEXT': guide_text,
         'MARGIN_GUIDED': False,
         'FY_MARGIN_BASE': pretax_margin,
-        'FY_REVENUE_B': revenues[last_year] * (1 + annual_growth / 100),
+        'FY_REVENUE_B': revenues[last_fy] * (1 + annual_growth / 100),
         'FY_REVENUE_LABEL': f'{forward_label} YoY, no numerical fiscal-year guide in available filings',
         'SHARES_DIL_B': latest['actual']['diluted_shares_m'] / 1000,
         'GROUPS': [(name, amount / 1000, group_growth.get(name)) for name, amount in groups],
-        'GROUPS_BASIS': f'FY{last_year} segment revenue weights',
+        'GROUPS_BASIS': f'FY{last_fy} segment revenue weights',
         'NEXT_PRINT': 'Next earnings report',
         'SHARE_GAIN_TEXT': 'Franchise: investment banking, trading and wealth management',
         'BALANCE_TEXT': f'Shareholders’ equity ${cap / 1000:.2f}B, assets-to-equity {values["leverage"]:.1f}x',
@@ -280,11 +366,11 @@ def build(as_of, facts, raw, spx, engine, out):
         'QUARTER_TABLE': statement,
         'CAPITAL_RETURN': f'Annualized regular dividend ${annual_dividend:.2f} per share',
         'THEME_FACTORS': [],
-        'THEME_SIGNAL_NAME': 'Disruption theme: none live',
-        'THEME_SIGNAL_TRIGGER': 'No dated disruption theme',
-        'THEME_SUMMARY': 'no disruption theme has dated evidence',
-        'KEY_TRIGGER_TAIL': 'Watch net revenue and pre-tax income in the next report.',
-        'CATALYST_3': '  (3) Net revenue — next quarterly comparison',
+        'THEME_SIGNAL_NAME': 'Watch ' + ' and '.join(watch) if watch else 'No disruption theme on watch',
+        'THEME_SIGNAL_TRIGGER': 'New channels erode fee income' if watch else 'No company-specific theme on watch',
+        'THEME_SUMMARY': (' and '.join(watch) + ' on watch, no identified market repricing'
+                          if watch else 'no disruption theme on watch'),
+        'CATALYST_3': f'  (3) {monitor}',
         'CATALYST_4': '  (4) Balance sheet leverage — assets relative to shareholders’ equity',
     }
     head = f'#!/usr/bin/env python3\n# Generated from dated Morgan Stanley facts, as of {as_of}.\n\n'
@@ -304,7 +390,6 @@ def main():
     args = parser.parse_args()
     facts = json.loads(args.facts.read_text(encoding='utf-8'))
     out = args.out or OUT
-    from functools import lru_cache
     retro_tool.chart = lru_cache(None)(retro_tool.chart)
     raw, spx = load_series(SYMBOL), load_series('^GSPC')
     engine = ENGINE.read_text(encoding='utf-8')

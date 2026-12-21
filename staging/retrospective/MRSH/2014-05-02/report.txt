@@ -20,13 +20,14 @@
   FY2014E = FY13 $12.261B × (1 + 4.4%: reported quarterly revenue growth); split pro rata to FY2013 segment revenue
   Q1 FY2014 (2014-05-02): revenue $3.264B +4.4% YoY (+4.8% QoQ). Risk and Insurance Services $1.839B +3.8%. Consulting $1.432B +5.1%.
   Operating expenses +2.9%. Operating margin 20.62% (+120.1bp); EPS $0.80 vs $0.72
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2014E EPS check:  $12.800B × 16.9% operating × (1−30.1%) ÷ 0.556B  =  $2.73  (FY2013 issuer-adjusted diluted EPS from continuing operations carried forward)
-  FY2016E BEAR check: $12.800B × 16.9% ÷ 0.557B  =  $2.72  (scenario $1.57)
-  FY2016E BULL check: $13.730B × 17.3% ÷ 0.557B  =  $2.99  (scenario $3.21)
+  FY2014E EPS check:  $12.800B × 16.9% operating × (1−30.1%) ÷ 0.556B  =  $2.73  (model anchor $2.48)
+  FY2016E BEAR check: $12.800B × 16.9% × (1−30.1%) ÷ 0.557B  =  $2.72  (scenario $1.57)
+  FY2016E BULL check: $13.730B × 17.3% × (1−30.1%) ÷ 0.557B  =  $2.99  (scenario $3.21)
   Every 1pp of operating margin ≈ $0.161 EPS ≈ $2.72/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,15 +39,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  +120.1bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.30 / 4.00
-  Market composite:   2.18 / 4.00  (back-solved from $48.46 + 15% hurdle)
+  Market composite:   2.18 / 4.00  (closest grid fit to the 15%/yr hurdle from $48.46)
   SCA adjustment:    +0.09  ·  EPP-distance adj +0.00  →  Adj composite 2.39  →  Gap +0.21  [MODESTLY UNDERVALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 19.5x FY14E vs a 16.9x 8.3-yr median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
     +  Growth vs own history: Q1 FY2014 revenue growth +4.4% vs a 3.5% 7-yr median  (+0.09 × 20%  =  +0.018)
-    +  Operating margin of 20.6% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q1 FY2014, Risk and Insurance Services generated $1.839B and Consulting $1.432B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2013 Form 10-K, 2014-02-27. A client with fewer employees or less property to insure can cut coverage at renewal. A captive insurer can also retain risk that once earned a placement commission.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -56,7 +62,7 @@
   Expense growth less revenue           -1.6pp   +45.0pp  +46.6pp  Operating expenses do not fall with r…
   Consulting revenue growth              +5.1%     -9.0%  -14.1%  Lower demand weakens project revenue
   Operating margin change             +120.1bp  -3320.0bp  -3440.1bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$33.44  (model)  /  $22.14 (defined)
   Bear probability (proxy model):  12.9%
@@ -72,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $34.72/share
   Current $48.46 vs Updated EPP $34.72:  +40%  moderate distance to floor
-  Bear $22.14 vs Updated EPP $34.72:  -36%  ← bear sits below the floor (multiple-driven)
+  Bear $22.14 vs Updated EPP $34.72:  -36%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -90,22 +96,21 @@
   + Cumul. dividends (2yr):  +$2.06/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $41.50  (▼6.96 from $48.46)
-  Conservative total return:  -10% over 2yr  = -5%/yr
+  Conservative total return:  -10.1% over 2yr  = -5.2%/yr CAGR
 
-  2.3% EPS growth is what is left once the premium multiple (19.5x)
-  mean-reverts to 16x. Breakeven at 16x needs FY2016E EPS of $2.90,
-  i.e. 8.1%/yr. The valuation is sensitive to multiple compression.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 16x including dividends needs FY2016E EPS of $2.90 (+8.1%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $37.47  –  $50.48  (at 84th pct of range)
+  52-week range:        $37.47  –  $50.48  (at 84% of range)
   Annual dividend:      $1.00/share  (yield 2.1%)
   Realized vol:         15% annualized (1-yr daily log returns)
   Beta vs broad market: 1.08
   1-sigma range (1yr):  $41.29  –  $55.63  ($48.46 ± 15%)
   2-sigma range (1yr):  $34.12  –  $62.80
   ────────────────────────────────────────────────────────────
-  Bear $22.14 requires:  ~3.7σ price move  (unusual — requires fundamental break)
+  Bear $22.14 is -3.7σ from the current price (1-yr volatility scale)
   The stock is 25% above its 52-week closing low in May.
   Over the last two reports, revenue went from +3.8% (Q4 FY2013) to +4.4% YoY (Q1 FY2014), +4.8% on the quarter before.
 
@@ -122,7 +127,7 @@
   Downside (→ Bear $22.14): 54.3%   Upside (→ Bull $95.66): 97.4%   Ratio B 0.56x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $48.46 the market needs $64.09 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.18 against a model
+  between the BASE and BULL cases. The closest market composite is 2.18 against a model
   read of 2.39: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -131,8 +136,8 @@
   Main case                                       0.56x     +40%    +0.21  MODESTLY UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.36x     +40%    +0.78  UNDERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     4.82x     +40%    -0.36  MODESTLY OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          0.51x     +40%    +0.25  MODESTLY UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.61x     +40%    +0.18  FAIRLY VALUED / BUY
+  Scenario EPS × 1.015²                           0.51x     +40%    +0.25  MODESTLY UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.61x     +40%    +0.18  FAIRLY VALUED / BUY
   Structural read +0.30 (bullish SCA)             0.56x     +40%    +0.51  UNDERVALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.56x     +15%    +0.21  MODESTLY UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.56x     +40%    +0.32  MODESTLY UNDERVALUED / BUY
@@ -143,7 +148,7 @@
   (2) Risk and Insurance Services — compare with $1.839B in Q1 FY2014 (+3.8% YoY)
   (3) Consulting demand against +5.1% revenue growth.
   (4) Cost discipline against a -1.6pp expense growth gap.
-  (5) Capital at 20x — Quarterly dividend of $0.250 per share, annualized at $1.00.
+  (5) Capital at 20x — Quarterly dividend of $0.250 per share declared 2013-05-16, annualized at $1.00.
   ◉ BUY  |  EPP floor $34.72  |  ADD below ~$38.79  |  TRIM above $95.66
 ════════════════════════════════════════════════════════════════════════
 

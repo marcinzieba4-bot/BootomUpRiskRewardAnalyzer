@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2007",
+   "R2008Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.93x; +10% to EPP floor; model-vs-market gap +0.09; conservative 2yr +35%.",
+  "quality_note": "FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.93x; +10% to EPP floor; model-vs-market gap +0.09; conservative 2yr +35%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -100,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.75,
    "epp_gap_pct": 10.4,
    "adj_gap": 0.13,
@@ -110,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.15,
    "epp_gap_pct": 10.4,
    "adj_gap": 0.04,
@@ -155,15 +156,8 @@
   "FAIR",
   "RICH"
  ],
- "summary": "MS (retrospective, 2009-01-23) ✕ AVOID — Ratio B 1.93x (86.0% downside to Bear $2.62 / +44.5% upside to Bull $27.03) | Adj composite 2.45 vs market 2.36: gap +0.09 [FAIRLY VALUED] | +10% above the EPP floor $16.94 (11x FY09E $1.54) | Conservative 2-yr case: +35.4% total (+17.7%/yr) | At 12.1x FY09E the 15% hurdle price $24.74 sits between the BASE and BULL cases; revenue n/r YoY in Q4 FY2008, forward revenues -11.6% (Q4 FY2008 year-to-date net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2009-01-23) ✕ AVOID — Ratio B 1.93x (86.0% downside to Bear $2.62 / +44.5% upside to Bull $27.03) | Adj composite 2.45 vs market 2.36: gap +0.09 [FAIRLY VALUED] | +10% vs the EPP floor $16.94 (11x FY09E $1.54) | Conservative 2-yr case: +35.4% total (+16.3%/yr CAGR) | At 12.1x FY09E the 15% hurdle price $24.74 sits between the BASE and BULL cases; revenue n/r YoY in Q4 FY2008, forward revenues -11.6% (Q4 FY2008 year-to-date net revenue); no disruption theme on watch.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -230,7 +224,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "R2007Q4",
@@ -238,7 +232,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q4",
@@ -257,6 +251,14 @@
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
   },
   {
+   "id": "Q3K2008",
+   "published": "2008-10-09",
+   "accepted_et": "2008-10-09T15:46:07-04:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508208512/d10q.htm",
+   "title": "Morgan Stanley Q3 FY2008 Form 10-Q",
+   "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
+  },
+  {
    "id": "Y0",
    "published": "2009-01-23",
    "title": "Yahoo Finance daily MS and S&P 500 prices",
@@ -265,5 +267,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

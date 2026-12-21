@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2008",
+   "R2008Q4"
   ]
  },
  "classification": {
@@ -23,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; +68% to EPP floor; model-vs-market gap -1.36; conservative 2yr -12%.",
+  "quality_note": "FY2008 net revenue included $16.62B in Institutional Securities, $7.02B in Global Wealth Management Group and $1.29B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2008 10-K (2009-01-29, Financial Holding Company and Item 1A) cites “periods of high volatility accompanied by reduced liquidity”. Conversion to a financial holding company changes supervision and financing options. Falling real estate values can still erode collateral and equity together. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; +68% to EPP floor; model-vs-market gap -1.36; conservative 2yr -12%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -100,7 +101,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
+   "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 68.2,
    "adj_gap": -1.33,
@@ -110,7 +111,7 @@
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
+   "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 68.2,
    "adj_gap": -1.39,
@@ -153,15 +154,8 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "MS (retrospective, 2009-07-31) ✕ AVOID — Ratio B infx (90.7% downside to Bear $2.64 / -5.2% upside to Bull $27.03) | Adj composite 1.66 vs market 3.02: gap -1.36 [OVERVALUED] | +68% above the EPP floor $16.94 (11x FY09E $1.54) | Conservative 2-yr case: -12.1% total (-6.0%/yr) | At 18.5x FY09E the 15% hurdle price $37.69 sits above the BULL case; revenue -11.5% YoY in Q2 FY2009, forward revenues -11.5% (Q2 FY2009 net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2009-07-31) ✕ AVOID — Ratio B infx (90.7% downside to Bear $2.64 / -5.2% upside to Bull $27.03) | Adj composite 1.66 vs market 3.02: gap -1.36 [OVERVALUED] | +68% vs the EPP floor $16.94 (11x FY09E $1.54) | Conservative 2-yr case: -12.1% total (-6.2%/yr CAGR) | At 18.5x FY09E the 15% hurdle price $37.69 sits above the BULL case; revenue -11.5% YoY in Q2 FY2009, forward revenues -11.5% (Q2 FY2009 net revenue); no disruption theme on watch.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -228,7 +222,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "K2008",
@@ -236,7 +230,7 @@
    "accepted_et": "2009-01-28T21:54:54-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
    "title": "Morgan Stanley FY2008 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
   },
   {
    "id": "R2007Q4",
@@ -244,7 +238,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q4",
@@ -261,6 +255,14 @@
    "title": "Q1 FY2009 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752309002817/0001157523-09-002817.txt",
    "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+  },
+  {
+   "id": "Q1K2009",
+   "published": "2009-05-07",
+   "accepted_et": "2009-05-07T11:39:57-04:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509102880/d10q.htm",
+   "title": "Morgan Stanley Q1 FY2009 Form 10-Q",
+   "supports": "Condensed consolidated statements of financial condition, pp. 1–2"
   },
   {
    "id": "R2009Q2",
@@ -281,5 +283,5 @@
  "warnings": [
   "calendar year(s) 2075 after 2009 outside FY labels — make sure they are forecasts"
  ],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

@@ -9,10 +9,11 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.",
+  "why": "FY2009 net revenue included $12.78B in Institutional Securities, $9.39B in Global Wealth Management Group and $1.34B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2009 10-K (2010-02-26, Item 7, Introduction and Discontinued Operations) cites “51% interest in Morgan Stanley Smith Barney”. Consolidating the joint venture brings in brokerage and advice fees from a larger network. The change in ownership and the transfer of retail asset management to discontinued operations complicate year-over-year comparisons. The reporting segments have no core business in IT services (OFFSHORE).",
   "theme_watch": [],
   "evidence": [
-   "K2006"
+   "K2009",
+   "R2009Q4"
   ]
  },
  "classification": {
@@ -23,24 +24,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Trading and underwriting activity expose institutional securities to market conditions. Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.59x; +167% to EPP floor; model-vs-market gap -0.87; conservative 2yr -13%.",
+  "quality_note": "FY2009 net revenue included $12.78B in Institutional Securities, $9.39B in Global Wealth Management Group and $1.34B in Asset Management before eliminations. Client relationships and management fees diversify the franchise beyond trading and underwriting. That supports DURABLE and obsolescence risk 2 even though earnings are sensitive to capital markets. FY2009 10-K (2010-02-26, Item 7, Introduction and Discontinued Operations) cites “51% interest in Morgan Stanley Smith Barney”. Consolidating the joint venture brings in brokerage and advice fees from a larger network. The change in ownership and the transfer of retail asset management to discontinued operations complicate year-over-year comparisons. The reporting segments have no core business in IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.73x; +167% to EPP floor; model-vs-market gap -0.92; conservative 2yr -15%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 2.59,
-  "ratio_b_fmt": "2.59x",
+  "ratio_b": 2.73,
+  "ratio_b_fmt": "2.73x",
   "epp": 10.56,
   "epp_gap_pct": 166.9,
   "epp_adj": -0.2,
   "proxy_composite": 2.0,
   "sca": 0.1,
   "adj_composite": 1.9,
-  "market_composite": 2.77,
-  "adj_gap": -0.87,
+  "market_composite": 2.82,
+  "adj_gap": -0.92,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -13.0,
+  "cons_return_2yr": -14.6,
   "scenarios": {
    "BEAR": {
     "eps": 0.11,
@@ -49,104 +50,104 @@
     "desc": "EPS -64.2%/yr (worst year FY00-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 1.46,
+    "eps": 1.44,
     "pe": 17.2,
-    "price": 25.11,
-    "desc": "EPS +28.9%/yr (year-to-date net revenue YoY + margin + buyback); P/E at its 10-yr median"
+    "price": 24.77,
+    "desc": "EPS +27.7%/yr (year-to-date net revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
    },
    "BULL": {
-    "eps": 1.46,
+    "eps": 1.44,
     "pe": 26.4,
-    "price": 38.54,
-    "desc": "EPS +28.9%/yr (FY00-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 38.02,
+    "desc": "EPS +27.7%/yr (FY00-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 1.46,
+    "eps": 1.44,
     "pe": 42.9,
-    "price": 62.63,
-    "desc": "EPS +28.9%/yr (best 2-yr run FY00-FY08, at least BULL); P/E at its 90th pct"
+    "price": 61.78,
+    "desc": "EPS +27.7%/yr (best 2-yr run FY00-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 2.59,
+   "ratio_b": 2.73,
    "epp_gap_pct": 166.9,
-   "adj_gap": -0.87,
+   "adj_gap": -0.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.77,
+   "ratio_b": 0.79,
    "epp_gap_pct": 166.9,
-   "adj_gap": -0.07,
+   "adj_gap": -0.09,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 166.9,
-   "adj_gap": -1.87,
+   "adj_gap": -1.85,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS +1.5pp/yr",
-   "ratio_b": 2.32,
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 2.44,
    "epp_gap_pct": 166.9,
-   "adj_gap": -0.79,
+   "adj_gap": -0.82,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
-   "ratio_b": 2.91,
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 3.09,
    "epp_gap_pct": 166.9,
-   "adj_gap": -0.97,
+   "adj_gap": -1.0,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 2.59,
+   "ratio_b": 2.73,
    "epp_gap_pct": 166.9,
-   "adj_gap": -0.57,
+   "adj_gap": -0.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 2.59,
+   "ratio_b": 2.73,
    "epp_gap_pct": 113.5,
-   "adj_gap": -0.87,
+   "adj_gap": -0.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 2.59,
+   "ratio_b": 2.73,
    "epp_gap_pct": 166.9,
-   "adj_gap": -0.66,
+   "adj_gap": -0.69,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -13.0,
+   "cons_return_2yr": -14.6,
    "price_state": "RICH"
   }
  ],
@@ -154,15 +155,8 @@
   "FAIR",
   "RICH"
  ],
- "summary": "MS (retrospective, 2010-02-26) ✕ AVOID — Ratio B 2.59x (95.2% downside to Bear $1.36 / +36.8% upside to Bull $38.54) | Adj composite 1.90 vs market 2.77: gap -0.87 [OVERVALUED] | +167% above the EPP floor $10.56 (12x FY10E $0.88) | Conservative 2-yr case: -13.0% total (-6.5%/yr) | At 32.0x FY10E the 15% hurdle price $37.27 sits between the BASE and BULL cases; revenue n/r YoY in Q4 FY2009, forward revenues +28.1% (Q4 FY2009 year-to-date net revenue); no disruption theme has dated evidence.",
+ "summary": "MS (retrospective, 2010-02-26) ✕ AVOID — Ratio B 2.73x (95.2% downside to Bear $1.36 / +34.9% upside to Bull $38.02) | Adj composite 1.90 vs market 2.82: gap -0.92 [OVERVALUED] | +167% vs the EPP floor $10.56 (12x FY10E $0.88) | Conservative 2-yr case: -14.6% total (-7.6%/yr CAGR) | At 32.0x FY10E the 15% hurdle price $37.27 sits between the BASE and BULL cases; revenue n/r YoY in Q4 FY2009, forward revenues +28.1% (Q4 FY2009 year-to-date net revenue); no disruption theme on watch.",
  "sources": [
-  {
-   "id": "K2006",
-   "published": "2007-02-13",
-   "title": "Morgan Stanley FY2006 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm",
-   "supports": "Business segments and market risks"
-  },
   {
    "id": "H97",
    "published": "2002-02-15",
@@ -229,7 +223,7 @@
    "accepted_et": "2008-01-28T20:55:31-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312508013719/0001193125-08-013719.txt",
    "title": "Morgan Stanley FY2007 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Mortgage-related writedowns and Item 1A."
   },
   {
    "id": "K2008",
@@ -237,7 +231,7 @@
    "accepted_et": "2009-01-28T21:54:54-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312509013429/0001193125-09-013429.txt",
    "title": "Morgan Stanley FY2008 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Consolidated balance sheet at the fiscal year end. Business risks in Financial Holding Company and Item 1A."
   },
   {
    "id": "AUG09",
@@ -254,7 +248,7 @@
    "accepted_et": "2010-02-26T15:34:34-05:00",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000119312510042763/0001193125-10-042763.txt",
    "title": "Morgan Stanley FY2009 Form 10-K",
-   "supports": "Selected Financial Data, consolidated statements and diluted share counts"
+   "supports": "Selected Financial Data, consolidated statements and diluted share counts. Item 7, Executive Summary, p. 37, segment revenues for FY2007–09 on the discontinued operations basis. Consolidated balance sheet at the fiscal year end. Business risks in Item 7, Introduction and Discontinued Operations."
   },
   {
    "id": "R2007Q4",
@@ -262,7 +256,7 @@
    "accepted_et": "2007-12-19T07:31:01-05:00",
    "title": "Q4 FY2007 results (Morgan Stanley 8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/895421/000115752307012287/0001157523-07-012287.txt",
-   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend"
+   "supports": "Exhibits 99.1 and 99.2, consolidated statements, segment and per-share data, balance sheet and common dividend. Equity from the reconciliation before junior subordinated debt."
   },
   {
    "id": "R2008Q4",
@@ -297,5 +291,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

@@ -45,6 +45,12 @@ def number(cell):
     return float(value) if '.' in value else int(value)
 
 
+def segment_growth(current, previous):
+    prior = dict(previous)
+    return {name: (value / prior[name] - 1) * 100 for name, value in current
+            if prior.get(name, 0) > 0}
+
+
 def extract(raw, filed, fiscal_year, q):
     release, tables = read_tables(raw)
     data = [row for table in tables for row in table]
@@ -82,7 +88,14 @@ def extract(raw, filed, fiscal_year, q):
     # order. Its three-quarter format began one release earlier than 99.1's.
     assets = first(r'(?:total )?assets(?: \(millions\))?')
     bidx = (3+q, q-1) if filed < '2010-04' else (0, 2)
-    if filed < '2015-07':
+    if filed < '2008-06':
+        # The summary includes junior subordinated debt in "Shareholders'
+        # equity (millions) (6)". The reconciliation gives GAAP equity.
+        equity = first("shareholders' equity")
+        for index in bidx:
+            assert number(equity[index]) == (number(first('common equity')[index])
+                                             + number(first('preferred equity')[index]))
+    elif filed < '2015-07':
         equity = first(r"(?:morgan stanley )?shareholders' equity.*")
     else:
         common = first('common equity')
@@ -112,6 +125,12 @@ def extract(raw, filed, fiscal_year, q):
     assert 500 < actual['diluted_shares_m'] < 2500, actual
     result = dict(actual=actual, year_ago=year_ago, quarterly_dividend=float(dividend.group(1)),
                   sequential_revenue_m=number(fields['net_revenue_m'][3-prior]))
+    if filed.startswith('2009-04'):
+        # A separate transition-month distribution accompanies the regular dividend.
+        stub = re.search(r'declared a \$([\d.]+) dividend per common share covering the period from December 1', release)
+        total = re.search(r'total dividend of \$([\d.]+) per common share', release)
+        result['stub_dividend'] = float(stub.group(1))
+        assert round(result['quarterly_dividend'] + result['stub_dividend'], 6) == float(total.group(1))
     if q == 4:
         annual = bundle(5)
         annual['fiscal_end'] = str(fiscal_year) + ('-11-30' if fiscal_year <= 2008 else '-12-31')
@@ -126,14 +145,20 @@ def extract(raw, filed, fiscal_year, q):
                    and data[i+3][0].startswith('intersegment eliminations')
                    and 'net revenues' in data[i+4][0])
         annual['groups'] = []
-        annual['group_growth'] = {}
+        comparative = bundle(6)
+        comparative['groups'] = []
         for label, values in data[seg:seg+4]:
             name = re.sub(r' \(\d+\)$', '', label).title()
             now, prev = number(values[5]), number(values[6])
             annual['groups'].append([name, now])
-            if prev > 0:
-                annual['group_growth'][name] = (now / prev - 1) * 100
-        assert sum(v for k, v in annual['groups']) == annual['net_revenue_m'], annual
+            comparative['groups'].append([name, prev])
+        for row in (annual, comparative):
+            assert sum(v for k, v in row['groups']) == row['net_revenue_m'], row
+        annual['group_growth'] = segment_growth(annual['groups'], comparative['groups'])
+        # Starting with Q4 FY2016 the release compares total EPS, which cannot
+        # overwrite the previous year's separately published continuing EPS.
+        if fiscal_year >= 2016:
+            comparative.pop('diluted_eps')
         # Use the issuer's full-year figures excluding discrete tax effects
         # and acquisition integration costs. DVA is a recurring trading mark.
         if 2017 <= fiscal_year <= 2022:
@@ -141,12 +166,21 @@ def extract(raw, filed, fiscal_year, q):
                                if fiscal_year == 2017 else 'adjusted earnings per diluted share', size=7)
             annual['adjusted_eps'] = number(adjustment[5])
             annual['adjustment'] = 'net discrete tax items' if fiscal_year <= 2019 else 'integration expenses'
+            if fiscal_year == 2017:
+                # The tax reconciliation gives FY2016 on this basis for the first time.
+                comparative.update(adjusted_eps=number(adjustment[6]), adjustment=annual['adjustment'])
         if fiscal_year in (2020, 2021, 2022):
             # Firm-wide pre-tax costs in the financial metrics footnotes.
             costs = {2020: 231, 2021: 456, 2022: 470}[fiscal_year]
             assert f'${costs} million' in release
             annual['integration_m'] = costs
         result['annual'] = annual
+        # FY2009 compared December to December. The prior fiscal year ended
+        # in November. Do not put that calendar comparison in fiscal history.
+        if fiscal_year == 2009:
+            annual['comparison'] = 'calendar year ended December 2008'
+        elif fiscal_year > 2007:
+            result['comparative'] = comparative
         if year_ago['net_revenue_m'] <= 0:
             result['ytd_revenue_m'] = [annual['net_revenue_m'], number(fields['net_revenue_m'][6])]
     return result
@@ -161,17 +195,15 @@ def generate(folder):
     facts.update(
         start='2008-01-04', end='2026-12-11',
         kind='DURABLE',
-        profile='Trading and underwriting activity expose institutional securities to market conditions. '
-                'Wealth and asset management diversify revenues. The annual report does not classify the business as cyclical.',
         guidance_note='No numeric consolidated revenue, EPS or margin guide in the covered filings. '
                       'Use the latest comparable net revenue growth and no margin step.',
-        prints=[], history_vintages=[],
+        prints=[], history_vintages=[], profiles=[],
     )
     for row in facts['calibration']:
         row['published'] = facts['sources'][row['source']]['published']
     sources = facts['sources']
     sources['K2006'] = dict(
-        published='2007-02-13', title='Morgan Stanley FY2006 Form 10-K',
+        published='2007-02-13', accepted_et='2007-02-12T20:30:30-05:00', title='Morgan Stanley FY2006 Form 10-K',
         url='https://www.sec.gov/Archives/edgar/data/895421/000119312507027693/d10k.htm',
         supports='Business segments and market risks')
     with (HERE / 'sources.csv').open(encoding='utf-8', newline='') as stream:
@@ -191,20 +223,35 @@ def generate(folder):
                                 url=record['url'],
                                 supports='Exhibits 99.1 and 99.2, consolidated statements, '
                                          'segment and per-share data, balance sheet and common dividend')
+            if filed < '2008-06':
+                sources[sid]['supports'] += '. Equity from the reconciliation before junior subordinated debt.'
+            if fy == 2017 and q == 4:
+                sources[sid]['supports'] += '. Net discrete tax reconciliation includes the FY2016 comparative.'
             result = extract(raw, filed, fy, q)
             annual = result.pop('annual', None)
+            comparative = result.pop('comparative', None)
             eps_q = result['actual'].pop('diluted_eps')
             facts['prints'].append(dict(fy=fy, q=q, quarter=label, published=published,
                                         source=sid, eps_q=eps_q, **result))
             if annual:
+                years = {str(fy): annual}
+                if comparative:
+                    years[str(fy-1)] = comparative
                 facts['history_vintages'].append(dict(published=published, source=sid,
-                                                      fiscal_years={str(fy): annual}))
+                                                      fiscal_years=years))
 
     for item in load('annual_filings.json') + load('quarterly_updates.json') + load('revisions.json'):
         sid = item['id']
         sources[sid] = item['source']
         stamp = dict(source=sid, published=item['source']['published'])
         if 'annual' in item:
+            for year, row in item['annual'].items():
+                if 'groups' in row:
+                    assert sum(v for k, v in row['groups']) == row['net_revenue_m'], (year, sid)
+                    prior = item['annual'].get(str(int(year)-1), {})
+                    row['group_growth'] = segment_growth(row['groups'], prior.get('groups', []))
+                    if sid == 'K2009' and year == '2009':
+                        row['comparison'] = 'fiscal year ended November 2008'
             facts['history_vintages'].append(dict(**stamp, fiscal_years=item['annual']))
         for revision in [item, item.get('previous', {})]:
             if 'q' not in revision:
@@ -215,6 +262,14 @@ def generate(folder):
                 update['eps_q'] = update['actual'].pop('diluted_eps')
             p.setdefault('restated', []).append(dict(**stamp, **update))
 
+    profiles = load('profiles.json')
+    expected = [sid for sid in sources if re.fullmatch('K[0-9]{4}', sid)]
+    if set(expected) != set(profiles):
+        raise ValueError('Every annual report needs its own filing-based risk assessment')
+    for sid in sorted(profiles):
+        source = sources[sid]
+        source['supports'] = source['supports'].rstrip('.') + '. Business risks in ' + profiles[sid]['section'] + '.'
+        facts['profiles'].append(dict(source=sid, published=source['published'], **profiles[sid]))
     facts['history_vintages'].sort(key=lambda v: v['published'])
     for p in facts['prints']:
         p.get('restated', []).sort(key=lambda v: v['published'])

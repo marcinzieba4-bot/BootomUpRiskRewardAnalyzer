@@ -20,13 +20,14 @@
   FY2023E = FY22 $20.720B × (1 + 6.8%: reported quarterly revenue growth); split pro rata to FY2022 segment revenue
   Q1 FY2023 (2023-04-20): revenue $5.924B +6.8% YoY (+18.0% QoQ). Risk and Insurance Services $3.906B +10.1%. Consulting $2.031B +1.0%.
   Operating expenses +2.3%. Operating margin 29.14% (+309.5bp); EPS $2.47 vs $2.10
-  Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS.
+  Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.
   No numeric consolidated guide identified in the filings. Base growth uses the latest reported quarter.
 
-  FY2023E EPS check:  $22.120B × 20.7% operating × (1−24.4%) ÷ 0.500B  =  $6.91  (FY2022 GAAP diluted EPS from continuing operations carried forward)
-  FY2025E BEAR check: $22.120B × 20.7% ÷ 0.489B  =  $7.07  (scenario $4.10)
-  FY2025E BULL check: $24.860B × 21.1% ÷ 0.489B  =  $8.10  (scenario $7.36)
+  FY2023E EPS check:  $22.120B × 20.7% operating × (1−24.4%) ÷ 0.500B  =  $6.91  (model anchor $6.04)
+  FY2025E BEAR check: $22.120B × 20.7% × (1−24.4%) ÷ 0.489B  =  $7.07  (scenario $4.10)
+  FY2025E BULL check: $24.860B × 21.1% × (1−24.4%) ÷ 0.489B  =  $8.10  (scenario $7.36)
   Every 1pp of operating margin ≈ $0.335 EPS ≈ $7.53/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -38,15 +39,20 @@
   Operating margin change             -3320.0bp  ≥-1610.0bp  ≥100.0bp  ≥620.0bp  +309.5bp  ▲ BULL  ███░
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
+  Expense growth relative to sales and the margin change reflect the same cost movement.
+  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.
+
   Proxy composite:    2.50 / 4.00
-  Market composite:   3.35 / 4.00  (back-solved from $188.08 + 15% hurdle)
+  Market composite:   3.35 / 4.00  (closest grid fit to the 15%/yr hurdle from $188.08)
   SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.42  →  Gap -0.93  [OVERVALUED]
 
   Structural factors:
     +  Brokerage and consulting draw on different sources of client demand.  (+0.40 × 20%  =  +0.080)
     -  Multiple: 31.1x FY23E vs a 22.5x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q1 FY2023 revenue growth +6.8% vs a 5.6% 9-yr median  (+0.12 × 20%  =  +0.024)
-    +  Operating margin of 29.1% before financing costs.  (+0.30 × 15%  =  +0.045)
+    +  Fixed operating franchise score. Quarterly margin changes enter the dashboard.  (+0.30 × 15%  =  +0.045)
+
+  DURABLE · risk 2. Insurance placements and consulting fees diversify the business. In Q1 FY2023, Risk and Insurance Services generated $3.906B and Consulting $2.031B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2022 Form 10-K, 2023-02-14. A pension buyout may generate an immediate advisory fee for Mercer while ending a longer stream of recurring plan revenue.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -56,7 +62,7 @@
   Expense growth less revenue           -4.5pp   +45.0pp  +49.5pp  Operating expenses do not fall with r…
   Consulting revenue growth              +1.0%     -9.0%  -10.0%  Lower demand weakens project revenue
   Operating margin change             +309.5bp  -3320.0bp  -3629.5bp  Operating expenses outrun revenue
-  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  No documented substitution threat
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Clients bypass the broker
 
   Bear composite:  1.00  →  Bear scenario price: ~$100.22  (model)  /  $72.16 (defined)
   Bear probability (proxy model):  9.3%
@@ -72,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $102.68/share
   Current $188.08 vs Updated EPP $102.68:  +83%  ⚠ far above floor — large drawdown room
-  Bear $72.16 vs Updated EPP $102.68:  -30%  ← bear sits below the floor (multiple-driven)
+  Bear $72.16 vs Updated EPP $102.68:  -30%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    -0.10 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -90,22 +96,21 @@
   + Cumul. dividends (2yr):  +$4.86/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $149.06  (▼39.02 from $188.08)
-  Conservative total return:  -18% over 2yr  = -9%/yr
+  Conservative total return:  -18.2% over 2yr  = -9.5%/yr CAGR
 
-  5.9% EPS growth is what is left once the premium multiple (31.1x)
-  mean-reverts to 22x. Breakeven at 22x needs FY2025E EPS of $8.33,
-  i.e. 17.4%/yr. The valuation is sensitive to multiple compression.
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 22x including dividends needs FY2025E EPS of $8.33 (+17.4%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $146.82  –  $189.02  (at 98th pct of range)
+  52-week range:        $146.82  –  $189.02  (at 98% of range)
   Annual dividend:      $2.36/share  (yield 1.3%)
   Realized vol:         21% annualized (1-yr daily log returns)
   Beta vs broad market: 0.84
   1-sigma range (1yr):  $147.83  –  $228.33  ($188.08 ± 21%)
   2-sigma range (1yr):  $107.58  –  $268.58
   ────────────────────────────────────────────────────────────
-  Bear $72.16 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  Bear $72.16 is -2.9σ from the current price (1-yr volatility scale)
   The stock is 27% above its 52-week closing low in July.
   Over the last two reports, revenue went from -2.2% (Q4 FY2022) to +6.8% YoY (Q1 FY2023), +18.0% on the quarter before.
 
@@ -122,7 +127,7 @@
   Downside (→ Bear $72.16): 61.6%   Upside (→ Bull $199.46): 6.1%   Ratio B 10.19x  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $188.08 the market needs $248.74 in two years —
-  above the BULL case. That is a market composite of 3.35 against a model
+  above the BULL case. The closest market composite is 3.35 against a model
   read of 2.42: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
@@ -131,8 +136,8 @@
   Main case                                      10.19x     +83%    -0.93  OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     4.53x     +83%    -0.68  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx     +83%    -1.15  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                          6.54x     +83%    -0.86  OVERVALUED / AVOID
-  Scenario EPS -1.5pp/yr                         21.70x     +83%    -1.00  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           6.54x     +83%    -0.86  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                          21.70x     +83%    -1.00  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)            10.19x     +83%    -0.63  OVERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                10.19x     +56%    -0.93  OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                   10.19x     +83%    -0.72  OVERVALUED / AVOID
@@ -143,7 +148,7 @@
   (2) Risk and Insurance Services — compare with $3.906B in Q1 FY2023 (+10.1% YoY)
   (3) Consulting demand against +1.0% revenue growth.
   (4) Cost discipline against a -4.5pp expense growth gap.
-  (5) Capital at 31x — Quarterly dividend of $0.590 per share, annualized at $2.36.
+  (5) Capital at 31x — Quarterly dividend of $0.590 per share declared 2022-07-13, annualized at $2.36.
   ✕ AVOID  |  EPP floor $102.68  |  ADD below ~$134.45  |  TRIM above $199.46
 ════════════════════════════════════════════════════════════════════════
 

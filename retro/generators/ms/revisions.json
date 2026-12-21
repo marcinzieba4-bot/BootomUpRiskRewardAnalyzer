@@ -54,7 +54,25 @@
         "diluted_eps_total": 2.9,
         "diluted_shares_m": 1024.836645,
         "total_assets_m": 1045409,
-        "shareholders_equity_m": 31269
+        "shareholders_equity_m": 31269,
+        "groups": [
+          [
+            "Institutional Securities",
+            15730
+          ],
+          [
+            "Global Wealth Management Group",
+            6625
+          ],
+          [
+            "Asset Management",
+            5493
+          ],
+          [
+            "Intersegment Eliminations",
+            -241
+          ]
+        ]
       },
       "2008": {
         "fiscal_end": "2008-11-30",
@@ -85,8 +103,7 @@
             "Intersegment Eliminations",
             -194
           ]
-        ],
-        "group_growth": {}
+        ]
       }
     }
   },

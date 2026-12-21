@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   MS  ·  Morgan Stanley  ·  $43.19  ·  RETROSPECTIVE as of 2008-02-08
   Signal: ✕ AVOID   Ratio B: 23.19x   Adj gap: -1.61  [OVERVALUED]
-  Point-in-time: 11 sources, latest published 2008-02-08; latest print Q4 FY2007 (2007-12-19)
+  Point-in-time: 10 sources, latest published 2008-02-08; latest print Q4 FY2007 (2007-12-19)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
@@ -21,15 +21,18 @@
   TOTAL                         $ -1.60  $-1.60  $-1.80    +0.00    -0.20
   FY2008E = FY2007 $28.026B × (1 − 105.7%: Q4 FY2007 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2007 segment revenue weights
   Q4 FY2007 (2007-12-19): net revenue $-0.450B, -105.7% YoY, -105.7% QoQ; operating expenses +2.9% YoY
-  Compensation share n/r (n/r YoY); assets-to-equity 29.1x (+1.2x YoY)
+  Compensation share n/r (n/r YoY); assets-to-equity 33.4x (+1.7x YoY)
   Pre-tax margin n/r (n/r YoY); diluted EPS $(3.61) vs $1.87
-  Quarterly figures in USD millions · compensation 3,187 · expenses 5,354 · income taxes -2,198 · assets 1,051,678 · shareholders’ equity 36,145
-  Current and comparative quarters use the release and subsequent dated revisions where available.
-  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step. Revenue turned negative. The mechanical extrapolation below −100% has limited economic meaning.
+  Quarterly figures in USD millions · compensation 3,187 · expenses 5,354 · income taxes -2,198 · assets 1,045,409 · shareholders’ equity 31,269
+  Current and comparative quarters use the release and subsequent dated revisions where available. Updated through 2008-01-29.
+  No numeric consolidated revenue, EPS or margin guide in the covered filings. Use the latest comparable net revenue growth and no margin step. Revenue turned negative. The two-year formula squares a negative growth factor, so positive projected EPS here has limited economic meaning.
+  FY2007 10-K (2008-01-29, Mortgage-related writedowns and Item 1A) cites “$7.8 billion relating to our U.S. subprime trading positions”. The subprime losses sit inside $9.4 billion of fourth-quarter mortgage writedowns. Less liquid collateral weakens the protection hedges can offer.
 
-  FY2008E EPS check:  $-1.600B × 12.3% pre-tax × (1 − 24.1%) ÷ 1.000B  =  $-0.15  (No numeric EPS guide. FY2007 reported diluted EPS, continuing operations where separately stated.)
-  FY2010E BEAR check: $-1.600B × 12.3% ÷ 0.968B  =  $-0.15  (scenario $0.37)
-  FY2010E BULL check: $-1.800B × 12.7% ÷ 0.968B  =  $-0.18  (scenario $2.29)
+  Bridge checks use FY2007 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2008E EPS check:  $-1.600B × 12.28% pre-tax × (1 − 24.15%) ÷ 0.9996B  ≈  $(0.15)
+  FY2010E BEAR check: $-1.600B × 12.28% pre-tax × (1 − 24.15%) ÷ 0.9685B  ≈  $(0.15)  (scenario $0.37)
+  FY2010E BULL check: $-1.800B × 12.68% pre-tax × (1 − 24.15%) ÷ 0.9685B  ≈  $(0.18)  (scenario $2.29)
   Every 1pp of pre-tax margin ≈ $-0.012 EPS ≈ $-0.18/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -38,19 +41,19 @@
   Net revenue growth                    -73.0%   ≥-29.0%    ≥15.0%    ≥34.0%   -105.7%  ⚠ BEAR  █░░░
   Compensation share of revenue       +690.0bp  ≤380.0bp   ≤80.0bp  ≤-240.0bp       n/r  ◦ BASE  ██░░
   Expense growth less revenue          +15.0pp    ≤8.0pp    ≤0.0pp  ≤-12.0pp  +108.7pp  ⚠ BEAR  █░░░
-  Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +1.2x  ◦ BASE  ██░░
+  Assets-to-equity leverage              +7.7x     ≤4.3x     ≤0.9x    ≤-0.9x     +1.7x  ◦ BASE  ██░░
   Pre-tax margin change               -1230.0bp  ≥-630.0bp  ≥-30.0bp  ≥530.0bp       n/r  ◦ BASE  ██░░
-  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+  No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.65 / 4.00
-  Market composite:   3.10 / 4.00  (back-solved from $43.19 + 15% hurdle)
+  Market composite:   3.10 / 4.00  (closest grid fit to the 15% hurdle)
   SCA adjustment:    -0.06  ·  EPP-distance adj -0.10  →  Adj composite 1.49  →  Gap -1.61  [OVERVALUED]
 
   Structural factors:
     +  Franchise: investment banking, trading and wealth management  (+0.40 × 20%  =  +0.080)
     -  Multiple: 18.2x FY08E vs a 15.1x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
     -  Growth vs own history: Q4 FY2007 net revenue -105.7% vs a 15.3% 9-yr median  (-0.50 × 20%  =  -0.100)
-    +  Shareholders’ equity $36.15B, assets-to-equity 29.1x  (+0.30 × 15%  =  +0.045)
+    +  Shareholders’ equity $31.27B, assets-to-equity 33.4x  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -58,15 +61,15 @@
   Net revenue growth                   -105.7%    -73.0%  +32.7%  Markets and transaction revenues weaken
   Compensation share of revenue            n/r  +690.0bp     n/r  Compensation absorbs more positive ne…
   Expense growth less revenue         +108.7pp   +15.0pp  -93.7pp  Operating expenses do not fall as fas…
-  Assets-to-equity leverage              +1.2x     +7.7x   +6.5x  Assets rise relative to shareholders’…
+  Assets-to-equity leverage              +1.7x     +7.7x   +6.0x  Assets rise relative to shareholders’…
   Pre-tax margin change                    n/r  -1230.0bp     n/r  Operating expenses take more positive…
-  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+  No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
 
   Bear composite:  1.00  →  Bear scenario price: ~$6.80  (model)  /  $4.00 (defined)
   Bear probability (proxy model):  40.7%
 
   KEY TRIGGER: net revenue went from +12.7% (Q3 FY2007) to -105.7% YoY (Q4 FY2007), -105.7% QoQ;
-  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+  rising compensation share and balance-sheet leverage would add downside risk.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
@@ -75,7 +78,7 @@
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $26.07/share
   Current $43.19 vs Updated EPP $26.07:  +66%  ⚠ far above floor — large drawdown room
-  Bear $4.00 vs Updated EPP $26.07:  -85%  ← bear sits below the floor (multiple-driven)
+  Bear $4.00 vs Updated EPP $26.07:  -85%  ← bear sits below the floor
   EPP-distance adjustment (v2):    -0.10 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -84,34 +87,34 @@
   Net revenue growth                           -29.0      +76.7   BASE floor (vs -105.7% now)
   Compensation share of revenue                380.0        n/r   BASE floor (vs n/r now)
   Expense growth less revenue                    8.0     -100.7   BASE floor (vs +108.7pp now)
-  Assets-to-equity leverage                      4.3       +3.1   BASE floor (vs +1.2x now)
+  Assets-to-equity leverage                      4.3       +2.6   BASE floor (vs +1.7x now)
   Pre-tax margin change                       -630.0        n/r   BASE floor (vs n/r now)
-  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+  No disruption theme on watch                   2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $2.37 × (1+0.0%)² = $2.37
   At 15x P/E (conservative):  $35.55/share
   + Cumul. dividends (2yr):  +$2.22/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     $35.55  (▼7.64 from $43.19)
-  Conservative total return:  -13% over 2yr  = -6%/yr
+  Conservative total return:  -12.5% over 2yr  = -6.5%/yr CAGR
 
   0.0% EPS growth is what is left once the premium multiple (18.2x)
   mean-reverts to 15x. Breakeven at 15x needs FY2010E EPS of $2.73,
-  i.e. 7.3%/yr — the multiple, not the business, is the risk.
+  i.e. 7.3%/yr — a lower exit multiple raises the earnings needed to break even.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $42.57  –  $90.95  (at 1th pct of range)
+  52-week range:        $42.57  –  $90.95  (at 1% of range)
   Annual dividend:      $1.08/share  (yield 2.5%)
   Realized vol:         43% annualized (1-yr daily log returns)
   Beta vs broad market: 1.63
   1-sigma range (1yr):  $24.75  –  $61.63  ($43.19 ± 43%)
   2-sigma range (1yr):  $6.31  –  $80.07
   ────────────────────────────────────────────────────────────
-  Bear $4.00 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  Bear $4.00 is -2.1σ from the current price (1-yr volatility scale)
   An investment bank whose earnings follow capital markets: the stock is +0% off its February
   low (52 weeks) while net revenue went from +12.7% (Q3 FY2007) to -105.7% YoY (Q4 FY2007), -105.7% QoQ.
-  Near the low: the multiple has not run ahead of the numbers.
+  The current multiple is 18.2x against a 10-yr median of 15.1x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
@@ -123,11 +126,11 @@
 
   Proxy EV (2yr): $9.99  /  Market EV: $57.16  /  Current: $43.19
   Conservative EV (2yr, ④): $35.55 + $2.22 divs = $37.77 total value
-  Downside (→ Bear $4.00): 90.7%   Upside (→ Bull $44.88): 3.9%   Ratio B 23.19x  →  ✕ AVOID
-
-  To earn the 15%/yr hurdle from $43.19 the market needs $57.12 in two years —
-  above the BULL case. That is a market composite of 3.10 against a model
-  read of 1.49: the price asks for more than the numbers support.
+  Return to Bear $4.00 is -90.7%. Return to Bull $44.88 is +3.9%. Ratio B 23.19x  →  ✕ AVOID
+  The 15%/yr hurdle requires $57.12 in two years, above the BULL case.
+  The closest market composite is 3.10 against a model reading of 1.49.
+  At that level, the price asks for more than the numbers support.
+  Warning — Scenario prices are inverted. BASE at $0.00 is below BEAR at $4.00.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
@@ -135,8 +138,8 @@
   Main case                                      23.19x     +66%    -1.61  OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     2.15x     +66%    -1.23  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx     +66%    -1.93  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                         12.81x     +66%    -1.58  OVERVALUED / AVOID
-  Scenario EPS -1.5pp/yr                        109.19x     +66%    -1.64  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                          12.81x     +66%    -1.58  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                         109.19x     +66%    -1.64  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)            23.19x     +66%    -1.31  OVERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                23.19x     +30%    -1.51  OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                   23.19x     +66%    -1.52  OVERVALUED / AVOID
@@ -145,7 +148,7 @@
   Key catalysts to watch (from the as-of date):
   (1) Next earnings report — revenue against the Q4 FY2007 net revenue: -105.7% YoY
   (2) Operating leverage — compensation share n/r in Q4 FY2007 (n/r YoY)
-    (3) Net revenue — next quarterly comparison
+    (3) Compare additional mortgage marks with available liquidity.
     (4) Balance sheet leverage — assets relative to shareholders’ equity
   (5) Capital at 18x — Annualized regular dividend $1.08 per share
   ✕ AVOID  |  EPP floor $26.07  |  ADD below ~$0.00  |  TRIM above $44.88

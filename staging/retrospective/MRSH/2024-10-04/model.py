@@ -8,8 +8,8 @@ COMPANY = 'Marsh & McLennan Companies, Inc.'
 AS_OF = '2024-10-04'
 PRICE_DATE = '2024-10-04'
 METHODOLOGY = 'House v2, retro method r2. Reported segment revenue and operating margin.'
-SOURCES = [{'id': 'K01', 'title': 'Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt', 'published': '2002-03-29', 'filed': 'accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)', 'filing_date': '2002-03-29'}, {'id': 'K02', 'title': 'Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt', 'published': '2003-03-26', 'filed': 'accepted 2003-03-26 15:17 ET (during market hours)', 'filing_date': '2003-03-26'}, {'id': 'K04', 'title': 'Marsh & McLennan Companies FY2004 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt', 'published': '2005-03-09', 'filed': 'accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day', 'filing_date': '2005-03-09'}, {'id': 'K05', 'title': 'Marsh & McLennan Companies FY2005 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm', 'published': '2006-03-02', 'filed': 'accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day', 'filing_date': '2006-03-02'}, {'id': 'K06', 'title': 'Marsh & McLennan Companies FY2006 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm', 'published': '2007-03-02', 'filed': 'accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day', 'filing_date': '2007-03-01'}, {'id': 'K2018', 'title': 'FY2018 Form 10-K, consolidated income statements', 'published': '2019-02-22', 'filed': 'accepted 2019-02-21 16:24 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm'}, {'id': 'K2019', 'title': 'FY2019 Form 10-K, consolidated income statements', 'published': '2020-02-21', 'filed': 'accepted 2020-02-20 16:43 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270920000010/mmc1231201910k.htm'}, {'id': 'K2020', 'title': 'FY2020 Form 10-K, consolidated income statements', 'published': '2021-02-18', 'filed': 'accepted 2021-02-17 17:07 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270921000008/mmc-20201231.htm'}, {'id': 'K2021', 'title': 'FY2021 Form 10-K, consolidated income statements', 'published': '2022-02-17', 'filed': 'accepted 2022-02-16 16:46 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270922000009/mmc-20211231.htm'}, {'id': 'K2022', 'title': 'FY2022 Form 10-K, consolidated income statements', 'published': '2023-02-14', 'filed': 'accepted 2023-02-13 17:03 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270923000014/mmc-20221231.htm'}, {'id': 'K2023', 'title': 'FY2023 Form 10-K, consolidated income statements', 'published': '2024-02-13', 'filed': 'accepted 2024-02-12 17:08 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000016/mmc-20231231.htm'}, {'id': 'Q1-2024', 'title': 'Q1 FY2024 results (Form 8-K)', 'published': '2024-04-18', 'filed': 'accepted 2024-04-18 07:04 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000032/mmc1q2024ex991newsrelease.htm'}, {'id': 'Q2-2024', 'title': 'Q2 FY2024 results (Form 8-K)', 'published': '2024-07-18', 'filed': 'accepted 2024-07-18 07:03 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000068/mmc2q2024ex991newsrelease.htm'}, {'id': 'Q4-2015', 'title': 'Q4 FY2015 results (Form 8-K)', 'published': '2016-02-04', 'filed': 'accepted 2016-02-04 07:20 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270916000037/a4q15ex991newsrelease.htm'}, {'id': 'Q4-2016', 'title': 'Q4 FY2016 results (Form 8-K)', 'published': '2017-02-02', 'filed': 'accepted 2017-02-02 07:28 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm'}, {'id': 'Q4-2017', 'title': 'Q4 FY2017 results (Form 8-K)', 'published': '2018-02-01', 'filed': 'accepted 2018-02-01 07:36 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm'}, {'id': 'Q4-2023', 'title': 'Q4 FY2023 results (Form 8-K)', 'published': '2024-01-25', 'filed': 'accepted 2024-01-25 07:06 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000005/mmc4q2023ex991newsrelease.htm'}, {'id': 'R06', 'title': 'Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt', 'published': '2007-06-12', 'filed': 'accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day'}, {'id': 'R17', 'title': 'Marsh & McLennan Companies FY2017 Form 8-K revised financials, ASC 715 pension cost presentation', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270918000020/0000062709-18-000020.txt', 'published': '2018-05-09', 'filed': 'accepted 2018-05-09 15:46 ET (during market hours)'}, {'id': 'Market', 'title': 'Yahoo Finance daily prices, MMC and S&P 500', 'published': '2024-10-04', 'url': 'https://finance.yahoo.com/quote/MRSH/history/', 'supports': 'Close, P/E history, range, volatility and beta through the as-of date'}]
-PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'theme_watch': [{'theme': 'GENAI', 'status': 'Company-acknowledged risk', 'reason': 'The annual filing identifies generative AI as a competitive threat. Evidence that investors price substitution is missing.'}], 'evidence': ['K06', 'Q2-2024'], 'why': 'Insurance broking and consulting diversify fee and commission revenue. Premium rates and client budgets can still pressure growth.'}
+SOURCES = [{'id': 'DIV2024', 'title': 'Quarterly cash dividend declaration', 'published': '2024-07-11', 'url': 'https://www.marsh.com/en/corp/about/news/marsh-mcLennan-increases-quarterly-cash-dividend.html', 'filed': 'Declared 2024-07-10, time unavailable. Dated the next trading day.', 'supports': 'Dividend history, declaration date 2024-07-10, quarterly rate per common share.', 'history_url': 'https://www.marsh.com/en/corp/investors/stocks-dividend-information.html'}, {'id': 'K01', 'title': 'Marsh & McLennan Companies FY2001 Form 10-K, Exhibit 13', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000093041302001103/c23478_ex-13.txt', 'published': '2002-03-29', 'filed': 'accepted 2002-03-29 (EDGAR gives the date only; treated as before the open)', 'filing_date': '2002-03-29', 'supports': 'Five-year summary for 1997. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1997.'}, {'id': 'K02', 'title': 'Marsh & McLennan Companies FY2002 Form 10-K, Exhibit 13', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000093041303000907/c27369_ex13.txt', 'published': '2003-03-26', 'filed': 'accepted 2003-03-26 15:17 ET (during market hours)', 'filing_date': '2003-03-26', 'supports': 'Five-year summary for 1998, 1999. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 1998, 1999.'}, {'id': 'K04', 'title': 'Marsh & McLennan Companies FY2004 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270905000062/f10kdec31-2004.txt', 'published': '2005-03-09', 'filed': 'accepted 2005-03-08 21:29 ET (after the close), so dated the next trading day', 'filing_date': '2005-03-09', 'supports': 'Five-year summary for 2000. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2000, 2001, 2002.'}, {'id': 'K05', 'title': 'Marsh & McLennan Companies FY2005 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000114544306000555/d18669_10k.htm', 'published': '2006-03-02', 'filed': 'accepted 2006-03-01 20:57 ET (after the close), so dated the next trading day', 'filing_date': '2006-03-02', 'supports': 'Five-year summary for 2001. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2003.'}, {'id': 'K06', 'title': 'Marsh & McLennan Companies FY2006 Form 10-K', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000120677407000563/fscmarsh_10k.htm', 'published': '2007-03-02', 'filed': 'accepted 2007-03-01 16:43 ET (after the close), so dated the next trading day', 'filing_date': '2007-03-01', 'supports': 'Five-year summary for 2002, 2003, 2004, 2005, 2006. Revenue, operating income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue for 2004, 2005, 2006. Business and risk disclosures. fees paid by clients and commissions paid out of premiums / the elimination of market service agreements with insurers'}, {'id': 'K2018', 'title': 'FY2018 Form 10-K, consolidated income statements', 'published': '2019-02-22', 'filed': 'accepted 2019-02-21 16:24 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270919000010/mmc1231201810k.htm', 'supports': 'FY2016 to FY2018 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. risks related to our proposed acquisition of JLT / such as insurers, through disintermediation'}, {'id': 'K2019', 'title': 'FY2019 Form 10-K, consolidated income statements', 'published': '2020-02-21', 'filed': 'accepted 2020-02-20 16:43 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270920000010/mmc1231201910k.htm', 'supports': 'FY2017 to FY2019 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. we completed the acquisition of the Jardine Lloyd Thompson Group / achieve any expected cost savings or synergies from the integration of JLT'}, {'id': 'K2020', 'title': 'FY2020 Form 10-K, consolidated income statements', 'published': '2021-02-18', 'filed': 'accepted 2021-02-17 17:07 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270921000008/mmc-20201231.htm', 'supports': 'FY2018 to FY2020 revenue, operating and pretax income, taxes, diluted EPS and shares. Selected quarterly data for Q4 and its prior-year comparison. Business and risk disclosures. adverse impact to the Company’s revenue growth, primarily in our businesses that are discretionary in nature / restrictions on travel and other cost containment measures'}, {'id': 'K2021', 'title': 'FY2021 Form 10-K, consolidated income statements', 'published': '2022-02-17', 'filed': 'accepted 2022-02-16 16:46 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270922000009/mmc-20211231.htm', 'supports': 'FY2019 to FY2021 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. substantially integrated JLT into all of its business operations / such as insurers, through disintermediation'}, {'id': 'K2022', 'title': 'FY2022 Form 10-K, consolidated income statements', 'published': '2023-02-14', 'filed': 'accepted 2023-02-13 17:03 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270923000014/mmc-20221231.htm', 'supports': 'FY2020 to FY2022 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. accelerate clients’ desire to conduct a buyout or third-party risk transfer / a loss in longer term recurring revenue related to the plan'}, {'id': 'K2023', 'title': 'FY2023 Form 10-K, consolidated income statements', 'published': '2024-02-13', 'filed': 'accepted 2024-02-12 17:08 ET (after the close), so dated the next trading day', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000016/mmc-20231231.htm', 'supports': 'FY2021 to FY2023 revenue, operating and pretax income, taxes, diluted EPS and shares. Business and risk disclosures. growth in new business and renewals / an increase in fiduciary income due to higher interest rates / We are actively investing in generative AI tools. / the threat of digital disruption and other technological change such as generative AI'}, {'id': 'Q1-2024', 'title': 'Q1 FY2024 results (Form 8-K)', 'published': '2024-04-18', 'filed': 'accepted 2024-04-18 07:04 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000032/mmc1q2024ex991newsrelease.htm', 'supports': 'Q1 FY2024 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue.'}, {'id': 'Q2-2024', 'title': 'Q2 FY2024 results (Form 8-K)', 'published': '2024-07-18', 'filed': 'accepted 2024-07-18 07:03 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000068/mmc2q2024ex991newsrelease.htm', 'supports': 'Q2 FY2024 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Quarterly dividend increase.'}, {'id': 'Q4-2015', 'title': 'Q4 FY2015 results (Form 8-K)', 'published': '2016-02-04', 'filed': 'accepted 2016-02-04 07:20 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270916000037/a4q15ex991newsrelease.htm', 'supports': 'Q4 FY2015 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2015 and FY2014. Adjusted diluted EPS reconciliation for both years.'}, {'id': 'Q4-2016', 'title': 'Q4 FY2016 results (Form 8-K)', 'published': '2017-02-02', 'filed': 'accepted 2017-02-02 07:28 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270917000005/a4q16ex991newsrelease.htm', 'supports': 'Q4 FY2016 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2016 and FY2015. Adjusted diluted EPS reconciliation for both years.'}, {'id': 'Q4-2017', 'title': 'Q4 FY2017 results (Form 8-K)', 'published': '2018-02-01', 'filed': 'accepted 2018-02-01 07:36 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270918000004/a4q17ex991newsrelease.htm', 'supports': 'Q4 FY2017 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2017 and FY2016. Adjusted diluted EPS reconciliation for both years.'}, {'id': 'Q4-2023', 'title': 'Q4 FY2023 results (Form 8-K)', 'published': '2024-01-25', 'filed': 'accepted 2024-01-25 07:06 ET (before the open)', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270924000005/mmc4q2023ex991newsrelease.htm', 'supports': 'Q4 FY2023 and the prior-year quarter. Consolidated revenue, operating and pretax income, taxes, diluted EPS and shares. Risk and Insurance Services and Consulting revenue. Full-year statements and segment revenue for FY2023 and FY2022.'}, {'id': 'R06', 'title': 'Marsh & McLennan Companies FY2006 Form 8-K revised financials, Putnam discontinued', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270907000132/0000062709-07-000132.txt', 'published': '2007-06-12', 'filed': 'accepted 2007-06-11 16:47 ET (after the close), so dated the next trading day', 'supports': 'Revised 2002–2006 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2006 segment revenue in the revised presentation. Settlement and restructuring charges relative to continuing income.'}, {'id': 'R17', 'title': 'Marsh & McLennan Companies FY2017 Form 8-K revised financials, ASC 715 pension cost presentation', 'url': 'https://www.sec.gov/Archives/edgar/data/62709/000006270918000020/0000062709-18-000020.txt', 'published': '2018-05-09', 'filed': 'accepted 2018-05-09 15:46 ET (during market hours)', 'supports': 'Revised 2013–2017 revenue, operating and pretax income, taxes, diluted continuing EPS and shares. FY2017 segment revenue in the revised presentation.'}, {'id': 'Market', 'title': 'Yahoo Finance daily prices, MMC and S&P 500', 'published': '2024-10-04', 'url': 'https://finance.yahoo.com/quote/MRSH/history/', 'benchmark_url': 'https://finance.yahoo.com/quote/%5EGSPC/history/', 'supports': 'Daily high, low and close through the as-of date for valuation, range and volatility. Daily S&P 500 closes on matching dates for beta.'}]
+PIT_PROFILE = {'kind': 'DURABLE', 'risk': 2, 'theme_watch': [{'theme': 'GENAI', 'status': 'Company-acknowledged risk', 'reason': 'FY2023 Form 10-K identifies generative AI as a competitive threat. The filing alone does not establish a market discount for substitution.'}], 'evidence': ['K2023', 'Q2-2024'], 'why': 'Insurance placements and consulting fees diversify the business. In Q2 FY2024, Risk and Insurance Services generated $4.022B and Consulting $2.216B. Repeat demand for risk advice supports durability, but fees and commissions can fall. FY2023 Form 10-K, 2024-02-13. The company credited renewals and new clients for growth, along with higher interest on client funds. That income can reverse. Internal generative AI tools may save time but also make routine advice easier to replicate.'}
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 RULE_T = {'revenue': (-21, -7, 8, 27), 'risk': (-25, -10, 6, 35), 'consulting': (-9, 1, 11, 39), 'expense_gap': (45, 22, -1, -9), 'margin': (-3320, -1610, 100, 620)}
@@ -55,9 +55,9 @@ GROUPS = [('Risk and Insurance Services', 14.089, None), ('Consulting', 8.709, N
 GROUPS_BASIS = 'FY2023 segment revenue'
 NEXT_PRINT = 'Next earnings release'
 SHARE_GAIN_TEXT = 'Brokerage and consulting draw on different sources of client demand.'
-BALANCE_TEXT = 'Operating margin of 26.4% before financing costs.'
-REVENUE_TEXT = "Year-over-year comparisons use the release's own prior-year figures. Quarterly EPS is reported diluted EPS."
-CAPITAL_RETURN = 'Quarterly dividend of $0.815 per share, annualized at $3.26.'
+BALANCE_TEXT = 'Fixed operating franchise score. Quarterly margin changes enter the dashboard.'
+REVENUE_TEXT = 'Quarterly comparisons use the earnings release. EPS is diluted, from continuing operations.'
+CAPITAL_RETURN = 'Quarterly dividend of $0.815 per share declared 2024-07-10, annualized at $3.26.'
 THEME_FACTORS = [('Generative AI tools may increase productivity', 0.2, 0.1), ('Generative AI could bring new competitors', -0.2, 0.1)]
 THEME_SIGNAL_NAME = 'Generative AI'
 THEME_SIGNAL_TRIGGER = 'Clients replace advisory work with tools'
@@ -287,6 +287,9 @@ proxy_ev         = expected_price(proxy_probs, SCENARIOS)
 market_target_ev = CURRENT_PRICE * ((1 + REQUIRED_RETURN) ** HORIZON_YEARS)
 mkt_composite, mkt_probs = market_implied_composite(market_target_ev, SCENARIOS)
 mkt_ev = expected_price(mkt_probs, SCENARIOS)
+target_gap = mkt_ev - market_target_ev
+fit_note = (f" Closest grid EV {CUR}{mkt_ev:,.2f} ({target_gap / market_target_ev:+.1%} vs target)."
+            if abs(target_gap) > 0.01 * market_target_ev else "")
 
 epp_updated     = ev["epp"]
 epp_gap_pct     = ev["epp_gap_pct"]
@@ -296,7 +299,7 @@ cons_eps_2yr    = EPP_TODAY_EPS * ((1 + CONS_EPS_CAGR) ** 2)
 cons_price_2yr  = cons_eps_2yr * CONS_EXIT_PE
 cons_div_2yr    = CONS_DIVIDEND * 2.06
 cons_total_ret  = (cons_price_2yr - CURRENT_PRICE + cons_div_2yr) / CURRENT_PRICE * 100
-cons_annual_ret = cons_total_ret / 2
+cons_annual_ret = ((1 + cons_total_ret / 100) ** 0.5 - 1) * 100
 
 sigma_1yr         = CURRENT_PRICE * VOL_ANNUAL_PCT
 sigma_needed_bear = (CURRENT_PRICE - SCENARIOS["BEAR"][2]) / sigma_1yr
@@ -344,6 +347,8 @@ print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sale
 print(f"  Operating expenses {L['expense_pct']:+.1f}%. Operating margin {L['margin']:.2f}% ({L['margin_bp']:+.1f}bp); "
       f"EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}")
 print(f"  {REVENUE_TEXT}")
+if "revised" in L:
+    print(f"  {L['revision_note']}")
 print(f"  {GUIDE_TEXT}")
 
 # The EPS arithmetic check is display only. Scenario growth uses the frozen rules above.
@@ -354,12 +359,13 @@ else:
     eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
     eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / PROJECTED_SHARES_B
     print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% operating × (1−{TAX_RATE*100:.1f}%) ÷ {SHARES_DIL_B:.3f}B"
-          f"  =  {CUR}{eps_check:.2f}  ({EPS_LABEL})")
-    print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bear:.2f}"
+          f"  =  {CUR}{eps_check:.2f}  (model anchor {CUR}{EPP_TODAY_EPS:.2f})")
+    print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% × (1−{TAX_RATE*100:.1f}%) ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bear:.2f}"
           f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
-    print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bull:.2f}"
+    print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% × (1−{TAX_RATE*100:.1f}%) ÷ {PROJECTED_SHARES_B:.3f}B  =  {CUR}{eps_bull:.2f}"
           f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
     print(f"  Every 1pp of operating margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
+    print("  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -371,14 +377,20 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     bar   = "█" * s + "░" * (4 - s)
     print(f"  {name_:<34}  {bv_s:>8}  {f'{op}{bf:.1f}{u}':>8}  {f'{op}{blf:.1f}{u}':>8}  {f'{op}{xf:.1f}{u}':>8}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
+print("\n  Expense growth relative to sales and the margin change reflect the same cost movement.")
+print("  Each has a 15% weight, so operating leverage accounts for 30% of the proxy.")
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
-print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (back-solved from {CUR}{CURRENT_PRICE:,.2f} + {REQUIRED_RETURN*100:.0f}% hurdle)")
+print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")
 
 print(f"\n  Structural factors:")
 for desc, score, wt in STRUCTURAL_FACTORS:
     arrow = "  +" if score > 0 else "  -" if score < 0 else "  ·"
     print(f"  {arrow}  {desc}  ({score:+.2f} × {wt*100:.0f}%  =  {score*wt:+.3f})")
+
+print(f"\n  {PIT_PROFILE['kind']} · risk {PIT_PROFILE['risk']}. {PIT_PROFILE['why']}")
+for item in PIT_PROFILE["theme_watch"]:
+    print(f"  On watch. {item['reason']}")
 
 print(f"\n  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)")
 print("  " + "─" * (W-2))
@@ -404,7 +416,7 @@ print(f"  {'─'*60}")
 print(f"  UPDATED EPP:                     {CUR}{epp_updated:,.2f}/share")
 print(f"  Current {CUR}{CURRENT_PRICE:,.2f} vs Updated EPP {CUR}{epp_updated:,.2f}:  {epp_gap_pct:+.0f}%  {epp_label}")
 print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} vs Updated EPP {CUR}{epp_updated:,.2f}:  {bear_vs_epp_pct:+.0f}%  "
-      f"{'← bear sits below the floor (multiple-driven)' if bear_vs_epp_pct < 0 else '✓ bear stays above the floor'}")
+      f"{'← bear scenario falls below the floor' if bear_vs_epp_pct < 0 else '✓ bear at or above the floor'}")
 print(f"  EPP-distance adjustment (v2):    {epp_adj:+.2f} on the composite")
 
 print(f"\n  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)")
@@ -419,30 +431,22 @@ print(f"  At {CONS_EXIT_PE:.0f}x P/E (conservative):  {CUR}{cons_price_2yr:,.2f}
 print(f"  + Cumul. dividends (2yr):  +{CUR}{cons_div_2yr:.2f}/share")
 print(f"  {'─'*60}")
 print(f"  Conservative 2yr price:     {CUR}{cons_price_2yr:,.2f}  ({'▲' if cons_price_2yr > CURRENT_PRICE else '▼'}{abs(cons_price_2yr - CURRENT_PRICE):,.2f} from {CUR}{CURRENT_PRICE:,.2f})")
-print(f"  Conservative total return:  {cons_total_ret:+.0f}% over 2yr  = {cons_annual_ret:+.0f}%/yr")
+print(f"  Conservative total return:  {cons_total_ret:+.1f}% over 2yr  = {cons_annual_ret:+.1f}%/yr CAGR")
 _be_eps = (CURRENT_PRICE - cons_div_2yr) / CONS_EXIT_PE
 _be_g   = ((_be_eps / EPP_TODAY_EPS) ** 0.5 - 1) * 100
-if PE_NOW > CONS_EXIT_PE * 1.10:
-    print(f"""
-  {CONS_EPS_CAGR*100:.1f}% EPS growth is what is left once the premium multiple ({PE_NOW:.1f}x)
-  mean-reverts to {CONS_EXIT_PE:.0f}x. Breakeven at {CONS_EXIT_PE:.0f}x needs {FY_H} EPS of {CUR}{_be_eps:.2f},
-  i.e. {_be_g:.1f}%/yr. The valuation is sensitive to multiple compression.""")
-else:
-    print(f"""
-  At {PE_NOW:.1f}x the multiple is near or below its {CONS_EXIT_PE:.0f}x median, so the conservative
-  case is a growth question: breakeven at {CONS_EXIT_PE:.0f}x needs {FY_H} EPS of {CUR}{_be_eps:.2f},
-  i.e. {_be_g:.1f}%/yr in earnings growth.""")
+print("\n  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.")
+print(f"  Breakeven at {CONS_EXIT_PE:.0f}x including dividends needs {FY_H} EPS of {CUR}{_be_eps:.2f} ({_be_g:+.1f}%/yr).")
 
 print(f"\n  ⑤ VOLATILITY CONTEXT  (1-yr)")
 print("  " + "─" * (W-2))
-print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100 if VOL_52W_HIGH > VOL_52W_LOW else 100:.0f}th pct of range)")
+print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100 if VOL_52W_HIGH > VOL_52W_LOW else 100:.0f}% of range)")
 print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
 print(f"  Realized vol:         {VOL_ANNUAL_PCT*100:.0f}% annualized (1-yr daily log returns)")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")
 print(f"  1-sigma range (1yr):  {CUR}{CURRENT_PRICE - sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + sigma_1yr:,.2f}  ({CUR}{CURRENT_PRICE:,.2f} ± {VOL_ANNUAL_PCT*100:.0f}%)")
 print(f"  2-sigma range (1yr):  {CUR}{CURRENT_PRICE - 2*sigma_1yr:,.2f}  –  {CUR}{CURRENT_PRICE + 2*sigma_1yr:,.2f}")
 print(f"  {'─'*60}")
-print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} requires:  ~{sigma_needed_bear:.1f}σ price move  {'(unusual — requires fundamental break)' if sigma_needed_bear > 1.5 else '(within normal vol range)'}")
+print(f"  Bear {CUR}{SCENARIOS['BEAR'][2]:,.2f} is {-sigma_needed_bear:+.1f}σ from the current price (1-yr volatility scale)")
 print(f"""  The stock is {(CURRENT_PRICE/REF_LOW-1)*100:.0f}% above its 52-week closing low in {REF_LOW_LABEL}.
   Over the last two reports, {_rev_move}.""")
 
@@ -463,8 +467,11 @@ print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_di
 print(f"  Downside (→ Bear {CUR}{SCENARIOS['BEAR'][2]:.2f}): {ev['down']*100:.1f}%   Upside (→ Bull {CUR}{SCENARIOS['BULL'][2]:.2f}): {ev['up']*100:.1f}%   Ratio B {ratio_b:.2f}x  →  {signal_full}")
 print(f"""
   To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f} the market needs {CUR}{market_target_ev:,.2f} in two years —
-  {_band}. That is a market composite of {mkt_composite:.2f} against a model
+  {_band}. The closest market composite is {mkt_composite:.2f} against a model
   read of {adj_composite:.2f}: {_read}.""")
+if fit_note:
+    print(f"  Implied EV differs from the hurdle target by {CUR}{target_gap:+,.2f} "
+          f"({target_gap / market_target_ev:+.1%}) at the closest available probability mix.")
 
 # ── ⑦ ROBUSTNESS (retrospective-only: is the verdict an artefact of one input?) ──
 P = PE_PCTL
@@ -472,8 +479,8 @@ VARIANTS = [
     ("Main case",                                  dict()),
     ("Multiples one band richer (p25/p75/p90/max)", dict(scenarios=build_scenarios(pe={"BEAR": P["p25"], "BASE": P["p75"], "BULL": P["p90"], "XBULL": P["max"]}))),
     ("Multiples one band cheaper (p5/p25/med/p75)", dict(scenarios=build_scenarios(pe={"BEAR": P["p5"], "BASE": P["p25"], "BULL": P["median"], "XBULL": P["p75"]}))),
-    ("Scenario EPS +1.5pp/yr",                     dict(scenarios=build_scenarios(eps_mult=1.015 ** 2))),
-    ("Scenario EPS -1.5pp/yr",                     dict(scenarios=build_scenarios(eps_mult=0.985 ** 2))),
+    ("Scenario EPS × 1.015²",                      dict(scenarios=build_scenarios(eps_mult=1.015 ** 2))),
+    ("Scenario EPS × 0.985²",                      dict(scenarios=build_scenarios(eps_mult=0.985 ** 2))),
     ("Structural read +0.30 (bullish SCA)",        dict(sca_shift=0.30)),
     ("EPP P/E +3 turns (softer floor)",            dict(epp_pe=EPP_MIN_PE + 3)),
     ("Hurdle 10%/yr instead of 15%",               dict(hurdle=0.10)),
@@ -508,10 +515,11 @@ summary = (
     f"{LISTED_SYMBOL} (retrospective, {AS_OF}) {signal_full} — Ratio B {ratio_b:.2f}x ({ev['down']*100:.1f}% downside to Bear "
     f"${SCENARIOS['BEAR'][2]:.2f} / {ev['up']*100:+.1f}% upside to Bull ${SCENARIOS['BULL'][2]:.2f}) | "
     f"Adj composite {adj_composite:.2f} vs market {mkt_composite:.2f}: gap {adj_gap:+.2f} [{_verdict}] | "
-    f"{epp_gap_pct:+.0f}% above the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
-    f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr) | "
-    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}; "
-    f"revenue {L['sales_pct']:+.1f}% YoY in {L['quarter']}, forward revenues {_pct_range(*FWD_GUIDE)} ({FWD_GUIDE_LABEL}); {THEME_SUMMARY}."
+    f"{epp_gap_pct:+.0f}% vs the EPP floor ${epp_updated:,.2f} ({EPP_MIN_PE:.0f}x {FY_E_S} ${EPP_TODAY_EPS:.2f}) | "
+    f"Conservative 2-yr case: {cons_total_ret:+.1f}% total ({cons_annual_ret:+.1f}%/yr CAGR) | "
+    f"At {PE_NOW:.1f}x {FY_E_S} the 15% hurdle price ${market_target_ev:,.2f} sits {_band}.{fit_note} "
+    f"Revenue growth of {L['sales_pct']:+.1f}% YoY in {L['quarter']} feeds BASE. "
+    f"{THEME_SUMMARY[0].upper() + THEME_SUMMARY[1:]}."
 )
 RESULT = {
     "ticker":           TICKER,
