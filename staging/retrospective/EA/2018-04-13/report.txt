@@ -18,7 +18,11 @@
   FY2018E = FY17 $4.845B × (1 + 5.3%: annual guide midpoint); split pro rata to Q3 FY2018 reported net revenue
   Q3 FY2018 (2018-01-31): revenue $1.160B +1.0% YoY (+21.0% QoQ). Gross margin 56.81% (+171.9bp).
   R&D $329M and marketing $230M. Operating margin -1.81% (-146.2bp). EPS $(0.60) vs $-0.00
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $1,971M (-4.8% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008, FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  Year-on-year change in GAAP revenue ($M)   Product -102  |  Service and other +113  |  Total +11
+  Service and other accounted for 52.8% of revenue vs 43.5% a year ago and contributed +9.8 points to total growth.
+  Net bookings were $1,971M vs $2,070M (-4.8%). The gap to GAAP revenue growth was -5.7 points.
+  Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
@@ -41,14 +45,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of -4.8% scores 2/4 on the sales scale. Substituting only this signal gives 2.50/4. The model scores GAAP revenue.
 
   Proxy composite:    2.50 / 4.00
   Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $120.53)
   SCA adjustment:    +0.04  ·  EPP-distance adj -0.20  →  Adj composite 2.34  →  Gap -1.43  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 37.1x FY18E vs a 21.3x 4.0-yr ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 49.9% of gross profit vs 45.0% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 37.1x on FY2018 GAAP EPS guidance midpoint vs a 21.3x 4.0-yr ex-FY09 ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q4 FY2018 quarter revenue guide +0.3% vs a -1.8% 9-yr median  (+0.21 × 20%  =  +0.042)
     +  Cash and short-term investments of $4,884M against $3,107M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -74,6 +79,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.25  (FY2018 GAAP diluted EPS guidance midpoint)
+  Of 1,018 daily multiples, 260 use FY2018 GAAP EPS guidance midpoint. The remaining 758 use historical earnings.
   Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 33.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $52.00/share
@@ -149,7 +155,7 @@
   (2) Gross margin against 56.81% in Q3 FY2018.
   (3) Development spending growth versus sales (+14.5pp gap).
   (4) Marketing spending growth versus sales (-5.1pp gap).
-  (5) Capital at 37x — No cash dividend declared.
+  (5) Capital at 37.1x on FY2018 GAAP EPS guidance midpoint — No cash dividend declared.
   ✕ AVOID  |  EPP floor $52.00  |  ADD below ~$65.54  |  TRIM above $107.51
 ════════════════════════════════════════════════════════════════════════
 

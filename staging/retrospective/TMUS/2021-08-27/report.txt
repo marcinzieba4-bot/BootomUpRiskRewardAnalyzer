@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $138.38  ·  RETROSPECTIVE as of 2021-08-27
   Signal: ✕ AVOID   Ratio B: 5.03x   Adj gap: -0.83  [OVERVALUED]
-  Point-in-time: 16 sources, latest published 2021-08-27; latest print Q2 2021 (2021-07-30)
+  Point-in-time: 17 sources, latest published 2021-08-27; latest print Q2 2021 (2021-07-30)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
@@ -20,8 +20,12 @@
   FY2021E = FY20 $68.397B × (1 + 12.9%: latest quarter total revenue growth); split pro rata to FY2020 revenue categories
   Q2 2021 revenue $19.950B, +12.9% YoY and +1.0% QoQ.
   Of this, service revenue was $14.492B (+9.5% YoY).
+  Year-over-year revenue change ($M)
+    Service +1,262   Equipment +946   Other +71   Total +2,279
   Cost of services was 24.09% of service revenue (+67.3bp YoY).
+  Service revenue less service costs changed by +869M YoY before depreciation.
   Operating margin 10.56% (+591.6bp YoY). Diluted EPS from continuing operations $0.78 vs $(0.17).
+  Diluted shares moved from 1,236.5M to 1,253.7M (+1.4% YoY). Sales per diluted share changed +11.3%.
   FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
   gains and hurricanes. Normalized EPS $2.29.
   FY2021 Core Adjusted EBITDA outlook $23B to $23.3B. No consolidated
@@ -61,9 +65,9 @@
 
   Structural factors:
     +  Recurring service revenue of $14.492B supports the franchise  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 58.4x FY21E vs a 27.7x 6.7-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 58.4x on FY2020 GAAP continuing EPS of $2.37 vs a 27.7x 6.7-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     +  Growth vs own history: Q2 2021 total revenue growth +12.9% vs a 8.3% 5-yr median  (+0.46 × 20%  =  +0.092)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $2,106M. Financing and other nonoperating items changed pretax earnings by -851M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -84,6 +88,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.37  (FY2020 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q3 2020 through Q2 2021), continuing diluted EPS
+    $1.00 + $0.60 + $0.74 + $0.78 = $3.12  (44.4x at today's price)
+  Gap to annual anchor +0.75 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 16.2x, 2020 31.4x, 2021 49.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $56.88/share

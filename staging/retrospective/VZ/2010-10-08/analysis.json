@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2010-10-08) ✕ AVOID — Ratio B 1.92x (39.4% downside to Bear $19.89 / +20.6% upside to Bull $39.58) | Adj composite 1.90 vs market 3.19: gap -1.29 [OVERVALUED] | +5% vs the EPP floor $31.20 (13x FY10E $2.40) | Conservative 2-yr case: +21.9% total (+10.4%/yr CAGR) | At 13.7x FY10E the 15% hurdle price $43.42 sits above the BULL case; revenue -0.3% YoY in Q2 FY2010, forward revenues -0.3% (Q2 FY2010 reported growth); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2010-10-08) ✕ AVOID — Ratio B 1.92x (39.4% downside to Bear $19.89 / +20.6% upside to Bull $39.58) | Adj composite 1.90 vs market 3.19: gap -1.29 [OVERVALUED] | +5% vs the EPP floor $31.20 (13x FY2009 before special items EPS carried forward $2.40) | Conservative 2-yr case: +21.9% total (+10.4%/yr CAGR) | At 13.7x on FY2009 before special items EPS carried forward, the 15% hurdle price $43.42 sits above the BULL case; revenue -0.3% YoY in Q2 FY2010, forward revenues -0.3% (Q2 FY2010 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -409,6 +409,14 @@
    "accepted": "accepted 2009-01-09 16:39 ET (after the close), so dated the next trading day",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312509004119/0001193125-09-004119.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q2_2009",
+   "published": "2009-07-27",
+   "title": "Verizon Q2 FY2009 results (earnings release)",
+   "accepted": "accepted 2009-07-27 07:58 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312509155354/0001193125-09-155354.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "G20100727",

@@ -21,15 +21,21 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.4674 as of 2008-01-18.
   Quarter versus year ago (€m). Revenue 15,693 vs 15,480, EBITDA 4,920 vs 4,741, EBIT 1,911 vs 1,989, operating cash 5,137 vs 3,563, parent profit 259 vs 1,955.
   Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
+  FY2006 sales change (€m). Group +1,743, of which international +3,503 and Germany -1,760 based on rounded revenue shares.
+  Q3 2007 change from a year ago (€m). EBITDA +179, EBIT -78, operating cash +1,574, profit attributable to the parent -1,696.
+  Reported sales growth was +2.8% over 9 months vs +1.4% in the quarter, both YoY.
+  Substituting cumulative growth in BASE alone gives $1.14 EPS at the horizon and $19.61 per ADR vs $19.09 at the quarterly rate.
   The annual outlook targets about €19bn of adjusted EBITDA. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q3 2007 reported revenue growth in euros as the forward proxy.
   R2006Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €39.6bn.
   Watch OFFSHORE — The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing.
 
   Bridge checks use FY2006 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2007E EPS check:  €62.210B × 4.24% pre-tax × (1 + 37.25%) ÷ 4.3540B  ≈  $1.22
-  FY2009E BEAR check: €62.210B × 4.24% pre-tax × (1 + 37.25%) ÷ 4.3861B  ≈  $1.21  (scenario $0.35)
-  FY2009E BULL check: €65.900B × 4.64% pre-tax × (1 + 37.25%) ÷ 4.3861B  ≈  $1.41  (scenario $1.11)
+  FY2006 group earnings after tax were €3,574m. The parent recorded €3,165m.
+  The group margin includes the €409m difference. ADR holders participate in parent earnings.
+  FY2007E EPS check:  €62.210B × 4.24% pre-tax × (1 + 37.25%) × 1.4674 USD/EUR ÷ 4.3540B  ≈  $1.22
+  FY2009E BEAR check: €62.210B × 4.24% pre-tax × (1 + 37.25%) × 1.4674 USD/EUR ÷ 4.3861B  ≈  $1.21  (scenario $0.35)
+  FY2009E BULL check: €65.900B × 4.64% pre-tax × (1 + 37.25%) × 1.4674 USD/EUR ÷ 4.3861B  ≈  $1.41  (scenario $1.11)
+  Using the parent margin instead gives $1.08 per ADR for FY2007E. The valuation carries $1.09 from FY2006.
   Every 1pp of pre-tax margin ≈ $0.288 EPS ≈ $4.95/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -48,25 +54,33 @@
 
   Structural factors:
     +  Network franchise. FY2006 international revenue 47.1% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 20.2x FY07E vs a 17.2x 3.0-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 20.2x FY2006 IFRS EPS carried into FY07E vs a 17.2x 3.0-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q3 2007 reported revenue growth +1.4% vs a 2.9% 1-yr median  (-0.15 × 20%  =  -0.030)
     +  FY2006 net debt €39.6bn, operating cash €14.20bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     +1.4%     +3.0%   +1.6%  Customer or price pressure
-  EBITDA growth                          +3.8%    -42.0%  -45.8%  Service gross profit weakens
-  EBIT margin change                   -67.1bp  -420.0bp  -352.9bp  Operating costs outpace sales
-  Operating cash margin change        +971.8bp  -600.0bp  -1571.8bp  Less cash collected per euro of sales
-  Parent net profit growth              -86.8%    -64.0%  +22.8%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     +1.4%      +3.0%     +1.6pp  Customer or price pressure
+  EBITDA growth                          +3.8%     -42.0%    -45.8pp  Service gross profit weakens
+  EBIT margin change                   -67.1bp   -420.0bp   -352.9bp  Operating costs outpace sales
+  Operating cash margin change        +971.8bp   -600.0bp  -1571.8bp  Less cash collected per euro of sales
+  Parent net profit growth              -86.8%     -64.0%    +22.8pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$11.91  (model)  /  $3.99 (defined)
-  Bear probability (proxy model):  16.3%
-
-  KEY TRIGGER: net revenue went from +2.9% (Q2 2007) to +1.4% YoY (Q3 2007), +0.8% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%           $11.91
+  Reference values / 2 (neutral)                 1.70         36.7%           $13.79
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%            $8.29
+  All six scores at BEAR / 1                     1.00         72.2%            $8.29
+  Each weighted price blends all four cases. BEAR alone is $3.99.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 16.3% weight. These weights are model assumptions.
+  Net revenue went from +2.9% (Q2 2007) to +1.4% YoY (Q3 2007), +0.8% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────

@@ -21,15 +21,21 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.3404 as of 2008-10-17.
   Quarter versus year ago (€m). Revenue 15,125 vs 15,575, EBITDA 4,566 vs 4,813, EBIT 1,868 vs 2,043, operating cash 3,682 vs 3,150, parent profit 394 vs 604.
   Interim summary, three-month columns as published. The annual report updates the classification of prior operating cash flows.
+  FY2007 sales change (€m). Group +1,169, of which international +2,926 and Germany -1,757 based on rounded revenue shares.
+  Q2 2008 change from a year ago (€m). EBITDA -247, EBIT -175, operating cash +532, profit attributable to the parent -210.
+  Reported sales growth was -3.0% over 6 months vs -2.9% in the quarter, both YoY.
+  Substituting cumulative growth in BASE alone gives $0.93 EPS at the horizon and $13.95 per ADR vs $13.95 at the quarterly rate.
   The annual outlook envisages stable adjusted EBITDA and free cash flow. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2008 reported revenue growth in euros as the forward proxy.
   R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn.
   Watch OFFSHORE — The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing.
 
   Bridge checks use FY2007 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2008E EPS check:  €60.710B × 3.92% pre-tax × (1 − 56.04%) ÷ 4.3400B  ≈  $0.32
-  FY2010E BEAR check: €60.710B × 3.92% pre-tax × (1 − 56.04%) ÷ 4.3420B  ≈  $0.32  (scenario $0.32)
-  FY2010E BULL check: €63.670B × 4.32% pre-tax × (1 − 56.04%) ÷ 4.3420B  ≈  $0.37  (scenario $0.93)
+  FY2007 group earnings after tax were €1,078m. The parent recorded €569m.
+  The group margin includes the €509m difference. ADR holders participate in parent earnings.
+  FY2008E EPS check:  €60.710B × 3.92% pre-tax × (1 − 56.04%) × 1.3404 USD/EUR ÷ 4.3400B  ≈  $0.32
+  FY2010E BEAR check: €60.710B × 3.92% pre-tax × (1 − 56.04%) × 1.3404 USD/EUR ÷ 4.3420B  ≈  $0.32  (scenario $0.32)
+  FY2010E BULL check: €63.670B × 4.32% pre-tax × (1 − 56.04%) × 1.3404 USD/EUR ÷ 4.3420B  ≈  $0.37  (scenario $0.93)
+  Using the parent margin instead gives $0.17 per ADR for FY2008E. The valuation carries $0.99 from FY2006.
   Every 1pp of pre-tax margin ≈ $0.082 EPS ≈ $1.24/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -48,30 +54,38 @@
 
   Structural factors:
     +  Network franchise. FY2007 international revenue 50.9% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 15.5x FY08E vs a 15.0x 3.8-yr ex-FY07 median (57th percentile of its own range)  (-0.12 × 25%  =  -0.030)
+    -  Multiple: 15.5x FY2006 IFRS EPS carried into FY08E vs a 15.0x 3.8-yr ex-FY07 median (57th percentile of its own range)  (-0.12 × 25%  =  -0.030)
     -  Growth vs own history: Q2 2008 reported revenue growth -2.9% vs a 2.4% 2-yr median  (-0.50 × 20%  =  -0.100)
     +  FY2007 net debt €37.2bn, operating cash €13.71bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     -2.9%     +3.0%   +5.9%  Customer or price pressure
-  EBITDA growth                          -5.1%    -42.0%  -36.9%  Service gross profit weakens
-  EBIT margin change                   -76.7bp  -420.0bp  -343.3bp  Operating costs outpace sales
-  Operating cash margin change        +411.9bp  -600.0bp  -1011.9bp  Less cash collected per euro of sales
-  Parent net profit growth              -34.8%    -64.0%  -29.2%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     -2.9%      +3.0%     +5.9pp  Customer or price pressure
+  EBITDA growth                          -5.1%     -42.0%    -36.9pp  Service gross profit weakens
+  EBIT margin change                   -76.7bp   -420.0bp   -343.3bp  Operating costs outpace sales
+  Operating cash margin change        +411.9bp   -600.0bp  -1011.9bp  Less cash collected per euro of sales
+  Parent net profit growth              -34.8%     -64.0%    -29.2pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$9.22  (model)  /  $3.62 (defined)
-  Bear probability (proxy model):  13.8%
-
-  KEY TRIGGER: net revenue went from -3.1% (Q1 2008) to -2.9% YoY (Q2 2008), +1.0% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%            $9.22
+  Reference values / 2 (neutral)                 1.70         36.7%           $10.55
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%            $6.66
+  All six scores at BEAR / 1                     1.00         72.2%            $6.66
+  Each weighted price blends all four cases. BEAR alone is $3.62.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 13.8% weight. These weights are model assumptions.
+  Net revenue went from -3.1% (Q1 2008) to -2.9% YoY (Q2 2008), +1.0% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13.
-  Today's normalized EPS:          $0.99  (FY2008E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Today's normalized EPS:          $0.99  (FY2008E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance. The latest accounts are for FY2007. The eligibility screen carries earnings from 1 fiscal year earlier.)
   Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2008 12.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $11.90/share

@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2015-05-22) ◐ WATCHLIST — Ratio B 1.15x (34.5% downside to Bear $32.51 / +30.1% upside to Bull $64.53) | Adj composite 2.37 vs market 2.87: gap -0.50 [MODESTLY OVERVALUED] | +6% vs the EPP floor $46.90 (14x FY15E $3.35) | Conservative 2-yr case: +10.4% total (+5.1%/yr CAGR) | At 14.8x FY15E the 15% hurdle price $65.61 sits above the BULL case; revenue +3.8% YoY in Q1 FY2015, forward revenues +4% (FY2015 consolidated growth target); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2015-05-22) ◐ WATCHLIST — Ratio B 1.15x (34.5% downside to Bear $32.51 / +30.1% upside to Bull $64.53) | Adj composite 2.37 vs market 2.87: gap -0.50 [MODESTLY OVERVALUED] | +6% vs the EPP floor $46.90 (14x FY2014 before special items EPS carried forward $3.35) | Conservative 2-yr case: +10.4% total (+5.1%/yr CAGR) | At 14.8x on FY2014 before special items EPS carried forward, the 15% hurdle price $65.61 sits above the BULL case; revenue +3.8% YoY in Q1 FY2015, forward revenues +4% (FY2015 consolidated growth target); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -523,6 +523,14 @@
    "accepted": "accepted 2014-12-08 16:28 ET (after the close), so dated the next trading day",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514436403/0001193125-14-436403.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q1_2014",
+   "published": "2014-04-24",
+   "title": "Verizon Q1 FY2014 results (earnings release)",
+   "accepted": "accepted 2014-04-24 07:39 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514155844/0001193125-14-155844.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
   },
   {
    "id": "G20150122",

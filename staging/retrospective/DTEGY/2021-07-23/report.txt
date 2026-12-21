@@ -21,6 +21,8 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.1767 as of 2021-07-23.
   Quarter versus year ago (€m). Revenue 26,390 vs 19,943, EBITDA 10,361 vs 6,940, EBIT 3,519 vs 2,511, operating cash 8,307 vs 3,960, parent profit 936 vs 916.
   Interim summary, three-month columns as published. Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.
+  FY2020 sales change (€m). Group +20,468, of which international +20,285 and Germany +183 based on rounded revenue shares.
+  Q1 2021 change from a year ago (€m). EBITDA +3,421, EBIT +1,008, operating cash +4,347, profit attributable to the parent +20.
   The annual outlook envisages slight revenue growth. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2021 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook above €37.0bn.
   R2020Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn.
   Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
@@ -28,10 +30,12 @@
   Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
 
   Bridge checks use FY2020 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2021E EPS check:  €133.620B × 8.59% pre-tax × (1 − 22.23%) ÷ 4.7430B  ≈  $2.21
-  FY2023E BEAR check: €133.620B × 8.59% pre-tax × (1 − 22.23%) ÷ 4.8463B  ≈  $2.17  (scenario $0.69)
-  FY2023E BULL check: €150.770B × 8.99% pre-tax × (1 − 22.23%) ÷ 4.8463B  ≈  $2.56  (scenario $1.78)
+  FY2020 group earnings after tax were €6,748m. The parent recorded €4,158m.
+  The group margin includes the €2,590m difference. ADR holders participate in parent earnings.
+  FY2021E EPS check:  €133.620B × 8.59% pre-tax × (1 − 22.23%) × 1.1767 USD/EUR ÷ 4.7430B  ≈  $2.21
+  FY2023E BEAR check: €133.620B × 8.59% pre-tax × (1 − 22.23%) × 1.1767 USD/EUR ÷ 4.8463B  ≈  $2.17  (scenario $0.69)
+  FY2023E BULL check: €150.770B × 8.99% pre-tax × (1 − 22.23%) × 1.1767 USD/EUR ÷ 4.8463B  ≈  $2.56  (scenario $1.78)
+  Using the parent margin instead gives $1.36 per ADR for FY2021E. The valuation carries $1.04 from FY2020.
   Every 1pp of pre-tax margin ≈ $0.258 EPS ≈ $5.05/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -50,25 +54,33 @@
 
   Structural factors:
     +  Network franchise. FY2020 international revenue 75.5% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 20.3x FY21E vs a 19.6x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
+    -  Multiple: 20.3x FY2020 IFRS EPS carried into FY21E vs a 19.6x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
     +  Growth vs own history: Q1 2021 reported revenue growth +32.3% vs a 4.2% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  FY2020 net debt €120.2bn, operating cash €23.74bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                    +32.3%     +3.0%  -29.3%  Customer or price pressure
-  EBITDA growth                         +49.3%    -42.0%  -91.3%  Service gross profit weakens
-  EBIT margin change                   +74.4bp  -420.0bp  -494.4bp  Operating costs outpace sales
-  Operating cash margin change        +1162.1bp  -600.0bp  -1762.1bp  Less cash collected per euro of sales
-  Parent net profit growth               +2.2%    -64.0%  -66.2%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                    +32.3%      +3.0%    -29.3pp  Customer or price pressure
+  EBITDA growth                         +49.3%     -42.0%    -91.3pp  Service gross profit weakens
+  EBIT margin change                   +74.4bp   -420.0bp   -494.4bp  Operating costs outpace sales
+  Operating cash margin change        +1162.1bp   -600.0bp  -1762.1bp  Less cash collected per euro of sales
+  Parent net profit growth               +2.2%     -64.0%    -66.2pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$24.32  (model)  /  $11.59 (defined)
-  Bear probability (proxy model):  2.7%
-
-  KEY TRIGGER: net revenue went from +29.3% (Q4 2020) to +32.3% YoY (Q1 2021), -4.5% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%           $24.32
+  Reference values / 2 (neutral)                 1.70         36.7%           $27.36
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%           $18.51
+  All six scores at BEAR / 1                     1.00         72.2%           $18.51
+  Each weighted price blends all four cases. BEAR alone is $11.59.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 2.7% weight. These weights are model assumptions.
+  Net revenue went from +29.3% (Q4 2020) to +32.3% YoY (Q1 2021), -4.5% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────

@@ -18,7 +18,10 @@
   FY2021E = FY20 $5.537B × (1 + 1.6%: annual guide midpoint); split pro rata to Q2 FY2021 reported net revenue
   Q2 FY2021 (2020-11-06): revenue $1.151B -14.6% YoY (-21.1% QoQ). Gross margin 75.15% (+519.7bp).
   R&D $421M and marketing $156M. Operating margin 12.95% (-693.6bp). EPS $0.63 vs $2.89
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $910M (-30.7% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2011, FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2011, FY2012, FY2013, FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game -298  |  Live services and other +101  |  Total -197
+  Live services and other accounted for 75.5% of revenue vs 57.0% a year ago and contributed +7.5 points to total growth.
+  Net bookings were $910M vs $1,313M (-30.7%). The gap to GAAP revenue growth was -16.1 points.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
@@ -37,14 +40,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of -30.7% scores 1/4 on the sales scale. Substituting only this signal gives 1.85/4. The model scores GAAP revenue.
 
   Proxy composite:    1.85 / 4.00
   Market composite:   3.75 / 4.00  (closest grid fit to the 15%/yr hurdle from $142.61)
   SCA adjustment:    -0.02  ·  EPP-distance adj -0.20  →  Adj composite 1.63  →  Gap -2.12  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 45.3x FY21E vs a 25.2x 6.7-yr ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 48.7% of gross profit vs 41.0% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 45.3x on FY2021 GAAP EPS guidance midpoint vs a 25.2x 6.7-yr ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q3 FY2021 quarter revenue guide +5.1% vs a 6.3% 9-yr median  (-0.12 × 20%  =  -0.024)
     +  Cash and short-term investments of $6,031M against $2,485M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -70,6 +74,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.15  (FY2021 GAAP diluted EPS guidance midpoint)
+  Of 1,695 daily multiples, 185 use FY2021 GAAP EPS guidance midpoint. The remaining 1,510 use historical earnings.
   Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $63.00/share
@@ -145,7 +150,7 @@
   (2) Gross margin against 75.15% in Q2 FY2021.
   (3) Development spending growth versus sales (+23.4pp gap).
   (4) Marketing spending growth versus sales (+17.2pp gap).
-  (5) Capital at 45x — Quarterly dividend of $0.17 announced in the filing dated 2020-11-06, annualized at $0.68.
+  (5) Capital at 45.3x on FY2021 GAAP EPS guidance midpoint — Quarterly dividend of $0.17 announced in the filing dated 2020-11-06, annualized at $0.68.
   ✕ AVOID  |  EPP floor $63.00  |  ADD below ~$37.91  |  TRIM above $129.54
 ════════════════════════════════════════════════════════════════════════
 

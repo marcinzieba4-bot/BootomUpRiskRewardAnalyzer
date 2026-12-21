@@ -18,7 +18,10 @@
   FY2024E = FY23 $7.426B × (1 + 1.0%: annual guide midpoint); split pro rata to Q2 FY2024 reported net revenue
   Q2 FY2024 (2023-11-02): revenue $1.914B +0.5% YoY (-0.5% QoQ). Gross margin 76.18% (+44.0bp).
   R&D $602M and marketing $280M. Operating margin 19.70% (-273.0bp). EPS $1.47 vs $1.07
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $1,820M (+3.8% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2014. FY2020 GAAP $10.30, company EPS $4.33 excluding the one-time tax benefit.
+  Year-on-year change in GAAP revenue ($M)   Full game +19  |  Live services and other -9  |  Total +10
+  Live services and other accounted for 67.6% of revenue vs 68.4% a year ago and contributed -0.5 points to total growth.
+  Net bookings were $1,820M vs $1,754M (+3.8%). The gap to GAAP revenue growth was +3.2 points.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
   Q3 FY2024 net revenue guide of $1,825 to $2,025 million compares with $1,881M in Q3 FY2023. FY2024 outlook dated 2023-11-02 gives GAAP net revenue of $7,300 to $7,700 million and diluted EPS of $4.10 to $4.66. GAAP cost of revenue of $1,710.0M and operating expenses of $4,273.0M at the midpoints imply a 20.23% operating margin.
 
@@ -39,14 +42,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of +3.8% scores 2/4 on the sales scale. Substituting only this signal gives 2.15/4. The model scores GAAP revenue.
 
   Proxy composite:    2.15 / 4.00
   Market composite:   2.23 / 4.00  (closest grid fit to the 15%/yr hurdle from $136.81)
   SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.08  →  Gap -0.15  [FAIRLY VALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 31.2x FY24E vs a 29.4x 9.7-yr ex-FY14 median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 41.3% of gross profit vs 39.2% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 31.2x on FY2024 GAAP EPS guidance midpoint vs a 29.4x 9.7-yr ex-FY14 median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
     -  Growth vs own history: Q3 FY2024 quarter revenue guide -3% to +7.7% vs a 6.3% 9-yr median  (-0.39 × 20%  =  -0.078)
     +  Cash and short-term investments of $2,305M against $2,788M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -72,6 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.38  (FY2024 GAAP diluted EPS guidance midpoint)
+  Of 2,456 daily multiples, 188 use FY2024 GAAP EPS guidance midpoint. The remaining 2,268 use historical earnings.
   Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 22.4x, 2019 20.2x, 2020 20.1x, 2021 43.6x, 2022 38.8x, 2023 26.9x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $91.98/share
@@ -146,7 +151,7 @@
   (2) Gross margin against 76.18% in Q2 FY2024.
   (3) Development spending growth versus sales (+6.0pp gap).
   (4) Marketing spending growth versus sales (+19.6pp gap).
-  (5) Capital at 31x — Quarterly dividend of $0.19 announced in the filing dated 2023-11-02, annualized at $0.76.
+  (5) Capital at 31.2x on FY2024 GAAP EPS guidance midpoint — Quarterly dividend of $0.19 announced in the filing dated 2023-11-02, annualized at $0.76.
   ◎ ACCUMULATE  |  EPP floor $91.98  |  ADD below ~$144.94  |  TRIM above $248.24
 ════════════════════════════════════════════════════════════════════════
 

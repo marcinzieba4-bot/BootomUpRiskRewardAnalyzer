@@ -18,7 +18,11 @@
   FY2019E = FY18 $5.150B × (1 − 5.3%: annual guide midpoint); split pro rata to Q3 FY2019 reported net revenue
   Q3 FY2019 (2019-02-06): revenue $1.289B +11.1% YoY (+0.2% QoQ). Gross margin 67.96% (+1114.9bp).
   R&D $334M and marketing $187M. Operating margin 18.77% (+2058.5bp). EPS $0.86 vs $(0.60)
-  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. Net bookings were $1,609M (-18.4% YoY). Only recognized revenue enters the model. EPS gaps in this history include FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2009, FY2010, FY2011, FY2012, FY2013, FY2014.
+  Year-on-year change in GAAP revenue ($M)   Digital +128  |  Packaged goods and other +1  |  Total +129
+  Digital accounted for 70.4% of revenue vs 67.2% a year ago and contributed +11.0 points to total growth.
+  Net bookings were $1,609M vs $1,971M (-18.4%). The gap to GAAP revenue growth was -29.5 points.
+  Bookings and GAAP sales moved in opposite directions. Check the timing of revenue recognition.
   FY2012 excluded. The acquisition-related valuation allowance release of $58M exceeds half of $76M net income.
   FY2013 excluded. The $64M contingent consideration credit and $39M strategic gain exceed half of $98M net income.
   FY2014 excluded. The $48M college football settlement charge exceeds $8M net income.
@@ -41,14 +45,15 @@
   Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Development and marketing cost growth each carry 15%. Both also affect operating margin.
+  Net bookings growth of -18.4% scores 1/4 on the sales scale. Substituting only this signal gives 2.65/4. The model scores GAAP revenue.
 
   Proxy composite:    2.85 / 4.00
   Market composite:   3.58 / 4.00  (closest grid fit to the 15%/yr hurdle from $93.14)
   SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.71  →  Gap -0.87  [OVERVALUED]
 
   Structural factors:
-    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 29.1x FY19E vs a 25.7x 5.0-yr ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    +  The franchise score assumes repeat demand for titles such as Madden NFL. R&D absorbed 38.1% of gross profit vs 49.9% a year ago.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.1x on FY2019 GAAP EPS guidance midpoint vs a 25.7x 5.0-yr ex-FY10 ex-FY11 ex-FY12 ex-FY13 ex-FY14 median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
     -  Growth vs own history: Q4 FY2019 quarter revenue guide -26.5% vs a -1.8% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and short-term investments of $5,161M against $2,090M of current liabilities.  (+0.30 × 15%  =  +0.045)
 
@@ -74,6 +79,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.20  (FY2019 GAAP diluted EPS guidance midpoint)
+  Of 1,273 daily multiples, 265 use FY2019 GAAP EPS guidance midpoint. The remaining 1,008 use historical earnings.
   Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2014 9.9x, 2015 16.0x, 2016 15.9x, 2017 25.5x, 2018 23.4x, 2019 24.6x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $60.80/share
@@ -125,6 +131,8 @@
   Proxy EV (2yr): $99.87  /  Market EV: $123.31  /  Current: $93.14
   Conservative EV (2yr, ④): $80.00 + $0.00 divs = $80.00 total value
   Downside (→ Bear $34.22): 63.3%   Upside (→ Bull $120.99): 29.9%   Ratio B 2.12x  →  ✕ AVOID
+  WARNING   BASE falls below BEAR. Using the lowest price ($10.54) gives 88.7% downside and Ratio B of 2.97x (AVOID). The saved tier uses BEAR.
+  BASE compounds -64.3% a year vs -12.0% for BEAR. Sales contribute -26.5 points, margin -38.1 and share count +0.3.
 
   To earn the 15%/yr hurdle from $93.14 the market needs $123.18 in two years —
   above the BULL case. The closest market composite is 3.58 against a model
@@ -148,7 +156,7 @@
   (2) Gross margin against 67.96% in Q3 FY2019.
   (3) Development spending growth versus sales (-9.6pp gap).
   (4) Marketing spending growth versus sales (-29.8pp gap).
-  (5) Capital at 29x — No cash dividend declared.
-  ✕ AVOID  |  EPP floor $60.80  |  ADD below ~$8.96  |  TRIM above $120.99
+  (5) Capital at 29.1x on FY2019 GAAP EPS guidance midpoint — No cash dividend declared.
+  ✕ AVOID  |  EPP floor $60.80  |  Trading levels omitted because BASE falls below BEAR.
 ════════════════════════════════════════════════════════════════════════
 

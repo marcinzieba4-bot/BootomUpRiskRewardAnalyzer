@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $73.46  ·  RETROSPECTIVE as of 2019-03-15
   Signal: ◉ BUY   Ratio B: 0.05x   Adj gap: +1.33  [UNDERVALUED]
-  Point-in-time: 13 sources, latest published 2019-03-15; latest print Q4 2018 (2019-02-07)
+  Point-in-time: 14 sources, latest published 2019-03-15; latest print Q4 2018 (2019-02-07)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
@@ -20,8 +20,12 @@
   FY2019E = FY18 $43.310B × (1 + 6.4%: latest quarter total revenue growth); split pro rata to FY2018 revenue categories
   Q4 2018 revenue $11.445B, +6.4% YoY and +5.6% QoQ.
   Of this, service revenue was $8.189B (+5.6% YoY).
+  Year-over-year revenue change ($M)
+    Service +432   Equipment +232   Other +22   Total +686
   Cost of services was 19.56% of service revenue (-80.6bp YoY).
+  Service revenue less service costs changed by +410M YoY before depreciation.
   Operating margin 9.93% (-40.1bp YoY). Diluted EPS from continuing operations $0.75 vs $3.11.
+  Diluted shares moved from 871.5M to 856.3M (-1.7% YoY). Sales per diluted share changed +8.3%.
   FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
   gains and hurricanes. Normalized EPS $2.29.
   The new revenue standard changes this year's figures. The comparison
@@ -65,9 +69,9 @@
 
   Structural factors:
     +  Recurring service revenue of $8.189B supports the franchise  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 21.9x FY19E vs a 26.9x 4.2-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
+    +  Multiple: 21.9x on FY2018 GAAP continuing EPS of $3.36 vs a 26.9x 4.2-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
     -  Growth vs own history: Q4 2018 total revenue growth +6.38% vs a 8.3% 3-yr median  (-0.19 × 20%  =  -0.038)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $1,137M. Financing and other nonoperating items changed pretax earnings by -299M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -88,6 +92,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.36  (FY2018 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q1 2018 through Q4 2018), continuing diluted EPS
+    $0.78 + $0.92 + $0.93 + $0.75 = $3.38  (21.7x at today's price)
+  Gap to annual anchor +0.02 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 19.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $67.20/share

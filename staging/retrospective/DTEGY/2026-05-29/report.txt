@@ -21,6 +21,8 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.1644 as of 2026-05-29.
   Quarter versus year ago (€m). Revenue 29,870 vs 29,755, EBITDA 12,278 vs 12,779, EBIT 5,843 vs 6,766, operating cash 10,875 vs 11,172, parent profit 2,043 vs 2,845.
   Interim summary, three-month columns as published. The new geographic breakdown revises the prior international share to 77.3%.
+  FY2025 sales change (€m). Group +3,312, of which international +3,394 and Germany -82 based on rounded revenue shares.
+  Q1 2026 change from a year ago (€m). EBITDA -501, EBIT -923, operating cash -297, profit attributable to the parent -802.
   The annual outlook envisages higher sales and adjusted EPS near €2.20. The 4% growth target is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2026 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook ~€47.5bn.
   R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn.
   Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
@@ -29,10 +31,12 @@
   Watch GENAI — The group supplies enterprise IT services as well as network access. Automation could reduce the hours needed for IT and support contracts.
 
   Bridge checks use FY2025 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2026E EPS check:  €119.550B × 16.37% pre-tax × (1 − 23.45%) ÷ 4.8710B  ≈  $3.58
-  FY2028E BEAR check: €119.550B × 16.37% pre-tax × (1 − 23.45%) ÷ 4.9271B  ≈  $3.54  (scenario $1.73)
-  FY2028E BULL check: €133.260B × 16.77% pre-tax × (1 − 23.45%) ÷ 4.9271B  ≈  $4.04  (scenario $3.01)
+  FY2025 group earnings after tax were €14,926m. The parent recorded €9,609m.
+  The group margin includes the €5,317m difference. ADR holders participate in parent earnings.
+  FY2026E EPS check:  €119.550B × 16.37% pre-tax × (1 − 23.45%) × 1.1644 USD/EUR ÷ 4.8710B  ≈  $3.58
+  FY2028E BEAR check: €119.550B × 16.37% pre-tax × (1 − 23.45%) × 1.1644 USD/EUR ÷ 4.9271B  ≈  $3.54  (scenario $1.73)
+  FY2028E BULL check: €133.260B × 16.77% pre-tax × (1 − 23.45%) × 1.1644 USD/EUR ÷ 4.9271B  ≈  $4.04  (scenario $3.01)
+  Using the parent margin instead gives $2.31 per ADR for FY2026E. The valuation carries $2.29 from FY2025.
   Every 1pp of pre-tax margin ≈ $0.219 EPS ≈ $3.72/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -51,25 +55,33 @@
 
   Structural factors:
     +  Network franchise. FY2025 international revenue 78.0% of group sales  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 14.6x FY26E vs a 17.0x 10-yr ex-FY18 ex-FY23 median (31st percentile of its own range)  (+0.32 × 25%  =  +0.080)
+    +  Multiple: 14.6x FY2025 IFRS EPS carried into FY26E vs a 17.0x 10-yr ex-FY18 ex-FY23 median (31st percentile of its own range)  (+0.32 × 25%  =  +0.080)
     -  Growth vs own history: Q1 2026 reported revenue growth +0.4% vs a 3.4% 9-yr median  (-0.30 × 20%  =  -0.060)
     +  FY2025 net debt €132.5bn, operating cash €40.63bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     +0.4%     +3.0%   +2.6%  Customer or price pressure
-  EBITDA growth                          -3.9%    -42.0%  -38.1%  Service gross profit weakens
-  EBIT margin change                  -317.8bp  -420.0bp  -102.2bp  Operating costs outpace sales
-  Operating cash margin change        -113.9bp  -600.0bp  -486.1bp  Less cash collected per euro of sales
-  Parent net profit growth              -28.2%    -64.0%  -35.8%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     +0.4%      +3.0%     +2.6pp  Customer or price pressure
+  EBITDA growth                          -3.9%     -42.0%    -38.1pp  Service gross profit weakens
+  EBIT margin change                  -317.8bp   -420.0bp   -102.2bp  Operating costs outpace sales
+  Operating cash margin change        -113.9bp   -600.0bp   -486.1bp  Less cash collected per euro of sales
+  Parent net profit growth              -28.2%     -64.0%    -35.8pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$32.25  (model)  /  $18.51 (defined)
-  Bear probability (proxy model):  16.3%
-
-  KEY TRIGGER: net revenue went from +2.6% (Q4 2025) to +0.4% YoY (Q1 2026), -5.8% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%           $32.25
+  Reference values / 2 (neutral)                 1.70         36.7%           $35.53
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%           $25.98
+  All six scores at BEAR / 1                     1.00         72.2%           $25.98
+  Each weighted price blends all four cases. BEAR alone is $18.51.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 16.3% weight. These weights are model assumptions.
+  Net revenue went from +2.6% (Q4 2025) to +0.4% YoY (Q1 2026), -5.8% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────

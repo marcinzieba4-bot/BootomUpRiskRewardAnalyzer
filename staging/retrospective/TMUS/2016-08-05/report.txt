@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   TMUS  ·  T-Mobile US, Inc.  ·  $47.78  ·  RETROSPECTIVE as of 2016-08-05
   Signal: ✕ AVOID   Ratio B: 4.82x   Adj gap: -1.32  [OVERVALUED]
-  Point-in-time: 7 sources, latest published 2016-08-05; latest print Q2 2016 (2016-07-27)
+  Point-in-time: 8 sources, latest published 2016-08-05; latest print Q2 2016 (2016-07-27)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
@@ -20,8 +20,12 @@
   FY2016E = FY15 $32.053B × (1 + 12.7%: latest quarter total revenue growth); split pro rata to FY2015 revenue categories
   Q2 2016 revenue $9.222B, +12.8% YoY and +7.2% QoQ.
   Of this, service revenue was $6.888B (+12.1% YoY).
+  Year-over-year revenue change ($M)
+    Service +744   Equipment +273   Other +26   Total +1,043
   Cost of services was 20.75% of service revenue (-199.1bp YoY).
+  Service revenue less service costs changed by +712M YoY before depreciation.
   Operating margin 8.33% (+102.9bp YoY). Diluted EPS from continuing operations $0.25 vs $0.42.
+  Diluted shares moved from 821.1M to 829.8M (+1.1% YoY). Sales per diluted share changed +11.6%.
   FY2016 Adjusted EBITDA outlook $9.8B to $10.1B. No consolidated
   revenue, EPS or margin guide applied.
   Service generated 74.7% of Q2 2016 revenue. Recurring connectivity
@@ -59,9 +63,9 @@
 
   Structural factors:
     +  Recurring service revenue of $6.888B supports the franchise  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 58.3x FY16E vs a 47.3x 1.6-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 58.3x on FY2015 GAAP continuing EPS of $0.82 vs a 47.3x 1.6-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     ·  Growth vs own history: Q2 2016 total revenue growth +12.75%; no revenue change in the history (FY15 only) to compare it with  (+0.00 × 20%  =  +0.000)
-    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+    +  Operating income $768M. Financing and other nonoperating items changed pretax earnings by -396M. Fixed house score.  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -82,6 +86,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $0.82  (FY2015 GAAP continuing diluted EPS carried forward)
+  Four reported quarters (Q3 2015 through Q2 2016), continuing diluted EPS
+    $0.15 + $0.34 + $0.56 + $0.25 = $1.30  (36.8x at today's price)
+  Gap to annual anchor +0.48 per share. This check uses each quarter's
+  share count and retains any exceptional items. The annual anchor still sets EPP.
   Min viable P/E at panic:          37x  [median of calendar-year P/E lows: 2015 32.8x, 2016 41.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $30.34/share

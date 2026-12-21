@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $43.03  ·  RETROSPECTIVE as of 2025-04-04
   Signal: ✕ AVOID   Ratio B: 1.78x   Adj gap: +0.55  [UNDERVALUED]
-  Point-in-time: 54 sources, latest published 2025-04-04; latest print Q4 FY2024 (2025-01-24)
+  Point-in-time: 55 sources, latest published 2025-04-04; latest print Q4 FY2024 (2025-01-24)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
@@ -21,7 +21,8 @@
   Q4 FY2024 (2025-01-24): operating revenue $35.681B, +1.6% YoY, +7.1% QoQ. Diluted shares +0.3% YoY.
   D&A 12.63% of revenue (-22.7bp YoY). Interest 4.61% (+5.6bp YoY).
   Operating margin 20.80% (+1909.0bp YoY). Reported diluted EPS $1.18 vs $(0.64).
-  Q4 FY2024 operating margin uses the reported figure. Operating income $7,421m, depreciation and amortization $4,506m, interest $1,644m. Consumer churn — “Consumer wireless retail postpaid churn was 1.12 percent”.
+  Q4 FY2024 operating margin uses the reported figure. Operating income $7,421m, depreciation and amortization $4,506m, interest $1,644m. [Q4_2024]
+  Wireless operating context (unscored)  ·  Consumer wireless retail postpaid churn 1.12% in Q4 FY2024 [Q4_2024]. The selected excerpts change scope. No comparable change is shown.
   Diluted EPS uses the latest published figure before special items where eligible. FY2024 retains reported EPS $4.14. The issuer’s $4.59 also removes recurring acquisition amortization. Forward adjusted guidance uses its stated basis. Update available 2024-09-05. Verizon agreed to acquire Frontier and reaffirmed its outlook. Projections exclude unclosed operations.
   Apply the outlook to adjusted EPS before acquisition amortization. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
   FY2024 10-K, Item 1A (2025-02-12) — “it could adversely affect our competitive position and market share”. Check if bundled broadband and mobile subscriptions reduce churn.
@@ -49,8 +50,8 @@
   SCA adjustment:    +0.27  ·  EPP-distance adj +0.20  →  Adj composite 3.12  →  Gap +0.55  [UNDERVALUED]
 
   Structural factors:
-    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 9.2x FY25E vs a 11.6x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Fixed franchise score. Consumer wireless retail postpaid churn 1.12%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.2x FY2025 adjusted guidance vs a 11.6x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: Q4 FY2024 reported growth +1.6% vs a 0.6% 9-yr median  (+0.10 × 20%  =  +0.020)
     +  Quarterly interest expense $1,644m, 4.6% of sales  (+0.30 × 15%  =  +0.045)
 
@@ -142,12 +143,18 @@
   EPP P/E +3 turns (softer floor)                 1.78x     -29%    +0.55  UNDERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                    1.78x      -8%    +0.90  UNDERVALUED / AVOID
 
+  Additional sensitivity (the first line of prices uses the original assumptions)
+  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
+  Guidance $4.65885  ·  P/E 9.2x, EPP $46.59, BASE $55.45, CHEAP / AVOID
+  FY2024 EPS $4.14 carried forward  ·  P/E 10.4x, EPP $41.40, BASE $49.18, RICH / AVOID
+  This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
+
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
   (1) Next quarterly release — revenue against the Q4 FY2024 reported growth: +1.6% YoY
   (2) Operating margin 20.8% in Q4 FY2024 (+1909.0bp YoY)
-    (3) Consumer churn — Consumer wireless retail postpaid churn was 1.12 percent
-    (4) Check if bundled broadband and mobile subscriptions reduce churn.
+  (3) Check whether retention improves from 1.12% churn as equipment sales and prices change.
+  (4) Check if bundled broadband and mobile subscriptions reduce churn.
   (5) Capital at 9x — Quarterly dividend $0.6775 declared 2025-02-28, $2.71 annualized
   ✕ AVOID  |  EPP floor $46.59  |  ADD below ~$47.13  |  TRIM above $59.75
 ════════════════════════════════════════════════════════════════════════

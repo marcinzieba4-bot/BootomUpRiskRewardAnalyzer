@@ -21,6 +21,10 @@
   Each ADR represents one ordinary share. ECB USD per EUR 1.1517 as of 2026-03-27.
   Quarter versus year ago (€m). Revenue 31,720 vs 30,931, EBITDA 11,702 vs 14,601, EBIT 5,387 vs 8,474, operating cash 8,961 vs 9,171, parent profit 1,723 vs 4,182.
   FY less nine months, with comparative columns as published. The new geographic breakdown revises the prior international share to 77.3%.
+  FY2025 sales change (€m). Group +3,312, of which international +3,394 and Germany -82 based on rounded revenue shares.
+  Q4 2025 change from a year ago (€m). EBITDA -2,899, EBIT -3,087, operating cash -210, profit attributable to the parent -2,459.
+  Reported sales growth was +2.9% over 12 months vs +2.6% in the quarter, both YoY.
+  Substituting cumulative growth in BASE alone gives $2.38 EPS at the horizon and $40.94 per ADR vs $40.59 at the quarterly rate.
   The annual outlook envisages higher sales and adjusted EPS near €2.20. The 4% growth target is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q4 2025 reported revenue growth in euros as the forward proxy.
   R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn.
   Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
@@ -29,10 +33,12 @@
   Watch GENAI — The group supplies enterprise IT services as well as network access. Automation could reduce the hours needed for IT and support contracts.
 
   Bridge checks use FY2025 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
-  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
-  FY2026E EPS check:  €122.180B × 16.37% pre-tax × (1 − 23.45%) ÷ 4.8710B  ≈  $3.62
-  FY2028E BEAR check: €122.180B × 16.37% pre-tax × (1 − 23.45%) ÷ 4.9271B  ≈  $3.58  (scenario $1.71)
-  FY2028E BULL check: €136.170B × 16.77% pre-tax × (1 − 23.45%) ÷ 4.9271B  ≈  $4.09  (scenario $2.98)
+  FY2025 group earnings after tax were €14,926m. The parent recorded €9,609m.
+  The group margin includes the €5,317m difference. ADR holders participate in parent earnings.
+  FY2026E EPS check:  €122.180B × 16.37% pre-tax × (1 − 23.45%) × 1.1517 USD/EUR ÷ 4.8710B  ≈  $3.62
+  FY2028E BEAR check: €122.180B × 16.37% pre-tax × (1 − 23.45%) × 1.1517 USD/EUR ÷ 4.9271B  ≈  $3.58  (scenario $1.71)
+  FY2028E BULL check: €136.170B × 16.77% pre-tax × (1 − 23.45%) × 1.1517 USD/EUR ÷ 4.9271B  ≈  $4.09  (scenario $2.98)
+  Using the parent margin instead gives $2.33 per ADR for FY2026E. The valuation carries $2.27 from FY2025.
   Every 1pp of pre-tax margin ≈ $0.221 EPS ≈ $3.80/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -51,25 +57,33 @@
 
   Structural factors:
     +  Network franchise. FY2025 international revenue 78.0% of group sales  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 16.1x FY26E vs a 17.2x 10-yr ex-FY18 ex-FY23 median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
+    +  Multiple: 16.1x FY2025 IFRS EPS carried into FY26E vs a 17.2x 10-yr ex-FY18 ex-FY23 median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
     -  Growth vs own history: Q4 2025 reported revenue growth +2.6% vs a 3.4% 9-yr median  (-0.08 × 20%  =  -0.016)
     +  FY2025 net debt €132.5bn, operating cash €40.63bn  (+0.30 × 15%  =  +0.045)
 
-  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
-  Signal                               Current  Bear val  Move    Trigger
-  Net revenue growth                     +2.6%     +3.0%   +0.4%  Customer or price pressure
-  EBITDA growth                         -19.9%    -42.0%  -22.1%  Service gross profit weakens
-  EBIT margin change                  -1041.3bp  -420.0bp  +621.3bp  Operating costs outpace sales
-  Operating cash margin change        -140.0bp  -600.0bp  -460.0bp  Less cash collected per euro of sales
-  Parent net profit growth              -58.8%    -64.0%   -5.2%  Less income reaches ordinary shares
-  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+  Signal                               Current  Reference  Change  Trigger
+  Net revenue growth                     +2.6%      +3.0%     +0.4pp  Customer or price pressure
+  EBITDA growth                         -19.9%     -42.0%    -22.1pp  Service gross profit weakens
+  EBIT margin change                  -1041.3bp   -420.0bp   +621.3bp  Operating costs outpace sales
+  Operating cash margin change        -140.0bp   -600.0bp   -460.0bp  Less cash collected per euro of sales
+  Parent net profit growth              -58.8%     -64.0%     -5.2pp  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$33.00  (model)  /  $18.30 (defined)
-  Bear probability (proxy model):  57.2%
-
-  KEY TRIGGER: net revenue went from +1.5% (Q3 2025) to +2.6% YoY (Q4 2025), +9.6% QoQ;
-  weaker network margins or cash collection would add downside risk.
+  Three annual changes set the bands. Ties take the higher score.
+  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
+  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
+  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
+  Reference values / 1                           1.55         48.9%           $33.00
+  Reference values / 2 (neutral)                 1.70         36.7%           $36.51
+  Five BEAR scores / 2 (neutral)                 1.15         72.2%           $26.29
+  All six scores at BEAR / 1                     1.00         72.2%           $26.29
+  Each weighted price blends all four cases. BEAR alone is $18.30.
+  Below the lowest model midpoint (1.25), the scenario weights stay flat.
+  Today's proxy gives BEAR a 57.2% weight. These weights are model assumptions.
+  Net revenue went from +1.5% (Q3 2025) to +2.6% YoY (Q4 2025), +9.6% QoQ.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────

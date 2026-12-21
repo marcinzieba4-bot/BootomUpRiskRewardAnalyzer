@@ -55,6 +55,25 @@ def signals(p, preceding):
                 cash_bp=margin('cash'), profit_pct=pct(a['profit'], b['profit']))
 
 
+def operating_bridge(p, annual):
+    """Use each release's own comparatives, including revised geographic mix."""
+    current, prior = annual['current'], annual['prior']
+    total = current['revenue'] - prior['revenue']
+    abroad = (current['revenue'] * current['intl'] - prior['revenue'] * prior['intl']) / 100
+    a, b = p['current'], p['prior']
+    delta = {k: a[k] - b[k] for k in ('ebitda', 'ebit', 'cash', 'profit')}
+    ytd, old = (current, prior) if p['q'] == 4 else (p['ytd'], p['prior_ytd'])
+    return dict(
+        SALES_MIX=(f"FY{annual['fy']} sales change (€m). Group {total:+,}, "
+                   f"of which international {abroad:+,.0f} and Germany {total - abroad:+,.0f} "
+                   "based on rounded revenue shares."),
+        CASH_BRIDGE=(f"{p['quarter']} change from a year ago (€m). EBITDA {delta['ebitda']:+,}, "
+                     f"EBIT {delta['ebit']:+,}, operating cash {delta['cash']:+,}, "
+                     f"profit attributable to the parent {delta['profit']:+,}."),
+        YTD_MONTHS=3 * p['q'], YTD_GROWTH=pct(ytd['revenue'], old['revenue']),
+        GROUP_AFTER_TAX_M=current['pretax'] - current['tax'], PARENT_PROFIT_M=current['profit'])
+
+
 def rule_t(rt):
     raw = {int(y): row for y, row in rt['raw'].items()}
     assert sorted(raw) == [2003, 2004, 2005, 2006]
@@ -226,6 +245,10 @@ def build(as_of, facts, raw, spx, engine, out):
     gap_text = ', '.join(f'FY{y} €{v:.2f}' for y, v in sorted(excluded.items()))
     earnings_note = (f"FY{fy}E uses FY{eps_year} diluted EPS €{euro_eps:.2f} at the latest ECB rate. "
                      "No qualifying IFRS EPS guidance.")
+    if h['fy'] > eps_year:
+        earnings_note += (f" The latest accounts are for FY{h['fy']}. "
+                          f"The eligibility screen carries earnings from {h['fy'] - eps_year} "
+                          f"fiscal year{'s' if h['fy'] - eps_year > 1 else ''} earlier.")
     history_note = ('Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice '
                     'profit before special factors. ' + (f'IFRS EPS omitted from this vintage: {gap_text}.' if gap_text
                     else 'The first comparable year follows the excluded FY04.'))
@@ -254,7 +277,7 @@ def build(as_of, facts, raw, spx, engine, out):
         PREV_FY_MARGIN=current['ebit'] / current['revenue'] * 100,
         CHECK_PRETAX_MARGIN=current['pretax'] / current['revenue'] * 100, TAX_RATE=current['tax']/current['pretax'],
         CONS_DIVIDEND=dividend['annual']*rate, VOL_DIVIDEND=dividend['annual']*rate,
-        RULE_T=rule_t(facts['rule_t']), LATEST=latest,
+        RULE_T=rule_t(facts['rule_t']), LATEST=latest, **operating_bridge(p, h),
         PREV_SALES=(pct(prev['current']['revenue'], prev['prior']['revenue']), prev['quarter']),
         EPS_LABEL=earnings_note, FWD_GUIDE=(growth, growth), FWD_GUIDE_LABEL=f'{quarter} reported revenue growth',
         FWD_PERIOD=quarter, FWD_BASIS_SHORT='quarterly sales growth', GUIDE_TEXT=guide_text,

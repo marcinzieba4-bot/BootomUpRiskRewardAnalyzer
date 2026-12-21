@@ -19,6 +19,9 @@
   Q1 FY2017 (2017-04-26): revenue $39.365B -2.9% YoY (-5.9% QoQ). U.S. wireless service $14.538B -1.8%. Wireless subscribers 134.218M +2.9%.
   Operating expenses -2.7%. Operating margin 17.44% (-15.5bp); EPS $0.56 vs $0.61
   Quarterly signals compare the two columns in the same report. Subscriber definitions and the scope of consolidation can change. Sequential sales use the previous print as updated.
+  Sales change (USD millions, YoY)   U.S. wireless service -260   Other incl. eliminations -910   Total -1,170
+  Profit change (USD millions, YoY)   Reported operating -267   Net nonoperating -362   Pretax -629
+  The nonoperating balance includes financing and other items. It cannot isolate interest expense.
   Guidance withdrawn 2017-04-26. BASE uses quarterly revenue growth.
   FY2008 excluded. Pension recast loss. History begins after this year.
 
@@ -45,11 +48,11 @@
   Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $39.91)
   SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.90  →  Gap -1.87  [OVERVALUED]
 
-  Structural factors:
-    +  Network coverage and recurring subscriptions support the franchise.  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 19.0x FY17E vs a 14.0x 8.3-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+  Structural factors  (franchise and balance sheet scores stay fixed as the figures change)
+    +  U.S. wireless service is 36.9% of sales (+0.4pp YoY).  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.0x FY2016 reported EPS vs a 14.0x 8.3-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q1 FY2017 revenue growth -2.9% vs a 2.0% 9-yr median  (-0.49 × 20%  =  -0.098)
-    +  Fixed house score. Network investment and debt service compete for cash.  (+0.30 × 15%  =  +0.045)
+    +  The annualized dividend is 93.3% of carried FY2016 EPS. Cash coverage also depends on network spending and debt service.  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales. U.S. wireless service provided $14.538B in Q1 FY2017. FY2016 Form 10-K, 2017-02-21, on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV.
   On watch. Direct exposure through pay TV. Streaming can divert subscriptions and programming revenue. The filings alone do not establish an AT&T market discount.

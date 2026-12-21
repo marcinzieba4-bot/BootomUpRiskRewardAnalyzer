@@ -259,6 +259,12 @@ def build(as_of, facts, raw, spx, engine, out):
             notes.append(f"The {correction['published']} amended release replaces the original {latest['recurrent_pct']}% share.")
     if current.get('goodwill_impairment'):
         notes.append(f"Goodwill impairment of ${current['goodwill_impairment']:,.1f}M weighs on operating profit.")
+    if annual.get('goodwill_impairment'):
+        charge = annual['goodwill_impairment']
+        remainder = annual['operating'] + charge
+        notes.append(f"FY{year} goodwill impairment was ${charge:,.1f}M. Adding back only this charge to "
+                     f"operating income leaves {remainder:+,.1f}M USD ({remainder / annual['revenue']:+.1%} of sales). "
+                     "This check precedes interest and taxes. The bridge keeps the published net margin.")
     if quarter == 'Q4 FY2008':
         notes.append('Annual adjusted EPS removes share compensation as well as unusual charges. The model retains GAAP EPS.')
     if quarter == 'Q1 FY2010':
@@ -283,6 +289,10 @@ def build(as_of, facts, raw, spx, engine, out):
             continue
         notes.append(f"{e['published']} ({e['source']}) “{e['quote']}”. {e['reading']}")
     groups = [(name, amount / 1000, pct(amount, prior)) for name, (amount, prior) in latest['geography'].items()]
+    # Keep the distribution sale and the overlapping fiscal year out of the annual comparison.
+    annual_growth = None
+    if g['basis'] == 'GAAP' and fy == year + 1 and fy != 2010:
+        annual_growth = pct(sum(g['annual']) / 2, annual['revenue'])
     prices = price_fields(as_of, raw, spx, eps_hist, fy, eps_now, march)
     sources = []
     for sid in dict.fromkeys(ids):
@@ -311,6 +321,8 @@ def build(as_of, facts, raw, spx, engine, out):
         'PREV_FY_MARGIN': margin, 'CONS_DIVIDEND': annual_doc['dividend'], 'VOL_DIVIDEND': annual_doc['dividend'],
         'RULE_T': rule_t(cal['annual']), 'RULE_T_SOURCES': {k: a['sources'] for k, a in cal['annual'].items()},
         'RECURRENT_REVENUE_PCT': recurrent,
+        'GTA_PROFILE': (annual_doc['fiscal_year'], annual_doc['franchise_share']),
+        'ANNUAL_GUIDE_GROWTH_PCT': annual_growth,
         'LATEST_USD_M': current, 'YEAR_AGO_USD_M': prior, 'QUARTER_METRIC': metric,
         'LATEST': dict(sig, quarter=quarter, release=latest['published'], sales_b=current['revenue'] / 1000,
                        net_b=current['net'] / 1000, seq_pct=seq),
@@ -322,7 +334,7 @@ def build(as_of, facts, raw, spx, engine, out):
         'SHARES_DIL_B': current['shares'] / 1000, 'SHARE_BASIS': 'quarterly average diluted shares',
         'GROUPS': groups, 'GROUPS_BASIS': f'{quarter} geographic mix',
         'NEXT_PRINT': 'Next quarterly statement',
-        'SHARE_GAIN_TEXT': 'Franchise value from sequels and catalog sales',
+        'SHARE_GAIN_TEXT': 'Sequels and catalog sales support franchise value. The weight stays fixed across launches.',
         'BALANCE_TEXT': f"Cash and equivalents of ${annual_doc['cash']:,.1f}M at FY{annual_doc['fiscal_year']} reporting date",
         'REVENUE_TEXT': ' '.join(notes), 'CAPITAL_RETURN': 'No regular cash dividend',
         'THEME_FACTORS': [], 'THEME_SIGNAL_NAME': 'GENAI watch' if watch else 'Disruption risk (neutral)',

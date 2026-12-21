@@ -264,6 +264,8 @@
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
   }
  ],
- "warnings": [],
+ "warnings": [
+  "calendar year(s) 2024 after 2009 outside FY labels — make sure they are forecasts"
+ ],
  "generated": "2026-12-21"
 }

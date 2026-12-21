@@ -21,7 +21,8 @@
   Q4 FY2021 (2022-01-25): operating revenue $34.067B, -1.8% YoY, +3.5% QoQ. Diluted shares +0.6% YoY.
   D&A 11.89% of revenue (-20.7bp YoY). Interest 2.17% (-94.4bp YoY).
   Operating margin 22.33% (+163.6bp YoY). Reported diluted EPS $1.11 vs $1.11.
-  Q4 FY2021 operating margin uses the reported figure. Operating income $7,608m, depreciation and amortization $4,051m, interest $739m. Retail churn — “retail postpaid churn of 1.01 percent”.
+  Q4 FY2021 operating margin uses the reported figure. Operating income $7,608m, depreciation and amortization $4,051m, interest $739m. [Q4_2021]
+  Wireless operating context (unscored)  ·  Retail postpaid churn 1.01% in Q4 FY2021 [Q4_2021]. +5 bp vs Q4 FY2020 [Q4_2020], +7 bp vs Q3 FY2021 [Q3_2021].
   Diluted EPS uses the latest published figure before special items where eligible. FY2021 reported EPS $5.32, adjusted $5.39. Update available 2021-11-23. TracFone expands the prepaid base. The issue of new shares enters the weighted average as reported.
   Adjusted EPS now excludes acquisition-related amortization. Service growth excludes equipment. No numeric consolidated sales outlook in use. BASE carries quarterly revenue growth. No numeric operating-margin guide. The forward step is zero.
   FY2021 10-K, Item 1A (2022-02-11) — “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. Watch operational disruption and the cost of restoring service.
@@ -49,8 +50,8 @@
   SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.95  →  Gap +0.84  [UNDERVALUED]
 
   Structural factors:
-    +  Franchise supported by wireless and fixed network access  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 9.8x FY22E vs a 12.4x 10-yr median (4th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Fixed franchise score. Retail postpaid churn 1.01%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.8x FY2022 adjusted guidance vs a 12.4x 10-yr median (4th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2021 reported growth -1.8% vs a 3.6% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Quarterly interest expense $739m, 2.2% of sales  (+0.30 × 15%  =  +0.045)
 
@@ -142,12 +143,18 @@
   EPP P/E +3 turns (softer floor)                 0.02x     -30%    +0.84  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.02x     -11%    +1.21  UNDERVALUED / BUY
 
+  Additional sensitivity (the first line of prices uses the original assumptions)
+  Adjusted guidance excludes acquisition amortization [G20220125]. The last annual EPS retains it.
+  Guidance $5.475  ·  P/E 9.8x, EPP $60.22, BASE $60.14, CHEAP / BUY
+  FY2021 EPS $5.39 carried forward  ·  P/E 9.9x, EPP $59.29, BASE $59.27, CHEAP / BUY
+  This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
+
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
   (1) Next quarterly release — revenue against the Q4 FY2021 reported growth: -1.8% YoY
   (2) Operating margin 22.3% in Q4 FY2021 (+163.6bp YoY)
-    (3) Retail churn — retail postpaid churn of 1.01 percent
-    (4) Watch operational disruption and the cost of restoring service.
+  (3) Check whether retention improves from 1.01% churn as equipment sales and prices change.
+  (4) Watch operational disruption and the cost of restoring service.
   (5) Capital at 10x — Quarterly dividend $0.64 declared 2022-02-28, $2.56 annualized
   ◉ BUY  |  EPP floor $60.22  |  ADD below ~$51.12  |  TRIM above $95.10
 ════════════════════════════════════════════════════════════════════════

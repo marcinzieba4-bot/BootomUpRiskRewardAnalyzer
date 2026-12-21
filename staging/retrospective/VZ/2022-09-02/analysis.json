@@ -162,7 +162,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "VZ (retrospective, 2022-09-02) ◉ BUY — Ratio B -0.17x (-19.3% downside to Bear $49.27 / +111.7% upside to Bull $87.43) | Adj composite 2.18 vs market 1.28: gap +0.90 [UNDERVALUED] | -27% vs the EPP floor $56.92 (11x FY22E $5.17) | Conservative 2-yr case: +63.1% total (+27.7%/yr CAGR) | At 8.0x FY22E the 15% hurdle price $54.62 sits at or below the BASE case; revenue +0.1% YoY in Q2 FY2022, forward revenues +0.1% (Q2 FY2022 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2022-09-02) ◉ BUY — Ratio B -0.17x (-19.3% downside to Bear $49.27 / +111.7% upside to Bull $87.43) | Adj composite 2.18 vs market 1.28: gap +0.90 [UNDERVALUED] | -27% vs the EPP floor $56.92 (11x FY2022 adjusted guidance $5.17) | Conservative 2-yr case: +63.1% total (+27.7%/yr CAGR) | At 8.0x on FY2022 adjusted guidance, the 15% hurdle price $54.62 sits at or below the BASE case; revenue +0.1% YoY in Q2 FY2022, forward revenues +0.1% (Q2 FY2022 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -586,6 +586,22 @@
    "accepted": "accepted 2021-11-23 11:01 ET (during market hours)",
    "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312521337924/0001193125-21-337924.txt",
    "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "Q2_2021",
+   "published": "2021-07-21",
+   "title": "Verizon Q2 FY2021 results (earnings release)",
+   "accepted": "accepted 2021-07-21 07:05 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271221000042/0000732712-21-000042.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "G20220125",
+   "published": "2022-01-25",
+   "title": "Verizon FY2022 outlook filed 2022-01-25",
+   "accepted": "accepted 2022-01-25 07:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271222000004/0000732712-22-000004.txt",
+   "supports": "Issuer guidance and scope of the published target."
   },
   {
    "id": "G20220722",

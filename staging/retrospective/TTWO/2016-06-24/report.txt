@@ -40,11 +40,26 @@
   infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
   (ENERGY_TRANSITION).
 
+  RELEASE TIMING AND PLAYER SPENDING
+  At the Non-GAAP midpoints, Q1 FY2017 accounts for 15.6% of the annual plan
+  ($242.5M of $1,550.0M). The other three quarters together account for $1,307.5M.
+  The quarterly change of -33.8% feeds each year of BASE earnings growth.
+  Moving one title across quarters can change this rate even when the annual total holds up.
+  Non-GAAP revenue growth less GAAP revenue growth was -45.6pp.
+  The measures moved in opposite directions. Check recognition timing before inferring a demand shift.
+  At the FY2016 mix, a 1% drop in Grand Theft Auto sales would require 1.20% growth
+  across the rest of the business to keep total sales flat.
+
   FY2017E EPS cross-check only:  $1.550B × -0.587% net margin ÷ 0.111802B  ≈  $(0.08)  (quarterly average diluted shares)
   FY2019E BEAR check: $1.550B × -0.587% ÷ 0.115507B  ≈  $(0.08)  (scenario $3.20)
   FY2019E BULL check: $1.814B × -0.187% ÷ 0.115507B  ≈  $(0.03)  (scenario $4.41)
   Net margin uses FY2016. Share count change adds +1.6% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.139 EPS ≈ $1.90/share at the median P/E
+  P/E carries $3.20 from FY2014 into FY2017E. At the Non-GAAP sales midpoint and current
+  diluted share count, earning that amount again would require a 23.08% net margin.
+  Even with 40bp of margin recovery the bridge shows a loss. Matching the BULL earnings on the
+  same sales and shares takes 28.07% net margin, +28.26pp from that check.
+  Any exceptional charges in the prior loss still weigh on this comparison.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -61,7 +76,7 @@
   SCA adjustment:    +0.09  ·  EPP-distance adj +0.00  →  Adj composite 3.44  →  Gap +1.13  [UNDERVALUED]
 
   Structural factors:
-    +  Franchise value from sequels and catalog sales  (+0.40 × 20%  =  +0.080)
+    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
     +  Multiple: 11.2x FY2014 EPS vs a 13.7x 8.6-yr ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY15 ex-FY16 median (35th percentile of its own range)  (+0.25 × 25%  =  +0.062)
     -  Growth vs own history: Q1 FY2017 Non-GAAP revenue -38.6% to -29% vs a 30.5% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and equivalents of $798.7M at FY2016 reporting date  (+0.30 × 15%  =  +0.045)

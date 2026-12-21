@@ -38,11 +38,23 @@
   and dependence on individual hits raise earnings risk. The game publishing franchise falls outside
   IT services (OFFSHORE), enterprise infrastructure (CLOUD).
 
+  RELEASE TIMING AND PLAYER SPENDING
+  At the Non-GAAP midpoints, Q2 FY2015 accounts for 7.3% of the annual plan
+  ($102.5M of $1,400.0M). The other three quarters together account for $1,297.5M.
+  The quarterly change of -91.9% feeds each year of BASE earnings growth.
+  Moving one title across quarters can change this rate even when the annual total holds up.
+  Non-GAAP revenue growth less GAAP revenue growth was +17.1pp.
+  The measures moved in opposite directions. Check recognition timing before inferring a demand shift.
+  At the FY2014 mix, a 1% drop in Grand Theft Auto sales would require 2.22% growth
+  across the rest of the business to keep total sales flat.
+
   FY2015E EPS cross-check only:  $1.400B × 15.384% net margin ÷ 0.079369B  ≈  $2.71  (quarterly average diluted shares)
   FY2017E BEAR check: $1.400B × 15.384% ÷ 0.087534B  ≈  $2.46  (scenario $3.20)
   FY2017E BULL check: $1.751B × 15.784% ÷ 0.087534B  ≈  $3.16  (scenario $4.97)
   Net margin uses FY2014. Share count change adds +5.0% per year to the bridge denominator.
   Every 1pp of net margin ≈ $0.176 EPS ≈ $2.95/share at the median P/E
+  P/E carries $3.20 from FY2014 into FY2015E. At the Non-GAAP sales midpoint and current
+  diluted share count, earning that amount again would require a 18.14% net margin.
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -59,7 +71,7 @@
   SCA adjustment:    +0.10  ·  EPP-distance adj +0.20  →  Adj composite 3.15  →  Gap +1.38  [UNDERVALUED]
 
   Structural factors:
-    +  Franchise value from sequels and catalog sales  (+0.40 × 20%  =  +0.080)
+    +  Sequels and catalog sales support franchise value. The weight stays fixed across launches.  (+0.40 × 20%  =  +0.080)
     +  Multiple: 7.3x FY2014 EPS vs a 16.7x 9.8-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 ex-FY13 median (32nd percentile of its own range)  (+0.30 × 25%  =  +0.075)
     -  Growth vs own history: Q2 FY2015 Non-GAAP revenue -92.5% to -91.3% vs a 8.8% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Cash and equivalents of $935.4M at FY2014 reporting date  (+0.30 × 15%  =  +0.045)
@@ -132,6 +144,9 @@
   XBULL       4.97   56.0x  $ 278.32    16.1%      2.8%   +13.4pp  EPS +24.7%/yr (no 2-yr run in FY05-FY14 ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 ex-FY13: BULL's rate); P/E at its 90th pct
   BASE falls below BEAR. Extrapolating Q2 FY2015 Non-GAAP revenue gives BASE EPS growth of -96.9%, below the BEAR rate of +0.0%.
   The scenario labels stay fixed. Ratio B uses BEAR and can understate downside in this case.
+  Using the lowest price (BASE $0.00, a -100.0% return) against the same BULL target
+  would give Ratio B of 0.24x and a legacy tier of BUY. This is a separate risk check.
+  EPS rounds to zero before multiplication. A zero BASE price gives no usable entry level.
 
   Proxy EV (2yr): $121.32  /  Market EV: $31.08  /  Current: $23.51
   Conservative EV (2yr, ④): $51.20 + $0.00 divs = $51.20 total value
@@ -162,6 +177,6 @@
   (3) Marketing growth less revenue growth — +0.7pp
   (4) R&D growth less revenue growth — +27.7pp
   (5) Capital at 7x — No regular cash dividend
-  ◉ BUY  |  EPP floor $38.40  |  ADD below ~$0.00  |  TRIM above $123.26
+  ◉ BUY  |  EPP floor $38.40  |  No ADD level (rounded EPS is zero)  |  TRIM above $123.26
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
