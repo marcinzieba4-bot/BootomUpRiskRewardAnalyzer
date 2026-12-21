@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  NASDAQ: ERTS  ·  Electronic Arts Inc.  ·  $16.93  ·  RETROSPECTIVE as of 2009-02-13
+  Signal: ◐ WATCHLIST   Ratio B: 1.61x   Adj gap: +0.43  [MODESTLY UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2009-02-13; latest print Q3 FY2009 (2009-02-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America                 $  2.44  $ 2.44  $ 3.14    +0.00    +0.70
+    +24.6% revenue in Q3 FY2009
+  Europe                        $  1.59  $ 1.59  $ 2.05    +0.00    +0.46
+    -6.7% revenue in Q3 FY2009
+  Asia                          $  0.19  $ 0.19  $ 0.24    +0.00    +0.05
+    +10.4% revenue in Q3 FY2009
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.22  $ 4.22  $ 5.43    +0.00    +1.21
+  FY2009E = FY08 $3.665B × (1 + 15.3%: annual guide midpoint); split pro rata to Q3 FY2009 reported net revenue
+  Q3 FY2009 (2009-02-04): revenue $1.654B +10.0% YoY (+85.0% QoQ). Gross margin 44.07% (-389.6bp).
+  R&D $299M and marketing $250M. Operating margin -18.38% (-1884.5bp). EPS $(2.00) vs $(0.10)
+  Quarterly revenue and EPS are GAAP. The latest report supplies both quarters of the mix. EPS gaps in this history include FY2008.
+  FY2009 outlook dated 2009-02-04 gives GAAP net revenue of $4,200 to $4,250 million and diluted EPS of ($3.56) to ($3.29). The guidance midpoint is a loss, so it has no P/E.
+
+  FY2009E EPS check:  $4.220B × -13.3% operating × (1−10.5%) ÷ 0.321B  =  $-1.56  (model anchor $0.24)
+  FY2011E BEAR check: $4.220B × -13.3% × (1−10.5%) ÷ 0.331B  =  $-1.52  (scenario $0.02)
+  FY2011E BULL check: $5.430B × -12.9% × (1−10.5%) ÷ 0.331B  =  $-1.89  (scenario $0.31)
+  Every 1pp of operating margin ≈ $0.118 EPS ≈ $8.30/share at the median P/E
+  Inputs shown rounded. Checks exclude financing and other nonoperating items. Scenarios use the EPS history.
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -31.0%    ≥-7.0%    ≥18.0%    ≥44.0%    +10.0%  ◦ BASE  ██░░
+  Gross margin change                 -930.0bp  ≥-410.0bp  ≥120.0bp  ≥590.0bp  -389.6bp  ◦ BASE  ██░░
+  R&D growth less revenue              +97.0pp   ≤54.0pp   ≤11.0pp  ≤-39.0pp   -16.9pp  ▲ BULL  ███░
+  Marketing growth less revenue        +32.0pp   ≤16.0pp   ≤-1.0pp   ≤-9.0pp    +7.3pp  ◦ BASE  ██░░
+  Operating margin change             -2590.0bp  ≥-1310.0bp  ≥-40.0bp  ≥1050.0bp  -1884.5bp  ⚠ BEAR  █░░░
+  Disruption theme                      +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Development and marketing cost growth each carry 15%. Both also affect operating margin.
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.76 / 4.00  (closest grid fit to the 15%/yr hurdle from $16.93)
+  SCA adjustment:    +0.19  ·  EPP-distance adj +0.00  →  Adj composite 2.19  →  Gap +0.43  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Recurring sports titles including Madden NFL support repeat demand.  (+0.40 × 20%  =  +0.080)
+    ·  Multiple: 70.5x FY09E vs a 70.5x 7.9-yr ex-FY08 median (50th percentile of its own range)  (+0.00 × 25%  =  +0.000)
+    +  Growth vs own history: FY2009 fiscal-year revenue guide +14.6-16% vs a 12.2% 6-yr median  (+0.31 × 20%  =  +0.062)
+    +  Cash and short-term investments of $1,959M against $1,788M of current liabilities.  (+0.30 × 15%  =  +0.045)
+
+  CYCLICAL · risk 2. FY2008 Form 10-K describes the 'seasonal and cyclical nature of our business and operating results'. 'Our industry is cyclical, driven by the transition from older video game hardware systems to new ones.' Sales depend on release dates and consumer demand. No registered substitution theme identifies a direct replacement for these games.
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +10.0%    -31.0%  -41.0%  Game launches miss sales expectations
+  Gross margin change                 -389.6bp  -930.0bp  -540.4bp  Price cuts and royalties hit margins
+  R&D growth less revenue              -16.9pp   +97.0pp  +113.9pp  Development costs outpace sales
+  Marketing growth less revenue         +7.3pp   +32.0pp  +24.7pp  Launch campaigns fail to lift sales
+  Operating margin change             -1884.5bp  -2590.0bp  -705.5bp  Operating expenses outrun revenue
+  Disruption theme                      +2.0/4    +1.0/4  -1.0/4  Players switch to substitute products
+
+  Bear composite:  1.00  →  Bear scenario price: ~$9.49  (model)  /  $0.48 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +39.7% (Q2 FY2009) to +10.0% YoY (Q3 FY2009), +85.0% on the quarter before.
+  Watch gross margin (44.07%) and R&D growth relative to sales (-16.9pp).
+  High fixed development spending can amplify a sales miss.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.24  (last usable full year, FY2007 diluted EPS carried forward)
+  Min viable P/E at panic:          61x  [median of calendar-year P/E lows: 2001 61.1x, 2002 23.0x, 2003 15.3x, 2004 23.6x, 2005 34.6x, 2006 67.5x, 2007 200.9x, 2008 63.0x, 2009 61.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $14.64/share
+  Current $16.93 vs Updated EPP $14.64:  +16%  moderate distance to floor
+  Bear $0.48 vs Updated EPP $14.64:  -97%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                            -7.0      -17.0   BASE floor (vs +10 now)
+  Gross margin change                         -410.0      -20.4   BASE floor (vs -390 now)
+  R&D growth less revenue                       54.0      +70.9   BASE floor (vs -17 now)
+  Marketing growth less revenue                 16.0       +8.7   BASE floor (vs +7 now)
+  Operating margin change                    -1310.0     +574.5   BASE floor (vs -1884 now)
+  Disruption theme                               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.24 × (1+11.8%)² = $0.30
+  At 70x P/E (conservative):  $20.98/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $20.98  (▲4.05 from $16.93)
+  Conservative total return:  +23.9% over 2yr  = +11.3%/yr CAGR
+
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Breakeven at 70x including dividends needs FY2011E EPS of $0.24 (+0.4%/yr).
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $14.24  –  $54.81  (at 7% of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         67% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  $5.57  –  $28.29  ($16.93 ± 67%)
+  2-sigma range (1yr):  $-5.79  –  $39.65
+  ────────────────────────────────────────────────────────────
+  Bear $0.48 is -1.4σ from the current price (1-yr volatility scale)
+  The stock is 14% above its 52-week closing low in February.
+  Over the last two reports, revenue went from +39.7% (Q2 FY2009) to +10.0% YoY (Q3 FY2009), +85.0% on the quarter before.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.02   24.0x  $   0.48    17.6%     32.2%   -14.6pp  EPS -68.0%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct
+  BASE        0.31   70.5x  $  21.86    61.5%     50.5%   +10.9pp  EPS +13.8%/yr (fiscal-year revenue guide + margin + buyback); P/E at its 7.9-yr ex-FY08 median
+  BULL        0.31   87.5x  $  27.12    17.6%     14.5%    +3.1pp  EPS +13.8%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.28  209.7x  $ 268.42     3.3%      2.7%    +0.6pp  EPS +131.1%/yr (best 2-yr run FY02-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27.22  /  Market EV: $22.48  /  Current: $16.93
+  Conservative EV (2yr, ④): $20.98 + $0.00 divs = $20.98 total value
+  Downside (→ Bear $0.48): 97.2%   Upside (→ Bull $27.12): 60.2%   Ratio B 1.61x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $16.93 the market needs $22.39 in two years —
+  between the BASE and BULL cases. The closest market composite is 1.76 against a model
+  read of 2.19: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.61x     +16%    +0.43  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.34x     +16%    +0.69  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.34x     +16%    -0.24  MODESTLY OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.49x     +16%    +0.46  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.75x     +16%    +0.40  MODESTLY UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.61x     +16%    +0.73  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.61x     +10%    +0.43  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.61x     +16%    +0.51  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings release — revenue against the FY2009 fiscal-year revenue guide: +14.6-16% YoY
+  (2) Gross margin against 44.07% in Q3 FY2009.
+  (3) Development spending growth versus sales (-16.9pp gap).
+  (4) Marketing spending growth versus sales (+7.3pp gap).
+  (5) Capital at 71x — No cash dividend declared.
+  ◐ WATCHLIST  |  EPP floor $14.64  |  ADD below ~$18.58  |  TRIM above $27.12
+════════════════════════════════════════════════════════════════════════
+

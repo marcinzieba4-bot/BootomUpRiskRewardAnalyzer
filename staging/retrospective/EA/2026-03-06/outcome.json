@@ -1,0 +1,32 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "EA",
+ "as_of": "2026-03-06",
+ "computed": "2026-12-21",
+ "data_source": "EA Nasdaq, archived Yahoo via Paul Mooney and Stock Analysis, cash per CompaniesMarketCap. Benchmark SPY via Yahoo Finance.",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-08-03",
+   "price": 209.91
+  },
+  "low": {
+   "date": "2026-03-12",
+   "price": 199.08
+  },
+  "max_drawdown_pct": -1.9,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "SPECIAL",
+   "risk": 3
+  },
+  "today": {
+   "kind": "SPECIAL",
+   "risk": 1,
+   "why": "Electronic Arts: take-private completed, delisted",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

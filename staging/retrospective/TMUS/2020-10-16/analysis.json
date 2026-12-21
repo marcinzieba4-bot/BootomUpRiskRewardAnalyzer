@@ -1,0 +1,324 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TMUS",
+ "company": "T-Mobile US, Inc.",
+ "as_of": "2020-10-16",
+ "price_date": "2020-10-16",
+ "price": 114.96,
+ "methodology": "House v2, retro method r2. Reported wireless operations and continuing diluted EPS.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K2019",
+   "R2020Q2"
+  ],
+  "why": "Service generated 74.9% of Q2 2020 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.80% (+2 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Service generated 74.9% of Q2 2020 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 0.80% (+2 bp YoY). FY2019 Form 10-K, 2020-02-07, states “The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.24x; +50% to EPP floor; model-vs-market gap +1.11; conservative 2yr +118%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.24,
+  "ratio_b_fmt": "0.24x",
+  "epp": 76.38,
+  "epp_gap_pct": 50.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": 0.118,
+  "adj_composite": 2.518,
+  "market_composite": 1.41,
+  "adj_gap": 1.11,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 117.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.02,
+    "pe": 18.1,
+    "price": 72.76,
+    "desc": "EPS +0.0%/yr (worst year FY15-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.26,
+    "pe": 25.1,
+    "price": 257.53,
+    "desc": "EPS +59.7%/yr (quarterly revenue YoY + margin + buyback); P/E at its 5.8-yr median"
+   },
+   "BULL": {
+    "eps": 10.26,
+    "pe": 28.4,
+    "price": 291.38,
+    "desc": "EPS +59.7%/yr (FY15-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.23,
+    "pe": 44.5,
+    "price": 499.74,
+    "desc": "EPS +67.1%/yr (best 2-yr run FY15-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 1.11,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 0.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 1.41,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 50.5,
+   "adj_gap": 1.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 117.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "TMUS (retrospective, 2020-10-16) ◉ BUY — Ratio B 0.24x (36.7% downside to Bear $72.76 / +153.5% upside to Bull $291.38) | Adj composite 2.52 vs market 1.41: gap +1.11 [UNDERVALUED] | +51% vs the EPP floor $76.38 (19x FY20E $4.02) | Conservative 2-yr case: +117.5% total (+47.5%/yr CAGR) | At 28.6x FY20E the 15% hurdle price $152.03 sits at or below the BASE case; service revenue +54.8% YoY in Q2 2020. BASE uses +60.95% (Q2 2020 total revenue growth). No live substitution theme is evidenced for wireless access.",
+ "sources": [
+  {
+   "id": "K2013",
+   "published": "2014-02-25",
+   "title": "T-Mobile US, Inc. FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369914000012/tmus12312013form10k.htm",
+   "filed": "accepted 2014-02-24 21:52 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-14-000012",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2014",
+   "published": "2015-02-19",
+   "title": "T-Mobile US, Inc. FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000010/tmus12312014form10-k.htm",
+   "filed": "accepted 2015-02-18 21:30 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-15-000010",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2015",
+   "published": "2016-02-17",
+   "title": "T-Mobile US, Inc. FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000073/tmus12312015form10-k.htm",
+   "filed": "accepted 2016-02-17 06:09 ET (before the open)",
+   "accession": "0001283699-16-000073",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2017",
+   "published": "2018-02-08",
+   "title": "T-Mobile US, Inc. FY2017 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000011/tmus12312017form10-k.htm",
+   "filed": "accepted 2018-02-08 06:15 ET (before the open)",
+   "accession": "0001283699-18-000011",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2018",
+   "published": "2019-02-07",
+   "title": "T-Mobile US, Inc. FY2018 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000015/tmus12312018form10-k.htm",
+   "filed": "accepted 2019-02-07 07:46 ET (before the open)",
+   "accession": "0001283699-19-000015",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2019",
+   "published": "2020-02-07",
+   "title": "T-Mobile US, Inc. FY2019 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000026/tmus-20191231.htm",
+   "filed": "accepted 2020-02-06 16:08 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000026",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "R2015Q4",
+   "published": "2016-02-17",
+   "title": "T-Mobile US, Inc. Q4 2015 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015form8-k.htm",
+   "filed": "accepted 2016-02-16 21:50 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-16-000071",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex992.htm"
+   ]
+  },
+  {
+   "id": "R2016Q4",
+   "published": "2017-02-14",
+   "title": "T-Mobile US, Inc. Q4 2016 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016form8-k.htm",
+   "filed": "accepted 2017-02-14 07:32 ET (before the open)",
+   "accession": "0001283699-17-000009",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016ex992.htm"
+   ]
+  },
+  {
+   "id": "R2017Q4",
+   "published": "2018-02-08",
+   "title": "T-Mobile US, Inc. Q4 2017 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017form8-k.htm",
+   "filed": "accepted 2018-02-08 06:07 ET (before the open)",
+   "accession": "0001283699-18-000010",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017ex992.htm"
+   ]
+  },
+  {
+   "id": "R2018Q4",
+   "published": "2019-02-07",
+   "title": "T-Mobile US, Inc. Q4 2018 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018form8-k.htm",
+   "filed": "accepted 2019-02-07 07:34 ET (before the open)",
+   "accession": "0001283699-19-000013",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018ex992.htm"
+   ]
+  },
+  {
+   "id": "R2019Q4",
+   "published": "2020-02-07",
+   "title": "T-Mobile US, Inc. Q4 2019 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019form8-k.htm",
+   "filed": "accepted 2020-02-06 16:03 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000025",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex992.htm"
+   ]
+  },
+  {
+   "id": "R2020Q1",
+   "published": "2020-05-07",
+   "title": "T-Mobile US, Inc. Q1 2020 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000104/tmus03312020form8-k.htm",
+   "filed": "accepted 2020-05-06 16:04 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000104",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000104/tmus03312020ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000104/tmus03312020ex992.htm"
+   ]
+  },
+  {
+   "id": "R2020Q2",
+   "published": "2020-08-07",
+   "title": "T-Mobile US, Inc. Q2 2020 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/tmus-20200806.htm",
+   "filed": "accepted 2020-08-06 16:04 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000161",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/ngtmus06302020ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/ngtmus06302020ex992.htm"
+   ]
+  },
+  {
+   "id": "Search",
+   "published": "2020-08-07",
+   "title": "T-Mobile US, Inc. Q2 2020 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000165/tmus-20200630.htm",
+   "filed": "accepted 2020-08-06 17:09 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-20-000165",
+   "supports": "Advertising and search receipts moved to service revenue. Prior periods are comparable as presented."
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, TMUS and S&P 500",
+   "published": "2020-10-16",
+   "url": "https://finance.yahoo.com/quote/TMUS/history/",
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "TMUS daily highs, lows and closes through 2020-10-16. 1,459 P/E observations since 2015-01-02. S&P 500 closes on common trading dates for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

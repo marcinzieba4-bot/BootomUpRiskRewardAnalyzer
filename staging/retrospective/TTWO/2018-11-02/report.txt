@@ -1,0 +1,168 @@
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  TTWO  ·  Take-Two Interactive Software, Inc.  ·  $128.37  ·  RETROSPECTIVE as of 2018-11-02
+  Signal: ✕ AVOID   Ratio B: 9.52x   Adj gap: -1.65  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2018-11-02; latest print Q1 FY2019 (2018-08-03)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Market                         FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  United States                 $  1.46  $  1.46  $  1.79    +0.00    +0.34
+    Q1 FY2019 revenue -14.3% YoY
+  International                 $  1.09  $  1.09  $  1.35    +0.00    +0.25
+    Q1 FY2019 revenue +4.1% YoY
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  TOTAL                         $  2.55  $  2.55  $  3.14    +0.00    +0.59
+  FY2019E uses the FY2019 GAAP revenue midpoint split pro rata to Q1 FY2019 geographic mix.
+  Q1 FY2019 (2018-08-03) net revenue $0.388B, -7.2% YoY, -13.8% QoQ
+  Gross margin 66.1% (+1267bp YoY), operating margin +18.3% (+625bp YoY)
+  Marketing $58.3M, R&D $50.7M, net income $71.7M
+  Release excerpt on business drivers “largest contributors to net revenue in fiscal first quarter
+  2019 were Grand Theft Auto® Online and Grand Theft Auto V, NBA® 2K18, Dragon City and Monster
+  Legends, and WWE® SuperCard and WWE 2K18…” Net Bookings $288.3M vs $348.3M (-17.2% YoY). The
+  signals use GAAP revenue. Recurrent consumer spending accounted for 62% of quarterly GAAP net
+  revenue. Year-end is now March 31. P/E treats November through March of the transition separately
+  from prior October years. P/E history omits FY2009, FY2010, FY2012, FY2013, FY2015, FY2016.
+  2018-08-03 (T18049192X1) “Financial data for periods prior to April 1, 2018 has not been
+  restated”. Topic 606 affects reported revenue comparisons with the prior fiscal year.
+  2018-08-03 (T18049192X1) outlook in USD millions. Q2 FY2019 GAAP revenue 480 to 530. Prior-year
+  base 443.562 (T17066643X1). FY2019 GAAP revenue 2500 to 2600. Full-year GAAP EPS $1.45 to $1.7.
+  Net Bookings guidance is separate. Quarter 500 to 550, year 2700 to 2800. No explicit operating
+  margin target. The margin step is zero.
+  Signals use T18049192X1, T18010376. Annual figures reflect filings through 2018-05-17.
+  DURABLE (obsolescence risk 2/5). FY2018 filing T18006877 reports “Grand Theft Auto products
+  generated 39.7% of our net revenue for the fiscal year ended March 31, 2018”. Risk factors state
+  “We are dependent on the future success of our Grand Theft Auto products and we must continue to
+  publish "hit" titles or sequels to such "hit" titles in order to compete successfully in our
+  industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise
+  earnings risk. The game publishing franchise falls outside IT services (OFFSHORE), enterprise
+  infrastructure (CLOUD), physical retail (ECOMMERCE), pay TV (STREAMING), oil and gas
+  (ENERGY_TRANSITION).
+
+  FY2019E EPS cross-check only:  $2.550B × 9.679% net margin ÷ 0.115985B  ≈  $2.13  (quarterly average diluted shares)
+  FY2021E BEAR check: $2.550B × 9.679% ÷ 0.125874B  ≈  $1.96  (scenario $1.57)
+  FY2021E BULL check: $3.142B × 10.079% ÷ 0.125874B  ≈  $2.52  (scenario $2.04)
+  Net margin uses FY2018. Share count change adds +4.2% per year to the bridge denominator.
+  Every 1pp of net margin ≈ $0.220 EPS ≈ $10.88/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -49.0%   ≥-14.0%    ≥22.0%    ≥99.0%     -7.2%  ◦ BASE  ██░░
+  Gross margin change                 -3110.0bp  ≥-1410.0bp  ≥300.0bp  ≥770.0bp  +1266.5bp  ★ XBULL  ████
+  Marketing growth less revenue        +63.0pp   ≤33.0pp    ≤3.0pp  ≤-16.0pp   +18.9pp  ◦ BASE  ██░░
+  R&D growth less revenue             +292.0pp  ≤152.0pp   ≤13.0pp  ≤-107.0pp   +27.2pp  ◦ BASE  ██░░
+  Operating margin change             -4320.0bp  ≥-2120.0bp   ≥80.0bp  ≥700.0bp  +625.2bp  ▲ BULL  ███░
+  Disruption risk (neutral)             +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.80 / 4.00  (closest grid fit to $169.77 at the 15%/yr hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.15  →  Gap -1.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise value from sequels and catalog sales  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 81.5x FY2019E EPS vs a 49.5x 8.6-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 FY2019 GAAP revenue +8.2-19.5% vs a 25.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and equivalents of $809.0M at FY2018 reporting date  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     -7.2%    -49.0%  -41.8%  New releases miss expectations
+  Gross margin change                 +1266.5bp  -3110.0bp  -4376.5bp  Royalties or amortization rise
+  Marketing growth less revenue        +18.9pp   +63.0pp  +44.1pp  Higher spend yields fewer sales
+  R&D growth less revenue              +27.2pp  +292.0pp  +264.8pp  Development costs outpace sales
+  Operating margin change             +625.2bp  -4320.0bp  -4945.2bp  Fixed costs overwhelm gross profit
+  Disruption risk (neutral)             +2.0/4    +1.0/4  -1.0/4  Franchise displacement emerges
+
+  Bear composite:  1.00  →  Weighted EV at this score: ~$35.62  /  Bear price $8.48
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: revenue went from -21.2% (Q4 FY2018) to -7.2% YoY (Q1 FY2019), -13.8% QoQ.
+  A delay can leave marketing and development costs uncovered. Watch new releases, catalog demand and development spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.57  (FY2019E midpoint of the company’s GAAP EPS range.)
+  P/E history contains 1,161 daily observations (8.6-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16).
+  Min viable P/E at panic:          19x  [median rounded down, calendar-year P/E lows: 2010 13.2x, 2011 19.6x, 2013 4.4x, 2014 5.2x, 2016 47.1x, 2017 37.4x, 2018 60.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $29.93/share
+  Current $128.37 vs Updated EPP $29.93:  +329%  ⚠ far above floor — large drawdown room
+  Bear $8.48 vs Updated EPP $29.93:  -72%  ← bear scenario falls below the floor
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -14.0       -6.8   BASE floor (vs -7.2% now)
+  Gross margin change                        -1410.0    -2676.5   BASE floor (vs +1266.5bp now)
+  Marketing growth less revenue                 33.0      +14.1   BASE floor (vs +18.9pp now)
+  R&D growth less revenue                      152.0     +124.8   BASE floor (vs +27.2pp now)
+  Operating margin change                    -2120.0    -2745.2   BASE floor (vs +625.2bp now)
+  Disruption risk (neutral)                      2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $1.57 × (1+7.674%)² ≈ $1.83
+  At 49x P/E (conservative):  $89.47/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $89.47  (▼38.90 from $128.37)
+  Conservative 2-yr case: -30.3% total (-16.5%/yr CAGR)
+  Conservative EPS growth is BASE less 2pp, floored at zero. Exit P/E is the median rounded down.
+  Moving from 81.5x to 49x requires FY2021E EPS of $2.62 (+29.0%/yr) to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  52-week range:        $92.81  –  $139.91  (at 75% of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         40% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.67
+  1-sigma range (1yr):  $77.66  –  $179.08  ($128.37 ± 40%)
+  2-sigma range (1yr):  $26.96  –  $229.78
+  ────────────────────────────────────────────────────────────
+  Bear $8.48 is -2.4σ from the current price (1-yr volatility scale)
+  Take-Two trades 36% above its April closing low (52 weeks), while revenue went from -21.2% (Q4 FY2018) to -7.2% YoY (Q1 FY2019), -13.8% QoQ.
+  Launch timing can change the revenue outlook sharply between reports.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.57    5.4x  $   8.48     8.4%      1.2%    +7.2pp  EPS +0.0%/yr (worst year FY11-FY18 ex-FY12 ex-FY13 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.89   49.5x  $  93.55    29.3%      4.3%   +25.0pp  EPS +9.7%/yr (Q2 FY2019 GAAP revenue + margin + buyback); P/E at its 8.6-yr ex-FY12 ex-FY13 ex-FY15 ex-FY16 median
+  BULL        2.04   69.1x  $ 140.96    52.4%     15.0%   +37.4pp  EPS +13.9%/yr (FY11-FY18 ex-FY12 ex-FY13 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.04   77.2x  $ 157.49     9.9%     79.5%   -69.6pp  EPS +13.9%/yr (no 2-yr run in FY11-FY18 ex-FY12 ex-FY13 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $117.61  /  Market EV: $150.42  /  Current: $128.37
+  Conservative EV (2yr, ④): $89.47 + $0.00 divs = $89.47 total value
+  Return to Bear $8.48 is -93.4%. Return to Bull $140.96 is +9.8%. Ratio B 9.52x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $128.37 the market needs $169.77 in two years —
+  above the BULL case. The closest market composite is 3.80 against a model
+  read of 2.15. At that level, the price asks for more than the numbers support.
+  At the median 49.5x multiple, the hurdle requires EPS of $3.43 (+47.6% CAGR).
+  Implied EV differs from the hurdle target by $-19.35 at the closest available probability mix. Treat the implied weights cautiously.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ─────────────────────────────────────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       9.52x    +329%    -1.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.56x    +329%    -1.51  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +329%    -1.65  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           7.10x    +329%    -1.62  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                          14.30x    +329%    -1.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             9.52x    +329%    -1.35  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 9.52x    +270%    -1.65  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    9.52x    +329%    -1.65  OVERVALUED / AVOID
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next quarterly statement — revenue against the Q2 FY2019 GAAP revenue: +8.2-19.5% YoY
+  (2) Gross margin — 66.1% in Q1 FY2019 (+1267bp YoY)
+  (3) Marketing growth less revenue growth — +18.9pp
+  (4) Recurrent consumer spending — 62% of quarterly GAAP revenue
+  (5) Capital at 82x — No regular cash dividend
+  ✕ AVOID  |  EPP floor $29.93  |  ADD below ~$79.52  |  TRIM above $140.96
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+

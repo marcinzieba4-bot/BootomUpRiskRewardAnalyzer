@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "EA",
+ "as_of": "2015-11-27",
+ "computed": "2026-12-21",
+ "data_source": "EA Nasdaq, archived Yahoo via Paul Mooney and Stock Analysis, cash per CompaniesMarketCap. Benchmark SPY via Yahoo Finance.",
+ "horizons": {
+  "6m": {
+   "date": "2016-05-27",
+   "price": 75.7,
+   "dividends": 0,
+   "total_return_pct": 9.9,
+   "benchmark_total_return_pct": 1.4,
+   "excess_pct": 8.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-11-25",
+   "price": 79.17,
+   "dividends": 0,
+   "total_return_pct": 14.9,
+   "benchmark_total_return_pct": 7.8,
+   "excess_pct": 7.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-11-27",
+   "price": 106.99,
+   "dividends": 0,
+   "total_return_pct": 55.3,
+   "benchmark_total_return_pct": 28.6,
+   "excess_pct": 26.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-11-27",
+   "price": 85.04,
+   "dividends": 0,
+   "total_return_pct": 23.5,
+   "benchmark_total_return_pct": 34.9,
+   "excess_pct": -11.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-08-30",
+   "price": 121.97
+  },
+  "low": {
+   "date": "2016-02-05",
+   "price": 55.5
+  },
+  "max_drawdown_pct": -23.3,
+  "return_to_avg_price_m12_m24_pct": 47.1
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "SPECIAL",
+   "risk": 1,
+   "why": "Electronic Arts: take-private completed, delisted",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

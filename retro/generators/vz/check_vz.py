@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""Check staged VZ input literals against dated statements without running the builder, engine or outcomes."""
+
+from collections import defaultdict
+from math import isclose
+from pathlib import Path
+import json
+import sys
+
+RETRO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RETRO))
+from tools.check_financial_vintages import constants, disclosed, require  # noqa: E402
+
+BANDS = dict(
+    sales_pct=(-4, 1, 6, 27),
+    da_bp=(410, 200, -20, -310),
+    interest_bp=(220, 90, -40, -80),
+    dilution_pct=(8, 4, 1, -1),
+    margin_bp=(-660, -340, -10, 680),
+)
+
+
+def weekly(facts, g):
+    d = g['AS_OF']
+
+    def equal(value, want, field):
+        require(isclose(value, want, abs_tol=1e-8), f'{d} {field} expected {want} got {value}')
+
+    def known(key):
+        return disclosed(facts[key], d)
+
+    ids = {s['id'] for s in g['SOURCES']}
+    require(all(s['published'] <= d for s in g['SOURCES']), f'{d} source not yet available')
+    require(g['RULE_T'] == BANDS, f'{d} thresholds')
+    rows = defaultdict(dict)
+    for statement in known('history_vintages'):
+        for year, data in statement['fiscal_years'].items():
+            rows[int(year)].update(data)
+    last = max(rows)
+    require(g['FY_E'] == f'FY{last + 1}E' and len(g['EPS_NORM']) == 10, f'{d} fiscal rollover')
+    for year in range(last - 9, last + 1):
+        a = rows[year]
+        equal(g['REVENUE_HIST'][year] * 1000, a['revenue_m'], f'{year} sales')
+        equal(g['SHARES_HIST'][year], a['diluted_shares_m'], f'{year} diluted shares')
+        equal(g['EPS_NORM'][year], a.get('adjusted_eps', a['diluted_eps']), f'{year} EPS')
+        if year >= 2022:
+            equal(g['EPS_NORM'][year], a['diluted_eps'], f'{year} GAAP')
+    groups = g['GROUPS']
+    equal(sum(amt for name, amt, prior in groups) * 1000, rows[last]['revenue_m'], 'segment sum')
+    require(groups[0][0] == ('Wireless' if d < '2019-06-19' else 'Consumer'), f'{d} segment reorganization')
+    require(('E20140221' in ids) == (d >= '2014-02-21'), f'{d} wireless close')
+    require(('E20260120' in ids) == (d >= '2026-01-20'), f'{d} Frontier close')
+    for name, first in [('FairPoint', '2008-04-01'), ('Frontier', '2010-07-02')]:
+        if d < first:
+            require(name not in g['REVENUE_TEXT'], f'{d} premature distribution reference')
+    r = known('prints')[-1]
+    require(r['source'] in ids and r['quarter'] == g['LATEST']['quarter'], f'{d} print')
+    require(known('profiles')[-1]['source'] in g['PIT_PROFILE']['evidence'], f'{d} Item 1A')
+    for new in disclosed(r.get('restated', []), d):
+        require(new['source'] in ids, f'{d} missing revision')
+        r = new
+    a, b = r['actual'], r['year_ago']
+    latest = g['LATEST']
+    equal(latest['sales_b'] * 1000, a['revenue_m'], 'quarter sales')
+    equal(g['SHARES_DIL_B'] * 1000, a['diluted_shares_m'], 'quarter diluted shares')
+
+    def share(row, field):
+        if field == 'margin':
+            return row.get('adjusted_op_m', row['operating_income_m']) / row.get(
+                'adjusted_revenue_m', row['revenue_m']
+            )
+        return row[field] / row['revenue_m']
+
+    for key, field in [('da_bp', 'depreciation_m'), ('interest_bp', 'interest_m'), ('margin_bp', 'margin')]:
+        equal(latest[key], 10000 * (share(a, field) - share(b, field)), key)
+    for key, field in [('sales_pct', 'revenue_m'), ('dilution_pct', 'diluted_shares_m')]:
+        equal(latest[key], 100 * (a[field] - b[field]) / b[field], key)
+    outlook = [x for x in known('guides') if x['fy'] == last + 1]
+    guide = outlook[-1] if outlook else {}
+    if guide:
+        require(guide['source'] in ids, f'{d} outlook')
+    anchor = g['EPS_NORM'][last]
+    if 'eps_range' in guide:
+        anchor = sum(guide['eps_range']) / 2
+    if 'eps_growth' in guide:
+        anchor = guide['eps_base'] * (1 + sum(guide['eps_growth']) / 200)
+    equal(g['EPP_TODAY_EPS'], anchor, 'EPS anchor')
+    target = guide.get('revenue_growth', [round(latest['sales_pct'], 1)] * 2)
+    require(list(g['FWD_GUIDE']) == target, f'{d} sales guide')
+    equal(
+        g['FY_REVENUE_B'] * 1000,
+        guide.get('revenue_base_m', rows[last]['revenue_m']) * (1 + sum(target) / 200),
+        'sales bridge',
+    )
+    div = known('dividends')[-1]
+    require(div['source'] in ids, f'{d} cash source')
+    for k in ('CONS_DIVIDEND', 'VOL_DIVIDEND'):
+        equal(g[k], 4 * div['quarterly_dividend'], k)
+
+
+def main():
+    facts = json.loads((RETRO / 'facts/VZ.json').read_bytes())
+    # Pin both sides of releases, distributions, and changes of reporting basis.
+    checks = {
+        '2008-03-28': ('CURRENT_PRICE', 35.85),
+        '2008-04-04': ('CURRENT_PRICE', 37.34),
+        '2010-07-02': ('CURRENT_PRICE', 26.81),
+        '2011-01-26': ('EPP_TODAY_EPS', 0.90),
+        '2011-02-04': ('EPP_TODAY_EPS', 2.08 * 1.065),
+        '2014-02-21': ('SHARES_DIL_B', 2.875),
+        '2014-04-25': ('SHARES_DIL_B', 3.430),
+        '2018-01-19': (2016, 3.21),
+        '2018-01-24': (2016, 3.87),
+        '2022-07-15': ('EPP_TODAY_EPS', 5.475),
+        '2022-07-22': ('EPP_TODAY_EPS', 5.175),
+        '2023-01-25': (2022, 5.06),
+        '2026-12-11': ('EPP_TODAY_EPS', 5.05),
+    }
+    folder = RETRO.parent / 'staging/retrospective/VZ'
+    models = sorted(folder.glob('????-??-??/model.py'))
+    require(len(models) == 989, 'expected 989 weekly VZ models')
+    for file in models:
+        d = file.parent.name
+        g = constants(file.read_text())
+        require(d == g['AS_OF'], f'{d} wrong model')
+        weekly(facts, g)
+        if d in checks:
+            key, want = checks.pop(d)
+            value = (g['EPS_NORM'] if isinstance(key, int) else g)[key]
+            require(isclose(value, want), f'{d} {key} {value} differs from {want}')
+    require(not checks, f'missing dates {checks}')
+    print(f'VZ passed {len(models)} weekly statement, guidance, ownership and cash checks')
+
+
+if __name__ == '__main__':
+    main()

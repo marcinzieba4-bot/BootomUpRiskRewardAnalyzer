@@ -1,0 +1,608 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VZ",
+ "company": "Verizon Communications Inc.",
+ "as_of": "2024-01-19",
+ "price_date": "2024-01-19",
+ "price": 39.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Verizon rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION), vehicle propulsion (EV), payment networks (CRYPTO), replacement of software or information services (GENAI), food and medical devices (GLP1). Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2022 10-K, Item 1A (2023-02-10) — “we could experience lower than expected revenues and earnings”. Compare wireless price increases with customer departures.",
+  "theme_watch": [
+   {
+    "theme": "STREAMING",
+    "status": "company evidence, no market read",
+    "reason": "Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier.",
+    "evidence": [
+     "K2022"
+    ]
+   }
+  ],
+  "evidence": [
+   "K2022"
+  ]
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Wireless and fixed connections support repeat billings. High network replacement costs constrain entry. Price pressure and technology changes can erode margins even while customers continue buying access. The core connection business falls outside IT outsourcing (OFFSHORE), replacement of on-premise systems (CLOUD), retail distribution (ECOMMERCE), fossil fuel demand (ENERGY_TRANSITION), vehicle propulsion (EV), payment networks (CRYPTO), replacement of software or information services (GENAI), food and medical devices (GLP1). Verizon identifies migration away from linear video (“shift from traditional linear video to OTT offerings”). Track loss of video subscriptions against broadband demand. No cited evidence establishes repricing of the whole carrier. FY2022 10-K, Item 1A (2023-02-10) — “we could experience lower than expected revenues and earnings”. Compare wireless price increases with customer departures.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.20x; -16% to EPP floor; model-vs-market gap +0.05; conservative 2yr +45%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.2,
+  "ratio_b_fmt": "0.20x",
+  "epp": 47.0,
+  "epp_gap_pct": -16.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 2.1,
+  "adj_gap": 0.05,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 45.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.14,
+    "pe": 8.1,
+    "price": 33.53,
+    "desc": "EPS -6.1%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.09,
+    "pe": 11.7,
+    "price": 47.85,
+    "desc": "EPS -6.7%/yr (Q3 FY2023 reported growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.34,
+    "pe": 12.7,
+    "price": 67.82,
+    "desc": "EPS +6.6%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.6,
+    "pe": 14.0,
+    "price": 92.4,
+    "desc": "EPS +18.5%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -16.3,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -16.3,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": -16.3,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -16.3,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -16.3,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -16.3,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -35.6,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -16.3,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "VZ (retrospective, 2024-01-19) ◉ BUY — Ratio B 0.20x (14.7% downside to Bear $33.53 / +72.4% upside to Bull $67.82) | Adj composite 2.15 vs market 2.10: gap +0.05 [FAIRLY VALUED] | -16% vs the EPP floor $47.00 (10x FY23E $4.70) | Conservative 2-yr case: +45.4% total (+20.6%/yr CAGR) | At 8.4x FY23E the 15% hurdle price $52.01 sits between the BASE and BULL cases; revenue -2.6% YoY in Q3 FY2023, forward revenues -2.6% (Q3 FY2023 reported growth); bundled video on watch without a market read.",
+ "sources": [
+  {
+   "id": "MERGER",
+   "published": "2000-09-13",
+   "title": "Verizon 8-K/A filed 2000-09-13",
+   "accepted": "accepted 2000-09-13 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095013400007863/0000950134-00-007863.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "K2000",
+   "published": "2001-03-23",
+   "title": "Verizon FY2000 10-K405",
+   "accepted": "accepted 2001-03-23 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095010901000760/0000950109-01-000760.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "K2001",
+   "published": "2002-03-20",
+   "title": "Verizon FY2001 10-K",
+   "accepted": "accepted 2002-03-20 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095010902001438/0000950109-02-001438.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "K2002",
+   "published": "2003-03-14",
+   "title": "Verizon FY2002 10-K",
+   "accepted": "accepted 2003-03-14 14:12 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095013403003953/0000950134-03-003953.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "B2000",
+   "published": "2001-02-01",
+   "title": "Verizon 8-K filed 2001-02-01",
+   "accepted": "accepted 2001-02-01 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095013401000656/0000950134-01-000656.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "K2003",
+   "published": "2004-03-12",
+   "title": "Verizon FY2003 10-K",
+   "accepted": "accepted 2004-03-12 14:13 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312504040305/0001193125-04-040305.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "B2001",
+   "published": "2002-02-01",
+   "title": "Verizon 8-K filed 2002-02-01",
+   "accepted": "accepted 2002-02-01 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095013402000735/0000950134-02-000735.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "K2004",
+   "published": "2005-03-14",
+   "title": "Verizon FY2004 10-K",
+   "accepted": "accepted 2005-03-14 12:13 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312505049044/0001193125-05-049044.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "B2002",
+   "published": "2003-01-29",
+   "title": "Verizon 8-K filed 2003-01-29",
+   "accepted": "accepted 2003-01-29 11:49 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095013403001165/0000950134-03-001165.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "K2005",
+   "published": "2006-03-15",
+   "title": "Verizon FY2005 10-K",
+   "accepted": "accepted 2006-03-14 16:16 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312506053710/0001193125-06-053710.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "B2003",
+   "published": "2004-01-29",
+   "title": "Verizon 8-K filed 2004-01-29",
+   "accepted": "accepted 2004-01-29 07:01 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000095013404000836/0000950134-04-000836.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "K2006",
+   "published": "2007-03-01",
+   "title": "Verizon FY2006 10-K",
+   "accepted": "accepted 2007-03-01 14:23 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312507044126/0001193125-07-044126.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "B2004",
+   "published": "2005-01-27",
+   "title": "Verizon 8-K filed 2005-01-27",
+   "accepted": "accepted 2005-01-27 08:21 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312505012767/0001193125-05-012767.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "B2005",
+   "published": "2006-01-26",
+   "title": "Verizon 8-K filed 2006-01-26",
+   "accepted": "accepted 2006-01-26 08:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312506012332/0001193125-06-012332.txt",
+   "supports": "Merger-era comparative figures and issuer results before special items."
+  },
+  {
+   "id": "Q4_2006",
+   "published": "2007-01-29",
+   "title": "Verizon Q4 FY2006 results (earnings release)",
+   "accepted": "accepted 2007-01-29 07:38 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312507014634/0001193125-07-014634.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "Q4_2013",
+   "published": "2014-01-21",
+   "title": "Verizon Q4 FY2013 results (earnings release)",
+   "accepted": "accepted 2014-01-21 07:35 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514015206/0001193125-14-015206.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2013",
+   "published": "2014-02-28",
+   "title": "Verizon FY2013 10-K",
+   "accepted": "accepted 2014-02-27 16:47 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514073266/0001193125-14-073266.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "Q4_2014",
+   "published": "2015-01-22",
+   "title": "Verizon Q4 FY2014 results (earnings release)",
+   "accepted": "accepted 2015-01-22 07:14 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312515016804/0001193125-15-016804.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2014",
+   "published": "2015-02-23",
+   "title": "Verizon FY2014 10-K",
+   "accepted": "accepted 2015-02-23 13:10 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312515057710/0001193125-15-057710.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "K2015",
+   "published": "2016-02-23",
+   "title": "Verizon FY2015 10-K",
+   "accepted": "accepted 2016-02-23 15:09 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312516473367/0001193125-16-473367.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "R20160729",
+   "published": "2016-07-29",
+   "title": "Verizon 8-K filed 2016-07-29",
+   "accepted": "accepted 2016-07-29 14:22 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312516664170/0001193125-16-664170.txt",
+   "supports": "Historical financial schedules and the effect of changes in segment or expense presentation."
+  },
+  {
+   "id": "K2016",
+   "published": "2017-02-21",
+   "title": "Verizon FY2016 10-K",
+   "accepted": "accepted 2017-02-21 15:21 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312517050292/0001193125-17-050292.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "K2017",
+   "published": "2018-02-23",
+   "title": "Verizon FY2017 10-K",
+   "accepted": "accepted 2018-02-23 13:15 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271218000009/0000732712-18-000009.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "R20180501",
+   "published": "2018-05-01",
+   "title": "Verizon 8-K filed 2018-05-01",
+   "accepted": "accepted 2018-05-01 12:51 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271218000024/0000732712-18-000024.txt",
+   "supports": "Historical financial schedules and the effect of changes in segment or expense presentation."
+  },
+  {
+   "id": "Q4_2015",
+   "published": "2016-01-21",
+   "title": "Verizon Q4 FY2015 results (earnings release)",
+   "accepted": "accepted 2016-01-21 07:10 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312516433999/0001193125-16-433999.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2018",
+   "published": "2019-02-15",
+   "title": "Verizon FY2018 10-K",
+   "accepted": "accepted 2019-02-15 13:42 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000012/0000732712-19-000012.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "R20160628",
+   "published": "2016-06-28",
+   "title": "Verizon 8-K filed 2016-06-28",
+   "accepted": "accepted 2016-06-28 07:50 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312516633746/0001193125-16-633746.txt",
+   "supports": "Historical financial schedules and the effect of changes in segment or expense presentation."
+  },
+  {
+   "id": "Q4_2016",
+   "published": "2017-01-24",
+   "title": "Verizon Q4 FY2016 results (earnings release)",
+   "accepted": "accepted 2017-01-24 07:07 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312517015837/0001193125-17-015837.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2019",
+   "published": "2020-02-21",
+   "title": "Verizon FY2019 10-K",
+   "accepted": "accepted 2020-02-21 11:20 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271220000014/0000732712-20-000014.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "Q4_2017",
+   "published": "2018-01-23",
+   "title": "Verizon Q4 FY2017 results (earnings release)",
+   "accepted": "accepted 2018-01-23 07:02 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271218000005/0000732712-18-000005.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "R20190808",
+   "published": "2019-08-08",
+   "title": "Verizon 8-K filed 2019-08-08",
+   "accepted": "accepted 2019-08-08 13:51 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000054/0000732712-19-000054.txt",
+   "supports": "Historical financial schedules and the effect of changes in segment or expense presentation."
+  },
+  {
+   "id": "Q4_2018",
+   "published": "2019-01-29",
+   "title": "Verizon Q4 FY2018 results (earnings release)",
+   "accepted": "accepted 2019-01-29 07:02 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000006/0000732712-19-000006.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "Q4_2019",
+   "published": "2020-01-30",
+   "title": "Verizon Q4 FY2019 results (earnings release)",
+   "accepted": "accepted 2020-01-30 07:08 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271220000003/0000732712-20-000003.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2020",
+   "published": "2021-02-25",
+   "title": "Verizon FY2020 10-K",
+   "accepted": "accepted 2021-02-25 14:08 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271221000012/0000732712-21-000012.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "R20190618",
+   "published": "2019-06-19",
+   "title": "Verizon 8-K filed 2019-06-18",
+   "accepted": "accepted 2019-06-18 16:09 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000027/0000732712-19-000027.txt",
+   "supports": "Historical financial schedules and the effect of changes in segment or expense presentation."
+  },
+  {
+   "id": "Q4_2020",
+   "published": "2021-01-26",
+   "title": "Verizon Q4 FY2020 results (earnings release)",
+   "accepted": "accepted 2021-01-26 07:05 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271221000003/0000732712-21-000003.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2021",
+   "published": "2022-02-11",
+   "title": "Verizon FY2021 10-K",
+   "accepted": "accepted 2022-02-11 14:04 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271222000008/0000732712-22-000008.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "Q4_2021",
+   "published": "2022-01-25",
+   "title": "Verizon Q4 FY2021 results (earnings release)",
+   "accepted": "accepted 2022-01-25 07:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271222000004/0000732712-22-000004.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "K2022",
+   "published": "2023-02-10",
+   "title": "Verizon FY2022 10-K",
+   "accepted": "accepted 2023-02-10 11:54 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000012/0000732712-23-000012.txt",
+   "supports": "Annual consolidated accounts, selected data where provided and business risks."
+  },
+  {
+   "id": "Q4_2022",
+   "published": "2023-01-24",
+   "title": "Verizon Q4 FY2022 results (earnings release)",
+   "accepted": "accepted 2023-01-24 07:00 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000007/0000732712-23-000007.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "Q3_2023",
+   "published": "2023-10-24",
+   "title": "Verizon Q3 FY2023 results (earnings release)",
+   "accepted": "accepted 2023-10-24 07:00 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000060/0000732712-23-000060.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "R3_2023",
+   "published": "2023-10-26",
+   "title": "Verizon Q3 FY2023 10-Q",
+   "accepted": "accepted 2023-10-26 09:34 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000063/0000732712-23-000063.txt",
+   "supports": "Both income statement columns checked against the earnings release."
+  },
+  {
+   "id": "Q2_2023",
+   "published": "2023-07-25",
+   "title": "Verizon Q2 FY2023 results (earnings release)",
+   "accepted": "accepted 2023-07-25 07:00 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000051/0000732712-23-000051.txt",
+   "supports": "Current and year-ago results, diluted shares, wireless measures and outlook. December statements include annual comparatives."
+  },
+  {
+   "id": "R2_2023",
+   "published": "2023-07-28",
+   "title": "Verizon Q2 FY2023 10-Q",
+   "accepted": "accepted 2023-07-28 08:18 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000055/0000732712-23-000055.txt",
+   "supports": "Both income statement columns checked against the earnings release."
+  },
+  {
+   "id": "C20231207",
+   "published": "2023-12-07",
+   "title": "Verizon dividend declaration 2023-12-07",
+   "url": "https://www.verizon.com/about/investors/dividend-history",
+   "supports": "Board declaration date and cash amount per share."
+  },
+  {
+   "id": "E20090109",
+   "published": "2009-01-12",
+   "title": "Verizon transaction or reorganization filed 2009-01-09",
+   "accepted": "accepted 2009-01-09 16:39 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312509004119/0001193125-09-004119.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20130903",
+   "published": "2013-09-03",
+   "title": "Verizon transaction or reorganization filed 2013-09-03",
+   "accepted": "accepted 2013-09-03 06:10 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312513354730/0001193125-13-354730.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20140221",
+   "published": "2014-02-21",
+   "title": "Verizon transaction or reorganization filed 2014-02-21",
+   "accepted": "accepted 2014-02-21 11:09 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514062161/0001193125-14-062161.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20141208",
+   "published": "2014-12-09",
+   "title": "Verizon transaction or reorganization filed 2014-12-08",
+   "accepted": "accepted 2014-12-08 16:28 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312514436403/0001193125-14-436403.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20160401",
+   "published": "2016-04-01",
+   "title": "Verizon transaction or reorganization filed 2016-04-01",
+   "accepted": "accepted 2016-04-01 10:55 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312516527195/0001193125-16-527195.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20170727",
+   "published": "2017-07-27",
+   "title": "Verizon transaction or reorganization filed 2017-07-27",
+   "accepted": "accepted 2017-07-27 06:32 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312517237279/0001193125-17-237279.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20190618",
+   "published": "2019-06-19",
+   "title": "Verizon transaction or reorganization filed 2019-06-18",
+   "accepted": "accepted 2019-06-18 16:09 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271219000027/0000732712-19-000027.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "E20211123",
+   "published": "2021-11-23",
+   "title": "Verizon transaction or reorganization filed 2021-11-23",
+   "accepted": "accepted 2021-11-23 11:01 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312521337924/0001193125-21-337924.txt",
+   "supports": "Change in business perimeter, ownership or segment reporting."
+  },
+  {
+   "id": "G20230124",
+   "published": "2023-01-24",
+   "title": "Verizon FY2023 outlook filed 2023-01-24",
+   "accepted": "accepted 2023-01-24 07:00 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271223000007/0000732712-23-000007.txt",
+   "supports": "Issuer guidance and scope of the published target."
+  },
+  {
+   "id": "Y0",
+   "published": "2024-01-19",
+   "title": "Yahoo Finance daily VZ and S&P 500 prices",
+   "url": "https://finance.yahoo.com/quote/VZ/history",
+   "supports": "Closing price, high and low, realized volatility, beta and historical P/E through the valuation date."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}
