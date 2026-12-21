@@ -1,0 +1,5709 @@
+{
+  "_doc": "TMUS. USD millions except per-share figures, shares in millions, monthly churn in percent. Published is the first eligible close. Prints and annual income use continuing operations.",
+  "first_eligible": "2016-02-17",
+  "listings": [
+    {
+      "published": "2014-02-25",
+      "source": "K2013",
+      "effective": "2013-05-01",
+      "exchange": "NYSE",
+      "quotes": [
+        "Our common stock has traded on the New York Stock Exchange (“NYSE”) under the symbol “TMUS” since May 1, 2013",
+        "accounted for as a reverse acquisition with T-Mobile USA as the accounting acquirer"
+      ]
+    },
+    {
+      "published": "2016-02-17",
+      "source": "K2015",
+      "effective": "2015-10-27",
+      "exchange": "NASDAQ",
+      "quotes": [
+        "Since October 27, 2015, our common stock has traded on the NASDAQ Global Select Market",
+        "We have never paid or declared any cash dividends on our common stock"
+      ]
+    }
+  ],
+  "gate": [
+    {
+      "published": "2014-02-25",
+      "source": "K2013",
+      "fy": 2013,
+      "net": 35,
+      "pretax": 51,
+      "diluted_eps": 0.05,
+      "charges": 162,
+      "gains": 0,
+      "decision": "No qualifying adjusted earnings per share."
+    },
+    {
+      "published": "2015-02-19",
+      "source": "K2014",
+      "fy": 2014,
+      "net": 247,
+      "pretax": 413,
+      "diluted_eps": 0.3,
+      "charges": 299,
+      "gains": 840,
+      "decision": "No qualifying adjusted earnings per share."
+    }
+  ],
+  "rule_t": {
+    "published": "2016-02-17",
+    "years": {
+      "2009": {
+        "revenue": 21531,
+        "revenue_source": "K2013",
+        "service": 18960,
+        "service_source": "K2013",
+        "op": 3056,
+        "op_source": "K2013"
+      },
+      "2010": {
+        "revenue": 21347,
+        "revenue_source": "K2014",
+        "service": 18733,
+        "service_source": "K2014",
+        "op": 2705,
+        "op_source": "K2014"
+      },
+      "2011": {
+        "revenue": 20618,
+        "revenue_source": "K2015",
+        "service": 18481,
+        "service_source": "K2015",
+        "op": -4279,
+        "op_source": "K2015",
+        "service_cost": 4952,
+        "service_cost_source": "K2013"
+      },
+      "2012": {
+        "revenue": 19719,
+        "revenue_source": "K2015",
+        "service": 17213,
+        "service_source": "K2015",
+        "op": -6397,
+        "op_source": "K2015",
+        "service_cost": 4661,
+        "service_cost_source": "K2014",
+        "phone_churn": 2.33,
+        "phone_churn_source": "K2014"
+      },
+      "2013": {
+        "revenue": 24420,
+        "revenue_source": "K2015",
+        "service": 19068,
+        "service_source": "K2015",
+        "op": 996,
+        "op_source": "K2015",
+        "service_cost": 5279,
+        "service_cost_source": "K2015",
+        "phone_churn": 1.69,
+        "phone_churn_source": "K2015"
+      },
+      "2014": {
+        "revenue": 29564,
+        "revenue_source": "K2015",
+        "service": 22375,
+        "service_source": "K2015",
+        "op": 1416,
+        "op_source": "K2015",
+        "service_cost": 5788,
+        "service_cost_source": "K2015",
+        "phone_churn": 1.58,
+        "phone_churn_source": "K2015"
+      },
+      "2015": {
+        "revenue": 32053,
+        "revenue_source": "K2015",
+        "service": 24821,
+        "service_source": "K2015",
+        "op": 2065,
+        "op_source": "K2015",
+        "service_cost": 5554,
+        "service_cost_source": "K2015",
+        "phone_churn": 1.39,
+        "phone_churn_source": "K2015"
+      }
+    },
+    "sources": [
+      "K2013",
+      "K2014",
+      "K2015"
+    ]
+  },
+  "prints": [
+    {
+      "published": "2015-10-27",
+      "release_time": "accepted 2015-10-27 07:41 ET (before the open)",
+      "source": "R2015Q3",
+      "fy": 2015,
+      "q": 3,
+      "quarter": "Q3 2015",
+      "current": {
+        "revenue": 7849,
+        "service": 6302,
+        "equipment": 1416,
+        "other": 131,
+        "service_cost": 1378,
+        "op": 513,
+        "pretax": 238,
+        "net": 138,
+        "tax": 100,
+        "diluted_eps": 0.15,
+        "shares": 822.01722,
+        "phone_churn": 1.46
+      },
+      "prior": {
+        "revenue": 7350,
+        "service": 5684,
+        "equipment": 1561,
+        "other": 105,
+        "service_cost": 1488,
+        "op": 49,
+        "pretax": -211,
+        "net": -94,
+        "tax": -117,
+        "diluted_eps": -0.12,
+        "shares": 807.221761,
+        "phone_churn": 1.64
+      },
+      "outlook": {
+        "period": "FY2015",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          6.8,
+          7.2
+        ],
+        "quote": "Adjusted EBITDA to be in the range of $6.8 to $7.2 billion"
+      }
+    },
+    {
+      "published": "2016-02-17",
+      "release_time": "accepted 2016-02-16 21:50 ET (after the close), so dated the next trading day",
+      "source": "R2015Q4",
+      "fy": 2015,
+      "q": 4,
+      "quarter": "Q4 2015",
+      "current": {
+        "revenue": 8247,
+        "service": 6556,
+        "equipment": 1536,
+        "other": 155,
+        "service_cost": 1384,
+        "op": 838,
+        "pretax": 481,
+        "net": 297,
+        "tax": 184,
+        "diluted_eps": 0.34,
+        "shares": 824.716119,
+        "phone_churn": 1.46
+      },
+      "prior": {
+        "revenue": 8154,
+        "service": 5870,
+        "equipment": 2180,
+        "other": 104,
+        "service_cost": 1383,
+        "op": 433,
+        "pretax": 200,
+        "net": 101,
+        "tax": 99,
+        "diluted_eps": 0.12,
+        "shares": 821.707289,
+        "phone_churn": 1.73
+      },
+      "outlook": {
+        "period": "FY2016",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          9.1,
+          9.7
+        ],
+        "quote": "Adjusted EBITDA to be in the range of $9.1 to $9.7 billion"
+      },
+      "annual": {
+        "revenue": 32053,
+        "service": 24821,
+        "equipment": 6718,
+        "other": 514,
+        "service_cost": 5554,
+        "op": 2065,
+        "pretax": 978,
+        "net": 733,
+        "tax": 245,
+        "diluted_eps": 0.82,
+        "shares": 822.617938
+      },
+      "annual_prior": {
+        "revenue": 29564,
+        "service": 22375,
+        "equipment": 6789,
+        "other": 400,
+        "service_cost": 5788,
+        "op": 1416,
+        "pretax": 413,
+        "net": 247,
+        "tax": 166,
+        "diluted_eps": 0.3,
+        "shares": 815.922258
+      }
+    },
+    {
+      "published": "2016-04-26",
+      "release_time": "accepted 2016-04-26 06:18 ET (before the open)",
+      "source": "R2016Q1",
+      "fy": 2016,
+      "q": 1,
+      "quarter": "Q1 2016",
+      "current": {
+        "revenue": 8599,
+        "service": 6578,
+        "equipment": 1851,
+        "other": 170,
+        "service_cost": 1421,
+        "op": 1103,
+        "pretax": 751,
+        "net": 479,
+        "tax": 272,
+        "diluted_eps": 0.56,
+        "shares": 859.382827,
+        "phone_churn": 1.33
+      },
+      "prior": {
+        "revenue": 7778,
+        "service": 5819,
+        "equipment": 1851,
+        "other": 108,
+        "service_cost": 1395,
+        "op": 117,
+        "pretax": -104,
+        "net": -63,
+        "tax": -41,
+        "diluted_eps": -0.09,
+        "shares": 808.605526,
+        "phone_churn": 1.3
+      },
+      "outlook": {
+        "period": "FY2016",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          9.7,
+          10.2
+        ],
+        "quote": "Adjusted EBITDA target to $9.7 to $10.2 billion"
+      }
+    },
+    {
+      "published": "2016-07-27",
+      "release_time": "accepted 2016-07-27 07:34 ET (before the open)",
+      "source": "R2016Q2",
+      "fy": 2016,
+      "q": 2,
+      "quarter": "Q2 2016",
+      "current": {
+        "revenue": 9222,
+        "service": 6888,
+        "equipment": 2188,
+        "other": 146,
+        "service_cost": 1429,
+        "op": 768,
+        "pretax": 372,
+        "net": 225,
+        "tax": 147,
+        "diluted_eps": 0.25,
+        "shares": 829.752956,
+        "phone_churn": 1.27
+      },
+      "prior": {
+        "revenue": 8179,
+        "service": 6144,
+        "equipment": 1915,
+        "other": 120,
+        "service_cost": 1397,
+        "op": 597,
+        "pretax": 363,
+        "net": 361,
+        "tax": 2,
+        "diluted_eps": 0.42,
+        "shares": 821.122537,
+        "phone_churn": 1.32
+      },
+      "outlook": {
+        "period": "FY2016",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          9.8,
+          10.1
+        ],
+        "quote": "Adjusted EBITDA target to $9.8 to $10.1 billion"
+      }
+    },
+    {
+      "published": "2016-10-24",
+      "release_time": "accepted 2016-10-24 07:31 ET (before the open)",
+      "source": "R2016Q3",
+      "fy": 2016,
+      "q": 3,
+      "quarter": "Q3 2016",
+      "current": {
+        "revenue": 9246,
+        "service": 7133,
+        "equipment": 1948,
+        "other": 165,
+        "service_cost": 1436,
+        "op": 989,
+        "pretax": 598,
+        "net": 366,
+        "tax": 232,
+        "diluted_eps": 0.42,
+        "shares": 832.257819,
+        "phone_churn": 1.32
+      },
+      "prior": {
+        "revenue": 7849,
+        "service": 6302,
+        "equipment": 1416,
+        "other": 131,
+        "service_cost": 1378,
+        "op": 513,
+        "pretax": 238,
+        "net": 138,
+        "tax": 100,
+        "diluted_eps": 0.15,
+        "shares": 822.01722,
+        "phone_churn": 1.46
+      },
+      "outlook": {
+        "period": "FY2016",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          10.2,
+          10.4
+        ],
+        "quote": "Adjusted EBITDA target to $10.2 to $10.4 billion"
+      }
+    },
+    {
+      "published": "2017-02-14",
+      "release_time": "accepted 2017-02-14 07:32 ET (before the open)",
+      "source": "R2016Q4",
+      "fy": 2016,
+      "q": 4,
+      "quarter": "Q4 2016",
+      "current": {
+        "revenue": 10175,
+        "service": 7245,
+        "equipment": 2740,
+        "other": 190,
+        "service_cost": 1445,
+        "op": 942,
+        "pretax": 606,
+        "net": 390,
+        "tax": 216,
+        "diluted_eps": 0.45,
+        "shares": 867.2624,
+        "phone_churn": 1.28
+      },
+      "prior": {
+        "revenue": 8247,
+        "service": 6556,
+        "equipment": 1536,
+        "other": 155,
+        "service_cost": 1384,
+        "op": 838,
+        "pretax": 481,
+        "net": 297,
+        "tax": 184,
+        "diluted_eps": 0.34,
+        "shares": 824.716119,
+        "phone_churn": 1.46
+      },
+      "outlook": {
+        "period": "FY2017",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          10.4,
+          10.8
+        ],
+        "quote": "Adjusted EBITDA target of $10.4 to $10.8 billion"
+      },
+      "annual": {
+        "revenue": 37242,
+        "service": 27844,
+        "equipment": 8727,
+        "other": 671,
+        "service_cost": 5731,
+        "op": 3802,
+        "pretax": 2327,
+        "net": 1460,
+        "tax": 867,
+        "diluted_eps": 1.69,
+        "shares": 833.054545
+      },
+      "annual_prior": {
+        "revenue": 32053,
+        "service": 24821,
+        "equipment": 6718,
+        "other": 514,
+        "service_cost": 5554,
+        "op": 2065,
+        "pretax": 978,
+        "net": 733,
+        "tax": 245,
+        "diluted_eps": 0.82,
+        "shares": 822.617938
+      }
+    },
+    {
+      "published": "2017-04-25",
+      "release_time": "accepted 2017-04-24 16:06 ET (after the close), so dated the next trading day",
+      "source": "R2017Q1",
+      "fy": 2017,
+      "q": 1,
+      "quarter": "Q1 2017",
+      "current": {
+        "revenue": 9613,
+        "service": 7329,
+        "equipment": 2043,
+        "other": 241,
+        "service_cost": 1408,
+        "op": 1037,
+        "pretax": 607,
+        "net": 698,
+        "tax": -91,
+        "diluted_eps": 0.8,
+        "shares": 869.39525,
+        "phone_churn": 1.18
+      },
+      "prior": {
+        "revenue": 8664,
+        "service": 6578,
+        "equipment": 1851,
+        "other": 235,
+        "service_cost": 1421,
+        "op": 1168,
+        "pretax": 751,
+        "net": 479,
+        "tax": 272,
+        "diluted_eps": 0.56,
+        "shares": 859.382827,
+        "phone_churn": 1.33
+      },
+      "outlook": {
+        "period": "FY2017",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          10.4,
+          10.8
+        ],
+        "quote": "Adjusted EBITDA target of $10.4 to $10.8 billion"
+      }
+    },
+    {
+      "published": "2017-07-20",
+      "release_time": "accepted 2017-07-19 16:04 ET (after the close), so dated the next trading day",
+      "source": "R2017Q2",
+      "fy": 2017,
+      "q": 2,
+      "quarter": "Q2 2017",
+      "current": {
+        "revenue": 10213,
+        "service": 7445,
+        "equipment": 2506,
+        "other": 262,
+        "service_cost": 1518,
+        "op": 1416,
+        "pretax": 934,
+        "net": 581,
+        "tax": 353,
+        "diluted_eps": 0.67,
+        "shares": 870.456447,
+        "phone_churn": 1.1
+      },
+      "prior": {
+        "revenue": 9287,
+        "service": 6888,
+        "equipment": 2188,
+        "other": 211,
+        "service_cost": 1429,
+        "op": 833,
+        "pretax": 372,
+        "net": 225,
+        "tax": 147,
+        "diluted_eps": 0.25,
+        "shares": 829.752956,
+        "phone_churn": 1.27
+      },
+      "outlook": {
+        "period": "FY2017",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          10.5,
+          10.9
+        ],
+        "quote": "Adjusted EBITDA target to $10.5 - $10.9 billion"
+      }
+    },
+    {
+      "published": "2017-10-23",
+      "release_time": "accepted 2017-10-23 07:32 ET (before the open)",
+      "source": "R2017Q3",
+      "fy": 2017,
+      "q": 3,
+      "quarter": "Q3 2017",
+      "current": {
+        "revenue": 10019,
+        "service": 7629,
+        "equipment": 2118,
+        "other": 272,
+        "service_cost": 1594,
+        "op": 1323,
+        "pretax": 906,
+        "net": 550,
+        "tax": 356,
+        "diluted_eps": 0.63,
+        "shares": 871.420065,
+        "phone_churn": 1.23
+      },
+      "prior": {
+        "revenue": 9305,
+        "service": 7133,
+        "equipment": 1948,
+        "other": 224,
+        "service_cost": 1436,
+        "op": 1048,
+        "pretax": 598,
+        "net": 366,
+        "tax": 232,
+        "diluted_eps": 0.42,
+        "shares": 832.257819,
+        "phone_churn": 1.32
+      },
+      "outlook": {
+        "period": "FY2017",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          10.8,
+          11.0
+        ],
+        "quote": "Adjusted EBITDA target for the second time this year to $10.8 - $11.0 billion"
+      }
+    },
+    {
+      "published": "2018-02-08",
+      "release_time": "accepted 2018-02-08 06:07 ET (before the open)",
+      "source": "R2017Q4",
+      "fy": 2017,
+      "q": 4,
+      "quarter": "Q4 2017",
+      "current": {
+        "revenue": 10759,
+        "service": 7757,
+        "equipment": 2708,
+        "other": 294,
+        "service_cost": 1580,
+        "op": 1112,
+        "pretax": 714,
+        "net": 2707,
+        "tax": -1993,
+        "diluted_eps": 3.11,
+        "shares": 871.501578,
+        "phone_churn": 1.18
+      },
+      "prior": {
+        "revenue": 10234,
+        "service": 7245,
+        "equipment": 2740,
+        "other": 249,
+        "service_cost": 1445,
+        "op": 1001,
+        "pretax": 606,
+        "net": 390,
+        "tax": 216,
+        "diluted_eps": 0.45,
+        "shares": 867.2624,
+        "phone_churn": 1.28
+      },
+      "outlook": {
+        "period": "FY2018",
+        "metric": "Adjusted EBITDA before the new revenue standard",
+        "range_b": [
+          11.3,
+          11.7
+        ],
+        "quote": "Adjusted EBITDA target of $11.3 to $11.7 billion"
+      },
+      "annual": {
+        "revenue": 40604,
+        "service": 30160,
+        "equipment": 9375,
+        "other": 1069,
+        "service_cost": 6100,
+        "op": 4888,
+        "pretax": 3161,
+        "net": 4536,
+        "tax": -1375,
+        "diluted_eps": 5.2,
+        "shares": 871.78745
+      },
+      "annual_prior": {
+        "revenue": 37490,
+        "service": 27844,
+        "equipment": 8727,
+        "other": 919,
+        "service_cost": 5731,
+        "op": 4050,
+        "pretax": 2327,
+        "net": 1460,
+        "tax": 867,
+        "diluted_eps": 1.69,
+        "shares": 833.054545
+      }
+    },
+    {
+      "published": "2018-05-02",
+      "release_time": "accepted 2018-05-01 16:09 ET (after the close), so dated the next trading day",
+      "source": "R2018Q1",
+      "fy": 2018,
+      "q": 1,
+      "quarter": "Q1 2018",
+      "current": {
+        "revenue": 10455,
+        "service": 7806,
+        "equipment": 2353,
+        "other": 296,
+        "service_cost": 1589,
+        "op": 1282,
+        "pretax": 881,
+        "net": 671,
+        "tax": 210,
+        "diluted_eps": 0.78,
+        "shares": 862.244084,
+        "phone_churn": 1.07
+      },
+      "prior": {
+        "revenue": 9613,
+        "service": 7329,
+        "equipment": 2043,
+        "other": 241,
+        "service_cost": 1408,
+        "op": 1037,
+        "pretax": 607,
+        "net": 698,
+        "tax": -91,
+        "diluted_eps": 0.8,
+        "shares": 869.395984,
+        "phone_churn": 1.18
+      },
+      "outlook": {
+        "period": "FY2018",
+        "metric": "Adjusted EBITDA before the new revenue standard",
+        "range_b": [
+          11.4,
+          11.8
+        ],
+        "quote": "Adjusted EBITDA target of $11.4 to $11.8 billion"
+      }
+    },
+    {
+      "published": "2018-08-02",
+      "release_time": "accepted 2018-08-01 16:13 ET (after the close), so dated the next trading day",
+      "source": "R2018Q2",
+      "fy": 2018,
+      "q": 2,
+      "quarter": "Q2 2018",
+      "current": {
+        "revenue": 10571,
+        "service": 7931,
+        "equipment": 2325,
+        "other": 315,
+        "service_cost": 1530,
+        "op": 1450,
+        "pretax": 1068,
+        "net": 782,
+        "tax": 286,
+        "diluted_eps": 0.92,
+        "shares": 852.04067,
+        "phone_churn": 0.95
+      },
+      "prior": {
+        "revenue": 10213,
+        "service": 7445,
+        "equipment": 2506,
+        "other": 262,
+        "service_cost": 1518,
+        "op": 1416,
+        "pretax": 934,
+        "net": 581,
+        "tax": 353,
+        "diluted_eps": 0.67,
+        "shares": 870.457181,
+        "phone_churn": 1.1
+      },
+      "outlook": {
+        "period": "FY2018",
+        "metric": "Adjusted EBITDA before the new revenue standard",
+        "range_b": [
+          11.5,
+          11.9
+        ],
+        "quote": "Adjusted EBITDA target of $11.5 to $11.9 billion"
+      }
+    },
+    {
+      "published": "2018-10-31",
+      "release_time": "accepted 2018-10-30 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2018Q3",
+      "fy": 2018,
+      "q": 3,
+      "quarter": "Q3 2018",
+      "current": {
+        "revenue": 10839,
+        "service": 8066,
+        "equipment": 2391,
+        "other": 382,
+        "service_cost": 1586,
+        "op": 1440,
+        "pretax": 1130,
+        "net": 795,
+        "tax": 335,
+        "diluted_eps": 0.93,
+        "shares": 853.852764,
+        "phone_churn": 1.02
+      },
+      "prior": {
+        "revenue": 10019,
+        "service": 7629,
+        "equipment": 2118,
+        "other": 272,
+        "service_cost": 1594,
+        "op": 1323,
+        "pretax": 906,
+        "net": 550,
+        "tax": 356,
+        "diluted_eps": 0.63,
+        "shares": 871.420065,
+        "phone_churn": 1.23
+      },
+      "outlook": {
+        "period": "FY2018",
+        "metric": "Adjusted EBITDA before the new revenue standard",
+        "range_b": [
+          11.8,
+          12.0
+        ],
+        "quote": "Adjusted EBITDA target to $11.8 to $12.0 billion"
+      }
+    },
+    {
+      "published": "2019-02-07",
+      "release_time": "accepted 2019-02-07 07:34 ET (before the open)",
+      "source": "R2018Q4",
+      "fy": 2018,
+      "q": 4,
+      "quarter": "Q4 2018",
+      "current": {
+        "revenue": 11445,
+        "service": 8189,
+        "equipment": 2940,
+        "other": 316,
+        "service_cost": 1602,
+        "op": 1137,
+        "pretax": 838,
+        "net": 640,
+        "tax": 198,
+        "diluted_eps": 0.75,
+        "shares": 856.344347,
+        "phone_churn": 0.99
+      },
+      "prior": {
+        "revenue": 10759,
+        "service": 7757,
+        "equipment": 2708,
+        "other": 294,
+        "service_cost": 1580,
+        "op": 1112,
+        "pretax": 714,
+        "net": 2707,
+        "tax": -1993,
+        "diluted_eps": 3.11,
+        "shares": 871.501578,
+        "phone_churn": 1.18
+      },
+      "outlook": {
+        "period": "FY2019",
+        "metric": "Adjusted EBITDA before the new lease standard",
+        "range_b": [
+          12.7,
+          13.2
+        ],
+        "quote": "Adjusted EBITDA target, excluding the impact of the new lease standard, of $12.7 to $13.2 billion"
+      },
+      "annual": {
+        "revenue": 43310,
+        "service": 31992,
+        "equipment": 10009,
+        "other": 1309,
+        "service_cost": 6307,
+        "op": 5309,
+        "pretax": 3917,
+        "net": 2888,
+        "tax": 1029,
+        "diluted_eps": 3.36,
+        "shares": 858.290174
+      },
+      "annual_prior": {
+        "revenue": 40604,
+        "service": 30160,
+        "equipment": 9375,
+        "other": 1069,
+        "service_cost": 6100,
+        "op": 4888,
+        "pretax": 3161,
+        "net": 4536,
+        "tax": -1375,
+        "diluted_eps": 5.2,
+        "shares": 871.78745
+      }
+    },
+    {
+      "published": "2019-04-26",
+      "release_time": "accepted 2019-04-25 16:17 ET (after the close), so dated the next trading day",
+      "source": "R2019Q1",
+      "fy": 2019,
+      "q": 1,
+      "quarter": "Q1 2019",
+      "current": {
+        "revenue": 11080,
+        "service": 8277,
+        "equipment": 2516,
+        "other": 287,
+        "service_cost": 1546,
+        "op": 1476,
+        "pretax": 1203,
+        "net": 908,
+        "tax": 295,
+        "diluted_eps": 1.06,
+        "shares": 858.643481,
+        "phone_churn": 0.88
+      },
+      "prior": {
+        "revenue": 10455,
+        "service": 7806,
+        "equipment": 2353,
+        "other": 296,
+        "service_cost": 1589,
+        "op": 1282,
+        "pretax": 881,
+        "net": 671,
+        "tax": 210,
+        "diluted_eps": 0.78,
+        "shares": 862.244084,
+        "phone_churn": 1.07
+      },
+      "outlook": {
+        "period": "FY2019",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          12.7,
+          13.2
+        ],
+        "quote": "Adjusted EBITDA target of $12.7 to $13.2 billion"
+      }
+    },
+    {
+      "published": "2019-07-26",
+      "release_time": "accepted 2019-07-25 16:11 ET (after the close), so dated the next trading day",
+      "source": "R2019Q2",
+      "fy": 2019,
+      "q": 2,
+      "quarter": "Q2 2019",
+      "current": {
+        "revenue": 10979,
+        "service": 8426,
+        "equipment": 2263,
+        "other": 290,
+        "service_cost": 1649,
+        "op": 1541,
+        "pretax": 1240,
+        "net": 939,
+        "tax": 301,
+        "diluted_eps": 1.09,
+        "shares": 860.135593,
+        "phone_churn": 0.78
+      },
+      "prior": {
+        "revenue": 10571,
+        "service": 7931,
+        "equipment": 2325,
+        "other": 315,
+        "service_cost": 1530,
+        "op": 1450,
+        "pretax": 1068,
+        "net": 782,
+        "tax": 286,
+        "diluted_eps": 0.92,
+        "shares": 852.04067,
+        "phone_churn": 0.95
+      },
+      "outlook": {
+        "period": "FY2019",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          12.9,
+          13.3
+        ],
+        "quote": "Adjusted EBITDA target of $12.9 to $13.3 billion"
+      }
+    },
+    {
+      "published": "2019-10-29",
+      "release_time": "accepted 2019-10-28 16:11 ET (after the close), so dated the next trading day",
+      "source": "R2019Q3",
+      "fy": 2019,
+      "q": 3,
+      "quarter": "Q3 2019",
+      "current": {
+        "revenue": 11061,
+        "service": 8583,
+        "equipment": 2186,
+        "other": 292,
+        "service_cost": 1733,
+        "op": 1471,
+        "pretax": 1195,
+        "net": 870,
+        "tax": 325,
+        "diluted_eps": 1.01,
+        "shares": 862.690751,
+        "phone_churn": 0.89
+      },
+      "prior": {
+        "revenue": 10839,
+        "service": 8066,
+        "equipment": 2391,
+        "other": 382,
+        "service_cost": 1586,
+        "op": 1440,
+        "pretax": 1130,
+        "net": 795,
+        "tax": 335,
+        "diluted_eps": 0.93,
+        "shares": 853.852764,
+        "phone_churn": 1.02
+      },
+      "outlook": {
+        "period": "FY2019",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          13.1,
+          13.3
+        ],
+        "quote": "Adjusted EBITDA target of $13.1 to $13.3 billion"
+      }
+    },
+    {
+      "published": "2020-02-07",
+      "release_time": "accepted 2020-02-06 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2019Q4",
+      "fy": 2019,
+      "q": 4,
+      "quarter": "Q4 2019",
+      "current": {
+        "revenue": 11878,
+        "service": 8708,
+        "equipment": 2875,
+        "other": 295,
+        "service_cost": 1694,
+        "op": 1234,
+        "pretax": 965,
+        "net": 751,
+        "tax": 214,
+        "diluted_eps": 0.87,
+        "shares": 864.158739,
+        "phone_churn": 1.01
+      },
+      "prior": {
+        "revenue": 11445,
+        "service": 8189,
+        "equipment": 2940,
+        "other": 316,
+        "service_cost": 1602,
+        "op": 1137,
+        "pretax": 838,
+        "net": 640,
+        "tax": 198,
+        "diluted_eps": 0.75,
+        "shares": 856.344347,
+        "phone_churn": 0.99
+      },
+      "outlook": {
+        "period": "FY2020",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          13.7,
+          14.0
+        ],
+        "quote": "Adjusted EBITDA target of $13.7 to $14.0 billion"
+      },
+      "annual": {
+        "revenue": 44998,
+        "service": 33994,
+        "equipment": 9840,
+        "other": 1164,
+        "service_cost": 6622,
+        "op": 5722,
+        "pretax": 4603,
+        "net": 3468,
+        "tax": 1135,
+        "diluted_eps": 4.02,
+        "shares": 863.433511
+      },
+      "annual_prior": {
+        "revenue": 43310,
+        "service": 31992,
+        "equipment": 10009,
+        "other": 1309,
+        "service_cost": 6307,
+        "op": 5309,
+        "pretax": 3917,
+        "net": 2888,
+        "tax": 1029,
+        "diluted_eps": 3.36,
+        "shares": 858.290174
+      }
+    },
+    {
+      "published": "2020-05-07",
+      "release_time": "accepted 2020-05-06 16:04 ET (after the close), so dated the next trading day",
+      "source": "R2020Q1",
+      "fy": 2020,
+      "q": 1,
+      "quarter": "Q1 2020",
+      "current": {
+        "revenue": 11113,
+        "service": 8713,
+        "equipment": 2117,
+        "other": 283,
+        "service_cost": 1639,
+        "op": 1539,
+        "pretax": 1257,
+        "net": 951,
+        "tax": 306,
+        "diluted_eps": 1.1,
+        "shares": 865.998532,
+        "phone_churn": 0.86
+      },
+      "prior": {
+        "revenue": 11080,
+        "service": 8277,
+        "equipment": 2516,
+        "other": 287,
+        "service_cost": 1546,
+        "op": 1476,
+        "pretax": 1203,
+        "net": 908,
+        "tax": 295,
+        "diluted_eps": 1.06,
+        "shares": 858.643481,
+        "phone_churn": 0.88
+      },
+      "outlook": {
+        "period": "'Q2 2020'",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          6.2,
+          6.5
+        ],
+        "quote": "Adjusted EBITDA is expected to be in the range of $6.2 to $6.5 billion in Q2 2020."
+      }
+    },
+    {
+      "published": "2020-08-07",
+      "release_time": "accepted 2020-08-06 16:04 ET (after the close), so dated the next trading day",
+      "source": "R2020Q2",
+      "fy": 2020,
+      "q": 2,
+      "quarter": "Q2 2020",
+      "current": {
+        "revenue": 17671,
+        "service": 13230,
+        "equipment": 4269,
+        "other": 172,
+        "service_cost": 3098,
+        "op": 820,
+        "pretax": -208,
+        "net": -210,
+        "tax": 2,
+        "diluted_eps": -0.17,
+        "shares": 1236.528444,
+        "phone_churn": 0.8
+      },
+      "prior": {
+        "revenue": 10979,
+        "service": 8546,
+        "equipment": 2263,
+        "other": 170,
+        "service_cost": 1649,
+        "op": 1541,
+        "pretax": 1240,
+        "net": 939,
+        "tax": 301,
+        "diluted_eps": 1.09,
+        "shares": 860.135593,
+        "phone_churn": 0.78
+      },
+      "outlook": {
+        "period": "H2 2020",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          12.4,
+          12.7
+        ],
+        "quote": "Adjusted EBITDA is expected to be in the range of $12.4 billion to $12.7 billion"
+      }
+    },
+    {
+      "published": "2020-11-06",
+      "release_time": "accepted 2020-11-05 16:05 ET (after the close), so dated the next trading day",
+      "source": "R2020Q3",
+      "fy": 2020,
+      "q": 3,
+      "quarter": "Q3 2020",
+      "current": {
+        "revenue": 19272,
+        "service": 14139,
+        "equipment": 4953,
+        "other": 180,
+        "service_cost": 3314,
+        "op": 2565,
+        "pretax": 1660,
+        "net": 1253,
+        "tax": 407,
+        "diluted_eps": 1.0,
+        "shares": 1249.79874,
+        "phone_churn": 0.9
+      },
+      "prior": {
+        "revenue": 11061,
+        "service": 8713,
+        "equipment": 2186,
+        "other": 162,
+        "service_cost": 1733,
+        "op": 1471,
+        "pretax": 1195,
+        "net": 870,
+        "tax": 325,
+        "diluted_eps": 1.01,
+        "shares": 862.690751,
+        "phone_churn": 0.89
+      },
+      "outlook": {
+        "period": "H2 2020",
+        "metric": "Adjusted EBITDA",
+        "range_b": [
+          13.6,
+          13.7
+        ],
+        "quote": "Adjusted EBITDA is expected to be in the range of $13.6 billion to $13.7 billion"
+      }
+    },
+    {
+      "published": "2021-02-05",
+      "release_time": "accepted 2021-02-04 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2020Q4",
+      "fy": 2020,
+      "q": 4,
+      "quarter": "Q4 2020",
+      "current": {
+        "revenue": 20341,
+        "service": 14180,
+        "equipment": 5973,
+        "other": 188,
+        "service_cost": 3827,
+        "op": 1712,
+        "pretax": 821,
+        "net": 750,
+        "tax": 71,
+        "diluted_eps": 0.6,
+        "shares": 1251.566899,
+        "phone_churn": 1.03
+      },
+      "prior": {
+        "revenue": 11878,
+        "service": 8850,
+        "equipment": 2875,
+        "other": 153,
+        "service_cost": 1694,
+        "op": 1234,
+        "pretax": 965,
+        "net": 751,
+        "tax": 214,
+        "diluted_eps": 0.87,
+        "shares": 864.158739,
+        "phone_churn": 1.01
+      },
+      "outlook": {
+        "period": "FY2021",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          22.6,
+          23.1
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be in the range of $22.6 billion to $23.1 billion"
+      },
+      "annual": {
+        "revenue": 68397,
+        "service": 50395,
+        "equipment": 17312,
+        "other": 690,
+        "service_cost": 11878,
+        "op": 6636,
+        "pretax": 3530,
+        "net": 2744,
+        "tax": 786,
+        "diluted_eps": 2.37,
+        "shares": 1154.749428
+      },
+      "annual_prior": {
+        "revenue": 44998,
+        "service": 34500,
+        "equipment": 9840,
+        "other": 658,
+        "service_cost": 6622,
+        "op": 5722,
+        "pretax": 4603,
+        "net": 3468,
+        "tax": 1135,
+        "diluted_eps": 4.02,
+        "shares": 863.433511
+      }
+    },
+    {
+      "published": "2021-05-05",
+      "release_time": "accepted 2021-05-04 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2021Q1",
+      "fy": 2021,
+      "q": 1,
+      "quarter": "Q1 2021",
+      "current": {
+        "revenue": 19759,
+        "service": 14192,
+        "equipment": 5346,
+        "other": 221,
+        "service_cost": 3384,
+        "op": 2139,
+        "pretax": 1179,
+        "net": 933,
+        "tax": 246,
+        "diluted_eps": 0.74,
+        "shares": 1252.783564,
+        "phone_churn": 0.98
+      },
+      "prior": {
+        "revenue": 11113,
+        "service": 8846,
+        "equipment": 2117,
+        "other": 150,
+        "service_cost": 1639,
+        "op": 1539,
+        "pretax": 1257,
+        "net": 951,
+        "tax": 306,
+        "diluted_eps": 1.1,
+        "shares": 865.998532,
+        "phone_churn": 0.86
+      },
+      "outlook": {
+        "period": "FY2021",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          22.8,
+          23.2
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $22.8 billion and $23.2 billion"
+      }
+    },
+    {
+      "published": "2021-07-30",
+      "release_time": "accepted 2021-07-29 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2021Q2",
+      "fy": 2021,
+      "q": 2,
+      "quarter": "Q2 2021",
+      "current": {
+        "revenue": 19950,
+        "service": 14492,
+        "equipment": 5215,
+        "other": 243,
+        "service_cost": 3491,
+        "op": 2106,
+        "pretax": 1255,
+        "net": 978,
+        "tax": 277,
+        "diluted_eps": 0.78,
+        "shares": 1253.718122,
+        "phone_churn": 0.87
+      },
+      "prior": {
+        "revenue": 17671,
+        "service": 13230,
+        "equipment": 4269,
+        "other": 172,
+        "service_cost": 3098,
+        "op": 820,
+        "pretax": -208,
+        "net": -210,
+        "tax": 2,
+        "diluted_eps": -0.17,
+        "shares": 1236.528444,
+        "phone_churn": 0.8
+      },
+      "outlook": {
+        "period": "FY2021",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          23.0,
+          23.3
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $23.0 billion and $23.3 billion"
+      }
+    },
+    {
+      "published": "2021-11-03",
+      "release_time": "accepted 2021-11-02 16:02 ET (after the close), so dated the next trading day",
+      "source": "R2021Q3",
+      "fy": 2021,
+      "q": 3,
+      "quarter": "Q3 2021",
+      "current": {
+        "revenue": 19624,
+        "service": 14722,
+        "equipment": 4660,
+        "other": 242,
+        "service_cost": 3538,
+        "op": 1584,
+        "pretax": 688,
+        "net": 691,
+        "tax": -3,
+        "diluted_eps": 0.55,
+        "shares": 1253.661245,
+        "phone_churn": 0.96
+      },
+      "prior": {
+        "revenue": 19272,
+        "service": 14139,
+        "equipment": 4953,
+        "other": 180,
+        "service_cost": 3314,
+        "op": 2565,
+        "pretax": 1660,
+        "net": 1253,
+        "tax": 407,
+        "diluted_eps": 1.0,
+        "shares": 1249.79874,
+        "phone_churn": 0.9
+      },
+      "outlook": {
+        "period": "FY2021",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          23.4,
+          23.5
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $23.4 billion and $23.5 billion"
+      }
+    },
+    {
+      "published": "2022-02-03",
+      "release_time": "accepted 2022-02-02 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2021Q4",
+      "fy": 2021,
+      "q": 4,
+      "quarter": "Q4 2021",
+      "current": {
+        "revenue": 20785,
+        "service": 14963,
+        "equipment": 5506,
+        "other": 316,
+        "service_cost": 3521,
+        "op": 1063,
+        "pretax": 229,
+        "net": 422,
+        "tax": -193,
+        "diluted_eps": 0.34,
+        "shares": 1254.28917,
+        "phone_churn": 1.1
+      },
+      "prior": {
+        "revenue": 20341,
+        "service": 14180,
+        "equipment": 5973,
+        "other": 188,
+        "service_cost": 3827,
+        "op": 1712,
+        "pretax": 821,
+        "net": 750,
+        "tax": 71,
+        "diluted_eps": 0.6,
+        "shares": 1251.566899,
+        "phone_churn": 1.03
+      },
+      "outlook": {
+        "period": "FY2022",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          25.6,
+          26.1
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $25.6 billion and $26.1 billion"
+      },
+      "annual": {
+        "revenue": 80118,
+        "service": 58369,
+        "equipment": 20727,
+        "other": 1022,
+        "service_cost": 13934,
+        "op": 6892,
+        "pretax": 3351,
+        "net": 3024,
+        "tax": 327,
+        "diluted_eps": 2.41,
+        "shares": 1254.769926
+      },
+      "annual_prior": {
+        "revenue": 68397,
+        "service": 50395,
+        "equipment": 17312,
+        "other": 690,
+        "service_cost": 11878,
+        "op": 6636,
+        "pretax": 3530,
+        "net": 2744,
+        "tax": 786,
+        "diluted_eps": 2.37,
+        "shares": 1154.749428
+      }
+    },
+    {
+      "published": "2022-04-27",
+      "release_time": "accepted 2022-04-27 06:58 ET (before the open)",
+      "source": "R2022Q1",
+      "fy": 2022,
+      "q": 1,
+      "quarter": "Q1 2022",
+      "current": {
+        "revenue": 20120,
+        "service": 15128,
+        "equipment": 4694,
+        "other": 298,
+        "service_cost": 3727,
+        "op": 1806,
+        "pretax": 931,
+        "net": 713,
+        "tax": 218,
+        "diluted_eps": 0.57,
+        "shares": 1255.368592,
+        "phone_churn": 0.93
+      },
+      "prior": {
+        "revenue": 19759,
+        "service": 14192,
+        "equipment": 5346,
+        "other": 221,
+        "service_cost": 3384,
+        "op": 2139,
+        "pretax": 1179,
+        "net": 933,
+        "tax": 246,
+        "diluted_eps": 0.74,
+        "shares": 1252.783564,
+        "phone_churn": 0.98
+      },
+      "outlook": {
+        "period": "FY2022",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          25.8,
+          26.2
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $25.8 billion and $26.2 billion"
+      }
+    },
+    {
+      "published": "2022-07-27",
+      "release_time": "accepted 2022-07-27 06:59 ET (before the open)",
+      "source": "R2022Q2",
+      "fy": 2022,
+      "q": 2,
+      "quarter": "Q2 2022",
+      "current": {
+        "revenue": 19701,
+        "service": 15316,
+        "equipment": 4130,
+        "other": 255,
+        "service_cost": 4060,
+        "op": 709,
+        "pretax": -163,
+        "net": -108,
+        "tax": -55,
+        "diluted_eps": -0.09,
+        "shares": 1253.932986,
+        "phone_churn": 0.8
+      },
+      "prior": {
+        "revenue": 19950,
+        "service": 14492,
+        "equipment": 5215,
+        "other": 243,
+        "service_cost": 3491,
+        "op": 2106,
+        "pretax": 1255,
+        "net": 978,
+        "tax": 277,
+        "diluted_eps": 0.78,
+        "shares": 1253.718122,
+        "phone_churn": 0.87
+      },
+      "outlook": {
+        "period": "FY2022",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          26.0,
+          26.3
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $26.0 billion and $26.3 billion"
+      }
+    },
+    {
+      "published": "2022-10-28",
+      "release_time": "accepted 2022-10-27 16:04 ET (after the close), so dated the next trading day",
+      "source": "R2022Q3",
+      "fy": 2022,
+      "q": 3,
+      "quarter": "Q3 2022",
+      "current": {
+        "revenue": 19477,
+        "service": 15361,
+        "equipment": 3855,
+        "other": 261,
+        "service_cost": 3712,
+        "op": 1281,
+        "pretax": 451,
+        "net": 508,
+        "tax": -57,
+        "diluted_eps": 0.4,
+        "shares": 1259.210271,
+        "phone_churn": 0.88
+      },
+      "prior": {
+        "revenue": 19624,
+        "service": 14722,
+        "equipment": 4660,
+        "other": 242,
+        "service_cost": 3538,
+        "op": 1584,
+        "pretax": 688,
+        "net": 691,
+        "tax": -3,
+        "diluted_eps": 0.55,
+        "shares": 1253.661245,
+        "phone_churn": 0.96
+      },
+      "outlook": {
+        "period": "FY2022",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          26.2,
+          26.4
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $26.2 billion and $26.4 billion"
+      }
+    },
+    {
+      "published": "2023-02-01",
+      "release_time": "accepted 2023-02-01 07:03 ET (before the open)",
+      "source": "R2022Q4",
+      "fy": 2022,
+      "q": 4,
+      "quarter": "Q4 2022",
+      "current": {
+        "revenue": 20273,
+        "service": 15518,
+        "equipment": 4451,
+        "other": 304,
+        "service_cost": 3167,
+        "op": 2747,
+        "pretax": 1927,
+        "net": 1477,
+        "tax": 450,
+        "diluted_eps": 1.18,
+        "shares": 1246.880141,
+        "phone_churn": 0.92
+      },
+      "prior": {
+        "revenue": 20785,
+        "service": 14963,
+        "equipment": 5506,
+        "other": 316,
+        "service_cost": 3521,
+        "op": 1063,
+        "pretax": 229,
+        "net": 422,
+        "tax": -193,
+        "diluted_eps": 0.34,
+        "shares": 1254.28917,
+        "phone_churn": 1.1
+      },
+      "outlook": {
+        "period": "FY2023",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          28.7,
+          29.2
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $28.7 billion and $29.2 billion"
+      },
+      "annual": {
+        "revenue": 79571,
+        "service": 61323,
+        "equipment": 17130,
+        "other": 1118,
+        "service_cost": 14666,
+        "op": 6543,
+        "pretax": 3146,
+        "net": 2590,
+        "tax": 556,
+        "diluted_eps": 2.06,
+        "shares": 1255.376769
+      },
+      "annual_prior": {
+        "revenue": 80118,
+        "service": 58369,
+        "equipment": 20727,
+        "other": 1022,
+        "service_cost": 13934,
+        "op": 6892,
+        "pretax": 3351,
+        "net": 3024,
+        "tax": 327,
+        "diluted_eps": 2.41,
+        "shares": 1254.769926
+      }
+    },
+    {
+      "published": "2023-04-28",
+      "release_time": "accepted 2023-04-27 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2023Q1",
+      "fy": 2023,
+      "q": 1,
+      "quarter": "Q1 2023",
+      "current": {
+        "revenue": 19632,
+        "service": 15546,
+        "equipment": 3719,
+        "other": 367,
+        "service_cost": 3061,
+        "op": 3397,
+        "pretax": 2571,
+        "net": 1940,
+        "tax": 631,
+        "diluted_eps": 1.58,
+        "shares": 1224.604698,
+        "phone_churn": 0.89
+      },
+      "prior": {
+        "revenue": 20120,
+        "service": 15128,
+        "equipment": 4694,
+        "other": 298,
+        "service_cost": 3727,
+        "op": 1806,
+        "pretax": 931,
+        "net": 713,
+        "tax": 218,
+        "diluted_eps": 0.57,
+        "shares": 1255.368592,
+        "phone_churn": 0.93
+      },
+      "outlook": {
+        "period": "FY2023",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          28.8,
+          29.2
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $28.8 billion and $29.2 billion"
+      }
+    },
+    {
+      "published": "2023-07-28",
+      "release_time": "accepted 2023-07-27 16:07 ET (after the close), so dated the next trading day",
+      "source": "R2023Q2",
+      "fy": 2023,
+      "q": 2,
+      "quarter": "Q2 2023",
+      "current": {
+        "revenue": 19196,
+        "service": 15738,
+        "equipment": 3169,
+        "other": 289,
+        "service_cost": 2916,
+        "op": 3793,
+        "pretax": 2938,
+        "net": 2221,
+        "tax": 717,
+        "diluted_eps": 1.86,
+        "shares": 1195.533499,
+        "phone_churn": 0.77
+      },
+      "prior": {
+        "revenue": 19701,
+        "service": 15316,
+        "equipment": 4130,
+        "other": 255,
+        "service_cost": 4060,
+        "op": 709,
+        "pretax": -163,
+        "net": -108,
+        "tax": -55,
+        "diluted_eps": -0.09,
+        "shares": 1253.932986,
+        "phone_churn": 0.8
+      },
+      "outlook": {
+        "period": "FY2023",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          28.9,
+          29.2
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $28.9 billion and $29.2 billion"
+      }
+    },
+    {
+      "published": "2023-10-25",
+      "release_time": "accepted 2023-10-25 06:53 ET (before the open)",
+      "source": "R2023Q3",
+      "fy": 2023,
+      "q": 3,
+      "quarter": "Q3 2023",
+      "current": {
+        "revenue": 19252,
+        "service": 15914,
+        "equipment": 3076,
+        "other": 262,
+        "service_cost": 2886,
+        "op": 3596,
+        "pretax": 2847,
+        "net": 2142,
+        "tax": 705,
+        "diluted_eps": 1.82,
+        "shares": 1174.390472,
+        "phone_churn": 0.87
+      },
+      "prior": {
+        "revenue": 19477,
+        "service": 15361,
+        "equipment": 3855,
+        "other": 261,
+        "service_cost": 3712,
+        "op": 1281,
+        "pretax": 451,
+        "net": 508,
+        "tax": -57,
+        "diluted_eps": 0.4,
+        "shares": 1259.210271,
+        "phone_churn": 0.88
+      },
+      "outlook": {
+        "period": "FY2023",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          29.0,
+          29.2
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $29.0 billion and $29.2 billion"
+      }
+    },
+    {
+      "published": "2024-01-26",
+      "release_time": "accepted 2024-01-25 16:04 ET (after the close), so dated the next trading day",
+      "source": "R2023Q4",
+      "fy": 2023,
+      "q": 4,
+      "quarter": "Q4 2023",
+      "current": {
+        "revenue": 20478,
+        "service": 16043,
+        "equipment": 4174,
+        "other": 261,
+        "service_cost": 2792,
+        "op": 3480,
+        "pretax": 2643,
+        "net": 2014,
+        "tax": 629,
+        "diluted_eps": 1.67,
+        "shares": 1205.014105,
+        "phone_churn": 0.96
+      },
+      "prior": {
+        "revenue": 20273,
+        "service": 15518,
+        "equipment": 4451,
+        "other": 304,
+        "service_cost": 3167,
+        "op": 2747,
+        "pretax": 1927,
+        "net": 1477,
+        "tax": 450,
+        "diluted_eps": 1.18,
+        "shares": 1246.880141,
+        "phone_churn": 0.92
+      },
+      "outlook": {
+        "period": "FY2024",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          31.3,
+          31.9
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $31.3 billion and $31.9 billion"
+      },
+      "annual": {
+        "revenue": 78558,
+        "service": 63241,
+        "equipment": 14138,
+        "other": 1179,
+        "service_cost": 11655,
+        "op": 14266,
+        "pretax": 10999,
+        "net": 8317,
+        "tax": 2682,
+        "diluted_eps": 6.93,
+        "shares": 1200.286264
+      },
+      "annual_prior": {
+        "revenue": 79571,
+        "service": 61323,
+        "equipment": 17130,
+        "other": 1118,
+        "service_cost": 14666,
+        "op": 6543,
+        "pretax": 3146,
+        "net": 2590,
+        "tax": 556,
+        "diluted_eps": 2.06,
+        "shares": 1255.376769
+      }
+    },
+    {
+      "published": "2024-04-26",
+      "release_time": "accepted 2024-04-25 16:06 ET (after the close), so dated the next trading day",
+      "source": "R2024Q1",
+      "fy": 2024,
+      "q": 1,
+      "quarter": "Q1 2024",
+      "current": {
+        "revenue": 19594,
+        "service": 16096,
+        "equipment": 3251,
+        "other": 247,
+        "service_cost": 2688,
+        "op": 3998,
+        "pretax": 3138,
+        "net": 2374,
+        "tax": 764,
+        "diluted_eps": 2.0,
+        "shares": 1189.092019,
+        "phone_churn": 0.86
+      },
+      "prior": {
+        "revenue": 19632,
+        "service": 15546,
+        "equipment": 3719,
+        "other": 367,
+        "service_cost": 3061,
+        "op": 3397,
+        "pretax": 2571,
+        "net": 1940,
+        "tax": 631,
+        "diluted_eps": 1.58,
+        "shares": 1224.604698,
+        "phone_churn": 0.89
+      },
+      "outlook": {
+        "period": "FY2024",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          31.4,
+          31.9
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $31.4 billion and $31.9 billion"
+      }
+    },
+    {
+      "published": "2024-07-31",
+      "release_time": "accepted 2024-07-31 07:00 ET (before the open)",
+      "source": "R2024Q2",
+      "fy": 2024,
+      "q": 2,
+      "quarter": "Q2 2024",
+      "current": {
+        "revenue": 19772,
+        "service": 16429,
+        "equipment": 3106,
+        "other": 237,
+        "service_cost": 2664,
+        "op": 4630,
+        "pretax": 3768,
+        "net": 2925,
+        "tax": 843,
+        "diluted_eps": 2.49,
+        "shares": 1172.447353,
+        "phone_churn": 0.8
+      },
+      "prior": {
+        "revenue": 19196,
+        "service": 15738,
+        "equipment": 3169,
+        "other": 289,
+        "service_cost": 2916,
+        "op": 3793,
+        "pretax": 2938,
+        "net": 2221,
+        "tax": 717,
+        "diluted_eps": 1.86,
+        "shares": 1195.533499,
+        "phone_churn": 0.77
+      },
+      "outlook": {
+        "period": "FY2024",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          31.5,
+          31.8
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $31.5 billion and $31.8 billion"
+      }
+    },
+    {
+      "published": "2024-10-24",
+      "release_time": "accepted 2024-10-23 16:05 ET (after the close), so dated the next trading day",
+      "source": "R2024Q3",
+      "fy": 2024,
+      "q": 3,
+      "quarter": "Q3 2024",
+      "current": {
+        "revenue": 20162,
+        "service": 16725,
+        "equipment": 3207,
+        "other": 230,
+        "service_cost": 2722,
+        "op": 4796,
+        "pretax": 3967,
+        "net": 3059,
+        "tax": 908,
+        "diluted_eps": 2.61,
+        "shares": 1170.649561,
+        "phone_churn": 0.86
+      },
+      "prior": {
+        "revenue": 19252,
+        "service": 15914,
+        "equipment": 3076,
+        "other": 262,
+        "service_cost": 2886,
+        "op": 3596,
+        "pretax": 2847,
+        "net": 2142,
+        "tax": 705,
+        "diluted_eps": 1.82,
+        "shares": 1174.390472,
+        "phone_churn": 0.87
+      },
+      "outlook": {
+        "period": "FY2024",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          31.6,
+          31.8
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $31.6 billion and $31.8 billion"
+      }
+    },
+    {
+      "published": "2025-01-29",
+      "release_time": "accepted 2025-01-29 07:07 ET (before the open)",
+      "source": "R2024Q4",
+      "fy": 2024,
+      "q": 4,
+      "quarter": "Q4 2024",
+      "current": {
+        "revenue": 21872,
+        "service": 16928,
+        "equipment": 4699,
+        "other": 245,
+        "service_cost": 2697,
+        "op": 4586,
+        "pretax": 3839,
+        "net": 2981,
+        "tax": 858,
+        "diluted_eps": 2.57,
+        "shares": 1159.095696,
+        "phone_churn": 0.92
+      },
+      "prior": {
+        "revenue": 20478,
+        "service": 16043,
+        "equipment": 4174,
+        "other": 261,
+        "service_cost": 2792,
+        "op": 3480,
+        "pretax": 2643,
+        "net": 2014,
+        "tax": 629,
+        "diluted_eps": 1.67,
+        "shares": 1205.014105,
+        "phone_churn": 0.96
+      },
+      "outlook": {
+        "period": "FY2025",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          33.1,
+          33.6
+        ],
+        "quote": "Core Adjusted EBITDA(2) is expected to be between $33.1 billion and $33.6 billion"
+      },
+      "annual": {
+        "revenue": 81400,
+        "service": 66178,
+        "equipment": 14263,
+        "other": 959,
+        "service_cost": 10771,
+        "op": 18010,
+        "pretax": 14712,
+        "net": 11339,
+        "tax": 3373,
+        "diluted_eps": 9.66,
+        "shares": 1173.213898
+      },
+      "annual_prior": {
+        "revenue": 78558,
+        "service": 63241,
+        "equipment": 14138,
+        "other": 1179,
+        "service_cost": 11655,
+        "op": 14266,
+        "pretax": 10999,
+        "net": 8317,
+        "tax": 2682,
+        "diluted_eps": 6.93,
+        "shares": 1200.286264
+      }
+    },
+    {
+      "published": "2025-04-25",
+      "release_time": "accepted 2025-04-24 16:04 ET (after the close), so dated the next trading day",
+      "source": "R2025Q1",
+      "fy": 2025,
+      "q": 1,
+      "quarter": "Q1 2025",
+      "current": {
+        "revenue": 20886,
+        "service": 16925,
+        "equipment": 3704,
+        "other": 257,
+        "service_cost": 2602,
+        "op": 4800,
+        "pretax": 3838,
+        "net": 2953,
+        "tax": 885,
+        "diluted_eps": 2.58,
+        "shares": 1144.655297,
+        "phone_churn": 0.91
+      },
+      "prior": {
+        "revenue": 19594,
+        "service": 16096,
+        "equipment": 3251,
+        "other": 247,
+        "service_cost": 2688,
+        "op": 3998,
+        "pretax": 3138,
+        "net": 2374,
+        "tax": 764,
+        "diluted_eps": 2.0,
+        "shares": 1189.092019,
+        "phone_churn": 0.86
+      },
+      "outlook": {
+        "period": "FY2025",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          33.2,
+          33.7
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $33.2 billion and $33.7 billion"
+      }
+    },
+    {
+      "published": "2025-07-24",
+      "release_time": "accepted 2025-07-23 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2025Q2",
+      "fy": 2025,
+      "q": 2,
+      "quarter": "Q2 2025",
+      "current": {
+        "revenue": 21132,
+        "service": 17438,
+        "equipment": 3439,
+        "other": 255,
+        "service_cost": 2717,
+        "op": 5213,
+        "pretax": 4280,
+        "net": 3222,
+        "tax": 1058,
+        "diluted_eps": 2.84,
+        "shares": 1134.846966,
+        "phone_churn": 0.9
+      },
+      "prior": {
+        "revenue": 19772,
+        "service": 16429,
+        "equipment": 3106,
+        "other": 237,
+        "service_cost": 2664,
+        "op": 4630,
+        "pretax": 3768,
+        "net": 2925,
+        "tax": 843,
+        "diluted_eps": 2.49,
+        "shares": 1172.447353,
+        "phone_churn": 0.8
+      },
+      "outlook": {
+        "period": "FY2025",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          33.3,
+          33.7
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $33.3 billion and $33.7 billion"
+      }
+    },
+    {
+      "published": "2025-10-23",
+      "release_time": "accepted 2025-10-23 07:00 ET (before the open)",
+      "source": "R2025Q3",
+      "fy": 2025,
+      "q": 3,
+      "quarter": "Q3 2025",
+      "current": {
+        "revenue": 21957,
+        "service": 18241,
+        "equipment": 3465,
+        "other": 251,
+        "service_cost": 2873,
+        "op": 4530,
+        "pretax": 3528,
+        "net": 2714,
+        "tax": 814,
+        "diluted_eps": 2.41,
+        "shares": 1126.627708,
+        "phone_churn": 0.89
+      },
+      "prior": {
+        "revenue": 20162,
+        "service": 16725,
+        "equipment": 3207,
+        "other": 230,
+        "service_cost": 2722,
+        "op": 4796,
+        "pretax": 3967,
+        "net": 3059,
+        "tax": 908,
+        "diluted_eps": 2.61,
+        "shares": 1170.649561,
+        "phone_churn": 0.86
+      },
+      "outlook": {
+        "period": "FY2025",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          33.7,
+          33.9
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $33.7 billion and $33.9 billion"
+      }
+    },
+    {
+      "published": "2026-02-11",
+      "release_time": "accepted 2026-02-11 07:37 ET (before the open)",
+      "source": "R2025Q4",
+      "fy": 2025,
+      "q": 4,
+      "quarter": "Q4 2025",
+      "current": {
+        "revenue": 24334,
+        "service": 18702,
+        "equipment": 5364,
+        "other": 268,
+        "service_cost": 3305,
+        "op": 3736,
+        "pretax": 2635,
+        "net": 2103,
+        "tax": 532,
+        "diluted_eps": 1.88,
+        "shares": 1117.388934,
+        "phone_churn": 1.02
+      },
+      "prior": {
+        "revenue": 21872,
+        "service": 16928,
+        "equipment": 4699,
+        "other": 245,
+        "service_cost": 2697,
+        "op": 4586,
+        "pretax": 3839,
+        "net": 2981,
+        "tax": 858,
+        "diluted_eps": 2.57,
+        "shares": 1159.095696,
+        "phone_churn": 0.92
+      },
+      "outlook": {
+        "period": "FY2026",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          37.0,
+          37.5
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $37.0 billion and $37.5 billion"
+      },
+      "annual": {
+        "revenue": 88309,
+        "service": 71306,
+        "equipment": 15972,
+        "other": 1031,
+        "service_cost": 11497,
+        "op": 18279,
+        "pretax": 14281,
+        "net": 10992,
+        "tax": 3289,
+        "diluted_eps": 9.72,
+        "shares": 1131.076251
+      },
+      "annual_prior": {
+        "revenue": 81400,
+        "service": 66178,
+        "equipment": 14263,
+        "other": 959,
+        "service_cost": 10771,
+        "op": 18010,
+        "pretax": 14712,
+        "net": 11339,
+        "tax": 3373,
+        "diluted_eps": 9.66,
+        "shares": 1173.213898
+      }
+    },
+    {
+      "published": "2026-04-29",
+      "release_time": "accepted 2026-04-28 16:03 ET (after the close), so dated the next trading day",
+      "source": "R2026Q1",
+      "fy": 2026,
+      "q": 1,
+      "quarter": "Q1 2026",
+      "current": {
+        "revenue": 23107,
+        "service": 18831,
+        "equipment": 3996,
+        "other": 280,
+        "service_cost": 3339,
+        "op": 4497,
+        "pretax": 3334,
+        "net": 2504,
+        "tax": 830,
+        "diluted_eps": 2.27,
+        "shares": 1102.053246,
+        "account_churn": 1.04
+      },
+      "prior": {
+        "revenue": 20886,
+        "service": 16925,
+        "equipment": 3704,
+        "other": 257,
+        "service_cost": 2602,
+        "op": 4800,
+        "pretax": 3838,
+        "net": 2953,
+        "tax": 885,
+        "diluted_eps": 2.58,
+        "shares": 1144.655297,
+        "account_churn": 0.94
+      },
+      "outlook": {
+        "period": "FY2026",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          37.1,
+          37.5
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $37.1 billion and $37.5 billion"
+      }
+    },
+    {
+      "published": "2026-07-23",
+      "release_time": "accepted 2026-07-23 06:29 ET (before the open)",
+      "source": "R2026Q2",
+      "fy": 2026,
+      "q": 2,
+      "quarter": "Q2 2026",
+      "current": {
+        "revenue": 22791,
+        "service": 18983,
+        "equipment": 3524,
+        "other": 284,
+        "service_cost": 2978,
+        "op": 5490,
+        "pretax": 4328,
+        "net": 3239,
+        "tax": 1089,
+        "diluted_eps": 2.99,
+        "shares": 1082.409636,
+        "account_churn": 0.99
+      },
+      "prior": {
+        "revenue": 21132,
+        "service": 17438,
+        "equipment": 3439,
+        "other": 255,
+        "service_cost": 2717,
+        "op": 5213,
+        "pretax": 4280,
+        "net": 3222,
+        "tax": 1058,
+        "diluted_eps": 2.84,
+        "shares": 1134.846966,
+        "account_churn": 0.92
+      },
+      "outlook": {
+        "period": "FY2026",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          37.1,
+          37.5
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $37.1 billion and $37.5 billion"
+      }
+    },
+    {
+      "published": "2026-10-29",
+      "release_time": "accepted 2026-10-28 16:02 ET (after the close), so dated the next trading day",
+      "source": "R2026Q3",
+      "fy": 2026,
+      "q": 3,
+      "quarter": "Q3 2026",
+      "current": {
+        "revenue": 23584,
+        "service": 19375,
+        "equipment": 3929,
+        "other": 280,
+        "service_cost": 3007,
+        "op": 5661,
+        "pretax": 4540,
+        "net": 3455,
+        "tax": 1085,
+        "diluted_eps": 3.22,
+        "shares": 1071.630434,
+        "account_churn": 1.09
+      },
+      "prior": {
+        "revenue": 21957,
+        "service": 18241,
+        "equipment": 3465,
+        "other": 251,
+        "service_cost": 2873,
+        "op": 4530,
+        "pretax": 3528,
+        "net": 2714,
+        "tax": 814,
+        "diluted_eps": 2.41,
+        "shares": 1126.627708,
+        "account_churn": 0.97
+      },
+      "outlook": {
+        "period": "FY2026",
+        "metric": "Core Adjusted EBITDA",
+        "range_b": [
+          37.35,
+          37.45
+        ],
+        "quote": "Core Adjusted EBITDA, which is Adjusted EBITDA less lease revenues, is expected to be between $37.35 billion and $37.45 billion"
+      }
+    }
+  ],
+  "history_vintages": [
+    {
+      "published": "2016-02-17",
+      "source": "K2015",
+      "kind": "10-K",
+      "year": 2015,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32053,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 514,
+          "service_cost": 5554,
+          "op": 2065,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2015"
+        }
+      }
+    },
+    {
+      "published": "2017-02-14",
+      "source": "K2016",
+      "kind": "10-K",
+      "year": 2016,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32053,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 514,
+          "service_cost": 5554,
+          "op": 2065,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2016"
+        },
+        "2016": {
+          "revenue": 37242,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 671,
+          "service_cost": 5731,
+          "op": 3802,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2016"
+        }
+      }
+    },
+    {
+      "published": "2018-01-22",
+      "source": "EIP",
+      "kind": "8-K recast",
+      "year": 2016,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "EIP"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "EIP"
+        }
+      }
+    },
+    {
+      "published": "2018-02-08",
+      "source": "K2017",
+      "kind": "10-K",
+      "year": 2017,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2017"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2017"
+        }
+      }
+    },
+    {
+      "published": "2019-02-07",
+      "source": "K2018",
+      "kind": "10-K",
+      "year": 2018,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2018"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 31992,
+          "equipment": 10009,
+          "other": 1309,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2018"
+        }
+      }
+    },
+    {
+      "published": "2020-02-07",
+      "source": "K2019",
+      "kind": "10-K",
+      "year": 2019,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 31992,
+          "equipment": 10009,
+          "other": 1309,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2019"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 33994,
+          "equipment": 9840,
+          "other": 1164,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2019"
+        }
+      }
+    },
+    {
+      "published": "2021-02-05",
+      "source": "R2020Q4",
+      "kind": "Q4 release",
+      "year": 2020,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 31992,
+          "equipment": 10009,
+          "other": 1309,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2019"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "R2020Q4"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "R2020Q4"
+        }
+      }
+    },
+    {
+      "published": "2021-02-24",
+      "source": "K2020",
+      "kind": "10-K",
+      "year": 2020,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2020"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2020"
+        }
+      }
+    },
+    {
+      "published": "2022-02-03",
+      "source": "R2021Q4",
+      "kind": "Q4 release",
+      "year": 2021,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2020"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "R2021Q4"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "R2021Q4"
+        }
+      }
+    },
+    {
+      "published": "2022-02-14",
+      "source": "K2021",
+      "kind": "10-K",
+      "year": 2021,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2021"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2021"
+        }
+      }
+    },
+    {
+      "published": "2023-02-01",
+      "source": "R2022Q4",
+      "kind": "Q4 release",
+      "year": 2022,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2021"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "R2022Q4"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "R2022Q4"
+        }
+      }
+    },
+    {
+      "published": "2023-02-15",
+      "source": "K2022",
+      "kind": "10-K",
+      "year": 2022,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2022"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "K2022"
+        }
+      }
+    },
+    {
+      "published": "2024-01-26",
+      "source": "R2023Q4",
+      "kind": "Q4 release",
+      "year": 2023,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2022"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "R2023Q4"
+        },
+        "2023": {
+          "revenue": 78558,
+          "service": 63241,
+          "equipment": 14138,
+          "other": 1179,
+          "service_cost": 11655,
+          "op": 14266,
+          "pretax": 10999,
+          "net": 8317,
+          "tax": 2682,
+          "diluted_eps": 6.93,
+          "shares": 1200.286264,
+          "source": "R2023Q4"
+        }
+      }
+    },
+    {
+      "published": "2024-02-05",
+      "source": "K2023",
+      "kind": "10-K",
+      "year": 2023,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "K2023"
+        },
+        "2023": {
+          "revenue": 78558,
+          "service": 63241,
+          "equipment": 14138,
+          "other": 1179,
+          "service_cost": 11655,
+          "op": 14266,
+          "pretax": 10999,
+          "net": 8317,
+          "tax": 2682,
+          "diluted_eps": 6.93,
+          "shares": 1200.286264,
+          "source": "K2023"
+        }
+      }
+    },
+    {
+      "published": "2025-01-29",
+      "source": "R2024Q4",
+      "kind": "Q4 release",
+      "year": 2024,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "K2023"
+        },
+        "2023": {
+          "revenue": 78558,
+          "service": 63241,
+          "equipment": 14138,
+          "other": 1179,
+          "service_cost": 11655,
+          "op": 14266,
+          "pretax": 10999,
+          "net": 8317,
+          "tax": 2682,
+          "diluted_eps": 6.93,
+          "shares": 1200.286264,
+          "source": "R2024Q4"
+        },
+        "2024": {
+          "revenue": 81400,
+          "service": 66178,
+          "equipment": 14263,
+          "other": 959,
+          "service_cost": 10771,
+          "op": 18010,
+          "pretax": 14712,
+          "net": 11339,
+          "tax": 3373,
+          "diluted_eps": 9.66,
+          "shares": 1173.213898,
+          "source": "R2024Q4"
+        }
+      }
+    },
+    {
+      "published": "2025-02-03",
+      "source": "K2024",
+      "kind": "10-K",
+      "year": 2024,
+      "fiscal_years": {
+        "2015": {
+          "revenue": 32467,
+          "service": 24821,
+          "equipment": 6718,
+          "other": 928,
+          "service_cost": 5554,
+          "op": 2479,
+          "pretax": 978,
+          "net": 733,
+          "tax": 245,
+          "diluted_eps": 0.82,
+          "shares": 822.617938,
+          "source": "K2017"
+        },
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "K2024"
+        },
+        "2023": {
+          "revenue": 78558,
+          "service": 63241,
+          "equipment": 14138,
+          "other": 1179,
+          "service_cost": 11655,
+          "op": 14266,
+          "pretax": 10999,
+          "net": 8317,
+          "tax": 2682,
+          "diluted_eps": 6.93,
+          "shares": 1200.286264,
+          "source": "K2024"
+        },
+        "2024": {
+          "revenue": 81400,
+          "service": 66178,
+          "equipment": 14263,
+          "other": 959,
+          "service_cost": 10771,
+          "op": 18010,
+          "pretax": 14712,
+          "net": 11339,
+          "tax": 3373,
+          "diluted_eps": 9.66,
+          "shares": 1173.213898,
+          "source": "K2024"
+        }
+      }
+    },
+    {
+      "published": "2026-02-11",
+      "source": "R2025Q4",
+      "kind": "Q4 release",
+      "year": 2025,
+      "fiscal_years": {
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "K2024"
+        },
+        "2023": {
+          "revenue": 78558,
+          "service": 63241,
+          "equipment": 14138,
+          "other": 1179,
+          "service_cost": 11655,
+          "op": 14266,
+          "pretax": 10999,
+          "net": 8317,
+          "tax": 2682,
+          "diluted_eps": 6.93,
+          "shares": 1200.286264,
+          "source": "K2024"
+        },
+        "2024": {
+          "revenue": 81400,
+          "service": 66178,
+          "equipment": 14263,
+          "other": 959,
+          "service_cost": 10771,
+          "op": 18010,
+          "pretax": 14712,
+          "net": 11339,
+          "tax": 3373,
+          "diluted_eps": 9.66,
+          "shares": 1173.213898,
+          "source": "R2025Q4"
+        },
+        "2025": {
+          "revenue": 88309,
+          "service": 71306,
+          "equipment": 15972,
+          "other": 1031,
+          "service_cost": 11497,
+          "op": 18279,
+          "pretax": 14281,
+          "net": 10992,
+          "tax": 3289,
+          "diluted_eps": 9.72,
+          "shares": 1131.076251,
+          "source": "R2025Q4"
+        }
+      }
+    },
+    {
+      "published": "2026-02-12",
+      "source": "K2025",
+      "kind": "10-K",
+      "year": 2025,
+      "fiscal_years": {
+        "2016": {
+          "revenue": 37490,
+          "service": 27844,
+          "equipment": 8727,
+          "other": 919,
+          "service_cost": 5731,
+          "op": 4050,
+          "pretax": 2327,
+          "net": 1460,
+          "tax": 867,
+          "diluted_eps": 1.69,
+          "shares": 833.054545,
+          "source": "K2018"
+        },
+        "2017": {
+          "revenue": 40604,
+          "service": 30160,
+          "equipment": 9375,
+          "other": 1069,
+          "service_cost": 6100,
+          "op": 4888,
+          "pretax": 3161,
+          "net": 4536,
+          "tax": -1375,
+          "diluted_eps": 5.2,
+          "shares": 871.78745,
+          "source": "K2019"
+        },
+        "2018": {
+          "revenue": 43310,
+          "service": 32441,
+          "equipment": 10009,
+          "other": 860,
+          "service_cost": 6307,
+          "op": 5309,
+          "pretax": 3917,
+          "net": 2888,
+          "tax": 1029,
+          "diluted_eps": 3.36,
+          "shares": 858.290174,
+          "source": "K2020"
+        },
+        "2019": {
+          "revenue": 44998,
+          "service": 34500,
+          "equipment": 9840,
+          "other": 658,
+          "service_cost": 6622,
+          "op": 5722,
+          "pretax": 4603,
+          "net": 3468,
+          "tax": 1135,
+          "diluted_eps": 4.02,
+          "shares": 863.433511,
+          "source": "K2021"
+        },
+        "2020": {
+          "revenue": 68397,
+          "service": 50395,
+          "equipment": 17312,
+          "other": 690,
+          "service_cost": 11878,
+          "op": 6636,
+          "pretax": 3530,
+          "net": 2744,
+          "tax": 786,
+          "diluted_eps": 2.37,
+          "shares": 1154.749428,
+          "source": "K2022"
+        },
+        "2021": {
+          "revenue": 80118,
+          "service": 58369,
+          "equipment": 20727,
+          "other": 1022,
+          "service_cost": 13934,
+          "op": 6892,
+          "pretax": 3351,
+          "net": 3024,
+          "tax": 327,
+          "diluted_eps": 2.41,
+          "shares": 1254.769926,
+          "source": "K2023"
+        },
+        "2022": {
+          "revenue": 79571,
+          "service": 61323,
+          "equipment": 17130,
+          "other": 1118,
+          "service_cost": 14666,
+          "op": 6543,
+          "pretax": 3146,
+          "net": 2590,
+          "tax": 556,
+          "diluted_eps": 2.06,
+          "shares": 1255.376769,
+          "source": "K2024"
+        },
+        "2023": {
+          "revenue": 78558,
+          "service": 63241,
+          "equipment": 14138,
+          "other": 1179,
+          "service_cost": 11655,
+          "op": 14266,
+          "pretax": 10999,
+          "net": 8317,
+          "tax": 2682,
+          "diluted_eps": 6.93,
+          "shares": 1200.286264,
+          "source": "K2025"
+        },
+        "2024": {
+          "revenue": 81400,
+          "service": 66178,
+          "equipment": 14263,
+          "other": 959,
+          "service_cost": 10771,
+          "op": 18010,
+          "pretax": 14712,
+          "net": 11339,
+          "tax": 3373,
+          "diluted_eps": 9.66,
+          "shares": 1173.213898,
+          "source": "K2025"
+        },
+        "2025": {
+          "revenue": 88309,
+          "service": 71306,
+          "equipment": 15972,
+          "other": 1031,
+          "service_cost": 11497,
+          "op": 18279,
+          "pretax": 14281,
+          "net": 10992,
+          "tax": 3289,
+          "diluted_eps": 9.72,
+          "shares": 1131.076251,
+          "source": "K2025"
+        }
+      }
+    }
+  ],
+  "normalization": [
+    {
+      "published": "2016-02-17",
+      "source": "R2015Q4",
+      "fy": 2015,
+      "pretax": 978,
+      "listed_pretax_m": {
+        "Other expense (income), net": 11,
+        "Cost of MetroPCS business combination": 376,
+        "Other, net (1)": 42,
+        "Gains on disposal of spectrum licenses": -163
+      },
+      "charges": 429,
+      "gains": 163,
+      "net": 733,
+      "diluted_eps": 0.82,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2017-02-14",
+      "source": "R2016Q4",
+      "fy": 2016,
+      "pretax": 2327,
+      "listed_pretax_m": {
+        "Other expense (income), net": 6,
+        "Cost of MetroPCS business combination": 104,
+        "Other, net (1)": 7,
+        "Gains on disposal of spectrum licenses": -835
+      },
+      "charges": 117,
+      "gains": 835,
+      "net": 1460,
+      "diluted_eps": 1.69,
+      "quote": "Net income included after-tax spectrum gains of $509 million and $100 million for full-year 2016 and 2015",
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2018-02-08",
+      "source": "R2017Q4",
+      "fy": 2017,
+      "pretax": 3161,
+      "listed_pretax_m": {
+        "Other (income) expense, net": 73,
+        "Cost of MetroPCS business combination (2)": 0,
+        "Other, net (4)": 34,
+        "Gains on disposal of spectrum licenses": -235
+      },
+      "charges": 107,
+      "gains": 235,
+      "net": 4536,
+      "diluted_eps": 5.2,
+      "exceptional_tax_and_gains": "one-time net tax benefit of $2.2 billion recognized in Q4 2017, after-tax spectrum gains of $124 million in Q4 2017 and $174 million in full-year 2017",
+      "quote": "EPS excluding the impacts of the TCJA and other net tax benefits, spectrum gains and hurricane impacts was $0.48 in Q4 2017 and $2.29 in full-year 2017, respectively.",
+      "adjusted_eps": 2.29,
+      "decision": "Use issuer EPS excluding tax effects, spectrum gains and hurricanes.",
+      "exclude": false
+    },
+    {
+      "published": "2019-02-07",
+      "source": "R2018Q4",
+      "fy": 2018,
+      "pretax": 3917,
+      "listed_pretax_m": {
+        "Other (income) expense, net": 54,
+        "Cost associated with the Transactions": 196,
+        "Other, net (2)": 18
+      },
+      "charges": 268,
+      "gains": 0,
+      "net": 2888,
+      "diluted_eps": 3.36,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2020-02-07",
+      "source": "R2019Q4",
+      "fy": 2019,
+      "pretax": 4603,
+      "listed_pretax_m": {
+        "Other (income) expense, net": 8,
+        "Merger-related costs": 620,
+        "Other, net (2)": 2
+      },
+      "charges": 630,
+      "gains": 0,
+      "net": 3468,
+      "diluted_eps": 4.02,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2021-02-05",
+      "source": "R2020Q4",
+      "fy": 2020,
+      "pretax": 3530,
+      "listed_pretax_m": {
+        "Other expense, net": 405,
+        "Merger-related costs": 1915,
+        "COVID-19-related costs (3)": 458,
+        "Impairment expense": 418,
+        "Other, net (4)": 31
+      },
+      "charges": 3227,
+      "gains": 0,
+      "net": 2744,
+      "diluted_eps": 2.37,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2022-02-03",
+      "source": "R2021Q4",
+      "fy": 2021,
+      "pretax": 3351,
+      "listed_pretax_m": {
+        "Other expense, net": 199,
+        "Merger-related costs": 3107,
+        "COVID-19-related costs (3)": 0,
+        "Impairment expense": 0,
+        "Other, net (4)": 21
+      },
+      "charges": 3327,
+      "gains": 0,
+      "net": 3024,
+      "diluted_eps": 2.41,
+      "quote": "Net of taxes, Merger-related costs were $950 million, or $0.76 per share, in Q4 2021 and $2.3 billion, or $1.86 per share, in full-year 2021.",
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2023-02-01",
+      "source": "R2022Q4",
+      "fy": 2022,
+      "pretax": 3146,
+      "listed_pretax_m": {
+        "Other expense (income), net": 33,
+        "Merger-related costs": 4969,
+        "Impairment expense": 477,
+        "Legal-related expenses (recoveries), net (2)": 391,
+        "Loss on disposal group held for sale": 1087,
+        "Other, net (3)": 127
+      },
+      "charges": 7084,
+      "gains": 0,
+      "net": 2590,
+      "diluted_eps": 2.06,
+      "quote": "net of tax, merger-related costs of $3.7 billion and loss associated with the anticipated sale of the wireline business of $815 million",
+      "exclude": true,
+      "decision": "Exclude year. Merger costs alone exceed earnings. No clean full-year EPS was published."
+    },
+    {
+      "published": "2024-01-26",
+      "source": "R2023Q4",
+      "fy": 2023,
+      "pretax": 10999,
+      "listed_pretax_m": {
+        "Other expense (income), net": -68,
+        "Merger-related costs": 1034,
+        "Impairment expense": 0,
+        "Legal-related expenses (recoveries), net (2)": -42,
+        "Loss (gain) on disposal group held for sale": -25,
+        "Other, net (3)": 733
+      },
+      "charges": 1767,
+      "gains": 135,
+      "net": 8317,
+      "diluted_eps": 6.93,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2025-01-29",
+      "source": "R2024Q4",
+      "fy": 2024,
+      "pretax": 14712,
+      "listed_pretax_m": {
+        "Other (income) expense, net": -113,
+        "Merger-related costs (gain), net (2)": 121,
+        "Legal-related (recoveries) expenses, net (3)": -89,
+        "(Gain) loss on disposal group held for sale": 0,
+        "Other, net (4)": 317
+      },
+      "charges": 438,
+      "gains": 202,
+      "net": 11339,
+      "diluted_eps": 9.66,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    },
+    {
+      "published": "2026-02-11",
+      "source": "R2025Q4",
+      "fy": 2025,
+      "pretax": 14281,
+      "listed_pretax_m": {
+        "Other (income) expense, net": 224,
+        "Merger-related costs (gain), net (2) (3)": 263,
+        "Legal-related expenses (recoveries), net (5)": 16,
+        "Impairment expense": 278,
+        "Other, net (6)": 728
+      },
+      "charges": 1509,
+      "gains": 0,
+      "net": 10992,
+      "diluted_eps": 9.72,
+      "exclude": false,
+      "decision": "GAAP diluted EPS from continuing operations."
+    }
+  ],
+  "profiles": [
+    {
+      "published": "2016-02-17",
+      "source": "K2015",
+      "fy": 2015,
+      "quote": "The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.",
+      "debt_quote": "The agreements governing our indebtedness impose significant operating and financial restrictions on us.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2017-02-14",
+      "source": "K2016",
+      "fy": 2016,
+      "quote": "The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.",
+      "debt_quote": "The agreements governing our indebtedness impose significant operating and financial restrictions on us.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2018-02-08",
+      "source": "K2017",
+      "fy": 2017,
+      "quote": "The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.",
+      "debt_quote": "The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2019-02-07",
+      "source": "K2018",
+      "fy": 2018,
+      "quote": "The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.",
+      "debt_quote": "The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2020-02-07",
+      "source": "K2019",
+      "fy": 2019,
+      "quote": "The wireless communications services industry is highly competitive. We are the third largest provider of postpaid service plans and the second largest provider of prepaid service plans in the U.S. as measured by customers.",
+      "debt_quote": "The agreements governing our indebtedness and other financing arrangements impose significant operating and financial restrictions on us.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2021-02-24",
+      "source": "K2020",
+      "fy": 2020,
+      "quote": "The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.",
+      "debt_quote": "Our substantial level of indebtedness could adversely affect our business flexibility and increase our borrowing costs.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2022-02-14",
+      "source": "K2021",
+      "fy": 2021,
+      "quote": "The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.",
+      "debt_quote": "Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2023-02-15",
+      "source": "K2022",
+      "fy": 2022,
+      "quote": "The wireless communications services industry is highly competitive. We are the second largest provider of wireless communications services in the U.S. as measured by our total postpaid and prepaid customers.",
+      "debt_quote": "Our substantial level of indebtedness could adversely affect our business flexibility, ability to service our debt, and increase our borrowing costs.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2024-02-05",
+      "source": "K2023",
+      "fy": 2023,
+      "quote": "The wireless communications services industry is highly competitive. As the industry reaches saturation with a relatively fixed pool of customers, competition will likely further intensify, putting pressure on pricing and margins for us and all our competitors.",
+      "debt_quote": "Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt, and increase our borrowing costs.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2025-02-03",
+      "source": "K2024",
+      "fy": 2024,
+      "quote": "The wireless communications services industry is highly competitive. As the industry reaches saturation, competition in all market segments, including prepaid, postpaid, enterprise and government customers will likely further intensify, putting pressure on pricing and/or margins for us and all our competitors.",
+      "debt_quote": "Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt, and increase our borrowing costs.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    },
+    {
+      "published": "2026-02-12",
+      "source": "K2025",
+      "fy": 2025,
+      "quote": "The telecommunications industry is highly competitive. As the industry reaches saturation, competition in all market segments, including prepaid, postpaid, enterprise and government customers will likely further intensify, putting pressure on pricing and/or margins for us and all our competitors.",
+      "debt_quote": "Our substantial level of indebtedness could adversely affect our business flexibility and ability to service our debt and could increase our borrowing costs.",
+      "kind": "DURABLE",
+      "risk": 2,
+      "theme_watch": []
+    }
+  ],
+  "events": [
+    {
+      "source": "Deal",
+      "published": "2018-04-30",
+      "quote": "Pro Forma 2018E Adjusted EBITDA(1),(2) Margin of 40-42%",
+      "note": "The proposed deal estimates describe a combined business. The reported results cover T-Mobile alone."
+    },
+    {
+      "source": "Sprint",
+      "published": "2020-04-01",
+      "quote": "withdraw its previously provided fiscal year 2020 guidance for T-Mobile operating on a standalone basis",
+      "note": "Sprint closed April 1. T-Mobile withdrew standalone guidance. The last reported quarter still excludes Sprint."
+    },
+    {
+      "source": "Update",
+      "published": "2020-06-18",
+      "quote": "Other guidance elements for Q2 2020 remain unchanged.",
+      "note": "The company revised customer additions and costs in June and kept its EBITDA range."
+    },
+    {
+      "source": "Synergies",
+      "published": "2021-03-12",
+      "quote": "Service revenue is expected to be $61 billion to $62 billion in 2023",
+      "note": "The service revenue target spans multiple years and covers a portion of sales."
+    },
+    {
+      "source": "Plan",
+      "published": "2024-09-18",
+      "quote": "Service revenue growth is anticipated to accelerate at a compound annual growth rate of approximately 5% at the midpoint from 2023 to 2027, as the company expects to deliver $75 to $76 billion in 2027",
+      "note": "The capital markets presentation announces a common dividend and multiyear service revenue targets."
+    },
+    {
+      "source": "Cellular",
+      "published": "2025-08-06",
+      "quote": "acquisition of certain assets from Array Digital Infrastructure, Inc. (formerly known as United States Cellular Corporation), which closed on August 1, 2025.",
+      "note": "The acquisition closed August 1, after the quarter. These results still exclude the new business."
+    },
+    {
+      "source": "UScellular",
+      "published": "2025-09-04",
+      "quote": "For Q3, T-Mobile expects the following financial impacts from the UScellular acquisition:\n• | Service revenues of approximately $400 million\n• | Core Adjusted EBITDA(1) of approximately $125 million",
+      "note": "The additional service revenue and EBITDA estimates apply only to the acquired business."
+    },
+    {
+      "source": "Service",
+      "published": "2026-02-11",
+      "quote": "Service revenues are expected to be approximately $77.0 billion in 2026",
+      "note": "The service revenue target omits equipment and other revenues. BASE uses reported total revenue growth."
+    },
+    {
+      "source": "Reaffirm",
+      "published": "2026-12-08",
+      "quote": "T-Mobile also reiterated 2026 guidance.",
+      "note": "The company reaffirmed its financial guidance."
+    }
+  ],
+  "dividends": [
+    {
+      "source": "D20230925",
+      "published": "2023-09-26",
+      "declared": "2023-09-25",
+      "quarterly": 0.65,
+      "quote": "declared a cash dividend of $0.65 per share"
+    },
+    {
+      "source": "D20240124",
+      "published": "2024-01-25",
+      "declared": "2024-01-24",
+      "quarterly": 0.65,
+      "quote": "declared a cash dividend of $0.65 per share"
+    },
+    {
+      "source": "D20240315",
+      "published": "2024-03-18",
+      "declared": "2024-03-15",
+      "quarterly": 0.65,
+      "quote": "declared a cash dividend of $0.65 per share"
+    },
+    {
+      "source": "D20240613",
+      "published": "2024-06-14",
+      "declared": "2024-06-13",
+      "quarterly": 0.65,
+      "quote": "declared a cash dividend of $0.65 per share"
+    },
+    {
+      "source": "Plan",
+      "published": "2024-09-18",
+      "declared": "2024-09-18",
+      "quarterly": 0.88,
+      "quote": "declared a cash dividend of $0.88 per share"
+    },
+    {
+      "source": "D20241121",
+      "published": "2024-11-22",
+      "declared": "2024-11-21",
+      "quarterly": 0.88,
+      "quote": "declared a cash dividend of $0.88 per share"
+    },
+    {
+      "source": "D20250206",
+      "published": "2025-02-07",
+      "declared": "2025-02-06",
+      "quarterly": 0.88,
+      "quote": "declared a cash dividend of $0.88 per share"
+    },
+    {
+      "source": "D20250605",
+      "published": "2025-06-06",
+      "declared": "2025-06-05",
+      "quarterly": 0.88,
+      "quote": "declared a cash dividend of $0.88 per share"
+    },
+    {
+      "source": "D20250918",
+      "published": "2025-09-19",
+      "declared": "2025-09-18",
+      "quarterly": 1.02,
+      "quote": "declared a cash dividend of $1.02 per share"
+    },
+    {
+      "source": "D20251204",
+      "published": "2025-12-05",
+      "declared": "2025-12-04",
+      "quarterly": 1.02,
+      "quote": "declared a cash dividend of $1.02 per share"
+    },
+    {
+      "source": "D20260319",
+      "published": "2026-03-20",
+      "declared": "2026-03-19",
+      "quarterly": 1.02,
+      "quote": "declared a cash dividend of $1.02 per share"
+    },
+    {
+      "source": "D20260615",
+      "published": "2026-06-16",
+      "declared": "2026-06-15",
+      "quarterly": 1.02,
+      "quote": "declared a cash dividend of $1.02 per share"
+    },
+    {
+      "source": "D20260924",
+      "published": "2026-09-25",
+      "declared": "2026-09-24",
+      "quarterly": 1.17,
+      "quote": "declared a cash dividend of $1.17 per share"
+    },
+    {
+      "source": "D20261203",
+      "published": "2026-12-04",
+      "declared": "2026-12-03",
+      "quarterly": 1.17,
+      "quote": "declared a cash dividend of $1.17 per share"
+    }
+  ],
+  "buybacks": [
+    {
+      "published": "2017-12-06",
+      "source": "A20171206",
+      "cap_b": 1.5,
+      "purpose": "Stock repurchase authorization",
+      "quotes": {
+        "authorization": "authorized a stock repurchase program for up to $1.5 billion",
+        "through": "December 31, 2018"
+      }
+    },
+    {
+      "published": "2018-05-02",
+      "source": "R2018Q1",
+      "cap_b": 7.5,
+      "purpose": "Additional repurchase authorization conditional on abandoning the Sprint agreement",
+      "quotes": {
+        "authorization": "The additional $7.5 billion repurchase authorization is contingent upon the termination of the Business Combination Agreement with Sprint and the abandonment of the transactions contemplated under the agreement.",
+        "through": "December 31, 2020"
+      }
+    },
+    {
+      "published": "2022-09-09",
+      "source": "A20220908",
+      "cap_b": 14.0,
+      "purpose": "Stock repurchase authorization",
+      "quotes": {
+        "authorization": "authorized a stock repurchase program for up to $14.0 billion",
+        "through": "September 30, 2023"
+      }
+    },
+    {
+      "published": "2023-09-06",
+      "source": "A20230906",
+      "cap_b": 19.0,
+      "purpose": "Dividend and repurchase authorization",
+      "quotes": {
+        "authorization": "authorized a shareholder return program of up to $19.0 billion",
+        "through": "December 31, 2024"
+      }
+    },
+    {
+      "published": "2024-12-13",
+      "source": "A20241213",
+      "cap_b": 14.0,
+      "purpose": "Dividend and repurchase authorization",
+      "quotes": {
+        "authorization": "authorized a new shareholder return program of up to an initial $14.0 billion",
+        "through": "December 31, 2025"
+      }
+    },
+    {
+      "published": "2025-12-12",
+      "source": "A20251211",
+      "cap_b": 14.6,
+      "purpose": "Dividend and repurchase authorization",
+      "quotes": {
+        "authorization": "authorized a new shareholder return program of up to $14.6 billion",
+        "through": "December 31, 2026"
+      }
+    },
+    {
+      "published": "2026-04-24",
+      "source": "A20260423",
+      "cap_b": 18.2,
+      "purpose": "Revised dividend and repurchase authorization",
+      "quotes": {
+        "authorization": "authorized an increase to the Company’s shareholder return program (the “2026 Shareholder Return Program”) of up to $3.6 billion, reflecting an increase from up to $14.6 billion of shareholder returns to up to $18.2 billion",
+        "through": "December 31, 2026"
+      }
+    }
+  ],
+  "accounting": [
+    {
+      "published": "2017-04-25",
+      "source": "R2017Q1",
+      "note": "Installment-plan interest moved into other revenue. The print recasts the comparison.",
+      "quote": "amortized imputed discount on EIP receivables previously recognized as Interest income has been retrospectively reclassified as Other revenues"
+    },
+    {
+      "published": "2018-05-02",
+      "source": "R2018Q1",
+      "note": "The new revenue standard changes this year's figures. The comparison uses the release as presented.",
+      "quote": "adoption of the new revenue standard in Q1 2018"
+    },
+    {
+      "published": "2020-08-07",
+      "source": "R2020Q2",
+      "note": "Sprint enters reported operations from April 1. The year-ago comparison excludes Sprint.",
+      "quote": "On April 1, 2020, through a series of transactions, we completed our merger (the “Merger”) with Sprint Corporation"
+    },
+    {
+      "published": "2020-08-07",
+      "source": "Search",
+      "note": "Advertising and search revenue moved into service revenue.",
+      "quote": "Effective April 1, 2020, certain of our advertising and search revenues are now presented within Roaming and other service revenues"
+    },
+    {
+      "published": "2020-08-07",
+      "source": "R2020Q2",
+      "note": "The prepaid disposal is reported separately. EPS uses continuing operations.",
+      "quote": "on July 1, 2020, DISH Network Corporation (“DISH”) acquired the prepaid wireless business"
+    }
+  ],
+  "sources": {
+    "K2013": {
+      "published": "2014-02-25",
+      "title": "T-Mobile US, Inc. FY2013 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369914000012/tmus12312013form10k.htm",
+      "filed": "accepted 2014-02-24 21:52 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-14-000012",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "K2014": {
+      "published": "2015-02-19",
+      "title": "T-Mobile US, Inc. FY2014 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000010/tmus12312014form10-k.htm",
+      "filed": "accepted 2015-02-18 21:30 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-15-000010",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2015Q3": {
+      "published": "2015-10-27",
+      "title": "T-Mobile US, Inc. Q3 2015 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000053/tmus09302015form8-k.htm",
+      "filed": "accepted 2015-10-27 07:41 ET (before the open)",
+      "accession": "0001283699-15-000053",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000053/tmus09302015ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000053/tmus09302015ex992.htm"
+      ]
+    },
+    "R2015Q4": {
+      "published": "2016-02-17",
+      "title": "T-Mobile US, Inc. Q4 2015 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015form8-k.htm",
+      "filed": "accepted 2016-02-16 21:50 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-16-000071",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex992.htm"
+      ]
+    },
+    "K2015": {
+      "published": "2016-02-17",
+      "title": "T-Mobile US, Inc. FY2015 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000073/tmus12312015form10-k.htm",
+      "filed": "accepted 2016-02-17 06:09 ET (before the open)",
+      "accession": "0001283699-16-000073",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2016Q1": {
+      "published": "2016-04-26",
+      "title": "T-Mobile US, Inc. Q1 2016 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000082/tmus03312016form8-k.htm",
+      "filed": "accepted 2016-04-26 06:18 ET (before the open)",
+      "accession": "0001283699-16-000082",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000082/tmus03312016ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000082/tmus03312016ex992.htm"
+      ]
+    },
+    "R2016Q2": {
+      "published": "2016-07-27",
+      "title": "T-Mobile US, Inc. Q2 2016 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000098/tmus06302016form8-k.htm",
+      "filed": "accepted 2016-07-27 07:34 ET (before the open)",
+      "accession": "0001283699-16-000098",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000098/tmus06302016ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000098/tmus06302016ex992.htm"
+      ]
+    },
+    "R2016Q3": {
+      "published": "2016-10-24",
+      "title": "T-Mobile US, Inc. Q3 2016 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000114/tmus09302016form8-k.htm",
+      "filed": "accepted 2016-10-24 07:31 ET (before the open)",
+      "accession": "0001283699-16-000114",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000114/tmus09302016ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000114/tmus09302016ex992.htm"
+      ]
+    },
+    "R2016Q4": {
+      "published": "2017-02-14",
+      "title": "T-Mobile US, Inc. Q4 2016 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016form8-k.htm",
+      "filed": "accepted 2017-02-14 07:32 ET (before the open)",
+      "accession": "0001283699-17-000009",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000009/tmus12312016ex992.htm"
+      ]
+    },
+    "K2016": {
+      "published": "2017-02-14",
+      "title": "T-Mobile US, Inc. FY2016 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000010/tmus12312016form10-k.htm",
+      "filed": "accepted 2017-02-14 07:37 ET (before the open)",
+      "accession": "0001283699-17-000010",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2017Q1": {
+      "published": "2017-04-25",
+      "title": "T-Mobile US, Inc. Q1 2017 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000020/tmus03312017form8-k.htm",
+      "filed": "accepted 2017-04-24 16:06 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-17-000020",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000020/tmus03312017ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000020/tmus03312017ex992.htm"
+      ]
+    },
+    "R2017Q2": {
+      "published": "2017-07-20",
+      "title": "T-Mobile US, Inc. Q2 2017 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000029/tmus06302017form8-k.htm",
+      "filed": "accepted 2017-07-19 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-17-000029",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000029/tmus06302017ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000029/tmus06302017ex992.htm"
+      ]
+    },
+    "R2017Q3": {
+      "published": "2017-10-23",
+      "title": "T-Mobile US, Inc. Q3 2017 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000042/tmus09302017form8-k.htm",
+      "filed": "accepted 2017-10-23 07:32 ET (before the open)",
+      "accession": "0001283699-17-000042",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000042/tmus09302017ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000042/tmus09302017ex992.htm"
+      ]
+    },
+    "R2017Q4": {
+      "published": "2018-02-08",
+      "title": "T-Mobile US, Inc. Q4 2017 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017form8-k.htm",
+      "filed": "accepted 2018-02-08 06:07 ET (before the open)",
+      "accession": "0001283699-18-000010",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000010/tmus12312017ex992.htm"
+      ]
+    },
+    "K2017": {
+      "published": "2018-02-08",
+      "title": "T-Mobile US, Inc. FY2017 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000011/tmus12312017form10-k.htm",
+      "filed": "accepted 2018-02-08 06:15 ET (before the open)",
+      "accession": "0001283699-18-000011",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2018Q1": {
+      "published": "2018-05-02",
+      "title": "T-Mobile US, Inc. Q1 2018 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000025/tmus03312018form8-k.htm",
+      "filed": "accepted 2018-05-01 16:09 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-18-000025",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000025/tmus03312018ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000025/tmus03312018ex992.htm"
+      ]
+    },
+    "R2018Q2": {
+      "published": "2018-08-02",
+      "title": "T-Mobile US, Inc. Q2 2018 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000044/tmus06302018form8-k.htm",
+      "filed": "accepted 2018-08-01 16:13 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-18-000044",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000044/tmus06302018ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000044/tmus06302018ex992.htm"
+      ]
+    },
+    "R2018Q3": {
+      "published": "2018-10-31",
+      "title": "T-Mobile US, Inc. Q3 2018 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000059/tmus09302018form8-k.htm",
+      "filed": "accepted 2018-10-30 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-18-000059",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000059/tmus09302018ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000059/tmus09302018ex992.htm"
+      ]
+    },
+    "R2018Q4": {
+      "published": "2019-02-07",
+      "title": "T-Mobile US, Inc. Q4 2018 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018form8-k.htm",
+      "filed": "accepted 2019-02-07 07:34 ET (before the open)",
+      "accession": "0001283699-19-000013",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000013/tmus12312018ex992.htm"
+      ]
+    },
+    "K2018": {
+      "published": "2019-02-07",
+      "title": "T-Mobile US, Inc. FY2018 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000015/tmus12312018form10-k.htm",
+      "filed": "accepted 2019-02-07 07:46 ET (before the open)",
+      "accession": "0001283699-19-000015",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2019Q1": {
+      "published": "2019-04-26",
+      "title": "T-Mobile US, Inc. Q1 2019 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000075/tmus03312019form8-k.htm",
+      "filed": "accepted 2019-04-25 16:17 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-19-000075",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000075/tmus03312019ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000075/tmus03312019ex992.htm"
+      ]
+    },
+    "R2019Q2": {
+      "published": "2019-07-26",
+      "title": "T-Mobile US, Inc. Q2 2019 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000105/tmus06302019form8-k.htm",
+      "filed": "accepted 2019-07-25 16:11 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-19-000105",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000105/tmus06302019ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000105/tmus06302019ex992.htm"
+      ]
+    },
+    "R2019Q3": {
+      "published": "2019-10-29",
+      "title": "T-Mobile US, Inc. Q3 2019 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000117/tmus09302019form8-k.htm",
+      "filed": "accepted 2019-10-28 16:11 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-19-000117",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000117/tmus09302019ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369919000117/tmus09302019ex992.htm"
+      ]
+    },
+    "R2019Q4": {
+      "published": "2020-02-07",
+      "title": "T-Mobile US, Inc. Q4 2019 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019form8-k.htm",
+      "filed": "accepted 2020-02-06 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-20-000025",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000025/tmus12312019ex992.htm"
+      ]
+    },
+    "K2019": {
+      "published": "2020-02-07",
+      "title": "T-Mobile US, Inc. FY2019 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000026/tmus-20191231.htm",
+      "filed": "accepted 2020-02-06 16:08 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-20-000026",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2020Q1": {
+      "published": "2020-05-07",
+      "title": "T-Mobile US, Inc. Q1 2020 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000104/tmus03312020form8-k.htm",
+      "filed": "accepted 2020-05-06 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-20-000104",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000104/tmus03312020ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000104/tmus03312020ex992.htm"
+      ]
+    },
+    "R2020Q2": {
+      "published": "2020-08-07",
+      "title": "T-Mobile US, Inc. Q2 2020 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/tmus-20200806.htm",
+      "filed": "accepted 2020-08-06 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-20-000161",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/ngtmus06302020ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000161/ngtmus06302020ex992.htm"
+      ]
+    },
+    "R2020Q3": {
+      "published": "2020-11-06",
+      "title": "T-Mobile US, Inc. Q3 2020 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000191/ngtmus09302020form8-k.htm",
+      "filed": "accepted 2020-11-05 16:05 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-20-000191",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000191/ngtmus09302020ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000191/ngtmus09302020ex992.htm"
+      ]
+    },
+    "R2020Q4": {
+      "published": "2021-02-05",
+      "title": "T-Mobile US, Inc. Q4 2020 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/tmus-20210204.htm",
+      "filed": "accepted 2021-02-04 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-21-000011",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/ng_tmus12312020ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000011/ng_tmus12312020ex992.htm"
+      ]
+    },
+    "K2020": {
+      "published": "2021-02-24",
+      "title": "T-Mobile US, Inc. FY2020 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000039/tmus-20201231.htm",
+      "filed": "accepted 2021-02-23 16:08 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-21-000039",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2021Q1": {
+      "published": "2021-05-05",
+      "title": "T-Mobile US, Inc. Q1 2021 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000087/tmus-20210504.htm",
+      "filed": "accepted 2021-05-04 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-21-000087",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000087/ng_tmus03312021ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000087/ng_tmus03312021ex992.htm"
+      ]
+    },
+    "R2021Q2": {
+      "published": "2021-07-30",
+      "title": "T-Mobile US, Inc. Q2 2021 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000142/tmus-20210729.htm",
+      "filed": "accepted 2021-07-29 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-21-000142",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000142/ng_tmus06302021ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000142/ng_tmus06302021ex992.htm"
+      ]
+    },
+    "R2021Q3": {
+      "published": "2021-11-03",
+      "title": "T-Mobile US, Inc. Q3 2021 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/tmus-20211102.htm",
+      "filed": "accepted 2021-11-02 16:02 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-21-000168",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/ng_tmus09302021ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369921000168/ng_tmus09302021ex992.htm"
+      ]
+    },
+    "R2021Q4": {
+      "published": "2022-02-03",
+      "title": "T-Mobile US, Inc. Q4 2021 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000009/tmus-20220202.htm",
+      "filed": "accepted 2022-02-02 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-22-000009",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000009/tmus12312021ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000009/tmus12312021ex992.htm"
+      ]
+    },
+    "K2021": {
+      "published": "2022-02-14",
+      "title": "T-Mobile US, Inc. FY2021 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000018/tmus-20211231.htm",
+      "filed": "accepted 2022-02-11 16:09 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-22-000018",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2022Q1": {
+      "published": "2022-04-27",
+      "title": "T-Mobile US, Inc. Q1 2022 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000077/tmus-20220427.htm",
+      "filed": "accepted 2022-04-27 06:58 ET (before the open)",
+      "accession": "0001283699-22-000077",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000077/tmus03312022ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000077/tmus03312022ex992.htm"
+      ]
+    },
+    "R2022Q2": {
+      "published": "2022-07-27",
+      "title": "T-Mobile US, Inc. Q2 2022 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000111/tmus-20220727.htm",
+      "filed": "accepted 2022-07-27 06:59 ET (before the open)",
+      "accession": "0001283699-22-000111",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000111/tmus06302022ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000111/tmus06302022ex992.htm"
+      ]
+    },
+    "R2022Q3": {
+      "published": "2022-10-28",
+      "title": "T-Mobile US, Inc. Q3 2022 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000140/tmus-20221027.htm",
+      "filed": "accepted 2022-10-27 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-22-000140",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000140/tmus09302022ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369922000140/tmus09302022ex992.htm"
+      ]
+    },
+    "R2022Q4": {
+      "published": "2023-02-01",
+      "title": "T-Mobile US, Inc. Q4 2022 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000007/tmus-20230201.htm",
+      "filed": "accepted 2023-02-01 07:03 ET (before the open)",
+      "accession": "0001283699-23-000007",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000007/tmus12312022ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000007/tmus12312022ex992.htm"
+      ]
+    },
+    "K2022": {
+      "published": "2023-02-15",
+      "title": "T-Mobile US, Inc. FY2022 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000016/tmus-20221231.htm",
+      "filed": "accepted 2023-02-14 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-23-000016",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2023Q1": {
+      "published": "2023-04-28",
+      "title": "T-Mobile US, Inc. Q1 2023 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000086/tmus-20230427.htm",
+      "filed": "accepted 2023-04-27 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-23-000086",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000086/tmus03312023ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000086/tmus03312023ex992.htm"
+      ]
+    },
+    "R2023Q2": {
+      "published": "2023-07-28",
+      "title": "T-Mobile US, Inc. Q2 2023 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000133/tmus-20230727.htm",
+      "filed": "accepted 2023-07-27 16:07 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-23-000133",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000133/tmus06302023ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000133/tmus06302023ex992.htm"
+      ]
+    },
+    "R2023Q3": {
+      "published": "2023-10-25",
+      "title": "T-Mobile US, Inc. Q3 2023 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000149/tmus-20231025.htm",
+      "filed": "accepted 2023-10-25 06:53 ET (before the open)",
+      "accession": "0001283699-23-000149",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000149/tmus09302023ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369923000149/tmus09302023ex992.htm"
+      ]
+    },
+    "R2023Q4": {
+      "published": "2024-01-26",
+      "title": "T-Mobile US, Inc. Q4 2023 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000004/tmus-20240125.htm",
+      "filed": "accepted 2024-01-25 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-24-000004",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000004/tmus12312023ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000004/tmus12312023ex992.htm"
+      ]
+    },
+    "K2023": {
+      "published": "2024-02-05",
+      "title": "T-Mobile US, Inc. FY2023 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000008/tmus-20231231.htm",
+      "filed": "accepted 2024-02-02 16:07 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-24-000008",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2024Q1": {
+      "published": "2024-04-26",
+      "title": "T-Mobile US, Inc. Q1 2024 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000062/tmus-20240425.htm",
+      "filed": "accepted 2024-04-25 16:06 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-24-000062",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000062/tmus03312024ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000062/tmus03312024ex992.htm"
+      ]
+    },
+    "R2024Q2": {
+      "published": "2024-07-31",
+      "title": "T-Mobile US, Inc. Q2 2024 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000109/tmus-20240731.htm",
+      "filed": "accepted 2024-07-31 07:00 ET (before the open)",
+      "accession": "0001283699-24-000109",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000109/tmus06302024ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000109/tmus06302024ex992.htm"
+      ]
+    },
+    "R2024Q3": {
+      "published": "2024-10-24",
+      "title": "T-Mobile US, Inc. Q3 2024 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000141/tmus-20241023.htm",
+      "filed": "accepted 2024-10-23 16:05 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-24-000141",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000141/tmus09302024ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369924000141/tmus09302024ex992.htm"
+      ]
+    },
+    "R2024Q4": {
+      "published": "2025-01-29",
+      "title": "T-Mobile US, Inc. Q4 2024 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000008/tmus-20250129.htm",
+      "filed": "accepted 2025-01-29 07:07 ET (before the open)",
+      "accession": "0001283699-25-000008",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000008/tmus12312024ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000008/tmus12312024ex992.htm"
+      ]
+    },
+    "K2024": {
+      "published": "2025-02-03",
+      "title": "T-Mobile US, Inc. FY2024 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000012/tmus-20241231.htm",
+      "filed": "accepted 2025-01-31 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-25-000012",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2025Q1": {
+      "published": "2025-04-25",
+      "title": "T-Mobile US, Inc. Q1 2025 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000078/tmus-20250424.htm",
+      "filed": "accepted 2025-04-24 16:04 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-25-000078",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000078/tmus03312025ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000078/tmus03312025ex992.htm"
+      ]
+    },
+    "R2025Q2": {
+      "published": "2025-07-24",
+      "title": "T-Mobile US, Inc. Q2 2025 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000116/tmus-20250723.htm",
+      "filed": "accepted 2025-07-23 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-25-000116",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000116/tmus06302025ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000116/tmus06302025ex992.htm"
+      ]
+    },
+    "R2025Q3": {
+      "published": "2025-10-23",
+      "title": "T-Mobile US, Inc. Q3 2025 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000153/tmus-20251023.htm",
+      "filed": "accepted 2025-10-23 07:00 ET (before the open)",
+      "accession": "0001283699-25-000153",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000153/tmus09302025ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369925000153/tmus09302025ex992.htm"
+      ]
+    },
+    "R2025Q4": {
+      "published": "2026-02-11",
+      "title": "T-Mobile US, Inc. Q4 2025 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000007/tmus-20260211.htm",
+      "filed": "accepted 2026-02-11 07:37 ET (before the open)",
+      "accession": "0001283699-26-000007",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000007/tmus12312025ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000007/tmus12312025ex992.htm"
+      ]
+    },
+    "K2025": {
+      "published": "2026-02-12",
+      "title": "T-Mobile US, Inc. FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm",
+      "filed": "accepted 2026-02-11 16:05 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-26-000010",
+      "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+    },
+    "R2026Q1": {
+      "published": "2026-04-29",
+      "title": "T-Mobile US, Inc. Q1 2026 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000062/tmus-20260428.htm",
+      "filed": "accepted 2026-04-28 16:03 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-26-000062",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000062/tmus03312026ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000062/tmus03312026ex992.htm"
+      ]
+    },
+    "R2026Q2": {
+      "published": "2026-07-23",
+      "title": "T-Mobile US, Inc. Q2 2026 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000100/tmus-20260723.htm",
+      "filed": "accepted 2026-07-23 06:29 ET (before the open)",
+      "accession": "0001283699-26-000100",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000100/tmus06302026ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000100/tmus06302026ex992.htm"
+      ]
+    },
+    "R2026Q3": {
+      "published": "2026-10-29",
+      "title": "T-Mobile US, Inc. Q3 2026 results (Form 8-K, earnings release and financial supplement)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus-20261028.htm",
+      "filed": "accepted 2026-10-28 16:02 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-26-000128",
+      "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex992.htm"
+      ]
+    },
+    "EIP": {
+      "published": "2018-01-22",
+      "title": "T-Mobile US, Inc. FY2016 retrospective reclassification, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312518015298/d527604d8k.htm",
+      "filed": "accepted 2018-01-22 07:56 ET (before the open)",
+      "accession": "0001193125-18-015298",
+      "supports": "Exhibit 99.1 moves imputed interest on installment receivables to revenue.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312518015298/d527604dex991.htm"
+      ]
+    },
+    "Flows": {
+      "published": "2018-06-19",
+      "title": "T-Mobile US, Inc. FY2017 cash flow recast, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000036/tmus06182018form8-k.htm",
+      "filed": "accepted 2018-06-18 16:11 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-18-000036",
+      "supports": "Exhibit 99.1. The revised cash flow presentation leaves income statement inputs unchanged.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000128369918000036/tmus06182018ex991.htm"
+      ]
+    },
+    "Sprint": {
+      "published": "2020-04-01",
+      "title": "T-Mobile US, Inc. Sprint closing, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312520093622/d886127d8k.htm",
+      "filed": "accepted 2020-04-01 09:23 ET (before the open)",
+      "accession": "0001193125-20-093622",
+      "supports": "Sprint closed April 1. T-Mobile withdrew standalone guidance. The last reported quarter still excludes Sprint."
+    },
+    "Update": {
+      "published": "2020-06-18",
+      "title": "T-Mobile US, Inc. June business update, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000114036120014081/nc10012662x1_8k.htm",
+      "filed": "accepted 2020-06-17 17:04 ET (after the close), so dated the next trading day",
+      "accession": "0001140361-20-014081",
+      "supports": "The company revised customer additions and costs in June and kept its EBITDA range."
+    },
+    "Plan": {
+      "published": "2024-09-18",
+      "title": "T-Mobile US, Inc. Capital Markets Day, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312524221282/d845022d8k.htm",
+      "filed": "accepted 2024-09-18 14:02 ET (during market hours)",
+      "accession": "0001193125-24-221282",
+      "supports": "The capital markets presentation announces a common dividend and multiyear service revenue targets.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312524221282/d845022dex991.htm"
+      ]
+    },
+    "Cellular": {
+      "published": "2025-08-06",
+      "title": "T-Mobile US, Inc. Acquisition of cellular assets, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312525173566/d26684d8k.htm",
+      "filed": "accepted 2025-08-05 16:30 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-25-173566",
+      "supports": "The acquisition closed August 1, after the quarter. These results still exclude the new business."
+    },
+    "UScellular": {
+      "published": "2025-09-04",
+      "title": "T-Mobile US, Inc. UScellular guidance update, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312525195398/d907284d8k.htm",
+      "filed": "accepted 2025-09-04 08:08 ET (before the open)",
+      "accession": "0001193125-25-195398",
+      "supports": "The additional service revenue and EBITDA estimates apply only to the acquired business.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312525195398/d907284dex991.htm"
+      ]
+    },
+    "Service": {
+      "published": "2026-02-11",
+      "title": "T-Mobile US, Inc. Capital Markets Day update, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287d8k.htm",
+      "filed": "accepted 2026-02-11 09:57 ET (during market hours)",
+      "accession": "0001193125-26-045679",
+      "supports": "The service revenue target omits equipment and other revenues. BASE uses reported total revenue growth.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287dex991.htm"
+      ]
+    },
+    "Reaffirm": {
+      "published": "2026-12-08",
+      "title": "T-Mobile US, Inc. December conference update, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855d8k.htm",
+      "filed": "accepted 2026-12-07 21:01 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-26-490052",
+      "supports": "The company reaffirmed its financial guidance.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm"
+      ]
+    },
+    "Synergies": {
+      "published": "2021-03-12",
+      "title": "T-Mobile US, Inc. Investor presentation, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312521077985/d85105d8k.htm",
+      "filed": "accepted 2021-03-11 17:22 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-21-077985",
+      "supports": "The service revenue target spans multiple years and covers a portion of sales.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000119312521077985/d85105dex991.htm"
+      ]
+    },
+    "Deal": {
+      "published": "2018-04-30",
+      "title": "T-Mobile US, Inc. Sprint merger announcement, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000110465918028086/a18-12444_18k.htm",
+      "filed": "accepted 2018-04-30 07:32 ET (before the open)",
+      "accession": "0001104659-18-028086",
+      "supports": "The proposed deal estimates describe a combined business. The reported results cover T-Mobile alone.",
+      "exhibits": [
+        "https://www.sec.gov/Archives/edgar/data/1283699/000110465918028086/a18-12444_1ex99d1.htm"
+      ]
+    },
+    "D20230925": {
+      "published": "2023-09-26",
+      "title": "T-Mobile US, Inc. First common dividend, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312523241344/d513575d8k.htm",
+      "filed": "accepted 2023-09-25 16:15 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-23-241344",
+      "supports": "Initial quarterly common cash dividend."
+    },
+    "D20260924": {
+      "published": "2026-09-25",
+      "title": "T-Mobile quarterly dividend announcement, 2026-09-24",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-announces-15-quarterly-dividend-increase",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20250918": {
+      "published": "2025-09-19",
+      "title": "T-Mobile quarterly dividend announcement, 2025-09-18",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-announces-16-quarterly-dividend-increase",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20260319": {
+      "published": "2026-03-20",
+      "title": "T-Mobile quarterly dividend announcement, 2026-03-19",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-0",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20251204": {
+      "published": "2025-12-05",
+      "title": "T-Mobile quarterly dividend announcement, 2025-12-04",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-1",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20250605": {
+      "published": "2025-06-06",
+      "title": "T-Mobile quarterly dividend announcement, 2025-06-05",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-2",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20250206": {
+      "published": "2025-02-07",
+      "title": "T-Mobile quarterly dividend announcement, 2025-02-06",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-3",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20241121": {
+      "published": "2024-11-22",
+      "title": "T-Mobile quarterly dividend announcement, 2024-11-21",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-4",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20240613": {
+      "published": "2024-06-14",
+      "title": "T-Mobile quarterly dividend announcement, 2024-06-13",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-5",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20240315": {
+      "published": "2024-03-18",
+      "title": "T-Mobile quarterly dividend announcement, 2024-03-15",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-6",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20240124": {
+      "published": "2024-01-25",
+      "title": "T-Mobile quarterly dividend announcement, 2024-01-24",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-7",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20261203": {
+      "published": "2026-12-04",
+      "title": "T-Mobile quarterly dividend announcement, 2026-12-03",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend-8",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "D20260615": {
+      "published": "2026-06-16",
+      "title": "T-Mobile quarterly dividend announcement, 2026-06-15",
+      "url": "https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-declares-quarterly-cash-dividend",
+      "supports": "Issued dividend per common share. Eligible the next trading day after announcement."
+    },
+    "A20171206": {
+      "published": "2017-12-06",
+      "title": "T-Mobile US, Inc. Capital return program, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369917000048/tmus12062017form8-k.htm",
+      "filed": "accepted 2017-12-06 08:02 ET (before the open)",
+      "accession": "0001283699-17-000048",
+      "supports": "Stock repurchase authorization"
+    },
+    "A20220908": {
+      "published": "2022-09-09",
+      "title": "T-Mobile US, Inc. Capital return program, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312522241026/d359205d8k.htm",
+      "filed": "accepted 2022-09-08 16:21 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-22-241026",
+      "supports": "Stock repurchase authorization"
+    },
+    "A20230906": {
+      "published": "2023-09-06",
+      "title": "T-Mobile US, Inc. Capital return program, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312523229438/d534499d8k.htm",
+      "filed": "accepted 2023-09-06 13:31 ET (during market hours)",
+      "accession": "0001193125-23-229438",
+      "supports": "Dividend and repurchase authorization"
+    },
+    "A20241213": {
+      "published": "2024-12-13",
+      "title": "T-Mobile US, Inc. Capital return program, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000114036124049266/ef20039877_8k.htm",
+      "filed": "accepted 2024-12-13 06:01 ET (before the open)",
+      "accession": "0001140361-24-049266",
+      "supports": "Dividend and repurchase authorization"
+    },
+    "A20251211": {
+      "published": "2025-12-12",
+      "title": "T-Mobile US, Inc. Capital return program, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312525315998/d13180d8k.htm",
+      "filed": "accepted 2025-12-11 16:19 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-25-315998",
+      "supports": "Dividend and repurchase authorization"
+    },
+    "A20260423": {
+      "published": "2026-04-24",
+      "title": "T-Mobile US, Inc. Capital return program, Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526173749/d114159d8k.htm",
+      "filed": "accepted 2026-04-23 16:16 ET (after the close), so dated the next trading day",
+      "accession": "0001193125-26-173749",
+      "supports": "Revised dividend and repurchase authorization"
+    },
+    "Search": {
+      "published": "2020-08-07",
+      "title": "T-Mobile US, Inc. Q2 2020 Form 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369920000165/tmus-20200630.htm",
+      "filed": "accepted 2020-08-06 17:09 ET (after the close), so dated the next trading day",
+      "accession": "0001283699-20-000165",
+      "supports": "Advertising and search receipts moved to service revenue. Prior periods are comparable as presented."
+    }
+  }
+}

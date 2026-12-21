@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  DT  ·  NYSE  ·  Deutsche Telekom AG ADR  ·  $18.18  ·  RETROSPECTIVE as of 2008-03-07
+  Signal: ✕ AVOID   Ratio B: 6.55x   Adj gap: -1.19  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2008-03-07; latest print Q4 2007 (2008-02-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, EUR bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Germany                       € 30.51  €30.51  €32.00    +0.00    +1.49
+    -5.4% revenue in FY2007
+  International                 € 31.63  €31.63  €33.18    +0.00    +1.55
+    +10.1% revenue in FY2007
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         € 62.14  €62.14  €65.18    +0.00    +3.04
+  FY2008E = FY2007 €62.516B × (1 − 0.6%: latest reported quarter, no group sales range); split pro rata to FY2007 domestic and international sales mix
+  Q4 2007 (2008-02-28) revenue €15.795B, -0.6% YoY and +0.6% QoQ. EBITDA +34.9% YoY.
+  EBIT margin +402.1 bp YoY. Operating cash margin -994.5 bp YoY. Parent profit +15.7% YoY.
+  Each ADR represents one ordinary share. ECB USD per EUR 1.5417 as of 2008-03-07.
+  Quarter versus year ago (€m). Revenue 15,795 vs 15,895, EBITDA 2,621 vs 1,943, EBIT -463 vs -1,105, operating cash 3,362 vs 4,964, parent profit -757 vs -898.
+  FY less nine months, with comparative columns as published. The annual report updates the classification of prior operating cash flows.
+  The annual outlook envisages stable adjusted EBITDA and free cash flow. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q4 2007 reported revenue growth in euros as the forward proxy.
+  R2007Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €37.2bn.
+  Watch OFFSHORE — The business services operation itself uses lower-cost delivery locations. Lower-cost delivery could put pressure on IT contract pricing.
+
+  Bridge checks use FY2007 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
+  FY2008E EPS check:  €62.140B × 3.92% pre-tax × (1 − 56.04%) ÷ 4.3400B  ≈  $0.38
+  FY2010E BEAR check: €62.140B × 3.92% pre-tax × (1 − 56.04%) ÷ 4.3420B  ≈  $0.38  (scenario $0.36)
+  FY2010E BULL check: €65.180B × 4.32% pre-tax × (1 − 56.04%) ÷ 4.3420B  ≈  $0.44  (scenario $1.13)
+  Every 1pp of pre-tax margin ≈ $0.097 EPS ≈ $1.53/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%     -0.6%  ⚠ BEAR  █░░░
+  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%    +34.9%  ★ XBULL  ████
+  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  +402.1bp  ★ XBULL  ████
+  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  -994.5bp  ⚠ BEAR  █░░░
+  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%    +15.7%  ▲ BULL  ███░
+  Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.75 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.56  →  Gap -1.19  [OVERVALUED]
+
+  Structural factors:
+    +  Network franchise. FY2007 international revenue 50.9% of group sales  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.9x FY08E vs a 15.8x 3.2-yr ex-FY07 median (51st percentile of its own range)  (-0.02 × 25%  =  -0.005)
+    -  Growth vs own history: Q4 2007 reported revenue growth -0.6% vs a 2.4% 2-yr median  (-0.30 × 20%  =  -0.060)
+    +  FY2007 net debt €37.2bn, operating cash €13.71bn  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     -0.6%     +3.0%   +3.6%  Customer or price pressure
+  EBITDA growth                         +34.9%    -42.0%  -76.9%  Service gross profit weakens
+  EBIT margin change                  +402.1bp  -420.0bp  -822.1bp  Operating costs outpace sales
+  Operating cash margin change        -994.5bp  -600.0bp  +394.5bp  Less cash collected per euro of sales
+  Parent net profit growth              +15.7%    -64.0%  -79.7%  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+
+  Bear composite:  1.55  →  Bear scenario price: ~$11.43  (model)  /  $4.03 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: net revenue went from +1.4% (Q3 2007) to -0.6% YoY (Q4 2007), +0.6% QoQ;
+  weaker network margins or cash collection would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13.
+  Today's normalized EPS:          $1.14  (FY2008E uses FY2006 diluted EPS €0.74 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2008 15.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15.97/share
+  Current $18.18 vs Updated EPP $15.97:  +14%  moderate distance to floor
+  Bear $4.03 vs Updated EPP $15.97:  -75%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                             3.0       +3.6   BASE floor (vs -0.6% now)
+  EBITDA growth                                -19.0      -53.9   BASE floor (vs +34.9% now)
+  EBIT margin change                          -420.0     -822.1   BASE floor (vs +402.1bp now)
+  Operating cash margin change                -400.0     +594.5   BASE floor (vs -994.5bp now)
+  Parent net profit growth                     -43.0      -58.7   BASE floor (vs +15.7% now)
+  Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $1.14 × (1+0.0%)² = $1.14
+  At 15x P/E (conservative):  $17.11/share
+  + Cumul. dividends (2yr):  +$2.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $17.11  (▼1.07 from $18.18)
+  Conservative total return:  +7.8% over 2yr  = +3.8%/yr CAGR
+
+  At 15.9x today, the conservative case assumes an exit at 15x.
+  Breakeven at that multiple needs FY2010E EPS of $1.05,
+  or -4.2%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $16.06  –  $23.05  (at 30% of range)
+  Annual dividend:      $1.20/share  (yield 6.6%)
+  Realized vol:         23% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $14.03  –  $22.33  ($18.18 ± 23%)
+  2-sigma range (1yr):  $9.89  –  $26.47
+  ────────────────────────────────────────────────────────────
+  Bear $4.03 is -3.4σ from the current price (1-yr volatility scale)
+  The ADR is +12% off its March
+  low (52 weeks) while net revenue went from +1.4% (Q3 2007) to -0.6% YoY (Q4 2007), +0.6% QoQ.
+  The current multiple is 15.9x against a 3.2-yr ex-FY07 median of 15.8x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.36   11.2x  $   4.03     9.3%      1.2%    +8.0pp  EPS -43.5%/yr (worst year FY05-FY06, capped at 0%); P/E to its 10th pct
+  BASE        1.13   15.8x  $  17.85    32.4%      4.3%   +28.1pp  EPS -0.6%/yr (quarterly sales growth + margin + buyback); P/E at its 3.2-yr ex-FY07 median
+  BULL        1.13   18.0x  $  20.34    49.1%     15.0%   +34.1pp  EPS -0.6%/yr (FY05-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.13   18.8x  $  21.24     9.3%     79.5%   -70.2pp  EPS -0.6%/yr (no 2-yr run in FY05-FY06: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $18.11  /  Market EV: $20.75  /  Current: $18.18
+  Conservative EV (2yr, ④): $17.11 + $2.48 divs = $19.59 total value
+  Return to Bear $4.03 is -77.8%. Return to Bull $20.34 is +11.9%. Ratio B 6.55x  →  ✕ AVOID
+  The 15%/yr hurdle requires $24.04 in two years, above the BULL case.
+  At the median 15.8x, that target requires $1.52 per ADR or +15.5% EPS CAGR before dividends, holding FX fixed.
+  The closest market composite is 3.75 against a model reading of 2.56.
+  Warning — Closest grid EV $20.75 misses the hurdle target by $3.30. Interpret the composite gap with caution.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.55x     +14%    -1.19  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.57x     +14%    -1.24  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +14%    -1.24  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           5.06x     +14%    -1.19  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           9.21x     +14%    -1.21  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.55x     +14%    -0.89  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.55x      -6%    -0.99  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.55x     +14%    -1.19  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next Q1 release — revenue against the Q4 2007 reported revenue growth: -0.6% YoY
+  (2) Network economics — EBIT margin +402.1 bp YoY in Q4 2007
+    (3) Operating cash generation versus sales, now -994.5 bp YoY
+    (4) Currency exposure. FY2007 international revenue 50.9% of group sales. A weaker euro lowers translated ADR earnings.
+  (5) Capital at 16x — FY2007 gross dividend proposal €0.78 per ordinary share ($1.20 per ADR at current FX, before fees and withholding)
+  ✕ AVOID  |  EPP floor $15.97  |  ADD below ~$15.17  |  TRIM above $20.34
+════════════════════════════════════════════════════════════════════════
+

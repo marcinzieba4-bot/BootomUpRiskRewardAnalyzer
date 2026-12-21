@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $16.28  ·  RETROSPECTIVE as of 2020-02-28
+  Signal: ◉ BUY   Ratio B: 0.55x   Adj gap: +1.79  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2020-02-28; latest print Q4 2019 (2020-02-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, EUR bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Germany                       € 25.89  €25.89  €27.40    +0.00    +1.51
+    +0.8% revenue in FY2019
+  International                 € 58.99  €58.99  €62.43    +0.00    +3.44
+    +9.1% revenue in FY2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         € 84.88  €84.88  €89.83    +0.00    +4.95
+  FY2020E = FY2019 €80.531B × (1 + 5.4%: latest reported quarter, no group sales range); split pro rata to FY2019 domestic and international sales mix
+  Q4 2019 (2020-02-19) revenue €21.362B, +5.4% YoY and +6.7% QoQ. EBITDA +29.3% YoY.
+  EBIT margin +371.0 bp YoY. Operating cash margin +420.2 bp YoY. Parent profit +251.7% YoY.
+  Each ADR represents one ordinary share. ECB USD per EUR 1.0977 as of 2020-02-28.
+  Quarter versus year ago (€m). Revenue 21,362 vs 20,261, EBITDA 6,644 vs 5,137, EBIT 1,792 vs 948, operating cash 5,543 vs 4,406, parent profit 654 vs -431.
+  FY less nine months, with comparative columns as published. Lease capitalization affects EBITDA and operating cash flow. The series retains the published comparators.
+  The annual outlook envisages higher revenue. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q4 2019 reported revenue growth in euros as the forward proxy. The annual report still treats the Sprint agreement as conditional.
+  R2019Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €76.0bn.
+  Watch OFFSHORE — The report identifies weakness in traditional IT outsourcing. Lower-cost delivery could put pressure on IT contract pricing.
+  Watch CLOUD — The report identifies weakness in traditional IT outsourcing. Hosted services can replace traditional IT outsourcing.
+  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+
+  Bridge checks use FY2019 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
+  FY2020E EPS check:  €84.880B × 9.02% pre-tax × (1 − 27.45%) ÷ 4.7430B  ≈  $1.28
+  FY2022E BEAR check: €84.880B × 9.02% pre-tax × (1 − 27.45%) ÷ 4.8380B  ≈  $1.26  (scenario $0.60)
+  FY2022E BULL check: €89.830B × 9.42% pre-tax × (1 − 27.45%) ÷ 4.8380B  ≈  $1.39  (scenario $1.06)
+  Every 1pp of pre-tax margin ≈ $0.143 EPS ≈ $3.09/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%     +5.4%  ★ XBULL  ████
+  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%    +29.3%  ★ XBULL  ████
+  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  +371.0bp  ★ XBULL  ████
+  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  +420.2bp  ★ XBULL  ████
+  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%   +251.7%  ★ XBULL  ████
+  Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.70 / 4.00
+  Market composite:   2.20 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.29  ·  EPP-distance adj +0.00  →  Adj composite 3.99  →  Gap +1.79  [UNDERVALUED]
+
+  Structural factors:
+    +  Network franchise. FY2019 international revenue 69.5% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.1x FY20E vs a 21.7x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (13th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 2019 reported revenue growth +5.4% vs a 3.4% 9-yr median  (+0.20 × 20%  =  +0.040)
+    +  FY2019 net debt €76.0bn, operating cash €23.07bn  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +5.4%     +3.0%   -2.4%  Customer or price pressure
+  EBITDA growth                         +29.3%    -42.0%  -71.3%  Service gross profit weakens
+  EBIT margin change                  +371.0bp  -420.0bp  -791.0bp  Operating costs outpace sales
+  Operating cash margin change        +420.2bp  -600.0bp  -1020.2bp  Less cash collected per euro of sales
+  Parent net profit growth             +251.7%    -64.0%  -315.7%  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+
+  Bear composite:  1.55  →  Bear scenario price: ~$16.81  (model)  /  $10.74 (defined)
+  Bear probability (proxy model):  1.4%
+
+  KEY TRIGGER: net revenue went from +4.8% (Q3 2019) to +5.4% YoY (Q4 2019), +6.7% QoQ;
+  weaker network margins or cash collection would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21, FY2018 €0.46.
+  Today's normalized EPS:          $0.90  (FY2020E uses FY2019 diluted EPS €0.82 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2010 21.8x, 2014 15.9x, 2015 17.7x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 17.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15.30/share
+  Current $16.28 vs Updated EPP $15.30:  +6%  moderate distance to floor
+  Bear $10.74 vs Updated EPP $15.30:  -30%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                             3.0       -2.4   BASE floor (vs +5.4% now)
+  EBITDA growth                                -19.0      -48.3   BASE floor (vs +29.3% now)
+  EBIT margin change                          -420.0     -791.0   BASE floor (vs +371.0bp now)
+  Operating cash margin change                -400.0     -820.2   BASE floor (vs +420.2bp now)
+  Parent net profit growth                     -43.0     -294.7   BASE floor (vs +251.7% now)
+  Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $0.90 × (1+2.4%)² = $0.94
+  At 21x P/E (conservative):  $19.82/share
+  + Cumul. dividends (2yr):  +$1.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $19.82  (▲3.54 from $16.28)
+  Conservative total return:  +30.1% over 2yr  = +14.1%/yr CAGR
+
+  At 18.1x today, the conservative case assumes an exit at 21x.
+  Breakeven at that multiple needs FY2022E EPS of $0.71,
+  or -11.1%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $15.93  –  $18.06  (at 16% of range)
+  Annual dividend:      $0.66/share  (yield 4.0%)
+  Realized vol:         15% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.47
+  1-sigma range (1yr):  $13.85  –  $18.71  ($16.28 ± 15%)
+  2-sigma range (1yr):  $11.43  –  $21.13
+  ────────────────────────────────────────────────────────────
+  Bear $10.74 is -2.3σ from the current price (1-yr volatility scale)
+  The ADR is +2% off its January
+  low (52 weeks) while net revenue went from +4.8% (Q3 2019) to +5.4% YoY (Q4 2019), +6.7% QoQ.
+  The current multiple is 18.1x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 21.7x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.60   17.9x  $  10.74     1.4%     14.7%   -13.3pp  EPS -18.3%/yr (worst year FY10-FY19 ex-FY11 ex-FY12 ex-FY13 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        0.98   21.7x  $  21.27     4.9%     51.3%   -46.4pp  EPS +4.4%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median
+  BULL        1.06   24.9x  $  26.39    17.1%     28.6%   -11.5pp  EPS +8.6%/yr (FY10-FY19 ex-FY11 ex-FY12 ex-FY13 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.06   26.3x  $  27.88    76.6%      5.4%   +71.2pp  EPS +8.6%/yr (best 2-yr run FY10-FY19 ex-FY11 ex-FY12 ex-FY13 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27.06  /  Market EV: $21.55  /  Current: $16.28
+  Conservative EV (2yr, ④): $19.82 + $1.36 divs = $21.18 total value
+  Return to Bear $10.74 is -34.0%. Return to Bull $26.39 is +62.1%. Ratio B 0.55x  →  ◉ BUY
+  The 15%/yr hurdle requires $21.53 in two years, between the BASE and BULL cases.
+  At the median 21.7x, that target requires $0.99 per ADR or +5.0% EPS CAGR before dividends, holding FX fixed.
+  The closest market composite is 2.20 against a model reading of 3.99.
+  At that level, the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.55x      +6%    +1.79  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.44x      +6%    +2.16  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.84x      +6%    +1.32  UNDERVALUED / ACCUMULATE
+  Scenario EPS × 1.015²                           0.48x      +6%    +1.91  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.63x      +6%    +1.68  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.55x      +6%    +2.09  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.55x     -10%    +1.99  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.55x      +6%    +2.12  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next Q1 release — revenue against the Q4 2019 reported revenue growth: +5.4% YoY
+  (2) Network economics — EBIT margin +371.0 bp YoY in Q4 2019
+    (3) Operating cash generation versus sales, now +420.2 bp YoY
+    (4) Currency exposure. FY2019 international revenue 69.5% of group sales. A weaker euro lowers translated ADR earnings.
+  (5) Capital at 18x — FY2019 gross dividend proposal €0.60 per ordinary share ($0.66 per ADR at current FX, before fees and withholding)
+  ◉ BUY  |  EPP floor $15.30  |  ADD below ~$18.08  |  TRIM above $26.39
+════════════════════════════════════════════════════════════════════════
+

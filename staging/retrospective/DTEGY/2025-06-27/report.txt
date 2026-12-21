@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $36.39  ·  RETROSPECTIVE as of 2025-06-27
+  Signal: ◉ BUY   Ratio B: 0.47x   Adj gap: +2.20  [UNDERVALUED]
+  Point-in-time: 22 sources, latest published 2025-06-27; latest print Q1 2025 (2025-05-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, EUR bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Germany                       € 29.22  €29.22  €32.76    +0.00    +3.54
+    +6.5% revenue in FY2024
+  International                 € 94.07  €94.07  €105.46    +0.00   +11.39
+    +2.4% revenue in FY2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         €123.29  €123.29  €138.22    +0.00   +14.93
+  FY2025E = FY2024 €115.769B × (1 + 6.5%: latest reported quarter, no group sales range); split pro rata to FY2024 domestic and international sales mix
+  Q1 2025 (2025-05-15) revenue €29.755B, +6.5% YoY and -3.8% QoQ. EBITDA +8.7% YoY.
+  EBIT margin +239.0 bp YoY. Operating cash margin +314.0 bp YoY. Parent profit +43.5% YoY.
+  Each ADR represents one ordinary share. ECB USD per EUR 1.1704 as of 2025-06-27.
+  Quarter versus year ago (€m). Revenue 29,755 vs 27,942, EBITDA 12,779 vs 11,760, EBIT 6,766 vs 5,686, operating cash 11,172 vs 9,614, parent profit 2,845 vs 1,982.
+  Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
+  The annual outlook envisages higher sales and adjusted EPS near €2.00. The 4% growth target is a multi-year average. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q1 2025 reported revenue growth in euros as the forward proxy. Q1 adjusted EBITDA after leases outlook ~€45.0bn.
+  R2024Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €137.3bn.
+  Watch OFFSHORE — Enterprise clients are migrating from traditional outsourcing to hosted services. Lower-cost delivery could put pressure on IT contract pricing.
+  Watch CLOUD — Enterprise clients are migrating from traditional outsourcing to hosted services. Hosted services can replace traditional IT outsourcing.
+  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+  Watch GENAI — Enterprise clients are migrating from traditional outsourcing to hosted services. Automation could reduce the hours needed for IT and support contracts.
+
+  Bridge checks use FY2024 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
+  FY2025E EPS check:  €123.290B × 19.83% pre-tax × (1 − 23.09%) ÷ 4.9380B  ≈  $4.46
+  FY2027E BEAR check: €123.290B × 19.83% pre-tax × (1 − 23.09%) ÷ 5.0271B  ≈  $4.38  (scenario $1.77)
+  FY2027E BULL check: €138.220B × 20.23% pre-tax × (1 − 23.09%) ÷ 5.0271B  ≈  $5.01  (scenario $3.44)
+  Every 1pp of pre-tax margin ≈ $0.225 EPS ≈ $4.07/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%     +6.5%  ★ XBULL  ████
+  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%     +8.7%  ★ XBULL  ████
+  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  +239.0bp  ★ XBULL  ████
+  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  +314.0bp  ★ XBULL  ████
+  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%    +43.5%  ▲ BULL  ███░
+  Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.55 / 4.00
+  Market composite:   1.79 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.24  ·  EPP-distance adj +0.20  →  Adj composite 3.99  →  Gap +2.20  [UNDERVALUED]
+
+  Structural factors:
+    +  Network franchise. FY2024 international revenue 76.3% of group sales  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.7x FY25E vs a 18.1x 10-yr ex-FY18 ex-FY23 median (27th percentile of its own range)  (+0.38 × 25%  =  +0.095)
+    +  Growth vs own history: Q1 2025 reported revenue growth +6.5% vs a 5.6% 9-yr median  (+0.09 × 20%  =  +0.018)
+    +  FY2024 net debt €137.3bn, operating cash €39.87bn  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +6.5%     +3.0%   -3.5%  Customer or price pressure
+  EBITDA growth                          +8.7%    -42.0%  -50.7%  Service gross profit weakens
+  EBIT margin change                  +239.0bp  -420.0bp  -659.0bp  Operating costs outpace sales
+  Operating cash margin change        +314.0bp  -600.0bp  -914.0bp  Less cash collected per euro of sales
+  Parent net profit growth              +43.5%    -64.0%  -107.5%  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+
+  Bear composite:  1.55  →  Bear scenario price: ~$40.24  (model)  /  $18.94 (defined)
+  Bear probability (proxy model):  2.0%
+
+  KEY TRIGGER: net revenue went from +5.3% (Q4 2024) to +6.5% YoY (Q1 2025), -3.8% QoQ;
+  weaker network margins or cash collection would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2018 €0.46, FY2023 €3.57.
+  Today's normalized EPS:          $2.66  (FY2025E uses FY2024 diluted EPS €2.27 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2015 19.8x, 2016 24.1x, 2017 19.9x, 2019 17.1x, 2020 12.0x, 2021 16.9x, 2022 9.4x, 2024 9.1x, 2025 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $42.51/share
+  Current $36.39 vs Updated EPP $42.51:  -14%  ✓ BELOW panic floor — deep-value zone
+  Bear $18.94 vs Updated EPP $42.51:  -55%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                             3.0       -3.5   BASE floor (vs +6.5% now)
+  EBITDA growth                                -19.0      -27.7   BASE floor (vs +8.7% now)
+  EBIT margin change                          -420.0     -659.0   BASE floor (vs +239.0bp now)
+  Operating cash margin change                -400.0     -714.0   BASE floor (vs +314.0bp now)
+  Parent net profit growth                     -43.0      -86.5   BASE floor (vs +43.5% now)
+  Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $2.66 × (1+3.6%)² = $2.85
+  At 18x P/E (conservative):  $51.33/share
+  + Cumul. dividends (2yr):  +$2.17/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $51.33  (▲14.94 from $36.39)
+  Conservative total return:  +47.0% over 2yr  = +21.3%/yr CAGR
+
+  At 13.7x today, the conservative case assumes an exit at 18x.
+  Breakeven at that multiple needs FY2027E EPS of $1.90,
+  or -15.4%/yr from the normalized EPS base.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $25.04  –  $39.04  (at 81% of range)
+  Annual dividend:      $1.05/share  (yield 2.9%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.26
+  1-sigma range (1yr):  $28.28  –  $44.50  ($36.39 ± 22%)
+  2-sigma range (1yr):  $20.16  –  $52.62
+  ────────────────────────────────────────────────────────────
+  Bear $18.94 is -2.2σ from the current price (1-yr volatility scale)
+  The ADR is +44% off its June
+  low (52 weeks) while net revenue went from +5.3% (Q4 2024) to +6.5% YoY (Q1 2025), -3.8% QoQ.
+  The current multiple is 13.7x against a 10-yr ex-FY18 ex-FY23 median of 18.1x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.77   10.7x  $  18.94     2.0%     30.1%   -28.1pp  EPS -18.3%/yr (worst year FY15-FY24 ex-FY18 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE        2.96   18.1x  $  53.58     7.0%     52.1%   -45.1pp  EPS +5.6%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY18 ex-FY23 median
+  BULL        3.44   21.4x  $  73.62    24.5%     14.9%    +9.5pp  EPS +13.8%/yr (FY15-FY24 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.86   25.2x  $ 122.47    66.5%      2.8%   +63.7pp  EPS +35.3%/yr (best 2-yr run FY15-FY24 ex-FY18 ex-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $103.61  /  Market EV: $48.10  /  Current: $36.39
+  Conservative EV (2yr, ④): $51.33 + $2.17 divs = $53.50 total value
+  Return to Bear $18.94 is -48.0%. Return to Bull $73.62 is +102.3%. Ratio B 0.47x  →  ◉ BUY
+  The 15%/yr hurdle requires $48.13 in two years, at or below the BASE case.
+  At the median 18.1x, that target requires $2.66 per ADR or +0.0% EPS CAGR before dividends, holding FX fixed.
+  The closest market composite is 1.79 against a model reading of 3.99.
+  At that level, the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.47x     -14%    +2.20  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.26x     -14%    +2.43  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.73x     -14%    +1.71  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.43x     -14%    +2.25  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.51x     -14%    +2.15  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.47x     -14%    +2.50  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.47x     -28%    +2.20  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.47x     -14%    +2.33  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next Q2 release — revenue against the Q1 2025 reported revenue growth: +6.5% YoY
+  (2) Network economics — EBIT margin +239.0 bp YoY in Q1 2025
+    (3) Operating cash generation versus sales, now +314.0 bp YoY
+    (4) Currency exposure. FY2024 international revenue 76.3% of group sales. A weaker euro lowers translated ADR earnings.
+  (5) Capital at 14x — FY2024 gross dividend proposal €0.90 per ordinary share ($1.05 per ADR at current FX, before fees and withholding)
+  ◉ BUY  |  EPP floor $42.51  |  ADD below ~$45.54  |  TRIM above $73.62
+════════════════════════════════════════════════════════════════════════
+

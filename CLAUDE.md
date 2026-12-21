@@ -37,5 +37,7 @@ touching either directory.
   until the ticker change in January 2026. Its P/E history starts in FY2006 after the Putnam recast. Its dividend
   changes enter the session after declaration. Keep the two overlapping cost signals visible as a limitation.
   The three FINDINGS.md files, their table generator and outcomes are hindsight only.
+- **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
+
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

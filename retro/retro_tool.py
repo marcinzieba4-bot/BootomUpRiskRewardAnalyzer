@@ -38,6 +38,7 @@ Usage
 """
 import argparse
 import contextlib
+import csv
 import datetime as dt
 import glob
 import io
@@ -148,8 +149,51 @@ def pit_checks(g, src, tax):
 # ─────────────────────────────────────────────────────────────────────────────
 # Prices (Yahoo chart API, cached; used for the as-of price check and outcomes)
 # ─────────────────────────────────────────────────────────────────────────────
+def correct_adr_quotes(symbol, data):
+    """Repair a vendor symbol collision in a newly decoded chart, leaving the cache intact.
+
+    DTEGY contains the OHLC and volume series of Dynatrace (DT) over
+    2019-10-16 through 2019-10-31. The replacement ADR prices are split-only
+    OHLC. The vendor-adjusted total-return column has no reliable substitute.
+    """
+    if symbol != "DTEGY":
+        return data
+    path = os.path.join(ROOT, "retro", "generators", "dtegy", "adr_october_2019.csv")
+    with open(path, newline="", encoding="utf-8") as fh:
+        fixes = {r["date"]: r for r in csv.DictReader(fh)}
+    if len(fixes) != 12 or min(fixes) != "2019-10-16" or max(fixes) != "2019-10-31":
+        raise ValueError("Check the October 2019 DTEGY quote bridge")
+    quote = data["indicators"]["quote"][0]
+    offset = data["meta"]["gmtoffset"]
+    for i, t in enumerate(data["timestamp"]):
+        day = dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+        if day not in fixes:
+            continue
+        row = fixes.pop(day)
+        for key in ("open", "high", "low", "close"):
+            quote[key][i] = float(row[key])
+        if "volume" in quote:
+            quote["volume"][i] = round(float(row["volume_millions"]) * 1_000_000)
+        for series in data["indicators"].get("adjclose", []):
+            series["adjclose"][i] = None
+    if fixes:
+        raise ValueError(f"Missing DTEGY trading dates {sorted(fixes)}")
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
+    if symbol == "EA":
+        # After the take-private Yahoo returns only the final close.
+        if __package__:
+            from .ea_prices import chart as ea_chart
+        else:
+            # Isolated CLI runs omit the script directory from sys.path.
+            here = os.path.dirname(os.path.abspath(__file__))
+            if here not in sys.path:
+                sys.path.insert(0, here)
+            from ea_prices import chart as ea_chart
+        return ea_chart(CACHE)
     os.makedirs(CACHE, exist_ok=True)
     fp = os.path.join(CACHE, f"{symbol.replace('^', '_')}.json")
     if not os.path.exists(fp) or (dt.datetime.now().timestamp() - os.path.getmtime(fp)) > 86400:
@@ -159,7 +203,7 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return json.load(fh)["chart"]["result"][0]
+        return correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0])
 
 
 def split_factor(d, date):
@@ -284,11 +328,35 @@ def total_return(closes, divs, start, end):
     return d1, p1, (p1 + cash) / p0 - 1, cash
 
 
+def att_cash(chart_data, divs):
+    """Match T cash to the share basis of the closes before computing returns.
+
+    The vendor reports original dollars, even before the WarnerMedia factor,
+    and rounds the later $0.2775 rate to $0.278. Keep the actual ex-dates.
+    The dividend schedule is used only when scoring the frozen reports.
+    """
+    with open(os.path.join(ROOT, "retro", "facts", "T.json"), encoding="utf-8") as fh:
+        rates = json.load(fh)["dividends"]
+    fixed = []
+    for day, amount in divs:
+        if "2008-01-01" <= day <= "2026-12-18":
+            rate = max((r for r in rates if r["published"] <= day), key=lambda r: r["published"])["quarterly"]
+            factor = split_factor(chart_data, day)
+            # Also accept a future feed that has already converted the cash.
+            if min(abs(amount - rate), abs(amount * factor - rate)) > .00051:
+                raise ValueError(f"T dividend on {day} differs from the public rate")
+            amount = rate / factor
+        fixed.append((day, amount))
+    return fixed
+
+
 def cmd_outcome(folder):
     with open(os.path.join(folder, "analysis.json"), encoding="utf-8") as fh:
         a = json.load(fh)
     g, _, _ = load_model(folder)
     closes, divs = fetch_prices(g.get("YAHOO_SYMBOL", a["ticker"]))
+    if a["ticker"] == "T":
+        divs = att_cash(chart("T"), divs)
     bc, bd = fetch_prices(g.get("BENCHMARK", "SPY"))
     as_of, today = a["as_of"], max(closes)
     # prices and dividends on the AS_OF share basis, like the model's own price (UNP 2008: x4 for two later 2:1 splits)
@@ -328,6 +396,13 @@ def cmd_outcome(folder):
                          "low": {"date": lo, "price": round(closes[lo], 2)},
                          "max_drawdown_pct": round(mdd * 100, 1),
                          "return_to_avg_price_m12_m24_pct": round((sum(late) / len(late) / a["price"] - 1) * 100, 1) if late else None}}
+    if a["ticker"] == "EA":
+        out["data_source"] = chart("EA")["meta"]["source"] + ". Benchmark SPY via Yahoo Finance."
+    if a["ticker"] == "DTEGY" and "2016-10-16" <= as_of <= "2019-10-31":
+        out["data_source"] += ". DTEGY quotes for October 16–31, 2019 from Macrotrends."
+    if a["ticker"] == "T":
+        out["data_source"] = ("Yahoo Finance T closes and ex-dates, SPY closes and dividends. "
+                              "AT&T declared rates in the 2008-2026 ledger on the same share basis as the closes.")
     sc = a["metrics"].get("scenarios")
     if sc and "2y" in horizons:
         p2 = horizons["2y"]["price"]
@@ -412,11 +487,22 @@ def cmd_series(ticker):
            "months 12-24 (endpoint-robust), and whether the price-state call held.", "",
            "| as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |",
            "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    # Match the most recent full report by source ID. An exhibit title
+    # can omit the quarter or say "preliminary results" for the next one.
+    print_ids = {}
+    if ticker.upper() in ("TTWO", "TMUS", "VZ", "T", "DTEGY", "EA"):
+        path = os.path.join(ROOT, "retro", "facts", ticker.upper() + ".json")
+        with open(path, encoding="utf-8") as fh:
+            print_ids = {p["source"]: p["quarter"] for p in json.load(fh)["prints"]}
     for r in sorted(rows, key=lambda x: x["as_of"]):
         with open(os.path.join(ROOT, r["path"], "analysis.json"), encoding="utf-8") as fh:
             a = json.load(fh)
         results = [s for s in a["sources"] if " results " in f" {s['title']} "]
         known = max(results, key=lambda s: s["published"])["title"].split(" (")[0] if results else "-"
+        if print_ids:
+            current = max((s for s in a["sources"] if s["id"] in print_ids),
+                          key=lambda s: s["published"])
+            known = print_ids[current["id"]] + " results"
         rob = a.get("robustness") or []
         same = sum(1 for x in rob if x.get("price_state") == r["price_state"])
         o = r["outcome"] or {}

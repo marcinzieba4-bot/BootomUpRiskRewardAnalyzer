@@ -1,0 +1,280 @@
+#!/usr/bin/env python3
+"""Build a T-Mobile US retrospective from the dated issuer ledger and Yahoo caches.
+
+    python3 retro/build_tmus.py --weekly 2014-01-06 2017-12-29
+    python3 retro/build_tmus.py 2016-02-18
+
+No MetroPCS price enters a statistic. See retro/generators/tmus/README.md
+for the valuation gate, normalization, Rule T and event review.
+"""
+import argparse
+from datetime import date, datetime
+import json
+import math
+from pathlib import Path
+from statistics import median
+
+from build_acn import MONTHS, load_series, minus_years, weekly_dates
+import retro_tool
+
+RETRO = Path(__file__).resolve().parent
+SYMBOL = "TMUS"
+FACTS = RETRO / "facts" / "TMUS.json"
+ENGINE = RETRO / "templates" / "tmus_engine.py.tmpl"
+OUT = RETRO.parent / "staging" / "retrospective" / SYMBOL
+
+
+def pct(a, b):
+    return (a/b-1)*100
+
+
+def compare(now, prior):
+    """Use matched rows. Churn is monthly percent. Service costs exclude depreciation."""
+    data = dict(sales_pct=pct(now["revenue"], prior["revenue"]),
+                service_pct=pct(now["service"], prior["service"]),
+                margin_bp=(now["op"]/now["revenue"] - prior["op"]/prior["revenue"]) * 10000)
+    if "service_cost" in now and "service_cost" in prior:
+        data["cost_bp"] = (now["service_cost"]/now["service"] - prior["service_cost"]/prior["service"]) * 10000
+    if "phone_churn" in now and "phone_churn" in prior:
+        data["churn_bp"] = (now["phone_churn"] - prior["phone_churn"]) * 100
+    return data
+
+
+def rule_t(calibration):
+    values = {}
+    years = calibration["years"]
+    for y in sorted(years)[1:]:
+        pair = compare(years[y], years[str(int(y)-1)])
+        for k, value in pair.items():
+            values.setdefault(k, []).append(value)
+    thresholds = {}
+    for key, series in values.items():
+        assert len(series) >= 2
+        descending = key in ("cost_bp", "churn_bp")
+        worst, best = (max(series), min(series)) if descending else (min(series), max(series))
+        mid = median(series)
+        unit = 10 if key.endswith("_bp") else 1
+        thresholds[key] = tuple(math.floor(val / unit + .5) * unit for val in (2*worst-mid, worst, mid, best))
+    return thresholds
+
+
+def market(as_of, prices, spx, eps, fy):
+    """Calendar fiscal year. Excluded fiscal years lose P/E observations only."""
+    now = prices[as_of][2]
+    first = minus_years(as_of, 10)
+    dates = sorted(d for d in prices if first < d <= as_of and int(d[:4]) >= min(eps))
+    last_year = [d for d in dates if d > minus_years(as_of, 1)]
+    common = [d for d in last_year if d in spx]
+    def returns(data):
+        return [math.log(data[b][2]/data[a][2]) for a, b in zip(common, common[1:])]
+    stock, index = returns(prices), returns(spx)
+    mu, benchmark = sum(stock)/len(stock), sum(index)/len(index)
+    vol = math.sqrt(sum((x-mu)**2 for x in stock) / len(stock) * 252)
+    beta = sum((x-mu)*(y-benchmark) for x, y in zip(stock, index)) / sum((y-benchmark)**2 for y in index)
+    anchor = eps[max(eps)]
+    pe, omitted = {}, set()
+    for d in dates:
+        y = int(d[:4])
+        if y >= fy:
+            pe[d] = prices[d][2]/anchor
+        elif y in eps:
+            pe[d] = prices[d][2]/eps[y]
+        else:
+            omitted.add(y)
+    ranked = sorted(pe.values())
+    pctls = dict(p5=.05, p10=.10, p25=.25, median=.50, p75=.75, p90=.90, max=1)
+    lows = {}
+    for d, val in pe.items():
+        if d[:4] not in lows or val < lows[d[:4]][0]:
+            lows[d[:4]] = val, d
+    duration = (date.fromisoformat(as_of) - date.fromisoformat(min(pe))).days/365.25
+    label = "10-yr" if duration > 9.9 else f"{duration:.1f}-yr"
+    low = min(last_year, key=lambda d: prices[d][2])
+    return dict(CURRENT_PRICE=round(now, 2),
+                PE_PCTL={k: round(ranked[int(x*(len(ranked)-1))], 1) for k, x in pctls.items()},
+                PE_NOW_PCTL=round(sum(x <= now/anchor for x in ranked)/len(ranked)*100),
+                WINDOW_LABEL=label + "".join(f" ex-FY{y%100:02d}" for y in sorted(omitted)),
+                PE_WINDOW_START=min(pe), PE_OBSERVATIONS=len(ranked),
+                YEARLY_MIN_PE=[(k, round(v, 1), d) for k, (v, d) in lows.items()],
+                VOL_ANNUAL_PCT=round(vol, 3), VOL_BETA=round(beta, 2),
+                VOL_52W_LOW=round(min(prices[d][1] for d in last_year), 2),
+                VOL_52W_HIGH=round(max(prices[d][0] for d in last_year), 2),
+                REF_LOW=round(prices[low][2], 2), REF_LOW_LABEL=MONTHS[int(low[5:7])-1])
+
+
+def build(as_of, facts, raw, spx, engine, out):
+    if as_of not in raw or as_of > "2026-12-11":
+        raise ValueError(f"{as_of} is outside covered trading dates")
+    if as_of < facts["first_eligible"]:
+        raise ValueError(f"{as_of} predates the first qualifying annual earnings of TMUS")
+    def visible(category):
+        return [row for row in facts[category] if row["published"] <= as_of]
+    cal = facts["rule_t"]
+    assert cal["published"] <= as_of
+    listed = [r for r in visible("listings") if r["effective"] <= as_of]
+    annual, profile = visible("history_vintages")[-1], visible("profiles")[-1]
+    previous, latest = visible("prints")[-2:]
+    assert 4*(latest["fy"]-previous["fy"]) + latest["q"]-previous["q"] == 1
+    year = annual["year"]
+    assert year == latest["fy"]-(latest["q"] != 4)
+    fy = year + 1
+    history = {int(y): row for y, row in annual["fiscal_years"].items()}
+    assert max(history) == year and 1 <= len(history) <= 10
+    last = history[year]
+    revenue = {y: x["revenue"]/1000 for y, x in history.items()}
+    shares = {y: x["shares"] for y, x in history.items()}
+    reported = {y: x["diluted_eps"] for y, x in history.items()}
+    tests = {x["fy"]: x for x in visible("normalization") if x["fy"] in history}
+    eps = {y: tests[y].get("adjusted_eps", e) for y, e in reported.items() if not tests[y]["exclude"]}
+    assert eps and min(eps.values()) > 0
+    assert min(history) >= int(listed[0]["effective"][:4])
+    fields = market(as_of, raw, spx, eps, fy)
+    anchor = max(eps)
+    explanation = "issuer-adjusted" if "adjusted_eps" in tests[anchor] else "GAAP continuing"
+    eps_label = f"FY{anchor} {explanation} diluted EPS carried forward"
+    notes = []
+    for y, x in tests.items():
+        if "adjusted_eps" in x or x["exclude"]:
+            notes.append(f"FY{y} GAAP ${reported[y]:.2f}. {x['decision']}")
+            if "adjusted_eps" in x:
+                notes[-1] += f" Normalized EPS ${eps[y]:.2f}."
+    groups = []
+    for name, key in [("Service", "service"), ("Equipment", "equipment"), ("Other", "other")]:
+        prior = history.get(year-1)
+        groups.append((name, last[key]/1000, pct(last[key], prior[key]) if prior else None))
+
+    cur, prior = latest["current"], latest["prior"]
+    observations = {k: round(v, 2) for k, v in compare(cur, prior).items()}
+    observations.setdefault("churn_bp", None)
+    if observations["churn_bp"] is None:
+        delta = (cur["account_churn"]-prior["account_churn"])*100
+        churn = (f"Postpaid account churn {cur['account_churn']:.2f}% ({delta:+.0f} bp YoY). "
+                 "Phone churn is unavailable and scores BASE. Account churn uses a different denominator.")
+    else:
+        churn = f"Postpaid phone churn {cur['phone_churn']:.2f}% ({observations['churn_bp']:+.0f} bp YoY)."
+    print_data = dict(quarter=latest["quarter"], release=latest["published"], **observations,
+                      sales_b=cur["revenue"]/1000, service_b=cur["service"]/1000,
+                      seq_pct=round(pct(cur["revenue"], previous["current"]["revenue"]), 2),
+                      margin=round(cur["op"]/cur["revenue"]*100, 2),
+                      service_cost=round(cur["service_cost"]/cur["service"]*100, 2),
+                      eps_q=cur["diluted_eps"], eps_q_prior=prior["diluted_eps"])
+    forward = observations["sales_pct"]
+    ids = set(cal["sources"]) | {profile["source"], latest["source"], previous["source"], annual["source"]}
+    for group in (listed, history.values(), tests.values()):
+        ids.update(x["source"] for x in group)
+
+    events = {x["source"]: x for x in visible("events")}
+    guide = latest["outlook"]
+    lo, hi = guide["range_b"]
+    if "Sprint" in events and latest["published"] < events["Sprint"]["published"]:
+        display = ""
+    else:
+        period = guide["period"].strip("'")
+        display = f"{period} {guide['metric']} outlook ${lo:g}B to ${hi:g}B. "
+    for event in events.values():
+        pending = event["source"] == "Deal" and "Sprint" not in events
+        if event["published"] >= latest["published"] or event["source"] == "Service" or pending:
+            ids.add(event["source"])
+            display += event["note"] + " "
+            if event["source"] == "Service":
+                display += event["quote"] + ". "
+    for row in visible("accounting"):
+        if latest["fy"] == int(row["published"][:4]):
+            notes.append(row["note"])
+            ids.add(row["source"])
+    if "Sprint" in events and latest["fy"] == 2020 and latest["q"] == 1:
+        ids.add("Sprint")
+        notes.append("The Sprint merger closed April 1, after the quarter. These results still exclude Sprint.")
+    if "Sprint" in events and latest["fy"] == 2021 and latest["q"] == 1:
+        ids.add("Sprint")
+        notes.append("The comparison still spans the Sprint closing. The prior quarter a year earlier excluded Sprint.")
+    if "UScellular" in events and (latest["fy"], latest["q"]) in ((2025, 3), (2025, 4), (2026, 1), (2026, 2), (2026, 3)):
+        ids.update(("Cellular", "UScellular"))
+        notes.append("UScellular entered in August 2025. Revenue growth includes the change in scope.")
+
+    dividends = visible("dividends")
+    annual_div = 0.
+    capital = "No common dividend declared."
+    if dividends:
+        d = dividends[-1]
+        ids.add(d["source"])
+        annual_div = round(4*d["quarterly"], 2)
+        capital = f"Common dividend ${d['quarterly']:.2f} per quarter, announced {d['declared']}."
+    programs = visible("buybacks")
+    if programs:
+        b = programs[-1]
+        through = datetime.strptime(b["quotes"]["through"], "%B %d, %Y").date().isoformat()
+        if through >= as_of and not (b["source"] == "R2018Q1" and "Sprint" in events):
+            ids.add(b["source"])
+            capital += f" {b['purpose']} up to ${b['cap_b']:g}B. BASE uses actual dilution or repurchases."
+
+    theme = "No live substitution theme is evidenced for wireless access."
+    scope = "Streaming can replace a pay-TV bundle. Customers still need a connection."
+    why = (f"Service generated {cur['service']/cur['revenue']*100:.1f}% of {latest['quarter']} revenue. "
+           f"Recurring connectivity demand supports durability. {churn} "
+           f"FY{profile['fy']} Form 10-K, {profile['published']}, states “{profile['quote']}” "
+           f"“{profile['debt_quote']}” {scope} {theme}")
+    sources = [dict(id=k, **facts["sources"][k]) for k in sorted(ids)]
+    if any(s["published"] > as_of for s in sources):
+        raise ValueError("Selected an unpublished source")
+    sources.append(dict(id="Market", title="Yahoo Finance daily prices, TMUS and S&P 500", published=as_of,
+                        url="https://finance.yahoo.com/quote/TMUS/history/",
+                        benchmark_url="https://finance.yahoo.com/quote/%5EGSPC/history/",
+                        supports=f"TMUS daily highs, lows and closes through {as_of}. "
+                                 f"{fields.pop('PE_OBSERVATIONS'):,} P/E observations since {fields['PE_WINDOW_START']}. "
+                                 "S&P 500 closes on common trading dates for beta."))
+    constants = dict(
+        TICKER=SYMBOL, COMPANY="T-Mobile US, Inc.", EXCHANGE=listed[-1]["exchange"], AS_OF=as_of, PRICE_DATE=as_of,
+        METHODOLOGY="House v2, retro method r2. Reported wireless operations and continuing diluted EPS.",
+        SOURCES=sources, PIT_PROFILE=dict(kind=profile["kind"], risk=profile["risk"], theme_watch=profile["theme_watch"],
+                                         evidence=[profile["source"], latest["source"]], why=why),
+        REQUIRED_RETURN=.15, HORIZON_YEARS=2, RULE_T=rule_t(cal), **fields,
+        EPS_NORM=eps, EPS_REPORTED=reported, EPS_EXCLUDED={y: reported[y] for y in reported if y not in eps},
+        REVENUE_HIST=revenue, SHARES_HIST=shares, EPP_TODAY_EPS=eps[anchor], EPS_LABEL=eps_label,
+        FY_E=f"FY{fy}E", FY_E_S=f"FY{fy%100:02d}E", FY_H=f"FY{fy+2}E", FY_PREV=f"FY{year%100:02d}",
+        PREV_FY_MARGIN=last["op"]/last["revenue"]*100, CHECK_PRETAX_MARGIN=last["pretax"]/last["revenue"]*100,
+        TAX_RATE=last["tax"]/last["pretax"], CONS_DIVIDEND=annual_div, VOL_DIVIDEND=annual_div,
+        LATEST=print_data, PREV_SALES=(pct(previous["current"]["revenue"], previous["prior"]["revenue"]), previous["quarter"]),
+        FWD_GUIDE=(forward, forward), FWD_GUIDE_LABEL=f"{latest['quarter']} total revenue growth",
+        FWD_BASIS_SHORT="quarterly revenue YoY", FY_REVENUE_B=revenue[year]*(1+forward/100),
+        FY_REVENUE_LABEL="latest quarter total revenue growth", MARGIN_GUIDED=False,
+        FY_MARGIN_BASE=last["op"]/last["revenue"]*100, SHARES_DIL_B=cur["shares"]/1000,
+        GROUPS=groups, GROUPS_BASIS=f"FY{year} revenue categories", CHURN_TEXT=churn,
+        GUIDE_TEXT=display+"No consolidated revenue, EPS or margin guide applied.",
+        ACCOUNTING_NOTES=notes, FILING_RISK=why, CAPITAL_RETURN=capital,
+        SHARE_GAIN_TEXT=f"Recurring service revenue of ${cur['service']/1000:.3f}B supports the franchise",
+        BALANCE_TEXT="Service receipts support debt service. Financing commitments constrain flexibility.",
+        THEME_FACTORS=[], THEME_SIGNAL_NAME="Substitution risk", THEME_SIGNAL_TRIGGER="A rival displaces network access",
+        THEME_SUMMARY=theme, NEXT_PRINT="Next earnings release")
+    directory = Path(out) / as_of
+    directory.mkdir(exist_ok=True, parents=True)
+    header = f"#!/usr/bin/env python3\n# TMUS retrospective as of {as_of}. Generated by retro/build_tmus.py.\n\n"
+    body = "\n".join(f"{key} = {value!r}" for key, value in constants.items())
+    (directory / "model.py").write_text(header + body + "\n" + engine, encoding="utf-8")
+    return latest["quarter"]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("dates", nargs="*")
+    parser.add_argument("--weekly", nargs=2, metavar=("START", "END"))
+    parser.add_argument("--facts", type=Path, default=FACTS)
+    parser.add_argument("--out", type=Path, default=OUT)
+    args = parser.parse_args()
+    facts, engine = json.loads(args.facts.read_text()), ENGINE.read_text()
+    raw, spx = load_series(SYMBOL), load_series("^GSPC")
+    if not args.dates and not args.weekly:
+        parser.error("Supply trading dates or --weekly START END")
+    if args.weekly:
+        days = weekly_dates(*args.weekly, sorted(raw), facts["prints"])
+        eligible = [d for d in days if d >= facts["first_eligible"]]
+        print(f"{len(days)-len(eligible)} weeks before eligible earnings, {len(eligible)} eligible")
+        args.dates += eligible
+    if retro_tool.split_factor(retro_tool.chart(SYMBOL), facts["first_eligible"]) != 1:
+        raise ValueError("Share basis changed. Reconcile before building.")
+    for d in sorted(set(args.dates)):
+        print(d, build(d, facts, raw, spx, engine, args.out))
+
+
+if __name__ == "__main__":
+    main()

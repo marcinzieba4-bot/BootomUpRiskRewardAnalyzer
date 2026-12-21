@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $18.62  ·  RETROSPECTIVE as of 2015-10-23
+  Signal: ✕ AVOID   Ratio B: 2.95x   Adj gap: -0.90  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2015-10-23; latest print Q2 2015 (2015-08-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, EUR bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Germany                       € 28.83  €28.83  €29.15    +0.00    +0.32
+    -1.5% revenue in FY2014
+  International                 € 43.42  €43.42  €43.90    +0.00    +0.48
+    +8.3% revenue in FY2014
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         € 72.25  €72.25  €73.05    +0.00    +0.80
+  FY2015E = FY2014 €62.658B × (1 + 15.3%: latest reported quarter, no group sales range); split pro rata to FY2014 domestic and international sales mix
+  Q2 2015 (2015-08-06) revenue €17.428B, +15.3% YoY and +3.5% QoQ. EBITDA +2.6% YoY.
+  EBIT margin -138.8 bp YoY. Operating cash margin +112.5 bp YoY. Parent profit +0.1% YoY.
+  Each ADR represents one ordinary share. ECB USD per EUR 1.1084 as of 2015-10-23.
+  Quarter versus year ago (€m). Revenue 17,428 vs 15,114, EBITDA 4,534 vs 4,417, EBIT 1,806 vs 1,776, operating cash 3,871 vs 3,187, parent profit 712 vs 711.
+  Interim summary, three-month columns as published. The EPS screen compares parent profit with profit before the issuer’s special factors.
+  The annual outlook envisages higher revenue. Its 1–2% CAGR is a multi-year target. EBITDA, cash and adjusted EPS targets give no IFRS EPS or operating margin step. Use Q2 2015 reported revenue growth in euros as the forward proxy.
+  R2014Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €42.5bn.
+  Watch OFFSHORE — The group supplies enterprise IT services as well as network access. Lower-cost delivery could put pressure on IT contract pricing.
+  Watch CLOUD — The group supplies enterprise IT services as well as network access. Hosted services can replace traditional IT outsourcing.
+  Watch STREAMING — The group also sells television services. Online video can replace a television subscription while still using the broadband line.
+
+  Bridge checks use FY2014 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit noncontrolling interests. They translate EUR to USD at a constant exchange rate.
+  FY2015E EPS check:  €72.250B × 6.94% pre-tax × (1 − 25.43%) ÷ 4.4760B  ≈  $0.93
+  FY2017E BEAR check: €72.250B × 6.94% pre-tax × (1 − 25.43%) ÷ 4.5071B  ≈  $0.92  (scenario $0.23)
+  FY2017E BULL check: €73.050B × 7.34% pre-tax × (1 − 25.43%) ÷ 4.5071B  ≈  $0.98  (scenario $0.95)
+  Every 1pp of pre-tax margin ≈ $0.133 EPS ≈ $2.59/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%    +15.3%  ★ XBULL  ████
+  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%     +2.6%  ◦ BASE  ██░░
+  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  -138.8bp  ▲ BULL  ███░
+  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  +112.5bp  ▲ BULL  ███░
+  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%     +0.1%  ▲ BULL  ███░
+  Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.75 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.85  →  Gap -0.90  [OVERVALUED]
+
+  Structural factors:
+    +  Network franchise. FY2014 international revenue 60.1% of group sales  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.8x FY15E vs a 19.4x 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2015 reported revenue growth +15.3% vs a 1.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY2014 net debt €42.5bn, operating cash €13.39bn  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +15.3%     +3.0%  -12.3%  Customer or price pressure
+  EBITDA growth                          +2.6%    -42.0%  -44.6%  Service gross profit weakens
+  EBIT margin change                  -138.8bp  -420.0bp  -281.2bp  Operating costs outpace sales
+  Operating cash margin change        +112.5bp  -600.0bp  -712.5bp  Less cash collected per euro of sales
+  Parent net profit growth               +0.1%    -64.0%  -64.1%  Less income reaches ordinary shares
+  Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
+
+  Bear composite:  1.55  →  Bear scenario price: ~$11.97  (model)  /  $3.80 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: net revenue went from +13.1% (Q1 2015) to +15.3% YoY (Q2 2015), +3.5% QoQ;
+  weaker network margins or cash collection would add downside risk.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Issuer adjustments include recurring staff measures. Exclude a loss or a year outside half to twice profit before special factors. IFRS EPS omitted from this vintage: FY2007 €0.13, FY2008 €0.34, FY2009 €0.08, FY2011 €0.13, FY2012 €-1.24, FY2013 €0.21.
+  Today's normalized EPS:          $0.72  (FY2015E uses FY2014 diluted EPS €0.65 at the latest ECB rate. No qualifying IFRS EPS guidance.)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2005 10.4x, 2006 14.6x, 2010 21.8x, 2014 15.9x, 2015 19.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $10.81/share
+  Current $18.62 vs Updated EPP $10.81:  +72%  ⚠ far above floor — large drawdown room
+  Bear $3.80 vs Updated EPP $10.81:  -65%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                             3.0      -12.3   BASE floor (vs +15.3% now)
+  EBITDA growth                                -19.0      -21.6   BASE floor (vs +2.6% now)
+  EBIT margin change                          -420.0     -281.2   BASE floor (vs -138.8bp now)
+  Operating cash margin change                -400.0     -512.5   BASE floor (vs +112.5bp now)
+  Parent net profit growth                     -43.0      -43.1   BASE floor (vs +0.1% now)
+  Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $0.72 × (1+13.0%)² = $0.92
+  At 19x P/E (conservative):  $17.46/share
+  + Cumul. dividends (2yr):  +$1.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $17.46  (▼1.16 from $18.62)
+  Conservative total return:  -0.1% over 2yr  = -0.0%/yr CAGR
+
+  13.0% EPS growth is what is left once the premium multiple (25.8x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2017E EPS of $0.92,
+  i.e. 13.0%/yr — a lower exit multiple raises the earnings needed to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $13.92  –  $18.95  (at 93% of range)
+  Annual dividend:      $0.55/share  (yield 3.0%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.10
+  1-sigma range (1yr):  $13.48  –  $23.76  ($18.62 ± 28%)
+  2-sigma range (1yr):  $8.34  –  $28.90
+  ────────────────────────────────────────────────────────────
+  Bear $3.80 is -2.9σ from the current price (1-yr volatility scale)
+  The ADR is +32% off its October
+  low (52 weeks) while net revenue went from +13.1% (Q1 2015) to +15.3% YoY (Q2 2015), +3.5% QoQ.
+  The current multiple is 25.8x against a 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median of 19.4x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.23   16.5x  $   3.80     5.0%      1.2%    +3.8pp  EPS -43.5%/yr (worst year FY05-FY14 ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13, capped at 0%); P/E to its 10th pct
+  BASE        0.95   19.4x  $  18.43    17.6%      4.3%   +13.3pp  EPS +15.0%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 median
+  BULL        0.95   24.9x  $  23.65    61.3%     15.0%   +46.3pp  EPS +15.0%/yr (FY05-FY14 ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.95   25.9x  $  24.60    16.1%     79.5%   -63.3pp  EPS +15.0%/yr (no 2-yr run in FY05-FY14 ex-FY07 ex-FY08 ex-FY09 ex-FY11 ex-FY12 ex-FY13: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $21.89  /  Market EV: $23.94  /  Current: $18.62
+  Conservative EV (2yr, ④): $17.46 + $1.14 divs = $18.61 total value
+  Return to Bear $3.80 is -79.6%. Return to Bull $23.65 is +27.0%. Ratio B 2.95x  →  ✕ AVOID
+  The 15%/yr hurdle requires $24.62 in two years, above the BULL case.
+  At the median 19.4x, that target requires $1.27 per ADR or +32.7% EPS CAGR before dividends, holding FX fixed.
+  The closest market composite is 3.75 against a model reading of 2.85.
+  Warning — Closest grid EV $23.94 misses the hurdle target by $0.69. Interpret the composite gap with caution.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.95x     +72%    -0.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.43x     +72%    -0.57  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +72%    -0.92  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           2.56x     +72%    -0.88  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           3.45x     +72%    -0.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.95x     +72%    -0.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.95x     +44%    -0.90  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.95x     +72%    -0.32  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next Q3 release — revenue against the Q2 2015 reported revenue growth: +15.3% YoY
+  (2) Network economics — EBIT margin -138.8 bp YoY in Q2 2015
+    (3) Operating cash generation versus sales, now +112.5 bp YoY
+    (4) Currency exposure. FY2014 international revenue 60.1% of group sales. A weaker euro lowers translated ADR earnings.
+  (5) Capital at 26x — FY2014 gross dividend proposal €0.50 per ordinary share ($0.55 per ADR at current FX, before fees and withholding)
+  ✕ AVOID  |  EPP floor $10.81  |  ADD below ~$15.67  |  TRIM above $23.65
+════════════════════════════════════════════════════════════════════════
+

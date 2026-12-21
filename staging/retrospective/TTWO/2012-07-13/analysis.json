@@ -1,0 +1,289 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TTWO",
+ "company": "Take-Two Interactive Software, Inc.",
+ "as_of": "2012-07-13",
+ "price_date": "2012-07-13",
+ "price": 8.89,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format, retro method r2, Take-Two rule T",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2012 filing T12006226 reports “Sales of Grand Theft Auto products generated approximately 13.8% of the Company's net revenue for the fiscal year ended March 31, 2012”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE).",
+  "theme_watch": [],
+  "evidence": [
+   "T12006226"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2012 filing T12006226 reports “Sales of Grand Theft Auto products generated approximately 13.8% of the Company's net revenue for the fiscal year ended March 31, 2012”. Risk factors state “We are dependent on the future success of our Grand Theft Auto products and we must continue to publish \"hit\" titles or sequels to such \"hit\" titles in order to compete successfully in our industry.” Sequels can reuse characters and brands. Delays and dependence on individual hits raise earnings risk. The game publishing franchise falls outside IT services (OFFSHORE).. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.90x; +10% to EPP floor; model-vs-market gap -0.79; conservative 2yr +40%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.9,
+  "ratio_b_fmt": "1.90x",
+  "epp": 8.06,
+  "epp_gap_pct": 10.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.138,
+  "adj_composite": 1.787,
+  "market_composite": 2.58,
+  "adj_gap": -0.79,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 39.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.14,
+    "pe": 11.9,
+    "price": 1.67,
+    "desc": "EPS -51.6%/yr (worst year FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.32,
+    "pe": 20.6,
+    "price": 6.59,
+    "desc": "EPS -28.0%/yr (Q1 FY2013 GAAP revenue + margin + buyback); P/E at its 9.7-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 0.51,
+    "pe": 24.9,
+    "price": 12.7,
+    "desc": "EPS -9.4%/yr (FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.51,
+    "pe": 55.2,
+    "price": 28.15,
+    "desc": "EPS -9.4%/yr (best 2-yr run FY03-FY11 ex-FY06 ex-FY07 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.56,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -1.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 1.71,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 2.12,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": -10.4,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 10.3,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 39.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "TTWO (retrospective, 2012-07-13) ✕ AVOID — Ratio B 1.90x (-81.2% return to Bear $1.67 / +42.9% return to Bull $12.70) | Adj composite 1.79 vs market 2.58: gap -0.79 [OVERVALUED] | +10% vs the EPP floor $8.06 (13x FY2011 $0.62) | Conservative 2-yr case: +39.5% total (+18.1%/yr CAGR) | At 14.3x FY2011 EPS the 15% hurdle price $11.76 sits between the BASE and BULL cases and requires -4.1% EPS CAGR at median P/E. FY2011 last positive diluted EPS. No positive annual GAAP guide. Revenue -18.7% YoY in Q4 FY2012, forward revenues -32.7% to -17.8% (Q1 FY2013 GAAP revenue); no evidence of franchise displacement.",
+ "sources": [
+  {
+   "id": "T00000145",
+   "published": "2000-01-27",
+   "title": "Take-Two 10-K 0000891554-00-000145",
+   "filed": "accepted 2000-01-27 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000089155400000145/0000891554-00-000145.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T02000463",
+   "published": "2002-02-12",
+   "title": "Take-Two 10-K 0001125282-02-000463",
+   "filed": "accepted 2002-02-12 (EDGAR gives the date only; treated as before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528202000463/b316438_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T04000439",
+   "published": "2004-02-13",
+   "title": "Take-Two 10-K 0001125282-04-000439",
+   "filed": "accepted 2004-02-12 17:24 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528204000439/b330117_10k.txt",
+   "supports": "Annual consolidated statement for Rule T"
+  },
+  {
+   "id": "T07015029",
+   "published": "2007-03-01",
+   "title": "Take-Two 10-K 0001104659-07-015029",
+   "filed": "accepted 2007-02-28 17:16 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465907015029/a07-5041_110k.htm",
+   "supports": "FY2002 restated EPS, shares, net income and components of operations, April 2005 stock split"
+  },
+  {
+   "id": "T07010213",
+   "published": "2007-12-20",
+   "title": "Take-Two 10-K 0001047469-07-010213",
+   "filed": "accepted 2007-12-20 13:15 ET (during market hours)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746907010213/a2181758z10-k.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T06000471",
+   "published": "2006-02-01",
+   "title": "Take-Two 10-K 0001125282-06-000471",
+   "filed": "accepted 2006-01-31 17:25 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000112528206000471/b411065-10k.htm",
+   "supports": "FY2001 loss before the initial positive valuation history"
+  },
+  {
+   "id": "T12006226",
+   "published": "2012-05-23",
+   "title": "Take-Two 10-K 0001047469-12-006226",
+   "filed": "accepted 2012-05-22 19:30 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746912006226/a2209413z10-k.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T08013277",
+   "published": "2008-12-19",
+   "title": "Take-Two 10-K 0001047469-08-013277",
+   "filed": "accepted 2008-12-19 07:03 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746908013277/a2189731z10-k.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T10010503",
+   "published": "2010-12-20",
+   "title": "Take-Two 10-KT 0001047469-10-010503",
+   "filed": "accepted 2010-12-20 06:06 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746910010503/a2201436z10-kt.htm",
+   "supports": "Transition period, recomputed continuing operations, title concentration and dividend policy"
+  },
+  {
+   "id": "T11005488",
+   "published": "2011-05-25",
+   "title": "Take-Two 10-K 0001047469-11-005488",
+   "filed": "accepted 2011-05-24 19:55 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000104746911005488/a2204277z10-k.htm",
+   "supports": "Annual consolidated data, diluted shares, risks to titles, cash and dividend policy"
+  },
+  {
+   "id": "T11031132X2",
+   "published": "2011-05-25",
+   "title": "Take-Two 8-K 0001104659-11-031132 exhibit",
+   "filed": "accepted 2011-05-24 16:05 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465911031132/a11-12843_1ex99d1.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook"
+  },
+  {
+   "id": "T12006210X1",
+   "published": "2012-02-03",
+   "title": "Take-Two 8-K 0001104659-12-006210 exhibit",
+   "filed": "accepted 2012-02-02 16:05 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465912006210/a12-4094_1ex99d1.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook"
+  },
+  {
+   "id": "T12039058X1",
+   "published": "2012-05-23",
+   "title": "Take-Two 8-K 0001104659-12-039058 exhibit",
+   "filed": "accepted 2012-05-22 16:06 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465912039058/a12-12742_1ex99d1.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook"
+  },
+  {
+   "id": "T11044851X1",
+   "published": "2011-08-09",
+   "title": "Take-Two 8-K 0001104659-11-044851 exhibit",
+   "filed": "accepted 2011-08-08 16:13 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465911044851/a11-23903_1ex99d1.htm",
+   "supports": "Quarterly announcement, product drivers, GAAP results and financial outlook"
+  },
+  {
+   "id": "T10053523",
+   "published": "2010-10-26",
+   "title": "Take-Two 8-K 0001104659-10-053523",
+   "filed": "accepted 2010-10-25 16:31 ET (after the close), so dated the next trading day",
+   "url": "https://www.sec.gov/Archives/edgar/data/946581/000110465910053523/a10-19838_18k.htm",
+   "supports": "Take-Two financial statements and disclosures, calendar notice"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-07-13",
+   "title": "Daily TTWO and S&P 500 prices through the as-of date",
+   "url": "https://finance.yahoo.com/quote/TTWO/history",
+   "supports": "Take-Two close $8.89, 9.7-yr ex-FY06 ex-FY07 ex-FY09 ex-FY10 ex-FY12 P/E range, 52-week range, volatility and beta"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}
