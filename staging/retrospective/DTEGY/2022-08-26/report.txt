@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $18.57  ·  RETROSPECTIVE as of 2022-08-26
-  Signal: ✕ AVOID   Ratio B: 3.58x   Adj gap: -1.17  [OVERVALUED]
-  Point-in-time: 18 sources, latest published 2022-08-26; latest print Q2 2022 (2022-08-11)
+  Signal: ✕ AVOID   Ratio B: 3.58x   Adj gap: -1.18  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2022-08-26; latest print Q2 2022 (2022-08-11)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2022E revenue, EUR bn  →  FY2024E BEAR / BULL)
@@ -46,11 +46,11 @@
 
   Proxy composite:    2.55 / 4.00
   Market composite:   3.79 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 2.62  →  Gap -1.17  [OVERVALUED]
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.61  →  Gap -1.18  [OVERVALUED]
 
   Structural factors:
     +  Network franchise. FY2021 international revenue 77.0% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 21.3x FY22E vs a 19.8x 10-yr ex-FY12 ex-FY13 ex-FY18 median (65th percentile of its own range)  (-0.25 × 25%  =  -0.062)
+    -  Multiple: 21.3x FY22E vs a 19.8x 10-yr ex-FY12 ex-FY13 ex-FY18 median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
     +  Growth vs own history: Q2 2022 reported revenue growth +5.9% vs a 5.6% 9-yr median  (+0.03 × 20%  =  +0.006)
     +  FY2021 net debt €132.1bn, operating cash €32.17bn  (+0.30 × 15%  =  +0.045)
 
@@ -129,20 +129,20 @@
   Return to Bear $9.86 is -46.9%. Return to Bull $21.00 is +13.1%. Ratio B 3.58x  →  ✕ AVOID
   The 15%/yr hurdle requires $24.56 in two years, above the BULL case.
   At the median 19.8x, that target requires $1.24 per ADR or +19.4% EPS CAGR before dividends, holding FX fixed.
-  The closest market composite is 3.79 against a model reading of 2.62.
+  The closest market composite is 3.79 against a model reading of 2.61.
   Warning — Closest grid EV $23.38 misses the hurdle target by $1.18. Interpret the composite gap with caution.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       3.58x     +25%    -1.17  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.48x     +25%    -0.66  OVERVALUED / WATCHLIST
-  Multiples one band cheaper (p5/p25/med/p75)    37.50x     +25%    -1.13  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           2.75x     +25%    -1.18  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                           5.00x     +25%    -1.15  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             3.58x     +25%    -0.87  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                 3.58x      +7%    -1.17  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    3.58x     +25%    -0.83  OVERVALUED / AVOID
+  Main case                                       3.58x     +25%    -1.18  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.48x     +25%    -0.67  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    37.50x     +25%    -1.14  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           2.75x     +25%    -1.19  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           5.00x     +25%    -1.16  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.58x     +25%    -0.88  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.58x      +7%    -1.18  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.58x     +25%    -0.84  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

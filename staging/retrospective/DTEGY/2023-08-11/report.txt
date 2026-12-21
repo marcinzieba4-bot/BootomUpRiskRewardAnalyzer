@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $20.56  ·  RETROSPECTIVE as of 2023-08-11
-  Signal: ◉ BUY   Ratio B: 0.23x   Adj gap: +1.66  [UNDERVALUED]
-  Point-in-time: 19 sources, latest published 2023-08-11; latest print Q2 2023 (2023-08-10)
+  Signal: ◉ BUY   Ratio B: 0.24x   Adj gap: +1.66  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2023-08-11; latest print Q2 2023 (2023-08-10)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2023E revenue, EUR bn  →  FY2025E BEAR / BULL)
@@ -65,7 +65,7 @@
   Parent net profit growth               +5.4%    -64.0%  -69.4%  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$25.50  (model)  /  $14.04 (defined)
+  Bear composite:  1.55  →  Bear scenario price: ~$25.48  (model)  /  $14.04 (defined)
   Bear probability (proxy model):  4.7%
 
   KEY TRIGGER: net revenue went from +0.3% (Q1 2023) to -2.4% YoY (Q2 2023), -2.2% QoQ;
@@ -122,12 +122,12 @@
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        1.18   11.9x  $  14.04     4.7%     41.5%   -36.8pp  EPS -18.3%/yr (worst year FY14-FY22 ex-FY18, capped at 0%); P/E to its 10th pct
   BASE        1.64   18.7x  $  30.67    16.5%     43.6%   -27.1pp  EPS -3.8%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY18 median
-  BULL        2.22   21.8x  $  48.40    57.6%     12.5%   +45.1pp  EPS +12.0%/yr (FY14-FY22 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  BULL        2.22   21.7x  $  48.17    57.6%     12.5%   +45.1pp  EPS +12.0%/yr (FY14-FY22 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       3.24   24.9x  $  80.68    21.2%      2.4%   +18.8pp  EPS +35.3%/yr (best 2-yr run FY14-FY22 ex-FY18, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $50.69  /  Market EV: $27.16  /  Current: $20.56
+  Proxy EV (2yr): $50.56  /  Market EV: $27.14  /  Current: $20.56
   Conservative EV (2yr, ④): $31.89 + $1.59 divs = $33.48 total value
-  Return to Bear $14.04 is -31.7%. Return to Bull $48.40 is +135.4%. Ratio B 0.23x  →  ◉ BUY
+  Return to Bear $14.04 is -31.7%. Return to Bull $48.17 is +134.3%. Ratio B 0.24x  →  ◉ BUY
   The 15%/yr hurdle requires $27.19 in two years, at or below the BASE case.
   At the median 18.7x, that target requires $1.45 per ADR or -9.4% EPS CAGR before dividends, holding FX fixed.
   The closest market composite is 1.64 against a model reading of 3.30.
@@ -136,14 +136,14 @@
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.23x     -27%    +1.66  UNDERVALUED / BUY
+  Main case                                       0.24x     -27%    +1.66  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.02x     -27%    +1.97  UNDERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     0.35x     -27%    +1.45  UNDERVALUED / BUY
   Scenario EPS × 1.015²                           0.21x     -27%    +1.70  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.26x     -27%    +1.61  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.23x     -27%    +1.96  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.23x     -39%    +1.66  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.23x     -27%    +1.78  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.27x     -27%    +1.61  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.24x     -27%    +1.96  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.24x     -39%    +1.66  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.24x     -27%    +1.78  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -152,6 +152,6 @@
     (3) Operating cash generation versus sales, now +327.4 bp YoY
     (4) Currency exposure. FY2022 international revenue 77.9% of group sales. A weaker euro lowers translated ADR earnings.
   (5) Capital at 12x — FY2022 gross dividend proposal €0.70 per ordinary share ($0.77 per ADR at current FX, before fees and withholding)
-  ◉ BUY  |  EPP floor $28.35  |  ADD below ~$26.07  |  TRIM above $48.40
+  ◉ BUY  |  EPP floor $28.35  |  ADD below ~$26.07  |  TRIM above $48.17
 ════════════════════════════════════════════════════════════════════════
 

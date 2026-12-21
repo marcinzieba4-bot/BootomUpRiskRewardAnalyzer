@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $20.51  ·  RETROSPECTIVE as of 2021-09-24
-  Signal: ◐ WATCHLIST   Ratio B: 1.69x   Adj gap: -0.50  [OVERVALUED]
-  Point-in-time: 18 sources, latest published 2021-09-24; latest print Q2 2021 (2021-08-12)
+  Signal: ◐ WATCHLIST   Ratio B: 1.69x   Adj gap: -0.51  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2021-09-24; latest print Q2 2021 (2021-08-12)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2021E revenue, EUR bn  →  FY2023E BEAR / BULL)
@@ -46,11 +46,11 @@
 
   Proxy composite:    2.95 / 4.00
   Market composite:   3.48 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 2.98  →  Gap -0.50  [OVERVALUED]
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.97  →  Gap -0.51  [OVERVALUED]
 
   Structural factors:
     +  Network franchise. FY2020 international revenue 75.5% of group sales  (+0.40 × 20%  =  +0.080)
-    ·  Multiple: 19.9x FY21E vs a 19.8x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (50th percentile of its own range)  (+0.00 × 25%  =  +0.000)
+    -  Multiple: 19.9x FY21E vs a 19.8x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (51st percentile of its own range)  (-0.02 × 25%  =  -0.005)
     -  Growth vs own history: Q2 2021 reported revenue growth -1.7% vs a 4.2% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  FY2020 net debt €120.2bn, operating cash €23.74bn  (+0.30 × 15%  =  +0.045)
 
@@ -129,20 +129,20 @@
   Return to Bear $11.66 is -43.1%. Return to Bull $25.76 is +25.6%. Ratio B 1.69x  →  ◐ WATCHLIST
   The 15%/yr hurdle requires $27.12 in two years, above the BULL case.
   At the median 19.8x, that target requires $1.37 per ADR or +15.3% EPS CAGR before dividends, holding FX fixed.
-  The closest market composite is 3.48 against a model reading of 2.98.
+  The closest market composite is 3.48 against a model reading of 2.97.
   At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.69x     +17%    -0.50  OVERVALUED / WATCHLIST
+  Main case                                       1.69x     +17%    -0.51  OVERVALUED / WATCHLIST
   Multiples one band richer (p25/p75/p90/max)     0.92x     +17%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
-  Multiples one band cheaper (p5/p25/med/p75)     4.46x     +17%    -0.82  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           1.41x     +17%    -0.33  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.46x     +17%    -0.83  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.41x     +17%    -0.34  MODESTLY OVERVALUED / WATCHLIST
   Scenario EPS × 0.985²                           2.05x     +17%    -0.71  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             1.69x     +17%    -0.20  MODESTLY OVERVALUED / WATCHLIST
-  EPP P/E +3 turns (softer floor)                 1.69x      -1%    -0.30  MODESTLY OVERVALUED / WATCHLIST
-  Hurdle 10%/yr instead of 15%                    1.69x     +17%    +0.02  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.69x     +17%    -0.21  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.69x      -1%    -0.31  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.69x     +17%    +0.01  FAIRLY VALUED / WATCHLIST
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

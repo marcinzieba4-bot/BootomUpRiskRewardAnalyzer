@@ -60,8 +60,8 @@
   "epp_gap_pct": 14.3,
   "epp_adj": 0.0,
   "proxy_composite": 2.4,
-  "sca": 0.085,
-  "adj_composite": 2.484,
+  "sca": 0.082,
+  "adj_composite": 2.482,
   "market_composite": 3.32,
   "adj_gap": -0.84,
   "valuation": "OVERVALUED",
@@ -321,6 +321,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $38.03  ·  RETROSPECTIVE as of 2026-03-13
-  Signal: ◎ ACCUMULATE   Ratio B: 0.89x   Adj gap: -0.79  [OVERVALUED]
-  Point-in-time: 21 sources, latest published 2026-03-13; latest print Q4 2025 (2026-02-26)
+  Signal: ◎ ACCUMULATE   Ratio B: 0.90x   Adj gap: -0.79  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2026-03-13; latest print Q4 2025 (2026-02-26)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2026E revenue, EUR bn  →  FY2028E BEAR / BULL)
@@ -65,7 +65,7 @@
   Parent net profit growth              -58.8%    -64.0%   -5.2%  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$32.95  (model)  /  $18.19 (defined)
+  Bear composite:  1.55  →  Bear scenario price: ~$32.92  (model)  /  $18.19 (defined)
   Bear probability (proxy model):  57.2%
 
   KEY TRIGGER: net revenue went from +1.5% (Q3 2025) to +2.6% YoY (Q4 2025), +9.6% QoQ;
@@ -122,12 +122,12 @@
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        1.70   10.7x  $  18.19    57.2%     11.7%   +45.5pp  EPS -13.2%/yr (worst year FY16-FY25 ex-FY18 ex-FY23, capped at 0%); P/E to its 10th pct
   BASE        2.35   17.2x  $  40.42    31.9%     40.7%    -8.8pp  EPS +2.0%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY18 ex-FY23 median
-  BULL        2.97   20.3x  $  60.29     9.1%     40.0%   -30.9pp  EPS +14.6%/yr (FY16-FY25 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  BULL        2.97   20.2x  $  59.99     9.1%     40.0%   -30.9pp  EPS +14.6%/yr (FY16-FY25 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       4.14   24.3x  $ 100.60     1.7%      7.6%    -5.8pp  EPS +35.3%/yr (best 2-yr run FY16-FY25 ex-FY18 ex-FY23, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $30.56  /  Market EV: $50.34  /  Current: $38.03
+  Proxy EV (2yr): $30.53  /  Market EV: $50.22  /  Current: $38.03
   Conservative EV (2yr, ④): $38.45 + $2.36 divs = $40.82 total value
-  Return to Bear $18.19 is -52.2%. Return to Bull $60.29 is +58.5%. Ratio B 0.89x  →  ◎ ACCUMULATE
+  Return to Bear $18.19 is -52.2%. Return to Bull $59.99 is +57.7%. Ratio B 0.90x  →  ◎ ACCUMULATE
   The 15%/yr hurdle requires $50.29 in two years, between the BASE and BULL cases.
   At the median 17.2x, that target requires $2.92 per ADR or +13.7% EPS CAGR before dividends, holding FX fixed.
   The closest market composite is 2.37 against a model reading of 1.58.
@@ -136,14 +136,14 @@
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.89x     +29%    -0.79  OVERVALUED / ACCUMULATE
-  Multiples one band richer (p25/p75/p90/max)     0.46x     +29%    -0.44  MODESTLY OVERVALUED / BUY
+  Main case                                       0.90x     +29%    -0.79  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.46x     +29%    -0.45  MODESTLY OVERVALUED / BUY
   Multiples one band cheaper (p5/p25/med/p75)     1.62x     +29%    -1.22  OVERVALUED / WATCHLIST
-  Scenario EPS × 1.015²                           0.80x     +29%    -0.73  OVERVALUED / ACCUMULATE
-  Scenario EPS × 0.985²                           1.00x     +29%    -0.85  OVERVALUED / ACCUMULATE
-  Structural read +0.30 (bullish SCA)             0.89x     +29%    -0.49  MODESTLY OVERVALUED / ACCUMULATE
-  EPP P/E +3 turns (softer floor)                 0.89x      +5%    -0.79  OVERVALUED / ACCUMULATE
-  Hurdle 10%/yr instead of 15%                    0.89x     +29%    -0.62  OVERVALUED / ACCUMULATE
+  Scenario EPS × 1.015²                           0.81x     +29%    -0.74  OVERVALUED / ACCUMULATE
+  Scenario EPS × 0.985²                           1.01x     +29%    -0.85  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.90x     +29%    -0.49  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.90x      +5%    -0.79  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.90x     +29%    -0.62  OVERVALUED / ACCUMULATE
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -152,6 +152,6 @@
     (3) Operating cash generation versus sales, now -140.0 bp YoY
     (4) Currency exposure. FY2025 international revenue 78.0% of group sales. A weaker euro lowers translated ADR earnings.
   (5) Capital at 17x — FY2025 gross dividend proposal €1.00 per ordinary share ($1.15 per ADR at current FX, before fees and withholding)
-  ◎ ACCUMULATE  |  EPP floor $29.39  |  ADD below ~$34.36  |  TRIM above $60.29
+  ◎ ACCUMULATE  |  EPP floor $29.39  |  ADD below ~$34.36  |  TRIM above $59.99
 ════════════════════════════════════════════════════════════════════════
 

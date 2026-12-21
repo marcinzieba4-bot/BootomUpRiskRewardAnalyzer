@@ -56,14 +56,14 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 78.0% of group revenue. R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.78x; +24% to EPP floor; model-vs-market gap -0.71; conservative 2yr +12%.",
+  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 78.0% of group revenue. R2025Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €132.5bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV, GLP1.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.79x; +24% to EPP floor; model-vs-market gap -0.71; conservative 2yr +12%.",
   "theme": null
  },
  "legacy_signal_short": "ACCUMULATE",
  "legacy_signal": "◎ ACCUMULATE",
  "metrics": {
-  "ratio_b": 0.78,
-  "ratio_b_fmt": "0.78x",
+  "ratio_b": 0.79,
+  "ratio_b_fmt": "0.79x",
   "epp": 29.52,
   "epp_gap_pct": 24.4,
   "epp_adj": 0.0,
@@ -89,8 +89,8 @@
    },
    "BULL": {
     "eps": 2.98,
-    "pe": 20.2,
-    "price": 60.2,
+    "pe": 20.1,
+    "price": 59.9,
     "desc": "EPS +14.6%/yr (FY16-FY25 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -104,7 +104,7 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.78,
+   "ratio_b": 0.79,
    "epp_gap_pct": 24.4,
    "adj_gap": -0.71,
    "verdict": "OVERVALUED",
@@ -116,7 +116,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.43,
    "epp_gap_pct": 24.4,
-   "adj_gap": -0.35,
+   "adj_gap": -0.36,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 11.7,
@@ -144,7 +144,7 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.87,
+   "ratio_b": 0.89,
    "epp_gap_pct": 24.4,
    "adj_gap": -0.77,
    "verdict": "OVERVALUED",
@@ -154,7 +154,7 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.78,
+   "ratio_b": 0.79,
    "epp_gap_pct": 24.4,
    "adj_gap": -0.41,
    "verdict": "MODESTLY OVERVALUED",
@@ -164,7 +164,7 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.78,
+   "ratio_b": 0.79,
    "epp_gap_pct": 1.1,
    "adj_gap": -0.71,
    "verdict": "OVERVALUED",
@@ -174,7 +174,7 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.78,
+   "ratio_b": 0.79,
    "epp_gap_pct": 24.4,
    "adj_gap": -0.53,
    "verdict": "OVERVALUED",
@@ -187,7 +187,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2026-04-02) ◎ ACCUMULATE — Ratio B 0.78x (50.1% downside to Bear $18.30 / +64.0% upside to Bull $60.20) | Adj composite 1.60 vs market 2.31: gap -0.71 [OVERVALUED] | +24% vs the EPP floor $29.52 (13x FY26E $2.27) | Conservative 2-yr case: +11.7% total (+5.7%/yr CAGR) | At 16.2x FY26E the 15% hurdle price $48.55 sits between the BASE and BULL cases; revenue +2.6% YoY in Q4 2025, forward revenues +2.6% (Q4 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2026-04-02) ◎ ACCUMULATE — Ratio B 0.79x (50.1% downside to Bear $18.30 / +63.2% upside to Bull $59.90) | Adj composite 1.60 vs market 2.31: gap -0.71 [OVERVALUED] | +24% vs the EPP floor $29.52 (13x FY26E $2.27) | Conservative 2-yr case: +11.7% total (+5.7%/yr CAGR) | At 16.2x FY26E the 15% hurdle price $48.55 sits between the BASE and BULL cases; revenue +2.6% YoY in Q4 2025, forward revenues +2.6% (Q4 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
  "sources": [
   {
    "id": "R2005A",
@@ -335,6 +335,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

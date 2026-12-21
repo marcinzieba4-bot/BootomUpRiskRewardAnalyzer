@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $19.66  ·  RETROSPECTIVE as of 2022-09-09
-  Signal: ✕ AVOID   Ratio B: 6.28x   Adj gap: -1.36  [OVERVALUED]
-  Point-in-time: 18 sources, latest published 2022-09-09; latest print Q2 2022 (2022-08-11)
+  Signal: ✕ AVOID   Ratio B: 6.28x   Adj gap: -1.23  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2022-09-09; latest print Q2 2022 (2022-08-11)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2022E revenue, EUR bn  →  FY2024E BEAR / BULL)
@@ -32,7 +32,7 @@
   FY2022E EPS check:  €115.210B × 7.28% pre-tax × (1 − 22.92%) ÷ 4.8130B  ≈  $1.35
   FY2024E BEAR check: €115.210B × 7.28% pre-tax × (1 − 22.92%) ÷ 4.9335B  ≈  $1.32  (scenario $0.58)
   FY2024E BULL check: €132.410B × 7.68% pre-tax × (1 − 22.92%) ÷ 4.9335B  ≈  $1.60  (scenario $0.96)
-  Every 1pp of pre-tax margin ≈ $0.185 EPS ≈ $3.69/share at the median P/E
+  Every 1pp of pre-tax margin ≈ $0.185 EPS ≈ $3.67/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -45,12 +45,12 @@
   Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.55 / 4.00
-  Market composite:   3.93 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.57  →  Gap -1.36  [OVERVALUED]
+  Market composite:   3.80 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.57  →  Gap -1.23  [OVERVALUED]
 
   Structural factors:
     +  Network franchise. FY2021 international revenue 77.0% of group sales  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 22.5x FY22E vs a 19.9x 10-yr ex-FY12 ex-FY13 ex-FY18 median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    -  Multiple: 22.5x FY22E vs a 19.8x 10-yr ex-FY12 ex-FY13 ex-FY18 median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
     +  Growth vs own history: Q2 2022 reported revenue growth +5.9% vs a 5.6% 9-yr median  (+0.03 × 20%  =  +0.006)
     +  FY2021 net debt €132.1bn, operating cash €32.17bn  (+0.30 × 15%  =  +0.045)
 
@@ -64,7 +64,7 @@
   Parent net profit growth              -22.3%    -64.0%  -41.7%  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$14.92  (model)  /  $9.86 (defined)
+  Bear composite:  1.55  →  Bear scenario price: ~$14.89  (model)  /  $9.86 (defined)
   Bear probability (proxy model):  8.4%
 
   KEY TRIGGER: net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ;
@@ -114,35 +114,35 @@
   Bear $9.86 is -2.0σ from the current price (1-yr volatility scale)
   The ADR is +20% off its March
   low (52 weeks) while net revenue went from +6.2% (Q1 2022) to +5.9% YoY (Q2 2022), +0.5% QoQ.
-  The current multiple is 22.5x against a 10-yr ex-FY12 ex-FY13 ex-FY18 median of 19.9x.
+  The current multiple is 22.5x against a 10-yr ex-FY12 ex-FY13 ex-FY18 median of 19.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.58   17.0x  $   9.86     8.4%      1.2%    +7.2pp  EPS -18.3%/yr (worst year FY14-FY21 ex-FY18, capped at 0%); P/E to its 10th pct
-  BASE        0.96   19.9x  $  19.10    29.3%      4.3%   +25.0pp  EPS +4.7%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY18 median
+  BASE        0.96   19.8x  $  19.01    29.3%      4.3%   +25.0pp  EPS +4.7%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY18 median
   BULL        0.96   22.1x  $  21.22    52.4%     15.0%   +37.4pp  EPS +4.7%/yr (FY14-FY21 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       0.97   25.3x  $  24.54     9.9%     79.5%   -69.6pp  EPS +5.3%/yr (best 2-yr run FY14-FY21 ex-FY18, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $19.98  /  Market EV: $23.63  /  Current: $19.66
+  Proxy EV (2yr): $19.95  /  Market EV: $23.62  /  Current: $19.66
   Conservative EV (2yr, ④): $17.50 + $1.32 divs = $18.83 total value
   Return to Bear $9.86 is -49.8%. Return to Bull $21.22 is +7.9%. Ratio B 6.28x  →  ✕ AVOID
   The 15%/yr hurdle requires $26.00 in two years, above the BULL case.
-  At the median 19.9x, that target requires $1.31 per ADR or +22.2% EPS CAGR before dividends, holding FX fixed.
-  The closest market composite is 3.93 against a model reading of 2.57.
-  Warning — Closest grid EV $23.63 misses the hurdle target by $2.37. Interpret the composite gap with caution.
+  At the median 19.8x, that target requires $1.31 per ADR or +22.6% EPS CAGR before dividends, holding FX fixed.
+  The closest market composite is 3.80 against a model reading of 2.57.
+  Warning — Closest grid EV $23.62 misses the hurdle target by $2.38. Interpret the composite gap with caution.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       6.28x     +32%    -1.36  OVERVALUED / AVOID
+  Main case                                       6.28x     +32%    -1.23  OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     1.98x     +32%    -1.05  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx     +32%    -1.23  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           4.32x     +32%    -1.19  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                          10.97x     +32%    -1.23  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             6.28x     +32%    -1.06  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                 6.28x     +12%    -1.36  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    6.28x     +32%    -1.36  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +32%    -1.36  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           4.32x     +32%    -1.18  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                          10.97x     +32%    -1.20  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.28x     +32%    -0.93  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.28x     +12%    -1.23  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.28x     +32%    -1.23  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -151,6 +151,6 @@
     (3) Operating cash generation versus sales, now +22.2 bp YoY
     (4) Currency exposure. FY2021 international revenue 77.0% of group sales. A weaker euro lowers translated ADR earnings.
   (5) Capital at 22x — FY2021 gross dividend proposal €0.64 per ordinary share ($0.64 per ADR at current FX, before fees and withholding)
-  ✕ AVOID  |  EPP floor $14.86  |  ADD below ~$16.23  |  TRIM above $21.22
+  ✕ AVOID  |  EPP floor $14.86  |  ADD below ~$16.16  |  TRIM above $21.22
 ════════════════════════════════════════════════════════════════════════
 

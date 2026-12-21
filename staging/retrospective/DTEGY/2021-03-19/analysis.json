@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 75.5% of group revenue. R2020Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.39x; +10% to EPP floor; model-vs-market gap +2.01; conservative 2yr +69%.",
+  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 75.5% of group revenue. R2020Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.39x; +10% to EPP floor; model-vs-market gap +2.00; conservative 2yr +69%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -62,8 +62,8 @@
   "proxy_composite": 3.4,
   "sca": 0.258,
   "adj_composite": 3.657,
-  "market_composite": 1.65,
-  "adj_gap": 2.01,
+  "market_composite": 1.66,
+  "adj_gap": 2.0,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 69.1,
   "scenarios": {
@@ -75,8 +75,8 @@
    },
    "BASE": {
     "eps": 1.72,
-    "pe": 19.7,
-    "price": 33.88,
+    "pe": 19.6,
+    "price": 33.71,
     "desc": "EPS +28.2%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median"
    },
    "BULL": {
@@ -98,7 +98,7 @@
    "variant": "Main case",
    "ratio_b": 0.39,
    "epp_gap_pct": 10.2,
-   "adj_gap": 2.01,
+   "adj_gap": 2.0,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 69.1,
@@ -116,7 +116,7 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.57,
+   "ratio_b": 0.58,
    "epp_gap_pct": 10.2,
    "adj_gap": 1.84,
    "verdict": "UNDERVALUED",
@@ -128,7 +128,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.35,
    "epp_gap_pct": 10.2,
-   "adj_gap": 2.05,
+   "adj_gap": 2.04,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 69.1,
@@ -148,7 +148,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.39,
    "epp_gap_pct": 10.2,
-   "adj_gap": 2.31,
+   "adj_gap": 2.3,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 69.1,
@@ -158,7 +158,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.39,
    "epp_gap_pct": -6.3,
-   "adj_gap": 2.21,
+   "adj_gap": 2.2,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 69.1,
@@ -178,7 +178,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2021-03-19) ◉ BUY — Ratio B 0.39x (40.0% downside to Bear $11.76 / +101.8% upside to Bull $39.56) | Adj composite 3.66 vs market 1.65: gap +2.01 [UNDERVALUED] | +10% vs the EPP floor $17.79 (17x FY21E $1.05) | Conservative 2-yr case: +69.1% total (+30.0%/yr CAGR) | At 18.7x FY21E the 15% hurdle price $25.92 sits at or below the BASE case; revenue +29.3% YoY in Q4 2020, forward revenues +29.3% (Q4 2020 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2021-03-19) ◉ BUY — Ratio B 0.39x (40.0% downside to Bear $11.76 / +101.8% upside to Bull $39.56) | Adj composite 3.66 vs market 1.66: gap +2.00 [UNDERVALUED] | +10% vs the EPP floor $17.79 (17x FY21E $1.05) | Conservative 2-yr case: +69.1% total (+30.0%/yr CAGR) | At 18.7x FY21E the 15% hurdle price $25.92 sits at or below the BASE case; revenue +29.3% YoY in Q4 2020, forward revenues +29.3% (Q4 2020 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
  "sources": [
   {
    "id": "R2005A",
@@ -298,6 +298,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

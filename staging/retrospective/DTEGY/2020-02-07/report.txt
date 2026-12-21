@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $16.29  ·  RETROSPECTIVE as of 2020-02-07
   Signal: ◎ ACCUMULATE   Ratio B: 0.78x   Adj gap: +1.29  [UNDERVALUED]
-  Point-in-time: 22 sources, latest published 2020-02-07; latest print Q3 2019 (2019-11-07)
+  Point-in-time: 23 sources, latest published 2020-02-07; latest print Q3 2019 (2019-11-07)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2019E revenue, EUR bn  →  FY2021E BEAR / BULL)
@@ -32,7 +32,7 @@
   FY2019E EPS check:  €79.290B × 6.81% pre-tax × (1 − 35.40%) ÷ 4.7420B  ≈  $0.81
   FY2021E BEAR check: €79.290B × 6.81% pre-tax × (1 − 35.40%) ÷ 4.8353B  ≈  $0.79  (scenario $0.54)
   FY2021E BULL check: €82.120B × 7.21% pre-tax × (1 − 35.40%) ÷ 4.8353B  ≈  $0.87  (scenario $0.97)
-  Every 1pp of pre-tax margin ≈ $0.118 EPS ≈ $2.59/share at the median P/E
+  Every 1pp of pre-tax margin ≈ $0.118 EPS ≈ $2.58/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -50,7 +50,7 @@
 
   Structural factors:
     +  Network franchise. FY2018 international revenue 67.8% of group sales  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 20.1x FY19E vs a 21.9x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (24th percentile of its own range)  (+0.43 × 25%  =  +0.107)
+    +  Multiple: 20.1x FY19E vs a 21.8x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (24th percentile of its own range)  (+0.43 × 25%  =  +0.107)
     +  Growth vs own history: Q3 2019 reported revenue growth +4.8% vs a 2.5% 9-yr median  (+0.23 × 20%  =  +0.046)
     +  FY2018 net debt €55.4bn, operating cash €17.95bn  (+0.30 × 15%  =  +0.045)
 
@@ -64,7 +64,7 @@
   Parent net profit growth              +23.2%    -64.0%  -87.2%  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$15.39  (model)  /  $10.15 (defined)
+  Bear composite:  1.55  →  Bear scenario price: ~$15.36  (model)  /  $10.15 (defined)
   Bear probability (proxy model):  2.0%
 
   KEY TRIGGER: net revenue went from +7.1% (Q2 2019) to +4.8% YoY (Q3 2019), +1.8% QoQ;
@@ -104,31 +104,31 @@
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $15.85  –  $24.00  (at 5% of range)
+  52-week range:        $15.85  –  $18.06  (at 20% of range)
   Annual dividend:      $0.77/share  (yield 4.7%)
-  Realized vol:         22% annualized (1-yr daily log returns)
-  Beta vs broad market: 0.38
-  1-sigma range (1yr):  $12.74  –  $19.84  ($16.29 ± 22%)
-  2-sigma range (1yr):  $9.19  –  $23.39
+  Realized vol:         13% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.43
+  1-sigma range (1yr):  $14.17  –  $18.41  ($16.29 ± 13%)
+  2-sigma range (1yr):  $12.05  –  $20.53
   ────────────────────────────────────────────────────────────
-  Bear $10.15 is -1.7σ from the current price (1-yr volatility scale)
+  Bear $10.15 is -2.9σ from the current price (1-yr volatility scale)
   The ADR is +2% off its February
   low (52 weeks) while net revenue went from +7.1% (Q2 2019) to +4.8% YoY (Q3 2019), +1.8% QoQ.
-  The current multiple is 20.1x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 21.9x.
+  The current multiple is 20.1x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 21.8x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.54   18.8x  $  10.15     2.0%      8.6%    -6.6pp  EPS -18.3%/yr (worst year FY10-FY17 ex-FY11 ex-FY12 ex-FY13, capped at 0%); P/E to its 10th pct
-  BASE        0.87   21.9x  $  19.05     7.0%     29.9%   -22.9pp  EPS +3.8%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median
+  BASE        0.87   21.8x  $  18.97     7.0%     29.9%   -22.9pp  EPS +3.8%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median
   BULL        0.97   24.9x  $  24.15    24.5%     51.8%   -27.3pp  EPS +9.6%/yr (FY10-FY17 ex-FY11 ex-FY12 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       0.97   26.3x  $  25.51    66.5%      9.8%   +56.7pp  EPS +9.6%/yr (best 2-yr run FY10-FY17 ex-FY11 ex-FY12 ex-FY13, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $24.42  /  Market EV: $21.56  /  Current: $16.29
+  Proxy EV (2yr): $24.41  /  Market EV: $21.54  /  Current: $16.29
   Conservative EV (2yr, ④): $17.67 + $1.58 divs = $19.25 total value
   Return to Bear $10.15 is -37.7%. Return to Bull $24.15 is +48.3%. Ratio B 0.78x  →  ◎ ACCUMULATE
   The 15%/yr hurdle requires $21.54 in two years, between the BASE and BULL cases.
-  At the median 21.9x, that target requires $0.98 per ADR or +10.1% EPS CAGR before dividends, holding FX fixed.
+  At the median 21.8x, that target requires $0.99 per ADR or +10.3% EPS CAGR before dividends, holding FX fixed.
   The closest market composite is 2.54 against a model reading of 3.83.
   At that level, the numbers support more than the price asks.
 
@@ -137,12 +137,12 @@
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.78x      +6%    +1.29  UNDERVALUED / ACCUMULATE
   Multiples one band richer (p25/p75/p90/max)     0.58x      +6%    +1.62  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     1.35x      +6%    +0.60  UNDERVALUED / WATCHLIST
-  Scenario EPS × 1.015²                           0.68x      +6%    +1.40  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.37x      +6%    +0.59  UNDERVALUED / WATCHLIST
+  Scenario EPS × 1.015²                           0.68x      +6%    +1.39  UNDERVALUED / BUY
   Scenario EPS × 0.985²                           0.90x      +6%    +1.17  UNDERVALUED / ACCUMULATE
   Structural read +0.30 (bullish SCA)             0.78x      +6%    +1.59  UNDERVALUED / ACCUMULATE
   EPP P/E +3 turns (softer floor)                 0.78x      -9%    +1.49  UNDERVALUED / ACCUMULATE
-  Hurdle 10%/yr instead of 15%                    0.78x      +6%    +1.60  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.78x      +6%    +1.59  UNDERVALUED / ACCUMULATE
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -151,6 +151,6 @@
     (3) Operating cash generation versus sales, now +419.2 bp YoY
     (4) Currency exposure. FY2018 international revenue 67.8% of group sales. A weaker euro lowers translated ADR earnings.
   (5) Capital at 20x — FY2018 gross dividend proposal €0.70 per ordinary share ($0.77 per ADR at current FX, before fees and withholding)
-  ◎ ACCUMULATE  |  EPP floor $15.42  |  ADD below ~$16.19  |  TRIM above $24.15
+  ◎ ACCUMULATE  |  EPP floor $15.42  |  ADD below ~$16.12  |  TRIM above $24.15
 ════════════════════════════════════════════════════════════════════════
 

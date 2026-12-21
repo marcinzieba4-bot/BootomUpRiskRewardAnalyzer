@@ -75,8 +75,8 @@
    },
    "BASE": {
     "eps": 0.98,
-    "pe": 19.6,
-    "price": 19.21,
+    "pe": 19.5,
+    "price": 19.11,
     "desc": "EPS +3.5%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY18 median"
    },
    "BULL": {
@@ -116,9 +116,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 6.69,
+   "ratio_b": 7.28,
    "epp_gap_pct": 17.8,
-   "adj_gap": -1.74,
+   "adj_gap": -1.58,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 5.2,
@@ -138,7 +138,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.61,
    "epp_gap_pct": 17.8,
-   "adj_gap": -1.61,
+   "adj_gap": -1.58,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 5.2,
@@ -168,7 +168,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 2.08,
    "epp_gap_pct": 17.8,
-   "adj_gap": -0.85,
+   "adj_gap": -0.86,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 5.2,
@@ -298,6 +298,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

@@ -89,8 +89,8 @@
    },
    "BULL": {
     "eps": 3.05,
-    "pe": 20.1,
-    "price": 61.3,
+    "pe": 20.0,
+    "price": 61.0,
     "desc": "EPS +14.6%/yr (FY16-FY25 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -126,7 +126,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 1.01,
    "epp_gap_pct": 15.2,
-   "adj_gap": -0.89,
+   "adj_gap": -0.9,
    "verdict": "OVERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 20.6,
@@ -136,7 +136,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.55,
    "epp_gap_pct": 15.2,
-   "adj_gap": -0.47,
+   "adj_gap": -0.48,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 20.6,
@@ -144,7 +144,7 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.67,
+   "ratio_b": 0.68,
    "epp_gap_pct": 15.2,
    "adj_gap": -0.6,
    "verdict": "OVERVALUED",
@@ -188,7 +188,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2026-04-17) ◉ BUY — Ratio B 0.61x (46.2% downside to Bear $18.72 / +76.1% upside to Bull $61.30) | Adj composite 1.63 vs market 2.17: gap -0.54 [OVERVALUED] | +15% vs the EPP floor $30.21 (13x FY26E $2.32) | Conservative 2-yr case: +20.6% total (+9.8%/yr CAGR) | At 15.0x FY26E the 15% hurdle price $46.02 sits between the BASE and BULL cases; revenue +2.6% YoY in Q4 2025, forward revenues +2.6% (Q4 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2026-04-17) ◉ BUY — Ratio B 0.61x (46.2% downside to Bear $18.72 / +75.3% upside to Bull $61.00) | Adj composite 1.63 vs market 2.17: gap -0.54 [OVERVALUED] | +15% vs the EPP floor $30.21 (13x FY26E $2.32) | Conservative 2-yr case: +20.6% total (+9.8%/yr CAGR) | At 15.0x FY26E the 15% hurdle price $46.02 sits between the BASE and BULL cases; revenue +2.6% YoY in Q4 2025, forward revenues +2.6% (Q4 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
  "sources": [
   {
    "id": "R2005A",
@@ -336,6 +336,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

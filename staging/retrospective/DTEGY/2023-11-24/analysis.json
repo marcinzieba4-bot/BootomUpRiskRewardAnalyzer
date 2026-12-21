@@ -89,8 +89,8 @@
    },
    "BULL": {
     "eps": 2.2,
-    "pe": 21.7,
-    "price": 47.74,
+    "pe": 21.6,
+    "price": 47.52,
     "desc": "EPS +12.0%/yr (FY14-FY22 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -144,7 +144,7 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.46,
+   "ratio_b": 0.47,
    "epp_gap_pct": -15.0,
    "adj_gap": 1.21,
    "verdict": "UNDERVALUED",
@@ -186,7 +186,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2023-11-24) ◉ BUY — Ratio B 0.42x (41.8% downside to Bear $13.92 / +99.7% upside to Bull $47.74) | Adj composite 3.30 vs market 2.03: gap +1.27 [UNDERVALUED] | -15% vs the EPP floor $28.12 (16x FY23E $1.76) | Conservative 2-yr case: +38.9% total (+17.9%/yr CAGR) | At 13.6x FY23E the 15% hurdle price $31.61 sits between the BASE and BULL cases; revenue -4.9% YoY in Q3 2023, forward revenues -4.9% (Q3 2023 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2023-11-24) ◉ BUY — Ratio B 0.42x (41.8% downside to Bear $13.92 / +98.8% upside to Bull $47.52) | Adj composite 3.30 vs market 2.03: gap +1.27 [UNDERVALUED] | -15% vs the EPP floor $28.12 (16x FY23E $1.76) | Conservative 2-yr case: +38.9% total (+17.9%/yr CAGR) | At 13.6x FY23E the 15% hurdle price $31.61 sits between the BASE and BULL cases; revenue -4.9% YoY in Q3 2023, forward revenues -4.9% (Q3 2023 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
  "sources": [
   {
    "id": "R2005A",
@@ -334,6 +334,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

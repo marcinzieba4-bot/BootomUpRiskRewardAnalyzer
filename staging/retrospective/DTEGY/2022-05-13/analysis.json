@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.0% of group revenue. R2021Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.88x; +24% to EPP floor; model-vs-market gap -0.15; conservative 2yr +2%.",
+  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 77.0% of group revenue. R2021Q4 on competition. Multiple mobile operators compete in each of the group’s markets. Year-end net debt was €132.1bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.88x; +24% to EPP floor; model-vs-market gap -0.31; conservative 2yr +2%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -60,11 +60,11 @@
   "epp_gap_pct": 24.4,
   "epp_adj": 0.0,
   "proxy_composite": 3.55,
-  "sca": 0.075,
-  "adj_composite": 3.624,
-  "market_composite": 3.77,
-  "adj_gap": -0.15,
-  "valuation": "FAIRLY VALUED",
+  "sca": 0.07,
+  "adj_composite": 3.619,
+  "market_composite": 3.93,
+  "adj_gap": -0.31,
+  "valuation": "MODESTLY OVERVALUED",
   "cons_return_2yr": 2.4,
   "scenarios": {
    "BEAR": {
@@ -75,8 +75,8 @@
    },
    "BASE": {
     "eps": 1.0,
-    "pe": 19.7,
-    "price": 19.7,
+    "pe": 19.6,
+    "price": 19.6,
     "desc": "EPS +5.0%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY18 median"
    },
    "BULL": {
@@ -98,8 +98,8 @@
    "variant": "Main case",
    "ratio_b": 2.88,
    "epp_gap_pct": 24.4,
-   "adj_gap": -0.15,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.4,
    "price_state": "RICH"
@@ -116,7 +116,7 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 15.61,
+   "ratio_b": 18.8,
    "epp_gap_pct": 24.4,
    "adj_gap": -0.15,
    "verdict": "FAIRLY VALUED",
@@ -128,8 +128,8 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 2.29,
    "epp_gap_pct": 24.4,
-   "adj_gap": -0.15,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.4,
    "price_state": "RICH"
@@ -138,8 +138,8 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 3.79,
    "epp_gap_pct": 24.4,
-   "adj_gap": -0.15,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.4,
    "price_state": "RICH"
@@ -148,7 +148,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 2.88,
    "epp_gap_pct": 24.4,
-   "adj_gap": 0.15,
+   "adj_gap": -0.01,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.4,
@@ -158,8 +158,8 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 2.88,
    "epp_gap_pct": 5.8,
-   "adj_gap": -0.15,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.4,
    "price_state": "RICH"
@@ -179,7 +179,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2022-05-13) ✕ AVOID — Ratio B 2.88x (46.6% downside to Bear $10.20 / +16.2% upside to Bull $22.20) | Adj composite 3.62 vs market 3.77: gap -0.15 [FAIRLY VALUED] | +24% vs the EPP floor $15.36 (17x FY22E $0.90) | Conservative 2-yr case: +2.4% total (+1.2%/yr CAGR) | At 21.2x FY22E the 15% hurdle price $25.27 sits above the BULL case; revenue +6.2% YoY in Q1 2022, forward revenues +6.2% (Q1 2022 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution. Closest grid EV $24.49 misses the hurdle target by $0.79. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2022-05-13) ✕ AVOID — Ratio B 2.88x (46.6% downside to Bear $10.20 / +16.2% upside to Bull $22.20) | Adj composite 3.62 vs market 3.93: gap -0.31 [MODESTLY OVERVALUED] | +24% vs the EPP floor $15.36 (17x FY22E $0.90) | Conservative 2-yr case: +2.4% total (+1.2%/yr CAGR) | At 21.2x FY22E the 15% hurdle price $25.27 sits above the BULL case; revenue +6.2% YoY in Q1 2022, forward revenues +6.2% (Q1 2022 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution. Closest grid EV $24.48 misses the hurdle target by $0.79. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",
@@ -306,6 +306,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 75.5% of group revenue. R2020Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.37x; +8% to EPP floor; model-vs-market gap +2.06; conservative 2yr +72%.",
+  "quality_note": "Mobile and fixed networks generate recurring access revenue. International business accounts for 75.5% of group revenue. R2020Q4 on competition. Competing operators put pressure on tariffs and margins. Year-end net debt was €120.2bn. The watched services are adjacent to connectivity. The filings do not establish that investors are pricing displacement of the network franchise. Other live themes outside the core business include CRYPTO, ECOMMERCE, ENERGY_TRANSITION, EV.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.37x; +8% to EPP floor; model-vs-market gap +2.05; conservative 2yr +72%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -62,8 +62,8 @@
   "proxy_composite": 3.4,
   "sca": 0.288,
   "adj_composite": 3.688,
-  "market_composite": 1.63,
-  "adj_gap": 2.06,
+  "market_composite": 1.64,
+  "adj_gap": 2.05,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 72.5,
   "scenarios": {
@@ -75,8 +75,8 @@
    },
    "BASE": {
     "eps": 1.75,
-    "pe": 19.6,
-    "price": 34.3,
+    "pe": 19.4,
+    "price": 33.95,
     "desc": "EPS +28.2%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median"
    },
    "BULL": {
@@ -98,7 +98,7 @@
    "variant": "Main case",
    "ratio_b": 0.37,
    "epp_gap_pct": 8.0,
-   "adj_gap": 2.06,
+   "adj_gap": 2.05,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 72.5,
@@ -116,7 +116,7 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.54,
+   "ratio_b": 0.55,
    "epp_gap_pct": 8.0,
    "adj_gap": 1.91,
    "verdict": "UNDERVALUED",
@@ -128,7 +128,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.33,
    "epp_gap_pct": 8.0,
-   "adj_gap": 2.1,
+   "adj_gap": 2.09,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 72.5,
@@ -138,7 +138,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.41,
    "epp_gap_pct": 8.0,
-   "adj_gap": 2.02,
+   "adj_gap": 2.01,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 72.5,
@@ -148,7 +148,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.37,
    "epp_gap_pct": 8.0,
-   "adj_gap": 2.36,
+   "adj_gap": 2.35,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 72.5,
@@ -158,7 +158,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.37,
    "epp_gap_pct": -8.2,
-   "adj_gap": 2.26,
+   "adj_gap": 2.25,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 72.5,
@@ -168,7 +168,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.37,
    "epp_gap_pct": 8.0,
-   "adj_gap": 2.17,
+   "adj_gap": 2.16,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 72.5,
@@ -178,7 +178,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2021-04-23) ◉ BUY — Ratio B 0.37x (38.8% downside to Bear $11.93 / +105.5% upside to Bull $40.07) | Adj composite 3.69 vs market 1.63: gap +2.06 [UNDERVALUED] | +8% vs the EPP floor $18.05 (17x FY21E $1.06) | Conservative 2-yr case: +72.5% total (+31.3%/yr CAGR) | At 18.4x FY21E the 15% hurdle price $25.79 sits at or below the BASE case; revenue +29.3% YoY in Q4 2020, forward revenues +29.3% (Q4 2020 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2021-04-23) ◉ BUY — Ratio B 0.37x (38.8% downside to Bear $11.93 / +105.5% upside to Bull $40.07) | Adj composite 3.69 vs market 1.64: gap +2.05 [UNDERVALUED] | +8% vs the EPP floor $18.05 (17x FY21E $1.06) | Conservative 2-yr case: +72.5% total (+31.3%/yr CAGR) | At 18.4x FY21E the 15% hurdle price $25.79 sits at or below the BASE case; revenue +29.3% YoY in Q4 2020, forward revenues +29.3% (Q4 2020 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market attribution.",
  "sources": [
   {
    "id": "R2005A",
@@ -298,6 +298,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

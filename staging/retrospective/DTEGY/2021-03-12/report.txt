@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $19.80  ·  RETROSPECTIVE as of 2021-03-12
   Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: +1.99  [UNDERVALUED]
-  Point-in-time: 17 sources, latest published 2021-03-12; latest print Q4 2020 (2021-02-26)
+  Point-in-time: 18 sources, latest published 2021-03-12; latest print Q4 2020 (2021-02-26)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2021E revenue, EUR bn  →  FY2023E BEAR / BULL)
@@ -32,7 +32,7 @@
   FY2021E EPS check:  €130.590B × 8.59% pre-tax × (1 − 22.23%) ÷ 4.7430B  ≈  $2.20
   FY2023E BEAR check: €130.590B × 8.59% pre-tax × (1 − 22.23%) ÷ 4.8463B  ≈  $2.15  (scenario $0.70)
   FY2023E BULL check: €147.350B × 8.99% pre-tax × (1 − 22.23%) ÷ 4.8463B  ≈  $2.54  (scenario $1.73)
-  Every 1pp of pre-tax margin ≈ $0.256 EPS ≈ $5.06/share at the median P/E
+  Every 1pp of pre-tax margin ≈ $0.256 EPS ≈ $5.01/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -50,7 +50,7 @@
 
   Structural factors:
     +  Network franchise. FY2020 international revenue 75.5% of group sales  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 18.9x FY21E vs a 19.8x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (44th percentile of its own range)  (+0.10 × 25%  =  +0.025)
+    +  Multiple: 18.9x FY21E vs a 19.6x 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median (44th percentile of its own range)  (+0.10 × 25%  =  +0.025)
     +  Growth vs own history: Q4 2020 reported revenue growth +29.3% vs a 4.2% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  FY2020 net debt €120.2bn, operating cash €23.74bn  (+0.30 × 15%  =  +0.045)
 
@@ -64,7 +64,7 @@
   Parent net profit growth             +155.5%    -64.0%  -219.5%  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4    +1.0/4  -1.0/4  IT or media contracts migrate
 
-  Bear composite:  1.55  →  Bear scenario price: ~$24.07  (model)  /  $11.76 (defined)
+  Bear composite:  1.55  →  Bear scenario price: ~$23.94  (model)  /  $11.76 (defined)
   Bear probability (proxy model):  2.7%
 
   KEY TRIGGER: net revenue went from +31.9% (Q3 2020) to +29.3% YoY (Q4 2020), +4.7% QoQ;
@@ -114,21 +114,21 @@
   Bear $11.76 is -1.4σ from the current price (1-yr volatility scale)
   The ADR is +68% off its March
   low (52 weeks) while net revenue went from +31.9% (Q3 2020) to +29.3% YoY (Q4 2020), +4.7% QoQ.
-  The current multiple is 18.9x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 19.8x.
+  The current multiple is 18.9x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 19.6x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        0.70   16.8x  $  11.76     2.7%     39.9%   -37.2pp  EPS -18.3%/yr (worst year FY14-FY20 ex-FY18, capped at 0%); P/E to its 10th pct
-  BASE        1.73   19.8x  $  34.25     9.5%     44.8%   -35.3pp  EPS +28.2%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median
+  BASE        1.73   19.6x  $  33.91     9.5%     44.8%   -35.3pp  EPS +28.2%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median
   BULL        1.73   23.0x  $  39.79    33.1%     12.8%   +20.3pp  EPS +28.2%/yr (FY14-FY20 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       1.73   25.9x  $  44.81    54.6%      2.4%   +52.2pp  EPS +28.2%/yr (best 2-yr run FY14-FY20 ex-FY18, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $41.24  /  Market EV: $26.25  /  Current: $19.80
+  Proxy EV (2yr): $41.21  /  Market EV: $26.09  /  Current: $19.80
   Conservative EV (2yr, ④): $31.78 + $1.47 divs = $33.26 total value
   Return to Bear $11.76 is -40.6%. Return to Bull $39.79 is +101.0%. Ratio B 0.40x  →  ◉ BUY
   The 15%/yr hurdle requires $26.19 in two years, at or below the BASE case.
-  At the median 19.8x, that target requires $1.32 per ADR or +12.2% EPS CAGR before dividends, holding FX fixed.
+  At the median 19.6x, that target requires $1.34 per ADR or +12.8% EPS CAGR before dividends, holding FX fixed.
   The closest market composite is 1.66 against a model reading of 3.65.
   At that level, the numbers support more than the price asks.
 
@@ -137,12 +137,12 @@
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.40x     +11%    +1.99  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.30x     +11%    +2.14  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.59x     +11%    +1.82  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.60x     +11%    +1.82  UNDERVALUED / BUY
   Scenario EPS × 1.015²                           0.36x     +11%    +2.03  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.45x     +11%    +1.95  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.45x     +11%    +1.94  UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.40x     +11%    +2.29  UNDERVALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.40x      -6%    +2.19  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.40x     +11%    +2.11  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x     +11%    +2.10  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -151,6 +151,6 @@
     (3) Operating cash generation versus sales, now +47.3 bp YoY
     (4) Currency exposure. FY2020 international revenue 75.5% of group sales. A weaker euro lowers translated ADR earnings.
   (5) Capital at 19x — FY2020 gross dividend proposal €0.60 per ordinary share ($0.72 per ADR at current FX, before fees and withholding)
-  ◉ BUY  |  EPP floor $17.85  |  ADD below ~$29.11  |  TRIM above $39.79
+  ◉ BUY  |  EPP floor $17.85  |  ADD below ~$28.82  |  TRIM above $39.79
 ════════════════════════════════════════════════════════════════════════
 

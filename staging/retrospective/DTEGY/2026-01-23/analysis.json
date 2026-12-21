@@ -89,8 +89,8 @@
    },
    "BULL": {
     "eps": 3.45,
-    "pe": 20.5,
-    "price": 70.73,
+    "pe": 20.4,
+    "price": 70.38,
     "desc": "EPS +13.8%/yr (FY15-FY24 ex-FY18 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -144,7 +144,7 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.37,
+   "ratio_b": 0.38,
    "epp_gap_pct": 0.3,
    "adj_gap": 0.63,
    "verdict": "UNDERVALUED",
@@ -176,7 +176,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.34,
    "epp_gap_pct": 0.3,
-   "adj_gap": 0.81,
+   "adj_gap": 0.8,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 48.0,
@@ -186,7 +186,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2026-01-23) ◉ BUY — Ratio B 0.34x (40.6% downside to Bear $19.05 / +120.4% upside to Bull $70.73) | Adj composite 2.41 vs market 1.73: gap +0.68 [UNDERVALUED] | +0% vs the EPP floor $31.99 (12x FY25E $2.67) | Conservative 2-yr case: +48.0% total (+21.7%/yr CAGR) | At 12.0x FY25E the 15% hurdle price $42.44 sits at or below the BASE case; revenue +1.5% YoY in Q3 2025, forward revenues +1.5% (Q3 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
+ "summary": "DTEGY (retrospective, 2026-01-23) ◉ BUY — Ratio B 0.34x (40.6% downside to Bear $19.05 / +119.3% upside to Bull $70.38) | Adj composite 2.41 vs market 1.73: gap +0.68 [UNDERVALUED] | +0% vs the EPP floor $31.99 (12x FY25E $2.67) | Conservative 2-yr case: +48.0% total (+21.7%/yr CAGR) | At 12.0x FY25E the 15% hurdle price $42.44 sits at or below the BASE case; revenue +1.5% YoY in Q3 2025, forward revenues +1.5% (Q3 2025 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution.",
  "sources": [
   {
    "id": "R2005A",
@@ -348,6 +348,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

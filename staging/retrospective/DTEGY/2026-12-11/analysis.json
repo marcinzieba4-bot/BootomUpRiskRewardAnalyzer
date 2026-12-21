@@ -95,8 +95,8 @@
    },
    "XBULL": {
     "eps": 3.9,
-    "pe": 21.1,
-    "price": 82.29,
+    "pe": 21.0,
+    "price": 81.9,
     "desc": "EPS +35.3%/yr (best 2-yr run FY16-FY25 ex-FY18 ex-FY23, at least BULL); P/E at its 90th pct"
    }
   }
@@ -114,7 +114,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.27,
+   "ratio_b": 0.28,
    "epp_gap_pct": 4.7,
    "adj_gap": 2.05,
    "verdict": "UNDERVALUED",
@@ -355,6 +355,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

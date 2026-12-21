@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $13.59  ·  RETROSPECTIVE as of 2020-04-17
   Signal: ◉ BUY   Ratio B: 0.25x   Adj gap: +2.48  [UNDERVALUED]
-  Point-in-time: 19 sources, latest published 2020-04-17; latest print Q4 2019 (2020-02-19)
+  Point-in-time: 20 sources, latest published 2020-04-17; latest print Q4 2019 (2020-02-19)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2020E revenue, EUR bn  →  FY2022E BEAR / BULL)
@@ -104,14 +104,14 @@
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $11.30  –  $24.00  (at 18% of range)
+  52-week range:        $11.30  –  $18.06  (at 34% of range)
   Annual dividend:      $0.65/share  (yield 4.8%)
-  Realized vol:         33% annualized (1-yr daily log returns)
-  Beta vs broad market: 0.70
-  1-sigma range (1yr):  $9.05  –  $18.13  ($13.59 ± 33%)
-  2-sigma range (1yr):  $4.51  –  $22.67
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.71
+  1-sigma range (1yr):  $9.72  –  $17.46  ($13.59 ± 28%)
+  2-sigma range (1yr):  $5.84  –  $21.34
   ────────────────────────────────────────────────────────────
-  Bear $10.50 is -0.7σ from the current price (1-yr volatility scale)
+  Bear $10.50 is -0.8σ from the current price (1-yr volatility scale)
   The ADR is +15% off its March
   low (52 weeks) while net revenue went from +4.8% (Q3 2019) to +5.4% YoY (Q4 2019), +6.7% QoQ.
   The current multiple is 15.3x against a 10-yr ex-FY11 ex-FY12 ex-FY13 ex-FY18 median of 21.5x.

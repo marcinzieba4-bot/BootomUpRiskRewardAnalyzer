@@ -208,6 +208,11 @@ def build(as_of, facts, raw, spx, engine, out):
              url='https://finance.yahoo.com/quote/DTEGY/history',
              supports='ADR price, trailing high and low, volatility, beta and daily P/E through this session.'),
     ]
+    if as_of >= '2019-10-16':
+        sources.append(dict(id='ADR19', published=min(as_of, '2019-10-31'),
+                            title='Deutsche Telekom ADR trading history from Macrotrends',
+                            url='https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history',
+                            supports='Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019.'))
     assert all(s['published'] <= as_of for s in sources)
     groups = []
     for name in ('Germany', 'International'):

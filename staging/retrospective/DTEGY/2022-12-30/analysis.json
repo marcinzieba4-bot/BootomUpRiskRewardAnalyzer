@@ -83,8 +83,8 @@
    },
    "BASE": {
     "eps": 1.07,
-    "pe": 20.1,
-    "price": 21.51,
+    "pe": 20.0,
+    "price": 21.4,
     "desc": "EPS +7.6%/yr (quarterly sales growth + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY18 median"
    },
    "BULL": {
@@ -124,7 +124,7 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 6.37,
+   "ratio_b": 6.87,
    "epp_gap_pct": 26.7,
    "adj_gap": -0.93,
    "verdict": "OVERVALUED",
@@ -176,7 +176,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 2.5,
    "epp_gap_pct": 26.7,
-   "adj_gap": -0.37,
+   "adj_gap": -0.38,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 10.5,
@@ -187,7 +187,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2022-12-30) ✕ AVOID — Ratio B 2.50x (47.2% downside to Bear $10.54 / +18.9% upside to Bull $23.75) | Adj composite 2.82 vs market 3.77: gap -0.95 [OVERVALUED] | +27% vs the EPP floor $15.78 (17x FY22E $0.93) | Conservative 2-yr case: +10.5% total (+5.1%/yr CAGR) | At 21.5x FY22E the 15% hurdle price $26.42 sits above the BULL case; revenue +8.8% YoY in Q3 2022, forward revenues +8.8% (Q3 2022 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution. Closest grid EV $26.04 misses the hurdle target by $0.38. Interpret the composite gap with caution.",
+ "summary": "DTEGY (retrospective, 2022-12-30) ✕ AVOID — Ratio B 2.50x (47.2% downside to Bear $10.54 / +18.9% upside to Bull $23.75) | Adj composite 2.82 vs market 3.77: gap -0.95 [OVERVALUED] | +27% vs the EPP floor $15.78 (17x FY22E $0.93) | Conservative 2-yr case: +10.5% total (+5.1%/yr CAGR) | At 21.5x FY22E the 15% hurdle price $26.42 sits above the BULL case; revenue +8.8% YoY in Q3 2022, forward revenues +8.8% (Q3 2022 reported revenue growth); OFFSHORE, CLOUD, STREAMING, GENAI on watch, no market attribution. Closest grid EV $26.04 misses the hurdle target by $0.39. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "R2005A",
@@ -328,6 +328,13 @@
    "title": "Yahoo Finance ADR closes and S&P 500",
    "url": "https://finance.yahoo.com/quote/DTEGY/history",
    "supports": "ADR price, trailing high and low, volatility, beta and daily P/E through this session."
+  },
+  {
+   "id": "ADR19",
+   "published": "2019-10-31",
+   "title": "Deutsche Telekom ADR trading history from Macrotrends",
+   "url": "https://www.macrotrends.net/stocks/charts/DTEGY/deutsche-telekom/stock-price-history",
+   "supports": "Daily USD ADR quotes for the October trading sessions beginning on October 16, 2019."
   }
  ],
  "warnings": [],

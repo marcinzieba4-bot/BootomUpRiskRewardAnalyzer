@@ -38,6 +38,7 @@ Usage
 """
 import argparse
 import contextlib
+import csv
 import datetime as dt
 import glob
 import io
@@ -148,6 +149,38 @@ def pit_checks(g, src, tax):
 # ─────────────────────────────────────────────────────────────────────────────
 # Prices (Yahoo chart API, cached; used for the as-of price check and outcomes)
 # ─────────────────────────────────────────────────────────────────────────────
+def correct_adr_quotes(symbol, data):
+    """Repair a vendor symbol collision in a newly decoded chart, leaving the cache intact.
+
+    DTEGY contains the OHLC and volume series of Dynatrace (DT) over
+    2019-10-16 through 2019-10-31. The replacement ADR prices are split-only
+    OHLC. The vendor-adjusted total-return column has no reliable substitute.
+    """
+    if symbol != "DTEGY":
+        return data
+    path = os.path.join(ROOT, "retro", "generators", "dtegy", "adr_october_2019.csv")
+    with open(path, newline="", encoding="utf-8") as fh:
+        fixes = {r["date"]: r for r in csv.DictReader(fh)}
+    if len(fixes) != 12 or min(fixes) != "2019-10-16" or max(fixes) != "2019-10-31":
+        raise ValueError("Check the October 2019 DTEGY quote bridge")
+    quote = data["indicators"]["quote"][0]
+    offset = data["meta"]["gmtoffset"]
+    for i, t in enumerate(data["timestamp"]):
+        day = dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+        if day not in fixes:
+            continue
+        row = fixes.pop(day)
+        for key in ("open", "high", "low", "close"):
+            quote[key][i] = float(row[key])
+        if "volume" in quote:
+            quote["volume"][i] = round(float(row["volume_millions"]) * 1_000_000)
+        for series in data["indicators"].get("adjclose", []):
+            series["adjclose"][i] = None
+    if fixes:
+        raise ValueError(f"Missing DTEGY trading dates {sorted(fixes)}")
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
     if symbol == "EA":
@@ -170,7 +203,7 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return json.load(fh)["chart"]["result"][0]
+        return correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0])
 
 
 def split_factor(d, date):
@@ -365,6 +398,8 @@ def cmd_outcome(folder):
                          "return_to_avg_price_m12_m24_pct": round((sum(late) / len(late) / a["price"] - 1) * 100, 1) if late else None}}
     if a["ticker"] == "EA":
         out["data_source"] = chart("EA")["meta"]["source"] + ". Benchmark SPY via Yahoo Finance."
+    if a["ticker"] == "DTEGY" and "2016-10-16" <= as_of <= "2019-10-31":
+        out["data_source"] += ". DTEGY quotes for October 16–31, 2019 from Macrotrends."
     if a["ticker"] == "T":
         out["data_source"] = ("Yahoo Finance T closes and ex-dates, SPY closes and dividends. "
                               "AT&T declared rates in the 2008-2026 ledger on the same share basis as the closes.")
