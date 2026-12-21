@@ -1,0 +1,169 @@
+
+════════════════════════════════════════════════════════════════════════
+  TMUS  ·  T-Mobile US, Inc.  ·  $141.67  ·  RETROSPECTIVE as of 2023-10-13
+  Signal: ✕ AVOID   Ratio B: 4.55x   Adj gap: -0.92  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2023-10-13; latest print Q2 2023 (2023-07-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Service                       $ 59.75  $59.75  $77.20    +0.00   +17.45
+    +5.1% revenue in FY2022
+  Equipment                     $ 16.69  $16.69  $21.56    +0.00    +4.87
+    -17.4% revenue in FY2022
+  Other                         $  1.09  $ 1.09  $ 1.41    +0.00    +0.32
+    +9.4% revenue in FY2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 77.53  $77.53  $100.17    +0.00   +22.64
+  FY2023E = FY22 $79.571B × (1 − 2.6%: latest quarter total revenue growth); split pro rata to FY2022 revenue categories
+  Q2 2023 revenue $19.196B, -2.6% YoY and -2.2% QoQ.
+  Of this, service revenue was $15.738B (+2.8% YoY).
+  Cost of services was 18.53% of service revenue (-798.0bp YoY).
+  Operating margin 19.76% (+1616.0bp YoY). Diluted EPS from continuing operations $1.86 vs $(0.09).
+  FY2017 GAAP $5.20. Use issuer EPS excluding tax effects, spectrum
+  gains and hurricanes. Normalized EPS $2.29.
+  FY2022 GAAP $2.06. Exclude year. Merger costs alone exceed earnings.
+  No clean full-year EPS was published.
+  FY2023 Core Adjusted EBITDA outlook $28.9B to $29.2B. No consolidated
+  revenue, EPS or margin guide applied.
+  Service generated 82.0% of Q2 2023 revenue. Recurring connectivity
+  demand supports durability. Postpaid phone churn 0.77% (-3 bp YoY).
+  FY2022 Form 10-K, 2023-02-15, states “The wireless communications
+  services industry is highly competitive. We are the second largest
+  provider of wireless communications services in the U.S. as measured
+  by our total postpaid and prepaid customers.” “Our substantial level
+  of indebtedness could adversely affect our business flexibility,
+  ability to service our debt, and increase our borrowing costs.”
+  Streaming can replace a pay-TV bundle. Customers still need a
+  connection. No live substitution theme is evidenced for wireless
+  access.
+  Reported share change contributes -5.86 pp to annual BASE growth.
+
+  Bridge checks use FY22 pre-tax margin and effective tax rate. BULL adds 40 bp to margin.
+  These checks omit preferred dividends and noncontrolling interests. Scenarios use normalized EPS.
+  FY2023E EPS check:  $77.530B × 3.95% pre-tax × (1 − 17.67%) ÷ 1.1955B  ≈  $2.11
+  FY2025E BEAR check: $77.530B × 3.95% pre-tax × (1 − 17.67%) ÷ 1.3398B  ≈  $1.88  (scenario $0.84)
+  FY2025E BULL check: $100.170B × 4.35% pre-tax × (1 − 17.67%) ÷ 1.3398B  ≈  $2.68  (scenario $3.45)
+  Every 1pp of pre-tax margin ≈ $0.534 EPS ≈ $16.92/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Service revenue growth                -19.0%    ≥-7.0%     ≥5.0%    ≥17.0%     +2.8%  ◦ BASE  ██░░
+  Total revenue growth                  -13.0%    ≥-4.0%     ≥4.0%    ≥24.0%     -2.6%  ◦ BASE  ██░░
+  Postpaid phone churn change           +0.0bp  ≤-10.0bp  ≤-20.0bp  ≤-60.0bp    -3.0bp  ⚠ BEAR  █░░░
+  Service cost ratio change           +200.0bp   ≤60.0bp  ≤-80.0bp  ≤-350.0bp  -798.0bp  ★ XBULL  ████
+  Operating margin change             -6640.0bp  ≥-3340.0bp  ≥-40.0bp  ≥3650.0bp  +1616.0bp  ▲ BULL  ███░
+  Substitution risk                     +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.92 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.00  →  Gap -0.92  [OVERVALUED]
+
+  Structural factors:
+    +  Recurring service revenue of $15.738B supports the franchise  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 58.8x FY23E vs a 31.7x 8.8-yr ex-FY22 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 2023 total revenue growth -2.56% vs a 8.3% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  Service receipts support debt service. Financing commitments constrain flexibility.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Service revenue growth                 +2.8%    -19.0%  -21.8%  Discounting erodes service revenue
+  Total revenue growth                   -2.6%    -13.0%  -10.4%  Services and equipment sales slow
+  Postpaid phone churn change           -3.0bp    +0.0bp  +3.0bp  Customers switch providers
+  Service cost ratio change           -798.0bp  +200.0bp  +998.0bp  Network costs outrun service revenue
+  Operating margin change             +1616.0bp  -6640.0bp  -8256.0bp  Costs absorb more total revenue
+  Substitution risk                     +2.0/4    +1.0/4  -1.0/4  A rival displaces network access
+
+  Bear composite:  1.00  →  Bear scenario price: ~$38.89  (model)  /  $15.54 (defined)
+  Bear probability (proxy model):  12.9%
+
+  At the latest print, revenue growth went from -2.4% (Q1 2023) to -2.6% YoY (Q2 2023), -2.2% QoQ.
+  Higher churn or rising service costs could weaken operating leverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.41  (FY2021 GAAP continuing diluted EPS carried forward)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2015 32.8x, 2016 20.1x, 2017 24.2x, 2018 16.5x, 2019 16.2x, 2020 31.4x, 2021 44.3x, 2023 52.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $65.07/share
+  Current $141.67 vs Updated EPP $65.07:  +118%  ⚠ far above floor — large drawdown room
+  Bear $15.54 vs Updated EPP $65.07:  -76%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Service revenue growth                        -7.0       -9.8   BASE floor (vs +2.8% now)
+  Total revenue growth                          -4.0       -1.4   BASE floor (vs -2.6% now)
+  Postpaid phone churn change                  -10.0       -7.0   BASE floor (vs -3.0bp now)
+  Service cost ratio change                     60.0     +858.0   BASE floor (vs -798.0bp now)
+  Operating margin change                    -3340.0    -4956.1   BASE floor (vs +1616.0bp now)
+  Substitution risk                              2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $2.41 × (1+0.0%)² = $2.41
+  At 31x P/E (conservative):  $74.71/share
+  + Cumul. dividends (2yr):  +$5.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $74.71  (▼66.96 from $141.67)
+  Conservative total return:  -43.5% over 2yr  = -24.8%/yr CAGR
+
+  0.0% EPS growth is what is left once the premium multiple (58.8x)
+  mean-reverts to 31x. Breakeven at 31x needs FY2025E EPS of $4.40,
+  i.e. 35.1%/yr — a lower exit multiple raises the earnings needed to break even.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $124.92  –  $154.38  (at 57% of range)
+  Annual dividend:      $2.60/share  (yield 1.8%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.41
+  1-sigma range (1yr):  $112.06  –  $171.28  ($141.67 ± 21%)
+  2-sigma range (1yr):  $82.45  –  $200.89
+  ────────────────────────────────────────────────────────────
+  Bear $15.54 is -4.3σ from the current price (1-yr volatility scale)
+  The stock is +12% off its June
+  low (52 weeks) while revenue growth went from -2.4% (Q1 2023) to -2.6% YoY (Q2 2023), -2.2% QoQ.
+  The current multiple is 58.8x against a 8.8-yr ex-FY22 median of 31.7x.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.84   18.5x  $  15.54    12.9%      4.8%    +8.1pp  EPS -41.0%/yr (worst year FY15-FY21, capped at 0%); P/E to its 10th pct
+  BASE        2.02   31.7x  $  64.03    45.2%     16.8%   +28.4pp  EPS -8.4%/yr (quarterly revenue YoY + margin + buyback); P/E at its 8.8-yr ex-FY22 median
+  BULL        3.45   49.1x  $ 169.40    35.2%     58.8%   -23.6pp  EPS +19.7%/yr (FY15-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.73   57.8x  $ 388.99     6.6%     19.6%   -12.9pp  EPS +67.1%/yr (best 2-yr run FY15-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $116.45  /  Market EV: $187.19  /  Current: $141.67
+  Conservative EV (2yr, ④): $74.71 + $5.36 divs = $80.07 total value
+  Return to Bear $15.54 is -89.0%. Return to Bull $169.40 is +19.6%. Ratio B 4.55x  →  ✕ AVOID
+  The 15%/yr hurdle requires $187.36 in two years, above the BULL case.
+  At the median 31.7x exit multiple, that price requires EPS of $5.91, a +56.6% CAGR from the valuation anchor.
+  The closest market composite is 2.92 against a model reading of 2.00.
+  At that level, the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.55x    +118%    -0.92  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.16x    +118%    -0.64  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +118%    -1.23  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           3.83x    +118%    -0.88  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           5.58x    +118%    -0.96  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.55x    +118%    -0.62  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.55x     +96%    -0.82  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.55x    +118%    -0.78  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings release — revenue against the Q2 2023 total revenue growth: -2.56% YoY
+  (2) Retention — Postpaid phone churn 0.77% (-3 bp YoY).
+  (3) Network cost discipline — 18.53% of service revenue in Q2 2023.
+  (4) Operating leverage — monitor the +1616.0 bp change in operating margin.
+  (5) Capital at 59x — Common dividend $0.65 per quarter, announced 2023-09-25. Dividend and repurchase authorization up to $19B. BASE uses actual dilution or repurchases.
+  ✕ AVOID  |  EPP floor $65.07  |  ADD below ~$54.43  |  TRIM above $169.40
+════════════════════════════════════════════════════════════════════════
+

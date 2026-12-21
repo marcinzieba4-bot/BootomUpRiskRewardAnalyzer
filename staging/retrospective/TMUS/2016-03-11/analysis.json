@@ -1,0 +1,223 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TMUS",
+ "company": "T-Mobile US, Inc.",
+ "as_of": "2016-03-11",
+ "price_date": "2016-03-11",
+ "price": 37.75,
+ "methodology": "House v2, retro method r2. Reported wireless operations and continuing diluted EPS.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [
+   "K2015",
+   "R2015Q4"
+  ],
+  "why": "Service generated 79.5% of Q4 2015 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.46% (-27 bp YoY). FY2015 Form 10-K, 2016-02-17, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access."
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Service generated 79.5% of Q4 2015 revenue. Recurring connectivity demand supports durability. Postpaid phone churn 1.46% (-27 bp YoY). FY2015 Form 10-K, 2016-02-17, states “The wireless telecommunications industry is highly competitive. We are the third largest provider of postpaid service plans and the largest provider of prepaid service plans in the U.S. as measured by customers.” “The agreements governing our indebtedness impose significant operating and financial restrictions on us.” Streaming can replace a pay-TV bundle. Customers still need a connection. No live substitution theme is evidenced for wireless access.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.43x; +24% to EPP floor; model-vs-market gap -0.98; conservative 2yr -0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.43,
+  "ratio_b_fmt": "2.43x",
+  "epp": 30.34,
+  "epp_gap_pct": 24.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.138,
+  "adj_composite": 2.788,
+  "market_composite": 3.77,
+  "adj_gap": -0.98,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -0.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.82,
+    "pe": 38.2,
+    "price": 31.32,
+    "desc": "Flat EPS (no EPS change in FY15-FY15 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.84,
+    "pe": 46.3,
+    "price": 38.89,
+    "desc": "EPS +1.1%/yr (quarterly revenue YoY + margin + buyback); P/E at its 1.2-yr median"
+   },
+   "BULL": {
+    "eps": 0.84,
+    "pe": 48.1,
+    "price": 40.4,
+    "desc": "EPS +1.1%/yr (no FY15-FY15 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.84,
+    "pe": 49.4,
+    "price": 41.5,
+    "desc": "EPS +1.1%/yr (no 2-yr run in FY15-FY15: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.19,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.72,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 1.41,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 5.08,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 15.1,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TMUS (retrospective, 2016-03-11) ✕ AVOID — Ratio B 2.43x (17.0% downside to Bear $31.32 / +7.0% upside to Bull $40.40) | Adj composite 2.79 vs market 3.77: gap -0.98 [OVERVALUED] | +24% vs the EPP floor $30.34 (37x FY16E $0.82) | Conservative 2-yr case: -0.1% total (-0.0%/yr CAGR) | At 46.0x FY16E the 15% hurdle price $49.92 sits above the BULL case; service revenue +11.7% YoY in Q4 2015. BASE uses +1.14% (Q4 2015 total revenue growth). No live substitution theme is evidenced for wireless access. Closest grid EV $41.10 misses the hurdle target by $8.83. Interpret the composite gap with caution.",
+ "sources": [
+  {
+   "id": "K2013",
+   "published": "2014-02-25",
+   "title": "T-Mobile US, Inc. FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369914000012/tmus12312013form10k.htm",
+   "filed": "accepted 2014-02-24 21:52 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-14-000012",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2014",
+   "published": "2015-02-19",
+   "title": "T-Mobile US, Inc. FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000010/tmus12312014form10-k.htm",
+   "filed": "accepted 2015-02-18 21:30 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-15-000010",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "K2015",
+   "published": "2016-02-17",
+   "title": "T-Mobile US, Inc. FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000073/tmus12312015form10-k.htm",
+   "filed": "accepted 2016-02-17 06:09 ET (before the open)",
+   "accession": "0001283699-16-000073",
+   "supports": "Business, risk factors, consolidated financial statements and comparative financial data."
+  },
+  {
+   "id": "R2015Q3",
+   "published": "2015-10-27",
+   "title": "T-Mobile US, Inc. Q3 2015 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000053/tmus09302015form8-k.htm",
+   "filed": "accepted 2015-10-27 07:41 ET (before the open)",
+   "accession": "0001283699-15-000053",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000053/tmus09302015ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369915000053/tmus09302015ex992.htm"
+   ]
+  },
+  {
+   "id": "R2015Q4",
+   "published": "2016-02-17",
+   "title": "T-Mobile US, Inc. Q4 2015 results (Form 8-K, earnings release and financial supplement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015form8-k.htm",
+   "filed": "accepted 2016-02-16 21:50 ET (after the close), so dated the next trading day",
+   "accession": "0001283699-16-000071",
+   "supports": "Exhibit 99.1 outlook and Exhibit 99.2 as-reported consolidated statements and churn table.",
+   "exhibits": [
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1283699/000128369916000071/tmus12312015ex992.htm"
+   ]
+  },
+  {
+   "id": "Market",
+   "title": "Yahoo Finance daily prices, TMUS and S&P 500",
+   "published": "2016-03-11",
+   "url": "https://finance.yahoo.com/quote/TMUS/history/",
+   "benchmark_url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+   "supports": "TMUS daily highs, lows and closes through 2016-03-11. 300 P/E observations since 2015-01-02. S&P 500 closes on common trading dates for beta."
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}
