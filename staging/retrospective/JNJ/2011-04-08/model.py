@@ -154,11 +154,11 @@ MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 # ── FACTS: latest print (JJ34, published 2011-01-25) and FY11 guide ──
 LATEST          = {'quarter': 'Q4 2010', 'release': 'Jan 25', 'sales_b': 15.644, 'sales_pct': -5.5, 'lc_pct': -5.1, 'us_pct': -8.1, 'intl_pct': -3.1, 'gross_margin': 67.78, 'gross_margin_bp': -12.2, 'pretax_margin': 14.24, 'pretax_margin_bp': -149.1, 'eps_q': 0.7, 'eps_q_prior': 0.79}
 PREV_US         = (-2.5, 'Q3 2010')
-EPP_TODAY_EPS   = 4.78   # FY2011E: every FY11 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY10's $4.78 stands
-EPS_LABEL       = "FY2011E: every FY11 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY10's $4.78 stands"
+EPP_TODAY_EPS   = 4.78   # FY2011E: every FY11 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY10's $4.78 stands
+EPS_LABEL       = "FY2011E: every FY11 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY10's $4.78 stands"
 FWD_GUIDE       = (-5.1, -5.1)   # no sales guide in numbers: Q4 2010 worldwide operational growth, excluding the effect of currency ('Operational sales declined 5.1%' (the supplementary sales data's worldwide operations column: -5.1%))
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY11 sales guide in numbers, Q4 2010 operational growth', 'Q4 2010', 'Q4 operational growth'
-GUIDE_TEXT      = "FY11 guide (Q4 2010 release): no GAAP EPS range; EPS $4.80-4.90 excluding special items ('The Company announced earnings guidance for full-year 2011 of $4.80 to $4.90 per share, which excludes the impact of special items.'; shown only: the company's special items include purchased in-process research and development, which recurs); no sales guide in numbers"
+GUIDE_TEXT      = "FY11 guide (Q4 2010 release): no GAAP EPS range; EPS $4.80-4.90 excluding special items ('The Company announced earnings guidance for full-year 2011 of $4.80 to $4.90 per share, which excludes the impact of special items.'; shown only: the company's special items include in-process research and development charges and the litigation and product liability items, which recur); no sales guide in numbers"
 MARGIN_GUIDED   = False   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 27.52
 FY_REVENUE_B    = 58.45

@@ -241,6 +241,11 @@ def build(as_of, facts, raw, spx, engine, out):
     last_rev = rev[max(rev)]
 
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
+    # what the special items recur as: purchased in-process R&D (2007-2009); from the 2010 guides also the litigation and product
+    # liability items the releases list in every year from 2008 (the 2010-2013 wording; the 2008-2009 models keep theirs)
+    RECUR, RECUR_LONG = (("purchased in-process R&D", "purchased in-process research and development") if cur_fy < 2010 else
+                         ("in-process R&D charges and litigation items",
+                          "in-process research and development charges and the litigation and product liability items"))
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, ga, gr, gx = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b"), stated("rev_withdrawn")
@@ -252,7 +257,7 @@ def build(as_of, facts, raw, spx, engine, out):
     else:   # no numeric GAAP EPS guide, or a guided loss (no P/E, the r2 loss rule): the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
-               else f"every {fy_e_s[:-1]} EPS guide excludes special items, among them purchased in-process R&D, which recurs "
+               else f"every {fy_e_s[:-1]} EPS guide excludes special items, among them {RECUR}, which recur{'s' if cur_fy < 2010 else ''} "
                     "(shown only)"
                if ga else "no numeric EPS guide yet")
         eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
@@ -288,7 +293,7 @@ def build(as_of, facts, raw, spx, engine, out):
         bits = ([f"GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                 if ge else ["no GAAP EPS range"]) + \
                ([f"EPS ${eps_rng(*ga['eps_adj'])} excluding special items ('{ga['adj_quote']}'; shown only: the company's "
-                 "special items include purchased in-process research and development, which recurs)"] if ga else []) + \
+                 f"special items include {RECUR_LONG}, which recur{'s' if cur_fy < 2010 else ''})"] if ga else []) + \
                ["no sales guide in numbers"] + \
                ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B)"]
                 if gr else []) + \

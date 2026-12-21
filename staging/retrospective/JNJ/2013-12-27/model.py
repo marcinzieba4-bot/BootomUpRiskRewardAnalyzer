@@ -178,11 +178,11 @@ MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 # ── FACTS: latest print (JJ51, published 2013-10-15) and FY13 guide ──
 LATEST          = {'quarter': 'Q3 2013', 'release': 'Oct 15', 'sales_b': 17.575, 'sales_pct': 3.1, 'lc_pct': 4.7, 'us_pct': 1.7, 'intl_pct': 4.2, 'gross_margin': 69.59, 'gross_margin_bp': 241.6, 'pretax_margin': 20.86, 'pretax_margin_bp': -21.8, 'eps_q': 1.04, 'eps_q_prior': 1.05}
 PREV_US         = (8.0, 'Q2 2013')
-EPP_TODAY_EPS   = 3.86   # FY2013E: every FY13 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY12's $3.86 stands
-EPS_LABEL       = "FY2013E: every FY13 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY12's $3.86 stands"
+EPP_TODAY_EPS   = 3.86   # FY2013E: every FY13 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY12's $3.86 stands
+EPS_LABEL       = "FY2013E: every FY13 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY12's $3.86 stands"
 FWD_GUIDE       = (4.7, 4.7)   # no sales guide in numbers: Q3 2013 worldwide operational growth, excluding the effect of currency ('Operational results increased 4.7%' (the supplementary sales data's worldwide operations column: +4.7%))
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY13 sales guide in numbers, Q3 2013 operational growth', 'Q3 2013', 'Q3 operational growth'
-GUIDE_TEXT      = "FY13 guide (Q4 2012 release, Q1 2013 release, Q2 2013 release, Q3 2013 release): no GAAP EPS range; EPS $5.44-5.49 excluding special items ('The Company increased its earnings guidance for full-year 2013 to $5.44 - $5.49 per share. The Company’s guidance excludes the impact of special items.'; shown only: the company's special items include purchased in-process research and development, which recurs); no sales guide in numbers"
+GUIDE_TEXT      = "FY13 guide (Q4 2012 release, Q1 2013 release, Q2 2013 release, Q3 2013 release): no GAAP EPS range; EPS $5.44-5.49 excluding special items ('The Company increased its earnings guidance for full-year 2013 to $5.44 - $5.49 per share. The Company’s guidance excludes the impact of special items.'; shown only: the company's special items include in-process research and development charges and the litigation and product liability items, which recur); no sales guide in numbers"
 MARGIN_GUIDED   = False   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 20.49
 FY_REVENUE_B    = 70.38

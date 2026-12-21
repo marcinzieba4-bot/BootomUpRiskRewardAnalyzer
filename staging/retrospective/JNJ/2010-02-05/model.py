@@ -186,11 +186,11 @@ MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 # ── FACTS: latest print (JJ28, published 2010-01-26) and FY10 guide ──
 LATEST          = {'quarter': 'Q4 2009', 'release': 'Jan 26', 'sales_b': 16.551, 'sales_pct': 9.0, 'lc_pct': 4.5, 'us_pct': 2.6, 'intl_pct': 15.6, 'gross_margin': 67.91, 'gross_margin_bp': -329.7, 'pretax_margin': 15.73, 'pretax_margin_bp': -743.2, 'eps_q': 0.79, 'eps_q_prior': 0.97}
 PREV_US         = (-8.1, 'Q3 2009')
-EPP_TODAY_EPS   = 4.4   # FY2010E: every FY10 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY09's $4.40 stands
-EPS_LABEL       = "FY2010E: every FY10 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY09's $4.40 stands"
+EPP_TODAY_EPS   = 4.4   # FY2010E: every FY10 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY09's $4.40 stands
+EPS_LABEL       = "FY2010E: every FY10 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY09's $4.40 stands"
 FWD_GUIDE       = (4.5, 4.5)   # no sales guide in numbers: Q4 2009 worldwide operational growth, excluding the effect of currency ('Operational growth was 4.5%' (the supplementary sales data's worldwide operations column: +4.5%))
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY10 sales guide in numbers, Q4 2009 operational growth', 'Q4 2009', 'Q4 operational growth'
-GUIDE_TEXT      = "FY10 guide (Q4 2009 release): no GAAP EPS range; EPS $4.85-4.95 excluding special items ('The Company announced earnings guidance for full-year 2010 of $4.85 to $4.95 per share, which excludes the impact of special items.'; shown only: the company's special items include purchased in-process research and development, which recurs); no sales guide in numbers"
+GUIDE_TEXT      = "FY10 guide (Q4 2009 release): no GAAP EPS range; EPS $4.85-4.95 excluding special items ('The Company announced earnings guidance for full-year 2010 of $4.85 to $4.95 per share, which excludes the impact of special items.'; shown only: the company's special items include in-process research and development charges and the litigation and product liability items, which recur); no sales guide in numbers"
 MARGIN_GUIDED   = False   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 25.45
 FY_REVENUE_B    = 64.68

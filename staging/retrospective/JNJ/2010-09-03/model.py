@@ -178,11 +178,11 @@ MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 # ── FACTS: latest print (JJ32, published 2010-07-20) and FY10 guide ──
 LATEST          = {'quarter': 'Q2 2010', 'release': 'Jul 20', 'sales_b': 15.33, 'sales_pct': 0.6, 'lc_pct': 0.1, 'us_pct': -2.8, 'intl_pct': 4.1, 'gross_margin': 69.8, 'gross_margin_bp': -100.1, 'pretax_margin': 27.53, 'pretax_margin_bp': -44.7, 'eps_q': 1.23, 'eps_q_prior': 1.15}
 PREV_US         = (-5.0, 'Q1 2010')
-EPP_TODAY_EPS   = 4.4   # FY2010E: every FY10 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY09's $4.40 stands
-EPS_LABEL       = "FY2010E: every FY10 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY09's $4.40 stands"
+EPP_TODAY_EPS   = 4.4   # FY2010E: every FY10 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY09's $4.40 stands
+EPS_LABEL       = "FY2010E: every FY10 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY09's $4.40 stands"
 FWD_GUIDE       = (0.1, 0.1)   # no sales guide in numbers: Q2 2010 worldwide operational growth, excluding the effect of currency ('Operational results increased 0.1%' (the supplementary sales data's worldwide operations column: +0.1%))
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY10 sales guide in numbers, Q2 2010 operational growth', 'Q2 2010', 'Q2 operational growth'
-GUIDE_TEXT      = "FY10 guide (Q4 2009 release, Q1 2010 release, Q2 2010 release): no GAAP EPS range; EPS $4.65-4.75 excluding special items ('The Company updated its earnings guidance for full-year 2010 to $4.65 - $4.75 per share, which excludes the impact of special items.'; shown only: the company's special items include purchased in-process research and development, which recurs); no sales guide in numbers"
+GUIDE_TEXT      = "FY10 guide (Q4 2009 release, Q1 2010 release, Q2 2010 release): no GAAP EPS range; EPS $4.65-4.75 excluding special items ('The Company updated its earnings guidance for full-year 2010 to $4.65 - $4.75 per share, which excludes the impact of special items.'; shown only: the company's special items include in-process research and development charges and the litigation and product liability items, which recur); no sales guide in numbers"
 MARGIN_GUIDED   = False   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 25.45
 FY_REVENUE_B    = 61.96

@@ -186,11 +186,11 @@ MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 # ── FACTS: latest print (JJ39, published 2011-10-18) and FY11 guide ──
 LATEST          = {'quarter': 'Q3 2011', 'release': 'Oct 18', 'sales_b': 16.005, 'sales_pct': 6.8, 'lc_pct': 2.6, 'us_pct': -3.7, 'intl_pct': 16.4, 'gross_margin': 68.31, 'gross_margin_bp': -102.7, 'pretax_margin': 25.69, 'pretax_margin_bp': -247.5, 'eps_q': 1.15, 'eps_q_prior': 1.23}
 PREV_US         = (0.1, 'Q2 2011')
-EPP_TODAY_EPS   = 4.78   # FY2011E: every FY11 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY10's $4.78 stands
-EPS_LABEL       = "FY2011E: every FY11 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY10's $4.78 stands"
+EPP_TODAY_EPS   = 4.78   # FY2011E: every FY11 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY10's $4.78 stands
+EPS_LABEL       = "FY2011E: every FY11 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY10's $4.78 stands"
 FWD_GUIDE       = (2.6, 2.6)   # no sales guide in numbers: Q3 2011 worldwide operational growth, excluding the effect of currency ('Operational results increased 2.6%' (the supplementary sales data's worldwide operations column: +2.6%))
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY11 sales guide in numbers, Q3 2011 operational growth', 'Q3 2011', 'Q3 operational growth'
-GUIDE_TEXT      = "FY11 guide (Q4 2010 release, Q1 2011 release, Q2 2011 release, Q3 2011 release): no GAAP EPS range; EPS $4.95-5.00 excluding special items ('The Company is updating its earnings guidance for full-year 2011 to $4.95 - $5.00 per share. The Company’s guidance excludes the impact of special items.'; shown only: the company's special items include purchased in-process research and development, which recurs); no sales guide in numbers"
+GUIDE_TEXT      = "FY11 guide (Q4 2010 release, Q1 2011 release, Q2 2011 release, Q3 2011 release): no GAAP EPS range; EPS $4.95-5.00 excluding special items ('The Company is updating its earnings guidance for full-year 2011 to $4.95 - $5.00 per share. The Company’s guidance excludes the impact of special items.'; shown only: the company's special items include in-process research and development charges and the litigation and product liability items, which recur); no sales guide in numbers"
 MARGIN_GUIDED   = False   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 27.52
 FY_REVENUE_B    = 63.19

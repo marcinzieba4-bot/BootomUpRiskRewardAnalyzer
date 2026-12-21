@@ -162,11 +162,11 @@ MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 # ── FACTS: latest print (JJ36, published 2011-04-19) and FY11 guide ──
 LATEST          = {'quarter': 'Q1 2011', 'release': 'Apr 19', 'sales_b': 16.173, 'sales_pct': 3.5, 'lc_pct': 1.8, 'us_pct': -0.6, 'intl_pct': 7.3, 'gross_margin': 70.46, 'gross_margin_bp': -57.5, 'pretax_margin': 27.89, 'pretax_margin_bp': -1229.1, 'eps_q': 1.25, 'eps_q_prior': 1.62}
 PREV_US         = (-8.1, 'Q4 2010')
-EPP_TODAY_EPS   = 4.78   # FY2011E: every FY11 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY10's $4.78 stands
-EPS_LABEL       = "FY2011E: every FY11 EPS guide excludes special items, among them purchased in-process R&D, which recurs (shown only), FY10's $4.78 stands"
+EPP_TODAY_EPS   = 4.78   # FY2011E: every FY11 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY10's $4.78 stands
+EPS_LABEL       = "FY2011E: every FY11 EPS guide excludes special items, among them in-process R&D charges and litigation items, which recur (shown only), FY10's $4.78 stands"
 FWD_GUIDE       = (1.8, 1.8)   # no sales guide in numbers: Q1 2011 worldwide operational growth, excluding the effect of currency ('Operational results increased 1.8%' (the supplementary sales data's worldwide operations column: +1.8%))
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY11 sales guide in numbers, Q1 2011 operational growth', 'Q1 2011', 'Q1 operational growth'
-GUIDE_TEXT      = "FY11 guide (Q4 2010 release, Q1 2011 release): no GAAP EPS range; EPS $4.90-5.00 excluding special items ('The Company increased its earnings guidance for full-year 2011 to $4.90 - $5.00 per share, reflecting both currency exchange rate changes and recent developments in the business. The Company’s guidance excludes the impact of special items.'; shown only: the company's special items include purchased in-process research and development, which recurs); no sales guide in numbers"
+GUIDE_TEXT      = "FY11 guide (Q4 2010 release, Q1 2011 release): no GAAP EPS range; EPS $4.90-5.00 excluding special items ('The Company increased its earnings guidance for full-year 2011 to $4.90 - $5.00 per share, reflecting both currency exchange rate changes and recent developments in the business. The Company’s guidance excludes the impact of special items.'; shown only: the company's special items include in-process research and development charges and the litigation and product liability items, which recur); no sales guide in numbers"
 MARGIN_GUIDED   = False   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 27.52
 FY_REVENUE_B    = 62.70
