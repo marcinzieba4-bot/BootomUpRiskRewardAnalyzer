@@ -103,13 +103,25 @@ for i, g in enumerate(facts0["guides"]):   # (MRK 2010-2013) the revenue outlook
     if inside(g) and g.get("rev_growth_lc"):
         cs.append((f"FY{g['fy']} sales outlook of {g['published']} ({g['doc']}), -1 point", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_growth_lc=[round(x - 1.0, 2) for x in f["guides"][i]["rev_growth_lc"]])))
+for i, g in enumerate(facts0["guides"]):   # (MRK 2018-2021) the year's sales growth as stated
+    if inside(g) and g.get("rev_growth_stated"):
+        cs.append((f"FY{g['fy']} stated sales growth of {g['published']} ({g['doc']}), -1 point", g["published"],
+                   lambda f, i=i: f["guides"][i].update(rev_growth_stated=[round(x - 1.0, 2) for x in f["guides"][i]["rev_growth_stated"]])))
+for i, x in enumerate(facts0.get("distributions", [])):   # (MRK 2018-2021) the Organon distribution's text and its later note
+    if a.frm <= x["effective"] <= a.to:
+        cs.append((f"distribution of {x['effective']}, completion text replaced", x["effective"],
+                   lambda f, i=i: f["distributions"][i].update(completed_note="CONTROL")))
+        for j, n in enumerate(x.get("later_notes", [])):
+            cs.append((f"distribution of {x['effective']}, its later note of {n['published']} replaced", n["published"],
+                       lambda f, i=i, j=j: f["distributions"][i]["later_notes"][j].update(note="CONTROL")))
 for i, p in enumerate(facts0["prints"]):   # (MRK 2010-2013) the revision of a print and a Q4 release's restated year
     for j, r in enumerate(p.get("restated", [])):
         if inside(r):
             cs.append((f"{p['quarter']} revision of {r['published']}, quarter EPS +$0.01 and the year's EPS +$0.10", r["published"],
                        lambda f, i=i, j=j: (f["prints"][i]["restated"][j].update(eps_q=round(f["prints"][i]["restated"][j]["eps_q"] + 0.01, 2)),
-                                            f["prints"][i]["restated"][j]["fy_actual"].update(
-                                                eps_normalized=round(f["prints"][i]["restated"][j]["fy_actual"]["eps_normalized"] + 0.1, 2)))))
+                                            f["prints"][i]["restated"][j].get("fy_actual", {}).update(   # (MRK 2018-2021) none in Q4 2017's
+                                                eps_normalized=round(f["prints"][i]["restated"][j].get("fy_actual", {}).get(
+                                                    "eps_normalized", 0) + 0.1, 2)) if f["prints"][i]["restated"][j].get("fy_actual") else None)))
     if inside(p) and p.get("fy_actual", {}).get("restates"):
         cs.append((f"{p['quarter']} print, its restated earlier year +$0.01", p["published"],
                    lambda f, i=i: [v.update(eps=round(v["eps"] + 0.01, 2)) for v in f["prints"][i]["fy_actual"]["restates"].values()]))

@@ -746,7 +746,7 @@ for q in ("Q4 2017", "Q4 2018", "Q4 2019", "Q4 2020"):
     if y == 2017:
         a["excluded"] = EXCL17
         a["normalization_note"] = "FY17 excluded: " + EXCL17.split("; as the latest year")[0]
-        a["eps_normalized"] = None
+        a["eps_normalized"] = a["eps_gaap"]      # unused: the excluded branch wins (as for 2007, 2009 and 2010)
         continue
     assert TESTS[y]["verdict"] is None
     a["normalization_note"] = (f"FY{y % 100:02d} ${a['eps_gaap']:.2f} GAAP diluted EPS from the {q} release ({kept_text(y)}; the company's "
@@ -867,9 +867,10 @@ DISTRIBUTIONS = [{
     "note": (f"the spin-off of Organon & Co.: '{DIST}' (8-K accepted {SOURCES['MK83']['filed']}, MK83); Yahoo books it as a 1048:1000 "
              "split on 2021-06-03, the first day MRK traded without Organon; it is not a split, so from that date its factor is undone for "
              "the days before it and prices stay as traded (the window's days before it with Organon, the SO Mirant, OKE ONE Gas, HON, "
-             "WMB, IBM, DTE and DHR reading); per-share facts are not restated, and the history keeps Organon until a filing restates it "
-             f"(none by the last built date: the 8-K of 2021-06-21's recast is furnished: '{REC}', MK84)"),
-    "completed_note": f"completed: '{SPIN}' (MK83)"}]
+             "WMB, IBM, DTE and DHR reading); per-share facts are not restated, and the history keeps Organon until a 10-K restates it"),
+    "completed_note": f"completed: '{SPIN}' (MK83)",
+    "later_notes": [{"published": SOURCES["MK84"]["published"], "source": "MK84",
+                     "note": f"the 8-K of 2021-06-21's continuing-operations recast is furnished, not a vintage: '{REC}'"}]}]
 PENDING = [{"published": SOURCES["MK87"]["published"], "source": "MK87", "quote": ANN, "closed_by_distribution": "2021-06-03",
             "note": "the Organon & Co. spin-off, text until the filing that states it completed (the distribution record's source)"}]
 
