@@ -293,8 +293,12 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in guides:              # a guide dated AS_OF meets AS_OF's close only if it was public before it
         filed = facts["sources"][g["source"]]["filed"]   # (BSX 2010-2013) accepted after the previous day's close: public before the open
         assert g["published"] < as_of or "before the open" in filed or filed[:10] < as_of, (as_of, g["source"])
-    stated = lambda k: next((g for g in reversed(guides) if k in g), None)
+    # (BSX 2018-2021) a withdrawal (the 8-K of 2020-03-30) voids every earlier guide of the year (the SPGI, UNH and MMM encoding)
+    wd = next((g for g in reversed(guides) if g.get("withdrawn")), None)
+    live_g = guides[guides.index(wd) + 1:] if wd else guides
+    stated = lambda k: next((g for g in reversed(live_g) if k in g), None)
     ge, ga, gr = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b")
+    gp = stated("rev_guide_pct")       # (BSX 2018-2021) the fiscal-year revenue guide stated as growth on a reported basis
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
     if ge and not loss_guide:
         eps_now = round(sum(ge["eps_guide"]) / 2, 3)
@@ -302,16 +306,45 @@ def build(as_of, facts, raw, spx, engine, out):
     else:   # no fiscal-year GAAP EPS guide in a filing, or a guided loss: the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
+               else f"the {fy_now} guidance was withdrawn ({wd['doc']}: {wd['quote']}) and no later guide is in a filing" if wd
                else "no fiscal-year GAAP EPS guide in a filing (the releases guide the next quarter)")
         basis = h.get("eps_basis", {}).get(str(last_fy), "excluding net special charges")   # (BSX 2010-2013) FY11 is GAAP
         basis = "at GAAP" if basis == "GAAP" else basis
+        gap = [excluded.get(y, "") for y in range(last_fy + 1, cur_fy)]
+        gap_why = ("GAAP losses with no figure excluding only one-offs" if all(not g.startswith("distorted") for g in gap) else
+                   # (BSX 2018-2021) a year in the gap distorted by its listed one-offs (FY2019's tax benefit)
+                   ("distorted by its listed one-offs" if len(gap) == 1 else "GAAP losses or years distorted by their listed "
+                    "one-offs") + ", with no figure excluding only them")
         eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} {basis} stands" +
                      (f" (FY{last_fy % 100 + 1:02d}" + (f"-FY{(cur_fy - 1) % 100:02d}" if cur_fy - 1 > last_fy + 1 else "") +
-                      " excluded: GAAP losses with no figure excluding only one-offs)" if cur_fy - 1 > last_fy else ""))
-    fy_prev_s = f"FY{max(rev) % 100:02d}"
+                      f" excluded: {gap_why})" if cur_fy - 1 > last_fy else ""))
+    fy_prev_s = fy_prev_s_ = f"FY{max(rev) % 100:02d}"
     # forward revenue growth: the latest print's next-quarter net sales guide (every release of the range gives one)
     qg = latest["q_guide"]
-    if qg.get("lc_range"):      # the guide's growth stated on a constant currency basis (method r2's LC guide)
+    nq = latest["next_print"].split(" print")[0]
+    # (BSX 2018-2021) a filing after the latest print on the quarter it guides: a preliminary estimate of the quarter just ended is
+    # that quarter's guide (the TMO and AMD rule), a withdrawal leaves no guide (the 8-K of 2020-03-30)
+    upd = [u for u in facts.get("q_updates", []) if latest["published"] <= u["published"] <= as_of and u["quarter"] == nq]
+    for u in upd:                 # a filing dated AS_OF meets AS_OF's close only if it was public before it
+        assert u["published"] < as_of or "before the open" in facts["sources"][u["source"]]["filed"], (as_of, u["source"])
+    u = upd[-1] if upd else None
+    if u and u["kind"] == "estimate":
+        v = u.get("lc_point", u.get("rep_point"))
+        fwd = [float(v), float(v)]
+        fwd_kind = (f"{nq} preliminary estimate ({u['doc']}), {u['basis']}: '{u['quote']}' (an estimate for the quarter just ended, "
+                    "read as its guide: the TMO and AMD rule)")
+        fwd_label, fwd_short, fwd_period = f"{nq} estimate", f"{nq} estimate", nq
+    elif qg is None or (u and u["kind"] == "withdrawn"):     # no guide: the latest quarter's net sales growth as reported
+        fwd = [latest["sales_pct"], latest["sales_pct"]]
+        fwd_kind = (f"no {nq} guide in a filing (" + (f"withdrawn by the {u['doc']}: '{u['quote']}'" if u else
+                    f"the {latest['quarter']} release gives none and says '{latest['q_guide_none']}'") +
+                    f"): the latest quarter's net sales growth as reported, {latest['quarter']} {latest['sales_pct']:+.1f}%")
+        fwd_label, fwd_short, fwd_period = f"{latest['quarter']} net sales growth", "latest quarter", latest["quarter"]
+    elif qg.get("rep_range"):   # (from the Q4 2018 release) the guide stated as growth on a reported basis
+        fwd = [float(x) for x in qg["rep_range"]]
+        fwd_kind = (f"{qg['quarter']} net sales guide ({latest['quarter']} release), stated as growth against the prior year period on a "
+                    f"reported basis: '{qg['rep_quote']}'")
+    elif qg.get("lc_range"):      # the guide's growth stated on a constant currency basis (method r2's LC guide)
         fwd = [float(x) for x in qg["lc_range"]]
         fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release), " +
                     qg.get("lc_basis", "stated as growth on a constant currency basis excluding divested businesses") +   # (BSX 2014-2017)
@@ -320,21 +353,32 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = [round((v * 1000 / qg["year_ago_m"] - 1) * 100, 1) for v in qg["rev_usd_b"]]
         fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release) on the year-ago "
                     f"quarter's ${qg['year_ago_m']:,.0f}M ({qg['year_ago_source']}), as reported")
-    fwd_label, fwd_short, fwd_period = f"{qg['quarter']} net sales guide", f"{qg['quarter']} guide", qg["quarter"]
-    if gr:      # the fiscal-year net sales range in dollars sets the segment bridge (BASE stays the next-quarter guide)
+    if qg is not None and not u:
+        fwd_label, fwd_short, fwd_period = f"{qg['quarter']} net sales guide", f"{qg['quarter']} guide", qg["quarter"]
+    if gp and (not gr or gp["published"] > gr["published"]):    # (BSX 2018-2021) the growth guide on the last full year's net sales
+        fy_rev_b = last_rev * (1 + sum(gp["rev_guide_pct"]) / 200)
+        fy_rev_label = f"{fy_now} net sales growth guide midpoint ({gp['doc']}) on {fy_prev_s_}'s net sales"
+    elif gr:      # the fiscal-year net sales range in dollars sets the segment bridge (BASE stays the next-quarter guide)
         fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} net sales guide midpoint ({gr['doc']})"
     else:
         fy_rev_b = last_rev * (1 + sum(fwd) / 200)
-        fy_rev_label = f"no {fy_now} net sales guide in a filing: the {qg['quarter']} guide's growth applied to the year"
-    qe = qg["eps_gaap"]
-    bits = [f"{qg['quarter']} net sales {usd_rng(*qg['rev_usd_b'])} ({pct_range(*fwd)}), GAAP EPS ${eps_rng(*qe)} (a quarter: no "
-            "fiscal-year field)"]
+        fy_rev_label = f"no {fy_now} net sales guide in a filing: the {fwd_short}'s growth applied to the year"
+    if qg is None:
+        bits = [f"no {nq} guide: the {latest['quarter']} release gives none and says '{latest['q_guide_none']}'"]
+    else:
+        qe = qg["eps_gaap"]
+        qs = (usd_rng(*qg["rev_usd_b"]) + f" ({pct_range(*fwd)})" if qg.get("rev_usd_b") else
+              f"{pct_range(*qg['rep_range'])} reported")
+        bits = [f"{qg['quarter']} net sales {qs}, GAAP EPS ${eps_rng(*qe)} (a quarter: no fiscal-year field)"]
+    bits += [f"{x['doc']}: " + ("withdrawn" if x["kind"] == "withdrawn" else f"{nq} estimate {pct_range(*fwd)}") for x in upd]
     if guides:
         bits += ([f"{fy_now} GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                  if ge else []) + \
                 ([f"the company's adjusted EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes amortization expense, "
                   "which recurs)"] if ga else []) + \
-                ([f"{fy_now} net sales {usd_rng(*gr['rev_guide_usd_b'])} (the segment bridge)"] if gr else [])
+                ([f"{fy_now} net sales {usd_rng(*gr['rev_guide_usd_b'])} (the segment bridge)"] if gr and not gp else []) + \
+                ([f"{fy_now} net sales growth {pct_range(*gp['rev_guide_pct'])} reported (the segment bridge)"] if gp else []) + \
+                ([f"the {fy_now} guidance withdrawn ({wd['doc']}: {wd['quote']})"] if wd else [])
         # (BSX 2010-2013) words on the year's guide since its last numeric range (the 8-Ks of 2010-03-15 and 2010-04-15): the range stands
         words = [w for w in facts.get("adds_nothing", {}).values()
                  if w.get("guide_fy") == cur_fy and guides[-1]["published"] <= w["published"] <= as_of]
@@ -397,7 +441,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],      # (BSX 2018-2021)
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for Boston Scientific first", live)
     why = (h["why"] + f"; of the live themes, OFFSHORE is scoped to '{live[0][2]}', which names no medical device maker, so the "
            "watch list is empty")
@@ -414,8 +460,13 @@ def build(as_of, facts, raw, spx, engine, out):
                                 for _, k, _ in live[2:])
         theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to "
                          "IT, the later themes to retail, pay-TV and fossil reserves); none has dated evidence")
+        if len(live) > 5:   # (BSX 2018-2021) EV from 2020-01-01, CRYPTO from 2020-10-21
+            theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped "
+                             "to IT, the later themes to retail, pay-TV, fossil reserves, combustion vehicles"
+                             + (" and payments networks" if len(live) > 6 else "") + "); none has dated evidence")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
-            if ge else f"(3) A {fy_now} GAAP EPS guide in a filing — none yet (the releases guide the next quarter)")
+            if ge else f"(3) A {fy_now} GAAP EPS guide in a filing — withdrawn ({wd['doc']}), none since" if wd
+            else f"(3) A {fy_now} GAAP EPS guide in a filing — none yet (the releases guide the next quarter)")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where litigation, purchased R&D, restructuring and impairment charges land")
 
@@ -435,7 +486,8 @@ def build(as_of, facts, raw, spx, engine, out):
            + [w["source"] for w in facts.get("adds_nothing", {}).values()
               if w.get("guide_fy") == cur_fy and guides and guides[-1]["published"] <= w["published"] <= as_of]
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
-           + [b["source"] for b in bb] + [latest["q_guide"]["year_ago_source"]] + ([latest["restated_source"]] if latest.get("restated_source") else [])
+           + [b["source"] for b in bb] + ([latest["q_guide"]["year_ago_source"]] if latest["q_guide"] else [])
+           + [x["source"] for x in upd] + ([latest["restated_source"]] if latest.get("restated_source") else [])
            + [r["source"] for p in prints for r in p.get("restated", []) if r["published"] <= as_of])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
