@@ -22,6 +22,7 @@ Output goes to staging/retrospective/SGO until the series is added to the archiv
 
 Usage
   python3 retro/build_sgo.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_sgo.py --weekly 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SGO/20*/ --no-index
 """
 import argparse
@@ -56,6 +57,7 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
+NOTE_KINDS = ("fine", "rights", "shares", "packaging")      # the last two from 2010 (retro/README.md, "SGO 2010-2013")
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth",
                "prev_fy_rec_growth", "tax_rate", "tax_note", "fcf_label", "cf_b", "fcf_b", "net_debt_b", "groups", "groups_basis")
 
@@ -115,6 +117,12 @@ def check_price_basis(facts, px, as_of):
         dd = sorted(d for d in px if d[:4] == y)
         have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2]]
         assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
+    pb = facts["price_basis_2010_2013"]                # (SGO 2010-2013) highs and lows: Yahoo lacks the last session of 2010 and 2012
+    for y, want in pb["yearly_high_low"].items():
+        if facts["sources"][pb["sources"][y]]["published"] <= as_of:
+            dd = [d for d in px if d[:4] == y]
+            have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd)]
+            assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -195,13 +203,14 @@ def build(as_of, facts, raw, spx, engine, out):
                   else f"{fy_now}: no objective yet")
     margin_guided = False                          # no operating margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
-    # the latest dated note of each kind: the European Commission's glass fines, the 2009 rights issue
+    # the latest dated note of each kind: the European Commission's glass fines, the 2009 rights issue; from 2010 the shares paid as
+    # dividend or cancelled, and the packaging division's listing and sale
     kinds = {}
     for n in facts["notes"]:
-        assert set(n) == NOTE_KEYS and n["kind"] in ("fine", "rights"), (n, "a note with no encoding yet")
+        assert set(n) == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
         if n["published"] <= as_of:
             kinds[n["kind"]] = n
-    notes = [kinds[k] for k in ("fine", "rights") if k in kinds]
+    notes = [kinds[k] for k in NOTE_KINDS if k in kinds]
 
     # ── dividend: the latest annual dividend proposed, from the latest document that states one ──
     divs = [(d["published"], d["annual"], d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -242,10 +251,16 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Construction and industrial markets drive the decline;\n  the bear needs energy savings and renovation demand to stop covering it.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "read the live themes on the company's own documents first", live)
+    # (SGO 2010-2013) CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
+    reads = {t["theme"]: t for t in facts["theme_reads"] if t["published"] == h["published"]}
+    assert all(k == "OFFSHORE" or (k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+        as_of, "read the live themes on the company's own documents first", live)
+    scoped = "OFFSHORE is scoped to IT services"
+    if any(k == "CLOUD" for _, k, _ in live):
+        scoped = (f"of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; {reads['CLOUD']['text']}")
     why = ("glass, building materials and their distribution, sold mostly to construction and renovation; " + h["why"]
-           + "; no disruption theme in the registry is live for a building-materials company on this date (OFFSHORE is scoped to IT "
-           "services), so the watch list is empty")
+           + "; no disruption theme in the registry is live for a building-materials company on this date (" + scoped
+           + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} objective: {ga['translation']} ({ga['doc']})" if ga else f"(3) The {fy_now} objective — none given yet"
     cat4 = (f"(4) Recurring net income — €{latest['rec_m']:,.0f}M in {latest['half']} ({latest['rec_pct']:+.1f}%): what is left after "
             "interest and restructuring")
