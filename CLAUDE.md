@@ -4319,7 +4319,11 @@ touching either directory.
   dates to 2013-12-31, none refused (`gen_jnj_1013.py` appends to the sheet); GAAP EPS still (FY09 $4.40 to FY12 $3.86), the guides
   'excluding special items' shown only, as they remove in-process R&D and the litigation items listed every year; Synthes as published;
   dividends from the April 8-Ks; CLOUD out of scope (`theme_reads`, per vintage); CHEAP 107 to 2012-01-20, RICH 102 from the Q4 2011
-  print (FY11 $3.49, BEAR -27.0%/yr); the guides as fields move 88 classes (retro/README.md, "JNJ 2010-2013").
+  print (FY11 $3.49, BEAR -27.0%/yr); the guides as fields move 88 classes (retro/README.md, "JNJ 2010-2013"). From 2014: 208 dates to 2017-12-29, none refused (`gen_jnj_1417.py`
+  appends); GAAP EPS still (FY13 $4.81 to FY16 $5.93), the adjusted guides also removing amortization from 2015, shown only; new:
+  the sales guides in dollars from the Q4 2015 release feed BASE (the stated operational growth where given, else growth on the last
+  year; the 8-K of 2016-01-19's FY2015 range a guide for the year just ended); four live themes out of scope on the 10-Ks' words;
+  RICH and AVOID on all 208 dates, BEAR 2011's -27.0%/yr; no tested call moves more than 2 classes (retro/README.md, "JNJ 2014-2017").
   ABBV (AbbVie Inc., NYSE: ABBV, CIK 1551152), the hundred-and-first ticker, sits in `staging/retrospective/ABBV` (2013-03-15 to 2013-12-31 so far; 2008-01-04 to 2013-03-08 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the PM machinery (`build_abbv.py`
   with its gate, `abbv_engine.py.tmpl`, `retro/generators/abbv/`); Abbott distributed AbbVie on 2013-01-01 and the stock traded regular way
