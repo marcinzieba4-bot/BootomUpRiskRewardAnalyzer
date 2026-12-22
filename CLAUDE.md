@@ -4360,7 +4360,11 @@ touching either directory.
   none refused; FY2009, FY2010 and FY2012 losses excluded, FY2011 kept at GAAP $0.29 (its listed one-offs summed; on its charges alone 52
   classes of 2013 move, the batch's call); the GAAP guide midpoints, a loss guide leaving FY05's $1.82 (40 dates of 2010) or FY11's $0.29;
   three 10-Q restatements; U.S. and international n/r from Q1 2013; CLOUD out of scope; CHEAP 137, RICH 71, FAIR 1; built in a new
-  session without opening the 2008-2009 outcomes or findings (retro/README.md, "BSX 2010-2013").
+  session without opening the 2008-2009 outcomes or findings (retro/README.md, "BSX 2010-2013"). From 2014 (`gen_bsx_1417.py`): 209 dates to
+  2017-12-31, none refused; FY2013 and FY2015 losses, FY2014 ($0.20) and FY2016 ($0.25) excluded as distorted by their listed one-offs
+  summed (kept, 48 classes of 2017 move, the batch's call), so FY11's $0.29 is the only EPS year from 2016 (`bsx2_engine.py.tmpl`, the bounds
+  rule); the GAAP guide midpoints as published, the operational next-quarter ranges from 2016, the releases' stated U.S. or international
+  growth as the signals; RICH and AVOID on all 209; built in a new session without opening the 2008-2013 outcomes (retro/README.md, "BSX 2014-2017").
   DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
   `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
