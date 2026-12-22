@@ -35,6 +35,9 @@ Usage
   python3 retro/retro_tool.py series   ACN
   python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/UNP/2008-01-04
                                        (a series kept out of the archive until it is added)
+  run and outcome take several folders: every one is judged, the index is rebuilt once at the end (about 30 seconds
+  for staging), and the exit code is non-zero if any folder failed.  --no-index leaves the index alone, for a
+  session whose branch is merged later.
 """
 import argparse
 import contextlib
@@ -56,6 +59,7 @@ from quality_classify import classify, price_state, KIND_LABEL  # noqa: E402
 
 ARCHIVE = os.path.join(ROOT, "archive", "retrospective")
 INDEX = os.path.join(ARCHIVE, "index.json")
+DEFER_INDEX = False      # main() sets it when one call takes several folders, or with --no-index
 TAXONOMY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "taxonomy_eras.json")
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".cache")
 REQUIRED_RETURN = 0.15          # the house hurdle used by every signal model
@@ -313,7 +317,8 @@ def cmd_run(folder, offline=False):
         fh.write(report)
     with open(os.path.join(folder, "analysis.json"), "w", encoding="utf-8") as fh:
         json.dump(analysis, fh, ensure_ascii=False, indent=1)
-    cmd_index()
+    if not DEFER_INDEX:
+        cmd_index()
     print(f"{g['TICKER']} @ {g['AS_OF']}: {q['quality_label']}  "
           f"[{q['business_kind']}/{q['obsolescence_risk']}, price {q['price_state']}, model tier {r['signal_short']}]")
 
@@ -428,7 +433,8 @@ def cmd_outcome(folder):
                                 "today": {k: today_p[k] for k in ("kind", "risk", "why", "reviewed") if k in today_p}}
     with open(os.path.join(folder, "outcome.json"), "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
-    cmd_index()
+    if not DEFER_INDEX:
+        cmd_index()
     print(json.dumps(out, indent=1))
 
 
@@ -523,7 +529,8 @@ def cmd_series(ticker):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["run", "outcome", "lint", "index", "series"])
-    ap.add_argument("folder", nargs="?", help="retrospective folder (series: the ticker)")
+    ap.add_argument("folder", nargs="*", help="retrospective folder(s) (series: the ticker; lint: one folder)")
+    ap.add_argument("--no-index", action="store_true", help="run/outcome: do not rebuild index.json")
     ap.add_argument("--offline", action="store_true", help="skip the as-of price check")
     ap.add_argument("--archive", help="archive root for index/series (default archive/retrospective)")
     a = ap.parse_args()
@@ -535,16 +542,35 @@ def main():
     if a.cmd == "series":
         if not a.folder:
             ap.error("series needs a ticker")
-        cmd_series(a.folder)
+        cmd_series(a.folder[0])
         return
     if not a.folder:
         ap.error("folder required")
-    folder = os.path.abspath(a.folder)
-    if a.cmd == "run":
-        cmd_run(folder, offline=a.offline)
-    elif a.cmd == "outcome":
-        cmd_outcome(folder)
+    folder = os.path.abspath(a.folder[0])
+    if a.cmd in ("run", "outcome"):
+        global DEFER_INDEX
+        DEFER_INDEX = a.no_index or len(a.folder) > 1
+        failed = []
+        for f in a.folder:
+            try:
+                if a.cmd == "run":
+                    cmd_run(os.path.abspath(f), offline=a.offline)
+                else:
+                    cmd_outcome(os.path.abspath(f))
+            except (Exception, SystemExit) as e:
+                if len(a.folder) == 1:
+                    raise
+                failed.append(f)
+                print(f"FAILED {f}: {e}")
+        if len(a.folder) > 1:
+            if not a.no_index:
+                cmd_index()
+            print(f"{a.cmd}: {len(a.folder) - len(failed)} of {len(a.folder)} folders ok")
+            if failed:
+                sys.exit("failed: " + " ".join(failed))
     else:
+        if len(a.folder) > 1:
+            ap.error("lint takes one folder")
         g, _, src = load_model(folder)
         errs, warns = pit_checks(g, src, load_taxonomy())
         for w in warns:
