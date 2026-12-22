@@ -4345,7 +4345,7 @@ touching either directory.
   quarter, less the Guidant share dilution; the 8-Ks of 2009-02-26 and 2009-11-06 restate prints; DURABLE, no live theme; CHEAP 96, RICH 8,
   FAIR 1 of 105 dates; any BSX profile in `data/business_profiles.json`, `reports/*` and `scripts/quality_classify.py` is a 2026 analysis,
   never an input; ABBV, DHR, ABT, MRK and JNJ are separate (retro/README.md, "BSX").
-  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2009-12-31 so far),
+  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
   `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
   power quality sale); the 1998 and 2004 splits are `splits` records, Yahoo's 2010 split and 2016 and 2023 distribution factors undone (dates
@@ -4354,7 +4354,11 @@ touching either directory.
   quarter's core growth as stated; signals core growth, EPS growth, sales growth and the operating and net margin changes, rule T over
   1997-2006; CYCLICAL on the 10-Ks' own risk factor (label only), no live theme; Fortive, Envista and Veralto join the anachronism list;
   CHEAP 97, RICH 5, FAIR 3 of 105 dates; the signals at BEAR move 58 classes, a five-year window 25, GAAP EPS 8; any DHR profile, report or
-  root signal model is a 2026 analysis, never an input; ABBV, ABT, MRK, JNJ and BSX are separate (retro/README.md, "DHR").
+  root signal model is a 2026 analysis, never an input; ABBV, ABT, MRK, JNJ and BSX are separate (retro/README.md, "DHR"). From 2010 (a full-data batch,
+  `gen_dhr_1013.py` appending, every earlier fact asserted unchanged): 209 dates to 2013-12-31, none refused; the 2010-06-14 split a third
+  `splits` record; five vintages (FY2009-FY2012 10-Ks, the 8-K of 2011-04-21 recasting for Pacific Scientific Aerospace, whose GAAP FY10 $2.58
+  with the Apex gain anchors 41 dates: 27 classes the other way); EPS ranges from the Q4 2011 release (FY2012 GAAP, FY2013 adjusted) as
+  `guides`; CLOUD out of scope; CHEAP 124, RICH 55, FAIR 30 (retro/README.md, "DHR 2010-2013").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external

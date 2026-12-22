@@ -72268,6 +72268,168 @@ Judgement calls that could carry hindsight:
 The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
 `staging/retrospective/DHR/FINDINGS.md`.
 
+### DHR 2010-2013: five vintages and the Pacific Scientific Aerospace recast, the 2010 split, the first filed EPS ranges, CLOUD read on the filings
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for DHR, 2010-2013. same rules as before"); the code is the
+coordinator's branch `claude/loving-albattani-a2z88z` (d44535de44, the DHR 2008-2009 merge), worked on as `claude/dhr-retro-2010-2013`;
+nothing else was merged in. ABBV, ABT, MRK, JNJ and BSX were being built by other sessions at the same time and are separate. Built in a
+new session without opening the 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`; TMO, HON, MMM, SYK, ISRG, AMGN, ADBE and MA were read
+for method encodings only, and no 2026 analysis of Danaher was opened.
+
+```bash
+python3 retro/tools/edgar.py index 313616 <dir>
+python3 retro/tools/edgar.py fetch 313616 <dir> --from 2009-12-20 --to 2014-01-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/dhr/gen_dhr_1013.py --filings <dir> --facts-in <2008-2009 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_dhr_1013.json                               # 272/272
+python3 retro/build_dhr.py --weekly 2008-01-01 2009-12-31                                       # the 105 earlier models, byte-identical
+python3 retro/build_dhr.py --weekly 2010-01-01 2013-12-31                                       # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/DHR/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/dhr/controls_dhr.py --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/dhr/sens_dhr_1013.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c DHR; done
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), and `efts.sec.gov`
+answered the same client. Yahoo's chart API served DHR and the S&P 500 (the cached series).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item
+2.02, exhibit 99.1: the opening paragraphs, the statements of earnings, the segment tables, the reconciliations of adjusted EPS, the
+components of sales growth and, from the Q4 2011 release, the guidance paragraphs and from the Q4 2012 release the forecast tables);
+Items 1, 1A, 5, 6, 7 and 8 of the FY2009-FY2012 10-Ks; the 8-K of 2011-04-21 (exhibit 99.1, the FY2010 10-K's Item 8 recast for the Pacific
+Scientific Aerospace business); and the two Item 2.02 8-Ks without a release (2013-01-09 and 2013-07-10, the latter with a transcript
+excerpt as exhibit 99.2). Every other 8-K of 2009-12-20 to 2013-12-31 was read by its items and exhibits: meetings and officers (5.02,
+5.03, 5.07), the December 2010 segment summary (8.01, historical quarters in the new segments only), the Beckman Coulter agreement
+(8.01, 2011-02-07), its credit facility, notes, closing and the 8-K/A of 2011-08-10 (1.01, 2.01, 2.03, 8.01; the pro forma statements
+unused), and the terminated facilities (1.02). None states a guided number. **Not read:** the 10-Qs beyond their listing (the releases
+carry every figure the models use), the proxy statements, the 10-K exhibits, the calls, slides and "full earnings report" the releases
+point to on the website (not filed). The source ids are `DH24`-`DH46` and the split record `DHS3`, each dated by EDGAR's acceptance time.
+Decided on 2026-12-22, before any 2010-2013 model was built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Danaher Corporation, NYSE: DHR on every date ("Danaher Corporation (NYSE:DHR)", each
+  release); no change of name, listing or issuer in the range. Five segments from the FY2010 10-K (Test & Measurement, Environmental,
+  Life Sciences & Diagnostics, Dental, Industrial Technologies), with the hand tools businesses contributed to the Apex Tool Group joint
+  venture shown apart (display only; the key-trigger text follows each vintage, `key_tail`).
+- **The 2010 split.** Yahoo's two-for-one factor of 2010-06-14 is the third `splits` record (`DHS3`, from Yahoo's record, as the Q2 2010
+  and later filings state per-share figures after it): `on_basis` halves the per-share facts published before it and doubles their
+  share counts, each history year by its own filing's date, the prints, Q4 full years and guides included; prices as traded ($40.71 on
+  2010-06-18, Yahoo's close times the 2016 and 2023 distribution factors). The builder asserts every factor Yahoo records and refuses a
+  date on or after 2016-07-05 (the Fortive distribution) until that factor is encoded.
+- **Release timing.** Every earnings 8-K was accepted after the close (17:38-19:19 ET), so each counts from the next trading day; the
+  Q1 2011 release counts from Thursday 2011-04-21, the day before Good Friday, so that day is the week's model. The FY2010-FY2012 10-Ks and
+  the recast 8-K were accepted before the open and keep their day; the FY2009 10-K after the close (dated 2010-02-25).
+- **Five more history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2009
+  10-K (2010-02-25), the FY2010 10-K (2011-02-24), the 8-K of 2011-04-21 (Item 8 recast for the Pacific Scientific Aerospace business,
+  sold and discontinued: 2008-2010 from continuing operations, a vintage of its own by the MSFT recast rule, 2001-2007 carried from the
+  FY2010 vintage with the business in, a seam as published), the FY2011 10-K (2012-02-24; 2007-2011 from continuing operations without
+  Pacific Scientific Aerospace, Accu-Sort and Kollmorgen Electro-Optical) and the FY2012 10-K (2013-02-22; whole millions to a decimal,
+  the rounded figures replacing the exact ones for 2008-2012). Each Q4 print precedes its 10-K by three to four weeks and its full year
+  extends the history until then (3-4 dates each), now with its basis (`fy_actual.basis`) and what it restates (`restates_label`): the
+  Q4 2010 release restates FY2009 to the adjusted $1.77 after the split, the Q4 2011 release FY2010 to the adjusted $2.20 from continuing
+  operations.
+- **EPS, as decided in 2008: the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only
+  the items it lists as one-offs (the ACN rule), GAAP otherwise.** The 2009-2011 adjusted figures exclude the additional restructurings
+  ("restructuring charges in excess of amounts originally budgeted"), acquisition-related costs (the Beckman Coulter transaction costs,
+  inventory and deferred revenue fair value adjustments and change-in-control payments), the Align settlement gain, the Apex joint venture
+  gain, the loss on early extinguishment of the acquired Beckman Coulter debt and income tax items, each of which the releases call items
+  that "occur with inconsistent frequency"; no amortization or stock compensation is removed, so the AVGO, PFE, V, TMO and AMGN reading
+  does not apply. FY09 $3.53 (then $1.77 after the split; GAAP $3.46, $1.73), FY10 $2.31 (GAAP $2.64 with the $0.34 Apex gain), FY11 $2.83
+  (GAAP $2.77), and FY12 GAAP $3.23 (the Q4 2012 release prints no adjusted year; its $0.02 currency swap gain and Q2's $0.03 tax benefit
+  and contingency gain stay in). A year with no adjusted figure on the vintage's basis public by the vintage's date is GAAP from continuing
+  operations, as the 2008-2009 recast vintage's FY2006 was: the recast vintage's 2008-2010 ($1.90, $1.67, **$2.58 with the Apex gain**,
+  the anchor for FY2011 from 2011-04-21 to 2012-01-27, the batch's largest EPS call: the FY2010 vintage's adjusted figures instead move 27
+  classes), and the FY2011 and FY2012 vintages' 2007-2009 ($1.75, $1.87, $1.63; the earlier-basis adjusted figures instead move 4). The
+  release's Q2 2011 figure "excluding Beckman Coulter" ($0.69) also leaves out the acquired business's own week of results and is unused
+  ($0.70 is). **The one-off test** on each year's listed items net after tax (GAAP less adjusted net earnings): 2009 $25.5M of charges,
+  2010 $228.6M of benefits, 2011 $43.8M of charges, against $1.18-1.98 billion; no year is excluded.
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint once a filing states one, else the last full year's EPS** (the CRM, LLY
+  and HON rule). No filing of 2010-01-01 to 2012-01-30 states an EPS, revenue or margin figure for a period ahead (the Q4 2009 release:
+  "expectations for 2010"); from the Q4 2011 release each release states the year's EPS range (`guides`, new in `build_dhr.py`). FY2012 is
+  guided on diluted net earnings per share as reported (GAAP): $3.20-3.35 ("reaffirms": the opening range was given elsewhere, not
+  filed), $3.25-3.35 (with the pending X-Rite acquisition's dilution, used as published), $3.19-3.26, $3.14-3.19. FY2013 is guided as the
+  company's adjusted range, which excludes only the Apex sale gain and the retroactive American Tax Relief Act items it lists, with the GAAP
+  range beside it in the forecast table: $3.32-3.47 (GAAP $3.54-3.69; the "previous GAAP" $3.40-3.55 was never filed), reaffirmed, then
+  $3.37-3.42 (GAAP $3.60-3.65); the adjusted range is the guide (the ACN rule; the GAAP ranges instead move 14 classes). Each release's
+  next-quarter EPS range is quoted, display only. So FY08's $4.23 stands on 2010-01-08 to 2010-01-22, FY09's $3.53 (then $1.765 after the split)
+  to 2011-01-21, FY10's $2.31 to 2011-04-15, the recast's $2.58 to 2012-01-27, then the ranges' midpoints ($3.275, $3.30, $3.225, $3.165,
+  $3.395).
+- **The two Item 2.02 8-Ks without a release** (2013-01-09, 2013-07-10) say only that a quarter's EPS (and core growth) is anticipated
+  "above" or "slightly above the high end" of ranges given on the calls: one-sided bounds, no field (`text_only`).
+- **Forward revenue growth:** no filing guides revenue in numbers (the quarter's core growth ranges were given on the calls), so BASE is
+  still the latest quarter's core revenue growth as the release states it: -9% (Q4 2009), then +5.5% to +14% in 2010, +10% to +4% in
+  2011, +1% to +3.5% in 2012-2013. **No guided margin step** (no margin guide in any filing).
+- **Rule T and the thresholds are frozen** (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **Net buyback:** method r2's CAGR of the diluted shares over the history, unchanged (-1.1% to -1.5%/yr of dilution).
+- **Dividends:** each vintage's dividends per share as Item 6 states them ($0.13 before the split, then $0.08, $0.09, $0.13; the recast
+  8-K has no Item 6, so the FY2010 10-K's); no release states a rate.
+- **Themes and kind.** CYCLICAL still: the FY2009 10-K's "certain of our businesses operate in industries that may experience
+  periodic, cyclical downturns that adversely impact demand for the equipment and services that we sell", the FY2010-FY2012 10-Ks' "Our
+  growth could suffer if the markets into which we sell our products decline, do not grow as anticipated or experience cyclicality." and
+  "Certain of our businesses operate in industries that may experience periodic, cyclical downturns." (label only). CLOUD is live from
+  2012-10-30: from then the "why" quotes every live theme's scope (OFFSHORE and CLOUD, each scoped to IT; the TMO wording) and the
+  vintage's own cloud reading (no FY2009-FY2012 10-K contains the word "cloud", asserted; `cloud_note`), so the watch list stays empty.
+- **Anachronism list:** nothing added (the later acquisitions' names, such as Pall and Cepheid, were existing companies in 2010-2013).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Thirteen carry a false calendar-year warning ("2094", FY11's tax rate of 0.2094,
+  2012-11-02 to 2013-01-25).
+- **Regression:** the 105 2008-2009 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_dhr.py`, in memory): each print's sales +10%, each Q4 print's full-year EPS and revenue, each vintage's last-year
+  EPS and revenue and each EPS range +$0.10: 33 controls, none changes a model dated before its publication, and all 33 change the first
+  weekly date on or after it (none inert).
+- **Leak scan:** 86 hits in 82,284 (model, later token) pairs, all benign: the FY2008-FY2009 diluted share counts doubled by the split
+  (671.484M, 671.726M), which the FY2010 10-K prints, and the Q4 2009 print's "FY09 operating profit on sales, as reported" on the four
+  dates before the 10-K, which the 10-K repeats. Positive control: the latest print's tokens in 209 of 209 models. **Forward
+  references:** 0 in 53 facts (a first draft's FY2012 guide note named the later Q3 2012 release; rewritten before any outcome).
+  **Self-text scan:** 0 misses in 519 tokens with "The FY" and "Five" (method words) allowed; a first draft named Accu-Sort and Kollmorgen
+  Electro-Optical in the Q4 2011 print's note, names first filed in the FY2011 10-K, and was rewritten.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): FIREWALL_RESULT.
+  The DHR plants now include a later EPS range for every guided year and the cutoff's year and the next (in the new encoding), the planted
+  full year's basis and restate label, and the later vintage's cloud reading and key text; the planted later split goes only on a Yahoo
+  split date without a record (the NEE rule).
+
+Seen in the build (method behaviour, not tuned). The window's median stays 19.6-20.6x throughout:
+- **CHEAP 124, RICH 55, FAIR 30 of 209 dates;** legacy tier BUY 110, ACCUMULATE 36, WATCHLIST 40, AVOID 23. 2010: RICH 26, FAIR 20,
+  CHEAP 6; 2011: CHEAP 39, FAIR 10, RICH 3; 2012: CHEAP 52; 2013: CHEAP 27, RICH 26.
+- **FY09's $3.53 adjusted (then $1.765 after the split) for FY2010** (2010-01-29 to 2011-01-21, 52 dates): 20.1-26.7x against 20.5-20.6x;
+  RICH 29, FAIR 18, CHEAP 5 (RICH on every date from the Q3 2010 print, the price rising against the 2009 anchor while BASE reads core
+  growth of +12.5% to +14%).
+- **FY10's $2.31 adjusted** (2011-01-28 to 2011-04-15, 12 dates): 19.9-22.8x, FAIR 10, CHEAP 2.
+- **The recast vintage's FY10 GAAP $2.58 with the Apex gain** (2011-04-21 to 2012-01-27, 41 dates): 15.8-21.4x, CHEAP on all 41.
+- **The FY2012 GAAP ranges** (2012-02-01 to 2013-01-25, 52 dates): 15.1-19.1x, CHEAP on all 52.
+- **The FY2013 adjusted ranges ($3.395 midpoint)** (2013-01-30 to 2013-12-31, 49 dates): 17.4-22.7x against 19.6-19.8x; CHEAP 23 to
+  2013-07-05, RICH on all 26 from 2013-07-12 (BASE on core growth of +1% to +3%).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_dhr_1013.py`; no outcome consulted):
+- **every data signal at its BEAR value:** 134 classes (CHEAP to RICH 100, FAIR to RICH 30, CHEAP to FAIR 4), no tier; **at its XBULL
+  value:** 48 classes (RICH to FAIR 24, FAIR to CHEAP 13, RICH to CHEAP 11);
+- **a five-year P/E window:** 67 classes (FAIR to RICH 26, CHEAP to FAIR 24, CHEAP to RICH 17), 99 tiers;
+- **GAAP EPS throughout** (history, Q4 full years, prints and the FY2013 GAAP ranges): 31 classes, 28 tiers;
+- **the recast vintage's 2008-2010 at the FY2010 vintage's adjusted figures** (FY10 $2.31, not GAAP $2.58): 27 classes (CHEAP to FAIR 25,
+  CHEAP to RICH 2), 30 tiers, all 2011-04-21 to 2012-01-27: the batch's largest EPS call;
+- **the FY2013 ranges at their GAAP figures** (the Apex gain and the tax items in): 14 classes (RICH to CHEAP 10, RICH to FAIR 4), 20 tiers;
+- **BASE on the latest quarter's reported sales growth:** 12 classes, 17 tiers;
+- **no EPS range read** (the last full year's EPS on every date): 7 classes, 27 tiers;
+- **2007-2009 at the earlier-basis adjusted figures** in the FY2011 and FY2012 vintages: 4 classes, 30 tiers;
+- **no net buyback term:** 1 class.
+The 2011 and 2012 CHEAP calls rest on the recast's GAAP $2.58 (with the Apex gain) and the FY2012 GAAP ranges against a window median
+near 20x; the 2010 and late-2013 RICH calls on BASE's latest-quarter core growth and the adjusted anchors.
+
+Judgement calls that could carry hindsight:
+- the recast vintage of 2011-04-21 read with GAAP 2008-2010 from continuing operations, so FY10's $2.58 with the $0.34 Apex joint venture
+  gain anchors FY2011 for 41 dates (the 2008-2009 batch's recast rule applied as written; 27 classes on the adjusted figures);
+- the company's adjusted EPS read as excluding only one-offs (the ACN rule), restructuring "in excess of amounts originally budgeted" and
+  the acquisition-related costs of an acquirer included (31 classes on GAAP throughout); FY2013's adjusted range as the guide (14);
+- the FY2012 GAAP ranges used as published with the pending X-Rite dilution and the restructuring in (no range without them);
+- the signals and their frozen 1997-2006 thresholds (134 and 48 classes at BEAR and XBULL), chosen by a builder who knows 2008-2013;
+- the ten-year window as written (67 classes on five years);
+- CYCLICAL from the 10-Ks' own words (label only) and CLOUD read as out of scope;
+- the parts of the filings listed as not read.
+
+The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
+`staging/retrospective/DHR/FINDINGS.md`.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
