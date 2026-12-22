@@ -4531,7 +4531,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- NOV notes start -->
   NOV (Novo Nordisk A/S; NOV is its Xetra symbol, never NOV Inc. or Yahoo's "NOV"), the hundred-and-twelfth ticker, sits in
-  `staging/retrospective/NOV` (2008-01-04 to 2013-12-30, 314 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
+  `staging/retrospective/NOV` (2008-01-04 to 2017-12-29, 523 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
   Yahoo's rows need cleaning: rows with no volume carry the last close forward, many doubled, and early 2001 has day and month exchanged. `price_exclusions`
   lists the dropped rows (extend `RANGE_END` first), the P/E window starts 2001-04-05, and outcomes use `retro/generators/nov/outcome_nov.py`, never
   `retro_tool.py outcome`. An announcement counts from its printed date (its call is at 13.00 CET, before the 17:00 close), not its later 6-K.
@@ -4543,4 +4543,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   scope by each vintage's `theme_reads`; the no-volume rows of 2010-04-12 and 2010-05-14 are dropped. RICH 199, FAIR 7, CHEAP 3. Pricing on last year's
   EPS is the largest call: deriving it from the outlook would move 84 classes, all toward CHEAP. Next range: the factor of 2014-01-02 needs
   its `splits` record first (README, "NOV 2010-2013").
+  2014-2017 (209 dates, `gen_nov_2014.py`): the 5:1 split of 2014-01-02 has its record. FY2015 EPS is DKK 12.58, without the NNIT gain, as the company publishes it
+  (reported 13.52; no annual report prints it), and Q1 2015's margin leaves the gain out. From Q2 2015 the segment is 'Diabetes and obesity care' (`dc_name`). The
+  Annual Reports 2014-2016 hold stray blanks: `sq()` matches without them. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope by `theme_reads`. RICH
+  157 (all of 2014-2015), CHEAP 50 (from 2016-10-28), FAIR 2. No EPS derived: deriving it would move 22 classes toward CHEAP. Next: EV and CRYPTO (2020) need
+  readings, and Yahoo's 2023 factor its record (README, "NOV 2014-2017").
 <!-- NOV notes end -->

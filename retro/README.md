@@ -77594,7 +77594,7 @@ From 2013 Core EPS is on the wider definition of November 2012.
 
 <!-- end of AZN -->
 
-## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2013
+## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2017
 
 The NOV series is **Novo Nordisk A/S** (NOV is its Xetra symbol and only the series key), not NOV Inc., the oilfield equipment maker on the
 NYSE whose Yahoo symbol is plain "NOV": that symbol is never fetched. The series has its own fact sheet (`retro/facts/NOV.json`,
@@ -77833,6 +77833,116 @@ left to the price; CLOUD out of scope; the printed date for the late-filed full-
 Yahoo's next factor has the effective date 2014-01-02: the builder refuses every date from it until its `splits` record is in the sheet (the
 company's notice is the 6-K 0001208646-13-000339). The builder's split note prints the first record's ratio only and must be read again with two. ECOMMERCE
 (2015-01-01) and later themes need their entry in `theme_reads`.
+
+### NOV 2014-2017: 209 more dates (523 in all)
+
+Every weekly date of 2014-01-03 to 2017-12-29, none refused; the method is still r2, the engine template and its thresholds are unchanged, and the
+314 models of 2008-2013 rebuild byte for byte. The base is `claude/optimistic-newton-fk4979` at 5cbe0b19be. NOV's earlier outcomes, SERIES.md and
+FINDINGS.md, and any other ticker's, were not opened before these models, their checks and this section were committed.
+
+```bash
+python3 retro/tools/edgar.py fetch 353278 DIR --from 2013-12-01 --to 2017-12-31 --forms 6-K      # after 'index'
+python3 -I retro/generators/nov/gen_nov_2014.py DIR       # extends retro/facts/NOV.json; asserts the 2008-2013 sheet by its hash
+python3 -I retro/tools/verbatim.py DIR/checklist_2014.json                                        # 375/375
+python3 retro/build_nov.py --weekly 2014-01-01 2017-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/201[4-7]-*/ --no-index
+python3 retro/generators/nov/controls_nov.py --from 2013-12-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --part 0/4    # .. 3/4, at once
+python3 retro/generators/nov/sens_nov_2014.py SCRATCH
+```
+
+**Filings read.** The split notice of 10 December 2013, the 16 results announcements of Q4 2013 to Q3 2017 and the four annual reports of
+FY2013-FY2016, all on Form 6-K (sources `NN45`-`NN65`). The other 340 6-Ks of December 2013 to December 2017 were searched by script for changes to
+the outlook. None gives a new number: that of 2 September 2014 (leaving inflammation) defers to the next announcement, that of 29 September 2016
+(the workforce reduction) says the outlook does not change. **Not read:** the 20-Fs, the webcasts and presentations, the annual reports
+beyond the parts named in "NOV" above. The Annual Reports 2014-2016 are filed as page text with stray blanks inside words and figures: the
+generator matches them with all blanks removed, and the checklist holds the filing's own characters.
+
+**Dates.** Unchanged. The investor calls are at 13.00 (12.30 on 2017-11-01), before the 17:00 close. Four announcements came on a Friday
+(2015-01-30, 2016-04-29, 2016-08-05, 2016-10-28) and one before a Danish holiday (2015-04-30): those weeks' date is the print's own day. The annual
+reports count from their 6-Ks, all accepted before the close: 2014-02-05, 2015-02-05, 2016-02-10, 2017-02-09.
+
+**Prices.** Yahoo has no row without volume in 2014-2017, so `price_exclusions` gains nothing. The generator asserts that no day-to-day jump
+over 25% and no gap over six days is left, and that the reports' year-end prices agree within 0.5%.
+
+**The 2014 split.** Each B share of DKK 1 became five of DKK 0.20, first traded 2 January 2014 (`splits` record from the notice). Per-share facts
+published before it are divided by five, and those also published before December 2007 by ten; the statements from Q4 2013 on are already on the
+new basis. The builder's split note now names each group of years with its own splits; with one split it prints what it did before.
+
+**Encodings (the rules of 2008-2013; what was new was decided before any model was built).**
+
+- **The NNIT gain (new): FY2015's EPS is DKK 12.58, not the reported 13.52.** In March 2015 the company sold 74.5% of NNIT, its IT subsidiary, for
+  a tax-free gain of DKK 2,376M. Its announcements print diluted EPS without it (Q1 2015 3.02 against 3.79; FY2015 12.58) and, for the year,
+  the operating margin without it (43.6% against 45.8%). That is the rule for a one-off with a company-published figure (AERx for the margin).
+  So EPS, FY2015's margin, Q1 2015's margin and the year-ago quarter of Q1 2016 leave it out, and the notes keep the reported figures.
+- **Two smaller items stay in**, because no EPS or margin without them is published: DKK 449M of out-licensing income over 2015, and the DKK 600M cost of
+  leaving inflammation in Q3 2014. The one exception: the Q3 2015 announcement itself adjusts the year-ago quarter's operating profit for the DKK
+  600M, so that print's margin change does too (+350bp against +620bp).
+- **Outlook.** Every sales outlook is a numeric range in local currencies: FY2014 8-11%, 7-10%, 7-10%, 7-9%; FY2015 6-9%, 7-9%, 7-9%, 7-9%; FY2016 5-9%,
+  5-9%, 5-7%, 5-6%; FY2017 -1% to 4%, 0-3%, 1-3%, 2-3%. A range that starts below zero prints as '-1% to 4%'. The Q3 announcements' plans for
+  the next year and the long-term targets are not used.
+- **Diabetes and obesity care.** The segment carries this name from the first print that uses it (Q2 2015, `dc_name`); the line is the same (each
+  year-ago figure equals its own announcement). In tables it is 'Diabetes & obesity care'.
+- **Dividend** 4.50, 5.00, 6.40 and 7.60, each from its proposal. An interim dividend starts in August 2016: DKK 3.00 of the 7.60. An interim
+  dividend is part of a year not yet full, so it changes nothing when announced.
+- **Themes.** ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) **do not apply**, nor does CLOUD: no registered scope names a
+  medicine maker. Each vintage in force carries its reading: none of the four reports contains 'cloud', 'e-commerce' or 'Amazon', the customers are
+  'government agencies, wholesalers, retail pharmacies, managed care and other customers', and energy appears only as an input. Kind DURABLE, risk 2, as
+  before. US price pressure from payers (Annual Report 2016) is quoted in the `why`; no registered theme covers it, so it sets no kind.
+
+**Results.** CHEAP 50, FAIR 2, RICH 157 of 209; tiers BUY 74, ACCUMULATE 11, WATCHLIST 29, AVOID 95.
+
+| Year | Dates | CHEAP / FAIR / RICH | BUY / ACCUMULATE / WATCHLIST / AVOID | P/E on the last full year's EPS |
+|---|---|---|---|---|
+| 2014 | 52 | 0 / 0 / 52 | 1 / 7 / 18 / 26 | 23.4-30.1x |
+| 2015 | 53 | 0 / 0 / 53 | 0 / 0 / 0 / 53 | 27.7-39.9x |
+| 2016 | 52 | 10 / 1 / 41 | 21 / 4 / 11 / 16 | 17.9-37.8x |
+| 2017 | 52 | 40 / 1 / 11 | 52 / 0 / 0 / 0 | 15.5-22.4x |
+
+- RICH throughout 2014 and 2015: the P/E is at or above the 80th percentile of its own range on all 105 dates, against medians of 20.0-20.9x. The price is
+  above the BULL price on 47 dates, 43 of them in 2015.
+- CHEAP from 2016-10-28, the day of the Q3 2016 announcement (DKK 237.50, 18.9x, from 283.60 a week earlier), to 2017-09-29, and on 2017-10-13. RICH again
+  from 2017-10-20 at a middling multiple (21.3x, the 58th percentile): the signals of Q2 and Q3 2017, with biopharmaceuticals down 14-16% and the gross
+  margin down, support less than that.
+- **Tier and class part here.** 23 dates are RICH and BUY (1 in 2014, 11 in 2016, 11 in 2017): the tier follows ratio B, the class the gap between the composites.
+- BASE falls from 14.4% to 4.1%/yr with the outlook; BULL (the EPS CAGR) stays 20.8-22.7% and XBULL 29.7-29.8%, on a decade the outlook no longer
+  resembles. The panic floor is 16-17x. No EPS year fell, so BEAR stays the 0% cap.
+
+How far each call moves the classes (`sens_nov_2014.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| current-year EPS derived from the outlook's operating profit, financial and tax figures | 22 (10 RICH to CHEAP, 10 RICH to FAIR, 2 FAIR to CHEAP) | 66 |
+| a five-year P/E window | 14 (6 RICH to CHEAP, 6 RICH to FAIR, 2 FAIR to CHEAP) | 52 |
+| FY2015 EPS as reported, with the NNIT gain (13.52) | 3 (2 RICH to FAIR, 1 FAIR to CHEAP) | 27 |
+| BASE on the outlook's growth in kroner | 3 (2 CHEAP to FAIR, 1 FAIR to RICH) | 0 |
+| no net buyback in BASE | 2 (less favourable) | 0 |
+| BASE on the low / the high end of the outlook | 1 (CHEAP to FAIR) / 0 | 0 / 0 |
+| FY2010 EPS without the ZymoGenetics gain / FY2007's without Dako and AERx | 1 (FAIR to CHEAP) / 0 | 8 / 9 |
+| the operating margin as reported in every quarter / Q3 2014's without the DKK 600M | 0 / 0 | 0 / 0 |
+| Yahoo's rows with nothing excluded | 0 | 0 |
+| every data signal at BEAR / at XBULL | 36 / 73 | 0 / 0 |
+
+**The first line is again the one to know**, and smaller than in 2010-2013 (22 classes against 84): no EPS is guided, so each date is priced on last year's,
+and EPS grew 20.3%, 7.7%, 24.9% and 18.9% in 2013-2016. Deriving it would move every changed class toward CHEAP. The rule against deriving
+an EPS from several guided figures is kept.
+
+**Validation.** Verbatim 375/375. `retro_tool run` passes on all 209 (38 calendar-year warnings: next print dates in the filings' own calendars). Controls: 52
+(13 in each part), none changes an earlier date, 1 inert (the split's note, shown in no model). `forward_refs`: 1, read and true: the notice of December 2013 names the
+split's own effective date, and no model before that date shows it. `leak_scan --from 2014-01-01`: 37 hits, all false: ten are the 2011 and 2012 share
+counts, whose fivefold equals the Annual Report 2013's restated figures (January 2014), and 27 the words 'Diabetes & obesity care', in the
+signal's name from Q2 2015 and in the group's from the Annual Report 2015; positive control 209 of 209. `selftext`: 5 misses, all "EPS DKK". `firewall.py`,
+whose NOV planting now covers the four theme readings and `dc_name`: at 22 cutoffs, one at a time (2014-01-01, each of the 20 publication dates,
+2018-01-01), 0 files changed and 0 models hold planted text (314 models before the first, 523 before the last).
+
+**Judgement calls that could carry hindsight.** The session knew what followed. Each call follows an existing rule and preceded any outcome: no
+EPS derived from the outlook (deriving it is more favourable: 22 classes); FY2015's EPS without the NNIT gain (less favourable than the reported figure: 3 classes,
+27 tiers); the out-licensing income and the inflammation cost left in; the year-ago quarter of Q3 2015 adjusted as the announcement adjusts it (no class moves);
+US pricing pressure left to the signals, the outlook and the price, since no registered theme covers it; four themes read as out of scope.
+
+**Extending to 2018 and later.** Write the next generator on this one (a new `BASE_SHA`, a later `RANGE_END`), `price_exclusions` first. The Q4 2017 results of 1 February 2018
+come first, then the Annual Report 2017. FY2015's 12.58 must stay: no annual report prints it, so the generator carries it from `NN56`. New accounting
+standards (IFRS 9 and 15 in 2018, IFRS 16 in 2019) may restate a year-ago quarter; the assertion that each equals its own announcement
+will say so. EV (2020-01-01), CRYPTO (2020-10-21) and later themes need their entries in `theme_reads`, in the vintage then in force.
 
 <!-- end of NOV -->
 

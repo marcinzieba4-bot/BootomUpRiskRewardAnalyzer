@@ -357,6 +357,174 @@
    "title": "Novo Nordisk A/S, Financial report for the first nine months of 2013 (6-K, accession 0001208646-13-000309)",
    "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864613000309/c109098.htm",
    "supports": "the Q3 2013 print and the 2013 outlook"
+  },
+  "NN45": {
+   "published": "2013-12-10",
+   "release_time": "its 6-K accepted 2013-12-10 15:05 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2013-12-10 15:05 Copenhagen time",
+   "title": "Novo Nordisk A/S, Stock split information (6-K, accession 0001208646-13-000339)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864613000339/c109272.htm",
+   "supports": "the 5:1 split of the B shares, first traded in the new unit on 2 January 2014"
+  },
+  "NN46": {
+   "published": "2014-01-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2014-01-30 16:36 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial statement for 2013 (6-K, accession 0001208646-14-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864614000038/c109463.htm",
+   "supports": "the Q4 2013 print, the 2013 figures, the 2014 outlook, the proposed dividend of DKK 4.50"
+  },
+  "NN47": {
+   "published": "2014-02-05",
+   "release_time": "its 6-K accepted 2014-02-05 16:05 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2014-02-05 16:05 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2013 (6-K, accession 0001208646-14-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864614000044/c109474.htm",
+   "supports": "the FY2013 history vintage: the summary 2009-2013; the business and competition sentences"
+  },
+  "NN48": {
+   "published": "2014-05-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2014-05-02 12:18 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2014 to 31 March 2014 (6-K, accession 0001171843-14-002099)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184314002099/f6k_050114.htm",
+   "supports": "the Q1 2014 print and the 2014 outlook"
+  },
+  "NN49": {
+   "published": "2014-08-07",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2014-08-12 12:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2014 to 30 June 2014 (6-K, accession 0001171843-14-003895)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184314003895/f6k_080714.htm",
+   "supports": "the Q2 2014 print and the 2014 outlook"
+  },
+  "NN50": {
+   "published": "2014-10-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2014-11-06 13:19 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2014 to 30 September 2014 (6-K, accession 0001171843-14-005296)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184314005296/f6k_103014.htm",
+   "supports": "the Q3 2014 print and the 2014 outlook"
+  },
+  "NN51": {
+   "published": "2015-01-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2015-02-03 12:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial statement for 2014 (6-K, accession 0001171843-15-000541)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184315000541/f6k_013015.htm",
+   "supports": "the Q4 2014 print, the 2014 figures, the 2015 outlook, the proposed dividend of DKK 5.00"
+  },
+  "NN52": {
+   "published": "2015-02-05",
+   "release_time": "its 6-K accepted 2015-02-05 15:39 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2015-02-05 15:39 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2014 (6-K, accession 0001171843-15-000624)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184315000624/gff6k_020515.htm",
+   "supports": "the FY2014 history vintage: the summary 2010-2014; the business and competition sentences"
+  },
+  "NN53": {
+   "published": "2015-04-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2015-05-05 14:08 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2015 to 31 March 2015 (6-K, accession 0001171843-15-002482)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184315002482/f6k_043015.htm",
+   "supports": "the Q1 2015 print, the NNIT gain and the figures without it, the 2015 outlook"
+  },
+  "NN54": {
+   "published": "2015-08-06",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2015-08-07 12:10 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2015 to 30 June 2015 (6-K, accession 0001171843-15-004463)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184315004463/gff6k_080615.htm",
+   "supports": "the Q2 2015 print and the 2015 outlook"
+  },
+  "NN55": {
+   "published": "2015-10-29",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2015-10-30 12:15 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2015 to 30 September 2015 (6-K, accession 0001171843-15-005843)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184315005843/gff6k_102915.htm",
+   "supports": "the Q3 2015 print and the 2015 outlook"
+  },
+  "NN56": {
+   "published": "2016-02-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2016-02-05 14:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial statement for 2015 (6-K, accession 0001171843-16-007677)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316007677/f6k_020316.htm",
+   "supports": "the Q4 2015 print, the 2015 figures and diluted EPS without the NNIT gain, the 2016 outlook, the proposed dividend of DKK 6.40"
+  },
+  "NN57": {
+   "published": "2016-02-10",
+   "release_time": "its 6-K accepted 2016-02-10 15:08 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2016-02-10 15:08 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2015 (6-K, accession 0001171843-16-007794)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316007794/f6k_021016.htm",
+   "supports": "the FY2015 history vintage: the summary 2011-2015; the business and competition sentences"
+  },
+  "NN58": {
+   "published": "2016-04-29",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2016-05-03 12:21 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2016 to 31 March 2016 (6-K, accession 0001171843-16-009608)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316009608/f6k_042916.htm",
+   "supports": "the Q1 2016 print and the 2016 outlook"
+  },
+  "NN59": {
+   "published": "2016-08-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2016-08-08 13:23 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2016 to 30 June 2016 (6-K, accession 0001171843-16-011562)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316011562/f6k_080516.htm",
+   "supports": "the Q2 2016 print and the 2016 outlook"
+  },
+  "NN60": {
+   "published": "2016-10-28",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2016-11-01 15:18 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2016 to 30 September 2016 (6-K, accession 0001171843-16-012769)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184316012769/f6k_102816.htm",
+   "supports": "the Q3 2016 print and the 2016 outlook"
+  },
+  "NN61": {
+   "published": "2017-02-02",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2017-02-03 17:25 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2016 to 31 December 2016 (6-K, accession 0001171843-17-000664)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317000664/f6k_020217.htm",
+   "supports": "the Q4 2016 print, the 2016 figures, the 2017 outlook, the total dividend of DKK 7.60"
+  },
+  "NN62": {
+   "published": "2017-02-09",
+   "release_time": "its 6-K accepted 2017-02-09 13:14 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2017-02-09 13:14 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2016 (6-K, accession 0001171843-17-000779)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317000779/f6k_020917.htm",
+   "supports": "the FY2016 history vintage: the summary 2012-2016; the business and competition sentences"
+  },
+  "NN63": {
+   "published": "2017-05-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2017-05-09 12:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2017 to 31 March 2017 (6-K, accession 0001171843-17-002818)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317002818/f6k_050417.htm",
+   "supports": "the Q1 2017 print and the 2017 outlook"
+  },
+  "NN64": {
+   "published": "2017-08-09",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2017-08-10 12:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2017 to 30 June 2017 (6-K, accession 0001171843-17-004911)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317004911/f6k_080917.htm",
+   "supports": "the Q2 2017 print and the 2017 outlook"
+  },
+  "NN65": {
+   "published": "2017-11-01",
+   "release_time": "the announcement's investor conference call is at 12.30 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2017-11-02 12:06 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2017 to 30 September 2017 (6-K, accession 0001171843-17-006523)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317006523/f6k_110117.htm",
+   "supports": "the Q3 2017 print and the 2017 outlook"
   }
  },
  "history_vintages": [
@@ -1182,6 +1350,500 @@
    "why": "the Annual Report 2012: 'Novo Nordisk is the world leader in diabetes care and now holds a global value market share of 26% compared with 24% at the same time the year before.'; 'In the biopharmaceuticals business, Novo Nordisk faces competition in some markets from producers of biosimilar medicines'; diabetes care 78% of 2012 sales",
    "theme_reads": {
     "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2012 contains the word cloud"
+   }
+  },
+  {
+   "published": "2014-02-05",
+   "source": "NN47",
+   "sources": [
+    "NN21",
+    "NN26",
+    "NN31",
+    "NN36",
+    "NN41",
+    "NN47"
+   ],
+   "fy_label": "FY13",
+   "eps_normalized": {
+    "2004": 7.42,
+    "2005": 8.92,
+    "2006": 10.0,
+    "2007": 13.39,
+    "2008": 15.54,
+    "2009": 3.56,
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35
+   },
+   "eps_published": {
+    "2004": "2009-02-10",
+    "2005": "2010-02-11",
+    "2006": "2011-02-14",
+    "2007": "2012-02-09",
+    "2008": "2013-02-06",
+    "2009": "2014-02-05",
+    "2010": "2014-02-05",
+    "2011": "2014-02-05",
+    "2012": "2014-02-05",
+    "2013": "2014-02-05"
+   },
+   "eps_source": {
+    "2004": "NN21",
+    "2005": "NN26",
+    "2006": "NN31",
+    "2007": "NN36",
+    "2008": "NN41",
+    "2009": "NN47",
+    "2010": "NN47",
+    "2011": "NN47",
+    "2012": "NN47",
+    "2013": "NN47"
+   },
+   "revenue_dkk_b": {
+    "2004": 29.031,
+    "2005": 33.76,
+    "2006": 38.743,
+    "2007": 41.831,
+    "2008": 45.553,
+    "2009": 51.078,
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572
+   },
+   "diluted_shares_m": {
+    "2004": 676.2,
+    "2005": 657.9,
+    "2006": 645.4,
+    "2007": 636.422,
+    "2008": 620.727,
+    "2009": 604.323,
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625
+   },
+   "shares_published": {
+    "2004": "2009-02-10",
+    "2005": "2009-02-10",
+    "2006": "2009-02-10",
+    "2007": "2010-02-11",
+    "2008": "2011-02-14",
+    "2009": "2012-02-09",
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2014-02-05",
+    "2013": "2014-02-05"
+   },
+   "net_profit_m": {
+    "2004": 5013.0,
+    "2005": 5864.0,
+    "2006": 6452.0,
+    "2007": 8522.0,
+    "2008": 9645.0,
+    "2009": 10768.0,
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS)",
+   "prev_fy_op_margin": 37.68,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 38.94,
+   "tax_rate": 0.226,
+   "prev_fy_sales_growth": 7.1,
+   "groups": [
+    [
+     "Diabetes care",
+     65.456,
+     7.5
+    ],
+    [
+     "Biopharmaceuticals",
+     18.116,
+     5.7
+    ]
+   ],
+   "why": "the Annual Report 2013: 'Novo Nordisk is the world leader in diabetes care and now holds a global value market share of 27% compared with 26% at the same time the previous year.'; 'So far, biosimilar competition hasn’t had a dramatic impact on the business, which has continued to grow at a global level.'; diabetes care 78% of 2013 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2013 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2013 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, managed care and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2013 does not name them"
+   }
+  },
+  {
+   "published": "2015-02-05",
+   "source": "NN52",
+   "sources": [
+    "NN26",
+    "NN31",
+    "NN36",
+    "NN41",
+    "NN47",
+    "NN52",
+    "NN21"
+   ],
+   "fy_label": "FY14",
+   "eps_normalized": {
+    "2005": 8.92,
+    "2006": 10.0,
+    "2007": 13.39,
+    "2008": 15.54,
+    "2009": 3.56,
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07
+   },
+   "eps_published": {
+    "2005": "2010-02-11",
+    "2006": "2011-02-14",
+    "2007": "2012-02-09",
+    "2008": "2013-02-06",
+    "2009": "2014-02-05",
+    "2010": "2015-02-05",
+    "2011": "2015-02-05",
+    "2012": "2015-02-05",
+    "2013": "2015-02-05",
+    "2014": "2015-02-05"
+   },
+   "eps_source": {
+    "2005": "NN26",
+    "2006": "NN31",
+    "2007": "NN36",
+    "2008": "NN41",
+    "2009": "NN47",
+    "2010": "NN52",
+    "2011": "NN52",
+    "2012": "NN52",
+    "2013": "NN52",
+    "2014": "NN52"
+   },
+   "revenue_dkk_b": {
+    "2005": 33.76,
+    "2006": 38.743,
+    "2007": 41.831,
+    "2008": 45.553,
+    "2009": 51.078,
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806
+   },
+   "diluted_shares_m": {
+    "2005": 657.9,
+    "2006": 645.4,
+    "2007": 636.422,
+    "2008": 620.727,
+    "2009": 604.323,
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218
+   },
+   "shares_published": {
+    "2005": "2009-02-10",
+    "2006": "2009-02-10",
+    "2007": "2010-02-11",
+    "2008": "2011-02-14",
+    "2009": "2012-02-09",
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2015-02-05",
+    "2014": "2015-02-05"
+   },
+   "net_profit_m": {
+    "2005": 5864.0,
+    "2006": 6452.0,
+    "2007": 8522.0,
+    "2008": 9645.0,
+    "2009": 10768.0,
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS)",
+   "prev_fy_op_margin": 38.84,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 38.39,
+   "tax_rate": 0.2233,
+   "prev_fy_sales_growth": 6.3,
+   "groups": [
+    [
+     "Diabetes care",
+     69.98,
+     6.9
+    ],
+    [
+     "Biopharmaceuticals",
+     18.826,
+     3.9
+    ]
+   ],
+   "why": "the Annual Report 2014: 'Novo Nordisk is the world leader in diabetes care and now holds a global value market share of 27% compared to 28% at the same time last year.'; 'Increased competition from producers of biosimilar medicines in key markets.'; diabetes care 79% of 2014 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2014 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2014 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, managed care and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2014 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('conversion to renewable energy supplies', the Annual Report 2014)"
+   }
+  },
+  {
+   "published": "2016-02-10",
+   "source": "NN57",
+   "sources": [
+    "NN31",
+    "NN36",
+    "NN41",
+    "NN47",
+    "NN52",
+    "NN57",
+    "NN56",
+    "NN21",
+    "NN26"
+   ],
+   "fy_label": "FY15",
+   "eps_normalized": {
+    "2006": 10.0,
+    "2007": 13.39,
+    "2008": 15.54,
+    "2009": 3.56,
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07,
+    "2015": 12.58
+   },
+   "eps_published": {
+    "2006": "2011-02-14",
+    "2007": "2012-02-09",
+    "2008": "2013-02-06",
+    "2009": "2014-02-05",
+    "2010": "2015-02-05",
+    "2011": "2016-02-10",
+    "2012": "2016-02-10",
+    "2013": "2016-02-10",
+    "2014": "2016-02-10",
+    "2015": "2016-02-03"
+   },
+   "eps_source": {
+    "2006": "NN31",
+    "2007": "NN36",
+    "2008": "NN41",
+    "2009": "NN47",
+    "2010": "NN52",
+    "2011": "NN57",
+    "2012": "NN57",
+    "2013": "NN57",
+    "2014": "NN57",
+    "2015": "NN56"
+   },
+   "revenue_dkk_b": {
+    "2006": 38.743,
+    "2007": 41.831,
+    "2008": 45.553,
+    "2009": 51.078,
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806,
+    "2015": 107.927
+   },
+   "diluted_shares_m": {
+    "2006": 645.4,
+    "2007": 636.422,
+    "2008": 620.727,
+    "2009": 604.323,
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218,
+    "2015": 2577.698
+   },
+   "shares_published": {
+    "2006": "2009-02-10",
+    "2007": "2010-02-11",
+    "2008": "2011-02-14",
+    "2009": "2012-02-09",
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2016-02-10",
+    "2014": "2016-02-10",
+    "2015": "2016-02-10"
+   },
+   "net_profit_m": {
+    "2006": 6452.0,
+    "2007": 8522.0,
+    "2008": 9645.0,
+    "2009": 10768.0,
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0,
+    "2015": 34860.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS); 2015 is DKK 12.58, without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52)",
+   "prev_fy_op_margin": 43.61,
+   "op_margin_note": "without the gain on the partial divestment of NNIT, as the company prints it",
+   "check_pretax_margin": 40.29,
+   "tax_rate": 0.1983,
+   "prev_fy_sales_growth": 21.5,
+   "groups": [
+    [
+     "Diabetes & obesity care",
+     85.59,
+     22.3
+    ],
+    [
+     "Biopharmaceuticals",
+     22.337,
+     18.6
+    ]
+   ],
+   "why": "the Annual Report 2015: 'Novo Nordisk is the world leader in diabetes care and holds a global value market share of 28%, compared to 27% at the same time last year.'; 'Increased competition from producers of biosimilar medicines.'; diabetes and obesity care 79% of 2015 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2015 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2015 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, managed care and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2015 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('increasing the share of renewable energy', the Annual Report 2015)"
+   }
+  },
+  {
+   "published": "2017-02-09",
+   "source": "NN62",
+   "sources": [
+    "NN36",
+    "NN41",
+    "NN47",
+    "NN52",
+    "NN57",
+    "NN62",
+    "NN56",
+    "NN26",
+    "NN31"
+   ],
+   "fy_label": "FY16",
+   "eps_normalized": {
+    "2007": 13.39,
+    "2008": 15.54,
+    "2009": 3.56,
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07,
+    "2015": 12.58,
+    "2016": 14.96
+   },
+   "eps_published": {
+    "2007": "2012-02-09",
+    "2008": "2013-02-06",
+    "2009": "2014-02-05",
+    "2010": "2015-02-05",
+    "2011": "2016-02-10",
+    "2012": "2017-02-09",
+    "2013": "2017-02-09",
+    "2014": "2017-02-09",
+    "2015": "2016-02-03",
+    "2016": "2017-02-09"
+   },
+   "eps_source": {
+    "2007": "NN36",
+    "2008": "NN41",
+    "2009": "NN47",
+    "2010": "NN52",
+    "2011": "NN57",
+    "2012": "NN62",
+    "2013": "NN62",
+    "2014": "NN62",
+    "2015": "NN56",
+    "2016": "NN62"
+   },
+   "revenue_dkk_b": {
+    "2007": 41.831,
+    "2008": 45.553,
+    "2009": 51.078,
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806,
+    "2015": 107.927,
+    "2016": 111.78
+   },
+   "diluted_shares_m": {
+    "2007": 636.422,
+    "2008": 620.727,
+    "2009": 604.323,
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218,
+    "2015": 2577.698,
+    "2016": 2534.729
+   },
+   "shares_published": {
+    "2007": "2010-02-11",
+    "2008": "2011-02-14",
+    "2009": "2012-02-09",
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2016-02-10",
+    "2014": "2017-02-09",
+    "2015": "2017-02-09",
+    "2016": "2017-02-09"
+   },
+   "net_profit_m": {
+    "2007": 8522.0,
+    "2008": 9645.0,
+    "2009": 10768.0,
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0,
+    "2015": 34860.0,
+    "2016": 37925.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS); 2015 is DKK 12.58, without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52)",
+   "prev_fy_op_margin": 43.33,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 42.76,
+   "tax_rate": 0.2066,
+   "prev_fy_sales_growth": 3.6,
+   "groups": [
+    [
+     "Diabetes & obesity care",
+     88.949,
+     3.9
+    ],
+    [
+     "Biopharmaceuticals",
+     22.831,
+     2.2
+    ]
+   ],
+   "why": "the Annual Report 2016: 'Novo Nordisk is the world leader in diabetes care with a global value market share of 27%.'; 'This translates to greater bargaining power for payers and pricing pressure on pharmaceutical companies.'; diabetes and obesity care 80% of 2016 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2016 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2016 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, managed care and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2016 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('shifting to renewable energy', the Annual Report 2016)"
    }
   }
  ],
@@ -2259,6 +2921,680 @@
    "op_margin_bp": -66.3,
    "op_note": "operating profit as reported",
    "next_print": "Q4 results: Financial statement for 2013, 30 January 2014"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-01-30",
+   "source": "NN46",
+   "release": "2014-01-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 21698.0,
+    "gp_m": 18298.0,
+    "op_m": 7354.0,
+    "opx_m": 7354.0,
+    "pbt_m": 7790.0,
+    "np_m": 6053.0,
+    "dc_m": 17075.0,
+    "bio_m": 4623.0,
+    "sales_prior_m": 20962.0,
+    "gp_prior_m": 17809.0,
+    "op_prior_m": 7572.0,
+    "opx_prior_m": 7572.0,
+    "pbt_prior_m": 7452.0,
+    "np_prior_m": 5755.0,
+    "dc_prior_m": 16471.0,
+    "bio_prior_m": 4491.0,
+    "eps_q": 2.27,
+    "eps_q_prior": 2.11
+   },
+   "sales_b": 21.698,
+   "sales_pct": 3.5,
+   "dc_pct": 3.7,
+   "bio_pct": 2.9,
+   "gross_margin": 84.33,
+   "gross_margin_bp": -62.8,
+   "op_margin": 33.89,
+   "op_margin_bp": -223.0,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial statement for the first three months of 2014, 1 May 2014",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 9.35,
+    "revenue_dkk_b": 83.572,
+    "diluted_shares_m": 2693.6,
+    "sales_growth": 7.1,
+    "net_profit_m": 25184.0,
+    "normalization_note": "diluted EPS DKK 9.35 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-05-01",
+   "source": "NN48",
+   "release": "2014-05-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 20343.0,
+    "gp_m": 16877.0,
+    "op_m": 8033.0,
+    "opx_m": 8033.0,
+    "pbt_m": 8301.0,
+    "np_m": 6458.0,
+    "dc_m": 15959.0,
+    "bio_m": 4384.0,
+    "sales_prior_m": 19983.0,
+    "gp_prior_m": 16374.0,
+    "op_prior_m": 7562.0,
+    "opx_prior_m": 7562.0,
+    "pbt_prior_m": 7769.0,
+    "np_prior_m": 5982.0,
+    "dc_prior_m": 15793.0,
+    "bio_prior_m": 4190.0,
+    "eps_q": 2.43,
+    "eps_q_prior": 2.2
+   },
+   "sales_b": 20.343,
+   "sales_pct": 1.8,
+   "dc_pct": 1.1,
+   "bio_pct": 4.6,
+   "gross_margin": 82.96,
+   "gross_margin_bp": 102.3,
+   "op_margin": 39.49,
+   "op_margin_bp": 164.6,
+   "op_note": "operating profit as reported",
+   "next_print": "Q2 results: Financial statement for the first six months of 2014, 7 August 2014"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-08-07",
+   "source": "NN49",
+   "release": "2014-08-07",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 21629.0,
+    "gp_m": 17958.0,
+    "op_m": 8733.0,
+    "opx_m": 8733.0,
+    "pbt_m": 8989.0,
+    "np_m": 6994.0,
+    "dc_m": 17057.0,
+    "bio_m": 4572.0,
+    "sales_prior_m": 21380.0,
+    "gp_prior_m": 17774.0,
+    "op_prior_m": 8585.0,
+    "opx_prior_m": 8585.0,
+    "pbt_prior_m": 8681.0,
+    "np_prior_m": 6734.0,
+    "dc_prior_m": 16606.0,
+    "bio_prior_m": 4774.0,
+    "eps_q": 2.66,
+    "eps_q_prior": 2.49
+   },
+   "sales_b": 21.629,
+   "sales_pct": 1.2,
+   "dc_pct": 2.7,
+   "bio_pct": -4.2,
+   "gross_margin": 83.03,
+   "gross_margin_bp": -10.6,
+   "op_margin": 40.38,
+   "op_margin_bp": 22.2,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial statement for the first nine months of 2014, 30 October 2014"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-30",
+   "source": "NN50",
+   "release": "2014-10-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 22249.0,
+    "gp_m": 18823.0,
+    "op_m": 8569.0,
+    "opx_m": 8569.0,
+    "pbt_m": 8454.0,
+    "np_m": 6500.0,
+    "dc_m": 17688.0,
+    "bio_m": 4561.0,
+    "sales_prior_m": 20511.0,
+    "gp_prior_m": 16986.0,
+    "op_prior_m": 7992.0,
+    "opx_prior_m": 7992.0,
+    "pbt_prior_m": 8299.0,
+    "np_prior_m": 6415.0,
+    "dc_prior_m": 15982.0,
+    "bio_prior_m": 4529.0,
+    "eps_q": 2.47,
+    "eps_q_prior": 2.39
+   },
+   "sales_b": 22.249,
+   "sales_pct": 8.5,
+   "dc_pct": 10.7,
+   "bio_pct": 0.7,
+   "gross_margin": 84.6,
+   "gross_margin_bp": 178.7,
+   "op_margin": 38.51,
+   "op_margin_bp": -45.0,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial statement for 2014, 30 January 2015"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-01-30",
+   "source": "NN51",
+   "release": "2015-01-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 24585.0,
+    "gp_m": 20586.0,
+    "op_m": 9157.0,
+    "opx_m": 9157.0,
+    "pbt_m": 8352.0,
+    "np_m": 6529.0,
+    "dc_m": 19276.0,
+    "bio_m": 5309.0,
+    "sales_prior_m": 21698.0,
+    "gp_prior_m": 18298.0,
+    "op_prior_m": 7354.0,
+    "opx_prior_m": 7354.0,
+    "pbt_prior_m": 7790.0,
+    "np_prior_m": 6053.0,
+    "dc_prior_m": 17075.0,
+    "bio_prior_m": 4623.0,
+    "eps_q": 2.51,
+    "eps_q_prior": 2.27
+   },
+   "sales_b": 24.585,
+   "sales_pct": 13.3,
+   "dc_pct": 12.9,
+   "bio_pct": 14.8,
+   "gross_margin": 83.73,
+   "gross_margin_bp": -59.6,
+   "op_margin": 37.25,
+   "op_margin_bp": 335.4,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial statement for the first three months of 2015, 30 April 2015",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 10.07,
+    "revenue_dkk_b": 88.806,
+    "diluted_shares_m": 2630.2,
+    "sales_growth": 6.3,
+    "net_profit_m": 26481.0,
+    "normalization_note": "diluted EPS DKK 10.07 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-30",
+   "source": "NN53",
+   "release": "2015-04-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 25200.0,
+    "gp_m": 21326.0,
+    "op_m": 13857.0,
+    "opx_m": 11481.0,
+    "pbt_m": 12485.0,
+    "np_m": 9876.0,
+    "dc_m": 19818.0,
+    "bio_m": 5382.0,
+    "sales_prior_m": 20343.0,
+    "gp_prior_m": 16877.0,
+    "op_prior_m": 8033.0,
+    "opx_prior_m": 8033.0,
+    "pbt_prior_m": 8301.0,
+    "np_prior_m": 6458.0,
+    "dc_prior_m": 15959.0,
+    "bio_prior_m": 4384.0,
+    "eps_q": 3.02,
+    "eps_q_prior": 2.43
+   },
+   "sales_b": 25.2,
+   "sales_pct": 23.9,
+   "dc_pct": 24.2,
+   "bio_pct": 22.8,
+   "gross_margin": 84.63,
+   "gross_margin_bp": 166.5,
+   "op_margin": 45.56,
+   "op_margin_bp": 607.2,
+   "op_note": "operating profit without the DKK 2,376M gain on the partial divestment of NNIT, which the announcement adjusts for (reported: DKK 13,857M vs DKK 8,033M; diluted EPS DKK 3.02 without it, DKK 3.79 reported),",
+   "next_print": "Q2 results: Financial statement for the first six months of 2015, 6 August 2015"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-08-06",
+   "source": "NN54",
+   "release": "2015-08-06",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27059.0,
+    "gp_m": 23200.0,
+    "op_m": 12482.0,
+    "opx_m": 12482.0,
+    "pbt_m": 10548.0,
+    "np_m": 8343.0,
+    "dc_m": 21279.0,
+    "bio_m": 5780.0,
+    "sales_prior_m": 21629.0,
+    "gp_prior_m": 17958.0,
+    "op_prior_m": 8733.0,
+    "opx_prior_m": 8733.0,
+    "pbt_prior_m": 8989.0,
+    "np_prior_m": 6994.0,
+    "dc_prior_m": 17057.0,
+    "bio_prior_m": 4572.0,
+    "eps_q": 3.23,
+    "eps_q_prior": 2.66
+   },
+   "sales_b": 27.059,
+   "sales_pct": 25.1,
+   "dc_pct": 24.8,
+   "bio_pct": 26.4,
+   "gross_margin": 85.74,
+   "gross_margin_bp": 271.1,
+   "op_margin": 46.13,
+   "op_margin_bp": 575.2,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial statement for the first nine months of 2015, 29 October 2015",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-29",
+   "source": "NN55",
+   "release": "2015-10-29",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 26792.0,
+    "gp_m": 22945.0,
+    "op_m": 11980.0,
+    "opx_m": 11980.0,
+    "pbt_m": 10136.0,
+    "np_m": 8383.0,
+    "dc_m": 21551.0,
+    "bio_m": 5241.0,
+    "sales_prior_m": 22249.0,
+    "gp_prior_m": 18823.0,
+    "op_prior_m": 8569.0,
+    "opx_prior_m": 9169.0,
+    "pbt_prior_m": 8454.0,
+    "np_prior_m": 6500.0,
+    "dc_prior_m": 17688.0,
+    "bio_prior_m": 4561.0,
+    "eps_q": 3.26,
+    "eps_q_prior": 2.47
+   },
+   "sales_b": 26.792,
+   "sales_pct": 20.4,
+   "dc_pct": 21.8,
+   "bio_pct": 14.9,
+   "gross_margin": 85.64,
+   "gross_margin_bp": 104.0,
+   "op_margin": 44.71,
+   "op_margin_bp": 350.4,
+   "op_note": "operating profit, the year-ago quarter without the DKK 600M cost of closing the inflammation activities, as this announcement adjusts it (reported: DKK 11,980M vs DKK 8,569M),",
+   "next_print": "Q4 results: Financial statement for 2015, 3 February 2016",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-03",
+   "source": "NN56",
+   "release": "2016-02-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 28876.0,
+    "gp_m": 24268.0,
+    "op_m": 11125.0,
+    "opx_m": 11125.0,
+    "pbt_m": 10314.0,
+    "np_m": 8258.0,
+    "dc_m": 22942.0,
+    "bio_m": 5934.0,
+    "sales_prior_m": 24585.0,
+    "gp_prior_m": 20586.0,
+    "op_prior_m": 9157.0,
+    "opx_prior_m": 9157.0,
+    "pbt_prior_m": 8352.0,
+    "np_prior_m": 6529.0,
+    "dc_prior_m": 19276.0,
+    "bio_prior_m": 5309.0,
+    "eps_q": 3.24,
+    "eps_q_prior": 2.51
+   },
+   "sales_b": 28.876,
+   "sales_pct": 17.5,
+   "dc_pct": 19.0,
+   "bio_pct": 11.8,
+   "gross_margin": 84.04,
+   "gross_margin_bp": 30.8,
+   "op_margin": 38.53,
+   "op_margin_bp": 128.1,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial Statement for first three months of 2016, 29 April 2016",
+   "dc_name": "Diabetes and obesity care",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 12.58,
+    "revenue_dkk_b": 107.927,
+    "diluted_shares_m": 2579.9,
+    "sales_growth": 21.5,
+    "net_profit_m": 34860.0,
+    "normalization_note": "diluted EPS DKK 12.58 without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52); shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-29",
+   "source": "NN58",
+   "release": "2016-04-29",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27212.0,
+    "gp_m": 22978.0,
+    "op_m": 12309.0,
+    "opx_m": 12309.0,
+    "pbt_m": 11953.0,
+    "np_m": 9455.0,
+    "dc_m": 21031.0,
+    "bio_m": 6181.0,
+    "sales_prior_m": 25200.0,
+    "gp_prior_m": 21326.0,
+    "op_prior_m": 13857.0,
+    "opx_prior_m": 11481.0,
+    "pbt_prior_m": 12485.0,
+    "np_prior_m": 9876.0,
+    "dc_prior_m": 19818.0,
+    "bio_prior_m": 5382.0,
+    "eps_q": 3.71,
+    "eps_q_prior": 3.02
+   },
+   "sales_b": 27.212,
+   "sales_pct": 8.0,
+   "dc_pct": 6.1,
+   "bio_pct": 14.8,
+   "gross_margin": 84.44,
+   "gross_margin_bp": -18.6,
+   "op_margin": 45.23,
+   "op_margin_bp": -32.6,
+   "op_note": "operating profit, the year-ago quarter without the DKK 2,376M gain on the partial divestment of NNIT (reported: DKK 12,309M vs DKK 13,857M; diluted EPS a year ago DKK 3.02 without it, DKK 3.79 reported),",
+   "next_print": "Q2 results: Financial Statement for first six months of 2016, 5 August 2016",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-08-05",
+   "source": "NN59",
+   "release": "2016-08-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27459.0,
+    "gp_m": 23414.0,
+    "op_m": 12497.0,
+    "opx_m": 12497.0,
+    "pbt_m": 12602.0,
+    "np_m": 9968.0,
+    "dc_m": 21799.0,
+    "bio_m": 5660.0,
+    "sales_prior_m": 27059.0,
+    "gp_prior_m": 23200.0,
+    "op_prior_m": 12482.0,
+    "opx_prior_m": 12482.0,
+    "pbt_prior_m": 10548.0,
+    "np_prior_m": 8343.0,
+    "dc_prior_m": 21279.0,
+    "bio_prior_m": 5780.0,
+    "eps_q": 3.92,
+    "eps_q_prior": 3.23
+   },
+   "sales_b": 27.459,
+   "sales_pct": 1.5,
+   "dc_pct": 2.4,
+   "bio_pct": -2.1,
+   "gross_margin": 85.27,
+   "gross_margin_bp": -47.0,
+   "op_margin": 45.51,
+   "op_margin_bp": -61.7,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial Statement for first nine months of 2016, 28 October 2016",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-28",
+   "source": "NN60",
+   "release": "2016-10-28",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27537.0,
+    "gp_m": 23551.0,
+    "op_m": 12420.0,
+    "opx_m": 12420.0,
+    "pbt_m": 12301.0,
+    "np_m": 9803.0,
+    "dc_m": 22292.0,
+    "bio_m": 5245.0,
+    "sales_prior_m": 26792.0,
+    "gp_prior_m": 22945.0,
+    "op_prior_m": 11980.0,
+    "opx_prior_m": 11980.0,
+    "pbt_prior_m": 10136.0,
+    "np_prior_m": 8383.0,
+    "dc_prior_m": 21551.0,
+    "bio_prior_m": 5241.0,
+    "eps_q": 3.87,
+    "eps_q_prior": 3.26
+   },
+   "sales_b": 27.537,
+   "sales_pct": 2.8,
+   "dc_pct": 3.4,
+   "bio_pct": 0.1,
+   "gross_margin": 85.52,
+   "gross_margin_bp": -11.6,
+   "op_margin": 45.1,
+   "op_margin_bp": 38.8,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial Statement for 2016, 2 February 2017",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-02",
+   "source": "NN61",
+   "release": "2017-02-02",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 29572.0,
+    "gp_m": 24654.0,
+    "op_m": 11206.0,
+    "opx_m": 11206.0,
+    "pbt_m": 10942.0,
+    "np_m": 8699.0,
+    "dc_m": 23827.0,
+    "bio_m": 5745.0,
+    "sales_prior_m": 28876.0,
+    "gp_prior_m": 24268.0,
+    "op_prior_m": 11125.0,
+    "opx_prior_m": 11125.0,
+    "pbt_prior_m": 10314.0,
+    "np_prior_m": 8258.0,
+    "dc_prior_m": 22942.0,
+    "bio_prior_m": 5934.0,
+    "eps_q": 3.46,
+    "eps_q_prior": 3.24
+   },
+   "sales_b": 29.572,
+   "sales_pct": 2.4,
+   "dc_pct": 3.9,
+   "bio_pct": -3.2,
+   "gross_margin": 83.37,
+   "gross_margin_bp": -67.3,
+   "op_margin": 37.89,
+   "op_margin_bp": -63.3,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial Statement for first three months of 2017, 3 May 2017",
+   "dc_name": "Diabetes and obesity care",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 14.96,
+    "revenue_dkk_b": 111.78,
+    "diluted_shares_m": 2534.7,
+    "sales_growth": 3.6,
+    "net_profit_m": 37925.0,
+    "normalization_note": "diluted EPS DKK 14.96 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-05-03",
+   "source": "NN63",
+   "release": "2017-05-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 28452.0,
+    "gp_m": 24201.0,
+    "op_m": 13490.0,
+    "opx_m": 13490.0,
+    "pbt_m": 13004.0,
+    "np_m": 10156.0,
+    "dc_m": 23761.0,
+    "bio_m": 4691.0,
+    "sales_prior_m": 27212.0,
+    "gp_prior_m": 22978.0,
+    "op_prior_m": 12309.0,
+    "opx_prior_m": 12309.0,
+    "pbt_prior_m": 11953.0,
+    "np_prior_m": 9455.0,
+    "dc_prior_m": 21031.0,
+    "bio_prior_m": 6181.0,
+    "eps_q": 4.06,
+    "eps_q_prior": 3.71
+   },
+   "sales_b": 28.452,
+   "sales_pct": 4.6,
+   "dc_pct": 13.0,
+   "bio_pct": -24.1,
+   "gross_margin": 85.06,
+   "gross_margin_bp": 61.8,
+   "op_margin": 47.41,
+   "op_margin_bp": 217.9,
+   "op_note": "operating profit as reported",
+   "next_print": "Q2 results: Financial Statement for first six months of 2017, 9 August 2017",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-08-09",
+   "source": "NN64",
+   "release": "2017-08-09",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 28638.0,
+    "gp_m": 24229.0,
+    "op_m": 13386.0,
+    "opx_m": 13386.0,
+    "pbt_m": 12643.0,
+    "np_m": 9951.0,
+    "dc_m": 23770.0,
+    "bio_m": 4868.0,
+    "sales_prior_m": 27459.0,
+    "gp_prior_m": 23414.0,
+    "op_prior_m": 12497.0,
+    "opx_prior_m": 12497.0,
+    "pbt_prior_m": 12602.0,
+    "np_prior_m": 9968.0,
+    "dc_prior_m": 21799.0,
+    "bio_prior_m": 5660.0,
+    "eps_q": 4.01,
+    "eps_q_prior": 3.92
+   },
+   "sales_b": 28.638,
+   "sales_pct": 4.3,
+   "dc_pct": 9.0,
+   "bio_pct": -14.0,
+   "gross_margin": 84.6,
+   "gross_margin_bp": -66.5,
+   "op_margin": 46.74,
+   "op_margin_bp": 123.1,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial Statement for first nine months of 2017, 1 November 2017",
+   "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-11-01",
+   "source": "NN65",
+   "release": "2017-11-01",
+   "release_time": "the announcement's investor conference call is at 12.30 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 26614.0,
+    "gp_m": 22342.0,
+    "op_m": 12044.0,
+    "opx_m": 12044.0,
+    "pbt_m": 12462.0,
+    "np_m": 9770.0,
+    "dc_m": 22203.0,
+    "bio_m": 4411.0,
+    "sales_prior_m": 27537.0,
+    "gp_prior_m": 23551.0,
+    "op_prior_m": 12420.0,
+    "opx_prior_m": 12420.0,
+    "pbt_prior_m": 12301.0,
+    "np_prior_m": 9803.0,
+    "dc_prior_m": 22292.0,
+    "bio_prior_m": 5245.0,
+    "eps_q": 3.96,
+    "eps_q_prior": 3.87
+   },
+   "sales_b": 26.614,
+   "sales_pct": -3.4,
+   "dc_pct": -0.4,
+   "bio_pct": -15.9,
+   "gross_margin": 83.95,
+   "gross_margin_bp": -157.7,
+   "op_margin": 45.25,
+   "op_margin_bp": 15.1,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial Statement for 2017, 1 February 2018",
+   "dc_name": "Diabetes and obesity care"
   }
  ],
  "guides": [
@@ -2877,6 +4213,374 @@
     "net_financials_m": 1100,
     "tax_pct": 23
    }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-01-30",
+   "source": "NN46",
+   "doc": "Financial statement for 2013",
+   "sales_lc": [
+    8.0,
+    11.0
+   ],
+   "sales_dkk": [
+    4.5,
+    7.5
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 8-11%",
+   "components": "in local currencies | Around 10%; as reported | Around 5.5 percentage points lower; Net financials | Income of around DKK 750 million; Effective tax rate | Around 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 4.5,
+    "net_financials_m": 750,
+    "tax_pct": 22
+   }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-05-01",
+   "source": "NN48",
+   "doc": "Financial report for the period 1 January 2014 to 31 March 2014",
+   "sales_lc": [
+    7.0,
+    10.0
+   ],
+   "sales_dkk": [
+    2.5,
+    5.5
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 7-10% | 8-11%",
+   "components": "as reported | Around 7.0 percentage points lower | Around 5.5 percentage points lower; Net financials | Income of around DKK 850 million | Income of around DKK 750 million; Effective tax rate | Around 22% | Around 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 3,
+    "net_financials_m": 850,
+    "tax_pct": 22
+   }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-08-07",
+   "source": "NN49",
+   "doc": "Financial report for the period 1 January 2014 to 30 June 2014",
+   "sales_lc": [
+    7.0,
+    10.0
+   ],
+   "sales_dkk": [
+    4.0,
+    7.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 7-10% | 7-10%",
+   "components": "as reported | Around 5 percentage points lower | Around 7.0 percentage points lower; Net financials | Income of around DKK 300 million | Income of around DKK 850 million; Effective tax rate | Around 22% | Around 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 5,
+    "net_financials_m": 300,
+    "tax_pct": 22
+   }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-30",
+   "source": "NN50",
+   "doc": "Financial report for the period 1 January 2014 to 30 September 2014",
+   "sales_lc": [
+    7.0,
+    9.0
+   ],
+   "sales_dkk": [
+    5.0,
+    7.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 7-9% | 7-10%",
+   "components": "as reported | Around 3 percentage points lower | Around 5 percentage points lower; Net financials | Loss of around DKK 150 million | Income of around DKK 300 million; Effective tax rate | 22-23% | Around 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 7,
+    "net_financials_m": -150,
+    "tax_pct": 22.5
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-01-30",
+   "source": "NN51",
+   "doc": "Financial statement for 2014",
+   "sales_lc": [
+    6.0,
+    9.0
+   ],
+   "sales_dkk": [
+    18.0,
+    21.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 6-9%",
+   "components": "as reported | Around 19 percentage points higher; Net financials | Loss of around DKK 5 billion; Effective tax rate | Around 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 29,
+    "net_financials_m": -5000,
+    "tax_pct": 22
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-30",
+   "source": "NN53",
+   "doc": "Financial report for the period 1 January 2015 to 31 March 2015",
+   "sales_lc": [
+    7.0,
+    9.0
+   ],
+   "sales_dkk": [
+    23.0,
+    25.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 7-9% | 6-9%",
+   "components": "as reported | Around 25 percentage points higher | Around 19 percentage points higher; Net financials | Loss of around DKK 6 billion | Loss of around DKK 5 billion; Effective tax rate | Around 21% | Around 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 42,
+    "net_financials_m": -6000,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-08-06",
+   "source": "NN54",
+   "doc": "Financial report for the period 1 January 2015 to 30 June 2015",
+   "sales_lc": [
+    7.0,
+    9.0
+   ],
+   "sales_dkk": [
+    21.0,
+    23.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 7-9% | 7-9%",
+   "components": "as reported | Around 23 percentage points higher | Around 25 percentage points higher; Net financials | Loss of around DKK 5.7 billion | Loss of around DKK 6 billion; Effective tax rate | Around 21% | Around 21%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 42,
+    "net_financials_m": -5700,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-29",
+   "source": "NN55",
+   "doc": "Financial report for the period 1 January 2015 to 30 September 2015",
+   "sales_lc": [
+    7.0,
+    9.0
+   ],
+   "sales_dkk": [
+    20.0,
+    22.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 7-9% | 7-9%",
+   "components": "in local currencies | Around 20% | Around 19%; as reported | Around 22 percentage points higher | Around 23 percentage points higher; Net financials | Loss of around DKK 5.6 billion | Loss of around DKK 5.7 billion; Effective tax rate | Around 20% | Around 21%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 42,
+    "net_financials_m": -5600,
+    "tax_pct": 20
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-03",
+   "source": "NN56",
+   "doc": "Financial statement for 2015",
+   "sales_lc": [
+    5.0,
+    9.0
+   ],
+   "sales_dkk": [
+    4.0,
+    8.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 5-9%",
+   "components": "Net financials | Loss of around DKK 1.3 billion; Effective tax rate | 20-22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 6,
+    "net_financials_m": -1300,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-29",
+   "source": "NN58",
+   "doc": "Financial report for the period 1 January 2016 to 31 March 2016",
+   "sales_lc": [
+    5.0,
+    9.0
+   ],
+   "sales_dkk": [
+    2.0,
+    6.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 5-9% | 5-9%",
+   "components": "as reported | Around 4 percentage points lower | Around 1 percentage point lower; Financial items (net) | Loss of around DKK 200 million | Loss of around DKK 1.3 billion; Effective tax rate | 20-22% | 20-22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 3,
+    "net_financials_m": -200,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-08-05",
+   "source": "NN59",
+   "doc": "Financial report for the period 1 January 2016 to 30 June 2016",
+   "sales_lc": [
+    5.0,
+    7.0
+   ],
+   "sales_dkk": [
+    3.0,
+    5.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 5-7% | 5-9%",
+   "components": "in local currencies | 5-8% | 5-9%; as reported | Around 3 percentage points lower | Around 4 percentage points lower; Financial items (net) | Loss of around DKK 600 million | Loss of around DKK 200 million; Effective tax rate | 20-22% | 20-22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 3.5,
+    "net_financials_m": -600,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-10-28",
+   "source": "NN60",
+   "doc": "Financial report for the period 1 January 2016 to 30 September 2016",
+   "sales_lc": [
+    5.0,
+    6.0
+   ],
+   "sales_dkk": [
+    3.0,
+    4.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 5-6% | 5-7%",
+   "components": "in local currencies | 5-7% | 5-8%; as reported | Around 2 percentage points lower | Around 3 percentage points lower; Financial items (net) | Loss of around DKK 600 million | Loss of around DKK 600 million; Effective tax rate | 20-22% | 20-22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 4,
+    "net_financials_m": -600,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-02",
+   "source": "NN61",
+   "doc": "Financial report for the period 1 January 2016 to 31 December 2016",
+   "sales_lc": [
+    -1.0,
+    4.0
+   ],
+   "sales_dkk": [
+    1.0,
+    6.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | -1% to 4%",
+   "components": "in local currencies | -2% to 3%; Financial items (net) | Loss of around DKK 2.4 billion; Effective tax rate | 21% to 23%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 2.5,
+    "net_financials_m": -2400,
+    "tax_pct": 22
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-05-03",
+   "source": "NN63",
+   "doc": "Financial report for the period 1 January 2017 to 31 March 2017",
+   "sales_lc": [
+    0.0,
+    3.0
+   ],
+   "sales_dkk": [
+    1.0,
+    4.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 0% to 3% | -1% to 4%",
+   "components": "in local currencies | -1% to 3% | -2% to 3%; Financial items (net) | Loss of around DKK 1.8 billion | Loss of around DKK 2.4 billion; Effective tax rate | 21% to 23% | 21% to 23%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 2,
+    "net_financials_m": -1800,
+    "tax_pct": 22
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-08-09",
+   "source": "NN64",
+   "doc": "Financial report for the period 1 January 2017 to 30 June 2017",
+   "sales_lc": [
+    1.0,
+    3.0
+   ],
+   "sales_dkk": [
+    -2.0,
+    0.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 1% to 3% | 0% to 3%",
+   "components": "in local currencies | 1% to 5% | -1% to 3%; as reported | Around 4 percentage points lower | Around 1 percentage point higher; Financial items (net) | Loss of around DKK 0.2 billion | Loss of around DKK 1.8 billion; Effective tax rate | 21% to 22% | 21% to 23%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": -1,
+    "net_financials_m": -200,
+    "tax_pct": 21.5
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-11-01",
+   "source": "NN65",
+   "doc": "Financial report for the period 1 January 2017 to 30 September 2017",
+   "sales_lc": [
+    2.0,
+    3.0
+   ],
+   "sales_dkk": [
+    0.0,
+    1.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 2% to 3% | 1% to 3%",
+   "components": "in local currencies | 3% to 6% | 1% to 5%; as reported | Around 3 percentage points lower | Around 4 percentage points lower; Financial items (net) | Loss of around DKK 0.3 billion | Loss of around DKK 0.2 billion; Effective tax rate | 21% to 22% | 21% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 1.5,
+    "net_financials_m": -300,
+    "tax_pct": 21.5
+   }
   }
  ],
  "dividends": [
@@ -2928,6 +4632,34 @@
    "published": "2013-01-31",
    "source": "NN40",
    "note": "the 2012 dividend proposed, DKK 18.00 per share of DKK 1"
+  },
+  {
+   "year": 2013,
+   "annual": 4.5,
+   "published": "2014-01-30",
+   "source": "NN46",
+   "note": "the 2013 dividend proposed, DKK 4.50 per share of DKK 0.20"
+  },
+  {
+   "year": 2014,
+   "annual": 5.0,
+   "published": "2015-01-30",
+   "source": "NN51",
+   "note": "the 2014 dividend proposed, DKK 5.00 per share of DKK 0.20"
+  },
+  {
+   "year": 2015,
+   "annual": 6.4,
+   "published": "2016-02-03",
+   "source": "NN56",
+   "note": "the 2015 dividend proposed, DKK 6.40 per share of DKK 0.20"
+  },
+  {
+   "year": 2016,
+   "annual": 7.6,
+   "published": "2017-02-02",
+   "source": "NN61",
+   "note": "the 2016 dividend proposed, DKK 7.60 per share of DKK 0.20 (DKK 3.00 of it paid as an interim dividend)"
   }
  ],
  "buybacks": [
@@ -2980,6 +4712,41 @@
    "published": "2013-01-31",
    "source": "NN40",
    "note": "a new share repurchase programme of up to DKK 14 billion for the coming 12 months"
+  },
+  {
+   "published": "2014-01-30",
+   "source": "NN46",
+   "note": "a new share repurchase programme of up to DKK 15 billion for the coming 12 months"
+  },
+  {
+   "published": "2015-01-30",
+   "source": "NN51",
+   "note": "a new share repurchase programme of up to DKK 15 billion for the coming 12 months"
+  },
+  {
+   "published": "2015-04-30",
+   "source": "NN53",
+   "note": "the 2015 share repurchase programme expanded by DKK 2.5 billion to DKK 17.5 billion"
+  },
+  {
+   "published": "2016-02-03",
+   "source": "NN56",
+   "note": "a new share repurchase programme of up to DKK 14 billion for the coming 12 months"
+  },
+  {
+   "published": "2016-10-28",
+   "source": "NN60",
+   "note": "the 2016 share repurchase programme expanded by DKK 1.0 billion to DKK 15.0 billion"
+  },
+  {
+   "published": "2017-02-02",
+   "source": "NN61",
+   "note": "a new share repurchase programme of up to DKK 16 billion for the coming 12 months"
+  },
+  {
+   "published": "2017-11-01",
+   "source": "NN65",
+   "note": "the 2017 share repurchase programme expanded by DKK 1.0 billion to DKK 17 billion"
   }
  ],
  "splits": [
@@ -2989,6 +4756,13 @@
    "published": "2007-11-26",
    "source": "NN13",
    "note": "each B share of DKK 2 split into two of DKK 1, first traded 3 December 2007"
+  },
+  {
+   "effective": "2014-01-02",
+   "ratio": 5.0,
+   "published": "2013-12-10",
+   "source": "NN45",
+   "note": "each B share of DKK 1 split into five of DKK 0.20, first traded 2 January 2014"
   }
  ],
  "events": [],

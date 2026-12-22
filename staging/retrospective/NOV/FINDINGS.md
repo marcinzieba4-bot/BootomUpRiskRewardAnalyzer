@@ -182,3 +182,115 @@ drawdown -20.2 -20.2
 3y (53 dates with one): 42 of 53 cleared, 51 beat SPY; range +26.6% to +114.1%
 1y range 5.2 56.4 excess 2y -5.8 92.2
 drawdown -20.2 -13.0
+
+# NOV 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight**, written after the 209 models were built, validated, firewalled, committed and pushed (retro/README.md, "NOV
+2014-2017"). These are hypotheses for the live model; none may feed the fact sheet, the builder, the engine or any rule. Outcomes and tables as above
+(`findings_tables.py 2014,2015,2016,2017`); returns are in kroner with dividends against SPY in dollars. Prices are as traded, on the DKK 0.20 share.
+
+## What happened
+
+On the weekly dates the B shares rose from DKK 204.90 (2014-01-03) to a high of 401.30 (2015-07-17), stood at 225.50 on 2016-11-25 and ended 2017 at 334.50. Calls held on 155 of
+209: 116 of 157 RICH, 38 of 50 CHEAP, 1 of 2 FAIR. 79 dates beat SPY over two years and 49 cleared the 15%/yr hurdle.
+
+| Class | Dates | Held | Median 2-yr return | Median excess over SPY | Cleared the hurdle | Beat SPY |
+|---|---|---|---|---|---|---|
+| RICH | 157 | 116 | -6.0% | -30.6pp | 32 | 41 |
+| CHEAP | 50 | 38 | +28.1% | +3.6pp | 17 | 38 |
+| FAIR | 2 | 1 | +16.9% | -2.9pp | 0 | 0 |
+
+## Observations (hypotheses)
+
+1. **The first range where the classes separate.** In 2010-2013 RICH was mostly wrong; here RICH held on all 94 dates of 2015 and 2016 and CHEAP
+   returned about 34pp more over two years than RICH. The price then stood far above its own range (27.7-39.9x in 2015 against medians near 20.5x), not a few points.
+   Hypothesis: a RICH call on a compounder needs a wide margin over its history before it says anything.
+2. **RICH was right only once growth faded.** It failed on every date of 2014 to 2014-09-19 (medians +55% to +78% by tier outside AVOID) and held from 2014-09-26 on. The
+   multiple was similar on both sides; what changed later was the outlook (8-11% for 2014, -1% to 4% for 2017). The class could not date the turn.
+3. **CHEAP waited for the fall.** The class turned on 2016-10-28, the day of the cut outlook, after about two fifths had gone from the 2015 high. Its 12 misses all
+   returned +13% to +32% and missed SPY by at most 9pp: a strong benchmark, not a loss.
+4. **Tier BUY with class RICH was a warning in 2016.** The 11 such dates before the October 2016 fall (2016-08-12 to 2016-10-21) returned +3.4% to +15.4%, a median 29pp behind
+   SPY; the 40 CHEAP and BUY dates of 2017 returned +13.4% to +52.2%. Hypothesis: when ratio B says BUY and the composite gap says RICH, trust the class.
+5. **AVOID was the best tier signal.** Its 95 dates returned a median -11.2%, 12 of them beat SPY. BUY's 74 returned +24.3%. ACCUMULATE and WATCHLIST look better
+   than BUY (+57.3%, +41.2%) only because they fall mostly in early 2014, before the last leg up.
+6. **BULL and XBULL were out of reach from 2016.** They extrapolate the decade's EPS CAGR (21-23%) and best two years (29.8%). All 52 dates of 2017 and 48 of 52 in 2016 landed nearest BASE,
+   which carries the outlook. In 2014, 29 of 52 landed nearest XBULL, through the multiple.
+7. **The NNIT adjustment did not matter for the calls** (3 classes, all in February 2016).
+
+No profile named NOV exists in today's `data/business_profiles.json`, so no profile drift is recorded.
+
+## Tables
+
+### 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2014-01-03 to 2014-08-15) | 18 | +55.0% | +32.0% to +99.8% | 17 | 18 | +52.8% | 0 |
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-23) | 26 | +11.2% | -10.8% to +84.1% | 7 | 12 | +33.4% | 14 |
+| class RICH, legacy tier BUY (2014-01-31 to 2014-01-31) | 1 | +77.8% | +77.8% to +77.8% | 1 | 1 | +68.1% | 0 |
+| class RICH, legacy tier ACCUMULATE (2014-02-07 to 2014-05-28) | 7 | +59.5% | +44.8% to +65.0% | 7 | 7 | +59.4% | 0 |
+| FY13E DKK 7.77 (2014-01-03 to 2014-01-24) | 4 | +84.1% | +76.5% to +99.8% | 4 | 4 | +74.4% | 0 |
+| FY14E DKK 9.35 (2014-01-31 to 2014-12-23) | 48 | +42.1% | -10.8% to +77.8% | 28 | 34 | +46.9% | 14 |
+| latest print Q3 2013 (2014-01-03 to 2014-01-24) | 4 | +84.1% | +76.5% to +99.8% | 4 | 4 | +74.4% | 0 |
+| latest print Q4 2013 (2014-01-31 to 2014-04-25) | 13 | +55.5% | +38.5% to +77.8% | 13 | 13 | +55.1% | 0 |
+| latest print Q1 2014 (2014-05-02 to 2014-08-01) | 14 | +55.0% | +39.1% to +65.0% | 14 | 14 | +50.3% | 0 |
+| latest print Q2 2014 (2014-08-08 to 2014-10-24) | 12 | +14.7% | +1.7% to +34.2% | 1 | 7 | +37.5% | 5 |
+| latest print Q3 2014 (2014-10-31 to 2014-12-23) | 9 | -6.3% | -10.8% to +3.3% | 0 | 0 | +25.5% | 9 |
+3y (52 dates with one): 0 of 52 cleared, 2 beat SPY; range -0.4% to +37.2%
+1y range 21.4 72.1 excess 2y -21.3 83.9
+drawdown -46.3 -15.8
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-30) | 53 | -16.1% | -33.1% to +3.8% | 0 | 0 | -26.6% | 53 |
+| FY14E DKK 9.35 (2015-01-02 to 2015-01-23) | 4 | -0.1% | -11.9% to +3.8% | 0 | 0 | +19.1% | 4 |
+| FY15E DKK 10.1 (2015-01-30 to 2015-12-30) | 49 | -17.3% | -33.1% to -6.9% | 0 | 0 | -26.8% | 49 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | -0.1% | -11.9% to +3.8% | 0 | 0 | +19.1% | 4 |
+| latest print Q4 2014 (2015-01-30 to 2015-04-24) | 13 | -26.1% | -33.1% to -10.2% | 0 | 0 | -10.6% | 13 |
+| latest print Q1 2015 (2015-04-30 to 2015-07-31) | 14 | -21.9% | -30.0% to -16.0% | 0 | 0 | -26.0% | 14 |
+| latest print Q2 2015 (2015-08-07 to 2015-10-23) | 12 | -13.2% | -28.7% to -8.0% | 0 | 0 | -28.6% | 12 |
+| latest print Q3 2015 (2015-10-30 to 2015-12-30) | 10 | -10.5% | -12.6% to -6.9% | 0 | 0 | -29.0% | 10 |
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -20.4% to +35.1%
+1y range -39.1 53.7 excess 2y -52.2 -9.3
+drawdown -46.3 -45.4
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-07-29) | 16 | -12.1% | -20.5% to -2.2% | 0 | 0 | -18.5% | 16 |
+| class RICH, legacy tier ACCUMULATE (2016-02-04 to 2016-08-05) | 3 | -3.8% | -10.4% to +1.8% | 0 | 0 | -9.6% | 3 |
+| class FAIR, legacy tier ACCUMULATE (2016-02-12 to 2016-02-12) | 1 | +0.6% | +0.6% to +0.6% | 0 | 0 | -9.5% | 0 |
+| class RICH, legacy tier WATCHLIST (2016-02-19 to 2016-07-01) | 11 | -11.6% | -17.4% to -3.0% | 0 | 0 | -16.0% | 11 |
+| class RICH, legacy tier BUY (2016-08-12 to 2016-10-21) | 11 | +6.8% | +3.4% to +15.4% | 0 | 0 | +5.3% | 11 |
+| class CHEAP, legacy tier BUY (2016-10-28 to 2016-12-30) | 10 | +31.6% | +22.2% to +38.6% | 4 | 8 | +30.5% | 8 |
+| FY15E DKK 10.1 (2016-01-08 to 2016-01-29) | 4 | -2.6% | -6.3% to -2.2% | 0 | 0 | -23.9% | 4 |
+| FY16E DKK 12.6 (2016-02-04 to 2016-12-30) | 48 | -3.0% | -20.5% to +38.6% | 4 | 8 | -9.6% | 45 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-29) | 4 | -2.6% | -6.3% to -2.2% | 0 | 0 | -23.9% | 4 |
+| latest print Q4 2015 (2016-02-04 to 2016-04-21) | 12 | -12.4% | -20.5% to +0.6% | 0 | 0 | -17.8% | 11 |
+| latest print Q1 2016 (2016-04-29 to 2016-07-29) | 14 | -10.7% | -17.4% to -8.3% | 0 | 0 | -16.2% | 14 |
+| latest print Q2 2016 (2016-08-05 to 2016-10-21) | 12 | +6.8% | +1.8% to +15.4% | 0 | 0 | +5.3% | 12 |
+| latest print Q3 2016 (2016-10-28 to 2016-12-30) | 10 | +31.6% | +22.2% to +38.6% | 4 | 8 | +30.5% | 8 |
+3y (52 dates with one): 10 of 52 cleared, 10 beat SPY; range -13.7% to +80.6%
+1y range -35.4 47.8 excess 2y -56.7 15.3
+drawdown -43.0 -22.2
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2017-01-06 to 2017-10-13) | 40 | +28.1% | +13.4% to +52.2% | 13 | 30 | +15.2% | 30 |
+| class FAIR, legacy tier BUY (2017-10-06 to 2017-10-06) | 1 | +16.9% | +16.9% to +16.9% | 0 | 0 | +3.4% | 1 |
+| class RICH, legacy tier BUY (2017-10-20 to 2017-12-29) | 11 | +21.6% | +15.0% to +27.4% | 0 | 3 | +2.6% | 8 |
+| FY16E DKK 12.6 (2017-01-06 to 2017-01-27) | 4 | +31.8% | +27.7% to +32.9% | 1 | 4 | +21.7% | 4 |
+| FY17E DKK 15 (2017-02-03 to 2017-12-29) | 48 | +24.6% | +13.4% to +52.2% | 12 | 29 | +10.3% | 35 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +31.8% | +27.7% to +32.9% | 1 | 4 | +21.7% | 4 |
+| latest print Q4 2016 (2017-02-03 to 2017-04-28) | 13 | +40.3% | +29.3% to +52.2% | 12 | 13 | +24.6% | 13 |
+| latest print Q1 2017 (2017-05-04 to 2017-08-04) | 14 | +22.6% | +13.4% to +30.0% | 0 | 6 | +12.6% | 6 |
+| latest print Q2 2017 (2017-08-10 to 2017-10-27) | 12 | +23.2% | +15.0% to +28.2% | 0 | 7 | +6.6% | 10 |
+| latest print Q3 2017 (2017-11-02 to 2017-12-29) | 9 | +21.8% | +17.9% to +27.4% | 0 | 3 | +2.8% | 6 |
+3y (52 dates with one): 36 of 52 cleared, 43 beat SPY; range +34.3% to +89.0%
+1y range -11.1 43.5 excess 2y -8.8 28.4
+drawdown -24.1 -24.1
