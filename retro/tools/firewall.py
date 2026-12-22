@@ -97,6 +97,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AZN          # the AZN series (AstraZeneca PLC) in staging/retrospective (retro/README.md, "AZN")
     python3 retro/tools/firewall.py 2022-01-01 AZN          # AZN 2018-2021: also a planted later move of the listing
+    python3 retro/tools/firewall.py 2026-12-19 AZN          # AZN 2022-2026: also a planted Q4 print excluding its year and a later ratio change
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
@@ -3436,6 +3437,11 @@ try:
         f["first_interim_dividends"].append({"published": later, "first_interim": 9.99})
         f.setdefault("listings", []).append({"exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                                              "note": "PLANTED"})     # (AZN 2018-2021) a later move of the listing
+        gone = copy.deepcopy(q4)               # (AZN 2022-2026) a later Q4 print that excludes its own year, and a later change of ratio
+        gone.update(quarter="Q4 2097", fy=2097)
+        gone["fy_actual"].update(fy=2097, fy_label="FY97", eps_normalized=None, excluded_note="PLANTED")
+        f["prints"].append(gone)
+        f["splits"].append({"effective": later, "ratio": 10.0, "published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             for n, x in ((1, {"rev_lc_pct": [-97.0, -96.0], "rev_label": "PLANTED", "rev_quote": "PLANTED"}), (2, {"rev_withdrawn": "PLANTED"})):
                 f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=n)).isoformat(),

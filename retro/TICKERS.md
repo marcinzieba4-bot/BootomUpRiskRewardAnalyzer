@@ -4563,6 +4563,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   is excluded as distorted from its 20-F on (2020-03-04), not on its release's own figures. No comparative restated. Guides are Core EPS or words, so
   BASE is the latest quarter's growth at constant rates, +48% in Q3 2021 with Alexion in it. Nasdaq from 2020-09-25 (`listings`). RICH on 198 dates,
   FAIR on 4, CHEAP on 7 (from 2021-11-19, resting on that quarter). For 2022 on: README, "AZN 2018-2021".
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18; `gen_azn_2022.py`, AZ81-AZ107): EPS $0.08, $2.11, $3.81, $4.50, $6.54 per ordinary share. 2021 is excluded as
+  distorted from its release on (2022-02-10; the builder wraps `on_basis` for the missing EPS); 2022 is kept, a close call. The ordinary share replaces the ADS on
+  2026-02-02: a second `splits` record (ratio 0.5), per-share facts per ADS before it and per ordinary share from it. Every guide is in words, so BASE is the latest
+  quarter's growth at constant rates, with Alexion and the COVID-19 medicines in it. CHEAP on 97 dates, FAIR on 72, RICH on 90 (2022-11-11 to 2024-02-02 without a
+  break); CHEAP and BUY on the last date. Most calls move dozens of classes. The ticker is complete: README, "AZN 2022-2026".
 <!-- AZN notes end -->
 
 <!-- NOV notes start -->
