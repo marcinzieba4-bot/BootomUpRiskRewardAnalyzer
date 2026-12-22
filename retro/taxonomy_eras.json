@@ -5500,6 +5500,42 @@
     "first_seen": "2021-10-06",
     "approx": true,
     "note": "Baylis Medical, the transseptal access company Boston Scientific acquired in 2021 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 29 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Apollo Endosurgery",
+    "first_seen": "2023-02-01",
+    "approx": true,
+    "note": "the endoluminal surgery company Boston Scientific acquired in 2023 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 25 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Acotec",
+    "first_seen": "2023-02-01",
+    "approx": true,
+    "note": "the Chinese drug-coated balloon maker Boston Scientific bought a majority of in 2023 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 36 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Relievant",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "the basivertebral nerve ablation company Boston Scientific acquired in 2024 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 18 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Axonics",
+    "first_seen": "2024-01-08",
+    "approx": true,
+    "note": "the sacral neuromodulation company Boston Scientific agreed to acquire in 2024 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 43 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Silk Road Medical",
+    "first_seen": "2024-07-24",
+    "approx": true,
+    "note": "the carotid stenting company Boston Scientific acquired in 2024 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 18 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Bolt Medical",
+    "first_seen": "2025-02-05",
+    "approx": true,
+    "note": "the intravascular lithotripsy company Boston Scientific acquired in 2025 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 17 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }

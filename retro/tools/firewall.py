@@ -465,7 +465,9 @@ print whose full-year actuals exclude its own year, a later restatement of every
 whose every text and figure the models quote is planted (an excluded year and a window start), a later fiscal-year GAAP EPS guide
 and net sales range for every guided year and the cutoff's year, and the generic dividend, company name and listing (in memory;
 BSX 2008-2009); from BSX 2014-2017 also a later print with stated U.S. and international growth only and a stated operational basis, a
-later Q4 print whose year is distorted, and the later vintage's theme readings. Run
+later Q4 print whose year is distorted, and the later vintage's theme readings; from BSX 2018-2021 also a later print with no guide and
+one with a guide stated as reported growth, later estimates and withdrawals of the quarters, a later withdrawal and growth guide of every
+guided year, and the later vintage's EV and CRYPTO readings. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -5519,6 +5521,26 @@ try:
         q4d["fy_actual"] = {**fa, "fy": 2096, "fy_label": "FY96", "one_off_test": {"reading": "PLANTED"}}
         f["prints"].append(q4d)
         v.update(theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, geo_basis="PLANTED")
+        # (BSX 2018-2021) a later print with no next-quarter guide and one with a guide stated as reported growth, a later estimate and
+        # a later withdrawal for every quarter of the cutoff's year and the next, a later withdrawal of every guided year, and the
+        # later vintage's EV and CRYPTO readings
+        ng = copy.deepcopy(last)
+        ng.update(quarter="Q3 2099", fy=2099, q=3, published=later, q_guide=None, q_guide_none="PLANTED")
+        f["prints"].append(ng)
+        rg = copy.deepcopy(last)
+        rg.update(quarter="Q4 2099", fy=2099, q=3, published=later)
+        rg["q_guide"] = {**rg["q_guide"], "rep_range": [-50.0, -40.0], "rep_quote": "PLANTED"}
+        rg["q_guide"].pop("lc_range", None)
+        f["prints"].append(rg)
+        f["q_updates"] = [x for x in f.get("q_updates", []) if x["published"] < cutoff]
+        for yy in (int(cutoff[:4]), int(cutoff[:4]) + 1):
+            for k in (1, 2, 3, 4):
+                f["q_updates"].append({"published": later, "source": last["source"], "quarter": f"Q{k} {yy}", "kind": "estimate",
+                                       "lc_point": -55.0, "doc": "PLANTED", "quote": "PLANTED", "basis": "PLANTED"})
+                f["q_updates"].append({"published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
+                                       "source": last["source"], "quarter": f"Q{k} {yy}", "kind": "withdrawn", "doc": "PLANTED",
+                                       "quote": "PLANTED"})
+        v.update(theme_reads={**v["theme_reads"], "EV": "PLANTED", "CRYPTO": "PLANTED"})
         f["buyback_programs"] = [b for b in f.get("buyback_programs", []) if b["published"] < cutoff] + \
             [{"published": later, "source": last["source"], "text": "PLANTED"}]
         f["adds_nothing"] = {**f.get("adds_nothing", {}),
@@ -5530,6 +5552,9 @@ try:
                                 **GUIDE_PLANT})
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-0.2, -0.1], **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),  # (BSX 2018-2021)
+                                "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": True,       # a withdrawal
+                                "rev_guide_pct": [-50.0, -40.0]})                                                       # and a growth guide
     if TICKER == "DHR":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, restating
                            # every year of it, and a later vintage whose every text and figure the models quote is planted (DHR 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
