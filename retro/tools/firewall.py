@@ -105,6 +105,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-19 JNJ          # JNJ 2022-2026: also a planted later history restatement and a later
                                                             # sales guide in operational growth alone
     python3 retro/tools/firewall.py 2010-01-01 PPG          # the PPG series (PPG Industries, Inc.) in staging/retrospective (retro/README.md, "PPG")
+    python3 retro/tools/firewall.py 2014-01-01 PPG          # PPG 2010-2013: also a planted later currency wording and optical-only print
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -495,7 +496,8 @@ guided year, and the later vintage's EV and CRYPTO readings; PPG: the JNJ plants
 sales, coatings and chemicals growth, margins, EPS, notes and raw figures are absurd, with absurd full-year actuals restating every
 earlier year; a later Q4 print whose year is excluded; a later currency effect for every quarter and a later EPS range for the quarter
 after every print public before CUTOFF; a later history restatement of every year; a later dividend; a later vintage whose texts,
-figures, groups, window start, excluded year and theme readings are planted; PPG 2008-2009). Run
+figures, groups, window start, excluded year and theme readings are planted; PPG 2008-2009; from 2010-2013 also later words on
+every quarter's currency effect, and the planted print and vintage without the commodity chemicals business). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -3443,6 +3445,7 @@ try:
                              "revenue_label": "PLANTED", "restates_revenue": {y: 0.01 for y in v0["revenue_usd_b"]},
                              "restates_revenue_note": "PLANTED", "restates_eps": {y: 0.01 for y in v0["eps_normalized"]},
                              "restates_eps_note": "PLANTED"}
+        last["optical_only"], v["chem_label"] = True, "PLANTED"      # PPG 2010-2013
         q4 = copy.deepcopy(last)
         q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
         q4["fy_actual"] = {**last["fy_actual"], "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
@@ -3457,6 +3460,7 @@ try:
             nq = f"Q{p['q'] % 4 + 1} {p['fy'] + (1 if p['q'] == 4 else 0)}"
             f["fx_effects"].append({"quarter": p["quarter"], "published": later, "source": last["source"], "total_pct": -99.0, "fx_pct": 99.0,
                                     "lc_pct": -99.0, "note": "PLANTED"})
+            f.setdefault("fx_words", []).append({"quarter": p["quarter"], "published": later, "source": last["source"], "words": "PLANTED"})
             f["quarter_guides"].append({"fy": p["fy"], "quarter": nq, "published": later, "source": last["source"], "doc": "PLANTED",
                                         "q_eps": [0.01, 0.02], "basis": "PLANTED", "quote": "PLANTED"})
         f["history_restatements"].append(
