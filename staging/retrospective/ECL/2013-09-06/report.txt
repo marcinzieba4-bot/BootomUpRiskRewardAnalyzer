@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  ECL  ·  Ecolab Inc.  ·  $92.73  ·  RETROSPECTIVE as of 2013-09-06
+  Signal: ◎ ACCUMULATE   Ratio B: 0.87x   Adj gap: -0.30  [MODESTLY OVERVALUED]
+  Point-in-time: 10 sources, latest published 2013-09-06; latest print Q2 2013 (2013-07-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Industrial         $     5.4  $   5.4  $   7.0      +0.0      +1.6
+    +3.0% revenues in 2012
+  Global Institutional      $     4.6  $   4.6  $   6.0      +0.0      +1.4
+    +5.5% revenues in 2012
+  Global Energy             $     2.6  $   2.6  $   3.3      +0.0      +0.7
+    +20.9% revenues in 2012
+  Other                     $     0.8  $   0.8  $   1.1      +0.0      +0.3
+    +5.0% revenues in 2012
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.4  $  13.4  $  17.4      +0.0      +4.0
+  FY2013E = FY12 $11.84B × (1 + 13.9%: no FY13 sales guide in numbers, Q2 2013 fixed-currency growth, applied to the year); split pro rata to 2012 net sales by the segments reported from the first quarter of 2013, at fixed currency rates (growth against pro forma 2011 with Nalco)
+  Q2 2013 (2013-07-30): net sales $3.34B +12.8%; fixed currency +13.9%;
+  gross margin 45.67% (-6.0bp), operating margin 13.22% (+67.0bp);
+  EPS $0.86 vs $0.72 (+19.4%), all before special gains and charges
+  Activity: Q2 2013 fixed-currency sales +13.9%, net sales +12.8%; special gains and charges a $88.8M net charge (a year ago a $44.7M net charge); diluted EPS $0.69 as reported ($0.62 a year ago); the release: 'Fixed currency sales rose 14%. Second quarter 2013 acquisition adjusted fixed currency sales rose 6%.'
+  FY13 guide (8-K of 2013-01-08, Q4 2012 release, Q1 2013 release, Q2 2013 release): EPS $3.48-3.56 (excluding special gains and charges and discrete tax items); no sales guide in numbers
+
+  FY2013E EPS check:  $13.4B × 8.6% pre-tax × (1−30.7%) ÷ 0.307B  =  $2.58  (FY2013E: the Q2 2013 release's $3.48-3.56 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $3.52)
+  FY2015E BEAR check: $13.4B × 8.6% ÷ 0.316B  =  $2.51  (scenario $3.52)
+  FY2015E BULL check: $17.4B × 9.0% ÷ 0.316B  =  $3.41  (scenario $4.53)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fixed-currency sales growth         -1.0%    ≥4.0%    ≥8.0%   ≥18.0%    +13.9%  ▲ BULL  ███░
+  EPS growth (ex special items)      -35.0%  ≥-11.0%   ≥14.0%   ≥30.0%    +19.4%  ▲ BULL  ███░
+  Sales growth                        -1.0%    ≥4.0%    ≥9.0%   ≥15.0%    +12.8%  ▲ BULL  ███░
+  Op. margin chg (ex special)       -210.0bp  ≥-100.0bp  ≥10.0bp  ≥80.0bp   +67.0bp  ▲ BULL  ███░
+  Gross margin chg (ex special)     -190.0bp  ≥-100.0bp  ≥-10.0bp  ≥120.0bp    -6.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.25 / 4.00  (back-solved from $93 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.95  →  Gap -0.30  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net sales +74.1%, fixed currency +7.1% (against pro forma 2011 with Nalco); Q2 fixed currency +13.9%, operating margin 13.22% (+67bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.3x FY13E vs a 24.3x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: no FY13 sales guide in numbers, Q2 2013 fixed-currency sales +13.9% vs a 11.2% 9-yr median  (+0.27 × 20%  =  +0.054)
+    +  FY12 free cash flow $0.63B (operating cash flow $1.203B less capital spending $0.575B), dividend $0.92 a year, As of December 31, 2012, 15,810,096 shares remained to be repurchased under the company’s repurchase authorization  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fixed-currency sales growth         +13.9%     -1.0%  -14.9%  Customers clean fewer rooms and serve…
+  EPS growth (ex special items)       +19.4%    -35.0%  -54.4%  Lost volume outruns the cost savings
+  Sales growth                        +12.8%     -1.0%  -13.8%  Volumes and a stronger dollar cut sales
+  Op. margin chg (ex special)        +67.0bp  -210.0bp  -277.0bp  Service costs held while sales fall
+  Gross margin chg (ex special)       -6.0bp  -190.0bp  -184.0bp  Raw material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers water, hygiene a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$81  (model)  /  $69 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: Fixed-currency sales growth went from +2.4% (Q1 2013) to +13.9% (Q2 2013);
+  the bear case needs EPS (+19.4% now) and sales
+  (+12.8% now) to give way as well. Restaurants, hotels, hospitals, food
+  plants, paper mills and energy producers buy the products every day; the bear needs their activity to fall and raw materials to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.52  (FY2013E: the Q2 2013 release's $3.48-3.56 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $3.52)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2003 26.3x, 2004 24.1x, 2005 25.0x, 2006 23.7x, 2007 24.2x, 2008 16.5x, 2009 15.0x, 2010 18.5x, 2011 17.5x, 2012 19.5x, 2013 20.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $70/share
+  Current $93 vs Updated EPP $70:  +32%  moderate distance to floor
+  Bear $69 vs Updated EPP $70:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fixed-currency sales growth                  4.0       -9.9   BASE floor (vs +14 now)
+  EPS growth (ex special items)              -11.0      -30.4   BASE floor (vs +19 now)
+  Sales growth                                 4.0       -8.8   BASE floor (vs +13 now)
+  Op. margin chg (ex special)               -100.0     -167.0   BASE floor (vs +67 now)
+  Gross margin chg (ex special)             -100.0      -94.0   BASE floor (vs -6 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.52 × (1+10.5%)² = $4.30
+  At 24x P/E (conservative):  $103/share
+  + Cumul. dividends (2yr):  +$1.90/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $103  (▲10 from $93)
+  Conservative total return:  +13% over 2yr  = +7%/yr
+
+  At 26.3x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2015E EPS of $3.78,
+  i.e. 3.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $63.13  –  $95.19  (at 92th pct of range)
+  Annual dividend:      $0.92/share  (yield 1.0%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.91
+  1-sigma range (1yr):  $78  –  $108  ($93 ± 16%)
+  2-sigma range (1yr):  $63  –  $123
+  ────────────────────────────────────────────────────────────
+  Bear $69 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A water, hygiene and energy services company with a 0.9 beta: the stock is +46% off its September
+  low while Fixed-currency sales growth went from +2.4% (Q1 2013) to +13.9% (Q2 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.52  19.5x  $     69     5.0%      3.5%    +1.6pp  EPS +0.0%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        4.45  24.3x  $    108    17.6%     12.1%    +5.5pp  EPS +12.5%/yr (Q2 fixed-currency sales + margin + buyback); P/E at its 10-yr median
+  BULL        4.53  26.6x  $    120    61.3%     42.2%   +19.0pp  EPS +13.4%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.71  28.5x  $    134    16.1%     42.2%   -26.1pp  EPS +15.7%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $118  /  Market EV: $123  /  Current: $93
+  Conservative EV (2yr, ④): $103 + $1.90 divs = $105 total value
+  Downside (→ Bear $69): 25.6%   Upside (→ Bull $120): 29.4%   Ratio B 0.87x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $93 the market needs $123 in two years —
+  above the BULL case. That is a market composite of 3.25 against a model
+  read of 2.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.87x     +32%    -0.30  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.49x     +32%    +0.45  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.55x     +32%    -0.98  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.69x     +32%    -0.03  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          1.06x     +32%    -0.52  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.87x     +32%    -0.00  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.87x     +15%    -0.30  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.87x     +32%    +0.48  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2013 print — the next read on fixed-currency sales (+13.9% now) and the gross margin (-6.0bp now)
+  (2) Margins — operating +67.0bp in Q2 2013 (before special gains and charges): volume, raw materials and pricing
+  (3) The FY13 outlook — EPS $3.48-3.56 (Q2 2013 release, excluding special gains and charges and discrete tax items)
+  (4) A FY13 sales guide in numbers — none yet
+  (5) Capital return at 26x — As of December 31, 2012, 15,810,096 shares remained to be repurchased under the company’s repurchase authorization: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $70  |  ADD below ~$92  |  TRIM above $120
+════════════════════════════════════════════════════════════════════════
+
