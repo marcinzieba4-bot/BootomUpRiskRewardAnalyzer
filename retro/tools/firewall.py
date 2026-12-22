@@ -88,7 +88,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2013-01-01 META         # the META series (Facebook, Inc., FB) in staging/retrospective (from the 2012 listing)
     python3 retro/tools/firewall.py 2022-01-01 PYPL         # PYPL's 310 models to 2021-12-31 (retro/README.md, "PYPL 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
-    python3 retro/tools/firewall.py 2012-02-03 VRTX         # the VRTX gate (no model yet; retro/README.md, "VRTX")
+    python3 retro/tools/firewall.py 2019-02-06 VRTX         # the VRTX gate and models (retro/README.md, "VRTX 2014-2021")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
                                                             # and from 2024-02-28 its models ("CEG 2024-2026")
@@ -1302,7 +1302,8 @@ later = (dt.date.fromisoformat(cutoff) + dt.timedelta(days=10)).isoformat()
 if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "VRTX"): in memory, a later 10-K vintage and a later Q4 release's
                        # year (positive, with a clean one-off test), a later interim, listing, no-dividend statement and split, and a later
                        # test that clears 2011; every weekly date before CUTOFF must keep its exact refusal, and the planted vintage must
-                       # change the gate's result on every date after it until a real later vintage or Q4 release replaces it
+                       # change the gate's result on every date after it until a real later vintage or Q4 release replaces it. The planted
+                       # years are losses where the real facts pass the dates after the plant ("VRTX 2014-2021"), so that the control sees it
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_vrtx
     with open(FACTS, encoding="utf-8") as fh:
@@ -1310,8 +1311,10 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
     f1 = copy.deepcopy(f0)
     vrtx, spx = build_vrtx.trading_days("VRTX"), build_vrtx.trading_days("^GSPC")
     g = lambda d, f: build_vrtx.gate(d, f, {k: c for k, c in vrtx.items() if k <= d})
+    probe = [d for d in sorted(spx) if d >= later][:1]
+    sign = -1 if probe and not g(probe[0], f0) else 1
     yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
-                    "net_income_m": 99.99, "eps_diluted": 99.99, "diluted_shares_m": 1.0, "source": "PLANTED"}
+                    "net_income_m": 99.99, "eps_diluted": 99.99 * sign, "diluted_shares_m": 1.0, "source": "PLANTED"}
     test = lambda y: {"published": later, "source": "PLANTED", "fy": y, "income_m": 99.99, "eps_diluted": 99.99, "lines": [],
                       "one_off_adjustment_m": 0, "income_without_m": 99.99, "distorted": False, "figure_without_published": None}
     f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2099": yr(2099)}})
@@ -1329,7 +1332,63 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
     moved = [d for d in after if g(d, f0) != g(d, f1)]
     print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
           f"control: {len(moved)} of {len(after)} dates after {later} changed")
-    sys.exit(1 if changed or not after or len(moved) != len(after) else 0)
+    gate_bad = bool(changed) or not after or len(moved) != len(after)
+    # ("VRTX 2014-2021") the built models: on disk, every kind of fact the builder reads planted after the cutoff with absurd values, and
+    # every price of VRTX and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild byte for byte
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f1)
+        f["splits"] = f0["splits"]     # main() asserts Yahoo's split record against the sheet: the planted split stays in the test above
+        src = f0["prints"][0]["source"]
+        last = copy.deepcopy(f0["prints"][0])
+        last.update(published=later, source=src, release=later, release_time="PLANTED (after the close)", quarter="Q9 2099", fy=2099, q=4,
+                    sales_b=0.001, sales_pct=0.0, product_pct=0.0, rd_pct=0.0, opex_gap_pp=0.0, pretax_margin=100.0, pretax_margin_bp=0.0,
+                    next_print="PLANTED", raw={k: 1.0 for k in last["raw"]},
+                    fy_actual={"fy": 2099, "eps_gaap": 0.01, "revenue_m": 0.01, "product_m": 0.01, "pretax_m": 0.01, "net_income_m": 0.01,
+                               "diluted_shares_m": 1.0, "revenue_usd_b": 0.01, "pretax_margin": 100.0, "sales_growth": 0.0,
+                               "groups": [["PLANTED", 1, -99], ["PLANTED", 1, -99]], "distorted": False, "excluded_note": "PLANTED"})
+        f["prints"].append(last)
+        f["history_vintages"][-1].update(source=src, history_start=1999, eps_normalized={"2099": 0.01}, eps_excluded={"2098": "PLANTED"},
+                                         revenue_usd_b={"2099": 0.01}, product_usd_b={"2099": 0.01}, diluted_shares_m={"2099": 1.0},
+                                         groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", no_dividend_quote="PLANTED", check_year=2099,
+                                         check_net_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0)
+        # a guide for every fiscal year a model can be in, and a test that distorts every kept year
+        f["guides"] += [{"published": later, "source": src, "fy": y, "quote": "PLANTED", "field": n == 0, "kind": "fy", "basis": "product_sales",
+                         "usd_b": [0.1, 0.2], "why": "PLANTED"} for y in range(2017, 2024) for n in (0, 1)]
+        f["one_off_tests"] += [{**test(y), "distorted": True} for y in range(2017, 2022)]
+        f["events"] += [{"published": later, "source": src, "kind": k, "quote": "PLANTED", "note": "PLANTED"} for k in ("credit", "buyback")]
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 if TICKER == "MRNA":   # the gate's test (the CHTR and FANG encoding; retro/README.md, "MRNA"): in memory, a later 10-K vintage, a later Q4
                        # release's year, a later interim, a later listing and a later no-dividend statement; the planted vintage's years are
                        # positive where the real facts refuse the dates after the plant and losses where they pass them ("MRNA 2022-2026"), so

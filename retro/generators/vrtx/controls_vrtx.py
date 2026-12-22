@@ -20,6 +20,8 @@ import build_vrtx  # noqa: E402
 start, end = (sys.argv[1:3] if len(sys.argv) > 2 else ("2008-01-01", "2013-12-31"))
 with open(build_vrtx.FACTS, encoding="utf-8") as fh:
     f0 = json.load(fh)
+for k in ("history_vintages", "q4_actuals", "one_off_tests", "interims"):     # the facts of 2014 on: controls_vrtx_1421.py
+    f0[k] = [x for x in f0[k] if x["published"] <= "2013-12-31"]
 px, spx = build_vrtx.trading_days("VRTX"), build_vrtx.trading_days("^GSPC")
 dates = build_vrtx.weekly_dates(start, end, spx)
 g = lambda d, f: build_vrtx.gate(d, f, px)

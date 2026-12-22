@@ -4458,6 +4458,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Yahoo records one split (2-for-1, 2000-08-24) and no dividend. The builder stops at the first date that passes, because no print, guide or
   signal is transcribed; the engine (the MRNA short-history code path, thresholds unset) refuses to run. To extend: `gen_vrtx_1417.py` appends the
   later 10-Ks, Q4 releases, one-off tests and interims, and `GATE_RANGES` grows (retro/README.md, "VRTX", "VRTX 2008-2013").
+  VRTX 2014-2021 (418 dates): 213 refused to 2018-01-26, 205 built from 2018-02-02. 2011 and 2012 turn positive on continuing operations in the
+  FY2014 10-K, and the one-off test excludes both. 2017's $1.04 is the first anchor (its listed one-offs net to a $73.7M benefit: the deciding
+  call). 2018's $8.09 is distorted by the $1.5B valuation allowance release, so $1.04 also anchors 2019; then 2019 $4.51 and 2020 $10.29. BASE is
+  the fiscal-year product revenue guide. Signals: revenue, product revenue, R&D, opex gap, pre-tax margin (rule T on 2009-2017). CHEAP 135,
+  RICH 50, FAIR 20. BULL and XBULL prices from 2020 on are extreme (growth measured from $1.04). Next: `gen_vrtx_2226.py`; the FY2021 10-K is in
+  millions without Item 6; read the 10-Ks for GENAI and GLP1 first (retro/README.md, "VRTX 2014-2021"; `FINDINGS.md` is hindsight).
 <!-- VRTX notes end -->
 
 <!-- GILD notes start -->
