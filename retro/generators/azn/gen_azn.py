@@ -249,7 +249,8 @@ for k, unit in (("us", 1), ("intl", 1), ("sales", 1), ("gross_margin", 10), ("pr
 EPS_WHY = ("earnings per $0.25 ordinary share (one ADS is one ordinary share), each year from the latest filing that reports it: diluted, "
            "IFRS from 2003 and UK GAAP before; before exceptional items in 1999-2002 and 2004, the company's published figure without items it "
            "calls 'unusual and/or of a non-recurring nature' (the ACN rule; as reported, diluted, 1999 $0.73, 2000 $1.30, 2001 $1.65, 2002 "
-           "$1.64, 2004 $2.18). From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the "
+           "$1.64, 2004 $2.18)")
+CORE_WHY = (". From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the "
            "costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is "
            "shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)")
 SEG = ("Cardiovascular", "Gastrointestinal", "Infection", "Infection and other", "Infection and other1", "Neuroscience", "Oncology",
@@ -328,7 +329,7 @@ def vintage(fy):
         "eps_statutory": stat, "eps_normalized": eps, "eps_sources": src, "revenue_usd_b": rev, "revenue_label": "sales",
         "diluted_shares_m": sh, "shares_sources": shsrc,
         "shares_note": "diluted average number of ordinary shares, millions (the earnings per share notes; 1999's is in no filing read)",
-        "pe_window_start": "1999-04-06", "normalization": EPS_WHY,
+        "pe_window_start": "1999-04-06", "normalization": EPS_WHY + (CORE_WHY if fy >= 2007 else ""),    # Core EPS is a term of the Q2 2007 release
         "margin_signal_name": "Pre-tax margin change", "prev_fy_pretax_margin": round(pre / sales * 100, 2),
         "prev_fy_pretax_margin_note": f"{f2} profit before tax ${pre:,.0f}M / sales ${sales:,.0f}M (FY{fy} 20-F)",
         "prev_fy_gross_margin": round((sales - cos) / sales * 100, 2), "prev_fy_sales_growth": pct(sales, rec["Sales"][fy - 1]),
@@ -393,7 +394,7 @@ def geo(p, sales):
     return [[v or 0.0 for v in cells(quote(p, lines[k]))] for k in (i, j)]
 
 
-PRINTS, PREV = [], {}
+PRINTS, PREV, CARRIERS = [], {}, {}
 PP = {}
 for q, sid, acc, day, nxt in REL:
     p = PP[q] = path(acc, "6-K__*.rows.txt")
@@ -405,11 +406,12 @@ for q, sid, acc, day, nxt in REL:
     tm = find(p, rf"(?:Tomorrow, |On )Thursday, {d.day} {d.strftime('%B')},?(?: {fy + (qn == '4')},?)? ?AstraZeneca will .{{0,140}}?at 11:00 ?\(?(?:GMT|BST|bst)\)?")
     furnished, filed = dated(acc)
     assert day <= furnished
-    SOURCES[sid] = {"published": day, "filed": (f"released {day} at 11:00 London time, before the New York open ('{tm.group(0)}'); the 6-K "
-                                                f"that carries the text was accepted {filed}"),
-                    "title": f"AstraZeneca {q} results release ({long}; carried by the 6-K filed {ALLROWS[acc][0]})",
+    SOURCES[sid] = {"published": day, "filed": (f"released {day} at 11:00 London time, before the New York open ('{tm.group(0)}'); the text is read "
+                                                "in the company's monthly 6-K"),
+                    "title": f"AstraZeneca {q} results release ({long})",
                     "url": url_for(acc, os.path.basename(p).split("__", 1)[1].replace(".rows.txt", ".htm")),
                     "supports": f"{q} sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"}
+    CARRIERS[q] = {"release": sid, "released": day, "accession": acc, "accepted": filed}
     b = block(p, f"For the quarter ended {QEND[qn]}")
     g = lambda pat, b=b: next(v for k, v in b.items() if re.match(pat, k))
     (s, s0), (c, c0), (t, t0) = g("Sales"), [-x for x in g("Cost of sales")], g("Profit before tax")
@@ -437,7 +439,7 @@ for q, sid, acc, day, nxt in REL:
           "raw": {"rev_m": s, "rev_prior_m": s0, "ps_m": s, "ps_prior_m": s0, "cos_m": c, "cos_prior_m": c0, "pretax_m": t, "pretax_prior_m": t0,
                   "diluted_shares_m": sh[0], "us_m": us[0], "us_prior_m": us[1], "intl_m": s - us[0], "intl_prior_m": s0 - us[1]},
           "sales_b": round(s / 1000, 3), "sales_pct": pct(s, s0), "us_pct": pct(us[0], us[1]), "intl_pct": pct(s - us[0], s0 - us[1]),
-          "geo_note": (f"US sales ${us[0]:,.0f}M against ${us[1]:,.0f}M, the rest of the world ${s - us[0]:,.0f}M against ${s0 - us[1]:,.0f}M (as "
+          "geo_note": (f"US sales ${us[0]:,.0f}M against ${us[1]:,.0f}M, the rest of the world (the total less the US) ${s - us[0]:,.0f}M against ${s0 - us[1]:,.0f}M (as "
                        "reported in dollars; the release's sales by region)"),
           "gross_margin": round(gm, 2), "gross_margin_bp": round((gm - gm0) * 100, 1), "pretax_margin": round(pm, 2),
           "pretax_margin_bp": round((pm - pm0) * 100, 1), "eps_q": e[0], "eps_q_prior": e[1], "diluted_shares_m": sh[0], "lc_pct": cer,
@@ -512,6 +514,8 @@ FACTS = {
     "ticker": "AZN", "company": "AstraZeneca PLC", "cik": CIK, "sources": SOURCES, "history_vintages": VINTAGES, "prints": PRINTS, "guides": GUIDES,
     "dividends": DIVIDENDS, "first_interim_dividends": INTERIM, "events": [], "company_names": [], "distributions": [],
     "restructuring": {"published": "2007-07-26", "source": "AZ6", "ongoing": ONGOING_Q, "scale": SCALE_Q},
+    "release_carriers": {"_doc": "audit only, never read by the builder: the monthly 6-K whose text of each release was read, filed after the "
+                                 "release itself; its date is later than some as-of dates, so no model prints it", **CARRIERS},
     "splits": [], "rule_t": RULE_T,
     "price_basis": ("Yahoo's AZN series is the New York line in dollars. It books factors on 1998-04-08 (3:1), 2015-07-27 (2:1) and 2026-02-02 (1:2). "
                     "The first precedes the P/E window (from 1999-04-06) and every per-share fact here; the other two follow every date of this "

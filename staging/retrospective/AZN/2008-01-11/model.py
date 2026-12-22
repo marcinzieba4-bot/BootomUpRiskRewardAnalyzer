@@ -61,16 +61,16 @@ SOURCES = [
     {
         "id": "AZ6",
         "published": "2007-07-26",
-        "filed": "released 2007-07-26 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 26 July 2007, AstraZeneca will be announce second quarter and half year results 2007 at 11:00BST'); the 6-K that carries the text was accepted 2007-07-30 07:48 ET, before the open",
-        "title": "AstraZeneca Q2 2007 results release (26 July 2007; carried by the 6-K filed 2007-07-30)",
+        "filed": "released 2007-07-26 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 26 July 2007, AstraZeneca will be announce second quarter and half year results 2007 at 11:00BST'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q2 2007 results release (26 July 2007)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307001945/dp06431e_6k.htm",
         "supports": "Q2 2007 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
     {
         "id": "AZ7",
         "published": "2007-11-01",
-        "filed": "released 2007-11-01 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 1 November, AstraZeneca will be announcing third quarter and nine months results for 2007 at 11:00 (GMT)'); the 6-K that carries the text was accepted 2007-11-02 15:08 ET, during the session",
-        "title": "AstraZeneca Q3 2007 results release (1 November 2007; carried by the 6-K filed 2007-11-02)",
+        "filed": "released 2007-11-01 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 1 November, AstraZeneca will be announcing third quarter and nine months results for 2007 at 11:00 (GMT)'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q3 2007 results release (1 November 2007)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307002669/dp07447_6k.htm",
         "supports": "Q3 2007 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
@@ -108,7 +108,7 @@ REF_LOW         = 41.65   # lowest close of the last 52 weeks, 2008-01-04
 REF_LOW_LABEL   = 'January'
 
 # ── FACTS: company history (AZ1, AZ2, AZ3, AZ4, AZ5, vintage 2007-03-27) ──
-EPS_NORM      = {1999: 1.63, 2000: 1.62, 2001: 1.73, 2002: 1.84, 2003: 1.77, 2004: 2.01, 2005: 2.91, 2006: 3.85}   # earnings per $0.25 ordinary share (one ADS is one ordinary share), each year from the latest filing that reports it: diluted, IFRS from 2003 and UK GAAP before; before exceptional items in 1999-2002 and 2004, the company's published figure without items it calls 'unusual and/or of a non-recurring nature' (the ACN rule; as reported, diluted, 1999 $0.73, 2000 $1.30, 2001 $1.65, 2002 $1.64, 2004 $2.18). From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)
+EPS_NORM      = {1999: 1.63, 2000: 1.62, 2001: 1.73, 2002: 1.84, 2003: 1.77, 2004: 2.01, 2005: 2.91, 2006: 3.85}   # earnings per $0.25 ordinary share (one ADS is one ordinary share), each year from the latest filing that reports it: diluted, IFRS from 2003 and UK GAAP before; before exceptional items in 1999-2002 and 2004, the company's published figure without items it calls 'unusual and/or of a non-recurring nature' (the ACN rule; as reported, diluted, 1999 $0.73, 2000 $1.30, 2001 $1.65, 2002 $1.64, 2004 $2.18)
 REVENUE_HIST  = {1999: 18.257, 2000: 17.882, 2001: 16.222, 2002: 17.841, 2003: 18.849, 2004: 21.426, 2005: 23.95, 2006: 26.475}   # sales, USD bn
 SHARES_HIST   = {2000: 1770.0, 2001: 1761.0, 2002: 1735.0, 2003: 1712.0, 2004: 1675.0, 2005: 1618.0, 2006: 1570.0}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2007E', 'FY07E', 'FY2009E', 'FY06'
@@ -137,7 +137,7 @@ GROUPS_BASIS    = 'FY06 sales by therapy area (FY2006 20-F, financial review)'
 NEXT_PRINT      = 'Q4 2007 print (late January)'
 SHARE_GAIN_TEXT = 'Franchise: FY06 sales +10.5% (US sales +15.6%, rest of the world +6.4%), Gastrointestinal 25% of sales; Q3 gross margin 79.80% (+35.4bp)'
 BALANCE_TEXT    = "FY06 year-end cash and cash equivalents $7.10B, FY06 free cash flow $6.90B, dividend $1.72 a year, 'SHAREHOLDER RETURNS TOTALLED $5,382 MILLION (DIVIDENDS $2,220 MILLION; NET SHARE RE-PURCHASES $3,162 MILLION)' (FY2006 20-F)"
-VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,199M against $3,100M, the rest of the world $3,951M against $3,416M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +6% ('Sales in the third quarter increased 6 percent at CER'; the regional table's total: +6% at constant exchange rates, +10% actual); diluted EPS $0.90 against $1.01; the company's Core EPS $1.04 against $1.03 (shown only)"
+VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,199M against $3,100M, the rest of the world (the total less the US) $3,951M against $3,416M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +6% ('Sales in the third quarter increased 6 percent at CER'; the regional table's total: +6% at constant exchange rates, +10% actual); diluted EPS $0.90 against $1.01; the company's Core EPS $1.04 against $1.03 (shown only)"
 CAPITAL_RETURN  = "'Cash distributions to shareholders were $5,773 million, including net share repurchases of $3,132 million' (Q3 2007 release)"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

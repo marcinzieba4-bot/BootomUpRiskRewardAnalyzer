@@ -69,16 +69,16 @@ SOURCES = [
     {
         "id": "AZ8",
         "published": "2008-01-31",
-        "filed": "released 2008-01-31 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 31 January 2008, AstraZeneca will be releasing fourth quarter and full year results 2007 at 11:00GMT'); the 6-K that carries the text was accepted 2008-02-12 06:00 ET, before the open",
-        "title": "AstraZeneca Q4 2007 results release (31 January 2008; carried by the 6-K filed 2008-02-12)",
+        "filed": "released 2008-01-31 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 31 January 2008, AstraZeneca will be releasing fourth quarter and full year results 2007 at 11:00GMT'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q4 2007 results release (31 January 2008)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010308000317/dp08495_6k.htm",
         "supports": "Q4 2007 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
     {
         "id": "AZ10",
         "published": "2008-04-24",
-        "filed": "released 2008-04-24 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 24 April 2008, AstraZeneca will release First Quarter Results 2008 at 11:00bst'); the 6-K that carries the text was accepted 2008-05-07 09:35 ET, during the session",
-        "title": "AstraZeneca Q1 2008 results release (24 April 2008; carried by the 6-K filed 2008-05-07)",
+        "filed": "released 2008-04-24 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 24 April 2008, AstraZeneca will release First Quarter Results 2008 at 11:00bst'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q1 2008 results release (24 April 2008)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010308001248/dp09785_6k.htm",
         "supports": "Q1 2008 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
@@ -145,7 +145,7 @@ GROUPS_BASIS    = 'FY07 sales by therapy area (FY2007 20-F, financial review)'
 NEXT_PRINT      = 'Q2 2008 print (late July)'
 SHARE_GAIN_TEXT = 'Franchise: FY07 sales +11.6% (US sales +7.4%, rest of the world +15.4%), Cardiovascular 23% of sales; Q1 gross margin 80.44% (+176.7bp)'
 BALANCE_TEXT    = "FY07 year-end cash and cash equivalents $5.87B, FY07 free cash flow $6.38B, dividend $1.87 a year, 'Cash distributions to shareholders totalled $6,811 million (dividends $2,641 million; share re-purchases $4,170 million)' (FY2007 20-F)"
-VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,401M against $3,234M, the rest of the world $4,276M against $3,732M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +4% ('Sales in the first quarter increased by 4 percent at CER'; the regional table's total: +4% at constant exchange rates, +10% actual); diluted EPS $1.03 against $1.02; the company's Core EPS $1.28 against $1.07 (shown only)"
+VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,401M against $3,234M, the rest of the world (the total less the US) $4,276M against $3,732M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +4% ('Sales in the first quarter increased by 4 percent at CER'; the regional table's total: +4% at constant exchange rates, +10% actual); diluted EPS $1.03 against $1.02; the company's Core EPS $1.28 against $1.07 (shown only)"
 CAPITAL_RETURN  = "'Cash distributions to shareholders were $2,007 million, through the payment of the second interim dividend from 2007' (Q1 2008 release)"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

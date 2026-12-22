@@ -5584,6 +5584,192 @@
     "first_seen": "2026-05-18",
     "approx": true,
     "note": "the transcatheter valve company Boston Scientific invested in in 2026 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Brilinta",
+    "first_seen": "2009-02-06",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-09-000234; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Vimovo",
+    "first_seen": "2009-08-12",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-09-001974; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Brilique",
+    "first_seen": "2010-02-05",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-10-000282; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Kombiglyze",
+    "first_seen": "2010-12-03",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-10-003601; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Caprelsa",
+    "first_seen": "2011-08-02",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-11-003129; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Forxiga",
+    "first_seen": "2012-05-10",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-12-002508; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Epanova",
+    "first_seen": "2013-05-28",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-13-000690; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Xigduo",
+    "first_seen": "2013-11-22",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-13-001477; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Movantik",
+    "first_seen": "2014-06-13",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-14-000915; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Duaklir",
+    "first_seen": "2014-11-03",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-14-001412; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Tagrisso",
+    "first_seen": "2015-11-13",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-15-001360; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Zurampic",
+    "first_seen": "2015-12-23",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-15-001505; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Bevespi",
+    "first_seen": "2016-04-26",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-16-001981; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Imfinzi",
+    "first_seen": "2017-05-02",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-17-003907; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Calquence",
+    "first_seen": "2017-10-31",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-17-009831; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Fasenra",
+    "first_seen": "2017-11-15",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-17-010682; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Lokelma",
+    "first_seen": "2018-03-22",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-18-002916; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Lumoxiti",
+    "first_seen": "2018-09-14",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-18-010171; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Breztri",
+    "first_seen": "2019-06-19",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-19-007455; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Enhertu",
+    "first_seen": "2019-12-23",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-19-014166; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Koselugo",
+    "first_seen": "2020-04-14",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-20-004015; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Trixeo",
+    "first_seen": "2020-10-19",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-20-011247; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Vaxzevria",
+    "first_seen": "2021-04-30",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001104659-21-059065; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Saphnelo",
+    "first_seen": "2021-08-02",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-21-008378; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Evusheld",
+    "first_seen": "2021-12-09",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-21-012962; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Beyfortus",
+    "first_seen": "2022-09-16",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-22-012612; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Imjudo",
+    "first_seen": "2022-10-24",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-22-014037; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Airsupra",
+    "first_seen": "2023-01-11",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-23-000275; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Truqap",
+    "first_seen": "2023-11-17",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-23-014510; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Wainua",
+    "first_seen": "2023-12-22",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-23-015901; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Datroway",
+    "first_seen": "2025-01-21",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-25-000565; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
    }
   ]
  }

@@ -196,16 +196,16 @@
   {
    "id": "AZ6",
    "published": "2007-07-26",
-   "filed": "released 2007-07-26 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 26 July 2007, AstraZeneca will be announce second quarter and half year results 2007 at 11:00BST'); the 6-K that carries the text was accepted 2007-07-30 07:48 ET, before the open",
-   "title": "AstraZeneca Q2 2007 results release (26 July 2007; carried by the 6-K filed 2007-07-30)",
+   "filed": "released 2007-07-26 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 26 July 2007, AstraZeneca will be announce second quarter and half year results 2007 at 11:00BST'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q2 2007 results release (26 July 2007)",
    "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307001945/dp06431e_6k.htm",
    "supports": "Q2 2007 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
   },
   {
    "id": "AZ7",
    "published": "2007-11-01",
-   "filed": "released 2007-11-01 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 1 November, AstraZeneca will be announcing third quarter and nine months results for 2007 at 11:00 (GMT)'); the 6-K that carries the text was accepted 2007-11-02 15:08 ET, during the session",
-   "title": "AstraZeneca Q3 2007 results release (1 November 2007; carried by the 6-K filed 2007-11-02)",
+   "filed": "released 2007-11-01 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 1 November, AstraZeneca will be announcing third quarter and nine months results for 2007 at 11:00 (GMT)'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q3 2007 results release (1 November 2007)",
    "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307002669/dp07447_6k.htm",
    "supports": "Q3 2007 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
   },

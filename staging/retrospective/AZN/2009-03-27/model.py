@@ -77,8 +77,8 @@ SOURCES = [
     {
         "id": "AZ13",
         "published": "2009-01-29",
-        "filed": "released 2009-01-29 at 11:00 London time, before the New York open ('On Thursday, 29 January 2009, AstraZeneca will release fourth quarter and full year results for 2008 at 11:00GMT'); the 6-K that carries the text was accepted 2009-02-06 09:29 ET, before the open",
-        "title": "AstraZeneca Q4 2008 results release (29 January 2009; carried by the 6-K filed 2009-02-06)",
+        "filed": "released 2009-01-29 at 11:00 London time, before the New York open ('On Thursday, 29 January 2009, AstraZeneca will release fourth quarter and full year results for 2008 at 11:00GMT'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q4 2008 results release (29 January 2009)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309000234/dp12466_6k.htm",
         "supports": "Q4 2008 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
@@ -145,7 +145,7 @@ GROUPS_BASIS    = 'FY08 sales by therapy area (FY2008 20-F, financial review)'
 NEXT_PRINT      = 'Q1 2009 print (late April)'
 SHARE_GAIN_TEXT = 'Franchise: FY08 sales +6.9% (US sales +1.1%, rest of the world +11.7%), Cardiovascular 22% of sales; Q4 gross margin 74.22% (-348.9bp)'
 BALANCE_TEXT    = "FY08 year-end cash and cash equivalents $4.29B, FY08 free cash flow $7.65B, dividend $2.05 a year, 'Cash distributions to shareholders totalled $3,349 million (dividends $2,739 million; share re-purchases $610 million)' (FY2008 20-F)"
-VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,784M against $3,665M, the rest of the world $4,409M against $4,505M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +4% ('Sales in the fourth quarter increased by 4 percent at CER'; the regional table's total: +4% at constant exchange rates, +0% actual); diluted EPS $0.86 against $0.86; the company's Core EPS $1.25 against $1.10 (shown only)"
+VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,784M against $3,665M, the rest of the world (the total less the US) $4,409M against $4,505M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +4% ('Sales in the fourth quarter increased by 4 percent at CER'; the regional table's total: +4% at constant exchange rates, +0% actual); diluted EPS $0.86 against $0.86; the company's Core EPS $1.25 against $1.10 (shown only)"
 CAPITAL_RETURN  = "'the Group’s share repurchase programme has been suspended' (Q4 2008 release)"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

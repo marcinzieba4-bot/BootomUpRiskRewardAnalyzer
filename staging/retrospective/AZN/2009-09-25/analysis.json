@@ -212,24 +212,24 @@
   {
    "id": "AZ13",
    "published": "2009-01-29",
-   "filed": "released 2009-01-29 at 11:00 London time, before the New York open ('On Thursday, 29 January 2009, AstraZeneca will release fourth quarter and full year results for 2008 at 11:00GMT'); the 6-K that carries the text was accepted 2009-02-06 09:29 ET, before the open",
-   "title": "AstraZeneca Q4 2008 results release (29 January 2009; carried by the 6-K filed 2009-02-06)",
+   "filed": "released 2009-01-29 at 11:00 London time, before the New York open ('On Thursday, 29 January 2009, AstraZeneca will release fourth quarter and full year results for 2008 at 11:00GMT'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q4 2008 results release (29 January 2009)",
    "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309000234/dp12466_6k.htm",
    "supports": "Q4 2008 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
   },
   {
    "id": "AZ15",
    "published": "2009-04-30",
-   "filed": "released 2009-04-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 April 2009, AstraZeneca will release First Quarter Results 2009 at 11:00 BST'); the 6-K that carries the text was accepted 2009-05-07 10:13 ET, during the session",
-   "title": "AstraZeneca Q1 2009 results release (30 April 2009; carried by the 6-K filed 2009-05-07)",
+   "filed": "released 2009-04-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 April 2009, AstraZeneca will release First Quarter Results 2009 at 11:00 BST'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q1 2009 results release (30 April 2009)",
    "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309001036/dp13354_6k.htm",
    "supports": "Q1 2009 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
   },
   {
    "id": "AZ16",
    "published": "2009-07-30",
-   "filed": "released 2009-07-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 July 2009 AstraZeneca will be releasing its second quarter and half year results for 2009 at 11:00BST'); the 6-K that carries the text was accepted 2009-08-12 16:45 ET, after the close",
-   "title": "AstraZeneca Q2 2009 results release (30 July 2009; carried by the 6-K filed 2009-08-12)",
+   "filed": "released 2009-07-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 July 2009 AstraZeneca will be releasing its second quarter and half year results for 2009 at 11:00BST'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q2 2009 results release (30 July 2009)",
    "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309001974/dp14417_6k.htm",
    "supports": "Q2 2009 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
   },

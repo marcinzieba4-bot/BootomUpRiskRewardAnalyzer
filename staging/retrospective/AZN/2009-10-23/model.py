@@ -77,24 +77,24 @@ SOURCES = [
     {
         "id": "AZ13",
         "published": "2009-01-29",
-        "filed": "released 2009-01-29 at 11:00 London time, before the New York open ('On Thursday, 29 January 2009, AstraZeneca will release fourth quarter and full year results for 2008 at 11:00GMT'); the 6-K that carries the text was accepted 2009-02-06 09:29 ET, before the open",
-        "title": "AstraZeneca Q4 2008 results release (29 January 2009; carried by the 6-K filed 2009-02-06)",
+        "filed": "released 2009-01-29 at 11:00 London time, before the New York open ('On Thursday, 29 January 2009, AstraZeneca will release fourth quarter and full year results for 2008 at 11:00GMT'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q4 2008 results release (29 January 2009)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309000234/dp12466_6k.htm",
         "supports": "Q4 2008 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
     {
         "id": "AZ15",
         "published": "2009-04-30",
-        "filed": "released 2009-04-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 April 2009, AstraZeneca will release First Quarter Results 2009 at 11:00 BST'); the 6-K that carries the text was accepted 2009-05-07 10:13 ET, during the session",
-        "title": "AstraZeneca Q1 2009 results release (30 April 2009; carried by the 6-K filed 2009-05-07)",
+        "filed": "released 2009-04-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 April 2009, AstraZeneca will release First Quarter Results 2009 at 11:00 BST'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q1 2009 results release (30 April 2009)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309001036/dp13354_6k.htm",
         "supports": "Q1 2009 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
     {
         "id": "AZ16",
         "published": "2009-07-30",
-        "filed": "released 2009-07-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 July 2009 AstraZeneca will be releasing its second quarter and half year results for 2009 at 11:00BST'); the 6-K that carries the text was accepted 2009-08-12 16:45 ET, after the close",
-        "title": "AstraZeneca Q2 2009 results release (30 July 2009; carried by the 6-K filed 2009-08-12)",
+        "filed": "released 2009-07-30 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 30 July 2009 AstraZeneca will be releasing its second quarter and half year results for 2009 at 11:00BST'); the text is read in the company's monthly 6-K",
+        "title": "AstraZeneca Q2 2009 results release (30 July 2009)",
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309001974/dp14417_6k.htm",
         "supports": "Q2 2009 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
     },
@@ -161,7 +161,7 @@ GROUPS_BASIS    = 'FY08 sales by therapy area (FY2008 20-F, financial review)'
 NEXT_PRINT      = 'Q3 2009 print (late October)'
 SHARE_GAIN_TEXT = 'Franchise: FY08 sales +6.9% (US sales +1.1%, rest of the world +11.7%), Cardiovascular 22% of sales; Q2 gross margin 81.60% (-10.8bp)'
 BALANCE_TEXT    = "FY08 year-end cash and cash equivalents $4.29B, FY08 free cash flow $7.65B, dividend $2.05 a year, 'Cash distributions to shareholders totalled $3,349 million (dividends $2,739 million; share re-purchases $610 million)' (FY2008 20-F)"
-VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,548M against $3,126M, the rest of the world $4,410M against $4,830M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +9% ('Sales in the second quarter increased by 9 percent at CER'; the regional table's total: +9% at constant exchange rates, +0% actual); diluted EPS $1.18 against $1.11; the company's Core EPS $1.64 against $1.25 (shown only)"
+VOLUMES_TEXT    = "US and rest-of-world sales: US sales $3,548M against $3,126M, the rest of the world (the total less the US) $4,410M against $4,830M (as reported in dollars; the release's sales by region); sales growth at constant exchange rates +9% ('Sales in the second quarter increased by 9 percent at CER'; the regional table's total: +9% at constant exchange rates, +0% actual); diluted EPS $1.18 against $1.11; the company's Core EPS $1.64 against $1.25 (shown only)"
 CAPITAL_RETURN  = "'during the first six months, no shares were re-purchased' (Q2 2009 release)"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'
