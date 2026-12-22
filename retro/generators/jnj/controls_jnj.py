@@ -73,15 +73,21 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01 and revenue +0.5", v["published"],
                    lambda f, i=i, y=y: (f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01}),
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
+for i, r in enumerate(facts0.get("history_restatements", [])):     # (2022-2026) a later filing's restated year: its EPS +0.01
+    if inside(r):
+        cs.append((f"history restatement of {r['published']} ({r['source']}), EPS +0.01", r["published"],
+                   lambda f, i=i: f["history_restatements"][i]["eps_normalized"].update(
+                       {y: round(e + 0.01, 2) for y, e in f["history_restatements"][i]["eps_normalized"].items()})))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} EPS guide excluding special items of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_adj=[round(x + 0.10, 2) for x in f["guides"][i]["eps_adj"]])))
-        if "rev_guide_usd_b" in g:     # (2014-2017) the sales guides in dollars, with the operational growth where stated
+        if "rev_guide_usd_b" in g or "rev_lc_pct" in g:     # (2014-2017) the sales guides, with the operational growth where stated
             cs.append((f"FY{g['fy']} sales guide of {g['published']} ({g['doc']}), +$1.0 billion and operational growth +1 point",
                        g["published"],
                        lambda f, i=i: f["guides"][i].update(
-                           rev_guide_usd_b=[round(x + 1.0, 1) for x in f["guides"][i]["rev_guide_usd_b"]],
+                           **({"rev_guide_usd_b": [round(x + 1.0, 1) for x in f["guides"][i]["rev_guide_usd_b"]]}
+                              if "rev_guide_usd_b" in f["guides"][i] else {}),
                            **({"rev_lc_pct": [x + 1 for x in f["guides"][i]["rev_lc_pct"]]}
                               if "rev_lc_pct" in f["guides"][i] else {}))))
 for i, d in enumerate(facts0["dividends"]):

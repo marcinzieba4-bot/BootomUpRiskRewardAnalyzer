@@ -38,6 +38,9 @@ Usage
   python3 retro/build_jnj.py --weekly 2010-01-04 2013-12-31     # 2010-2013 (retro/README.md, "JNJ 2010-2013")
   python3 retro/build_jnj.py --weekly 2018-01-01 2021-12-31     # 2018-2021 (retro/README.md, "JNJ 2018-2021"): FY2017 excluded,
                                                                 # the Q3 2019 revision ('restated'), EV and CRYPTO read
+  python3 retro/build_jnj.py --weekly 2022-01-03 2026-12-18     # 2022-2026 (retro/README.md, "JNJ 2022-2026"): Consumer Health
+                                                                # (Kenvue) discontinued from Q3 2023, FY2022 recast by the 8-K
+                                                                # of 2023-08-30 ('history_restatements'), GENAI and GLP1 read
   python3 retro/build_jnj.py --weekly 2014-01-06 2017-12-31     # 2014-2017 (retro/README.md, "JNJ 2014-2017"): from the Q4 2015
                                                                 # release the sales guides in dollars feed BASE (the stated
                                                                 # operational growth where given, else growth on the last year)
@@ -197,6 +200,17 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    # (2022-2026) a filing after the vintage that restates a year of it ('history_restatements': the 8-K of 2023-08-30 recasting
+    # FY2022 for continuing operations after the Kenvue separation) replaces that year from its date, until a later vintage
+    # reports it (each year from the latest filing that reports it; the AMGN 'restates_eps' reading)
+    for r in facts.get("history_restatements", []):
+        if h["published"] < r["published"] <= as_of:
+            h = {**h, **{k: {**h[k], **r[k]} for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m")},
+                 "normalization": f'{h["normalization"]}; {r["note"]}'}
+            pf = r.get("prev_fy")
+            if pf and str(pf["fy"]) == max(h["revenue_usd_b"]):
+                h.update({k: v for k, v in pf.items() if k != "fy"})
+            h["sources"] = list(h["sources"]) + [r["source"]]
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
     # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in JNJ 2008-2009)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
@@ -269,7 +283,10 @@ def build(as_of, facts, raw, spx, engine, out):
                           "after-tax intangible amortization expense"))
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
-    ge, ga, gr, gx = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b"), stated("rev_withdrawn")
+    ge, ga, gx = stated("eps_guide"), stated("eps_adj"), stated("rev_withdrawn")
+    # (2022-2026) a sales guide is the latest guide that states one: a dollar range, or the operational growth alone (the
+    # Enterprise Business Review of 2023-12-05, whose bridge applies it to the last full year's sales)
+    gr = next((g for g in reversed(guides) if "rev_guide_usd_b" in g or "rev_lc_pct" in g), None)
     # (2014-2017) the sales guides in dollars from the Q4 2015 release (and the 8-K of 2016-01-19 for FY2015) are read; a GAAP EPS
     # guide or a withdrawal still needs its JNJ reading first
     assert ge is None and gx is None, (as_of, "a GAAP EPS guide or a withdrawn range needs its JNJ reading first")
@@ -294,9 +311,16 @@ def build(as_of, facts, raw, spx, engine, out):
         # reflects: method r2's local-currency guide (the TMO stated-growth reading); the dollar range sets the bridge
         fwd = list(gr["rev_lc_pct"])
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide, operational growth", f"{fy_now} guide", fy_now
-        fwd_kind = (f"fiscal-year {gr['rev_label']} guide {usd_rng(*gr['rev_guide_usd_b'])} reflecting operational growth of "
+        fwd_kind = "" if "rev_guide_usd_b" not in gr else (
+                    f"fiscal-year {gr['rev_label']} guide {usd_rng(*gr['rev_guide_usd_b'])} reflecting operational growth of "
                     f"{pct_range(*fwd)} ({gr['doc']}; no next-quarter guide)")
-        fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} sales guide midpoint"
+        if "rev_guide_usd_b" in gr:
+            fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} sales guide midpoint"
+        else:
+            fwd_kind = (f"fiscal-year operational sales growth of {pct_range(*fwd)} ({gr['doc']}; no dollar range, no next-quarter "
+                        "guide)")
+            fy_rev_b = last_rev * (1 + sum(fwd) / 200)
+            fy_rev_label = f"{fy_now} operational growth guide midpoint on {fy_prev_s}'s sales"
     elif gr and not withdrawn:
         # the fiscal-year total revenue range in dollars, read as growth on the last full year's total revenues in the history
         # (the UNH, LLY and HON dollar-level rule); no next-quarter guide
@@ -326,7 +350,9 @@ def build(as_of, facts, raw, spx, engine, out):
                ([f"EPS ${eps_rng(*ga['eps_adj'])} excluding special items ('{ga['adj_quote']}'; shown only: the company's "
                  f"special items include {RECUR_LONG}, which recur{'s' if cur_fy < 2010 else ''})"] if ga else []) + \
                ([] if gr else ["no sales guide in numbers"]) + \
-               ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} (operational growth {pct_range(*fwd)} as stated, "
+               ([f"{gr['rev_label']} {pct_range(*fwd)} (no dollar range; '{gr['rev_quote']}', {gr['doc']})"
+                 if "rev_guide_usd_b" not in gr else
+                 f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} (operational growth {pct_range(*fwd)} as stated, "
                  f"'{gr['rev_quote']}', {gr['doc']})" if gr.get("rev_lc_pct") else
                  f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; "
                  f"'{gr['rev_quote']}', {gr['doc']})"] if gr else []) + \
@@ -390,7 +416,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if missing:
         sys.exit(f"{as_of}: a live theme needs its scope reading for Johnson & Johnson first: {missing}")
     for _, k, _ in later:
-        assert not reads[k]["in_scope"] and not reads[k]["acknowledged"], (k, "an in-scope theme needs its watch encoding first")
+        # (2022-2026) GLP1 is in scope (cardio devices) but acknowledged by no filing, so off the watch list (the PEP rule)
+        assert not reads[k]["acknowledged"], (k, "an acknowledged theme needs its watch encoding first")
+        assert not reads[k]["in_scope"] or k == "GLP1", (k, "an in-scope theme needs its reading first")
     why = h["why"]
     if later:
         # from the first live theme after OFFSHORE, the "why" quotes every live theme's scope and its reading (the CB wording)

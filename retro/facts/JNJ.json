@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 (gen_jnj_1013.py, appended to the 2008-2009 sheet, every earlier fact unchanged): the FY2009-FY2012 10-Ks (JJ29, JJ35, JJ41, JJ47; fiscal 2009 a 53-week year), the sixteen earnings releases of Q4 2009 to Q3 2013 and the four April dividend 8-Ks. EPS stays GAAP (attributable to Johnson & Johnson from 2012): the releases' figures and every EPS guide 'excluding special items' remove in-process research and development charges and the litigation and product liability items, listed in every year from 2008, besides restructuring, the DePuy ASR® Hip recall costs and the Synthes acquisition costs, so they are shown only (the 2008 reading). No release guides sales in numbers (the Q4 2011 release's operational growth of 3.5% to 5.5% is the EPS guide's own, words). Synthes, Inc. (acquired 2012-06-14) is in the figures as published. Each vintage's 'theme_reads' records each later live theme's reading on that 10-K's own words.",
  "_doc_2014_2017": "2014-2017 (gen_jnj_1417.py, appended to the 2008-2013 sheet, every earlier fact unchanged): the FY2013-FY2016 10-Ks (JJ53, JJ59, JJ66, JJ72; from FY2015 the financial section is the 10-K itself, no Exhibit 13; fiscal 2015 a 53-week year), the sixteen earnings releases of Q4 2013 to Q3 2017, the four April dividend 8-Ks and the 8-K of 2016-01-19 (JJ64, the first filing that states the FY2015 sales range). EPS stays GAAP: the releases' figures and every EPS guide 'excluding special items' (to 2014) or 'adjusted' (from 2015, also excluding the after-tax intangible amortization expense, a recurring cost) remove in-process research and development charges and the litigation items, listed in every year from 2008, so they are shown only (the 2008 reading). From the Q4 2015 release the releases guide sales to customers in dollars ('rev_guide_usd_b'), with the operational growth the range reflects where stated ('rev_lc_pct', the Q4 2015 and Q4 2016 releases). The Ortho-Clinical Diagnostics sale (2014-06-30) and the Actelion acquisition (2017-06-16) are in the figures as published. Each vintage's 'theme_reads' records CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION on that 10-K's own words.",
  "_doc_2018_2021": "2018-2021 (gen_jnj_1821.py, appended to the 2008-2017 sheet, every earlier fact unchanged): the FY2017-FY2020 10-Ks (JJ78, JJ84, JJ91, JJ96; the FY2020 10-K reserves Item 6, so its three statement years, the earlier years carried; fiscal 2020 a 53-week year), the sixteen earnings releases of Q4 2017 to Q3 2021, the 8-K of 2019-10-23 revising the Q3 2019 print ('restated' on that print), and the dividend increases (the 8-Ks of April 2018 and 2019, the Q1 2020 release, the Q1 2021 10-Q). EPS stays GAAP (the adjusted figures and every EPS guide remove the recurring after-tax intangible amortization expense, in-process research and development and litigation items: shown only); FY2017 ($0.47, the provisional $13.6 billion tax charge) is excluded as a distorted year ('eps_excluded'). From the Q1 2019 release the guides are a table: operational sales (the operational growth, 'rev_lc_pct'), estimated reported sales ('rev_guide_usd_b') and adjusted EPS; the July and October 2021 tables' guide including the COVID-19 vaccine is used. Each vintage's 'theme_reads' records CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO on that 10-K's own words.",
+ "_doc_2022_2026": "2022-2026 (gen_jnj_2226.py, appended to the 2008-2021 sheet, every earlier fact unchanged): the FY2021-FY2025 10-Ks (JJ102, JJ108, JJ115, JJ121, JJ126; each reserves Item 6, so its three statement years, the earlier years carried), the twenty earnings releases of Q4 2021 to Q3 2026, the 8-K of 2023-08-30 recasting for continuing operations after the Kenvue separation ('restated' on the Q2 2023 print; FY2022 in 'history_restatements', read from its date), the 8-K of 2024-05-01 revising the Q1 2024 print, three guidance 8-Ks (2023-12-05, 2026-07-29, 2026-12-01) and the dividend increases (the Q1 2022 10-Q, the Q1 2023-2026 releases). EPS stays GAAP (from continuing operations once Consumer Health is discontinued, from the Q3 2023 release); the adjusted figures and every EPS guide remove the recurring after-tax intangible amortization expense, in-process research and development and litigation items: shown only. Every year passes the AAPL FY2002 test and its mirror on its Q4 release's listed items. The sales guides' operational growth is 'rev_lc_pct', the estimated reported sales 'rev_guide_usd_b'. Each vintage's 'theme_reads' adds GENAI and GLP1.",
  "ticker": "JNJ",
  "sources": {
   "JJ1": {
@@ -704,6 +705,223 @@
    "title": "Johnson & Johnson Q3 2021 earnings release (8-K, Exhibits 99.1 and 99.2)",
    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040621000067/a2021q3exhibit991.htm",
    "supports": "Q3 2021: condensed consolidated statement of earnings (sales to customers $23,338M vs $21,082M, cost of products sold $7,250M, earnings before provision for taxes on income $3,849M, GAAP diluted EPS $1.37), supplementary sales data (U.S., international, worldwide operational growth +9.9%); FY2021 guide: adjusted EPS $9.77-9.82, estimated reported sales $94.1-94.6 billion (operational growth +12.4% to +13.0%)"
+  },
+  "JJ101": {
+   "published": "2022-01-25",
+   "filed": "2022-01-25 08:00 ET, before the open",
+   "title": "Johnson & Johnson Q4 2021 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000012/a2021q4exhibit991.htm",
+   "supports": "Q4 2021: condensed consolidated statement of earnings (sales to customers $24,804M vs $22,475M, cost of products sold $7,955M, earnings before provision for taxes on income $4,836M, GAAP diluted EPS $1.77), supplementary sales data (U.S., international, worldwide operational growth +11.6%); FY2022 guide: adjusted EPS $10.40-10.60, estimated reported sales $98.9-100.4 billion (operational growth +7.0% to +8.5%)"
+  },
+  "JJ102": {
+   "published": "2022-02-18",
+   "filed": "2022-02-17 16:06 ET, after the close",
+   "title": "Johnson & Johnson FY2021 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000022/jnj-20220102.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  "JJ103": {
+   "published": "2022-04-19",
+   "filed": "2022-04-19 07:56 ET, before the open",
+   "title": "Johnson & Johnson Q1 2022 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000038/a2022q1exhibit991.htm",
+   "supports": "Q1 2022: condensed consolidated statement of earnings (sales to customers $23,426M vs $22,321M, cost of products sold $7,598M, earnings before provision for taxes on income $5,862M, GAAP diluted EPS $1.93), supplementary sales data (U.S., international, worldwide operational growth +7.7%); FY2022 guide: adjusted EPS $10.15-10.35, estimated reported sales $94.8-95.8 billion (operational growth +6.5% to +7.5%)"
+  },
+  "JJ104": {
+   "published": "2022-05-02",
+   "filed": "2022-04-29 16:08 ET, after the close",
+   "title": "Johnson & Johnson Q1 2022 10-Q (the April dividend declaration)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000048/jnj-20220403.htm",
+   "supports": "the quarterly dividend rate $1.130 (first stated here: the Q1 2022 release states none)"
+  },
+  "JJ105": {
+   "published": "2022-07-19",
+   "filed": "2022-07-19 07:59 ET, before the open",
+   "title": "Johnson & Johnson Q2 2022 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000063/a2022q2exhibit991.htm",
+   "supports": "Q2 2022: condensed consolidated statement of earnings (sales to customers $24,020M vs $23,312M, cost of products sold $7,919M, earnings before provision for taxes on income $5,840M, GAAP diluted EPS $1.80), supplementary sales data (U.S., international, worldwide operational growth +8.0%); FY2022 guide: adjusted EPS $10.00-10.10, estimated reported sales $93.3-94.3 billion (operational growth +6.5% to +7.5%)"
+  },
+  "JJ106": {
+   "published": "2022-10-18",
+   "filed": "2022-10-18 07:54 ET, before the open",
+   "title": "Johnson & Johnson Q3 2022 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000081/a2022q3exhibit991.htm",
+   "supports": "Q3 2022: condensed consolidated statement of earnings (sales to customers $23,791M vs $23,338M, cost of products sold $7,807M, earnings before provision for taxes on income $5,822M, GAAP diluted EPS $1.68), supplementary sales data (U.S., international, worldwide operational growth +8.1%); FY2022 guide: adjusted EPS $10.02-10.07, estimated reported sales $93.0-93.5 billion (operational growth +6.7% to +7.2%)"
+  },
+  "JJ107": {
+   "published": "2023-01-24",
+   "filed": "2023-01-24 07:44 ET, before the open",
+   "title": "Johnson & Johnson Q4 2022 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000005/a2022q4exhibit991.htm",
+   "supports": "Q4 2022: condensed consolidated statement of earnings (sales to customers $23,706M vs $24,804M, cost of products sold $7,765M, earnings before provision for taxes on income $4,201M, GAAP diluted EPS $1.33), supplementary sales data (U.S., international, worldwide operational growth +0.9%); FY2023 guide: adjusted EPS $10.45-10.65, estimated reported sales $96.9-97.9 billion (operational growth +4.5% to +5.5%)"
+  },
+  "JJ108": {
+   "published": "2023-02-17",
+   "filed": "2023-02-16 16:01 ET, after the close",
+   "title": "Johnson & Johnson FY2022 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  "JJ109": {
+   "published": "2023-04-18",
+   "filed": "2023-04-18 07:29 ET, before the open",
+   "title": "Johnson & Johnson Q1 2023 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000043/a2023q1exhibit991.htm",
+   "supports": "Q1 2023: condensed consolidated statement of earnings (sales to customers $24,746M vs $23,426M, cost of products sold $8,395M, earnings before provision for taxes on income $-737M, GAAP diluted EPS $-0.03), supplementary sales data (U.S., international, worldwide operational growth +9.0%); FY2023 guide: adjusted EPS $10.60-10.70, estimated reported sales $97.9-98.9 billion (operational growth +5.5% to +6.5%); the quarterly dividend rate $1.190 (the April increase, first stated here)"
+  },
+  "JJ110": {
+   "published": "2023-07-20",
+   "filed": "2023-07-20 07:15 ET, before the open",
+   "title": "Johnson & Johnson Q2 2023 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000073/a2023q2exhibit991.htm",
+   "supports": "Q2 2023: condensed consolidated statement of earnings (sales to customers $25,530M vs $24,020M, cost of products sold $8,212M, earnings before provision for taxes on income $6,762M, GAAP diluted EPS $1.96), supplementary sales data (U.S., international, worldwide operational growth +7.5%); FY2023 guide: adjusted EPS $10.70-10.80, estimated reported sales $98.8-99.8 billion (operational growth +7.0% to +8.0%)"
+  },
+  "JJ111": {
+   "published": "2023-08-30",
+   "filed": "2023-08-30 07:46 ET, before the open",
+   "title": "Johnson & Johnson 8-K (Item 2.02: updated financials and 2023 guidance following completion of the Kenvue separation, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000091/post-splitguidanceex991.htm",
+   "supports": "Q2 2023 recast for continuing operations (sales $21,519M vs $20,215M, GAAP diluted EPS $2.05); FY2022 from continuing operations: sales $79,990M, GAAP diluted EPS $6.14"
+  },
+  "JJ112": {
+   "published": "2023-10-17",
+   "filed": "2023-10-17 07:33 ET, before the open",
+   "title": "Johnson & Johnson Q3 2023 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000094/a2023q3exhibit991.htm",
+   "supports": "Q3 2023: condensed consolidated statement of earnings (sales to customers $21,351M vs $19,996M, cost of products sold $6,606M, earnings before provision for taxes on income $5,217M, GAAP diluted EPS $1.69), supplementary sales data (U.S., international, worldwide operational growth +6.4%); FY2023 guide: adjusted EPS $10.07-10.13, estimated reported sales $83.6-84.0 billion (operational growth +8.5% to +9.0%)"
+  },
+  "JJ113": {
+   "published": "2023-12-05",
+   "filed": "2023-12-05 07:52 ET, before the open",
+   "title": "Johnson & Johnson 8-K (Item 8.01: the Enterprise Business Review of 2023-12-05, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000112/ebrpressrelease.htm",
+   "supports": "FY2024 guide: operational sales growth 5-6%"
+  },
+  "JJ114": {
+   "published": "2024-01-23",
+   "filed": "2024-01-23 07:45 ET, before the open",
+   "title": "Johnson & Johnson Q4 2023 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000004/a2023q4exhibit991.htm",
+   "supports": "Q4 2023: condensed consolidated statement of earnings (sales to customers $21,395M vs $19,939M, cost of products sold $6,798M, earnings before provision for taxes on income $4,826M, GAAP diluted EPS $1.70), supplementary sales data (U.S., international, worldwide operational growth +7.2%); FY2024 guide: adjusted EPS $10.55-10.75, estimated reported sales $87.8-88.6 billion (operational growth +5.0% to +6.0%)"
+  },
+  "JJ115": {
+   "published": "2024-02-20",
+   "filed": "2024-02-16 16:12 ET, after the close",
+   "title": "Johnson & Johnson FY2023 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/jnj-20231231.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  "JJ116": {
+   "published": "2024-04-16",
+   "filed": "2024-04-16 07:06 ET, before the open",
+   "title": "Johnson & Johnson Q1 2024 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000031/a2024q1exhibit991.htm",
+   "supports": "Q1 2024: condensed consolidated statement of earnings (sales to customers $21,383M vs $20,894M, cost of products sold $6,511M, earnings before provision for taxes on income $6,440M, GAAP diluted EPS $2.20), supplementary sales data (U.S., international, worldwide operational growth +3.9%); FY2024 guide: adjusted EPS $10.57-10.72, estimated reported sales $88.0-88.4 billion (operational growth +5.5% to +6.0%); the quarterly dividend rate $1.240 (the April increase, first stated here)"
+  },
+  "JJ117": {
+   "published": "2024-05-01",
+   "filed": "2024-05-01 07:00 ET, before the open",
+   "title": "Johnson & Johnson 8-K (Items 2.02 and 7.01: the Q1 2024 earnings schedules amended, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000048/a2024q1exhibit9912.htm",
+   "supports": "Q1 2024 revised: earnings before provision for taxes on income $3,714M, GAAP diluted EPS $1.34"
+  },
+  "JJ118": {
+   "published": "2024-07-17",
+   "filed": "2024-07-17 08:14 ET, before the open",
+   "title": "Johnson & Johnson Q2 2024 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000071/a2024q2exhibit991.htm",
+   "supports": "Q2 2024: condensed consolidated statement of earnings (sales to customers $22,447M vs $21,519M, cost of products sold $6,869M, earnings before provision for taxes on income $5,748M, GAAP diluted EPS $1.93), supplementary sales data (U.S., international, worldwide operational growth +6.6%); FY2024 guide: adjusted EPS $9.97-10.07, estimated reported sales $88.0-88.4 billion (operational growth +6.1% to +6.6%)"
+  },
+  "JJ119": {
+   "published": "2024-10-15",
+   "filed": "2024-10-15 07:37 ET, before the open",
+   "title": "Johnson & Johnson Q3 2024 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000088/a2024q3exhibit991.htm",
+   "supports": "Q3 2024: condensed consolidated statement of earnings (sales to customers $22,471M vs $21,351M, cost of products sold $6,963M, earnings before provision for taxes on income $3,338M, GAAP diluted EPS $1.11), supplementary sales data (U.S., international, worldwide operational growth +6.3%); FY2024 guide: adjusted EPS $9.88-9.98, estimated reported sales $88.4-88.8 billion (operational growth +6.3% to +6.8%)"
+  },
+  "JJ120": {
+   "published": "2025-01-22",
+   "filed": "2025-01-22 06:35 ET, before the open",
+   "title": "Johnson & Johnson Q4 2024 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000003/a2024q4exhibit991.htm",
+   "supports": "Q4 2024: condensed consolidated statement of earnings (sales to customers $22,520M vs $21,395M, cost of products sold $7,128M, earnings before provision for taxes on income $3,887M, GAAP diluted EPS $1.41), supplementary sales data (U.S., international, worldwide operational growth +6.7%); FY2025 guide: adjusted EPS $10.50-10.70, estimated reported sales $89.2-90.0 billion (operational growth +2.5% to +3.5%)"
+  },
+  "JJ121": {
+   "published": "2025-02-14",
+   "filed": "2025-02-13 16:07 ET, after the close",
+   "title": "Johnson & Johnson FY2024 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/jnj-20241229.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  "JJ122": {
+   "published": "2025-04-15",
+   "filed": "2025-04-15 08:14 ET, before the open",
+   "title": "Johnson & Johnson Q1 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000110/a2025q1exhibit991.htm",
+   "supports": "Q1 2025: condensed consolidated statement of earnings (sales to customers $21,893M vs $21,383M, cost of products sold $7,357M, earnings before provision for taxes on income $13,631M, GAAP diluted EPS $4.54), supplementary sales data (U.S., international, worldwide operational growth +4.2%); FY2025 guide: adjusted EPS $10.50-10.70, estimated reported sales $91.0-91.8 billion (operational growth +3.3% to +4.3%); the quarterly dividend rate $1.300 (the April increase, first stated here)"
+  },
+  "JJ123": {
+   "published": "2025-07-16",
+   "filed": "2025-07-16 08:06 ET, before the open",
+   "title": "Johnson & Johnson Q2 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000170/a2025q2exhibit991.htm",
+   "supports": "Q2 2025: condensed consolidated statement of earnings (sales to customers $23,743M vs $22,447M, cost of products sold $7,628M, earnings before provision for taxes on income $6,491M, GAAP diluted EPS $2.29), supplementary sales data (U.S., international, worldwide operational growth +4.6%); FY2025 guide: adjusted EPS $10.80-10.90, estimated reported sales $93.2-93.6 billion (operational growth +4.5% to +5.0%)"
+  },
+  "JJ124": {
+   "published": "2025-10-14",
+   "filed": "2025-10-14 07:22 ET, before the open",
+   "title": "Johnson & Johnson Q3 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000201/a2025q3exhibit991.htm",
+   "supports": "Q3 2025: condensed consolidated statement of earnings (sales to customers $23,993M vs $22,471M, cost of products sold $7,303M, earnings before provision for taxes on income $7,493M, GAAP diluted EPS $2.12), supplementary sales data (U.S., international, worldwide operational growth +5.4%); FY2025 guide: adjusted EPS $10.80-10.90, estimated reported sales $93.5-93.9 billion (operational growth +4.8% to +5.3%)"
+  },
+  "JJ125": {
+   "published": "2026-01-21",
+   "filed": "2026-01-21 07:46 ET, before the open",
+   "title": "Johnson & Johnson Q4 2025 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit991.htm",
+   "supports": "Q4 2025: condensed consolidated statement of earnings (sales to customers $24,564M vs $22,520M, cost of products sold $7,968M, earnings before provision for taxes on income $4,966M, GAAP diluted EPS $2.10), supplementary sales data (U.S., international, worldwide operational growth +7.1%); FY2026 guide: adjusted EPS $11.43-11.63, estimated reported sales $100.0-101.0 billion (operational growth +5.7% to +6.7%)"
+  },
+  "JJ126": {
+   "published": "2026-02-12",
+   "filed": "2026-02-11 16:06 ET, after the close",
+   "title": "Johnson & Johnson FY2025 10-K (Item 6 reserved; Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, segments, largest products); statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  "JJ127": {
+   "published": "2026-04-14",
+   "filed": "2026-04-14 07:35 ET, before the open",
+   "title": "Johnson & Johnson Q1 2026 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000076/a2026q1exhibit991.htm",
+   "supports": "Q1 2026: condensed consolidated statement of earnings (sales to customers $24,062M vs $21,893M, cost of products sold $8,106M, earnings before provision for taxes on income $5,990M, GAAP diluted EPS $2.14), supplementary sales data (U.S., international, worldwide operational growth +6.4%); FY2026 guide: adjusted EPS $11.45-11.65, estimated reported sales $100.3-101.3 billion (operational growth +5.9% to +6.9%); the quarterly dividend rate $1.340 (the April increase, first stated here)"
+  },
+  "JJ128": {
+   "published": "2026-07-15",
+   "filed": "2026-07-15 07:49 ET, before the open",
+   "title": "Johnson & Johnson Q2 2026 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000146/a2026q2exhibit991.htm",
+   "supports": "Q2 2026: condensed consolidated statement of earnings (sales to customers $25,310M vs $23,743M, cost of products sold $8,051M, earnings before provision for taxes on income $6,747M, GAAP diluted EPS $2.27), supplementary sales data (U.S., international, worldwide operational growth +5.6%); FY2026 guide: adjusted EPS $11.60-11.75, estimated reported sales $100.8-101.4 billion (operational growth +6.5% to +7.1%)"
+  },
+  "JJ129": {
+   "published": "2026-07-30",
+   "filed": "2026-07-29 17:25 ET, after the close",
+   "title": "Johnson & Johnson 8-K (Item 7.01: the Firefly Bio acquisition and the Sail Biomedicines agreements; full-year 2026 guidance updated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000163/jnj-20260729.htm",
+   "supports": "FY2026 guide: adjusted EPS $10.96-11.11 (shown only), sales maintained"
+  },
+  "JJ130": {
+   "published": "2026-10-13",
+   "filed": "2026-10-13 08:12 ET, before the open",
+   "title": "Johnson & Johnson Q3 2026 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+   "supports": "Q3 2026: condensed consolidated statement of earnings (sales to customers $25,399M vs $23,993M, cost of products sold $8,097M, earnings before provision for taxes on income $34M, GAAP diluted EPS $0.09), supplementary sales data (U.S., international, worldwide operational growth +6.0%); FY2026 guide: adjusted EPS $11.05-11.15, estimated reported sales $101.0-101.4 billion (operational growth +6.7% to +7.1%)"
+  },
+  "JJ131": {
+   "published": "2026-12-02",
+   "filed": "2026-12-01 16:28 ET, after the close",
+   "title": "Johnson & Johnson 8-K (Item 7.01: the pending Ollin Biosciences acquisition; full-year 2026 guidance updated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm",
+   "supports": "FY2026 guide: adjusted EPS $10.15-10.25 (shown only), sales maintained"
   }
  },
  "fiscal_calendar": {
@@ -735,7 +953,12 @@
    "2017": "2017-12-31",
    "2018": "2018-12-30",
    "2019": "2019-12-29",
-   "2020": "2021-01-03"
+   "2020": "2021-01-03",
+   "2021": "2022-01-02",
+   "2022": "2023-01-01",
+   "2023": "2023-12-31",
+   "2024": "2024-12-29",
+   "2025": "2025-12-28"
   },
   "fy_end_sources": {
    "1996": "JJ1",
@@ -762,7 +985,12 @@
    "2017": "JJ78",
    "2018": "JJ84",
    "2019": "JJ91",
-   "2020": "JJ96"
+   "2020": "JJ96",
+   "2021": "JJ102",
+   "2022": "JJ108",
+   "2023": "JJ115",
+   "2024": "JJ121",
+   "2025": "JJ126"
   }
  },
  "history_vintages": [
@@ -3206,6 +3434,961 @@
      "in_scope": false,
      "acknowledged": false,
      "reading": "out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2020 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'"
+    }
+   }
+  },
+  {
+   "published": "2022-02-18",
+   "sources": [
+    "JJ91",
+    "JJ96",
+    "JJ102"
+   ],
+   "company": "Johnson & Johnson",
+   "exchange": "NYSE",
+   "fy_label": "FY21",
+   "business_line": "health care products: consumer health, pharmaceutical, and medical devices and diagnostics (three business segments)",
+   "fiscal_year_ends": {
+    "2012": "2012-12-30",
+    "2013": "2013-12-29",
+    "2014": "2014-12-28",
+    "2015": "2016-01-03",
+    "2016": "2017-01-01",
+    "2017": "2017-12-31",
+    "2018": "2018-12-30",
+    "2019": "2019-12-29",
+    "2020": "2021-01-03",
+    "2021": "2022-01-02"
+   },
+   "eps_gaap": {
+    "2012": 3.86,
+    "2013": 4.81,
+    "2014": 5.7,
+    "2015": 5.48,
+    "2016": 5.93,
+    "2017": 0.47,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 7.81
+   },
+   "eps_normalized": {
+    "2012": 3.86,
+    "2013": 4.81,
+    "2014": 5.7,
+    "2015": 5.48,
+    "2016": 5.93,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 7.81
+   },
+   "eps_sources": {
+    "2012": "JJ91",
+    "2013": "JJ91",
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ102",
+    "2021": "JJ102"
+   },
+   "revenue_usd_b": {
+    "2012": 67.224,
+    "2013": 71.312,
+    "2014": 74.331,
+    "2015": 70.074,
+    "2016": 71.89,
+    "2017": 76.45,
+    "2018": 81.581,
+    "2019": 82.059,
+    "2020": 82.584,
+    "2021": 93.775
+   },
+   "revenue_sources": {
+    "2012": "JJ91",
+    "2013": "JJ91",
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ102",
+    "2021": "JJ102"
+   },
+   "revenue_label": "sales to customers",
+   "diluted_shares_m": {
+    "2012": 2812.6,
+    "2013": 2877.0,
+    "2014": 2863.9,
+    "2015": 2812.9,
+    "2016": 2788.9,
+    "2017": 2745.3,
+    "2018": 2728.7,
+    "2019": 2684.3,
+    "2020": 2670.7,
+    "2021": 2674.0
+   },
+   "shares_sources": {
+    "2012": "JJ91",
+    "2013": "JJ91",
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ102",
+    "2021": "JJ102"
+   },
+   "shares_note": "average shares outstanding, diluted, millions (each statement of earnings; the earlier years carried)",
+   "pe_window_start": null,
+   "normalization": "diluted net earnings per share, GAAP, each year from the latest filing that reports it (the statements of earnings of the FY2021 10-K, which reserves Item 6 (2019-2021), the earlier years carried from the latest earlier vintage); the company's EPS 'excluding special items' (adjusted) removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items, so it is not a figure excluding only one-offs and is shown only (the 2008 reading: the NKE FY2007, PFE, BMY, LLY and AMGN rule); no year's listed items in the history reach its net earnings (the AAPL FY2002 test)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 24.29,
+   "prev_fy_pretax_margin_note": "FY21 earnings before provision for taxes on income $22,776M / sales $93,775M (FY2021 10-K)",
+   "prev_fy_gross_margin": 68.16,
+   "prev_fy_sales_growth": 13.6,
+   "prev_fy_us_pct": 9.3,
+   "prev_fy_intl_pct": 18.2,
+   "tax_rate": 0.0833,
+   "tax_note": "FY21 provision for taxes on income $1,898M / pre-tax $22,776M (FY2021 10-K)",
+   "fcf_label": "FY21",
+   "fcf_b": 19.76,
+   "fcf_note": "net cash flows from operating activities $23,410M less additions to property, plant and equipment $3,652M",
+   "cash_b": 31.61,
+   "cash_note": "cash and cash equivalents $14,487M and current marketable securities $17,121M at fiscal year end",
+   "dividend_annual": 4.24,
+   "dividend_note": "$1.060 a quarter: 'On January 4, 2022, the Board of Directors declared a regular cash dividend of $1.06 per share' (FY2021 10-K)",
+   "cash_return_text": "repurchase of common stock $3,456M in FY21 (FY2021 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Pharmaceutical",
+     52.08,
+     14.3
+    ],
+    [
+     "Medical Devices",
+     27.06,
+     17.9
+    ],
+    [
+     "Consumer Health",
+     14.635,
+     4.1
+    ]
+   ],
+   "groups_basis": "FY21 sales to customers by segment (FY2021 10-K, segment note)",
+   "why": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 141,700 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2021 10-K); 'This Committee oversees and coordinates the activities of the Company's three business segments: Consumer Health, Pharmaceutical and Medical Devices.' (FY2021 10-K); 'Sales of the Company’s largest product, STELARA® (ustekinumab), accounted for approximately 9.7% of the Company's total revenues for fiscal 2021.' (FY2021 10-K); 'Sales of the Company’s second largest product, collectively DARZALEX® (daratumumab) and DARZALEX FASPRO® (daratumumab and hyaluronidase-fihj), accounted for approximately 6.4% of the Company's total revenues for fiscal 2021.' (FY2021 10-K)",
+   "eps_excluded": {
+    "2017": "FY2017 ($0.47 GAAP) is excluded as a distorted year (the AAPL FY2002 test): its Q4 release lists 'a provisional amount of approximately $13.6 billion associated with the recent enactment of tax legislation' among its after-tax special items, more than the year's $1,300M of GAAP net earnings, and no filing publishes a figure excluding only one-offs (the company's adjusted $7.30 also removes the recurring after-tax intangible amortization expense); its own days leave the P/E window (the NKE FY2018 and AMGN FY2017 encoding)"
+   },
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2021 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); its 'eCommerce' is Johnson & Johnson's own channel: 'These products are marketed to the general public and sold online (eCommerce) and to retail outlets and distributors throughout the world.' (Item 1, the Consumer Health segment)"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2021 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A)"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2021 10-K does not contain the words 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2021 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business, and the FY2021 10-K does not contain 'artificial intelligence' or 'generative AI' (its one 'generative' is in 'neurodegenerative')"
+    },
+    "GLP1": {
+     "in_scope": true,
+     "acknowledged": false,
+     "reading": "in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2021 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule)"
+    }
+   }
+  },
+  {
+   "published": "2023-02-17",
+   "sources": [
+    "JJ91",
+    "JJ96",
+    "JJ102",
+    "JJ108"
+   ],
+   "company": "Johnson & Johnson",
+   "exchange": "NYSE",
+   "fy_label": "FY22",
+   "business_line": "health care products: consumer health, pharmaceutical, and medical devices and diagnostics (three business segments)",
+   "fiscal_year_ends": {
+    "2013": "2013-12-29",
+    "2014": "2014-12-28",
+    "2015": "2016-01-03",
+    "2016": "2017-01-01",
+    "2017": "2017-12-31",
+    "2018": "2018-12-30",
+    "2019": "2019-12-29",
+    "2020": "2021-01-03",
+    "2021": "2022-01-02",
+    "2022": "2023-01-01"
+   },
+   "eps_gaap": {
+    "2013": 4.81,
+    "2014": 5.7,
+    "2015": 5.48,
+    "2016": 5.93,
+    "2017": 0.47,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 7.81,
+    "2022": 6.73
+   },
+   "eps_normalized": {
+    "2013": 4.81,
+    "2014": 5.7,
+    "2015": 5.48,
+    "2016": 5.93,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 7.81,
+    "2022": 6.73
+   },
+   "eps_sources": {
+    "2013": "JJ91",
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ108",
+    "2022": "JJ108"
+   },
+   "revenue_usd_b": {
+    "2013": 71.312,
+    "2014": 74.331,
+    "2015": 70.074,
+    "2016": 71.89,
+    "2017": 76.45,
+    "2018": 81.581,
+    "2019": 82.059,
+    "2020": 82.584,
+    "2021": 93.775,
+    "2022": 94.943
+   },
+   "revenue_sources": {
+    "2013": "JJ91",
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ108",
+    "2022": "JJ108"
+   },
+   "revenue_label": "sales to customers",
+   "diluted_shares_m": {
+    "2013": 2877.0,
+    "2014": 2863.9,
+    "2015": 2812.9,
+    "2016": 2788.9,
+    "2017": 2745.3,
+    "2018": 2728.7,
+    "2019": 2684.3,
+    "2020": 2670.7,
+    "2021": 2674.0,
+    "2022": 2663.9
+   },
+   "shares_sources": {
+    "2013": "JJ91",
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ108",
+    "2022": "JJ108"
+   },
+   "shares_note": "average shares outstanding, diluted, millions (each statement of earnings; the earlier years carried)",
+   "pe_window_start": null,
+   "normalization": "diluted net earnings per share, GAAP, each year from the latest filing that reports it (the statements of earnings of the FY2022 10-K, which reserves Item 6 (2020-2022), the earlier years carried from the latest earlier vintage); the company's EPS 'excluding special items' (adjusted) removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items, so it is not a figure excluding only one-offs and is shown only (the 2008 reading: the NKE FY2007, PFE, BMY, LLY and AMGN rule); no year's listed items in the history reach its net earnings (the AAPL FY2002 test)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 22.88,
+   "prev_fy_pretax_margin_note": "FY22 earnings before provision for taxes on income $21,725M / sales $94,943M (FY2022 10-K)",
+   "prev_fy_gross_margin": 67.26,
+   "prev_fy_sales_growth": 1.2,
+   "prev_fy_us_pct": 3.0,
+   "prev_fy_intl_pct": -0.5,
+   "tax_rate": 0.1742,
+   "tax_note": "FY22 provision for taxes on income $3,784M / pre-tax $21,725M (FY2022 10-K)",
+   "fcf_label": "FY22",
+   "fcf_b": 17.18,
+   "fcf_note": "net cash flows from operating activities $21,194M less additions to property, plant and equipment $4,009M",
+   "cash_b": 23.52,
+   "cash_note": "cash and cash equivalents $14,127M and current marketable securities $9,392M at fiscal year end",
+   "dividend_annual": 4.52,
+   "dividend_note": "$1.130 a quarter: 'On January 3, 2023, the Board of Directors declared a regular cash dividend of $1.13 per share' (FY2022 10-K)",
+   "cash_return_text": "repurchase of common stock $6,035M in FY22 (FY2022 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Pharmaceutical",
+     52.563,
+     1.7
+    ],
+    [
+     "MedTech",
+     27.427,
+     1.4
+    ],
+    [
+     "Consumer Health",
+     14.953,
+     -0.5
+    ]
+   ],
+   "groups_basis": "FY22 sales to customers by segment (FY2022 10-K, segment note)",
+   "why": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 152,700 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2022 10-K); 'This Committee oversees and coordinates the activities of the Company's three business segments: Consumer Health, Pharmaceutical and MedTech (previously referred to as Medical Devices).' (FY2022 10-K); 'Sales of the Company’s largest product, STELARA (ustekinumab), accounted for approximately 10.2% of the Company's total revenues for fiscal 2022.' (FY2022 10-K); 'Sales of the Company’s second largest product, collectively DARZALEX (daratumumab) and DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), accounted for approximately 8.4% of the Company's total revenues for fiscal 2022.' (FY2022 10-K)",
+   "eps_excluded": {
+    "2017": "FY2017 ($0.47 GAAP) is excluded as a distorted year (the AAPL FY2002 test): its Q4 release lists 'a provisional amount of approximately $13.6 billion associated with the recent enactment of tax legislation' among its after-tax special items, more than the year's $1,300M of GAAP net earnings, and no filing publishes a figure excluding only one-offs (the company's adjusted $7.30 also removes the recurring after-tax intangible amortization expense); its own days leave the P/E window (the NKE FY2018 and AMGN FY2017 encoding)"
+   },
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2022 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); its 'eCommerce' is Johnson & Johnson's own channel: 'These products are marketed to the general public and sold online (eCommerce) and to retail outlets and distributors throughout the world.' (Item 1, the Consumer Health segment)"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2022 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A)"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2022 10-K does not contain the words 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2022 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business, and the FY2022 10-K does not contain 'artificial intelligence' or 'generative AI' (its one 'generative' is in 'neurodegenerative')"
+    },
+    "GLP1": {
+     "in_scope": true,
+     "acknowledged": false,
+     "reading": "in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2022 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule)"
+    }
+   }
+  },
+  {
+   "published": "2024-02-20",
+   "sources": [
+    "JJ91",
+    "JJ96",
+    "JJ102",
+    "JJ108",
+    "JJ115"
+   ],
+   "company": "Johnson & Johnson",
+   "exchange": "NYSE",
+   "fy_label": "FY23",
+   "business_line": "health care products: innovative medicine (pharmaceuticals) and MedTech (medical devices) (two business segments)",
+   "fiscal_year_ends": {
+    "2014": "2014-12-28",
+    "2015": "2016-01-03",
+    "2016": "2017-01-01",
+    "2017": "2017-12-31",
+    "2018": "2018-12-30",
+    "2019": "2019-12-29",
+    "2020": "2021-01-03",
+    "2021": "2022-01-02",
+    "2022": "2023-01-01",
+    "2023": "2023-12-31"
+   },
+   "eps_gaap": {
+    "2014": 5.7,
+    "2015": 5.48,
+    "2016": 5.93,
+    "2017": 0.47,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 6.66,
+    "2022": 6.14,
+    "2023": 5.2
+   },
+   "eps_normalized": {
+    "2014": 5.7,
+    "2015": 5.48,
+    "2016": 5.93,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 6.66,
+    "2022": 6.14,
+    "2023": 5.2
+   },
+   "eps_sources": {
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ115",
+    "2023": "JJ115"
+   },
+   "revenue_usd_b": {
+    "2014": 74.331,
+    "2015": 70.074,
+    "2016": 71.89,
+    "2017": 76.45,
+    "2018": 81.581,
+    "2019": 82.059,
+    "2020": 82.584,
+    "2021": 78.74,
+    "2022": 79.99,
+    "2023": 85.159
+   },
+   "revenue_sources": {
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ115",
+    "2023": "JJ115"
+   },
+   "revenue_label": "sales to customers",
+   "diluted_shares_m": {
+    "2014": 2863.9,
+    "2015": 2812.9,
+    "2016": 2788.9,
+    "2017": 2745.3,
+    "2018": 2728.7,
+    "2019": 2684.3,
+    "2020": 2670.7,
+    "2021": 2674.0,
+    "2022": 2663.9,
+    "2023": 2560.4
+   },
+   "shares_sources": {
+    "2014": "JJ91",
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ115",
+    "2023": "JJ115"
+   },
+   "shares_note": "average shares outstanding, diluted, millions (each statement of earnings; the earlier years carried)",
+   "pe_window_start": null,
+   "normalization": "diluted net earnings per share, GAAP from continuing operations, each year from the latest filing that reports it (the statements of earnings of the FY2023 10-K, which reserves Item 6 (2021-2023, from continuing operations), the earlier years carried from the latest earlier vintage); the company's EPS 'excluding special items' (adjusted) removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items, so it is not a figure excluding only one-offs and is shown only (the 2008 reading: the NKE FY2007, PFE, BMY, LLY and AMGN rule); the Consumer Health business (Kenvue Inc.) is a discontinued operation from the Q3 2023 release, after the exchange offer completed on 2023-08-23; from the FY2023 10-K, 2021-2023 are from continuing operations and 2020 and earlier keep Consumer Health as first reported (a seam, as published: the IBM Kyndryl and DTE DT Midstream reading); no year's listed items in the history reach its net earnings (the AAPL FY2002 test)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 17.69,
+   "prev_fy_pretax_margin_note": "FY23 earnings before provision for taxes on income $15,062M / sales $85,159M (FY2023 10-K)",
+   "prev_fy_gross_margin": 68.82,
+   "prev_fy_sales_growth": 6.5,
+   "prev_fy_us_pct": 10.6,
+   "prev_fy_intl_pct": 1.9,
+   "tax_rate": 0.1153,
+   "tax_note": "FY23 provision for taxes on income $1,736M / pre-tax $15,062M (FY2023 10-K)",
+   "fcf_label": "FY23",
+   "fcf_b": 18.25,
+   "fcf_note": "net cash flows from operating activities $22,791M less additions to property, plant and equipment $4,543M",
+   "cash_b": 22.93,
+   "cash_note": "cash and cash equivalents $21,859M and current marketable securities $1,068M at fiscal year end",
+   "dividend_annual": 4.76,
+   "dividend_note": "$1.190 a quarter: 'On January 2, 2024, the Board of Directors declared a regular cash dividend of $1.19 per share' (FY2023 10-K)",
+   "cash_return_text": "repurchase of common stock $5,054M in FY23 (FY2023 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Innovative Medicine",
+     54.759,
+     4.2
+    ],
+    [
+     "MedTech",
+     30.4,
+     10.8
+    ]
+   ],
+   "groups_basis": "FY23 sales to customers by segment (FY2023 10-K, segment note)",
+   "why": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 131,900 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2023 10-K); 'This Committee oversees and coordinates the activities of the Company's two business segments: Innovative Medicine (previously referred to as Pharmaceutical) and MedTech.' (FY2023 10-K); 'Sales of the Company’s largest product, STELARA (ustekinumab) accounted for approximately 12.8% of the Company's total revenues for fiscal 2023.' (FY2023 10-K); 'Sales of the Company’s second largest product, collectively DARZALEX (daratumumab) and DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), accounted for approximately 11.4% of the Company's total revenues for fiscal 2023.' (FY2023 10-K)",
+   "eps_excluded": {
+    "2017": "FY2017 ($0.47 GAAP) is excluded as a distorted year (the AAPL FY2002 test): its Q4 release lists 'a provisional amount of approximately $13.6 billion associated with the recent enactment of tax legislation' among its after-tax special items, more than the year's $1,300M of GAAP net earnings, and no filing publishes a figure excluding only one-offs (the company's adjusted $7.30 also removes the recurring after-tax intangible amortization expense); its own days leave the P/E window (the NKE FY2018 and AMGN FY2017 encoding)"
+   },
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2023 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); the FY2023 10-K, the Consumer Health business separated, does not contain the words 'e-commerce', 'eCommerce' or 'online'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2023 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A)"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2023 10-K does not contain the words 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2023 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business; the FY2023 10-K's AI words are a regulatory and technology risk the company bears, not a substitute for its products: 'as a result of the broad scale release and availability of Artificial Intelligence (AI) technologies such as generative AI, a global trend towards more comprehensive and nuanced regulation' (Item 1A)"
+    },
+    "GLP1": {
+     "in_scope": true,
+     "acknowledged": false,
+     "reading": "in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2023 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule)"
+    }
+   }
+  },
+  {
+   "published": "2025-02-14",
+   "sources": [
+    "JJ91",
+    "JJ96",
+    "JJ102",
+    "JJ108",
+    "JJ115",
+    "JJ121"
+   ],
+   "company": "Johnson & Johnson",
+   "exchange": "NYSE",
+   "fy_label": "FY24",
+   "business_line": "health care products: innovative medicine (pharmaceuticals) and MedTech (medical devices) (two business segments)",
+   "fiscal_year_ends": {
+    "2015": "2016-01-03",
+    "2016": "2017-01-01",
+    "2017": "2017-12-31",
+    "2018": "2018-12-30",
+    "2019": "2019-12-29",
+    "2020": "2021-01-03",
+    "2021": "2022-01-02",
+    "2022": "2023-01-01",
+    "2023": "2023-12-31",
+    "2024": "2024-12-29"
+   },
+   "eps_gaap": {
+    "2015": 5.48,
+    "2016": 5.93,
+    "2017": 0.47,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 6.66,
+    "2022": 6.14,
+    "2023": 5.2,
+    "2024": 5.79
+   },
+   "eps_normalized": {
+    "2015": 5.48,
+    "2016": 5.93,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 6.66,
+    "2022": 6.14,
+    "2023": 5.2,
+    "2024": 5.79
+   },
+   "eps_sources": {
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ121",
+    "2023": "JJ121",
+    "2024": "JJ121"
+   },
+   "revenue_usd_b": {
+    "2015": 70.074,
+    "2016": 71.89,
+    "2017": 76.45,
+    "2018": 81.581,
+    "2019": 82.059,
+    "2020": 82.584,
+    "2021": 78.74,
+    "2022": 79.99,
+    "2023": 85.159,
+    "2024": 88.821
+   },
+   "revenue_sources": {
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ121",
+    "2023": "JJ121",
+    "2024": "JJ121"
+   },
+   "revenue_label": "sales to customers",
+   "diluted_shares_m": {
+    "2015": 2812.9,
+    "2016": 2788.9,
+    "2017": 2745.3,
+    "2018": 2728.7,
+    "2019": 2684.3,
+    "2020": 2670.7,
+    "2021": 2674.0,
+    "2022": 2663.9,
+    "2023": 2560.4,
+    "2024": 2429.4
+   },
+   "shares_sources": {
+    "2015": "JJ91",
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ121",
+    "2023": "JJ121",
+    "2024": "JJ121"
+   },
+   "shares_note": "average shares outstanding, diluted, millions (each statement of earnings; the earlier years carried)",
+   "pe_window_start": null,
+   "normalization": "diluted net earnings per share, GAAP from continuing operations, each year from the latest filing that reports it (the statements of earnings of the FY2024 10-K, which reserves Item 6 (2022-2024, from continuing operations), the earlier years carried from the latest earlier vintage); the company's EPS 'excluding special items' (adjusted) removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items, so it is not a figure excluding only one-offs and is shown only (the 2008 reading: the NKE FY2007, PFE, BMY, LLY and AMGN rule); the Consumer Health business (Kenvue Inc.) is a discontinued operation from the Q3 2023 release, after the exchange offer completed on 2023-08-23; from the FY2023 10-K, 2021-2023 are from continuing operations and 2020 and earlier keep Consumer Health as first reported (a seam, as published: the IBM Kyndryl and DTE DT Midstream reading); no year's listed items in the history reach its net earnings (the AAPL FY2002 test)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 18.79,
+   "prev_fy_pretax_margin_note": "FY24 earnings before provision for taxes on income $16,687M / sales $88,821M (FY2024 10-K)",
+   "prev_fy_gross_margin": 69.07,
+   "prev_fy_sales_growth": 4.3,
+   "prev_fy_us_pct": 8.3,
+   "prev_fy_intl_pct": -0.5,
+   "tax_rate": 0.1571,
+   "tax_note": "FY24 provision for taxes on income $2,621M / pre-tax $16,687M (FY2024 10-K)",
+   "fcf_label": "FY24",
+   "fcf_b": 19.84,
+   "fcf_note": "net cash flows from operating activities $24,266M less additions to property, plant and equipment $4,424M",
+   "cash_b": 24.52,
+   "cash_note": "cash and cash equivalents $24,105M and current marketable securities $417M at fiscal year end",
+   "dividend_annual": 4.96,
+   "dividend_note": "$1.240 a quarter: 'On January 2, 2025, the Board of Directors declared a regular cash dividend of $1.24 per share' (FY2024 10-K)",
+   "cash_return_text": "repurchase of common stock $2,432M in FY24 (FY2024 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Innovative Medicine",
+     56.964,
+     4.0
+    ],
+    [
+     "MedTech",
+     31.857,
+     4.8
+    ]
+   ],
+   "groups_basis": "FY24 sales to customers by segment (FY2024 10-K, segment note)",
+   "why": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 138,100 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2024 10-K); 'The Company is organized into two business segments: Innovative Medicine and MedTech.' (FY2024 10-K); 'Sales of the Company’s largest product, collectively DARZALEX (daratumumab) and DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), accounted for approximately 13.1% of the Company's total revenues for fiscal 2024.' (FY2024 10-K); 'Sales of the Company’s second largest product, STELARA (ustekinumab) accounted for approximately 11.7% of the Company's total revenues for fiscal 2024.' (FY2024 10-K)",
+   "eps_excluded": {
+    "2017": "FY2017 ($0.47 GAAP) is excluded as a distorted year (the AAPL FY2002 test): its Q4 release lists 'a provisional amount of approximately $13.6 billion associated with the recent enactment of tax legislation' among its after-tax special items, more than the year's $1,300M of GAAP net earnings, and no filing publishes a figure excluding only one-offs (the company's adjusted $7.30 also removes the recurring after-tax intangible amortization expense); its own days leave the P/E window (the NKE FY2018 and AMGN FY2017 encoding)"
+   },
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2024 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); the FY2024 10-K, the Consumer Health business separated, does not contain the words 'e-commerce', 'eCommerce' or 'online'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2024 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A)"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2024 10-K does not contain the words 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2024 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business; the FY2024 10-K's AI words are a regulatory and technology risk the company bears, not a substitute for its products: 'as a result of the broad scale release and availability of Artificial Intelligence (AI) technologies such as generative AI, a global trend towards more comprehensive and nuanced regulation' (Item 1A)"
+    },
+    "GLP1": {
+     "in_scope": true,
+     "acknowledged": false,
+     "reading": "in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2024 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule)"
+    }
+   }
+  },
+  {
+   "published": "2026-02-12",
+   "sources": [
+    "JJ91",
+    "JJ96",
+    "JJ102",
+    "JJ108",
+    "JJ115",
+    "JJ121",
+    "JJ126"
+   ],
+   "company": "Johnson & Johnson",
+   "exchange": "NYSE",
+   "fy_label": "FY25",
+   "business_line": "health care products: innovative medicine (pharmaceuticals) and MedTech (medical devices) (two business segments)",
+   "fiscal_year_ends": {
+    "2016": "2017-01-01",
+    "2017": "2017-12-31",
+    "2018": "2018-12-30",
+    "2019": "2019-12-29",
+    "2020": "2021-01-03",
+    "2021": "2022-01-02",
+    "2022": "2023-01-01",
+    "2023": "2023-12-31",
+    "2024": "2024-12-29",
+    "2025": "2025-12-28"
+   },
+   "eps_gaap": {
+    "2016": 5.93,
+    "2017": 0.47,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 6.66,
+    "2022": 6.14,
+    "2023": 5.2,
+    "2024": 5.79,
+    "2025": 11.03
+   },
+   "eps_normalized": {
+    "2016": 5.93,
+    "2018": 5.61,
+    "2019": 5.63,
+    "2020": 5.51,
+    "2021": 6.66,
+    "2022": 6.14,
+    "2023": 5.2,
+    "2024": 5.79,
+    "2025": 11.03
+   },
+   "eps_sources": {
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ121",
+    "2023": "JJ126",
+    "2024": "JJ126",
+    "2025": "JJ126"
+   },
+   "revenue_usd_b": {
+    "2016": 71.89,
+    "2017": 76.45,
+    "2018": 81.581,
+    "2019": 82.059,
+    "2020": 82.584,
+    "2021": 78.74,
+    "2022": 79.99,
+    "2023": 85.159,
+    "2024": 88.821,
+    "2025": 94.193
+   },
+   "revenue_sources": {
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ121",
+    "2023": "JJ126",
+    "2024": "JJ126",
+    "2025": "JJ126"
+   },
+   "revenue_label": "sales to customers",
+   "diluted_shares_m": {
+    "2016": 2788.9,
+    "2017": 2745.3,
+    "2018": 2728.7,
+    "2019": 2684.3,
+    "2020": 2670.7,
+    "2021": 2674.0,
+    "2022": 2663.9,
+    "2023": 2560.4,
+    "2024": 2429.4,
+    "2025": 2429.4
+   },
+   "shares_sources": {
+    "2016": "JJ91",
+    "2017": "JJ91",
+    "2018": "JJ96",
+    "2019": "JJ102",
+    "2020": "JJ108",
+    "2021": "JJ115",
+    "2022": "JJ121",
+    "2023": "JJ126",
+    "2024": "JJ126",
+    "2025": "JJ126"
+   },
+   "shares_note": "average shares outstanding, diluted, millions (each statement of earnings; the earlier years carried)",
+   "pe_window_start": null,
+   "normalization": "diluted net earnings per share, GAAP from continuing operations, each year from the latest filing that reports it (the statements of earnings of the FY2025 10-K, which reserves Item 6 (2023-2025, from continuing operations), the earlier years carried from the latest earlier vintage); the company's EPS 'excluding special items' (adjusted) removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items, so it is not a figure excluding only one-offs and is shown only (the 2008 reading: the NKE FY2007, PFE, BMY, LLY and AMGN rule); the Consumer Health business (Kenvue Inc.) is a discontinued operation from the Q3 2023 release, after the exchange offer completed on 2023-08-23; from the FY2023 10-K, 2021-2023 are from continuing operations and 2020 and earlier keep Consumer Health as first reported (a seam, as published: the IBM Kyndryl and DTE DT Midstream reading); no year's listed items in the history reach its net earnings (the AAPL FY2002 test)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 34.59,
+   "prev_fy_pretax_margin_note": "FY25 earnings before provision for taxes on income $32,581M / sales $94,193M (FY2025 10-K)",
+   "prev_fy_gross_margin": 67.88,
+   "prev_fy_sales_growth": 6.0,
+   "prev_fy_us_pct": 6.9,
+   "prev_fy_intl_pct": 5.0,
+   "tax_rate": 0.1773,
+   "tax_note": "FY25 provision for taxes on income $5,777M / pre-tax $32,581M (FY2025 10-K)",
+   "fcf_label": "FY25",
+   "fcf_b": 19.7,
+   "fcf_note": "net cash flows from operating activities $24,530M less additions to property, plant and equipment $4,832M",
+   "cash_b": 20.1,
+   "cash_note": "cash and cash equivalents $19,709M and current marketable securities $393M at fiscal year end",
+   "dividend_annual": 5.2,
+   "dividend_note": "$1.300 a quarter: 'On January 2, 2026, the Board of Directors declared a regular cash dividend of $1.30 per share' (FY2025 10-K)",
+   "cash_return_text": "repurchase of common stock $5,953M in FY25 (FY2025 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Innovative Medicine",
+     60.401,
+     6.0
+    ],
+    [
+     "MedTech",
+     33.792,
+     6.1
+    ]
+   ],
+   "groups_basis": "FY25 sales to customers by segment (FY2025 10-K, segment note)",
+   "why": "'Johnson & Johnson and its subsidiaries (the Company) have approximately 138,200 employees worldwide engaged in the research and development, manufacture and sale of a broad range of products in the healthcare field.' (FY2025 10-K); 'The Company is organized into two business segments: Innovative Medicine and MedTech.' (FY2025 10-K); 'Sales of the Company’s largest product, collectively DARZALEX (daratumumab) and DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), accounted for approximately 15.0% of the Company's total revenues for fiscal 2025.' (FY2025 10-K); 'Sales of the Company’s second largest product, STELARA (ustekinumab) accounted for approximately 6.5% of the Company's total revenues for fiscal 2025.' (FY2025 10-K)",
+   "eps_excluded": {
+    "2017": "FY2017 ($0.47 GAAP) is excluded as a distorted year (the AAPL FY2002 test): its Q4 release lists 'a provisional amount of approximately $13.6 billion associated with the recent enactment of tax legislation' among its after-tax special items, more than the year's $1,300M of GAAP net earnings, and no filing publishes a figure excluding only one-offs (the company's adjusted $7.30 also removes the recurring after-tax intangible amortization expense); its own days leave the P/E window (the NKE FY2018 and AMGN FY2017 encoding)"
+   },
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2025 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading); the FY2025 10-K, the Consumer Health business separated, does not contain the words 'e-commerce', 'eCommerce' or 'online'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2025 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; its climate words are a risk to the business itself: 'Climate change resulting from increased concentrations of carbon dioxide and other greenhouse gases in the atmosphere could present risks to our operations' (Item 1A)"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2025 10-K does not contain the words 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges, remittance) names no health care products business, and the FY2025 10-K does not contain 'crypto', 'blockchain', 'bitcoin' or 'digital currency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content) names no health care products business; the FY2025 10-K's AI words are a regulatory and technology risk the company bears, not a substitute for its products: 'as a result of the broad scale release and availability of Artificial Intelligence (AI) technologies such as generative AI, a global trend towards more comprehensive and nuanced regulation' (Item 1A)"
+    },
+    "GLP1": {
+     "in_scope": true,
+     "acknowledged": false,
+     "reading": "in scope (its scope names cardio devices, and the MedTech segment sells cardiovascular devices), but off the watch list: the FY2025 10-K does not contain 'GLP-1', 'obesity', 'weight loss' or 'bariatric', so no company filing acknowledges it (the PEP, MNST, ABT and BSX GLP1 rule)"
     }
    }
   }
@@ -5854,6 +7037,975 @@
    "cash_return_text": "the release reports no share repurchases",
    "next_print": "Q4 2021 print (late January)",
    "eps_note": "GAAP diluted EPS $1.37 against $1.33; the company's adjusted EPS $2.60 against $2.20 (shown only)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-01-25",
+   "source": "JJ101",
+   "release": "Jan 25",
+   "release_time": "8-K accepted 2022-01-25 08:00 ET, before the open",
+   "raw": {
+    "rev_m": 24804.0,
+    "rev_prior_m": 22475.0,
+    "ps_m": 24804.0,
+    "ps_prior_m": 22475.0,
+    "cos_m": 7955.0,
+    "cos_prior_m": 7814.0,
+    "pretax_m": 4836.0,
+    "pretax_prior_m": 1647.0,
+    "diluted_shares_m": 2670.2,
+    "us_m": 12163.0,
+    "us_prior_m": 11809.0,
+    "intl_m": 12641.0,
+    "intl_prior_m": 10666.0
+   },
+   "sales_b": 24.804,
+   "sales_pct": 10.4,
+   "us_pct": 3.0,
+   "intl_pct": 18.5,
+   "geo_note": "U.S. sales $12,163M against $11,809M (+3.0% as stated), international $12,641M against $10,666M (+18.5% as stated: +21.2% operational, -2.7% currency; the supplementary sales data)",
+   "gross_margin": 67.93,
+   "gross_margin_bp": 269.6,
+   "pretax_margin": 19.5,
+   "pretax_margin_bp": 1216.9,
+   "eps_q": 1.77,
+   "eps_q_prior": 0.65,
+   "diluted_shares_m": 2670.2,
+   "lc_pct": 11.6,
+   "lc_note": "the supplementary sales data's worldwide operations column: +11.6% (the release's text states it in other words)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q1 2022 print (mid-April)",
+   "eps_note": "GAAP diluted EPS $1.77 against $0.65; the company's adjusted EPS $2.13 against $1.86 (shown only)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 7.81,
+    "revenue_usd_b": 93.775,
+    "revenue_label": "sales to customers",
+    "diluted_shares_m": 2674.0,
+    "normalization_note": "FY21 $7.81 GAAP diluted EPS from the Q4 2021 release (the company's adjusted EPS also removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items: not only one-offs, so shown only); the release's reconciliation lists, before tax, besides the recurring intangible amortization: Litigation expense, net 2,328; IPR&D 900; Restructuring related 473; Acquisition, integration and divestiture related -478; (Gains)/losses on securities -533; Medical Device Regulation 234; Consumer Health separation costs 67 ($M); the charges, $4,002M, are 19% of the year's GAAP net earnings of $20,878M, under them, so the year is not distorted (the AAPL FY2002 test); the benefits, $1,011M, are under half of them, so the mirror test is not met either",
+    "pretax_margin": 24.29,
+    "pretax_margin_note": "FY21 earnings before provision for taxes on income $22,776M / sales $93,775M (Q4 2021 release)",
+    "gross_margin": 68.16,
+    "sales_growth": 13.6,
+    "us_pct": 9.3,
+    "intl_pct": 18.2,
+    "tax_rate": 0.0833,
+    "tax_note": "FY21 provision for taxes on income $1,898M / pre-tax $22,776M"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-19",
+   "source": "JJ103",
+   "release": "Apr 19",
+   "release_time": "8-K accepted 2022-04-19 07:56 ET, before the open",
+   "raw": {
+    "rev_m": 23426.0,
+    "rev_prior_m": 22321.0,
+    "ps_m": 23426.0,
+    "ps_prior_m": 22321.0,
+    "cos_m": 7598.0,
+    "cos_prior_m": 7063.0,
+    "pretax_m": 5862.0,
+    "pretax_prior_m": 7429.0,
+    "diluted_shares_m": 2666.5,
+    "us_m": 11414.0,
+    "us_prior_m": 11111.0,
+    "intl_m": 12012.0,
+    "intl_prior_m": 11210.0
+   },
+   "sales_b": 23.426,
+   "sales_pct": 5.0,
+   "us_pct": 2.7,
+   "intl_pct": 7.2,
+   "geo_note": "U.S. sales $11,414M against $11,111M (+2.7% as stated), international $12,012M against $11,210M (+7.2% as stated: +12.6% operational, -5.4% currency; the supplementary sales data)",
+   "gross_margin": 67.57,
+   "gross_margin_bp": -79.1,
+   "pretax_margin": 25.02,
+   "pretax_margin_bp": -825.9,
+   "eps_q": 1.93,
+   "eps_q_prior": 2.32,
+   "diluted_shares_m": 2666.5,
+   "lc_pct": 7.7,
+   "lc_note": "'operational growth of 7.7%' (the supplementary sales data's worldwide operations column: +7.7%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q2 2022 print (mid-July)",
+   "eps_note": "GAAP diluted EPS $1.93 against $2.32; the company's adjusted EPS $2.67 against $2.59 (shown only)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-19",
+   "source": "JJ105",
+   "release": "Jul 19",
+   "release_time": "8-K accepted 2022-07-19 07:59 ET, before the open",
+   "raw": {
+    "rev_m": 24020.0,
+    "rev_prior_m": 23312.0,
+    "ps_m": 24020.0,
+    "ps_prior_m": 23312.0,
+    "cos_m": 7919.0,
+    "cos_prior_m": 7587.0,
+    "pretax_m": 5840.0,
+    "pretax_prior_m": 6662.0,
+    "diluted_shares_m": 2667.9,
+    "us_m": 12197.0,
+    "us_prior_m": 11919.0,
+    "intl_m": 11823.0,
+    "intl_prior_m": 11393.0
+   },
+   "sales_b": 24.02,
+   "sales_pct": 3.0,
+   "us_pct": 2.3,
+   "intl_pct": 3.8,
+   "geo_note": "U.S. sales $12,197M against $11,919M (+2.3% as stated), international $11,823M against $11,393M (+3.8% as stated: +13.9% operational, -10.1% currency; the supplementary sales data)",
+   "gross_margin": 67.03,
+   "gross_margin_bp": -42.3,
+   "pretax_margin": 24.31,
+   "pretax_margin_bp": -426.4,
+   "eps_q": 1.8,
+   "eps_q_prior": 2.35,
+   "diluted_shares_m": 2667.9,
+   "lc_pct": 8.0,
+   "lc_note": "'operational growth of 8.0%' (the supplementary sales data's worldwide operations column: +8.0%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q3 2022 print (mid-October)",
+   "eps_note": "GAAP diluted EPS $1.80 against $2.35; the company's adjusted EPS $2.59 against $2.48 (shown only)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-18",
+   "source": "JJ106",
+   "release": "Oct 18",
+   "release_time": "8-K accepted 2022-10-18 07:54 ET, before the open",
+   "raw": {
+    "rev_m": 23791.0,
+    "rev_prior_m": 23338.0,
+    "ps_m": 23791.0,
+    "ps_prior_m": 23338.0,
+    "cos_m": 7807.0,
+    "cos_prior_m": 7250.0,
+    "pretax_m": 5822.0,
+    "pretax_prior_m": 3849.0,
+    "diluted_shares_m": 2661.3,
+    "us_m": 12453.0,
+    "us_prior_m": 11963.0,
+    "intl_m": 11338.0,
+    "intl_prior_m": 11375.0
+   },
+   "sales_b": 23.791,
+   "sales_pct": 1.9,
+   "us_pct": 4.1,
+   "intl_pct": -0.3,
+   "geo_note": "U.S. sales $12,453M against $11,963M (+4.1% as stated), international $11,338M against $11,375M (-0.3% as stated: +12.3% operational, -12.6% currency; the supplementary sales data)",
+   "gross_margin": 67.19,
+   "gross_margin_bp": -175.0,
+   "pretax_margin": 24.47,
+   "pretax_margin_bp": 797.9,
+   "eps_q": 1.68,
+   "eps_q_prior": 1.37,
+   "diluted_shares_m": 2661.3,
+   "lc_pct": 8.1,
+   "lc_note": "'operational growth of 8.1%' (the supplementary sales data's worldwide operations column: +8.1%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q4 2022 print (late January)",
+   "eps_note": "GAAP diluted EPS $1.68 against $1.37; the company's adjusted EPS $2.55 against $2.60 (shown only)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-01-24",
+   "source": "JJ107",
+   "release": "Jan 24",
+   "release_time": "8-K accepted 2023-01-24 07:44 ET, before the open",
+   "raw": {
+    "rev_m": 23706.0,
+    "rev_prior_m": 24804.0,
+    "ps_m": 23706.0,
+    "ps_prior_m": 24804.0,
+    "cos_m": 7765.0,
+    "cos_prior_m": 7955.0,
+    "pretax_m": 4201.0,
+    "pretax_prior_m": 4836.0,
+    "diluted_shares_m": 2650.1,
+    "us_m": 12516.0,
+    "us_prior_m": 12163.0,
+    "intl_m": 11190.0,
+    "intl_prior_m": 12641.0
+   },
+   "sales_b": 23.706,
+   "sales_pct": -4.4,
+   "us_pct": 2.9,
+   "intl_pct": -11.5,
+   "geo_note": "U.S. sales $12,516M against $12,163M (+2.9% as stated), international $11,190M against $12,641M (-11.5% as stated: -1.1% operational, -10.4% currency; the supplementary sales data)",
+   "gross_margin": 67.24,
+   "gross_margin_bp": -68.4,
+   "pretax_margin": 17.72,
+   "pretax_margin_bp": -177.6,
+   "eps_q": 1.33,
+   "eps_q_prior": 1.77,
+   "diluted_shares_m": 2650.1,
+   "lc_pct": 0.9,
+   "lc_note": "the supplementary sales data's worldwide operations column: +0.9% (the release's text states it in other words)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q1 2023 print (mid-April)",
+   "eps_note": "GAAP diluted EPS $1.33 against $1.77; the company's adjusted EPS $2.35 against $2.13 (shown only)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 6.73,
+    "revenue_usd_b": 94.943,
+    "revenue_label": "sales to customers",
+    "diluted_shares_m": 2663.9,
+    "normalization_note": "FY22 $6.73 GAAP diluted EPS from the Q4 2022 release (the company's adjusted EPS also removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items: not only one-offs, so shown only); the release's reconciliation lists, before tax, besides the recurring intangible amortization: Litigation related 866; IPR&D 783; Restructuring related 463; Acquisition, integration and divestiture related 196; (Gains)/losses on securities 690; Medical Device Regulation 296; COVID-19 Vaccine related costs 1,474; Consumer Health separation costs 1,089 ($M); the charges, $5,857M, are 33% of the year's GAAP net earnings of $17,941M, under them, so the year is not distorted (the AAPL FY2002 test)",
+    "pretax_margin": 22.88,
+    "pretax_margin_note": "FY22 earnings before provision for taxes on income $21,725M / sales $94,943M (Q4 2022 release)",
+    "gross_margin": 67.26,
+    "sales_growth": 1.2,
+    "us_pct": 3.0,
+    "intl_pct": -0.5,
+    "tax_rate": 0.1742,
+    "tax_note": "FY22 provision for taxes on income $3,784M / pre-tax $21,725M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-18",
+   "source": "JJ109",
+   "release": "Apr 18",
+   "release_time": "8-K accepted 2023-04-18 07:29 ET, before the open",
+   "raw": {
+    "rev_m": 24746.0,
+    "rev_prior_m": 23426.0,
+    "ps_m": 24746.0,
+    "ps_prior_m": 23426.0,
+    "cos_m": 8395.0,
+    "cos_prior_m": 7598.0,
+    "pretax_m": -737.0,
+    "pretax_prior_m": 5862.0,
+    "diluted_shares_m": 2605.5,
+    "us_m": 12517.0,
+    "us_prior_m": 11414.0,
+    "intl_m": 12229.0,
+    "intl_prior_m": 12012.0
+   },
+   "sales_b": 24.746,
+   "sales_pct": 5.6,
+   "us_pct": 9.7,
+   "intl_pct": 1.8,
+   "geo_note": "U.S. sales $12,517M against $11,414M (+9.7% as stated), international $12,229M against $12,012M (+1.8% as stated: +8.3% operational, -6.5% currency; the supplementary sales data)",
+   "gross_margin": 66.08,
+   "gross_margin_bp": -149.1,
+   "pretax_margin": -2.98,
+   "pretax_margin_bp": -2800.2,
+   "eps_q": -0.03,
+   "eps_q_prior": 1.93,
+   "diluted_shares_m": 2605.5,
+   "lc_pct": 9.0,
+   "lc_note": "'operational growth of 9.0%' (the supplementary sales data's worldwide operations column: +9.0%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q2 2023 print (mid-July)",
+   "eps_note": "GAAP diluted EPS -0.03 against +1.93 (a loss quarter on basic shares, as published); the company's adjusted EPS $2.68 against $2.67 (shown only)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-20",
+   "source": "JJ110",
+   "release": "Jul 20",
+   "release_time": "8-K accepted 2023-07-20 07:15 ET, before the open",
+   "raw": {
+    "rev_m": 25530.0,
+    "rev_prior_m": 24020.0,
+    "ps_m": 25530.0,
+    "ps_prior_m": 24020.0,
+    "cos_m": 8212.0,
+    "cos_prior_m": 7919.0,
+    "pretax_m": 6762.0,
+    "pretax_prior_m": 5840.0,
+    "diluted_shares_m": 2625.7,
+    "us_m": 13444.0,
+    "us_prior_m": 12197.0,
+    "intl_m": 12086.0,
+    "intl_prior_m": 11823.0
+   },
+   "sales_b": 25.53,
+   "sales_pct": 6.3,
+   "us_pct": 10.2,
+   "intl_pct": 2.2,
+   "geo_note": "U.S. sales $13,444M against $12,197M (+10.2% as stated), international $12,086M against $11,823M (+2.2% as stated: +4.7% operational, -2.5% currency; the supplementary sales data)",
+   "gross_margin": 67.83,
+   "gross_margin_bp": 80.2,
+   "pretax_margin": 26.49,
+   "pretax_margin_bp": 217.3,
+   "eps_q": 1.96,
+   "eps_q_prior": 1.8,
+   "diluted_shares_m": 2625.7,
+   "lc_pct": 7.5,
+   "lc_note": "'operational growth of 7.5%' (the supplementary sales data's worldwide operations column: +7.5%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q3 2023 print (mid-October)",
+   "eps_note": "GAAP diluted EPS $1.96 against $1.80; the company's adjusted EPS $2.80 against $2.59 (shown only)",
+   "note": "Consumer Health still consolidated, as published; the release: 'Johnson & Johnson intends to \"split off\" Kenvue shares through an exchange offer as the form of its next step in the separation, subject to market conditions' (pending, text only)",
+   "restated": [
+    {
+     "published": "2023-08-30",
+     "source": "JJ111",
+     "raw": {
+      "rev_m": 21519.0,
+      "rev_prior_m": 20215.0,
+      "ps_m": 21519.0,
+      "ps_prior_m": 20215.0,
+      "cos_m": 6462.0,
+      "cos_prior_m": 6322.0,
+      "pretax_m": 6306.0,
+      "pretax_prior_m": 5144.0,
+      "diluted_shares_m": 2625.7,
+      "us_m": 11657.0,
+      "us_prior_m": 10510.0,
+      "intl_m": 9862.0,
+      "intl_prior_m": 9705.0
+     },
+     "sales_b": 21.519,
+     "sales_pct": 6.5,
+     "us_pct": 10.9,
+     "intl_pct": 1.6,
+     "geo_note": "U.S. sales $11,657M against $10,510M (+10.9% as stated), international $9,862M against $9,705M (+1.6% as stated: +3.8% operational, -2.2% currency; the 8-K of 2023-08-30's recast supplementary sales data)",
+     "gross_margin": 69.97,
+     "gross_margin_bp": 124.5,
+     "pretax_margin": 29.3,
+     "pretax_margin_bp": 385.8,
+     "eps_q": 2.05,
+     "eps_q_prior": 1.6,
+     "diluted_shares_m": 2625.7,
+     "lc_pct": 7.5,
+     "lc_note": "the recast supplementary sales data's worldwide operations column: +7.5% (the 8-K of 2023-08-30)",
+     "eps_note": "GAAP diluted EPS from continuing operations $2.05 against $1.60 (as recast); the company's adjusted EPS shown in the recast reconciliation (shown only)",
+     "note": "recast by the 8-K of 2023-08-30 (Item 2.02, before the open): 'Johnson & Johnson completed an exchange offer to finalize the separation of Kenvue Inc. (the \"Kenvue Separation\").' 'Unless otherwise noted, the financial results and earnings guidance included below have been recast to reflect the continuing operations of Johnson & Johnson.' (Exhibit 99.1); the quarter and its year-ago quarter from continuing operations, Consumer Health discontinued"
+    }
+   ]
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-17",
+   "source": "JJ112",
+   "release": "Oct 17",
+   "release_time": "8-K accepted 2023-10-17 07:33 ET, before the open",
+   "raw": {
+    "rev_m": 21351.0,
+    "rev_prior_m": 19996.0,
+    "ps_m": 21351.0,
+    "ps_prior_m": 19996.0,
+    "cos_m": 6606.0,
+    "cos_prior_m": 6172.0,
+    "pretax_m": 5217.0,
+    "pretax_prior_m": 5172.0,
+    "diluted_shares_m": 2549.7,
+    "us_m": 11996.0,
+    "us_prior_m": 10794.0,
+    "intl_m": 9355.0,
+    "intl_prior_m": 9202.0
+   },
+   "sales_b": 21.351,
+   "sales_pct": 6.8,
+   "us_pct": 11.1,
+   "intl_pct": 1.7,
+   "geo_note": "U.S. sales $11,996M against $10,794M (+11.1% as stated), international $9,355M against $9,202M (+1.6% as stated: +0.7% operational, +0.9% currency; the supplementary sales data)",
+   "gross_margin": 69.06,
+   "gross_margin_bp": -7.4,
+   "pretax_margin": 24.43,
+   "pretax_margin_bp": -143.1,
+   "eps_q": 1.69,
+   "eps_q_prior": 1.62,
+   "diluted_shares_m": 2549.7,
+   "lc_pct": 6.4,
+   "lc_note": "'operational growth of 6.4%' (the supplementary sales data's worldwide operations column: +6.4%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q4 2023 print (late January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.69 against $1.62; the company's adjusted EPS $2.66 against $2.23 (shown only)",
+   "note": "the year-ago quarter is from continuing operations, as the 8-K of 2023-08-30 recast it (Consumer Health, Kenvue, discontinued); from this release Consumer Health (Kenvue Inc.) is a discontinued operation, after the exchange offer completed on 2023-08-23; the quarter's figures are continuing operations, as published"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-23",
+   "source": "JJ114",
+   "release": "Jan 23",
+   "release_time": "8-K accepted 2024-01-23 07:45 ET, before the open",
+   "raw": {
+    "rev_m": 21395.0,
+    "rev_prior_m": 19939.0,
+    "ps_m": 21395.0,
+    "ps_prior_m": 19939.0,
+    "cos_m": 6798.0,
+    "cos_prior_m": 6084.0,
+    "pretax_m": 4826.0,
+    "pretax_prior_m": 3840.0,
+    "diluted_shares_m": 2430.7,
+    "us_m": 12009.0,
+    "us_prior_m": 10820.0,
+    "intl_m": 9386.0,
+    "intl_prior_m": 9119.0
+   },
+   "sales_b": 21.395,
+   "sales_pct": 7.3,
+   "us_pct": 11.0,
+   "intl_pct": 2.9,
+   "geo_note": "U.S. sales $12,009M against $10,820M (+11.0% as stated), international $9,386M against $9,119M (+2.9% as stated: +2.7% operational, +0.2% currency; the supplementary sales data)",
+   "gross_margin": 68.23,
+   "gross_margin_bp": -126.1,
+   "pretax_margin": 22.56,
+   "pretax_margin_bp": 329.8,
+   "eps_q": 1.7,
+   "eps_q_prior": 1.22,
+   "diluted_shares_m": 2430.7,
+   "lc_pct": 7.2,
+   "lc_note": "'operational growth of 7.2%' (the supplementary sales data's worldwide operations column: +7.2%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q1 2024 print (mid-April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.70 against $1.22; the company's adjusted EPS $2.29 against $2.05 (shown only)",
+   "note": "the year-ago quarter is from continuing operations, as the 8-K of 2023-08-30 recast it (Consumer Health, Kenvue, discontinued)",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 5.2,
+    "revenue_usd_b": 85.159,
+    "revenue_label": "sales to customers",
+    "diluted_shares_m": 2560.4,
+    "normalization_note": "FY23 $5.20 GAAP diluted EPS from continuing operations from the Q4 2023 release (the company's adjusted EPS also removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items: not only one-offs, so shown only); the release's reconciliation lists, before tax, besides the recurring intangible amortization: Litigation related 7,152; COVID-19 Vaccine related costs 663; Restructuring related 798; Medical Device Regulation 311; Acquisition, integration and divestiture related 339; (Gains)/losses on securities 641; IPR&D impairments 313 ($M); the charges, $10,217M, are 77% of the year's GAAP net earnings from continuing operations of $13,326M, under them, so the year is not distorted (the AAPL FY2002 test)",
+    "pretax_margin": 17.69,
+    "pretax_margin_note": "FY23 earnings before provision for taxes on income $15,062M / sales $85,159M (Q4 2023 release)",
+    "gross_margin": 68.82,
+    "sales_growth": 6.5,
+    "us_pct": 10.6,
+    "intl_pct": 1.9,
+    "tax_rate": 0.1153,
+    "tax_note": "FY23 provision for taxes on income $1,736M / pre-tax $15,062M",
+    "restates_eps": {
+     "2022": 6.14
+    },
+    "restates_eps_note": "FY22 $6.14 GAAP diluted EPS from continuing operations, as the Q4 2023 release prints it (Consumer Health discontinued)",
+    "restates_revenue": {
+     "2022": 79.99
+    },
+    "restates_revenue_note": "FY22 sales $79,990M from continuing operations (Q4 2023 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-16",
+   "source": "JJ116",
+   "release": "Apr 16",
+   "release_time": "8-K accepted 2024-04-16 07:06 ET, before the open",
+   "raw": {
+    "rev_m": 21383.0,
+    "rev_prior_m": 20894.0,
+    "ps_m": 21383.0,
+    "ps_prior_m": 20894.0,
+    "cos_m": 6511.0,
+    "cos_prior_m": 6687.0,
+    "pretax_m": 6440.0,
+    "pretax_prior_m": -1287.0,
+    "diluted_shares_m": 2430.1,
+    "us_m": 11620.0,
+    "us_prior_m": 10782.0,
+    "intl_m": 9763.0,
+    "intl_prior_m": 10112.0
+   },
+   "sales_b": 21.383,
+   "sales_pct": 2.3,
+   "us_pct": 7.8,
+   "intl_pct": -3.5,
+   "geo_note": "U.S. sales $11,620M against $10,782M (+7.8% as stated), international $9,763M against $10,112M (-3.4% as stated: -0.3% operational, -3.1% currency; the supplementary sales data)",
+   "gross_margin": 69.55,
+   "gross_margin_bp": 155.5,
+   "pretax_margin": 30.12,
+   "pretax_margin_bp": 3627.7,
+   "eps_q": 2.2,
+   "eps_q_prior": -0.19,
+   "diluted_shares_m": 2430.1,
+   "lc_pct": 3.9,
+   "lc_note": "'operational growth of 3.9%' (the supplementary sales data's worldwide operations column: +3.9%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q2 2024 print (mid-July)",
+   "eps_note": "GAAP diluted EPS from continuing operations +2.20 against -0.19 (a loss quarter on basic shares, as published); the company's adjusted EPS $2.71 against $2.41 (shown only)",
+   "note": "the year-ago quarter is from continuing operations, as the 8-K of 2023-08-30 recast it (Consumer Health, Kenvue, discontinued)",
+   "restated": [
+    {
+     "published": "2024-05-01",
+     "source": "JJ117",
+     "raw": {
+      "pretax_m": 3714.0
+     },
+     "pretax_margin": 17.37,
+     "pretax_margin_bp": 2352.9,
+     "eps_q": 1.34,
+     "eps_note": "GAAP diluted EPS from continuing operations $1.34 against -0.19 (as revised); the company's adjusted EPS unchanged by the revision (shown only)",
+     "note": "revised by the 8-K of 2024-05-01 (before the open): 'On May 1, 2024, Johnson & Johnson issued the attached earnings schedules for the first quarter ended March 31, 2024. These schedules have been amended to reflect the information referenced in Item 7.01' (the proposed plan of reorganization for the talc claims, Item 7.01); pre-tax earnings $6,440M to $3,714M and GAAP diluted EPS $2.20 to $1.34, sales and cost of products sold unchanged"
+    }
+   ]
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-17",
+   "source": "JJ118",
+   "release": "Jul 17",
+   "release_time": "8-K accepted 2024-07-17 08:14 ET, before the open",
+   "raw": {
+    "rev_m": 22447.0,
+    "rev_prior_m": 21519.0,
+    "ps_m": 22447.0,
+    "ps_prior_m": 21519.0,
+    "cos_m": 6869.0,
+    "cos_prior_m": 6462.0,
+    "pretax_m": 5748.0,
+    "pretax_prior_m": 6306.0,
+    "diluted_shares_m": 2422.0,
+    "us_m": 12569.0,
+    "us_prior_m": 11657.0,
+    "intl_m": 9878.0,
+    "intl_prior_m": 9862.0
+   },
+   "sales_b": 22.447,
+   "sales_pct": 4.3,
+   "us_pct": 7.8,
+   "intl_pct": 0.2,
+   "geo_note": "U.S. sales $12,569M against $11,657M (+7.8% as stated), international $9,878M against $9,862M (+0.2% as stated: +5.1% operational, -4.9% currency; the supplementary sales data)",
+   "gross_margin": 69.4,
+   "gross_margin_bp": -57.2,
+   "pretax_margin": 25.61,
+   "pretax_margin_bp": -369.7,
+   "eps_q": 1.93,
+   "eps_q_prior": 2.05,
+   "diluted_shares_m": 2422.0,
+   "lc_pct": 6.6,
+   "lc_note": "'operational growth of 6.6%' (the supplementary sales data's worldwide operations column: +6.6%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q3 2024 print (mid-October)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.93 against $2.05; the company's adjusted EPS $2.82 against $2.56 (shown only)",
+   "note": "the year-ago quarter is from continuing operations, as the 8-K of 2023-08-30 recast it (Consumer Health, Kenvue, discontinued)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-15",
+   "source": "JJ119",
+   "release": "Oct 15",
+   "release_time": "8-K accepted 2024-10-15 07:37 ET, before the open",
+   "raw": {
+    "rev_m": 22471.0,
+    "rev_prior_m": 21351.0,
+    "ps_m": 22471.0,
+    "ps_prior_m": 21351.0,
+    "cos_m": 6963.0,
+    "cos_prior_m": 6606.0,
+    "pretax_m": 3338.0,
+    "pretax_prior_m": 5217.0,
+    "diluted_shares_m": 2427.9,
+    "us_m": 12909.0,
+    "us_prior_m": 11996.0,
+    "intl_m": 9562.0,
+    "intl_prior_m": 9355.0
+   },
+   "sales_b": 22.471,
+   "sales_pct": 5.2,
+   "us_pct": 7.6,
+   "intl_pct": 2.2,
+   "geo_note": "U.S. sales $12,909M against $11,996M (+7.6% as stated), international $9,562M against $9,355M (+2.2% as stated: +4.6% operational, -2.4% currency; the supplementary sales data)",
+   "gross_margin": 69.01,
+   "gross_margin_bp": -4.7,
+   "pretax_margin": 14.85,
+   "pretax_margin_bp": -958.0,
+   "eps_q": 1.11,
+   "eps_q_prior": 1.69,
+   "diluted_shares_m": 2427.9,
+   "lc_pct": 6.3,
+   "lc_note": "'operational growth of 6.3%' (the supplementary sales data's worldwide operations column: +6.3%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q4 2024 print (late January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.11 against $1.69; the company's adjusted EPS $2.42 against $2.66 (shown only)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-22",
+   "source": "JJ120",
+   "release": "Jan 22",
+   "release_time": "8-K accepted 2025-01-22 06:35 ET, before the open",
+   "raw": {
+    "rev_m": 22520.0,
+    "rev_prior_m": 21395.0,
+    "ps_m": 22520.0,
+    "ps_prior_m": 21395.0,
+    "cos_m": 7128.0,
+    "cos_prior_m": 6798.0,
+    "pretax_m": 3887.0,
+    "pretax_prior_m": 4826.0,
+    "diluted_shares_m": 2427.1,
+    "us_m": 13204.0,
+    "us_prior_m": 12009.0,
+    "intl_m": 9316.0,
+    "intl_prior_m": 9386.0
+   },
+   "sales_b": 22.52,
+   "sales_pct": 5.3,
+   "us_pct": 10.0,
+   "intl_pct": -0.7,
+   "geo_note": "U.S. sales $13,204M against $12,009M (+10.0% as stated), international $9,316M against $9,386M (-0.7% as stated: +2.5% operational, -3.2% currency; the supplementary sales data)",
+   "gross_margin": 68.35,
+   "gross_margin_bp": 12.2,
+   "pretax_margin": 17.26,
+   "pretax_margin_bp": -529.6,
+   "eps_q": 1.41,
+   "eps_q_prior": 1.7,
+   "diluted_shares_m": 2427.1,
+   "lc_pct": 6.7,
+   "lc_note": "'operational growth of 6.7%' (the supplementary sales data's worldwide operations column: +6.7%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q1 2025 print (mid-April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.41 against $1.70; the company's adjusted EPS $2.04 against $2.29 (shown only)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 5.79,
+    "revenue_usd_b": 88.821,
+    "revenue_label": "sales to customers",
+    "diluted_shares_m": 2429.4,
+    "normalization_note": "FY24 $5.79 GAAP diluted EPS from continuing operations from the Q4 2024 release (the company's adjusted EPS also removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items: not only one-offs, so shown only); the release's reconciliation lists, before tax, besides the recurring intangible amortization: Litigation related 5,450; COVID-19 Vaccine related costs 100; Restructuring related 269; Medical Device Regulation 204; Acquisition, integration and divestiture related 1,226; (Gains)/losses on securities 306; IPR&D impairments 211 ($M); the charges, $7,766M, are 55% of the year's GAAP net earnings from continuing operations of $14,066M, under them, so the year is not distorted (the AAPL FY2002 test)",
+    "pretax_margin": 18.79,
+    "pretax_margin_note": "FY24 earnings before provision for taxes on income $16,687M / sales $88,821M (Q4 2024 release)",
+    "gross_margin": 69.07,
+    "sales_growth": 4.3,
+    "us_pct": 8.3,
+    "intl_pct": -0.5,
+    "tax_rate": 0.1571,
+    "tax_note": "FY24 provision for taxes on income $2,621M / pre-tax $16,687M"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-15",
+   "source": "JJ122",
+   "release": "Apr 15",
+   "release_time": "8-K accepted 2025-04-15 08:14 ET, before the open",
+   "raw": {
+    "rev_m": 21893.0,
+    "rev_prior_m": 21383.0,
+    "ps_m": 21893.0,
+    "ps_prior_m": 21383.0,
+    "cos_m": 7357.0,
+    "cos_prior_m": 6511.0,
+    "pretax_m": 13631.0,
+    "pretax_prior_m": 3714.0,
+    "diluted_shares_m": 2423.8,
+    "us_m": 12305.0,
+    "us_prior_m": 11620.0,
+    "intl_m": 9588.0,
+    "intl_prior_m": 9763.0
+   },
+   "sales_b": 21.893,
+   "sales_pct": 2.4,
+   "us_pct": 5.9,
+   "intl_pct": -1.8,
+   "geo_note": "U.S. sales $12,305M against $11,620M (+5.9% as stated), international $9,588M against $9,763M (-1.8% as stated: +2.1% operational, -3.9% currency; the supplementary sales data)",
+   "gross_margin": 66.4,
+   "gross_margin_bp": -315.5,
+   "pretax_margin": 62.26,
+   "pretax_margin_bp": 4489.3,
+   "eps_q": 4.54,
+   "eps_q_prior": 1.34,
+   "diluted_shares_m": 2423.8,
+   "lc_pct": 4.2,
+   "lc_note": "'operational growth of 4.2%' (the supplementary sales data's worldwide operations column: +4.2%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q2 2025 print (mid-July)",
+   "eps_note": "GAAP diluted EPS $4.54 against $1.34; the company's adjusted EPS $2.77 against $2.71 (shown only)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-16",
+   "source": "JJ123",
+   "release": "Jul 16",
+   "release_time": "8-K accepted 2025-07-16 08:06 ET, before the open",
+   "raw": {
+    "rev_m": 23743.0,
+    "rev_prior_m": 22447.0,
+    "ps_m": 23743.0,
+    "ps_prior_m": 22447.0,
+    "cos_m": 7628.0,
+    "cos_prior_m": 6869.0,
+    "pretax_m": 6491.0,
+    "pretax_prior_m": 5748.0,
+    "diluted_shares_m": 2419.1,
+    "us_m": 13544.0,
+    "us_prior_m": 12569.0,
+    "intl_m": 10199.0,
+    "intl_prior_m": 9878.0
+   },
+   "sales_b": 23.743,
+   "sales_pct": 5.8,
+   "us_pct": 7.8,
+   "intl_pct": 3.2,
+   "geo_note": "U.S. sales $13,544M against $12,569M (+7.8% as stated), international $10,199M against $9,878M (+3.2% as stated: +0.6% operational, +2.6% currency; the supplementary sales data)",
+   "gross_margin": 67.87,
+   "gross_margin_bp": -152.6,
+   "pretax_margin": 27.34,
+   "pretax_margin_bp": 173.2,
+   "eps_q": 2.29,
+   "eps_q_prior": 1.93,
+   "diluted_shares_m": 2419.1,
+   "lc_pct": 4.6,
+   "lc_note": "'operational growth of 4.6%' (the supplementary sales data's worldwide operations column: +4.6%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q3 2025 print (mid-October)",
+   "eps_note": "GAAP diluted EPS $2.29 against $1.93; the company's adjusted EPS $2.77 against $2.82 (shown only)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-14",
+   "source": "JJ124",
+   "release": "Oct 14",
+   "release_time": "8-K accepted 2025-10-14 07:22 ET, before the open",
+   "raw": {
+    "rev_m": 23993.0,
+    "rev_prior_m": 22471.0,
+    "ps_m": 23993.0,
+    "ps_prior_m": 22471.0,
+    "cos_m": 7303.0,
+    "cos_prior_m": 6963.0,
+    "pretax_m": 7493.0,
+    "pretax_prior_m": 3338.0,
+    "diluted_shares_m": 2428.6,
+    "us_m": 13708.0,
+    "us_prior_m": 12909.0,
+    "intl_m": 10285.0,
+    "intl_prior_m": 9562.0
+   },
+   "sales_b": 23.993,
+   "sales_pct": 6.8,
+   "us_pct": 6.2,
+   "intl_pct": 7.6,
+   "geo_note": "U.S. sales $13,708M against $12,909M (+6.2% as stated), international $10,285M against $9,562M (+7.6% as stated: +4.4% operational, +3.2% currency; the supplementary sales data)",
+   "gross_margin": 69.56,
+   "gross_margin_bp": 54.9,
+   "pretax_margin": 31.23,
+   "pretax_margin_bp": 1637.5,
+   "eps_q": 2.12,
+   "eps_q_prior": 1.11,
+   "diluted_shares_m": 2428.6,
+   "lc_pct": 5.4,
+   "lc_note": "'operational growth of 5.4%' (the supplementary sales data's worldwide operations column: +5.4%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q4 2025 print (late January)",
+   "eps_note": "GAAP diluted EPS $2.12 against $1.11; the company's adjusted EPS $2.80 against $2.42 (shown only)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-21",
+   "source": "JJ125",
+   "release": "Jan 21",
+   "release_time": "8-K accepted 2026-01-21 07:46 ET, before the open",
+   "raw": {
+    "rev_m": 24564.0,
+    "rev_prior_m": 22520.0,
+    "ps_m": 24564.0,
+    "ps_prior_m": 22520.0,
+    "cos_m": 7968.0,
+    "cos_prior_m": 7128.0,
+    "pretax_m": 4966.0,
+    "pretax_prior_m": 3887.0,
+    "diluted_shares_m": 2439.0,
+    "us_m": 14195.0,
+    "us_prior_m": 13204.0,
+    "intl_m": 10369.0,
+    "intl_prior_m": 9316.0
+   },
+   "sales_b": 24.564,
+   "sales_pct": 9.1,
+   "us_pct": 7.5,
+   "intl_pct": 11.3,
+   "geo_note": "U.S. sales $14,195M against $13,204M (+7.5% as stated), international $10,369M against $9,316M (+11.3% as stated: +6.6% operational, +4.7% currency; the supplementary sales data)",
+   "gross_margin": 67.56,
+   "gross_margin_bp": -78.6,
+   "pretax_margin": 20.22,
+   "pretax_margin_bp": 295.6,
+   "eps_q": 2.1,
+   "eps_q_prior": 1.41,
+   "diluted_shares_m": 2439.0,
+   "lc_pct": 7.1,
+   "lc_note": "'operational growth of 7.1%' (the supplementary sales data's worldwide operations column: +7.1%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q1 2026 print (mid-April)",
+   "eps_note": "GAAP diluted EPS $2.10 against $1.41; the company's adjusted EPS $2.46 against $2.04 (shown only)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 11.03,
+    "revenue_usd_b": 94.193,
+    "revenue_label": "sales to customers",
+    "diluted_shares_m": 2429.4,
+    "normalization_note": "FY25 $11.03 GAAP diluted EPS from the Q4 2025 release (the company's adjusted EPS also removes the after-tax intangible amortization expense (every year), in-process research and development charges and impairments and the litigation items (in every year from 2008), besides restructuring and other items: not only one-offs, so shown only); the release's reconciliation lists, before tax, besides the recurring intangible amortization: Litigation related -6,040; Restructuring related 512; Acquisition, integration and divestiture related 285; IPR&D impairments 81; (Gains)/losses on securities -427; Orthopaedics Separation related 48; Other 20 ($M); the charges, $946M, are 4% of the year's GAAP net earnings of $26,804M, under them, so the year is not distorted (the AAPL FY2002 test); the benefits, $6,467M, are under half of them, so the mirror test is not met either",
+    "pretax_margin": 34.59,
+    "pretax_margin_note": "FY25 earnings before provision for taxes on income $32,581M / sales $94,193M (Q4 2025 release)",
+    "gross_margin": 67.88,
+    "sales_growth": 6.0,
+    "us_pct": 6.9,
+    "intl_pct": 5.0,
+    "tax_rate": 0.1773,
+    "tax_note": "FY25 provision for taxes on income $5,777M / pre-tax $32,581M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-14",
+   "source": "JJ127",
+   "release": "Apr 14",
+   "release_time": "8-K accepted 2026-04-14 07:35 ET, before the open",
+   "raw": {
+    "rev_m": 24062.0,
+    "rev_prior_m": 21893.0,
+    "ps_m": 24062.0,
+    "ps_prior_m": 21893.0,
+    "cos_m": 8106.0,
+    "cos_prior_m": 7357.0,
+    "pretax_m": 5990.0,
+    "pretax_prior_m": 13631.0,
+    "diluted_shares_m": 2445.2,
+    "us_m": 13330.0,
+    "us_prior_m": 12305.0,
+    "intl_m": 10732.0,
+    "intl_prior_m": 9588.0
+   },
+   "sales_b": 24.062,
+   "sales_pct": 9.9,
+   "us_pct": 8.3,
+   "intl_pct": 11.9,
+   "geo_note": "U.S. sales $13,330M against $12,305M (+8.3% as stated), international $10,732M against $9,588M (+11.9% as stated: +3.9% operational, +8.0% currency; the supplementary sales data)",
+   "gross_margin": 66.31,
+   "gross_margin_bp": -8.4,
+   "pretax_margin": 24.89,
+   "pretax_margin_bp": -3736.8,
+   "eps_q": 2.14,
+   "eps_q_prior": 4.54,
+   "diluted_shares_m": 2445.2,
+   "lc_pct": 6.4,
+   "lc_note": "'operational growth of 6.4%' (the supplementary sales data's worldwide operations column: +6.4%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q2 2026 print (mid-July)",
+   "eps_note": "GAAP diluted EPS $2.14 against $4.54; the company's adjusted EPS $2.70 against $2.77 (shown only)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-15",
+   "source": "JJ128",
+   "release": "Jul 15",
+   "release_time": "8-K accepted 2026-07-15 07:49 ET, before the open",
+   "raw": {
+    "rev_m": 25310.0,
+    "rev_prior_m": 23743.0,
+    "ps_m": 25310.0,
+    "ps_prior_m": 23743.0,
+    "cos_m": 8051.0,
+    "cos_prior_m": 7628.0,
+    "pretax_m": 6747.0,
+    "pretax_prior_m": 6491.0,
+    "diluted_shares_m": 2440.1,
+    "us_m": 14533.0,
+    "us_prior_m": 13544.0,
+    "intl_m": 10777.0,
+    "intl_prior_m": 10199.0
+   },
+   "sales_b": 25.31,
+   "sales_pct": 6.6,
+   "us_pct": 7.3,
+   "intl_pct": 5.7,
+   "geo_note": "U.S. sales $14,533M against $13,544M (+7.3% as stated), international $10,777M against $10,199M (+5.7% as stated: +3.4% operational, +2.3% currency; the supplementary sales data)",
+   "gross_margin": 68.19,
+   "gross_margin_bp": 31.8,
+   "pretax_margin": 26.66,
+   "pretax_margin_bp": -68.1,
+   "eps_q": 2.27,
+   "eps_q_prior": 2.29,
+   "diluted_shares_m": 2440.1,
+   "lc_pct": 5.6,
+   "lc_note": "'operational growth of 5.6%' (the supplementary sales data's worldwide operations column: +5.6%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q3 2026 print (mid-October)",
+   "eps_note": "GAAP diluted EPS $2.27 against $2.29; the company's adjusted EPS $2.90 against $2.77 (shown only)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-13",
+   "source": "JJ130",
+   "release": "Oct 13",
+   "release_time": "8-K accepted 2026-10-13 08:12 ET, before the open",
+   "raw": {
+    "rev_m": 25399.0,
+    "rev_prior_m": 23993.0,
+    "ps_m": 25399.0,
+    "ps_prior_m": 23993.0,
+    "cos_m": 8097.0,
+    "cos_prior_m": 7303.0,
+    "pretax_m": 34.0,
+    "pretax_prior_m": 7493.0,
+    "diluted_shares_m": 2448.6,
+    "us_m": 14959.0,
+    "us_prior_m": 13708.0,
+    "intl_m": 10440.0,
+    "intl_prior_m": 10285.0
+   },
+   "sales_b": 25.399,
+   "sales_pct": 5.9,
+   "us_pct": 9.1,
+   "intl_pct": 1.5,
+   "geo_note": "U.S. sales $14,959M against $13,708M (+9.1% as stated), international $10,440M against $10,285M (+1.5% as stated: +1.8% operational, -0.3% currency; the supplementary sales data)",
+   "gross_margin": 68.12,
+   "gross_margin_bp": -144.1,
+   "pretax_margin": 0.13,
+   "pretax_margin_bp": -3109.6,
+   "eps_q": 0.09,
+   "eps_q_prior": 2.12,
+   "diluted_shares_m": 2448.6,
+   "lc_pct": 6.0,
+   "lc_note": "'operational growth of 6.0%' (the supplementary sales data's worldwide operations column: +6.0%)",
+   "cash_return_text": "the release reports no share repurchases",
+   "next_print": "Q4 2026 print (late January)",
+   "eps_note": "GAAP diluted EPS $0.09 against $2.12; the company's adjusted EPS $2.59 against $2.80 (shown only)"
   }
  ],
  "guides": [
@@ -6746,6 +8898,526 @@
    ],
    "rev_quote": "Operational Sales $92.8 - $93.3B12.4% – 13.0%; Estimated Reported Sales $94.1B - $94.6B13.9% – 14.5% (October 2021(incl. COVID Vx), the guidance table)",
    "note": "the table gives the base business (October 2021 (Base Business): operational sales $90.3B – 90.8B9.4% – 10.0%, estimated reported sales $91.6B - $92.1B10.9% – 11.5%) beside the guide including the COVID-19 vaccine (October 2021(incl. COVID Vx)); the guide on the whole company's sales, the vaccine included, is used, as the figures will include it"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-01-25",
+   "source": "JJ101",
+   "doc": "Q4 2021 release",
+   "eps_adj": [
+    10.4,
+    10.6
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.40 - $10.606.1% – 8.2% (January 2022(ex. COVID Vx); the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    98.9,
+    100.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    7.0,
+    8.5
+   ],
+   "rev_quote": "Operational Sales $100.3B – $101.8B7.0% – 8.5%; Estimated Reported Sales $98.9B - $100.4B5.5% – 7.0% (January 2022(incl. COVID Vx), the guidance table)",
+   "note": "the table gives the base business (ex. COVID Vx) and the COVID-19 vaccine beside the guide including the vaccine (January 2022, incl. COVID Vx); the guide on the whole company's sales, the vaccine included, is used, as in 2021, as the figures include it"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-19",
+   "source": "JJ103",
+   "doc": "Q1 2022 release",
+   "eps_adj": [
+    10.15,
+    10.35
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.15 - $10.353.6% – 5.6% (April 2022; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    94.8,
+    95.8
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.5,
+    7.5
+   ],
+   "rev_quote": "Operational Sales $97.3B – $98.3B6.5% – 7.5%; Estimated Reported Sales $94.8B – $95.8B3.8% – 4.8% (April 2022, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-19",
+   "source": "JJ105",
+   "doc": "Q2 2022 release",
+   "eps_adj": [
+    10.0,
+    10.1
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.00 - $10.102.1% – 3.1% (July 2022; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    93.3,
+    94.3
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.5,
+    7.5
+   ],
+   "rev_quote": "Operational Sales $97.3B – $98.3B6.5% – 7.5%; Estimated Reported Sales $93.3B – $94.3B2.1% – 3.1% (July 2022, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-18",
+   "source": "JJ106",
+   "doc": "Q3 2022 release",
+   "eps_adj": [
+    10.02,
+    10.07
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.02 – $10.07 / $10.052.3% – 2.8% / 2.6% (October 2022; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    93.0,
+    93.5
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.7,
+    7.2
+   ],
+   "rev_quote": "Operational Sales $97.5B – $98.0B / $97.8B6.7% – 7.2% / 7.0%; Estimated Reported Sales $93.0B – $93.5B / $93.3B1.8% – 2.3% / 2.1% (October 2022, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-01-24",
+   "source": "JJ107",
+   "doc": "Q4 2022 release",
+   "eps_adj": [
+    10.45,
+    10.65
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.45 – $10.65 / $10.553.0% – 5.0% / 4.0% (January 2023; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    96.9,
+    97.9
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    4.5,
+    5.5
+   ],
+   "rev_quote": "Operational Sales $96.9B – $97.9B / $97.4B4.5% – 5.5% / 5.0%; Estimated Reported Sales $96.9B – $97.9B / $97.4B4.5% – 5.5% / 5.0% (January 2023, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-18",
+   "source": "JJ109",
+   "doc": "Q1 2023 release",
+   "eps_adj": [
+    10.6,
+    10.7
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.60 – $10.70 / $10.654.5% – 5.5% / 5.0% (April 2023; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    97.9,
+    98.9
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    5.5,
+    6.5
+   ],
+   "rev_quote": "Operational Sales $97.9B – $98.9B / $98.4B5.5% – 6.5% / 6.0%; Estimated Reported Sales $97.9B – $98.9B / $98.4B5.5% – 6.5% / 6.0% (April 2023, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-20",
+   "source": "JJ110",
+   "doc": "Q2 2023 release",
+   "eps_adj": [
+    10.7,
+    10.8
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.70 – $10.80 / $10.755.5% – 6.5% / 6.0% (July 2023; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    98.8,
+    99.8
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    7.0,
+    8.0
+   ],
+   "rev_quote": "Operational Sales $99.3B – $100.3B / $99.8B7.0% – 8.0% / 7.5%; Estimated Reported Sales $98.8B – $99.8B / $99.3B6.5% – 7.5% / 7.0% (July 2023, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-08-30",
+   "source": "JJ111",
+   "doc": "8-K of 2023-08-30",
+   "eps_adj": [
+    10.0,
+    10.1
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.00 – $10.10 / $10.0512.0% – 13.0% / 12.5% (August 2023(excl. Consumer Health); the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the Company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    83.2,
+    84.0
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    7.5,
+    8.5
+   ],
+   "rev_quote": "Operational Sales $83.6B – $84.4B / $84.0B7.5% – 8.5% / 8.0%; Estimated Reported Sales $83.2B – $84.0B / $83.6B7.0% – 8.0% / 7.5% (August 2023(excl. Consumer Health), the guidance table)",
+   "note": "the guide excludes Consumer Health ('August 2023(excl. Consumer Health)', the table's column), the business now discontinued; the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-17",
+   "source": "JJ112",
+   "doc": "Q3 2023 release",
+   "eps_adj": [
+    10.07,
+    10.13
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.07 – $10.13 / $10.1012.7% – 13.3% / 13.0% (October 2023; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    83.6,
+    84.0
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    8.5,
+    9.0
+   ],
+   "rev_quote": "Operational Sales $84.4B – $84.8B / $84.6B8.5% – 9.0% / 8.7%; Estimated Reported Sales $83.6B – $84.0B / $83.8B7.5% – 8.0% / 7.7% (October 2023, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2024,
+   "published": "2023-12-05",
+   "source": "JJ113",
+   "doc": "8-K of 2023-12-05",
+   "eps_adj": [
+    10.55,
+    10.75
+   ],
+   "adj_quote": "'the Company guides 2024 adjusted operational earnings per share (EPS) of $10.55-$10.75*' (adjusted operational EPS, which excludes intangible amortization expense, special items and currency)",
+   "rev_lc_pct": [
+    5.0,
+    6.0
+   ],
+   "rev_label": "operational sales growth",
+   "rev_quote": "'Company guides 2024 operational sales growth of 5-6%5*' ('5 Excludes COVID-19 Vaccine', its footnote)",
+   "note": "the Enterprise Business Review states the operational growth alone, no dollar range: the bridge applies it to the last full year's sales"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-01-23",
+   "source": "JJ114",
+   "doc": "Q4 2023 release",
+   "eps_adj": [
+    10.55,
+    10.75
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.55 – $10.75 / $10.656.4% – 8.4% / 7.4% (January 2024; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    87.8,
+    88.6
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    5.0,
+    6.0
+   ],
+   "rev_quote": "Operational Sales $88.2B – $89.0B / $88.6B5.0% – 6.0% / 5.5%; Estimated Reported Sales $87.8B – $88.6B / $88.2B4.5% – 5.5% / 5.0% (January 2024, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-16",
+   "source": "JJ116",
+   "doc": "Q1 2024 release",
+   "eps_adj": [
+    10.57,
+    10.72
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.57 – $10.72 / $10.656.6% – 8.1% / 7.4% (April 2024; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    88.0,
+    88.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    5.5,
+    6.0
+   ],
+   "rev_quote": "Operational Sales $88.7B – $89.1B / $88.0B5.5% – 6.0% / 5.8%; Estimated Reported Sales $88.0B – $88.4B / $88.2B4.7% – 5.2% / 5.0% (April 2024, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-17",
+   "source": "JJ118",
+   "doc": "Q2 2024 release",
+   "eps_adj": [
+    9.97,
+    10.07
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $9.97 – $10.07 / $10.020.5% – 1.5% / 1.0% (July 2024; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    88.0,
+    88.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.1,
+    6.6
+   ],
+   "rev_quote": "Operational Sales $89.2B – $89.6B / $89.4B6.1% – 6.6% / 6.4%; Estimated Reported Sales $88.0B – $88.4B / $88.2B4.7% – 5.2% / 5.0% (July 2024, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-15",
+   "source": "JJ119",
+   "doc": "Q3 2024 release",
+   "eps_adj": [
+    9.88,
+    9.98
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $9.88 – $9.98 / $9.93(0.4)% – 0.6% / 0.1% (October 2024; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    88.4,
+    88.8
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.3,
+    6.8
+   ],
+   "rev_quote": "Operational Sales $89.4B – $89.8B / $89.6B6.3% – 6.8% / 6.6%; Estimated Reported Sales $88.4B – $88.8B / $88.6B5.1% – 5.6% / 5.4% (October 2024, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-01-22",
+   "source": "JJ120",
+   "doc": "Q4 2024 release",
+   "eps_adj": [
+    10.5,
+    10.7
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.50 – $10.70 / $10.605.2% – 7.2% / 6.2% (January 2025; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    89.2,
+    90.0
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    2.5,
+    3.5
+   ],
+   "rev_quote": "Operational Sales $90.9B – $91.7B / $91.3B2.5% – 3.5% / 3.0%; Estimated Reported Sales $89.2B – $90.0B / $89.6B0.5% – 1.5% / 1.0% (January 2025, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-15",
+   "source": "JJ122",
+   "doc": "Q1 2025 release",
+   "eps_adj": [
+    10.5,
+    10.7
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.50 – $10.70 / $10.605.2% – 7.2% / 6.2% (April 2025; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    91.0,
+    91.8
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    3.3,
+    4.3
+   ],
+   "rev_quote": "Operational Sales $91.6B – $92.4B / $92.0B3.3% – 4.3% / 3.8%; Estimated Reported Sales $91.0B – $91.8B / $91.4B2.6% – 3.6% / 3.1% (April 2025, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-16",
+   "source": "JJ123",
+   "doc": "Q2 2025 release",
+   "eps_adj": [
+    10.8,
+    10.9
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.80 – $10.90 / $10.858.2% – 9.2% / 8.7% (July 2025; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    93.2,
+    93.6
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    4.5,
+    5.0
+   ],
+   "rev_quote": "Operational Sales $92.7B – $93.1B / $92.9B4.5% – 5.0% / 4.8%; Estimated Reported Sales $93.2B – $93.6B / $93.4B5.1% – 5.6% / 5.4% (July 2025, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-14",
+   "source": "JJ124",
+   "doc": "Q3 2025 release",
+   "eps_adj": [
+    10.8,
+    10.9
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $10.80 – $10.90 / $10.858.2% – 9.2% / 8.7% (October 2025; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    93.5,
+    93.9
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    4.8,
+    5.3
+   ],
+   "rev_quote": "Operational Sales $93.0B – $93.4B / $93.2B4.8% – 5.3% / 5.1%; Estimated Reported Sales $93.5B – $93.9B / $93.7B5.4% – 5.9% / 5.7% (October 2025, the guidance table)",
+   "note": "the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-01-21",
+   "source": "JJ125",
+   "doc": "Q4 2025 release",
+   "eps_adj": [
+    11.43,
+    11.63
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $11.43 – $11.63 / $11.535.9% – 7.9% / 6.9% (January 2026; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    100.0,
+    101.0
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    5.7,
+    6.7
+   ],
+   "rev_quote": "Operational Sales $99.5B – $100.5B / $100.0B5.7% – 6.7% / 6.2%; Estimated Reported Sales $100.0B – $101.0B / $100.5B6.2% – 7.2% / 6.7% (January 2026, the guidance table)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-14",
+   "source": "JJ127",
+   "doc": "Q1 2026 release",
+   "eps_adj": [
+    11.45,
+    11.65
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $11.45 – $11.65 / $11.556.1% – 8.1% / 7.1% (April 2026; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    100.3,
+    101.3
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    5.9,
+    6.9
+   ],
+   "rev_quote": "Operational Sales $99.7B – $100.7B / $100.2B5.9% – 6.9% / 6.4%; Estimated Reported Sales $100.3B – $101.3B / $100.8B6.5% – 7.5% / 7.0% (April 2026, the guidance table)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-15",
+   "source": "JJ128",
+   "doc": "Q2 2026 release",
+   "eps_adj": [
+    11.6,
+    11.75
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $11.60 – $11.75 / $11.687.5% – 8.9% / 8.2% (July 2026; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    100.8,
+    101.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.5,
+    7.1
+   ],
+   "rev_quote": "Operational Sales $100.3B – $100.9B / $100.6B6.5% – 7.1% / 6.8%; Estimated Reported Sales $100.8B – $101.4B / $101.1B7.0% – 7.6% / 7.3% (July 2026, the guidance table)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-30",
+   "source": "JJ129",
+   "doc": "8-K of 2026-07-30",
+   "eps_adj": [
+    10.96,
+    11.11
+   ],
+   "adj_quote": "Adjusted EPS (diluted)3,4 / midpoint $10.96 - $11.11 / $11.04 (the updated guidance table)",
+   "rev_guide_usd_b": [
+    100.8,
+    101.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.5,
+    7.1
+   ],
+   "rev_quote": "Operational sales $100.3B - $100.9B / $100.6B; Estimated reported sales $100.8B - $101.4B / $101.1B (the updated table; the sales guide maintained, its operational growth 6.5% to 7.1% as stated by the Q2 2026 release)",
+   "note": "the 8-K updates the adjusted EPS guide for an acquisition's in-process research and development and maintains the sales guide"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-13",
+   "source": "JJ130",
+   "doc": "Q3 2026 release",
+   "eps_adj": [
+    11.05,
+    11.15
+   ],
+   "adj_quote": "Adjusted EPS (Diluted) $11.05 – $11.15 / $11.102.4% – 3.3% / 2.9% (October 2026; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings'",
+   "rev_guide_usd_b": [
+    101.0,
+    101.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.7,
+    7.1
+   ],
+   "rev_quote": "Operational Sales $100.5B – $100.9B /$100.7B 6.7% – 7.1% / 6.9%; Estimated Reported Sales $101.0B – $101.4B / $101.2B7.2% – 7.6% / 7.4% (October 2026, the guidance table)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-12-02",
+   "source": "JJ131",
+   "doc": "8-K of 2026-12-02",
+   "eps_adj": [
+    10.15,
+    10.25
+   ],
+   "adj_quote": "Adjusted EPS (diluted)3,4 / midpoint $10.15 - $10.25 / $10.20 (the updated guidance table)",
+   "rev_guide_usd_b": [
+    101.0,
+    101.4
+   ],
+   "rev_label": "estimated reported sales",
+   "rev_lc_pct": [
+    6.7,
+    7.1
+   ],
+   "rev_quote": "Operational sales $100.5B - $100.9B / $100.7B; Estimated reported sales $101.0B - $101.4B / $101.2B (the updated table; the sales guide maintained, its operational growth 6.7% to 7.1% as stated by the Q3 2026 release)",
+   "note": "the 8-K updates the adjusted EPS guide for an acquisition's in-process research and development and maintains the sales guide"
   }
  ],
  "dividends": [
@@ -6838,6 +9510,36 @@
    "source": "JJ98",
    "quarterly": 1.06,
    "note": "$1.060 a quarter: 'On April 20, 2021, the Board of Directors declared a regular cash dividend of $1.06 per share' (Q1 2021 10-Q of 2021-05-03, the first filing that states the rate)"
+  },
+  {
+   "published": "2022-05-02",
+   "source": "JJ104",
+   "quarterly": 1.13,
+   "note": "$1.130 a quarter: 'On April 19, 2022, the Board of Directors declared a regular cash dividend of $1.13 per share' (Q1 2022 10-Q of 2022-05-02, the first filing that states the rate)"
+  },
+  {
+   "published": "2023-04-18",
+   "source": "JJ109",
+   "quarterly": 1.19,
+   "note": "$1.190 a quarter: 'increase in the quarterly dividend, from $1.13 per share to $1.19 per share' (Q1 2023 release 8-K, EX-99.3, the first filing that states the rate)"
+  },
+  {
+   "published": "2024-04-16",
+   "source": "JJ116",
+   "quarterly": 1.24,
+   "note": "$1.240 a quarter: 'increase in the quarterly dividend, from $1.19 per share to $1.24 per share' (Q1 2024 release 8-K, EX-99.3, the first filing that states the rate)"
+  },
+  {
+   "published": "2025-04-15",
+   "source": "JJ122",
+   "quarterly": 1.3,
+   "note": "$1.300 a quarter: 'increase in the quarterly dividend, from $1.24 per share to $1.30 per share' (Q1 2025 release 8-K, EX-99.3, the first filing that states the rate)"
+  },
+  {
+   "published": "2026-04-14",
+   "source": "JJ127",
+   "quarterly": 1.34,
+   "note": "$1.340 a quarter: 'increase in the quarterly dividend, from $1.30 per share to $1.34 per share' (Q1 2026 release 8-K, EX-99.3, the first filing that states the rate)"
   }
  ],
  "events": [],
@@ -7477,5 +10179,30 @@
    }
   }
  },
- "price_basis": "Yahoo's JNJ series is adjusted for the 2-for-1 splits of 1992-06-10, 1996-06-12 and 2001-06-13 and books no split after them; the close on every day from 2001-06-13 is the price as traded (the FY2006 10-K's year-end closes 2002-2006 equal Yahoo's, asserted by the generator). The ten-year P/E window reaches back before the 2001 split, where Yahoo's close is on the post-split basis, as is every per-share fact in this file (each comes from a filing after the split: the Summaries of Operations of the FY2006-FY2008 10-Ks); one basis, the IBM 1999 reading."
+ "price_basis": "Yahoo's JNJ series is adjusted for the 2-for-1 splits of 1992-06-10, 1996-06-12 and 2001-06-13 and books no split after them; the close on every day from 2001-06-13 is the price as traded (the FY2006 10-K's year-end closes 2002-2006 equal Yahoo's, asserted by the generator). The ten-year P/E window reaches back before the 2001 split, where Yahoo's close is on the post-split basis, as is every per-share fact in this file (each comes from a filing after the split: the Summaries of Operations of the FY2006-FY2008 10-Ks); one basis, the IBM 1999 reading.",
+ "history_restatements": [
+  {
+   "published": "2023-08-30",
+   "source": "JJ111",
+   "eps_normalized": {
+    "2022": 6.14
+   },
+   "revenue_usd_b": {
+    "2022": 79.99
+   },
+   "diluted_shares_m": {
+    "2022": 2663.9
+   },
+   "prev_fy": {
+    "fy": 2022,
+    "prev_fy_pretax_margin": 24.2,
+    "prev_fy_pretax_margin_note": "FY22 earnings before provision for taxes on income from continuing operations $19,359M / sales $79,990M (the 8-K of 2023-08-30)",
+    "prev_fy_gross_margin": 69.25,
+    "prev_fy_sales_growth": 1.6,
+    "prev_fy_us_pct": 3.3,
+    "prev_fy_intl_pct": -0.2
+   },
+   "note": "FY22 $6.14 GAAP diluted EPS from continuing operations, sales $79,990M, as the 8-K of 2023-08-30 recasts it ('Unless otherwise noted, the financial results and earnings guidance included below have been recast to reflect the continuing operations of Johnson & Johnson.'), read from its date as the latest filing that reports the year (the AMGN 'restates_eps' and the JNJ 2019 revision reading); 2021 and earlier keep Consumer Health until the FY2023 10-K"
+  }
+ ]
 }
