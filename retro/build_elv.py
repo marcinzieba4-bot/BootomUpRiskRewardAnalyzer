@@ -21,16 +21,22 @@ How the method r2 inputs map (retro/README.md, "ELV"; decided before any ELV mod
     revenue (the UNH, PFE and LLY dollar-level rule); with none, the latest quarter's operating revenue growth (the UNP rule);
   - guided margin step: none (the benefit and SG&A expense ratio guides state no margin), so the margin signal takes the latest
     quarter's operating gain margin change;
-  - dividend: none ('No cash dividends have been paid on our common stock.', each 10-K).
-The kind is DURABLE: no FY2006-FY2008 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
-benefits company in 2008-2009 (OFFSHORE is scoped to IT services). The builder refuses, until an encoding is decided: events, a change
-of company name, a dividend record, a distribution, any other live theme, a split after 2005, and a guide field it does not know.
+  - dividend: the latest annual rate public on AS_OF, the vintage's or a later one from the first filing that states it ('dividends');
+    none to 2011-02-23 ('No cash dividends have been paid on our common stock.', each 10-K to FY2009);
+  - (2010-2013) a one-sided EPS bound ('at least $6.00 per share', 'eps_bound') is no field: the last full year's EPS stands until the
+    year's first range (the UNH and CAT rule); the bound is shown in the text.
+The kind is DURABLE: no FY2006-FY2012 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
+benefits company in 2008-2013: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
+and data-center outsourcing, and no FY2006-FY2012 10-K contains 'cloud' or 'offshore' ('theme_readings' in the fact sheet). The builder
+refuses, until an encoding is decided: events, a change of company name, a distribution, any other live theme, a split after 2005, and a
+guide field it does not know.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open on its release day.
+is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open on its release day.
 
 Usage
   python3 retro/build_elv.py --weekly 2008-01-01 2009-12-31      # 105 dates
+  python3 retro/build_elv.py --weekly 2010-01-04 2013-12-31      # 209 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ELV/20*/ --no-index
 """
 import argparse
@@ -57,7 +63,8 @@ SYMBOL = "ELV"          # Yahoo's symbol for the whole history
 ENGINE_THRESHOLDS = {"prem": (11, 19, 28, 118), "ber": (250, 120, -10, -210), "fee": (-7, 9, 24, 93), "sgar": (20, -30, -80, -300),
                      "opm": (-120, -10, 110, 180)}
 RULE_T_KEYS = {"prem": (1, False), "ber": (10, True), "fee": (1, False), "sgar": (10, True), "opm": (10, False)}   # (rounding unit, lower is better)
-GUIDE_KEYS = {"fy", "published", "source", "doc", "quotes", "note", "eps_guide", "eps_guide_note", "eps_gaap", "rev_guide_usd_b", "rev_label"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "quotes", "note", "eps_guide", "eps_guide_note", "eps_gaap", "rev_guide_usd_b", "rev_label",
+              "eps_bound"}      # (2010-2013) a one-sided EPS bound, no field
 
 
 def fiscal_year(day):
@@ -141,7 +148,7 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values()}
     assert all(s["effective"] in yahoo_splits for s in facts.get("splits", [])), "a split's effective date must match the price data"
-    for kind in ("events", "company_names", "dividends", "distributions"):
+    for kind in ("events", "company_names", "distributions"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the ELV builder has no encoding for {kind}; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:   # a guide public on AS_OF: only fields with an encoding
@@ -156,6 +163,10 @@ def build(as_of, facts, raw, spx, engine, out):
     held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
     facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in held else p
                                  for p in facts["prints"]]}
+    # the 'dividends' facts are annual rates (the shared helper restates quarterly ones): each follows the last split (the UNH encoding)
+    annual_divs = facts.get("dividends", [])
+    assert all("annual" in d and all(d["published"] >= s["effective"] for s in facts.get("splits", [])) for d in annual_divs), \
+        "a dividend rate published before a split needs the basis helper"
     facts, split_ids = on_basis({**facts, "dividends": []}, as_of)          # every per-share fact on the AS_OF share basis
     for p in facts["prints"]:
         if p["quarter"] in held:
@@ -204,6 +215,7 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if g.get(k) is not None), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_usd_b")
+    gb = stated("eps_bound") if not ge else None       # (2010-2013) a one-sided bound, shown while no range stands
     gg = next((g for g in reversed(guides) if g.get("eps_gaap") is not None and g is ge), None)
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
     if ge and not loss_guide:
@@ -213,6 +225,7 @@ def build(as_of, facts, raw, spx, engine, out):
     else:      # no numeric EPS guide yet, or a guided loss (no P/E): the last full year's EPS stands (the rollover rule)
         eps_now = eps_hist[last_fy]
         why = (f"the EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
+               else f"no numeric EPS guide: the {gb['doc']}'s '{gb['eps_bound']}' is a one-sided bound, no field (the CAT rule)" if gb
                else "no numeric EPS guide yet")
         eps_label = eps_label_short = f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if gr:                     # fiscal-year revenue guide in dollars, read as growth on the last full year
@@ -229,7 +242,7 @@ def build(as_of, facts, raw, spx, engine, out):
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]     # no filing guides an operating margin
     if guides:
         bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
-                if ge else ["no EPS guide in numbers"]) + \
+                if ge else [f"no EPS range in numbers ({gb['doc']}: '{gb['eps_bound']}', a one-sided bound)" if gb else "no EPS guide in numbers"]) + \
                ([f"${eps_rng(*gg['eps_gaap'])} with it"] if gg else []) + \
                ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; {gr['doc']})"]
                 if gr else ["no operating revenue guide in numbers"]) + ["no operating margin guide in numbers"] + \
@@ -238,9 +251,13 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's operating revenue growth stands in (the UNP rule)"
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (f"; ${eps_rng(*gg['eps_gaap'])} with the gain on the NextRx sale" if gg else "")
-            if ge else f"(3) A numeric {fy_now} EPS guide — none yet")
+            if ge else f"(3) The {fy_now} EPS guide — '{gb['eps_bound']}' ({gb['doc']}): a bound, no range yet" if gb
+            else f"(3) A numeric {fy_now} EPS guide — none yet")
 
-    dividend, dividend_note = h["dividend_annual"], h["dividend_note"]        # none is paid on these dates (each 10-K's words)
+    # dividend: the latest annual rate public on AS_OF, the vintage's (each 10-K) or a later one from the first filing that states it
+    divs = [(d["published"], d["annual"], d["note"], d["source"]) for d in annual_divs if d["published"] <= as_of]
+    divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
+    _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -277,10 +294,17 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  staffing, technology and legal costs land in the SG&A expense ratio.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    if [k for _, k, _ in live] != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: a theme other than OFFSHORE is live; the ELV builder needs an encoding for it first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (OFFSHORE is "
-           "scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)")
+    decided = {t["theme"] for t in facts.get("theme_readings", []) if not t["applies"]} | {"OFFSHORE"}
+    if {k for _, k, _ in live} - decided:
+        sys.exit(f"{as_of}: a live theme has no reading in the fact sheet; the ELV builder needs an encoding for it first")
+    if len(live) > 1:          # from CLOUD's 2012-10-30: every live theme with its registered scope (the CB and UNH wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live "
+               f"themes, {scopes}: none names health benefits, and no 10-K names cloud or offshore delivery), so the watch list is empty "
+               "and these words stay here (the PEP obesity rule)")
+    else:
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (OFFSHORE is "
+               "scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)")
     cat4 = (f"(4) Administrative costs — SG&A expense ratio {latest['sgar']:.2f}% in {latest['quarter']} ({latest['sgar_bp']:+.1f}bp YoY): "
             "what is left of premiums after claims has to cover it")
 
@@ -292,7 +316,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]] + split_ids)
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
+           + ([dividend_src] if dividend_src else []) + split_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, ELV (the {symbol} history) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ELV/history",
@@ -386,7 +411,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} operating revenue {h['prev_fy_sales_growth']:+.1f}%, premiums {h['prev_fy_premium_growth']:+.1f}%, benefit expense ratio {h['prev_fy_ber']:.2f}%; {latest['quarter'].split()[0]} benefit expense ratio {latest['ber']:.2f}% ({latest['ber_bp']:+.0f}bp YoY)")}
-BALANCE_TEXT    = {R(f"{h['fy_label']} cash and investments ${h['cash_inv_b']:.2f}B, cash flows from operations ${h['cfo_b']:.2f}B, debt-to-total-capital {h['debt_to_cap']:.1f}%, no dividend")}
+BALANCE_TEXT    = {R(f"{h['fy_label']} cash and investments ${h['cash_inv_b']:.2f}B, cash flows from operations ${h['cfo_b']:.2f}B, debt-to-total-capital {h['debt_to_cap']:.1f}%, " + (f"dividend ${dividend:.2f} a year" if dividend else "no dividend"))}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
 THEME_FACTORS   = {R(factors)}

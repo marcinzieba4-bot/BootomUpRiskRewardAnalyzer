@@ -169,6 +169,195 @@
    "title": "WellPoint, Inc. 8-K on the closing of the NextRx sale (Items 2.01 and 7.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312509244519/0001193125-09-244519.txt",
    "supports": "the FY2009 guide with the gain on the sale"
+  },
+  "EL25": {
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-18 15:30 ET, during the session",
+   "title": "WellPoint, Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510034180/0001193125-10-034180.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL26": {
+   "published": "2011-02-18",
+   "filed": "accepted 2011-02-17 16:42 ET, after the close: counts from 2011-02-18",
+   "title": "WellPoint, Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511039172/0001193125-11-039172.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL27": {
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-22 16:09 ET, after the close: counts from 2012-02-23",
+   "title": "WellPoint, Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512072739/0001193125-12-072739.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL28": {
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 13:56 ET, during the session",
+   "title": "WellPoint, Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513071165/0001193125-13-071165.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL29": {
+   "published": "2010-01-27",
+   "filed": "accepted 2010-01-27 06:08 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2009 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510013601/0001193125-10-013601.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL30": {
+   "published": "2010-04-28",
+   "filed": "accepted 2010-04-28 06:18 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2010 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510095635/0001193125-10-095635.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL31": {
+   "published": "2010-07-28",
+   "filed": "accepted 2010-07-28 06:12 ET, before the open",
+   "title": "WellPoint, Inc. Q2 2010 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510167988/0001193125-10-167988.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL32": {
+   "published": "2010-11-03",
+   "filed": "accepted 2010-11-03 06:11 ET, before the open",
+   "title": "WellPoint, Inc. Q3 2010 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510245205/0001193125-10-245205.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL33": {
+   "published": "2011-01-26",
+   "filed": "accepted 2011-01-26 06:15 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2010 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511014296/0001193125-11-014296.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL34": {
+   "published": "2011-04-27",
+   "filed": "accepted 2011-04-27 06:15 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2011 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511110532/0001193125-11-110532.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL35": {
+   "published": "2011-07-27",
+   "filed": "accepted 2011-07-27 06:10 ET, before the open",
+   "title": "WellPoint, Inc. Q2 2011 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511197921/0001193125-11-197921.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL36": {
+   "published": "2011-10-26",
+   "filed": "accepted 2011-10-26 06:17 ET, before the open",
+   "title": "WellPoint, Inc. Q3 2011 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511281058/0001193125-11-281058.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL37": {
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 06:15 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2011 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512022481/0001193125-12-022481.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL38": {
+   "published": "2012-04-25",
+   "filed": "accepted 2012-04-25 06:16 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2012 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512180186/0001193125-12-180186.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL39": {
+   "published": "2012-07-25",
+   "filed": "accepted 2012-07-25 06:06 ET, before the open",
+   "title": "WellPoint, Inc. Q2 2012 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512313232/0001193125-12-313232.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL40": {
+   "published": "2012-11-07",
+   "filed": "accepted 2012-11-07 06:10 ET, before the open",
+   "title": "WellPoint, Inc. Q3 2012 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512455739/0001193125-12-455739.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL41": {
+   "published": "2013-01-23",
+   "filed": "accepted 2013-01-23 06:03 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2012 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513019909/0001193125-13-019909.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL42": {
+   "published": "2013-04-24",
+   "filed": "accepted 2013-04-24 06:10 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513168647/0001193125-13-168647.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL43": {
+   "published": "2013-07-24",
+   "filed": "accepted 2013-07-24 06:19 ET, before the open",
+   "title": "WellPoint, Inc. Q2 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513299573/0001193125-13-299573.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL44": {
+   "published": "2013-10-23",
+   "filed": "accepted 2013-10-23 06:16 ET, before the open",
+   "title": "WellPoint, Inc. Q3 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513407304/0001193125-13-407304.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL45": {
+   "published": "2010-03-17",
+   "filed": "accepted 2010-03-17 07:55 ET, before the open",
+   "title": "WellPoint, Inc. 8-K on the 2010 financial outlook (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510059110/0001193125-10-059110.txt",
+   "supports": "the FY2010 guide"
+  },
+  "EL46": {
+   "published": "2011-01-10",
+   "filed": "accepted 2011-01-07 16:17 ET, after the close: counts from 2011-01-10",
+   "title": "WellPoint, Inc. 8-K raising the FY2010 EPS guidance (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511003729/0001193125-11-003729.txt",
+   "supports": "the FY2010 guide"
+  },
+  "EL47": {
+   "published": "2011-02-24",
+   "filed": "accepted 2011-02-23 16:34 ET, after the close: counts from 2011-02-24",
+   "title": "WellPoint, Inc. 2011 investor conference release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511043642/0001193125-11-043642.txt",
+   "supports": "the FY2011 guide; the first dividend declared"
+  },
+  "EL48": {
+   "published": "2012-06-04",
+   "filed": "accepted 2012-06-04 08:02 ET, before the open",
+   "title": "WellPoint, Inc. 8-K on the 1-800 CONTACTS agreement (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512257892/0001193125-12-257892.txt",
+   "supports": "the FY2012 guide"
+  },
+  "EL49": {
+   "published": "2012-06-18",
+   "filed": "accepted 2012-06-15 16:30 ET, after the close: counts from 2012-06-18",
+   "title": "WellPoint, Inc. 8-K on the Ormond litigation (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512272481/0001193125-12-272481.txt",
+   "supports": "the FY2012 guide"
+  },
+  "EL50": {
+   "published": "2013-01-08",
+   "filed": "accepted 2013-01-08 06:05 ET, before the open",
+   "title": "WellPoint, Inc. 8-K on the preliminary 2012 result (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513006053/0001193125-13-006053.txt",
+   "supports": "words on the FY2012 result"
+  },
+  "EL51": {
+   "published": "2013-08-13",
+   "filed": "accepted 2013-08-13 06:15 ET, before the open",
+   "title": "WellPoint, Inc. 8-K revising the FY2013 guidance (Items 7.01 and 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513331701/0001193125-13-331701.txt",
+   "supports": "the FY2013 guide"
   }
  },
  "history_vintages": [
@@ -591,6 +780,634 @@
    "cash_inv_b": 17.4026,
    "cfo_b": 2.5354,
    "debt_to_cap": 29.2
+  },
+  {
+   "published": "2010-02-18",
+   "sources": [
+    "EL2",
+    "EL3",
+    "EL4",
+    "EL5",
+    "EL6",
+    "EL7",
+    "EL8",
+    "EL25"
+   ],
+   "fy_label": "FY09",
+   "kind": "DURABLE",
+   "why": "'We are the largest health benefits company in terms of medical membership in the United States, serving 33.7 million medical members as of December 31, 2009.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.' 'The national economy has experienced a recent downturn, with the potential for continued higher unemployment.'",
+   "eps_normalized": {
+    "2000": 2.18,
+    "2001": 1.65,
+    "2002": 2.26,
+    "2003": 2.73,
+    "2004": 3.05,
+    "2005": 3.94,
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88
+   },
+   "eps_sources": {
+    "2000": "EL4",
+    "2001": "EL5",
+    "2002": "EL6",
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL25",
+    "2007": "EL25",
+    "2008": "EL25",
+    "2009": "EL25"
+   },
+   "eps_published": {
+    "2000": "2005-03-14",
+    "2001": "2006-02-24",
+    "2002": "2007-02-27",
+    "2003": "2008-02-22",
+    "2004": "2009-02-19",
+    "2005": "2010-02-18",
+    "2006": "2010-02-18",
+    "2007": "2010-02-18",
+    "2008": "2010-02-18",
+    "2009": "2010-02-18"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2000": 8.5464,
+    "2001": 10.1313,
+    "2002": 12.9632,
+    "2003": 16.457,
+    "2004": 20.3983,
+    "2005": 43.9943,
+    "2006": 56.1798,
+    "2007": 60.1556,
+    "2008": 61.5792,
+    "2009": 60.8286
+   },
+   "revenue_sources": {
+    "2000": "EL4",
+    "2001": "EL5",
+    "2002": "EL6",
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL25",
+    "2007": "EL25",
+    "2008": "EL25",
+    "2009": "EL25"
+   },
+   "diluted_shares_m": {
+    "2000": 103.821838,
+    "2001": 103.821838,
+    "2002": 121.8,
+    "2003": 284.0,
+    "2004": 314.6,
+    "2005": 625.8,
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5
+   },
+   "shares_sources": {
+    "2000": "EL2",
+    "2001": "EL3",
+    "2002": "EL4",
+    "2003": "EL5",
+    "2004": "EL6",
+    "2005": "EL7",
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL25",
+    "2009": "EL25"
+   },
+   "shares_published": {
+    "2000": "2003-03-10",
+    "2001": "2004-02-27",
+    "2002": "2005-03-14",
+    "2003": "2006-02-24",
+    "2004": "2007-02-27",
+    "2005": "2008-02-22",
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2010-02-18",
+    "2009": "2010-02-18"
+   },
+   "normalization": "GAAP diluted net income per share, each year from the latest 10-K that reports it; 2000 and 2001 on the shares of the November 2001 demutualization and initial public offering, as each 10-K prints them; 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'No cash dividends have been paid on our common stock.' (FY09 10-K)",
+   "business_line": "health benefits: Commercial, Consumer, Other",
+   "groups": [
+    [
+     "Commercial",
+     37.3634,
+     -1.7
+    ],
+    [
+     "Consumer",
+     16.1418,
+     -1.8
+    ],
+    [
+     "Other",
+     7.3234,
+     2.7
+    ]
+   ],
+   "groups_basis": "FY09 operating revenue from external customers (FY09 growth)",
+   "company": "WellPoint, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "WLP",
+   "listing_quote": "listed on the NYSE under the symbol “WLP",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 6.87,
+   "prev_fy_op_margin_note": "operating gain $4,179.4M / operating revenue $60,828.6M (FY2009 10-K)",
+   "prev_fy_pretax_margin": 12.17,
+   "prev_fy_pretax_margin_note": "income before income taxes $7,403.0M / operating revenue $60,828.6M (FY2009 10-K)",
+   "prev_fy_ber": 82.6,
+   "prev_fy_sgar": 15.88,
+   "prev_fy_sales_growth": -1.2,
+   "prev_fy_premium_growth": -1.3,
+   "tax_rate": 0.3589,
+   "tax_note": "tax $2,657.1M on pre-tax $7,403.0M (FY2009 10-K)",
+   "cash_inv_b": 22.5884,
+   "cfo_b": 3.0389,
+   "debt_to_cap": 25.3
+  },
+  {
+   "published": "2011-02-18",
+   "sources": [
+    "EL3",
+    "EL4",
+    "EL5",
+    "EL6",
+    "EL7",
+    "EL8",
+    "EL25",
+    "EL26"
+   ],
+   "fy_label": "FY10",
+   "kind": "DURABLE",
+   "why": "'We are the largest health benefits company in terms of medical membership in the United States, serving 33.3 million medical members through our affiliated health plans and a total of 69.2 million individuals through all subsidiaries as of December 31, 2010.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.' 'The national economy has continued to experience a downturn, with the potential for continued higher unemployment.'",
+   "eps_normalized": {
+    "2001": 1.65,
+    "2002": 2.26,
+    "2003": 2.73,
+    "2004": 3.05,
+    "2005": 3.94,
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94
+   },
+   "eps_sources": {
+    "2001": "EL5",
+    "2002": "EL6",
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL26",
+    "2008": "EL26",
+    "2009": "EL26",
+    "2010": "EL26"
+   },
+   "eps_published": {
+    "2001": "2006-02-24",
+    "2002": "2007-02-27",
+    "2003": "2008-02-22",
+    "2004": "2009-02-19",
+    "2005": "2010-02-18",
+    "2006": "2011-02-18",
+    "2007": "2011-02-18",
+    "2008": "2011-02-18",
+    "2009": "2011-02-18",
+    "2010": "2011-02-18"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2001": 10.1313,
+    "2002": 12.9632,
+    "2003": 16.457,
+    "2004": 20.3983,
+    "2005": 43.9943,
+    "2006": 56.1798,
+    "2007": 60.1556,
+    "2008": 61.5792,
+    "2009": 60.8286,
+    "2010": 57.8438
+   },
+   "revenue_sources": {
+    "2001": "EL5",
+    "2002": "EL6",
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL26",
+    "2008": "EL26",
+    "2009": "EL26",
+    "2010": "EL26"
+   },
+   "diluted_shares_m": {
+    "2001": 103.821838,
+    "2002": 121.8,
+    "2003": 284.0,
+    "2004": 314.6,
+    "2005": 625.8,
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8
+   },
+   "shares_sources": {
+    "2001": "EL3",
+    "2002": "EL4",
+    "2003": "EL5",
+    "2004": "EL6",
+    "2005": "EL7",
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL26",
+    "2010": "EL26"
+   },
+   "shares_published": {
+    "2001": "2004-02-27",
+    "2002": "2005-03-14",
+    "2003": "2006-02-24",
+    "2004": "2007-02-27",
+    "2005": "2008-02-22",
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2011-02-18",
+    "2010": "2011-02-18"
+   },
+   "normalization": "GAAP diluted net income per share, each year from the latest 10-K that reports it; 2001 on the shares of the November 2001 demutualization and initial public offering, as each 10-K prints it; 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'we have not previously paid any cash dividends on our common stock through December 31, 2010' (FY10 10-K)",
+   "business_line": "health benefits: Commercial, Consumer, Other",
+   "groups": [
+    [
+     "Commercial",
+     34.6626,
+     -7.2
+    ],
+    [
+     "Consumer",
+     16.0926,
+     -0.3
+    ],
+    [
+     "Other",
+     7.0886,
+     -3.2
+    ]
+   ],
+   "groups_basis": "FY10 operating revenue from external customers (FY10 growth)",
+   "company": "WellPoint, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "WLP",
+   "listing_quote": "listed on the NYSE under the symbol “WLP",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 7.05,
+   "prev_fy_op_margin_note": "operating gain $4,077.5M / operating revenue $57,843.8M (FY2010 10-K)",
+   "prev_fy_pretax_margin": 7.53,
+   "prev_fy_pretax_margin_note": "income before income taxes $4,353.8M / operating revenue $57,843.8M (FY2010 10-K)",
+   "prev_fy_ber": 83.24,
+   "prev_fy_sgar": 15.28,
+   "prev_fy_sales_growth": -4.9,
+   "prev_fy_premium_growth": -4.3,
+   "tax_rate": 0.3369,
+   "tax_note": "tax $1,466.7M on pre-tax $4,353.8M (FY2010 10-K)",
+   "cash_inv_b": 20.2362,
+   "cfo_b": 1.4167,
+   "debt_to_cap": 27.3
+  },
+  {
+   "published": "2012-02-23",
+   "sources": [
+    "EL4",
+    "EL5",
+    "EL6",
+    "EL7",
+    "EL8",
+    "EL25",
+    "EL26",
+    "EL27"
+   ],
+   "fy_label": "FY11",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in terms of medical membership in the United States, serving 34.3 million medical members through our affiliated health plans and a total of 65.3 million individuals through all subsidiaries as of December 31, 2011.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.' 'The national economy has continued to experience a downturn, with the potential for continued high unemployment.'",
+   "eps_normalized": {
+    "2002": 2.26,
+    "2003": 2.73,
+    "2004": 3.05,
+    "2005": 3.94,
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94,
+    "2011": 7.25
+   },
+   "eps_sources": {
+    "2002": "EL6",
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL27",
+    "2009": "EL27",
+    "2010": "EL27",
+    "2011": "EL27"
+   },
+   "eps_published": {
+    "2002": "2007-02-27",
+    "2003": "2008-02-22",
+    "2004": "2009-02-19",
+    "2005": "2010-02-18",
+    "2006": "2011-02-18",
+    "2007": "2012-02-23",
+    "2008": "2012-02-23",
+    "2009": "2012-02-23",
+    "2010": "2012-02-23",
+    "2011": "2012-02-23"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2002": 12.9632,
+    "2003": 16.457,
+    "2004": 20.3983,
+    "2005": 43.9943,
+    "2006": 56.1798,
+    "2007": 60.094,
+    "2008": 61.5037,
+    "2009": 60.74,
+    "2010": 57.7405,
+    "2011": 59.8652
+   },
+   "revenue_sources": {
+    "2002": "EL6",
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL27",
+    "2009": "EL27",
+    "2010": "EL27",
+    "2011": "EL27"
+   },
+   "diluted_shares_m": {
+    "2002": 121.8,
+    "2003": 284.0,
+    "2004": 314.6,
+    "2005": 625.8,
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8,
+    "2011": 365.1
+   },
+   "shares_sources": {
+    "2002": "EL4",
+    "2003": "EL5",
+    "2004": "EL6",
+    "2005": "EL7",
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL27",
+    "2010": "EL27",
+    "2011": "EL27"
+   },
+   "shares_published": {
+    "2002": "2005-03-14",
+    "2003": "2006-02-24",
+    "2004": "2007-02-27",
+    "2005": "2008-02-22",
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2012-02-23",
+    "2010": "2012-02-23",
+    "2011": "2012-02-23"
+   },
+   "normalization": "GAAP diluted net income per share, each year from the latest 10-K that reports it; 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 1.15,
+   "dividend_note": "$1.15 a year: 'On January 24, 2012, the Board of Directors increased the quarterly shareholder cash dividend to $0.2875 per share.' (FY11 10-K)",
+   "business_line": "health benefits: Commercial, Consumer, Other",
+   "groups": [
+    [
+     "Commercial",
+     34.498,
+     -0.2
+    ],
+    [
+     "Consumer",
+     17.7849,
+     10.5
+    ],
+    [
+     "Other",
+     7.5823,
+     7.0
+    ]
+   ],
+   "groups_basis": "FY11 operating revenue from external customers (FY11 growth)",
+   "company": "WellPoint, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "WLP",
+   "listing_quote": "listed on the NYSE under the symbol “WLP",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 6.32,
+   "prev_fy_op_margin_note": "operating gain $3,782.1M / operating revenue $59,865.2M (FY2011 10-K)",
+   "prev_fy_pretax_margin": 6.61,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,957.9M / operating revenue $59,865.2M (FY2011 10-K)",
+   "prev_fy_ber": 85.13,
+   "prev_fy_sgar": 14.09,
+   "prev_fy_sales_growth": 3.7,
+   "prev_fy_premium_growth": 3.7,
+   "tax_rate": 0.3313,
+   "tax_note": "tax $1,311.2M on pre-tax $3,957.9M (FY2011 10-K)",
+   "cash_inv_b": 20.5969,
+   "cfo_b": 3.3744,
+   "debt_to_cap": 29.6
+  },
+  {
+   "published": "2013-02-22",
+   "sources": [
+    "EL5",
+    "EL6",
+    "EL7",
+    "EL8",
+    "EL25",
+    "EL26",
+    "EL27",
+    "EL28"
+   ],
+   "fy_label": "FY12",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in the United States, serving 36.1 million medical members through our affiliated health plans and more than 66.5 million individuals through all subsidiaries as of December 31, 2012.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.' 'The national economy has continued to experience a downturn, with the potential for continued high unemployment.'",
+   "eps_normalized": {
+    "2003": 2.73,
+    "2004": 3.05,
+    "2005": 3.94,
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94,
+    "2011": 7.25,
+    "2012": 8.18
+   },
+   "eps_sources": {
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL28",
+    "2010": "EL28",
+    "2011": "EL28",
+    "2012": "EL28"
+   },
+   "eps_published": {
+    "2003": "2008-02-22",
+    "2004": "2009-02-19",
+    "2005": "2010-02-18",
+    "2006": "2011-02-18",
+    "2007": "2012-02-23",
+    "2008": "2013-02-22",
+    "2009": "2013-02-22",
+    "2010": "2013-02-22",
+    "2011": "2013-02-22",
+    "2012": "2013-02-22"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2003": 16.457,
+    "2004": 20.3983,
+    "2005": 43.9943,
+    "2006": 56.1798,
+    "2007": 60.094,
+    "2008": 61.5037,
+    "2009": 60.74,
+    "2010": 57.7405,
+    "2011": 59.8652,
+    "2012": 60.7285
+   },
+   "revenue_sources": {
+    "2003": "EL7",
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL28",
+    "2010": "EL28",
+    "2011": "EL28",
+    "2012": "EL28"
+   },
+   "diluted_shares_m": {
+    "2003": 284.0,
+    "2004": 314.6,
+    "2005": 625.8,
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8,
+    "2011": 365.1,
+    "2012": 324.8
+   },
+   "shares_sources": {
+    "2003": "EL5",
+    "2004": "EL6",
+    "2005": "EL7",
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL27",
+    "2010": "EL28",
+    "2011": "EL28",
+    "2012": "EL28"
+   },
+   "shares_published": {
+    "2003": "2006-02-24",
+    "2004": "2007-02-27",
+    "2005": "2008-02-22",
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2012-02-23",
+    "2010": "2013-02-22",
+    "2011": "2013-02-22",
+    "2012": "2013-02-22"
+   },
+   "normalization": "GAAP diluted net income per share, each year from the latest 10-K that reports it; 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 1.5,
+   "dividend_note": "$1.50 a year: 'On February 20, 2013, our Board of Directors further increased the quarterly shareholder cash dividend to $0.375 per share.' (FY12 10-K)",
+   "business_line": "health benefits: Commercial, Consumer, Other",
+   "groups": [
+    [
+     "Commercial",
+     33.5535,
+     -2.7
+    ],
+    [
+     "Consumer",
+     19.4277,
+     9.2
+    ],
+    [
+     "Other",
+     7.7473,
+     2.2
+    ]
+   ],
+   "groups_basis": "FY12 operating revenue from external customers (FY12 growth)",
+   "company": "WellPoint, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "WLP",
+   "listing_quote": "listed on the NYSE under the symbol “WLP",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 5.99,
+   "prev_fy_op_margin_note": "operating gain $3,639.2M / operating revenue $60,728.5M (FY2012 10-K)",
+   "prev_fy_pretax_margin": 6.37,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,865.5M / operating revenue $60,728.5M (FY2012 10-K)",
+   "prev_fy_ber": 85.34,
+   "prev_fy_sgar": 14.39,
+   "prev_fy_sales_growth": 1.4,
+   "prev_fy_premium_growth": 0.9,
+   "tax_rate": 0.313,
+   "tax_note": "tax $1,210.0M on pre-tax $3,865.5M (FY2012 10-K)",
+   "cash_inv_b": 22.474,
+   "cfo_b": 2.7446,
+   "debt_to_cap": 38.6
   }
  ],
  "prints": [
@@ -1243,6 +2060,974 @@
     "net investment gains of $21.5 million pre-tax, or $0.03 per share, and an impairment charge totaling $205.5 million pre-tax, or $0.28 per share, for certain intangible assets"
    ],
    "next_print": "Q4 2009 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-01-27",
+   "source": "EL29",
+   "release": "Jan 27",
+   "release_time": "8-K accepted 2010-01-27 06:08 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2009-12-31",
+   "raw": {
+    "prem_m": 13984.8,
+    "prem_prior_m": 14291.0,
+    "fee_m": 1072.3,
+    "fee_prior_m": 1135.2,
+    "rev_m": 15057.1,
+    "rev_prior_m": 15426.2,
+    "ben_m": 11854.4,
+    "ben_prior_m": 11924.7,
+    "sga_m": 2553.6,
+    "sga_prior_m": 2333.1,
+    "drugs_m": 72.6,
+    "drugs_prior_m": 117.0,
+    "og_m": 576.5,
+    "og_prior_m": 1051.4,
+    "pretax_m": 4339.7,
+    "pretax_prior_m": 507.8,
+    "inv_m": 201.6,
+    "inv_prior_m": 186.6,
+    "rev_prev_q_m": 15207.0
+   },
+   "sales_b": 15.0571,
+   "sales_pct": -2.4,
+   "seq_pct": -1.0,
+   "prem_pct": -2.1,
+   "fee_pct": -5.5,
+   "ber": 84.77,
+   "ber_bp": 132.4,
+   "sgar": 16.96,
+   "sgar_bp": 183.5,
+   "op_margin": 3.83,
+   "op_margin_bp": -298.7,
+   "inv_pct": 8.0,
+   "eps_q": 5.95,
+   "eps_q_prior": 0.65,
+   "diluted_shares_m": 461.1,
+   "members_m": 33.7,
+   "sales_note": "operating revenue $15,057.1M vs $15,426.2M a year earlier, $15,207.0M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,984.8M (-2.1%), administrative fees $952.9M and other revenue $119.4M (-5.5% together); net investment income $201.6M (+8.0%), outside operating revenue",
+   "eps_note": "diluted EPS $5.95 vs $0.65 a year earlier (GAAP; 'Fourth quarter 2009 net income was $5.95 per share, including net benefits of $4.79 per share resulting primarily from a gain on the sale of the NextRx subsidiaries')",
+   "shares_note": "diluted shares 461.1M vs 508.5M a year earlier",
+   "note": "medical members 33.7M at the quarter's end; the statement's cost of drugs ($72.6M, $117.0M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Fourth quarter 2009 net income was $5.95 per share, including net benefits of $4.79 per share resulting primarily from a gain on the sale of the NextRx subsidiaries"
+   ],
+   "next_print": "Q1 2010 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 9.88,
+    "revenue_usd_b": 60.8286,
+    "diluted_shares_m": 480.5,
+    "normalization_note": "FY09 $9.88 (GAAP, Q4 2009 release; with the $4.91 a share gain on the NextRx sale in it)",
+    "op_margin": 6.87,
+    "op_margin_note": "operating revenue less benefit, SG&A and drug or product costs / operating revenue $60,828.6M (Q4 2009 release)",
+    "pretax_margin": 12.17,
+    "pretax_margin_note": "income before income taxes $7,403.0M / operating revenue $60,828.6M (Q4 2009 release)",
+    "ber": 82.6,
+    "sgar": 15.88,
+    "sales_growth": -1.2,
+    "premium_growth": -1.3,
+    "tax_rate": 0.3589,
+    "tax_note": "tax $2,657.1M on pre-tax $7,403.0M (Q4 2009 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-28",
+   "source": "EL30",
+   "release": "Apr 28",
+   "release_time": "8-K accepted 2010-04-28 06:18 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2010-03-31",
+   "raw": {
+    "prem_m": 13909.9,
+    "prem_prior_m": 14203.2,
+    "fee_m": 958.8,
+    "fee_prior_m": 1095.5,
+    "rev_m": 14868.7,
+    "rev_prior_m": 15298.7,
+    "ben_m": 11381.4,
+    "ben_prior_m": 11724.4,
+    "sga_m": 2200.6,
+    "sga_prior_m": 2228.9,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 112.4,
+    "og_m": 1286.7,
+    "og_prior_m": 1233.0,
+    "pretax_m": 1335.3,
+    "pretax_prior_m": 893.6,
+    "inv_m": 201.1,
+    "inv_prior_m": 197.1,
+    "rev_prev_q_m": 15057.1
+   },
+   "sales_b": 14.8687,
+   "sales_pct": -2.8,
+   "seq_pct": -1.3,
+   "prem_pct": -2.1,
+   "fee_pct": -12.5,
+   "ber": 81.82,
+   "ber_bp": -72.5,
+   "sgar": 14.8,
+   "sgar_bp": 23.1,
+   "op_margin": 8.65,
+   "op_margin_bp": 59.4,
+   "inv_pct": 2.0,
+   "eps_q": 1.96,
+   "eps_q_prior": 1.16,
+   "diluted_shares_m": 446.6,
+   "members_m": 33.8,
+   "sales_note": "operating revenue $14,868.7M vs $15,298.7M a year earlier, $15,057.1M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,909.9M (-2.1%), administrative fees $952.9M and other revenue $5.9M (-12.5% together); net investment income $201.1M (+2.0%), outside operating revenue",
+   "eps_note": "diluted EPS $1.96 vs $1.16 a year earlier (GAAP; 'Net income was $1.96 per share, including net investment gains of $0.04 per share, partially offset by an intangible asset impairment charge of $0.03 per share')",
+   "shares_note": "diluted shares 446.6M vs 498.2M a year earlier",
+   "note": "medical members 33.8M at the quarter's end; the statement's cost of drugs ($0.0M, $112.4M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $1.96 per share, including net investment gains of $0.04 per share, partially offset by an intangible asset impairment charge of $0.03 per share"
+   ],
+   "next_print": "Q2 2010 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-28",
+   "source": "EL31",
+   "release": "Jul 28",
+   "release_time": "8-K accepted 2010-07-28 06:12 ET, before the open; 'conference call and webcast today at 7:30 a.m. Eastern Daylight Time'",
+   "period_end": "2010-06-30",
+   "raw": {
+    "prem_m": 13257.1,
+    "prem_prior_m": 14123.3,
+    "fee_m": 967.4,
+    "fee_prior_m": 1142.5,
+    "rev_m": 14224.5,
+    "rev_prior_m": 15265.8,
+    "ben_m": 10985.0,
+    "ben_prior_m": 11849.9,
+    "sga_m": 2181.5,
+    "sga_prior_m": 2205.9,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 121.3,
+    "og_m": 1058.0,
+    "og_prior_m": 1088.7,
+    "pretax_m": 1129.6,
+    "pretax_prior_m": 1052.5,
+    "inv_m": 202.3,
+    "inv_prior_m": 205.7,
+    "rev_prev_q_m": 14868.7
+   },
+   "sales_b": 14.2245,
+   "sales_pct": -6.8,
+   "seq_pct": -4.3,
+   "prem_pct": -6.1,
+   "fee_pct": -15.3,
+   "ber": 82.86,
+   "ber_bp": -104.2,
+   "sgar": 15.34,
+   "sgar_bp": 88.6,
+   "op_margin": 7.44,
+   "op_margin_bp": 30.6,
+   "inv_pct": -1.7,
+   "eps_q": 1.71,
+   "eps_q_prior": 1.43,
+   "diluted_shares_m": 421.8,
+   "members_m": 33.5,
+   "sales_note": "operating revenue $14,224.5M vs $15,265.8M a year earlier, $14,868.7M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,257.1M (-6.1%), administrative fees $949.1M and other revenue $18.3M (-15.3% together); net investment income $202.3M (-1.7%), outside operating revenue",
+   "eps_note": "diluted EPS $1.71 vs $1.43 a year earlier (GAAP; 'Net income was $1.71 per share, including net investment gains of $0.04 per share')",
+   "shares_note": "diluted shares 421.8M vs 486.3M a year earlier",
+   "note": "medical members 33.5M at the quarter's end; the statement's cost of drugs ($0.0M, $121.3M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $1.71 per share, including net investment gains of $0.04 per share"
+   ],
+   "next_print": "Q3 2010 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-11-03",
+   "source": "EL32",
+   "release": "Nov 3",
+   "release_time": "8-K accepted 2010-11-03 06:11 ET, before the open; 'conference call and webcast today at 7:30 a.m. Eastern Daylight Time'",
+   "period_end": "2010-09-30",
+   "raw": {
+    "prem_m": 13366.7,
+    "prem_prior_m": 14070.7,
+    "fee_m": 967.7,
+    "fee_prior_m": 1136.3,
+    "rev_m": 14334.4,
+    "rev_prior_m": 15207.0,
+    "ben_m": 11204.7,
+    "ben_prior_m": 11552.8,
+    "sga_m": 2090.0,
+    "sga_prior_m": 2260.3,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 112.7,
+    "og_m": 1039.7,
+    "og_prior_m": 1281.2,
+    "pretax_m": 1136.8,
+    "pretax_prior_m": 1117.2,
+    "inv_m": 205.4,
+    "inv_prior_m": 196.6,
+    "rev_prev_q_m": 14224.5
+   },
+   "sales_b": 14.3344,
+   "sales_pct": -5.7,
+   "seq_pct": 0.8,
+   "prem_pct": -5.0,
+   "fee_pct": -14.8,
+   "ber": 83.83,
+   "ber_bp": 172.0,
+   "sgar": 14.58,
+   "sgar_bp": -28.3,
+   "op_margin": 7.25,
+   "op_margin_bp": -117.2,
+   "inv_pct": 4.5,
+   "eps_q": 1.84,
+   "eps_q_prior": 1.53,
+   "diluted_shares_m": 402.2,
+   "members_m": 33.5,
+   "sales_note": "operating revenue $14,334.4M vs $15,207.0M a year earlier, $14,224.5M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,366.7M (-5.0%), administrative fees $963.1M and other revenue $4.6M (-14.8% together); net investment income $205.4M (+4.5%), outside operating revenue",
+   "eps_note": "diluted EPS $1.84 vs $1.53 a year earlier (GAAP; 'Net income was $1.84 per share, including net investment gains of $0.10 per share')",
+   "shares_note": "diluted shares 402.2M vs 476.8M a year earlier",
+   "note": "medical members 33.5M at the quarter's end; the statement's cost of drugs ($0.0M, $112.7M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $1.84 per share, including net investment gains of $0.10 per share"
+   ],
+   "next_print": "Q4 2010 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-01-26",
+   "source": "EL33",
+   "release": "Jan 26",
+   "release_time": "8-K accepted 2011-01-26 06:15 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2010-12-31",
+   "raw": {
+    "prem_m": 13439.9,
+    "prem_prior_m": 13984.8,
+    "fee_m": 976.3,
+    "fee_prior_m": 1072.3,
+    "rev_m": 14416.2,
+    "rev_prior_m": 15057.1,
+    "ben_m": 11355.8,
+    "ben_prior_m": 11992.7,
+    "sga_m": 2367.3,
+    "sga_prior_m": 2415.3,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 72.6,
+    "og_m": 693.1,
+    "og_prior_m": 576.5,
+    "pretax_m": 752.1,
+    "pretax_prior_m": 4339.7,
+    "inv_m": 194.5,
+    "inv_prior_m": 201.6,
+    "rev_prev_q_m": 14334.4
+   },
+   "sales_b": 14.4162,
+   "sales_pct": -4.3,
+   "seq_pct": 0.6,
+   "prem_pct": -3.9,
+   "fee_pct": -9.0,
+   "ber": 84.49,
+   "ber_bp": -126.2,
+   "sgar": 16.42,
+   "sgar_bp": 38.0,
+   "op_margin": 4.81,
+   "op_margin_bp": 97.9,
+   "inv_pct": -3.5,
+   "eps_q": 1.4,
+   "eps_q_prior": 5.95,
+   "diluted_shares_m": 393.4,
+   "members_m": 33.3,
+   "sales_note": "operating revenue $14,416.2M vs $15,057.1M a year earlier, $14,334.4M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,439.9M (-3.9%), administrative fees $968.6M and other revenue $7.7M (-9.0% together); net investment income $194.5M (-3.5%), outside operating revenue",
+   "eps_note": "diluted EPS $1.40 vs $5.95 a year earlier (GAAP; 'Fourth quarter 2010 net income was $1.40 per share, including net investment gains of $0.07 per share')",
+   "shares_note": "diluted shares 393.4M vs 461.1M a year earlier",
+   "note": "medical members 33.3M at the quarter's end; the statement's cost of drugs ($0.0M, $72.6M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Fourth quarter 2010 net income was $1.40 per share, including net investment gains of $0.07 per share"
+   ],
+   "next_print": "Q1 2011 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 6.94,
+    "revenue_usd_b": 57.8438,
+    "diluted_shares_m": 415.8,
+    "normalization_note": "FY10 $6.94 (GAAP, Q4 2010 release)",
+    "op_margin": 7.05,
+    "op_margin_note": "operating revenue less benefit, SG&A and drug or product costs / operating revenue $57,843.8M (Q4 2010 release)",
+    "pretax_margin": 7.53,
+    "pretax_margin_note": "income before income taxes $4,353.8M / operating revenue $57,843.8M (Q4 2010 release)",
+    "ber": 83.24,
+    "sgar": 15.28,
+    "sales_growth": -4.9,
+    "premium_growth": -4.3,
+    "tax_rate": 0.3369,
+    "tax_note": "tax $1,466.7M on pre-tax $4,353.8M (Q4 2010 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-27",
+   "source": "EL34",
+   "release": "Apr 27",
+   "release_time": "8-K accepted 2011-04-27 06:15 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2011-03-31",
+   "raw": {
+    "prem_m": 13684.1,
+    "prem_prior_m": 13909.9,
+    "fee_m": 970.7,
+    "fee_prior_m": 933.2,
+    "rev_m": 14654.8,
+    "rev_prior_m": 14843.1,
+    "ben_m": 11228.0,
+    "ben_prior_m": 11382.3,
+    "sga_m": 2076.5,
+    "sga_prior_m": 2174.1,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "og_m": 1350.3,
+    "og_prior_m": 1286.7,
+    "pretax_m": 1427.1,
+    "pretax_prior_m": 1335.3,
+    "inv_m": 184.8,
+    "inv_prior_m": 201.1,
+    "rev_prev_q_m": 14416.2
+   },
+   "sales_b": 14.6548,
+   "sales_pct": -1.3,
+   "seq_pct": 1.7,
+   "prem_pct": -1.6,
+   "fee_pct": 4.0,
+   "ber": 82.05,
+   "ber_bp": 22.3,
+   "sgar": 14.17,
+   "sgar_bp": -47.8,
+   "op_margin": 9.21,
+   "op_margin_bp": 54.5,
+   "inv_pct": -8.1,
+   "eps_q": 2.44,
+   "eps_q_prior": 1.96,
+   "diluted_shares_m": 379.3,
+   "members_m": 34.2,
+   "sales_note": "operating revenue $14,654.8M vs $14,843.1M a year earlier, $14,416.2M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,684.1M (-1.6%), administrative fees $962.0M and other revenue $8.7M (+4.0% together); net investment income $184.8M (-8.1%), outside operating revenue",
+   "eps_note": "diluted EPS $2.44 vs $1.96 a year earlier (GAAP; 'Net income was $2.44 per share, including net investment gains of $0.09 per share')",
+   "shares_note": "diluted shares 379.3M vs 446.6M a year earlier",
+   "note": "medical members 34.2M at the quarter's end",
+   "item_quotes": [
+    "Net income was $2.44 per share, including net investment gains of $0.09 per share"
+   ],
+   "next_print": "Q2 2011 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-27",
+   "source": "EL35",
+   "release": "Jul 27",
+   "release_time": "8-K accepted 2011-07-27 06:10 ET, before the open; 'conference call and webcast today at 7:30 a.m. Eastern Daylight Time'",
+   "period_end": "2011-06-30",
+   "raw": {
+    "prem_m": 13913.6,
+    "prem_prior_m": 13257.1,
+    "fee_m": 966.2,
+    "fee_prior_m": 941.5,
+    "rev_m": 14879.8,
+    "rev_prior_m": 14198.6,
+    "ben_m": 11922.0,
+    "ben_prior_m": 10985.9,
+    "sga_m": 2011.1,
+    "sga_prior_m": 2154.7,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "og_m": 946.7,
+    "og_prior_m": 1058.0,
+    "pretax_m": 1007.4,
+    "pretax_prior_m": 1129.6,
+    "inv_m": 187.8,
+    "inv_prior_m": 202.3,
+    "rev_prev_q_m": 14654.8
+   },
+   "sales_b": 14.8798,
+   "sales_pct": 4.8,
+   "seq_pct": 1.5,
+   "prem_pct": 5.0,
+   "fee_pct": 2.6,
+   "ber": 85.69,
+   "ber_bp": 281.8,
+   "sgar": 13.52,
+   "sgar_bp": -166.0,
+   "op_margin": 6.36,
+   "op_margin_bp": -108.9,
+   "inv_pct": -7.2,
+   "eps_q": 1.89,
+   "eps_q_prior": 1.71,
+   "diluted_shares_m": 371.5,
+   "members_m": 34.2,
+   "sales_note": "operating revenue $14,879.8M vs $14,198.6M a year earlier, $14,654.8M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $13,913.6M (+5.0%), administrative fees $957.7M and other revenue $8.5M (+2.6% together); net investment income $187.8M (-7.2%), outside operating revenue",
+   "eps_note": "diluted EPS $1.89 vs $1.71 a year earlier (GAAP; 'Net income was $1.89 per share, including net investment gains of $0.06 per share')",
+   "shares_note": "diluted shares 371.5M vs 421.8M a year earlier",
+   "note": "medical members 34.2M at the quarter's end",
+   "item_quotes": [
+    "Net income was $1.89 per share, including net investment gains of $0.06 per share"
+   ],
+   "next_print": "Q3 2011 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-26",
+   "source": "EL36",
+   "release": "Oct 26",
+   "release_time": "8-K accepted 2011-10-26 06:17 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2011-09-30",
+   "raw": {
+    "prem_m": 14181.6,
+    "prem_prior_m": 13366.7,
+    "fee_m": 973.5,
+    "fee_prior_m": 941.8,
+    "rev_m": 15155.1,
+    "rev_prior_m": 14308.5,
+    "ben_m": 12062.9,
+    "ben_prior_m": 11205.6,
+    "sga_m": 2119.6,
+    "sga_prior_m": 2063.2,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "og_m": 972.6,
+    "og_prior_m": 1039.7,
+    "pretax_m": 1045.2,
+    "pretax_prior_m": 1136.8,
+    "inv_m": 170.9,
+    "inv_prior_m": 205.4,
+    "rev_prev_q_m": 14879.8
+   },
+   "sales_b": 15.1551,
+   "sales_pct": 5.9,
+   "seq_pct": 1.9,
+   "prem_pct": 6.1,
+   "fee_pct": 3.4,
+   "ber": 85.06,
+   "ber_bp": 122.8,
+   "sgar": 13.99,
+   "sgar_bp": -43.3,
+   "op_margin": 6.42,
+   "op_margin_bp": -84.9,
+   "inv_pct": -16.8,
+   "eps_q": 1.9,
+   "eps_q_prior": 1.84,
+   "diluted_shares_m": 360.4,
+   "members_m": 34.4,
+   "sales_note": "operating revenue $15,155.1M vs $14,308.5M a year earlier, $14,879.8M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $14,181.6M (+6.1%), administrative fees $963.1M and other revenue $10.4M (+3.4% together); net investment income $170.9M (-16.8%), outside operating revenue",
+   "eps_note": "diluted EPS $1.90 vs $1.84 a year earlier (GAAP; 'Net income was $1.90 per share, including net investment gains of $0.13 per share')",
+   "shares_note": "diluted shares 360.4M vs 402.2M a year earlier",
+   "note": "medical members 34.4M at the quarter's end",
+   "item_quotes": [
+    "Net income was $1.90 per share, including net investment gains of $0.13 per share"
+   ],
+   "next_print": "Q4 2011 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-01-25",
+   "source": "EL37",
+   "release": "Jan 25",
+   "release_time": "8-K accepted 2012-01-25 06:15 ET, before the open; 'conference call and webcast today at 8:00 a.m. Eastern Standard Time'",
+   "period_end": "2011-12-31",
+   "raw": {
+    "prem_m": 14190.3,
+    "prem_prior_m": 13439.9,
+    "fee_m": 985.2,
+    "fee_prior_m": 950.4,
+    "rev_m": 15175.5,
+    "rev_prior_m": 14390.3,
+    "ben_m": 12434.6,
+    "ben_prior_m": 11356.6,
+    "sga_m": 2228.4,
+    "sga_prior_m": 2340.6,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "og_m": 512.5,
+    "og_prior_m": 693.1,
+    "pretax_m": 478.2,
+    "pretax_prior_m": 752.1,
+    "inv_m": 160.2,
+    "inv_prior_m": 194.5,
+    "rev_prev_q_m": 15155.1
+   },
+   "sales_b": 15.1755,
+   "sales_pct": 5.5,
+   "seq_pct": 0.1,
+   "prem_pct": 5.6,
+   "fee_pct": 3.7,
+   "ber": 87.63,
+   "ber_bp": 312.8,
+   "sgar": 14.68,
+   "sgar_bp": -158.1,
+   "op_margin": 3.38,
+   "op_margin_bp": -143.9,
+   "inv_pct": -17.6,
+   "eps_q": 0.96,
+   "eps_q_prior": 1.4,
+   "diluted_shares_m": 349.6,
+   "members_m": 34.3,
+   "sales_note": "operating revenue $15,175.5M vs $14,390.3M a year earlier, $15,155.1M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $14,190.3M (+5.6%), administrative fees $971.8M and other revenue $13.4M (+3.7% together); net investment income $160.2M (-17.6%), outside operating revenue",
+   "eps_note": "diluted EPS $0.96 vs $1.40 a year earlier (GAAP; 'Fourth quarter 2011 net income was $0.96 per share, including net investment losses of $0.03 per share')",
+   "shares_note": "diluted shares 349.6M vs 393.4M a year earlier",
+   "note": "medical members 34.3M at the quarter's end",
+   "item_quotes": [
+    "Fourth quarter 2011 net income was $0.96 per share, including net investment losses of $0.03 per share"
+   ],
+   "next_print": "Q1 2012 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 7.25,
+    "revenue_usd_b": 59.8652,
+    "diluted_shares_m": 365.1,
+    "normalization_note": "FY11 $7.25 (GAAP, Q4 2011 release)",
+    "op_margin": 6.32,
+    "op_margin_note": "operating revenue less benefit, SG&A and drug or product costs / operating revenue $59,865.2M (Q4 2011 release)",
+    "pretax_margin": 6.61,
+    "pretax_margin_note": "income before income taxes $3,957.9M / operating revenue $59,865.2M (Q4 2011 release)",
+    "ber": 85.13,
+    "sgar": 14.09,
+    "sales_growth": 3.7,
+    "premium_growth": 3.7,
+    "tax_rate": 0.3313,
+    "tax_note": "tax $1,311.2M on pre-tax $3,957.9M (Q4 2011 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-25",
+   "source": "EL38",
+   "release": "Apr 25",
+   "release_time": "8-K accepted 2012-04-25 06:16 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2012-03-31",
+   "raw": {
+    "prem_m": 14138.5,
+    "prem_prior_m": 13684.1,
+    "fee_m": 1011.7,
+    "fee_prior_m": 970.7,
+    "rev_m": 15150.2,
+    "rev_prior_m": 14654.8,
+    "ben_m": 11771.9,
+    "ben_prior_m": 11228.0,
+    "sga_m": 2165.7,
+    "sga_prior_m": 2076.5,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "og_m": 1212.6,
+    "og_prior_m": 1350.3,
+    "pretax_m": 1309.8,
+    "pretax_prior_m": 1427.1,
+    "inv_m": 169.0,
+    "inv_prior_m": 184.8,
+    "rev_prev_q_m": 15175.5
+   },
+   "sales_b": 15.1502,
+   "sales_pct": 3.4,
+   "seq_pct": -0.2,
+   "prem_pct": 3.3,
+   "fee_pct": 4.2,
+   "ber": 83.26,
+   "ber_bp": 121.0,
+   "sgar": 14.29,
+   "sgar_bp": 12.5,
+   "op_margin": 8.0,
+   "op_margin_bp": -121.0,
+   "inv_pct": -8.5,
+   "eps_q": 2.53,
+   "eps_q_prior": 2.44,
+   "diluted_shares_m": 339.0,
+   "members_m": 33.7,
+   "sales_note": "operating revenue $15,150.2M vs $14,654.8M a year earlier, $15,175.5M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $14,138.5M (+3.3%), administrative fees $995.8M and other revenue $15.9M (+4.2% together); net investment income $169.0M (-8.5%), outside operating revenue",
+   "eps_note": "diluted EPS $2.53 vs $2.44 a year earlier (GAAP; 'Net income was $2.53 per share, including net investment gains of $0.19 per share')",
+   "shares_note": "diluted shares 339.0M vs 379.3M a year earlier",
+   "note": "medical members 33.7M at the quarter's end",
+   "item_quotes": [
+    "Net income was $2.53 per share, including net investment gains of $0.19 per share"
+   ],
+   "next_print": "Q2 2012 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-25",
+   "source": "EL39",
+   "release": "Jul 25",
+   "release_time": "8-K accepted 2012-07-25 06:06 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2012-06-30",
+   "raw": {
+    "prem_m": 14161.0,
+    "prem_prior_m": 13913.6,
+    "fee_m": 1012.3,
+    "fee_prior_m": 966.2,
+    "rev_m": 15173.3,
+    "rev_prior_m": 14879.8,
+    "ben_m": 12093.1,
+    "ben_prior_m": 11922.0,
+    "sga_m": 2081.8,
+    "sga_prior_m": 2011.1,
+    "drugs_m": 6.7,
+    "drugs_prior_m": 0.0,
+    "og_m": 991.7,
+    "og_prior_m": 946.7,
+    "pretax_m": 1048.6,
+    "pretax_prior_m": 1007.4,
+    "inv_m": 169.4,
+    "inv_prior_m": 187.8,
+    "rev_prev_q_m": 15150.2
+   },
+   "sales_b": 15.1733,
+   "sales_pct": 2.0,
+   "seq_pct": 0.2,
+   "prem_pct": 1.8,
+   "fee_pct": 4.8,
+   "ber": 85.4,
+   "ber_bp": -28.9,
+   "sgar": 13.72,
+   "sgar_bp": 20.5,
+   "op_margin": 6.54,
+   "op_margin_bp": 17.4,
+   "inv_pct": -9.8,
+   "eps_q": 1.94,
+   "eps_q_prior": 1.89,
+   "diluted_shares_m": 331.2,
+   "members_m": 33.5,
+   "sales_note": "operating revenue $15,173.3M vs $14,879.8M a year earlier, $15,150.2M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $14,161.0M (+1.8%), administrative fees $977.5M and other revenue $34.8M (+4.8% together); net investment income $169.4M (-9.8%), outside operating revenue",
+   "eps_note": "diluted EPS $1.94 vs $1.89 a year earlier (GAAP; 'Net income was $1.94 per share, including net costs of $0.10 per share')",
+   "shares_note": "diluted shares 331.2M vs 371.5M a year earlier",
+   "note": "medical members 33.5M at the quarter's end; the statement's cost of products ($6.7M, $0.0M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $1.94 per share, including net costs of $0.10 per share"
+   ],
+   "next_print": "Q3 2012 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-11-07",
+   "source": "EL40",
+   "release": "Nov 7",
+   "release_time": "8-K accepted 2012-11-07 06:10 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2012-09-30",
+   "raw": {
+    "prem_m": 14037.1,
+    "prem_prior_m": 14181.6,
+    "fee_m": 1096.6,
+    "fee_prior_m": 973.5,
+    "rev_m": 15133.7,
+    "rev_prior_m": 15155.1,
+    "ben_m": 11984.8,
+    "ben_prior_m": 12062.9,
+    "sga_m": 2078.6,
+    "sga_prior_m": 2119.6,
+    "drugs_m": 66.5,
+    "drugs_prior_m": 0.0,
+    "og_m": 1003.8,
+    "og_prior_m": 972.6,
+    "pretax_m": 1025.7,
+    "pretax_prior_m": 1045.2,
+    "inv_m": 168.6,
+    "inv_prior_m": 170.9,
+    "rev_prev_q_m": 15173.3
+   },
+   "sales_b": 15.1337,
+   "sales_pct": -0.1,
+   "seq_pct": -0.3,
+   "prem_pct": -1.0,
+   "fee_pct": 12.6,
+   "ber": 85.38,
+   "ber_bp": 31.9,
+   "sgar": 13.73,
+   "sgar_bp": -25.1,
+   "op_margin": 6.63,
+   "op_margin_bp": 21.5,
+   "inv_pct": -1.3,
+   "eps_q": 2.15,
+   "eps_q_prior": 1.9,
+   "diluted_shares_m": 321.9,
+   "members_m": 33.5,
+   "sales_note": "operating revenue $15,133.7M vs $15,155.1M a year earlier, $15,173.3M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $14,037.1M (-1.0%), administrative fees $955.6M and other revenue $141.0M (+12.6% together); net investment income $168.6M (-1.3%), outside operating revenue",
+   "eps_note": "diluted EPS $2.15 vs $1.90 a year earlier (GAAP; 'Net income was $2.15 per share, including net gains of $0.06 per share')",
+   "shares_note": "diluted shares 321.9M vs 360.4M a year earlier",
+   "note": "medical members 33.5M at the quarter's end; the statement's cost of products ($66.5M, $0.0M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $2.15 per share, including net gains of $0.06 per share"
+   ],
+   "next_print": "Q4 2012 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-01-23",
+   "source": "EL41",
+   "release": "Jan 23",
+   "release_time": "8-K accepted 2013-01-23 06:03 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2012-12-31",
+   "raw": {
+    "prem_m": 14160.1,
+    "prem_prior_m": 14190.3,
+    "fee_m": 1111.2,
+    "fee_prior_m": 985.2,
+    "rev_m": 15271.3,
+    "rev_prior_m": 15175.5,
+    "ben_m": 12363.8,
+    "ben_prior_m": 12434.6,
+    "sga_m": 2412.2,
+    "sga_prior_m": 2228.4,
+    "drugs_m": 64.2,
+    "drugs_prior_m": 0.0,
+    "og_m": 431.1,
+    "og_prior_m": 512.5,
+    "pretax_m": 481.4,
+    "pretax_prior_m": 478.2,
+    "inv_m": 179.1,
+    "inv_prior_m": 160.2,
+    "rev_prev_q_m": 15133.7
+   },
+   "sales_b": 15.2713,
+   "sales_pct": 0.6,
+   "seq_pct": 0.9,
+   "prem_pct": -0.2,
+   "fee_pct": 12.8,
+   "ber": 87.31,
+   "ber_bp": -31.3,
+   "sgar": 15.8,
+   "sgar_bp": 111.1,
+   "op_margin": 2.82,
+   "op_margin_bp": -55.4,
+   "inv_pct": 11.8,
+   "eps_q": 1.51,
+   "eps_q_prior": 0.96,
+   "diluted_shares_m": 307.4,
+   "members_m": 36.1,
+   "sales_note": "operating revenue $15,271.3M vs $15,175.5M a year earlier, $15,133.7M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $14,160.1M (-0.2%), administrative fees $1,005.2M and other revenue $106.0M (+12.8% together); net investment income $179.1M (+11.8%), outside operating revenue",
+   "eps_note": "diluted EPS $1.51 vs $0.96 a year earlier (GAAP; 'Fourth quarter 2012 net income was $1.51 per share, including $0.48 per share of net income from certain items')",
+   "shares_note": "diluted shares 307.4M vs 349.6M a year earlier",
+   "note": "medical members 36.1M at the quarter's end; the statement's cost of products ($64.2M, $0.0M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Fourth quarter 2012 net income was $1.51 per share, including $0.48 per share of net income from certain items"
+   ],
+   "next_print": "Q1 2013 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 8.18,
+    "revenue_usd_b": 60.7285,
+    "diluted_shares_m": 324.8,
+    "normalization_note": "FY12 $8.18 (GAAP, Q4 2012 release)",
+    "op_margin": 5.99,
+    "op_margin_note": "operating revenue less benefit, SG&A and drug or product costs / operating revenue $60,728.5M (Q4 2012 release)",
+    "pretax_margin": 6.37,
+    "pretax_margin_note": "income before income taxes $3,865.5M / operating revenue $60,728.5M (Q4 2012 release)",
+    "ber": 85.34,
+    "sgar": 14.39,
+    "sales_growth": 1.4,
+    "premium_growth": 0.9,
+    "tax_rate": 0.313,
+    "tax_note": "tax $1,210.0M on pre-tax $3,865.5M (Q4 2012 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-24",
+   "source": "EL42",
+   "release": "Apr 24",
+   "release_time": "8-K accepted 2013-04-24 06:10 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2013-03-31",
+   "raw": {
+    "prem_m": 16435.6,
+    "prem_prior_m": 14138.5,
+    "fee_m": 1110.7,
+    "fee_prior_m": 1011.7,
+    "rev_m": 17546.3,
+    "rev_prior_m": 15150.2,
+    "ben_m": 13748.7,
+    "ben_prior_m": 11771.9,
+    "sga_m": 2365.0,
+    "sga_prior_m": 2165.7,
+    "drugs_m": 65.0,
+    "drugs_prior_m": 0.0,
+    "og_m": 1367.6,
+    "og_prior_m": 1212.6,
+    "pretax_m": 1287.1,
+    "pretax_prior_m": 1309.8,
+    "inv_m": 162.0,
+    "inv_prior_m": 169.0,
+    "rev_prev_q_m": 15271.3
+   },
+   "sales_b": 17.5463,
+   "sales_pct": 15.8,
+   "seq_pct": 14.9,
+   "prem_pct": 16.2,
+   "fee_pct": 9.8,
+   "ber": 83.65,
+   "ber_bp": 39.1,
+   "sgar": 13.48,
+   "sgar_bp": -81.6,
+   "op_margin": 7.79,
+   "op_margin_bp": -21.0,
+   "inv_pct": -4.1,
+   "eps_q": 2.89,
+   "eps_q_prior": 2.53,
+   "diluted_shares_m": 305.9,
+   "members_m": 35.8,
+   "sales_note": "operating revenue $17,546.3M vs $15,150.2M a year earlier, $15,271.3M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $16,435.6M (+16.2%), administrative fees $990.1M and other revenue $120.6M (+9.8% together); net investment income $162.0M (-4.1%), outside operating revenue",
+   "eps_note": "diluted EPS $2.89 vs $2.53 a year earlier (GAAP; 'Net income was $2.89 per share, including net investment losses of $0.05 per share')",
+   "shares_note": "diluted shares 305.9M vs 339.0M a year earlier",
+   "note": "medical members 35.8M at the quarter's end; the statement's cost of products ($65.0M, $0.0M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $2.89 per share, including net investment losses of $0.05 per share"
+   ],
+   "next_print": "Q2 2013 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-24",
+   "source": "EL43",
+   "release": "Jul 24",
+   "release_time": "8-K accepted 2013-07-24 06:19 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2013-06-30",
+   "raw": {
+    "prem_m": 16493.0,
+    "prem_prior_m": 14161.0,
+    "fee_m": 1104.2,
+    "fee_prior_m": 1012.3,
+    "rev_m": 17597.2,
+    "rev_prior_m": 15173.3,
+    "ben_m": 13832.6,
+    "ben_prior_m": 12093.1,
+    "sga_m": 2470.5,
+    "sga_prior_m": 2081.8,
+    "drugs_m": 62.4,
+    "drugs_prior_m": 6.7,
+    "og_m": 1231.7,
+    "og_prior_m": 991.7,
+    "pretax_m": 1210.5,
+    "pretax_prior_m": 1048.6,
+    "inv_m": 153.2,
+    "inv_prior_m": 169.4,
+    "rev_prev_q_m": 17546.3
+   },
+   "sales_b": 17.5972,
+   "sales_pct": 16.0,
+   "seq_pct": 0.3,
+   "prem_pct": 16.5,
+   "fee_pct": 9.1,
+   "ber": 83.87,
+   "ber_bp": -152.8,
+   "sgar": 14.04,
+   "sgar_bp": 31.9,
+   "op_margin": 7.0,
+   "op_margin_bp": 46.4,
+   "inv_pct": -9.6,
+   "eps_q": 2.64,
+   "eps_q_prior": 1.94,
+   "diluted_shares_m": 303.2,
+   "members_m": 35.7,
+   "sales_note": "operating revenue $17,597.2M vs $15,173.3M a year earlier, $17,546.3M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $16,493.0M (+16.5%), administrative fees $988.5M and other revenue $115.7M (+9.1% together); net investment income $153.2M (-9.6%), outside operating revenue",
+   "eps_note": "diluted EPS $2.64 vs $1.94 a year earlier (GAAP; 'Net income was $2.64 per share, including income of $0.04 per share from certain items')",
+   "shares_note": "diluted shares 303.2M vs 331.2M a year earlier",
+   "note": "medical members 35.7M at the quarter's end; the statement's cost of products ($62.4M, $6.7M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $2.64 per share, including income of $0.04 per share from certain items"
+   ],
+   "next_print": "Q3 2013 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-23",
+   "source": "EL44",
+   "release": "Oct 23",
+   "release_time": "8-K accepted 2013-10-23 06:16 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2013-09-30",
+   "raw": {
+    "prem_m": 16580.9,
+    "prem_prior_m": 14037.1,
+    "fee_m": 1152.1,
+    "fee_prior_m": 1096.6,
+    "rev_m": 17733.0,
+    "rev_prior_m": 15133.7,
+    "ben_m": 14075.0,
+    "ben_prior_m": 11984.8,
+    "sga_m": 2580.0,
+    "sga_prior_m": 2078.6,
+    "drugs_m": 68.6,
+    "drugs_prior_m": 66.5,
+    "og_m": 1009.4,
+    "og_prior_m": 1003.8,
+    "pretax_m": 882.8,
+    "pretax_prior_m": 1025.7,
+    "inv_m": 167.6,
+    "inv_prior_m": 168.6,
+    "rev_prev_q_m": 17597.2
+   },
+   "sales_b": 17.733,
+   "sales_pct": 17.2,
+   "seq_pct": 0.8,
+   "prem_pct": 18.1,
+   "fee_pct": 5.1,
+   "ber": 84.89,
+   "ber_bp": -49.3,
+   "sgar": 14.55,
+   "sgar_bp": 81.4,
+   "op_margin": 5.69,
+   "op_margin_bp": -94.1,
+   "inv_pct": -0.6,
+   "eps_q": 2.16,
+   "eps_q_prior": 2.15,
+   "diluted_shares_m": 304.5,
+   "members_m": 35.5,
+   "sales_note": "operating revenue $17,733.0M vs $15,133.7M a year earlier, $17,597.2M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $16,580.9M (+18.1%), administrative fees $1,027.8M and other revenue $124.3M (+5.1% together); net investment income $167.6M (-0.6%), outside operating revenue",
+   "eps_note": "diluted EPS $2.16 vs $2.15 a year earlier (GAAP; 'Net income was $2.16 per share, including income of $0.06 per share from certain items')",
+   "shares_note": "diluted shares 304.5M vs 321.9M a year earlier",
+   "note": "medical members 35.5M at the quarter's end; the statement's cost of products ($68.6M, $66.5M a year earlier) is subtracted in operating gain",
+   "item_quotes": [
+    "Net income was $2.16 per share, including income of $0.06 per share from certain items"
+   ],
+   "next_print": "Q4 2013 print (the quarter ends in Dec)"
   }
  ],
  "guides": [
@@ -1544,9 +3329,368 @@
     9.4,
     9.46
    ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-01-27",
+   "source": "EL29",
+   "doc": "Q4 2009 release",
+   "quotes": [
+    "Net income is expected to be at least $6.00 per share"
+   ],
+   "eps_bound": "at least $6.00 per share"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-03-17",
+   "source": "EL45",
+   "doc": "8-K of 2010-03-17",
+   "quotes": [
+    "Net income is expected to be at least $6.00 per share",
+    "Operating revenue is expected to total approximately $59.0 billion"
+   ],
+   "eps_bound": "at least $6.00 per share",
+   "rev_guide_usd_b": [
+    59.0,
+    59.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-28",
+   "source": "EL30",
+   "doc": "Q1 2010 release",
+   "quotes": [
+    "Net income is expected to be at least $6.00 per share",
+    "Operating revenue is now expected to total approximately $58.5 billion"
+   ],
+   "eps_bound": "at least $6.00 per share",
+   "rev_guide_usd_b": [
+    58.5,
+    58.5
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-28",
+   "source": "EL31",
+   "doc": "Q2 2010 release",
+   "quotes": [
+    "Net income is now expected to be at least $6.30 per share",
+    "Operating revenue is now expected to total approximately $58.0 billion"
+   ],
+   "eps_bound": "at least $6.30 per share",
+   "rev_guide_usd_b": [
+    58.0,
+    58.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-11-03",
+   "source": "EL32",
+   "doc": "Q3 2010 release",
+   "quotes": [
+    "Net income is now expected to be at least $6.60 per share",
+    "Operating revenue is expected to total approximately $58.0 billion"
+   ],
+   "eps_bound": "at least $6.60 per share",
+   "rev_guide_usd_b": [
+    58.0,
+    58.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2010,
+   "published": "2011-01-10",
+   "source": "EL46",
+   "doc": "8-K of 2011-01-07",
+   "quotes": [
+    "earnings per share guidance for the full year 2010 to exceed $6.60 per share"
+   ],
+   "eps_bound": "to exceed $6.60 per share"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-01-26",
+   "source": "EL33",
+   "doc": "Q4 2010 release",
+   "quotes": [
+    "Net income is expected to be at least $6.30 per share"
+   ],
+   "eps_bound": "at least $6.30 per share"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-24",
+   "source": "EL47",
+   "doc": "8-K of 2011-02-23",
+   "quotes": [
+    "Net income is expected to be at least $6.30 per share",
+    "Operating revenue is expected to increase by nearly 3 percent to $59.5 billion"
+   ],
+   "eps_bound": "at least $6.30 per share",
+   "rev_guide_usd_b": [
+    59.5,
+    59.5
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-27",
+   "source": "EL34",
+   "doc": "Q1 2011 release",
+   "quotes": [
+    "Net income is now expected to be at least $6.70 per share",
+    "Operating revenue is now expected to total approximately $59.9 billion"
+   ],
+   "eps_bound": "at least $6.70 per share",
+   "rev_guide_usd_b": [
+    59.9,
+    59.9
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-27",
+   "source": "EL35",
+   "doc": "Q2 2011 release",
+   "quotes": [
+    "Net income is now expected to be in the range of $6.90 to $7.10 per share",
+    "Operating revenue is expected to total approximately $59.9 billion"
+   ],
+   "eps_guide": [
+    6.9,
+    7.1
+   ],
+   "eps_guide_note": "net income per share, GAAP, with $0.15 of net investment gains",
+   "rev_guide_usd_b": [
+    59.9,
+    59.9
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-26",
+   "source": "EL36",
+   "doc": "Q3 2011 release",
+   "quotes": [
+    "Net income is now expected to be in the range of $7.18 to $7.28 per share",
+    "Operating revenue is now expected to total approximately $60.1 billion"
+   ],
+   "eps_guide": [
+    7.18,
+    7.28
+   ],
+   "eps_guide_note": "net income per share, GAAP, with $0.28 of net investment gains",
+   "rev_guide_usd_b": [
+    60.1,
+    60.1
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-01-25",
+   "source": "EL37",
+   "doc": "Q4 2011 release",
+   "quotes": [
+    "Net income is expected to be at least $7.60 per share",
+    "Operating revenue is expected to total approximately $62.1 billion"
+   ],
+   "eps_bound": "at least $7.60 per share",
+   "rev_guide_usd_b": [
+    62.1,
+    62.1
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-25",
+   "source": "EL38",
+   "doc": "Q1 2012 release",
+   "quotes": [
+    "Net income is now expected to be at least $7.84 per share",
+    "Operating revenue is now expected to total approximately $61.2 billion"
+   ],
+   "eps_bound": "at least $7.84 per share",
+   "rev_guide_usd_b": [
+    61.2,
+    61.2
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-06-04",
+   "source": "EL48",
+   "doc": "8-K of 2012-06-04",
+   "quotes": [
+    "guidance for full year 2012 to be at least $7.80 per share"
+   ],
+   "eps_bound": "at least $7.80 per share"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-06-18",
+   "source": "EL49",
+   "doc": "8-K of 2012-06-15",
+   "quotes": [
+    "guidance for full year 2012 to be at least $7.57 per share"
+   ],
+   "eps_bound": "at least $7.57 per share"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-25",
+   "source": "EL39",
+   "doc": "Q2 2012 release",
+   "quotes": [
+    "Net income is now expected to be in the range of $7.30 to $7.40 per share",
+    "Operating revenue is now expected to total approximately $61.0 billion"
+   ],
+   "eps_guide": [
+    7.3,
+    7.4
+   ],
+   "eps_guide_note": "net income per share, GAAP, the listed items with no net impact",
+   "rev_guide_usd_b": [
+    61.0,
+    61.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-11-07",
+   "source": "EL40",
+   "doc": "Q3 2012 release",
+   "quotes": [
+    "Net income is now expected to be in the range of $7.37 to $7.47 per share",
+    "Operating revenue is now expected to total approximately $60.7 billion"
+   ],
+   "eps_guide": [
+    7.37,
+    7.47
+   ],
+   "eps_guide_note": "net income per share, GAAP, with $0.07 of net gains on the listed items; adjusted $7.30-7.40",
+   "rev_guide_usd_b": [
+    60.7,
+    60.7
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2012,
+   "published": "2013-01-08",
+   "source": "EL50",
+   "doc": "8-K of 2013-01-08",
+   "quotes": [
+    "full year 2012 GAAP net income will exceed the prior guidance range of $7.37 to $7.47 per share, primarily due to the favorable settlement of a tax matter"
+   ],
+   "note": "the 8-K of 2013-01-08 says that 'full year 2012 GAAP net income will exceed the prior guidance range of $7.37 to $7.47 per share, primarily due to the favorable settlement of a tax matter' (words: the last numeric range stands)"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-01-23",
+   "source": "EL41",
+   "doc": "Q4 2012 release",
+   "quotes": [
+    "Net income is expected to be at least $7.60 per share",
+    "Operating revenue is expected to be in the range of $71.5 to $73.0 billion"
+   ],
+   "eps_bound": "at least $7.60 per share",
+   "rev_guide_usd_b": [
+    71.5,
+    73.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-24",
+   "source": "EL42",
+   "doc": "Q1 2013 release",
+   "quotes": [
+    "Net income is now expected to be at least $7.75 per share",
+    "Operating revenue is now expected to be in the range of $71.0 to $73.0 billion"
+   ],
+   "eps_bound": "at least $7.75 per share",
+   "rev_guide_usd_b": [
+    71.0,
+    73.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-24",
+   "source": "EL43",
+   "doc": "Q2 2013 release",
+   "quotes": [
+    "Net income is now expected to be at least $8.00 per share",
+    "Operating revenue is now expected to be in the range of $70.0 to $72.0 billion"
+   ],
+   "eps_bound": "at least $8.00 per share",
+   "rev_guide_usd_b": [
+    70.0,
+    72.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-13",
+   "source": "EL51",
+   "doc": "8-K of 2013-08-13",
+   "quotes": [
+    "full year 2013 GAAP earnings per share guidance by $0.11 to at least $7.89"
+   ],
+   "eps_bound": "at least $7.89"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-23",
+   "source": "EL44",
+   "doc": "Q3 2013 release",
+   "quotes": [
+    "Net income is now expected to be at least $8.45 per share",
+    "Operating revenue is expected to be in the range of $70.0 to $72.0 billion"
+   ],
+   "eps_bound": "at least $8.45 per share",
+   "rev_guide_usd_b": [
+    70.0,
+    72.0
+   ],
+   "rev_label": "operating revenue"
   }
  ],
- "dividends": [],
+ "dividends": [
+  {
+   "published": "2011-02-24",
+   "annual": 1.0,
+   "quarterly": 0.25,
+   "source": "EL47",
+   "quote": "WellPoint’s Board of Directors declared a quarterly dividend to shareholders in the first quarter of 2011 of $0.25 per share. This quarterly rate represents an annualized dividend of $1.00 per share",
+   "note": "$1.00 a year ('declared a quarterly dividend to shareholders in the first quarter of 2011 of $0.25 per share', the first; 8-K of 2011-02-23)"
+  },
+  {
+   "published": "2012-01-25",
+   "annual": 1.15,
+   "quarterly": 0.2875,
+   "source": "EL37",
+   "quote": "On January 24, 2012, the Board of Directors increased the Company’s dividend by 15 percent and declared a quarterly dividend to shareholders for the first quarter of 2012 of $0.2875 per share.",
+   "note": "$1.15 a year (a quarterly $0.2875, increased 'by 15 percent' on January 24, 2012; Q4 2011 release)"
+  }
+ ],
  "events": [],
  "company_names": [],
  "splits": [
@@ -2756,5 +4900,17 @@
    }
   }
  },
- "price_basis": "Yahoo's ELV series starts at the 2001-10-30 listing and books one split, the 2-for-1 of 2005-06-01, so every 2008-2009 close is the price as traded and the window's earlier days are on the post-2005 share basis. Per-share facts published before the split (2000 and 2001 where the FY2003 and FY2004 10-Ks are their latest source) are divided by it and share counts multiplied (the shared on_basis helper). Yahoo books no dividend before 2011 and no distribution in the range."
+ "price_basis": "Yahoo's ELV series starts at the 2001-10-30 listing and books one split, the 2-for-1 of 2005-06-01, so every 2008-2009 close is the price as traded and the window's earlier days are on the post-2005 share basis. Per-share facts published before the split (2000 and 2001 where the FY2003 and FY2004 10-Ks are their latest source) are divided by it and share counts multiplied (the shared on_basis helper). Yahoo books no dividend before 2011 and no distribution in the range.",
+ "theme_readings": [
+  {
+   "theme": "CLOUD",
+   "live_from": "2012-10-30",
+   "applies": false,
+   "basis": "its registered scope is on-premise hardware, storage, legacy databases and data-center outsourcing; no FY2006-FY2012 10-K of WellPoint contains the word 'cloud' or 'offshore' (asserted by the generator)",
+   "sources": [
+    "EL28"
+   ]
+  }
+ ],
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/elv/gen_elv_2010.py (sources EL25 on); every 2008-2009 fact is unchanged. 'eps_bound' is a one-sided EPS guide, no field; 'dividends' are annual rates; 'drugs_m' is cost of drugs to 2009, nothing in 2010 and 2011, and cost of products from Q2 2012."
 }
