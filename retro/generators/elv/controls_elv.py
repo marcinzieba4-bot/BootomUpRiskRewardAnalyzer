@@ -7,13 +7,16 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's operating revenue is raised 10% with its operating gain and every derived field re-derived (a Q4 print's full-year operating
 revenue +0.5 and EPS +0.01 too); each vintage's last-year operating revenue and EPS are raised; each guide's EPS range is raised $0.05 and,
-as a separate control, its operating revenue 1%.
+as a separate control, its operating revenue 1%. (2010-2013) A guide with a one-sided EPS bound or words only has that text altered, and
+each dividend rate is raised $0.20. The controls run in parallel, each in its own scratch folder.
+    python3 retro/generators/elv/controls_elv.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
 """
 import argparse
 import contextlib
 import copy
 import io
 import json
+import multiprocessing
 import os
 import shutil
 import sys
@@ -38,7 +41,7 @@ tmp = tempfile.mkdtemp()
 
 
 def build_all(f):
-    out = os.path.join(tmp, "m")
+    out = tempfile.mkdtemp(dir=tmp)
     with contextlib.redirect_stdout(io.StringIO()):
         for d in dates:
             B.build(d, f, raw, spx, engine, out)
@@ -76,19 +79,34 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} revenue +0.5 and last kept year's EPS +0.01", v["published"], bump_v))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
-        cs.append((f"FY{g['fy']} guide of the {g['doc']}, EPS +$0.05", g["published"],
-                   lambda f, i=i: f["guides"][i].update(eps_guide=[round(e + 0.05, 4) for e in f["guides"][i]["eps_guide"]])))
+        if g.get("eps_guide"):
+            cs.append((f"FY{g['fy']} guide of the {g['doc']}, EPS +$0.05", g["published"],
+                       lambda f, i=i: f["guides"][i].update(eps_guide=[round(e + 0.05, 4) for e in f["guides"][i]["eps_guide"]])))
+        else:
+            k = "eps_bound" if g.get("eps_bound") else "note"
+            cs.append((f"FY{g['fy']} guide of the {g['doc']}, its {k} text altered", g["published"],
+                       lambda f, i=i, k=k: f["guides"][i].update({k: "ALTERED"})))
         if g.get("rev_guide_usd_b"):
             cs.append((f"FY{g['fy']} guide of the {g['doc']}, operating revenue +1%", g["published"],
                        lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[round(e * 1.01, 4) for e in f["guides"][i]["rev_guide_usd_b"]])))
+for i, d in enumerate(facts0["dividends"]):
+    if inside(d):
+        cs.append((f"dividend rate ${d['annual']:.2f} +$0.20", d["published"], lambda f, i=i: f["dividends"][i].update(annual=f["dividends"][i]["annual"] + 0.2)))
+
+
+def run(j):
+    f = copy.deepcopy(facts0)
+    cs[j][2](f)
+    r = build_all(f)
+    return [d for d in dates if r[d] != base[d]]
+
+
 try:
     base = build_all(facts0)
     bad = live = 0
-    for name, pub, fn in cs:
-        f = copy.deepcopy(facts0)
-        fn(f)
-        r = build_all(f)
-        ch = [d for d in dates if r[d] != base[d]]
+    with multiprocessing.get_context("fork").Pool() as pool:
+        changes = pool.map(run, range(len(cs)), chunksize=1)
+    for (name, pub, fn), ch in zip(cs, changes):
         early = [d for d in ch if d < pub]
         first = min((d for d in dates if d >= pub), default=None)
         bad += bool(early)

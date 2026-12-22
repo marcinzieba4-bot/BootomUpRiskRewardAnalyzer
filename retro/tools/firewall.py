@@ -4020,6 +4020,10 @@ try:
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_guide_note": "PLANTED",
                                 "quotes": ["PLANTED"]})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),   # (ELV 2010-2013)
+                                "source": last["source"], "doc": "PLANTED", "eps_bound": "PLANTED", "note": "PLANTED",     # a one-sided bound
+                                "quotes": ["PLANTED"]})
+        f["dividends"][-1]["annual"] = 9.99                                                    # and a later annual rate (ELV 2010-2013)
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
         v.update(normalization="PLANTED", business_line="PLANTED", why="PLANTED", company="PLANTED", listed_symbol="PLANTED",
                  listing_quote="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-99.0,

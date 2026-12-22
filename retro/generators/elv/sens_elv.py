@@ -12,6 +12,8 @@ import build_elv as B  # noqa: E402
 import retro_tool as T  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+for _k in ("history_vintages", "prints", "guides", "dividends"):     # the 2008-2009 facts only (the sheet now holds later ranges)
+    facts0[_k] = [x for x in facts0[_k] if x["published"] < "2010-01-01"]
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("ELV"), load_series("^GSPC")
 dates = weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])
