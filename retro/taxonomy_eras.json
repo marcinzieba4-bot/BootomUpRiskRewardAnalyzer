@@ -2298,6 +2298,35 @@
     "note": "the Barrick-Newmont Nevada joint venture; first in Newmont's 8-K accepted 2019-07-01 09:11 ET, before the open; EDGAR full-text search, CIK 1164727"
    },
    {
+    "term": "Freeport-McMoRan Inc.",
+    "first_seen": "2014-07-03",
+    "note": "the company's name from July 2014 (FCX 2008-2009), the 8-K accepted 2014-07-02 16:28 ET, after the close; the former parent of 1995 had the same name; no model of any ticker contains it"
+   },
+   {
+    "term": "Freeport-McMoRan Oil & Gas",
+    "first_seen": "2013-06-03",
+    "approx": true,
+    "note": "FCX's oil and gas business (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Freeport Cobalt",
+    "first_seen": "2013-04-18",
+    "approx": true,
+    "note": "FCX's cobalt business (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Freeport Minerals Corporation",
+    "first_seen": "2014-10-07",
+    "approx": true,
+    "note": "the former Phelps Dodge (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "PT Indonesia Asahan Aluminium",
+    "first_seen": "2018-01-25",
+    "approx": true,
+    "note": "the Indonesian state holding of PT-FI (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
     "term": "Advanced Polymer Solutions",
     "first_seen": "2018-02-15",
     "note": "a LyondellBasell segment name (with the A. Schulman acquisition); first in a filing under CIK 1489393 in the 8-K of 2018-02-15 (ex.99.1), EDGAR full-text search"

@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FCX",
+ "company": "Freeport-McMoRan Copper & Gold Inc.",
+ "as_of": "2008-06-06",
+ "price_date": "2008-06-06",
+ "price": 115.77,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); copper-miner signals with Freeport-McMoRan's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'Declines in the market prices of copper, gold and molybdenum could adversely affect our earnings and cash flows and, therefore, our ability to repay debt.' 'Copper prices are volatile and cyclical.' (the FY2007 10-K's own words; it calls metal prices cyclical, not its business or its markets, so DURABLE)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'Declines in the market prices of copper, gold and molybdenum could adversely affect our earnings and cash flows and, therefore, our ability to repay debt.' 'Copper prices are volatile and cyclical.' (the FY2007 10-K's own words; it calls metal prices cyclical, not its business or its markets, so DURABLE). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.09x; +12% to EPP floor; model-vs-market gap +1.68; conservative 2yr +577%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.09,
+  "ratio_b_fmt": "0.09x",
+  "epp": 103.74,
+  "epp_gap_pct": 11.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.28,
+  "adj_composite": 2.78,
+  "market_composite": 1.1,
+  "adj_gap": 1.68,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 576.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.35,
+    "pe": 8.3,
+    "price": 11.21,
+    "desc": "EPS -57.4%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 44.05,
+    "pe": 18.7,
+    "price": 823.73,
+    "desc": "EPS +143.8%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 44.05,
+    "pe": 28.6,
+    "price": 1259.83,
+    "desc": "EPS +143.8%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 57.8,
+    "pe": 41.8,
+    "price": 2416.04,
+    "desc": "EPS +179.3%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -8.1,
+   "adj_gap": 1.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 576.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "FCX (retrospective, 2008-06-06) ◉ BUY — Ratio B 0.09x (90.3% downside to Bear $11.21 / +988.2% upside to Bull $1259.83) | Adj composite 2.78 vs market 1.10: gap +1.68 [UNDERVALUED] | +12% above the EPP floor $103.74 (14x FY08E $7.41) | Conservative 2-yr case: +576.8% total (+288.4%/yr) | At 15.6x FY08E the 15% hurdle price $153.11 sits at or below the BASE case; revenue +152.5% YoY in Q1 2008, forward revenues +152.5% (Q1 2008 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "FC10",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-29 15:16 ET, during the session",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125908000026/0000831259-08-000026.txt",
+   "supports": "history vintage FY2007 (2003-2007); the 'why'"
+  },
+  {
+   "id": "FC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:10 ET, after the close: counts from 2007-03-01",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2006 10-K (with Exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125907000029/0000831259-07-000029.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006 (copper sales, revenues), 2005-2006 (unit cost, pre-tax margin); the 'why'"
+  },
+  {
+   "id": "FC8",
+   "published": "2006-03-15",
+   "filed": "accepted 2006-03-14 19:59 ET, after the close: counts from 2006-03-15",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2005 10-K (Exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125906000004/0000831259-06-000004.txt",
+   "supports": "history: 2001, 2003 before the accounting changes; rule T: 2002 against 2001 (copper sales, revenues), 2004 against 2003 (unit cost, pre-tax margin)"
+  },
+  {
+   "id": "FC7",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 14:53 ET, during the session",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2004 10-K (Exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125905000021/0000831259-05-000021.txt",
+   "supports": "history: 2000, 2002 before the accounting change; rule T: 2001 against 2000 (copper sales, revenues), 2003 against 2002 (unit cost, pre-tax margin)"
+  },
+  {
+   "id": "FC6",
+   "published": "2004-03-10",
+   "filed": "accepted 2004-03-10 12:08 ET, during the session",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2003 10-K (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125904000007/0000831259-04-000007.txt",
+   "supports": "history: 1999; rule T: 2000 against 1999 (copper sales, revenues), 2002 against 2001 (unit cost, pre-tax margin)"
+  },
+  {
+   "id": "FC5",
+   "published": "2003-03-27",
+   "filed": "accepted 2003-03-26 21:44 ET, after the close: counts from 2003-03-27",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2002 10-K (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125903000015/0000831259-03-000015.txt",
+   "supports": "history: 1998; rule T: 1999 against 1998 (copper sales, revenues), 2001 against 2000 (unit cost, pre-tax margin)"
+  },
+  {
+   "id": "FC14",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-24 10:48 ET, during the session",
+   "title": "Freeport-McMoRan Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125908000012/0000831259-08-000012.txt",
+   "supports": "Q4 2007: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS from continuing operations, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC15",
+   "published": "2008-04-24",
+   "filed": "accepted 2008-04-24 12:34 ET, during the session",
+   "title": "Freeport-McMoRan Q1 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125908000043/0000831259-08-000043.txt",
+   "supports": "Q1 2008: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS from continuing operations, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC23",
+   "published": "2007-12-06",
+   "filed": "accepted 2007-12-05 17:17 ET, after the close: counts from 2007-12-06",
+   "title": "Freeport-McMoRan 8-K: dividend increase and new share purchase program (exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125907000216/0000831259-07-000216.txt",
+   "supports": "dividend rate, repurchase authority"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-06-06",
+   "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FCX/history",
+   "supports": "close $115.77 as traded on AS_OF (Yahoo's x2, a later split), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-06-08"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
