@@ -76099,7 +76099,7 @@ The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2022-
 
 <!-- end of ELV -->
 
-## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, set up for 2008-2013 (every date refused)
+## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, built from 2018-02-02 (to 2021-12-31 so far; 2008 to 2018-01-26: every date refused)
 
 Vertex has its own fact sheet (`retro/facts/VRTX.json`, written by `retro/generators/vrtx/gen_vrtx.py` from the filings), builder
 (`retro/build_vrtx.py`, a gate that writes nothing but `GATE.md` when a date cannot be built) and engine
@@ -76215,6 +76215,149 @@ downloads (approximate).
 
 Building the 101 dates would need a decision by the owner to keep 2011 against the existing test, and then prints, guides and signals for
 2012-2013. No outcome was computed, so there is no `FINDINGS.md`.
+
+### VRTX 2014-2021: refused to 2018-01-26, 2017 the first anchor, 205 models from 2018-02-02, 2018 distorted by its tax benefit
+
+The coordinating session asked for every weekly date from 2014-01-03 to 2021-12-31 on the existing rules. Of the 418 dates, **213 are refused
+(2014-01-03 to 2018-01-26) and 205 are built (2018-02-02 to 2021-12-31)**. All 314 earlier refusals are unchanged.
+
+```bash
+python3 retro/tools/edgar.py index 875320 DIR
+python3 retro/tools/edgar.py fetch 875320 DIR --from 2010-02-01 --to 2021-12-31 --forms 10-K
+python3 retro/tools/edgar.py fetch 875320 DIR --from 2014-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-Q
+python3 retro/tools/edgar.py fetch 875320 DIR --from 2013-01-25 --to 2013-02-04 --forms 8-K
+python3 -I retro/generators/vrtx/gen_vrtx_1421.py --filings DIR            # extends the 2008-2013 sheet that gen_vrtx.py writes
+python3 -I retro/tools/verbatim.py DIR/checklist_vrtx_1421.json            # 494/494
+python3 retro/build_vrtx.py --weekly 2014-01-01 2021-12-31                 # 213 refused, 205 built
+python3 retro/build_vrtx.py --gate-md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/VRTX/20*/ --no-index
+python3 retro/generators/vrtx/controls_vrtx_1421.py                        # gate 22 of 22, models 53 of 53
+python3 retro/generators/vrtx/sens_vrtx_1421.py                            # the sensitivity below (writes nothing)
+```
+
+**The gate.** Each year of the ten-year histories, as the filings print it:
+
+| Year | Diluted EPS | One-off test | Result |
+| --- | ---: | --- | --- |
+| 2011 | $0.14; $0.52 on continuing operations | benefits of $201.3M; a loss without them | excluded |
+| 2012 | $(0.50); $0.15 on continuing operations | charges of $133.8M against $32.3M of income | excluded |
+| 2013 to 2016 | $(1.98), $(3.14), $(2.31), $(0.46) | a loss needs none | excluded |
+| 2017 | $1.04 | net benefit of $73.7M; $189.7M ($0.75) without it | **kept** |
+| 2018 | $8.09 | net benefit of $1,363.1M; $733.8M ($2.83) without it | excluded |
+| 2019 | $4.51 | net benefit of $148.4M; $1,028.5M ($3.95) without it | kept |
+| 2020 | $10.29 | net benefit of $421.9M; $2,289.7M ($8.69) without it | kept |
+
+- **The 2011 and 2012 trap.** The FY2014 10-K (2015-02-17) makes Alios a discontinued operation. Item 6 then prints both years as positive on
+  continuing operations. They are tested on that income, with the lines of their own Q4 releases and without the Alios line. 2012's charges are
+  the $132.0M INCIVEK inventory write-off and $1.8M of restructuring. The company's $1.18 also removes stock-based compensation, so no
+  published figure replaces the year.
+- **2017 is the deciding call.** The encoding is the 2011 test's: every listed line summed, recurring lines left out.
+  - Counted: the Concert purchase (+$165.1M), other collaborations, mainly the $230M Merck KGaA payment (-$255.7M), and other (+$16.9M).
+  - Left out as recurring: stock-based compensation (+$290.7M) and the consolidated variable interest entities (+$14.1M).
+  - The net is well inside the test, but the two large lines offset each other. If the Concert purchase were ordinary research spending, the
+    benefit would exceed the income without it and 2017 would be excluded.
+  - With stock-based compensation out, 12 of the 16 readings of the other four lines keep the year. Over all five lines, 20 of 32 do.
+- **2018 is excluded** by the release of the deferred tax valuation allowance ("The one-time release of this valuation allowance"). The
+  company's $4.08 also removes stock-based compensation. 2018 is excluded as the latest year and then stays a gap ("ex-FY18"), the encoding of
+  NKE FY2018, AMGN and BMY. So 2017's $1.04 also stands for the 2019 dates.
+- **2019 and 2020** count every line except stock-based compensation, with the tax line whole, which is the largest benefit the release allows.
+- **History start.** 2013-2016 are losses, so 2016 takes the years before it: the history and the P/E window start in 2017 (the MU and MRNA
+  rule). The window is 1.1 years on the first date and 5.0 on the last.
+
+**Short history.** On the 2018 and 2019 dates one year of EPS is kept, so BEAR is the 0% cap, BULL is BASE's rate and XBULL is BULL's. The
+growth factor is 0 until a second revenue year exists. From the Q4 2019 print the EPS growth rates are measured from 2017's $1.04, which gives
+BULL and XBULL more than 100% a year. Multiplied by 2017's P/Es of 72-155x these produce prices no one should read as targets: BULL is about
+$2,400 on 2020-01-31, against a $227 close. This is the rules' own result, not a forecast. It sets most tiers from 2020 on.
+
+**Guides.** Vertex guides no EPS, operating margin or next quarter in numbers. It guides product revenue for the fiscal year, which is read on
+the last full year's product revenue (the LLY, UNH and MRNA by-line rule):
+
+| Year | Guide, in $ billion, in order |
+| --- | --- |
+| 2018 | 2.65-2.80 (8-K of 2018-02-12, the SYMDEKO approval), 2.9-3.0 (Q2) |
+| 2019 | 3.45-3.55 (Q4 2018), 3.60-3.70 (Q2), 3.70-3.75 (8-K of 2019-10-21, the TRIKAFTA approval) |
+| 2020 | 5.1-5.3, 5.3-5.6, 5.7-5.9, 6.0-6.2 (each release from Q4 2019) |
+| 2021 | 6.7-6.9 (Q4 2020, Q1), 7.2-7.4 (Q2), 7.4-7.5 (Q3) |
+
+On 2018-02-02 and 2018-02-09 no 2018 figure existed, so BASE is Q4 2017's revenue growth (+42.1%). The combined R&D and SG&A and the tax rate
+guides are components, not used.
+
+**Signals and rule T** (Vertex's own, chosen from what every release's statement of operations prints). They are the set-up's five
+placeholders with one change: net product revenue replaces collaboration revenue, because product revenue is the line Vertex guides. The
+changes are 2009-2017, each from the latest filing public on 2018-02-02 that reports both years.
+
+| Signal | BEAR / BASE / BULL / XBULL |
+| --- | --- |
+| Revenue growth | -145 / -52 / 41 / 884 % |
+| Net product revenue growth (from 2012) | -118 / -42 / 34 / 105 % |
+| R&D growth, lower is better | 39 / 26 / 14 / -3 % |
+| R&D plus SG&A growth less revenue growth, lower is better | 123 / 52 / -19 / -850 pp |
+| Pre-tax margin change | -73,980 / -36,830 / 330 / 53,060 bp |
+
+The bands are wide because 2011 was the first product year. The first two signals mostly move together from 2019. Every figure is as reported,
+so the $900M CRISPR payment makes Q2 2021's R&D growth +234%, a BEAR score.
+
+**Other encodings.** Every release came after the close and counts from the next trading day. DURABLE: no 10-K of 2014 on calls the business
+cyclical. No live theme covers a maker of cystic fibrosis medicines. No dividend. Repurchase programs and credit agreements are text only. The
+EPS check in the reports runs on net margin, because 2017's pre-tax result is a loss before the noncontrolling interest. ORKAMBI, SYMDEKO,
+TRIKAFTA and KAFTRIO join the anachronism list at their first appearance in these downloads (approximate).
+
+**Results (no outcome consulted).** CHEAP 135, RICH 50, FAIR 20. BUY 127, AVOID 33, WATCHLIST 23, ACCUMULATE 22.
+
+| Year | CHEAP | FAIR | RICH | EPS used |
+| --- | ---: | ---: | ---: | --- |
+| 2018 | 29 | 17 | 2 | 2017's $1.04 |
+| 2019 | 5 | 3 | 44 | 2017's $1.04 (RICH from the Q4 2018 print) |
+| 2020 | 49 | 0 | 4 | 2019's $4.51 from the Q4 2019 print |
+| 2021 | 52 | 0 | 0 | 2020's $10.29 from the Q4 2020 print |
+
+The class changes sharply when the EPS base does. On 2020-01-24 the price is over 200 times 2017's EPS; a week later it is 50 times 2019's.
+
+**Checks.**
+
+- Verbatim 494 of 494. Forward references 0 in 226 dated facts. Self-text 0 misses of 399 tokens.
+- `retro_tool.py run` passes on all 205 dates. The calendar-year warnings are repurchase programs running "through December 31, 2019" (2020,
+  2022) and a revenue figure of 5.2038 read as a year.
+- Leak scan: 15 hits, all read: percentiles that happen to equal a later figure, and net margins (10.59, 28.27) computed from a Q4 release before
+  its 10-K repeats them.
+- Controls: gate 22 of 22; models 53 of 53 change no earlier model, and 52 change the first date on or after publication (the Q3 2017 print
+  reaches a model only as the comparison figure, which the control does not alter). The 2008-2013 controls still give 34 of 34.
+- Firewall, one cutoff at a time: 65 cutoffs from 2008-02-12 to 2022-01-01 (the 25 of 2008-2013, then each kind of filing). No refusal and no
+  model dated before any cutoff changes, and none holds planted text. The new model test plants a later print, vintage, guides, one-off tests
+  and events and multiplies later prices by 10. 63 exit 0. 2018-02-01 and 2020-01-31 exit 1 by design: a real 10-K comes within days, so no
+  weekly date is left in the control window.
+
+**Sensitivity** (`sens_vrtx_1421.py`; no outcome consulted):
+
+| One change | Classes changed | Main moves |
+| --- | ---: | --- |
+| Every signal at its BEAR value | 63 of 205 | CHEAP to RICH 32, FAIR to RICH 20, CHEAP to FAIR 11 |
+| No guide used | 52 of 205 | RICH to FAIR 19, RICH to CHEAP 13 |
+| 2018 kept at GAAP $8.09 | 51 of 205 | RICH to CHEAP 48 (2019-02-07 to 2020-01-24) |
+| The company's non-GAAP EPS every year | 51 of 205 | the same dates |
+| Every signal at its XBULL value | 35 of 205 | FAIR to CHEAP 18, RICH to FAIR 14 |
+| 2017 excluded | 18 of 101 | CHEAP to FAIR 11, CHEAP to RICH 7; the first built date becomes 2020-01-31 |
+| No net share change in BASE | 4 of 205 | RICH to FAIR 4 |
+
+On the refused dates, keeping 2011 as reported would let all 213 pass, and keeping 2012 would let 154 pass (from 2015-02-20). A
+trailing-twelve-month EPS would let 40 pass (from 2017-04-28).
+
+**Judgement calls that could carry hindsight** (the builder knows how Vertex's earnings and stock developed):
+
+- 2017 kept, on a net of two large opposite lines. It decides whether the 104 dates before 2020-01-31 exist;
+- 2018 excluded and 2017's $1.04 left to anchor 2019. It makes 2019 RICH, and the opposite reading makes 48 of those dates CHEAP;
+- 2018 treated as a gap rather than as taking 2017 with it once 2019 is in;
+- product revenue in place of collaboration revenue as a signal, and R&D growth scored lower-is-better for a company that lives on its pipeline;
+- 2012's inventory write-off read as a one-off, and the variable interest entities as recurring.
+
+**Data and limits.** SEC and Yahoo answered `edgar.py`'s generic client name on 2026-12-22. The 10-Qs were downloaded and searched for theme
+words only, not read. The source URLs of the 2008-2013 facts (`VRT1`-`VRT39`) lack their `.htm` ending; they are left as they are because
+earlier facts must not change, and the accession numbers identify the filings.
+
+**For 2022 on.** A `gen_vrtx_2226.py` appends to this sheet, and `GATE_RANGES` grows. The FY2021 10-K reports in millions and has no Item 6
+table. GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) stop the builder until the 10-Ks are read for them. Rule T stays as set here.
+
+Hindsight outcomes, labelled as such, are in `staging/retrospective/VRTX/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of VRTX -->
 
