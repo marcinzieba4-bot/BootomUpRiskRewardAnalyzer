@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TMO  ·  Thermo Fisher Scientific Inc.  ·  $614.42  ·  RETROSPECTIVE as of 2024-09-27
+  Signal: ✕ AVOID   Ratio B: 7.31x   Adj gap: -0.87  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2024-09-27; latest print Q2 2024 (2024-07-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Life Sciences Solutions   $     9.6  $   9.6  $  11.8      +0.0      +2.2
+    -26.3% revenues in 2023
+  Analytical Instruments    $     7.0  $   7.0  $   8.6      +0.0      +1.6
+    +9.6% revenues in 2023
+  Specialty Diagnostics     $     4.2  $   4.2  $   5.2      +0.0      +1.0
+    -7.5% revenues in 2023
+  Laboratory Products and   $    22.1  $  22.1  $  27.2      +0.0      +5.1
+    +2.4% revenues in 2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    42.9  $  42.9  $  52.8      +0.0      +9.9
+  FY2024E = FY23 $42.86B × (1 − 0.0%: FY24 revenue guide's derived growth, applied to FY23 revenues (no currency guide)); split pro rata to 2023 revenues by business segment
+  Q2 2024 (2024-07-24): revenues $10.54B -1.4%; organic -1.0%;
+  operating margin 17.27% (+250.0bp), pre-tax 16.74% (+336.0bp); EPS $4.04 vs $3.51 (+15.1%), GAAP from continuing operations
+  Activity: Q2 2024 revenues -1.4%, organic -1.0% (organic -1% as the release states it (as reported; currency -1%, acquisitions +0%; Core organic +0%, display only) (the release: 'Revenue for the quarter declined 1% to $10.54 billion in 2024, versus $10.69 billion in 2023. Organic revenue was 1% lower and Core organic revenue growth was flat.'; the table: 'Revenue growth | -1% / Acquisitions | 0% / Currency translation | -1% / Organic revenue growth (non-GAAP measure) | -1% / Core organic revenue growth (non-GAAP measure) | 0%')); GAAP figures as the release reports them (diluted EPS attributable to Thermo Fisher; no discontinued operations), the year-ago quarter from its own column
+  FY24 guide (Q4 2023 release, Q1 2024 release, Q2 2024 release): revenues $42.4-43.3B, -1.1% to +1% over FY23's $42.86B as reported (no growth stated: the dollar range read as growth on the last full year, the UNH, LLY and HON rule); adjusted EPS $21.29-22.07 (excludes the amortization of acquisition-related intangible assets, which recurs): no field; no margin guide
+
+  FY2024E EPS check:  $42.9B × 14.7% pre-tax × (1−4.5%) ÷ 0.383B  =  $15.72  (FY2024E: the Q2 2024 release guides adjusted EPS only ($21.29-22.07, without the recurring amortization of acquisition-related intangible assets): no field, so FY23's GAAP $15.45 stands (the rollover rule))
+  FY2026E BEAR check: $42.9B × 14.7% ÷ 0.380B  =  $15.85  (scenario $11.87)
+  FY2026E BULL check: $52.8B × 15.1% ÷ 0.380B  =  $20.04  (scenario $20.12)
+  Every 1pp of pre-tax margin ≈ $1.07 EPS ≈ $32/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic revenue growth             -14.0%   ≥-5.0%    ≥4.0%    ≥7.0%     -1.0%  ◦ BASE  ██░░
+  EPS growth (GAAP, continuing)      -73.0%  ≥-32.0%    ≥9.0%  ≥185.0%    +15.1%  ▲ BULL  ███░
+  Revenue growth                     -22.0%   ≥-6.0%   ≥10.0%   ≥44.0%     -1.4%  ◦ BASE  ██░░
+  Op. margin chg (GAAP)             -1630.0bp  ≥-820.0bp   ≥0.0bp  ≥490.0bp  +250.0bp  ▲ BULL  ███░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-610.0bp  ≥-270.0bp  ≥1040.0bp  +336.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.17 / 4.00  (back-solved from $614 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.30  →  Gap -0.87  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues -4.6% as reported (acquisitions in, as published), organic -5.0% (the FY2023 10-K's organic revenue growth table (revenue growth -5%, acquisitions +1%, currency +0%): 'Organic revenue growth* (non-GAAP measure) | (5)%'); Q2 organic -1.0%, operating margin 17.27% (+250bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.8x FY24E vs a 29.7x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY24 revenue guide -1.1% to +1% vs a 14.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY23 free cash flow $6.93B (operating cash flow $8.406B less capital spending $1.479B), dividend $0.39 a quarter, On November 14, 2023, the Board of Directors announced that it replaced the existing authorization to repurchase the company's common stock, of which $1.00 billion was remaining, with a new authorization to repurchase up to $4.00 billion of the company's common stock. Early in the first quarter of 2024, the company repurchased $3.00 billion (5.5 million shares) of the company's common stock. At February 22, 2024, $1.00 billion was available for future repurchases of the company's common stock under this authorization.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic revenue growth               -1.0%    -14.0%  -13.0%  Instrument orders fall with capital b…
+  EPS growth (GAAP, continuing)       +15.1%    -73.0%  -88.1%  Deleverage outruns the merger synergies
+  Revenue growth                       -1.4%    -22.0%  -20.6%  Volumes and a stronger dollar both cu…
+  Op. margin chg (GAAP)             +250.0bp  -1630.0bp  -1880.0bp  Deleverage and mix squeeze margins
+  Pre-tax margin change (GAAP)      +336.0bp  -940.0bp  -1276.0bp  Interest and other costs add to the s…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers life-…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$362  (model)  /  $296 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: Organic revenue growth went from -4.0% (Q1 2024) to -1.0% (Q2 2024);
+  the bear case needs EPS (+15.1% now) and sales
+  (-1.4% now) to give way as well. Four segments, instruments sold on customers' capital budgets beside
+  life-science reagents, diagnostics, consumables and services; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $15.45  (FY2024E: the Q2 2024 release guides adjusted EPS only ($21.29-22.07, without the recurring amortization of acquisition-related intangible assets): no field, so FY23's GAAP $15.45 stands (the rollover rule))
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2014 23.3x, 2015 24.0x, 2016 23.9x, 2017 25.2x, 2018 26.7x, 2019 23.1x, 2020 16.0x, 2021 22.6x, 2022 27.5x, 2023 27.9x, 2024 34.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $371/share
+  Current $614 vs Updated EPP $371:  +66%  ⚠ far above floor — large drawdown room
+  Bear $296 vs Updated EPP $371:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic revenue growth                      -5.0       -4.0   BASE floor (vs -1 now)
+  EPS growth (GAAP, continuing)              -32.0      -47.1   BASE floor (vs +15 now)
+  Revenue growth                              -6.0       -4.6   BASE floor (vs -1 now)
+  Op. margin chg (GAAP)                     -820.0    -1070.0   BASE floor (vs +250 now)
+  Pre-tax margin change (GAAP)              -610.0     -946.0   BASE floor (vs +336 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $15.45 × (1+0.0%)² = $15.45
+  At 29x P/E (conservative):  $448/share
+  + Cumul. dividends (2yr):  +$3.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $448  (▼166 from $614)
+  Conservative total return:  -27% over 2yr  = -13%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (39.8x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2026E EPS of $21.08,
+  i.e. 16.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $415.60  –  $627.88  (at 94th pct of range)
+  Annual dividend:      $1.56/share  (yield 0.3%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.72
+  1-sigma range (1yr):  $484  –  $745  ($614 ± 21%)
+  2-sigma range (1yr):  $353  –  $876
+  ────────────────────────────────────────────────────────────
+  Bear $296 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A life-science tools company with a 0.7 beta: the stock is +42% off its October
+  low while Organic revenue growth went from -4.0% (Q1 2024) to -1.0% (Q2 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       11.87  24.9x  $    296     9.3%      3.8%    +5.4pp  EPS -12.4%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       15.56  29.7x  $    462    32.4%     13.4%   +18.9pp  EPS +0.4%/yr (FY24 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       20.12  32.7x  $    658    49.1%     46.8%    +2.2pp  EPS +14.1%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      34.06  35.4x  $  1,206     9.3%     35.9%   -26.6pp  EPS +48.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $612  /  Market EV: $814  /  Current: $614
+  Conservative EV (2yr, ④): $448 + $3.21 divs = $451 total value
+  Downside (→ Bear $296): 51.8%   Upside (→ Bull $658): 7.1%   Ratio B 7.31x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $614 the market needs $813 in two years —
+  above the BULL case. That is a market composite of 3.17 against a model
+  read of 2.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.31x     +66%    -0.87  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.02x     +66%    -0.68  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +66%    -1.01  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.88x     +66%    -0.81  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         13.89x     +66%    -0.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.31x     +66%    -0.57  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.31x     +47%    -0.87  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.31x     +66%    -0.70  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2024 print — the next read on organic revenue growth (-1.0% now) and revenues (-1.4% now)
+  (2) Margins — operating +250.0bp in Q2 2024 (GAAP): volume, mix, merger synergies and amortization
+  (3) The FY24 outlook — revenues $42.4-43.3B (Q2 2024 release); EPS guided on the adjusted basis only
+  (4) FY24 revenue growth -1.1% to +1% derived (Q2 2024 release, against FY23's $42.86B as reported (no growth stated: the dollar range read as growth on the last full year, the UNH, LLY and HON rule))
+  (5) Capital return at 40x — On November 14, 2023, the Board of Directors announced that it replaced the existing authorization to repurchase the company's common stock, of which $1.00 billion was remaining, with a new authorization to repurchase up to $4.00 billion of the company's common stock. Early in the first quarter of 2024, the company repurchased $3.00 billion (5.5 million shares) of the company's common stock. At February 22, 2024, $1.00 billion was available for future repurchases of the company's common stock under this authorization.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $371  |  ADD below ~$393  |  TRIM above $658
+════════════════════════════════════════════════════════════════════════
+

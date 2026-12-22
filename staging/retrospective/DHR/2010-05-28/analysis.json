@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DHR",
+ "company": "Danaher Corporation",
+ "as_of": "2010-05-28",
+ "price_date": "2010-05-28",
+ "price": 79.38,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified manufacturer signals with Danaher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Danaher Corporation (“Danaher,” “Company,” “we,” “us,” “our”) derives its sales from the design, manufacture and marketing of professional, medical, industrial, commercial and consumer products, which are typically characterized by strong brand names, proprietary technology and major market positions.' 'Our business consists of four segments: Professional Instrumentation, Medical Technologies, Industrial Technologies, and Tools & Components.' The FY2009 10-K's risk factors say 'certain of our businesses operate in industries that may experience periodic, cyclical downturns that adversely impact demand for the equipment and services that we sell', so the kind is CYCLICAL (label only: the class, scenarios and tier do not depend on it); OFFSHORE, the one live theme, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', not a manufacturer, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Danaher Corporation (“Danaher,” “Company,” “we,” “us,” “our”) derives its sales from the design, manufacture and marketing of professional, medical, industrial, commercial and consumer products, which are typically characterized by strong brand names, proprietary technology and major market positions.' 'Our business consists of four segments: Professional Instrumentation, Medical Technologies, Industrial Technologies, and Tools & Components.' The FY2009 10-K's risk factors say 'certain of our businesses operate in industries that may experience periodic, cyclical downturns that adversely impact demand for the equipment and services that we sell', so the kind is CYCLICAL (label only: the class, scenarios and tier do not depend on it); OFFSHORE, the one live theme, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', not a manufacturer, so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 1.48x; +25% to EPP floor; model-vs-market gap -0.23; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.48,
+  "ratio_b_fmt": "1.48x",
+  "epp": 63.54,
+  "epp_gap_pct": 24.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": -0.062,
+  "adj_composite": 2.587,
+  "market_composite": 2.82,
+  "adj_gap": -0.23,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -7.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.46,
+    "pe": 17.6,
+    "price": 43,
+    "desc": "EPS -16.5%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.81,
+    "pe": 20.6,
+    "price": 78,
+    "desc": "EPS +3.9%/yr (Q1 core growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.56,
+    "pe": 22.9,
+    "price": 104,
+    "desc": "EPS +13.7%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.9,
+    "pe": 27.5,
+    "price": 162,
+    "desc": "EPS +29.2%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.48,
+   "epp_gap_pct": 24.9,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 24.9,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.76,
+   "epp_gap_pct": 24.9,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 24.9,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 24.9,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.48,
+   "epp_gap_pct": 24.9,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.48,
+   "epp_gap_pct": 7.1,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.48,
+   "epp_gap_pct": 24.9,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DHR (retrospective, 2010-05-28) ◐ WATCHLIST — Ratio B 1.48x (45.8% downside to Bear $43 / +31.0% upside to Bull $104) | Adj composite 2.59 vs market 2.82: gap -0.23 [MODESTLY OVERVALUED] | +25% above the EPP floor $64 (18x FY10E $3.53) | Conservative 2-yr case: -7.3% total (-3.6%/yr) | At 22.5x FY10E the 15% hurdle price $105 sits above the BULL case; core revenues +5.5% and EPS +33.3% (adjusted where stated) in Q1 2010, forward revenues +5.5% (no FY10 revenue guide, Q1 2010 core growth); no theme in the registry is live for a diversified manufacturer on this date (OFFSHORE is scoped to IT services); none has dated evidence.",
+ "sources": [
+  {
+   "id": "DH25",
+   "published": "2010-02-25",
+   "filed": "accepted 2010-02-24 16:48 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312510038977/0001193125-10-038977.txt",
+   "supports": "Item 6 (2005-2009), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH24",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-27 17:38 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q4 2009 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312510014423/0001193125-10-014423.txt",
+   "supports": "the Q4 2009 print and FY2009 actuals; FY2009 adjusted EPS $3.53"
+  },
+  {
+   "id": "DH20",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-25 16:49 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312509037468/0001193125-09-037468.txt",
+   "supports": "Item 6 (2004-2008), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH19",
+   "published": "2009-01-26",
+   "filed": "accepted 2009-01-26 07:29 ET (before the open)",
+   "title": "Danaher Corporation Q4 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312509010757/0001193125-09-010757.txt",
+   "supports": "the Q4 2008 print and FY2008 actuals; FY2008 adjusted EPS $4.23"
+  },
+  {
+   "id": "DH15",
+   "published": "2008-02-21",
+   "filed": "accepted 2008-02-20 18:51 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312508034637/0001193125-08-034637.txt",
+   "supports": "Item 6 (2003-2007), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH14",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-23 17:53 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q4 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312508010663/0001193125-08-010663.txt",
+   "supports": "the Q4 2007 print and FY2007 actuals; FY2007 and FY2006 adjusted EPS from continuing operations ($3.83, $3.20)"
+  },
+  {
+   "id": "DH8",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 08:27 ET (before the open)",
+   "title": "Danaher Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312507043522/0001193125-07-043522.txt",
+   "supports": "Item 6 (2002-2006), the statements, segments, risk factors; rule T: the 2002-2004 changes, 2006 core growth"
+  },
+  {
+   "id": "DH7",
+   "published": "2006-03-16",
+   "filed": "accepted 2006-03-15 17:09 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312506055148/0001193125-06-055148.txt",
+   "supports": "2001 diluted EPS, 2003 diluted shares; rule T: the 2001-2002 changes, 2005 core growth"
+  },
+  {
+   "id": "DH6",
+   "published": "2005-03-08",
+   "filed": "accepted 2005-03-07 16:40 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312505043666/0001193125-05-043666.txt",
+   "supports": "2000 diluted EPS, 2002 diluted shares; rule T: the 2000-2001 changes, 2004 core growth"
+  },
+  {
+   "id": "DH5",
+   "published": "2004-03-10",
+   "filed": "accepted 2004-03-09 18:34 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000110465904006799/0001104659-04-006799.txt",
+   "supports": "1999 diluted EPS, 2001 diluted shares; rule T: the 1999-2000 changes, 2003 core growth"
+  },
+  {
+   "id": "DH26",
+   "published": "2010-04-22",
+   "filed": "accepted 2010-04-21 17:40 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q1 2010 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312510089051/0001193125-10-089051.txt",
+   "supports": "the Q1 2010 print"
+  },
+  {
+   "id": "DHS1",
+   "published": "1998-06-01",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 1998-06-01), as the FY1999 and later 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 1998 two-for-one split (per-share figures published before it halved)"
+  },
+  {
+   "id": "DHS2",
+   "published": "2004-05-21",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 2004-05-21); the FY2004 and later 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 2004 two-for-one split (per-share figures published before it halved)"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-05-28",
+   "title": "Yahoo Finance daily prices, Danaher Corporation common stock (NYSE: DHR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "close $79.38 as traded on AS_OF (Yahoo's close x2.97566: the factors Yahoo records after AS_OF undone), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2000-05-30"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

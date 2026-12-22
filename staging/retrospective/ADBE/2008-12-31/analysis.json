@@ -1,0 +1,304 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADBE",
+ "company": "Adobe Systems Incorporated",
+ "as_of": "2008-12-31",
+ "price_date": "2008-12-31",
+ "price": 21.29,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Adobe's rule-T thresholds; fiscal years ending on the Friday closest to November 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Founded in 1982, Adobe Systems Incorporated is one of the largest and most diversified software companies in the world.' 'The markets for our products are characterized by intense competition, evolving industry standards and business models, rapid software and hardware technology developments and frequent new product introductions.' 'These products compete with those from many companies, including Apple, Google, Microsoft and others, as well as from various open source initiatives.' (FY2007 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one theme live, is scoped to IT services; Adobe sells software licenses, not delivery hours), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Founded in 1982, Adobe Systems Incorporated is one of the largest and most diversified software companies in the world.' 'The markets for our products are characterized by intense competition, evolving industry standards and business models, rapid software and hardware technology developments and frequent new product introductions.' 'These products compete with those from many companies, including Apple, Google, Microsoft and others, as well as from various open source initiatives.' (FY2007 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one theme live, is scoped to IT services; Adobe sells software licenses, not delivery hours), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.07x; -36% to EPP floor; model-vs-market gap +1.59; conservative 2yr +132%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.07,
+  "ratio_b_fmt": "0.07x",
+  "epp": 33.39,
+  "epp_gap_pct": -36.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.15,
+  "adj_composite": 2.85,
+  "market_composite": 1.26,
+  "adj_gap": 1.59,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 131.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.77,
+    "pe": 21.5,
+    "price": 16.55,
+    "desc": "EPS -30.3%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.35,
+    "pe": 31.9,
+    "price": 43.06,
+    "desc": "EPS -8.0%/yr (Q1 FY09 target YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.09,
+    "pe": 40.8,
+    "price": 85.27,
+    "desc": "EPS +14.8%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.62,
+    "pe": 49.9,
+    "price": 180.64,
+    "desc": "EPS +50.8%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -44.2,
+   "adj_gap": 1.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -36.2,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 131.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ADBE (retrospective, 2008-12-31) ◉ BUY — Ratio B 0.07x (22.3% downside to Bear $16.55 / +300.5% upside to Bull $85.27) | Adj composite 2.85 vs market 1.26: gap +1.59 [UNDERVALUED] | -36% above the EPP floor $33.39 (21x FY09E $1.59) | Conservative 2-yr case: +131.5% total (+65.8%/yr) | At 13.4x FY09E the 15% hurdle price $28.16 sits at or below the BASE case; revenue +0.4% YoY in Q4 FY08, forward revenues -10.2% to -4.5% (Q1 FY09 revenue target (Q4 FY08 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AD11",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-24 11:15 ET (during the session)",
+   "title": "Adobe Systems 10-K for fiscal 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746908000497/0001047469-08-000497.txt",
+   "supports": "the fiscal 2007 history vintage (five-year data 2003-2007, statements 2005-2007), segments, the fiscal calendar sentence"
+  },
+  {
+   "id": "AD4",
+   "published": "2001-02-26",
+   "filed": "filed 2001-02-26 (EDGAR gives the date only)",
+   "title": "Adobe Systems 10-K for fiscal 2000",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000091205701006700/0000912057-01-006700.txt",
+   "supports": "statements of income 1998-2000, five-year data 1996-2000"
+  },
+  {
+   "id": "AD5",
+   "published": "2002-02-21",
+   "filed": "filed 2002-02-21 (EDGAR gives the date only)",
+   "title": "Adobe Systems 10-K for fiscal 2001",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000091205702007164/0000912057-02-007164.txt",
+   "supports": "five-year data 1997-2001 (EPS, revenue), statements 1999-2001 and their one-off items; the 1999 and 2000 split sentence"
+  },
+  {
+   "id": "AD6",
+   "published": "2003-02-27",
+   "filed": "accepted 2003-02-26 17:18 ET (after the close); public before the open of 2003-02-27",
+   "title": "Adobe Systems 10-K for fiscal 2002",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000117494703000004/0001174947-03-000004.txt",
+   "supports": "five-year data 1998-2002, statements 2000-2002"
+  },
+  {
+   "id": "AD7",
+   "published": "2004-02-06",
+   "filed": "accepted 2004-02-05 16:55 ET (after the close); public before the open of 2004-02-06",
+   "title": "Adobe Systems 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746904003345/0001047469-04-003345.txt",
+   "supports": "five-year data 1999-2003, statements 2001-2003 and their one-off items"
+  },
+  {
+   "id": "AD8",
+   "published": "2005-02-02",
+   "filed": "accepted 2005-02-02 13:35 ET (during the session)",
+   "title": "Adobe Systems 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746905002143/0001047469-05-002143.txt",
+   "supports": "five-year data 2000-2004, statements 2002-2004"
+  },
+  {
+   "id": "AD9",
+   "published": "2006-02-09",
+   "filed": "accepted 2006-02-08 16:29 ET (after the close); public before the open of 2006-02-09",
+   "title": "Adobe Systems 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746906001601/0001047469-06-001601.txt",
+   "supports": "five-year data 2001-2005 on the 2005 split basis, statements 2003-2005"
+  },
+  {
+   "id": "AD10",
+   "published": "2007-02-06",
+   "filed": "accepted 2007-02-06 09:11 ET (before the open)",
+   "title": "Adobe Systems 10-K/A for fiscal 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465907007412/0001104659-07-007412.txt",
+   "supports": "the fiscal 2006 history vintage (five-year data 2002-2006, statements 2004-2006 and their one-off items), segments, the dividend sentence"
+  },
+  {
+   "id": "AD18",
+   "published": "2007-12-18",
+   "filed": "accepted 2007-12-17 16:15 ET (after the close); public before the open of 2007-12-18",
+   "title": "Adobe Q4 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465907089280/0001104659-07-089280.txt",
+   "supports": "the Q4 FY07 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD17",
+   "published": "2007-09-18",
+   "filed": "accepted 2007-09-17 16:16 ET (after the close); public before the open of 2007-09-18",
+   "title": "Adobe Q3 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465907069465/0001104659-07-069465.txt",
+   "supports": "the Q3 FY07 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD19",
+   "published": "2008-03-19",
+   "filed": "accepted 2008-03-18 16:11 ET (after the close); public before the open of 2008-03-19",
+   "title": "Adobe Q1 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465908018333/0001104659-08-018333.txt",
+   "supports": "the Q1 FY08 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD15",
+   "published": "2007-03-21",
+   "filed": "accepted 2007-03-20 16:19 ET (after the close); public before the open of 2007-03-21",
+   "title": "Adobe Q1 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465907020748/0001104659-07-020748.txt",
+   "supports": "the Q1 FY07 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD20",
+   "published": "2008-06-17",
+   "filed": "accepted 2008-06-16 16:15 ET (after the close); public before the open of 2008-06-17",
+   "title": "Adobe Q2 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465908040138/0001104659-08-040138.txt",
+   "supports": "the Q2 FY08 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD16",
+   "published": "2007-06-15",
+   "filed": "accepted 2007-06-14 16:10 ET (after the close); public before the open of 2007-06-15",
+   "title": "Adobe Q2 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465907047750/0001104659-07-047750.txt",
+   "supports": "the Q2 FY07 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD21",
+   "published": "2008-09-17",
+   "filed": "accepted 2008-09-16 16:16 ET (after the close); public before the open of 2008-09-17",
+   "title": "Adobe Q3 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465908058994/0001104659-08-058994.txt",
+   "supports": "the Q3 FY08 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD23",
+   "published": "2008-12-17",
+   "filed": "accepted 2008-12-16 16:10 ET (after the close); public before the open of 2008-12-17",
+   "title": "Adobe Q4 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465908076758/0001104659-08-076758.txt",
+   "supports": "the Q4 FY08 statement of income, balance sheet and next-quarter targets"
+  },
+  {
+   "id": "AD22",
+   "published": "2008-12-04",
+   "filed": "accepted 2008-12-03 17:11 ET (after the close); public before the open of 2008-12-04",
+   "title": "Adobe 8-K (Items 2.02, 9.01), preliminary results and targets (Q4 FY08), exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000110465908074443/0001104659-08-074443.txt",
+   "supports": "the next quarter's revenue target (preliminary results: no print)"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-12-31",
+   "title": "Yahoo Finance daily prices, ADBE and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADBE/history",
+   "supports": "close $21.29 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2009, 2052 after 2008 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-02"
+}

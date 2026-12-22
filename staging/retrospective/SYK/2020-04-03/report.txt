@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SYK  ·  Stryker Corporation  ·  $148.07  ·  RETROSPECTIVE as of 2020-04-03
+  Signal: ✕ AVOID   Ratio B: 5.37x   Adj gap: -1.22  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2020-04-03; latest print Q4 2019 (released January 28, 2020 after the close (conference call 4:30 p.m. ET))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Orthopaedics              $     5.7  $   5.7  $   6.7      +0.0      +1.0
+    +5.2% revenues in 2019
+  MedSurg                   $     7.2  $   7.2  $   8.4      +0.0      +1.2
+    +8.8% revenues in 2019
+  Neurotechnology and Spin  $     3.3  $   3.3  $   3.9      +0.0      +0.6
+    +19.2% revenues in 2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.2  $  16.2  $  19.0      +0.0      +2.8
+  FY2020E = FY19 $14.88B × (1 + 9.4%: no FY20 sales guide in numbers, Q4 2019 constant-currency growth, applied to the year); split pro rata to 2019 net sales by segment (Orthopaedics, MedSurg, Neurotechnology and Spine)
+  Q4 2019 (released January 28, 2020 after the close (conference call 4:30 p.m. ET)): net sales $4.13B +8.8%; constant currency +9.4%, Orthopaedic Implants n/r constant currency;
+  gross margin 65.43% (+73.0bp); EPS $1.90 vs $5.44 (-65.1%), diluted EPS as reported (the year-ago quarter as this release shows it); the release's adjusted figure also excludes the amortization of intangible assets, which recurs, so it is not used (from 2014); Orthopaedic Implants is not reported from Q1 2011 (three segments; Reconstructive renamed Orthopaedics in December 2014), so that signal is n/r
+  Activity: Q4 2019 constant-currency net sales +9.4%, Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine); Reconstructive renamed Orthopaedics in December 2014, net sales +8.8% as reported
+  FY20 guide (8-K of 2020-03-31): 'Stryker Corporation is withdrawing its first quarter and full year 2020 organic sales growth and earnings per share guidance, originally disclosed on January 28, 2020.' (8-K of 2020-03-31; the year's guidance is withdrawn: every earlier field of the year is void (the MMM and UPS encoding); no guide replaces it); no sales guide in numbers; no margin guide
+
+  FY2020E EPS check:  $16.2B × 17.2% pre-tax × (1−18.7%) ÷ 0.380B  =  $5.96  (FY2020E: the year's guidance withdrawn or not given (8-K of 2020-03-31), so FY19's $5.48 stands)
+  FY2022E BEAR check: $16.2B × 17.2% ÷ 0.376B  =  $6.03  (scenario $1.89)
+  FY2022E BULL check: $19.0B × 17.6% ÷ 0.376B  =  $7.24  (scenario $6.63)
+  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Constant-currency sales growth      +7.0%   ≥11.0%   ≥15.0%   ≥90.0%     +9.4%  ⚠ BEAR  █░░░
+  EPS growth (adjusted)               +4.0%   ≥13.0%   ≥21.0%   ≥36.0%    -65.1%  ⚠ BEAR  █░░░
+  Sales growth                        +1.0%    ≥8.0%   ≥14.0%   ≥91.0%     +8.8%  ◦ BASE  ██░░
+  Gross margin chg                  -370.0bp  ≥-150.0bp  ≥70.0bp  ≥450.0bp   +73.0bp  ▲ BULL  ███░
+  Ortho Implants growth (cc)          +3.0%    ≥8.0%   ≥13.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   2.87 / 4.00  (back-solved from $148 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 1.65  →  Gap -1.22  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales +9.4%, constant currency +10.7%; Q4 constant currency +9.4%, gross margin 65.43% (+73bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.0x FY20E vs a 17.6x 10-yr ex-FY14 ex-FY17 median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY20 sales guide in numbers, Q4 2019 constant-currency sales +9.4% vs a 9.3% 9-yr median  (+0.01 × 20%  =  +0.002)
+    +  FY19 free cash flow $1.54B (operating cash flow $2.191B less capital spending $0.649B), dividend $2.30 a year, a quarterly dividend of $0.575 declared for the next quarter; $307.0 million of common stock repurchased in 2019  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Constant-currency sales growth       +9.4%     +7.0%   -2.4%  Procedures deferred and capital budge…
+  EPS growth (adjusted)               -65.1%     +4.0%  +69.1%  Sales slow faster than costs are cut
+  Sales growth                         +8.8%     +1.0%   -7.8%  Slower volumes and a stronger dollar
+  Gross margin chg                   +73.0bp  -370.0bp  -443.0bp  Pricing pressure and mix erode margins
+  Ortho Implants growth (cc)             n/r     +3.0%     n/r  Implant pricing and elective volumes …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers medic…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$57  (model)  /  $25 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: Constant-currency sales growth went from +11.5% (Q3 2019) to +9.4% (Q4 2019);
+  the bear case needs EPS (-65.1% now) and sales
+  (+8.8% now) to give way as well. Three segments, implants for elective and trauma procedures, equipment bought
+  from hospital capital budgets, and neurotechnology and spine; the bear needs all three to slow.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.48  (FY2020E: the year's guidance withdrawn or not given (8-K of 2020-03-31), so FY19's $5.48 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2010 12.9x, 2011 11.8x, 2012 12.2x, 2013 13.2x, 2015 23.8x, 2016 20.1x, 2018 15.5x, 2019 27.8x, 2020 23.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $82/share
+  Current $148 vs Updated EPP $82:  +80%  ⚠ far above floor — large drawdown room
+  Bear $25 vs Updated EPP $82:  -70%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Constant-currency sales growth              11.0       +1.6   BASE floor (vs +9 now)
+  EPS growth (adjusted)                       13.0      +78.1   BASE floor (vs -65 now)
+  Sales growth                                 8.0       -0.8   BASE floor (vs +9 now)
+  Gross margin chg                          -150.0     -223.0   BASE floor (vs +73 now)
+  Ortho Implants growth (cc)                   8.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.48 × (1+8.0%)² = $6.39
+  At 17x P/E (conservative):  $109/share
+  + Cumul. dividends (2yr):  +$4.74/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $109  (▼39 from $148)
+  Conservative total return:  -23% over 2yr  = -12%/yr
+
+  8.0% EPS growth is what is left once the premium multiple (27.0x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2022E EPS of $8.43,
+  i.e. 24.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $124.54  –  $226.30  (at 23th pct of range)
+  Annual dividend:      $2.30/share  (yield 1.6%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 1.04
+  1-sigma range (1yr):  $89  –  $208  ($148 ± 40%)
+  2-sigma range (1yr):  $29  –  $267
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A medical technology company with a 1.0 beta: the stock is +17% off its March
+  low while Constant-currency sales growth went from +11.5% (Q3 2019) to +9.4% (Q4 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.89  13.2x  $     25    33.0%      5.0%   +28.0pp  EPS -41.3%/yr (worst year FY10-FY19 ex-FY14 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        6.63  17.6x  $    117    50.0%     17.4%   +32.6pp  EPS +10.0%/yr (Q4 cc sales + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY17 median
+  BULL        6.63  25.8x  $    171    14.3%     60.6%   -46.3pp  EPS +10.0%/yr (FY10-FY19 ex-FY14 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.77  35.4x  $    417     2.7%     17.1%   -14.4pp  EPS +46.5%/yr (best 2-yr run FY10-FY19 ex-FY14 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $103  /  Market EV: $196  /  Current: $148
+  Conservative EV (2yr, ④): $109 + $4.74 divs = $113 total value
+  Downside (→ Bear $25): 83.1%   Upside (→ Bull $171): 15.5%   Ratio B 5.37x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $148 the market needs $196 in two years —
+  above the BULL case. That is a market composite of 2.87 against a model
+  read of 1.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.37x     +80%    -1.22  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.37x     +80%    -0.65  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +80%    -1.63  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.37x     +80%    -1.17  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.92x     +80%    -1.26  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.37x     +80%    -0.92  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.37x     +50%    -1.22  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.37x     +80%    -1.04  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2020 print — the next read on constant-currency sales (+9.4% now) and Orthopaedic Implants (n/r now)
+  (2) Margins — gross +73.0bp in Q4 2019: pricing, mix and the cost of compliance
+  (3) The FY20 outlook — none yet
+  (4) A FY20 sales guide in numbers — none yet
+  (5) Capital return at 27x — a quarterly dividend of $0.575 declared for the next quarter; $307.0 million of common stock repurchased in 2019: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $82  |  ADD below ~$99  |  TRIM above $171
+════════════════════════════════════════════════════════════════════════
+

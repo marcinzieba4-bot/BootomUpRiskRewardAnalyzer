@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MMM  ·  3M Company  ·  $129.83  ·  RETROSPECTIVE as of 2014-03-14
+  Signal: ✕ AVOID   Ratio B: 2.20x   Adj gap: -0.76  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2014-03-14; latest print Q4 2013 (2014-01-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Industrial                $    10.9  $  10.9  $  12.0      +0.0      +1.1
+    +6.5% revenues in 2013
+  Safety and Graphics       $     5.8  $   5.8  $   6.4      +0.0      +0.6
+    +3.4% revenues in 2013
+  Electronics and Energy    $     5.5  $   5.5  $   6.1      +0.0      +0.6
+    -1.2% revenues in 2013
+  Health Care               $     5.5  $   5.5  $   6.0      +0.0      +0.5
+    +3.8% revenues in 2013
+  Consumer                  $     4.6  $   4.6  $   5.0      +0.0      +0.4
+    +1.1% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    32.3  $  32.3  $  35.5      +0.0      +3.2
+  FY2014E = FY13 $30.87B × (1 + 4.5%: FY14 local-currency sales guide midpoint, applied to FY13 net sales (no currency guide)); split pro rata to 2013 net sales by business segment
+  Q4 2013 (2014-01-30): net sales $7.57B +2.5%; local currency +4.1%, price +1.4%;
+  operating margin 20.86% (+133.0bp); EPS $1.62 vs $1.41 (+14.9%), both excluding special items
+  Activity: Q4 2013 local-currency sales +4.1%, selling prices +1.4%, net sales +2.5%; no special item in the quarter: operating income $1,579M and diluted EPS $1.62 as reported; the year-ago quarter $1,443M and $1.41 as reported, as the release shows it; local-currency sales including acquisitions: organic +3.4% plus acquisitions +0.7%
+  FY14 guide (8-K of 2013-12-17, Q4 2013 release): EPS $7.30-7.55 (as published, affirmed); local-currency sales +3-6% (organic local-currency sales growth, excluding acquisitions)
+
+  FY2014E EPS check:  $32.3B × 21.3% pre-tax × (1−28.1%) ÷ 0.681B  =  $7.25  (FY2014E: the Q4 2013 release's $7.30-7.55 a diluted share (as published, affirmed), midpoint = $7.425)
+  FY2016E BEAR check: $32.3B × 21.3% ÷ 0.660B  =  $7.48  (scenario $6.11)
+  FY2016E BULL check: $35.5B × 21.7% ÷ 0.660B  =  $8.38  (scenario $8.56)
+  Every 1pp of pre-tax margin ≈ $0.34 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Local-currency sales growth         -7.0%   ≥-1.0%    ≥6.0%   ≥11.0%     +4.1%  ◦ BASE  ██░░
+  EPS growth (ex special items)      -24.0%   ≥-7.0%   ≥10.0%   ≥24.0%    +14.9%  ▲ BULL  ███░
+  Sales growth                       -14.0%   ≥-4.0%    ≥6.0%   ≥12.0%     +2.5%  ◦ BASE  ██░░
+  Op. margin chg (ex special)       -300.0bp  ≥-110.0bp  ≥80.0bp  ≥260.0bp  +133.0bp  ▲ BULL  ███░
+  Selling price change                -3.0%   ≥-1.0%    ≥0.0%    ≥1.0%     +1.4%  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   3.43 / 4.00  (back-solved from $130 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.67  →  Gap -0.76  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +3.2%, local currency +4.8%; Q4 local currency +4.1%, operating margin 20.86% (+133bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.5x FY14E vs a 15.7x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    -  Growth vs own history: FY14 local-currency sales guide +3-6% vs a 5.8% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  FY13 free cash flow $4.15B (operating cash flow $5.817B less capital spending $1.665B), dividend $3.42 a year, In February 2014, 3M's Board of Directors authorized the repurchase of up to $12 billion of 3M's outstanding common stock, which replaced the Company's February 2013 repurchase program. In 2013, the Company purchased $5.212 billion of stock, up significantly from $2.204 billion in 2012 and $2.701 billion in 2011.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Local-currency sales growth          +4.1%     -7.0%  -11.1%  Organic volumes fall with industrial …
+  EPS growth (ex special items)       +14.9%    -24.0%  -38.9%  Volume deleverage outruns the cost ac…
+  Sales growth                         +2.5%    -14.0%  -16.5%  Volumes and a stronger dollar both cu…
+  Op. margin chg (ex special)       +133.0bp  -300.0bp  -433.0bp  Deleverage and raw materials squeeze …
+  Selling price change                 +1.4%     -3.0%   -4.4%  Prices cut to hold volume
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$97  (model)  /  $81 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: Local-currency sales growth went from +7.3% (Q3 2013) to +4.1% (Q4 2013);
+  the bear case needs EPS (+14.9% now) and sales
+  (+2.5% now) to give way as well. Five businesses, more than 60% of sales outside the United States and price
+  increases against raw materials; the bear needs volume to fall across most of them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.42  (FY2014E: the Q4 2013 release's $7.30-7.55 a diluted share (as published, affirmed), midpoint = $7.425)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2004 21.1x, 2005 17.0x, 2006 15.2x, 2007 14.7x, 2008 10.3x, 2009 8.9x, 2010 13.0x, 2011 11.9x, 2012 13.1x, 2013 14.1x, 2014 16.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $104/share
+  Current $130 vs Updated EPP $104:  +25%  moderate distance to floor
+  Bear $81 vs Updated EPP $104:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Local-currency sales growth                 -1.0       -5.1   BASE floor (vs +4 now)
+  EPS growth (ex special items)               -7.0      -21.9   BASE floor (vs +15 now)
+  Sales growth                                -4.0       -6.5   BASE floor (vs +2 now)
+  Op. margin chg (ex special)               -110.0     -243.0   BASE floor (vs +133 now)
+  Selling price change                        -1.0       -2.4   BASE floor (vs +1 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.42 × (1+4.1%)² = $8.04
+  At 15x P/E (conservative):  $121/share
+  + Cumul. dividends (2yr):  +$7.05/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $121  (▼9 from $130)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  4.1% EPS growth is what is left once the premium multiple (17.5x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2016E EPS of $8.19,
+  i.e. 5.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $102.89  –  $140.43  (at 72th pct of range)
+  Annual dividend:      $3.42/share  (yield 2.6%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $110  –  $150  ($130 ± 15%)
+  2-sigma range (1yr):  $90  –  $169
+  ────────────────────────────────────────────────────────────
+  Bear $81 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.0 beta: the stock is +25% off its April
+  low while Local-currency sales growth went from +7.3% (Q3 2013) to +4.1% (Q4 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.11  13.2x  $     81     6.7%      2.6%    +4.2pp  EPS -9.3%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        8.35  15.7x  $    131    23.5%      9.0%   +14.5pp  EPS +6.1%/yr (FY14 LC guide + margin + buyback); P/E at its 10-yr median
+  BULL        8.56  17.8x  $    152    58.7%     31.3%   +27.4pp  EPS +7.3%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.44  20.4x  $    193    11.1%     57.1%   -46.0pp  EPS +12.7%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $147  /  Market EV: $172  /  Current: $130
+  Conservative EV (2yr, ④): $121 + $7.05 divs = $128 total value
+  Downside (→ Bear $81): 37.6%   Upside (→ Bull $152): 17.1%   Ratio B 2.20x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $130 the market needs $172 in two years —
+  above the BULL case. That is a market composite of 3.43 against a model
+  read of 2.67: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.20x     +25%    -0.76  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.95x     +25%    -0.02  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    13.39x     +25%    -1.13  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.72x     +25%    -0.64  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.85x     +25%    -0.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.20x     +25%    -0.46  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.20x      +3%    -0.76  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.20x     +25%    -0.39  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2014 print — the next read on local-currency sales (+4.1% now) and price (+1.4% now)
+  (2) Margins — operating +133.0bp in Q4 2013 (excluding special items): volume, raw materials and restructuring
+  (3) The FY14 outlook — EPS $7.30-7.55 (Q4 2013 release, as published, affirmed)
+  (4) FY14 local-currency sales guide +3-6% (Q4 2013 release)
+  (5) Capital return at 17x — In February 2014, 3M's Board of Directors authorized the repurchase of up to $12 billion of 3M's outstanding common stock, which replaced the Company's February 2013 repurchase program. In 2013, the Company purchased $5.212 billion of stock, up significantly from $2.204 billion in 2012 and $2.701 billion in 2011.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $104  |  ADD below ~$111  |  TRIM above $152
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ISRG",
+ "company": "Intuitive Surgical, Inc.",
+ "as_of": "2009-07-02",
+ "price_date": "2009-07-02",
+ "price": 158.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); surgical robotics signals with Intuitive Surgical's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We design, manufacture and market da Vinci Surgical Systems, which are advanced surgical systems that we believe, represent a new generation of surgery.' The economic risk factor: 'ECONOMIC CONDITIONS COULD CONTINUE TO MATERIALLY ADVERSELY AFFECT THE COMPANY.' (the word 'cyclical' does not occur in this 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'We design, manufacture and market da Vinci Surgical Systems, which are advanced surgical systems that we believe, represent a new generation of surgery.' The economic risk factor: 'ECONOMIC CONDITIONS COULD CONTINUE TO MATERIALLY ADVERSELY AFFECT THE COMPANY.' (the word 'cyclical' does not occur in this 10-K). durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.16x; +41% to EPP floor; model-vs-market gap -0.23; conservative 2yr +44%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.16,
+  "ratio_b_fmt": "0.16x",
+  "epp": 112.64,
+  "epp_gap_pct": 40.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.3,
+  "sca": 0.07,
+  "adj_composite": 1.27,
+  "market_composite": 1.5,
+  "adj_gap": -0.23,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 43.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.9,
+    "pe": 19.5,
+    "price": 57,
+    "desc": "EPS -24.7%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.39,
+    "pe": 37.6,
+    "price": 240,
+    "desc": "EPS +11.7%/yr (FY09 revenue guide + margin + buyback); P/E at its 5.5-yr median"
+   },
+   "BULL": {
+    "eps": 14.15,
+    "pe": 55.4,
+    "price": 784,
+    "desc": "EPS +66.3%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.44,
+    "pe": 61.8,
+    "price": 892,
+    "desc": "EPS +68.0%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 40.9,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ISRG (retrospective, 2009-07-02) ◉ BUY — Ratio B 0.16x (64.1% downside to Bear $57 / +394.0% upside to Bull $784) | Adj composite 1.27 vs market 1.50: gap -0.23 [MODESTLY OVERVALUED] | +41% above the EPP floor $113 (22x FY09E $5.12) | Conservative 2-yr case: +43.7% total (+21.9%/yr) | At 31.0x FY09E the 15% hurdle price $210 sits at or below the BASE case; instruments and accessories +28.6%, systems -29.9% and EPS -35.7% (GAAP) in Q1 2009, forward revenues +15% (FY09 revenue guide); no theme in the registry is live for a medical device company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "IS6",
+   "published": "2009-02-09",
+   "filed": "accepted 2009-02-06 16:59 ET, after the close; counts from 2009-02-09, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312509021360/0001193125-09-021360.txt",
+   "supports": "history vintage: Item 6 (revenue, diluted EPS and shares, 2004-2008), the statements of income and cash flows, the MD&A revenue table"
+  },
+  {
+   "id": "IS13",
+   "published": "2009-01-23",
+   "filed": "accepted 2009-01-22 16:12 ET, after the close; counts from 2009-01-23, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q4 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312509009708/0001193125-09-009708.txt",
+   "supports": "Q4 2008 print: revenue by product line, the unaudited consolidated statement of income, the year's actuals"
+  },
+  {
+   "id": "IS14",
+   "published": "2009-04-16",
+   "filed": "accepted 2009-04-16 06:37 ET, before the open",
+   "title": "Intuitive Surgical, Inc. Q1 2009 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312509080209/0001193125-09-080209.txt",
+   "supports": "Q1 2009 print: revenue by product line, the unaudited consolidated statement of income"
+  },
+  {
+   "id": "IS17",
+   "published": "2009-01-08",
+   "filed": "accepted 2009-01-07 16:25 ET, after the close; counts from 2009-01-08, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. 8-K of 2009-01-07 (exhibit 99.1, preliminary fourth quarter 2008 revenue)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312509002545/0001193125-09-002545.txt",
+   "supports": "the Q4 2008 revenue estimate (a guide for the quarter just ended) and the 2009 revenue expectation"
+  },
+  {
+   "id": "IS1",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-12 16:00 ET, after the close; counts from 2004-03-15, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312504040493/0001193125-04-040493.txt",
+   "supports": "rule T: Item 6 (sales, gross profit, income (loss) from operations) and the MD&A revenue table (instruments and accessories, systems)"
+  },
+  {
+   "id": "IS18",
+   "published": "2009-03-06",
+   "filed": "accepted 2009-03-05 20:21 ET, after the close; counts from 2009-03-06, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. 8-K of 2009-03-05 (exhibit 99.1, share repurchase program)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312509046427/0001193125-09-046427.txt",
+   "supports": "the $300 million repurchase authorization (text only)"
+  },
+  {
+   "id": "IS7",
+   "published": "2007-07-20",
+   "filed": "accepted 2007-07-19 16:55 ET, after the close; counts from 2007-07-20, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q2 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312507158221/0001193125-07-158221.txt",
+   "supports": "Q2 2007 print: revenue by product line, the unaudited consolidated statement of income"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-07-02",
+   "title": "Yahoo Finance daily prices, Intuitive Surgical, Inc. common stock (NASDAQ: ISRG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ISRG/history",
+   "supports": "close $158.71 as traded on AS_OF (Yahoo's close x9: the split factors it records after AS_OF undone), 52-week range, realized vol, beta, the 5.5-yr P/E distribution from 2004-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

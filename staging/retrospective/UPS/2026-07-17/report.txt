@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $117.72  ·  RETROSPECTIVE as of 2026-07-17
+  Signal: ✕ AVOID   Ratio B: 3.51x   Adj gap: -1.33  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2026-07-17; latest print Q1 2026 (April 28, 2026)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    60.2  $  60.2  $  65.3      +0.0      +5.1
+    -1.4% revenues in FY25
+  International Package     $    18.8  $  18.8  $  20.4      +0.0      +1.6
+    +3.4% revenues in FY25
+  Supply Chain Solutions    $    10.7  $  10.7  $  11.6      +0.0      +0.9
+    -17.0% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    89.7  $  89.7  $  97.3      +0.0      +7.6
+  FY2026E = FY25 $88.66B × (1 + 1.2%: FY26 revenue guide midpoint (Q1 2026 release)); split pro rata to FY25 segment revenue (FY2025 10-K, the revenue disaggregation)
+  Q1 2026 (April 28, 2026): revenue $21.20B -1.6%; U.S. domestic volume -8.0%, International Package operating profit -15.7%;
+  operating margin 6.24% (-194.0bp); pre-tax margin 5.56% (-205.0bp); EPS $1.07 vs $1.49
+  Activity: revenue $21,202M vs $21,546M a year earlier; U.S. Domestic Package average daily volume 16,040K vs 17,443K; International Package operating profit $551M vs $654M as adjusted (reported $547M vs $641M); operating profit $1,322M, income before income taxes $1,179M as adjusted (reported $1,267M and $1,124M; a year earlier $1,666M and $1,523M); EPS diluted $1.07 vs $1.49 as adjusted (reported $1.02 vs $1.40)
+  FY26: revenue $89.7B (+1.2% on FY25's $88.661B) from the Q1 2026 release: 'For the full year 2026, the company reaffirms its consolidated financial targets of revenue of approximately $89.7 billion and non-GAAP adjusted operating margin of approximately 9.6%.'; adjusted operating margin 9.6% from the Q1 2026 release (a step from FY25's 9.77% excluding the listed items: method r2's guided step); no EPS guide, FY25's $7.16 stands
+
+  FY2026E EPS check:  $89.7B × 9.0% pre-tax × (1−23.7%) ÷ 0.850B  =  $7.25  (FY2026E: no fiscal-year EPS guide (the releases guide revenue and an adjusted operating margin, not EPS), FY25's $7.16 stands (the rollover rule))
+  FY2028E BEAR check: $89.7B × 9.0% ÷ 0.842B  =  $7.32  (scenario $3.30)
+  FY2028E BULL check: $97.3B × 9.4% ÷ 0.842B  =  $8.29  (scenario $7.52)
+  Every 1pp of pre-tax margin ≈ $0.81 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     -8.0%  ⚠ BEAR  █░░░
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%    -15.7%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     -1.6%  ⚠ BEAR  █░░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp  -194.0bp  ◦ BASE  ██░░
+  Guided operating margin step      -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp   -17.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.05 / 4.00  (back-solved from $118 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 1.72  →  Gap -1.33  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue -2.6%; Q1 U.S. domestic volume -8.0%, operating margin 6.24% (-194bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.4x FY26E vs a 16.2x 10-yr median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    -  Growth vs own history: FY26 revenue guide (Q1 2026 release) +1.2% vs a 3.1% 9-yr median  (-0.19 × 20%  =  -0.038)
+    +  FY25 free cash flow $4.76B, dividend $6.56 a year, purchases of common stock $1,000M in 2025 (FY2025 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          -8.0%     -7.0%   +1.0%  U.S. shipments fall with the economy
+  Intl Package op. profit growth      -15.7%   -171.0%  -155.3%  Export volume and yields fall with trade
+  Revenue growth                       -1.6%     -8.0%   -6.4%  Volume, fuel surcharges and pricing fall
+  Operating margin change           -194.0bp  -470.0bp  -276.0bp  Network costs outrun lower volume
+  Guided operating margin step       -17.0bp  -800.0bp  -783.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$66  (model)  /  $43 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: U.S. domestic volume growth went from -10.8% (Q4 2025) to -8.0% (Q1 2026);
+  the bear case needs International (-15.7% now) and revenue
+  (-1.6% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.16  (FY2026E: no fiscal-year EPS guide (the releases guide revenue and an adjusted operating margin, not EPS), FY25's $7.16 stands (the rollover rule))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2016 18.6x, 2017 17.1x, 2018 12.4x, 2019 12.3x, 2020 10.5x, 2021 12.8x, 2022 12.3x, 2023 15.4x, 2024 15.9x, 2025 11.5x, 2026 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $86/share
+  Current $118 vs Updated EPP $86:  +37%  moderate distance to floor
+  Bear $43 vs Updated EPP $86:  -50%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       +6.0   BASE floor (vs -8 now)
+  Intl Package op. profit growth             -55.0      -39.3   BASE floor (vs -16 now)
+  Revenue growth                               0.0       +1.6   BASE floor (vs -2 now)
+  Operating margin change                   -220.0      -26.0   BASE floor (vs -194 now)
+  Guided operating margin step              -400.0     -383.0   BASE floor (vs -17 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.16 × (1+0.0%)² = $7.16
+  At 16x P/E (conservative):  $115/share
+  + Cumul. dividends (2yr):  +$13.51/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $115  (▼3 from $118)
+  Conservative total return:  +9% over 2yr  = +4%/yr
+
+  At 16.4x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2028E EPS of $6.51,
+  i.e. -4.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $82.00  –  $122.41  (at 88th pct of range)
+  Annual dividend:      $6.56/share  (yield 5.6%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $81  –  $154  ($118 ± 31%)
+  2-sigma range (1yr):  $45  –  $191
+  ────────────────────────────────────────────────────────────
+  Bear $43 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A package delivery network whose volumes follow the economy with a 0.8 beta: the stock is +43% off its September
+  low while U.S. domestic volume growth went from -10.8% (Q4 2025) to -8.0% (Q1 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.30  13.1x  $     43    40.7%      4.4%   +36.3pp  EPS -32.1%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        7.15  16.2x  $    116    44.2%     15.2%   +29.0pp  EPS -0.1%/yr (FY26 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        7.52  18.5x  $    139    12.7%     53.1%   -40.5pp  EPS +2.5%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.53  19.9x  $    229     2.4%     27.3%   -24.9pp  EPS +26.9%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $92  /  Market EV: $156  /  Current: $118
+  Conservative EV (2yr, ④): $115 + $13.51 divs = $128 total value
+  Downside (→ Bear $43): 63.5%   Upside (→ Bull $139): 18.1%   Ratio B 3.51x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $118 the market needs $156 in two years —
+  above the BULL case. That is a market composite of 3.05 against a model
+  read of 1.72: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.51x     +37%    -1.33  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.19x     +37%    -1.06  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    17.93x     +37%    -1.54  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.88x     +37%    -1.26  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.38x     +37%    -1.39  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.51x     +37%    -1.03  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.51x     +10%    -1.33  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.51x     +37%    -1.08  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on U.S. volume (-8.0% now) and International (-15.7% now)
+  (2) Margins — operating -194.0bp and pre-tax -205.0bp in Q1 2026: fuel, network costs and interest
+  (3) The FY26 outlook — no EPS guide, FY25's $7.16 stands; revenue $89.7B (Q1 2026 release), adjusted operating margin 9.6% (Q1 2026 release)
+  (4) Free cash flow — FY25 net cash from operating activities $8,450M less capital expenditures $3,685M (FY2025 10-K)
+  (5) Capital return at 16x — purchases of common stock $1,000M in 2025 (FY2025 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $86  |  ADD below ~$99  |  TRIM above $139
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MA",
+ "company": "MasterCard Incorporated",
+ "as_of": "2009-09-18",
+ "price_date": "2009-09-18",
+ "price": 223.57,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, net-to-gross, expense, receivables and operating-margin signals with MasterCard's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'MasterCard is a leading global payment solutions company that provides a variety of services in support of the credit, debit and related payment programs of over 24,000 financial institutions and other entities that are our customers.' 'The global payments industry depends heavily upon the overall level of consumer, business and government spending.' 'Within the general purpose payment card industry, we face substantial and increasingly intense competition worldwide from systems such as Visa (including Plus, Electron and Interlink), American Express, Discover and JCB, among others.'; no 10-K calls the business cyclical (the economy and spending are a 'why', not the company's own label: the LOW, SHW, JPM and V reading), so the kind is DURABLE; no disruption theme in taxonomy_eras.json is live for a payments network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'MasterCard is a leading global payment solutions company that provides a variety of services in support of the credit, debit and related payment programs of over 24,000 financial institutions and other entities that are our customers.' 'The global payments industry depends heavily upon the overall level of consumer, business and government spending.' 'Within the general purpose payment card industry, we face substantial and increasingly intense competition worldwide from systems such as Visa (including Plus, Electron and Interlink), American Express, Discover and JCB, among others.'; no 10-K calls the business cyclical (the economy and spending are a 'why', not the company's own label: the LOW, SHW, JPM and V reading), so the kind is DURABLE; no disruption theme in taxonomy_eras.json is live for a payments network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.33x; +97% to EPP floor; model-vs-market gap +0.76; conservative 2yr -16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.33,
+  "ratio_b_fmt": "0.33x",
+  "epp": 113.4,
+  "epp_gap_pct": 97.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.1,
+  "sca": -0.087,
+  "adj_composite": 2.913,
+  "market_composite": 2.15,
+  "adj_gap": 0.76,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": -16.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.45,
+    "pe": 14.0,
+    "price": 132.3,
+    "desc": "EPS +0.0%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.15,
+    "pe": 19.1,
+    "price": 193.87,
+    "desc": "EPS +3.6%/yr (Q2 revenue YoY + margin + buyback); P/E at its 3.3-yr median"
+   },
+   "BULL": {
+    "eps": 21.9,
+    "pe": 22.8,
+    "price": 499.32,
+    "desc": "EPS +52.2%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 30.48,
+    "pe": 28.2,
+    "price": 859.54,
+    "desc": "EPS +79.6%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 57.7,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 97.2,
+   "adj_gap": 0.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -16.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "MA (retrospective, 2009-09-18) ◉ BUY — Ratio B 0.33x (40.8% downside to Bear $132.30 / +123.3% upside to Bull $499.32) | Adj composite 2.91 vs market 2.15: gap +0.76 [UNDERVALUED] | +97% above the EPP floor $113.40 (12x FY09E $9.45) | Conservative 2-yr case: -16.5% total (-8.3%/yr) | At 23.7x FY09E the 15% hurdle price $295.67 sits between the BASE and BULL cases; revenue +2.7% YoY in Q2 2009, forward revenues +2.7% (Q2 2009 net revenue growth (no FY09 revenue guide in numbers)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MA23",
+   "published": "2009-02-20",
+   "filed": "accepted 2009-02-19 16:06 ET (after the 16:00 ET close)",
+   "title": "MasterCard Incorporated Form 10-K for 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312509033062/0001193125-09-033062.txt",
+   "supports": "the 2008 history vintage: selected financial data 2004-2008, statements of operations 2006-2008, gross revenues and rebates 2006-2008, cash flows, the risk factors"
+  },
+  {
+   "id": "MA7",
+   "published": "2007-02-09",
+   "filed": "accepted 2007-02-09 08:16 ET (before the open)",
+   "title": "MasterCard Incorporated 8-K: fourth-quarter and full-year 2006 results (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312507024963/0001193125-07-024963.txt",
+   "supports": "FY2006 and FY2005 net income and EPS excluding special items ($3.37, $2.35); the $0.15 quarterly dividend"
+  },
+  {
+   "id": "MA14",
+   "published": "2008-01-31",
+   "filed": "accepted 2008-01-31 08:09 ET (before the open); the call at 9:00 a.m. EST",
+   "title": "MasterCard Incorporated 8-K: Q4 2007 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312508016247/0001193125-08-016247.txt",
+   "supports": "Q4 2007 statements of operations, balance sheet, the reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA22",
+   "published": "2009-02-05",
+   "filed": "accepted 2009-02-05 08:12 ET (before the open); the call at 9:00 a.m. EST",
+   "title": "MasterCard Incorporated 8-K: Q4 2008 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312509019441/0001193125-09-019441.txt",
+   "supports": "Q4 2008 statements of operations, balance sheet, the reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA21",
+   "published": "2008-11-04",
+   "filed": "accepted 2008-11-03 20:36 ET (after the 16:00 ET close)",
+   "title": "MasterCard Incorporated Form 10-Q for Q3 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312508223286/0001193125-08-223286.txt",
+   "supports": "Q3 2008 gross revenues and rebates and incentives against the year-ago quarter (the revenue analysis table)"
+  },
+  {
+   "id": "MA24",
+   "published": "2009-05-01",
+   "filed": "accepted 2009-05-01 08:11 ET (before the open); the call at 9:00 a.m. EDT",
+   "title": "MasterCard Incorporated 8-K: Q1 2009 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312509095413/0001193125-09-095413.txt",
+   "supports": "Q1 2009 statements of operations, balance sheet, the reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA25",
+   "published": "2009-05-01",
+   "filed": "accepted 2009-05-01 12:03 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-Q for Q1 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312509095754/0001193125-09-095754.txt",
+   "supports": "Q1 2009 gross revenues and rebates and incentives against the year-ago quarter (the revenue analysis table)"
+  },
+  {
+   "id": "MA16",
+   "published": "2008-04-29",
+   "filed": "accepted 2008-04-29 08:50 ET (before the open); the call at 9:00 a.m. EDT",
+   "title": "MasterCard Incorporated 8-K: Q1 2008 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312508093999/0001193125-08-093999.txt",
+   "supports": "Q1 2008 statements of operations, balance sheet, the reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA26",
+   "published": "2009-07-30",
+   "filed": "accepted 2009-07-30 08:12 ET (before the open); the call at 9:00 a.m. EDT",
+   "title": "MasterCard Incorporated 8-K: Q2 2009 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312509158907/0001193125-09-158907.txt",
+   "supports": "Q2 2009 statements of operations, balance sheet, the reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA27",
+   "published": "2009-07-31",
+   "filed": "accepted 2009-07-30 17:59 ET (after the 16:00 ET close)",
+   "title": "MasterCard Incorporated Form 10-Q for Q2 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312509159733/0001193125-09-159733.txt",
+   "supports": "Q2 2009 gross revenues and rebates and incentives against the year-ago quarter (the revenue analysis table)"
+  },
+  {
+   "id": "MA18",
+   "published": "2008-07-31",
+   "filed": "accepted 2008-07-31 08:09 ET (before the open); the call at 9:00 a.m. EDT",
+   "title": "MasterCard Incorporated 8-K: Q2 2008 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312508162067/0001193125-08-162067.txt",
+   "supports": "Q2 2008 statements of operations, balance sheet, the reconciliation of special items and the presentation"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-09-18",
+   "title": "Yahoo Finance daily prices, MA and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MA/history",
+   "supports": "close $223.57 as traded on AS_OF, 52-week range, realized vol, beta, the 3.3-yr P/E distribution from 2006-05-25"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

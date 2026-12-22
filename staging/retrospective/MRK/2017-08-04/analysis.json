@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRK",
+ "company": "Merck & Co., Inc.",
+ "as_of": "2017-08-04",
+ "price_date": "2017-08-04",
+ "price": 63.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Merck & Co., Inc. (Merck or the Company) is a global health care company that delivers innovative health solutions through its prescription medicines, vaccines, biologic therapies and animal health products.' (FY2016 10-K, Item 1); its risk factors: 'If one or more important products lose patent protection in profitable markets, sales of those products are likely to decline significantly as a result of generic versions of those products becoming available' and 'In general, the Company faces increasing competition from lower-cost generic products.'; no 10-K of FY2009 to FY2016 calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2016 10-K does not contain the word cloud; ECOMMERCE read as out of scope: its registered scope names physical retail, and the FY2016 10-K contains no e-commerce words; STREAMING read as out of scope: its registered scope names television, and the FY2016 10-K contains no streaming words; ENERGY_TRANSITION read as out of scope: Merck holds no oil, gas or coal reserves and no refining; the FY2016 10-K names climate change only as a risk to its own operations ('Merck believes that climate change could present risks to its business.')), so the watch list is empty; the listed MRK shares are the successor registrant's from 2009-11-04: 'Pursuant to the Mergers, each outstanding share of Old Merck Common Stock immediately prior to the Mergers was converted into one share of common stock, par value $0.50 per share, of New Merck (“New Merck Common Stock”).' 'As a result of the Mergers, Schering-Plough was renamed “Merck & Co., Inc.” (referred to herein as “New Merck”) and Old Merck, renamed Merck Sharp & Dohme Corp., became a wholly-owned subsidiary of New Merck.' 'As previously announced, Schering-Plough will change its name to Merck and its common stock will trade under the ticker symbol “MRK” on the New York Stock Exchange.' (one New Merck share for each Old Merck share, under the same name and NYSE symbol, so Yahoo's MRK series carries on (no factor) and the predecessor registrant's filed history is the company's own (the VMC, DUK and MNST successor-issuer reading; text only). Schering-Plough is in the figures from the first filing that publishes them)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Merck & Co., Inc. (Merck or the Company) is a global health care company that delivers innovative health solutions through its prescription medicines, vaccines, biologic therapies and animal health products.' (FY2016 10-K, Item 1); its risk factors: 'If one or more important products lose patent protection in profitable markets, sales of those products are likely to decline significantly as a result of generic versions of those products becoming available' and 'In general, the Company faces increasing competition from lower-cost generic products.'; no 10-K of FY2009 to FY2016 calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2016 10-K does not contain the word cloud; ECOMMERCE read as out of scope: its registered scope names physical retail, and the FY2016 10-K contains no e-commerce words; STREAMING read as out of scope: its registered scope names television, and the FY2016 10-K contains no streaming words; ENERGY_TRANSITION read as out of scope: Merck holds no oil, gas or coal reserves and no refining; the FY2016 10-K names climate change only as a risk to its own operations ('Merck believes that climate change could present risks to its business.')), so the watch list is empty; the listed MRK shares are the successor registrant's from 2009-11-04: 'Pursuant to the Mergers, each outstanding share of Old Merck Common Stock immediately prior to the Mergers was converted into one share of common stock, par value $0.50 per share, of New Merck (“New Merck Common Stock”).' 'As a result of the Mergers, Schering-Plough was renamed “Merck & Co., Inc.” (referred to herein as “New Merck”) and Old Merck, renamed Merck Sharp & Dohme Corp., became a wholly-owned subsidiary of New Merck.' 'As previously announced, Schering-Plough will change its name to Merck and its common stock will trade under the ticker symbol “MRK” on the New York Stock Exchange.' (one New Merck share for each Old Merck share, under the same name and NYSE symbol, so Yahoo's MRK series carries on (no factor) and the predecessor registrant's filed history is the company's own (the VMC, DUK and MNST successor-issuer reading; text only). Schering-Plough is in the figures from the first filing that publishes them). durable franchise (obsolescence risk 2/5); price rich; Ratio B 31.63x; +41% to EPP floor; model-vs-market gap -0.33; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 31.63,
+  "ratio_b_fmt": "31.63x",
+  "epp": 44.82,
+  "epp_gap_pct": 40.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.8,
+  "sca": 0.086,
+  "adj_composite": 2.786,
+  "market_composite": 3.12,
+  "adj_gap": -0.33,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -14.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.24,
+    "pe": 14.4,
+    "price": 3,
+    "desc": "EPS -61.7%/yr (worst year FY11-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.74,
+    "pe": 30.9,
+    "price": 54,
+    "desc": "EPS +2.4%/yr (FY17 guide + margin + buyback); P/E at its 6.6-yr median"
+   },
+   "BULL": {
+    "eps": 1.74,
+    "pe": 37.5,
+    "price": 65,
+    "desc": "EPS +2.4%/yr (FY11-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.38,
+    "pe": 39.9,
+    "price": 135,
+    "desc": "EPS +42.7%/yr (best 2-yr run FY11-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 31.63,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 10.02,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 15.15,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 31.63,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 31.63,
+   "epp_gap_pct": 26.7,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 31.63,
+   "epp_gap_pct": 40.8,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MRK (retrospective, 2017-08-04) ✕ AVOID — Ratio B 31.63x (95.2% downside to Bear $3 / +3.0% upside to Bull $65) | Adj composite 2.79 vs market 3.12: gap -0.33 [MODESTLY OVERVALUED] | +41% above the EPP floor $45 (27x FY17E $1.66) | Conservative 2-yr case: -14.4% total (-7.2%/yr) | At 38.0x FY17E the 15% hurdle price $83 sits above the BULL case; U.S. sales -4.0% in Q2 2017, forward revenues -1% to +1.5% (FY17 sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MK24",
+   "published": "2012-02-28",
+   "filed": "2012-02-28 13:09 ET, during the session",
+   "title": "Merck & Co., Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/d274705d10k.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, taxes, diluted EPS, diluted shares), geographic and segment sales, cash flow, balance sheet, Item 1 and risk factors, the dividend declared"
+  },
+  {
+   "id": "MK25",
+   "published": "2013-03-01",
+   "filed": "2013-02-28 16:54 ET, after the close",
+   "title": "Merck & Co., Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312513084618/d438975d10k.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, taxes, diluted EPS, diluted shares), geographic and segment sales, cash flow, balance sheet, Item 1 and risk factors, the dividend declared"
+  },
+  {
+   "id": "MK45",
+   "published": "2014-02-28",
+   "filed": "2014-02-27 16:59 ET, after the close",
+   "title": "Merck & Co., Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015814000009/mrk1231201310k.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, taxes, diluted EPS, diluted shares), geographic and segment sales, cash flow, balance sheet, Item 1 and risk factors, the dividend declared"
+  },
+  {
+   "id": "MK50",
+   "published": "2015-02-27",
+   "filed": "2015-02-27 14:02 ET, during the session",
+   "title": "Merck & Co., Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015815000005/mrk1231201410k.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, taxes, diluted EPS, diluted shares), geographic and segment sales, cash flow, balance sheet, Item 1 and risk factors, the dividend declared"
+  },
+  {
+   "id": "MK55",
+   "published": "2016-02-29",
+   "filed": "2016-02-26 16:04 ET, after the close",
+   "title": "Merck & Co., Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015816000063/mrk1231201510k.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, taxes, diluted EPS, diluted shares), geographic and segment sales, cash flow, balance sheet, Item 1 and risk factors, the dividend declared"
+  },
+  {
+   "id": "MK61",
+   "published": "2017-03-01",
+   "filed": "2017-02-28 16:33 ET, after the close",
+   "title": "Merck & Co., Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015817000010/mrk1231201610k.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, taxes, diluted EPS, diluted shares), geographic and segment sales, cash flow, balance sheet, Item 1 and risk factors, the dividend declared"
+  },
+  {
+   "id": "MK59",
+   "published": "2017-02-02",
+   "filed": "2017-02-02 07:47 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2016 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000141057817000034/a17-3583_1ex99d1.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK62",
+   "published": "2017-05-02",
+   "filed": "2017-05-02 06:48 ET, before the open",
+   "title": "Merck & Co., Inc. Q1 2017 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465917028553/a17-12140_1ex99d1.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK63",
+   "published": "2017-07-28",
+   "filed": "2017-07-28 06:49 ET, before the open",
+   "title": "Merck & Co., Inc. Q2 2017 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465917047544/a17-18477_1ex99d1.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK10",
+   "published": "2008-01-30",
+   "filed": "2008-01-30 07:47 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2007 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308000919/y47535exv99w1.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK44",
+   "published": "2014-02-05",
+   "filed": "2014-02-05 07:08 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2013 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465914006521/a14-4974_1ex99d1.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK49",
+   "published": "2015-02-04",
+   "filed": "2015-02-04 07:14 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2014 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465915006465/a15-3619_1ex99d1.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK54",
+   "published": "2016-02-03",
+   "filed": "2016-02-03 06:56 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465916093377/a16-3346_1ex99d1.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK20",
+   "published": "2009-11-05",
+   "filed": "2009-11-04 17:02 ET, after the close",
+   "title": "Merck & Co., Inc. (now Merck Sharp & Dohme Corp.) 8-K of 2009-11-04 (Items 1.01, 3.01, 5.01: the mergers completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509223934/d8k.htm",
+   "supports": "each Old Merck share converted into one New Merck share; Old Merck delisted"
+  },
+  {
+   "id": "MK21",
+   "published": "2009-11-05",
+   "filed": "2009-11-04 16:59 ET, after the close",
+   "title": "Merck & Co., Inc. (formerly Schering-Plough Corporation, CIK 310158) 8-K of 2009-11-04 (Items 2.01, 5.03: the mergers completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312509223917/d8k.htm",
+   "supports": "New Merck the registrant of the listed MRK shares; Schering-Plough renamed Merck & Co., Inc."
+  },
+  {
+   "id": "MK39",
+   "published": "2013-02-20",
+   "filed": "2013-02-19 16:39 ET, after the close",
+   "title": "Merck & Co., Inc. 8-K of 2013-02-19 (Item 2.02: the ENHANCE securities litigation settlement; exhibit 99.2, the revised 2012 statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465913011817/a13-5320_1ex99d1.htm",
+   "supports": "the $493 million net charge recorded in the fourth quarter of 2012; the revised fourth-quarter and full-year 2012 statement of operations (GAAP EPS $0.30 and $2.00)"
+  },
+  {
+   "id": "MK60",
+   "published": "2017-02-24",
+   "filed": "2017-02-23 16:51 ET, after the close",
+   "title": "Merck & Co., Inc. 8-K of 2017-02-23 (Item 2.06, Material Impairments: the uprifosbuvir intangible asset)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828017001659/a8-k2017_2x23item206xmater.htm",
+   "supports": "the $2.9 billion pre-tax impairment charge recorded in 2016; the revised fourth-quarter and full-year 2016 GAAP EPS ($(0.22) and $1.41)"
+  },
+  {
+   "id": "W0",
+   "published": "2017-08-04",
+   "title": "Yahoo Finance daily prices, MRK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRK/history",
+   "supports": "close $63.10 as traded on AS_OF, 52-week range, realized vol, beta, the 6.6-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

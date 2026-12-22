@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BLK",
+ "as_of": "2015-10-02",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (BLK, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2016-04-01",
+   "price": 342.53,
+   "dividends": 4.47,
+   "total_return_pct": 14.4,
+   "benchmark_total_return_pct": 7.3,
+   "excess_pct": 7.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-09-30",
+   "price": 362.46,
+   "dividends": 9.05,
+   "total_return_pct": 22.5,
+   "benchmark_total_return_pct": 13.2,
+   "excess_pct": 9.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-10-02",
+   "price": 449.95,
+   "dividends": 18.84,
+   "total_return_pct": 54.5,
+   "benchmark_total_return_pct": 34.1,
+   "excess_pct": 20.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-10-02",
+   "price": 477.21,
+   "dividends": 30.23,
+   "total_return_pct": 67.3,
+   "benchmark_total_return_pct": 56.8,
+   "excess_pct": 10.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-10-02",
+   "price": 449.95
+  },
+  "low": {
+   "date": "2016-01-25",
+   "price": 289.72
+  },
+  "max_drawdown_pct": -20.3,
+  "return_to_avg_price_m12_m24_pct": 29.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

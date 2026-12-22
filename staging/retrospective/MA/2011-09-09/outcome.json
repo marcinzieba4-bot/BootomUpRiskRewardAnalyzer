@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MA",
+ "as_of": "2011-09-09",
+ "computed": "2026-12-14",
+ "data_source": "Yahoo Finance daily closes + dividends (MA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2012-03-09",
+   "price": 419.52,
+   "dividends": 0.3,
+   "total_return_pct": 30.4,
+   "benchmark_total_return_pct": 19.9,
+   "excess_pct": 10.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2012-09-07",
+   "price": 436.2,
+   "dividends": 0.9,
+   "total_return_pct": 35.7,
+   "benchmark_total_return_pct": 26.8,
+   "excess_pct": 8.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2013-09-09",
+   "price": 640.4,
+   "dividends": 2.7,
+   "total_return_pct": 99.7,
+   "benchmark_total_return_pct": 49.8,
+   "excess_pct": 49.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2014-09-09",
+   "price": 760.7,
+   "dividends": 6.6,
+   "total_return_pct": 138.3,
+   "benchmark_total_return_pct": 80.2,
+   "excess_pct": 58.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2013-08-06",
+   "price": 654.0
+  },
+  "low": {
+   "date": "2011-10-04",
+   "price": 307.66
+  },
+  "max_drawdown_pct": -14.4,
+  "return_to_avg_price_m12_m24_pct": 65.3
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Payments network duopoly; regulatory interchange risk, no obsolescence risk",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

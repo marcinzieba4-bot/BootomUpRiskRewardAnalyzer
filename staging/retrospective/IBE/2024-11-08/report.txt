@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBE  ·  Iberdrola, S.A.  ·  €13.21  ·  RETROSPECTIVE as of 2024-11-08
+  Signal: ✕ AVOID   Ratio B: 2.48x   Adj gap: -1.60  [OVERVALUED]
+  Point-in-time: 49 sources, latest published 2024-11-08; latest print Q3 2024 (2024-10-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, EUR bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Iberdrola Group           €  47.312  €47.312  €52.830    +0.000    +5.518
+    -8.6% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €  47.312  €47.312  €52.830    +0.000    +5.518
+  FY2024E = FY23 €49.335B × (1 − 4.1%: no FY24 revenue guide in numbers, Q3 2024 revenue growth (derived quarter), applied to the year (no FY24 revenue guide)); split pro rata to FY23 revenue (one line: the segment revenues are not transcribed), EUR bn
+  Q3 2024 (2024-10-23): revenues €10.480B -4.1%; gross margin +9.5%;
+  EBIT margin 21.11% (+370.7bp), pre-tax margin 18.01% (+353.6bp); net profit €1,336.8M vs €1,116.3M (+19.8%)
+  Activity: Q3 2024 Q3 2024 is 9M 2024 (nine months) (IB146) less H1 2024 (six months) (IB144), each column as its own document prints it (Iberdrola reports cumulative periods): revenues €10,479.8M vs €10,929.8M, gross margin €5,556.1M vs €5,076.1M, EBIT €2,212.1M vs €1,901.9M, profit before tax €1,887.3M vs €1,581.9M; the sale of the 8,539 MW of generation assets in Mexico closed on 26 February 2024: in the group's figures as published from then; Iberdrola's merger agreement to acquire every Avangrid share it does not own (US$35.75 a share in cash) is subject to its conditions: text until it closes; the acquisition of 88% of Electricity North West closed on 22 October 2024: in the group's figures as published from then
+  FY24: no revenue or margin guide in numbers (BASE takes Q3 2024 revenue growth); 'Excluyendo plusvalías por rotación de activos, Previsión de Beneficio Neto a 2024 de ~5.500 M Eur' (the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field); the Capital Markets Day 2024's net profit target for the plan's last year (multi-year): display only (the ACN and MA rule): 'Capital Markets Day 2024: Beneficio Neto de 5.600-5.800 M Eur en 2026 (crecimiento “mid to high single digit”)' (IB166)
+
+  FY2024E EPS check:  €47.312B × 14.2% pre-tax × (1−22.9%) ÷ 6.432B  =  €0.81  (FY2024E: the 9M 2024 presentation's 'Excluyendo plusvalías por rotación de activos, Previsión de Beneficio Neto a 2024 de ~5.500 M Eur' gives no field (the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field), so FY23's €0.718 stands)
+  FY2026E BEAR check: €47.312B × 14.2% ÷ 6.419B  =  €0.81  (scenario €0.71)
+  FY2026E BULL check: €52.830B × 14.6% ÷ 6.419B  =  €0.93  (scenario €0.84)
+  Every 1pp of pre-tax margin ≈ €0.06 EPS ≈ €0.90/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                     -26.0%   ≥-6.0%   ≥14.0%   ≥35.0%     -4.1%  ◦ BASE  ██░░
+  Gross margin growth                 +7.0%   ≥11.0%   ≥14.0%   ≥17.0%     +9.5%  ⚠ BEAR  █░░░
+  EBIT margin change                -770.0bp  ≥-350.0bp  ≥60.0bp  ≥480.0bp  +370.7bp  ▲ BULL  ███░
+  Pre-tax margin change             -720.0bp  ≥-310.0bp  ≥90.0bp  ≥500.0bp  +353.6bp  ▲ BULL  ███░
+  Net profit growth                  +13.0%   ≥16.0%   ≥18.0%   ≥20.0%    +19.8%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from €13.21 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.15  →  Gap -1.60  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues -8.6%; Q3 gross margin +9.5%, EBIT margin 21.11% (+371bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.4x FY24E vs a 15.9x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY24 revenue guide in numbers, Q3 2024 revenue growth (derived quarter) -4.1% vs a 4.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  dividend €0.550 a share for the last full year; from June 2010 part of the dividend is paid through free-allocation (scrip) share issues, the rights saleable to Iberdrola at a fixed price (IB51); the March 2011 share issue to Qatar Holding (6.16% of the enlarged capital) (IB52); the July 2011 merger of Iberdrola Renovables into Iberdrola, its minority shares exchanged for new Iberdrola shares (IB35); a proposed capital reduction of up to 2.4% through repurchased shares (2013) (IB45); a buyback programme of up to 0.662% of the share capital for its redemption, a capital reduction (2014) (IB56); a buyback programme of up to 0.199% of the share capital for its redemption, a capital reduction (2015) (IB63); a buyback programme of up to 0.131% of the share capital for its redemption, a capital reduction (2016) (IB73); a buyback programme of up to 0.48% of the share capital for its redemption, a capital reduction (2017) (IB83); a buyback programme of up to 1.543% of the share capital for its redemption, a capital reduction (2018) (IB93); a buyback programme of up to 2.07% of the share capital for its redemption, a capital reduction (2019) (IB101); a buyback programme of up to 1.733% of the share capital for its redemption, a capital reduction (2020) (IB109); a buyback programme of up to 0.234% of the share capital for its redemption, a capital reduction (2021) (IB120); a buyback programme of up to 0.233% of the share capital for its redemption, a capital reduction (2022) (IB168); a buyback programme of up to 0.652% of the share capital for its redemption, a capital reduction (2023) (IB169); a buyback programme of up to 0.386% of the share capital for its redemption, a capital reduction (2024) (IB170) (the new shares in BASE as dilution)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                       -4.1%    -26.0%  -21.9%  Prices, volumes and fuel pass-through…
+  Gross margin growth                  +9.5%     +7.0%   -2.5%  Generation margins and regulated inco…
+  EBIT margin change                +370.7bp  -770.0bp  -1140.7bp  Costs and depreciation outrun revenues
+  Pre-tax margin change             +353.6bp  -720.0bp  -1073.6bp  Financing costs and asset gains turn …
+  Net profit growth                   +19.8%    +13.0%   -6.8%  Net profit falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€10.41  (model)  /  €9.94 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: gross margin growth went from +4.5% (Q2 2024) to +9.5% (Q3 2024);
+  the bear case needs the EBIT margin (+370.7bp now) and revenues
+  (-4.1% now) to give way as well. Spain's networks and generation carry most of the gross margin;
+  the bear needs the regulated income and the generation margins to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.72  (FY2024E: the 9M 2024 presentation's 'Excluyendo plusvalías por rotación de activos, Previsión de Beneficio Neto a 2024 de ~5.500 M Eur' gives no field (the gains on the asset rotation the group carries out every year recur, so a figure without them gives no field), so FY23's €0.718 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2014 15.0x, 2015 14.9x, 2016 12.7x, 2017 12.6x, 2018 12.7x, 2019 13.2x, 2020 15.2x, 2021 15.2x, 2022 14.1x, 2023 13.8x, 2024 14.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €10.05/share
+  Current €13.21 vs Updated EPP €10.05:  +31%  moderate distance to floor
+  Bear €9.94 vs Updated EPP €10.05:  -1%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                              -6.0       -1.9   BASE floor (vs -4 now)
+  Gross margin growth                         11.0       +1.5   BASE floor (vs +10 now)
+  EBIT margin change                        -350.0     -720.7   BASE floor (vs +371 now)
+  Pre-tax margin change                     -310.0     -663.6   BASE floor (vs +354 now)
+  Net profit growth                           16.0       -3.8   BASE floor (vs +20 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.72 × (1+0.0%)² = €0.72
+  At 15x P/E (conservative):  €10.77/share
+  + Cumul. dividends (2yr):  +€1.13/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €10.77  (▼2.44 from €13.21)
+  Conservative total return:  -10% over 2yr  = -5%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (18.4x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2026E EPS of €0.81,
+  i.e. 5.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €10.41  –  €14.26  (at 73th pct of range)
+  Annual dividend:      €0.55/share  (yield 4.2%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: -0.01
+  1-sigma range (1yr):  €11.10  –  €15.32  (€13.21 ± 16%)
+  2-sigma range (1yr):  €8.98  –  €17.44
+  ────────────────────────────────────────────────────────────
+  Bear €9.94 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  An integrated electricity utility (networks, generation, renewables) with a -0.0 beta: the stock is +26% off its February
+  low while gross margin growth went from +4.5% (Q2 2024) to +9.5% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.71  14.0x  €   9.94    13.8%      1.2%   +12.6pp  EPS -0.7%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        0.66  15.9x  €  10.49    48.3%      4.3%   +44.0pp  EPS -4.0%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        0.84  17.3x  €  14.53    31.8%     15.0%   +16.8pp  EPS +8.0%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.91  19.1x  €  17.38     6.0%     79.5%   -73.4pp  EPS +12.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €12.11  /  Market EV: €16.56  /  Current: €13.21
+  Conservative EV (2yr, ④): €10.77 + €1.13 divs = €11.90 total value
+  Downside (→ Bear €9.94): 24.8%   Upside (→ Bull €14.53): 10.0%   Ratio B 2.48x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €13.21 the market needs €17.47 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.48x     +31%    -1.60  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.00x     +31%    -1.21  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    23.67x     +31%    -1.62  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.69x     +31%    -1.78  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          4.01x     +31%    -1.60  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.48x     +31%    -1.30  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.48x      +8%    -1.60  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.48x     +31%    -1.38  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the FY2024 results (twelve months) (its date is announced by a relevant-fact notice nearer the time) — the next read on the gross margin (+9.5% now) and revenues (-4.1% now)
+  (2) Margins — EBIT +370.7bp, pre-tax +353.6bp in Q3 2024: regulated tariffs, fuel and CO2 costs, financing
+  (3) The FY24 outlook — no numeric EPS guide for the year in force: Iberdrola guides in words and multi-year targets
+  (4) Net profit — Q3 2024 €1,336.8M vs €1,116.3M (+19.8%), the pre-tax margin +353.6bp
+  (5) Capital return at 18x — a shareholder remuneration of €0.550 a share for the last full year (cash and the price Iberdrola guarantees for the scrip rights); a buyback programme of up to 0.386% of the share capital for its redemption, a capital reduction (2024) (IB170): management's own read of the multiple
+  ✕ AVOID  |  EPP floor €10.05  |  ADD below ~€8.92  |  TRIM above €14.53
+════════════════════════════════════════════════════════════════════════
+

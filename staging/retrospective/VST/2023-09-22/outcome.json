@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "VST",
+ "as_of": "2023-09-22",
+ "computed": "2026-12-16",
+ "data_source": "Yahoo Finance daily closes + dividends (VST, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-03-22",
+   "price": 69.09,
+   "dividends": 0.43,
+   "total_return_pct": 109.3,
+   "benchmark_total_return_pct": 21.9,
+   "excess_pct": 87.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-09-20",
+   "price": 107.88,
+   "dividends": 0.87,
+   "total_return_pct": 227.4,
+   "benchmark_total_return_pct": 33.6,
+   "excess_pct": 193.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-09-22",
+   "price": 217.92,
+   "dividends": 1.76,
+   "total_return_pct": 561.3,
+   "benchmark_total_return_pct": 58.2,
+   "excess_pct": 503.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-09-22",
+   "price": 140.41,
+   "dividends": 2.68,
+   "total_return_pct": 330.7,
+   "benchmark_total_return_pct": 84.8,
+   "excess_pct": 246.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-09-22",
+   "price": 217.92
+  },
+  "low": {
+   "date": "2023-10-04",
+   "price": 31.39
+  },
+  "max_drawdown_pct": -48.9,
+  "return_to_avg_price_m12_m24_pct": 371.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Vistra: merchant power + nuclear; earnings ride power prices and AI-load PPAs",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  DUK  ·  Duke Energy Corporation  ·  $18.12  ·  RETROSPECTIVE as of 2008-04-04
+  Signal: ◉ BUY   Ratio B: -0.02x   Adj gap: +2.08  [UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2008-04-04; latest print Q4 2007 (2008-02-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Franchised Electric  $    10.4  $  10.4  $  16.6      +0.0      +6.2
+    +20.3% revenues in FY07
+  Commercial Power          $     2.0  $   2.0  $   3.2      +0.0      +1.2
+    +41.1% revenues in FY07
+  International Energy      $     1.1  $   1.1  $   1.8      +0.0      +0.7
+    +12.4% revenues in FY07
+  Other and eliminations    $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    +82.9% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.6  $  13.6  $  21.7      +0.0      +8.1
+  FY2008E = FY07 $12.72B × (1 + 7.4%: no Q1 2008 revenue guide, Q4 2007 revenue as reported, applied to the year (no FY08 revenue guide)); split pro rata to FY07 unaffiliated revenues by segment (DK2's segment note; Other and eliminations the rest of the total)
+  Q4 2007 (2008-02-05): total revenues $3.03B +7.4%; USFE&G segment EBIT +22.7%; Duke Energy Carolinas GWh sales +5.3%;
+  pre-tax margin 14.15% (+834.4bp); EPS $0.25 vs $0.23 (ongoing)
+  the release's quarterly highlights: U.S. Franchised Electric and Gas segment EBIT +22.7% ($423M to $519M), Duke Energy Carolinas GWh sales +5.3% (19,368 to 20,394); operating revenues +7.4% ($2,822M to $3,031M); pre-tax income from continuing operations $164M to $474M, net income $387M to $271M; EPS: ongoing diluted EPS $0.27 vs $0.23 (the release's reconciliation: special items and discontinued operations excluded, each a one-off); reported from continuing operations $0.27 vs $0.15; revised by the DK15 filing of 2008-02-25: the settlement of an outstanding litigation proceeding and Crescent's deferral of gains on real estate sales to 2008: Q4 ongoing $0.25, reported $0.19, FY2007 ongoing $1.24, reported $1.18; Q4 pre-tax income $429M (the exhibit's reported segment and Other EBIT less net interest)
+  FY08: employee incentive EPS target $1.27 (the Q4 2007 release, 2008-02-05): 'Company sets 2008 employee incentive target at $1.27, based on ongoing diluted earnings per share' — basis: ongoing diluted EPS as the release defines it; no revenue or margin guide in numbers (BASE takes Q4 2007 revenue growth)
+
+  FY2008E EPS check:  $13.6B × 17.6% pre-tax × (1−31.9%) ÷ 1.266B  =  $1.28  (FY2008E employee incentive EPS target $1.27, a point (the Q4 2007 release, 2008-02-05))
+  FY2010E BEAR check: $13.6B × 17.6% ÷ 1.494B  =  $1.09  (scenario $1.27)
+  FY2010E BULL check: $21.7B × 18.0% ÷ 1.494B  =  $1.78  (scenario $1.97)
+  Every 1pp of pre-tax margin ≈ $0.07 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  USFE&G segment EBIT                 -8.0%    ≥2.0%   ≥12.0%   ≥21.0%    +22.7%  ★ XBULL  ████
+  Carolinas GWh sales                 -6.0%   ≥-3.0%    ≥0.0%    ≥3.0%     +5.3%  ★ XBULL  ████
+  Revenue growth                     -14.0%    ≥9.0%   ≥32.0%   ≥55.0%     +7.4%  ⚠ BEAR  █░░░
+  EPS growth                         -24.0%   ≥-1.0%   ≥21.0%   ≥44.0%     +8.7%  ◦ BASE  ██░░
+  Pre-tax margin                    -920.0bp  ≥-430.0bp  ≥70.0bp  ≥560.0bp  +834.4bp  ★ XBULL  ████
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.95 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $18 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 3.30  →  Gap +2.08  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +19.9%, U.S. Franchised Electric and Gas EBIT +27.3% ($2,305M), Duke Energy Carolinas GWh sales +4.8%; Q4 2007 pre-tax margin 14.2% (+834.4bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.3x FY08E vs a 29.7x 4.3-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q1 2008 revenue guide, Q4 2007 revenue as reported +7.4% vs a 19.9% 3-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY07 year-end cash $0.678B, FY07 free cash flow $0.08B (net cash provided by operating activities $3,208M less capital expenditures $3,125M (DK2)), dividend $0.88 a year, repurchases of common shares $-0M and dividends paid $1,089M in 2007 (DK2 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  USFE&G segment EBIT                 +22.7%     -8.0%  -30.7%  Weather, rate cases and O&M cut the r…
+  Carolinas GWh sales                  +5.3%     -6.0%  -11.3%  Weather and industrial demand cut the…
+  Revenue growth                       +7.4%    -14.0%  -21.4%  Fuel recovery, volumes and wholesale …
+  EPS growth                           +8.7%    -24.0%  -32.7%  Costs, marks and lower volumes outrun…
+  Pre-tax margin                    +834.4bp  -920.0bp  -1754.4bp  Fuel, O&M, interest and the marks out…
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$26  (model)  /  $19 (defined)
+  Bear probability (proxy model):  4.7%
+
+  KEY TRIGGER: U.S. Franchised Electric and Gas segment EBIT went from +12.1% (Q3 2007) to +22.7% (Q4 2007);
+  the bear case needs a volume and cost squeeze that the pre-tax margin (+834.4bp now)
+  and the Carolinas volumes (+5.3% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.27  (FY2008E employee incentive EPS target $1.27, a point (the Q4 2007 release, 2008-02-05))
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2004 29.8x, 2005 26.8x, 2006 27.5x, 2007 13.7x, 2008 13.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $18 vs Updated EPP $33:  -45%  ✓ BELOW panic floor — deep-value zone
+  Bear $19 vs Updated EPP $33:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  USFE&G segment EBIT                          2.0      -20.7   BASE floor (vs +23 now)
+  Carolinas GWh sales                         -3.0       -8.3   BASE floor (vs +5 now)
+  Revenue growth                               9.0       +1.6   BASE floor (vs +7 now)
+  EPS growth                                  -1.0       -9.7   BASE floor (vs +9 now)
+  Pre-tax margin                            -430.0    -1264.4   BASE floor (vs +834 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.27 × (1+0.0%)² = $1.27
+  At 29x P/E (conservative):  $37/share
+  + Cumul. dividends (2yr):  +$1.81/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $37  (▲19 from $18)
+  Conservative total return:  +113% over 2yr  = +57%/yr
+
+  At 14.3x the multiple is already near its 29x median, so the conservative
+  case is a growth question: breakeven at 29x needs FY2010E EPS of $0.56,
+  i.e. -33.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $16.91  –  $21.30  (at 28th pct of range)
+  Annual dividend:      $0.88/share  (yield 4.9%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.76
+  1-sigma range (1yr):  $14  –  $22  ($18 ± 23%)
+  2-sigma range (1yr):  $10  –  $27
+  ────────────────────────────────────────────────────────────
+  Bear $19 requires:  ~-0.2σ price move  (within normal vol range)
+  A utility holding company with a 0.8 beta: the stock is +6% off its July
+  low while U.S. Franchised Electric and Gas segment EBIT went from +12.1% (Q3 2007) to +22.7% (Q4 2007).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.27  15.0x  $     19     4.7%     72.2%   -67.5pp  Flat EPS (worst year FY04-FY07, capped at 0%); P/E to its 10th pct
+  BASE        1.24  29.7x  $     37    16.5%     20.7%    -4.2pp  EPS +-1.2%/yr (Q4 revenue + margin + buyback); P/E at its 4.3-yr median
+  BULL        1.97  32.0x  $     63    57.6%      5.9%   +51.7pp  EPS +24.7%/yr (FY04-FY07 CAGR); P/E holds its 75th pct
+  XBULL       1.97  34.4x  $     68    21.2%      1.1%   +20.1pp  EPS +24.7%/yr (best 2-yr run FY04-FY07); P/E at its 90th pct
+
+  Proxy EV (2yr): $58  /  Market EV: $26  /  Current: $18
+  Conservative EV (2yr, ④): $37 + $1.81 divs = $39 total value
+  Downside (→ Bear $19): -4.9%   Upside (→ Bull $63): 247.7%   Ratio B -0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $18 the market needs $24 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 3.30: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.02x     -45%    +2.08  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.06x     -45%    +2.08  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.00x     -45%    +1.77  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.04x     -45%    +2.30  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.00x     -45%    +2.30  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.02x     -45%    +2.38  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.02x     -51%    +2.08  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.02x     -45%    +2.08  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2008 print (early May) — the next read on U.S. Franchised Electric and Gas segment EBIT (+22.7% now); no revenue guide in numbers to read it against
+  (2) Pre-tax margin — +834.4bp in Q4 2007: fuel and purchased power, O&M, Commercial Power's marks, Crescent, interest and depreciation against revenue
+  (3) The FY08 employee incentive EPS target ($1.27, the Q4 2007 release) — a point; it anchors the multiple
+  (4) U.S. Franchised Electric and Gas segment EBIT — +22.7% in Q4 2007 ($423M to $519M): weather, rate cases, the Carolinas and Midwest volumes and O&M
+  (5) Capital return at 14x — repurchases of common shares $-0M and dividends paid $1,089M in 2007 (DK2 cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $33  |  ADD below ~$31  |  TRIM above $63
+════════════════════════════════════════════════════════════════════════
+

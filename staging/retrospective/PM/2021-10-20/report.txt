@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  PM  ·  Philip Morris International Inc.  ·  $97.02  ·  RETROSPECTIVE as of 2021-10-20
+  Signal: ◎ ACCUMULATE   Ratio B: 0.89x   Adj gap: -0.59  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2021-10-20; latest print Q3 2021 (2021-10-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  European Union            $  11.424  $11.424  $11.222    +0.000    -0.202
+    +9.0% revenues in 2020
+  Eastern Europe            $   3.606  $ 3.606  $ 3.542    +0.000    -0.064
+    +2.9% revenues in 2020
+  Middle East & Africa      $   3.296  $ 3.296  $ 3.238    +0.000    -0.058
+    -23.6% revenues in 2020
+  South & Southeast Asia    $   4.693  $ 4.693  $ 4.610    +0.000    -0.083
+    -13.7% revenues in 2020
+  East Asia & Australia     $   5.795  $ 5.795  $ 5.693    +0.000    -0.102
+    +1.2% revenues in 2020
+  Latin America & Canada    $   1.816  $ 1.816  $ 1.784    +0.000    -0.032
+    -22.9% revenues in 2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  30.630  $30.630  $30.089    +0.000    -0.541
+  FY2021E = FY20 $28.694B × (1 + 6.7%: the FY21 net revenue growth guide's midpoint (+6.75%) on FY20 (display)); split pro rata to 2020 net revenues excluding excise taxes by segment (the Q4 2020 release)
+  Q3 2021 (2021-10-19): net revenues excl. excise $8.122B +9.1% (+7.6% excl. currency); cigarette volume -0.4%;
+  gross margin 68.04% (+48.4bp); operating margin 42.54% (-101.5bp); EPS $1.55 vs $1.48
+  Activity: cigarette shipment volume 164,843 vs 165,464 million units; net revenues $21,617M less excise taxes $13,495M; currency +$107M on net revenues excluding excise taxes; EPS GAAP, diluted; cigarettes and heated tobacco units together 188,332 vs 184,431 million units (display: the volume signal is the cigarettes' row)
+  FY21 outlook (Q3 2021): reported diluted EPS $5.77-5.82; net revenue growth 6.5%-7% (Q3 2021 release: 'Adjusted net revenue growth of approximately 6.5% to 7% on an organic basis, compared to a range of 6% to 7%, previously'); no margin guide in numbers
+
+  FY2021E EPS check:  $30.630B × 38.2% pre-tax × (1−21.7%) ÷ 1.560B  =  $5.87  (FY2021E: reported diluted EPS guide $5.77-5.82 (Q3 2021 release), midpoint $5.795)
+  FY2023E BEAR check: $30.630B × 38.2% ÷ 1.517B  =  $6.03  (scenario $4.35)
+  FY2023E BULL check: $30.089B × 38.6% ÷ 1.517B  =  $5.99  (scenario $6.78)
+  Every 1pp of pre-tax margin ≈ $0.15 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cigarette shipment volume           +1.0%    ≥2.0%    ≥3.0%    ≥6.0%     -0.4%  ⚠ BEAR  █░░░
+  Gross margin change               -250.0bp  ≥-100.0bp  ≥50.0bp  ≥180.0bp   +48.4bp  ◦ BASE  ██░░
+  Revenue growth                      -2.0%    ≥4.0%   ≥10.0%   ≥14.0%     +9.1%  ◦ BASE  ██░░
+  Opex growth less revenue          +23.0pp  ≤11.0pp  ≤-1.0pp  ≤-3.0pp    +7.0pp  ◦ BASE  ██░░
+  Operating margin change           -410.0bp  ≥-200.0bp  ≥10.0bp  ≥180.0bp  -101.5bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.69 / 4.00  (back-solved from $97 + 15% hurdle)
+  SCA adjustment:    +0.30  ·  EPP-distance adj +0.00  →  Adj composite 2.10  →  Gap -0.59  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net revenues excl. excise -3.7%; Q3 cigarette volume -0.4%, revenues +7.6% excluding currency  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.7x FY21E vs a 17.5x 10-yr median (32nd percentile of its own range)  (+0.30 × 25%  =  +0.075)
+    +  Growth vs own history: FY21 net revenue growth guide (Q3 2021 release, PM112: 'Adjusted net revenue growth of approximately 6.5% to 7% on an organic basis, compared to a range of 6% to 7%, previously') +6.5-7% vs a -0.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $9.21B, dividend $5.00 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cigarette shipment volume            -0.4%     +1.0%   +1.4%  Excise-driven price rises and smoking…
+  Gross margin change                +48.4bp  -250.0bp  -298.4bp  Pricing stops covering leaf, material…
+  Revenue growth                       +9.1%     -2.0%  -11.1%  Net revenues excluding excise taxes s…
+  Opex growth less revenue            +7.0pp   +23.0pp  +16.0pp  Marketing, administration and researc…
+  Operating margin change           -101.5bp  -410.0bp  -308.5bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$82  (model)  /  $66 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: cigarette shipment volume growth went from +3.2% (Q2 2021) to -0.4% (Q3 2021);
+  the bear case needs pricing (revenues +7.6% excluding currency now) and the
+  gross margin (+48.4bp now) to give way as well. Regulation and excise taxes are the company's own named risks; the bear needs
+  volume and pricing to give way together, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.79  (FY2021E: reported diluted EPS guide $5.77-5.82 (Q3 2021 release), midpoint $5.795)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2011 14.2x, 2012 14.2x, 2013 15.8x, 2014 15.8x, 2015 17.0x, 2016 19.2x, 2017 23.3x, 2018 13.0x, 2019 14.4x, 2020 11.6x, 2021 13.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $81/share
+  Current $97 vs Updated EPP $81:  +20%  moderate distance to floor
+  Bear $66 vs Updated EPP $81:  -19%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cigarette shipment volume                    2.0       +2.4   BASE floor (vs -0 now)
+  Gross margin change                       -100.0     -148.4   BASE floor (vs +48 now)
+  Revenue growth                               4.0       -5.1   BASE floor (vs +9 now)
+  Opex growth less revenue                    11.0       +4.0   BASE floor (vs +7 now)
+  Operating margin change                   -200.0      -98.5   BASE floor (vs -102 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.79 × (1+6.1%)² = $6.53
+  At 17x P/E (conservative):  $111/share
+  + Cumul. dividends (2yr):  +$10.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $111  (▲14 from $97)
+  Conservative total return:  +25% over 2yr  = +12%/yr
+
+  At 16.7x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2023E EPS of $5.10,
+  i.e. -6.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.93  –  $106.51  (at 75th pct of range)
+  Annual dividend:      $5.00/share  (yield 5.2%)
+  Realized vol:         19% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 0.62
+  1-sigma range (1yr):  $78  –  $116  ($97 ± 19%)
+  2-sigma range (1yr):  $60  –  $134
+  ────────────────────────────────────────────────────────────
+  Bear $66 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  An international tobacco company with a 0.6 beta: the stock is +39% off its October
+  low while cigarette shipment volume growth went from +3.2% (Q2 2021) to -0.4% (Q3 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.35  15.1x  $     66    29.4%      6.1%   +23.3pp  EPS -13.4%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        6.78  17.5x  $    119    52.7%     21.3%   +31.3pp  EPS +8.1%/yr (FY guide + margin + buyback); P/E at its 10-yr median
+  BULL        6.78  19.4x  $    132    15.1%     61.0%   -45.9pp  EPS +8.1%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.89  23.1x  $    159     2.9%     11.5%    -8.7pp  EPS +9.0%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $107  /  Market EV: $128  /  Current: $97
+  Conservative EV (2yr, ④): $111 + $10.30 divs = $121 total value
+  Downside (→ Bear $66): 32.0%   Upside (→ Bull $132): 36.1%   Ratio B 0.89x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $97 the market needs $128 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.69 against a model
+  read of 2.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.89x     +20%    -0.59  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.43x     +20%    +0.11  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.55x     +20%    -1.52  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.74x     +20%    -0.42  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          1.07x     +20%    -0.85  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.89x     +20%    -0.29  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.89x      -2%    -0.39  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.89x     +20%    -0.11  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2021 results (the release date was not yet public) — the next read on shipment volume (-0.4% now) and pricing (+7.6% revenues excl. currency now)
+  (2) Currency — revenues +9.1% as reported against +7.6% excluding currency in Q3 2021: the dollar moves EPS
+  (3) The FY21 outlook — reported diluted EPS $5.77-5.82 (currency moves it most)
+  (4) Free cash flow — FY20 $9.21B: operating cash flow less capital expenditures
+  (5) Capital return at 17x — a dividend of $5.00 a year ($1.25 a quarter) and a three-year share repurchase program of up to $7 billion (target spending $5 to $7 billion) from the third quarter of 2021 (PM130, 2021-06-11): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $81  |  ADD below ~$101  |  TRIM above $132
+════════════════════════════════════════════════════════════════════════
+

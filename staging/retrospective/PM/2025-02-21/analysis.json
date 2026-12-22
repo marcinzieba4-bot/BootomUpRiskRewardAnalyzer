@@ -1,0 +1,208 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PM",
+ "company": "Philip Morris International Inc.",
+ "as_of": "2025-02-21",
+ "price_date": "2025-02-21",
+ "price": 154.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); international tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY24 filing (PM178): 'We are a leading international tobacco company, actively delivering a smoke-free future and evolving our portfolio for the long term to include products outside of the tobacco and nicotine sector.' 'We may be unable to anticipate changes in adult consumer preferences.' Risk factors: 'We face intense competition, and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of reducing or preventing the use of tobacco or nicotine-containing products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty; CLOUD read on the filings (PM178, 2025-02-06): out of scope: an international tobacco company, and the FY2024 10-K does not contain the word 'cloud' (asserted); CRYPTO read on the filings (PM178, 2025-02-06): out of scope: no payments network, bank, exchange or remittance business, and the FY2024 10-K contains no 'crypto', 'blockchain', 'bitcoin' or 'digital currency' (asserted); ECOMMERCE read on the filings (PM178, 2025-02-06): out of scope: a tobacco manufacturer, not a retailer or distributor, and the FY2024 10-K names e-commerce as its own channel: 'Our own e-commerce infrastructure for product sales to trade partners and to consumers'; ENERGY_TRANSITION read on the filings (PM178, 2025-02-06): out of scope: PMI holds no oil, gas or coal reserves and no refining; the FY2024 10-K's climate words are its own leaf costs: 'These business practices are intended to mitigate the risk that climate change could influence weather patterns in ways that negatively impact the quality or cost of the agricultural products used to manufacture our products.'; EV read on the filings (PM178, 2025-02-06): out of scope: no powertrain, auto parts or fuel retail business, and the FY2024 10-K does not contain 'electric vehicle' (asserted; its 'electronic devices' are its own heated tobacco and e-vapor products); GENAI read on the filings (PM178, 2025-02-06): out of scope: no software seats, IT services, BPO, professional information, search or education content; the FY2024 10-K names AI only as: 'Additionally, some information technology systems may be supported by artificial intelligence capabilities that may not function as intended, posing cybersecurity and data protection risks.'; GLP1 read on the filings (PM178, 2025-02-06): out of scope: no snacks, beverages or medical devices whose demand GLP-1 drugs reduce, and the FY2024 10-K contains no 'GLP-1', 'semaglutide' or 'obesity' (asserted); STREAMING read on the filings (PM178, 2025-02-06): out of scope: no pay-TV or media business, and the FY2024 10-K does not contain the word 'streaming' (asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY24 filing (PM178): 'We are a leading international tobacco company, actively delivering a smoke-free future and evolving our portfolio for the long term to include products outside of the tobacco and nicotine sector.' 'We may be unable to anticipate changes in adult consumer preferences.' Risk factors: 'We face intense competition, and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of reducing or preventing the use of tobacco or nicotine-containing products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty; CLOUD read on the filings (PM178, 2025-02-06): out of scope: an international tobacco company, and the FY2024 10-K does not contain the word 'cloud' (asserted); CRYPTO read on the filings (PM178, 2025-02-06): out of scope: no payments network, bank, exchange or remittance business, and the FY2024 10-K contains no 'crypto', 'blockchain', 'bitcoin' or 'digital currency' (asserted); ECOMMERCE read on the filings (PM178, 2025-02-06): out of scope: a tobacco manufacturer, not a retailer or distributor, and the FY2024 10-K names e-commerce as its own channel: 'Our own e-commerce infrastructure for product sales to trade partners and to consumers'; ENERGY_TRANSITION read on the filings (PM178, 2025-02-06): out of scope: PMI holds no oil, gas or coal reserves and no refining; the FY2024 10-K's climate words are its own leaf costs: 'These business practices are intended to mitigate the risk that climate change could influence weather patterns in ways that negatively impact the quality or cost of the agricultural products used to manufacture our products.'; EV read on the filings (PM178, 2025-02-06): out of scope: no powertrain, auto parts or fuel retail business, and the FY2024 10-K does not contain 'electric vehicle' (asserted; its 'electronic devices' are its own heated tobacco and e-vapor products); GENAI read on the filings (PM178, 2025-02-06): out of scope: no software seats, IT services, BPO, professional information, search or education content; the FY2024 10-K names AI only as: 'Additionally, some information technology systems may be supported by artificial intelligence capabilities that may not function as intended, posing cybersecurity and data protection risks.'; GLP1 read on the filings (PM178, 2025-02-06): out of scope: no snacks, beverages or medical devices whose demand GLP-1 drugs reduce, and the FY2024 10-K contains no 'GLP-1', 'semaglutide' or 'obesity' (asserted); STREAMING read on the filings (PM178, 2025-02-06): out of scope: no pay-TV or media business, and the FY2024 10-K does not contain the word 'streaming' (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 14.18x; +37% to EPP floor; model-vs-market gap -1.20; conservative 2yr -8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 14.18,
+  "ratio_b_fmt": "14.18x",
+  "epp": 112.45,
+  "epp_gap_pct": 37.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.078,
+  "adj_composite": 2.428,
+  "market_composite": 3.63,
+  "adj_gap": -1.2,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -7.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.94,
+    "pe": 15.2,
+    "price": 75,
+    "desc": "EPS -13.6%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.57,
+    "pe": 18.5,
+    "price": 140,
+    "desc": "EPS +6.9%/yr (FY guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.57,
+    "pe": 21.1,
+    "price": 160,
+    "desc": "EPS +6.9%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.37,
+    "pe": 26.9,
+    "price": 225,
+    "desc": "EPS +12.5%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 14.18,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.46,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 7.3,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 135.67,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 14.18,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 14.18,
+   "epp_gap_pct": 16.7,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 14.18,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PM (retrospective, 2025-02-21) ✕ AVOID — Ratio B 14.18x (51.4% downside to Bear $75 / +3.6% upside to Bull $160) | Adj composite 2.43 vs market 3.63: gap -1.20 [OVERVALUED] | +37% above the EPP floor $112 (17x FY25E $6.62) | Conservative 2-yr case: -7.9% total (-3.9%/yr) | At 23.3x FY25E the 15% hurdle price $204 sits above the BULL case; cigarette shipment volume +1.1% and revenues +7.3% excluding currency in Q4 2024, forward revenues +6-8% (FY25 net revenue growth guide (Q4 2024 release, PM147: 'Net revenue growth of around 6% to 8% on an organic basis')); no theme in the registry is live for an international tobacco company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PM178",
+   "published": "2025-02-06",
+   "filed": "2025-02-06 07:16 ET (before the open)",
+   "title": "Philip Morris International Inc. Form 10-K for fiscal 2024 (Item 6 reserved; Item 8)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332925000013/pm-20241231.htm"
+  },
+  {
+   "id": "PM147",
+   "published": "2025-02-06",
+   "filed": "2025-02-06 07:03 ET (before the open)",
+   "title": "Philip Morris International Inc. Q4 2024 earnings release (8-K, exhibit 99.1, schedules in exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332925000011/earningsreleasepm-ex991xfy.htm"
+  },
+  {
+   "id": "PM162",
+   "published": "2025-02-19",
+   "filed": "2025-02-19 08:49 ET (before the open)",
+   "title": "Philip Morris International Inc. 8-K of 2025-02-19 (Item 7.01, CAGNY), exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332925000045/a2025-02x19cagny_pressrele.htm"
+  },
+  {
+   "id": "PM146",
+   "published": "2024-10-22",
+   "filed": "2024-10-22 07:01 ET (before the open)",
+   "title": "Philip Morris International Inc. Q3 2024 earnings release (8-K, exhibit 99.1, schedules in exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332924000167/earningsreleasepm-ex991xq3.htm"
+  },
+  {
+   "id": "PM10",
+   "published": "2008-04-23",
+   "filed": "2008-04-23 08:10 ET (before the open)",
+   "title": "Philip Morris International Inc. Q1 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312508087416/dex991.htm"
+  },
+  {
+   "id": "PM171",
+   "published": "2024-09-12",
+   "filed": "2024-09-12 07:15 ET (before the open)",
+   "title": "Philip Morris International Inc. 8-K of 2024-09-12 (Item 7.01, the dividend increase), exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332924000157/september2024dividend.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-02-21",
+   "title": "Yahoo Finance daily prices, Philip Morris International Inc. common stock (NYSE: PM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PM/history",
+   "supports": "close $154.40 as traded on AS_OF, the 52-week range, realized vol, beta, the 10-yr P/E distribution from the listing (2008-03-31; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

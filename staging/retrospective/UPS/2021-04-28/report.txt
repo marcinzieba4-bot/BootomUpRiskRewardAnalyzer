@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $198.37  ·  RETROSPECTIVE as of 2021-04-28
+  Signal: ◐ WATCHLIST   Ratio B: 1.25x   Adj gap: +0.10  [FAIRLY VALUED]
+  Point-in-time: 18 sources, latest published 2021-04-28; latest print Q1 2021 (April 27, 2021)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    67.9  $  67.9  $  75.4      +0.0      +7.5
+    +15.1% revenues in FY20
+  International Package     $    20.3  $  20.3  $  22.5      +0.0      +2.2
+    +12.1% revenues in FY20
+  Supply Chain & Freight    $    19.3  $  19.3  $  21.4      +0.0      +2.1
+    +13.5% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   107.5  $ 107.5  $ 119.3      +0.0     +11.8
+  FY2021E = FY20 $84.63B × (1 + 27.0%: no FY21 revenue guide in numbers, Q1 2021 revenue as reported, applied to the year (no FY21 revenue guide)); split pro rata to FY20 segment revenue (FY2020 10-K, Item 6)
+  Q1 2021 (April 27, 2021): revenue $22.91B +27.0%; U.S. domestic volume +12.8%, International Package operating profit +95.5%;
+  operating margin 12.87% (+668.0bp); pre-tax margin 13.52% (+634.0bp); EPS $2.77 vs $1.15
+  Activity: revenue $22,908M vs $18,035M a year earlier; U.S. Domestic Package average daily volume 20,352K vs 18,044K; International Package operating profit $1,091M vs $558M as adjusted (reported $1,085M vs $551M); operating profit $2,949M, income before income taxes $3,098M as adjusted (reported $2,765M and $6,204M; a year earlier $1,072M and $1,250M); EPS diluted $2.77 vs $1.15 as adjusted (reported $5.47 vs $1.11)
+  FY21: no revenue or margin guide in numbers (BASE takes Q1 2021 revenue growth as reported); no fiscal-year EPS guide for the year: 'Given continued economic uncertainty, the Company is not providing 2021 revenue or diluted earnings per share guidance; however, it is re-affirming its full-year capital allocation plans.' (Q1 2021 release)
+
+  FY2021E EPS check:  $107.5B × 11.1% pre-tax × (1−23.5%) ÷ 0.876B  =  $10.39  (FY2021E: no fiscal-year EPS guide was given; the Q1 2021 release: 'Given continued economic uncertainty, the Company is not providing 2021 revenue or diluted earnings per share guidance; however, it is re-affirming its full-year capital allocation plans.'; FY20's $8.23 stands (the rollover rule))
+  FY2023E BEAR check: $107.5B × 11.1% ÷ 0.851B  =  $10.70  (scenario $8.23)
+  FY2023E BULL check: $119.3B × 11.5% ÷ 0.851B  =  $12.30  (scenario $13.58)
+  Every 1pp of pre-tax margin ≈ $0.94 EPS ≈ $17/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%    +12.8%  ★ XBULL  ████
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%    +95.5%  ▲ BULL  ███░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%    +27.0%  ★ XBULL  ████
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp  +668.0bp  ★ XBULL  ████
+  Pre-tax margin change             -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp  +634.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   3.25 / 4.00  (back-solved from $198 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.35  →  Gap +0.10  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue +14.2%; Q1 U.S. domestic volume +12.8%, operating margin 12.87% (+668bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 24.1x FY21E vs a 17.9x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY21 revenue guide in numbers, Q1 2021 revenue as reported +27% vs a 4.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $5.05B, dividend $4.08 a year, purchases of common stock $224M in 2020 (FY2020 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth         +12.8%     -7.0%  -19.8%  U.S. shipments fall with the economy
+  Intl Package op. profit growth      +95.5%   -171.0%  -266.5%  Export volume and yields fall with trade
+  Revenue growth                      +27.0%     -8.0%  -35.0%  Volume, fuel surcharges and pricing fall
+  Operating margin change           +668.0bp  -470.0bp  -1138.0bp  Network costs outrun lower volume
+  Pre-tax margin change             +634.0bp  -800.0bp  -1434.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$155  (model)  /  $119 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: U.S. domestic volume growth went from +8.9% (Q4 2020) to +12.8% (Q1 2021);
+  the bear case needs International (+95.5% now) and revenue
+  (+27.0% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.23  (FY2021E: no fiscal-year EPS guide was given; the Q1 2021 release: 'Given continued economic uncertainty, the Company is not providing 2021 revenue or diluted earnings per share guidance; however, it is re-affirming its full-year capital allocation plans.'; FY20's $8.23 stands (the rollover rule))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2011 14.2x, 2012 15.5x, 2013 16.7x, 2014 19.7x, 2015 17.4x, 2016 15.4x, 2017 17.1x, 2018 12.4x, 2019 12.3x, 2020 10.5x, 2021 18.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $123/share
+  Current $198 vs Updated EPP $123:  +61%  ⚠ far above floor — large drawdown room
+  Bear $119 vs Updated EPP $123:  -4%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0      -14.8   BASE floor (vs +13 now)
+  Intl Package op. profit growth             -55.0     -150.5   BASE floor (vs +96 now)
+  Revenue growth                               0.0      -27.0   BASE floor (vs +27 now)
+  Operating margin change                   -220.0     -888.0   BASE floor (vs +668 now)
+  Pre-tax margin change                     -400.0    -1034.0   BASE floor (vs +634 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.23 × (1+26.4%)² = $13.16
+  At 17x P/E (conservative):  $224/share
+  + Cumul. dividends (2yr):  +$8.40/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $224  (▲25 from $198)
+  Conservative total return:  +17% over 2yr  = +9%/yr
+
+  26.4% EPS growth is what is left once the premium multiple (24.1x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2023E EPS of $11.17,
+  i.e. 16.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $88.85  –  $198.43  (at 100th pct of range)
+  Annual dividend:      $4.08/share  (yield 2.1%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 0.92
+  1-sigma range (1yr):  $135  –  $262  ($198 ± 32%)
+  2-sigma range (1yr):  $71  –  $326
+  ────────────────────────────────────────────────────────────
+  Bear $119 requires:  ~1.2σ price move  (within normal vol range)
+  A package delivery network whose volumes follow the economy with a 0.9 beta: the stock is +119% off its May
+  low while U.S. domestic volume growth went from +8.9% (Q4 2020) to +12.8% (Q1 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.23  14.4x  $    119     3.0%      3.5%    -0.5pp  EPS +0.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       13.58  17.9x  $    243    10.4%     12.1%    -1.7pp  EPS +28.4%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL       13.58  19.3x  $    262    36.2%     42.2%    -6.0pp  EPS +28.4%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.58  20.6x  $    280    50.5%     42.2%    +8.3pp  EPS +28.4%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $265  /  Market EV: $262  /  Current: $198
+  Conservative EV (2yr, ④): $224 + $8.40 divs = $232 total value
+  Downside (→ Bear $119): 40.0%   Upside (→ Bull $262): 32.1%   Ratio B 1.25x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $198 the market needs $262 in two years —
+  above the BULL case. That is a market composite of 3.25 against a model
+  read of 3.35: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.25x     +61%    +0.10  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.83x     +61%    +0.90  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.02x     +61%    -0.42  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.07x     +61%    +0.47  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.50x     +61%    -0.25  MODESTLY OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.25x     +61%    +0.40  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.25x     +34%    +0.20  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.25x     +61%    +0.95  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on U.S. volume (+12.8% now) and International (+95.5% now)
+  (2) Margins — operating +668.0bp and pre-tax +634.0bp in Q1 2021: fuel, network costs and interest
+  (3) The FY21 outlook — no EPS guide (none given), FY20's $8.23 stands; no revenue or margin guide in numbers
+  (4) Free cash flow — FY20 net cash from operating activities $10,459M less capital expenditures $5,412M (FY2020 10-K)
+  (5) Capital return at 24x — purchases of common stock $224M in 2020 (FY2020 10-K's statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $123  |  ADD below ~$207  |  TRIM above $262
+════════════════════════════════════════════════════════════════════════
+

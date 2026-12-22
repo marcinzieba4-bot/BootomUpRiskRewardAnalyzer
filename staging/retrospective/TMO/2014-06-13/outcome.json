@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "TMO",
+ "as_of": "2014-06-13",
+ "computed": "2026-12-01",
+ "data_source": "Yahoo Finance daily closes + dividends (TMO, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2014-12-12",
+   "price": 124.99,
+   "dividends": 0.3,
+   "total_return_pct": 5.1,
+   "benchmark_total_return_pct": 4.4,
+   "excess_pct": 0.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2015-06-12",
+   "price": 130.02,
+   "dividends": 0.6,
+   "total_return_pct": 9.6,
+   "benchmark_total_return_pct": 10.2,
+   "excess_pct": -0.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2016-06-13",
+   "price": 150.52,
+   "dividends": 1.2,
+   "total_return_pct": 27.3,
+   "benchmark_total_return_pct": 11.6,
+   "excess_pct": 15.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2017-06-13",
+   "price": 174.93,
+   "dividends": 1.8,
+   "total_return_pct": 48.3,
+   "benchmark_total_return_pct": 32.6,
+   "excess_pct": 15.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2016-06-09",
+   "price": 154.15
+  },
+  "low": {
+   "date": "2014-10-16",
+   "price": 109.69
+  },
+  "max_drawdown_pct": -16.0,
+  "return_to_avg_price_m12_m24_pct": 13.7
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Thermo Fisher: life-science tools leader",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

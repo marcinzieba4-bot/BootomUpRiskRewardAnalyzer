@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AWK  ·  American Water Works Company, Inc.  ·  $22.41  ·  RETROSPECTIVE as of 2009-12-31
+  Signal: ◐ WATCHLIST   Ratio B: 1.23x   Adj gap: -1.49  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2009-12-31; latest print Q3 2009 (2009-11-09)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Regulated Businesses      $   2.091  $ 2.091  $ 2.330    +0.000    +0.239
+    +4.8% revenues in FY2008
+  Non-Regulated Businesses  $   0.271  $ 0.271  $ 0.302    +0.000    +0.031
+    +12.2% revenues in FY2008
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   2.362  $ 2.362  $ 2.632    +0.000    +0.270
+  FY2009E = FY08 $2.337B × (1 + 1.1%: no FY09 revenue guide in numbers, Q3 2009 operating revenues as reported, applied to the year); split pro rata to FY2008 operating revenues by segment (AW14; before inter-segment eliminations)
+  Q3 2009 (2009-11-09): operating revenues $0.680B +1.1%; O&M gap -1.6pp, interest gap +0.8pp;
+  operating margin ex impairment 31.53% (+3.0bp); pre-tax margin ex impairment 20.85% (-82.2bp); EPS $0.52 vs $0.55 (the company's diluted EPS excluding the impairment charge (its reconciliation))
+  Activity: operating revenues $680.0M vs $672.2M; operation and maintenance $340.9M vs $342.2M; impairment charge $0.0M vs $0.0M; interest, net $74.1M vs $72.7M; income (loss) before income taxes $141.8M vs $145.7M; GAAP diluted EPS 0.52 vs 0.55
+  FY09: no revenue, EPS or margin guide in numbers (BASE takes Q3 2009 operating revenue growth as reported): no release, 10-K, prospectus or 8-K of 2008-2009 guides revenue, EPS or a margin in numbers (the word 'guidance' absent from every release and 8-K, asserted)
+
+  FY2009E EPS check:  $2.362B × 12.8% pre-tax × (1−41.2%) ÷ 0.175B  =  $1.02  (FY2009E: no EPS guide, FY08's $1.10 (the company's $1.10 excluding the impairment charge (AW13, 2009-02-26; GAAP $(3.52))) stands)
+  FY2011E BEAR check: $2.362B × 12.8% ÷ 0.175B  =  $1.02  (scenario $1.10)
+  FY2011E BULL check: $2.632B × 13.2% ÷ 0.175B  =  $1.17  (scenario $1.36)
+  Every 1pp of pre-tax margin ≈ $0.08 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth           -10.0%   ≥-2.0%    ≥6.0%    ≥7.0%     +1.1%  ◦ BASE  ██░░
+  O&M growth less revenue growth     +2.0pp   ≤1.0pp   ≤0.0pp  ≤-4.0pp    -1.6pp  ▲ BULL  ███░
+  Op. margin ex impairment change   -420.0bp  ≥-200.0bp  ≥20.0bp  ≥180.0bp    +3.0bp  ◦ BASE  ██░░
+  Interest growth less revenue      +11.0pp   ≤8.0pp   ≤5.0pp  ≤-28.0pp    +0.8pp  ▲ BULL  ███░
+  Pre-tax margin ex imp. change     -630.0bp  ≥-260.0bp  ≥120.0bp  ≥610.0bp   -82.2bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $22 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj +0.00  →  Adj composite 2.26  →  Gap -1.49  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 operating revenues +5.6%; Q3 operating revenues +1.1%, operating margin ex impairment 31.5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.4x FY09E vs a 18.2x 1.7-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY09 revenue guide in numbers, Q3 2009 operating revenues as reported +1.1% vs a 5.6% 1-yr median  (-0.45 × 20%  =  -0.090)
+    +  Cash and cash equivalents $0.008B (Q3 2009 release), dividend $0.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Operating revenue growth             +1.1%    -10.0%  -11.1%  Rate relief stalls and wet weather cu…
+  O&M growth less revenue growth      -1.6pp    +2.0pp  +3.6pp  Costs outrun rates: regulatory lag
+  Op. margin ex impairment change     +3.0bp  -420.0bp  -423.0bp  Rate cases fall short of costs
+  Interest growth less revenue        +0.8pp   +11.0pp  +10.2pp  Debt-funded capex outruns rate base r…
+  Pre-tax margin ex imp. change      -82.2bp  -630.0bp  -547.8bp  Costs and interest outrun rate relief
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a reg…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19  (model)  /  $18 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: operating revenue growth went from +4.0% (Q2 2009) to +1.1% (Q3 2009);
+  the bear case needs the O&M gap (-1.6pp now) and the pre-tax
+  margin ex impairment (-82bp now) to give way as well. Rate cases set revenue, weather sets usage, and the goodwill
+  left from RWE's 2003 purchase can be written down again.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.10  (FY2009E: no EPS guide, FY08's $1.10 (the company's $1.10 excluding the impairment charge (AW13, 2009-02-26; GAAP $(3.52))) stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2008 15.6x, 2009 15.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16/share
+  Current $22 vs Updated EPP $16:  +36%  moderate distance to floor
+  Bear $18 vs Updated EPP $16:  +9%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Operating revenue growth                    -2.0       -3.1   BASE floor (vs +1 now)
+  O&M growth less revenue growth               1.0       +2.6   BASE floor (vs -2 now)
+  Op. margin ex impairment change           -200.0     -203.0   BASE floor (vs +3 now)
+  Interest growth less revenue                 8.0       +7.2   BASE floor (vs +1 now)
+  Pre-tax margin ex imp. change             -260.0     -177.8   BASE floor (vs -82 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.10 × (1+0.0%)² = $1.10
+  At 18x P/E (conservative):  $20/share
+  + Cumul. dividends (2yr):  +$1.73/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $20  (▼3 from $22)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (20.4x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2011E EPS of $1.15,
+  i.e. 2.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $16.22  –  $23.03  (at 91th pct of range)
+  Annual dividend:      $0.84/share  (yield 3.7%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.23
+  1-sigma range (1yr):  $17  –  $28  ($22 ± 26%)
+  2-sigma range (1yr):  $11  –  $34
+  ────────────────────────────────────────────────────────────
+  Bear $18 requires:  ~0.8σ price move  (within normal vol range)
+  A regulated water and wastewater utility with a 0.2 beta: the stock is +36% off its March
+  low while operating revenue growth went from +4.0% (Q2 2009) to +1.1% (Q3 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.10  16.5x  $     18    12.0%      1.2%   +10.8pp  EPS +0.0%/yr (worst year FY07-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.12  18.2x  $     20    42.0%      4.3%   +37.7pp  EPS +1.1%/yr (Q3 operating revenues + margin + buyback); P/E at its 1.7-yr median
+  BULL        1.36  19.2x  $     26    38.7%     15.0%   +23.6pp  EPS +11.1%/yr (FY07-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.36  19.9x  $     27     7.3%     79.5%   -72.2pp  EPS +11.1%/yr (no 2-yr run in FY07-FY08: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $23  /  Market EV: $26  /  Current: $22
+  Conservative EV (2yr, ④): $20 + $1.73 divs = $22 total value
+  Downside (→ Bear $18): 19.7%   Upside (→ Bull $26): 16.0%   Ratio B 1.23x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $22 the market needs $30 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.26: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.23x     +36%    -1.49  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.74x     +36%    -1.51  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.09x     +36%    -1.51  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.74x     +36%    -1.67  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          1.70x     +36%    -1.51  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.23x     +36%    -1.19  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.23x     +13%    -1.49  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.23x     +36%    -1.49  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q4 2009 release — the next read on operating revenues (+1.1% now) and the O&M gap (-1.6pp now)
+  (2) Margins ex impairment — operating +3.0bp and pre-tax -82.2bp in Q3 2009: rate relief, weather, costs and interest
+  (3) The FY09 outlook — no FY09 revenue guide in numbers, Q3 2009 operating revenues as reported
+  (4) Rate relief against costs — O&M -1.6pp and interest +0.8pp against revenue growth in Q3 2009: the regulatory lag
+  (5) Capital return at 20x — a $0.84 dividend a year; no share repurchases; new shares reach BASE through the diluted share count: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $16  |  ADD below ~$17  |  TRIM above $26
+════════════════════════════════════════════════════════════════════════
+

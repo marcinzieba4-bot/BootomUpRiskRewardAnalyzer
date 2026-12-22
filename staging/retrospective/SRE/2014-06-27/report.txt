@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SRE  ·  Sempra Energy  ·  $104.03  ·  RETROSPECTIVE as of 2014-06-27
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.08  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2014-06-27; latest print Q1 2014 (May 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utilities                 $     9.8  $   9.8  $  10.1      +0.0      +0.3
+    +10.3% revenues in FY13
+  Energy-related businesse  $     1.3  $   1.3  $   1.4      +0.0      +0.1
+    +3.5% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    11.1  $  11.1  $  11.5      +0.0      +0.4
+  FY2014E = FY13 $10.56B × (1 + 5.5%: no FY14 revenue guide in numbers, Q1 2014 revenue as reported, applied to the year (no FY14 revenue guide)); split pro rata to FY13 revenues by line (the statement of operations)
+  Q1 2014 (May 2): revenues $2.79B +5.5%; Utilities earnings +35.8%, utilities revenues +6.5%;
+  pre-tax margin 13.85% (+57.0bp); diluted EPS $1.03 vs $0.72
+  Activity: total revenues $2,795M vs $2,650M a year earlier; the California utilities' earnings at SDG&E's adjusted earnings (the release's reconciliation, without the SONGS and rate case items it lists) $186M vs $137M; as reported $177M vs $137M (SDG&E $99M, SoCalGas $78M); Utilities revenues (Table A's first revenue row) $2,485M vs $2,334M; income before income taxes $387M (13.85% of revenues) vs $352M (13.28%); dividends declared $0.66 a share in the quarter; EPS the company's adjusted diluted EPS $1.03 vs $0.72 (GAAP $0.99 vs $0.72)
+  FY14: no revenue or margin guide in numbers (BASE takes Q1 2014 revenue growth as reported); EPS $4.40 from the Q1 2014 release: 'Company Reaffirms 2014 Earnings-per-Share Guidance of $4.25 to $4.55'
+
+  FY2014E EPS check:  $11.1B × 13.6% pre-tax × (1−25.6%) ÷ 0.250B  =  $4.48  (FY2014E: EPS guide (GAAP, diluted), the Q1 2014 release's EPS guidance $4.25-4.55, midpoint = $4.40)
+  FY2016E BEAR check: $11.1B × 13.6% ÷ 0.253B  =  $4.42  (scenario $1.76)
+  FY2016E BULL check: $11.5B × 14.0% ÷ 0.253B  =  $4.71  (scenario $4.83)
+  Every 1pp of pre-tax margin ≈ $0.33 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utilities earnings growth          -46.0%  ≥-19.0%    ≥8.0%   ≥31.0%    +35.8%  ★ XBULL  ████
+  Utilities revenue growth           -58.0%  ≥-25.0%    ≥9.0%   ≥28.0%     +6.5%  ◦ BASE  ██░░
+  Revenue growth                     -57.0%  ≥-22.0%   ≥14.0%   ≥30.0%     +5.5%  ◦ BASE  ██░░
+  Pre-tax margin change             -1060.0bp  ≥-570.0bp  ≥-80.0bp  ≥850.0bp   +57.0bp  ▲ BULL  ███░
+  EPS growth (continuing operations)   -79.0%  ≥-32.0%   ≥15.0%   ≥34.0%    +43.1%  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $104 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj -0.20  →  Adj composite 2.72  →  Gap -1.08  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +9.4%; Q1 Sempra Utilities earnings +35.8%, pre-tax margin 13.85% (+57bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 23.6x FY14E vs a 12.7x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY14 revenue guide in numbers, Q1 2014 revenue as reported +5.5% vs a 2.2% 9-yr median  (+0.33 × 20%  =  +0.066)
+    +  FY13 free cash flow $(0.79)B (consolidated), dividend $2.64 a year, common dividends paid $606M in 2013; repurchases of common stock $45M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utilities earnings growth           +35.8%    -46.0%  -81.8%  Rate cases and cost recovery go again…
+  Utilities revenue growth             +6.5%    -58.0%  -64.5%  Utility rates, loads and gas and powe…
+  Revenue growth                       +5.5%    -57.0%  -62.5%  Commodity prices, volumes and the glo…
+  Pre-tax margin change              +57.0bp  -1060.0bp  -1117.0bp  Costs, charges and write-downs outrun…
+  EPS growth (continuing operations)    +43.1%    -79.0%  -122.1%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$32  (model)  /  $18 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: Utilities earnings growth went from +3.8% (Q4 2013) to +35.8% (Q1 2014);
+  the bear case needs the utilities' revenues (+6.5% now) and revenues
+  (+5.5% now) to give way as well. SDG&E's and SoCalGas's rate-regulated earnings carry about half of it;
+  the bear needs the rate cases and the global businesses to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.40  (FY2014E: EPS guide (GAAP, diluted), the Q1 2014 release's EPS guidance $4.25-4.55, midpoint = $4.40)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2004 8.3x, 2005 9.9x, 2006 10.4x, 2007 12.3x, 2008 8.4x, 2009 8.1x, 2010 15.6x, 2011 10.5x, 2012 12.6x, 2013 16.9x, 2014 20.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $44/share
+  Current $104 vs Updated EPP $44:  +136%  ⚠ far above floor — large drawdown room
+  Bear $18 vs Updated EPP $44:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utilities earnings growth                  -19.0      -54.8   BASE floor (vs +36 now)
+  Utilities revenue growth                   -25.0      -31.5   BASE floor (vs +6 now)
+  Revenue growth                             -22.0      -27.5   BASE floor (vs +6 now)
+  Pre-tax margin change                     -570.0     -627.0   BASE floor (vs +57 now)
+  EPS growth (continuing operations)           -32.0      -75.1   BASE floor (vs +43 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.40 × (1+2.8%)² = $4.65
+  At 12x P/E (conservative):  $56/share
+  + Cumul. dividends (2yr):  +$5.44/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $56  (▼48 from $104)
+  Conservative total return:  -41% over 2yr  = -21%/yr
+
+  2.8% EPS growth is what is left once the premium multiple (23.6x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2016E EPS of $8.22,
+  i.e. 36.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $78.67  –  $105.25  (at 95th pct of range)
+  Annual dividend:      $2.64/share  (yield 2.5%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.65
+  1-sigma range (1yr):  $90  –  $118  ($104 ± 14%)
+  2-sigma range (1yr):  $76  –  $133
+  ────────────────────────────────────────────────────────────
+  Bear $18 requires:  ~6.0σ price move  (unusual — requires fundamental break)
+  A California utility holding company with energy infrastructure and commodities businesses with a 0.7 beta: the stock is +30% off its July
+  low while Utilities earnings growth went from +3.8% (Q4 2013) to +35.8% (Q1 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.76  10.0x  $     18     5.0%      1.2%    +3.8pp  EPS -36.7%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        4.83  12.7x  $     61    17.6%      4.3%   +13.3pp  EPS +4.8%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        4.83  16.2x  $     78    61.3%     15.0%   +46.3pp  EPS +4.8%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.69  19.8x  $    132    16.1%     79.5%   -63.3pp  EPS +23.3%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $81  /  Market EV: $119  /  Current: $104
+  Conservative EV (2yr, ④): $56 + $5.44 divs = $61 total value
+  Downside (→ Bear $18): 82.7%   Upside (→ Bull $78): -25.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $104 the market needs $138 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.72: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +136%    -1.08  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +136%    -0.88  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +136%    -1.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +136%    -1.05  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +136%    -1.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +136%    -0.78  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +82%    -0.98  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +136%    -1.08  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — the next read on the utilities' earnings (+35.8% now) and revenues (+6.5% now)
+  (2) Margins — pre-tax +57.0bp in Q1 2014: rate cases, commodity markets, the global businesses and charges
+  (3) The FY14 outlook — EPS $4.40 (the Q1 2014 release's EPS guidance $4.25-4.55, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY13 net cash provided by operating activities $1,784M less expenditures for property, plant and equipment $2,572M (consolidated)
+  (5) Capital return at 24x — common dividends paid $606M in 2013; repurchases of common stock $45M (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $44  |  ADD below ~$52  |  TRIM above $78
+════════════════════════════════════════════════════════════════════════
+

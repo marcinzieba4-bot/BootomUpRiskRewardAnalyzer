@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAC",
+ "company": "Bank of America Corporation",
+ "as_of": "2010-03-19",
+ "price_date": "2010-03-19",
+ "price": 16.82,
+ "methodology": "INTERNAL DRAFT: filing-only sources, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Bank of America's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 557.33x; +212% to EPP floor; model-vs-market gap -0.04; conservative 2yr -21%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 557.33,
+  "ratio_b_fmt": "557.33x",
+  "epp": 5.4,
+  "epp_gap_pct": 211.5,
+  "epp_adj": -0.3,
+  "proxy_composite": 3.25,
+  "sca": 0.1,
+  "adj_composite": 3.05,
+  "market_composite": 3.09,
+  "adj_gap": -0.04,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -21.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.01,
+    "pe": 10.2,
+    "price": 0.1,
+    "desc": "EPS -83.6%/yr (worst year FY00-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.23,
+    "pe": 11.5,
+    "price": 14.14,
+    "desc": "EPS +51.0%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 1.23,
+    "pe": 13.7,
+    "price": 16.85,
+    "desc": "EPS +51.0%/yr (FY00-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.23,
+    "pe": 31.4,
+    "price": 38.62,
+    "desc": "EPS +51.0%/yr (best 2-yr run FY00-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 557.33,
+   "epp_gap_pct": 211.5,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 211.5,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -21.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 211.5,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 30.94,
+   "epp_gap_pct": 211.5,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 211.5,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 557.33,
+   "epp_gap_pct": 211.5,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 557.33,
+   "epp_gap_pct": 139.6,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 557.33,
+   "epp_gap_pct": 211.5,
+   "adj_gap": 0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BAC (retrospective, 2010-03-19) ✕ AVOID — Ratio B 557.33x (99.4% downside to Bear $0.10 / +0.2% upside to Bull $16.85) | Adj composite 3.05 vs market 3.09: gap -0.04 [FAIRLY VALUED] | +211% above the EPP floor $5.40 (10x FY10E $0.54) | Conservative 2-yr case: -21.1% total (-10.6%/yr) | At 31.1x FY10E the 15% hurdle price $22.24 sits above the BULL case; revenue +59.9% YoY in Q4 FY09, forward revenues +59.9% (Q4 FY09 filed revenue growth (draft guidance unavailable)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BAC10K20100226",
+   "published": "2010-03-01",
+   "title": "BAC Form 10-K filed 2010-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2010-02-26.html",
+   "supports": "Original filing document; selected financial data; accession 0001193125-10-041666"
+  },
+  {
+   "id": "BAC1",
+   "published": "2005-03-02",
+   "title": "BAC Form 10-K filed 2005-03-01",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2005-03-01.html",
+   "supports": "Original filing document; selected financial data; accession unverified"
+  },
+  {
+   "id": "BAC2",
+   "published": "2006-03-17",
+   "title": "BAC Form 10-K filed 2006-03-16",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2006-03-16.html",
+   "supports": "Original filing document; selected financial data; accession unverified"
+  },
+  {
+   "id": "BAC3",
+   "published": "2007-03-01",
+   "title": "BAC Form 10-K filed 2007-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2007-02-28.html",
+   "supports": "Original filing document; selected financial data; accession unverified"
+  },
+  {
+   "id": "BAC7",
+   "published": "2008-02-29",
+   "title": "BAC Form 10-K filed 2008-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2008-02-28.html",
+   "supports": "Original filing document; selected financial data; accession 0001193125-08-041665"
+  },
+  {
+   "id": "BAC11",
+   "published": "2009-03-02",
+   "title": "BAC Form 10-K filed 2009-02-27",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2009-02-27.html",
+   "supports": "Original filing document; selected financial data; accession 0001193125-09-041126"
+  },
+  {
+   "id": "BAC14",
+   "published": "2009-11-09",
+   "title": "BAC Form 10-Q filed 2009-11-06",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2009-11-06.html",
+   "supports": "Original filing document; selected financial data; accession 0001193125-09-227720"
+  },
+  {
+   "id": "BAC8K20090116",
+   "published": "2009-01-16",
+   "title": "BAC Form 8-K dated 2009-01-16",
+   "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+   "supports": "TIME 20090116070618 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02; board declaration of common dividend"
+  },
+  {
+   "id": "BAC8K20100120",
+   "published": "2010-01-20",
+   "title": "BAC Form 8-K dated 2010-01-20",
+   "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+   "supports": "TIME 20100120071340 in Stanford corpus. quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-03-19",
+   "title": "Yahoo Finance daily prices, BAC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAC/history",
+   "supports": "close $16.82 as traded on AS_OF (share basis of the available filings), 52-week range, realized vol, beta, the 10-yr ex-FY09 P/E distribution from 2000-03-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}

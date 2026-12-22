@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BLK",
+ "as_of": "2021-01-22",
+ "computed": "2026-12-10",
+ "data_source": "Yahoo Finance daily closes + dividends (BLK, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-07-22",
+   "price": 866.86,
+   "dividends": 8.26,
+   "total_return_pct": 19.1,
+   "benchmark_total_return_pct": 14.4,
+   "excess_pct": 4.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-01-21",
+   "price": 800.92,
+   "dividends": 16.52,
+   "total_return_pct": 11.2,
+   "benchmark_total_return_pct": 15.9,
+   "excess_pct": -4.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-01-20",
+   "price": 741.71,
+   "dividends": 36.04,
+   "total_return_pct": 5.8,
+   "benchmark_total_return_pct": 6.5,
+   "excess_pct": -0.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-01-22",
+   "price": 794.02,
+   "dividends": 56.04,
+   "total_return_pct": 15.6,
+   "benchmark_total_return_pct": 31.1,
+   "excess_pct": -15.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-11-12",
+   "price": 971.49
+  },
+  "low": {
+   "date": "2022-10-12",
+   "price": 531.1
+  },
+  "max_drawdown_pct": -45.3,
+  "return_to_avg_price_m12_m24_pct": -7.4
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ }
+}

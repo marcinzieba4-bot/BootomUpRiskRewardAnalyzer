@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "JNJ",
+ "company": "Johnson & Johnson",
+ "as_of": "2017-08-11",
+ "price_date": "2017-08-11",
+ "price": 133.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Company’s primary focus is products related to human health and well-being.' (FY2016 10-K); 'This Committee oversees and coordinates the activities of the Company's three business segments: Consumer, Pharmaceutical and Medical Devices.' (FY2016 10-K); 'Sales of the Company’s largest product, REMICADE® (infliximab), accounted for approximately 9.7% of the Company's total revenues for fiscal 2016.' (FY2016 10-K); 'In 2016, a third party received approval from the Food and Drug Administration for sale of its infliximab biosimilar in the United States and introduced its biosimilar to the U.S. market in late 2016.' (FY2016 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2016 10-K do not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading), and the FY2016 10-K do not contain the words 'e-commerce' or 'online'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2016 10-K do not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; the FY2016 10-K do not contain 'greenhouse', 'climate change', 'fossil' or 'oil and gas'; its words on climate are a physical risk of the business, 'Changes to global climate, extreme weather and natural disasters that could affect demand for the Company's products and services' (the cautionary statement), and 'the investment and commercial climate' of its international operations",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The Company’s primary focus is products related to human health and well-being.' (FY2016 10-K); 'This Committee oversees and coordinates the activities of the Company's three business segments: Consumer, Pharmaceutical and Medical Devices.' (FY2016 10-K); 'Sales of the Company’s largest product, REMICADE® (infliximab), accounted for approximately 9.7% of the Company's total revenues for fiscal 2016.' (FY2016 10-K); 'In 2016, a third party received approval from the Food and Drug Administration for sale of its infliximab biosimilar in the United States and introduced its biosimilar to the U.S. market in late 2016.' (FY2016 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2016 10-K do not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading), and the FY2016 10-K do not contain the words 'e-commerce' or 'online'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2016 10-K do not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; the FY2016 10-K do not contain 'greenhouse', 'climate change', 'fossil' or 'oil and gas'; its words on climate are a physical risk of the business, 'Changes to global climate, extreme weather and natural disasters that could affect demand for the Company's products and services' (the cautionary statement), and 'the investment and commercial climate' of its international operations. durable franchise (obsolescence risk 2/5); price rich; +60% to EPP floor; model-vs-market gap -2.45; conservative 2yr -13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 83.02,
+  "epp_gap_pct": 60.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.35,
+  "sca": 0.046,
+  "adj_composite": 1.296,
+  "market_composite": 3.75,
+  "adj_gap": -2.45,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -12.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.16,
+    "pe": 13.0,
+    "price": 41,
+    "desc": "EPS -27.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.68,
+    "pe": 17.6,
+    "price": 118,
+    "desc": "EPS +6.1%/yr (FY17 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.68,
+    "pe": 18.6,
+    "price": 124,
+    "desc": "EPS +6.1%/yr (FY07-FY16 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.76,
+    "pe": 19.5,
+    "price": 171,
+    "desc": "EPS +21.5%/yr (best 2-yr run FY07-FY16); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.0,
+   "adj_gap": -2.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.3,
+   "adj_gap": -2.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "JNJ (retrospective, 2017-08-11) ✕ AVOID — Ratio B infx (69.2% downside to Bear $41 / +-6.8% upside to Bull $124) | Adj composite 1.30 vs market 3.75: gap -2.45 [OVERVALUED] | +60% above the EPP floor $83 (14x FY17E $5.93) | Conservative 2-yr case: -12.7% total (-6.3%/yr) | At 22.4x FY17E the 15% hurdle price $176 sits above the BULL case; U.S. sales +1.6% in Q2 2017, forward revenues +5.4-5.9% (FY17 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "JJ72",
+   "published": "2017-02-28",
+   "filed": "2017-02-27 16:52 ET, after the close",
+   "title": "Johnson & Johnson FY2016 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000006/form10-k20170101.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Items 6 and 8: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ71",
+   "published": "2017-01-24",
+   "filed": "2017-01-24 08:11 ET, before the open",
+   "title": "Johnson & Johnson Q4 2016 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000002/a8k2016q4exhibit9915.htm",
+   "supports": "Q4 2016: condensed consolidated statement of earnings (sales to customers $18,106M vs $17,811M, cost of products sold $5,534M, earnings before provision for taxes on income $4,324M, GAAP diluted EPS $1.38), supplementary sales data (U.S., international, worldwide operational growth +2.3%); FY2017 guide: adjusted EPS $6.93-7.08, sales $74.1-74.8 billion"
+  },
+  {
+   "id": "JJ73",
+   "published": "2017-04-18",
+   "filed": "2017-04-18 08:15 ET, before the open",
+   "title": "Johnson & Johnson Q1 2017 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000020/a8k2017q1exhibit9915.htm",
+   "supports": "Q1 2017: condensed consolidated statement of earnings (sales to customers $17,766M vs $17,482M, cost of products sold $5,386M, earnings before provision for taxes on income $5,575M, GAAP diluted EPS $1.61), supplementary sales data (U.S., international, worldwide operational growth +2.0%); FY2017 guide: adjusted EPS $7.00-7.15, sales $75.4-76.1 billion"
+  },
+  {
+   "id": "JJ75",
+   "published": "2017-07-18",
+   "filed": "2017-07-18 08:11 ET, before the open",
+   "title": "Johnson & Johnson Q2 2017 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000040/a8k2017q2exhibit9915.htm",
+   "supports": "Q2 2017: condensed consolidated statement of earnings (sales to customers $18,839M vs $18,482M, cost of products sold $5,823M, earnings before provision for taxes on income $4,748M, GAAP diluted EPS $1.40), supplementary sales data (U.S., international, worldwide operational growth +2.9%); FY2017 guide: adjusted EPS $7.12-7.22, sales $75.8-76.1 billion"
+  },
+  {
+   "id": "JJ74",
+   "published": "2017-05-01",
+   "filed": "2017-05-01 15:00 ET, during the session",
+   "title": "Johnson & Johnson 8-K (annual meeting; dividend increase, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000022/a201704278-kpressrelease.htm",
+   "supports": "the quarterly dividend rate $0.840 (the April increase, first stated here)"
+  },
+  {
+   "id": "JJ16",
+   "published": "2008-02-27",
+   "filed": "2008-02-26 16:39 ET, after the close",
+   "title": "Johnson & Johnson FY2007 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012308002130/y47910e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ22",
+   "published": "2009-02-23",
+   "filed": "2009-02-20 16:18 ET, after the close",
+   "title": "Johnson & Johnson FY2008 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012309003187/y74152e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ29",
+   "published": "2010-03-02",
+   "filed": "2010-03-01 16:50 ET, after the close",
+   "title": "Johnson & Johnson FY2009 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012310019392/y80744e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ35",
+   "published": "2011-02-25",
+   "filed": "2011-02-24 21:48 ET, after the close",
+   "title": "Johnson & Johnson FY2010 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012311018128/y86310ke10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ41",
+   "published": "2012-02-24",
+   "filed": "2012-02-23 17:11 ET, after the close",
+   "title": "Johnson & Johnson FY2011 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312512075565/d281803d10k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ47",
+   "published": "2013-02-22",
+   "filed": "2013-02-21 18:44 ET, after the close",
+   "title": "Johnson & Johnson FY2012 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040613000038/a2012123010-k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ53",
+   "published": "2014-02-21",
+   "filed": "2014-02-21 14:29 ET, during the session",
+   "title": "Johnson & Johnson FY2013 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040614000033/a2013122910-k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ59",
+   "published": "2015-02-24",
+   "filed": "2015-02-23 19:11 ET, after the close",
+   "title": "Johnson & Johnson FY2014 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040615000004/a2014122810-k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ66",
+   "published": "2016-02-25",
+   "filed": "2016-02-24 16:58 ET, after the close",
+   "title": "Johnson & Johnson FY2015 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040616000071/form10-k20160103.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Items 6 and 8: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "W0",
+   "published": "2017-08-11",
+   "title": "Yahoo Finance daily prices, JNJ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/JNJ/history",
+   "supports": "close $133.10 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VMC",
+ "company": "Vulcan Materials Company",
+ "as_of": "2014-08-01",
+ "price_date": "2014-08-01",
+ "price": 63.34,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); construction aggregates signals with Vulcan's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'We have four operating segments organized around our principal product lines: aggregates, concrete, asphalt mix and cement.' 'Furthermore, our sales and earnings are sensitive to national, regional and local economic conditions and particularly to cyclical swings in construction spending, primarily in the private sector.' (the FY2013 10-K's own words: CYCLICAL, the CAT, TMO and UPS rule; label only); Vulcan Materials Company (CIK 1396009, formerly Virginia Holdco, Inc.) became the successor issuer of Legacy Vulcan Corp. (CIK 103973, formerly Vulcan Materials Company), one share for one, NYSE: VMC unchanged: the series carries on with no price factor, and the successor's annual reports carry Legacy Vulcan's years as its own (text only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': not Vulcan's business (a construction aggregates producer), so the watch list is empty (the FY2013 10-K contains no 'cloud' (its text and exhibits searched): cloud computing is no part of Vulcan's business or its stated risks)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We have four operating segments organized around our principal product lines: aggregates, concrete, asphalt mix and cement.' 'Furthermore, our sales and earnings are sensitive to national, regional and local economic conditions and particularly to cyclical swings in construction spending, primarily in the private sector.' (the FY2013 10-K's own words: CYCLICAL, the CAT, TMO and UPS rule; label only); Vulcan Materials Company (CIK 1396009, formerly Virginia Holdco, Inc.) became the successor issuer of Legacy Vulcan Corp. (CIK 103973, formerly Vulcan Materials Company), one share for one, NYSE: VMC unchanged: the series carries on with no price factor, and the successor's annual reports carry Legacy Vulcan's years as its own (text only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': not Vulcan's business (a construction aggregates producer), so the watch list is empty (the FY2013 10-K contains no 'cloud' (its text and exhibits searched): cloud computing is no part of Vulcan's business or its stated risks). cyclical (obsolescence risk 2/5); price rich; +2099% to EPP floor; model-vs-market gap -1.13; conservative 2yr -92%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 2.88,
+  "epp_gap_pct": 2099.3,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.6,
+  "sca": 0.1,
+  "adj_composite": 2.4,
+  "market_composite": 3.53,
+  "adj_gap": -1.13,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -92.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 16.6,
+    "price": 0,
+    "desc": "EPS -92.3%/yr (worst year FY04-FY13 ex-FY10 ex-FY11 ex-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.18,
+    "pe": 26.2,
+    "price": 5,
+    "desc": "EPS +6.1%/yr (Q1 net sales + margin + buyback); P/E at its 10-yr ex-FY10 ex-FY11 ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 0.18,
+    "pe": 307.6,
+    "price": 55,
+    "desc": "EPS +6.1%/yr (FY04-FY13 ex-FY10 ex-FY11 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.3,
+    "pe": 355.5,
+    "price": 107,
+    "desc": "EPS +37.9%/yr (best 2-yr run FY04-FY13 ex-FY10 ex-FY11 ex-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 95.97,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1785.1,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 2099.3,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -92.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "VMC (retrospective, 2014-08-01) ✕ AVOID — Ratio B infx (100.0% downside to Bear $0 / +-13.2% upside to Bull $55) | Adj composite 2.40 vs market 3.53: gap -1.13 [OVERVALUED] | +2099% above the EPP floor $3 (18x FY14E $0.16) | Conservative 2-yr case: -92.2% total (-46.1%/yr) | At 395.9x FY14E the 15% hurdle price $84 sits above the BULL case; aggregates shipments +6.3% and the aggregates price +2.1% in Q1 2014, forward revenues +8.7% (no FY14 revenue guide, Q1 2014 net sales growth as reported); no disruption theme in the registry is live for a construction aggregates producer on this date.",
+ "sources": [
+  {
+   "id": "VM47",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-26 17:10 ET, after the close: counts from 2014-02-27",
+   "title": "Vulcan FY2013 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600914000006/0001396009-14-000006.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage; the quarterly dividend rate for 2014"
+  },
+  {
+   "id": "VM13",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 15:25 ET, during the session",
+   "title": "Vulcan FY2008 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000095014409001772/0000950144-09-001772.txt",
+   "supports": "the statement of earnings, the selected financial data and the aggregates shipments and pricing; history vintage"
+  },
+  {
+   "id": "VM26",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 17:25 ET, after the close: counts from 2010-03-01",
+   "title": "Vulcan FY2009 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000095012310018400/0000950123-10-018400.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM27",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 15:32 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2010 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000095012311019699/0000950123-11-019699.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM28",
+   "published": "2012-03-01",
+   "filed": "accepted 2012-02-29 16:58 ET, after the close: counts from 2012-03-01",
+   "title": "Vulcan FY2011 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000119312512089430/0001193125-12-089430.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM20",
+   "published": "2009-02-10",
+   "filed": "accepted 2009-02-09 20:01 ET, after the close: counts from 2009-02-10",
+   "title": "Vulcan Q4 2008 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000115752309001029/0001157523-09-001029.txt",
+   "supports": "Q4 2008: net sales, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price, the full year"
+  },
+  {
+   "id": "VM51",
+   "published": "2014-02-06",
+   "filed": "accepted 2014-02-06 14:46 ET, during the session: public before that day's close",
+   "title": "Vulcan Q4 2013 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000114420414006484/0001144204-14-006484.txt",
+   "supports": "Q4 2013: revenues, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price, the full year"
+  },
+  {
+   "id": "VM52",
+   "published": "2014-05-06",
+   "filed": "accepted 2014-05-06 15:57 ET, during the session: public before that day's close",
+   "title": "Vulcan Q1 2014 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000114420414027867/0001144204-14-027867.txt",
+   "supports": "Q1 2014: revenues, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price"
+  },
+  {
+   "id": "VM14",
+   "published": "2007-07-31",
+   "filed": "accepted 2007-07-30 18:34 ET, after the close: counts from 2007-07-31",
+   "title": "Vulcan Q2 2007 results (8-K Item 2.02, the release itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/103973/000010397307000205/0000103973-07-000205.txt",
+   "supports": "Q2 2007: net sales, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price"
+  },
+  {
+   "id": "VM25",
+   "published": "2007-11-16",
+   "filed": "accepted 2007-11-16 13:12 ET, during the session",
+   "title": "Vulcan 8-K12B: completion of the Florida Rock mergers; Vulcan Materials Company (formerly Virginia Holdco, Inc.) the successor issuer under Rule 12g-3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000095012307015677/0000950123-07-015677.txt",
+   "supports": "the holding company reorganization (one share for one), the NYSE: VMC listing and the $0.46 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-08-01",
+   "title": "Yahoo Finance daily prices, Vulcan Materials Company common stock (NYSE: VMC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VMC/history",
+   "supports": "close $63.34 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY10 ex-FY11 ex-FY12 P/E distribution from 2004-08-02 (on today's share basis, after the 1999 three-for-one split, as every per-share fact is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

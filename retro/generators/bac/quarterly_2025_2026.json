@@ -1,0 +1,1583 @@
+[
+  {
+    "fiscal_year": 2025,
+    "quarter": 1,
+    "accession": "0000070858-25-000187",
+    "accepted_at": "2025-04-15T10:45:07Z",
+    "publication_date": "2025-04-15",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000187/bac-03312025ex993.htm",
+    "archive": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2025-Q1/The%20Supplemental%20Information_1Q25_ADA.pdf",
+    "archive_sha256": "a680919d4b18976df6a8f31671f21716cc410e268e6d3d0244541de21895cefc",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        14443.0,
+        14359.0,
+        13967.0,
+        13702.0,
+        14032.0
+      ],
+      "noninterest_income": [
+        12923.0,
+        10988.0,
+        11378.0,
+        11675.0,
+        11786.0
+      ],
+      "revenue": [
+        27366.0,
+        25347.0,
+        25345.0,
+        25377.0,
+        25818.0
+      ],
+      "provision": [
+        1480.0,
+        1452.0,
+        1542.0,
+        1508.0,
+        1319.0
+      ],
+      "expense": [
+        17770.0,
+        16787.0,
+        16479.0,
+        16309.0,
+        17237.0
+      ],
+      "pretax": [
+        8116.0,
+        7108.0,
+        7324.0,
+        7560.0,
+        7262.0
+      ],
+      "tax": [
+        720.0,
+        443.0,
+        428.0,
+        663.0,
+        588.0
+      ],
+      "net_income": [
+        7396.0,
+        6665.0,
+        6896.0,
+        6897.0,
+        6674.0
+      ],
+      "eps": [
+        0.9,
+        0.82,
+        0.81,
+        0.83,
+        0.76
+      ],
+      "diluted_shares": [
+        7770.8,
+        7843.7,
+        7902.1,
+        7960.9,
+        8031.4
+      ],
+      "dividends_paid": [
+        0.26,
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "loans": [
+        1093738.0,
+        1081009.0,
+        1047890.0
+      ],
+      "tier1": [
+        12.9,
+        13.2,
+        13.6
+      ],
+      "nonperforming_loans": [
+        6083.0,
+        5975.0,
+        5629.0,
+        5473.0,
+        5883.0
+      ],
+      "foreclosed": [
+        118.0,
+        145.0,
+        195.0,
+        218.0,
+        151.0
+      ],
+      "npa": [
+        6201.0,
+        6120.0,
+        5824.0,
+        5691.0,
+        6034.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "line": 70,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "line": 71,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "line": 72,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "line": 73,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "line": 74,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "line": 75,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "line": 77,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "line": 78,
+        "label": "Net income"
+      },
+      "eps": {
+        "line": 81,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "line": 82,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "line": 83,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "line": 433,
+        "label": "Total loans and leases, Average Balance column of Average Balances and Interest Rates"
+      },
+      "tier1": {
+        "line": 325,
+        "label": "Tier 1 capital ratio, Standardized Approach"
+      },
+      "nonperforming_loans": {
+        "line": 1367,
+        "label": "Total nonperforming loans and leases"
+      },
+      "foreclosed": {
+        "line": 1368,
+        "label": "Foreclosed properties"
+      },
+      "npa": {
+        "line": 1369,
+        "label": "Total nonperforming loans, leases, and foreclosed properties"
+      }
+    }
+  },
+  {
+    "fiscal_year": 2025,
+    "quarter": 2,
+    "accession": "0000070858-25-000254",
+    "accepted_at": "2025-07-16T10:46:12Z",
+    "publication_date": "2025-07-16",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000254/bac-06302025ex993.htm",
+    "archive": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2025-Q2/The%20Supplemental%20Information_2Q25_ADA.pdf",
+    "archive_sha256": "9ded3d65bc38981be79dd66e55ac35baf9a0d7e93c0f60d88f7bad085d7d99ad",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        29113.0,
+        27734.0,
+        14670.0,
+        14443.0,
+        14359.0,
+        13967.0,
+        13702.0
+      ],
+      "noninterest_income": [
+        24716.0,
+        23461.0,
+        11793.0,
+        12923.0,
+        10988.0,
+        11378.0,
+        11675.0
+      ],
+      "revenue": [
+        53829.0,
+        51195.0,
+        26463.0,
+        27366.0,
+        25347.0,
+        25345.0,
+        25377.0
+      ],
+      "provision": [
+        3072.0,
+        2827.0,
+        1592.0,
+        1480.0,
+        1452.0,
+        1542.0,
+        1508.0
+      ],
+      "expense": [
+        34953.0,
+        33546.0,
+        17183.0,
+        17770.0,
+        16787.0,
+        16479.0,
+        16309.0
+      ],
+      "pretax": [
+        15804.0,
+        14822.0,
+        7688.0,
+        8116.0,
+        7108.0,
+        7324.0,
+        7560.0
+      ],
+      "tax": [
+        1292.0,
+        1251.0,
+        572.0,
+        720.0,
+        443.0,
+        428.0,
+        663.0
+      ],
+      "net_income": [
+        14512.0,
+        13571.0,
+        7116.0,
+        7396.0,
+        6665.0,
+        6896.0,
+        6897.0
+      ],
+      "eps": [
+        1.79,
+        1.59,
+        0.89,
+        0.9,
+        0.82,
+        0.81,
+        0.83
+      ],
+      "diluted_shares": [
+        7711.2,
+        7996.2,
+        7651.6,
+        7770.8,
+        7843.7,
+        7902.1,
+        7960.9
+      ],
+      "dividends_paid": [
+        0.52,
+        0.48,
+        0.26,
+        0.26,
+        0.26,
+        0.26,
+        0.24
+      ],
+      "loans": [
+        1128453.0,
+        1093738.0,
+        1051472.0
+      ],
+      "tier1": [
+        12.8,
+        13.0,
+        13.5
+      ],
+      "nonperforming_loans": [
+        5981.0,
+        6083.0,
+        5975.0,
+        5629.0,
+        5473.0
+      ],
+      "foreclosed": [
+        123.0,
+        118.0,
+        145.0,
+        195.0,
+        218.0
+      ],
+      "npa": [
+        6104.0,
+        6201.0,
+        6120.0,
+        5824.0,
+        5691.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "line": 72,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "line": 73,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "line": 74,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "line": 75,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "line": 76,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "line": 77,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "line": 79,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "line": 80,
+        "label": "Net income"
+      },
+      "eps": {
+        "line": 83,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "line": 84,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "line": 85,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "line": 442,
+        "label": "Total loans and leases, Average Balance column of Average Balances and Interest Rates"
+      },
+      "tier1": {
+        "line": 334,
+        "label": "Tier 1 capital ratio, Standardized Approach"
+      },
+      "nonperforming_loans": {
+        "line": 1470,
+        "label": "Total nonperforming loans and leases"
+      },
+      "foreclosed": {
+        "line": 1471,
+        "label": "Foreclosed properties"
+      },
+      "npa": {
+        "line": 1472,
+        "label": "Total nonperforming loans, leases, and foreclosed properties"
+      }
+    }
+  },
+  {
+    "fiscal_year": 2025,
+    "quarter": 3,
+    "accession": "0000070858-25-000390",
+    "accepted_at": "2025-10-15T10:50:29Z",
+    "publication_date": "2025-10-15",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000390/bac-09302025ex993.htm",
+    "archive": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2025-Q3/The%20Supplemental%20Information_3Q25_ADA.pdf",
+    "archive_sha256": "9cf82597ce137a361eb17dd93dc61d5fc67626331f6a54f5cdaa8cccf13e0a6c",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        44346.0,
+        41701.0,
+        15233.0,
+        14670.0,
+        14443.0,
+        14359.0,
+        13967.0
+      ],
+      "noninterest_income": [
+        37571.0,
+        34839.0,
+        12855.0,
+        11793.0,
+        12923.0,
+        10988.0,
+        11378.0
+      ],
+      "revenue": [
+        81917.0,
+        76540.0,
+        28088.0,
+        26463.0,
+        27366.0,
+        25347.0,
+        25345.0
+      ],
+      "provision": [
+        4367.0,
+        4369.0,
+        1295.0,
+        1592.0,
+        1480.0,
+        1452.0,
+        1542.0
+      ],
+      "expense": [
+        52290.0,
+        50025.0,
+        17337.0,
+        17183.0,
+        17770.0,
+        16787.0,
+        16479.0
+      ],
+      "pretax": [
+        25260.0,
+        22146.0,
+        9456.0,
+        7688.0,
+        8116.0,
+        7108.0,
+        7324.0
+      ],
+      "tax": [
+        2279.0,
+        1679.0,
+        987.0,
+        572.0,
+        720.0,
+        443.0,
+        428.0
+      ],
+      "net_income": [
+        22981.0,
+        20467.0,
+        8469.0,
+        7116.0,
+        7396.0,
+        6665.0,
+        6896.0
+      ],
+      "eps": [
+        2.85,
+        2.4,
+        1.06,
+        0.89,
+        0.9,
+        0.82,
+        0.81
+      ],
+      "diluted_shares": [
+        7724.7,
+        7965.0,
+        7627.1,
+        7651.6,
+        7770.8,
+        7843.7,
+        7902.1
+      ],
+      "dividends_paid": [
+        0.8,
+        0.74,
+        0.28,
+        0.26,
+        0.26,
+        0.26,
+        0.26
+      ],
+      "loans": [
+        1153035.0,
+        1128453.0,
+        1059728.0
+      ],
+      "tier1": [
+        13.1,
+        12.9,
+        13.2
+      ],
+      "nonperforming_loans": [
+        5347.0,
+        5981.0,
+        6083.0,
+        5975.0,
+        5629.0
+      ],
+      "foreclosed": [
+        123.0,
+        123.0,
+        118.0,
+        145.0,
+        195.0
+      ],
+      "npa": [
+        5470.0,
+        6104.0,
+        6201.0,
+        6120.0,
+        5824.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "line": 72,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "line": 73,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "line": 74,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "line": 75,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "line": 76,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "line": 77,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "line": 79,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "line": 80,
+        "label": "Net income"
+      },
+      "eps": {
+        "line": 83,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "line": 84,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "line": 85,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "line": 435,
+        "label": "Total loans and leases, Average Balance column of Average Balances and Interest Rates"
+      },
+      "tier1": {
+        "line": 332,
+        "label": "Tier 1 capital ratio, Standardized Approach"
+      },
+      "nonperforming_loans": {
+        "line": 1427,
+        "label": "Total nonperforming loans and leases"
+      },
+      "foreclosed": {
+        "line": 1428,
+        "label": "Foreclosed properties"
+      },
+      "npa": {
+        "line": 1429,
+        "label": "Total nonperforming loans, leases, and foreclosed properties"
+      }
+    }
+  },
+  {
+    "fiscal_year": 2025,
+    "quarter": 4,
+    "accession": "0000070858-26-000020",
+    "accepted_at": "2026-01-14T11:45:47Z",
+    "publication_date": "2026-01-14",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000020/bac-12312025ex993.htm",
+    "archive": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2025-Q4/The%20Supplemental%20Information_4Q25_ADA.pdf",
+    "archive_sha256": "d54fc98d59fc9faaa91be31197e7cca758da7f4ba63a4a2cdca106926f50d1fb",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        60096.0,
+        56060.0,
+        15750.0,
+        15233.0,
+        14670.0,
+        14443.0,
+        14359.0
+      ],
+      "noninterest_income": [
+        53001.0,
+        49796.0,
+        12617.0,
+        13807.0,
+        12773.0,
+        13804.0,
+        12116.0
+      ],
+      "revenue": [
+        113097.0,
+        105856.0,
+        28367.0,
+        29040.0,
+        27443.0,
+        28247.0,
+        26475.0
+      ],
+      "provision": [
+        5675.0,
+        5821.0,
+        1308.0,
+        1295.0,
+        1592.0,
+        1480.0,
+        1452.0
+      ],
+      "expense": [
+        69727.0,
+        66812.0,
+        17437.0,
+        17337.0,
+        17183.0,
+        17770.0,
+        16787.0
+      ],
+      "pretax": [
+        37695.0,
+        33223.0,
+        9622.0,
+        10408.0,
+        8668.0,
+        8997.0,
+        8236.0
+      ],
+      "tax": [
+        7186.0,
+        6250.0,
+        1975.0,
+        2076.0,
+        1498.0,
+        1637.0,
+        1430.0
+      ],
+      "net_income": [
+        30509.0,
+        26973.0,
+        7647.0,
+        8332.0,
+        7170.0,
+        7360.0,
+        6806.0
+      ],
+      "eps": [
+        3.81,
+        3.19,
+        0.98,
+        1.04,
+        0.9,
+        0.89,
+        0.83
+      ],
+      "diluted_shares": [
+        7680.9,
+        7935.8,
+        7546.9,
+        7627.1,
+        7651.6,
+        7770.8,
+        7843.7
+      ],
+      "dividends_paid": [
+        1.08,
+        1.0,
+        0.28,
+        0.28,
+        0.26,
+        0.26,
+        0.26
+      ],
+      "loans": [
+        1170895.0,
+        1153035.0,
+        1081009.0
+      ],
+      "tier1": [
+        12.8,
+        13.1,
+        13.2
+      ],
+      "nonperforming_loans": [
+        5804.0,
+        5347.0,
+        5981.0,
+        6083.0,
+        5975.0
+      ],
+      "foreclosed": [
+        101.0,
+        123.0,
+        123.0,
+        118.0,
+        145.0
+      ],
+      "npa": [
+        5905.0,
+        5470.0,
+        6104.0,
+        6201.0,
+        6120.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "line": 81,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "line": 82,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "line": 83,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "line": 84,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "line": 85,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "line": 86,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "line": 88,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "line": 89,
+        "label": "Net income"
+      },
+      "eps": {
+        "line": 92,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "line": 93,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "line": 94,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "line": 453,
+        "label": "Total loans and leases, Average Balance column of Average Balances and Interest Rates"
+      },
+      "tier1": {
+        "line": 341,
+        "label": "Tier 1 capital ratio, Standardized Approach"
+      },
+      "nonperforming_loans": {
+        "line": 1444,
+        "label": "Total nonperforming loans and leases"
+      },
+      "foreclosed": {
+        "line": 1445,
+        "label": "Foreclosed properties"
+      },
+      "npa": {
+        "line": 1446,
+        "label": "Total nonperforming loans, leases, and foreclosed properties"
+      }
+    }
+  },
+  {
+    "fiscal_year": 2026,
+    "quarter": 1,
+    "accession": "0000070858-26-000222",
+    "accepted_at": "2026-04-15T10:44:44Z",
+    "publication_date": "2026-04-15",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000222/bac-03312026ex993.htm",
+    "archive": "https://github.com/evanlewis04/financial-filing-market-intelligence/blob/8f6490e3a53584eea7385ebdec9dfb058f904334/artifacts/demo_slice/data/filings/chunks/BAC-000007085826000222-bac-03312026ex993-htm-74089e20eb09cf32.jsonl",
+    "archive_sha256": "459b30ac9167094b69be83c62c8ff4b93aa326cd9bf9b067c56b11f6d369c729",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        15745.0,
+        15750.0,
+        15233.0,
+        14670.0,
+        14443.0
+      ],
+      "noninterest_income": [
+        14527.0,
+        12617.0,
+        13807.0,
+        12773.0,
+        13804.0
+      ],
+      "revenue": [
+        30272.0,
+        28367.0,
+        29040.0,
+        27443.0,
+        28247.0
+      ],
+      "provision": [
+        1337.0,
+        1308.0,
+        1295.0,
+        1592.0,
+        1480.0
+      ],
+      "expense": [
+        18531.0,
+        17437.0,
+        17337.0,
+        17183.0,
+        17770.0
+      ],
+      "pretax": [
+        10404.0,
+        9622.0,
+        10408.0,
+        8668.0,
+        8997.0
+      ],
+      "tax": [
+        1820.0,
+        1975.0,
+        2076.0,
+        1498.0,
+        1637.0
+      ],
+      "net_income": [
+        8584.0,
+        7647.0,
+        8332.0,
+        7170.0,
+        7360.0
+      ],
+      "eps": [
+        1.11,
+        0.98,
+        1.04,
+        0.9,
+        0.89
+      ],
+      "diluted_shares": [
+        7417.5,
+        7546.9,
+        7627.1,
+        7651.6,
+        7770.8
+      ],
+      "dividends_paid": [
+        0.28,
+        0.28,
+        0.28,
+        0.26,
+        0.26
+      ],
+      "loans": [
+        1189528.0,
+        1170895.0,
+        1093738.0
+      ],
+      "tier1": [
+        12.6,
+        12.8,
+        13.0
+      ],
+      "nonperforming_loans": [
+        5831.0,
+        5804.0,
+        5347.0,
+        5981.0,
+        6083.0
+      ],
+      "foreclosed": [
+        102.0,
+        101.0,
+        123.0,
+        123.0,
+        118.0
+      ],
+      "npa": [
+        5933.0,
+        5905.0,
+        5470.0,
+        6104.0,
+        6201.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "chunk": 2,
+        "line_in_chunk": 30,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "chunk": 2,
+        "line_in_chunk": 42,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "chunk": 2,
+        "line_in_chunk": 49,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "chunk": 2,
+        "line_in_chunk": 56,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "chunk": 2,
+        "line_in_chunk": 63,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "chunk": 2,
+        "line_in_chunk": 70,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "chunk": 2,
+        "line_in_chunk": 85,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "chunk": 2,
+        "line_in_chunk": 92,
+        "label": "Net income"
+      },
+      "eps": {
+        "chunk": 2,
+        "line_in_chunk": 113,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "chunk": 2,
+        "line_in_chunk": 120,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "chunk": 2,
+        "line_in_chunk": 127,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "chunk": 26,
+        "line_in_chunk": 53,
+        "label": "Total loans and leases"
+      },
+      "tier1": {
+        "chunk": 20,
+        "line_in_chunk": 14,
+        "label": "Tier 1 capital ratio"
+      },
+      "nonperforming_loans": {
+        "chunk": 73,
+        "line_in_chunk": 42,
+        "label": "Total nonperforming loans and leases"
+      },
+      "foreclosed": {
+        "chunk": 73,
+        "line_in_chunk": 49,
+        "label": "Foreclosed properties"
+      },
+      "npa": {
+        "chunk": 73,
+        "line_in_chunk": 56,
+        "label": "Total nonperforming loans, leases, and foreclosed properties"
+      }
+    }
+  },
+  {
+    "fiscal_year": 2026,
+    "quarter": 2,
+    "accession": "0000070858-26-000353",
+    "accepted_at": "2026-07-14T10:45:08Z",
+    "publication_date": "2026-07-14",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000353/bac-06302026ex993.htm",
+    "archive": "https://github.com/evanlewis04/financial-filing-market-intelligence/blob/8f6490e3a53584eea7385ebdec9dfb058f904334/artifacts/demo_slice/data/filings/chunks/BAC-000007085826000353-bac-06302026ex993-htm-ac68b9ed9ecc3888.jsonl",
+    "archive_sha256": "abf10a542e2878638d58bbcde811549ba6f6dce94971703d171d26203b2e740e",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        31742.0,
+        29113.0,
+        15997.0,
+        15745.0,
+        15750.0,
+        15233.0,
+        14670.0
+      ],
+      "noninterest_income": [
+        30088.0,
+        26577.0,
+        15561.0,
+        14527.0,
+        12617.0,
+        13807.0,
+        12773.0
+      ],
+      "revenue": [
+        61830.0,
+        55690.0,
+        31558.0,
+        30272.0,
+        28367.0,
+        29040.0,
+        27443.0
+      ],
+      "provision": [
+        2703.0,
+        3072.0,
+        1366.0,
+        1337.0,
+        1308.0,
+        1295.0,
+        1592.0
+      ],
+      "expense": [
+        37158.0,
+        34953.0,
+        18627.0,
+        18531.0,
+        17437.0,
+        17337.0,
+        17183.0
+      ],
+      "pretax": [
+        21969.0,
+        17665.0,
+        11565.0,
+        10404.0,
+        9622.0,
+        10408.0,
+        8668.0
+      ],
+      "tax": [
+        4311.0,
+        3135.0,
+        2491.0,
+        1820.0,
+        1975.0,
+        2076.0,
+        1498.0
+      ],
+      "net_income": [
+        17658.0,
+        14530.0,
+        9074.0,
+        8584.0,
+        7647.0,
+        8332.0,
+        7170.0
+      ],
+      "eps": [
+        2.31,
+        1.79,
+        1.21,
+        1.11,
+        0.98,
+        1.04,
+        0.9
+      ],
+      "diluted_shares": [
+        7356.2,
+        7711.2,
+        7294.2,
+        7417.5,
+        7546.9,
+        7627.1,
+        7651.6
+      ],
+      "dividends_paid": [
+        0.56,
+        0.52,
+        0.28,
+        0.28,
+        0.28,
+        0.28,
+        0.26
+      ],
+      "loans": [
+        1216519.0,
+        1189528.0,
+        1128453.0
+      ],
+      "tier1": [
+        12.6,
+        12.6,
+        12.9
+      ],
+      "nonperforming_loans": [
+        5751.0,
+        5831.0,
+        5804.0,
+        5347.0,
+        5981.0
+      ],
+      "foreclosed": [
+        119.0,
+        102.0,
+        101.0,
+        123.0,
+        123.0
+      ],
+      "npa": [
+        5870.0,
+        5933.0,
+        5905.0,
+        5470.0,
+        6104.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "chunk": 3,
+        "line_in_chunk": 34,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "chunk": 3,
+        "line_in_chunk": 51,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "chunk": 3,
+        "line_in_chunk": 61,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "chunk": 3,
+        "line_in_chunk": 71,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "chunk": 3,
+        "line_in_chunk": 81,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "chunk": 3,
+        "line_in_chunk": 91,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "chunk": 3,
+        "line_in_chunk": 112,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "chunk": 3,
+        "line_in_chunk": 122,
+        "label": "Net income"
+      },
+      "eps": {
+        "chunk": 3,
+        "line_in_chunk": 152,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "chunk": 3,
+        "line_in_chunk": 162,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "chunk": 4,
+        "line_in_chunk": 17,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "chunk": 28,
+        "line_in_chunk": 53,
+        "label": "Total loans and leases"
+      },
+      "tier1": {
+        "chunk": 22,
+        "line_in_chunk": 14,
+        "label": "Tier 1 capital ratio"
+      },
+      "nonperforming_loans": {
+        "chunk": 84,
+        "line_in_chunk": 42,
+        "label": "Total nonperforming loans and leases"
+      },
+      "foreclosed": {
+        "chunk": 84,
+        "line_in_chunk": 49,
+        "label": "Foreclosed properties"
+      },
+      "npa": {
+        "chunk": 84,
+        "line_in_chunk": 56,
+        "label": "Total nonperforming loans, leases, and foreclosed properties"
+      }
+    }
+  },
+  {
+    "fiscal_year": 2026,
+    "quarter": 3,
+    "accession": "0000070858-26-000481",
+    "accepted_at": "2026-10-14T10:44:44Z",
+    "publication_date": "2026-10-14",
+    "original_exhibit": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000481/bac-09302026ex993.htm",
+    "archive": "https://github.com/contactexepex/agentic-stock-prediction/blob/d5fcf94da52913df0ae86a0c2f9185c3521ea13c/data/us/primary_texts/2026/10/2026-10-14.jsonl",
+    "archive_sha256": "d88a72a4ab2503016c24b8c574bd95f95c95d414307b06f24a83bc5e23a2de6c",
+    "column_order": {
+      "consolidated_highlights": "last five are current quarter, previous quarter, two intervening quarters, year ago",
+      "asset_quality": "current quarter and four preceding quarters",
+      "avg_loans_and_tier1": "current quarter, previous quarter, year ago"
+    },
+    "rows": {
+      "net_interest_income": [
+        48191.0,
+        44346.0,
+        16449.0,
+        15997.0,
+        15745.0,
+        15750.0,
+        15233.0
+      ],
+      "noninterest_income": [
+        43597.0,
+        40384.0,
+        13509.0,
+        15561.0,
+        14527.0,
+        12617.0,
+        13807.0
+      ],
+      "revenue": [
+        91788.0,
+        84730.0,
+        29958.0,
+        31558.0,
+        30272.0,
+        28367.0,
+        29040.0
+      ],
+      "provision": [
+        3972.0,
+        4367.0,
+        1269.0,
+        1366.0,
+        1337.0,
+        1308.0,
+        1295.0
+      ],
+      "expense": [
+        56880.0,
+        52290.0,
+        19722.0,
+        18627.0,
+        18531.0,
+        17437.0,
+        17337.0
+      ],
+      "pretax": [
+        30936.0,
+        28073.0,
+        8967.0,
+        11565.0,
+        10404.0,
+        9622.0,
+        10408.0
+      ],
+      "tax": [
+        6345.0,
+        5211.0,
+        2034.0,
+        2491.0,
+        1820.0,
+        1975.0,
+        2076.0
+      ],
+      "net_income": [
+        24591.0,
+        22862.0,
+        6933.0,
+        9074.0,
+        8584.0,
+        7647.0,
+        8332.0
+      ],
+      "eps": [
+        3.23,
+        2.84,
+        0.91,
+        1.21,
+        1.11,
+        0.98,
+        1.04
+      ],
+      "diluted_shares": [
+        7312.5,
+        7724.7,
+        7222.2,
+        7294.2,
+        7417.5,
+        7546.9,
+        7627.1
+      ],
+      "dividends_paid": [
+        0.88,
+        0.8,
+        0.32,
+        0.28,
+        0.28,
+        0.28,
+        0.28
+      ],
+      "loans": [
+        1226018.0,
+        1216519.0,
+        1153035.0
+      ],
+      "tier1": [
+        12.2,
+        12.6,
+        13.1
+      ],
+      "nonperforming_loans": [
+        5544.0,
+        5751.0,
+        5831.0,
+        5804.0,
+        5347.0
+      ],
+      "foreclosed": [
+        105.0,
+        119.0,
+        102.0,
+        101.0,
+        123.0
+      ],
+      "npa": [
+        5649.0,
+        5870.0,
+        5933.0,
+        5905.0,
+        5470.0
+      ]
+    },
+    "locators": {
+      "net_interest_income": {
+        "line_in_text": 105,
+        "label": "Net interest income"
+      },
+      "noninterest_income": {
+        "line_in_text": 120,
+        "label": "Noninterest income"
+      },
+      "revenue": {
+        "line_in_text": 128,
+        "label": "Total revenue, net of interest expense"
+      },
+      "provision": {
+        "line_in_text": 136,
+        "label": "Provision for credit losses"
+      },
+      "expense": {
+        "line_in_text": 144,
+        "label": "Noninterest expense"
+      },
+      "pretax": {
+        "line_in_text": 152,
+        "label": "Income before income taxes"
+      },
+      "tax": {
+        "line_in_text": 168,
+        "label": "Income tax expense"
+      },
+      "net_income": {
+        "line_in_text": 176,
+        "label": "Net income"
+      },
+      "eps": {
+        "line_in_text": 200,
+        "label": "Diluted earnings per common share"
+      },
+      "diluted_shares": {
+        "line_in_text": 208,
+        "label": "Average diluted common shares issued and outstanding"
+      },
+      "dividends_paid": {
+        "line_in_text": 216,
+        "label": "Dividends paid per common share"
+      },
+      "loans": {
+        "line_in_text": 1636,
+        "label": "Total loans and leases"
+      },
+      "tier1": {
+        "line_in_text": 1265,
+        "label": "Tier 1 capital ratio"
+      },
+      "nonperforming_loans": [
+        {
+          "period_end": "2026-09-30",
+          "t": 50,
+          "r": 16,
+          "c": 2,
+          "text": "5,544"
+        },
+        {
+          "period_end": "2026-06-30",
+          "t": 50,
+          "r": 16,
+          "c": 5,
+          "text": "5,751"
+        },
+        {
+          "period_end": "2026-03-31",
+          "t": 50,
+          "r": 16,
+          "c": 8,
+          "text": "5,831"
+        },
+        {
+          "period_end": "2025-12-31",
+          "t": 50,
+          "r": 16,
+          "c": 11,
+          "text": "5,804"
+        },
+        {
+          "period_end": "2025-09-30",
+          "t": 50,
+          "r": 16,
+          "c": 14,
+          "text": "5,347"
+        }
+      ],
+      "foreclosed": [
+        {
+          "period_end": "2026-09-30",
+          "t": 50,
+          "r": 17,
+          "c": 2,
+          "text": "105"
+        },
+        {
+          "period_end": "2026-06-30",
+          "t": 50,
+          "r": 17,
+          "c": 5,
+          "text": "119"
+        },
+        {
+          "period_end": "2026-03-31",
+          "t": 50,
+          "r": 17,
+          "c": 8,
+          "text": "102"
+        },
+        {
+          "period_end": "2025-12-31",
+          "t": 50,
+          "r": 17,
+          "c": 11,
+          "text": "101"
+        },
+        {
+          "period_end": "2025-09-30",
+          "t": 50,
+          "r": 17,
+          "c": 14,
+          "text": "123"
+        }
+      ],
+      "npa": [
+        {
+          "period_end": "2026-09-30",
+          "t": 50,
+          "r": 18,
+          "c": 3,
+          "text": "5,649"
+        },
+        {
+          "period_end": "2026-06-30",
+          "t": 50,
+          "r": 18,
+          "c": 7,
+          "text": "5,870"
+        },
+        {
+          "period_end": "2026-03-31",
+          "t": 50,
+          "r": 18,
+          "c": 11,
+          "text": "5,933"
+        },
+        {
+          "period_end": "2025-12-31",
+          "t": 50,
+          "r": 18,
+          "c": 15,
+          "text": "5,905"
+        },
+        {
+          "period_end": "2025-09-30",
+          "t": 50,
+          "r": 18,
+          "c": 19,
+          "text": "5,470"
+        }
+      ]
+    },
+    "npa_archive": "https://github.com/nevaubi/company-showcase-launchpad/blob/b7911be72fbe8ee644f44a8a3478574b8041c10e/src/lib/ir/fixtures/statements/bac-loans.json",
+    "npa_archive_sha256": "aba930e27827d479fea92c0354c392816bdb0fb35f0a950fd5efdd77b0654b58",
+    "npa_corroboration": "Asset Quality table: all four overlapping totals match the archived 2Q26 exhibit; 3Q26 EX99.2 independently reports rounded nonperforming loans of $5.5 billion."
+  }
+]

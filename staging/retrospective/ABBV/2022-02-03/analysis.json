@@ -1,0 +1,211 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABBV",
+ "company": "AbbVie Inc.",
+ "as_of": "2022-02-03",
+ "price_date": "2022-02-03",
+ "price": 140.73,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); research-based pharmaceuticals signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY20 10-K (ABBV57): 'AbbVie is a global, research-based biopharmaceutical company formed in 2013 following separation from Abbott Laboratories (Abbott).' 'Humira accounted for approximately 43% of AbbVie's total net revenues in 2020.' 'The United States composition of matter patent for Humira, which is AbbVie's largest product and had worldwide net revenues of approximately $19.8 billion in 2020, expired in December 2016, and the equivalent European Union patent expired in the majority of European Union countries in October 2018.' Risk factors: 'The expiration or loss of patent protection and licenses may adversely affect AbbVie's future revenues and operating earnings.' 'AbbVie's biologic products are subject to competition from biosimilars.' The kind is DURABLE: no AbbVie filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a pharmaceutical business, and no theme in the registry covers patent expiries, generic entry or biosimilars, the risks the 10-K names, so the watch list is empty; CLOUD read on the filings (ABBV57, 2021-02-19): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2020 10-K contains no word 'cloud'; CRYPTO read on the filings (ABBV57, 2021-02-19): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2020 10-K contains no word 'crypto', 'blockchain', 'bitcoin' or 'digital currency'; ECOMMERCE read on the filings (ABBV57, 2021-02-19): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2020 10-K contains no word 'e-commerce' or 'online'; ENERGY_TRANSITION read on the filings (ABBV57, 2021-02-19): out of scope: its scope names oil, gas and coal reserves and refining, AbbVie holds neither, and the FY2020 10-K contains no word 'climate', 'greenhouse', 'oil' or 'petroleum'; EV read on the filings (ABBV57, 2021-02-19): out of scope: its scope names ICE powertrains, auto parts suppliers and fuel retail, and the FY2020 10-K contains no words 'electric vehicle' or 'battery'; STREAMING read on the filings (ABBV57, 2021-02-19): out of scope: its scope names linear TV networks and pay-TV bundles, and the FY2020 10-K contains no word 'streaming'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY20 10-K (ABBV57): 'AbbVie is a global, research-based biopharmaceutical company formed in 2013 following separation from Abbott Laboratories (Abbott).' 'Humira accounted for approximately 43% of AbbVie's total net revenues in 2020.' 'The United States composition of matter patent for Humira, which is AbbVie's largest product and had worldwide net revenues of approximately $19.8 billion in 2020, expired in December 2016, and the equivalent European Union patent expired in the majority of European Union countries in October 2018.' Risk factors: 'The expiration or loss of patent protection and licenses may adversely affect AbbVie's future revenues and operating earnings.' 'AbbVie's biologic products are subject to competition from biosimilars.' The kind is DURABLE: no AbbVie filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a pharmaceutical business, and no theme in the registry covers patent expiries, generic entry or biosimilars, the risks the 10-K names, so the watch list is empty; CLOUD read on the filings (ABBV57, 2021-02-19): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2020 10-K contains no word 'cloud'; CRYPTO read on the filings (ABBV57, 2021-02-19): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2020 10-K contains no word 'crypto', 'blockchain', 'bitcoin' or 'digital currency'; ECOMMERCE read on the filings (ABBV57, 2021-02-19): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2020 10-K contains no word 'e-commerce' or 'online'; ENERGY_TRANSITION read on the filings (ABBV57, 2021-02-19): out of scope: its scope names oil, gas and coal reserves and refining, AbbVie holds neither, and the FY2020 10-K contains no word 'climate', 'greenhouse', 'oil' or 'petroleum'; EV read on the filings (ABBV57, 2021-02-19): out of scope: its scope names ICE powertrains, auto parts suppliers and fuel retail, and the FY2020 10-K contains no words 'electric vehicle' or 'battery'; STREAMING read on the filings (ABBV57, 2021-02-19): out of scope: its scope names linear TV networks and pay-TV bundles, and the FY2020 10-K contains no word 'streaming'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.78x; +0% to EPP floor; model-vs-market gap +0.65; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.78,
+  "ratio_b_fmt": "0.78x",
+  "epp": 140.4,
+  "epp_gap_pct": 0.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.156,
+  "adj_composite": 2.606,
+  "market_composite": 1.96,
+  "adj_gap": 0.65,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 38.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.48,
+    "pe": 14.9,
+    "price": 37,
+    "desc": "EPS -48.5%/yr (worst year FY12-FY21 ex-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.56,
+    "pe": 18.5,
+    "price": 195,
+    "desc": "EPS +6.2%/yr (Q4 growth (excl. FX) + margin + buyback); P/E at its 9.1-yr ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 10.83,
+    "pe": 25.2,
+    "price": 273,
+    "desc": "EPS +7.6%/yr (FY12-FY21 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.98,
+    "pe": 31.6,
+    "price": 473,
+    "desc": "EPS +26.5%/yr (best 2-yr run FY12-FY21 ex-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.5,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.78,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 38.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": -16.5,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 38.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "ABBV (retrospective, 2022-02-03) ◎ ACCUMULATE — Ratio B 0.78x (73.7% downside to Bear $37 / +94.0% upside to Bull $273) | Adj composite 2.61 vs market 1.96: gap +0.65 [UNDERVALUED] | +0% above the EPP floor $140 (15x FY22E $9.36) | Conservative 2-yr case: +38.3% total (+19.2%/yr) | At 15.0x FY22E the 15% hurdle price $186 sits at or below the BASE case; U.S. net sales +9.5% and net sales +7.5% excluding exchange in Q4 2021, forward revenues +7.5% (Q4 2021 net sales growth excluding exchange (as the Q4 2021 release states it)); no theme in the registry is live for a research-based pharmaceutical company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "ABBV57",
+   "published": "2021-02-19",
+   "filed": "2021-02-19 14:05 ET (during the session)",
+   "title": "AbbVie Inc. Form 10-K for fiscal 2020 (Item 1, Item 1A, Item 7 MD&A, Item 8 statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115221000008/abbv-20201231.htm"
+  },
+  {
+   "id": "ABBV60",
+   "published": "2022-02-02",
+   "filed": "2022-02-02 07:48 ET (before the open)",
+   "title": "AbbVie Inc. 8-K (Items 2.02, 9.01), exhibit 99.1: Q4 2021 results press release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115222000003/abbv-20211231xexhibit991.htm"
+  },
+  {
+   "id": "ABBV1",
+   "published": "2012-12-03",
+   "filed": "2012-11-30 17:23 ET (after the close)",
+   "title": "AbbVie Inc. Form 10, Amendment No. 6, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000104746912010903/a2209760zex-99_1.htm"
+  },
+  {
+   "id": "ABBV53",
+   "published": "2021-10-29",
+   "filed": "2021-10-29 07:42 ET (before the open)",
+   "title": "AbbVie Inc. 8-K (Items 2.02, 9.01), exhibit 99.1: Q3 2021 results press release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115221000028/abbv-20210930xexhibit991.htm"
+  },
+  {
+   "id": "ABBV42",
+   "published": "2019-01-25",
+   "filed": "2019-01-25 07:46 ET (before the open)",
+   "title": "AbbVie Inc. 8-K (Items 2.02, 9.01), exhibit 99.1: Q4 2018 results press release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115219000004/abbv-20181231xexhibit991.htm"
+  },
+  {
+   "id": "ABBV3",
+   "published": "2013-03-15",
+   "filed": "2013-03-15 15:05 ET (during the session)",
+   "title": "AbbVie Inc. Form 10-K for fiscal 2012 (Item 6 Selected Financial Data, Item 7 MD&A, Item 8 statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000104746913002827/a2213529z10-k.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-02-03",
+   "title": "Yahoo Finance daily prices, AbbVie Inc. common stock (NYSE: ABBV) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABBV/history",
+   "supports": "close $140.73 as traded on AS_OF, the 52-week range, realized vol, beta, the 9.1-yr ex-FY14 P/E distribution from the listing (2013-01-02)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2038 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-22"
+}

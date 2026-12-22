@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DOW  ·  Dow Inc.  ·  $48.21  ·  RETROSPECTIVE as of 2019-09-20
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: +0.80  [UNDERVALUED]
+  Point-in-time: 4 sources, latest published 2019-09-20; latest print Q2 2019 (2019-07-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Packaging & Specialty Pl  $  20.834  $20.834  $20.834    +0.000    +0.000
+    +12.5% revenues in FY2018
+  Industrial Intermediates  $  13.301  $13.301  $13.301    +0.000    +0.000
+    +19.3% revenues in FY2018
+  Performance Materials &   $   8.333  $ 8.333  $ 8.333    +0.000    +0.000
+    +8.8% revenues in FY2018
+  Corporate                 $   0.241  $ 0.241  $ 0.241    +0.000    +0.000
+    -25.6% revenues in FY2018
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  42.709  $42.709  $42.709    +0.000    +0.000
+  FY2019E = FY18 $49.604B × (1 − 13.9%: no FY19 revenue guide in numbers, Q2 2019 net sales as reported, applied to the year); split pro rata to FY2018 net sales by segment (the MD&A's segment results, Corporate included)
+  Q2 2019 (2019-07-25): net sales $11.014B -13.9%; local price n/r, volume n/r;
+  gross margin 14.47% (-311.3bp); pre-tax margin 1.95% (-632.8bp); EPS $0.10 vs $1.05
+  Activity: net sales $11,014M vs $12,789M; cost of sales $9,420M vs $10,540M; R&D and SG&A $630M vs $706M; income (loss) before income taxes $215M vs $1,059M; EPS GAAP, diluted; the release's own words: 'GAAP EPS from continuing operations was $0.10; Op. EPS¹ of $0.86.'
+  FY19: no revenue, EPS or margin guide in numbers (BASE takes Q2 2019 net sales growth as reported); the release's outlook is words: '“Looking ahead, we still see global growth, but the pace of that expansion has slowed, as buying patterns remain cautious due to ongoing trade and geopolitical ...'
+
+  FY2019E EPS check:  $42.709B × 7.6% pre-tax × (1−21.6%) ÷ 0.748B  =  $3.39  (FY2019E: no EPS guide, FY18's GAAP $3.80 stands)
+  FY2021E BEAR check: $42.709B × 7.6% ÷ 0.748B  =  $3.39  (scenario $3.80)
+  FY2021E BULL check: $42.709B × 8.0% ÷ 0.748B  =  $3.56  (scenario $2.82)
+  Every 1pp of pre-tax margin ≈ $0.45 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                   -42.0%  ≥-18.0%    ≥6.0%   ≥21.0%    -13.9%  ◦ BASE  ██░░
+  Local price and product mix        -20.0%   ≥-8.0%    ≥4.0%    ≥9.0%       n/r  ◦ BASE  ██░░
+  Volume                              +4.0%    ≥5.0%    ≥6.0%    ≥6.0%       n/r  ◦ BASE  ██░░
+  Gross margin change               -50.0bp  ≥-30.0bp   ≥0.0bp  ≥30.0bp  -311.3bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -3860.0bp  ≥-1830.0bp  ≥210.0bp  ≥1340.0bp  -632.8bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   1.24 / 4.00  (back-solved from $48 + 15% hurdle)
+  SCA adjustment:    +0.19  ·  EPP-distance adj +0.00  →  Adj composite 2.04  →  Gap +0.80  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 net sales (no prior year in the history); Q2 net sales -13.9%, gross margin 14.5%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.7x FY19E vs a 13.0x 120-trading-day median (34th percentile of its own range)  (+0.27 × 25%  =  +0.068)
+    ·  Growth vs own history: no FY19 revenue guide in numbers, Q2 2019 net sales as reported -13.9%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash and cash equivalents $2.4B (Q2 2019 release), dividend $2.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Net sales growth                    -13.9%    -42.0%  -28.1%  Prices and volumes fall with oil and …
+  Local price and product mix            n/r    -20.0%     n/r  Polyethylene and intermediates prices…
+  Volume                                 n/r     +4.0%     n/r  Demand and new capacity volumes stall
+  Gross margin change               -311.3bp   -50.0bp  +261.3bp  Feedstock costs outrun product prices
+  Pre-tax margin change             -632.8bp  -3860.0bp  -3227.2bp  Equity losses and charges as margins …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a mat…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$42  (model)  /  $43 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: net sales growth went from n/r (Q1 2019) to -13.9% (Q2 2019);
+  the bear case needs local price (n/r now) and the
+  pre-tax margin (-633bp now) to give way as well. Prices follow oil, feedstock and supply additions, and Dow's
+  equity affiliates (Sadara, the Kuwait joint ventures) swing with them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.80  (FY2019E: no EPS guide, FY18's GAAP $3.80 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2019 10.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $38/share
+  Current $48 vs Updated EPP $38:  +27%  moderate distance to floor
+  Bear $43 vs Updated EPP $38:  +13%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Net sales growth                           -18.0       -4.1   BASE floor (vs -14 now)
+  Local price and product mix                 -8.0        n/r   BASE floor (not reported now)
+  Volume                                       5.0        n/r   BASE floor (not reported now)
+  Gross margin change                        -30.0     +281.3   BASE floor (vs -311 now)
+  Pre-tax margin change                    -1830.0    -1197.2   BASE floor (vs -633 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.80 × (1+0.0%)² = $3.80
+  At 13x P/E (conservative):  $49/share
+  + Cumul. dividends (2yr):  +$5.77/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $49  (▲1 from $48)
+  Conservative total return:  +14% over 2yr  = +7%/yr
+
+  At 12.7x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2021E EPS of $3.26,
+  i.e. -7.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.44  –  $60.52  (at 39th pct of range)
+  Annual dividend:      $2.80/share  (yield 5.8%)
+  Realized vol (1yr):   36% annualized
+  Beta vs broad market: 1.39
+  1-sigma range (1yr):  $31  –  $65  ($48 ± 36%)
+  2-sigma range (1yr):  $14  –  $83
+  ────────────────────────────────────────────────────────────
+  Bear $43 requires:  ~0.3σ price move  (within normal vol range)
+  A materials science and chemicals producer with a 1.4 beta: the stock is +18% off its August
+  low while net sales growth went from n/r (Q1 2019) to -13.9% (Q2 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.80  11.4x  $     43    26.1%     72.2%   -46.2pp  Flat EPS (no EPS change in FY18-FY18 to measure: the 0% cap); P/E to its 10th pct
+  BASE        2.82  13.0x  $     37    55.2%     20.7%   +34.5pp  EPS -13.9%/yr (Q2 net sales + margin + buyback); P/E at its 120-trading-day median
+  BULL        2.82  13.9x  $     39    15.8%      5.9%    +9.9pp  EPS -13.9%/yr (no FY18-FY18 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       2.82  14.8x  $     42     3.0%      1.1%    +1.9pp  EPS -13.9%/yr (no 2-yr run in FY18-FY18: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $39  /  Market EV: $42  /  Current: $48
+  Conservative EV (2yr, ④): $49 + $5.77 divs = $55 total value
+  Downside (→ Bear $43): 10.8%   Upside (→ Bull $39): -19.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $48 the market needs $64 in two years —
+  above the BULL case. That is a market composite of 1.24 against a model
+  read of 2.04: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +27%    +0.80  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +27%    +0.86  UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +27%    +1.04  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +27%    +1.04  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +27%    +0.98  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +27%    +1.10  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx      -2%    +1.00  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +27%    +0.80  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2019 release — the next read on net sales (-13.9% now) and local price (n/r now)
+  (2) Margins — gross -311.3bp and pre-tax -632.8bp in Q2 2019: feedstock costs, product prices, equity earnings and charges
+  (3) The FY19 outlook — no FY19 revenue guide in numbers, Q2 2019 net sales as reported
+  (4) Volume and price — volume n/r and local price n/r in Q2 2019 (the release compares with a pro forma year-ago quarter: not used): demand against the price cycle
+  (5) Capital return at 13x — a $2.80 dividend a year; share repurchases reach BASE through the diluted share count: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $38  |  ADD below ~$31  |  TRIM above $39
+════════════════════════════════════════════════════════════════════════
+

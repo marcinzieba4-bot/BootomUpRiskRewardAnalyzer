@@ -1,0 +1,209 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PYPL",
+ "company": "PayPal Holdings, Inc.",
+ "as_of": "2018-10-26",
+ "price_date": "2018-10-26",
+ "price": 83.37,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); digital payments signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY17 filing (PY4): PayPal 'is a leading technology platform and digital payments company that enables digital and mobile payments on behalf of consumers and merchants worldwide.' Risk factor: 'Substantial and increasingly intense competition worldwide in the global payments industry may harm our business.' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it), so the watch list is empty; the FY17 10-K names cloud computing only among its own suppliers ('including data center facilities and cloud computing.'; text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY17 filing (PY4): PayPal 'is a leading technology platform and digital payments company that enables digital and mobile payments on behalf of consumers and merchants worldwide.' Risk factor: 'Substantial and increasingly intense competition worldwide in the global payments industry may harm our business.' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it), so the watch list is empty; the FY17 10-K names cloud computing only among its own suppliers ('including data center facilities and cloud computing.'; text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.09x; +78% to EPP floor; model-vs-market gap -0.96; conservative 2yr -12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.09,
+  "ratio_b_fmt": "1.09x",
+  "epp": 46.76,
+  "epp_gap_pct": 78.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": -0.086,
+  "adj_composite": 2.164,
+  "market_composite": 3.12,
+  "adj_gap": -0.96,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -11.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.67,
+    "pe": 29.3,
+    "price": 49,
+    "desc": "EPS +0.0%/yr (worst year FY15-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.18,
+    "pe": 35.9,
+    "price": 78,
+    "desc": "EPS +14.3%/yr (Q4 guide (FXN) + margin + buyback); P/E at its 3.3-yr median"
+   },
+   "BULL": {
+    "eps": 2.45,
+    "pe": 46.9,
+    "price": 115,
+    "desc": "EPS +21.2%/yr (FY15-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.45,
+    "pe": 51.0,
+    "price": 125,
+    "desc": "EPS +21.2%/yr (best 2-yr run FY15-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 7.64,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -1.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 61.0,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 78.3,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "PYPL (retrospective, 2018-10-26) ◎ ACCUMULATE — Ratio B 1.09x (41.2% downside to Bear $49 / +37.9% upside to Bull $115) | Adj composite 2.16 vs market 3.12: gap -0.96 [OVERVALUED] | +78% above the EPP floor $47 (28x FY18E $1.67) | Conservative 2-yr case: -11.5% total (-5.8%/yr) | At 49.9x FY18E the 15% hurdle price $110 sits between the BASE and BULL cases; total payment volume +24.1% and active accounts +15.4% in Q3 2018, forward revenues +13-15% (Q4 2018 revenue guide, FX-neutral); no theme in the registry is live for a digital payments platform on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PY4",
+   "published": "2018-02-08",
+   "filed": "2018-02-07 16:32 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391718000029/pypl201710-k.htm"
+  },
+  {
+   "id": "PY19",
+   "published": "2018-02-01",
+   "filed": "2018-01-31 16:32 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q4 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391718000018/exhibit991prq42017pypl.htm"
+  },
+  {
+   "id": "PY20",
+   "published": "2018-04-26",
+   "filed": "2018-04-25 16:24 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q1 2018 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391718000094/exhibit991prq12018pypl.htm"
+  },
+  {
+   "id": "PY21",
+   "published": "2018-07-26",
+   "filed": "2018-07-25 16:21 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q2 2018 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391718000169/exhibit991prq22018pypl.htm"
+  },
+  {
+   "id": "PY22",
+   "published": "2018-10-19",
+   "filed": "2018-10-18 16:26 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q3 2018 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391718000200/exhibit991prq32018pypl.htm"
+  },
+  {
+   "id": "PY2",
+   "published": "2016-02-12",
+   "filed": "2016-02-11 16:44 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000113/pypl201510-k.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-10-26",
+   "title": "Yahoo Finance daily prices, PayPal Holdings, Inc. common stock (NASDAQ: PYPL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PYPL/history",
+   "supports": "close $83.37 as traded on AS_OF, the 52-week range, realized vol, beta, the 3.3-yr P/E distribution from the listing (2015-07-20; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

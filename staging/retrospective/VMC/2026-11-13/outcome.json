@@ -1,0 +1,32 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "VMC",
+ "as_of": "2026-11-13",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (VMC, benchmark SPY)",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-11-27",
+   "price": 295.05
+  },
+  "low": {
+   "date": "2026-11-20",
+   "price": 270.87
+  },
+  "max_drawdown_pct": -3.2,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Vulcan: aggregates quasi-monopoly; infrastructure funding",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

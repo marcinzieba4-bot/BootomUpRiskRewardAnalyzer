@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AXP  ·  American Express Company  ·  $94.85  ·  RETROSPECTIVE as of 2014-06-13
+  Signal: ✕ AVOID   Ratio B: 4.03x   Adj gap: -0.60  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2014-06-13; latest print Q1 2014 (Apr 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Discount revenue              $ 19.44  $19.44  $21.69    +0.00    +2.25
+    +5.4% revenue in FY13
+  Net card fees                 $  2.74  $ 2.74  $ 3.05    +0.00    +0.31
+    +5.0% revenue in FY13
+  Other revenues net of intere  $ 12.11  $12.11  $13.51    +0.00    +1.40
+    +3.0% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 34.29  $34.29  $38.25    +0.00    +3.96
+  FY2014E = FY13 $32.974B × (1 + 4.0%: the Q1 2014 revenue growth (no Q2 2014 guide), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 revenues by component (discount revenue, net card fees, the rest of total revenues net of interest expense; FY13 growth)
+  Q1 2014 (Apr 17): revenues net of interest expense $8.199B +4.0% YoY (-4.1% QoQ); card billed business $238.1B +6.1%;
+  provisions 5.92% of revenues (+63.7bp); expenses -0.9%; pre-tax margin 26.93% (+270.7bp); EPS $1.33 vs $1.15
+  Revenue: revenues net of interest expense $8,199M vs $7,881M a year earlier, $8,547M the quarter before (the release's five-quarter statement of income); card billed business $238.1B vs $224.5B; provisions for losses $485M vs $416M (5.92% of revenues); diluted EPS (no discontinued operations) $1.33 vs $1.15, GAAP; diluted shares 1,067M; expenses $5,506M vs $5,556M
+  Q2 2014: no revenue or margin guide in numbers in any filing (billed business growth and write-off rates are components; the long-term targets of at least 8% revenue growth and 12-15% EPS growth 'on average and over time' are words); the latest quarter's revenue growth stands in (the UNP rule); FY2014E: no EPS guide in numbers, FY13's $4.91 stands
+
+  FY2014E EPS check:  $34.290B × 23.9% pre-tax × (1−32.1%) ÷ 1.067B  =  $5.22  (FY2014E: no EPS guide in numbers, FY13's $4.91 stands)
+  FY2016E BEAR check: $34.290B × 23.9% ÷ 1.028B  =  $5.42  (scenario $1.91)
+  FY2016E BULL check: $38.250B × 24.3% ÷ 1.028B  =  $6.15  (scenario $6.01)
+  Every 1pp of pre-tax margin ≈ $0.218 EPS ≈ $3.60/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (net of interest)      -18.0%    ≥-5.0%     ≥9.0%    ≥13.0%     +4.0%  ◦ BASE  ██░░
+  Card billed business growth           -12.0%     ≥0.0%    ≥13.0%    ≥18.0%     +6.1%  ◦ BASE  ██░░
+  Provisions / revenue change         +910.0bp  ≤430.0bp  ≤-50.0bp  ≤-290.0bp   +63.7bp  ◦ BASE  ██░░
+  Expense growth less revenue          +14.0pp    ≤7.0pp    ≤1.0pp  ≤-10.0pp    -4.9pp  ▲ BULL  ███░
+  Pre-tax margin change               -1910.0bp  ≥-940.0bp   ≥30.0bp  ≥860.0bp  +270.7bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.72 / 4.00  (back-solved from $94.85 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 2.12  →  Gap -0.60  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +4.5%, card billed business $952.4B (+7.2%); Q1 billed business +6.1%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.3x FY14E vs a 16.5x 10-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    -  Growth vs own history: Q1 2014 revenue growth (no Q2 2014 guide) +4% vs a 8.6% 9-yr median  (-0.46 × 20%  =  -0.092)
+    +  Provisions for losses 5.9% of revenues in Q1 2014 (+64bp YoY), pre-tax margin 26.9%, dividend $1.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth (net of interest)       +4.0%    -18.0%  -22.0%  Discount revenue and lending income f…
+  Card billed business growth            +6.1%    -12.0%  -18.1%  Cardmembers spend less
+  Provisions / revenue change          +63.7bp  +910.0bp  +846.3bp  Write-offs and reserves rise
+  Expense growth less revenue           -4.9pp   +14.0pp  +18.9pp  Expenses do not fall with revenue
+  Pre-tax margin change               +270.7bp  -1910.0bp  -2180.7bp  Expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$44.57  (model)  /  $21.77 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +5.0% (Q4 2013) to +4.0% YoY (Q1 2014), -4.1% on the quarter before;
+  the bear case needs card billed business (+6.1% YoY now) shrinking
+  and provisions (+64bp of revenue YoY) rising with it. Slower card spending shows up in billed business and discount revenue first;
+  the bear needs credit losses in the provisions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.91  (FY2014E: no EPS guide in numbers, FY13's $4.91 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2004 24.3x, 2005 19.8x, 2006 17.4x, 2007 14.8x, 2008 7.0x, 2009 6.7x, 2010 11.0x, 2011 10.4x, 2012 11.0x, 2013 12.0x, 2014 16.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $58.92/share
+  Current $94.85 vs Updated EPP $58.92:  +61%  ⚠ far above floor — large drawdown room
+  Bear $21.77 vs Updated EPP $58.92:  -63%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth (net of interest)              -5.0       -9.0   BASE floor (vs +4 now)
+  Card billed business growth                    0.0       -6.1   BASE floor (vs +6 now)
+  Provisions / revenue change                  430.0     +366.3   BASE floor (vs +64 now)
+  Expense growth less revenue                    7.0      +11.9   BASE floor (vs -5 now)
+  Pre-tax margin change                       -940.0    -1210.7   BASE floor (vs +271 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.91 × (1+3.9%)² = $5.30
+  At 16x P/E (conservative):  $84.74/share
+  + Cumul. dividends (2yr):  +$2.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $84.74  (▼10.11 from $94.85)
+  Conservative total return:  -8% over 2yr  = -4%/yr
+
+  3.9% EPS growth is what is left once the premium multiple (19.3x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2016E EPS of $5.79,
+  i.e. 8.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $71.47  –  $95.88  (at 96th pct of range)
+  Annual dividend:      $1.04/share  (yield 1.1%)
+  Realized vol:         19% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.27
+  1-sigma range (1yr):  $77.21  –  $112.49  ($94.85 ± 19%)
+  2-sigma range (1yr):  $59.57  –  $130.13
+  ────────────────────────────────────────────────────────────
+  Bear $21.77 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  A card issuer whose earnings follow spending and credit: the stock is +32% off its August
+  low (52 weeks) while revenue went from +5.0% (Q4 2013) to +4.0% YoY (Q1 2014), -4.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.91   11.4x  $  21.77    12.9%      5.7%    +7.3pp  EPS -37.7%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        5.50   16.5x  $  90.75    45.2%     19.8%   +25.4pp  EPS +5.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        6.01   18.8x  $ 112.99    35.2%     62.6%   -27.4pp  EPS +10.6%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.04   23.0x  $ 299.92     6.6%     11.8%    -5.2pp  EPS +63.0%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $103.55  /  Market EV: $125.51  /  Current: $94.85
+  Conservative EV (2yr, ④): $84.74 + $2.14 divs = $86.88 total value
+  Downside (→ Bear $21.77): 77.0%   Upside (→ Bull $112.99): 19.1%   Ratio B 4.03x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $94.85 the market needs $125.44 in two years —
+  above the BULL case. That is a market composite of 2.72 against a model
+  read of 2.12: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.03x     +61%    -0.60  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.63x     +61%    -0.21  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    17.22x     +61%    -0.87  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.36x     +61%    -0.52  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.99x     +61%    -0.66  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.03x     +61%    -0.30  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.03x     +29%    -0.50  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.03x     +61%    -0.38  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 print (the quarter ends in June) — revenue against the Q1 2014 revenue growth (no Q2 2014 guide): +4% YoY
+  (2) Card billed business — $238.1B in Q1 2014 (+6.1% YoY): discount revenue follows it
+  (3) A Q2 2014 revenue guide — none: American Express gives no revenue or margin outlook in numbers in any filing; card billed business and the write-off rates in each release track spending and credit
+  (4) Credit — provisions for losses 5.9% of revenues in Q1 2014 (+64bp YoY): the cost of the lending book
+  (5) Capital at 19x — dividend $0.26 a quarter: 'The dividend was raised to $0.26 per common share, from $0.23, payable on August 8, 2014 to shareholders of record on July 11, 2014.' (8-K of 2014-05-13, the first filing that states it as declared; the capital plan 8-K of 2014-03-26 is an intention)
+  ✕ AVOID  |  EPP floor $58.92  |  ADD below ~$77.14  |  TRIM above $112.99
+════════════════════════════════════════════════════════════════════════
+

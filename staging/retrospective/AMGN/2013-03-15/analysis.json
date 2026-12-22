@@ -1,0 +1,239 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2013-03-15",
+ "price_date": "2013-03-15",
+ "price": 91.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a global biotechnology pioneer that discovers, develops, manufactures and delivers innovative human therapeutics.' (FY2012 10-K); 'We operate in one business segment: human therapeutics.' (FY2012 10-K); 'Our sales depend on coverage and reimbursement from third-party payers.' (FY2012 10-K); 'Over the next several years, certain of the existing patents on our principal products will expire, and we expect to face increasing competition thereafter, including from biosimilars.' (FY2012 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a drug maker, and no Amgen 10-K to this date names cloud computing), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a global biotechnology pioneer that discovers, develops, manufactures and delivers innovative human therapeutics.' (FY2012 10-K); 'We operate in one business segment: human therapeutics.' (FY2012 10-K); 'Our sales depend on coverage and reimbursement from third-party payers.' (FY2012 10-K); 'Over the next several years, certain of the existing patents on our principal products will expire, and we expect to face increasing competition thereafter, including from biosimilars.' (FY2012 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a drug maker, and no Amgen 10-K to this date names cloud computing), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.26x; +16% to EPP floor; model-vs-market gap +0.36; conservative 2yr +40%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.26,
+  "ratio_b_fmt": "0.26x",
+  "epp": 79.32,
+  "epp_gap_pct": 15.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.85,
+  "sca": 0.189,
+  "adj_composite": 2.039,
+  "market_composite": 1.68,
+  "adj_gap": 0.36,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 39.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.38,
+    "pe": 11.6,
+    "price": 51,
+    "desc": "EPS -18.6%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.06,
+    "pe": 16.0,
+    "price": 129,
+    "desc": "EPS +10.4%/yr (FY13 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.6,
+    "pe": 29.0,
+    "price": 249,
+    "desc": "EPS +14.1%/yr (FY03-FY12 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.34,
+    "pe": 34.4,
+    "price": 390,
+    "desc": "EPS +31.0%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.93,
+   "epp_gap_pct": 15.7,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 39.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -7.4,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 15.7,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 39.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "AMGN (retrospective, 2013-03-15) ◉ BUY — Ratio B 0.26x (44.5% downside to Bear $51 / +171.2% upside to Bull $249) | Adj composite 2.04 vs market 1.68: gap +0.36 [MODESTLY UNDERVALUED] | +16% above the EPP floor $79 (12x FY13E $6.61) | Conservative 2-yr case: +39.6% total (+19.8%/yr) | At 13.9x FY13E the 15% hurdle price $121 sits at or below the BASE case; U.S. product sales +10.2% in Q4 2012, forward revenues +3.1-5.4% (FY13 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM8",
+   "published": "2006-03-13",
+   "filed": "2006-03-10 16:58 ET, after the close",
+   "title": "Amgen FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000110465906015851/a06-5805_110k.htm",
+   "supports": "rule T: geographic note (revenues by location), statement of operations"
+  },
+  {
+   "id": "AM9",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:07 ET, after the close",
+   "title": "Amgen FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507042586/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM20",
+   "published": "2008-02-28",
+   "filed": "2008-02-27 20:55 ET, after the close",
+   "title": "Amgen FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312508040431/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM30",
+   "published": "2009-03-02",
+   "filed": "2009-02-27 16:46 ET, after the close",
+   "title": "Amgen FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312509041091/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM36",
+   "published": "2010-03-01",
+   "filed": "2010-03-01 13:04 ET, during the session",
+   "title": "Amgen FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312510044311/d10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A"
+  },
+  {
+   "id": "AM41",
+   "published": "2011-02-28",
+   "filed": "2011-02-25 16:38 ET, after the close",
+   "title": "Amgen FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000095012311018800/v57113e10vk.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A"
+  },
+  {
+   "id": "AM46",
+   "published": "2012-02-29",
+   "filed": "2012-02-29 06:02 ET, before the open",
+   "title": "Amgen FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312512086670/d241420d10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.36 declared in December 2011"
+  },
+  {
+   "id": "AM51",
+   "published": "2013-02-28",
+   "filed": "2013-02-27 16:18 ET, after the close",
+   "title": "Amgen FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000144530513000364/amgn-12312012x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.47 declared in December 2012"
+  },
+  {
+   "id": "AM50",
+   "published": "2013-01-24",
+   "filed": "2013-01-23 16:17 ET, after the close",
+   "title": "Amgen Q4 2012 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312513020738/d474241dex991.htm",
+   "supports": "Q4 2012: statement of operations (total revenues $4,421M vs $3,973M, product sales $4,337M, cost of sales $852M, income before income taxes $923M, GAAP diluted EPS $1.01), product sales by U.S. and international, the full year 2012 (EPS $5.52); FY2013 guide: GAAP EPS $6.46-6.76, adjusted EPS $6.85-7.15, total revenue $17.8-18.2B; the quarterly dividend $0.47"
+  },
+  {
+   "id": "W0",
+   "published": "2013-03-15",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $91.81 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

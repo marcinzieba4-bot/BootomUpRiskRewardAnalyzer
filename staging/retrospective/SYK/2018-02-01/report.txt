@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SYK  ·  Stryker Corporation  ·  $164.78  ·  RETROSPECTIVE as of 2018-02-01
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.72  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2018-02-01; latest print Q4 2017 (released January 30, 2018 after the close (conference call 4:30 p.m. ET))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Orthopaedics              $     5.2  $   5.2  $   6.0      +0.0      +0.8
+    +4.7% revenues in 2016
+  MedSurg                   $     5.8  $   5.8  $   6.7      +0.0      +0.9
+    +25.6% revenues in 2016
+  Neurotechnology and Spin  $     2.4  $   2.4  $   2.7      +0.0      +0.3
+    +9.9% revenues in 2016
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.4  $  13.4  $  15.4      +0.0      +2.0
+  FY2018E = FY17 $12.44B × (1 + 7.3%: FY18 organic sales guide midpoint + the FY18 currency effect +1% (Q4 2017 release), applied to FY17 net sales); split pro rata to 2016 net sales by segment (Orthopaedics, MedSurg, Neurotechnology and Spine)
+  Q4 2017 (released January 30, 2018 after the close (conference call 4:30 p.m. ET)): net sales $3.47B +9.9%; constant currency +8.7%, Orthopaedic Implants n/r constant currency;
+  gross margin 64.51% (-157.0bp); EPS $(0.66) vs $1.34 (-149.3%), diluted EPS as reported (the year-ago quarter as this release shows it); the release's adjusted figure also excludes the amortization of intangible assets, which recurs, so it is not used (from 2014); the quarter is a loss; Orthopaedic Implants is not reported from Q1 2011 (three segments; Reconstructive renamed Orthopaedics in December 2014), so that signal is n/r
+  Activity: Q4 2017 constant-currency net sales +8.7%, Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine); Reconstructive renamed Orthopaedics in December 2014, net sales +9.9% as reported
+  FY18 guide (Q4 2017 release): EPS $5.85-6.10 (GAAP: the release's reconciliation of expected net earnings per diluted share ('Expected - Reported'), one-offs in as published); adjusted EPS $7.07-7.17 (Q4 2017 release; adjusted diluted EPS that also excludes the amortization of intangible assets, which recurs: no field (the SPGI and HON reading, `eps_guide_amort`); guide line only); organic net sales +6-6.5% (organic (constant currency without acquisitions): the release's only sales range, read as the year's sales guide (the MMM organic rule)); currency effect +1% (bridge only); no margin guide
+
+  FY2018E EPS check:  $13.4B × 16.6% pre-tax × (1−50.6%) ÷ 0.381B  =  $2.88  (FY2018E: the Q4 2017 release's $5.85-6.10 a diluted share (GAAP: the release's reconciliation of expected net earnings per diluted share ('Expected - Reported'), one-offs in as published), midpoint = $5.975)
+  FY2020E BEAR check: $13.4B × 16.6% ÷ 0.374B  =  $2.94  (scenario $5.97)
+  FY2020E BULL check: $15.4B × 17.0% ÷ 0.374B  =  $3.46  (scenario $6.86)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Constant-currency sales growth      +7.0%   ≥11.0%   ≥15.0%   ≥90.0%     +8.7%  ⚠ BEAR  █░░░
+  EPS growth (adjusted)               +4.0%   ≥13.0%   ≥21.0%   ≥36.0%   -149.3%  ⚠ BEAR  █░░░
+  Sales growth                        +1.0%    ≥8.0%   ≥14.0%   ≥91.0%     +9.9%  ◦ BASE  ██░░
+  Gross margin chg                  -370.0bp  ≥-150.0bp  ≥70.0bp  ≥450.0bp  -157.0bp  ⚠ BEAR  █░░░
+  Ortho Implants growth (cc)          +3.0%    ≥8.0%   ≥13.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $165 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.20  →  Adj composite 1.21  →  Gap -2.72  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales +9.9%, constant currency +9.8%; Q4 constant currency +8.7%, gross margin 64.51% (-157bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.6x FY18E vs a 16.2x 10-yr ex-FY14 ex-FY17 median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY18 organic sales guide +6-6.5% vs a 8.1% 10-yr median  (-0.18 × 20%  =  -0.036)
+    +  FY16 free cash flow $1.32B (operating cash flow $1.812B less capital spending $0.490B), dividend $1.70 a year, a quarterly dividend of $0.425 declared for the next quarter; $13.0 million of common stock repurchased in 2016  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Constant-currency sales growth       +8.7%     +7.0%   -1.7%  Procedures deferred and capital budge…
+  EPS growth (adjusted)              -149.3%     +4.0%  +153.3%  Sales slow faster than costs are cut
+  Sales growth                         +9.9%     +1.0%   -8.9%  Slower volumes and a stronger dollar
+  Gross margin chg                  -157.0bp  -370.0bp  -213.0bp  Pricing pressure and mix erode margins
+  Ortho Implants growth (cc)             n/r     +3.0%     n/r  Implant pricing and elective volumes …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers medic…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$91  (model)  /  $78 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Constant-currency sales growth went from +5.8% (Q3 2017) to +8.7% (Q4 2017);
+  the bear case needs EPS (-149.3% now) and sales
+  (+9.9% now) to give way as well. Three segments, implants for elective and trauma procedures, equipment bought
+  from hospital capital budgets, and neurotechnology and spine; the bear needs all three to slow.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.97  (FY2018E: the Q4 2017 release's $5.85-6.10 a diluted share (GAAP: the release's reconciliation of expected net earnings per diluted share ('Expected - Reported'), one-offs in as published), midpoint = $5.975)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2008 12.9x, 2009 10.6x, 2010 12.9x, 2011 11.8x, 2012 12.2x, 2013 13.2x, 2015 23.8x, 2016 20.1x, 2018 26.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $72/share
+  Current $165 vs Updated EPP $72:  +130%  ⚠ far above floor — large drawdown room
+  Bear $78 vs Updated EPP $72:  +9%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Constant-currency sales growth              11.0       +2.3   BASE floor (vs +9 now)
+  EPS growth (adjusted)                       13.0     +162.3   BASE floor (vs -149 now)
+  Sales growth                                 8.0       -1.9   BASE floor (vs +10 now)
+  Gross margin chg                          -150.0       +7.0   BASE floor (vs -157 now)
+  Ortho Implants growth (cc)                   8.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.97 × (1+5.2%)² = $6.61
+  At 16x P/E (conservative):  $106/share
+  + Cumul. dividends (2yr):  +$3.50/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $106  (▼59 from $165)
+  Conservative total return:  -34% over 2yr  = -17%/yr
+
+  5.2% EPS growth is what is left once the premium multiple (27.6x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2020E EPS of $10.08,
+  i.e. 29.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $121.86  –  $170.00  (at 89th pct of range)
+  Annual dividend:      $1.70/share  (yield 1.0%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 1.00
+  1-sigma range (1yr):  $140  –  $190  ($165 ± 15%)
+  2-sigma range (1yr):  $114  –  $215
+  ────────────────────────────────────────────────────────────
+  Bear $78 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  A medical technology company with a 1.0 beta: the stock is +35% off its February
+  low while Constant-currency sales growth went from +5.8% (Q3 2017) to +8.7% (Q4 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.97  13.0x  $     78    57.2%      1.2%   +56.0pp  EPS +0.0%/yr (worst year FY07-FY16 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE        6.86  16.2x  $    111    31.9%      4.3%   +27.6pp  EPS +7.2%/yr (FY18 organic guide + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY17 median
+  BULL        6.86  23.7x  $    163     9.1%     15.0%    -5.9pp  EPS +7.2%/yr (FY07-FY16 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.53  25.9x  $    195     1.7%     79.5%   -77.7pp  EPS +12.3%/yr (best 2-yr run FY07-FY16 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $98  /  Market EV: $185  /  Current: $165
+  Conservative EV (2yr, ④): $106 + $3.50 divs = $109 total value
+  Downside (→ Bear $78): 52.7%   Upside (→ Bull $163): -1.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $165 the market needs $218 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 1.21: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +130%    -2.72  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.26x    +130%    -2.56  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +130%    -2.54  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         38.19x    +130%    -2.54  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +130%    -2.56  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +130%    -2.42  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +84%    -2.62  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +130%    -2.72  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 print — the next read on constant-currency sales (+8.7% now) and Orthopaedic Implants (n/r now)
+  (2) Margins — gross -157.0bp in Q4 2017: pricing, mix and the cost of compliance
+  (3) The FY18 outlook — EPS $5.85-6.10 (Q4 2017 release, GAAP: the release's reconciliation of expected net earnings per diluted share ('Expected - Reported'), one-offs in as published)
+  (4) FY18 organic sales guide +6-6.5% (Q4 2017 release)
+  (5) Capital return at 28x — a quarterly dividend of $0.425 declared for the next quarter; $13.0 million of common stock repurchased in 2016: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $72  |  ADD below ~$94  |  TRIM above $163
+════════════════════════════════════════════════════════════════════════
+

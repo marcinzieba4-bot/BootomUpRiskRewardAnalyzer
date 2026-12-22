@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $355.21  ·  RETROSPECTIVE as of 2018-07-27
+  Signal: ◎ ACCUMULATE   Ratio B: 0.84x   Adj gap: +0.01  [FAIRLY VALUED]
+  Point-in-time: 9 sources, latest published 2018-07-27; latest print Q2 2018 (Jul 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $ 15.62  $15.62  $25.18    +0.00    +9.56
+    +32.4% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 15.62  $15.62  $25.18    +0.00    +9.56
+  FY2018E = FY17 $11.693B × (1 + 33.6%: the Q3 2018 revenue guide (Q2 2018 letter), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 revenues (FY2017 10-K: one line, membership fees), growth on the year before
+  Q2 2018 (Jul 16): revenue $3.907B +40.3% YoY (+5.6% QoQ); subscribers 130.140M +25.2%; churn n/r% (n/rbp); SAC $n/r n/r%;
+  gross margin 41.39% (+968.9bp); operating margin 11.83% (+724.1bp); EPS $0.85 vs $0.15
+  Revenue: revenues $3,907.3M vs $2,785.5M a year earlier, $3,700.9M the quarter before (the statement of operations); global streaming members 130.14M at the quarter end vs 103.95M a year earlier (global streaming members at the quarter end: the 'Total Memberships' row of the letter's summary table under 'Total Streaming', against the year-ago quarter's column of the same table (the company's own count of memberships, paid and free trials, as read from the Q1 2014 letter; DVD-only members are outside it; the table's 'Paid Memberships' row beside it is unused)); churn and subscriber acquisition cost: not reported from Q1 2012 (n/r: 'in 2012, we will cease providing gross subscriber additions, subscriber acquisition costs, and churn', the Q4 2010 letter); GAAP diluted EPS $0.85 vs $0.15; the letter's non-GAAP measures are free cash flow and EBITDA, no EPS; GAAP is used; diluted shares 451.6M; gross margin: revenues less cost of revenues (the statement prints cost of revenues in one line and no gross profit row, as from Q4 2012)
+  Q3 2018 outlook: Q3 2018 revenue $3,988M ('Total (Including DVD): Revenue 3,988 in the Q3'18 Forecast column') against Q3 2017's $2,984.9M: +33.6% YoY; display only: Q3 2018 forecast: operating margin 10.5%, net income $307M, diluted EPS $0.68 (the quarter's figures, display only); the letter's internal forecast, a point (a one-value guide, the PYPL rule): 'This is our raw internal best-guess forecast, so we should land above it sometimes and below it sometimes.' (the Q4 2013 letter); FY18 guide (Q4 2017 letter, Q1 2018 letter, Q2 2018 letter): no FY18 EPS range in numbers yet; no FY18 revenue range in numbers; no FY2018 EPS or revenue range; the operating margin target in numbers; operating margin 10-11%, midpoint 10.5% ('For the full year 2018, current F/X rates have pushed our expectations on operating margin to be near the lower end of our 10-11% target range. (Q2 2018 letter)'): a guided step from FY17's 7.17%
+
+  FY2018E EPS check:  $15.620B × 4.2% pre-tax × (1−-15.2%) ÷ 0.452B  =  $1.65  (FY2018E: no numeric EPS guide yet, FY17's $1.25 stands)
+  FY2020E BEAR check: $15.620B × 4.2% ÷ 0.453B  =  $1.65  (scenario $0.01)
+  FY2020E BULL check: $25.180B × 4.5% ÷ 0.453B  =  $2.91  (scenario $3.41)
+  Every 1pp of pre-tax margin ≈ $0.398 EPS ≈ $45.94/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%    +25.2%  ⚠ BEAR  █░░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp       n/r  ◦ BASE  ██░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp  +968.9bp  ▲ BULL  ███░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%       n/r  ◦ BASE  ██░░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp  +333.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   1.74 / 4.00  (back-solved from $355.21 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.75  →  Gap +0.01  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenues +32.4%, subscribers +25.4%, gross margin 34.5%; Q2 subscribers 130.14M +25.2% YoY, churn n/r  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 284.2x FY18E vs a 115.3x 10-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2018 revenue guide (Q2 2018 letter) +33.6% vs a 25.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and short-term investments $3.906B (Q2 2018), the senior notes of the earlier debt 8-K filings (5.375% due 2021 to 4.875% due 2028, with €1.3 billion of 3.625% notes due 2027) and $1.9 billion of 5.875% Senior Notes due 2028 (sold under the purchase agreement of 2018-04-23); a $500 million unsecured revolving credit facility, FY17 free cash flow $-2.020B (the company's free cash flow (its reconciliation in Item 6)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                     +25.2%    +29.0%   +3.8%  Net additions slow: fewer sign-ups or…
+  Churn change                             n/r   +20.0bp     n/r  More subscribers cancel each month: c…
+  Gross margin change                 +968.9bp  -860.0bp  -1828.9bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost              n/r    +26.0%     n/r  Each gross addition costs more marketing
+  Operating margin change             +333.0bp  -3310.0bp  -3643.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$196.66  (model)  /  $0.22 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: revenue went from +40.4% (Q1 2018) to +40.3% YoY (Q2 2018), +5.6% on the quarter before;
+  the bear case needs subscriber growth (+25.2% YoY now) and the operating
+  margin (+724.1bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.25  (FY2018E: no numeric EPS guide yet, FY17's $1.25 stands)
+  Min viable P/E at panic:          72x  [median of calendar-year P/E lows: 2008 13.6x, 2009 14.9x, 2010 16.6x, 2011 15.5x, 2012 192.1x, 2013 50.6x, 2014 72.4x, 2015 162.7x, 2016 192.5x, 2017 102.0x, 2018 160.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $90.00/share
+  Current $355.21 vs Updated EPP $90.00:  +295%  ⚠ far above floor — large drawdown room
+  Bear $0.22 vs Updated EPP $90.00:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0      +25.8   BASE floor (vs +25 now)
+  Churn change                                 -10.0        n/r   BASE floor (vs n/r now)
+  Gross margin change                         -210.0    -1178.9   BASE floor (vs +969 now)
+  Subscriber acquisition cost                   13.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -340.0     -673.0   BASE floor (vs +333 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.25 × (1+63.1%)² = $3.33
+  At 115x P/E (conservative):  $382.59/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $382.59  (▲27.38 from $355.21)
+  Conservative total return:  +8% over 2yr  = +4%/yr
+
+  63.1% EPS growth is what is left once the premium multiple (284.2x)
+  mean-reverts to 115x. Breakeven at 115x needs FY2020E EPS of $3.09,
+  i.e. 57.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $164.23  –  $423.21  (at 74th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         35% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.60
+  1-sigma range (1yr):  $229.47  –  $480.95  ($355.21 ± 35%)
+  2-sigma range (1yr):  $103.72  –  $606.70
+  ────────────────────────────────────────────────────────────
+  Bear $0.22 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A subscription rental service priced on its growth: the stock is +114% off its August
+  low (52 weeks) while revenue went from +40.4% (Q1 2018) to +40.3% YoY (Q2 2018), +5.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.01   21.7x  $   0.22    20.2%     33.7%   -13.5pp  EPS -93.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        3.41  115.3x  $ 393.17    59.6%     49.5%   +10.1pp  EPS +65.1%/yr (Q3 2018 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.41  228.6x  $ 779.53    17.1%     14.2%    +2.9pp  EPS +65.1%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      19.38  317.3x  $6,149.27     3.2%      2.7%    +0.5pp  EPS +293.7%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $565.39  /  Market EV: $469.50  /  Current: $355.21
+  Conservative EV (2yr, ④): $382.59 + $0.00 divs = $382.59 total value
+  Downside (→ Bear $0.22): 99.9%   Upside (→ Bull $779.53): 119.5%   Ratio B 0.84x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $355.21 the market needs $469.77 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.74 against a model
+  read of 1.75: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.84x    +295%    +0.01  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.49x    +295%    +0.34  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     9.35x    +295%    -0.50  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.79x    +295%    +0.04  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.89x    +295%    -0.02  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.84x    +295%    +0.31  MODESTLY UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.84x    +279%    +0.01  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.84x    +295%    +0.08  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2018 print (October) — revenue against the Q3 2018 revenue guide (Q2 2018 letter): +33.6% YoY
+  (2) Streaming members — 130.14M in Q2 2018 (+25.2% YoY, global streaming members): churn is not reported from 2012, so member growth carries the story
+  (3) A numeric FY18 EPS guide — none yet
+  (4) Operating margin — 11.83% in Q2 2018 (+724bp YoY): subscriber acquisition cost and churn are no longer reported, so the margin carries the cost of growth
+  (5) Capital structure at 284x — no repurchase: the FY2017 10-K names no repurchase program (the 2010 program expired at the end of 2012); no dividend
+  ◎ ACCUMULATE  |  EPP floor $90.00  |  ADD below ~$334.19  |  TRIM above $779.53
+════════════════════════════════════════════════════════════════════════
+

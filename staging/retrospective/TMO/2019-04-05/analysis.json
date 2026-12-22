@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TMO",
+ "company": "Thermo Fisher Scientific Inc.",
+ "as_of": "2019-04-05",
+ "price_date": "2019-04-05",
+ "price": 276.49,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); life-science tools signals with Thermo Fisher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our mission is to enable our customers to make the world healthier, cleaner and safer.' The capital spending risk factor: 'Demand for some of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities, available resources and product and economic cycles, have a significant effect on the capital spending policies of these entities.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a life-science tools company), so the watch list is empty; the FY2018 10-K names cloud only for a business Thermo Fisher acquired ('a North America-based provider of cloud-based platforms supporting scientific data management', Core Informatics, 2017): a provider of cloud software, not the on-premise hardware, storage or data-center business CLOUD is scoped to; no Thermo Fisher 10-K of FY2013-FY2018 names streaming, internet competition, climate change or oil and gas; the FY2018 10-K's one e-commerce is its own sales channel ('The company’s references to strategic growth investments generally refer to targeted spending for enhancing commercial capabilities, including expansion of geographic sales reach and e-commerce platforms, marketing initiatives, expanded service and operational infrastructure, focused research projects and other expenditures to enhance the customer experience'), not the displacement of physical retail ECOMMERCE is scoped to, and its petroleum a commodity it buys ('Our primary commodity exposures are for fuel, petroleum-based resins and steel.'), not the reserves or refining ENERGY_TRANSITION is scoped to (Thermo Fisher holds none)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our mission is to enable our customers to make the world healthier, cleaner and safer.' The capital spending risk factor: 'Demand for some of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities, available resources and product and economic cycles, have a significant effect on the capital spending policies of these entities.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a life-science tools company), so the watch list is empty; the FY2018 10-K names cloud only for a business Thermo Fisher acquired ('a North America-based provider of cloud-based platforms supporting scientific data management', Core Informatics, 2017): a provider of cloud software, not the on-premise hardware, storage or data-center business CLOUD is scoped to; no Thermo Fisher 10-K of FY2013-FY2018 names streaming, internet competition, climate change or oil and gas; the FY2018 10-K's one e-commerce is its own sales channel ('The company’s references to strategic growth investments generally refer to targeted spending for enhancing commercial capabilities, including expansion of geographic sales reach and e-commerce platforms, marketing initiatives, expanded service and operational infrastructure, focused research projects and other expenditures to enhance the customer experience'), not the displacement of physical retail ECOMMERCE is scoped to, and its petroleum a commodity it buys ('Our primary commodity exposures are for fuel, petroleum-based resins and steel.'), not the reserves or refining ENERGY_TRANSITION is scoped to (Thermo Fisher holds none). durable franchise (obsolescence risk 2/5); price rich; Ratio B 58.76x; +66% to EPP floor; model-vs-market gap -1.10; conservative 2yr -25%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 58.76,
+  "ratio_b_fmt": "58.76x",
+  "epp": 166.52,
+  "epp_gap_pct": 66.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.9,
+  "sca": -0.004,
+  "adj_composite": 2.796,
+  "market_composite": 3.9,
+  "adj_gap": -1.1,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -25.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.24,
+    "pe": 17.8,
+    "price": 129,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.52,
+    "pe": 25.4,
+    "price": 216,
+    "desc": "EPS +8.5%/yr (Q4 organic + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.74,
+    "pe": 28.6,
+    "price": 279,
+    "desc": "EPS +16.0%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.3,
+    "pe": 31.7,
+    "price": 327,
+    "desc": "EPS +19.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 58.76,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.8,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 13.65,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 58.76,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 58.76,
+   "epp_gap_pct": 46.9,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 58.76,
+   "epp_gap_pct": 66.0,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -25.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TMO (retrospective, 2019-04-05) ✕ AVOID — Ratio B 58.76x (53.3% downside to Bear $129 / +0.9% upside to Bull $279) | Adj composite 2.80 vs market 3.90: gap -1.10 [OVERVALUED] | +66% above the EPP floor $167 (23x FY19E $7.24) | Conservative 2-yr case: -25.3% total (-12.7%/yr) | At 38.2x FY19E the 15% hurdle price $366 sits above the BULL case; organic revenues +8.0% and EPS +69.5% (GAAP, continuing) in Q4 2018, forward revenues +8% (no FY19 revenue guide, Q4 2018 organic growth); no theme in the registry is live for a life-science tools company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION are scoped to other industries).",
+ "sources": [
+  {
+   "id": "TF74",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-27 16:15 ET, after the close: counts from 2019-02-28",
+   "title": "Thermo Fisher Scientific Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774519000007/0000097745-19-000007.txt",
+   "supports": "history vintage FY2018"
+  },
+  {
+   "id": "TF40",
+   "published": "2012-08-10",
+   "filed": "accepted 2012-08-10 13:24 ET, during the session",
+   "title": "Thermo Fisher Scientific 8-K updating the FY2011 10-K (Item 8.01, exhibit 99.1: Items 6, 7 and 8 recast for discontinued operations)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774512000032/0000097745-12-000032.txt",
+   "supports": "history vintage FY2011 recast"
+  },
+  {
+   "id": "TF43",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-27 15:07 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774513000007/0000097745-13-000007.txt",
+   "supports": "history vintage FY2012"
+  },
+  {
+   "id": "TF48",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 15:36 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774514000014/0000097745-14-000014.txt",
+   "supports": "history vintage FY2013"
+  },
+  {
+   "id": "TF53",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-26 16:27 ET, after the close: counts from 2015-02-27",
+   "title": "Thermo Fisher Scientific Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774515000007/0000097745-15-000007.txt",
+   "supports": "history vintage FY2014"
+  },
+  {
+   "id": "TF58",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-25 14:24 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774516000043/0000097745-16-000043.txt",
+   "supports": "history vintage FY2015"
+  },
+  {
+   "id": "TF63",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 15:22 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774517000007/0000097745-17-000007.txt",
+   "supports": "history vintage FY2016"
+  },
+  {
+   "id": "TF68",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-28 09:19 ET, before the open",
+   "title": "Thermo Fisher Scientific Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774518000006/0000097745-18-000006.txt",
+   "supports": "history vintage FY2017"
+  },
+  {
+   "id": "TF73",
+   "published": "2019-01-30",
+   "filed": "accepted 2019-01-30 07:31 ET, before the open",
+   "title": "Thermo Fisher Scientific Q4 2018 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774519000003/0000097745-19-000003.txt",
+   "supports": "the Q4 2018 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF72",
+   "published": "2018-10-24",
+   "filed": "accepted 2018-10-24 07:30 ET, before the open",
+   "title": "Thermo Fisher Scientific Q3 2018 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774518000036/0000097745-18-000036.txt",
+   "supports": "the Q3 2018 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF9",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:41 ET, after the close: counts from 2007-03-02",
+   "title": "Thermo Fisher Scientific Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774507000053/0000097745-07-000053.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 revenues and operating income (Item 6), the 2004-2006 pre-tax margin, 2005's and 2006's revenue change excluding acquisitions, divestitures and currency translation"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-04-05",
+   "title": "Yahoo Finance daily prices, Thermo Fisher Scientific Inc. common stock (NYSE: TMO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TMO/history",
+   "supports": "close $276.49 as traded on AS_OF (Yahoo's close x1: no split factor after 1996), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-04-06"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

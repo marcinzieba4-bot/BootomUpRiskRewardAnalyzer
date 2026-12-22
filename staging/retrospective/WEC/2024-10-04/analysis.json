@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WEC",
+ "company": "WEC Energy Group, Inc.",
+ "as_of": "2024-10-04",
+ "price_date": "2024-10-04",
+ "price": 95.48,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and gas utility signals with Wisconsin Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a diversified holding company with natural gas and electric utility operations (serving customers in Wisconsin, Illinois, Michigan, and Minnesota), an approximately 60% equity ownership interest in ATC (a for-profit electric transmission company regulated by FERC and certain state regulatory commissions), and non-utility energy infrastructure operations through We Power (which owns generation assets in Wisconsin that it leases to WE), Bluewater (which owns underground natural gas storage facilities in Michigan), and WECI, which holds ownership interests in several renewable generating facilities.' 'Our electric utility sales are impacted by seasonal factors and varying weather conditions.' 'As a result, our overall results may fluctuate substantially on a seasonal basis.' (the FY2023 10-K's own words; it does not use the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05): its scope names Western IT consulting, systems integration and outsourcing, and the FY2023 10-K contains no 'offshore'; read on that 10-K: CLOUD (live from 2012-10-30): out of scope: its scope names on-premise IT, hardware and data-center outsourcing, and the FY2023 10-K's cloud words are its own hosted service contracts, 'Cloud Computing Hosting Arrangements that are Service Contracts—We have entered into several cloud computing arrangements that are hosted service contracts as part of projects related to the continuous transformation of technology' (a buyer of the service, not a provider), and the solar panels' weather, 'With regards to weather, solar panels will still work on cloudy and rainy days, but solar system output will be lower than on clear, sunny days.'; ECOMMERCE (live from 2015-01-01): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2023 10-K contains no e-commerce words; STREAMING (live from 2015-08-04): out of scope: its scope names linear TV and pay-TV, and the FY2023 10-K contains no streaming words; ENERGY_TRANSITION (live from 2015-12-12): out of scope: its scope names oil, gas and coal reserves and refining, and the FY2023 10-K names no reserves, mine or refinery of the company's own (it buys the coal and natural gas its plants and customers use; its renewable and storage investments hold none); its risk factor 'Our operations, capital expenditures, and financial results may be affected by the impact of greenhouse gas legislation, regulation, and emission reduction goals.' is a cost of its own generating fleet (text only; the PCG, EIX and AWK reading); EV (live from 2020-01-01): out of scope: its scope names ICE powertrains, auto parts suppliers and fuel retail, and the FY2023 10-K's only electric vehicle words are its glossary's 'EV | Electric Vehicle' (an electric utility would sell the power such vehicles use); CRYPTO (live from 2020-10-21): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2023 10-K contains no crypto, blockchain or digital currency words; GENAI (live from 2022-11-30): out of scope: its scope names software seats, IT services and BPO hours, professional information, search and education content, and the FY2023 10-K contains no artificial intelligence words; GLP1 (live from 2023-08-08): out of scope: its scope names snacks, beverages and sleep-apnea, diabetes and cardio devices, and the FY2023 10-K contains no GLP-1, obesity or weight-loss words), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a diversified holding company with natural gas and electric utility operations (serving customers in Wisconsin, Illinois, Michigan, and Minnesota), an approximately 60% equity ownership interest in ATC (a for-profit electric transmission company regulated by FERC and certain state regulatory commissions), and non-utility energy infrastructure operations through We Power (which owns generation assets in Wisconsin that it leases to WE), Bluewater (which owns underground natural gas storage facilities in Michigan), and WECI, which holds ownership interests in several renewable generating facilities.' 'Our electric utility sales are impacted by seasonal factors and varying weather conditions.' 'As a result, our overall results may fluctuate substantially on a seasonal basis.' (the FY2023 10-K's own words; it does not use the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05): its scope names Western IT consulting, systems integration and outsourcing, and the FY2023 10-K contains no 'offshore'; read on that 10-K: CLOUD (live from 2012-10-30): out of scope: its scope names on-premise IT, hardware and data-center outsourcing, and the FY2023 10-K's cloud words are its own hosted service contracts, 'Cloud Computing Hosting Arrangements that are Service Contracts—We have entered into several cloud computing arrangements that are hosted service contracts as part of projects related to the continuous transformation of technology' (a buyer of the service, not a provider), and the solar panels' weather, 'With regards to weather, solar panels will still work on cloudy and rainy days, but solar system output will be lower than on clear, sunny days.'; ECOMMERCE (live from 2015-01-01): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2023 10-K contains no e-commerce words; STREAMING (live from 2015-08-04): out of scope: its scope names linear TV and pay-TV, and the FY2023 10-K contains no streaming words; ENERGY_TRANSITION (live from 2015-12-12): out of scope: its scope names oil, gas and coal reserves and refining, and the FY2023 10-K names no reserves, mine or refinery of the company's own (it buys the coal and natural gas its plants and customers use; its renewable and storage investments hold none); its risk factor 'Our operations, capital expenditures, and financial results may be affected by the impact of greenhouse gas legislation, regulation, and emission reduction goals.' is a cost of its own generating fleet (text only; the PCG, EIX and AWK reading); EV (live from 2020-01-01): out of scope: its scope names ICE powertrains, auto parts suppliers and fuel retail, and the FY2023 10-K's only electric vehicle words are its glossary's 'EV | Electric Vehicle' (an electric utility would sell the power such vehicles use); CRYPTO (live from 2020-10-21): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2023 10-K contains no crypto, blockchain or digital currency words; GENAI (live from 2022-11-30): out of scope: its scope names software seats, IT services and BPO hours, professional information, search and education content, and the FY2023 10-K contains no artificial intelligence words; GLP1 (live from 2023-08-08): out of scope: its scope names snacks, beverages and sleep-apnea, diabetes and cardio devices, and the FY2023 10-K contains no GLP-1, obesity or weight-loss words), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.34x; +16% to EPP floor; model-vs-market gap -1.05; conservative 2yr +9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.34,
+  "ratio_b_fmt": "0.34x",
+  "epp": 82.45,
+  "epp_gap_pct": 15.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.2,
+  "sca": 0.068,
+  "adj_composite": 2.268,
+  "market_composite": 3.32,
+  "adj_gap": -1.05,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 8.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.81,
+    "pe": 17.9,
+    "price": 86,
+    "desc": "EPS -0.4%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.21,
+    "pe": 20.3,
+    "price": 85,
+    "desc": "EPS -6.8%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.49,
+    "pe": 22.4,
+    "price": 123,
+    "desc": "EPS +6.4%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.77,
+    "pe": 24.5,
+    "price": 141,
+    "desc": "EPS +9.1%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.34,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.87,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.34,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.34,
+   "epp_gap_pct": -1.6,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.34,
+   "epp_gap_pct": 15.8,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 8.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "WEC (retrospective, 2024-10-04) ◉ BUY — Ratio B 0.34x (9.9% downside to Bear $86 / +28.8% upside to Bull $123) | Adj composite 2.27 vs market 3.32: gap -1.05 [OVERVALUED] | +16% above the EPP floor $82 (17x FY24E $4.85) | Conservative 2-yr case: +8.8% total (+4.4%/yr) | At 19.7x FY24E the 15% hurdle price $126 sits above the BULL case; electric MWh sales +3.4% and operating margin -265.0bp in Q2 2024, forward revenues -3.2% (no FY24 revenue guide, Q2 2024 revenue growth (the release's income statement)); no live theme in the registry covers an electric and gas utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "WE161",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-22 12:19 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781524000095/0000107815-24-000095.txt",
+   "supports": "history vintage FY2023 (income statement, three years; cash flows; statement of equity's dividends per share); the Q4 2023 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE86",
+   "published": "2015-02-11",
+   "filed": "accepted 2015-02-11 07:29 ET, before the open",
+   "title": "Wisconsin Energy Q4 2014 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781515000025/0000107815-15-000025.txt",
+   "supports": "the Q4 2014 print"
+  },
+  {
+   "id": "WE94",
+   "published": "2017-02-01",
+   "filed": "accepted 2017-02-01 07:28 ET, before the open",
+   "title": "WEC Energy Group Q4 2016 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781517000075/0000107815-17-000075.txt",
+   "supports": "the Q4 2016 print"
+  },
+  {
+   "id": "WE122",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 14:41 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781519000128/0000107815-19-000128.txt",
+   "supports": "history vintage FY2018 (selected data, income statement, cash flows); the Q4 2018 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE123",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-27 11:33 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781520000089/0000107815-20-000089.txt",
+   "supports": "history vintage FY2019 (selected data, income statement, cash flows); the Q4 2019 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE124",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 12:21 ET, during the session",
+   "title": "WEC Energy Group, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781521000079/0000107815-21-000079.txt",
+   "supports": "history vintage FY2020 (selected data, income statement, cash flows); the Q4 2020 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE125",
+   "published": "2018-01-31",
+   "filed": "accepted 2018-01-31 07:29 ET, before the open",
+   "title": "WEC Energy Group Q4 2017 earnings (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781518000107/0000107815-18-000107.txt",
+   "supports": "the Q4 2017 print"
+  },
+  {
+   "id": "WE159",
+   "published": "2022-02-24",
+   "filed": "accepted 2022-02-24 08:49 ET, before the open",
+   "title": "WEC Energy Group, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781522000116/0000107815-22-000116.txt",
+   "supports": "history vintage FY2021 (income statement, three years; cash flows; statement of equity's dividends per share); the Q4 2021 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE160",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-23 07:42 ET, before the open",
+   "title": "WEC Energy Group, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781523000100/0000107815-23-000100.txt",
+   "supports": "history vintage FY2022 (income statement, three years; cash flows; statement of equity's dividends per share); the Q4 2022 quarter's electric MWh (the year's electric sales table less the nine months); the 'why' and the live themes' reading"
+  },
+  {
+   "id": "WE172",
+   "published": "2024-02-01",
+   "filed": "accepted 2024-02-01 07:27 ET, before the open",
+   "title": "WEC Energy Group Q4 2023 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781524000085/0000107815-24-000085.txt",
+   "supports": "the Q4 2023 print"
+  },
+  {
+   "id": "WE173",
+   "published": "2024-05-01",
+   "filed": "accepted 2024-05-01 07:28 ET, before the open",
+   "title": "WEC Energy Group Q1 2024 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781524000150/0000107815-24-000150.txt",
+   "supports": "the Q1 2024 print"
+  },
+  {
+   "id": "WE174",
+   "published": "2024-07-31",
+   "filed": "accepted 2024-07-31 07:28 ET, before the open",
+   "title": "WEC Energy Group Q2 2024 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781524000198/0000107815-24-000198.txt",
+   "supports": "the Q2 2024 print"
+  },
+  {
+   "id": "WE190",
+   "published": "2024-05-03",
+   "filed": "accepted 2024-05-03 11:43 ET, during the session",
+   "title": "WEC Energy Group, Inc. Q1 2024 10-Q (electric sales: MWh)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781524000155/0000107815-24-000155.txt",
+   "supports": "the Q1 2024 quarter's electric MWh sales"
+  },
+  {
+   "id": "WE191",
+   "published": "2024-07-31",
+   "filed": "accepted 2024-07-31 14:50 ET, during the session",
+   "title": "WEC Energy Group, Inc. Q2 2024 10-Q (electric sales: MWh)",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000010781524000203/0000107815-24-000203.txt",
+   "supports": "the Q2 2024 quarter's electric MWh sales"
+  },
+  {
+   "id": "WE8",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 18:36 ET, after the close: counts from 2007-02-28",
+   "title": "Wisconsin Energy Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/0001193125-07-041253.txt",
+   "supports": "history vintage FY2006; rule T: revenue, MWh and the margins of 2003-2006 (selected data, Item 1's electric operating data and the income statement); the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-10-04",
+   "title": "Yahoo Finance daily prices, WEC Energy Group, Inc. common stock (NYSE: WEC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WEC/history",
+   "supports": "close $95.48 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-10-06"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

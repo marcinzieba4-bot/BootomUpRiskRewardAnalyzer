@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  D  ·  Dominion Energy, Inc.  ·  $79.38  ·  RETROSPECTIVE as of 2021-04-23
+  Signal: ✕ AVOID   Ratio B: 7.19x   Adj gap: -1.80  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2021-04-23; latest print Q4 2020 (2021-02-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Dominion Energy Virginia  $     7.0  $   7.0  $   7.1      +0.0      +0.1
+    -4.5% revenues in FY20
+  Dominion Energy South Ca  $     2.5  $   2.5  $   2.5      +0.0      +0.0
+    -5.6% revenues in FY20
+  Gas Distribution          $     2.1  $   2.1  $   2.1      +0.0      +0.0
+    -0.9% revenues in FY20
+  Contracted Assets         $     0.9  $   0.9  $   0.9      +0.0      +0.0
+    -5.8% revenues in FY20
+  Corporate and eliminatio  $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    new in FY20 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.7  $  12.7  $  12.8      +0.0      +0.1
+  FY2021E = FY20 $14.17B × (1 − 9.6%: no Q1 2021 revenue guide, Q4 2020 revenue as reported, applied to the year (no FY21 revenue guide)); split pro rata to FY20 total revenue from external customers by segment (D92; Corporate and the adjustments and eliminations as the rest of the consolidated total)
+  Q4 2020 (2021-02-12): total revenues $3.52B -9.6%; Generation operating earnings -8.5%; delivery and energy operating earnings +6.9%;
+  operating earnings margin 19.09% (-278.9bp); EPS $0.98 vs $0.99 (as-reported)
+  Schedule 1's operating earnings: Dominion Energy Virginia and Contracted Assets -8.5% (Dominion Energy Virginia $403M to $412M; Contracted Assets $164M to $107M), Gas Distribution +6.9% (Gas Distribution $173M to $185M); operating revenue -9.6% ($3,895M to $3,521M, GAAP based); operating earnings $852M to $672M, GAAP earnings $1,009M to $682M; EPS: reported EPS $0.98 vs $0.99 (the release's diluted EPS from continuing operations; Schedule 1's reported $0.82 vs $1.21 with discontinued operations); the release's operating $0.81 vs $1.02 also removes Net (gain) loss on NDT funds (-$290M in the quarter, $0M a year earlier, pre-tax 'loss (income)': the net gains or losses on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Mark-to-market impact of economic hedging activities (-$140M in the quarter, $0M a year earlier, pre-tax 'loss (income)': the mark-to-market impact of economic hedging activities, a mark of every period (recurring)); Net gain on NDT funds ($0M in the quarter, -$189M a year earlier, pre-tax 'loss (income)': the net gains or losses on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands; the signals read Dominion Energy Virginia and Contracted Assets (Generation) and Gas Distribution (the delivery and energy line); Dominion Energy South Carolina (SCANA's businesses, acquired 2019-01-01; $93M vs $98M) is in neither; the September 2020 update (gas transmission and storage discontinued), the year-ago quarter as the release recasts it
+  FY21: operating EPS guidance $3.70-4.00 (Dominion Energy Q4 2020 earnings release, 2021-02-12): 'Company initiates 2021 operating earnings guidance of $3.70 to $4.00 per share' — basis: operating earnings, as published (no reconciliation of the year's operating earnings public on its date shows a recurring item left out); no revenue or margin guide in numbers (BASE takes Q4 2020 revenue growth)
+
+  FY2021E EPS check:  $12.7B × 10.0% pre-tax × (1−5.9%) ÷ 0.813B  =  $1.46  (FY2021E guide midpoint $3.70-4.00 (Dominion Energy Q4 2020 earnings release, 2021-02-12))
+  FY2023E BEAR check: $12.7B × 10.0% ÷ 0.879B  =  $1.35  (scenario $2.16)
+  FY2023E BULL check: $12.8B × 10.4% ÷ 0.879B  =  $1.42  (scenario $4.10)
+  Every 1pp of pre-tax margin ≈ $0.15 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Generation operating earnings      -46.0%  ≥-22.0%    ≥3.0%   ≥29.0%     -8.5%  ◦ BASE  ██░░
+  Delivery + energy op. earnings     -52.0%  ≥-18.0%   ≥16.0%   ≥19.0%     +6.9%  ◦ BASE  ██░░
+  Revenue growth                     -47.0%  ≥-16.0%   ≥14.0%   ≥68.0%     -9.6%  ◦ BASE  ██░░
+  EPS growth                         -25.0%   ≥-6.0%   ≥13.0%   ≥27.0%     -1.0%  ◦ BASE  ██░░
+  Operating earnings margin         -540.0bp  ≥-220.0bp  ≥100.0bp  ≥340.0bp  -278.9bp  ⚠ BEAR  █░░░
+  Energy transition: GHG rules on gas reserves and fossil units   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.60 / 4.00  (back-solved from $79 + 15% hurdle)
+  SCA adjustment:    -0.05  ·  EPP-distance adj +0.00  →  Adj composite 1.80  →  Gap -1.80  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -1.6%, Dominion Energy Virginia and Contracted Assets' earnings +2.1% ($2,293M), Gas Distribution's +15.0% ($560M); Q4 2020 operating earnings margin 19.1% (-278.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.6x FY21E vs a 20.0x 10-yr ex-FY19 ex-FY20 median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    -  Growth vs own history: no Q1 2021 revenue guide, Q4 2020 revenue as reported -9.6% vs a -1.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 year-end cash $0.247B, FY20 free cash flow $-0.79B (net cash provided by operating activities $5,227M less plant construction and other property additions $6,020M (D92)), dividend $2.52 a year, repurchases of common stock $3,080M, issuance of common stock $159M and common dividends $2,873M in 2020 (D92 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Generation operating earnings        -8.5%    -46.0%  -37.5%  Merchant power prices, outages and fu…
+  Delivery + energy op. earnings       +6.9%    -52.0%  -58.9%  Weather, rate cases and gas margins c…
+  Revenue growth                       -9.6%    -47.0%  -37.4%  Commodity prices, fuel recovery and d…
+  EPS growth                           -1.0%    -25.0%  -24.0%  Costs, outages and lower power prices…
+  Operating earnings margin         -278.9bp  -540.0bp  -261.1bp  Fuel, O&M and interest outrun revenue
+  Energy transition: GHG rules on gas reserves and fossil units    +2.0/4    +1.0/4  -1.0/4  Greenhouse gas rules strand Wexpro's …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46  (model)  /  $39 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: Dominion Generation's operating earnings went from +1.4% (Q3 2020) to -8.5% (Q4 2020);
+  the bear case needs a power-price and cost squeeze that the operating earnings margin (-278.9bp now)
+  and the delivery and energy segments (+6.9% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.85  (FY2021E guide midpoint $3.70-4.00 (Dominion Energy Q4 2020 earnings release, 2021-02-12))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2011 17.7x, 2012 19.8x, 2013 16.9x, 2014 18.5x, 2015 18.9x, 2016 17.8x, 2017 16.8x, 2018 19.4x, 2021 17.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $65/share
+  Current $79 vs Updated EPP $65:  +21%  moderate distance to floor
+  Bear $39 vs Updated EPP $65:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Generation operating earnings              -22.0      -13.5   BASE floor (vs -8 now)
+  Delivery + energy op. earnings             -18.0      -24.9   BASE floor (vs +7 now)
+  Revenue growth                             -16.0       -6.4   BASE floor (vs -10 now)
+  EPS growth                                  -6.0       -5.0   BASE floor (vs -1 now)
+  Operating earnings margin                 -220.0      +58.9   BASE floor (vs -279 now)
+  Energy transition: GHG rules on gas reserves and fossil units             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.85 × (1+0.0%)² = $3.85
+  At 20x P/E (conservative):  $77/share
+  + Cumul. dividends (2yr):  +$5.19/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $77  (▼2 from $79)
+  Conservative total return:  +4% over 2yr  = +2%/yr
+
+  At 20.6x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2023E EPS of $3.71,
+  i.e. -1.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $67.85  –  $87.34  (at 59th pct of range)
+  Annual dividend:      $2.52/share  (yield 3.2%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.36
+  1-sigma range (1yr):  $61  –  $98  ($79 ± 23%)
+  2-sigma range (1yr):  $43  –  $116
+  ────────────────────────────────────────────────────────────
+  Bear $39 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.4 beta: the stock is +17% off its March
+  low while Dominion Generation's operating earnings went from +1.4% (Q3 2020) to -8.5% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.16  18.2x  $     39    26.1%      1.8%   +24.3pp  EPS -25.1%/yr (worst year FY11-FY18, capped at 0%); P/E to its 10th pct
+  BASE        2.87  20.0x  $     57    55.2%      6.3%   +48.9pp  EPS +-13.6%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY20 median
+  BULL        4.10  20.8x  $     85    15.8%     21.8%    -6.0pp  EPS +3.3%/yr (FY11-FY18 CAGR); P/E holds its 75th pct
+  XBULL       5.30  22.0x  $    117     3.0%     70.1%   -67.1pp  EPS +17.4%/yr (best 2-yr run FY11-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $59  /  Market EV: $105  /  Current: $79
+  Conservative EV (2yr, ④): $77 + $5.19 divs = $82 total value
+  Downside (→ Bear $39): 50.9%   Upside (→ Bull $85): 7.1%   Ratio B 7.19x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $79 the market needs $105 in two years —
+  above the BULL case. That is a market composite of 3.60 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.19x     +21%    -1.80  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.61x     +21%    -1.49  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    15.41x     +21%    -2.10  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.45x     +21%    -1.71  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         11.43x     +21%    -1.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.19x     +21%    -1.50  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.19x      +3%    -1.80  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.19x     +21%    -1.53  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 print (late April or early May) — the next read on Dominion Generation's operating earnings (-8.5% now); no revenue guide in numbers to read it against
+  (2) Operating earnings margin — -278.9bp in Q4 2020: fuel and purchased power, O&M, outages, interest and depreciation against revenue
+  (3) The FY21 operating EPS guidance ($3.70-4.00, Dominion Energy Q4 2020 earnings release) — midpoint $3.85 anchors the multiple
+  (4) Dominion Energy Virginia and Contracted Assets' operating earnings — -8.5% in Q4 2020 ($567M to $519M): merchant power prices, outages and the Virginia fuel factor
+  (5) Capital return at 21x — repurchases of common stock $3,080M, issuance of common stock $159M and common dividends $2,873M in 2020 (D92 cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $65  |  ADD below ~$48  |  TRIM above $85
+════════════════════════════════════════════════════════════════════════
+

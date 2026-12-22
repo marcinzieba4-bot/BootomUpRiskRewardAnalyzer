@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  BMW  ·  Bayerische Motoren Werke Aktiengesellschaft  ·  €70.02  ·  RETROSPECTIVE as of 2024-11-29
+  Signal: ◉ BUY   Ratio B: 0.25x   Adj gap: -0.50  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2024-11-29; latest print Q3 2024 (2024-11-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, EUR bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                € 111.509  €111.509  €129.113    +0.000    +17.604
+    +7.0% revenues in 2023
+  Motorcycles               €   2.709  € 2.709  € 3.137    +0.000    +0.428
+    +1.2% revenues in 2023
+  Financial Services        €  30.539  €30.539  €35.361    +0.000    +4.822
+    +3.1% revenues in 2023
+  Other Entities            €   0.009  € 0.009  € 0.011    +0.000    +0.002
+    +37.5% revenues in 2023
+  Eliminations              € -13.683  €-13.683  €-15.843    +0.000    -2.160
+    -15.9% revenues in 2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     € 131.083  €131.083  €151.779    +0.000    +20.696
+  FY2024E = FY23 €155.498B × (1 − 15.7%: no FY24 revenue guide in numbers, Q3 2024 Group revenues as reported, applied to the year); split pro rata to 2023 segment revenues (Automotive, Motorcycles, Financial Services, Other Entities, Eliminations), € bn
+  Q3 2024 (2024-11-06): revenues €32.406B -15.7%; automobile deliveries -13.0%, Financial Services pre-tax -11.0%;
+  Automotive EBIT margin 2.28% (-749.1bp); pre-tax margin 2.59% (-797.9bp); EPS €0.64 vs €4.20 (common stock)
+  Activity: Group revenues €32,406M vs €38,458M; automobile deliveries 540,881 vs 621,699; Automotive EBIT €634M on €27,854M; Financial Services profit before tax €665M vs €747M; Group profit before tax €838M vs €4,063M
+  FY24 outlook (BM37): Group profit before tax and deliveries in words (no field); Automotive EBIT margin 'EBIT margin ranging between 6 and 7% is forecast': the guided step from FY23's 9.81% to the 6.5% midpoint
+
+  FY2024E EPS check:  €131.083B × 11.0% pre-tax × (1−28.8%) ÷ 0.634B  =  €16.18  (FY2024E: no EPS guide, FY23's €17.67 (common stock) stands)
+  FY2026E BEAR check: €131.083B × 11.0% ÷ 0.629B  =  €16.31  (scenario €8.78)
+  FY2026E BULL check: €151.779B × 11.4% ÷ 0.629B  =  €19.57  (scenario €20.62)
+  Every 1pp of pre-tax margin ≈ €1.47 EPS ≈ €11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Automobile deliveries              -29.0%  ≥-10.0%    ≥8.0%   ≥14.0%    -13.0%  ⚠ BEAR  █░░░
+  Financial Services pre-tax profit   -31.0%  ≥-13.0%    ≥5.0%   ≥15.0%    -11.0%  ◦ BASE  ██░░
+  Revenue growth                     -22.0%   ≥-5.0%   ≥12.0%   ≥19.0%    -15.7%  ⚠ BEAR  █░░░
+  Automotive EBIT margin change     -210.0bp  ≥-140.0bp  ≥-70.0bp  ≥20.0bp  -331.0bp  ⚠ BEAR  █░░░
+  Group pre-tax margin change       -1270.0bp  ≥-630.0bp  ≥20.0bp  ≥720.0bp  -797.9bp  ⚠ BEAR  █░░░
+  EV shift: net effect on BMW's profit pool   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   2.20 / 4.00  (back-solved from €70 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.70  →  Gap -0.50  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues +9.0%; Q3 deliveries -13.0%, Automotive EBIT margin 2.3%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 4.0x FY24E vs a 7.2x 10-yr ex-FY22 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY24 revenue guide in numbers, Q3 2024 Group revenues as reported -15.7% vs a 7.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY23 Automotive free cash flow €6.94B, dividend €6.00 a share of common stock (proposed for 2023); shares bought back held at year-end leave the count (in BASE as the net share change)  (+0.30 × 15%  =  +0.045)
+    +  Electrified vehicles of its own: BMW sells them as well  (+0.20 × 10%  =  +0.020)
+    -  EV shift (BMW Group Report 2023): 'short-term disruptions in both supply and demand during the transition from conventionally powered vehicles to alternative drive systems'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Automobile deliveries               -13.0%    -29.0%  -16.0%  Deliveries fall as in 2009
+  Financial Services pre-tax profit    -11.0%    -31.0%  -20.0%  Credit losses and residual values
+  Revenue growth                      -15.7%    -22.0%   -6.3%  Volume and price fall together
+  Automotive EBIT margin change     -331.0bp  -210.0bp  +121.0bp  Mix, pricing and launch costs squeeze…
+  Group pre-tax margin change       -797.9bp  -1270.0bp  -472.1bp  Group earnings fall as in 2008
+  EV shift: net effect on BMW's profit pool    +2.0/4    +1.0/4  -1.0/4  Demand moves from combustion-engine v…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€48  (model)  /  €40 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: automobile delivery growth went from -1.3% (Q2 2024) to -13.0% (Q3 2024);
+  the bear case needs Financial Services profit (-11.0% now) and revenues
+  (-15.7% now) to give way as well. BMW's reports do not call the business cyclical; the bear needs
+  the 2008-2009 order of decline (deliveries -10%, revenues -5%), not one quarter's.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €17.67  (FY2024E: no EPS guide, FY23's €17.67 (common stock) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2014 9.6x, 2015 7.8x, 2016 6.2x, 2017 5.9x, 2018 6.6x, 2019 7.9x, 2020 6.6x, 2021 3.6x, 2023 4.9x, 2024 3.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €106/share
+  Current €70 vs Updated EPP €106:  -34%  ✓ BELOW panic floor — deep-value zone
+  Bear €40 vs Updated EPP €106:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Automobile deliveries                      -10.0       +3.0   BASE floor (vs -13 now)
+  Financial Services pre-tax profit           -13.0       -2.0   BASE floor (vs -11 now)
+  Revenue growth                              -5.0      +10.7   BASE floor (vs -16 now)
+  Automotive EBIT margin change             -140.0     +191.0   BASE floor (vs -331 now)
+  Group pre-tax margin change               -630.0     +167.9   BASE floor (vs -798 now)
+  EV shift: net effect on BMW's profit pool             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €17.67 × (1+0.0%)² = €17.67
+  At 7x P/E (conservative):  €124/share
+  + Cumul. dividends (2yr):  +€12.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €124  (▲54 from €70)
+  Conservative total return:  +94% over 2yr  = +47%/yr
+
+  At 4.0x the multiple is already near its 7x median, so the conservative
+  case is a growth question: breakeven at 7x needs FY2026E EPS of €8.24,
+  i.e. -31.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €65.26  –  €115.35  (at 10th pct of range)
+  Annual dividend:      €6.00/share  (yield 8.6%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.34
+  1-sigma range (1yr):  €51  –  €89  (€70 ± 28%)
+  2-sigma range (1yr):  €32  –  €109
+  ────────────────────────────────────────────────────────────
+  Bear €40 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A premium carmaker with a captive finance arm with a 0.3 beta: the stock is +6% off its November
+  low while automobile delivery growth went from -1.3% (Q2 2024) to -13.0% (Q3 2024).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.78   4.6x  €     40    65.1%     14.7%   +50.4pp  EPS -29.5%/yr (worst year FY14-FY23 ex-FY22, capped at 0%); P/E to its 10th pct
+  BASE        2.02   7.2x  €     15    26.0%     51.3%   -25.3pp  EPS -66.2%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr ex-FY22 median
+  BULL       20.62   9.1x  €    188     7.5%     28.6%   -21.2pp  EPS +8.0%/yr (FY14-FY23 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      44.40  10.4x  €    462     1.4%      5.4%    -4.0pp  EPS +58.5%/yr (best 2-yr run FY14-FY23 ex-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €50  /  Market EV: €92  /  Current: €70
+  Conservative EV (2yr, ④): €124 + €12.36 divs = €136 total value
+  Downside (→ Bear €40): 42.9%   Upside (→ Bull €188): 168.5%   Ratio B 0.25x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €70 the market needs €93 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.20 against a model
+  read of 1.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.25x     -34%    -0.50  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.14x     -34%    -0.40  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.41x     -34%    -0.62  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.23x     -34%    -0.49  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.28x     -34%    -0.52  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.25x     -34%    -0.20  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.25x     -56%    -0.50  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.25x     -34%    -0.45  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) BMW Group Report 2024 (scheduled for 20 March 2025 in the financial calendar) — the next read on deliveries (-13.0% now) and Financial Services (-11.0% now)
+  (2) Automotive EBIT margin — -749.1bp in Q3 2024: mix and pricing against launch and technology costs
+  (3) The FY24 outlook — Automotive EBIT margin 'EBIT margin ranging between 6 and 7% is forecast', the rest in words
+  (4) Free cash flow — FY23 Automotive segment €6.94B (the Automotive segment's free cash flow as the report states it): the car business funds its investment and the dividend
+  (5) Capital return at 4x — a dividend of €6.00 a share proposed for 2023; share buybacks (the count falls): management's own read of the multiple
+  ◉ BUY  |  EPP floor €106  |  ADD below ~€13  |  TRIM above €188
+════════════════════════════════════════════════════════════════════════
+

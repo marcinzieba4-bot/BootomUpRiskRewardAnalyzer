@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $32.32  ·  RETROSPECTIVE as of 2009-08-28
+  Signal: ✕ AVOID   Ratio B: 13.71x   Adj gap: -1.57  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2009-08-28; latest print Q2 2009 (Jul 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    20.0  $  20.0  $  20.0      +0.0      +0.0
+    -1.2% revenues in FY08
+  Vaccines segment          $     4.4  $   4.4  $   4.4      +0.0      +0.0
+    -2.0% revenues in FY08
+  Other segments and other  $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    -10.9% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    24.6  $  24.6  $  24.6      +0.0      +0.0
+  FY2009E = FY08 $23.85B × (1 + 3.0%: Q2 2009 sales growth ex-exchange, applied to the year); split pro rata to FY08 revenues by segment, the rest as other (FY2008 10-K, segment note)
+  Q2 2009 (Jul 21): revenues $5.90B -2.5%; U.S. -3.0%; international -2.0%; gross margin 77.05% (+12.8bp);
+  pre-tax margin 33.34% (-118.1bp); EPS $0.74 vs $0.82
+  U.S. and international sales: U.S. sales $3,251M -3%, foreign $2,649M -2% (exhibit 99.2, total sales by volume, price and exchange, as stated); sales growth ex-exchange +3.0% (sales -3% reported, foreign exchange -5 points (exhibit 99.2); the release states growth excluding the impact of foreign exchange as +3%); GAAP diluted EPS $0.74 against $0.82; the release's headline: 'Merck Announces Second-Quarter 2009 Non-GAAP EPS of $0.83, Excluding Certain Items; Second-Quarter GAAP EPS of $0.74' (the non-GAAP figure is shown only: it removes the restructuring costs booked every year, which recur)
+  FY09 guide (8-K of 2008-12-09, Q4 2008 release, Q1 2009 release, Q2 2009 release): GAAP EPS $2.84-3.09; the company's non-GAAP EPS $3.15-3.30 (shown only: it also removes the restructuring costs booked every year, Q2 2009 release)
+
+  FY2009E EPS check:  $24.6B × 41.1% pre-tax × (1−20.4%) ÷ 2.110B  =  $3.82  (FY2009E GAAP EPS, guide midpoint)
+  FY2011E BEAR check: $24.6B × 41.1% ÷ 2.110B  =  $3.82  (scenario $2.96)
+  FY2011E BULL check: $24.6B × 41.5% ÷ 2.110B  =  $3.85  (scenario $3.15)
+  Every 1pp of pre-tax margin ≈ $0.09 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     -3.0%  ◦ BASE  ██░░
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     -2.0%  ◦ BASE  ██░░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     -2.5%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp   +12.8bp  ▲ BULL  ███░
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  -118.1bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $32 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 2.20  →  Gap -1.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 sales -1.4% (U.S. -9.0%, international +10.2%), Pharmaceutical segment 81% of sales; Q2 gross margin 77.05% (+12.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 10.9x FY09E vs a 9.6x 1.7-yr median (80th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: no FY09 sales guide in numbers, Q2 2009 sales growth ex-exchange +3%; no revenue change in the history (FY08 only) to compare it with  (+0.00 × 20%  =  +0.000)
+    +  FY08 year-end cash and short-term investments $5.49B, FY08 free cash flow $5.27B, dividend $1.52 a year, dividends $0.38 a quarter; purchases of treasury stock $2,725.0M in 2008 (FY2008 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    -3.0%    -12.0%   -9.0%  Generic entry as U.S. patents expire
+  International sales growth           -2.0%    -12.0%  -10.0%  Price cuts, competition and currency …
+  Net sales growth                     -2.5%    -14.0%  -11.5%  Exclusivity losses outrun new products
+  Gross margin change                +12.8bp  -510.0bp  -522.8bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             -118.1bp  -1000.0bp  -881.9bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$25  (model)  /  $23 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: U.S. sales growth went from -10.0% (Q1 2009) to -3.0% (Q2 2009);
+  the bear case needs U.S. exclusivity losses that international growth (-2.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.96  (FY2009E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2008 6.5x, 2009 7.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18/share
+  Current $32 vs Updated EPP $18:  +82%  ⚠ far above floor — large drawdown room
+  Bear $23 vs Updated EPP $18:  +29%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0       -2.0   BASE floor (vs -3 now)
+  International sales growth                  -4.0       -2.0   BASE floor (vs -2 now)
+  Net sales growth                            -4.0       -1.5   BASE floor (vs -2 now)
+  Gross margin change                       -310.0     -322.8   BASE floor (vs +13 now)
+  Pre-tax margin change                     -600.0     -481.9   BASE floor (vs -118 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.96 × (1+1.0%)² = $3.02
+  At 9x P/E (conservative):  $27/share
+  + Cumul. dividends (2yr):  +$3.13/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $27  (▼5 from $32)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  1.0% EPS growth is what is left once the premium multiple (10.9x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2011E EPS of $3.24,
+  i.e. 4.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $20.05  –  $36.33  (at 75th pct of range)
+  Annual dividend:      $1.52/share  (yield 4.7%)
+  Realized vol (1yr):   50% annualized
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $16  –  $49  ($32 ± 50%)
+  2-sigma range (1yr):  $-0  –  $65
+  ────────────────────────────────────────────────────────────
+  Bear $23 requires:  ~0.6σ price move  (within normal vol range)
+  A diversified health care company with a 0.8 beta: the stock is +54% off its March
+  low while U.S. sales growth went from -10.0% (Q1 2009) to -3.0% (Q2 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.96   7.8x  $     23    12.9%      1.2%   +11.7pp  Flat EPS (no EPS change in FY08-FY08 to measure: the 0% cap); P/E to its 10th pct
+  BASE        3.15   9.6x  $     30    45.2%      4.3%   +40.9pp  EPS +3.0%/yr (Q2 sales ex-FX + margin + buyback); P/E at its 1.7-yr median
+  BULL        3.15  10.6x  $     33    35.2%     15.0%   +20.2pp  EPS +3.0%/yr (no FY08-FY08 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       3.15  12.2x  $     38     6.6%     79.5%   -72.8pp  EPS +3.0%/yr (no 2-yr run in FY08-FY08: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $31  /  Market EV: $37  /  Current: $32
+  Conservative EV (2yr, ④): $27 + $3.13 divs = $30 total value
+  Downside (→ Bear $23): 28.8%   Upside (→ Bull $33): 2.1%   Ratio B 13.71x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $32 the market needs $43 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      13.71x     +82%    -1.57  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.11x     +82%    -1.04  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +82%    -1.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.95x     +82%    -1.57  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +82%    -1.57  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            13.71x     +82%    -1.27  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                13.71x     +21%    -1.47  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   13.71x     +82%    -1.57  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2009 print (late October) — the next read on U.S. sales (-3.0% now) and the guide
+  (2) Gross margin — +12.8bp in Q2 2009: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY09 GAAP EPS guide $2.84-3.09 (Q2 2009 release)
+  (4) Pre-tax margin — 33.34% in Q2 2009 (-118.1bp): where restructuring costs and legal charges land
+  (5) Capital return at 11x — dividends $0.38 a quarter (the 10-K vintage); the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $18  |  ADD below ~$26  |  TRIM above $33
+════════════════════════════════════════════════════════════════════════
+

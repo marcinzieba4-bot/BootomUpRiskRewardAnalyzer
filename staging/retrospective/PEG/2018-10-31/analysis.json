@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PEG",
+ "company": "Public Service Enterprise Group Incorporated",
+ "as_of": "2018-10-31",
+ "price_date": "2018-10-31",
+ "price": 53.43,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); energy holding company signals with Public Service Enterprise Group's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2017 10-K's own words; no PSEG 10-K of FY2006-FY2017 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2017 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2017 10-K never uses the word offshore; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2017 10-K never uses the word cloud; ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope; the FY2017 10-K never uses the words e-commerce or online; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope; the FY2017 10-K never uses the word streaming; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): out of scope; PSEG holds no oil, gas or coal reserves, mine or refinery of its own (its fossil stations burn fuel it buys); the FY2017 10-K's climate words are a regulatory cost of its generation and gas assets: 'Concerns over global climate change could result in laws and regulations to limit CO2 emissions or other GHG emissions produced by our fossil generation facilities'; no live theme's scope names an energy holding company, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2017 10-K's own words; no PSEG 10-K of FY2006-FY2017 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2017 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2017 10-K never uses the word offshore; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2017 10-K never uses the word cloud; ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope; the FY2017 10-K never uses the words e-commerce or online; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope; the FY2017 10-K never uses the word streaming; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): out of scope; PSEG holds no oil, gas or coal reserves, mine or refinery of its own (its fossil stations burn fuel it buys); the FY2017 10-K's climate words are a regulatory cost of its generation and gas assets: 'Concerns over global climate change could result in laws and regulations to limit CO2 emissions or other GHG emissions produced by our fossil generation facilities'; no live theme's scope names an energy holding company, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +57% to EPP floor; model-vs-market gap -1.40; conservative 2yr -17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 34.1,
+  "epp_gap_pct": 56.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": 0.1,
+  "adj_composite": 2.35,
+  "market_composite": 3.75,
+  "adj_gap": -1.4,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -17.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.87,
+    "pe": 10.1,
+    "price": 9,
+    "desc": "EPS -47.0%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.5,
+    "pe": 12.6,
+    "price": 44,
+    "desc": "EPS +6.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.5,
+    "pe": 14.3,
+    "price": 50,
+    "desc": "EPS +6.2%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.18,
+    "pe": 18.2,
+    "price": 76,
+    "desc": "EPS +16.1%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.11,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 23.1,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PEG (retrospective, 2018-10-31) ✕ AVOID — Ratio B infx (83.2% downside to Bear $9 / +-6.4% upside to Bull $50) | Adj composite 2.35 vs market 3.75: gap -1.40 [OVERVALUED] | +57% above the EPP floor $34 (11x FY18E $3.10) | Conservative 2-yr case: -17.4% total (-8.7%/yr) | At 17.2x FY18E the 15% hurdle price $71 sits above the BULL case; PSEG Power earnings -8.1% and PSE&G earnings +13.0% in Q3 2018, forward revenues +6.2% (no FY18 revenue guide, Q3 2018 revenue growth (the release's consolidating statement of operations)); no live theme in the registry covers an energy holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PG100",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-26 09:22 ET, before the open",
+   "title": "Public Service Enterprise Group FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878418000004/0000788784-18-000004.txt",
+   "supports": "history vintage FY2017 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG22",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-03 17:27 ET, after the close: counts from 2009-02-04",
+   "title": "PSEG Q4 2008 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041309000640/0000930413-09-000640.txt",
+   "supports": "the Q4 2008 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG37",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 15:45 ET, during the session",
+   "title": "Public Service Enterprise Group FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312511047330/0001193125-11-047330.txt",
+   "supports": "history vintage FY2010 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG38",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-27 16:50 ET, after the close: counts from 2012-02-28",
+   "title": "Public Service Enterprise Group FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312512081813/0001193125-12-081813.txt",
+   "supports": "history vintage FY2011 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG39",
+   "published": "2013-02-26",
+   "filed": "accepted 2013-02-25 21:47 ET, after the close: counts from 2013-02-26",
+   "title": "Public Service Enterprise Group FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878413000003/0000788784-13-000003.txt",
+   "supports": "history vintage FY2012 (selected data, statement of operations and cash flows, the segment note); the 'why'"
+  },
+  {
+   "id": "PG68",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-26 17:26 ET, after the close: counts from 2014-02-27",
+   "title": "Public Service Enterprise Group FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878414000004/0000788784-14-000004.txt",
+   "supports": "history vintage FY2013 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG69",
+   "published": "2015-02-26",
+   "filed": "accepted 2015-02-25 18:45 ET, after the close: counts from 2015-02-26",
+   "title": "Public Service Enterprise Group FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878415000002/0000788784-15-000002.txt",
+   "supports": "history vintage FY2014 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG70",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-25 21:14 ET, after the close: counts from 2016-02-26",
+   "title": "Public Service Enterprise Group FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878416000014/0000788784-16-000014.txt",
+   "supports": "history vintage FY2015 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG71",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-27 17:28 ET, after the close: counts from 2017-02-28",
+   "title": "Public Service Enterprise Group FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878417000003/0000788784-17-000003.txt",
+   "supports": "history vintage FY2016 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG104",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 08:31 ET, before the open",
+   "title": "PSEG Q4 2017 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312518054974/0001193125-18-054974.txt",
+   "supports": "the Q4 2017 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG105",
+   "published": "2018-04-30",
+   "filed": "accepted 2018-04-30 09:02 ET, before the open",
+   "title": "PSEG Q1 2018 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312518141096/0001193125-18-141096.txt",
+   "supports": "the Q1 2018 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG106",
+   "published": "2018-08-01",
+   "filed": "accepted 2018-08-01 08:33 ET, before the open",
+   "title": "PSEG Q2 2018 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312518234016/0001193125-18-234016.txt",
+   "supports": "the Q2 2018 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG107",
+   "published": "2018-10-30",
+   "filed": "accepted 2018-10-30 08:39 ET, before the open",
+   "title": "PSEG Q3 2018 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312518311364/0001193125-18-311364.txt",
+   "supports": "the Q3 2018 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG35",
+   "published": "2008-02-04",
+   "filed": "accepted 2008-02-01 17:30 ET, after the close: counts from 2008-02-04",
+   "title": "PSEG Q4 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041308000721/0000930413-08-000721.txt",
+   "supports": "the 2008 two-for-one stock split (the record)"
+  },
+  {
+   "id": "PG122",
+   "published": "2018-10-31",
+   "filed": "accepted 2018-10-30 17:26 ET, after the close: counts from 2018-10-31",
+   "title": "Public Service Enterprise Group Q3 2018 10-Q (condensed consolidated statements of operations and of stockholders' equity)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878418000026/0000788784-18-000026.txt",
+   "supports": "the Q3 2018 quarter's dividends per share"
+  },
+  {
+   "id": "PG9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:56 ET, after the close: counts from 2007-02-28",
+   "title": "Public Service Enterprise Group FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307001699/0000930413-07-001699.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 revenue and the 2005-2006 operating margin changes; 2002's EPS; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-10-31",
+   "title": "Yahoo Finance daily prices, Public Service Enterprise Group Incorporated common stock (NYSE: PEG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PEG/history",
+   "supports": "close $53.43 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-11-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

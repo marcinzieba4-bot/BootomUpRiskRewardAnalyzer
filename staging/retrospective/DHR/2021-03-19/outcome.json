@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "DHR",
+ "as_of": "2021-03-19",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (DHR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-09-17",
+   "price": 324.53,
+   "dividends": 0.42,
+   "total_return_pct": 47.0,
+   "benchmark_total_return_pct": 14.1,
+   "excess_pct": 32.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-03-18",
+   "price": 292.19,
+   "dividends": 0.84,
+   "total_return_pct": 32.6,
+   "benchmark_total_return_pct": 15.6,
+   "excess_pct": 16.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-03-17",
+   "price": 242.96,
+   "dividends": 1.84,
+   "total_return_pct": 10.7,
+   "benchmark_total_return_pct": 3.3,
+   "excess_pct": 7.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-03-19",
+   "price": 286.22,
+   "dividends": 2.96,
+   "total_return_pct": 30.8,
+   "benchmark_total_return_pct": 37.3,
+   "excess_pct": -6.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-09-03",
+   "price": 332.43
+  },
+  "low": {
+   "date": "2021-03-25",
+   "price": 218.69
+  },
+  "max_drawdown_pct": -28.7,
+  "return_to_avg_price_m12_m24_pct": 20.0
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Danaher: life-science tools compounder",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

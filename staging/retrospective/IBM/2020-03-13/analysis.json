@@ -1,0 +1,219 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBM",
+ "company": "International Business Machines Corporation",
+ "as_of": "2020-03-13",
+ "price_date": "2020-03-13",
+ "price": 107.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); IT services, software and systems signals with IBM's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The business model is dynamic, adapting to the continuously changing industry and economic environment, including our shift to cloud delivery models.' 'Downturn in Economic Environment and Client Spending Budgets Could Impact the Company’s Business: If overall demand for IBM’s products and solutions decreases, whether due to general economic conditions or a shift in client buying patterns, the company’s revenue and profit could be impacted.' (the FY2019 10-K); no 10-K of FY2009-FY2019 calls a business cyclical (the FY2008 10-K's 'commoditizing and cyclical businesses' and the earlier 'cyclical transaction-based sales' are gone), so the kind is DURABLE (label only; the HON and UPS rule); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; ECOMMERCE read as out of scope for IBM: the FY2019 10-K never uses the word e-commerce, and IBM sells no goods through physical retail, malls, grocery or distribution; STREAMING read as out of scope for IBM: the FY2019 10-K never uses the word streaming, and IBM owns no linear TV network or pay-TV bundle; ENERGY_TRANSITION read as out of scope for IBM: the FY2019 10-K names no greenhouse gas limit, fossil fuel or oil and gas; its one 'climate change' is a disruption to its own operations: 'In addition, any widespread outbreak of an illness, pandemic or other local or global health issue, natural disasters, climate change impacts, or uncertain political climates, international hostilities, or any terrorist activities, could adversely affect customer demand, the company’s operations and supply chain, and its ability to source and deliver products and services to its customers.'; IBM holds no oil, gas or coal reserves and no refining; EV read as out of scope for IBM: the FY2019 10-K never names electric vehicles, and IBM makes no ICE powertrains or auto parts and sells no fuel",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: IBM's own FY2019 10-K names Indian service providers among its services competitors: 'We compete with broad based competitors including: Accenture, Capgemini, DXC Technology (DXC), Fujitsu; cloud services providers, such as Google and Microsoft; India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('Our competitive advantages in these businesses comes from our ability to design, implement, manage and support integrated solutions that address complex client needs across hybrid cloud environments.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers IBM's servers, storage, software and outsourcing. IBM's own FY2019 10-K says 'Additionally, emerging business and delivery models may unfavorably impact demand and profitability for our other products or services.' and names Amazon among its services competitors: 'Also, alternative as-a-Service providers are leveraging innovation in technology and service delivery both to compete with traditional providers and to offer new routes to market for server and storage systems. These alternative providers include Amazon, Google, Microsoft, and IBM’s own cloud-based services.' At the same time it sells cloud itself: 'Red Hat, which provides the leading Linux operating system — Red Hat Enterprise Linux — and the leading hybrid cloud platform — Red Hat OpenShift — is at the center of this transformational shift among clients.' Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution for IBM specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'The business model is dynamic, adapting to the continuously changing industry and economic environment, including our shift to cloud delivery models.' 'Downturn in Economic Environment and Client Spending Budgets Could Impact the Company’s Business: If overall demand for IBM’s products and solutions decreases, whether due to general economic conditions or a shift in client buying patterns, the company’s revenue and profit could be impacted.' (the FY2019 10-K); no 10-K of FY2009-FY2019 calls a business cyclical (the FY2008 10-K's 'commoditizing and cyclical businesses' and the earlier 'cyclical transaction-based sales' are gone), so the kind is DURABLE (label only; the HON and UPS rule); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; ECOMMERCE read as out of scope for IBM: the FY2019 10-K never uses the word e-commerce, and IBM sells no goods through physical retail, malls, grocery or distribution; STREAMING read as out of scope for IBM: the FY2019 10-K never uses the word streaming, and IBM owns no linear TV network or pay-TV bundle; ENERGY_TRANSITION read as out of scope for IBM: the FY2019 10-K names no greenhouse gas limit, fossil fuel or oil and gas; its one 'climate change' is a disruption to its own operations: 'In addition, any widespread outbreak of an illness, pandemic or other local or global health issue, natural disasters, climate change impacts, or uncertain political climates, international hostilities, or any terrorist activities, could adversely affect customer demand, the company’s operations and supply chain, and its ability to source and deliver products and services to its customers.'; IBM holds no oil, gas or coal reserves and no refining; EV read as out of scope for IBM: the FY2019 10-K never names electric vehicles, and IBM makes no ICE powertrains or auto parts and sells no fuel. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.52x; +2% to EPP floor; model-vs-market gap +0.07; conservative 2yr +37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.52,
+  "ratio_b_fmt": "1.52x",
+  "epp": 105.7,
+  "epp_gap_pct": 2.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": 0.314,
+  "adj_composite": 2.264,
+  "market_composite": 2.19,
+  "adj_gap": 0.07,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 37.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.6,
+    "pe": 11.0,
+    "price": 29,
+    "desc": "EPS -50.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.69,
+    "pe": 12.7,
+    "price": 148,
+    "desc": "EPS +5.2%/yr (Q4 revenue @CC + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.69,
+    "pe": 13.7,
+    "price": 160,
+    "desc": "EPS +5.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.2,
+    "pe": 17.7,
+    "price": 322,
+    "desc": "EPS +31.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.52,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.02,
+   "epp_gap_pct": 2.1,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 37.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.38,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 2.1,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.52,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.52,
+   "epp_gap_pct": -21.4,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.52,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "IBM (retrospective, 2020-03-13) ◐ WATCHLIST — Ratio B 1.52x (73.1% downside to Bear $29 / +48.2% upside to Bull $160) | Adj composite 2.26 vs market 2.19: gap +0.07 [FAIRLY VALUED] | +2% above the EPP floor $106 (10x FY20E $10.57) | Conservative 2-yr case: +37.4% total (+18.7%/yr) | At 10.2x FY20E the 15% hurdle price $143 sits at or below the BASE case; Global Services revenue -3.3% and Software revenue n/r in Q4 2019, forward revenues +1% (no FY20 revenue guide, Q4 2019 revenue growth adjusting for currency); offshore competition is live and company-acknowledged; no dated evidence ties the multiple to it; cloud is live and on the watch list, company-acknowledged, with no dated evidence.",
+ "sources": [
+  {
+   "id": "IB82",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-25 16:54 ET, after the close: counts from 2020-02-26",
+   "title": "IBM FY2019 10-K (Exhibit 13, the annual report; Items 1 and 1A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837020001334/0001558370-20-001334.txt",
+   "supports": "history vintage: the five-year comparison of selected financial data, the statement of earnings, the segment reconciliation, the statement of cash flows; the 'why', the competitors, the cloud words and the live themes' words"
+  },
+  {
+   "id": "IB92",
+   "published": "2020-01-22",
+   "filed": "accepted 2020-01-21 16:10 ET, after the close: counts from 2020-01-22",
+   "title": "IBM Q4 2019 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837020000200/0001558370-20-000200.txt",
+   "supports": "Q4 2019: revenue (and its growth adjusting for currency), Global Technology Services and Global Business Services revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares, the full year; the full-year EPS expectation"
+  },
+  {
+   "id": "IB91",
+   "published": "2019-10-17",
+   "filed": "accepted 2019-10-16 16:12 ET, after the close: counts from 2019-10-17",
+   "title": "IBM Q3 2019 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837019008923/0001558370-19-008923.txt",
+   "supports": "Q3 2019: revenue (and its growth adjusting for currency and the divested businesses), Global Technology Services and Global Business Services revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares; the full-year EPS expectation"
+  },
+  {
+   "id": "IB103",
+   "published": "2019-05-01",
+   "filed": "accepted 2019-04-30 16:21 ET, after the close: counts from 2019-05-01",
+   "title": "IBM Q1 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465919025328/0001104659-19-025328.txt",
+   "supports": "the quarterly dividend rate (Subsequent Events)"
+  },
+  {
+   "id": "IB13",
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-18 16:20 ET, after the close: counts from 2007-07-19",
+   "title": "IBM Q2 2007 results (8-K Item 2.02, Attachment I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465907054637/0001104659-07-054637.txt",
+   "supports": "Q2 2007: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-03-13",
+   "title": "Yahoo Finance daily prices, International Business Machines Corporation common stock (NYSE: IBM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBM/history",
+   "supports": "close $107.95 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-03-15 (on today's share basis, after the 1999 two-for-one split, as every per-share fact is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

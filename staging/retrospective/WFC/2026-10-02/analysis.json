@@ -1,0 +1,277 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WFC",
+ "company": "Wells Fargo & Company",
+ "as_of": "2026-10-02",
+ "price_date": "2026-10-02",
+ "price": 80.45,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Wells Fargo's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Wells Fargo & Company is a leading financial services company.' 'The financial services industry is highly competitive.' (FY2025 10-K, Item 1) 'Our financial results have been, and will continue to be, materially affected by general economic conditions' (FY2025 annual report, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the words are used in the forward-looking factors ('business and economic cyclicality') and of a capital rule ('countercyclical buffer') (the JPM, SCHW, LOW and SHW reading); it names digital assets as a technology that may reduce the importance of depository institutions ('Additionally, digital assets and alternative payment methods, such as cryptocurrencies, stablecoins, and tokens, as well as distributed ledger-based payment, clearing, and settlement processes have the potential to reduce reliance on traditional depository institutions and other financial intermediaries, could lead to a reduction in deposits at banks, and could lead to changes in how financial services are accessed, offered, and delivered.', FY2025 10-K); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services, CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': its cloud words are of cyber risk and its own use of cloud services ('the use of the internet, mobile devices, and cloud technologies to conduct financial transactions', FY2025 annual report), not of on-premise hardware or data-center outsourcing it sells, so it is out of scope, ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': no FY2025 10-K words name e-commerce, and a bank is not physical retail, so it is out of scope, STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2025 10-K words name streaming or online video, so it is out of scope, ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining': Wells Fargo lends to oil and gas companies ('$1.8 billion and $2.3 billion in the oil, gas and pipelines industry', FY2025 annual report; 'Our operations and business could be adversely affected by the impacts of climate change and sustainability-related matters.') and holds no reserves or refining of its own: a lender's exposure, which reaches the provision and nonaccrual signals as credit costs, so it is out of scope (the TRGP and OKE reading), EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': no FY2025 10-K words name electric vehicles, and a lender is outside the scope's powertrains, parts and fuel retail, so it is out of scope, CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list (below), GENAI, live from 2022-11-30, to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': its artificial intelligence words are of its own use of AI and of competitors' ('Furthermore, technological advances, such as AI, and other innovations may be leveraged by competitors to develop and improve their products and services, efficiencies, operations, and customer service.', FY2025 10-K), and the scope names no bank, so it is out of scope (the JPM 2022-2026 reading), GLP1, live from 2023-08-08, to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': no FY2025 10-K words name GLP-1 drugs or obesity, and a bank sells none of the scope's products, so it is out of scope); CRYPTO is scoped to banks, so the digital assets words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Wells Fargo",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Wells Fargo's own FY2025 10-K says 'Additionally, digital assets and alternative payment methods, such as cryptocurrencies, stablecoins, and tokens, as well as distributed ledger-based payment, clearing, and settlement processes have the potential to reduce reliance on traditional depository institutions and other financial intermediaries, could lead to a reduction in deposits at banks, and could lead to changes in how financial services are accessed, offered, and delivered.' The stock trades at 12.9x FY26E — near its own median. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of Wells Fargo's deposits and payments specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Wells Fargo & Company is a leading financial services company.' 'The financial services industry is highly competitive.' (FY2025 10-K, Item 1) 'Our financial results have been, and will continue to be, materially affected by general economic conditions' (FY2025 annual report, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the words are used in the forward-looking factors ('business and economic cyclicality') and of a capital rule ('countercyclical buffer') (the JPM, SCHW, LOW and SHW reading); it names digital assets as a technology that may reduce the importance of depository institutions ('Additionally, digital assets and alternative payment methods, such as cryptocurrencies, stablecoins, and tokens, as well as distributed ledger-based payment, clearing, and settlement processes have the potential to reduce reliance on traditional depository institutions and other financial intermediaries, could lead to a reduction in deposits at banks, and could lead to changes in how financial services are accessed, offered, and delivered.', FY2025 10-K); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services, CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': its cloud words are of cyber risk and its own use of cloud services ('the use of the internet, mobile devices, and cloud technologies to conduct financial transactions', FY2025 annual report), not of on-premise hardware or data-center outsourcing it sells, so it is out of scope, ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': no FY2025 10-K words name e-commerce, and a bank is not physical retail, so it is out of scope, STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2025 10-K words name streaming or online video, so it is out of scope, ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining': Wells Fargo lends to oil and gas companies ('$1.8 billion and $2.3 billion in the oil, gas and pipelines industry', FY2025 annual report; 'Our operations and business could be adversely affected by the impacts of climate change and sustainability-related matters.') and holds no reserves or refining of its own: a lender's exposure, which reaches the provision and nonaccrual signals as credit costs, so it is out of scope (the TRGP and OKE reading), EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': no FY2025 10-K words name electric vehicles, and a lender is outside the scope's powertrains, parts and fuel retail, so it is out of scope, CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list (below), GENAI, live from 2022-11-30, to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': its artificial intelligence words are of its own use of AI and of competitors' ('Furthermore, technological advances, such as AI, and other innovations may be leveraged by competitors to develop and improve their products and services, efficiencies, operations, and customer service.', FY2025 10-K), and the scope names no bank, so it is out of scope (the JPM 2022-2026 reading), GLP1, live from 2023-08-08, to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': no FY2025 10-K words name GLP-1 drugs or obesity, and a bank sells none of the scope's products, so it is out of scope); CRYPTO is scoped to banks, so the digital assets words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Wells Fargo. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.06x; +28% to EPP floor; model-vs-market gap +0.10; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.06,
+  "ratio_b_fmt": "2.06x",
+  "epp": 62.6,
+  "epp_gap_pct": 28.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.18,
+  "adj_composite": 2.83,
+  "market_composite": 2.73,
+  "adj_gap": 0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 21.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.59,
+    "pe": 8.7,
+    "price": 22.53,
+    "desc": "EPS -35.6%/yr (worst year FY16-FY25 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.1,
+    "pe": 12.3,
+    "price": 99.63,
+    "desc": "EPS +13.8%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 8.1,
+    "pe": 13.4,
+    "price": 108.54,
+    "desc": "EPS +13.8%/yr (FY16-FY25 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.28,
+    "pe": 14.1,
+    "price": 144.95,
+    "desc": "EPS +28.1%/yr (best 2-yr run FY16-FY25 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 28.5,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 28.5,
+   "adj_gap": 0.48,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 21.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.09,
+   "epp_gap_pct": 28.5,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.82,
+   "epp_gap_pct": 28.5,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.36,
+   "epp_gap_pct": 28.5,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 28.5,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.06,
+   "epp_gap_pct": -1.1,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 28.5,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 21.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "WFC (retrospective, 2026-10-02) ✕ AVOID — Ratio B 2.06x (72.0% downside to Bear $22.53 / +34.9% upside to Bull $108.54) | Adj composite 2.83 vs market 2.73: gap +0.10 [FAIRLY VALUED] | +29% above the EPP floor $62.60 (10x FY26E $6.26) | Conservative 2-yr case: +21.8% total (+10.9%/yr) | At 12.9x FY26E the 15% hurdle price $106.40 sits between the BASE and BULL cases; revenue +8.6% YoY in Q2 2026, forward revenues +8.6% (Q2 2026 revenue growth (no Q3 2026 guide)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "WFC137",
+   "published": "2026-02-25",
+   "filed": "accepted 2026-02-24 16:46 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2025 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231.htm",
+   "supports": "the three-year summary (2023-2025) and the 2023-2025 consolidated statement of income: the FY25 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC87",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 15:23 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2018 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297119000227/wfc-12312018xex13.htm",
+   "supports": "the six-year summary (2013-2018), the 2016-2018 consolidated statement of income and the quarterly financial data: the FY18 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC93",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-26 21:51 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2019 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297120000217/wfc-12312019xex13.htm",
+   "supports": "the six-year summary (2014-2019), the 2017-2019 consolidated statement of income and the quarterly financial data: the FY19 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC99",
+   "published": "2021-02-24",
+   "filed": "accepted 2021-02-23 16:58 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2020 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297121000197/wfc-20201231_d2.htm",
+   "supports": "the three-year summary (2018-2020), the 2018-2020 consolidated statement of income and the quarterly financial data: the FY20 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC105",
+   "published": "2022-02-23",
+   "filed": "accepted 2022-02-22 17:01 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2021 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297122000096/wfc-20211231_d2.htm",
+   "supports": "the three-year summary (2019-2021) and the 2019-2021 consolidated statement of income: the FY21 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC113",
+   "published": "2023-02-22",
+   "filed": "accepted 2023-02-21 17:13 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2022 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297123000071/wfc-20221231_d2.htm",
+   "supports": "the three-year summary (2020-2022) and the 2020-2022 consolidated statement of income: the FY22 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC121",
+   "published": "2024-02-21",
+   "filed": "accepted 2024-02-20 17:06 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2023 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000064/wfc-20231231_d2.htm",
+   "supports": "the three-year summary (2021-2023) and the 2021-2023 consolidated statement of income: the FY23 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC129",
+   "published": "2025-02-26",
+   "filed": "accepted 2025-02-25 16:36 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2024 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297125000066/wfc-20241231_d2.htm",
+   "supports": "the three-year summary (2022-2024) and the 2022-2024 consolidated statement of income: the FY24 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC136",
+   "published": "2026-01-14",
+   "filed": "accepted 2026-01-14 06:28 ET (before the open)",
+   "title": "Wells Fargo Q4 2025 earnings release (8-K exhibits 99.1 and 99.2, the quarterly supplement, and the presentation, exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000009/wfc4qer01-14x26ex992xsuppl.htm",
+   "supports": "Q4 2025 statement of income (five quarters), period-end loans, nonperforming assets, a capital ratio and diluted EPS, in the supplement; the full year's actuals"
+  },
+  {
+   "id": "WFC138",
+   "published": "2026-04-14",
+   "filed": "accepted 2026-04-14 06:28 ET (before the open)",
+   "title": "Wells Fargo Q1 2026 earnings release (8-K exhibits 99.1 and 99.2, the quarterly supplement, and the presentation, exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000213/wfc1qer04-14x26ex992xsuppl.htm",
+   "supports": "Q1 2026 statement of income (five quarters), period-end loans, nonperforming assets, a capital ratio and diluted EPS, in the supplement"
+  },
+  {
+   "id": "WFC140",
+   "published": "2026-07-14",
+   "filed": "accepted 2026-07-14 06:28 ET (before the open)",
+   "title": "Wells Fargo Q2 2026 earnings release (8-K exhibits 99.1 and 99.2, the quarterly supplement, and the presentation, exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000288/wfc2qer07-14x26ex992xsuppl.htm",
+   "supports": "Q2 2026 statement of income (five quarters), period-end loans, nonperforming assets, a capital ratio and diluted EPS, in the supplement"
+  },
+  {
+   "id": "WFC141",
+   "published": "2026-07-29",
+   "filed": "accepted 2026-07-28 16:46 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company Q2 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000302/wfc-20260630.htm",
+   "supports": "the Q2 2026 statement of income, period-end loans and nonperforming assets, compared with the release; the quarterly common stock dividend the Board approved"
+  },
+  {
+   "id": "WFC10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 11:01 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2006 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407004518/f27602exv13.htm",
+   "supports": "the six-year summary (2001-2006), the five-year nonaccrual loans and other assets (2002-2006) and the 2004-2006 consolidated statement of income: the FY06 history vintage; the 2001-2006 rule-T changes it reports; Items 1, 1A and 5"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-10-02",
+   "title": "Yahoo Finance daily prices, WFC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WFC/history",
+   "supports": "close $80.45 as traded on AS_OF (the series on the post-2006-split basis), 52-week range, realized vol, beta, the 10-yr ex-FY20 P/E distribution from 2016-10-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

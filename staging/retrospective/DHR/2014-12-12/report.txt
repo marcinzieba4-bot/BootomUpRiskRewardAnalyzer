@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  DHR  ·  Danaher Corporation  ·  $83.76  ·  RETROSPECTIVE as of 2014-12-12
+  Signal: ✕ AVOID   Ratio B: 2.65x   Adj gap: -1.13  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2014-12-12; latest print Q3 2014 (2014-10-17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Life Sciences & Diagnost  $     7.1  $   7.1  $   8.9      +0.0      +1.8
+    +5.7% revenues in 2013
+  Test & Measurement        $     3.5  $   3.5  $   4.4      +0.0      +0.9
+    +1.1% revenues in 2013
+  Industrial Technologies   $     3.5  $   3.5  $   4.5      +0.0      +1.0
+    +3.8% revenues in 2013
+  Environmental             $     3.4  $   3.4  $   4.3      +0.0      +0.9
+    +8.3% revenues in 2013
+  Dental                    $     2.2  $   2.2  $   2.7      +0.0      +0.5
+    +3.6% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.7  $  19.7  $  24.8      +0.0      +5.1
+  FY2014E = FY13 $19.12B × (1 + 3.0%: FY14 core revenue growth guide (Q4 2013 release), applied to the year); split pro rata to 2013 sales by segment ($ millions)
+  Q3 2014 (2014-10-17): sales $4.87B +4.3%; core +3.0%;
+  operating margin 17.78% (+38.0bp), net 13.97% (+118.0bp); EPS $0.95 vs $0.84 (+13.1%), adjusted where the release reconciles both quarters, else GAAP
+  Activity: Q3 2014 sales +4.3%, core +3.0% (core revenue growth as the release states it ('Core revenues increased 3% in the third quarter of 2014 compared to the third quarter of 2013.')); GAAP EPS: the release names a $0.04 product line gain and a $0.01 tax benefit in the quarter but prints no EPS without them; sales, operating profit and net earnings (from continuing operations once a business is discontinued) from the release's statements, the year-ago quarter from its own column
+  FY14 guide (Q4 2013 release, Q1 2014 release, Q2 2014 release): EPS $3.67-3.72 (GAAP; 'The Company also narrowed its diluted net earnings per share guidance for the full year 2014 to $3.67 to $3.72 on a GAAP basis.'; GAAP); the next quarter: 'The Company anticipates that GAAP diluted net earnings per share for the quarter ending September 26, 2014 will be in the range of $0.86 to $0.89.' (display only); core revenue growth 2% to 4% (Q4 2013 release; the fiscal year's core revenue growth range (Danaher's organic measure, the basis of the prints' core growth): method r2's fiscal-year revenue guide, ahead of the latest quarter (the MMM and PG organic rule)); no margin guide in numbers
+
+  FY2014E EPS check:  $19.7B × 18.6% pre-tax × (1−24.4%) ÷ 0.716B  =  $3.88  (FY2014E: midpoint of the Q2 2014 release's GAAP EPS range $3.67-3.72)
+  FY2016E BEAR check: $19.7B × 18.6% ÷ 0.729B  =  $3.81  (scenario $2.81)
+  FY2016E BULL check: $24.8B × 19.1% ÷ 0.729B  =  $4.90  (scenario $4.72)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Core revenue growth                 -2.0%    ≥2.0%    ≥6.0%    ≥9.0%     +3.0%  ◦ BASE  ██░░
+  EPS growth (adjusted where stated)   -44.0%  ≥-10.0%   ≥24.0%   ≥39.0%    +13.1%  ◦ BASE  ██░░
+  Sales growth                       -16.0%    ≥0.0%   ≥16.0%   ≥30.0%     +4.3%  ◦ BASE  ██░░
+  Op. margin chg                    -290.0bp  ≥-130.0bp  ≥20.0bp  ≥210.0bp   +38.0bp  ▲ BULL  ███░
+  Net margin change (GAAP)          -220.0bp  ≥-90.0bp  ≥40.0bp  ≥190.0bp  +118.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.23 / 4.00  (back-solved from $84 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.10  →  Gap -1.13  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 sales +4.7% as reported (acquisitions in), core +2.5% (the FY2013 10-K: 'Sales from existing businesses contributed 2.5% growth and sales from acquired businesses contributed 2.5% growth on a year-over-year basis.'); Q3 core +3.0%, operating margin 17.78% (+38bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.7x FY14E vs a 19.6x 10-yr median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY14 core revenue guide (Q4 2013 release) +2-4% vs a 15.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $3.03B (operating cash flow $3.585B less capital spending $0.551B), dividends $0.1 a year, On July 16, 2013, the Company's Board of Directors approved a repurchase program (the “2013 Repurchase Program”) authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Core revenue growth                  +3.0%     -2.0%   -5.0%  Short-cycle industrial and OEM demand…
+  EPS growth (adjusted where stated)    +13.1%    -44.0%  -57.1%  Deleverage outruns cost actions and a…
+  Sales growth                         +4.3%    -16.0%  -20.3%  Volumes, a stronger dollar and fewer …
+  Op. margin chg                     +38.0bp  -290.0bp  -328.0bp  Deleverage and mix squeeze margins
+  Net margin change (GAAP)          +118.0bp  -220.0bp  -338.0bp  Restructuring, interest and tax add t…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$56  (model)  /  $46 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: Core revenue growth went from +3.0% (Q2 2014) to +3.0% (Q3 2014);
+  the bear case needs EPS (+13.1% now) and sales
+  (+4.3% now) to give way as well. Five segments, test, environmental, life-science, diagnostic and dental
+  instruments beside industrial products; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.69  (FY2014E: midpoint of the Q2 2014 release's GAAP EPS range $3.67-3.72)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2004 24.9x, 2005 17.9x, 2006 17.0x, 2007 20.0x, 2008 13.2x, 2009 14.7x, 2010 15.9x, 2011 14.3x, 2012 15.0x, 2013 16.8x, 2014 19.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $59/share
+  Current $84 vs Updated EPP $59:  +42%  ⚠ far above floor — large drawdown room
+  Bear $46 vs Updated EPP $59:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Core revenue growth                          2.0       -1.0   BASE floor (vs +3 now)
+  EPS growth (adjusted where stated)           -10.0      -23.1   BASE floor (vs +13 now)
+  Sales growth                                 0.0       -4.3   BASE floor (vs +4 now)
+  Op. margin chg                            -130.0     -168.0   BASE floor (vs +38 now)
+  Net margin change (GAAP)                   -90.0     -208.0   BASE floor (vs +118 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.69 × (1+0.1%)² = $3.70
+  At 19x P/E (conservative):  $70/share
+  + Cumul. dividends (2yr):  +$0.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $70  (▼13 from $84)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  0.1% EPS growth is what is left once the premium multiple (22.7x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2016E EPS of $4.40,
+  i.e. 9.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $70.12  –  $85.24  (at 90th pct of range)
+  Annual dividend:      $0.10/share  (yield 0.1%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 1.14
+  1-sigma range (1yr):  $70  –  $98  ($84 ± 16%)
+  2-sigma range (1yr):  $56  –  $111
+  ────────────────────────────────────────────────────────────
+  Bear $46 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A diversified manufacturer with a 1.1 beta: the stock is +17% off its October
+  low while Core revenue growth went from +3.0% (Q2 2014) to +3.0% (Q3 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.81  16.3x  $     46    12.9%      3.6%    +9.4pp  EPS -12.8%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        3.85  19.6x  $     75    45.2%     12.4%   +32.8pp  EPS +2.1%/yr (FY14 core guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.72  20.7x  $     98    35.2%     43.4%    -8.2pp  EPS +13.0%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.42  22.0x  $    141     6.6%     40.6%   -34.0pp  EPS +31.8%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $84  /  Market EV: $111  /  Current: $84
+  Conservative EV (2yr, ④): $70 + $0.21 divs = $71 total value
+  Downside (→ Bear $46): 45.1%   Upside (→ Bull $98): 17.0%   Ratio B 2.65x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $84 the market needs $111 in two years —
+  above the BULL case. That is a market composite of 3.23 against a model
+  read of 2.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.65x     +42%    -1.13  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.72x     +42%    -0.87  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.30x     +42%    -1.29  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.13x     +42%    -1.04  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.54x     +42%    -1.21  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.65x     +42%    -0.83  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.65x     +19%    -1.03  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.65x     +42%    -0.87  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2014 print — the next read on core revenue growth (+3.0% now) and revenues (+4.3% now)
+  (2) Margins — operating +38.0bp in Q3 2014 (as the release reports it): volume, mix, restructuring and acquisitions
+  (3) The FY14 EPS range — $3.67-3.72 (GAAP, the Q2 2014 release)
+  (4) Acquisitions — Danaher grows by acquisition; the purchase-accounting charges of each deal are among the items its adjusted EPS removes
+  (5) Capital return at 23x — On July 16, 2013, the Company's Board of Directors approved a repurchase program (the “2013 Repurchase Program”) authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $59  |  ADD below ~$64  |  TRIM above $98
+════════════════════════════════════════════════════════════════════════
+

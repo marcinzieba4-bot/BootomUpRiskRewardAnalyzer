@@ -1,0 +1,210 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NFLX",
+ "company": "Netflix, Inc.",
+ "as_of": "2009-04-03",
+ "price_date": "2009-04-03",
+ "price": 43.07,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription rental signals with Netflix's rule-T thresholds; the listing rule (NFLX listed 2002-05-23), the window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With more than 10 million subscribers, we are the largest online movie rental subscription service in the United States.' 'The market for in-home entertainment video is intensely competitive and subject to rapid change.' 'New technologies for delivery of in-home entertainment video, such as VOD and Internet delivery of content, continue to receive considerable media and investor attention.' (FY2008 10-K); no disruption theme in taxonomy_eras.json is live for an online movie rental subscription service on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'With more than 10 million subscribers, we are the largest online movie rental subscription service in the United States.' 'The market for in-home entertainment video is intensely competitive and subject to rapid change.' 'New technologies for delivery of in-home entertainment video, such as VOD and Internet delivery of content, continue to receive considerable media and investor attention.' (FY2008 10-K); no disruption theme in taxonomy_eras.json is live for an online movie rental subscription service on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.33x; +58% to EPP floor; model-vs-market gap -0.17; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.33,
+  "ratio_b_fmt": "0.33x",
+  "epp": 27.18,
+  "epp_gap_pct": 58.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.75,
+  "sca": 0.088,
+  "adj_composite": 1.737,
+  "market_composite": 1.91,
+  "adj_gap": -0.17,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 26.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.51,
+    "pe": 18.2,
+    "price": 27.48,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.34,
+    "pe": 24.0,
+    "price": 56.16,
+    "desc": "EPS +24.4%/yr (Q1 2009 guide YoY + margin + buyback); P/E at its 3.2-yr median"
+   },
+   "BULL": {
+    "eps": 2.81,
+    "pe": 32.1,
+    "price": 90.2,
+    "desc": "EPS +36.4%/yr (FY06-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.81,
+    "pe": 39.0,
+    "price": 109.59,
+    "desc": "EPS +36.4%/yr (best 2-yr run FY06-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 58.5,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 58.5,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 58.5,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 58.5,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 58.5,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 58.5,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 58.5,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "NFLX (retrospective, 2009-04-03) ◉ BUY — Ratio B 0.33x (36.2% downside to Bear $27.48 / +109.4% upside to Bull $90.20) | Adj composite 1.74 vs market 1.91: gap -0.17 [FAIRLY VALUED] | +58% above the EPP floor $27.18 (18x FY09E $1.51) | Conservative 2-yr case: +26.1% total (+13.0%/yr) | At 28.5x FY09E the 15% hurdle price $56.96 sits between the BASE and BULL cases; revenue +18.9% YoY in Q4 2008, forward revenues +18.6-20.5% (Q1 2009 revenue guide (Q4 2008 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NF17",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-25 16:22 ET, after the close: counts from 2009-02-26",
+   "title": "Netflix FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312509037430/0001193125-09-037430.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "NF5",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:40 ET, after the close: counts from 2007-03-01",
+   "title": "Netflix FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312507042689/0001193125-07-042689.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), fourth-quarter churn for 2005 and 2006 (MD&A); FY2005's deferred tax benefit; the listing; the 'why'"
+  },
+  {
+   "id": "NF16",
+   "published": "2009-01-27",
+   "filed": "accepted 2009-01-26 16:15 ET, after the close: counts from 2009-01-27",
+   "title": "Netflix Q4 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312509011121/0001193125-09-011121.txt",
+   "supports": "Q4 2008 print: statements of operations, balance sheet, other data (subscribers, churn, SAC), business outlook"
+  },
+  {
+   "id": "NF15",
+   "published": "2008-10-21",
+   "filed": "accepted 2008-10-20 16:13 ET, after the close: counts from 2008-10-21",
+   "title": "Netflix Q3 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312508212908/0001193125-08-212908.txt",
+   "supports": "Q3 2008 print: statements of operations, balance sheet, other data (subscribers, churn, SAC), business outlook"
+  },
+  {
+   "id": "NF12",
+   "published": "2008-04-22",
+   "filed": "accepted 2008-04-21 16:21 ET, after the close: counts from 2008-04-22",
+   "title": "Netflix Q1 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312508085671/0001193125-08-085671.txt",
+   "supports": "Q1 2008 print: statements of operations, balance sheet, other data (subscribers, churn, SAC), business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-04-03",
+   "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NFLX/history",
+   "supports": "close $43.07 as traded on AS_OF (Yahoo's split-adjusted close x70), 52-week range, realized vol, beta, the 3.2-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2030 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Meta Platforms, Inc.  ·  $140.41  ·  RETROSPECTIVE as of 2022-09-23
+  Signal: ◉ BUY   Ratio B: -0.03x   Adj gap: +0.85  [UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2022-09-23; latest print Q2 2022 (Jul 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $107.96  $107.96  $217.06    +0.00   +109.10
+    +36.6% revenue in FY21
+  Other revenue                 $  0.68  $ 0.68  $ 1.36    +0.00    +0.68
+    +9.7% revenue in FY21
+  Reality Labs                  $  2.14  $ 2.14  $ 4.29    +0.00    +2.15
+    +99.6% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $110.78  $110.78  $222.71    +0.00   +111.93
+  FY2022E = FY21 $117.929B × (1 − 6.1%: the Q3 2022 revenue guide $26-28.5B vs $29,010M a year earlier, YoY, applied to the year (no FY22 revenue guide)); split pro rata to FY21 revenue by source (FY21 growth)
+  Q2 2022 (Jul 27): revenue $28.822B -0.9% YoY (+3.3% QoQ); MAUs +1% YoY; R&D + M&S + G&A +35.0%;
+  gross margin 81.99% (+55.4bp); operating margin 29.00% (-1353.3bp); EPS $2.46 vs $3.61
+  Revenue: revenue $28,822M vs $29,077M a year earlier, $27,908M the quarter before; advertising revenue $28,152M vs $28,580M a year earlier (the segment table: 'Advertising | 28,152 | 28,580 | 55,150 | 54,018'); users: 'Facebook monthly active users (MAUs) – MAUs were 2.93 billion as of June 30, 2022, an increase of 1% year-over-year.' 'Facebook daily active users (DAUs) – DAUs were 1.97 billion on average for June 2022, an increase of 3% year-over-year.'; GAAP diluted EPS $2.46 vs $3.61; diluted shares 2,713M (GAAP)
+  Q3 2022: revenue guide in numbers, Q3 2022 revenue guide $26-28.5B vs $29,010M a year earlier (META54), no EPS or margin guide; the release's outlook commentary: 'We expect third quarter 2022 total revenue to be in the range of $26-28.5 billion.' and 'We expect 2022 total expenses to be in the range of $85-88 billion, lowered from our prior outlook of $87-92 billion.' (total expenses: a cost component, display only); in words, the FY2021 10-K: 'We also expect our revenue growth rate will continue to decline over time as our revenue increases to higher levels.' (display only)
+
+  FY2022E EPS check:  $110.780B × 40.1% pre-tax × (1−16.7%) ÷ 2.713B  =  $13.63  (FY2022E: no EPS guide in numbers, FY21's $13.77 stands)
+  FY2024E BEAR check: $110.780B × 40.1% ÷ 2.880B  =  $12.84  (scenario $9.93)
+  FY2024E BULL check: $222.710B × 40.5% ÷ 2.880B  =  $26.07  (scenario $30.14)
+  Every 1pp of pre-tax margin ≈ $0.340 EPS ≈ $9.89/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%     -0.9%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp   +55.4bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp   +35.9pp  ◦ BASE  ██░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%     +1.0%  ⚠ BEAR  █░░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp  -1353.3bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $140.41 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.85  →  Gap +0.85  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +37.2%, gross margin 80.8%; Q2 monthly active users +1%, gross margin 81.99% (+55bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.2x FY22E vs a 29.1x 9.7-yr ex-FY12 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2022 revenue guide $26-28.5B vs $29,010M a year earlier -10.38% to -1.76% vs a 43.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $40.489B, no borrowings; operating lease liabilities $1,275M current and $14,792M non-current (Q2 2022), FY21 free cash flow $38.439B (free cash flow $38,439M (the 10-K's reconciliation, the company's definition of the year)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -0.9%    +35.0%  +35.9%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                  +55.4bp  -4030.0bp  -4085.4bp  Data-center and infrastructure costs …
+  Opex growth less revenue             +35.9pp  +208.0pp  +172.1pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth             +1.0%    +24.0%  +23.0%  User growth stalls: fewer people to s…
+  Operating margin change             -1353.3bp  -4620.0bp  -3266.7bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$341.52  (model)  /  $188.67 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: revenue went from +6.6% (Q1 2022) to -0.9% YoY (Q2 2022), +3.3% on the quarter before;
+  the bear case needs a downturn in gross margin (+55.4bp now)
+  and user growth (+1% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets to give way
+  as growth in users and engagement slows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.77  (FY2022E: no EPS guide in numbers, FY21's $13.77 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2013 38.2x, 2014 48.7x, 2015 57.4x, 2016 27.0x, 2017 21.7x, 2018 16.4x, 2019 20.5x, 2020 14.5x, 2021 17.8x, 2022 10.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $289.17/share
+  Current $140.41 vs Updated EPP $289.17:  -51%  ✓ BELOW panic floor — deep-value zone
+  Bear $188.67 vs Updated EPP $289.17:  -35%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +78.9   BASE floor (vs -1 now)
+  Gross margin change                        -1880.0    -1935.4   BASE floor (vs +55 now)
+  Opex growth less revenue                      56.0      +20.1   BASE floor (vs +36 now)
+  Monthly active user growth                    39.0      +38.0   BASE floor (vs +1 now)
+  Operating margin change                     -500.0     +853.3   BASE floor (vs -1353 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.77 × (1+0.0%)² = $13.77
+  At 29x P/E (conservative):  $399.33/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $399.33  (▲258.92 from $140.41)
+  Conservative total return:  +184% over 2yr  = +92%/yr
+
+  At 10.2x the multiple is already near its 29x median, so the conservative
+  case is a growth question: breakeven at 29x needs FY2024E EPS of $4.84,
+  i.e. -40.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $138.89  –  $355.15  (at 1th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         57% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.80
+  1-sigma range (1yr):  $59.96  –  $220.86  ($140.41 ± 57%)
+  2-sigma range (1yr):  $-20.50  –  $301.32
+  ────────────────────────────────────────────────────────────
+  Bear $188.67 requires:  ~-0.6σ price move  (within normal vol range)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +0% off its September
+  low (52 weeks, or since the listing) while revenue went from +6.6% (Q1 2022) to -0.9% YoY (Q2 2022), +3.3% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        9.93   19.0x  $ 188.67    53.1%     72.2%   -19.2pp  EPS -15.1%/yr (worst year FY13-FY21, capped at 0%); P/E to its 10th pct
+  BASE       11.38   29.1x  $ 331.16    35.0%     20.7%   +14.3pp  EPS -9.1%/yr (Q3 guide YoY + margin + buyback); P/E at its 9.7-yr ex-FY12 median
+  BULL       30.14   51.5x  $1,552.21    10.0%      5.9%    +4.1pp  EPS +47.9%/yr (FY13-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      57.54   69.2x  $3,981.77     1.9%      1.1%    +0.8pp  EPS +104.4%/yr (best 2-yr run FY13-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $447.08  /  Market EV: $341.52  /  Current: $140.41
+  Conservative EV (2yr, ④): $399.33 + $0.00 divs = $399.33 total value
+  Downside (→ Bear $188.67): -34.4%   Upside (→ Bull $1552.21): 1005.5%   Ratio B -0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $140.41 the market needs $185.69 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 1.85: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.03x     -51%    +0.85  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.05x     -51%    +0.85  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.01x     -51%    +0.63  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.04x     -51%    +0.63  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.03x     -51%    +0.63  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.03x     -51%    +1.15  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.03x     -58%    +0.85  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.03x     -51%    +0.85  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print (the quarter ends in September) — revenue against the Q3 2022 revenue guide $26-28.5B vs $29,010M a year earlier: -10.38% to -1.76% YoY
+  (2) Gross margin — +55.4bp in Q2 2022: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) The Q3 2022 revenue guide, -10.4% to -1.8% YoY: each release's outlook commentary gives the next quarter's total revenue range; Facebook daily active users and the advertising revenue line are in each release
+  (4) Users — monthly active users +1% YoY in Q2 2022 (the rule-T years: +69%, +39%): slower user growth would show here before revenue
+  (5) Capital structure at 10x — repurchases of Class A common stock $5,233M in the quarter (the release's statement of cash flows)
+  ◉ BUY  |  EPP floor $289.17  |  ADD below ~$281.49  |  TRIM above $1,552.21
+════════════════════════════════════════════════════════════════════════
+

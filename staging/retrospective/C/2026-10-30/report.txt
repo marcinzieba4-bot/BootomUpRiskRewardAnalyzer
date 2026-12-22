@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  C  ·  Citigroup Inc.  ·  $122.64  ·  RETROSPECTIVE as of 2026-10-30
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.96  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2026-10-30; latest print Q3 2026 (Oct 13)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 64.52  $64.52  $67.23    +0.00    +2.71
+    +10.5% revenue in FY25
+  Non-interest revenue          $ 27.44  $27.44  $28.60    +0.00    +1.16
+    -4.5% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 91.96  $91.96  $95.83    +0.00    +3.87
+  FY2026E = FY25 $85.225B × (1 + 7.9%: the Q3 2026 revenue growth (no Q4 2026 guide), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 revenue by component (net interest income, non-interest revenue; FY25 growth)
+  Q3 2026 (Oct 13): revenue $23.845B +7.9% YoY (-3.7% QoQ); cash-basis (non-accrual) loans -11.5% (loans +11.7%); operating expenses -2.4%;
+  provision 10.85% of revenue (-24.6bp); pre-tax margin 30.64% (+642.5bp); EPS $2.85 vs $1.86
+  Revenues: revenues, net of interest expense $23,845M vs $22,090M a year earlier, $24,766M the quarter before; provisions for credit losses and for benefits and claims $2,586M vs $2,450M; non-accrual loans $3,254M vs $3,678M a year earlier; loans $819,705M vs $733,905M; diluted EPS from continuing operations $2.85 vs $1.86, GAAP; diluted shares 1,706.6M; Tier 1 capital ratio 14.60% (the supplement's 'Tier 1 Capital ratio'); operating expenses $13,952M vs $14,290M
+  Q4 2026: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for
+
+  FY2026E EPS check:  $91.960B × 23.3% pre-tax × (1−27.1%) ÷ 1.707B  =  $9.14  (FY2026E: no EPS guide in numbers, FY25's $7.97 stands)
+  FY2028E BEAR check: $91.960B × 23.3% ÷ 1.542B  =  $10.11  (scenario $2.57)
+  FY2028E BULL check: $95.830B × 23.7% ÷ 1.542B  =  $10.72  (scenario $10.15)
+  Every 1pp of pre-tax margin ≈ $0.393 EPS ≈ $4.09/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +0.0%     ≥4.0%     ≥8.0%    ≥22.0%     +7.9%  ◦ BASE  ██░░
+  Credit cost (provision/revenue)     +890.0bp  ≤410.0bp  ≤-60.0bp  ≤-410.0bp   -24.6bp  ◦ BASE  ██░░
+  Expense growth less revenue          +45.0pp   ≤22.0pp   ≤-2.0pp  ≤-14.0pp   -10.3pp  ▲ BULL  ███░
+  Nonperforming assets less loans     +107.0pp   ≤48.0pp  ≤-11.0pp  ≤-38.0pp   -23.2pp  ▲ BULL  ███░
+  Pre-tax margin change               -1250.0bp  ≥-660.0bp  ≥-70.0bp  ≥900.0bp  +642.5bp  ▲ BULL  ███░
+  Crypto: disintermediation of deposits and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   3.30 / 4.00  (back-solved from $122.64 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj -0.20  →  Adj composite 2.34  →  Gap -0.96  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +5.6%, provision 12.0% of revenue; Q3 provision 10.8% of revenue (-25bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.4x FY26E vs a 10.4x 10-yr median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2026 revenue growth (no Q4 2026 guide) +7.9% vs a 3.4% 9-yr median  (+0.45 × 20%  =  +0.090)
+    +  Tier 1 capital ratio 14.60%, cash-basis (non-accrual) loans $3.254B (-11.5% YoY) at the end of Q3 2026, dividend $2.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +7.9%     +0.0%   -7.9%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)      -24.6bp  +890.0bp  +914.6bp  Loan losses and reserve builds take m…
+  Expense growth less revenue          -10.3pp   +45.0pp  +55.3pp  Operating expenses do not fall with r…
+  Nonperforming assets less loans      -23.2pp  +107.0pp  +130.2pp  Problem assets grow faster than the l…
+  Pre-tax margin change               +642.5bp  -1250.0bp  -1892.5bp  Credit costs and expenses outrun revenue
+  Crypto: disintermediation of deposits and payments    +2.0/4    +1.0/4  -1.0/4  Payments and deposits move to digital…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$44.29  (model)  /  $17.73 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: revenue went from +14.3% (Q2 2026) to +7.9% YoY (Q3 2026), -3.7% on the quarter before;
+  the bear case needs credit costs (-24.6bp of revenue now) rising further
+  and nonperforming assets (-23.2pp against loans) outgrowing the loan book. A credit downturn shows up in non-accrual loans and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.97  (FY2026E: no EPS guide in numbers, FY25's $7.97 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2016 10.2x, 2017 10.4x, 2018 7.4x, 2019 6.5x, 2020 7.5x, 2021 5.7x, 2022 5.7x, 2023 9.5x, 2024 8.6x, 2025 7.3x, 2026 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55.79/share
+  Current $122.64 vs Updated EPP $55.79:  +120%  ⚠ far above floor — large drawdown room
+  Bear $17.73 vs Updated EPP $55.79:  -68%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 4.0       -3.9   BASE floor (vs +8 now)
+  Credit cost (provision/revenue)              410.0     +434.6   BASE floor (vs -25 now)
+  Expense growth less revenue                   22.0      +32.3   BASE floor (vs -10 now)
+  Nonperforming assets less loans               48.0      +71.2   BASE floor (vs -23 now)
+  Pre-tax margin change                       -660.0    -1302.5   BASE floor (vs +642 now)
+  Crypto: disintermediation of deposits and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.97 × (1+10.8%)² = $9.79
+  At 10x P/E (conservative):  $97.90/share
+  + Cumul. dividends (2yr):  +$5.52/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $97.90  (▼24.74 from $122.64)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  10.8% EPS growth is what is left once the premium multiple (15.4x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2028E EPS of $11.71,
+  i.e. 21.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $95.83  –  $147.96  (at 51th pct of range)
+  Annual dividend:      $2.68/share  (yield 2.2%)
+  Realized vol:         29% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.33
+  1-sigma range (1yr):  $86.58  –  $158.70  ($122.64 ± 29%)
+  2-sigma range (1yr):  $50.53  –  $194.75
+  ────────────────────────────────────────────────────────────
+  Bear $17.73 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +26% off its November
+  low (52 weeks) while revenue went from +14.3% (Q2 2026) to +7.9% YoY (Q3 2026), -3.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.57    6.9x  $  17.73    10.2%      3.2%    +7.0pp  EPS -43.2%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       10.15   10.4x  $ 105.56    35.5%     11.2%   +24.3pp  EPS +12.8%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       10.15   11.9x  $ 120.79    45.6%     39.2%    +6.4pp  EPS +12.8%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.72   14.0x  $ 220.08     8.6%     46.3%   -37.7pp  EPS +40.5%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $113.44  /  Market EV: $161.76  /  Current: $122.64
+  Conservative EV (2yr, ④): $97.90 + $5.52 divs = $103.42 total value
+  Downside (→ Bear $17.73): 85.5%   Upside (→ Bull $120.79): -1.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $122.64 the market needs $162.19 in two years —
+  above the BULL case. That is a market composite of 3.30 against a model
+  read of 2.34: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +120%    -0.96  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.19x    +120%    -0.59  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +120%    -1.30  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         57.98x    +120%    -0.91  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +120%    -1.02  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +120%    -0.66  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +54%    -0.86  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +120%    -0.81  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2026 print (the quarter ends in December) — revenue against the Q3 2026 revenue growth (no Q4 2026 guide): +7.9% YoY
+  (2) Credit costs — the provision took 10.8% of revenue in Q3 2026 (-24.6bp YoY): what must turn before earnings can
+  (3) A Q4 2026 revenue guide — none: Citigroup gives no company-wide revenue, EPS or margin outlook in any filing; net credit losses, reserve builds and write-downs are in each release
+  (4) Cash-basis (non-accrual) loans — -11.5% against loans +11.7% in Q3 2026 (-23.2pp): problem loans outgrowing the book would show here first
+  (5) Capital at 15x — dividend $0.67 a quarter: 'Citi also paid common dividends of $0.60 per share for the second quarter of 2026, and on July 21, 2026, declared common dividends of $0.67 per share and preferred stock dividends of approximately $353 million for the third quarter of 2026.' (Q2 2026 10-Q, the first filing that states it as declared; no 8-K stated it before); Tier 1 capital ratio 14.60% at the end of Q3 2026
+  ✕ AVOID  |  EPP floor $55.79  |  ADD below ~$89.73  |  TRIM above $120.79
+════════════════════════════════════════════════════════════════════════
+

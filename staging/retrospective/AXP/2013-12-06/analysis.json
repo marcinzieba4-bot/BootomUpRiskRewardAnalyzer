@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AXP",
+ "company": "American Express Company",
+ "as_of": "2013-12-06",
+ "price_date": "2013-12-06",
+ "price": 85.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, card billed business, credit cost, expense and pre-tax margin signals with American Express's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'American Express Company, together with its consolidated subsidiaries (“American Express,” the “Company,” “we,” “us” or “our”), is a global services company that provides customers with access to products, insights and experiences that enrich lives and build business success.' 'Difficult conditions in the business and economic environment, as well as political conditions in the United States and elsewhere, may materially adversely affect our business and results of operations.' 'We face increasingly intense competitive pressure that may impact the prices we charge merchants that accept our Cards for payment for goods and services.' (FY2012 10-K); DURABLE, risk 2: the 10-K ties results to the economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2012 calls its own business cyclical (the FY2009-FY2012 10-Ks' 'countercyclical' is a capital buffer; the JPM, SCHW and MMM reading); no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names card payments, and no 10-K names cloud or offshore delivery), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'American Express Company, together with its consolidated subsidiaries (“American Express,” the “Company,” “we,” “us” or “our”), is a global services company that provides customers with access to products, insights and experiences that enrich lives and build business success.' 'Difficult conditions in the business and economic environment, as well as political conditions in the United States and elsewhere, may materially adversely affect our business and results of operations.' 'We face increasingly intense competitive pressure that may impact the prices we charge merchants that accept our Cards for payment for goods and services.' (FY2012 10-K); DURABLE, risk 2: the 10-K ties results to the economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2012 calls its own business cyclical (the FY2009-FY2012 10-Ks' 'countercyclical' is a capital buffer; the JPM, SCHW and MMM reading); no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names card payments, and no 10-K names cloud or offshore delivery), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.63x; +50% to EPP floor; model-vs-market gap -0.39; conservative 2yr -2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.63,
+  "ratio_b_fmt": "2.63x",
+  "epp": 57.2,
+  "epp_gap_pct": 50.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.3,
+  "sca": -0.051,
+  "adj_composite": 2.148,
+  "market_composite": 2.54,
+  "adj_gap": -0.39,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -1.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.71,
+    "pe": 11.4,
+    "price": 19.49,
+    "desc": "EPS -37.7%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.04,
+    "pe": 17.0,
+    "price": 85.68,
+    "desc": "EPS +7.0%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.4,
+    "pe": 20.6,
+    "price": 111.24,
+    "desc": "EPS +10.8%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.69,
+    "pe": 25.2,
+    "price": 294.59,
+    "desc": "EPS +63.0%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.28,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 11.49,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.05,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 22.1,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 50.2,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "AXP (retrospective, 2013-12-06) ✕ AVOID — Ratio B 2.63x (77.3% downside to Bear $19.49 / +29.5% upside to Bull $111.24) | Adj composite 2.15 vs market 2.54: gap -0.39 [MODESTLY OVERVALUED] | +50% above the EPP floor $57.20 (13x FY13E $4.40) | Conservative 2-yr case: -1.7% total (-0.9%/yr) | At 19.5x FY13E the 15% hurdle price $113.64 sits above the BULL case; revenue +5.6% YoY in Q3 2013, forward revenues +5.6% (Q3 2013 revenue growth (no Q4 2013 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AXP15",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 17:21 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2007 10-K (with the annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312508042043/d10k.htm",
+   "supports": "the FY2007 history vintage (2003-2007), the statement of income 2005-2007, card billed business 2005-2007, Items 1 and 1A"
+  },
+  {
+   "id": "AXP20",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 16:25 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2008 10-K (with the annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312509041008/d10k.htm",
+   "supports": "the FY2008 history vintage (2004-2008), the statement of income 2006-2008, card billed business 2006-2008, Items 1 and 1A"
+  },
+  {
+   "id": "AXP25",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 20:48 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2009 10-K (with the annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312510041232/d10k.htm",
+   "supports": "the FY2009 history vintage (2005-2009 from the five-year summary), the statement of income 2007-2009, card billed business 2007-2009, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP30",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 21:38 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2010 10-K (with the annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000095012311019072/y87970e10vk.htm",
+   "supports": "the FY2010 history vintage (2006-2010 from the five-year summary), the statement of income 2008-2010, card billed business 2008-2010, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP35",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 12:34 ET (during market hours)",
+   "title": "American Express Company FY2011 10-K (with the annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312512077400/d281394d10k.htm",
+   "supports": "the FY2011 history vintage (2007-2011 from the five-year summary), the statement of income 2009-2011, card billed business 2009-2011, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP40",
+   "published": "2013-01-18",
+   "filed": "accepted 2013-01-17 16:04 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q4 2012 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496213000007/ex99_2financials17jan.htm",
+   "supports": "Q4 2012 statements of income (five quarters), card billed business, diluted EPS and shares; the full-year actuals"
+  },
+  {
+   "id": "AXP41",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 09:45 ET (during market hours)",
+   "title": "American Express Company FY2012 10-K (with the annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312513070554/d486442d10k.htm",
+   "supports": "the FY2012 history vintage (2008-2012 from the five-year summary), the statement of income 2010-2012, card billed business 2010-2012, Item 1 and Item 1A"
+  },
+  {
+   "id": "AXP42",
+   "published": "2013-04-18",
+   "filed": "accepted 2013-04-17 16:08 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q1 2013 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496213000030/ex99_2financials17apr.htm",
+   "supports": "Q1 2013 statements of income (five quarters), card billed business, diluted EPS and shares"
+  },
+  {
+   "id": "AXP44",
+   "published": "2013-07-18",
+   "filed": "accepted 2013-07-17 16:10 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q2 2013 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496213000051/ex99_2.htm",
+   "supports": "Q2 2013 statements of income (five quarters), card billed business, diluted EPS and shares"
+  },
+  {
+   "id": "AXP45",
+   "published": "2013-10-17",
+   "filed": "accepted 2013-10-16 16:03 ET (after the close), so dated the next trading day",
+   "title": "American Express Company Q3 2013 earnings release (8-K Items 2.02 and 7.01: exhibits 99.1, 99.2 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496213000076/ex99_2.htm",
+   "supports": "Q3 2013 statements of income (five quarters), card billed business, diluted EPS and shares"
+  },
+  {
+   "id": "AXP43",
+   "published": "2013-04-30",
+   "filed": "accepted 2013-04-30 14:00 ET (during market hours)",
+   "title": "American Express Company 8-K of 2013-04-30 (Item 8.01, press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496213000035/pressrelease30apr.htm",
+   "supports": "the quarterly dividend raised from $0.20 to $0.23 a share"
+  },
+  {
+   "id": "AXP8",
+   "published": "2006-03-07",
+   "filed": "accepted 2006-03-06 16:03 ET (after the close), so dated the next trading day",
+   "title": "American Express Company FY2005 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312506046095/d10k.htm",
+   "supports": "five-year summary 2001-2005 (2001, continuing operations: Ameriprise spun off on 2005-09-30), statements of income 2003-2005 and card billed business 2003-2005: the 2004 rule-T changes; the Ameriprise spin-off"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-12-06",
+   "title": "Yahoo Finance daily prices, AXP and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AXP/history",
+   "supports": "close $85.93 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2003-12-08 (days before 2005-10-03 as traded, with Ameriprise)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

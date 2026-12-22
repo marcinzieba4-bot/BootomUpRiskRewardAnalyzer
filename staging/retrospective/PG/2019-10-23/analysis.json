@@ -1,0 +1,208 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PG",
+ "company": "The Procter & Gamble Company",
+ "as_of": "2019-10-23",
+ "price_date": "2019-10-23",
+ "price": 123.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded consumer products signals with P&G's rule-T thresholds; fiscal year ends June 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a consumer products company that relies on continued global demand for our brands and products.' 'The consumer products industry is highly competitive.' (the FY2019 10-K; no filing of the vintage calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining': not P&G's business (a consumer products company), so the watch list is empty; CLOUD read on the vintage's 10-K: out of scope: the FY2019 10-K contains no 'cloud' (asserted); P&G's own filings give no reading that the theme covers a consumer products company; ECOMMERCE read on the vintage's 10-K: out of scope: P&G is a manufacturer that sells through retailers, e-commerce among them, not a physical retailer, mall, grocer or distributor; the FY2019 10-K: 'Failure to successfully respond to competitive factors and emerging retail trends, and effectively compete in growing sales channels and business models, particularly e-commerce and mobile commerce applications, could negatively impact our results.'; STREAMING read on the vintage's 10-K: out of scope: no pay-TV or media business, and the FY2019 10-K contains no 'streaming' (asserted); ENERGY_TRANSITION read on the vintage's 10-K: out of scope: P&G holds no oil, gas or coal reserves and no refining; the FY2019 10-K contains no 'greenhouse' (asserted), names climate change as a cause of supply disruption ('increasing severity or frequency of extreme weather events due to climate change or otherwise') and climate among the subjects of the laws it must comply with ('environmental (including climate, water, waste)'), and oil only as an input it buys: 'We have significant exposures to certain commodities, in particular certain oil-derived materials like resins and paper-based materials like pulp, and volatility in the market price of these commodity input materials has a direct impact on our costs.'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a consumer products company that relies on continued global demand for our brands and products.' 'The consumer products industry is highly competitive.' (the FY2019 10-K; no filing of the vintage calls the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining': not P&G's business (a consumer products company), so the watch list is empty; CLOUD read on the vintage's 10-K: out of scope: the FY2019 10-K contains no 'cloud' (asserted); P&G's own filings give no reading that the theme covers a consumer products company; ECOMMERCE read on the vintage's 10-K: out of scope: P&G is a manufacturer that sells through retailers, e-commerce among them, not a physical retailer, mall, grocer or distributor; the FY2019 10-K: 'Failure to successfully respond to competitive factors and emerging retail trends, and effectively compete in growing sales channels and business models, particularly e-commerce and mobile commerce applications, could negatively impact our results.'; STREAMING read on the vintage's 10-K: out of scope: no pay-TV or media business, and the FY2019 10-K contains no 'streaming' (asserted); ENERGY_TRANSITION read on the vintage's 10-K: out of scope: P&G holds no oil, gas or coal reserves and no refining; the FY2019 10-K contains no 'greenhouse' (asserted), names climate change as a cause of supply disruption ('increasing severity or frequency of extreme weather events due to climate change or otherwise') and climate among the subjects of the laws it must comply with ('environmental (including climate, water, waste)'), and oil only as an input it buys: 'We have significant exposures to certain commodities, in particular certain oil-derived materials like resins and paper-based materials like pulp, and volatility in the market price of these commodity input materials has a direct impact on our costs.'. durable franchise (obsolescence risk 2/5); price rich; +41% to EPP floor; model-vs-market gap -1.56; conservative 2yr -5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 87.46,
+  "epp_gap_pct": 40.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.25,
+  "sca": 0.058,
+  "adj_composite": 2.208,
+  "market_composite": 3.77,
+  "adj_gap": -1.56,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -4.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.58,
+    "pe": 18.3,
+    "price": 66,
+    "desc": "EPS -14.2%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.48,
+    "pe": 21.1,
+    "price": 116,
+    "desc": "EPS +6.2%/yr (FY20 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.48,
+    "pe": 22.1,
+    "price": 121,
+    "desc": "EPS +6.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.3,
+    "pe": 22.9,
+    "price": 144,
+    "desc": "EPS +13.9%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 26.5,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 28.0,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 20.5,
+   "adj_gap": -1.46,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PG (retrospective, 2019-10-23) ✕ AVOID — Ratio B infx (46.3% downside to Bear $66 / +-1.6% upside to Bull $121) | Adj composite 2.21 vs market 3.77: gap -1.56 [OVERVALUED] | +41% above the EPP floor $87 (18x FY20E $4.86) | Conservative 2-yr case: -4.9% total (-2.4%/yr) | At 25.3x FY20E the 15% hurdle price $163 sits above the BULL case; organic sales +7.0% and organic volume +4.0% in Q1 FY20, forward revenues +3-5% (FY20 organic sales guide (no Q2 FY20 guide)); no disruption theme in the registry is live for a consumer products company on this date.",
+ "sources": [
+  {
+   "id": "PG114",
+   "published": "2019-08-07",
+   "filed": "accepted 2019-08-06 16:26 ET, after the close: counts from 2019-08-07",
+   "title": "P&G FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042419000050/0000080424-19-000050.txt",
+   "supports": "the financial summary, the statements of earnings and cash flows, the EPS note and the core EPS reconciliation; history vintage"
+  },
+  {
+   "id": "PG102",
+   "published": "2019-07-30",
+   "filed": "accepted 2019-07-30 07:06 ET, before the open",
+   "title": "P&G Q4 FY19 results (April - June 2019; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042419000044/0000080424-19-000044.txt",
+   "supports": "Q4 FY19: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year and its core EPS; the guidance paragraphs"
+  },
+  {
+   "id": "PG103",
+   "published": "2019-10-22",
+   "filed": "accepted 2019-10-22 07:03 ET, before the open",
+   "title": "P&G Q1 FY20 results (July - September 2019; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042419000080/0000080424-19-000080.txt",
+   "supports": "Q1 FY20: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares; the guidance paragraphs"
+  },
+  {
+   "id": "PG118",
+   "published": "2019-04-10",
+   "filed": "accepted 2019-04-09 16:18 ET, after the close: counts from 2019-04-10",
+   "title": "P&G 8-K: quarterly dividend declaration (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042419000023/0000080424-19-000023.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "PG11",
+   "published": "2007-08-03",
+   "filed": "accepted 2007-08-03 08:41 ET, before the open",
+   "title": "P&G Q4 FY07 results (April - June 2007; 8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042407000131/0000080424-07-000131.txt",
+   "supports": "Q4 FY07: net sales, organic sales growth and organic volume, gross margin, operating income, diluted EPS and shares, the fiscal year; the guidance paragraphs"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-10-23",
+   "title": "Yahoo Finance daily prices, The Procter & Gamble Company common stock (NYSE: PG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PG/history",
+   "supports": "close $123.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-10-26 (on today's share basis, after the 2004 two-for-one split, as every per-share figure is)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2020 after 2019 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-04"
+}

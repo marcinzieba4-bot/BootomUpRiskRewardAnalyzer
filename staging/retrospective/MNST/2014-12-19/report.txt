@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  MNST  ·  Monster Beverage Corporation  ·  $111.63  ·  RETROSPECTIVE as of 2014-12-19
+  Signal: ✕ AVOID   Ratio B: 13.98x   Adj gap: -1.04  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2014-12-19; latest print Q3 2014 (Nov 06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  DSD (energy drinks)           $  2.31  $ 2.31  $ 4.05    +0.00    +1.74
+    +9.2% revenue in FY13
+  Warehouse (juices and sodas)  $  0.11  $ 0.11  $ 0.19    +0.00    +0.08
+    +5.1% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  2.42  $ 2.42  $ 4.24    +0.00    +1.82
+  FY2014E = FY13 $2.246B × (1 + 7.7%: the Q3 2014 net sales growth (no Q4 2014 guide in numbers), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 net sales by segment (FY2013 10-K's segment note), growth on the year before
+  Q3 2014 (Nov 06): net sales $0.636B +7.7% YoY (-7.5% QoQ); gross sales +7.5%; promotional allowances 13.84% of gross sales (-17bp); opex -2.6%;
+  gross margin 53.76% (+168.7bp); operating margin 29.86% (+421.3bp); EPS $0.70 vs $0.53
+  Net sales: net sales $636.0M vs $590.4M a year earlier, $687.2M the quarter before; gross sales $738.1M vs $686.6M, promotional and other allowances 13.8% of gross sales vs 14.0% (the release's statement of income); GAAP diluted EPS $0.70 vs $0.53; diluted shares 174.3M; case sales 62.20M 192-ounce case equivalents vs 59.20M a year earlier (+5.1%; the release's table, display only)
+  Q4 2014 and FY14 outlook: none in numbers (no release or 8-K of the range gives a revenue, EPS or margin outlook); the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); no margin guide; 8-K of 2014-08-15: 'On August 14, 2014, the Company announced that it has entered into a long-term strategic partnership in the global energy drink category with The Coca-Cola Company.' (a pending transaction, text until it closes; no outlook in numbers: no field)
+
+  FY2014E EPS check:  $2.420B × 25.1% pre-tax × (1−39.9%) ÷ 0.174B  =  $2.09  (FY2014E: no EPS guide in any filing, FY13's $1.95 stands (the rollover rule))
+  FY2016E BEAR check: $2.420B × 25.1% ÷ 0.171B  =  $2.14  (scenario $1.02)
+  FY2016E BULL check: $4.240B × 25.5% ÷ 0.171B  =  $3.80  (scenario $3.69)
+  Every 1pp of pre-tax margin ≈ $0.083 EPS ≈ $2.22/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -6.0%     ≥8.0%    ≥23.0%    ≥93.0%     +7.7%  ⚠ BEAR  █░░░
+  Promotional allowances share        +430.0bp  ≤240.0bp   ≤50.0bp  ≤-350.0bp   -17.1bp  ▲ BULL  ███░
+  Gross margin change                 -1080.0bp  ≥-460.0bp  ≥170.0bp  ≥780.0bp  +168.7bp  ◦ BASE  ██░░
+  Opex growth less net sales           +51.0pp   ≤26.0pp    ≤2.0pp  ≤-34.0pp   -10.3pp  ▲ BULL  ███░
+  Operating margin change             -780.0bp  ≥-350.0bp   ≥90.0bp  ≥1090.0bp  +421.3bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.94 / 4.00  (back-solved from $111.63 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.90  →  Gap -1.04  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +9.0%, gross sales +9.0%, gross margin 52.2%; DSD (energy drinks) 96% of FY13 net sales; Q3 net sales +7.7% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 57.2x FY14E vs a 26.6x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2014 net sales growth (no Q4 2014 guide in numbers) +7.7% vs a 21.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $0.996B and long-term investments $0.028B (Q3 2014, the release's balance sheet), FY13 free cash flow $0.301B (net cash provided by operating activities $342.0M less purchases of property and equipment $40.8M (derived; the 10-K defines no free cash flow)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                       +7.7%     -6.0%  -13.7%  Sell-in slows: distributors and retai…
+  Promotional allowances share         -17.1bp  +430.0bp  +447.1bp  More of each gross sales dollar goes …
+  Gross margin change                 +168.7bp  -1080.0bp  -1248.7bp  Can, ingredient and freight costs out…
+  Opex growth less net sales           -10.3pp   +51.0pp  +61.3pp  Selling, marketing and distribution c…
+  Operating margin change             +421.3bp  -780.0bp  -1201.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$35.17  (model)  /  $16.32 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +8.9% (Q2 2014) to +7.7% YoY (Q3 2014), -7.5% on the quarter before;
+  the bear case needs net sales growth (+7.7% YoY now) and the operating
+  margin (+421.3bp now) giving way. A sell-in slowdown shows up in the promotional allowances' share of gross sales
+  and the gross margin first, then in net sales a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.95  (FY2014E: no EPS guide in any filing, FY13's $1.95 stands (the rollover rule))
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2004 18.3x, 2005 6.4x, 2006 20.4x, 2007 21.7x, 2008 19.1x, 2009 12.9x, 2010 16.4x, 2011 17.0x, 2012 22.1x, 2013 23.7x, 2014 32.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $37.05/share
+  Current $111.63 vs Updated EPP $37.05:  +201%  ⚠ far above floor — large drawdown room
+  Bear $16.32 vs Updated EPP $37.05:  -56%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                               8.0       +0.3   BASE floor (vs +8 now)
+  Promotional allowances share                 240.0     +257.1   BASE floor (vs -17 now)
+  Gross margin change                         -460.0     -628.7   BASE floor (vs +169 now)
+  Opex growth less net sales                    26.0      +36.3   BASE floor (vs -10 now)
+  Operating margin change                     -350.0     -771.3   BASE floor (vs +421 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.95 × (1+6.7%)² = $2.22
+  At 26x P/E (conservative):  $57.68/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $57.68  (▼53.95 from $111.63)
+  Conservative total return:  -48% over 2yr  = -24%/yr
+
+  6.7% EPS growth is what is left once the premium multiple (57.2x)
+  mean-reverts to 26x. Breakeven at 26x needs FY2016E EPS of $4.29,
+  i.e. 48.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $63.00  –  $113.50  (at 96th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         38% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $69.10  –  $154.16  ($111.63 ± 38%)
+  2-sigma range (1yr):  $26.57  –  $196.69
+  ────────────────────────────────────────────────────────────
+  Bear $16.32 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A beverage brand priced on its growth: the stock is +76% off its April
+  low (52 weeks) while revenue went from +8.9% (Q2 2014) to +7.7% YoY (Q3 2014), -7.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.02   16.0x  $  16.32    12.9%      4.8%    +8.2pp  EPS -27.6%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.30   26.6x  $  61.18    45.2%     16.6%   +28.6pp  EPS +8.7%/yr (Q3 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.69   32.1x  $ 118.45    35.2%     58.0%   -22.8pp  EPS +37.6%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.77   37.6x  $ 329.75     6.6%     20.6%   -14.0pp  EPS +112.1%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $93.39  /  Market EV: $147.67  /  Current: $111.63
+  Conservative EV (2yr, ④): $57.68 + $0.00 divs = $57.68 total value
+  Downside (→ Bear $16.32): 85.4%   Upside (→ Bull $118.45): 6.1%   Ratio B 13.98x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $111.63 the market needs $147.63 in two years —
+  above the BULL case. That is a market composite of 2.94 against a model
+  read of 1.90: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      13.98x    +201%    -1.04  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.41x    +201%    -0.67  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +201%    -1.23  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          9.12x    +201%    -1.00  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         29.12x    +201%    -1.07  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            13.98x    +201%    -0.74  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                13.98x    +160%    -0.94  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   13.98x    +201%    -0.93  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2014 print (February) — revenue against the Q3 2014 net sales growth (no Q4 2014 guide in numbers): +7.7% YoY
+  (2) Promotional allowances — 13.84% of gross sales in Q3 2014 (-17bp YoY): promotions rise before net sales slow
+  (3) A numeric FY14 guide — none: Monster gives no revenue, EPS or margin outlook
+  (4) Operating margin — 29.86% in Q3 2014 (+421bp YoY): what the energy drinks' growth leaves after selling, marketing and distribution
+  (5) Capital structure at 57x — $200 million share repurchase program of 2013-04-08 (display only; the shares it retires reach BASE through the diluted counts) ('On April 8, 2013, Monster Beverage Corporation (the "Company") issued a press release announcing that the Company's Board of Directors has authorized a new repurchase program for the repurchase of up to $200 million of the Company's outstanding common stock.', 2013-04-09); no dividend
+  ✕ AVOID  |  EPP floor $37.05  |  ADD below ~$52.00  |  TRIM above $118.45
+════════════════════════════════════════════════════════════════════════
+

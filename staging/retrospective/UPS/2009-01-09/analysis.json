@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "UPS",
+ "company": "United Parcel Service, Inc.",
+ "as_of": "2009-01-09",
+ "price_date": "2009-01-09",
+ "price": 50.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); package delivery signals with UPS's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'United Parcel Service, Inc. (“UPS”) is the world’s largest package delivery company, a leader in the U.S. less-than-truckload industry, and a global leader in supply chain management.' 'Cyclical and seasonal fluctuations in our operating results due to decreased demand for our services.' (the FY2007 10-K's own words: it names cyclical fluctuations in its operating results among the factors that could make results differ, so CYCLICAL, the CB rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'United Parcel Service, Inc. (“UPS”) is the world’s largest package delivery company, a leader in the U.S. less-than-truckload industry, and a global leader in supply chain management.' 'Cyclical and seasonal fluctuations in our operating results due to decreased demand for our services.' (the FY2007 10-K's own words: it names cyclical fluctuations in its operating results among the factors that could make results differ, so CYCLICAL, the CB rule). cyclical (obsolescence risk 2/5); price cheap; Ratio B -0.00x; -33% to EPP floor; model-vs-market gap +0.93; conservative 2yr +90%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.0,
+  "ratio_b_fmt": "-0.00x",
+  "epp": 75.6,
+  "epp_gap_pct": -32.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.214,
+  "adj_composite": 2.214,
+  "market_composite": 1.28,
+  "adj_gap": 0.93,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 89.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.86,
+    "pe": 17.8,
+    "price": 51,
+    "desc": "EPS -10.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.19,
+    "pe": 23.8,
+    "price": 100,
+    "desc": "EPS +7.9%/yr (Q3 revenue + margin + buyback); P/E at its 9.2-yr median"
+   },
+   "BULL": {
+    "eps": 4.46,
+    "pe": 26.4,
+    "price": 118,
+    "desc": "EPS +11.3%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.46,
+    "pe": 28.8,
+    "price": 157,
+    "desc": "EPS +23.1%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -41.1,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -32.6,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "UPS (retrospective, 2009-01-09) ◉ BUY — Ratio B -0.00x (-0.1% downside to Bear $51 / +131.7% upside to Bull $118) | Adj composite 2.21 vs market 1.28: gap +0.93 [UNDERVALUED] | -33% above the EPP floor $76 (21x FY08E $3.60) | Conservative 2-yr case: +89.5% total (+44.7%/yr) | At 14.1x FY08E the 15% hurdle price $67 sits at or below the BASE case; U.S. domestic volume -3.4% and International Package operating profit -9.8% in Q3 2008, forward revenues +7.4% (no FY08 revenue guide in numbers, Q3 2008 revenue as reported); no theme in the registry is live for a package delivery company on this date (OFFSHORE is scoped to IT services).",
+ "sources": [
+  {
+   "id": "UP9",
+   "published": "2008-03-03",
+   "filed": "accepted 2008-02-29 17:12 ET, after the close: counts from 2008-03-03",
+   "title": "UPS FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312508043891/0001193125-08-043891.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "UP11",
+   "published": "2008-03-03",
+   "filed": "accepted 2008-02-29 17:01 ET, after the close: counts from 2008-03-03",
+   "title": "UPS 8-K: revised 2007 results (Item 2.02; press release of February 29, 2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312508043855/0001193125-08-043855.txt",
+   "supports": "FY2007 adjusted diluted EPS reduced to $4.11 and Q4 2007 to $1.07 (a $65M state income tax benefit removed); the FY2008 guides unchanged"
+  },
+  {
+   "id": "UP8",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 13:50 ET, during the session",
+   "title": "UPS FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312507044043/0001193125-07-044043.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6) and U.S. domestic average daily package volume, 2005 and 2006 (MD&A); the 'why'"
+  },
+  {
+   "id": "UP7",
+   "published": "2006-03-15",
+   "filed": "accepted 2006-03-14 16:07 ET, after the close: counts from 2006-03-15",
+   "title": "UPS FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312506053695/0001193125-06-053695.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6); U.S. domestic average daily package volume, 2004 against 2003 (MD&A); FY2001 revenue and diluted shares"
+  },
+  {
+   "id": "UP6",
+   "published": "2005-03-15",
+   "filed": "accepted 2005-03-14 17:22 ET, after the close: counts from 2005-03-15",
+   "title": "UPS FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312505049642/0001193125-05-049642.txt",
+   "supports": "rule T: 2001 against 2000 (Item 6); U.S. domestic average daily package volume, 2003 against 2002 (MD&A); FY2000 revenue and diluted shares"
+  },
+  {
+   "id": "UP5",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 17:14 ET, after the close: counts from 2004-03-08",
+   "title": "UPS FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014404002063/0000950144-04-002063.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6); U.S. domestic average daily package volume, 2002 against 2001 (MD&A); the company's EPS excluding non-recurring items for 1999-2003 ('As Adjusted Net Income Data', Item 6); FY1999 revenue and diluted shares"
+  },
+  {
+   "id": "UP4",
+   "published": "2003-03-06",
+   "filed": "accepted 2003-03-06 15:09 ET, during the session",
+   "title": "UPS FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014403002770/0000950144-03-002770.txt",
+   "supports": "rule T: 1999 against 1998 (Item 6); U.S. domestic average daily package volume, 2001 against 2000 (MD&A); FY1998 EPS, revenue and diluted shares (Item 6)"
+  },
+  {
+   "id": "UP3",
+   "published": "2002-03-29",
+   "filed": "filed 2002-03-29 (EDGAR gives the filing date only)",
+   "title": "UPS FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014402003133/0000950144-02-003133.txt",
+   "supports": "rule T: 1998 against 1997 (Item 6); U.S. domestic average daily package volume, 2000 against 1999 (MD&A); FY1997 EPS (Item 6)"
+  },
+  {
+   "id": "UP14",
+   "published": "2008-02-04",
+   "filed": "accepted 2008-02-01 16:17 ET, after the close: counts from 2008-02-04",
+   "title": "UPS Q4 2007 results (8-K exhibit 99.1, the press release of January 30, 2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014408000579/0000950144-08-000579.txt",
+   "supports": "Q4 2007: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "UP15",
+   "published": "2008-04-25",
+   "filed": "accepted 2008-04-24 17:21 ET, after the close: counts from 2008-04-25",
+   "title": "UPS Q1 2008 results (8-K exhibit 99.1, the press release of April 23, 2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014408003141/0000950144-08-003141.txt",
+   "supports": "Q1 2008: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "UP16",
+   "published": "2008-07-24",
+   "filed": "accepted 2008-07-24 15:00 ET, during the session",
+   "title": "UPS Q2 2008 results (8-K exhibit 99.1, the press release of July 22, 2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014408005682/0000950144-08-005682.txt",
+   "supports": "Q2 2008: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "UP17",
+   "published": "2008-10-27",
+   "filed": "accepted 2008-10-24 16:05 ET, after the close: counts from 2008-10-27",
+   "title": "UPS Q3 2008 results (8-K exhibit 99.1, the press release of October 23, 2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014408007785/0000950144-08-007785.txt",
+   "supports": "Q3 2008: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "UP12",
+   "published": "2007-07-27",
+   "filed": "accepted 2007-07-26 17:46 ET, after the close: counts from 2007-07-27",
+   "title": "UPS Q2 2007 results (8-K exhibit 99.1, the press release of July 24, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014407006888/0000950144-07-006888.txt",
+   "supports": "Q2 2007: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-01-09",
+   "title": "Yahoo Finance daily prices, United Parcel Service, Inc. class B common stock (NYSE: UPS) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/UPS/history",
+   "supports": "close $50.93 as traded on AS_OF, 52-week range, realized vol, beta, the 9.2-yr P/E distribution from 1999-11-10 (the class B listing day or later)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

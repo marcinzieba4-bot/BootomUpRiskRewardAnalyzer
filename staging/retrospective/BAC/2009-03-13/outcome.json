@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BAC",
+ "as_of": "2009-03-13",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (BAC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-09-11",
+   "price": 16.97,
+   "dividends": 0.02,
+   "total_return_pct": 195.0,
+   "benchmark_total_return_pct": 39.1,
+   "excess_pct": 155.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-03-12",
+   "price": 16.85,
+   "dividends": 0.04,
+   "total_return_pct": 193.2,
+   "benchmark_total_return_pct": 54.6,
+   "excess_pct": 138.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-03-11",
+   "price": 14.38,
+   "dividends": 0.08,
+   "total_return_pct": 151.0,
+   "benchmark_total_return_pct": 77.8,
+   "excess_pct": 73.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-03-13",
+   "price": 8.49,
+   "dividends": 0.12,
+   "total_return_pct": 49.5,
+   "benchmark_total_return_pct": 93.3,
+   "excess_pct": -43.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2010-04-15",
+   "price": 19.48
+  },
+  "low": {
+   "date": "2009-03-30",
+   "price": 6.03
+  },
+  "max_drawdown_pct": -43.8,
+  "return_to_avg_price_m12_m24_pct": 149.9
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ }
+}

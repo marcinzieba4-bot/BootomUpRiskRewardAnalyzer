@@ -1,0 +1,295 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "UPS",
+ "company": "United Parcel Service, Inc.",
+ "as_of": "2017-08-18",
+ "price_date": "2017-08-18",
+ "price": 113.34,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); package delivery signals with UPS's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Today, we are the world’s largest package delivery company, a leader in the U.S. less-than-truckload industry and the premier provider of global supply chain management solutions.' 'General economic conditions, both in the U.S. and internationally, may adversely affect our results of operations.' 'The factors that create cyclical changes to the economy and to our business are beyond our control, and it may be difficult for us to adjust our business model to mitigate the impact of these factors.' (the FY2016 10-K's own words: its risk factors name cyclical changes to its business, so CYCLICAL, the CB rule); no disruption theme in the registry is live for a package delivery company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names package delivery), so the watch list is empty; the FY2016 10-K reads e-commerce as a source of its own package volume, not as a business it displaces: 'E-commerce continues to drive significant growth in package delivery volume. Our integrated network puts us in an ideal position to capitalize on the shift towards residential deliveries.'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Today, we are the world’s largest package delivery company, a leader in the U.S. less-than-truckload industry and the premier provider of global supply chain management solutions.' 'General economic conditions, both in the U.S. and internationally, may adversely affect our results of operations.' 'The factors that create cyclical changes to the economy and to our business are beyond our control, and it may be difficult for us to adjust our business model to mitigate the impact of these factors.' (the FY2016 10-K's own words: its risk factors name cyclical changes to its business, so CYCLICAL, the CB rule); no disruption theme in the registry is live for a package delivery company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names package delivery), so the watch list is empty; the FY2016 10-K reads e-commerce as a source of its own package volume, not as a business it displaces: 'E-commerce continues to drive significant growth in package delivery volume. Our integrated network puts us in an ideal position to capitalize on the shift towards residential deliveries.'. cyclical (obsolescence risk 2/5); price rich; Ratio B 2.59x; +19% to EPP floor; model-vs-market gap -0.19; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.59,
+  "ratio_b_fmt": "2.59x",
+  "epp": 95.2,
+  "epp_gap_pct": 19.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.157,
+  "adj_composite": 2.507,
+  "market_composite": 2.7,
+  "adj_gap": -0.19,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 15.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.11,
+    "pe": 16.3,
+    "price": 34,
+    "desc": "EPS -40.5%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.16,
+    "pe": 18.5,
+    "price": 132,
+    "desc": "EPS +9.7%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.16,
+    "pe": 20.1,
+    "price": 144,
+    "desc": "EPS +9.7%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.15,
+    "pe": 22.4,
+    "price": 272,
+    "desc": "EPS +42.9%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.59,
+   "epp_gap_pct": 19.1,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.66,
+   "epp_gap_pct": 19.1,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.31,
+   "epp_gap_pct": 19.1,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.26,
+   "epp_gap_pct": 19.1,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.01,
+   "epp_gap_pct": 19.1,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.59,
+   "epp_gap_pct": 19.1,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.59,
+   "epp_gap_pct": 0.3,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.59,
+   "epp_gap_pct": 19.1,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "UPS (retrospective, 2017-08-18) ✕ AVOID — Ratio B 2.59x (70.0% downside to Bear $34 / +27.1% upside to Bull $144) | Adj composite 2.51 vs market 2.70: gap -0.19 [FAIRLY VALUED] | +19% above the EPP floor $95 (16x FY17E $5.95) | Conservative 2-yr case: +15.7% total (+7.9%/yr) | At 19.0x FY17E the 15% hurdle price $150 sits above the BULL case; U.S. domestic volume +4.9% and International Package operating profit -4.9% in Q2 2017, forward revenues +7.7% (no FY17 revenue guide in numbers, Q2 2017 revenue as reported); no theme in the registry is live for a package delivery company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION are scoped to other businesses; e-commerce is a source of UPS's volume).",
+ "sources": [
+  {
+   "id": "UP64",
+   "published": "2017-02-21",
+   "filed": "accepted 2017-02-21 06:47 ET, before the open",
+   "title": "UPS FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072717000011/0001090727-17-000011.txt",
+   "supports": "history vintage FY2016 (Item 6: 2012-2016 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce words"
+  },
+  {
+   "id": "UP63",
+   "published": "2017-01-31",
+   "filed": "accepted 2017-01-31 07:53 ET, before the open",
+   "title": "UPS Q4 2016 results (8-K exhibit 99.1, the press release of January 31, 2017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072717000005/0001090727-17-000005.txt",
+   "supports": "Q4 2016: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP59",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-24 17:39 ET, after the close: counts from 2016-02-25",
+   "title": "UPS FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072716000053/0001090727-16-000053.txt",
+   "supports": "history vintage FY2015 (Item 6: 2011-2015 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce words"
+  },
+  {
+   "id": "UP58",
+   "published": "2016-02-02",
+   "filed": "accepted 2016-02-02 08:08 ET, before the open",
+   "title": "UPS Q4 2015 results (8-K exhibit 99.1, the press release of February 2, 2016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072716000048/0001090727-16-000048.txt",
+   "supports": "Q4 2015: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP54",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-02-27 16:52 ET, after the close: counts from 2015-03-02",
+   "title": "UPS FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072715000008/0001090727-15-000008.txt",
+   "supports": "history vintage FY2014 (Item 6: 2010-2014 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce words"
+  },
+  {
+   "id": "UP53",
+   "published": "2015-02-03",
+   "filed": "accepted 2015-02-03 08:02 ET, before the open",
+   "title": "UPS Q4 2014 results (8-K exhibit 99.1, the press release of February 3, 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072715000005/0001090727-15-000005.txt",
+   "supports": "Q4 2014: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP49",
+   "published": "2014-03-03",
+   "filed": "accepted 2014-02-28 17:25 ET, after the close: counts from 2014-03-03",
+   "title": "UPS FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072714000009/0001090727-14-000009.txt",
+   "supports": "history vintage FY2013 (Item 6: 2009-2013 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce words"
+  },
+  {
+   "id": "UP48",
+   "published": "2014-01-31",
+   "filed": "accepted 2014-01-31 12:02 ET, during the session",
+   "title": "UPS Q4 2013 results (8-K exhibit 99.1, the press release of January 30, 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072714000007/0001090727-14-000007.txt",
+   "supports": "Q4 2013: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP42",
+   "published": "2013-02-28",
+   "filed": "accepted 2013-02-28 11:08 ET, during the session",
+   "title": "UPS FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072713000005/0001090727-13-000005.txt",
+   "supports": "history vintage FY2012 (Item 6: 2008-2012 revenue, diluted shares, GAAP EPS); the 'why'"
+  },
+  {
+   "id": "UP41",
+   "published": "2013-02-01",
+   "filed": "accepted 2013-01-31 16:28 ET, after the close: counts from 2013-02-01",
+   "title": "UPS Q4 2012 results (8-K exhibit 99.1, the press release of January 31, 2013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072713000002/0001090727-13-000002.txt",
+   "supports": "Q4 2012: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP37",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-27 14:19 ET, during the session",
+   "title": "UPS FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312512081067/0001193125-12-081067.txt",
+   "supports": "history vintage FY2011 (Item 6: 2007-2011 revenue, diluted shares, GAAP EPS, revised for the change in pension accounting); the 'why'"
+  },
+  {
+   "id": "UP36",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-02 10:40 ET, during the session",
+   "title": "UPS 8-K/A: restated summary financial statement data for 2007-2011 (revised February 2, 2012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312512035866/0001193125-12-035866.txt",
+   "supports": "2007-2011 diluted EPS as adjusted, inclusive of the change in pension accounting (unchanged for the years; it revises 2008's adjusted income before income taxes and Q4 2007's adjusted EPS)"
+  },
+  {
+   "id": "UP35",
+   "published": "2012-01-31",
+   "filed": "accepted 2012-01-31 13:16 ET, during the session",
+   "title": "UPS Q4 2011 results (8-K exhibit 99.1, the press release of January 31, 2012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000119312512031604/0001193125-12-031604.txt",
+   "supports": "Q4 2011: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP65",
+   "published": "2017-04-27",
+   "filed": "accepted 2017-04-27 07:48 ET, before the open",
+   "title": "UPS Q1 2017 results (8-K exhibit 99.1, the press release of April 27, 2017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072717000016/0001090727-17-000016.txt",
+   "supports": "Q1 2017: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP66",
+   "published": "2017-07-27",
+   "filed": "accepted 2017-07-27 08:01 ET, before the open",
+   "title": "UPS Q2 2017 results (8-K exhibit 99.1, the press release of July 27, 2017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072717000026/0001090727-17-000026.txt",
+   "supports": "Q2 2017: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP12",
+   "published": "2007-07-27",
+   "filed": "accepted 2007-07-26 17:46 ET, after the close: counts from 2007-07-27",
+   "title": "UPS Q2 2007 results (8-K exhibit 99.1, the press release of July 24, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014407006888/0000950144-07-006888.txt",
+   "supports": "Q2 2007: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-08-18",
+   "title": "Yahoo Finance daily prices, United Parcel Service, Inc. class B common stock (NYSE: UPS) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/UPS/history",
+   "supports": "close $113.34 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2007-08-20 (the class B listing day or later)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAC  ·  Bank of America Corporation  ·  $27.59  ·  RETROSPECTIVE as of 2019-03-29
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: +2.13  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2019-03-29; latest print Q4 FY18 (2019-02-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 52.79  $52.79  $49.71    +0.00    -3.08
+    +6.2% revenue in FY18
+  Noninterest income            $ 48.77  $48.77  $45.92    +0.00    -2.85
+    +2.6% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $101.56  $101.56  $95.63    +0.00    -5.93
+  FY2019E = FY18 $91.247B × (1 + 11.3%: the Q4 FY18 filed revenue growth (draft guidance unavailable), YoY, applied to the year (draft guidance unverified)); split pro rata to FY18 income statement revenue components
+  Q4 FY18 (2019-02-26): revenue $22.736B +11.3% YoY (-0.2% QoQ); nonperforming assets -22.4% (loans +0.7%); noninterest expense -1.1%;
+  provision 3.98% of revenue (-91.8bp); pre-tax margin 38.26% (+810.9bp); EPS $0.70 vs $0.20
+  Revenue: Q4 FY18 GAAP net revenue; Reported provision for credit losses; GAAP diluted EPS, normalization review pending; GAAP weighted-average diluted shares
+  Q1 2019: interim draft uses reported revenue growth; releases and guidance are not complete
+
+  FY2019E EPS check:  $101.560B × 37.9% pre-tax × (1−18.6%) ÷ 9.996B  =  $3.13  (FY2019E: EPS guidance unavailable in draft sources, FY18's $2.61 stands)
+  FY2021E BEAR check: $101.560B × 37.9% ÷ 10.620B  =  $2.95  (scenario $0.67)
+  FY2021E BULL check: $95.630B × 38.3% ÷ 10.620B  =  $2.81  (scenario $12.80)
+  Every 1pp of pre-tax margin ≈ $0.083 EPS ≈ $1.28/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -16.0%    ≥-2.0%    ≥12.0%    ≥30.0%    +11.3%  ◦ BASE  ██░░
+  Credit cost (provision/revenue)     +940.0bp  ≤430.0bp  ≤-90.0bp  ≤-310.0bp   -91.8bp  ▲ BULL  ███░
+  Expense growth less revenue          +12.0pp    ≤5.0pp   ≤-2.0pp   ≤-9.0pp   -12.3pp  ★ XBULL  ████
+  Nonperforming assets less loans      +37.0pp   ≤-6.0pp  ≤-48.0pp  ≤-51.0pp   -23.2pp  ◦ BASE  ██░░
+  Pre-tax margin change               -970.0bp  ≥-440.0bp  ≥100.0bp  ≥710.0bp  +810.9bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $27.59 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.35  →  Gap +2.13  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +4.5%, provision 3.6% of revenue; Q4 provision 4.0% of revenue (-92bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.6x FY19E vs a 15.5x 8.2-yr ex-FY09 ex-FY10 median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 FY18 filed revenue growth (draft guidance unavailable) +11.3% vs a -1.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Tier 1 capital ratio 13.20% (Q4 FY18), reported nonperforming assets $5.244B (-22.4% YoY) at the end of Q4 FY18, dividend $0.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +11.3%    -16.0%  -27.3%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)      -91.8bp  +940.0bp  +1031.8bp  Loan losses and reserve builds take m…
+  Expense growth less revenue          -12.3pp   +12.0pp  +24.3pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      -23.2pp   +37.0pp  +60.2pp  Problem assets grow faster than the l…
+  Pre-tax margin change               +810.9bp  -970.0bp  -1780.9bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1,545.97  (model)  /  $6.97 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: revenue went from +4.3% (Q3 FY18) to +11.3% YoY (Q4 FY18), -0.2% on the quarter before;
+  the bear case needs credit costs (-91.8bp of revenue now) rising further
+  and nonperforming assets (-23.2pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.61  (FY2019E: EPS guidance unavailable in draft sources, FY18's $2.61 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2011 499.0x, 2012 26.4x, 2013 13.3x, 2014 34.5x, 2015 11.6x, 2016 7.5x, 2017 14.1x, 2018 8.7x, 2019 9.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33.93/share
+  Current $27.59 vs Updated EPP $33.93:  -19%  ✓ BELOW panic floor — deep-value zone
+  Bear $6.97 vs Updated EPP $33.93:  -79%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -2.0      -13.3   BASE floor (vs +11 now)
+  Credit cost (provision/revenue)              430.0     +521.8   BASE floor (vs -92 now)
+  Expense growth less revenue                    5.0      +17.3   BASE floor (vs -12 now)
+  Nonperforming assets less loans               -6.0      +17.2   BASE floor (vs -23 now)
+  Pre-tax margin change                       -440.0    -1250.9   BASE floor (vs +811 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.61 × (1+6.2%)² = $2.95
+  At 15x P/E (conservative):  $44.18/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $44.18  (▲16.59 from $27.59)
+  Conservative total return:  +65% over 2yr  = +32%/yr
+
+  At 10.6x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2021E EPS of $1.76,
+  i.e. -18.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $22.66  –  $31.91  (at 53th pct of range)
+  Annual dividend:      $0.60/share  (yield 2.2%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $20.94  –  $34.24  ($27.59 ± 24%)
+  2-sigma range (1yr):  $14.29  –  $40.89
+  ────────────────────────────────────────────────────────────
+  Bear $6.97 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +21% off its December
+  low (52 weeks) while revenue went from +4.3% (Q3 FY18) to +11.3% YoY (Q4 FY18), -0.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.67   10.4x  $   6.97     5.2%     72.2%   -67.1pp  EPS -49.4%/yr (worst year FY11-FY18, capped at 0%); P/E to its 10th pct
+  BASE        3.06   15.5x  $  47.43    18.0%     20.7%    -2.7pp  EPS +8.2%/yr (Q4 revenue YoY + margin + buyback); P/E at its 8.2-yr ex-FY09 ex-FY10 median
+  BULL       12.80   38.3x  $ 490.24    62.8%      5.9%   +56.9pp  EPS +121.4%/yr (FY11-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     216.63  619.0x  $134,093.97    14.0%      1.1%   +12.9pp  EPS +811.0%/yr (best 2-yr run FY11-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $19,114.42  /  Market EV: $1,545.97  /  Current: $27.59
+  Conservative EV (2yr, ④): $44.18 + $1.24 divs = $45.41 total value
+  Downside (→ Bear $6.97): 74.7%   Upside (→ Bull $490.24): 1676.9%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $27.59 the market needs $36.49 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 3.35: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x     -19%    +2.13  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.00x     -19%    +2.13  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.12x     -19%    +2.13  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.04x     -19%    +2.13  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.05x     -19%    +2.13  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x     -19%    +2.43  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -34%    +2.13  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x     -19%    +2.13  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Release calendar unavailable in the draft source set — revenue against the Q4 FY18 filed revenue growth (draft guidance unavailable): +11.3% YoY
+  (2) Credit costs — the provision took 4.0% of revenue in Q4 FY18 (-91.8bp YoY): what must turn before earnings can
+  (3) Revenue guidance not yet verified in the point-in-time release set
+  (4) Nonaccrual loans and other assets — -22.4% against loans +0.7% in Q4 FY18 (-23.2pp): problem loans outgrowing the book would show here first
+  (5) Capital at 11x — dividend The archived 10-Q documents the Board’s declaration of $0.15 per common share.; Tier 1 capital ratio 13.20% at the end of Q4 FY18
+  ◉ BUY  |  EPP floor $33.93  |  ADD below ~$40.32  |  TRIM above $490.24
+════════════════════════════════════════════════════════════════════════
+

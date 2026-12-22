@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $123.54  ·  RETROSPECTIVE as of 2026-07-10
+  Signal: ✕ AVOID   Ratio B: 1.81x   Adj gap: -1.61  [OVERVALUED]
+  Point-in-time: 30 sources, latest published 2026-07-10; latest print Q1 2026 (Apr 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    59.4  $  59.4  $  61.0      +0.0      +1.6
+    +1.3% revenues in FY25
+  Animal Health segment     $     6.5  $   6.5  $   6.7      +0.0      +0.2
+    +8.1% revenues in FY25
+  Other revenues            $     0.5  $   0.5  $   0.5      +0.0      +0.0
+    -42.2% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    66.4  $  66.4  $  68.2      +0.0      +1.8
+  FY2026E = FY25 $65.01B × (1 + 2.1%: FY26 revenue guide midpoint); split pro rata to FY25 sales by segment, the rest as other revenues (FY2025 10-K)
+  Q1 2026 (Apr 30): revenues $16.29B +4.9%; U.S. +8.0%; international +2.0%; gross margin 74.24% (-374.1bp);
+  pre-tax margin -21.70% (-5971.2bp); EPS $-1.72 vs $2.01
+  U.S. and international sales: U.S. sales $9,164M +8%, international $7,122M +2% (the release's sales table by geography, as stated); sales growth ex-exchange +3.0% (sales +4.9% as the statement of income reports them; +3% excluding exchange as the sales table states it (acquisitions and divestitures in, as published) ('1Q | 1Q | 2Q | 3Q | 4Q | Full Year | Nom % | Ex-Exch % / TOTAL SALES (1) | 16,286 | 15,529 | 15,806 | 17,276 | 16,400 | 65,011 | 5 | 3')); GAAP diluted EPS $(1.72) against $2.01 (the company's non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY26 guide (Q4 2025 release, Q1 2026 release): no GAAP EPS range in force; the company's non-GAAP EPS $5.04-5.16 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q1 2026 release); from the Q1 2026 release: the outlook gives non-GAAP EPS only, which removes the recurring acquisition- and divestiture-related costs and the restructuring costs, and no GAAP range: 'The Company has not provided a reconciliation of forward-looking non-GAAP gross margin, non-GAAP operating expenses, non-GAAP other (income) expense, net, non-GAAP effective income tax rate and non-GAAP EPS to the most directly comparable GAAP measures, given it cannot predict with reasonable certainty the amounts necessary for such a reconciliation, including intangible asset impairment charges, legal settlements, and income and losses from investments in equity securities either owned directly or through ownership interests in investment funds, without unreasonable effort.'; so no field (the ABBV and DHR encoding); revenue $65.8-67.0B (+1.2% to +3.1% on FY25's $65.01B): '- 12 - The Company now anticipates full-year 2026 sales to be between $65.8 billion and $67.0 billion, including a positive impact from foreign exchange of approximately 1% at mid-April 2026 exchange rates.'
+
+  FY2026E EPS check:  $66.4B × 32.4% pre-tax × (1−13.3%) ÷ 2.472B  =  $7.55  (FY2026E: the outlook gives non-GAAP EPS only (Q1 2026 release), no GAAP range, FY25's $7.28 stands)
+  FY2028E BEAR check: $66.4B × 32.4% ÷ 2.405B  =  $7.76  (scenario $7.28)
+  FY2028E BULL check: $68.2B × 32.8% ÷ 2.405B  =  $8.06  (scenario $8.49)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     +8.0%  ★ XBULL  ████
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     +2.0%  ◦ BASE  ██░░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     +4.9%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp  -374.1bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  -5971.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $124 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.16  →  Gap -1.61  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 sales +1.3% (U.S. +13.1%, international -10.6%), Pharmaceutical segment 89% of sales; Q1 gross margin 74.24% (-374.1bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.0x FY26E vs a 15.3x 2.5-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: FY26 sales guide +1.2-3.1% vs a 1.3% 1-yr median  (+0.08 × 20%  =  +0.016)
+    +  FY25 year-end cash and short-term investments $14.56B, FY25 free cash flow $12.36B, dividend $3.40 a year, dividends $0.85 a quarter; purchases of treasury stock $5,084.0M in 2025 (FY2025 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +8.0%    -12.0%  -20.0%  Generic entry as U.S. patents expire
+  International sales growth           +2.0%    -12.0%  -14.0%  Price cuts, competition and currency …
+  Net sales growth                     +4.9%    -14.0%  -18.9%  Exclusivity losses outrun new products
+  Gross margin change               -374.1bp  -510.0bp  -135.9bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             -5971.2bp  -1000.0bp  +4971.2bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$94  (model)  /  $81 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: U.S. sales growth went from +12.0% (Q4 2025) to +8.0% (Q1 2026);
+  the bear case needs U.S. exclusivity losses that international growth (+2.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.28  (FY2026E: the outlook gives non-GAAP EPS only (Q1 2026 release), no GAAP range, FY25's $7.28 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2024 14.3x, 2025 10.1x, 2026 14.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $102/share
+  Current $124 vs Updated EPP $102:  +21%  moderate distance to floor
+  Bear $81 vs Updated EPP $102:  -21%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0      -13.0   BASE floor (vs +8 now)
+  International sales growth                  -4.0       -6.0   BASE floor (vs +2 now)
+  Net sales growth                            -4.0       -8.9   BASE floor (vs +5 now)
+  Gross margin change                       -310.0      +64.1   BASE floor (vs -374 now)
+  Pre-tax margin change                     -600.0    +5371.2   BASE floor (vs -5971 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.28 × (1+1.5%)² = $7.50
+  At 15x P/E (conservative):  $113/share
+  + Cumul. dividends (2yr):  +$7.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $113  (▼11 from $124)
+  Conservative total return:  -3% over 2yr  = -2%/yr
+
+  1.5% EPS growth is what is left once the premium multiple (17.0x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2028E EPS of $7.77,
+  i.e. 3.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $76.66  –  $130.29  (at 87th pct of range)
+  Annual dividend:      $3.40/share  (yield 2.8%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.18
+  1-sigma range (1yr):  $89  –  $158  ($124 ± 28%)
+  2-sigma range (1yr):  $55  –  $192
+  ────────────────────────────────────────────────────────────
+  Bear $81 requires:  ~1.2σ price move  (within normal vol range)
+  A diversified health care company with a 0.2 beta: the stock is +59% off its September
+  low while U.S. sales growth went from +12.0% (Q4 2025) to +8.0% (Q1 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.28  11.1x  $     81    16.3%      1.2%   +15.0pp  EPS +0.0%/yr (worst year FY24-FY25, capped at 0%); P/E to its 10th pct
+  BASE        7.80  15.3x  $    119    56.8%      4.3%   +52.5pp  EPS +3.5%/yr (FY26 guide + margin + buyback); P/E at its 2.5-yr median
+  BULL        8.49  17.3x  $    147    22.7%     15.0%    +7.7pp  EPS +8.0%/yr (FY24-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.49  18.8x  $    160     4.3%     79.5%   -75.2pp  EPS +8.0%/yr (no 2-yr run in FY24-FY25: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $121  /  Market EV: $155  /  Current: $124
+  Conservative EV (2yr, ④): $113 + $7.00 divs = $120 total value
+  Downside (→ Bear $81): 34.4%   Upside (→ Bull $147): 19.0%   Ratio B 1.81x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $124 the market needs $163 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.16: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.81x     +21%    -1.61  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.00x     +21%    -1.57  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     6.89x     +21%    -1.59  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.48x     +21%    -1.61  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.34x     +21%    -1.59  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.81x     +21%    -1.31  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.81x      -0%    -1.41  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.81x     +21%    -1.23  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2026 print (late July) — the next read on U.S. sales (+8.0% now) and the guide
+  (2) Gross margin — -374.1bp in Q1 2026: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) A numeric FY26 GAAP EPS guide — none in force
+  (4) Pre-tax margin — -21.70% in Q1 2026 (-5971.2bp): where restructuring costs and legal charges land
+  (5) Capital return at 17x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $102  |  ADD below ~$101  |  TRIM above $147
+════════════════════════════════════════════════════════════════════════
+

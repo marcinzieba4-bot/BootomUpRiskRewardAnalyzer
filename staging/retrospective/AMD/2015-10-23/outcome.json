@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AMD",
+ "as_of": "2015-10-23",
+ "computed": "2026-12-02",
+ "data_source": "Yahoo Finance daily closes + dividends (AMD, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2016-04-22",
+   "price": 3.99,
+   "dividends": 0,
+   "total_return_pct": 80.5,
+   "benchmark_total_return_pct": 1.8,
+   "excess_pct": 78.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-10-21",
+   "price": 6.52,
+   "dividends": 0,
+   "total_return_pct": 195.0,
+   "benchmark_total_return_pct": 5.2,
+   "excess_pct": 189.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-10-23",
+   "price": 14.1,
+   "dividends": 0,
+   "total_return_pct": 538.0,
+   "benchmark_total_return_pct": 27.9,
+   "excess_pct": 510.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-10-23",
+   "price": 25.09,
+   "dividends": 0,
+   "total_return_pct": 1035.3,
+   "benchmark_total_return_pct": 38.7,
+   "excess_pct": 996.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-02-27",
+   "price": 15.2
+  },
+  "low": {
+   "date": "2016-01-20",
+   "price": 1.8
+  },
+  "max_drawdown_pct": -40.0,
+  "return_to_avg_price_m12_m24_pct": 443.3
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "AMD: AI/data-center GPU ramp; semis cycle and valuation risk",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

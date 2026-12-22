@@ -1,0 +1,203 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PM",
+ "company": "Philip Morris International Inc.",
+ "as_of": "2014-02-07",
+ "price_date": "2014-02-07",
+ "price": 80.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); international tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY13 filing (PM89): 'Our subsidiaries and affiliates and their licensees are engaged in the manufacture and sale of cigarettes and other tobacco products in markets outside of the United States of America.' 'We may be unable to anticipate changes in consumer preferences or to respond to consumer behavior influenced by economic downturns.' Risk factors: 'We face intense competition, and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of reducing or preventing the use of tobacco products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty; CLOUD read on the filings (PM63, 2013-02-22): out of scope: an international tobacco company, and no PMI 10-K of FY2009-FY2012 contains the word 'cloud' (asserted on the 10-K and its exhibit 13)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY13 filing (PM89): 'Our subsidiaries and affiliates and their licensees are engaged in the manufacture and sale of cigarettes and other tobacco products in markets outside of the United States of America.' 'We may be unable to anticipate changes in consumer preferences or to respond to consumer behavior influenced by economic downturns.' Risk factors: 'We face intense competition, and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of reducing or preventing the use of tobacco products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty; CLOUD read on the filings (PM63, 2013-02-22): out of scope: an international tobacco company, and no PMI 10-K of FY2009-FY2012 contains the word 'cloud' (asserted on the 10-K and its exhibit 13). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.02x; +44% to EPP floor; model-vs-market gap -1.04; conservative 2yr +15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.02,
+  "ratio_b_fmt": "1.02x",
+  "epp": 55.77,
+  "epp_gap_pct": 43.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.15,
+  "sca": -0.03,
+  "adj_composite": 2.02,
+  "market_composite": 3.06,
+  "adj_gap": -1.04,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 15.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.86,
+    "pe": 12.0,
+    "price": 58,
+    "desc": "EPS -2.1%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.87,
+    "pe": 15.0,
+    "price": 88,
+    "desc": "EPS +7.6%/yr (Q4 growth (excl. FX) + margin + buyback); P/E at its 5.9-yr median"
+   },
+   "BULL": {
+    "eps": 6.17,
+    "pe": 16.5,
+    "price": 102,
+    "desc": "EPS +10.3%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.59,
+    "pe": 17.3,
+    "price": 131,
+    "desc": "EPS +22.3%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.82,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 13.1,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 43.9,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PM (retrospective, 2014-02-07) ◎ ACCUMULATE — Ratio B 1.02x (27.7% downside to Bear $58 / +27.1% upside to Bull $102) | Adj composite 2.02 vs market 3.06: gap -1.04 [OVERVALUED] | +44% above the EPP floor $56 (11x FY14E $5.07) | Conservative 2-yr case: +15.2% total (+7.6%/yr) | At 15.8x FY14E the 15% hurdle price $106 sits above the BULL case; cigarette shipment volume -4.3% and revenues +2.5% excluding currency in Q4 2013, forward revenues +2.5% (Q4 2013 net revenue growth excluding excise taxes and currency (excluding currency as the release's currency schedule states it (+2.5%))); no theme in the registry is live for an international tobacco company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PM89",
+   "published": "2014-02-06",
+   "filed": "2014-02-06 14:27 ET (during the session)",
+   "title": "Philip Morris International Inc. 8-K of 2014-02-06 (Item 8.01): the audited consolidated financial statements for 2011-2013, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332914000006/pm-ex991q42013yefinancials.htm"
+  },
+  {
+   "id": "PM64",
+   "published": "2014-02-06",
+   "filed": "2014-02-06 13:01 ET (during the session)",
+   "title": "Philip Morris International Inc. Q4 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332914000004/earningsreleasepm-ex991xfy.htm"
+  },
+  {
+   "id": "PM63",
+   "published": "2013-02-22",
+   "filed": "2013-02-22 12:13 ET (during the session)",
+   "title": "Philip Morris International Inc. Form 10-K for fiscal 2012, exhibit 13 (2012 Annual Report: Selected Financial Data, Five-Year Review)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332913000019/pmq42012ex13.htm"
+  },
+  {
+   "id": "PM45",
+   "published": "2013-10-17",
+   "filed": "2013-10-17 09:02 ET (before the open)",
+   "title": "Philip Morris International Inc. Q3 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332913000060/es-earningsreleasepmxex991.htm"
+  },
+  {
+   "id": "PM10",
+   "published": "2008-04-23",
+   "filed": "2008-04-23 08:10 ET (before the open)",
+   "title": "Philip Morris International Inc. Q1 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312508087416/dex991.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-02-07",
+   "title": "Yahoo Finance daily prices, Philip Morris International Inc. common stock (NYSE: PM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PM/history",
+   "supports": "close $80.25 as traded on AS_OF, the 52-week range, realized vol, beta, the 5.9-yr P/E distribution from the listing (2008-03-31; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2076 after 2014 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-03"
+}

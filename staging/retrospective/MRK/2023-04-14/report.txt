@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $115.31  ·  RETROSPECTIVE as of 2023-04-14
+  Signal: ◐ WATCHLIST   Ratio B: 1.34x   Adj gap: -1.55  [OVERVALUED]
+  Point-in-time: 24 sources, latest published 2023-04-14; latest print Q4 2022 (Feb 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    50.8  $  50.8  $  75.3      +0.0     +24.5
+    +21.6% revenues in FY22
+  Animal Health segment     $     5.4  $   5.4  $   8.0      +0.0      +2.6
+    -0.3% revenues in FY22
+  Other revenues            $     1.7  $   1.7  $   2.5      +0.0      +0.8
+    +352.4% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    57.9  $  57.9  $  85.8      +0.0     +27.9
+  FY2023E = FY22 $59.28B × (1 − 2.2%: FY23 revenue guide midpoint); split pro rata to FY22 sales by segment, the rest as other revenues (FY2022 10-K)
+  Q4 2022 (Feb 2): revenues $13.83B +2.3%; U.S. +0.0%; international +4.0%; gross margin 71.94% (+58.2bp);
+  pre-tax margin 25.40% (-350.9bp); EPS $1.18 vs $1.51
+  U.S. and international sales: U.S. sales $6,279M +0%, international $7,551M +4% (the release's sales table by geography, as stated, continuing operations); sales growth ex-exchange +8.0% (sales +2.3% from continuing operations (Organon discontinued; the year-ago quarter as the release recasts it) as the statement of income reports them; +8% excluding exchange as the sales table states it (acquisitions and divestitures in, as published) ('1Q | 2Q | 3Q | 4Q | Full Year | 1Q | 2Q | 3Q | 4Q | Full Year | Nom % | Ex-Exch % | Nom % | Ex-Exch % / TOTAL SALES (1) | 15,901 | 14,593 | 14,959 | 13,830 | 59,283 | 10,627 | 11,402 | 13,154 | 13,521 | 48,704 | 2 | 8 | 22 | 26')); GAAP diluted EPS from continuing operations $1.18 against $1.51 (the company's non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY23 guide (Q4 2022 release): GAAP EPS $5.86-6.01; the company's non-GAAP EPS $6.80-6.95 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q4 2022 release); the GAAP range's one-off test: its reconciliation's one-off items (Restructuring costs 400 before tax; the recurring acquisition- and divestiture-related costs and the equity securities' marks left out) and the charges its footnote says it includes ('***Includes $0.53 of charges related to the Imago acquisition and upfront payment to Kelun-Biotech.') come to about $0.66 a share after tax against the GAAP range (midpoint $5.935); revenue $57.2-58.7B (-3.5% to -1.0% on FY22's $59.28B): 'Merck anticipates full-year 2023 revenue to be between $57.2 billion and $58.7 billion, including a negative impact of foreign exchange of approximately 2% at mid-January 2023 exchange rates.'
+
+  FY2023E EPS check:  $57.9B × 27.7% pre-tax × (1−11.7%) ÷ 2.548B  =  $5.57  (FY2023E GAAP EPS, guide midpoint)
+  FY2025E BEAR check: $57.9B × 27.7% ÷ 2.556B  =  $5.55  (scenario $5.93)
+  FY2025E BULL check: $85.8B × 28.1% ÷ 2.556B  =  $8.34  (scenario $8.19)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     +0.0%  ◦ BASE  ██░░
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     +4.0%  ▲ BULL  ███░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     +2.3%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp   +58.2bp  ▲ BULL  ███░
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  -350.9bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $115 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.25  →  Gap -1.55  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 sales +21.7% (U.S. +21.3%, international +22.1%), Pharmaceutical segment 88% of sales; Q4 gross margin 71.94% (+58.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.4x FY23E vs a 15.9x 2.3-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY23 sales guide -3.5% to -1% vs a 21.7% 1-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY22 year-end cash and short-term investments $13.19B, FY22 free cash flow $14.71B, dividend $2.92 a year, dividends $0.73 a quarter; purchases of treasury stock $0.0M in 2022 (FY2022 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +0.0%    -12.0%  -12.0%  Generic entry as U.S. patents expire
+  International sales growth           +4.0%    -12.0%  -16.0%  Price cuts, competition and currency …
+  Net sales growth                     +2.3%    -14.0%  -16.3%  Exclusivity losses outrun new products
+  Gross margin change                +58.2bp  -510.0bp  -568.2bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             -350.9bp  -1000.0bp  -649.1bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$90  (model)  /  $85 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: U.S. sales growth went from +17.0% (Q3 2022) to +0.0% (Q4 2022);
+  the bear case needs U.S. exclusivity losses that international growth (+4.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.93  (FY2023E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2021 14.7x, 2022 12.9x, 2023 17.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $83/share
+  Current $115 vs Updated EPP $83:  +39%  moderate distance to floor
+  Bear $85 vs Updated EPP $83:  +2%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0       -5.0   BASE floor (vs +0 now)
+  International sales growth                  -4.0       -8.0   BASE floor (vs +4 now)
+  Net sales growth                            -4.0       -6.3   BASE floor (vs +2 now)
+  Gross margin change                       -310.0     -368.2   BASE floor (vs +58 now)
+  Pre-tax margin change                     -600.0     -249.1   BASE floor (vs -351 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.93 × (1+0.0%)² = $5.93
+  At 15x P/E (conservative):  $89/share
+  + Cumul. dividends (2yr):  +$6.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $89  (▼26 from $115)
+  Conservative total return:  -18% over 2yr  = -9%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (19.4x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2025E EPS of $7.29,
+  i.e. 10.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $83.05  –  $116.17  (at 97th pct of range)
+  Annual dividend:      $2.92/share  (yield 2.5%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.30
+  1-sigma range (1yr):  $91  –  $140  ($115 ± 21%)
+  2-sigma range (1yr):  $67  –  $164
+  ────────────────────────────────────────────────────────────
+  Bear $85 requires:  ~1.3σ price move  (within normal vol range)
+  A diversified health care company with a 0.3 beta: the stock is +37% off its April
+  low while U.S. sales growth went from +17.0% (Q3 2022) to +0.0% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.93  14.3x  $     85    12.0%      1.2%   +10.8pp  EPS +0.0%/yr (worst year FY21-FY22, capped at 0%); P/E to its 10th pct
+  BASE        5.65  15.9x  $     90    42.0%      4.3%   +37.7pp  EPS -2.4%/yr (FY23 guide + margin + buyback); P/E at its 2.3-yr median
+  BULL        8.19  16.9x  $    138    38.7%     15.0%   +23.6pp  EPS +17.5%/yr (FY21-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.19  18.3x  $    150     7.3%     79.5%   -72.2pp  EPS +17.5%/yr (no 2-yr run in FY21-FY22: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $112  /  Market EV: $145  /  Current: $115
+  Conservative EV (2yr, ④): $89 + $6.02 divs = $95 total value
+  Downside (→ Bear $85): 26.3%   Upside (→ Bull $138): 19.7%   Ratio B 1.34x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $115 the market needs $152 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.34x     +39%    -1.55  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.70x     +39%    -1.31  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.27x     +39%    -1.52  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.02x     +39%    -1.52  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.78x     +39%    -1.52  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.34x     +39%    -1.25  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.34x     +14%    -1.55  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.34x     +39%    -1.20  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2023 print (late April) — the next read on U.S. sales (+0.0% now) and the guide
+  (2) Gross margin — +58.2bp in Q4 2022: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY23 GAAP EPS guide $5.86-6.01 (Q4 2022 release)
+  (4) Pre-tax margin — 25.40% in Q4 2022 (-350.9bp): where restructuring costs and legal charges land
+  (5) Capital return at 19x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $83  |  ADD below ~$76  |  TRIM above $138
+════════════════════════════════════════════════════════════════════════
+

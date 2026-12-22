@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $98.53  ·  RETROSPECTIVE as of 2015-03-13
+  Signal: ✕ AVOID   Ratio B: 2.69x   Adj gap: -0.17  [FAIRLY VALUED]
+  Point-in-time: 15 sources, latest published 2015-03-13; latest print Q4 2014 (February 3, 2015)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    37.8  $  37.8  $  40.5      +0.0      +2.7
+    +5.2% revenues in FY14
+  International Package     $    13.7  $  13.7  $  14.7      +0.0      +1.0
+    +4.5% revenues in FY14
+  Supply Chain & Freight    $     9.9  $   9.9  $  10.6      +0.0      +0.7
+    +5.1% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    61.4  $  61.4  $  65.8      +0.0      +4.4
+  FY2015E = FY14 $58.23B × (1 + 5.5%: FY15 revenue growth guide (8-K of 2014-11-13), midpoint); split pro rata to FY14 segment revenue (FY2014 10-K, Item 6)
+  Q4 2014 (February 3, 2015): revenue $15.89B +6.1%; U.S. domestic volume +6.6%, International Package operating profit -0.2%;
+  operating margin 11.65% (-109.0bp); pre-tax margin 11.07% (-111.0bp); EPS $1.25 vs $1.25
+  Activity: revenue $15,895M vs $14,976M a year earlier; U.S. Domestic Package average daily volume 18,186K vs 17,066K; International Package operating profit $536M vs $537M as adjusted (reported $335M vs $537M); operating profit $1,852M, income before income taxes $1,760M as adjusted (reported $754M and $662M; a year earlier $1,908M and $1,824M); EPS diluted $1.25 vs $1.25 as adjusted (reported $0.49 vs $1.25)
+  FY15: revenue growth 5-6% from the 8-K of 2014-11-13: 'Revenue growth 5% to 6% higher than 2014'; no margin guide in numbers; EPS $5.175 from the Q4 2014 release: 'We anticipate full-year 2015 diluted earnings per share of $5.05 to $5.30, a 6%-to-12% increase over our 2014 adjusted results.'
+
+  FY2015E EPS check:  $61.4B × 11.7% pre-tax × (1−35.5%) ÷ 0.917B  =  $5.05  (FY2015E: UPS's diluted EPS guidance, the Q4 2014 release's $5.05-5.30 a diluted share, midpoint = $5.175 (the company's guides, like its adjusted EPS, exclude the charges it lists))
+  FY2017E BEAR check: $61.4B × 11.7% ÷ 0.879B  =  $5.27  (scenario $1.83)
+  FY2017E BULL check: $65.8B × 12.1% ÷ 0.879B  =  $5.84  (scenario $5.99)
+  Every 1pp of pre-tax margin ≈ $0.43 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     +6.6%  ★ XBULL  ████
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%     -0.2%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     +6.1%  ◦ BASE  ██░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp  -109.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp  -111.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.72 / 4.00  (back-solved from $99 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.55  →  Gap -0.17  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue +5.0%; Q4 U.S. domestic volume +6.6%, operating margin 11.65% (-109bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.0x FY15E vs a 19.1x 10-yr median (49th percentile of its own range)  (+0.02 × 25%  =  +0.005)
+    +  Growth vs own history: FY15 revenue growth guide (8-K of 2014-11-13) +5-6% vs a 4.5% 9-yr median  (+0.10 × 20%  =  +0.020)
+    +  FY14 free cash flow $3.40B, dividend $2.92 a year, purchases of common stock $2,695M in 2014 (FY2014 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          +6.6%     -7.0%  -13.6%  U.S. shipments fall with the economy
+  Intl Package op. profit growth       -0.2%   -171.0%  -170.8%  Export volume and yields fall with trade
+  Revenue growth                       +6.1%     -8.0%  -14.1%  Volume, fuel surcharges and pricing fall
+  Operating margin change           -109.0bp  -470.0bp  -361.0bp  Network costs outrun lower volume
+  Pre-tax margin change             -111.0bp  -800.0bp  -689.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$55  (model)  /  $30 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: U.S. domestic volume growth went from +6.9% (Q3 2014) to +6.6% (Q4 2014);
+  the bear case needs International (-0.2% now) and revenue
+  (+6.1% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.17  (FY2015E: UPS's diluted EPS guidance, the Q4 2014 release's $5.05-5.30 a diluted share, midpoint = $5.175 (the company's guides, like its adjusted EPS, exclude the charges it lists))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2005 19.3x, 2006 17.1x, 2007 16.4x, 2008 12.5x, 2009 18.0x, 2010 16.1x, 2011 14.2x, 2012 15.5x, 2013 16.7x, 2014 19.7x, 2015 19.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $83/share
+  Current $99 vs Updated EPP $83:  +19%  moderate distance to floor
+  Bear $30 vs Updated EPP $83:  -64%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       -8.6   BASE floor (vs +7 now)
+  Intl Package op. profit growth             -55.0      -54.8   BASE floor (vs -0 now)
+  Revenue growth                               0.0       -6.1   BASE floor (vs +6 now)
+  Operating margin change                   -220.0     -111.0   BASE floor (vs -109 now)
+  Pre-tax margin change                     -400.0     -289.0   BASE floor (vs -111 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.17 × (1+5.6%)² = $5.77
+  At 19x P/E (conservative):  $110/share
+  + Cumul. dividends (2yr):  +$6.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $110  (▲11 from $99)
+  Conservative total return:  +17% over 2yr  = +9%/yr
+
+  At 19.0x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2017E EPS of $4.87,
+  i.e. -3.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $94.05  –  $114.40  (at 22th pct of range)
+  Annual dividend:      $2.92/share  (yield 3.0%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $82  –  $115  ($99 ± 17%)
+  2-sigma range (1yr):  $65  –  $132
+  ────────────────────────────────────────────────────────────
+  Bear $30 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A package delivery network whose volumes follow the economy with a 0.8 beta: the stock is +4% off its October
+  low while U.S. domestic volume growth went from +6.9% (Q3 2014) to +6.6% (Q4 2014).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.83  16.3x  $     30    11.1%      5.7%    +5.4pp  EPS -40.5%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        5.99  19.1x  $    114    38.8%     19.8%   +18.9pp  EPS +7.6%/yr (FY15 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.99  20.7x  $    124    42.1%     62.6%   -20.5pp  EPS +7.6%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.57  22.5x  $    238     8.0%     11.8%    -3.9pp  EPS +42.9%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $119  /  Market EV: $130  /  Current: $99
+  Conservative EV (2yr, ④): $110 + $6.02 divs = $116 total value
+  Downside (→ Bear $30): 69.6%   Upside (→ Bull $124): 25.8%   Ratio B 2.69x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $99 the market needs $130 in two years —
+  above the BULL case. That is a market composite of 2.72 against a model
+  read of 2.55: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.69x     +19%    -0.17  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.85x     +19%    +0.18  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)     4.49x     +19%    -0.40  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.29x     +19%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.24x     +19%    -0.27  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.69x     +19%    +0.13  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.69x      +0%    -0.17  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.69x     +19%    +0.14  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on U.S. volume (+6.6% now) and International (-0.2% now)
+  (2) Margins — operating -109.0bp and pre-tax -111.0bp in Q4 2014: fuel, network costs and interest
+  (3) The FY15 outlook — EPS $5.175 (the Q4 2014 release's $5.05-5.30 a diluted share, midpoint); revenue growth 5-6% (8-K of 2014-11-13), no margin guide in numbers
+  (4) Free cash flow — FY14 net cash from operating activities $5,726M less capital expenditures $2,328M (FY2014 10-K)
+  (5) Capital return at 19x — purchases of common stock $2,695M in 2014 (FY2014 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $83  |  ADD below ~$97  |  TRIM above $124
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $32.19  ·  RETROSPECTIVE as of 2011-02-25
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.88  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2011-02-25; latest print Q4 2010 (Feb 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    50.8  $  50.8  $  97.9      +0.0     +47.1
+    +14.3% revenues in FY09
+  Other segments (as the 1  $     4.3  $   4.3  $   8.2      +0.0      +3.9
+    +24.8% revenues in FY09
+  Other revenues            $     0.2  $   0.2  $   0.3      +0.0      +0.1
+    +3.9% revenues in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    55.3  $  55.3  $ 106.4      +0.0     +51.1
+  FY2011E = FY10 $45.99B × (1 + 20.0%: Q4 2010 sales growth ex-exchange, applied to the year); split pro rata to FY09 sales by segment, the rest as other revenues (FY2009 10-K)
+  Q4 2010 (Feb 3): revenues $12.09B +19.8%; U.S. +10.3%; international +28.3%; gross margin 63.29% (+1184.6bp);
+  pre-tax margin -5.80% (-6983.1bp); EPS $-0.17 vs $2.35
+  U.S. and international sales: U.S. sales $5,224M +10.3%, international $6,870M +28.3% (the release's sales table by geography; the GAAP year-ago quarter is the GAAP Q4 2009 from the FY2009 10-K's revenues by area less Old Merck's first nine months, as the table's own year-ago column is Supplemental Combined Non-GAAP, unused; Schering-Plough in the quarter and not in its year-ago quarter, as published); sales growth ex-exchange +20.0% (sales +19.8% as the statement of operations reports them (Schering-Plough in the quarter and not in its year-ago quarter); the release states no exchange effect for total sales, so +20% excluding exchange ('Worldwide sales for the fourth quarter of 2010 were $12.1 billion.')); GAAP diluted EPS $(0.17) against $2.35; the release's headline: 'Fourth Quarter Non-GAAP EPS of $0.88, Excluding Certain Items; GAAP EPS of $(0.17)' (the non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY11 guide (Q4 2010 release): GAAP EPS $2.05-2.33; the company's non-GAAP EPS $3.64-3.76 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q4 2010 release); the GAAP range's one-off test: its reconciliation's one-off items (Costs related to restructuring programs 900, Merger-related costs 200 to 700, 100 before tax, the recurring purchase accounting left out) come to about $0.30 to $0.22 a share after tax against the GAAP range (midpoint $2.190 against about $0.26 of one-offs a share); revenue in words only, no field (the latest quarter stands): 'The company expects full year 2011 revenue to grow in the low to mid-single digit percent range from the base of $46.0 billion in the full year 2010.'
+
+  FY2011E EPS check:  $55.3B × 3.6% pre-tax × (1−40.6%) ÷ 3.081B  =  $0.38  (FY2011E GAAP EPS, guide midpoint)
+  FY2013E BEAR check: $55.3B × 3.6% ÷ 4.227B  =  $0.28  (scenario $2.19)
+  FY2013E BULL check: $106.4B × 4.0% ÷ 4.227B  =  $0.60  (scenario $2.32)
+  Every 1pp of pre-tax margin ≈ $0.11 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%    +10.3%  ★ XBULL  ████
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%    +28.3%  ★ XBULL  ████
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%    +19.8%  ★ XBULL  ████
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp  +1184.6bp  ★ XBULL  ████
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  -6983.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.25 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $32 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.05  →  Gap -0.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 sales +67.7% (U.S. +40.4%, international +97.7%), Pharmaceutical segment 92% of sales; Q4 gross margin 63.29% (+1184.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.7x FY11E vs a 10.5x 3.1-yr ex-FY09 ex-FY10 median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY11 sales guide in numbers, Q4 2010 sales growth ex-exchange +20% vs a 41.3% 2-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY09 year-end cash and short-term investments $9.60B, FY09 free cash flow $4.85B, dividend $1.52 a year, dividends $0.38 a quarter; purchases of treasury stock $-0.0M in 2009 (FY2009 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                   +10.3%    -12.0%  -22.3%  Generic entry as U.S. patents expire
+  International sales growth          +28.3%    -12.0%  -40.3%  Price cuts, competition and currency …
+  Net sales growth                    +19.8%    -14.0%  -33.8%  Exclusivity losses outrun new products
+  Gross margin change               +1184.6bp  -510.0bp  -1694.6bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             -6983.1bp  -1000.0bp  +5983.1bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19  (model)  /  $17 (defined)
+  Bear probability (proxy model):  3.5%
+
+  KEY TRIGGER: U.S. sales growth went from +48.7% (Q3 2010) to +10.3% (Q4 2010);
+  the bear case needs U.S. exclusivity losses that international growth (+28.3% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.19  (FY2011E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2008 6.5x, 2011 14.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $22/share
+  Current $32 vs Updated EPP $22:  +47%  ⚠ far above floor — large drawdown room
+  Bear $17 vs Updated EPP $22:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0      -15.3   BASE floor (vs +10 now)
+  International sales growth                  -4.0      -32.3   BASE floor (vs +28 now)
+  Net sales growth                            -4.0      -23.8   BASE floor (vs +20 now)
+  Gross margin change                       -310.0    -1494.6   BASE floor (vs +1185 now)
+  Pre-tax margin change                     -600.0    +6383.1   BASE floor (vs -6983 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.19 × (1+0.9%)² = $2.23
+  At 10x P/E (conservative):  $22/share
+  + Cumul. dividends (2yr):  +$3.13/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $22  (▼10 from $32)
+  Conservative total return:  -21% over 2yr  = -11%/yr
+
+  0.9% EPS growth is what is left once the premium multiple (14.7x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2013E EPS of $2.91,
+  i.e. 15.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $30.70  –  $39.04  (at 18th pct of range)
+  Annual dividend:      $1.52/share  (yield 4.7%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $26  –  $39  ($32 ± 20%)
+  2-sigma range (1yr):  $20  –  $45
+  ────────────────────────────────────────────────────────────
+  Bear $17 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A diversified health care company with a 0.7 beta: the stock is +1% off its May
+  low while U.S. sales growth went from +48.7% (Q3 2010) to +10.3% (Q4 2010).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.19   7.6x  $     17     3.5%      1.2%    +2.2pp  Flat EPS (no EPS change in FY08-FY08 to measure: the 0% cap); P/E to its 10th pct
+  BASE        2.32  10.5x  $     24    12.1%      4.3%    +7.8pp  EPS +2.9%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 3.1-yr ex-FY09 ex-FY10 median
+  BULL        2.32  12.6x  $     29    42.2%     15.0%   +27.2pp  EPS +2.9%/yr (no FY08-FY08 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       2.32  15.2x  $     35    42.2%     79.5%   -37.2pp  EPS +2.9%/yr (no 2-yr run in FY08-FY08: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $31  /  Market EV: $33  /  Current: $32
+  Conservative EV (2yr, ④): $22 + $3.13 divs = $25 total value
+  Downside (→ Bear $17): 47.2%   Upside (→ Bull $29): -9.9%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $32 the market needs $43 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 3.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +47%    -0.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.69x     +47%    -0.70  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +47%    -0.72  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +47%    -0.70  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +47%    -0.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +47%    -0.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +13%    -0.78  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +47%    -0.88  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2011 print (late April) — the next read on U.S. sales (+10.3% now) and the guide
+  (2) Gross margin — +1184.6bp in Q4 2010: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY11 GAAP EPS guide $2.05-2.33 (Q4 2010 release)
+  (4) Pre-tax margin — -5.80% in Q4 2010 (-6983.1bp): where restructuring costs and legal charges land
+  (5) Capital return at 15x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $22  |  ADD below ~$20  |  TRIM above $29
+════════════════════════════════════════════════════════════════════════
+

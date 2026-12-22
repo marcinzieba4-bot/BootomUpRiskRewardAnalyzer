@@ -1,0 +1,289 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FISV",
+ "company": "Fiserv, Inc.",
+ "as_of": "2021-09-24",
+ "price_date": "2021-09-24",
+ "price": 109.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); financial-institution processor signals with Fiserv's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Fiserv, Inc. is a leading global provider of payments and financial services technology solutions.' (the FY2020 10-K's own words); the FY2020 10-K does not use the word cyclical: DURABLE (the MU, CAT and TMO rule; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; ECOMMERCE: out of scope: Fiserv is a payments and financial services technology provider, not a physical retailer, mall, grocer or distributor; the FY2020 10-K names e-commerce as a service Fiserv itself provides to merchants ('We provide account processing and digital banking solutions; card issuer processing and network services; payments; e-commerce; merchant acquiring and processing; and the Clover® cloud-based point-of-sale (“POS”) solution'), which serves online and physical sales alike; STREAMING: out of scope: Fiserv owns no linear TV network or pay-TV bundle; the FY2020 10-K does not use the words streaming, television or cord-cutting; ENERGY_TRANSITION: out of scope: Fiserv holds no oil, gas or coal reserves and no refining; the FY2020 10-K does not use the words climate, greenhouse, carbon, oil or fossil; EV: out of scope: Fiserv makes no vehicles, powertrains or auto parts and sells no fuel; the FY2020 10-K does not use the words electric vehicle; CRYPTO: in scope (Fiserv processes payments and runs debit networks for banks and merchants) but off the watch list: the FY2020 10-K does not use the words crypto, cryptocurrency, digital currency, virtual currency, blockchain, distributed ledger or bitcoin (the SCHW and MNST rule: no filing names it)",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers Fiserv's outsourced account and transaction processing for financial institutions. Fiserv's own FY2020 10-K names Infosys Ltd., an India-based IT services company, among the vendors it competes with: 'In addition, we compete with vendors that offer similar transaction processing products and services to financial institutions, including Computer Services, Inc., Finastra Limited, FIS, Infosys Ltd., International Business Machines Corporation, Jack Henry and Associates Inc. (“Jack Henry”), NCR Corporation, Oracle Corporation, SAP SE, Global Payments, Temenos AG, Q2 Holdings, Inc. (“Q2”) and nCino, Inc.' Fiserv runs operations in India itself: 'We have entered into foreign currency forward exchange contracts, which have been designated as cash flow hedges, to hedge foreign currency exposure to our operating costs in India.' Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for Fiserv specifically."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, which covers Fiserv's account and transaction processing hosted in its own data centers for financial institutions; the FY2020 10-K names cloud only as Fiserv's own offering or delivery ('software-as-a-service hosted in the cloud') and in an accounting standard ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'), never as a competitor or a shift away from its hosted processing (its competitors: 'Our principal competitors include other vendors and providers of financial services technology and payment systems, data processing affiliates of large companies, processing centers owned or operated as user cooperatives, financial institutions, merchant acquirers, ISOs, ISVs, payments companies and payment network operators.'). No dated evidence shows the market pricing cloud substitution for Fiserv."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Fiserv, Inc. is a leading global provider of payments and financial services technology solutions.' (the FY2020 10-K's own words); the FY2020 10-K does not use the word cyclical: DURABLE (the MU, CAT and TMO rule; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; ECOMMERCE: out of scope: Fiserv is a payments and financial services technology provider, not a physical retailer, mall, grocer or distributor; the FY2020 10-K names e-commerce as a service Fiserv itself provides to merchants ('We provide account processing and digital banking solutions; card issuer processing and network services; payments; e-commerce; merchant acquiring and processing; and the Clover® cloud-based point-of-sale (“POS”) solution'), which serves online and physical sales alike; STREAMING: out of scope: Fiserv owns no linear TV network or pay-TV bundle; the FY2020 10-K does not use the words streaming, television or cord-cutting; ENERGY_TRANSITION: out of scope: Fiserv holds no oil, gas or coal reserves and no refining; the FY2020 10-K does not use the words climate, greenhouse, carbon, oil or fossil; EV: out of scope: Fiserv makes no vehicles, powertrains or auto parts and sells no fuel; the FY2020 10-K does not use the words electric vehicle; CRYPTO: in scope (Fiserv processes payments and runs debit networks for banks and merchants) but off the watch list: the FY2020 10-K does not use the words crypto, cryptocurrency, digital currency, virtual currency, blockchain, distributed ledger or bitcoin (the SCHW and MNST rule: no filing names it). durable franchise (obsolescence risk 2/5); price rich; +292% to EPP floor; model-vs-market gap -0.86; conservative 2yr -65%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 28.0,
+  "epp_gap_pct": 291.9,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.75,
+  "sca": 0.1,
+  "adj_composite": 2.55,
+  "market_composite": 3.41,
+  "adj_gap": -0.86,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -64.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.5,
+    "pe": 16.9,
+    "price": 8,
+    "desc": "EPS -40.4%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.67,
+    "pe": 24.5,
+    "price": 41,
+    "desc": "EPS +9.1%/yr (FY21 internal growth guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.67,
+    "pe": 50.0,
+    "price": 84,
+    "desc": "EPS +9.1%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.69,
+    "pe": 76.7,
+    "price": 206,
+    "desc": "EPS +38.5%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 5.46,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 240.8,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 291.9,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "FISV (retrospective, 2021-09-24) ✕ AVOID — Ratio B infx (92.7% downside to Bear $8 / +-23.5% upside to Bull $84) | Adj composite 2.55 vs market 3.41: gap -0.86 [OVERVALUED] | +292% above the EPP floor $28 (20x FY21E $1.40) | Conservative 2-yr case: -64.9% total (-32.4%/yr) | At 78.4x FY21E the 15% hurdle price $145 sits above the BULL case; processing and services revenues +16.3% and EPS n/r (GAAP, continuing) in Q2 2021, forward revenues +10-12% (FY21 internal revenue growth guide); offshore competition is live and company-acknowledged (its 10-K names Infosys Ltd. among its competitors); no dated evidence ties the multiple to it; public cloud is live and in scope for its hosted processing, but its 10-K does not mention cloud; no dated evidence.",
+ "sources": [
+  {
+   "id": "FV70",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-26 07:28 ET, before the open: public from 2021-02-26",
+   "title": "Fiserv FY2020 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835421000004/0000798354-21-000004.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV48",
+   "published": "2016-02-22",
+   "filed": "accepted 2016-02-19 16:54 ET, after the close: counts from 2016-02-22",
+   "title": "Fiserv FY2015 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000162828016011435/0001628280-16-011435.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV49",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-23 16:49 ET, after the close: counts from 2017-02-24",
+   "title": "Fiserv FY2016 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835417000006/0000798354-17-000006.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV67",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-22 17:17 ET, after the close: counts from 2018-02-23",
+   "title": "Fiserv FY2017 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835418000005/0000798354-18-000005.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV68",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 17:08 ET, after the close: counts from 2019-02-22",
+   "title": "Fiserv FY2018 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835419000005/0000798354-19-000005.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV69",
+   "published": "2020-02-28",
+   "filed": "accepted 2020-02-27 17:10 ET, after the close: counts from 2020-02-28",
+   "title": "Fiserv FY2019 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835420000006/0000798354-20-000006.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV46",
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-20 16:55 ET, after the close: counts from 2014-02-21",
+   "title": "Fiserv FY2013 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312514060861/0001193125-14-060861.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV47",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 16:13 ET, after the close: counts from 2015-02-23",
+   "title": "Fiserv FY2014 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312515056319/0001193125-15-056319.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV83",
+   "published": "2021-02-10",
+   "filed": "accepted 2021-02-09 16:13 ET, after the close: counts from 2021-02-10",
+   "title": "Fiserv Q4 2020 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835421000002/0000798354-21-000002.txt",
+   "supports": "Q4 2020: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, internal revenue growth, the full year, the outlook"
+  },
+  {
+   "id": "FV84",
+   "published": "2021-04-27",
+   "filed": "accepted 2021-04-27 07:15 ET, before the open: public from 2021-04-27",
+   "title": "Fiserv Q1 2021 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835421000006/0000798354-21-000006.txt",
+   "supports": "Q1 2021: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, internal revenue growth, the outlook"
+  },
+  {
+   "id": "FV85",
+   "published": "2021-07-27",
+   "filed": "accepted 2021-07-27 07:25 ET, before the open: public from 2021-07-27",
+   "title": "Fiserv Q2 2021 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835421000012/0000798354-21-000012.txt",
+   "supports": "Q2 2021: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, internal revenue growth, the outlook"
+  },
+  {
+   "id": "FV9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:53 ET, after the close: counts from 2007-03-01",
+   "title": "Fiserv FY2006 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312507042737/0001193125-07-042737.txt",
+   "supports": "the statement of income and the selected financial data; history vintage"
+  },
+  {
+   "id": "FV45",
+   "published": "2013-12-04",
+   "filed": "accepted 2013-12-03 16:27 ET, after the close: counts from 2013-12-04",
+   "title": "Fiserv 8-K: amendment to the articles effecting a two-for-one stock split (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312513460615/0001193125-13-460615.txt",
+   "supports": "the two-for-one split of the common stock"
+  },
+  {
+   "id": "FV66",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-27 17:02 ET, after the close: counts from 2018-02-28",
+   "title": "Fiserv 8-K: amendment to the articles effecting a two-for-one stock split (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312518061085/0001193125-18-061085.txt",
+   "supports": "the two-for-one split of the common stock"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-09-24",
+   "title": "Yahoo Finance daily prices, Fiserv, Inc. common stock (Nasdaq: FISV) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FISV/history",
+   "supports": "close $109.74 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-09-26 (on AS_OF's share basis, after the 2001 three-for-two split, as every per-share fact is, and after the 2013 two-for-one split, every earlier per-share fact restated to it)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

@@ -1,0 +1,279 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HON",
+ "company": "Honeywell International Inc.",
+ "as_of": "2015-10-23",
+ "price_date": "2015-10-23",
+ "price": 103.13,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with Honeywell's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Honeywell International Inc. (Honeywell or the Company) is a diversified technology and manufacturing company, serving customers worldwide with aerospace products and services, turbochargers, control, sensing and security technologies for buildings, homes and industry, specialty chemicals, electronic and advanced materials, process technology for refining and petrochemicals, and energy efficient products and solutions for homes, business and transportation.' 'Aerospace—Operating results of our business units within Aerospace are directly tied to cyclical industry and economic conditions' (the FY2014 10-K's own words: the Aerospace results are 'directly tied to cyclical industry and economic conditions', so CYCLICAL, the CAT, CB and NEM rule; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names aerospace, building and industrial controls, materials or turbochargers; the 10-K does not use the word cloud); ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell does not run (its distribution business supplies security and fire products to installers), and the 10-K never uses the words e-commerce or online, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Honeywell International Inc. (Honeywell or the Company) is a diversified technology and manufacturing company, serving customers worldwide with aerospace products and services, turbochargers, control, sensing and security technologies for buildings, homes and industry, specialty chemicals, electronic and advanced materials, process technology for refining and petrochemicals, and energy efficient products and solutions for homes, business and transportation.' 'Aerospace—Operating results of our business units within Aerospace are directly tied to cyclical industry and economic conditions' (the FY2014 10-K's own words: the Aerospace results are 'directly tied to cyclical industry and economic conditions', so CYCLICAL, the CAT, CB and NEM rule; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names aerospace, building and industrial controls, materials or turbochargers; the 10-K does not use the word cloud); ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell does not run (its distribution business supplies security and fire products to installers), and the 10-K never uses the words e-commerce or online, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 0.88x; +41% to EPP floor; model-vs-market gap -0.92; conservative 2yr -5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.88,
+  "ratio_b_fmt": "0.88x",
+  "epp": 73.2,
+  "epp_gap_pct": 40.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.45,
+  "sca": -0.1,
+  "adj_composite": 2.25,
+  "market_composite": 3.17,
+  "adj_gap": -0.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -5.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.1,
+    "pe": 12.3,
+    "price": 75,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.94,
+    "pe": 14.5,
+    "price": 101,
+    "desc": "EPS +6.6%/yr (FY15 guide + margin + buyback); P/E at its 6.8-yr median"
+   },
+   "BULL": {
+    "eps": 8.16,
+    "pe": 16.6,
+    "price": 135,
+    "desc": "EPS +15.6%/yr (FY09-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.18,
+    "pe": 17.2,
+    "price": 158,
+    "desc": "EPS +22.7%/yr (best 2-yr run FY09-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.88,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.23,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.88,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.88,
+   "epp_gap_pct": 12.7,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.88,
+   "epp_gap_pct": 40.9,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -5.2,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "HON (retrospective, 2015-10-23) ◎ ACCUMULATE — Ratio B 0.88x (27.3% downside to Bear $75 / +30.9% upside to Bull $135) | Adj composite 2.25 vs market 3.17: gap -0.92 [OVERVALUED] | +41% above the EPP floor $73 (12x FY15E $6.10) | Conservative 2-yr case: -5.2% total (-2.6%/yr) | At 16.9x FY15E the 15% hurdle price $136 sits above the BULL case; Aerospace sales -1.9% and Automation and Control sales -2.7% in Q3 2015, forward revenues -4% (FY15 sales guide); no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to IT, ECOMMERCE to retail and distribution, STREAMING to pay-TV); none has dated evidence.",
+ "sources": [
+  {
+   "id": "HN57",
+   "published": "2015-01-23",
+   "filed": "accepted 2015-01-23 07:08 ET, before the open",
+   "title": "Honeywell Q4 2014 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000193/0000930413-15-000193.txt",
+   "supports": "Q4 2014: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN53",
+   "published": "2014-01-24",
+   "filed": "accepted 2014-01-24 07:15 ET, before the open",
+   "title": "Honeywell Q4 2013 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041314000294/0000930413-14-000294.txt",
+   "supports": "Q4 2013: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN50",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 13:45 ET, during the session",
+   "title": "Honeywell International FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315000621/0000930413-15-000621.txt",
+   "supports": "history vintage FY2014; the 'why'"
+  },
+  {
+   "id": "HN49",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 09:15 ET, before the open",
+   "title": "Honeywell International FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041314000634/0000930413-14-000634.txt",
+   "supports": "history vintage FY2013; the 'why'"
+  },
+  {
+   "id": "HN41",
+   "published": "2013-01-25",
+   "filed": "accepted 2013-01-25 07:15 ET, before the open",
+   "title": "Honeywell Q4 2012 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041313000350/0000930413-13-000350.txt",
+   "supports": "Q4 2012: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN37",
+   "published": "2012-01-27",
+   "filed": "accepted 2012-01-27 07:36 ET, before the open",
+   "title": "Honeywell Q4 2011 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041312000308/0000930413-12-000308.txt",
+   "supports": "Q4 2011: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN33",
+   "published": "2011-01-28",
+   "filed": "accepted 2011-01-28 07:21 ET, before the open",
+   "title": "Honeywell Q4 2010 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041311000474/0000930413-11-000474.txt",
+   "supports": "Q4 2010: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN27",
+   "published": "2013-02-15",
+   "filed": "accepted 2013-02-15 09:16 ET, before the open",
+   "title": "Honeywell International FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041313000907/0000930413-13-000907.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "HN26",
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-17 13:58 ET, during the session",
+   "title": "Honeywell International FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041312000976/0000930413-12-000976.txt",
+   "supports": "history vintage FY2011: 2007-2011 from continuing operations (the Consumer Products Group in discontinued operations); the 'why'"
+  },
+  {
+   "id": "HN58",
+   "published": "2015-04-17",
+   "filed": "accepted 2015-04-17 07:07 ET, before the open",
+   "title": "Honeywell Q1 2015 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315001797/0000930413-15-001797.txt",
+   "supports": "Q1 2015: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN59",
+   "published": "2015-07-17",
+   "filed": "accepted 2015-07-17 07:06 ET, before the open",
+   "title": "Honeywell Q2 2015 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315003077/0000930413-15-003077.txt",
+   "supports": "Q2 2015: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN60",
+   "published": "2015-10-16",
+   "filed": "accepted 2015-10-16 06:44 ET, before the open",
+   "title": "Honeywell Q3 2015 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315004006/0000930413-15-004006.txt",
+   "supports": "Q3 2015: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN73",
+   "published": "2015-04-17",
+   "filed": "accepted 2015-04-17 12:01 ET, during the session",
+   "title": "Honeywell Q1 2015 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041315001806/0000930413-15-001806.txt",
+   "supports": "the quarterly dividend rate, $0.5175 a share ('Cash dividends per share of common stock')"
+  },
+  {
+   "id": "HN11",
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-19 08:45 ET, before the open",
+   "title": "Honeywell Q2 2007 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041307006089/0000930413-07-006089.txt",
+   "supports": "Q2 2007: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-10-23",
+   "title": "Yahoo Finance daily prices, Honeywell International Inc. common stock (NYSE: HON) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HON/history",
+   "supports": "close $103.13 as traded on AS_OF, 52-week range, realized vol, beta, the 6.8-yr P/E distribution from 2009-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

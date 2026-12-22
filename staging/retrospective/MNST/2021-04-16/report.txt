@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MNST  ·  Monster Beverage Corporation  ·  $98.17  ·  RETROSPECTIVE as of 2021-04-16
+  Signal: ◐ WATCHLIST   Ratio B: 1.33x   Adj gap: -0.78  [OVERVALUED]
+  Point-in-time: 27 sources, latest published 2021-04-16; latest print Q4 2020 (Feb 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Monster Energy® Drinks        $  5.06  $ 5.06  $ 6.31    +0.00    +1.25
+    +10.3% revenue in FY20
+  Strategic Brands              $  0.31  $ 0.31  $ 0.39    +0.00    +0.08
+    -3.1% revenue in FY20
+  Other                         $  0.03  $ 0.03  $ 0.04    +0.00    +0.01
+    +23.7% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  5.40  $ 5.40  $ 6.74    +0.00    +1.34
+  FY2021E = FY20 $4.599B × (1 + 17.6%: the Q4 2020 net sales growth (no Q1 2021 guide in numbers), YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 net sales by segment (FY2020 10-K's segment note), growth on the year before
+  Q4 2020 (Feb 25): net sales $1.196B +17.6% YoY (-4.0% QoQ); gross sales +19.1%; promotional allowances 14.31% of gross sales (+106bp); opex -1.8%;
+  gross margin 57.74% (-230.8bp); operating margin 35.91% (+474.3bp); EPS $0.88 vs $0.47
+  Net sales: net sales $1,196.3M vs $1,017.2M a year earlier, $1,246.4M the quarter before; promotional and other allowances $199.7M vs $155.4M (gross sales are net sales plus the allowances), promotional and other allowances 14.3% of gross sales vs 13.2% (the FY2020 10-K's MD&A table (the year's allowances) less the Q3 2020 10-Q's nine months, from 2021-03-01, MN112; on the print's date the release states no gross sales); GAAP diluted EPS $0.88 vs $0.47; diluted shares 534.2M; operating income $429.6M vs $317.0M excludes the identified items (the release's words ('Operating income for the 2020 fourth quarter (excluding the impact of the Product Returns, associated inventory provisions and other related costs) increased to $429.6 million.'; the year-ago quarter had no such items); operating expenses as reported (the release states no figure excluding them)); GAAP operating income $402.3M vs $317.0M; net sales and the gross margin as reported; 'Net sales for the 2020 fourth quarter were negatively impacted by $15.2 million related to product returns from our customers as a result of a European formulation issue with a limited number of products in Europe and a labeling issue concerning one product in Japan (the “Product Returns”).' (display); case sales 132.34M 192-ounce case equivalents vs 106.04M a year earlier (+24.8%; the release's table, display only)
+  Q1 2021 and FY21 outlook: none in numbers (no release or 8-K of the range gives a revenue, EPS or margin outlook); the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); no margin guide; 8-K of 2021-01-14: 'On January 14, 2021, Mr. Sacks and Mr. Schlosberg will host a virtual investor meeting to provide an update on the Company’s business and operations.' (results to date and no outlook (the slides, exhibit 99.2, read from their text layer): no field)
+
+  FY2021E EPS check:  $5.400B × 35.4% pre-tax × (1−13.3%) ÷ 0.534B  =  $3.10  (FY2021E: no EPS guide in any filing, FY20's $2.37 stands (the rollover rule))
+  FY2023E BEAR check: $5.400B × 35.4% ÷ 0.529B  =  $3.13  (scenario $2.37)
+  FY2023E BULL check: $6.740B × 35.8% ÷ 0.529B  =  $3.95  (scenario $3.33)
+  Every 1pp of pre-tax margin ≈ $0.088 EPS ≈ $2.82/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -6.0%     ≥8.0%    ≥23.0%    ≥93.0%    +17.6%  ◦ BASE  ██░░
+  Promotional allowances share        +430.0bp  ≤240.0bp   ≤50.0bp  ≤-350.0bp  +105.8bp  ◦ BASE  ██░░
+  Gross margin change                 -1080.0bp  ≥-460.0bp  ≥170.0bp  ≥780.0bp  -230.8bp  ◦ BASE  ██░░
+  Opex growth less net sales           +51.0pp   ≤26.0pp    ≤2.0pp  ≤-34.0pp   -19.4pp  ▲ BULL  ███░
+  Operating margin change             -780.0bp  ≥-350.0bp   ≥90.0bp  ≥1090.0bp  +474.3bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.08 / 4.00  (back-solved from $98.17 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.30  →  Gap -0.78  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales +9.5%, gross sales n/r (not in the 10-K, a non-GAAP measure), gross margin 59.2%; Monster Energy® Drinks 94% of FY20 net sales; Q4 net sales +17.6% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 41.4x FY21E vs a 32.2x 10-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q4 2020 net sales growth (no Q1 2021 guide in numbers) +17.6% vs a 10.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and short-term investments $2.062B and long-term investments $0.044B (Q4 2020, the release's balance sheet), FY20 free cash flow $1.315B (net cash provided by operating activities $1,364.2M less purchases of property and equipment $48.7M (derived; the 10-K defines no free cash flow)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +17.6%     -6.0%  -23.6%  Sell-in slows: distributors and retai…
+  Promotional allowances share        +105.8bp  +430.0bp  +324.2bp  More of each gross sales dollar goes …
+  Gross margin change                 -230.8bp  -1080.0bp  -849.2bp  Can, ingredient and freight costs out…
+  Opex growth less net sales           -19.4pp   +51.0pp  +70.4pp  Selling, marketing and distribution c…
+  Operating margin change             +474.3bp  -780.0bp  -1254.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$74.67  (model)  /  $59.96 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +9.9% (Q3 2020) to +17.6% YoY (Q4 2020), -4.0% on the quarter before;
+  the bear case needs net sales growth (+17.6% YoY now) and the operating
+  margin (+474.3bp now) giving way. A sell-in slowdown shows up in the promotional allowances' share of gross sales
+  and the gross margin first, then in net sales a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.37  (FY2021E: no EPS guide in any filing, FY20's $2.37 stands (the rollover rule))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2011 20.2x, 2012 22.1x, 2013 23.7x, 2014 22.9x, 2015 38.0x, 2016 32.7x, 2017 29.2x, 2018 27.2x, 2019 23.6x, 2020 21.5x, 2021 35.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $54.51/share
+  Current $98.17 vs Updated EPP $54.51:  +80%  ⚠ far above floor — large drawdown room
+  Bear $59.96 vs Updated EPP $54.51:  +10%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                               8.0       -9.6   BASE floor (vs +18 now)
+  Promotional allowances share                 240.0     +134.2   BASE floor (vs +106 now)
+  Gross margin change                         -460.0     -229.2   BASE floor (vs -231 now)
+  Opex growth less net sales                    26.0      +45.4   BASE floor (vs -19 now)
+  Operating margin change                     -350.0     -824.3   BASE floor (vs +474 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.37 × (1+16.1%)² = $3.20
+  At 32x P/E (conservative):  $102.25/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $102.25  (▲4.08 from $98.17)
+  Conservative total return:  +4% over 2yr  = +2%/yr
+
+  16.1% EPS growth is what is left once the premium multiple (41.4x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2023E EPS of $3.07,
+  i.e. 13.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $58.73  –  $98.43  (at 99th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.92
+  1-sigma range (1yr):  $73.73  –  $122.61  ($98.17 ± 25%)
+  2-sigma range (1yr):  $49.28  –  $147.06
+  ────────────────────────────────────────────────────────────
+  Bear $59.96 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A beverage brand priced on its growth: the stock is +66% off its April
+  low (52 weeks) while revenue went from +9.9% (Q3 2020) to +17.6% YoY (Q4 2020), -4.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.37   25.3x  $  59.96    12.9%      4.2%    +8.7pp  EPS +0.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        3.31   32.2x  $ 106.58    45.2%     14.8%   +30.4pp  EPS +18.1%/yr (Q4 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.33   38.1x  $ 126.87    35.2%     51.7%   -16.5pp  EPS +18.6%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.54   44.4x  $ 157.18     6.6%     29.3%   -22.7pp  EPS +22.3%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $111.05  /  Market EV: $129.91  /  Current: $98.17
+  Conservative EV (2yr, ④): $102.25 + $0.00 divs = $102.25 total value
+  Downside (→ Bear $59.96): 38.9%   Upside (→ Bull $126.87): 29.2%   Ratio B 1.33x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $98.17 the market needs $129.83 in two years —
+  above the BULL case. That is a market composite of 3.08 against a model
+  read of 2.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.33x     +80%    -0.78  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.62x     +80%    +0.03  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     4.48x     +80%    -1.47  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.12x     +80%    -0.61  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.60x     +80%    -0.92  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.33x     +80%    -0.48  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.33x     +59%    -0.78  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.33x     +80%    -0.27  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 print (May) — revenue against the Q4 2020 net sales growth (no Q1 2021 guide in numbers): +17.6% YoY
+  (2) Promotional allowances — 14.31% of gross sales in Q4 2020 (+106bp YoY): promotions rise before net sales slow
+  (3) A numeric FY21 guide — none: Monster gives no revenue, EPS or margin outlook
+  (4) Operating margin — 35.91% in Q4 2020 (+474bp YoY): what the energy drinks' growth leaves after selling, marketing and distribution
+  (5) Capital structure at 41x — $500.0 million share repurchase program of 2020-03-13 (display only; the shares it retires reach BASE through the diluted counts) ('On March 13, 2020, the Board of Directors of Monster Beverage Corporation (the “Company”) authorized a new repurchase program for the repurchase of up to $500.0 million of the Company’s outstanding shares of common stock.', 2020-03-16); no dividend
+  ◐ WATCHLIST  |  EPP floor $54.51  |  ADD below ~$90.59  |  TRIM above $126.87
+════════════════════════════════════════════════════════════════════════
+

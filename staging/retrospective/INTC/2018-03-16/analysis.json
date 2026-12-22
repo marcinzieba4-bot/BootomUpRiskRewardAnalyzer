@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTC",
+ "company": "Intel Corporation",
+ "as_of": "2018-03-16",
+ "price_date": "2018-03-16",
+ "price": 51.17,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Intel's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a world leader in the design and manufacturing of essential technologies that power the cloud and an increasingly smart, connected world.' 'Demand for our products is variable and hard to predict.' 'In the data center market segment, we are a leading provider of data center platforms, and face competition from companies using ARM architecture or other technologies.' (FY2017 10-K); DURABLE: no Intel 10-K of FY2006-FY2017 calls its own business cyclical (the MU rule); of the themes in taxonomy_eras.json live besides OFFSHORE (scoped to IT services), CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), read as out of scope: the FY2017 10-K names the move of workloads to the cloud ('The cloud and communications service provider market segments continue to grow significantly, while the enterprise and government market segment continues to decline as workloads move to the public cloud.') and the cloud service providers among its own data center customers ('DCG platform products are sold across all three market segments.'): a shift between Intel's own customers, not a substitute for its products (the AVGO FY2012 and NVDA FY2013 reading), so the watch list is empty and the downturn words stay here (the PEP obesity rule); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'), STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles') and ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining') are read as out of scope too: the FY2017 10-K does not name e-commerce, and the FY2017 10-K's streaming words are a use of the PCs Intel's processors go into ('Today, CCG spans a broader set of devices and a wider array of uses, such as smart homes, virtual reality, and video streaming.'), not a pay-TV business it holds, and the FY2017 10-K's climate words are a regulatory cost of Intel's own manufacturing ('We also see the potential for higher energy costs driven by climate change regulations if, for example, utility companies pass on their costs to their customers.'), not reserves or refining it holds (the TRGP and WMB reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a world leader in the design and manufacturing of essential technologies that power the cloud and an increasingly smart, connected world.' 'Demand for our products is variable and hard to predict.' 'In the data center market segment, we are a leading provider of data center platforms, and face competition from companies using ARM architecture or other technologies.' (FY2017 10-K); DURABLE: no Intel 10-K of FY2006-FY2017 calls its own business cyclical (the MU rule); of the themes in taxonomy_eras.json live besides OFFSHORE (scoped to IT services), CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'), read as out of scope: the FY2017 10-K names the move of workloads to the cloud ('The cloud and communications service provider market segments continue to grow significantly, while the enterprise and government market segment continues to decline as workloads move to the public cloud.') and the cloud service providers among its own data center customers ('DCG platform products are sold across all three market segments.'): a shift between Intel's own customers, not a substitute for its products (the AVGO FY2012 and NVDA FY2013 reading), so the watch list is empty and the downturn words stay here (the PEP obesity rule); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'), STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles') and ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining') are read as out of scope too: the FY2017 10-K does not name e-commerce, and the FY2017 10-K's streaming words are a use of the PCs Intel's processors go into ('Today, CCG spans a broader set of devices and a wider array of uses, such as smart homes, virtual reality, and video streaming.'), not a pay-TV business it holds, and the FY2017 10-K's climate words are a regulatory cost of Intel's own manufacturing ('We also see the potential for higher energy costs driven by climate change regulations if, for example, utility companies pass on their costs to their customers.'), not reserves or refining it holds (the TRGP and WMB reading). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.63x; +55% to EPP floor; model-vs-market gap -0.55; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.63,
+  "ratio_b_fmt": "2.63x",
+  "epp": 33.0,
+  "epp_gap_pct": 55.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": -0.056,
+  "adj_composite": 2.344,
+  "market_composite": 2.89,
+  "adj_gap": -0.55,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -11.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.6,
+    "pe": 9.6,
+    "price": 24.96,
+    "desc": "EPS -11.3%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.38,
+    "pe": 13.2,
+    "price": 44.62,
+    "desc": "EPS +1.3%/yr (Q1 2018 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.82,
+    "pe": 16.0,
+    "price": 61.12,
+    "desc": "EPS +7.6%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.74,
+    "pe": 18.3,
+    "price": 123.34,
+    "desc": "EPS +42.9%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.19,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.16,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.31,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 19.3,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "INTC (retrospective, 2018-03-16) ✕ AVOID — Ratio B 2.63x (51.2% downside to Bear $24.96 / +19.4% upside to Bull $61.12) | Adj composite 2.34 vs market 2.89: gap -0.55 [OVERVALUED] | +55% above the EPP floor $33.00 (10x FY18E $3.30) | Conservative 2-yr case: -11.3% total (-5.7%/yr) | At 15.5x FY18E the 15% hurdle price $67.67 sits above the BULL case; revenue +4.1% YoY in Q4 2017, forward revenues -2% to +4.8% (Q1 2018 revenue guide (Q4 2017 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IC33",
+   "published": "2010-01-15",
+   "filed": "accepted 2010-01-14 16:23 ET, after the close: counts from 2010-01-15",
+   "title": "Intel fourth-quarter 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752310000165/0001157523-10-000165.txt",
+   "supports": "the Q4 2009 print, FY2009 and the Q1 2010 outlook; FY2009 and FY2008 EPS excluding the EC fine, the AMD settlement and the Clearwire impairment (the company's figures)"
+  },
+  {
+   "id": "IC57",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-19 17:06 ET, after the close: counts from 2013-02-20",
+   "title": "Intel FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312513065416/0001193125-13-065416.txt",
+   "supports": "history vintage FY2012 (Item 6: 2008-2012); the 'why'"
+  },
+  {
+   "id": "IC62",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 09:08 ET, before the open",
+   "title": "Intel FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086314000020/0000050863-14-000020.txt",
+   "supports": "history vintage FY2013 (Item 6: 2009-2013); the 'why'"
+  },
+  {
+   "id": "IC69",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 09:11 ET, before the open",
+   "title": "Intel FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086315000015/0000050863-15-000015.txt",
+   "supports": "history vintage FY2014 (Item 6: 2010-2014); the 'why'"
+  },
+  {
+   "id": "IC76",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-12 08:09 ET, before the open",
+   "title": "Intel FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086316000105/0000050863-16-000105.txt",
+   "supports": "history vintage FY2015 (Item 6: 2011-2015); the 'why'"
+  },
+  {
+   "id": "IC82",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-17 08:37 ET, before the open",
+   "title": "Intel FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086317000012/0000050863-17-000012.txt",
+   "supports": "history vintage FY2016 (Item 6: 2012-2016); the 'why'"
+  },
+  {
+   "id": "IC88",
+   "published": "2018-02-16",
+   "filed": "accepted 2018-02-16 08:31 ET, before the open",
+   "title": "Intel FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086318000007/0000050863-18-000007.txt",
+   "supports": "history vintage FY2017 (Item 6: 2013-2017); the 'why'"
+  },
+  {
+   "id": "IC87",
+   "published": "2018-01-26",
+   "filed": "accepted 2018-01-25 16:06 ET, after the close: counts from 2018-01-26",
+   "title": "Intel fourth-quarter 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086318000003/0000050863-18-000003.txt",
+   "supports": "the Q4 2017 print, FY2017, the Q1 2018 outlook, the full-year 2018 outlook (GAAP EPS, operating margin, revenue) and the quarterly dividend the board declared"
+  },
+  {
+   "id": "IC86",
+   "published": "2017-10-27",
+   "filed": "accepted 2017-10-26 16:07 ET, after the close: counts from 2017-10-27",
+   "title": "Intel third-quarter 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086317000047/0000050863-17-000047.txt",
+   "supports": "the Q3 2017 print, the Q4 2017 outlook and the full-year 2017 outlook"
+  },
+  {
+   "id": "IC84",
+   "published": "2017-04-28",
+   "filed": "accepted 2017-04-27 16:06 ET, after the close: counts from 2017-04-28",
+   "title": "Intel first-quarter 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086317000028/0000050863-17-000028.txt",
+   "supports": "the Q1 2017 print, the Q2 2017 outlook and the full-year 2017 outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-03-16",
+   "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTC/history",
+   "supports": "close $51.17 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-03-17"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

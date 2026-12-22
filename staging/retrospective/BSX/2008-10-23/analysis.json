@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BSX",
+ "company": "Boston Scientific Corporation",
+ "as_of": "2008-10-23",
+ "price_date": "2008-10-23",
+ "price": 8.45,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties including interventional cardiology, cardiac rhythm management, peripheral interventions, electrophysiology, neurovascular intervention, oncology, endoscopy, urology, gynecology and neuromodulation.' (FY2007 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2008 calls the business cyclical; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', which names no medical device maker, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties including interventional cardiology, cardiac rhythm management, peripheral interventions, electrophysiology, neurovascular intervention, oncology, endoscopy, urology, gynecology and neuromodulation.' (FY2007 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2008 calls the business cyclical; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', which names no medical device maker, so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.03x; -76% to EPP floor; model-vs-market gap +1.33; conservative 2yr +395%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.03,
+  "ratio_b_fmt": "-0.03x",
+  "epp": 34.58,
+  "epp_gap_pct": -75.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.15,
+  "adj_composite": 2.5,
+  "market_composite": 1.17,
+  "adj_gap": 1.33,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 395.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.82,
+    "pe": 7.0,
+    "price": 13,
+    "desc": "Flat EPS (worst year FY02-FY05, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.25,
+    "pe": 23.3,
+    "price": 29,
+    "desc": "EPS +-17.0%/yr (Q4 2008 guide + margin + buyback); P/E at its 6.8-yr ex-FY06 ex-FY07 median"
+   },
+   "BULL": {
+    "eps": 4.31,
+    "pe": 33.0,
+    "price": 142,
+    "desc": "EPS +53.8%/yr (FY02-FY05 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.93,
+    "pe": 48.5,
+    "price": 288,
+    "desc": "EPS +80.6%/yr (best 2-yr run FY02-FY05); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.33,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.04,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -78.9,
+   "adj_gap": 1.33,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -75.6,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 395.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BSX (retrospective, 2008-10-23) ◉ BUY — Ratio B -0.03x (-53.8% downside to Bear $13 / +1580.5% upside to Bull $142) | Adj composite 2.50 vs market 1.17: gap +1.33 [UNDERVALUED] | -76% above the EPP floor $35 (19x FY08E $1.82) | Conservative 2-yr case: +395.4% total (+197.7%/yr) | At 4.6x FY08E the 15% hurdle price $11 sits at or below the BASE case; U.S. net sales +1.3% in Q3 2008, forward revenues -8.7% to -3.3% (Q4 2008 net sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BX8",
+   "published": "2006-03-01",
+   "filed": "2006-03-01 15:32 ET, during the session",
+   "title": "Boston Scientific FY2005 10-K (the 10-K document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000104746906002665/a2167817z10-k.htm",
+   "supports": "rule T: statement of operations and the MD&A's U.S. and international net sales"
+  },
+  {
+   "id": "BX9",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 17:03 ET, after the close",
+   "title": "Boston Scientific FY2006 10-K (the 10-K document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261307000570/form10-k_14949.htm",
+   "supports": "rule T and history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX10",
+   "published": "2008-02-28",
+   "filed": "2008-02-27 20:47 ET, after the close",
+   "title": "Boston Scientific FY2007 10-K (the 10-K document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261308000584/form10-k_15759.htm",
+   "supports": "rule T and history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX12",
+   "published": "2004-02-02",
+   "filed": "2004-02-02 08:36 ET, before the open",
+   "title": "Boston Scientific Q4 2003 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261304000153/exh99-1_12454.txt",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX13",
+   "published": "2005-02-01",
+   "filed": "2005-02-01 08:23 ET, before the open",
+   "title": "Boston Scientific Q4 2004 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261305000172/exh99-1_13231.txt",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX14",
+   "published": "2006-02-07",
+   "filed": "2006-02-07 08:58 ET, before the open",
+   "title": "Boston Scientific Q4 2005 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261306000245/exh99-1_14137.htm",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX19",
+   "published": "2008-02-05",
+   "filed": "2008-02-04 17:32 ET, after the close",
+   "title": "Boston Scientific Q4 2007 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261308000244/exh99-1_15699.htm",
+   "supports": ""
+  },
+  {
+   "id": "BX20",
+   "published": "2008-04-22",
+   "filed": "2008-04-21 17:10 ET, after the close",
+   "title": "Boston Scientific Q1 2008 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261308000984/exh99-1_15869.htm",
+   "supports": ""
+  },
+  {
+   "id": "BX21",
+   "published": "2008-07-22",
+   "filed": "2008-07-21 17:03 ET, after the close",
+   "title": "Boston Scientific Q2 2008 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261308001477/exhibit99-1_15997.htm",
+   "supports": ""
+  },
+  {
+   "id": "BX22",
+   "published": "2008-10-22",
+   "filed": "2008-10-21 17:04 ET, after the close",
+   "title": "Boston Scientific Q3 2008 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261308001930/exhibit99-1_16142.htm",
+   "supports": ""
+  },
+  {
+   "id": "BX6",
+   "published": "2004-03-15",
+   "filed": "2004-03-15 15:39 ET, during the session",
+   "title": "Boston Scientific FY2003 10-K (annual report exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095013504001301/b48996bsexv13w1.txt",
+   "supports": "rule T: statement of operations and the MD&A's U.S. and international net sales"
+  },
+  {
+   "id": "W0",
+   "published": "2008-10-23",
+   "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BSX/history",
+   "supports": "close $8.45 as traded on AS_OF, 52-week range, realized vol, beta, the 6.8-yr ex-FY06 ex-FY07 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-21"
+}

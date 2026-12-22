@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PYPL  ·  PayPal Holdings, Inc.  ·  $101.42  ·  RETROSPECTIVE as of 2019-11-08
+  Signal: ◎ ACCUMULATE   Ratio B: 0.88x   Adj gap: -0.13  [FAIRLY VALUED]
+  Point-in-time: 7 sources, latest published 2019-11-08; latest print Q3 2019 (2019-10-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Transaction revenues      $  15.731  $15.731  $21.828    +0.000    +6.097
+    +19.2% revenues in 2018
+  Other value added servic  $   1.999  $ 1.999  $ 2.774    +0.000    +0.775
+    +9.3% revenues in 2018
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  17.730  $17.730  $24.602    +0.000    +6.872
+  FY2019E = FY18 $15.451B × (1 + 14.7%: the FY19 guide $17.700-17.760B, midpoint (Q3 2019 release)); split pro rata to 2018 net revenues by type (FY2018 10-K)
+  Q3 2019 (2019-10-24): net revenues $4.378B +18.9%; TPV +24.9%, active accounts +16.1%;
+  transaction margin 53.38% (-152.0bp); operating margin 15.92% (+261.6bp); EPS $0.39 vs $0.36
+  Activity: TPV $178,670M vs $143,004M; active customer accounts 295M vs 254M; transaction expense $1,701M and transaction and loan losses $340M on net revenues $4,378M; EPS GAAP, diluted
+  FY19 guide (Q3 2019 release): revenue $17.700-17.760B (15% at spot, 15% FX-neutral), GAAP EPS $2.03-2.06; Q4 2019: revenue $4.890-4.950B (16-17% at spot, 17-18% FX-neutral), GAAP EPS $0.39-0.42; no GAAP margin guide (non-GAAP EPS and margins display only)
+
+  FY2019E EPS check:  $17.730B × 15.4% pre-tax × (1−13.4%) ÷ 1.188B  =  $1.99  (FY2019E: GAAP EPS guide $2.03-2.06 (Q3 2019 release), midpoint $2.045)
+  FY2021E BEAR check: $17.730B × 15.4% ÷ 1.171B  =  $2.02  (scenario $2.04)
+  FY2021E BULL check: $24.602B × 15.8% ÷ 1.171B  =  $2.87  (scenario $2.92)
+  Every 1pp of pre-tax margin ≈ $0.13 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total payment volume               +22.0%   ≥24.0%   ≥25.0%   ≥26.0%    +24.9%  ◦ BASE  ██░░
+  Active customer accounts            +8.0%   ≥10.0%   ≥13.0%   ≥16.0%    +16.1%  ★ XBULL  ████
+  Revenue growth                     +11.0%   ≥15.0%   ≥19.0%   ≥28.0%    +18.9%  ◦ BASE  ██░░
+  Transaction margin change         -230.0bp  ≥-190.0bp  ≥-150.0bp  ≥-30.0bp  -152.0bp  ◦ BASE  ██░░
+  Operating margin change           -150.0bp  ≥-40.0bp  ≥70.0bp  ≥320.0bp  +261.6bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   2.60 / 4.00  (back-solved from $101 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.47  →  Gap -0.13  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY18 net revenues +18.0%; Q3 TPV +24.9%, active accounts +16.1%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 49.6x FY19E vs a 42.2x 4.3-yr median (74th percentile of its own range)  (-0.40 × 25%  =  -0.100)
+    -  Growth vs own history: Q4 2019 revenue guide, FX-neutral +17-18% vs a 17.6% 4-yr median  (-0.01 × 20%  =  -0.002)
+    +  FY18 free cash flow $4.66B, no dividend; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total payment volume                +24.9%    +22.0%   -2.9%  Merchants and consumers take volume e…
+  Active customer accounts            +16.1%     +8.0%   -8.1%  New accounts stall
+  Revenue growth                      +18.9%    +11.0%   -7.9%  Volume and take rate slow together
+  Transaction margin change         -152.0bp  -230.0bp  -78.0bp  Funding costs and losses outgrow revenue
+  Operating margin change           +261.6bp  -150.0bp  -411.6bp  Spending runs ahead of revenue
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a dig…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$81  (model)  /  $63 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: total payment volume growth went from +23.6% (Q2 2019) to +24.9% (Q3 2019);
+  the bear case needs active accounts (+16.1% now) and revenues
+  (+18.9% now) to give way as well. Competition is the company's own named risk; the bear needs volume and
+  accounts to slow together, not one quarter's take rate.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.04  (FY2019E: GAAP EPS guide $2.03-2.06 (Q3 2019 release), midpoint $2.045)
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2015 30.6x, 2016 27.1x, 2017 26.7x, 2018 41.9x, 2019 40.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $61/share
+  Current $101 vs Updated EPP $61:  +65%  ⚠ far above floor — large drawdown room
+  Bear $63 vs Updated EPP $61:  +3%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total payment volume                        24.0       -0.9   BASE floor (vs +25 now)
+  Active customer accounts                    10.0       -6.1   BASE floor (vs +16 now)
+  Revenue growth                              15.0       -3.9   BASE floor (vs +19 now)
+  Transaction margin change                 -190.0      -38.0   BASE floor (vs -152 now)
+  Operating margin change                    -40.0     -301.6   BASE floor (vs +262 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.04 × (1+16.2%)² = $2.76
+  At 42x P/E (conservative):  $116/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $116  (▲15 from $101)
+  Conservative total return:  +14% over 2yr  = +7%/yr
+
+  16.2% EPS growth is what is left once the premium multiple (49.6x)
+  mean-reverts to 42x. Breakeven at 42x needs FY2021E EPS of $2.41,
+  i.e. 8.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $75.47  –  $121.48  (at 56th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         30% annualized (52-week, 250 daily returns)
+  Beta vs broad market: 1.40
+  1-sigma range (1yr):  $71  –  $132  ($101 ± 30%)
+  2-sigma range (1yr):  $41  –  $162
+  ────────────────────────────────────────────────────────────
+  Bear $63 requires:  ~1.3σ price move  (within normal vol range)
+  A digital payments platform with a 1.4 beta: the stock is +32% off its December
+  low while total payment volume growth went from +23.6% (Q2 2019) to +24.9% (Q3 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.04  30.9x  $     63     8.4%      7.5%    +0.9pp  EPS +0.0%/yr (worst year FY15-FY18, capped at 0%); P/E to its 10th pct
+  BASE        2.86  42.2x  $    121    29.3%     26.3%    +3.0pp  EPS +18.2%/yr (Q4 guide (FXN) + margin + buyback); P/E at its 4.3-yr median
+  BULL        2.92  49.7x  $    145    52.4%     55.7%    -3.2pp  EPS +19.6%/yr (FY15-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.04  52.5x  $    160     9.9%     10.5%    -0.6pp  EPS +21.9%/yr (best 2-yr run FY15-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $133  /  Market EV: $134  /  Current: $101
+  Conservative EV (2yr, ④): $116 + $0.00 divs = $116 total value
+  Downside (→ Bear $63): 37.9%   Upside (→ Bull $145): 43.0%   Ratio B 0.88x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $101 the market needs $134 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.60 against a model
+  read of 2.47: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.88x     +65%    -0.13  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.61x     +65%    +0.38  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.97x     +65%    -0.93  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.75x     +65%    +0.00  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.02x     +65%    -0.29  MODESTLY OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.88x     +65%    +0.17  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.88x     +50%    -0.13  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.88x     +65%    +0.23  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2019 results (the release date was not yet public) — the next read on TPV (+24.9% now) and active accounts (+16.1% now)
+  (2) Transaction margin — -152.0bp in Q3 2019: the funding mix and losses against the take rate
+  (3) The FY19 guide — GAAP EPS $2.03-2.06, revenue $17.70-17.76B (15% FX-neutral)
+  (4) Free cash flow — FY18 $4.66B: operating cash flow less purchases of property and equipment
+  (5) Capital return at 50x — no dividend; share repurchases as each release reports them: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $61  |  ADD below ~$103  |  TRIM above $145
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DOW",
+ "company": "Dow Inc.",
+ "as_of": "2025-10-24",
+ "price_date": "2025-10-24",
+ "price": 24.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); materials science signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY24 history (DW35): the FY2024 10-K does not use the word 'cyclical', so the kind is DURABLE (label only; the LLY and AMD rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a materials science and chemicals producer; Dow holds no reserves and no refinery, its feedstocks are bought: 'The Company's primary source of these raw materials are natural gas liquids (\"NGLs\"), which are derived from natural gas and crude oil production, and naphtha, which is produced during the processing and refining of crude oil.', and its climate words are a regulatory and physical risk: 'Climate Change: Climate change-related risks and uncertainties, legal or regulatory responses to climate change and failure to meet the Company’s climate change commitments could negatively impact the Company’s results of operations, financial condition and/or reputation.' (text only); electric vehicles are an application Dow's materials serve, not its own product: 'The Company also announced its intent to invest in a new world-scale carbonate solvents facility in the United States to support domestic electric vehicle and energy storage markets' (text only); artificial intelligence appears only as Dow's own information systems and tools or as a source of demand for its materials: 'The Company relies on various information systems, including information systems operated by third-parties which may also include embedded artificial intelligence (\"AI\"), to support safe, efficient and reliable business and operating processes and activities and to safeguard its proprietary information assets' (text only); the FY2024 10-K uses none of the words 'crypto', 'streaming', 'generative', 'GLP-1', 'obesity', 'e-commerce', 'cloud' (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "FY24 history (DW35): the FY2024 10-K does not use the word 'cyclical', so the kind is DURABLE (label only; the LLY and AMD rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a materials science and chemicals producer; Dow holds no reserves and no refinery, its feedstocks are bought: 'The Company's primary source of these raw materials are natural gas liquids (\"NGLs\"), which are derived from natural gas and crude oil production, and naphtha, which is produced during the processing and refining of crude oil.', and its climate words are a regulatory and physical risk: 'Climate Change: Climate change-related risks and uncertainties, legal or regulatory responses to climate change and failure to meet the Company’s climate change commitments could negatively impact the Company’s results of operations, financial condition and/or reputation.' (text only); electric vehicles are an application Dow's materials serve, not its own product: 'The Company also announced its intent to invest in a new world-scale carbonate solvents facility in the United States to support domestic electric vehicle and energy storage markets' (text only); artificial intelligence appears only as Dow's own information systems and tools or as a source of demand for its materials: 'The Company relies on various information systems, including information systems operated by third-parties which may also include embedded artificial intelligence (\"AI\"), to support safe, efficient and reliable business and operating processes and activities and to safeguard its proprietary information assets' (text only); the FY2024 10-K uses none of the words 'crypto', 'streaming', 'generative', 'GLP-1', 'obesity', 'e-commerce', 'cloud' (text only). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.24x; +22% to EPP floor; model-vs-market gap -0.30; conservative 2yr +19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.24,
+  "ratio_b_fmt": "1.24x",
+  "epp": 20.41,
+  "epp_gap_pct": 21.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.7,
+  "sca": 0.112,
+  "adj_composite": 1.811,
+  "market_composite": 2.11,
+  "adj_gap": -0.3,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 19.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.88,
+    "pe": 7.2,
+    "price": 6,
+    "desc": "EPS -25.1%/yr (worst year FY18-FY24 ex-FY19 ex-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.35,
+    "pe": 17.9,
+    "price": 24,
+    "desc": "EPS -7.3%/yr (Q3 net sales + margin + buyback); P/E at its 5.8-yr ex-FY19 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 1.35,
+    "pe": 29.5,
+    "price": 40,
+    "desc": "EPS -7.3%/yr (FY18-FY24 ex-FY19 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.01,
+    "pe": 34.3,
+    "price": 206,
+    "desc": "EPS +95.7%/yr (best 2-yr run FY18-FY24 ex-FY19 ex-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 21.6,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 19.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.1,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.33,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 21.6,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.24,
+   "epp_gap_pct": -1.2,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.2,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DOW (retrospective, 2025-10-24) ◐ WATCHLIST — Ratio B 1.24x (75.8% downside to Bear $6 / +61.2% upside to Bull $40) | Adj composite 1.81 vs market 2.11: gap -0.30 [MODESTLY OVERVALUED] | +22% above the EPP floor $20 (13x FY25E $1.57) | Conservative 2-yr case: +19.2% total (+9.6%/yr) | At 15.8x FY25E the 15% hurdle price $33 sits between the BASE and BULL cases; net sales -8.3% and local price -8.0% in Q3 2025, forward revenues -8.3% (no FY25 revenue guide in numbers, Q3 2025 net sales as reported); no theme in the registry is live for a chemicals producer on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "DW35",
+   "published": "2025-02-04",
+   "filed": "2025-02-04 07:57 ET (before the open)",
+   "accession": "0001751788-25-000012",
+   "title": "Dow Inc. and The Dow Chemical Company Form 10-K for the year ended December 31, 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178825000012/dow-20241231.htm",
+   "supports": "the statements of income 2022-2024 (no selected financial data: Item 6 is not in the 10-K), the segment net sales, the risk factors and business description (durability and the live themes)"
+  },
+  {
+   "id": "DW34",
+   "published": "2025-01-30",
+   "filed": "2025-01-30 06:04 ET (before the open)",
+   "accession": "0001751788-25-000005",
+   "title": "Dow fourth quarter 2024 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178825000005/exhibit991enrschedules4q24.htm",
+   "supports": "Q4 2024 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents; the year's significant items (the one-off test)"
+  },
+  {
+   "id": "DW36",
+   "published": "2025-04-24",
+   "filed": "2025-04-24 07:02 ET (before the open)",
+   "accession": "0001751788-25-000125",
+   "title": "Dow first quarter 2025 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178825000125/exhibit991enrschedules1q25.htm",
+   "supports": "Q1 2025 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents"
+  },
+  {
+   "id": "DW37",
+   "published": "2025-07-24",
+   "filed": "2025-07-24 06:03 ET (before the open)",
+   "accession": "0001751788-25-000142",
+   "title": "Dow second quarter 2025 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178825000142/exhibit991enrschedules2q25.htm",
+   "supports": "Q2 2025 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents"
+  },
+  {
+   "id": "DW39",
+   "published": "2025-10-23",
+   "filed": "2025-10-23 07:01 ET (before the open)",
+   "accession": "0001751788-25-000153",
+   "title": "Dow third quarter 2025 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178825000153/exhibit991enrschedules3q25.htm",
+   "supports": "Q3 2025 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents"
+  },
+  {
+   "id": "DW38",
+   "published": "2025-07-25",
+   "filed": "2025-07-25 07:44 ET (before the open)",
+   "accession": "0001751788-25-000145",
+   "title": "Dow Inc. and The Dow Chemical Company Form 10-Q for the quarter ended June 30, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178825000145/dow-20250630.htm",
+   "supports": "the quarterly dividend of $0.35 a share declared on July 24, 2025 (the first filing that states the rate)"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-10-24",
+   "title": "Yahoo Finance daily prices, Dow Inc. common stock (NYSE: DOW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DOW/history",
+   "supports": "close $24.81 as traded on AS_OF, 52-week range, realized vol, beta, the 5.8-yr ex-FY19 ex-FY23 P/E distribution from the listing (2020-01-02)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

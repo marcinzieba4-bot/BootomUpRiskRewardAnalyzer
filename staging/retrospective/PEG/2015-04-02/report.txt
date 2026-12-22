@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PEG  ·  Public Service Enterprise Group Incorporated  ·  $41.34  ·  RETROSPECTIVE as of 2015-04-02
+  Signal: ◉ BUY   Ratio B: 0.73x   Adj gap: +1.35  [UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2015-04-02; latest print Q4 2014 (Feb 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  PSE&G (regulated electri  $     8.1  $   8.1  $   7.9      +0.0      -0.2
+    +1.7% revenues in FY14
+  PSEG Power, Energy Holdi  $     4.9  $   4.9  $   4.8      +0.0      -0.1
+    +24.4% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.0  $  13.0  $  12.7      +0.0      -0.3
+  FY2015E = FY14 $10.89B × (1 + 19.6%: no FY15 revenue guide, Q4 2014 revenue growth (the release's consolidating statement of operations), applied to the year (no FY15 revenue guide)); split pro rata to FY14 operating revenues (the segment note: PSE&G's and the rest of PSEG's total, net of intercompany sales; the selected data no longer prints PSE&G's)
+  Q4 2014 (Feb 20): revenues $2.77B +19.6%; PSEG Power earnings +377.6%, PSE&G earnings +11.1%;
+  operating margin 29.10% (+1335.0bp); EPS (reported) $0.94 vs $0.39
+  Activity: operating revenues $2,773M vs $2,318M, operating income $807M vs $365M (the release's consolidating statement of operations); income from continuing operations (GAAP): PSEG Power $320M vs $67M, PSE&G $160M vs $144M (their operating earnings $91M and $160M leave out the NDT fund's and MTM results); EPS GAAP from continuing operations $0.94 vs $0.39 (operating $0.49 vs $0.49, which also excludes the NDT fund's and MTM results, recurring marks)
+  FY15: no revenue or margin guide in numbers (BASE takes Q4 2014 revenue growth); the Q4 2014 release: 'Company Provides 2015 Guidance of $2.75 - $2.95 Per Share', but 'Operating Earnings exclude the impact of gains/(losses) associated with Nuclear Decommissioning Trust (NDT) investments and Mark-To-Market (MTM) accounting as well as other material one-time items.' (the NDT fund's and MTM results recur, so a guide on that basis gives no field: the D rule; the last full year's GAAP EPS from continuing operations stands)
+
+  FY2015E EPS check:  $13.0B × 22.6% pre-tax × (1−38.2%) ÷ 0.508B  =  $3.57  (FY2015E: the Q4 2014 release's operating EPS guide also excludes recurring items, so it gives no field; FY14's GAAP $2.99 stands)
+  FY2017E BEAR check: $13.0B × 22.6% ÷ 0.512B  =  $3.54  (scenario $2.43)
+  FY2017E BULL check: $12.7B × 23.0% ÷ 0.512B  =  $3.52  (scenario $4.25)
+  Every 1pp of pre-tax margin ≈ $0.16 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  PSEG Power earnings growth         -78.0%  ≥-35.0%    ≥8.0%   ≥22.0%   +377.6%  ★ XBULL  ████
+  PSE&G earnings growth              -60.0%  ≥-24.0%   ≥11.0%   ≥41.0%    +11.1%  ▲ BULL  ███░
+  Revenue growth                     -10.0%   ≥-2.0%    ≥6.0%   ≥35.0%    +19.6%  ▲ BULL  ███░
+  Operating margin change           -1740.0bp  ≥-920.0bp  ≥-100.0bp  ≥320.0bp  +1335.0bp  ★ XBULL  ████
+  EPS growth (reported)             -105.0%  ≥-47.0%   ≥11.0%   ≥92.0%   +141.0%  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   2.17 / 4.00  (back-solved from $41 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 3.52  →  Gap +1.35  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenues +9.2%; Q4 PSEG Power earnings +377.6%, PSE&G earnings +11.1% (income from continuing operations), operating margin 29.10% (+1335bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 13.8x FY15E vs a 12.9x 10-yr median (63rd percentile of its own range)  (-0.22 × 25%  =  -0.055)
+    +  Growth vs own history: no FY15 revenue guide, Q4 2014 revenue growth (the release's consolidating statement of operations) +19.6% vs a -2.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY14 free cash flow $0.34B (consolidated), dividend $1.48 a year, cash dividends paid on common stock $748M in 2014 ($1.48 a share declared)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  PSEG Power earnings growth         +377.6%    -78.0%  -455.6%  Power prices, hedges and nuclear outp…
+  PSE&G earnings growth               +11.1%    -60.0%  -71.1%  Rate cases, weather and costs go agai…
+  Revenue growth                      +19.6%    -10.0%  -29.6%  Energy prices and volumes fall
+  Operating margin change           +1335.0bp  -1740.0bp  -3075.0bp  Costs and charges outrun revenues
+  EPS growth (reported)              +141.0%   -105.0%  -246.0%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$34  (model)  /  $24 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: PSEG Power earnings growth went from -1.8% (Q3 2014) to +377.6% (Q4 2014);
+  the bear case needs PSE&G (+11.1% now) and revenues
+  (+19.6% now) to give way as well. PSEG Power carries most of the operating earnings, PSE&G most of the
+  rest; the bear needs the merchant fleet's prices to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.99  (FY2015E: the Q4 2014 release's operating EPS guide also excludes recurring items, so it gives no field; FY14's GAAP $2.99 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2005 14.1x, 2006 17.3x, 2007 11.9x, 2008 8.6x, 2009 7.6x, 2010 9.5x, 2011 10.4x, 2012 11.6x, 2013 12.2x, 2014 10.5x, 2015 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $41 vs Updated EPP $33:  +26%  moderate distance to floor
+  Bear $24 vs Updated EPP $33:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  PSEG Power earnings growth                 -35.0     -412.6   BASE floor (vs +378 now)
+  PSE&G earnings growth                      -24.0      -35.1   BASE floor (vs +11 now)
+  Revenue growth                              -2.0      -21.6   BASE floor (vs +20 now)
+  Operating margin change                   -920.0    -2255.0   BASE floor (vs +1335 now)
+  EPS growth (reported)                      -47.0     -188.0   BASE floor (vs +141 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.99 × (1+17.2%)² = $4.11
+  At 12x P/E (conservative):  $49/share
+  + Cumul. dividends (2yr):  +$3.05/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $49  (▲8 from $41)
+  Conservative total return:  +27% over 2yr  = +13%/yr
+
+  17.2% EPS growth is what is left once the premium multiple (13.8x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2017E EPS of $3.19,
+  i.e. 3.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $34.05  –  $44.45  (at 70th pct of range)
+  Annual dividend:      $1.48/share  (yield 3.6%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.73
+  1-sigma range (1yr):  $32  –  $50  ($41 ± 22%)
+  2-sigma range (1yr):  $23  –  $60
+  ────────────────────────────────────────────────────────────
+  Bear $24 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  An energy holding company (a rate-regulated New Jersey utility beside merchant nuclear and fossil generation) with a 0.7 beta: the stock is +21% off its August
+  low while PSEG Power earnings growth went from -1.8% (Q3 2014) to +377.6% (Q4 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.43  10.0x  $     24     3.0%     15.2%   -12.2pp  EPS -9.8%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        4.25  12.9x  $     55    10.4%     53.0%   -42.6pp  EPS +19.2%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        4.25  15.4x  $     65    36.2%     26.8%    +9.4pp  EPS +19.2%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.06  17.7x  $     90    50.5%      5.1%   +45.4pp  EPS +30.1%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $75  /  Market EV: $55  /  Current: $41
+  Conservative EV (2yr, ④): $49 + $3.05 divs = $52 total value
+  Downside (→ Bear $24): 41.9%   Upside (→ Bull $65): 57.2%   Ratio B 0.73x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $41 the market needs $55 in two years —
+  at or below the BASE case. That is a market composite of 2.17 against a model
+  read of 3.52: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.73x     +26%    +1.35  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.43x     +26%    +1.78  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.27x     +26%    +0.79  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.64x     +26%    +1.44  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.77x     +26%    +1.26  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.73x     +26%    +1.65  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.73x      -1%    +1.55  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.73x     +26%    +1.65  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (early May) — the next read on PSEG Power (+377.6% now) and PSE&G (+11.1% now)
+  (2) Margins — operating +1335.0bp in Q4 2014: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY15 outlook — no operating EPS guide on a one-off basis in scope: PSEG guides operating EPS, not revenue or a margin
+  (4) Free cash flow — FY14 net cash provided by operating activities $3,160M less additions to property, plant and equipment $2,820M
+  (5) Capital return at 14x — cash dividends paid on common stock $748M in 2014 ($1.48 a share declared): management's own read of the multiple
+  ◉ BUY  |  EPP floor $33  |  ADD below ~$47  |  TRIM above $65
+════════════════════════════════════════════════════════════════════════
+

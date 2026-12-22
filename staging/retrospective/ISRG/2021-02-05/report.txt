@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ISRG  ·  Intuitive Surgical, Inc.  ·  $762.25  ·  RETROSPECTIVE as of 2021-02-05
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.77  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2021-02-05; latest print Q4 2020 (2021-01-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Instruments and accessor  $     2.4  $   2.4  $   3.0      +0.0      +0.6
+    +22.7% revenues in 2019
+  Systems                   $     1.4  $   1.4  $   1.7      +0.0      +0.3
+    +19.4% revenues in 2019
+  Services                  $     0.7  $   0.7  $   0.9      +0.0      +0.2
+    +14.0% revenues in 2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     4.5  $   4.5  $   5.6      +0.0      +1.1
+  FY2021E = FY20 $4.36B × (1 + 3.9%: no FY21 revenue guide, Q4 2020 revenue growth, applied to the year); split pro rata to 2019 revenue by product line (USD millions, the MD&A table)
+  Q4 2020 (2021-01-21): revenue $1.33B +4.0%; instruments and accessories +11.3%, systems -11.9%;
+  gross margin 67.40% (-273.0bp), operating 31.28% (+16.0bp), pre-tax 32.84% (-95.0bp); EPS $3.02 vs $2.99 (+1.0%), GAAP diluted
+  Activity: Q4 2020 revenue +4.0%, instruments and accessories +11.3%, systems -11.9%; GAAP figures as the release reports them (its non-GAAP figures also remove share-based compensation, intangible asset charges and the excess tax benefits, which recur), the year-ago quarter from its own column; instruments and accessories and systems from the statement of income's product lines (USD millions); EPS attributable to Intuitive Surgical, Inc.; the release reports revenue consistent with the preliminary 8-K (IS96)
+  FY21: no guide in any filing (the releases give the outlook on the conference call and the website, never filed)
+
+  FY2021E EPS check:  $4.5B × 27.7% pre-tax × (1−11.6%) ÷ 0.121B  =  $9.09  (FY2021E: no EPS guide in any filing (the outlook is given on the earnings call), so FY20's GAAP $8.82 stands (the rollover rule))
+  FY2023E BEAR check: $4.5B × 27.7% ÷ 0.121B  =  $9.10  (scenario $4.31)
+  FY2023E BULL check: $5.6B × 28.1% ÷ 0.121B  =  $11.49  (scenario $10.45)
+  Every 1pp of pre-tax margin ≈ $0.33 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Instruments & accessories growth   +43.0%   ≥65.0%   ≥86.0%  ≥102.0%    +11.3%  ⚠ BEAR  █░░░
+  Systems revenue growth              -8.0%   ≥10.0%   ≥28.0%   ≥65.0%    -11.9%  ⚠ BEAR  █░░░
+  Revenue growth                      -9.0%   ≥27.0%   ≥64.0%  ≥161.0%     +4.0%  ⚠ BEAR  █░░░
+  Op. margin chg (GAAP)             -1800.0bp  ≥-140.0bp  ≥1510.0bp  ≥10810.0bp   +16.0bp  ◦ BASE  ██░░
+  Gross margin change (GAAP)        -760.0bp  ≥-100.0bp  ≥550.0bp  ≥2260.0bp  -273.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $762 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.00  →  Gap -2.77  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -2.7% as reported, instruments and accessories +2.0%, systems -12.4%; Q4 instruments and accessories +11.3%, operating margin 31.28% (+16bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 86.4x FY21E vs a 37.1x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 revenue guide, Q4 2020 revenue growth +4% vs a 13.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 free cash flow $1.17B (operating cash flow $1.598B less property, plant, and equipment and intellectual property $0.426B), no dividend, the 8-K of 2019-02-01: 'On January 31, 2019, the Board of Directors of Intuitive Surgical, Inc. (the “Company”) increased the authorized amount available under the Company’s common stock repurchase program (“Repurchase Program”) to an aggregate of $2.0 billion, including amounts remaining under previous authorization.'  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Instruments & accessories growth    +11.3%    +43.0%  +31.7%  Procedure growth slows on the install…
+  Systems revenue growth              -11.9%     -8.0%   +3.9%  Hospitals defer capital purchases
+  Revenue growth                       +4.0%     -9.0%  -13.0%  Systems and recurring revenue slow to…
+  Op. margin chg (GAAP)              +16.0bp  -1800.0bp  -1816.0bp  Spending outgrows revenue
+  Gross margin change (GAAP)        -273.0bp  -760.0bp  -487.0bp  Price and mix squeeze the gross margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers surgi…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$206  (model)  /  $125 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: Instruments and accessories growth went from +4.0% (Q3 2020) to +11.3% (Q4 2020);
+  the bear case needs systems (-11.9% now) and revenue
+  (+4.0% now) to give way as well. Capital sales of systems beside recurring instruments, accessories
+  and service on the installed base; the bear needs procedures to slow as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.82  (FY2021E: no EPS guide in any filing (the outlook is given on the earnings call), so FY20's GAAP $8.82 stands (the rollover rule))
+  Min viable P/E at panic:          31x  [median of calendar-year P/E lows: 2011 25.7x, 2012 29.6x, 2013 22.4x, 2014 31.7x, 2015 29.3x, 2016 27.0x, 2017 36.4x, 2018 39.5x, 2019 39.0x, 2020 41.7x, 2021 84.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $273/share
+  Current $762 vs Updated EPP $273:  +179%  ⚠ far above floor — large drawdown room
+  Bear $125 vs Updated EPP $273:  -54%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Instruments & accessories growth            65.0      +53.7   BASE floor (vs +11 now)
+  Systems revenue growth                      10.0      +21.9   BASE floor (vs -12 now)
+  Revenue growth                              27.0      +23.0   BASE floor (vs +4 now)
+  Op. margin chg (GAAP)                     -140.0     -156.0   BASE floor (vs +16 now)
+  Gross margin change (GAAP)                -100.0     +173.0   BASE floor (vs -273 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.82 × (1+2.0%)² = $9.18
+  At 37x P/E (conservative):  $340/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $340  (▼423 from $762)
+  Conservative total return:  -55% over 2yr  = -28%/yr
+
+  2.0% EPS growth is what is left once the premium multiple (86.4x)
+  mean-reverts to 37x. Breakeven at 37x needs FY2023E EPS of $20.60,
+  i.e. 52.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $360.50  –  $826.81  (at 86th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 1.12
+  1-sigma range (1yr):  $410  –  $1,114  ($762 ± 46%)
+  2-sigma range (1yr):  $58  –  $1,467
+  ────────────────────────────────────────────────────────────
+  Bear $125 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A surgical robotics company with a 1.1 beta: the stock is +107% off its March
+  low while Instruments and accessories growth went from +4.0% (Q3 2020) to +11.3% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.31  29.1x  $    125    68.8%      1.2%   +67.6pp  EPS -30.1%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        9.54  37.1x  $    354    23.3%      4.3%   +19.0pp  EPS +4.0%/yr (Q4 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL       10.45  48.8x  $    510     6.7%     15.0%    -8.3pp  EPS +8.9%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      17.64  63.6x  $  1,122     1.3%     79.5%   -78.2pp  EPS +41.4%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $217  /  Market EV: $985  /  Current: $762
+  Conservative EV (2yr, ④): $340 + $0.00 divs = $340 total value
+  Downside (→ Bear $125): 83.6%   Upside (→ Bull $510): -33.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $762 the market needs $1,008 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +179%    -2.77  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +179%    -2.22  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +179%    -2.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +179%    -2.73  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +179%    -2.77  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +179%    -2.47  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +154%    -2.77  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +179%    -2.60  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 print — the next read on instruments and accessories (+11.3% now) and systems (-11.9% now)
+  (2) Margins — operating +16.0bp in Q4 2020 (GAAP): spending, stock-based compensation and mix
+  (3) The FY21 outlook — none filed (given on the conference call)
+  (4) A FY21 revenue guide in numbers — none filed
+  (5) Capital return at 86x — the 8-K of 2019-02-01: 'On January 31, 2019, the Board of Directors of Intuitive Surgical, Inc. (the “Company”) increased the authorized amount available under the Company’s common stock repurchase program (“Repurchase Program”) to an aggregate of $2.0 billion, including amounts remaining under previous authorization.': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $273  |  ADD below ~$301  |  TRIM above $510
+════════════════════════════════════════════════════════════════════════
+

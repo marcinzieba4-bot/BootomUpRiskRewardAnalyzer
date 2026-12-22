@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DHR  ·  Danaher Corporation  ·  $86.08  ·  RETROSPECTIVE as of 2017-02-24
+  Signal: ✕ AVOID   Ratio B: 2.77x   Adj gap: -0.17  [FAIRLY VALUED]
+  Point-in-time: 14 sources, latest published 2017-02-24; latest print Q4 2016 (2017-02-01)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Life Sciences             $     5.6  $   5.6  $   6.2      +0.0      +0.6
+    +61.9% revenues in 2016
+  Diagnostics               $     5.2  $   5.2  $   5.8      +0.0      +0.6
+    +4.3% revenues in 2016
+  Environmental & Applied   $     3.8  $   3.8  $   4.3      +0.0      +0.5
+    +4.0% revenues in 2016
+  Dental                    $     2.9  $   2.9  $   3.2      +0.0      +0.3
+    +1.8% revenues in 2016
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    17.5  $  17.5  $  19.5      +0.0      +2.0
+  FY2017E = FY16 $16.88B × (1 + 3.5%: no FY17 revenue guide, Q4 2016 core growth, applied to the year); split pro rata to 2016 sales by segment ($ millions)
+  Q4 2016 (2017-02-01): sales $4.58B +6.0%; core +3.5%;
+  operating margin 15.89% (+82.0bp), net 16.29% (+424.0bp); EPS $1.07 vs $0.75 (+42.7%), adjusted where the release reconciles both quarters, else GAAP
+  Activity: Q4 2016 sales +6.0%, core +3.5% (core revenue growth as the release states it ('For the fourth quarter 2016, revenues increased 6.0% year-over-year to $4.6 billion, with core revenue growth of 3.5% (non-GAAP).')); GAAP EPS from continuing operations, with the quarter's discrete tax gains; Cepheid from its 2016-11-04 completion, as published; sales, operating profit and net earnings (from continuing operations once a business is discontinued) from the release's statements, the year-ago quarter from its own column
+  FY17 guide (Q4 2016 release): EPS $3.13-3.23 (GAAP; 'For the full year 2017, the Company anticipates diluted net earnings per share to be $3.13 to $3.23.'; GAAP from continuing operations); the next quarter: 'For the first quarter 2017, the Company anticipates that diluted net earnings per share will be in the range of $0.64 to $0.67.' (display only); no revenue or margin guide in numbers
+
+  FY2017E EPS check:  $17.5B × 15.5% pre-tax × (1−17.5%) ÷ 0.702B  =  $3.18  (FY2017E: midpoint of the Q4 2016 release's GAAP EPS range $3.13-3.23 (the adjusted $3.85-3.95 shown only: the company's adjusted range also removes the amortization of acquisition-related intangible assets, which recurs (the AVGO, PFE, V, TMO, SYK and AMGN rule), so the GAAP range in the release's forecast table is the year's guide, one-offs in as published))
+  FY2019E BEAR check: $17.5B × 15.5% ÷ 0.711B  =  $3.14  (scenario $1.87)
+  FY2019E BULL check: $19.5B × 15.9% ÷ 0.711B  =  $3.59  (scenario $3.61)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Core revenue growth                 -2.0%    ≥2.0%    ≥6.0%    ≥9.0%     +3.5%  ◦ BASE  ██░░
+  EPS growth (adjusted where stated)   -44.0%  ≥-10.0%   ≥24.0%   ≥39.0%    +42.7%  ★ XBULL  ████
+  Sales growth                       -16.0%    ≥0.0%   ≥16.0%   ≥30.0%     +6.0%  ◦ BASE  ██░░
+  Op. margin chg                    -290.0bp  ≥-130.0bp  ≥20.0bp  ≥210.0bp   +82.0bp  ▲ BULL  ███░
+  Net margin change (GAAP)          -220.0bp  ≥-90.0bp  ≥40.0bp  ≥190.0bp  +424.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   2.97 / 4.00  (back-solved from $86 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj +0.00  →  Adj composite 2.81  →  Gap -0.17  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY16 sales +17.0% as reported (acquisitions in), core +3.0% (the FY2016 10-K's components of sales growth (non-GAAP): 'Existing businesses | 3.0% | 3.5%'); Q4 core +3.5%, operating margin 15.89% (+82bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.1x FY17E vs a 24.7x 10-yr median (67th percentile of its own range)  (-0.28 × 25%  =  -0.070)
+    -  Growth vs own history: no FY17 revenue guide, Q4 2016 core growth +3.5% vs a 12.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY16 free cash flow $2.50B (operating cash flow $3.087B less capital spending $0.590B), dividends $0.57 a year, On July 16, 2013, the Company's Board of Directors approved a repurchase program (the “Repurchase Program”) authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Core revenue growth                  +3.5%     -2.0%   -5.5%  Short-cycle industrial and OEM demand…
+  EPS growth (adjusted where stated)    +42.7%    -44.0%  -86.7%  Deleverage outruns cost actions and a…
+  Sales growth                         +6.0%    -16.0%  -22.0%  Volumes, a stronger dollar and fewer …
+  Op. margin chg                     +82.0bp  -290.0bp  -372.0bp  Deleverage and mix squeeze margins
+  Net margin change (GAAP)          +424.0bp  -220.0bp  -644.0bp  Restructuring, interest and tax add t…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$48  (model)  /  $31 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: Core revenue growth went from +3.0% (Q3 2016) to +3.5% (Q4 2016);
+  the bear case needs EPS (+42.7% now) and sales
+  (+6.0% now) to give way as well. Four segments, life-science, diagnostic and dental instruments and
+  consumables beside water quality and product identification; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.18  (FY2017E: midpoint of the Q4 2016 release's GAAP EPS range $3.13-3.23 (the adjusted $3.85-3.95 shown only: the company's adjusted range also removes the amortization of acquisition-related intangible assets, which recurs (the AVGO, PFE, V, TMO, SYK and AMGN rule), so the GAAP range in the release's forecast table is the year's guide, one-offs in as published))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2007 20.0x, 2008 13.2x, 2009 14.7x, 2010 14.2x, 2011 15.7x, 2012 24.4x, 2013 23.4x, 2014 31.3x, 2015 33.1x, 2016 24.6x, 2017 24.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $73/share
+  Current $86 vs Updated EPP $73:  +18%  moderate distance to floor
+  Bear $31 vs Updated EPP $73:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Core revenue growth                          2.0       -1.5   BASE floor (vs +4 now)
+  EPS growth (adjusted where stated)           -10.0      -52.7   BASE floor (vs +43 now)
+  Sales growth                                 0.0       -6.0   BASE floor (vs +6 now)
+  Op. margin chg                            -130.0     -212.0   BASE floor (vs +82 now)
+  Net margin change (GAAP)                   -90.0     -514.0   BASE floor (vs +424 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.18 × (1+0.8%)² = $3.23
+  At 24x P/E (conservative):  $78/share
+  + Cumul. dividends (2yr):  +$1.17/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $78  (▼8 from $86)
+  Conservative total return:  -8% over 2yr  = -4%/yr
+
+  0.8% EPS growth is what is left once the premium multiple (27.1x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2019E EPS of $3.54,
+  i.e. 5.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $75.71  –  $102.79  (at 38th pct of range)
+  Annual dividend:      $0.57/share  (yield 0.7%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $62  –  $110  ($86 ± 28%)
+  2-sigma range (1yr):  $38  –  $134
+  ────────────────────────────────────────────────────────────
+  Bear $31 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A diversified manufacturer with a 1.0 beta: the stock is +13% off its October
+  low while Core revenue growth went from +3.0% (Q3 2016) to +3.5% (Q4 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.87  16.4x  $     31     5.0%      4.7%    +0.4pp  EPS -23.3%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        3.36  24.7x  $     83    17.6%     16.3%    +1.3pp  EPS +2.8%/yr (Q4 core growth + margin + buyback); P/E at its 10-yr median
+  BULL        3.61  29.4x  $    106    61.3%     56.8%    +4.5pp  EPS +6.5%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.03  34.5x  $    174    16.1%     22.3%    -6.2pp  EPS +25.8%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $109  /  Market EV: $114  /  Current: $86
+  Conservative EV (2yr, ④): $78 + $1.17 divs = $79 total value
+  Downside (→ Bear $31): 64.0%   Upside (→ Bull $106): 23.1%   Ratio B 2.77x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $86 the market needs $114 in two years —
+  above the BULL case. That is a market composite of 2.97 against a model
+  read of 2.81: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.77x     +18%    -0.17  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.29x     +18%    +0.33  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    19.55x     +18%    -0.53  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.36x     +18%    -0.08  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.31x     +18%    -0.23  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.77x     +18%    +0.13  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.77x      +4%    -0.17  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.77x     +18%    +0.12  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2017 print — the next read on core revenue growth (+3.5% now) and revenues (+6.0% now)
+  (2) Margins — operating +82.0bp in Q4 2016 (as the release reports it): volume, mix, restructuring and acquisitions
+  (3) The FY17 EPS range — $3.13-3.23 (GAAP, the Q4 2016 release)
+  (4) Acquisitions — Danaher grows by acquisition; the purchase-accounting charges of each deal are among the items its adjusted EPS removes
+  (5) Capital return at 27x — On July 16, 2013, the Company's Board of Directors approved a repurchase program (the “Repurchase Program”) authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $73  |  ADD below ~$71  |  TRIM above $106
+════════════════════════════════════════════════════════════════════════
+

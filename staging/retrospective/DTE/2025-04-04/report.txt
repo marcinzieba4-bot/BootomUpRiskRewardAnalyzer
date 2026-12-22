@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  DTE  ·  DTE Energy Company  ·  $131.80  ·  RETROSPECTIVE as of 2025-04-04
+  Signal: ◐ WATCHLIST   Ratio B: 1.26x   Adj gap: -0.44  [MODESTLY OVERVALUED]
+  Point-in-time: 14 sources, latest published 2025-04-04; latest print Q4 2024 (Feb 13)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility (DTE El  $     6.4  $   6.4  $   6.6      +0.0      +0.2
+    +8.1% revenues in FY24
+  Gas Utility, non-utility  $     6.3  $   6.3  $   6.5      +0.0      +0.2
+    -11.0% revenues in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.7  $  12.7  $  13.1      +0.0      +0.4
+  FY2025E = FY24 $12.46B × (1 + 1.2%: no Q1 2025 revenue guide, Q4 2024 revenue as reported, applied to the year (no FY25 revenue guide)); split pro rata to FY24 operating revenues: the Electric segment's utility operations (MD&A) and the rest of the consolidated total
+  Q4 2024 (Feb 13): total revenues $3.44B +1.2%; Electric Utility reported earnings -17.3%; Detroit Edison electric sales -1.9%;
+  operating margin 16.15% (-317.6bp); EPS $1.41 vs $2.02 (as reported)
+  the release's segment net income: DTE Electric segment -17.3% ($225M to $186M reported); DTE Electric's total electric sales -1.9% (10,331 to 10,131 GWh; the release prints no sales analysis: the FY2024 10-K's 'Total DTE Electric Sales and Deliveries' (44,420 and 43,504 GWh; accepted the same day, during the session) less the Q3 2024 10-Q's nine months (34,289 and 33,173 GWh)); operating revenues +1.2% ($3,394M to $3,436M); operating income $656M to $555M (operating revenues and operating income from the FY2024 10-K (accepted the same day, during the session; the release prints no consolidated statements) less the Q3 2024 10-Q's nine months ($12,457M less $9,021M, $2,091M less $1,536M); diluted shares the year's (the statement prints no quarter; display only)); EPS: diluted EPS $1.41 vs $2.02 (operating $1.51 vs $1.97, which also excludes 'certain mark-to-market adjustments')
+  FY25: operating EPS guidance $7.09-7.23 (Q4 2024 release, 2025-02-13): DTE Energy announces its 2025 operating EPS guidance of $7.09 - $7.23. — basis: operating EPS; no revenue or margin guide in numbers (BASE takes Q4 2024 revenue growth)
+
+  FY2025E EPS check:  $12.7B × 11.0% pre-tax × (1−-2.5%) ÷ 0.207B  =  $6.92  (FY2025E guide midpoint $7.09-7.23 (Q4 2024 release, 2025-02-13))
+  FY2027E BEAR check: $12.7B × 11.0% ÷ 0.214B  =  $6.70  (scenario $4.05)
+  FY2027E BULL check: $13.1B × 11.4% ÷ 0.214B  =  $7.16  (scenario $8.03)
+  Every 1pp of pre-tax margin ≈ $0.63 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Electric Utility earnings          -98.0%  ≥-40.0%   ≥17.0%   ≥85.0%    -17.3%  ◦ BASE  ██░░
+  Electric sales (GWh)                -2.0%   ≥-2.0%   ≥-1.0%    ≥4.0%     -1.9%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥8.0%   ≥28.0%     +1.2%  ◦ BASE  ██░░
+  EPS growth                         -72.0%  ≥-37.0%   ≥-2.0%   ≥76.0%    -30.2%  ◦ BASE  ██░░
+  Operating margin change           -860.0bp  ≥-590.0bp  ≥-310.0bp  ≥330.0bp  -317.6bp  ◦ BASE  ██░░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.57 / 4.00  (back-solved from $132 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj +0.00  →  Adj composite 2.13  →  Gap -0.44  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue -2.3%, the Electric Utility segment's net income +38.9% ($1,072M), DTE Electric's electric sales and deliveries +2.1% (44,420 GWh); Q4 2024 operating margin 16.1% (-317.6bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.4x FY25E vs a 19.1x 10-yr median (42nd percentile of its own range)  (+0.13 × 25%  =  +0.033)
+    -  Growth vs own history: no Q1 2025 revenue guide, Q4 2024 revenue as reported +1.2% vs a 2.8% 9-yr median  (-0.16 × 20%  =  -0.032)
+    +  FY24 year-end cash $0.088B (cash, cash equivalents and restricted cash (DTE Energy's consolidated statement of cash flows)), FY24 free cash flow $-0.82B (net cash from operating activities $3,643M less plant and equipment expenditures $4,399M utility and $68M non-utility), dividend $4.15 a year, dividends on common stock $810M and repurchases of common stock $0M in 2024 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Electric Utility earnings           -17.3%    -98.0%  -80.7%  Rate cases, weather, storms and the M…
+  Electric sales (GWh)                 -1.9%     -2.0%   -0.1%  Load loss in the auto industry, weath…
+  Revenue growth                       +1.2%     -8.0%   -9.2%  Commodity prices, fuel recovery and d…
+  EPS growth                          -30.2%    -72.0%  -41.8%  Costs, disallowances and lost sales o…
+  Operating margin change           -317.6bp  -860.0bp  -542.4bp  Fuel, O&M and interest outrun revenue
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$90  (model)  /  $65 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: the Electric Utility segment's reported earnings went from +63.1% (Q3 2024) to -17.3% (Q4 2024);
+  the bear case needs a regulatory, weather and load-loss squeeze that the operating margin (-317.6bp now)
+  and Detroit Edison's electric sales (-1.9% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.16  (FY2025E guide midpoint $7.09-7.23 (Q4 2024 release, 2025-02-13))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2015 18.2x, 2016 16.2x, 2017 15.4x, 2018 15.3x, 2019 20.9x, 2020 14.1x, 2021 26.4x, 2022 18.7x, 2023 13.9x, 2024 15.1x, 2025 16.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $115/share
+  Current $132 vs Updated EPP $115:  +15%  moderate distance to floor
+  Bear $65 vs Updated EPP $115:  -43%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Electric Utility earnings                  -40.0      -22.7   BASE floor (vs -17 now)
+  Electric sales (GWh)                        -2.0       -0.1   BASE floor (vs -2 now)
+  Revenue growth                               0.0       -1.2   BASE floor (vs +1 now)
+  EPS growth                                 -37.0       -6.8   BASE floor (vs -30 now)
+  Operating margin change                   -590.0     -272.4   BASE floor (vs -318 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.16 × (1+0.0%)² = $7.16
+  At 19x P/E (conservative):  $136/share
+  + Cumul. dividends (2yr):  +$8.55/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $136  (▲4 from $132)
+  Conservative total return:  +10% over 2yr  = +5%/yr
+
+  At 18.4x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2027E EPS of $6.49,
+  i.e. -4.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $103.06  –  $140.39  (at 77th pct of range)
+  Annual dividend:      $4.15/share  (yield 3.1%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.18
+  1-sigma range (1yr):  $107  –  $156  ($132 ± 19%)
+  2-sigma range (1yr):  $83  –  $181
+  ────────────────────────────────────────────────────────────
+  Bear $65 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.2 beta: the stock is +28% off its April
+  low while the Electric Utility segment's reported earnings went from +63.1% (Q3 2024) to -17.3% (Q4 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.05  16.1x  $     65    17.6%      8.0%    +9.6pp  EPS -24.8%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        7.10  19.1x  $    136    61.5%     28.1%   +33.4pp  EPS +-0.4%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        8.03  23.1x  $    185    17.6%     53.7%   -36.1pp  EPS +5.9%/yr (FY15-FY24 CAGR); P/E holds its 75th pct
+  XBULL      11.81  26.0x  $    307     3.3%     10.2%    -6.8pp  EPS +28.4%/yr (best 2-yr run FY15-FY24); P/E at its 90th pct
+
+  Proxy EV (2yr): $138  /  Market EV: $174  /  Current: $132
+  Conservative EV (2yr, ④): $136 + $8.55 divs = $145 total value
+  Downside (→ Bear $65): 50.7%   Upside (→ Bull $185): 40.4%   Ratio B 1.26x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $132 the market needs $174 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.57 against a model
+  read of 2.13: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.26x     +15%    -0.44  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.81x     +15%    -0.04  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     3.25x     +15%    -0.89  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.09x     +15%    -0.37  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.43x     +15%    -0.53  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.26x     +15%    -0.14  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.26x      -3%    -0.24  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.26x     +15%    -0.23  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on the Electric Utility segment's earnings (-17.3% now); no revenue guide in numbers to read it against
+  (2) Operating margin — -317.6bp in Q4 2024: fuel, purchased power and gas, O&M, depreciation and asset gains or losses against revenue
+  (3) The FY25 operating EPS guidance ($7.09-7.23, Q4 2024 release) — midpoint $7.16 anchors the multiple
+  (4) DTE Electric's electric sales — -1.9% in Q4 2024 (10,331 to 10,131 GWh): the Michigan economy and the auto industry, weather and Electric Choice
+  (5) Capital return at 18x — dividends on common stock $810M and repurchases of common stock $0M in 2024 (the statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $115  |  ADD below ~$116  |  TRIM above $185
+════════════════════════════════════════════════════════════════════════
+

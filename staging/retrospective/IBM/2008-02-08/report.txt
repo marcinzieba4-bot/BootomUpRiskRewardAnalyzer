@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  IBM  ·  International Business Machines Corporation  ·  $103.27  ·  RETROSPECTIVE as of 2008-02-08
+  Signal: ◉ BUY   Ratio B: 0.36x   Adj gap: +2.01  [UNDERVALUED]
+  Point-in-time: 6 sources, latest published 2008-02-08; latest print Q4 2007 (2008-01-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Technology Servic  $    36.3  $  36.3  $  38.4      +0.0      +2.1
+    +2.6% revenues in FY06
+  Global Business Services  $    18.0  $  18.0  $  18.9      +0.0      +0.9
+    +0.4% revenues in FY06
+  Hardware                  $    25.3  $  25.3  $  26.7      +0.0      +1.4
+    +4.8% revenues in FY06
+  Software                  $    20.5  $  20.5  $  21.6      +0.0      +1.1
+    +8.2% revenues in FY06
+  Global Financing          $     2.7  $   2.7  $   2.8      +0.0      +0.1
+    -1.2% revenues in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   102.8  $ 102.8  $ 108.4      +0.0      +5.6
+  FY2008E = FY07 $98.79B × (1 + 4.0%: no FY08 revenue guide, Q4 2007 revenue growth adjusting for currency, applied to the year (no FY08 revenue guide)); split pro rata to FY06 segment revenues (the 10-K's segment table)
+  Q4 2007 (2008-01-18): revenue $28.87B +9.9% (+4% adjusting for currency); Global Services +16.5%, Software +11.6%;
+  gross margin 44.93% (+37.0bp); pre-tax margin 19.02% (+69.0bp); EPS $2.80 vs $2.26
+  Activity: revenue $28,866M vs $26,257M a year earlier (+10% as reported, +4% adjusting for currency, the release); Global Services (Global Technology Services plus Global Business Services) $14,930M vs $12,813M; Software $6,259M vs $5,607M; gross margin 44.93% (+37bp), income from continuing operations before income taxes $5,489M, a 19.02% pre-tax margin (+69bp); EPS diluted $2.80 vs $2.26
+  FY08: no revenue or margin guide (BASE takes Q4 2007 revenue growth adjusting for currency, +4%: 'Total revenues for the fourth quarter of 2007 of $28.9 billion increased 10 percent (4 percent, adjusting for currency)'); EPS $8.25 from the Q4 2007 release (its slides): 'Expect EPS growth of 15-16% ($8.20-$8.30) in 2008'
+
+  FY2008E EPS check:  $102.8B × 14.7% pre-tax × (1−28.1%) ÷ 1.413B  =  $7.67  (FY2008E: GAAP EPS guide, the Q4 2007 release (its slides)'s $8.20-8.30, midpoint = $8.25)
+  FY2010E BEAR check: $102.8B × 14.7% ÷ 1.325B  =  $8.18  (scenario $3.14)
+  FY2010E BULL check: $108.4B × 15.1% ÷ 1.325B  =  $8.87  (scenario $10.14)
+  Every 1pp of pre-tax margin ≈ $0.52 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global Services revenue growth      -3.0%    ≥2.0%    ≥7.0%   ≥17.0%    +16.5%  ▲ BULL  ███░
+  Software revenue growth             -9.0%   ≥-2.0%    ≥5.0%    ≥9.0%    +11.6%  ★ XBULL  ████
+  Revenue growth                     -13.0%   ≥-5.0%    ≥2.0%   ≥10.0%     +9.9%  ▲ BULL  ███░
+  Gross margin change               -260.0bp  ≥-130.0bp   ≥0.0bp  ≥310.0bp   +37.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -950.0bp  ≥-450.0bp  ≥40.0bp  ≥290.0bp   +69.0bp  ▲ BULL  ███░
+  Offshore: in scope, not acknowledged   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.05 / 4.00
+  Market composite:   1.53 / 4.00  (back-solved from $103 + 15% hurdle)
+  SCA adjustment:    +0.29  ·  EPP-distance adj +0.20  →  Adj composite 3.54  →  Gap +2.01  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +8.1%; Q4 Global Services revenue +16.5%, Software +11.6%, gross margin 44.93% (+37bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.5x FY08E vs a 22.0x 10-yr median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY08 revenue guide, Q4 2007 revenue growth adjusting for currency +4% vs a 2.1% 9-yr median  (+0.19 × 20%  =  +0.038)
+    +  FY06 free cash flow $9.85B, dividend $1.60 a year, common stock transactions, net $6,399M in 2006 (repurchases less employee plan issuances) (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global Services revenue growth      +16.5%     -3.0%  -19.5%  Outsourcing and consulting demand falls
+  Software revenue growth             +11.6%     -9.0%  -20.6%  License and middleware spending falls
+  Revenue growth                       +9.9%    -13.0%  -22.9%  IT spending and the dollar both turn …
+  Gross margin change                +37.0bp  -260.0bp  -297.0bp  Mix shifts back to hardware and price…
+  Pre-tax margin change              +69.0bp  -950.0bp  -1019.0bp  Charges and pension costs as revenue …
+  Offshore: in scope, not acknowledged    +2.0/4    +1.0/4  -1.0/4  The 10-K names offshore competitors a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$95  (model)  /  $43 (defined)
+  Bear probability (proxy model):  4.4%
+
+  KEY TRIGGER: Global Services revenue growth went from +13.8% (Q3 2007) to +16.5% (Q4 2007);
+  the bear case needs Software (+11.6% now) and revenue
+  (+9.9% now) to give way as well. Services and software annuities carry most of the profit, hardware and
+  transactional software the cycle; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.25  (FY2008E: GAAP EPS guide, the Q4 2007 release (its slides)'s $8.20-8.30, midpoint = $8.25)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 1998 16.9x, 1999 20.7x, 2000 18.9x, 2001 21.5x, 2002 22.7x, 2003 20.0x, 2004 18.7x, 2005 14.7x, 2006 12.1x, 2007 12.7x, 2008 11.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $148/share
+  Current $103 vs Updated EPP $148:  -30%  ✓ BELOW panic floor — deep-value zone
+  Bear $43 vs Updated EPP $148:  -71%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global Services revenue growth               2.0      -14.5   BASE floor (vs +16 now)
+  Software revenue growth                     -2.0      -13.6   BASE floor (vs +12 now)
+  Revenue growth                              -5.0      -14.9   BASE floor (vs +10 now)
+  Gross margin change                       -130.0     -167.0   BASE floor (vs +37 now)
+  Pre-tax margin change                     -450.0     -519.0   BASE floor (vs +69 now)
+  Offshore: in scope, not acknowledged             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.25 × (1+5.2%)² = $9.12
+  At 22x P/E (conservative):  $201/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $201  (▲97 from $103)
+  Conservative total return:  +98% over 2yr  = +49%/yr
+
+  At 12.5x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2010E EPS of $4.54,
+  i.e. -25.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $88.77  –  $121.46  (at 44th pct of range)
+  Annual dividend:      $1.60/share  (yield 1.5%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $80  –  $127  ($103 ± 23%)
+  2-sigma range (1yr):  $56  –  $150
+  ────────────────────────────────────────────────────────────
+  Bear $43 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  An IT services, software and systems company with a 0.8 beta: the stock is +14% off its March
+  low while Global Services revenue growth went from +13.8% (Q3 2007) to +16.5% (Q4 2007).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.14  13.7x  $     43     4.4%     50.6%   -46.2pp  EPS -38.3%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        9.47  22.0x  $    208    15.2%     36.9%   -21.6pp  EPS +7.2%/yr (Q4 revenue @CC + margin + buyback); P/E at its 10-yr median
+  BULL       10.14  26.9x  $    273    53.1%     10.6%   +42.6pp  EPS +10.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.90  31.0x  $    462    27.3%      2.0%   +25.3pp  EPS +34.4%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $305  /  Market EV: $136  /  Current: $103
+  Conservative EV (2yr, ④): $201 + $3.30 divs = $204 total value
+  Downside (→ Bear $43): 58.4%   Upside (→ Bull $273): 164.4%   Ratio B 0.36x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $103 the market needs $137 in two years —
+  at or below the BASE case. That is a market composite of 1.53 against a model
+  read of 3.54: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.36x     -30%    +2.01  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.24x     -30%    +2.18  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -30%    +1.77  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.33x     -30%    +2.04  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.38x     -30%    +1.98  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.36x     -30%    +2.31  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.36x     -40%    +2.01  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.36x     -30%    +2.08  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (mid-April) — the next read on Global Services (+16.5% now) and Software (+11.6% now) revenue
+  (2) Margins — gross +37.0bp and pre-tax +69.0bp in Q4 2007: the mix, productivity and currency
+  (3) The FY08 outlook — GAAP EPS $8.25 (the Q4 2007 release (its slides)'s $8.20-8.30, midpoint); no revenue or margin guide
+  (4) Free cash flow — FY06 net cash provided by operating activities $15,019M less payments for plant, rental machines and other property $4,362M and investment in software $804M (the statement of cash flows)
+  (5) Capital return at 13x — common stock transactions, net $6,399M in 2006 (repurchases less employee plan issuances) (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $148  |  ADD below ~$177  |  TRIM above $273
+════════════════════════════════════════════════════════════════════════
+

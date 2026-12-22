@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRNA",
+ "company": "Moderna, Inc.",
+ "as_of": "2024-01-12",
+ "price_date": "2024-01-12",
+ "price": 105.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); mRNA medicines signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY22 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a vaccine or mRNA medicines maker; the FY22 10-K names AI as Moderna's own tool, not a substitute for its products: 'We believe that digital technologies, such as robotics, automation, artificial intelligence (AI) and cloud computing, are critical to operationalize our strategy, accelerate our pace of learning and execute at scale, and we have invested heavily in these technologies.' (text only); GLP1's scope names snacks, beverages and devices, and the 10-Ks name obesity only among COVID-19 comorbidities",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY22 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a vaccine or mRNA medicines maker; the FY22 10-K names AI as Moderna's own tool, not a substitute for its products: 'We believe that digital technologies, such as robotics, automation, artificial intelligence (AI) and cloud computing, are critical to operationalize our strategy, accelerate our pace of learning and execute at scale, and we have invested heavily in these technologies.' (text only); GLP1's scope names snacks, beverages and devices, and the 10-Ks name obesity only among COVID-19 comorbidities. durable franchise (obsolescence risk 2/5); price rich; +32% to EPP floor; model-vs-market gap -1.82; conservative 2yr +33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 80.48,
+  "epp_gap_pct": 31.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.15,
+  "adj_composite": 1.95,
+  "market_composite": 3.77,
+  "adj_gap": -1.82,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 32.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.18,
+    "pe": 4.7,
+    "price": 48,
+    "desc": "EPS -28.9%/yr (worst year FY21-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.2,
+    "pe": 7.1,
+    "price": 23,
+    "desc": "EPS -60.1%/yr (FY23 guide + margin + buyback); P/E at its 3.0-yr median"
+   },
+   "BULL": {
+    "eps": 10.18,
+    "pe": 8.6,
+    "price": 88,
+    "desc": "EPS -28.9%/yr (FY21-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.18,
+    "pe": 11.1,
+    "price": 113,
+    "desc": "EPS -28.9%/yr (no 2-yr run in FY21-FY22: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.52,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": -24.8,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 31.6,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MRNA (retrospective, 2024-01-12) ✕ AVOID — Ratio B infx (54.7% downside to Bear $48 / +-16.9% upside to Bull $88) | Adj composite 1.95 vs market 3.77: gap -1.82 [OVERVALUED] | +32% above the EPP floor $80 (4x FY23E $20.12) | Conservative 2-yr case: +32.9% total (+16.5%/yr) | At 5.3x FY23E the 15% hurdle price $140 sits above the BULL case; revenue -45.6% and R&D +41.5% in Q3 2023, forward revenues -63.7% (FY23 product sales guide $6.7B vs FY22's $18.435B (MR50)); no theme in the registry is live for a vaccine maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "MR23",
+   "published": "2023-02-27",
+   "filed": "2023-02-24 16:03 ET (after the close)",
+   "accession": "0001682852-23-000011",
+   "title": "Moderna FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000011/mrna-20221231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  {
+   "id": "MR31",
+   "published": "2023-02-23",
+   "filed": "2023-02-23 07:03 ET (before the open)",
+   "accession": "0001682852-23-000008",
+   "title": "Moderna Q4 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000008/exhibit9912022q4pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR32",
+   "published": "2023-05-04",
+   "filed": "2023-05-04 06:33 ET (before the open)",
+   "accession": "0001682852-23-000018",
+   "title": "Moderna Q1 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000018/exhibit9912023q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR33",
+   "published": "2023-08-03",
+   "filed": "2023-08-03 06:33 ET (before the open)",
+   "accession": "0001682852-23-000025",
+   "title": "Moderna Q2 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000025/exhibit9912023q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR34",
+   "published": "2023-11-02",
+   "filed": "2023-11-02 06:33 ET (before the open)",
+   "accession": "0001682852-23-000038",
+   "title": "Moderna Q3 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000038/exhibit9912023q3pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR49",
+   "published": "2023-10-16",
+   "filed": "2023-10-16 08:59 ET (before the open)",
+   "accession": "0001682852-23-000033",
+   "title": "Moderna 8-K of 2023-10-16 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000033/mrna-20231016",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  {
+   "id": "MR50",
+   "published": "2024-01-08",
+   "filed": "2024-01-08 07:03 ET (before the open)",
+   "accession": "0001682852-24-000004",
+   "title": "Moderna 8-K of 2024-01-08 (exhibit 99.1, J.P. Morgan Healthcare Conference update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000004/exhibit991-01082024jpm",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  {
+   "id": "MR27",
+   "published": "2022-02-24",
+   "filed": "2022-02-24 07:16 ET (before the open)",
+   "accession": "0001193125-22-051058",
+   "title": "Moderna Q4 2021 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312522051058/d318366dex991",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR29",
+   "published": "2022-08-03",
+   "filed": "2022-08-03 07:04 ET (before the open)",
+   "accession": "0001682852-22-000040",
+   "title": "Moderna Q2 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000040/exhibit9912022q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-01-12",
+   "title": "Yahoo Finance daily prices, Moderna, Inc. common stock (Nasdaq: MRNA) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRNA/history",
+   "supports": "close $105.95 as traded on AS_OF, 52-week range, realized vol, beta, the 3.0-yr P/E distribution from the history start (2021-01-04)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

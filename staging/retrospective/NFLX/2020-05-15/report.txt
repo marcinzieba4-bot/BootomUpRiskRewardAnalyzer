@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $454.19  ·  RETROSPECTIVE as of 2020-05-15
+  Signal: ◉ BUY   Ratio B: 0.34x   Adj gap: +0.43  [MODESTLY UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2020-05-15; latest print Q1 2020 (Apr 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $ 24.75  $24.75  $40.65    +0.00   +15.90
+    +27.6% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.75  $24.75  $40.65    +0.00   +15.90
+  FY2020E = FY19 $20.156B × (1 + 22.8%: the Q2 2020 revenue guide (Q1 2020 letter), YoY, applied to the year (no FY20 revenue guide)); split pro rata to FY19 revenues (FY2019 10-K: one line, membership fees), growth on the year before
+  Q1 2020 (Apr 21): revenue $5.768B +27.6% YoY (+5.5% QoQ); subscribers 182.860M +22.8%; churn n/r% (n/rbp); SAC $n/r n/r%;
+  gross margin 37.59% (+108.4bp); operating margin 16.61% (+646.0bp); EPS $1.57 vs $0.76
+  Revenue: revenues $5,767.7M vs $4,521.0M a year earlier, $5,467.4M the quarter before (the statement of operations); global streaming paid memberships 182.86M at the quarter end vs 148.86M a year earlier (global streaming paid memberships at the quarter end: the 'Global Streaming Paid Memberships' row of the letter's summary table, against the year-ago quarter's column of the same table (from the Q4 2018 letter the table states paid memberships only, the count the FY2018 10-K's other data names 'Global streaming paid memberships at end of period'; free trials and DVD-only members are outside it, a seam with the total memberships read to Q3 2018)); churn and subscriber acquisition cost: not reported from Q1 2012 (n/r: 'in 2012, we will cease providing gross subscriber additions, subscriber acquisition costs, and churn', the Q4 2010 letter); GAAP diluted EPS $1.57 vs $0.76; the letter's non-GAAP measures are free cash flow and adjusted EBITDA, no EPS; GAAP is used; diluted shares 452.5M; gross margin: revenues less cost of revenues (the statement prints cost of revenues in one line and no gross profit row, as from Q4 2012); from Q4 2018 cost of revenues includes the streaming personnel costs reclassified from general and administrative and technology and development (the 8-K of 2019-01-02), the year-ago column on the same revised basis in each letter
+  Q2 2020 outlook: Q2 2020 revenue $6,048M ('the consolidated table ('Note: Figures are consolidated, including DVD.'): Revenue 6,048 in the Q2'20 Forecast column') against Q2 2019's $4,923.1M: +22.8% YoY; display only: Q2 2020 forecast: operating margin 17.9%, net income $820M, diluted EPS $1.81 (the quarter's figures, display only); the letter's internal forecast, a point (a one-value guide, the PYPL rule): 'This is our raw internal best-guess forecast, so we should land above it sometimes and below it sometimes.' (the Q4 2013 letter); FY20 guide (Q3 2019 letter, Q4 2019 letter, Q1 2020 letter): no FY20 EPS range in numbers yet; no FY20 revenue range in numbers; no FY2020 EPS or revenue range; the operating margin target in numbers; operating margin approximately 16% ('We continue to target a 16% operating margin for the full year 2020, despite the extra costs in Q1. (Q1 2020 letter)'): a guided step from FY19's 12.92%
+
+  FY2020E EPS check:  $24.750B × 10.2% pre-tax × (1−9.5%) ÷ 0.453B  =  $5.06  (FY2020E: no numeric EPS guide yet, FY19's $4.13 stands)
+  FY2022E BEAR check: $24.750B × 10.2% ÷ 0.470B  =  $4.88  (scenario $0.02)
+  FY2022E BULL check: $40.650B × 10.6% ÷ 0.470B  =  $8.32  (scenario $8.11)
+  Every 1pp of pre-tax margin ≈ $0.495 EPS ≈ $57.47/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%    +22.8%  ⚠ BEAR  █░░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp       n/r  ◦ BASE  ██░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp  +108.4bp  ◦ BASE  ██░░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%       n/r  ◦ BASE  ██░░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp  +308.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.31 / 4.00  (back-solved from $454.19 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.74  →  Gap +0.43  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +27.6%, subscribers +20.0%, gross margin 38.3%; Q1 subscribers 182.86M +22.8% YoY, churn n/r  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 110.0x FY20E vs a 116.1x 10-yr median (47th percentile of its own range)  (+0.05 × 25%  =  +0.013)
+    -  Growth vs own history: Q2 2020 revenue guide (Q1 2020 letter) +22.8% vs a 27.6% 9-yr median  (-0.48 × 20%  =  -0.096)
+    +  Cash, cash equivalents and short-term investments $5.152B (Q1 2020), the senior notes of the earlier debt 8-K filings (5.375% due 2021 to 4.875% due 2028, with €1.3 billion of 3.625% notes due 2027), the 2028 to 2030 notes of the 2018 and 2019 debt 8-K filings, and $500 million of 3.625% and €470 million of 3.000% Senior Notes due 2025 (sold under the purchase agreements of 2020-04-23); a $750 million unsecured revolving credit facility, FY19 free cash flow $-3.274B (the company's free cash flow (its reconciliation in Item 6)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                     +22.8%    +29.0%   +6.2%  Net additions slow: fewer sign-ups or…
+  Churn change                             n/r   +20.0bp     n/r  More subscribers cancel each month: c…
+  Gross margin change                 +108.4bp  -860.0bp  -968.4bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost              n/r    +26.0%     n/r  Each gross addition costs more marketing
+  Operating margin change             +308.0bp  -3310.0bp  -3618.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$520.76  (model)  /  $1.08 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +30.6% (Q4 2019) to +27.6% YoY (Q1 2020), +5.5% on the quarter before;
+  the bear case needs subscriber growth (+22.8% YoY now) and the operating
+  margin (+646.0bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.13  (FY2020E: no numeric EPS guide yet, FY19's $4.13 stands)
+  Min viable P/E at panic:          72x  [median of calendar-year P/E lows: 2010 32.1x, 2011 15.5x, 2012 192.1x, 2013 50.6x, 2014 72.4x, 2015 162.7x, 2016 192.5x, 2017 102.0x, 2018 75.0x, 2019 61.6x, 2020 72.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $297.36/share
+  Current $454.19 vs Updated EPP $297.36:  +53%  ⚠ far above floor — large drawdown room
+  Bear $1.08 vs Updated EPP $297.36:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0      +28.2   BASE floor (vs +23 now)
+  Churn change                                 -10.0        n/r   BASE floor (vs n/r now)
+  Gross margin change                         -210.0     -318.4   BASE floor (vs +108 now)
+  Subscriber acquisition cost                   13.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -340.0     -648.0   BASE floor (vs +308 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.13 × (1+38.1%)² = $7.88
+  At 116x P/E (conservative):  $914.34/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $914.34  (▲460.15 from $454.19)
+  Conservative total return:  +101% over 2yr  = +51%/yr
+
+  At 110.0x the multiple is already near its 116x median, so the conservative
+  case is a growth question: breakeven at 116x needs FY2022E EPS of $3.92,
+  i.e. -2.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $252.28  –  $455.00  (at 100th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         42% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.69
+  1-sigma range (1yr):  $265.25  –  $643.13  ($454.19 ± 42%)
+  2-sigma range (1yr):  $76.30  –  $832.08
+  ────────────────────────────────────────────────────────────
+  Bear $1.08 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A subscription rental service priced on its growth: the stock is +78% off its September
+  low (52 weeks) while revenue went from +30.6% (Q4 2019) to +27.6% YoY (Q1 2020), +5.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.02   54.0x  $   1.08    29.4%     68.1%   -38.7pp  EPS -93.2%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        8.11  116.1x  $ 941.57    52.7%     23.8%   +28.8pp  EPS +40.1%/yr (Q2 2020 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        8.11  218.0x  $1,767.98    15.1%      6.8%    +8.3pp  EPS +40.1%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      64.02  307.1x  $19,660.54     2.9%      1.3%    +1.6pp  EPS +293.7%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,323.37  /  Market EV: $599.08  /  Current: $454.19
+  Conservative EV (2yr, ④): $914.34 + $0.00 divs = $914.34 total value
+  Downside (→ Bear $1.08): 99.8%   Upside (→ Bull $1767.98): 289.3%   Ratio B 0.34x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $454.19 the market needs $600.67 in two years —
+  at or below the BASE case. That is a market composite of 1.31 against a model
+  read of 1.74: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.34x     +53%    +0.43  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.22x     +53%    +0.69  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.93x     +53%    +0.23  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.33x     +53%    +0.44  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.36x     +53%    +0.42  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.34x     +53%    +0.73  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.34x     +47%    +0.43  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.34x     +53%    +0.47  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2020 print (July) — revenue against the Q2 2020 revenue guide (Q1 2020 letter): +22.8% YoY
+  (2) Streaming paid memberships — 182.86M in Q1 2020 (+22.8% YoY, global streaming paid memberships): churn is not reported from 2012, so membership growth carries the story
+  (3) A numeric FY20 EPS guide — none yet
+  (4) Operating margin — 16.61% in Q1 2020 (+646bp YoY): subscriber acquisition cost and churn are no longer reported, so the margin carries the cost of growth
+  (5) Capital structure at 110x — no repurchase: the FY2019 10-K names no repurchase program (the 2010 program expired at the end of 2012); no dividend
+  ◉ BUY  |  EPP floor $297.36  |  ADD below ~$800.33  |  TRIM above $1,767.98
+════════════════════════════════════════════════════════════════════════
+

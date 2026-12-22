@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MMM",
+ "company": "3M Company",
+ "as_of": "2015-12-18",
+ "price_date": "2015-12-18",
+ "price": 146.92,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with 3M's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'3M is a diversified technology company with a global presence in the following businesses: Industrial; Safety and Graphics; Electronics and Energy; Health Care; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic and capital markets conditions.' No 3M 10-K of FY2006-FY2014 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a diversified industrial), so the watch list is empty; no 3M 10-K of FY2006-FY2014 uses the word cloud; no 3M 10-K of FY2006-FY2014 names e-commerce, online or streaming competition or climate change",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'3M is a diversified technology company with a global presence in the following businesses: Industrial; Safety and Graphics; Electronics and Energy; Health Care; and Consumer.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic and capital markets conditions.' No 3M 10-K of FY2006-FY2014 calls the business cyclical; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a diversified industrial), so the watch list is empty; no 3M 10-K of FY2006-FY2014 uses the word cloud; no 3M 10-K of FY2006-FY2014 names e-commerce, online or streaming competition or climate change. durable franchise (obsolescence risk 2/5); price rich; Ratio B 9.17x; +39% to EPP floor; model-vs-market gap -1.52; conservative 2yr -16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 9.17,
+  "ratio_b_fmt": "9.17x",
+  "epp": 105.7,
+  "epp_gap_pct": 39.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": -0.046,
+  "adj_composite": 2.254,
+  "market_composite": 3.77,
+  "adj_gap": -1.52,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -15.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.21,
+    "pe": 13.2,
+    "price": 82,
+    "desc": "EPS -9.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.99,
+    "pe": 15.7,
+    "price": 125,
+    "desc": "EPS +2.9%/yr (FY15 LC guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.62,
+    "pe": 17.9,
+    "price": 154,
+    "desc": "EPS +6.9%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.59,
+    "pe": 19.7,
+    "price": 189,
+    "desc": "EPS +12.7%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 9.17,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.51,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 5.21,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 21.73,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 9.17,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 9.17,
+   "epp_gap_pct": 14.5,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 9.17,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MMM (retrospective, 2015-12-18) ✕ AVOID — Ratio B 9.17x (44.2% downside to Bear $82 / +4.8% upside to Bull $154) | Adj composite 2.25 vs market 3.77: gap -1.52 [OVERVALUED] | +39% above the EPP floor $106 (14x FY15E $7.55) | Conservative 2-yr case: -15.8% total (-7.9%/yr) | At 19.5x FY15E the 15% hurdle price $194 sits above the BULL case; local-currency sales +2.3% and EPS +3.5% (excluding special items) in Q3 2015, forward revenues +1% (FY15 local-currency sales guide); no theme in the registry is live for a diversified industrial on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION are scoped to other industries).",
+ "sources": [
+  {
+   "id": "MM67",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-12 17:09 ET, after the close: counts from 2015-02-13",
+   "title": "3M Company FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915009560/0001104659-15-009560.txt",
+   "supports": "history vintage FY2014: Item 6, the statements of income and cash flows, the business segments table, the dividend and repurchase paragraphs, Item 1 and Item 1A"
+  },
+  {
+   "id": "MM13",
+   "published": "2007-01-30",
+   "filed": "accepted 2007-01-30 07:49 ET, before the open",
+   "title": "3M Q4 2006 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907005584/0001104659-07-005584.txt",
+   "supports": "the Q4 2006 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM17",
+   "published": "2008-01-29",
+   "filed": "accepted 2008-01-29 07:53 ET, before the open",
+   "title": "3M Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465908005272/0001104659-08-005272.txt",
+   "supports": "the Q4 2007 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM21",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:20 ET, before the open",
+   "title": "3M Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909004822/0001104659-09-004822.txt",
+   "supports": "the Q4 2008 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM30",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 08:25 ET, before the open",
+   "title": "3M Q4 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465910003430/0001104659-10-003430.txt",
+   "supports": "the Q4 2009 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM39",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 08:17 ET, before the open",
+   "title": "3M Q4 2010 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465911002755/0001104659-11-002755.txt",
+   "supports": "the Q4 2010 print: the statement of income, the reconciliation of the company's figures excluding special items where the release has one, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM66",
+   "published": "2015-01-27",
+   "filed": "accepted 2015-01-27 07:42 ET, before the open",
+   "title": "3M Q4 2014 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915004598/0001104659-15-004598.txt",
+   "supports": "the Q4 2014 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM68",
+   "published": "2015-04-23",
+   "filed": "accepted 2015-04-23 07:50 ET, before the open",
+   "title": "3M Q1 2015 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915029530/0001104659-15-029530.txt",
+   "supports": "the Q1 2015 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM69",
+   "published": "2015-07-23",
+   "filed": "accepted 2015-07-23 07:41 ET, before the open",
+   "title": "3M Q2 2015 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915052731/0001104659-15-052731.txt",
+   "supports": "the Q2 2015 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM72",
+   "published": "2015-10-22",
+   "filed": "accepted 2015-10-22 07:47 ET, before the open",
+   "title": "3M Q3 2015 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915072044/0001104659-15-072044.txt",
+   "supports": "the Q3 2015 print: the statement of income, the special items the release states, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM65",
+   "published": "2014-12-16",
+   "filed": "accepted 2014-12-16 06:35 ET, before the open",
+   "title": "3M 8-K of 2014-12-16 (Item 7.01, exhibits 99.1 and 99.2: the dividend declared and the outlook)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465914086883/0001104659-14-086883.txt",
+   "supports": "the first quarterly dividend of 2015 and the FY2015 outlook"
+  },
+  {
+   "id": "MM70",
+   "published": "2015-08-04",
+   "filed": "accepted 2015-08-04 14:48 ET, during the session",
+   "title": "3M 8-K of 2015-08-04 (Items 7.01 and 8.01, exhibit 99.1: an acquisition completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915055789/0001104659-15-055789.txt",
+   "supports": "the FY2015 EPS guide's treatment of the acquisitions (words)"
+  },
+  {
+   "id": "MM71",
+   "published": "2015-08-26",
+   "filed": "accepted 2015-08-26 09:39 ET, during the session",
+   "title": "3M 8-K of 2015-08-26 (Items 7.01 and 8.01, exhibit 99.1: an acquisition completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915061821/0001104659-15-061821.txt",
+   "supports": "the FY2015 GAAP EPS range including the closed acquisitions"
+  },
+  {
+   "id": "MM73",
+   "published": "2015-12-15",
+   "filed": "accepted 2015-12-15 07:48 ET, before the open",
+   "title": "3M 8-K of 2015-12-15 (Item 7.01, exhibit 99: the outlook announced for the investor meeting)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915084790/0001104659-15-084790.txt",
+   "supports": "the current year's outlook and the next year's"
+  },
+  {
+   "id": "MM8",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-24 09:00 ET, before the open",
+   "title": "3M Company FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465905008057/0001104659-05-008057.txt",
+   "supports": "rule T: 2000-2004 net sales, 2003's components and the operating margin of 2002-2004; 2002 diluted shares; the 2003 two-for-one split"
+  },
+  {
+   "id": "MM10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 21:35 ET, after the close: counts from 2007-02-26",
+   "title": "3M Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907013613/0001104659-07-013613.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 net sales, 2005's and 2006's components and the 2004-2006 operating margin"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-12-18",
+   "title": "Yahoo Finance daily prices, 3M Company common stock (NYSE: MMM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MMM/history",
+   "supports": "close $146.92 as traded on AS_OF (Yahoo's adjusted close x1.196), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2005-12-19"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

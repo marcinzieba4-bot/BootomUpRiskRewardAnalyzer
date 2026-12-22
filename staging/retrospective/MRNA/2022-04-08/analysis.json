@@ -1,0 +1,184 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRNA",
+ "company": "Moderna, Inc.",
+ "as_of": "2022-04-08",
+ "price_date": "2022-04-08",
+ "price": 160.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); mRNA medicines signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY21 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); its demand is seasonal, not cyclical: 'As the COVID-19 pandemic evolves into an endemic phase, we anticipate greater seasonality for sales, with greater demand in the fall/winter season in each hemisphere' (the META reading of a season); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a vaccine or mRNA medicines maker",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY21 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); its demand is seasonal, not cyclical: 'As the COVID-19 pandemic evolves into an endemic phase, we anticipate greater seasonality for sales, with greater demand in the fall/winter season in each hemisphere' (the META reading of a season); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a vaccine or mRNA medicines maker. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.00x; +42% to EPP floor; model-vs-market gap +1.90; conservative 2yr +16678%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.0,
+  "ratio_b_fmt": "0.00x",
+  "epp": 113.16,
+  "epp_gap_pct": 42.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.8,
+  "sca": 0.205,
+  "adj_composite": 2.905,
+  "market_composite": 1.0,
+  "adj_gap": 1.9,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 16678.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 28.29,
+    "pe": 4.7,
+    "price": 133,
+    "desc": "Flat EPS (no EPS change in FY21-FY21 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4512.02,
+    "pe": 6.6,
+    "price": 29779,
+    "desc": "EPS +1162.9%/yr (Q4 revenue + margin + buyback); P/E at its 1.3-yr median"
+   },
+   "BULL": {
+    "eps": 4512.02,
+    "pe": 10.8,
+    "price": 48730,
+    "desc": "EPS +1162.9%/yr (no FY21-FY21 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4512.02,
+    "pe": 13.6,
+    "price": 61363,
+    "desc": "EPS +1162.9%/yr (no 2-yr run in FY21-FY21: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 1.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 1.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 2.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -18.8,
+   "adj_gap": 2.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 42.1,
+   "adj_gap": 1.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16678.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MRNA (retrospective, 2022-04-08) ◉ BUY — Ratio B 0.00x (17.3% downside to Bear $133 / +30197.2% upside to Bull $48730) | Adj composite 2.90 vs market 1.00: gap +1.90 [UNDERVALUED] | +42% above the EPP floor $113 (4x FY22E $28.29) | Conservative 2-yr case: +16678.4% total (+8339.2%/yr) | At 5.7x FY22E the 15% hurdle price $213 sits at or below the BASE case; revenue +1162.9% and R&D -14.6% in Q4 2021, forward revenues +1162.9% (no FY22 revenue guide in numbers, Q4 2021 revenue as reported); no theme in the registry is live for a vaccine maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "MR22",
+   "published": "2022-02-25",
+   "filed": "2022-02-25 08:07 ET (before the open)",
+   "accession": "0001682852-22-000012",
+   "title": "Moderna FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000012/mrna-20211231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  {
+   "id": "MR27",
+   "published": "2022-02-24",
+   "filed": "2022-02-24 07:16 ET (before the open)",
+   "accession": "0001193125-22-051058",
+   "title": "Moderna Q4 2021 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312522051058/d318366dex991",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-04-08",
+   "title": "Yahoo Finance daily prices, Moderna, Inc. common stock (Nasdaq: MRNA) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRNA/history",
+   "supports": "close $160.84 as traded on AS_OF, 52-week range, realized vol, beta, the 1.3-yr P/E distribution from the history start (2021-01-04)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

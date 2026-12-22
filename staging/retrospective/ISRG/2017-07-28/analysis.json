@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ISRG",
+ "company": "Intuitive Surgical, Inc.",
+ "as_of": "2017-07-28",
+ "price_date": "2017-07-28",
+ "price": 941.2,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); surgical robotics signals with Intuitive Surgical's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Intuitive designs, manufactures and markets da Vinci Surgical Systems and related instruments and accessories, which taken together, are advanced surgical systems that we consider an advanced generation of surgery.' The economic risk factor: 'ECONOMIC CONDITIONS COULD MATERIALLY ADVERSELY AFFECT OUR COMPANY.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a medical device company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a medical device company), so the watch list is empty; the FY2016 10-K does not name cloud computing (the word 'cloud' does not occur in it); the FY2016 10-K names no e-commerce, online retail, streaming, oil, gas, refining or greenhouse gas (asserted), and its one 'climate' is 'changes in political climate' (its operations outside the U.S.): ECOMMERCE, STREAMING and ENERGY_TRANSITION are scoped to other industries, none to a medical device company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Intuitive designs, manufactures and markets da Vinci Surgical Systems and related instruments and accessories, which taken together, are advanced surgical systems that we consider an advanced generation of surgery.' The economic risk factor: 'ECONOMIC CONDITIONS COULD MATERIALLY ADVERSELY AFFECT OUR COMPANY.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a medical device company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a medical device company), so the watch list is empty; the FY2016 10-K does not name cloud computing (the word 'cloud' does not occur in it); the FY2016 10-K names no e-commerce, online retail, streaming, oil, gas, refining or greenhouse gas (asserted), and its one 'climate' is 'changes in political climate' (its operations outside the U.S.): ECOMMERCE, STREAMING and ENERGY_TRANSITION are scoped to other industries, none to a medical device company. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.88x; +86% to EPP floor; model-vs-market gap -1.92; conservative 2yr -17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.88,
+  "ratio_b_fmt": "5.88x",
+  "epp": 505.71,
+  "epp_gap_pct": 86.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.3,
+  "sca": -0.1,
+  "adj_composite": 1.1,
+  "market_composite": 3.02,
+  "adj_gap": -1.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -17.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.17,
+    "pe": 25.8,
+    "price": 237,
+    "desc": "EPS -30.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 23.8,
+    "pe": 34.3,
+    "price": 816,
+    "desc": "EPS +12.7%/yr (Q2 revenue growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 26.86,
+    "pe": 39.5,
+    "price": 1061,
+    "desc": "EPS +19.7%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 38.91,
+    "pe": 53.2,
+    "price": 2070,
+    "desc": "EPS +44.1%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.88,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -1.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.35,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -2.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.59,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -1.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.1,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -1.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.88,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.88,
+   "epp_gap_pct": 67.5,
+   "adj_gap": -1.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.88,
+   "epp_gap_pct": 86.1,
+   "adj_gap": -1.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ISRG (retrospective, 2017-07-28) ✕ AVOID — Ratio B 5.88x (74.8% downside to Bear $237 / +12.7% upside to Bull $1061) | Adj composite 1.10 vs market 3.02: gap -1.92 [OVERVALUED] | +86% above the EPP floor $506 (27x FY17E $18.73) | Conservative 2-yr case: -17.1% total (-8.5%/yr) | At 50.3x FY17E the 15% hurdle price $1,245 sits above the BULL case; instruments and accessories +17.2%, systems +6.8% and EPS +22.5% (GAAP) in Q2 2017, forward revenues +12.8% (no FY17 revenue guide, Q2 2017 revenue growth); no theme in the registry is live for a medical device company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION are scoped to other industries).",
+ "sources": [
+  {
+   "id": "IS69",
+   "published": "2017-02-06",
+   "filed": "accepted 2017-02-03 18:05 ET, after the close; counts from 2017-02-06, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000021/0001035267-17-000021.txt",
+   "supports": "history vintage: Item 6 (revenue, diluted EPS and shares, 2012-2016), the statements of income and cash flows, the MD&A revenue table"
+  },
+  {
+   "id": "IS68",
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-24 16:06 ET, after the close; counts from 2017-01-25, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q4 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000007/0001035267-17-000007.txt",
+   "supports": "Q4 2016 print: revenue by product line, the unaudited consolidated statements of income, the year's actuals; the $2.0 billion accelerated share repurchase (text only)"
+  },
+  {
+   "id": "IS70",
+   "published": "2017-04-19",
+   "filed": "accepted 2017-04-18 16:06 ET, after the close; counts from 2017-04-19, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q1 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000060/0001035267-17-000060.txt",
+   "supports": "Q1 2017 print: revenue by product line, the unaudited consolidated statements of income"
+  },
+  {
+   "id": "IS71",
+   "published": "2017-07-21",
+   "filed": "accepted 2017-07-20 16:07 ET, after the close; counts from 2017-07-21, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q2 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000097/0001035267-17-000097.txt",
+   "supports": "Q2 2017 print: revenue by product line, the unaudited consolidated statements of income"
+  },
+  {
+   "id": "IS67",
+   "published": "2017-01-11",
+   "filed": "accepted 2017-01-11 09:05 ET, before the open",
+   "title": "Intuitive Surgical, Inc. 8-K of 2017-01-11 (exhibit 99.1, preliminary Q4 2016 results)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526717000004/0001035267-17-000004.txt",
+   "supports": "the Q4 2016 revenue estimate (a guide for the quarter just ended); the next year's procedure growth estimate (display only)"
+  },
+  {
+   "id": "IS1",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-12 16:00 ET, after the close; counts from 2004-03-15, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312504040493/0001193125-04-040493.txt",
+   "supports": "rule T: Item 6 (sales, gross profit, income (loss) from operations) and the MD&A revenue table (instruments and accessories, systems)"
+  },
+  {
+   "id": "IS7",
+   "published": "2007-07-20",
+   "filed": "accepted 2007-07-19 16:55 ET, after the close; counts from 2007-07-20, public before the open of that day",
+   "title": "Intuitive Surgical, Inc. Q2 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000119312507158221/0001193125-07-158221.txt",
+   "supports": "Q2 2007 print: revenue by product line, the unaudited consolidated statement of income"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-07-28",
+   "title": "Yahoo Finance daily prices, Intuitive Surgical, Inc. common stock (NASDAQ: ISRG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ISRG/history",
+   "supports": "close $941.20 as traded on AS_OF (Yahoo's close x9: the split factors it records after AS_OF undone), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2007-07-30"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

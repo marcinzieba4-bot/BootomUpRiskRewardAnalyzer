@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  TMO  ·  Thermo Fisher Scientific Inc.  ·  $47.58  ·  RETROSPECTIVE as of 2010-07-02
+  Signal: ◉ BUY   Ratio B: 0.59x   Adj gap: +1.14  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2010-07-02; latest print Q1 2010 (2010-04-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Analytical Technologies   $     4.2  $   4.2  $   6.0      +0.0      +1.8
+    -7.0% revenues in 2009
+  Laboratory Products and   $     6.5  $   6.5  $   9.3      +0.0      +2.8
+    -0.4% revenues in 2009
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    10.7  $  10.7  $  15.3      +0.0      +4.6
+  FY2010E = FY09 $10.11B × (1 + 6.0%: FY10 revenue guide's stated growth, applied to FY09 revenues (no currency guide)); split pro rata to 2009 revenues by business segment
+  Q1 2010 (2010-04-28): revenues $2.68B +18.6%; organic +13.0%;
+  operating margin 10.95% (+252.0bp), pre-tax 10.02% (+261.0bp); EPS $0.55 vs $0.35 (+57.1%), GAAP from continuing operations
+  Activity: Q1 2010 revenues +18.6%, organic +13.0% (revenues +19% (as reported), currency +3%, acquisitions +3%: +13% (the release: 'reported that first quarter revenues increased 19% to a record $2.68 billion in 2010, compared with $2.26 billion in the 2009 quarter. Revenues increased 3% due to the favorable effect of currency translation, and increased an additional 3% due to acquisitions.')); GAAP figures as the release reports them (diluted EPS from continuing operations), the year-ago quarter from its own column
+  FY10 guide (Q4 2009 release, Q1 2010 release): revenues $10.65-10.8B, +5-7% over FY2009 as reported (the growth the release states); adjusted EPS $3.40-3.50 (excludes the amortization of acquisition-related intangible assets, which recurs): no field; no margin guide
+
+  FY2010E EPS check:  $10.7B × 9.2% pre-tax × (1−8.2%) ÷ 0.418B  =  $2.15  (FY2010E: the Q1 2010 release guides adjusted EPS only ($3.40-3.50, without the recurring amortization of acquisition-related intangible assets): no field, so FY09's GAAP $2.01 stands (the rollover rule))
+  FY2012E BEAR check: $10.7B × 9.2% ÷ 0.502B  =  $1.79  (scenario $0.90)
+  FY2012E BULL check: $15.3B × 9.6% ÷ 0.502B  =  $2.68  (scenario $3.05)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic revenue growth             -14.0%   ≥-5.0%    ≥4.0%    ≥7.0%    +13.0%  ★ XBULL  ████
+  EPS growth (GAAP, continuing)      -73.0%  ≥-32.0%    ≥9.0%  ≥185.0%    +57.1%  ▲ BULL  ███░
+  Revenue growth                     -22.0%   ≥-6.0%   ≥10.0%   ≥44.0%    +18.6%  ▲ BULL  ███░
+  Op. margin chg (GAAP)             -1630.0bp  ≥-820.0bp   ≥0.0bp  ≥490.0bp  +252.0bp  ▲ BULL  ███░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-610.0bp  ≥-270.0bp  ≥1040.0bp  +261.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.05 / 4.00
+  Market composite:   2.01 / 4.00  (back-solved from $48 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 3.15  →  Gap +1.14  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenues -3.7% as reported (acquisitions in, as published), organic -3.0% (the FY2009 10-K: 'Aside from the effects of currency translation and acquisitions, net of divestitures, revenues decreased $342 million (3%)'); Q1 organic +13.0%, operating margin 10.95% (+252bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 23.7x FY10E vs a 24.1x 10-yr median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    -  Growth vs own history: FY10 revenue guide +5-7% vs a 7.7% 9-yr median  (-0.17 × 20%  =  -0.034)
+    +  FY09 free cash flow $1.45B (operating cash flow $1.659B less capital spending $0.207B), no dividend, On September 11, 2008, the Board of Directors authorized the repurchase of up to $500 million of the company's common stock; At December 31, 2009, no remaining authorization existed for repurchases of the company's common stock.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic revenue growth              +13.0%    -14.0%  -27.0%  Instrument orders fall with capital b…
+  EPS growth (GAAP, continuing)       +57.1%    -73.0%  -130.1%  Deleverage outruns the merger synergies
+  Revenue growth                      +18.6%    -22.0%  -40.6%  Volumes and a stronger dollar both cu…
+  Op. margin chg (GAAP)             +252.0bp  -1630.0bp  -1882.0bp  Deleverage and mix squeeze margins
+  Pre-tax margin change (GAAP)      +261.0bp  -940.0bp  -1201.0bp  Interest and other costs add to the s…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers life-…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$31  (model)  /  $15 (defined)
+  Bear probability (proxy model):  4.4%
+
+  KEY TRIGGER: Organic revenue growth went from +1.0% (Q4 2009) to +13.0% (Q1 2010);
+  the bear case needs EPS (+57.1% now) and sales
+  (+18.6% now) to give way as well. Two segments, instruments sold on customers' capital budgets beside
+  consumables and services; the bear needs both to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.01  (FY2010E: the Q1 2010 release guides adjusted EPS only ($3.40-3.50, without the recurring amortization of acquisition-related intangible assets): no field, so FY09's GAAP $2.01 stands (the rollover rule))
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2000 64.7x, 2001 20.4x, 2002 12.4x, 2003 16.2x, 2004 18.5x, 2005 20.0x, 2006 37.4x, 2007 25.5x, 2008 12.9x, 2009 16.1x, 2010 23.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40/share
+  Current $48 vs Updated EPP $40:  +18%  moderate distance to floor
+  Bear $15 vs Updated EPP $40:  -63%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic revenue growth                      -5.0      -18.0   BASE floor (vs +13 now)
+  EPS growth (GAAP, continuing)              -32.0      -89.1   BASE floor (vs +57 now)
+  Revenue growth                              -6.0      -24.6   BASE floor (vs +19 now)
+  Op. margin chg (GAAP)                     -820.0    -1072.0   BASE floor (vs +252 now)
+  Pre-tax margin change (GAAP)              -610.0     -871.0   BASE floor (vs +261 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.01 × (1+0.0%)² = $2.01
+  At 24x P/E (conservative):  $48/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $48  (▲1 from $48)
+  Conservative total return:  +1% over 2yr  = +1%/yr
+
+  At 23.7x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2012E EPS of $1.98,
+  i.e. -0.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $37.50  –  $57.40  (at 51th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $36  –  $59  ($48 ± 24%)
+  2-sigma range (1yr):  $25  –  $70
+  ────────────────────────────────────────────────────────────
+  Bear $15 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A life-science tools company with a 0.8 beta: the stock is +25% off its July
+  low while Organic revenue growth went from +1.0% (Q4 2009) to +13.0% (Q1 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.90  17.0x  $     15     4.4%     17.5%   -13.1pp  EPS -33.1%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        1.87  24.1x  $     45    15.2%     61.0%   -45.8pp  EPS -3.6%/yr (FY10 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        3.05  33.9x  $    103    53.1%     18.1%   +35.1pp  EPS +23.1%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.59  55.4x  $    420    27.3%      3.4%   +23.9pp  EPS +94.3%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $177  /  Market EV: $63  /  Current: $48
+  Conservative EV (2yr, ④): $48 + $0.00 divs = $48 total value
+  Downside (→ Bear $15): 68.5%   Upside (→ Bull $103): 116.5%   Ratio B 0.59x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $48 the market needs $63 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.01 against a model
+  read of 3.15: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.59x     +18%    +1.14  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.24x     +18%    +1.65  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.27x     +18%    +0.84  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.53x     +18%    +1.20  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.62x     +18%    +1.12  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.59x     +18%    +1.44  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.59x      +3%    +1.14  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.59x     +18%    +1.30  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2010 print — the next read on organic revenue growth (+13.0% now) and revenues (+18.6% now)
+  (2) Margins — operating +252.0bp in Q1 2010 (GAAP): volume, mix, merger synergies and amortization
+  (3) The FY10 outlook — revenues $10.65-10.8B (Q1 2010 release); EPS guided on the adjusted basis only
+  (4) FY10 revenue growth +5-7% as stated (Q1 2010 release, against FY2009 as reported)
+  (5) Capital return at 24x — On September 11, 2008, the Board of Directors authorized the repurchase of up to $500 million of the company's common stock; At December 31, 2009, no remaining authorization existed for repurchases of the company's common stock.: management's own read of the multiple
+  ◉ BUY  |  EPP floor $40  |  ADD below ~$38  |  TRIM above $103
+════════════════════════════════════════════════════════════════════════
+

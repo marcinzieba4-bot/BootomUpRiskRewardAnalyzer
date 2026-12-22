@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PEG",
+ "company": "Public Service Enterprise Group Incorporated",
+ "as_of": "2021-03-19",
+ "price_date": "2021-03-19",
+ "price": 58.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); energy holding company signals with Public Service Enterprise Group's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2020 10-K's own words; no PSEG 10-K of FY2006-FY2020 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2020 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; every offshore word in the FY2020 10-K is offshore wind (power generation, not IT services delivery): 'Additionally, PSEG and Ørsted each owns 50% of Garden State Offshore Energy LLC which holds rights to an offshore wind lease area.'; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2020 10-K's cloud words are PSE&G's Energy Cloud program (smart meters on its own network) and an accounting standard's title (implementation costs of a cloud computing arrangement): 'In January 2021, the BPU approved a settlement with PSE&G and other parties in the CEF-Energy Cloud (EC) proceeding.'; ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope; the FY2020 10-K never uses the words e-commerce or online; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope; the FY2020 10-K never uses the word streaming; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): out of scope; PSEG holds no oil, gas or coal reserves, mine or refinery of its own (its fossil stations burn fuel it buys); the FY2020 10-K's climate words are a regulatory cost of its generation and gas assets: 'Actions by state and federal government agencies could also result in reduced reliance on natural gas and could potentially result in stranding natural gas assets owned and operated by PSEG Power and PSE&G'; EV (live from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): out of scope; PSEG makes no powertrain, part or motor fuel: the FY2020 10-K's electric vehicle words are PSE&G's own charging infrastructure investment (electric load a utility serves): 'The BPU has also approved a series of PSE&G infrastructure, energy efficiency, electric vehicle and renewable energy investment programs with cost recovery through various clause mechanisms.'; CRYPTO (live from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): out of scope; the FY2020 10-K never uses the words crypto, blockchain, bitcoin or digital currency; no live theme's scope names an energy holding company, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2020 10-K's own words; no PSEG 10-K of FY2006-FY2020 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2020 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; every offshore word in the FY2020 10-K is offshore wind (power generation, not IT services delivery): 'Additionally, PSEG and Ørsted each owns 50% of Garden State Offshore Energy LLC which holds rights to an offshore wind lease area.'; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2020 10-K's cloud words are PSE&G's Energy Cloud program (smart meters on its own network) and an accounting standard's title (implementation costs of a cloud computing arrangement): 'In January 2021, the BPU approved a settlement with PSE&G and other parties in the CEF-Energy Cloud (EC) proceeding.'; ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope; the FY2020 10-K never uses the words e-commerce or online; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope; the FY2020 10-K never uses the word streaming; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): out of scope; PSEG holds no oil, gas or coal reserves, mine or refinery of its own (its fossil stations burn fuel it buys); the FY2020 10-K's climate words are a regulatory cost of its generation and gas assets: 'Actions by state and federal government agencies could also result in reduced reliance on natural gas and could potentially result in stranding natural gas assets owned and operated by PSEG Power and PSE&G'; EV (live from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): out of scope; PSEG makes no powertrain, part or motor fuel: the FY2020 10-K's electric vehicle words are PSE&G's own charging infrastructure investment (electric load a utility serves): 'The BPU has also approved a series of PSE&G infrastructure, energy efficiency, electric vehicle and renewable energy investment programs with cost recovery through various clause mechanisms.'; CRYPTO (live from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): out of scope; the FY2020 10-K never uses the words crypto, blockchain, bitcoin or digital currency; no live theme's scope names an energy holding company, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.80x; +31% to EPP floor; model-vs-market gap -1.21; conservative 2yr -10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.8,
+  "ratio_b_fmt": "3.80x",
+  "epp": 45.12,
+  "epp_gap_pct": 30.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.85,
+  "sca": -0.035,
+  "adj_composite": 1.815,
+  "market_composite": 3.03,
+  "adj_gap": -1.21,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -10.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.06,
+    "pe": 11.9,
+    "price": 13,
+    "desc": "EPS -47.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.53,
+    "pe": 13.9,
+    "price": 49,
+    "desc": "EPS -3.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.02,
+    "pe": 17.6,
+    "price": 71,
+    "desc": "EPS +3.5%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.08,
+    "pe": 19.9,
+    "price": 121,
+    "desc": "EPS +27.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.8,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.26,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.65,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.8,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.8,
+   "epp_gap_pct": 4.5,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.8,
+   "epp_gap_pct": 30.6,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PEG (retrospective, 2021-03-19) ✕ AVOID — Ratio B 3.80x (77.9% downside to Bear $13 / +20.5% upside to Bull $71) | Adj composite 1.82 vs market 3.03: gap -1.21 [OVERVALUED] | +31% above the EPP floor $45 (12x FY21E $3.76) | Conservative 2-yr case: -10.2% total (-5.1%/yr) | At 15.7x FY21E the 15% hurdle price $78 sits above the BULL case; PSEG Power earnings -1.3% and PSE&G earnings +5.4% in Q4 2020, forward revenues -3.1% (no FY21 revenue guide, Q4 2020 revenue growth (the release's consolidating statement of operations)); no live theme in the registry covers an energy holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PG103",
+   "published": "2021-03-01",
+   "filed": "accepted 2021-02-26 18:54 ET, after the close: counts from 2021-03-01",
+   "title": "Public Service Enterprise Group FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878421000007/0000788784-21-000007.txt",
+   "supports": "history vintage FY2020 (statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG68",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-26 17:26 ET, after the close: counts from 2014-02-27",
+   "title": "Public Service Enterprise Group FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878414000004/0000788784-14-000004.txt",
+   "supports": "history vintage FY2013 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG69",
+   "published": "2015-02-26",
+   "filed": "accepted 2015-02-25 18:45 ET, after the close: counts from 2015-02-26",
+   "title": "Public Service Enterprise Group FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878415000002/0000788784-15-000002.txt",
+   "supports": "history vintage FY2014 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG70",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-25 21:14 ET, after the close: counts from 2016-02-26",
+   "title": "Public Service Enterprise Group FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878416000014/0000788784-16-000014.txt",
+   "supports": "history vintage FY2015 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG71",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-27 17:28 ET, after the close: counts from 2017-02-28",
+   "title": "Public Service Enterprise Group FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878417000003/0000788784-17-000003.txt",
+   "supports": "history vintage FY2016 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG100",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-26 09:22 ET, before the open",
+   "title": "Public Service Enterprise Group FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878418000004/0000788784-18-000004.txt",
+   "supports": "history vintage FY2017 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG101",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-27 19:35 ET, after the close: counts from 2019-02-28",
+   "title": "Public Service Enterprise Group FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878419000005/0000788784-19-000005.txt",
+   "supports": "history vintage FY2018 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG102",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-26 17:15 ET, after the close: counts from 2020-02-27",
+   "title": "Public Service Enterprise Group FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878420000004/0000788784-20-000004.txt",
+   "supports": "history vintage FY2019 (selected data, statement of operations and cash flows, the segment note); the 'why' and the theme readings"
+  },
+  {
+   "id": "PG116",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-26 09:01 ET, before the open",
+   "title": "PSEG Q4 2020 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312521058671/0001193125-21-058671.txt",
+   "supports": "the Q4 2020 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG115",
+   "published": "2020-10-30",
+   "filed": "accepted 2020-10-30 09:01 ET, before the open",
+   "title": "PSEG Q3 2020 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312520281836/0001193125-20-281836.txt",
+   "supports": "the Q3 2020 print and its operating EPS guidance"
+  },
+  {
+   "id": "PG35",
+   "published": "2008-02-04",
+   "filed": "accepted 2008-02-01 17:30 ET, after the close: counts from 2008-02-04",
+   "title": "PSEG Q4 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041308000721/0000930413-08-000721.txt",
+   "supports": "the 2008 two-for-one stock split (the record)"
+  },
+  {
+   "id": "PG9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 21:56 ET, after the close: counts from 2007-02-28",
+   "title": "Public Service Enterprise Group FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/788784/000093041307001699/0000930413-07-001699.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 revenue and the 2005-2006 operating margin changes; 2002's EPS; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-03-19",
+   "title": "Yahoo Finance daily prices, Public Service Enterprise Group Incorporated common stock (NYSE: PEG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PEG/history",
+   "supports": "close $58.91 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-03-21"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-17"
+}

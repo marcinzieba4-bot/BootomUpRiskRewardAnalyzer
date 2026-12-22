@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AEP  ·  American Electric Power Company, Inc.  ·  $39.13  ·  RETROSPECTIVE as of 2011-10-21
+  Signal: ✕ AVOID   Ratio B: 2.20x   Adj gap: -0.37  [MODESTLY OVERVALUED]
+  Point-in-time: 18 sources, latest published 2011-10-21; latest print Q2 2011 (Jul 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utility Operations        $    14.7  $  14.7  $  15.0      +0.0      +0.3
+    +7.5% revenues in FY10
+  Other (generation and ma  $     0.8  $   0.8  $   0.8      +0.0      +0.0
+    -2.1% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.5  $  15.5  $  15.8      +0.0      +0.3
+  FY2011E = FY10 $14.43B × (1 + 7.4%: no FY11 revenue guide, Q2 2011 revenue growth (the statement of income), applied to the year (no FY11 revenue guide)); split pro rata to FY10 revenues by line (the statement of income: Utility Operations and the rest of the total)
+  Q2 2011 (Jul 29): revenues $3.61B +7.4%; Utility Operations ongoing earnings +2.0%, retail KWH +3.0%;
+  operating margin 19.87% (+814.0bp); ongoing EPS $0.73 vs $0.74
+  Activity: revenues $3,609M vs $3,360M, operating income $717M vs $394M (the Q2 2011 10-Q), public 2011-07-29; Utility Operations ongoing earnings $355M vs $348M; total retail sales 42,346 vs 41,106 million KWH; EPS ongoing $0.73 vs $0.74 (GAAP $0.73 vs $0.28)
+  FY11: no revenue or margin guide in numbers (BASE takes Q2 2011 revenue growth); ongoing EPS $3.10 from the Q2 2011 release: 'AEP reaffirmed its ongoing guidance range for 2011 of between $3.00 and $3.20 per share.' (ongoing EPS; 'Therefore, AEP is not able to provide a corresponding GAAP equivalent for earnings guidance.' (each release))
+
+  FY2011E EPS check:  $15.5B × 12.8% pre-tax × (1−34.8%) ÷ 0.482B  =  $2.69  (FY2011E: ongoing EPS guide, the Q2 2011 release's ongoing EPS range $3.00-3.20, midpoint = $3.10)
+  FY2013E BEAR check: $15.5B × 12.8% ÷ 0.525B  =  $2.47  (scenario $2.43)
+  FY2013E BULL check: $15.8B × 13.2% ÷ 0.525B  =  $2.60  (scenario $3.29)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility ongoing earnings growth    -27.0%  ≥-14.0%   ≥-1.0%    ≥4.0%     +2.0%  ▲ BULL  ███░
+  Retail KWH sales growth             -5.0%   ≥-2.0%    ≥1.0%    ≥5.0%     +3.0%  ▲ BULL  ███░
+  Revenue growth                     -62.0%  ≥-29.0%    ≥4.0%   ≥61.0%     +7.4%  ▲ BULL  ███░
+  Operating margin change           -1260.0bp  ≥-680.0bp  ≥-110.0bp  ≥600.0bp  +814.0bp  ★ XBULL  ████
+  EPS growth (ongoing)               -19.0%  ≥-12.0%   ≥-4.0%   ≥17.0%     -1.4%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   3.54 / 4.00  (back-solved from $39 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 3.17  →  Gap -0.37  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenues +7.0%; Q2 Utility Operations ongoing earnings +2.0%, retail KWH +3.0%, operating margin 19.87% (+814bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.6x FY11E vs a 12.4x 10-yr median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    +  Growth vs own history: no FY11 revenue guide, Q2 2011 revenue growth (the statement of income) +7.4% vs a 4.6% 9-yr median  (+0.28 × 20%  =  +0.056)
+    +  FY10 free cash flow $0.32B (consolidated), dividend $1.84 a year, dividends paid on common stock $824M in 2010 ($1.71 a share paid); no repurchase program in the statement of cash flows  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility ongoing earnings growth      +2.0%    -27.0%  -29.0%  Rate cases, weather and costs go agai…
+  Retail KWH sales growth              +3.0%     -5.0%   -8.0%  Industrial and retail demand falls
+  Revenue growth                       +7.4%    -62.0%  -69.4%  Fuel, wholesale prices and volumes fall
+  Operating margin change           +814.0bp  -1260.0bp  -2074.0bp  Costs and charges outrun revenues
+  EPS growth (ongoing)                 -1.4%    -19.0%  -17.6%  Ongoing earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29  (model)  /  $24 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: Utility Operations ongoing earnings growth went from +8.6% (Q1 2011) to +2.0% (Q2 2011);
+  the bear case needs retail KWH (+3.0% now) and revenues
+  (+7.4% now) to give way as well. Utility Operations carries nearly all of the ongoing earnings; off-system
+  sales and the barges the rest; the bear needs the utilities to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.10  (FY2011E: ongoing EPS guide, the Q2 2011 release's ongoing EPS range $3.00-3.20, midpoint = $3.10)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2001 13.6x, 2002 6.2x, 2003 7.9x, 2004 12.5x, 2005 11.9x, 2006 11.7x, 2007 14.0x, 2008 8.6x, 2009 8.2x, 2010 10.2x, 2011 10.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31/share
+  Current $39 vs Updated EPP $31:  +26%  moderate distance to floor
+  Bear $24 vs Updated EPP $31:  -23%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility ongoing earnings growth            -14.0      -16.0   BASE floor (vs +2 now)
+  Retail KWH sales growth                     -2.0       -5.0   BASE floor (vs +3 now)
+  Revenue growth                             -29.0      -36.4   BASE floor (vs +7 now)
+  Operating margin change                   -680.0    -1494.0   BASE floor (vs +814 now)
+  EPS growth (ongoing)                       -12.0      -10.6   BASE floor (vs -1 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.10 × (1+1.1%)² = $3.17
+  At 12x P/E (conservative):  $38/share
+  + Cumul. dividends (2yr):  +$3.79/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38  (▼1 from $39)
+  Conservative total return:  +7% over 2yr  = +3%/yr
+
+  At 12.6x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2013E EPS of $2.94,
+  i.e. -2.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $33.09  –  $39.36  (at 96th pct of range)
+  Annual dividend:      $1.84/share  (yield 4.7%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.59
+  1-sigma range (1yr):  $32  –  $46  ($39 ± 18%)
+  2-sigma range (1yr):  $25  –  $53
+  ────────────────────────────────────────────────────────────
+  Bear $24 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An electric utility holding company (rate-regulated utilities with wholesale sales) with a 0.6 beta: the stock is +16% off its March
+  low while Utility Operations ongoing earnings growth went from +8.6% (Q1 2011) to +2.0% (Q2 2011).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.43   9.8x  $     24     4.6%      2.1%    +2.5pp  EPS -11.5%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        3.29  12.4x  $     41    15.9%      7.2%    +8.7pp  EPS +3.1%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.29  14.0x  $     46    55.5%     25.0%   +30.4pp  EPS +3.1%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.69  15.2x  $     56    24.1%     65.8%   -41.7pp  EPS +9.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $47  /  Market EV: $52  /  Current: $39
+  Conservative EV (2yr, ④): $38 + $3.79 divs = $42 total value
+  Downside (→ Bear $24): 38.7%   Upside (→ Bull $46): 17.6%   Ratio B 2.20x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $39 the market needs $52 in two years —
+  above the BULL case. That is a market composite of 3.54 against a model
+  read of 3.17: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.20x     +26%    -0.37  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.12x     +26%    +0.14  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     9.16x     +26%    -0.76  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.80x     +26%    -0.21  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.75x     +26%    -0.58  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.20x     +26%    -0.07  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.20x      -3%    -0.17  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.20x     +26%    +0.08  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on Utility Operations (+2.0% now) and retail KWH (+3.0% now)
+  (2) Margins — operating +814.0bp in Q2 2011: rate cases, fuel recovery, off-system sales and charges
+  (3) The FY11 outlook — ongoing EPS $3.10 (the Q2 2011 release's ongoing EPS range $3.00-3.20, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY10 net cash flows from operating activities $2,662M less construction expenditures $2,345M (the utilities' environmental, generation and transmission build-out)
+  (5) Capital return at 13x — dividends paid on common stock $824M in 2010 ($1.71 a share paid); no repurchase program in the statement of cash flows: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $31  |  ADD below ~$35  |  TRIM above $46
+════════════════════════════════════════════════════════════════════════
+

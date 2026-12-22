@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  C  ·  Citigroup Inc.  ·  $34.77  ·  RETROSPECTIVE as of 2012-10-05
+  Signal: ✕ AVOID   Ratio B: 42.80x   Adj gap: +0.27  [MODESTLY UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2012-10-05; latest print Q2 2012 (Jul 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest revenue          $ 43.80  $43.80  $45.46    +0.00    +1.66
+    -10.6% revenue in FY11
+  Non-interest revenues         $ 27.04  $27.04  $28.06    +0.00    +1.02
+    -7.7% revenue in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 70.84  $70.84  $73.52    +0.00    +2.68
+  FY2012E = FY11 $78.353B × (1 − 9.6%: the Q2 2012 revenue growth (no Q3 2012 guide), YoY, applied to the year (no FY12 revenue guide)); split pro rata to FY11 revenue by component (net interest revenue, non-interest revenues; FY11 growth)
+  Q2 2012 (Jul 16): revenue $18.642B -9.6% YoY (-3.9% QoQ); cash-basis (non-accrual) loans -17.5% (loans +1.2%); operating expenses -6.2%;
+  provision 15.05% of revenue (-137.2bp); pre-tax margin 19.86% (-98.8bp); EPS $0.95 vs $1.07
+  Revenues: revenues, net of interest expense $18,642M vs $20,622M a year earlier, $19,406M the quarter before; provisions for credit losses and for benefits and claims $2,806M vs $3,387M; non-accrual loans $10,917M vs $13,233M a year earlier; loans $654,968M vs $647,500M; diluted EPS from continuing operations $0.95 vs $1.07, GAAP; diluted shares 3,015.0M; Tier 1 capital ratio 14.40%; operating expenses $12,134M vs $12,936M
+  Q3 2012: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for
+
+  FY2012E EPS check:  $70.840B × 18.7% pre-tax × (1−24.1%) ÷ 3.015B  =  $3.33  (FY2012E: no EPS guide in numbers, FY11's $3.59 stands)
+  FY2014E BEAR check: $70.840B × 18.7% ÷ 4.180B  =  $2.40  (scenario $0.06)
+  FY2014E BULL check: $73.520B × 19.1% ÷ 4.180B  =  $2.54  (scenario $2.34)
+  Every 1pp of pre-tax margin ≈ $0.178 EPS ≈ $2.23/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +0.0%     ≥4.0%     ≥8.0%    ≥22.0%     -9.6%  ⚠ BEAR  █░░░
+  Credit cost (provision/revenue)     +890.0bp  ≤410.0bp  ≤-60.0bp  ≤-410.0bp  -137.2bp  ▲ BULL  ███░
+  Expense growth less revenue          +45.0pp   ≤22.0pp   ≤-2.0pp  ≤-14.0pp    +3.4pp  ◦ BASE  ██░░
+  Nonperforming assets less loans     +107.0pp   ≤48.0pp  ≤-11.0pp  ≤-38.0pp   -18.7pp  ▲ BULL  ███░
+  Pre-tax margin change               -1250.0bp  ≥-660.0bp  ≥-70.0bp  ≥900.0bp   -98.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.23 / 4.00  (back-solved from $34.77 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.50  →  Gap +0.27  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenue -9.5%, provision 16.3% of revenue; Q2 provision 15.1% of revenue (-137bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.7x FY12E vs a 12.5x 10-yr ex-FY08 ex-FY09 median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 2012 revenue growth (no Q3 2012 guide) -9.6% vs a 6.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Tier 1 capital ratio 14.40%, cash-basis (non-accrual) loans $10.917B (-17.5% YoY) at the end of Q2 2012, dividend $0.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -9.6%     +0.0%   +9.6%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     -137.2bp  +890.0bp  +1027.2bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           +3.4pp   +45.0pp  +41.6pp  Operating expenses do not fall with r…
+  Nonperforming assets less loans      -18.7pp  +107.0pp  +125.7pp  Problem assets grow faster than the l…
+  Pre-tax margin change                -98.8bp  -1250.0bp  -1151.2bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$11.93  (model)  /  $0.53 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: revenue went from -1.6% (Q1 2012) to -9.6% YoY (Q2 2012), -3.9% on the quarter before;
+  the bear case needs credit costs (-137.2bp of revenue now) rising further
+  and nonperforming assets (-18.7pp against loans) outgrowing the loan book. A credit downturn shows up in non-accrual loans and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.59  (FY2012E: no EPS guide in numbers, FY11's $3.59 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2002 11.0x, 2003 9.6x, 2004 14.8x, 2005 11.7x, 2006 11.1x, 2007 55.3x, 2010 8.9x, 2011 6.4x, 2012 6.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $39.49/share
+  Current $34.77 vs Updated EPP $39.49:  -12%  ✓ BELOW panic floor — deep-value zone
+  Bear $0.53 vs Updated EPP $39.49:  -99%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 4.0      +13.6   BASE floor (vs -10 now)
+  Credit cost (provision/revenue)              410.0     +547.2   BASE floor (vs -137 now)
+  Expense growth less revenue                   22.0      +18.6   BASE floor (vs +3 now)
+  Nonperforming assets less loans               48.0      +66.7   BASE floor (vs -19 now)
+  Pre-tax margin change                       -660.0     -561.2   BASE floor (vs -99 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.59 × (1+0.0%)² = $3.59
+  At 12x P/E (conservative):  $43.08/share
+  + Cumul. dividends (2yr):  +$0.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $43.08  (▲8.31 from $34.77)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 9.7x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2014E EPS of $2.89,
+  i.e. -10.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $23.30  –  $38.40  (at 76th pct of range)
+  Annual dividend:      $0.04/share  (yield 0.1%)
+  Realized vol:         46% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.23
+  1-sigma range (1yr):  $18.91  –  $50.63  ($34.77 ± 46%)
+  2-sigma range (1yr):  $3.06  –  $66.48
+  ────────────────────────────────────────────────────────────
+  Bear $0.53 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +48% off its November
+  low (52 weeks) while revenue went from -1.6% (Q1 2012) to -9.6% YoY (Q2 2012), -3.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.06    8.8x  $   0.53    15.5%     14.2%    +1.3pp  EPS -86.9%/yr (worst year FY02-FY11 ex-FY08 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        1.89   12.5x  $  23.62    54.1%     49.5%    +4.6pp  EPS -27.3%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 median
+  BULL        2.34   15.2x  $  35.57    25.6%     30.5%    -5.0pp  EPS -19.2%/yr (FY02-FY11 ex-FY08 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.05   80.4x  $ 406.02     4.8%      5.8%    -0.9pp  EPS +18.6%/yr (best 2-yr run FY02-FY11 ex-FY08 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $41.56  /  Market EV: $46.05  /  Current: $34.77
+  Conservative EV (2yr, ④): $43.08 + $0.08 divs = $43.16 total value
+  Downside (→ Bear $0.53): 98.5%   Upside (→ Bull $35.57): 2.3%   Ratio B 42.80x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $34.77 the market needs $45.98 in two years —
+  above the BULL case. That is a market composite of 2.23 against a model
+  read of 2.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      42.80x     -12%    +0.27  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.22x     -12%    +0.90  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx     -12%    -0.72  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         18.30x     -12%    +0.29  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     -12%    +0.25  MODESTLY UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            42.80x     -12%    +0.57  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                42.80x     -31%    +0.27  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   42.80x     -12%    +0.34  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2012 print (the quarter ends in September) — revenue against the Q2 2012 revenue growth (no Q3 2012 guide): -9.6% YoY
+  (2) Credit costs — the provision took 15.1% of revenue in Q2 2012 (-137.2bp YoY): what must turn before earnings can
+  (3) A Q3 2012 revenue guide — none: Citigroup gives no company-wide revenue, EPS or margin outlook in any filing; net credit losses, reserve builds and write-downs are in each release
+  (4) Cash-basis (non-accrual) loans — -17.5% against loans +1.2% in Q2 2012 (-18.7pp): problem loans outgrowing the book would show here first
+  (5) Capital at 10x — dividend $0.01 a quarter: 'In the second quarter of 2011, Citigroup reinstated a quarterly dividend on its common stock of $0.01 per share.' (Q2 2011 10-Q, the first filing that states it as declared; the 8-K of 2011-03-21 gave it as an intention: 'Citi also announced that it intends to reinstate a quarterly dividend of $0.01 per common share in the second quarter of 2011, following the effective date of the reverse stock split.'); Tier 1 capital ratio 14.40% at the end of Q2 2012
+  ✕ AVOID  |  EPP floor $39.49  |  ADD below ~$20.08  |  TRIM above $35.57
+════════════════════════════════════════════════════════════════════════
+

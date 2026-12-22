@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HON  ·  Honeywell International Inc.  ·  $226.38  ·  RETROSPECTIVE as of 2024-12-06
+  Signal: ✕ AVOID   Ratio B: 9.24x   Adj gap: -1.63  [OVERVALUED]
+  Point-in-time: 24 sources, latest published 2024-12-06; latest print Q3 2024 (Oct 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    14.4  $  14.4  $  14.1      +0.0      -0.3
+    +15.2% revenues in FY23
+  Honeywell Building Techn  $     6.4  $   6.4  $   6.2      +0.0      -0.2
+    +0.5% revenues in FY23
+  Performance Materials an  $    12.1  $  12.1  $  11.9      +0.0      -0.2
+    +7.3% revenues in FY23
+  Safety and Productivity   $     5.8  $   5.8  $   5.7      +0.0      -0.1
+    -20.5% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    38.7  $  38.7  $  37.9      +0.0      -0.8
+  FY2024E = FY23 $36.66B × (1 + 5.6%: FY24 sales guide midpoint (Q3 2024 release)); split pro rata to FY23 segment net sales (FY2023 10-K segment note)
+  Q3 2024 (Oct 24): net sales $9.73B +5.6%; Aerospace +11.8%, Automation and Control Solutions +2.1%;
+  segment margin 23.60% (+4.0bp); pre-tax margin 18.75% (-260.0bp); EPS $2.16 vs $2.27
+  Activity: net sales $9,728M vs $9,212M a year earlier; Aerospace Technologies $3,912M vs $3,499M, Building Automation plus Industrial Automation $4,246M vs $4,160M (the automation successors of the realigned Automation and Control Solutions, Honeywell Building Technologies and Safety and Productivity Solutions, in the four segments of the 8-K of 2023-10-10: 'The new segmentation will take effect beginning first quarter 2024.'); total segment profit $2,296M vs $2,170M, income before taxes $1,824M vs $1,967M; cash and cash equivalents $10,644M at the quarter's end; EPS diluted $2.16 vs $2.27
+  FY24 guide (Q4 2023 release, Q1 2024 release, 8-K of 2024-06-03, Q2 2024 release, Q3 2024 release): EPS $9.23-9.33 (Q3 2024 release: the GAAP range of the release's reconciliation (the company's adjusted range, 'Adjusted Earnings Per Share3 | $10.05 - $10.25 | $10.15 - $10.25', also excludes the recurring amortization of acquired intangibles)); net sales $38.6-38.8B (+5.3-5.8% on FY23's $36.66B; Q3 2024 release); segment margin 23.4-23.5% (Q3 2024 release), a step of -5bp on FY23's 22.65% (the table's stated expansion, -10 to +0bp); Q3 2024 release: 'Earnings per share of common stock - diluted1 | 2.16 | 2.27 | 8.47 | $9.23 - $9.33' (sales: 'Sales | $39.1B - $39.7B | $38.6B - $38.8B'; segment margin: 'Segment Margin | 23.3% - 23.5% | 23.4% - 23.5%'; expansion: 'Expansion | Down 20 - Flat bps | Down 10 - Flat bps' (the guided step as the table states it, its segment margin being on a basis the vintage does not print))
+
+  FY2024E EPS check:  $38.7B × 19.5% pre-tax × (1−20.8%) ÷ 0.654B  =  $9.16  (FY2024E EPS, guide midpoint ($9.23-9.33, Q3 2024 release))
+  FY2026E BEAR check: $38.7B × 19.5% ÷ 0.629B  =  $9.52  (scenario $7.03)
+  FY2026E BULL check: $37.9B × 19.9% ÷ 0.629B  =  $9.52  (scenario $10.68)
+  Every 1pp of pre-tax margin ≈ $0.47 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace sales growth             -17.0%   ≥-8.0%    ≥1.0%   ≥18.0%    +11.8%  ▲ BULL  ███░
+  Automation & Control sales         -13.0%   ≥-3.0%    ≥7.0%   ≥21.0%     +2.1%  ◦ BASE  ██░░
+  Net sales growth                   -16.0%   ≥-6.0%    ≥5.0%   ≥13.0%     +5.6%  ▲ BULL  ███░
+  Segment margin change             -650.0bp  ≥-290.0bp  ≥70.0bp  ≥150.0bp    +4.0bp  ◦ BASE  ██░░
+  Guided segment margin step        -2280.0bp  ≥-1140.0bp  ≥10.0bp  ≥1130.0bp    -5.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $226 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.10  →  Adj composite 2.30  →  Gap -1.63  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net sales +3.4%, segment margin 22.65%; Q3 segment margin 23.60% (+4bp YoY), Aerospace sales +11.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 24.4x FY24E vs a 20.5x 10-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 sales guide +5.3-5.8% vs a 3.1% 9-yr median  (+0.24 × 20%  =  +0.048)
+    +  FY23 free cash flow $4.30B, dividend $4.32 a year, repurchases of common stock $3,715M in 2023 (FY2023 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aerospace sales growth              +11.8%    -17.0%  -28.8%  Flying hours, OE builds and defense b…
+  Automation & Control sales           +2.1%    -13.0%  -15.1%  Construction and industrial spending …
+  Net sales growth                     +5.6%    -16.0%  -21.6%  Autos, chemicals and aerospace turn t…
+  Segment margin change               +4.0bp  -650.0bp  -654.0bp  Volume falls faster than costs
+  Guided segment margin step          -5.0bp  -2280.0bp  -2275.0bp  Repositioning, asbestos and interest …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$149  (model)  /  $119 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: Net sales growth went from +4.7% (Q2 2024) to +5.6% (Q3 2024);
+  the bear case needs Aerospace (+11.8% now) and Automation and Control
+  (+2.1% now) to give way as well. Aerospace aftermarket, building controls and process automation carry the base;
+  specialty materials, UOP and warehouse automation swing with chemicals, refining and capex.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.28  (FY2024E EPS, guide midpoint ($9.23-9.33, Q3 2024 release))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2014 17.2x, 2015 15.0x, 2016 14.6x, 2017 16.2x, 2018 15.6x, 2019 15.9x, 2020 14.6x, 2021 24.2x, 2022 19.1x, 2023 19.2x, 2024 20.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $148/share
+  Current $226 vs Updated EPP $148:  +52%  ⚠ far above floor — large drawdown room
+  Bear $119 vs Updated EPP $148:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aerospace sales growth                      -8.0      -19.8   BASE floor (vs +12 now)
+  Automation & Control sales                  -3.0       -5.1   BASE floor (vs +2 now)
+  Net sales growth                            -6.0      -11.6   BASE floor (vs +6 now)
+  Segment margin change                     -290.0     -294.0   BASE floor (vs +4 now)
+  Guided segment margin step               -1140.0    -1135.0   BASE floor (vs -5 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.28 × (1+5.3%)² = $10.29
+  At 20x P/E (conservative):  $206/share
+  + Cumul. dividends (2yr):  +$8.90/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $206  (▼21 from $226)
+  Conservative total return:  -5% over 2yr  = -3%/yr
+
+  5.3% EPS growth is what is left once the premium multiple (24.4x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2026E EPS of $10.87,
+  i.e. 8.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $189.66  –  $242.77  (at 69th pct of range)
+  Annual dividend:      $4.32/share  (yield 1.9%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $187  –  $266  ($226 ± 18%)
+  2-sigma range (1yr):  $147  –  $306
+  ────────────────────────────────────────────────────────────
+  Bear $119 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A diversified industrial whose 10-K calls no business cyclical with a 0.6 beta: the stock is +19% off its April
+  low while Net sales growth went from +4.7% (Q2 2024) to +5.6% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.03  16.9x  $    119    12.0%      1.2%   +10.8pp  EPS -13.0%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       10.68  20.5x  $    219    42.0%      4.3%   +37.7pp  EPS +7.3%/yr (FY24 guide + margin + buyback); P/E at its 10-yr median
+  BULL       10.68  22.3x  $    238    38.7%     15.0%   +23.6pp  EPS +7.3%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.45  25.6x  $    293     7.3%     79.5%   -72.2pp  EPS +11.1%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $220  /  Market EV: $279  /  Current: $226
+  Conservative EV (2yr, ④): $206 + $8.90 divs = $215 total value
+  Downside (→ Bear $119): 47.4%   Upside (→ Bull $238): 5.1%   Ratio B 9.24x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $226 the market needs $299 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 2.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       9.24x     +52%    -1.63  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.15x     +52%    -1.02  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +52%    -1.63  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.61x     +52%    -1.46  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         24.11x     +52%    -1.50  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             9.24x     +52%    -1.33  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 9.24x     +28%    -1.53  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    9.24x     +52%    -1.31  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (late January) — the next read on Aerospace (+11.8% now) and Automation and Control (+2.1% now)
+  (2) Margins — segment +4.0bp and pre-tax -260.0bp in Q3 2024: volume, pricing and repositioning charges
+  (3) The FY24 EPS guide — $9.23-9.33 (Q3 2024 release)
+  (4) Repositioning and other charges — the gap between segment margin 23.60% and pre-tax margin 18.75% in Q3 2024: where repositioning, environmental and asbestos charges land
+  (5) Capital return at 24x — repurchases of common stock $3,715M in 2023 (FY2023 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $148  |  ADD below ~$186  |  TRIM above $238
+════════════════════════════════════════════════════════════════════════
+
