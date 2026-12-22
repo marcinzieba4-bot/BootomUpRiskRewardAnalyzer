@@ -4478,7 +4478,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- GILD notes start -->
   GILD (Gilead Sciences, Inc., Nasdaq: GILD, CIK 882095), the hundred-and-ninth ticker, sits in `staging/retrospective/GILD`
-  (2008-01-04 to 2021-12-31, 732 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, `gen_gild_2010.py`, `gen_gild_2014.py`.
+  (2008-01-04 to 2026-12-18, 991 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, `gen_gild_2010.py`, `gen_gild_2014.py`.
   EPS is the company's full-year figure for 2002-2006 (it excludes only one-offs; 2003 and 2006 are GAAP losses on acquired research), then
   GAAP from 2007, as its non-GAAP EPS then also removes stock compensation. 2001 is excluded (one-off gains), so history and window start
   with 2002. No filing gives an EPS guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency,
@@ -4496,6 +4496,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the midpoint is used, except Q2 2020's (`distorted`) and the loss ranges of Q3 2020 and 2021-01-11, when $4.22 stands. From Q2 2018 antiviral sales by region
   are added up from product lines. 89 CHEAP, 56 FAIR, 64 RICH; variants disagree on 147 dates. EV and CRYPTO are read as out of scope. Build a range in one
   `--weekly` call (yearly calls add partial-week dates). Next: the Q4 2021 release and the other 8-K of 2022-02-01; GENAI and GLP1 need readings.
+  2022-2026 (`gen_gild_2022.py`, the last range): 259 dates to 2026-12-18. FY2024 ($0.38, acquired research) is a third gap; FY2022 passes the one-off test by
+  $274M (10 classes). GAAP EPS ranges at their midpoint, except April to November 2024 (`distorted`: $4.50 stands) and May to October 2026 (a loss: $6.78
+  stands). Liver disease is one antiviral line from Q1 2024, and Livdelzi leaves it in Q1 2026. GENAI and GLP1 are read as out of scope. 10 CHEAP, 10 FAIR,
+  239 RICH, all RICH from 2024-03-01; no variant moves a date after 2024-04-19. Next: the Q4 2026 release, with its own one-off test.
   Details, sensitivities and judgement calls: retro/README.md, "GILD". FINDINGS.md and outcomes are hindsight only.
 <!-- GILD notes end -->
 
