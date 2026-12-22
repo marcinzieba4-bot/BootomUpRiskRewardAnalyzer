@@ -525,6 +525,182 @@
    "title": "Novo Nordisk A/S, Financial report for the period 1 January 2017 to 30 September 2017 (6-K, accession 0001171843-17-006523)",
    "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184317006523/f6k_110117.htm",
    "supports": "the Q3 2017 print and the 2017 outlook"
+  },
+  "NN66": {
+   "published": "2018-02-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2018-02-02 14:43 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2017 to 31 December 2017 (6-K, accession 0001171843-18-000838)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184318000838/f6k_020118.htm",
+   "supports": "the Q4 2017 print, the 2017 figures, the 2018 outlook, the total dividend of DKK 7.85"
+  },
+  "NN67": {
+   "published": "2018-02-08",
+   "release_time": "its 6-K accepted 2018-02-08 13:09 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2018-02-08 13:09 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2017 (6-K, accession 0001628280-18-001261)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828018001261/form6kar2017.htm",
+   "supports": "the FY2017 history vintage: the summary 2013-2017; the business and competition sentences"
+  },
+  "NN68": {
+   "published": "2018-05-02",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2018-05-02 12:45 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2018 to 31 March 2018 (6-K, accession 0001628280-18-005610)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828018005610/finalcaq12018upload.htm",
+   "supports": "the Q1 2018 print and the 2018 outlook"
+  },
+  "NN69": {
+   "published": "2018-08-08",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2018-08-08 13:06 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2018 to 30 June 2018 (6-K, accession 0001628280-18-010747)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828018010747/a6kfrontpageandcaq22018.htm",
+   "supports": "the Q2 2018 print and the 2018 outlook"
+  },
+  "NN70": {
+   "published": "2018-11-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2018-11-01 14:10 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2018 to 30 September 2018 (6-K, accession 0001628280-18-013244)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828018013244/caq32018.htm",
+   "supports": "the Q3 2018 print and the 2018 outlook"
+  },
+  "NN71": {
+   "published": "2019-02-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2019-02-01 13:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2018 to 31 December 2018 (6-K, accession 0001628280-19-000771)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828019000771/caq42018.htm",
+   "supports": "the Q4 2018 print, the 2018 figures, the 2019 outlook, the total dividend of DKK 8.15"
+  },
+  "NN72": {
+   "published": "2019-02-05",
+   "release_time": "its 6-K accepted 2019-02-04 18:53 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "filed": "6-K accepted 2019-02-04 18:53 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2018 (6-K, accession 0001628280-19-000870)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828019000870/nnar18ukonline.htm",
+   "supports": "the FY2018 history vintage: the summary 2014-2018; the business and competition sentences"
+  },
+  "NN73": {
+   "published": "2019-05-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2019-05-03 13:58 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2019 to 31 March 2019 (6-K, accession 0001628280-19-005746)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828019005746/caq12019.htm",
+   "supports": "the Q1 2019 print, the reversal of write-downs, the 2019 outlook"
+  },
+  "NN74": {
+   "published": "2019-08-09",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2019-08-09 12:22 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2019 to 30 June 2019 (6-K, accession 0001628280-19-010524)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828019010524/caq22019.htm",
+   "supports": "the Q2 2019 print and the 2019 outlook"
+  },
+  "NN75": {
+   "published": "2019-11-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2019-11-01 13:06 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2019 to 30 September 2019 (6-K, accession 0001628280-19-013014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828019013014/caq32019.htm",
+   "supports": "the Q3 2019 print and the 2019 outlook"
+  },
+  "NN76": {
+   "published": "2020-02-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2020-02-05 15:49 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2019 to 31 December 2019 (6-K, accession 0001628280-20-001025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020001025/caq42019.htm",
+   "supports": "the Q4 2019 print, the 2019 figures, the 2020 outlook, the total dividend of DKK 8.35"
+  },
+  "NN77": {
+   "published": "2020-02-05",
+   "release_time": "its 6-K accepted 2020-02-05 14:59 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2020-02-05 14:59 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2019 (6-K, accession 0001628280-20-001017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020001017/novonordiskannualreport2.htm",
+   "supports": "the FY2019 history vintage: the summary 2015-2019; the business and competition sentences"
+  },
+  "NN78": {
+   "published": "2020-05-06",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2020-05-06 13:16 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2020 to 31 March 2020 (6-K, accession 0001628280-20-006532)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020006532/caq12020.htm",
+   "supports": "the Q1 2020 print and the 2020 outlook"
+  },
+  "NN79": {
+   "published": "2020-08-06",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2020-08-06 18:21 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2020 to 30 June 2020 (6-K, accession 0001628280-20-011922)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020011922/caq22020.htm",
+   "supports": "the Q2 2020 print and the 2020 outlook"
+  },
+  "NN80": {
+   "published": "2020-10-09",
+   "release_time": "the announcement prints no time and calls investors for 08.30 CEST on 9 October 2020: counted from that day, before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2020-10-08 21:23 Copenhagen time",
+   "title": "Novo Nordisk A/S, Novo Nordisk raises sales and operating profit outlook for 2020 (6-K, accession 0001171843-20-006970)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184320006970/f6k_100820.htm",
+   "supports": "the 2020 outlook raised between two announcements"
+  },
+  "NN81": {
+   "published": "2020-10-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2020-10-30 14:00 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2020 to 30 September 2020 (6-K, accession 0001628280-20-015134)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020015134/caq32020.htm",
+   "supports": "the Q3 2020 print and the 2020 outlook"
+  },
+  "NN82": {
+   "published": "2021-02-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2021-02-03 12:35 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2020 to 31 December 2020 (6-K, accession 0001628280-21-001337)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828021001337/caq42020.htm",
+   "supports": "the Q4 2020 print, the 2020 figures, the 2021 outlook, the total dividend of DKK 9.10"
+  },
+  "NN83": {
+   "published": "2021-02-04",
+   "release_time": "its 6-K accepted 2021-02-03 20:01 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "filed": "6-K accepted 2021-02-03 20:01 Copenhagen time",
+   "title": "Novo Nordisk A/S, Annual Report 2020 (6-K, accession 0001628280-21-001358)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828021001358/nvo-20201231.htm",
+   "supports": "the FY2020 history vintage: the summary 2016-2020; the business and competition sentences"
+  },
+  "NN84": {
+   "published": "2021-05-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2021-05-05 12:36 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2021 to 31 March 2021 (6-K, accession 0001628280-21-008956)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828021008956/caq12021.htm",
+   "supports": "the Q1 2021 print and the 2021 outlook"
+  },
+  "NN85": {
+   "published": "2021-08-05",
+   "release_time": "the announcement's earnings call is at 19.00 CEST on 4 August 2021, after the 17:00 Copenhagen close: counted from the next trading day",
+   "filed": "6-K accepted 2021-08-04 18:36 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2021 to 30 June 2021 (6-K, accession 0001628280-21-015488)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828021015488/caq22021.htm",
+   "supports": "the Q2 2021 print and the 2021 outlook"
+  },
+  "NN86": {
+   "published": "2021-10-29",
+   "release_time": "its 6-K accepted 2021-10-29 15:41 Copenhagen time, before the 17:00 close",
+   "filed": "6-K accepted 2021-10-29 15:41 Copenhagen time",
+   "title": "Novo Nordisk A/S, Novo Nordisk raises sales and operating profit outlook for 2021 (6-K, accession 0001171843-21-007309)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184321007309/f6k_102921.htm",
+   "supports": "the 2021 outlook raised between two announcements"
+  },
+  "NN87": {
+   "published": "2021-11-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "filed": "6-K accepted 2021-11-03 12:12 Copenhagen time",
+   "title": "Novo Nordisk A/S, Financial report for the period 1 January 2021 to 30 September 2021 (6-K, accession 0001628280-21-021307)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828021021307/caq32021.htm",
+   "supports": "the Q3 2021 print and the 2021 outlook"
   }
  },
  "history_vintages": [
@@ -1844,6 +2020,511 @@
     "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2016 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, managed care and other customers'",
     "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2016 does not name them",
     "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('shifting to renewable energy', the Annual Report 2016)"
+   }
+  },
+  {
+   "published": "2018-02-08",
+   "source": "NN67",
+   "sources": [
+    "NN41",
+    "NN47",
+    "NN52",
+    "NN57",
+    "NN62",
+    "NN67",
+    "NN56",
+    "NN31",
+    "NN36"
+   ],
+   "fy_label": "FY17",
+   "eps_normalized": {
+    "2008": 15.54,
+    "2009": 3.56,
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07,
+    "2015": 12.58,
+    "2016": 14.96,
+    "2017": 15.39
+   },
+   "eps_published": {
+    "2008": "2013-02-06",
+    "2009": "2014-02-05",
+    "2010": "2015-02-05",
+    "2011": "2016-02-10",
+    "2012": "2017-02-09",
+    "2013": "2018-02-08",
+    "2014": "2018-02-08",
+    "2015": "2016-02-03",
+    "2016": "2018-02-08",
+    "2017": "2018-02-08"
+   },
+   "eps_source": {
+    "2008": "NN41",
+    "2009": "NN47",
+    "2010": "NN52",
+    "2011": "NN57",
+    "2012": "NN62",
+    "2013": "NN67",
+    "2014": "NN67",
+    "2015": "NN56",
+    "2016": "NN67",
+    "2017": "NN67"
+   },
+   "revenue_dkk_b": {
+    "2008": 45.553,
+    "2009": 51.078,
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806,
+    "2015": 107.927,
+    "2016": 111.78,
+    "2017": 111.696
+   },
+   "diluted_shares_m": {
+    "2008": 620.727,
+    "2009": 604.323,
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218,
+    "2015": 2577.698,
+    "2016": 2534.729,
+    "2017": 2478.093
+   },
+   "shares_published": {
+    "2008": "2011-02-14",
+    "2009": "2012-02-09",
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2016-02-10",
+    "2014": "2017-02-09",
+    "2015": "2018-02-08",
+    "2016": "2018-02-08",
+    "2017": "2018-02-08"
+   },
+   "net_profit_m": {
+    "2008": 9645.0,
+    "2009": 10768.0,
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0,
+    "2015": 34860.0,
+    "2016": 37925.0,
+    "2017": 38130.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS); 2015 is DKK 12.58, without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52)",
+   "prev_fy_op_margin": 43.84,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 43.58,
+   "tax_rate": 0.2167,
+   "prev_fy_sales_growth": -0.1,
+   "groups": [
+    [
+     "Diabetes care & obesity",
+     92.877,
+     4.4
+    ],
+    [
+     "Biopharmaceuticals",
+     18.819,
+     -17.6
+    ]
+   ],
+   "why": "the Annual Report 2017: 'Novo Nordisk is the world leader in diabetes care with a global value market share of 27%.'; 'The launch of biosimilar products in the insulin segment, combined with stronger buyers’ power and lower willingness to pay for innovation, makes for a challenging business environment.'; diabetes care and obesity 83% of 2017 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2017 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2017 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, Managed Care and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2017 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('based on renewable energy', the Annual Report 2017)"
+   }
+  },
+  {
+   "published": "2019-02-05",
+   "source": "NN72",
+   "sources": [
+    "NN47",
+    "NN52",
+    "NN57",
+    "NN62",
+    "NN67",
+    "NN72",
+    "NN56",
+    "NN36",
+    "NN41"
+   ],
+   "fy_label": "FY18",
+   "eps_normalized": {
+    "2009": 3.56,
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07,
+    "2015": 12.58,
+    "2016": 14.96,
+    "2017": 15.39,
+    "2018": 15.93
+   },
+   "eps_published": {
+    "2009": "2014-02-05",
+    "2010": "2015-02-05",
+    "2011": "2016-02-10",
+    "2012": "2017-02-09",
+    "2013": "2018-02-08",
+    "2014": "2019-02-05",
+    "2015": "2016-02-03",
+    "2016": "2019-02-05",
+    "2017": "2019-02-05",
+    "2018": "2019-02-05"
+   },
+   "eps_source": {
+    "2009": "NN47",
+    "2010": "NN52",
+    "2011": "NN57",
+    "2012": "NN62",
+    "2013": "NN67",
+    "2014": "NN72",
+    "2015": "NN56",
+    "2016": "NN72",
+    "2017": "NN72",
+    "2018": "NN72"
+   },
+   "revenue_dkk_b": {
+    "2009": 51.078,
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806,
+    "2015": 107.927,
+    "2016": 111.78,
+    "2017": 111.696,
+    "2018": 111.831
+   },
+   "diluted_shares_m": {
+    "2009": 604.323,
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218,
+    "2015": 2577.698,
+    "2016": 2534.729,
+    "2017": 2478.093,
+    "2018": 2424.417
+   },
+   "shares_published": {
+    "2009": "2012-02-09",
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2016-02-10",
+    "2014": "2017-02-09",
+    "2015": "2018-02-08",
+    "2016": "2019-02-05",
+    "2017": "2019-02-05",
+    "2018": "2019-02-05"
+   },
+   "net_profit_m": {
+    "2009": 10768.0,
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0,
+    "2015": 34860.0,
+    "2016": 37925.0,
+    "2017": 38130.0,
+    "2018": 38628.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS); 2015 is DKK 12.58, without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52)",
+   "prev_fy_op_margin": 42.25,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 42.58,
+   "tax_rate": 0.1887,
+   "prev_fy_sales_growth": 0.1,
+   "groups": [
+    [
+     "Diabetes & obesity",
+     93.904,
+     1.1
+    ],
+    [
+     "Biopharmaceuticals",
+     17.927,
+     -4.7
+    ]
+   ],
+   "why": "the Annual Report 2018: 'Novo Nordisk is the world leader in diabetes care with a global value market share of 27.9%'; 'a US healthcare environment in which competitive pricing pressure and product discounting are growing trends'; diabetes and obesity 84% of 2018 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2018 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2018 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies, Managed Care and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2018 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('shifting to renewable energy', the Annual Report 2018)",
+    "EV": "is read as out of scope: its registered scope is car makers, their suppliers and fuel retail, and the Annual Report 2018 names electric cars only for the company's own car policy, which 'encourages shifting to hybrid and electric cars'"
+   }
+  },
+  {
+   "published": "2020-02-05",
+   "source": "NN77",
+   "sources": [
+    "NN52",
+    "NN57",
+    "NN62",
+    "NN67",
+    "NN72",
+    "NN56",
+    "NN77",
+    "NN41",
+    "NN47"
+   ],
+   "fy_label": "FY19",
+   "eps_normalized": {
+    "2010": 4.92,
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07,
+    "2015": 12.58,
+    "2016": 14.96,
+    "2017": 15.39,
+    "2018": 15.93,
+    "2019": 16.38
+   },
+   "eps_published": {
+    "2010": "2015-02-05",
+    "2011": "2016-02-10",
+    "2012": "2017-02-09",
+    "2013": "2018-02-08",
+    "2014": "2019-02-05",
+    "2015": "2016-02-03",
+    "2016": "2020-02-05",
+    "2017": "2020-02-05",
+    "2018": "2020-02-05",
+    "2019": "2020-02-05"
+   },
+   "eps_source": {
+    "2010": "NN52",
+    "2011": "NN57",
+    "2012": "NN62",
+    "2013": "NN67",
+    "2014": "NN72",
+    "2015": "NN56",
+    "2016": "NN77",
+    "2017": "NN77",
+    "2018": "NN77",
+    "2019": "NN77"
+   },
+   "revenue_dkk_b": {
+    "2010": 60.776,
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806,
+    "2015": 107.927,
+    "2016": 111.78,
+    "2017": 111.696,
+    "2018": 111.831,
+    "2019": 122.021
+   },
+   "diluted_shares_m": {
+    "2010": 585.477,
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218,
+    "2015": 2577.698,
+    "2016": 2534.729,
+    "2017": 2478.093,
+    "2018": 2424.417,
+    "2019": 2378.658
+   },
+   "shares_published": {
+    "2010": "2013-02-06",
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2016-02-10",
+    "2014": "2017-02-09",
+    "2015": "2018-02-08",
+    "2016": "2019-02-05",
+    "2017": "2020-02-05",
+    "2018": "2020-02-05",
+    "2019": "2020-02-05"
+   },
+   "net_profit_m": {
+    "2010": 14403.0,
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0,
+    "2015": 34860.0,
+    "2016": 37925.0,
+    "2017": 38130.0,
+    "2018": 38628.0,
+    "2019": 38951.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS); 2015 is DKK 12.58, without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52)",
+   "prev_fy_op_margin": 43.01,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 39.79,
+   "tax_rate": 0.1978,
+   "prev_fy_sales_growth": 9.1,
+   "groups": [
+    [
+     "Diabetes & Obesity care",
+     102.84,
+     9.5
+    ],
+    [
+     "Biopharm",
+     19.181,
+     7.0
+    ]
+   ],
+   "why": "the Annual Report 2019: 'Novo Nordisk has improved its global diabetes value market share over the last 12 months from 27.8% to 28.6%'; 'a US healthcare environment in which competitive pricing pressure and product discounting are growing trends'; Diabetes and Obesity care 84% of 2019 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2019 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2019 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2019 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('only renewable power', the Annual Report 2019)",
+    "EV": "is read as out of scope: its registered scope is car makers, their suppliers and fuel retail, and the Annual Report 2019 names electric vehicles only for the company's own fleet ('hybrid and electric vehicles')",
+    "CRYPTO": "is read as out of scope: its registered scope is payments networks, banks, exchanges and remittance, no medicine maker, and the Annual Report 2019 contains neither 'crypto' nor 'blockchain'"
+   }
+  },
+  {
+   "published": "2021-02-04",
+   "source": "NN83",
+   "sources": [
+    "NN57",
+    "NN62",
+    "NN67",
+    "NN72",
+    "NN56",
+    "NN83",
+    "NN47",
+    "NN52",
+    "NN77"
+   ],
+   "fy_label": "FY20",
+   "eps_normalized": {
+    "2011": 6.0,
+    "2012": 7.77,
+    "2013": 9.35,
+    "2014": 10.07,
+    "2015": 12.58,
+    "2016": 14.96,
+    "2017": 15.39,
+    "2018": 15.93,
+    "2019": 16.38,
+    "2020": 18.01
+   },
+   "eps_published": {
+    "2011": "2016-02-10",
+    "2012": "2017-02-09",
+    "2013": "2018-02-08",
+    "2014": "2019-02-05",
+    "2015": "2016-02-03",
+    "2016": "2021-02-04",
+    "2017": "2021-02-04",
+    "2018": "2021-02-04",
+    "2019": "2021-02-04",
+    "2020": "2021-02-04"
+   },
+   "eps_source": {
+    "2011": "NN57",
+    "2012": "NN62",
+    "2013": "NN67",
+    "2014": "NN72",
+    "2015": "NN56",
+    "2016": "NN83",
+    "2017": "NN83",
+    "2018": "NN83",
+    "2019": "NN83",
+    "2020": "NN83"
+   },
+   "revenue_dkk_b": {
+    "2011": 66.346,
+    "2012": 78.026,
+    "2013": 83.572,
+    "2014": 88.806,
+    "2015": 107.927,
+    "2016": 111.78,
+    "2017": 111.696,
+    "2018": 111.831,
+    "2019": 122.021,
+    "2020": 126.946
+   },
+   "diluted_shares_m": {
+    "2011": 2850.66,
+    "2012": 2758.34,
+    "2013": 2693.625,
+    "2014": 2630.218,
+    "2015": 2577.698,
+    "2016": 2534.729,
+    "2017": 2478.093,
+    "2018": 2424.4,
+    "2019": 2378.7,
+    "2020": 2340.0
+   },
+   "shares_published": {
+    "2011": "2014-02-05",
+    "2012": "2015-02-05",
+    "2013": "2016-02-10",
+    "2014": "2017-02-09",
+    "2015": "2018-02-08",
+    "2016": "2019-02-05",
+    "2017": "2020-02-05",
+    "2018": "2021-02-04",
+    "2019": "2021-02-04",
+    "2020": "2021-02-04"
+   },
+   "net_profit_m": {
+    "2011": 17097.0,
+    "2012": 21432.0,
+    "2013": 25184.0,
+    "2014": 26481.0,
+    "2015": 34860.0,
+    "2016": 37925.0,
+    "2017": 38130.0,
+    "2018": 38628.0,
+    "2019": 38951.0,
+    "2020": 42138.0
+   },
+   "eps_basis": "diluted earnings per share as reported, each year from the latest annual report that covers it (all under IFRS); 2015 is DKK 12.58, without the gain on the partial divestment of NNIT, as the company publishes it (reported DKK 13.52)",
+   "prev_fy_op_margin": 42.64,
+   "op_margin_note": "as reported",
+   "check_pretax_margin": 41.85,
+   "tax_rate": 0.2069,
+   "prev_fy_sales_growth": 4.0,
+   "groups": [
+    [
+     "Diabetes & Obesity care",
+     108.02,
+     5.0
+    ],
+    [
+     "Biopharm",
+     18.926,
+     -1.3
+    ]
+   ],
+   "why": "the Annual Report 2020: 'Novo Nordisk has improved the global diabetes value market share over the last 12 months from 28.6% to 29.3%, driven by market share gains in both International Operations and North America Operations.'; 'a US healthcare environment in which competitive pricing pressure and product discounting are growing trends'; Diabetes and Obesity care 85% of 2020 sales",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: its registered scope names no health care business, and no Novo Nordisk annual report of FY2009-FY2020 contains the word cloud",
+    "ECOMMERCE": "is read as out of scope: its registered scope is physical retail, the Annual Report 2020 contains neither 'e-commerce' nor 'Amazon', and the company's customers are 'government agencies, wholesalers, retail pharmacies and other customers'",
+    "STREAMING": "is read as out of scope: its registered scope is television networks and pay-TV, no medicine maker, and the Annual Report 2020 does not name them",
+    "ENERGY_TRANSITION": "is read as out of scope: its registered scope is fossil fuel reserves and refining, and energy is only an input here ('using 100% renewable power across global production', the Annual Report 2020)",
+    "EV": "is read as out of scope: its registered scope is car makers, their suppliers and fuel retail, and the Annual Report 2020 names no electric vehicle",
+    "CRYPTO": "is read as out of scope: its registered scope is payments networks, banks, exchanges and remittance, no medicine maker, and the Annual Report 2020 contains neither 'crypto' nor 'blockchain'"
    }
   }
  ],
@@ -3595,6 +4276,694 @@
    "op_note": "operating profit as reported",
    "next_print": "Q4 results: Financial Statement for 2017, 1 February 2018",
    "dc_name": "Diabetes and obesity care"
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-02-01",
+   "source": "NN66",
+   "release": "2018-02-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27992.0,
+    "gp_m": 23292.0,
+    "op_m": 10047.0,
+    "opx_m": 10047.0,
+    "pbt_m": 10571.0,
+    "np_m": 8253.0,
+    "dc_m": 23143.0,
+    "bio_m": 4849.0,
+    "sales_prior_m": 29572.0,
+    "gp_prior_m": 24654.0,
+    "op_prior_m": 11206.0,
+    "opx_prior_m": 11206.0,
+    "pbt_prior_m": 10942.0,
+    "np_prior_m": 8699.0,
+    "dc_prior_m": 23827.0,
+    "bio_prior_m": 5745.0,
+    "eps_q": 3.36,
+    "eps_q_prior": 3.46
+   },
+   "sales_b": 27.992,
+   "sales_pct": -5.3,
+   "dc_pct": -2.9,
+   "bio_pct": -15.6,
+   "gross_margin": 83.21,
+   "gross_margin_bp": -16.0,
+   "op_margin": 35.89,
+   "op_margin_bp": -200.2,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial Statement for the first three months of 2018, 2 May 2018",
+   "dc_name": "Diabetes care and obesity",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 15.39,
+    "revenue_dkk_b": 111.696,
+    "diluted_shares_m": 2477.4,
+    "sales_growth": -0.1,
+    "net_profit_m": 38130.0,
+    "normalization_note": "diluted EPS DKK 15.39 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-05-02",
+   "source": "NN68",
+   "release": "2018-05-02",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 26930.0,
+    "gp_m": 22733.0,
+    "op_m": 12448.0,
+    "opx_m": 12448.0,
+    "pbt_m": 13609.0,
+    "np_m": 10751.0,
+    "dc_m": 22608.0,
+    "bio_m": 4322.0,
+    "sales_prior_m": 28452.0,
+    "gp_prior_m": 24201.0,
+    "op_prior_m": 13490.0,
+    "opx_prior_m": 13490.0,
+    "pbt_prior_m": 13004.0,
+    "np_prior_m": 10156.0,
+    "dc_prior_m": 23761.0,
+    "bio_prior_m": 4691.0,
+    "eps_q": 4.4,
+    "eps_q_prior": 4.06
+   },
+   "sales_b": 26.93,
+   "sales_pct": -5.3,
+   "dc_pct": -4.9,
+   "bio_pct": -7.9,
+   "gross_margin": 84.42,
+   "gross_margin_bp": -64.4,
+   "op_margin": 46.22,
+   "op_margin_bp": -119.0,
+   "op_note": "operating profit as reported",
+   "next_print": "Q2 results: Financial statement for first six months of 2018, 8 August 2018",
+   "dc_name": "Diabetes care and obesity"
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-08-08",
+   "source": "NN69",
+   "release": "2018-08-08",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27407.0,
+    "gp_m": 23055.0,
+    "op_m": 12204.0,
+    "opx_m": 12204.0,
+    "pbt_m": 12498.0,
+    "np_m": 10343.0,
+    "dc_m": 23033.0,
+    "bio_m": 4374.0,
+    "sales_prior_m": 28638.0,
+    "gp_prior_m": 24229.0,
+    "op_prior_m": 13386.0,
+    "opx_prior_m": 13386.0,
+    "pbt_prior_m": 12643.0,
+    "np_prior_m": 9951.0,
+    "dc_prior_m": 23770.0,
+    "bio_prior_m": 4868.0,
+    "eps_q": 4.26,
+    "eps_q_prior": 4.01
+   },
+   "sales_b": 27.407,
+   "sales_pct": -4.3,
+   "dc_pct": -3.1,
+   "bio_pct": -10.1,
+   "gross_margin": 84.12,
+   "gross_margin_bp": -48.4,
+   "op_margin": 44.53,
+   "op_margin_bp": -221.3,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial statement for first nine months of 2018, 1 November 2018",
+   "dc_name": "Diabetes care and obesity"
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-11-01",
+   "source": "NN70",
+   "release": "2018-11-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 27762.0,
+    "gp_m": 23347.0,
+    "op_m": 11813.0,
+    "opx_m": 11813.0,
+    "pbt_m": 11138.0,
+    "np_m": 9037.0,
+    "dc_m": 23366.0,
+    "bio_m": 4396.0,
+    "sales_prior_m": 26614.0,
+    "gp_prior_m": 22342.0,
+    "op_prior_m": 12044.0,
+    "opx_prior_m": 12044.0,
+    "pbt_prior_m": 12462.0,
+    "np_prior_m": 9770.0,
+    "dc_prior_m": 22203.0,
+    "bio_prior_m": 4411.0,
+    "eps_q": 3.74,
+    "eps_q_prior": 3.96
+   },
+   "sales_b": 27.762,
+   "sales_pct": 4.3,
+   "dc_pct": 5.2,
+   "bio_pct": -0.3,
+   "gross_margin": 84.1,
+   "gross_margin_bp": 14.9,
+   "op_margin": 42.55,
+   "op_margin_bp": -270.3,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial statement for 2018, 1 February 2019",
+   "dc_name": "Diabetes care and obesity"
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-02-01",
+   "source": "NN71",
+   "release": "2019-02-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 29732.0,
+    "gp_m": 25079.0,
+    "op_m": 10783.0,
+    "opx_m": 10783.0,
+    "pbt_m": 10370.0,
+    "np_m": 8497.0,
+    "dc_m": 24897.0,
+    "bio_m": 4835.0,
+    "sales_prior_m": 27992.0,
+    "gp_prior_m": 23292.0,
+    "op_prior_m": 10047.0,
+    "opx_prior_m": 10047.0,
+    "pbt_prior_m": 10571.0,
+    "np_prior_m": 8253.0,
+    "dc_prior_m": 23143.0,
+    "bio_prior_m": 4849.0,
+    "eps_q": 3.53,
+    "eps_q_prior": 3.36
+   },
+   "sales_b": 29.732,
+   "sales_pct": 6.2,
+   "dc_pct": 7.6,
+   "bio_pct": -0.3,
+   "gross_margin": 84.35,
+   "gross_margin_bp": 114.1,
+   "op_margin": 36.27,
+   "op_margin_bp": 37.5,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial statement for the first three months of 2019, 3 May 2019",
+   "dc_name": "Diabetes and obesity",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 15.93,
+    "revenue_dkk_b": 111.831,
+    "diluted_shares_m": 2424.6,
+    "sales_growth": 0.1,
+    "net_profit_m": 38628.0,
+    "normalization_note": "diluted EPS DKK 15.93 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-05-03",
+   "source": "NN73",
+   "release": "2019-05-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 29291.0,
+    "gp_m": 24559.0,
+    "op_m": 14239.0,
+    "opx_m": 13729.0,
+    "pbt_m": 13222.0,
+    "np_m": 10445.0,
+    "dc_m": 24818.0,
+    "bio_m": 4473.0,
+    "sales_prior_m": 26930.0,
+    "gp_prior_m": 22733.0,
+    "op_prior_m": 12448.0,
+    "opx_prior_m": 12448.0,
+    "pbt_prior_m": 13609.0,
+    "np_prior_m": 10751.0,
+    "dc_prior_m": 22608.0,
+    "bio_prior_m": 4322.0,
+    "eps_q": 4.36,
+    "eps_q_prior": 4.4
+   },
+   "sales_b": 29.291,
+   "sales_pct": 8.8,
+   "dc_pct": 9.8,
+   "bio_pct": 3.5,
+   "gross_margin": 83.84,
+   "gross_margin_bp": -57.0,
+   "op_margin": 46.87,
+   "op_margin_bp": 64.8,
+   "op_note": "operating profit without the DKK 510M reversal of write-downs on prelaunch inventory, which the announcement adjusts for (reported: DKK 14,239M vs DKK 12,448M),",
+   "next_print": "Q2 results: Financial statement for the first six months of 2019, 9 August 2019",
+   "dc_name": "Diabetes and obesity"
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-08-09",
+   "source": "NN74",
+   "release": "2019-08-09",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 30036.0,
+    "gp_m": 25187.0,
+    "op_m": 13452.0,
+    "opx_m": 13452.0,
+    "pbt_m": 12145.0,
+    "np_m": 9595.0,
+    "dc_m": 25236.0,
+    "bio_m": 4800.0,
+    "sales_prior_m": 27407.0,
+    "gp_prior_m": 23055.0,
+    "op_prior_m": 12204.0,
+    "opx_prior_m": 12204.0,
+    "pbt_prior_m": 12498.0,
+    "np_prior_m": 10343.0,
+    "dc_prior_m": 23033.0,
+    "bio_prior_m": 4374.0,
+    "eps_q": 4.03,
+    "eps_q_prior": 4.26
+   },
+   "sales_b": 30.036,
+   "sales_pct": 9.6,
+   "dc_pct": 9.6,
+   "bio_pct": 9.7,
+   "gross_margin": 83.86,
+   "gross_margin_bp": -26.5,
+   "op_margin": 44.79,
+   "op_margin_bp": 25.7,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial statement for the first nine months of 2019, 1 November 2019",
+   "dc_name": "Diabetes and obesity"
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-11-01",
+   "source": "NN75",
+   "release": "2019-11-01",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 30277.0,
+    "gp_m": 25202.0,
+    "op_m": 12919.0,
+    "opx_m": 12919.0,
+    "pbt_m": 12107.0,
+    "np_m": 10194.0,
+    "dc_m": 25456.0,
+    "bio_m": 4821.0,
+    "sales_prior_m": 27762.0,
+    "gp_prior_m": 23347.0,
+    "op_prior_m": 11813.0,
+    "opx_prior_m": 11813.0,
+    "pbt_prior_m": 11138.0,
+    "np_prior_m": 9037.0,
+    "dc_prior_m": 23366.0,
+    "bio_prior_m": 4396.0,
+    "eps_q": 4.29,
+    "eps_q_prior": 3.74
+   },
+   "sales_b": 30.277,
+   "sales_pct": 9.1,
+   "dc_pct": 8.9,
+   "bio_pct": 9.7,
+   "gross_margin": 83.24,
+   "gross_margin_bp": -85.9,
+   "op_margin": 42.67,
+   "op_margin_bp": 11.8,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial statement for 2019, 5 February 2020",
+   "dc_name": "Diabetes and obesity"
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-02-05",
+   "source": "NN76",
+   "release": "2020-02-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 32417.0,
+    "gp_m": 26985.0,
+    "op_m": 11873.0,
+    "opx_m": 11873.0,
+    "pbt_m": 11079.0,
+    "np_m": 8717.0,
+    "dc_m": 27330.0,
+    "bio_m": 5087.0,
+    "sales_prior_m": 29732.0,
+    "gp_prior_m": 25079.0,
+    "op_prior_m": 10783.0,
+    "opx_prior_m": 10783.0,
+    "pbt_prior_m": 10370.0,
+    "np_prior_m": 8497.0,
+    "dc_prior_m": 24897.0,
+    "bio_prior_m": 4835.0,
+    "eps_q": 3.7,
+    "eps_q_prior": 3.53
+   },
+   "sales_b": 32.417,
+   "sales_pct": 9.0,
+   "dc_pct": 9.8,
+   "bio_pct": 5.2,
+   "gross_margin": 83.24,
+   "gross_margin_bp": -110.7,
+   "op_margin": 36.63,
+   "op_margin_bp": 35.9,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial statement for the first three months of 2020, 6 May 2020",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 16.38,
+    "revenue_dkk_b": 122.021,
+    "diluted_shares_m": 2378.7,
+    "sales_growth": 9.1,
+    "net_profit_m": 38951.0,
+    "normalization_note": "diluted EPS DKK 16.38 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-05-06",
+   "source": "NN78",
+   "release": "2020-05-06",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 33875.0,
+    "gp_m": 28489.0,
+    "op_m": 16302.0,
+    "opx_m": 16302.0,
+    "pbt_m": 15021.0,
+    "np_m": 11897.0,
+    "dc_m": 28591.0,
+    "bio_m": 5284.0,
+    "sales_prior_m": 29291.0,
+    "gp_prior_m": 24559.0,
+    "op_prior_m": 14239.0,
+    "opx_prior_m": 14239.0,
+    "pbt_prior_m": 13222.0,
+    "np_prior_m": 10445.0,
+    "dc_prior_m": 24818.0,
+    "bio_prior_m": 4473.0,
+    "eps_q": 5.05,
+    "eps_q_prior": 4.36
+   },
+   "sales_b": 33.875,
+   "sales_pct": 15.6,
+   "dc_pct": 15.2,
+   "bio_pct": 18.1,
+   "gross_margin": 84.1,
+   "gross_margin_bp": 25.6,
+   "op_margin": 48.12,
+   "op_margin_bp": -48.8,
+   "op_note": "operating profit as reported",
+   "next_print": "Q2 results: Financial statement for the first six months of 2020, 6 August 2020",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm"
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-08-06",
+   "source": "NN79",
+   "release": "2020-08-06",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 30006.0,
+    "gp_m": 25234.0,
+    "op_m": 13838.0,
+    "opx_m": 13838.0,
+    "pbt_m": 13416.0,
+    "np_m": 10625.0,
+    "dc_m": 25316.0,
+    "bio_m": 4690.0,
+    "sales_prior_m": 30036.0,
+    "gp_prior_m": 25187.0,
+    "op_prior_m": 13452.0,
+    "opx_prior_m": 13452.0,
+    "pbt_prior_m": 12145.0,
+    "np_prior_m": 9595.0,
+    "dc_prior_m": 25236.0,
+    "bio_prior_m": 4800.0,
+    "eps_q": 4.53,
+    "eps_q_prior": 4.03
+   },
+   "sales_b": 30.006,
+   "sales_pct": -0.1,
+   "dc_pct": 0.3,
+   "bio_pct": -2.3,
+   "gross_margin": 84.1,
+   "gross_margin_bp": 24.0,
+   "op_margin": 46.12,
+   "op_margin_bp": 133.1,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial statement for the first nine months of 2020, 30 October 2020",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm"
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-10-30",
+   "source": "NN81",
+   "release": "2020-10-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 30927.0,
+    "gp_m": 25772.0,
+    "op_m": 12808.0,
+    "opx_m": 12808.0,
+    "pbt_m": 12691.0,
+    "np_m": 10298.0,
+    "dc_m": 26346.0,
+    "bio_m": 4581.0,
+    "sales_prior_m": 30277.0,
+    "gp_prior_m": 25202.0,
+    "op_prior_m": 12919.0,
+    "opx_prior_m": 12919.0,
+    "pbt_prior_m": 12107.0,
+    "np_prior_m": 10194.0,
+    "dc_prior_m": 25456.0,
+    "bio_prior_m": 4821.0,
+    "eps_q": 4.42,
+    "eps_q_prior": 4.29
+   },
+   "sales_b": 30.927,
+   "sales_pct": 2.1,
+   "dc_pct": 3.5,
+   "bio_pct": -5.0,
+   "gross_margin": 83.33,
+   "gross_margin_bp": 9.4,
+   "op_margin": 41.41,
+   "op_margin_bp": -125.6,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial statement for 2020, 3 February 2021",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm"
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-03",
+   "source": "NN82",
+   "release": "2021-02-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 32138.0,
+    "gp_m": 26519.0,
+    "op_m": 11178.0,
+    "opx_m": 11178.0,
+    "pbt_m": 12002.0,
+    "np_m": 9318.0,
+    "dc_m": 27767.0,
+    "bio_m": 4371.0,
+    "sales_prior_m": 32417.0,
+    "gp_prior_m": 26985.0,
+    "op_prior_m": 11873.0,
+    "opx_prior_m": 11873.0,
+    "pbt_prior_m": 11079.0,
+    "np_prior_m": 8717.0,
+    "dc_prior_m": 27330.0,
+    "bio_prior_m": 5087.0,
+    "eps_q": 4.01,
+    "eps_q_prior": 3.7
+   },
+   "sales_b": 32.138,
+   "sales_pct": -0.9,
+   "dc_pct": 1.6,
+   "bio_pct": -14.1,
+   "gross_margin": 82.52,
+   "gross_margin_bp": -72.7,
+   "op_margin": 34.78,
+   "op_margin_bp": -184.5,
+   "op_note": "operating profit as reported",
+   "next_print": "Q1 results: Financial statement for the first three months of 2021, 5 May 2021",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 18.01,
+    "revenue_dkk_b": 126.946,
+    "diluted_shares_m": 2340.0,
+    "sales_growth": 4.0,
+    "net_profit_m": 42138.0,
+    "normalization_note": "diluted EPS DKK 18.01 as reported; shares: the mean of the four quarters' diluted averages"
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-05-05",
+   "source": "NN84",
+   "release": "2021-05-05",
+   "release_time": "the announcement's investor conference call is at 13.00 CEST the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 33804.0,
+    "gp_m": 27993.0,
+    "op_m": 14982.0,
+    "opx_m": 14982.0,
+    "pbt_m": 15938.0,
+    "np_m": 12623.0,
+    "dc_m": 28827.0,
+    "bio_m": 4977.0,
+    "sales_prior_m": 33875.0,
+    "gp_prior_m": 28489.0,
+    "op_prior_m": 16302.0,
+    "opx_prior_m": 16302.0,
+    "pbt_prior_m": 15021.0,
+    "np_prior_m": 11897.0,
+    "dc_prior_m": 28591.0,
+    "bio_prior_m": 5284.0,
+    "eps_q": 5.45,
+    "eps_q_prior": 5.05
+   },
+   "sales_b": 33.804,
+   "sales_pct": -0.2,
+   "dc_pct": 0.8,
+   "bio_pct": -5.8,
+   "gross_margin": 82.81,
+   "gross_margin_bp": -129.1,
+   "op_margin": 44.32,
+   "op_margin_bp": -380.4,
+   "op_note": "operating profit as reported",
+   "next_print": "Q2 results: Financial statement for the first six months of 2021, 5 August 2021",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm"
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-08-05",
+   "source": "NN85",
+   "release": "2021-08-05",
+   "release_time": "the announcement's earnings call is at 19.00 CEST on 4 August 2021, after the 17:00 Copenhagen close: counted from the next trading day",
+   "raw": {
+    "sales_m": 33041.0,
+    "gp_m": 27494.0,
+    "op_m": 14779.0,
+    "opx_m": 14779.0,
+    "pbt_m": 14917.0,
+    "np_m": 12123.0,
+    "dc_m": 28035.0,
+    "bio_m": 5006.0,
+    "sales_prior_m": 30006.0,
+    "gp_prior_m": 25234.0,
+    "op_prior_m": 13838.0,
+    "opx_prior_m": 13838.0,
+    "pbt_prior_m": 13416.0,
+    "np_prior_m": 10625.0,
+    "dc_prior_m": 25316.0,
+    "bio_prior_m": 4690.0,
+    "eps_q": 5.26,
+    "eps_q_prior": 4.53
+   },
+   "sales_b": 33.041,
+   "sales_pct": 10.1,
+   "dc_pct": 10.7,
+   "bio_pct": 6.7,
+   "gross_margin": 83.21,
+   "gross_margin_bp": -88.5,
+   "op_margin": 44.73,
+   "op_margin_bp": -138.8,
+   "op_note": "operating profit as reported",
+   "next_print": "Q3 results: Financial statement for the first nine months of 2021, 3 November 2021",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm"
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-11-03",
+   "source": "NN87",
+   "release": "2021-11-03",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "raw": {
+    "sales_m": 35622.0,
+    "gp_m": 29563.0,
+    "op_m": 15249.0,
+    "opx_m": 15249.0,
+    "pbt_m": 15112.0,
+    "np_m": 12119.0,
+    "dc_m": 31115.0,
+    "bio_m": 4507.0,
+    "sales_prior_m": 30927.0,
+    "gp_prior_m": 25772.0,
+    "op_prior_m": 12808.0,
+    "opx_prior_m": 12808.0,
+    "pbt_prior_m": 12691.0,
+    "np_prior_m": 10298.0,
+    "dc_prior_m": 26346.0,
+    "bio_prior_m": 4581.0,
+    "eps_q": 5.27,
+    "eps_q_prior": 4.42
+   },
+   "sales_b": 35.622,
+   "sales_pct": 15.2,
+   "dc_pct": 18.1,
+   "bio_pct": -1.6,
+   "gross_margin": 82.99,
+   "gross_margin_bp": -34.1,
+   "op_margin": 42.81,
+   "op_margin_bp": 139.4,
+   "op_note": "operating profit as reported",
+   "next_print": "Q4 results: Financial statement for 2021, 2 February 2022",
+   "dc_name": "Diabetes and Obesity care",
+   "bio_name": "Biopharm"
   }
  ],
  "guides": [
@@ -4581,6 +5950,420 @@
     "net_financials_m": -300,
     "tax_pct": 21.5
    }
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-01",
+   "source": "NN66",
+   "doc": "Financial report for the period 1 January 2017 to 31 December 2017",
+   "sales_lc": [
+    2.0,
+    5.0
+   ],
+   "sales_dkk": [
+    -5.0,
+    -2.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 2% to 5%",
+   "components": "Operating profit growth in local currencies | 1% to 5%; as reported | Around 10 percentage points lower; Financial items (net) | Gain of around DKK 2.5 billion; Effective tax rate | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": -7.0,
+    "net_financials_m": 2500,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2018,
+   "published": "2018-05-02",
+   "source": "NN68",
+   "doc": "Financial report for the period 1 January 2018 to 31 March 2018",
+   "sales_lc": [
+    3.0,
+    5.0
+   ],
+   "sales_dkk": [
+    -3.0,
+    -1.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 3% to 5% | 2% to 5%",
+   "components": "Operating profit growth in local currencies | 2% to 5% | 1% to 5%; as reported | Around 9 percentage points lower; Financial items (net) | Gain of around DKK 1.9 billion | Gain of around DKK 2.5 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": -5.5,
+    "net_financials_m": 1900,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2018,
+   "published": "2018-08-08",
+   "source": "NN69",
+   "doc": "Financial report for the period 1 January 2018 to 30 June 2018",
+   "sales_lc": [
+    3.0,
+    5.0
+   ],
+   "sales_dkk": [
+    -2.0,
+    0.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 3% to 5% | 3% to 5%",
+   "components": "Operating profit growth in local currencies | 2% to 5% | 2% to 5%; as reported | Around 7 percentage points lower; Financial items (net) | Gain of around DKK 0.9 billion | Gain of around DKK 1.9 billion; Effective tax rate | 19% to 20% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": -3.5,
+    "net_financials_m": 900,
+    "tax_pct": 19.5
+   }
+  },
+  {
+   "fy": 2018,
+   "published": "2018-11-01",
+   "source": "NN70",
+   "doc": "Financial report for the period 1 January 2018 to 30 September 2018",
+   "sales_lc": [
+    4.0,
+    5.0
+   ],
+   "sales_dkk": [
+    0.0,
+    1.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 4% to 5% | 3% to 5%",
+   "components": "Operating profit growth in local currencies | 2% to 5% | 2% to 5%; as reported | Around 7 percentage points lower; Financial items (net) | Gain of around DKK 0.5 billion | Gain of around DKK 0.9 billion; Effective tax rate | 19% to 20% | 19% to 20%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": -3.5,
+    "net_financials_m": 500,
+    "tax_pct": 19.5
+   }
+  },
+  {
+   "fy": 2019,
+   "published": "2019-02-01",
+   "source": "NN71",
+   "doc": "Financial report for the period 1 January 2018 to 31 December 2018",
+   "sales_lc": [
+    2.0,
+    5.0
+   ],
+   "sales_dkk": [
+    4.0,
+    7.0
+   ],
+   "kind": "range",
+   "quote": "in local currencies | 2% to 5%",
+   "components": "Operating profit growth in local currencies | 2% to 6%; as reported | Around 4 percentage points higher; Financial items (net) | Loss of around DKK 2.4 billion; Effective tax rate | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 8.0,
+    "net_financials_m": -2400,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2019,
+   "published": "2019-05-03",
+   "source": "NN73",
+   "doc": "Financial report for the period 1 January 2019 to 31 March 2019",
+   "sales_lc": [
+    2.0,
+    5.0
+   ],
+   "sales_dkk": [
+    5.0,
+    8.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 2% to 5% | 2% to 5%",
+   "components": "Operating profit growth at CER | 2% to 6% | 2% to 6%; as reported | Around 5%-points higher; Financial items (net) | Loss of around DKK 3.3 billion | Loss of around DKK 2.4 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 9.0,
+    "net_financials_m": -3300,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2019,
+   "published": "2019-08-09",
+   "source": "NN74",
+   "doc": "Financial report for the period 1 January 2019 to 30 June 2019",
+   "sales_lc": [
+    4.0,
+    6.0
+   ],
+   "sales_dkk": [
+    7.0,
+    9.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 4% to 6% | 2% to 5%",
+   "components": "Operating profit growth at CER | 4% to 6% | 2% to 6%; as reported | Around 5%-points higher; Financial items (net) | Loss of around DKK 3.5 billion | Loss of around DKK 3.3 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 10.0,
+    "net_financials_m": -3500,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2019,
+   "published": "2019-11-01",
+   "source": "NN75",
+   "doc": "Financial report for the period 1 January 2019 to 30 September 2019",
+   "sales_lc": [
+    5.0,
+    6.0
+   ],
+   "sales_dkk": [
+    8.0,
+    9.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 5% to 6% | 4% to 6%",
+   "components": "Operating profit growth at CER | 4% to 6% | 4% to 6%; as reported | Around 5%-points higher; Financial items (net) | Loss of around DKK 3.9 billion | Loss of around DKK 3.5 billion; Effective tax rate | 19% to 21% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 10.0,
+    "net_financials_m": -3900,
+    "tax_pct": 20
+   }
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-05",
+   "source": "NN76",
+   "doc": "Financial report for the period 1 January 2019 to 31 December 2019",
+   "sales_lc": [
+    3.0,
+    6.0
+   ],
+   "sales_dkk": [
+    4.0,
+    7.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 3% to 6%",
+   "components": "Operating profit growth at CER | 1% to 5%; as reported | Around 1 percentage point higher; Financial items (net) | Loss of around DKK 1.5 billion; Effective tax rate | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 4.0,
+    "net_financials_m": -1500,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2020,
+   "published": "2020-05-06",
+   "source": "NN78",
+   "doc": "Financial report for the period 1 January 2020 to 31 March 2020",
+   "sales_lc": [
+    3.0,
+    6.0
+   ],
+   "sales_dkk": [
+    4.0,
+    7.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 3% to 6% | 3% to 6%",
+   "components": "Operating profit growth at CER | 1% to 5% | 1% to 5%; as reported | Around 1 percentage point higher; Financial items (net) | Loss of around DKK 2.5 billion | Loss of around DKK 1.5 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 4.0,
+    "net_financials_m": -2500,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2020,
+   "published": "2020-08-06",
+   "source": "NN79",
+   "doc": "Financial report for the period 1 January 2020 to 30 June 2020",
+   "sales_lc": [
+    3.0,
+    6.0
+   ],
+   "sales_dkk": [
+    1.0,
+    4.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 3% to 6% | 3% to 6%",
+   "components": "Operating profit growth at CER | 2% to 5% | 1% to 5%; as reported | Around 3 percentage points lower; Financial items (net) | Loss of around DKK 1.2 billion | Loss of around DKK 2.5 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 0.5,
+    "net_financials_m": -1200,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2020,
+   "published": "2020-10-09",
+   "source": "NN80",
+   "doc": "Novo Nordisk raises sales and operating profit outlook for 2020",
+   "sales_lc": [
+    5.0,
+    8.0
+   ],
+   "sales_dkk": [
+    3.0,
+    6.0
+   ],
+   "kind": "range",
+   "quote": "Sales growth | 5-8% | 3-6%",
+   "components": "Operating profit growth | 5-8% | 2-5%",
+   "note": "the ranges only: the kroner effect of 2 percentage points, the financial items and the tax rate are those of 2020-08-06",
+   "sens_components": {
+    "op_growth_pct": 3.5,
+    "net_financials_m": -1200,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2020,
+   "published": "2020-10-30",
+   "source": "NN81",
+   "doc": "Financial report for the period 1 January 2020 to 30 September 2020",
+   "sales_lc": [
+    5.0,
+    8.0
+   ],
+   "sales_dkk": [
+    2.0,
+    5.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 5% to 8% | 3% to 6%",
+   "components": "Operating profit growth at CER | 5% to 8% | 2% to 5%; as reported | Around 4 percentage points lower; Financial items (net) | Loss of around DKK 1.4 billion | Loss of around DKK 1.2 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 2.5,
+    "net_financials_m": -1400,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-03",
+   "source": "NN82",
+   "doc": "Financial report for the period 1 January 2020 to 31 December 2020",
+   "sales_lc": [
+    5.0,
+    9.0
+   ],
+   "sales_dkk": [
+    1.0,
+    5.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 5% to 9%",
+   "components": "Operating profit growth at CER | 4% to 8%; as reported | Around 6 percentage points lower; Financial items (net) | Gain of around DKK 0.7 billion; Effective tax rate | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 0.0,
+    "net_financials_m": 700,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2021,
+   "published": "2021-05-05",
+   "source": "NN84",
+   "doc": "Financial report for the period 1 January 2021 to 31 March 2021",
+   "sales_lc": [
+    6.0,
+    10.0
+   ],
+   "sales_dkk": [
+    2.0,
+    6.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 6% to 10% | 5% to 9%",
+   "components": "Operating profit growth at CER | 5% to 9% | 4% to 8%; as reported | Around 6 percentage points lower; Financial items (net) | Gain of around DKK 0.7 billion | Gain of around DKK 0.7 billion; Effective tax rate | 20% to 22% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 1.0,
+    "net_financials_m": 700,
+    "tax_pct": 21
+   }
+  },
+  {
+   "fy": 2021,
+   "published": "2021-08-05",
+   "source": "NN85",
+   "doc": "Financial report for the period 1 January 2021 to 30 June 2021",
+   "sales_lc": [
+    10.0,
+    13.0
+   ],
+   "sales_dkk": [
+    6.0,
+    9.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 10% to 13% | 6% to 10%",
+   "components": "Operating profit growth at CER | 9% to 12% | 5% to 9%; as reported | Around 5 percentage points lower; Financial items (net) | Gain of around DKK 0.6 billion | Gain of around DKK 0.7 billion; Effective tax rate | 19% to 21% | 20% to 22%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 5.5,
+    "net_financials_m": 600,
+    "tax_pct": 20
+   }
+  },
+  {
+   "fy": 2021,
+   "published": "2021-10-29",
+   "source": "NN86",
+   "doc": "Novo Nordisk raises sales and operating profit outlook for 2021",
+   "sales_lc": [
+    12.0,
+    15.0
+   ],
+   "sales_dkk": [
+    8.0,
+    11.0
+   ],
+   "kind": "range",
+   "quote": "Sales growth | 12-15% | 10-13%",
+   "components": "Operating profit growth | 12-15% | 9-12%",
+   "note": "the ranges only: the kroner effect of 4 percentage points, the financial items and the tax rate are those of 2021-08-05",
+   "sens_components": {
+    "op_growth_pct": 8.5,
+    "net_financials_m": 600,
+    "tax_pct": 20
+   }
+  },
+  {
+   "fy": 2021,
+   "published": "2021-11-03",
+   "source": "NN87",
+   "doc": "Financial report for the period 1 January 2021 to 30 September 2021",
+   "sales_lc": [
+    12.0,
+    15.0
+   ],
+   "sales_dkk": [
+    9.0,
+    12.0
+   ],
+   "kind": "range",
+   "quote": "at CER | 12% to 15% | 10% to 13%",
+   "components": "Operating profit growth at CER | 12% to 15% | 9% to 12%; as reported | Around 4 percentage points lower; Financial items (net) | Gain of around DKK 0.3 billion | Gain of around DKK 0.6 billion; Effective tax rate | 19% to 21% | 19% to 21%",
+   "note": "",
+   "sens_components": {
+    "op_growth_pct": 9.5,
+    "net_financials_m": 300,
+    "tax_pct": 20
+   }
   }
  ],
  "dividends": [
@@ -4660,6 +6443,34 @@
    "published": "2017-02-02",
    "source": "NN61",
    "note": "the 2016 dividend proposed, DKK 7.60 per share of DKK 0.20 (DKK 3.00 of it paid as an interim dividend)"
+  },
+  {
+   "year": 2017,
+   "annual": 7.85,
+   "published": "2018-02-01",
+   "source": "NN66",
+   "note": "the 2017 dividend proposed, DKK 7.85 per share of DKK 0.20 (DKK 3.00 of it paid as an interim dividend)"
+  },
+  {
+   "year": 2018,
+   "annual": 8.15,
+   "published": "2019-02-01",
+   "source": "NN71",
+   "note": "the 2018 dividend proposed, DKK 8.15 per share of DKK 0.20 (DKK 3.00 of it paid as an interim dividend)"
+  },
+  {
+   "year": 2019,
+   "annual": 8.35,
+   "published": "2020-02-05",
+   "source": "NN76",
+   "note": "the 2019 dividend proposed, DKK 8.35 per share of DKK 0.20 (DKK 3.00 of it paid as an interim dividend)"
+  },
+  {
+   "year": 2020,
+   "annual": 9.1,
+   "published": "2021-02-03",
+   "source": "NN82",
+   "note": "the 2020 dividend proposed, DKK 9.10 per share of DKK 0.20 (DKK 3.25 of it paid as an interim dividend)"
   }
  ],
  "buybacks": [
@@ -4747,6 +6558,41 @@
    "published": "2017-11-01",
    "source": "NN65",
    "note": "the 2017 share repurchase programme expanded by DKK 1.0 billion to DKK 17 billion"
+  },
+  {
+   "published": "2018-02-01",
+   "source": "NN66",
+   "note": "a new share repurchase programme of up to DKK 14 billion for the coming 12 months"
+  },
+  {
+   "published": "2018-11-01",
+   "source": "NN70",
+   "note": "the 2018 share repurchase programme expanded by DKK 1.0 billion to DKK 15 billion"
+  },
+  {
+   "published": "2019-02-01",
+   "source": "NN71",
+   "note": "a new share repurchase programme of up to DKK 15 billion for the coming 12 months"
+  },
+  {
+   "published": "2020-02-05",
+   "source": "NN76",
+   "note": "a new share repurchase programme of up to DKK 17 billion for the coming 12 months"
+  },
+  {
+   "published": "2021-02-03",
+   "source": "NN82",
+   "note": "a new share repurchase programme of up to DKK 17 billion for the coming 12 months"
+  },
+  {
+   "published": "2021-05-05",
+   "source": "NN84",
+   "note": "the 2021 share repurchase programme expanded by DKK 1.0 billion to DKK 18 billion"
+  },
+  {
+   "published": "2021-11-03",
+   "source": "NN87",
+   "note": "the 2021 share repurchase programme expanded by DKK 2.0 billion to DKK 20 billion"
   }
  ],
  "splits": [
