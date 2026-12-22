@@ -6,7 +6,7 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/sgo/controls_sgo.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
 
 Each print's operating result is raised EUR 100M (its rates re-derived) and its forward growth lowered 5 points; each Q4 print's full-year
-EPS and each vintage's last-year EPS is raised 0.01; each objective's words and each dated note are replaced; each dividend is set to 9.99.
+EPS and each vintage's last-year EPS is raised 0.01; each theme reading (from 2010) gets another text; each objective's words and each dated note are replaced; each dividend is set to 9.99.
 PART=k/n runs every nth control (independent parts, so they can run side by side).
 """
 import argparse
@@ -81,6 +81,9 @@ for i, x in enumerate(facts0["notes"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, 9.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))
+for i, t in enumerate(facts0.get("theme_reads", [])):
+    if inside(t):
+        cs.append((f"{t['theme']} reading of {t['published']}, text replaced", t["published"], lambda f, i=i: f["theme_reads"][i].update(text="CONTROL")))
 for i, n in enumerate(facts0["company_names"]):
     if inside(n):
         cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
