@@ -8,15 +8,16 @@ the builder
   1. selects only the history vintage, prints, guides and dividends whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, as traded: Yahoo's AZN series is the New York line in
      dollars, and its factors after AS_OF are undone; a factor inside the P/E window or on or before AS_OF needs a split record, else
-     the date is refused. The one encoded is 2015-07-27, two ADSs to one ordinary share: every per-share fact published before it is
-     halved for later dates (build_unp.on_basis), and the fact sheet stores later ones per ADS,
+     the date is refused. Two are encoded: 2015-07-27, two ADSs to one ordinary share (every per-share fact published before it is halved for
+     later dates, build_unp.on_basis, and the fact sheet stores later ones per ADS), and 2026-02-02, when the ordinary share itself replaces
+     the ADS in New York (every per-ADS fact is doubled for later dates, and later ones are stored per ordinary share),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The fiscal year is the calendar year. EPS is IFRS diluted EPS as reported (one ADS is one ordinary share to 2015-07-26, half of one from
-2015-07-27); UK GAAP before 2003; the
+2015-07-27; the ordinary share itself trades from 2026-02-02); UK GAAP before 2003; the
 company's figure before exceptional items where it lists any (1999-2002, 2004). Core EPS, which also removes recurring amortization,
-is shown and never used. 2019 leaves the history from the FY2019 20-F on (2020-03-04), a distorted year by that report's figures. The method r2 inputs map as follows (retro/README.md, "AZN"):
-  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; words only for 2013-2017 and 2020; numbers for 2018, 2019 and 2021), shown only, so the last full year's
+is shown and never used. 2019 leaves the history from the FY2019 20-F on (2020-03-04), a distorted year by that report's figures, and 2021 from the Q4 2021 release on (2022-02-10). The method r2 inputs map as follows (retro/README.md, "AZN"):
+  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; words only for 2013-2017 and 2020; numbers for 2018, 2019 and 2021; words for 2022-2026), shown only, so the last full year's
     EPS stands (the rollover rule),
   - forward revenue growth: the fiscal-year sales guide at constant exchange rates where it is a number (2007: 7 to 8 percent; 2009: 'in
     line with 2008 levels', read as 0%; none in 2010-2013; 2014 and 2015: 'in line with' the year before, 0%), until a later release replaces it by words; else the latest quarter's sales growth at constant
@@ -30,7 +31,8 @@ headline line: sales to Q4 2014, total revenue (product sales and externalisatio
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is
 the first trading day after it. Every release came out before the New York open, most on a Thursday. Eight came on a Friday (2015-04-24,
 2016-04-29, 2018-02-02, 2018-05-18, 2019-04-26, 2020-02-14, 2021-04-30, 2021-11-12), their week's last trading day, so the week's date is
-the release day itself; that of 2020-04-29, a Wednesday, dates its week the Thursday.
+the release day itself; that of 2020-04-29, a Wednesday, dates its week the Thursday. In 2022-2026 four more came on a Friday (2022-04-29,
+2022-07-29, 2023-07-28, 2026-10-30) and six from a Monday to a Wednesday, each dating its week the next trading day.
 
 Output goes to staging/retrospective/AZN until the series is added to the archive (--out archive/retrospective/AZN).
 
@@ -39,6 +41,7 @@ Usage
   python3 retro/build_azn.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_azn.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_azn.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_azn.py --weekly 2022-01-01 2026-12-18      (the end date given, so that no model is made for an unfinished week)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AZN/20*/ --no-index
 """
 import argparse
@@ -53,7 +56,8 @@ ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
 import retro_tool  # noqa: E402
 from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E402
-from build_unp import money, on_basis, pct_range  # noqa: E402
+from build_unp import money, pct_range  # noqa: E402
+from build_unp import on_basis as _on_basis  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "AZN.json")
 ENGINE = os.path.join(HERE, "templates", "azn_engine.py.tmpl")
@@ -63,6 +67,14 @@ ENGINE_THRESHOLDS = {"us": (-23, -6, 10, 16), "intl": (1, 6, 12, 19), "sales": (
                      "gross_margin": (-250, -60, 140, 190), "pretax_margin": (-600, -250, 100, 520)}
 RULE_T_KEYS = {"us": (1, False), "intl": (1, False), "sales": (1, False), "gross_margin": (10, False),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
+
+
+def on_basis(facts, as_of):
+    """build_unp.on_basis with the missing EPS of a year a Q4 print excludes (None, which it cannot divide) kept missing (FY2021)."""
+    none = {i for i, p in enumerate(facts["prints"]) if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
+    put = lambda f, v: {**f, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": v}} if i in none else p for i, p in enumerate(f["prints"])]}
+    out, ids = _on_basis(put(facts, 0.0), as_of)
+    return put(out, None), ids
 
 
 def fiscal_year(day):
@@ -163,15 +175,15 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
-    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; in AZN 2019, from the FY2019 20-F)
+    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; in AZN 2019, from the FY2019 20-F, and 2021, from the Q4 2021 release)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 20-F that follows it)
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2021 (OFFSHORE is scoped to IT services, CLOUD, live
-    # from 2012-10-30, to on-premise IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, EV and CRYPTO, live in 2020, name no health care business: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2026 (OFFSHORE is scoped to IT services, CLOUD, live
+    # from 2012-10-30, to on-premise IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, EV and CRYPTO, live in 2020, GENAI, live 2022-11-30, name no health care business, and GLP1, live 2023-08-08, names devices and foods: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the AZN builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -182,7 +194,14 @@ def build(as_of, facts, raw, spx, engine, out):
     # from the change of the ADS ratio every per-share figure is per ADS; the notes quote the filings' own per-ordinary-share amounts
     per_ads = lambda t: t
     if in_effect:
-        assert len(in_effect) == 1 and in_effect[0]["ratio"] == 2.0, "one ratio change is encoded"
+        assert [s["ratio"] for s in in_effect] in ([2.0], [2.0, 0.5]), "two ratio changes are encoded: to half an ordinary share, and back to one"
+    if len(in_effect) == 2:                     # the ordinary share itself trades: the company's own figures, per ordinary share
+        sp = in_effect[1]
+        ads = "American Depositary Shares, each representing half an ordinary share"
+        h = {**h, "business_line": h["business_line"].replace(ads, f"ordinary shares, traded in New York directly from {sp['effective']}"),
+             "normalization": f"per ordinary share, the share that trades in New York from {sp['effective']} ({sp['source']}): " + h["normalization"]}
+        assert "ordinary shares, traded" in h["business_line"]
+    elif in_effect:
         sp = in_effect[0]
         per_ads = lambda t: f"half the amount per ordinary share, two ADSs to one from {sp['effective']}, {sp['source']}: {t}"
         h = {**h, "business_line": h["business_line"].replace("each representing one ordinary share", "each representing half an ordinary share"),
@@ -338,7 +357,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release came out before the open; eight came on a Friday, 2015-04-24 to 2021-11-12, so that day is the week's date)
+    # (every release came out before the open; twelve came on a Friday, 2015-04-24 to 2026-10-30, so that day is the week's date)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
@@ -366,7 +385,7 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_view = {**latest, "us_pct": us_now, "intl_pct": intl_now}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     eps_note = latest.get("eps_note")
-    if in_effect and eps_note and "per ordinary share" not in eps_note:           # a print from before the change of ratio
+    if len(in_effect) == 1 and eps_note and "per ordinary share" not in eps_note:           # a print from before the change of ratio
         eps_note += "; amounts per ordinary share, two ADSs"
     pv = lambda v, u="%": "n/r" if v is None else f"{v:+.1f}{u}"
     volumes = (f"US and rest-of-world sales: {geo_note}; sales growth at constant exchange rates {latest['lc_pct']:+.0f}% ({latest['lc_note']})"
@@ -423,7 +442,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, USD bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions{' of ADS equivalents, two to an ordinary share' if in_effect else ''}
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions{' of ADS equivalents, two to an ordinary share' if len(in_effect) == 1 else ''}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # pre-tax margin, {h["prev_fy_pretax_margin_note"]}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # the same, for the EPS check

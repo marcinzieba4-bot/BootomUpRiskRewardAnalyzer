@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 (gen_azn_2010.py, appended to the 2008-2009 sheet, every earlier fact unchanged): the FY2009-FY2012 20-Fs, the sixteen results releases of Q4 2009 to Q3 2013 and the release of 13 August 2012 that raised the 2012 target. EPS stays IFRS diluted as reported; Core EPS and every target on it are shown only. Every sales guide is in words.",
  "_doc_2014_2017": "2014-2017 (gen_azn_2014.py, appended to the 2008-2013 sheet, every earlier fact unchanged): the FY2013-FY2016 20-Fs, the sixteen results releases of Q4 2013 to Q3 2017 and the confirmation of the ADS ratio change. EPS stays IFRS diluted as reported; Core EPS is shown only. Revenue is the income statement's headline line: sales to Q4 2014, total revenue (with externalisation revenue) from Q1 2015.",
  "_doc_2018_2021": "2018-2021 (gen_azn_2018.py, appended to the 2008-2017 sheet, every earlier fact unchanged): the FY2017-FY2020 20-Fs, the sixteen results releases of Q4 2017 to Q3 2021 and the move of the ADS listing to Nasdaq. EPS stays IFRS diluted as reported, stored per ADS; Core EPS is shown only. FY2019 is excluded from the EPS history from its 20-F on (the distorted-year test on the 20-F's figures); on the Q4 2019 release's own figures the test is not met.",
+ "_doc_2022_2026": "2022-2026 (gen_azn_2022.py, appended to the 2008-2021 sheet, every earlier fact unchanged): the FY2021-FY2025 20-Fs, the twenty results releases of Q4 2021 to Q3 2026 and the two notices of the direct listing on the NYSE. EPS stays IFRS diluted as reported; Core EPS is shown only. Per-share facts are stored per ADS to 2026-02-01 and per ordinary share from 2026-02-02, when the ordinary share itself trades in New York. FY2021 is excluded from the EPS history from its release on (the distorted-year test on the release's and the 20-F's figures); FY2022 is just short of the test.",
  "ticker": "AZN",
  "company": "AstraZeneca PLC",
  "cik": "901832",
@@ -566,6 +567,195 @@
    "title": "AstraZeneca Q3 2021 results release (12 November 2021)",
    "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495421012039/a1635s.htm",
    "supports": "Q3 2021 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ81": {
+   "published": "2022-02-10",
+   "filed": "released 2022-02-10 at 07:00 London time, before the New York open (the release's own heading, '10 February 2022 07:00'); its 6-K accepted 2022-02-10 06:15 ET",
+   "title": "AstraZeneca Q4 2021 results release (10 February 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495422001372/a2250b.htm",
+   "supports": "Q4 2021 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ82": {
+   "published": "2022-02-23",
+   "filed": "2022-02-22 17:13 ET, after the close",
+   "title": "AstraZeneca FY2021 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465922025720/azn-20211231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  "AZ83": {
+   "published": "2022-04-29",
+   "filed": "released 2022-04-29 at 07:00 London time, before the New York open (the release's own heading, '29 April 2022 07:00'); its 6-K accepted 2022-04-29 06:39 ET",
+   "title": "AstraZeneca Q1 2022 results release (29 April 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495422005571/a7847j.htm",
+   "supports": "Q1 2022 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ84": {
+   "published": "2022-07-29",
+   "filed": "released 2022-07-29 at 07:00 London time, before the New York open (the release's own heading, '29 July 2022 07:00'); its 6-K accepted 2022-07-29 07:59 ET",
+   "title": "AstraZeneca Q2 2022 results release (29 July 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465922083922/azn-20220331x6k.htm",
+   "supports": "Q2 2022 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ85": {
+   "published": "2022-11-10",
+   "filed": "released 2022-11-10 at 07:00 London time, before the New York open (the release's own heading, '10 November 2022 07:00'); its 6-K accepted 2022-11-10 07:00 ET",
+   "title": "AstraZeneca Q3 2022 results release (10 November 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495422014930/a9087f.htm",
+   "supports": "Q3 2022 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ86": {
+   "published": "2023-02-09",
+   "filed": "released 2023-02-09 at 07:00 London time, before the New York open (the release's own heading, '9 February 2023 07:00'); its 6-K accepted 2023-02-09 08:48 ET",
+   "title": "AstraZeneca Q4 2022 results release (9 February 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495423001503/a3767p.htm",
+   "supports": "Q4 2022 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ87": {
+   "published": "2023-02-22",
+   "filed": "2023-02-21 16:45 ET, after the close",
+   "title": "AstraZeneca FY2022 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465923023818/azn-20221231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  "AZ88": {
+   "published": "2023-04-27",
+   "filed": "released 2023-04-27 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 27 April 2023, at 11:45 UK time', 06:45 in New York); its 6-K accepted 2023-04-27 14:19 ET",
+   "title": "AstraZeneca Q1 2023 results release (27 April 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495423005296/a6110x.htm",
+   "supports": "Q1 2023 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ89": {
+   "published": "2023-07-28",
+   "filed": "released 2023-07-28, public before the New York open; its 6-K accepted 2023-07-28 08:46 ET",
+   "title": "AstraZeneca Q2 2023 results release (28 July 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465923085104/azn-20230630x6k.htm",
+   "supports": "Q2 2023 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ90": {
+   "published": "2023-11-09",
+   "filed": "released 2023-11-09 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 9 November 2023, at 14:00 UK time', 09:00 in New York); its 6-K accepted 2023-11-09 09:49 ET",
+   "title": "AstraZeneca Q3 2023 results release (9 November 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495423013969/a8671s.htm",
+   "supports": "Q3 2023 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ91": {
+   "published": "2024-02-08",
+   "filed": "released 2024-02-08, public before the New York open; its 6-K accepted 2024-02-08 06:40 ET",
+   "title": "AstraZeneca Q4 2023 results release (8 February 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424001467/a4081c.htm",
+   "supports": "Q4 2023 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ92": {
+   "published": "2024-02-21",
+   "filed": "2024-02-20 16:32 ET, after the close",
+   "title": "AstraZeneca FY2023 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  "AZ93": {
+   "published": "2024-04-25",
+   "filed": "released 2024-04-25, public before the New York open; its 6-K accepted 2024-04-25 06:26 ET",
+   "title": "AstraZeneca Q1 2024 results release (25 April 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424004975/a9413l.htm",
+   "supports": "Q1 2024 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ94": {
+   "published": "2024-07-25",
+   "filed": "released 2024-07-25, public before the New York open; its 6-K accepted 2024-07-25 09:06 ET",
+   "title": "AstraZeneca Q2 2024 results release (25 July 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/azn-20240630x6k.htm",
+   "supports": "Q2 2024 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ95": {
+   "published": "2024-11-12",
+   "filed": "released 2024-11-12, public before the New York open; its 6-K accepted 2024-11-12 07:38 ET",
+   "title": "AstraZeneca Q3 2024 results release (12 November 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014089/a7967l.htm",
+   "supports": "Q3 2024 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ96": {
+   "published": "2025-02-06",
+   "filed": "released 2025-02-06 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 6 February 2025, at 11:00 UK time', 06:00 in New York); its 6-K accepted 2025-02-06 09:53 ET",
+   "title": "AstraZeneca Q4 2024 results release (6 February 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425001189/a1107w.htm",
+   "supports": "Q4 2024 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ97": {
+   "published": "2025-02-19",
+   "filed": "2025-02-18 16:06 ET, after the close",
+   "title": "AstraZeneca FY2024 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014750/azn-20241231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  "AZ98": {
+   "published": "2025-04-29",
+   "filed": "released 2025-04-29 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 29 April 2025, at 11:45 UK time', 06:45 in New York); its 6-K accepted 2025-04-29 12:22 ET",
+   "title": "AstraZeneca Q1 2025 results release (29 April 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425004737/a5242g.htm",
+   "supports": "Q1 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ99": {
+   "published": "2025-07-29",
+   "filed": "released 2025-07-29, public before the New York open; its 6-K accepted 2025-07-29 07:58 ET",
+   "title": "AstraZeneca Q2 2025 results release (29 July 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/azn-20250630x6k.htm",
+   "supports": "Q2 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ100": {
+   "published": "2025-11-06",
+   "filed": "released 2025-11-06, public before the New York open; its 6-K accepted 2025-11-06 07:36 ET",
+   "title": "AstraZeneca Q3 2025 results release (6 November 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425012630/a4030g.htm",
+   "supports": "Q3 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ101": {
+   "published": "2026-01-20",
+   "filed": "2026-01-20 07:18 ET, before the open",
+   "title": "AstraZeneca to complete direct listing on NYSE (20 January 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426000464/a4875p.htm",
+   "supports": "the ordinary shares trade on the NYSE from 2 February 2026 in place of the ADSs on Nasdaq; two ADSs represented one ordinary share"
+  },
+  "AZ102": {
+   "published": "2026-02-02",
+   "filed": "2026-02-02 07:25 ET, before the open",
+   "title": "AstraZeneca begins trading on NYSE (2 February 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426000792/a2714r.htm",
+   "supports": "the ordinary shares trade on the NYSE from 2 February 2026; the listing of the American Depositary Shares on Nasdaq ceased on 30 January 2026"
+  },
+  "AZ103": {
+   "published": "2026-02-10",
+   "filed": "released 2026-02-10 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 10 February 2026, at 11:45 UK time', 06:45 in New York); its 6-K accepted 2026-02-10 11:55 ET",
+   "title": "AstraZeneca Q4 2025 results release (10 February 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm",
+   "supports": "Q4 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ104": {
+   "published": "2026-02-25",
+   "filed": "2026-02-24 16:17 ET, after the close",
+   "title": "AstraZeneca FY2025 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  "AZ105": {
+   "published": "2026-04-29",
+   "filed": "released 2026-04-29, public before the New York open; its 6-K accepted 2026-04-29 07:23 ET",
+   "title": "AstraZeneca Q1 2026 results release (29 April 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426004047/a2999c.htm",
+   "supports": "Q1 2026 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ106": {
+   "published": "2026-07-27",
+   "filed": "released 2026-07-27, public before the New York open; its 6-K accepted 2026-07-27 07:51 ET",
+   "title": "AstraZeneca Q2 2026 results release (27 July 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465926086846/azn-20260630x6k.htm",
+   "supports": "Q2 2026 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  "AZ107": {
+   "published": "2026-10-30",
+   "filed": "released 2026-10-30, public before the New York open; its 6-K accepted 2026-10-30 07:36 ET",
+   "title": "AstraZeneca Q3 2026 results release (30 October 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+   "supports": "Q3 2026 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
   }
  },
  "history_vintages": [
@@ -2866,6 +3056,936 @@
    },
    "eps_excluded": {
     "2019": "a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone"
+   }
+  },
+  {
+   "published": "2022-02-23",
+   "sources": [
+    "AZ45",
+    "AZ51",
+    "AZ56",
+    "AZ61",
+    "AZ66",
+    "AZ71",
+    "AZ77",
+    "AZ82"
+   ],
+   "company": "AstraZeneca PLC",
+   "exchange": "Nasdaq",
+   "fy_label": "FY21",
+   "business_line": "prescription medicines (American Depositary Shares, each representing half an ordinary share)",
+   "eps_statutory": {
+    "2012": 2.47,
+    "2013": 1.02,
+    "2014": 0.49,
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2019": 0.515,
+    "2020": 1.22,
+    "2021": 0.04
+   },
+   "eps_normalized": {
+    "2012": 2.47,
+    "2013": 1.02,
+    "2014": 0.49,
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2020": 1.22
+   },
+   "eps_sources": {
+    "2012": "AZ56",
+    "2013": "AZ61",
+    "2014": "AZ66",
+    "2015": "AZ71",
+    "2016": "AZ77",
+    "2017": "AZ82",
+    "2018": "AZ82",
+    "2019": "AZ82",
+    "2020": "AZ82",
+    "2021": "AZ82"
+   },
+   "revenue_usd_b": {
+    "2012": 28.424,
+    "2013": 25.806,
+    "2014": 26.547,
+    "2015": 24.708,
+    "2016": 23.002,
+    "2017": 22.465,
+    "2018": 22.09,
+    "2019": 24.384,
+    "2020": 26.617,
+    "2021": 37.417
+   },
+   "revenue_label": "total revenue (product sales and collaboration revenue, called externalisation revenue to 2018)",
+   "diluted_shares_m": {
+    "2012": 2528.0,
+    "2013": 2508.0,
+    "2014": 2528.0,
+    "2015": 2530.0,
+    "2016": 2532.0,
+    "2017": 2534.0,
+    "2018": 2534.0,
+    "2019": 2602.0,
+    "2020": 2626.0,
+    "2021": 2854.0
+   },
+   "shares_sources": {
+    "2012": "AZ45",
+    "2013": "AZ51",
+    "2014": "AZ56",
+    "2015": "AZ61",
+    "2016": "AZ66",
+    "2017": "AZ71",
+    "2018": "AZ77",
+    "2019": "AZ82",
+    "2020": "AZ82",
+    "2021": "AZ82"
+   },
+   "shares_note": "diluted average number of ordinary shares, millions (the earnings per share notes), doubled to ADS equivalents",
+   "pe_window_start": "1999-04-06",
+   "normalization": "earnings per $0.25 ordinary share, each year from the latest filing that reports it: diluted, IFRS; as reported; 2009-2012 as the FY2013 20-F restates them for IAS 19 (2011), Employee Benefits ($5.16, $5.55, $7.25, $4.94); 2011 holds the gain on the sale of Astra Tech ($1,483 million, $1.08 a share by the Q4 2011 release's count): no published EPS excludes it alone, so it stays in, as reported; 2013 holds intangible impairments of $1.08 a share, most of them on Bydureon, below the year's $2.04, so it is not a distorted year (the AAPL FY2002 test); 2014 is not a distorted year either: the one-offs the 20-F lists (impairments, the legal and other items, and the costs of buying BMS's share of the diabetes alliance other than amortization) come to about $0.90 a share after tax against $0.98 reported; restructuring and amortization recur; 2017 holds a one-off deferred tax benefit of $617 million from the lower US rate, small against the year's $2.37, so it is not a distorted year; 2019 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone; 2021 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone. From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -0.71,
+   "prev_fy_pretax_margin_note": "FY21 loss before tax $265M / total revenue $37,417M (FY2021 20-F)",
+   "prev_fy_gross_margin": 65.96,
+   "prev_fy_sales_growth": 40.6,
+   "prev_fy_us_pct": 38.9,
+   "prev_fy_intl_pct": 42.3,
+   "tax_rate": 0.1971,
+   "tax_note": "FY20's rate, FY20 taxation $772M / profit before tax $3,916M (FY2020 20-F): FY21 had a loss before tax of $265M and a tax credit of $380M (FY2021 20-F), so it has no rate of its own",
+   "fcf_label": "FY21",
+   "fcf_b": 4.87,
+   "fcf_note": "net cash inflow from operating activities $5,963M less purchase of property, plant and equipment $1,091M",
+   "cash_b": 6.33,
+   "cash_note": "cash and cash equivalents $6,329M at year end",
+   "dividend_annual": 1.435,
+   "dividend_note": "the two dividends for 2021, $2.87 in all per ordinary share (FY2021 20-F)",
+   "cash_return_text": "'Net cash distributions to shareholders were $3,827 million (2020: $3,542 million), including proceeds from the issue of share capital of $29 million (2020: $30 million) less dividends paid of $3,856 million (2020: $3,572 million).' (FY2021 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     13.048,
+     20.3
+    ],
+    [
+     "Cardiovascular, Renal & Metabolism",
+     8.02,
+     13.0
+    ],
+    [
+     "Other medicines and COVID-19",
+     6.369,
+     146.2
+    ],
+    [
+     "Respiratory & Immunology",
+     6.034,
+     12.6
+    ],
+    [
+     "Rare Disease",
+     3.07,
+     null
+    ]
+   ],
+   "groups_basis": "FY21 product sales by therapy area (FY2021 20-F)",
+   "why": "'A number of our products are subject to generic competition in one or more markets.' (FY2021 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2021 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', speaks of the cloud only as a tool it uses itself ('The size and complexity of our IT systems, cloud utilisation')"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', speaks of fossil fuels only as its own energy use ('migrate away from fossil fuels (where possible)')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', speaks of electric vehicles only as its own fleet ('switching to 100% fully electric vehicle fleet (EV100) by end of 2025')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'crypto'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2021 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the words 'generative AI'"
+    }
+   },
+   "eps_excluded": {
+    "2019": "a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone",
+    "2021": "a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone"
+   }
+  },
+  {
+   "published": "2023-02-22",
+   "sources": [
+    "AZ51",
+    "AZ56",
+    "AZ61",
+    "AZ66",
+    "AZ71",
+    "AZ77",
+    "AZ82",
+    "AZ87"
+   ],
+   "company": "AstraZeneca PLC",
+   "exchange": "Nasdaq",
+   "fy_label": "FY22",
+   "business_line": "prescription medicines (American Depositary Shares, each representing half an ordinary share)",
+   "eps_statutory": {
+    "2013": 1.02,
+    "2014": 0.49,
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2019": 0.515,
+    "2020": 1.22,
+    "2021": 0.04,
+    "2022": 1.055
+   },
+   "eps_normalized": {
+    "2013": 1.02,
+    "2014": 0.49,
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2020": 1.22,
+    "2022": 1.055
+   },
+   "eps_sources": {
+    "2013": "AZ61",
+    "2014": "AZ66",
+    "2015": "AZ71",
+    "2016": "AZ77",
+    "2017": "AZ82",
+    "2018": "AZ87",
+    "2019": "AZ87",
+    "2020": "AZ87",
+    "2021": "AZ87",
+    "2022": "AZ87"
+   },
+   "revenue_usd_b": {
+    "2013": 25.806,
+    "2014": 26.547,
+    "2015": 24.708,
+    "2016": 23.002,
+    "2017": 22.465,
+    "2018": 22.09,
+    "2019": 24.384,
+    "2020": 26.617,
+    "2021": 37.417,
+    "2022": 44.351
+   },
+   "revenue_label": "total revenue (product sales and collaboration revenue, called externalisation revenue to 2018)",
+   "diluted_shares_m": {
+    "2013": 2508.0,
+    "2014": 2528.0,
+    "2015": 2530.0,
+    "2016": 2532.0,
+    "2017": 2534.0,
+    "2018": 2534.0,
+    "2019": 2602.0,
+    "2020": 2626.0,
+    "2021": 2854.0,
+    "2022": 3120.0
+   },
+   "shares_sources": {
+    "2013": "AZ51",
+    "2014": "AZ56",
+    "2015": "AZ61",
+    "2016": "AZ66",
+    "2017": "AZ71",
+    "2018": "AZ77",
+    "2019": "AZ82",
+    "2020": "AZ87",
+    "2021": "AZ87",
+    "2022": "AZ87"
+   },
+   "shares_note": "diluted average number of ordinary shares, millions (the earnings per share notes), doubled to ADS equivalents",
+   "pe_window_start": "1999-04-06",
+   "normalization": "earnings per $0.25 ordinary share, each year from the latest filing that reports it: diluted, IFRS; as reported; 2009-2012 as the FY2013 20-F restates them for IAS 19 (2011), Employee Benefits ($5.16, $5.55, $7.25, $4.94); 2011 holds the gain on the sale of Astra Tech ($1,483 million, $1.08 a share by the Q4 2011 release's count): no published EPS excludes it alone, so it stays in, as reported; 2013 holds intangible impairments of $1.08 a share, most of them on Bydureon, below the year's $2.04, so it is not a distorted year (the AAPL FY2002 test); 2014 is not a distorted year either: the one-offs the 20-F lists (impairments, the legal and other items, and the costs of buying BMS's share of the diabetes alliance other than amortization) come to about $0.90 a share after tax against $0.98 reported; restructuring and amortization recur; 2017 holds a one-off deferred tax benefit of $617 million from the lower US rate, small against the year's $2.37, so it is not a distorted year; 2019 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone; 2021 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone; 2022 is not a distorted year, a close call: the one-offs the FY2022 20-F lists (intangible impairments of $241 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.77 a share, and other items net of a one-off deferred tax gain, $0.14) come to about $2.04 an ordinary share after tax against the $2.12 reported (basic). From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 5.64,
+   "prev_fy_pretax_margin_note": "FY22 profit before tax $2,501M / total revenue $44,351M (FY2022 20-F)",
+   "prev_fy_gross_margin": 71.18,
+   "prev_fy_sales_growth": 18.5,
+   "prev_fy_us_pct": 43.8,
+   "prev_fy_intl_pct": 4.9,
+   "tax_rate": -0.3167,
+   "tax_note": "FY22 taxation a credit of $792M, / profit before tax $2,501M (FY2022 20-F)",
+   "fcf_label": "FY22",
+   "fcf_b": 8.72,
+   "fcf_note": "net cash inflow from operating activities $9,808M less purchase of property, plant and equipment $1,091M",
+   "cash_b": 6.17,
+   "cash_note": "cash and cash equivalents $6,166M at year end",
+   "dividend_annual": 1.45,
+   "dividend_note": "the two dividends for 2022, $2.90 in all per ordinary share (FY2022 20-F)",
+   "cash_return_text": "'Net cash distributions to shareholders were $4,335 million (2021: $3,827 million), including proceeds from the issue of share capital of $29 million (2021: $29 million) less dividends paid of $4,364 million (2021: $3,856 million).' (FY2022 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     14.631,
+     13.1
+    ],
+    [
+     "Cardiovascular, Renal & Metabolism",
+     9.188,
+     13.6
+    ],
+    [
+     "Rare Disease",
+     7.053,
+     126.8
+    ],
+    [
+     "Respiratory & Immunology",
+     5.765,
+     -4.5
+    ],
+    [
+     "Vaccines & Immune Therapies",
+     4.736,
+     1.5
+    ],
+    [
+     "Other medicines",
+     1.625,
+     -4.6
+    ]
+   ],
+   "groups_basis": "FY22 product sales by therapy area (FY2022 20-F)",
+   "why": "'A number of our products are subject to generic competition in one or more markets.' (FY2022 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2022 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'fossil'"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', speaks of electric vehicles only as its own fleet ('maximising our transition to electric vehicles in our road fleet (EV100) by the end of 2025')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the word 'crypto'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', does not contain the words 'generative AI'"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2022 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical company', speaks of GLP-1 only as a mechanism of its own medicines ('GLP-1/glucagon dual agonist')"
+    }
+   },
+   "eps_excluded": {
+    "2019": "a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone",
+    "2021": "a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone"
+   }
+  },
+  {
+   "published": "2024-02-21",
+   "sources": [
+    "AZ56",
+    "AZ61",
+    "AZ66",
+    "AZ71",
+    "AZ77",
+    "AZ82",
+    "AZ87",
+    "AZ92"
+   ],
+   "company": "AstraZeneca PLC",
+   "exchange": "Nasdaq",
+   "fy_label": "FY23",
+   "business_line": "prescription medicines (American Depositary Shares, each representing half an ordinary share)",
+   "eps_statutory": {
+    "2014": 0.49,
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2019": 0.515,
+    "2020": 1.22,
+    "2021": 0.04,
+    "2022": 1.055,
+    "2023": 1.905
+   },
+   "eps_normalized": {
+    "2014": 0.49,
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2020": 1.22,
+    "2022": 1.055,
+    "2023": 1.905
+   },
+   "eps_sources": {
+    "2014": "AZ66",
+    "2015": "AZ71",
+    "2016": "AZ77",
+    "2017": "AZ82",
+    "2018": "AZ87",
+    "2019": "AZ92",
+    "2020": "AZ92",
+    "2021": "AZ92",
+    "2022": "AZ92",
+    "2023": "AZ92"
+   },
+   "revenue_usd_b": {
+    "2014": 26.547,
+    "2015": 24.708,
+    "2016": 23.002,
+    "2017": 22.465,
+    "2018": 22.09,
+    "2019": 24.384,
+    "2020": 26.617,
+    "2021": 37.417,
+    "2022": 44.351,
+    "2023": 45.811
+   },
+   "revenue_label": "total revenue (product sales, alliance revenue and collaboration revenue)",
+   "diluted_shares_m": {
+    "2014": 2528.0,
+    "2015": 2530.0,
+    "2016": 2532.0,
+    "2017": 2534.0,
+    "2018": 2534.0,
+    "2019": 2602.0,
+    "2020": 2626.0,
+    "2021": 2854.0,
+    "2022": 3120.0,
+    "2023": 3124.0
+   },
+   "shares_sources": {
+    "2014": "AZ56",
+    "2015": "AZ61",
+    "2016": "AZ66",
+    "2017": "AZ71",
+    "2018": "AZ77",
+    "2019": "AZ82",
+    "2020": "AZ87",
+    "2021": "AZ92",
+    "2022": "AZ92",
+    "2023": "AZ92"
+   },
+   "shares_note": "diluted average number of ordinary shares, millions (the earnings per share notes), doubled to ADS equivalents",
+   "pe_window_start": "1999-04-06",
+   "normalization": "earnings per $0.25 ordinary share, each year from the latest filing that reports it: diluted, IFRS; as reported; 2009-2012 as the FY2013 20-F restates them for IAS 19 (2011), Employee Benefits ($5.16, $5.55, $7.25, $4.94); 2011 holds the gain on the sale of Astra Tech ($1,483 million, $1.08 a share by the Q4 2011 release's count): no published EPS excludes it alone, so it stays in, as reported; 2013 holds intangible impairments of $1.08 a share, most of them on Bydureon, below the year's $2.04, so it is not a distorted year (the AAPL FY2002 test); 2014 is not a distorted year either: the one-offs the 20-F lists (impairments, the legal and other items, and the costs of buying BMS's share of the diabetes alliance other than amortization) come to about $0.90 a share after tax against $0.98 reported; restructuring and amortization recur; 2017 holds a one-off deferred tax benefit of $617 million from the lower US rate, small against the year's $2.37, so it is not a distorted year; 2019 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone; 2021 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone; 2022 is not a distorted year, a close call: the one-offs the FY2022 20-F lists (intangible impairments of $241 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.77 a share, and other items net of a one-off deferred tax gain, $0.14) come to about $2.04 an ordinary share after tax against the $2.12 reported (basic). From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 15.06,
+   "prev_fy_pretax_margin_note": "FY23 profit before tax $6,899M / total revenue $45,811M (FY2023 20-F)",
+   "prev_fy_gross_margin": 81.12,
+   "prev_fy_sales_growth": 3.3,
+   "prev_fy_us_pct": 4.1,
+   "prev_fy_intl_pct": 0.3,
+   "tax_rate": 0.136,
+   "tax_note": "FY23 taxation $938M / profit before tax $6,899M (FY2023 20-F)",
+   "fcf_label": "FY23",
+   "fcf_b": 8.98,
+   "fcf_note": "net cash inflow from operating activities $10,345M less purchase of property, plant and equipment $1,361M",
+   "cash_b": 5.84,
+   "cash_note": "cash and cash equivalents $5,840M at year end",
+   "dividend_annual": 1.45,
+   "dividend_note": "the two dividends for 2023, $2.90 in all per ordinary share (FY2023 20-F)",
+   "cash_return_text": "'Net cash distributions to shareholders were $4,448 million (2022: $4,335 million), including proceeds from the issue of share capital of $33 million (2022: $29 million) less dividends paid of $4,481 million (2022: $4,364 million).' (FY2023 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     17.145,
+     17.2
+    ],
+    [
+     "Cardiovascular, Renal & Metabolism",
+     10.585,
+     15.2
+    ],
+    [
+     "Rare Disease",
+     7.764,
+     10.1
+    ],
+    [
+     "Respiratory & Immunology",
+     6.107,
+     5.9
+    ],
+    [
+     "Other medicines",
+     1.176,
+     -27.6
+    ],
+    [
+     "Vaccines & Immune Therapies",
+     1.012,
+     -78.6
+    ]
+   ],
+   "groups_basis": "FY23 product sales by therapy area (FY2023 20-F)",
+   "why": "'A number of our products are subject to generic competition in one or more markets.' (FY2023 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2023 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'fossil'"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of electric vehicles only as its own fleet ('maximising transition to electric vehicles in our road fleet (EV100) by end of 2025')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'crypto'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of generative AI only as a tool it uses itself ('We have created a robust, in-house programme for generative AI')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2023 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of GLP-1 only as a medicine of its own in development ('AZD5004, an investigational oral once-daily glucagon-like peptide 1 receptor agonist (GLP-1RA)')"
+    }
+   },
+   "eps_excluded": {
+    "2019": "a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone",
+    "2021": "a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone"
+   }
+  },
+  {
+   "published": "2025-02-19",
+   "sources": [
+    "AZ61",
+    "AZ66",
+    "AZ71",
+    "AZ77",
+    "AZ82",
+    "AZ87",
+    "AZ92",
+    "AZ97"
+   ],
+   "company": "AstraZeneca PLC",
+   "exchange": "Nasdaq",
+   "fy_label": "FY24",
+   "business_line": "prescription medicines (American Depositary Shares, each representing half an ordinary share)",
+   "eps_statutory": {
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2019": 0.515,
+    "2020": 1.22,
+    "2021": 0.04,
+    "2022": 1.055,
+    "2023": 1.905,
+    "2024": 2.25
+   },
+   "eps_normalized": {
+    "2015": 1.115,
+    "2016": 1.38,
+    "2017": 1.185,
+    "2018": 0.85,
+    "2020": 1.22,
+    "2022": 1.055,
+    "2023": 1.905,
+    "2024": 2.25
+   },
+   "eps_sources": {
+    "2015": "AZ71",
+    "2016": "AZ77",
+    "2017": "AZ82",
+    "2018": "AZ87",
+    "2019": "AZ92",
+    "2020": "AZ97",
+    "2021": "AZ97",
+    "2022": "AZ97",
+    "2023": "AZ97",
+    "2024": "AZ97"
+   },
+   "revenue_usd_b": {
+    "2015": 24.708,
+    "2016": 23.002,
+    "2017": 22.465,
+    "2018": 22.09,
+    "2019": 24.384,
+    "2020": 26.617,
+    "2021": 37.417,
+    "2022": 44.351,
+    "2023": 45.811,
+    "2024": 54.073
+   },
+   "revenue_label": "total revenue (product sales, alliance revenue and collaboration revenue)",
+   "diluted_shares_m": {
+    "2015": 2530.0,
+    "2016": 2532.0,
+    "2017": 2534.0,
+    "2018": 2534.0,
+    "2019": 2602.0,
+    "2020": 2626.0,
+    "2021": 2854.0,
+    "2022": 3120.0,
+    "2023": 3124.0,
+    "2024": 3126.0
+   },
+   "shares_sources": {
+    "2015": "AZ61",
+    "2016": "AZ66",
+    "2017": "AZ71",
+    "2018": "AZ77",
+    "2019": "AZ82",
+    "2020": "AZ87",
+    "2021": "AZ92",
+    "2022": "AZ97",
+    "2023": "AZ97",
+    "2024": "AZ97"
+   },
+   "shares_note": "diluted average number of ordinary shares, millions (the earnings per share notes), doubled to ADS equivalents",
+   "pe_window_start": "1999-04-06",
+   "normalization": "earnings per $0.25 ordinary share, each year from the latest filing that reports it: diluted, IFRS; as reported; 2009-2012 as the FY2013 20-F restates them for IAS 19 (2011), Employee Benefits ($5.16, $5.55, $7.25, $4.94); 2011 holds the gain on the sale of Astra Tech ($1,483 million, $1.08 a share by the Q4 2011 release's count): no published EPS excludes it alone, so it stays in, as reported; 2013 holds intangible impairments of $1.08 a share, most of them on Bydureon, below the year's $2.04, so it is not a distorted year (the AAPL FY2002 test); 2014 is not a distorted year either: the one-offs the 20-F lists (impairments, the legal and other items, and the costs of buying BMS's share of the diabetes alliance other than amortization) come to about $0.90 a share after tax against $0.98 reported; restructuring and amortization recur; 2017 holds a one-off deferred tax benefit of $617 million from the lower US rate, small against the year's $2.37, so it is not a distorted year; 2019 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone; 2021 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone; 2022 is not a distorted year, a close call: the one-offs the FY2022 20-F lists (intangible impairments of $241 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.77 a share, and other items net of a one-off deferred tax gain, $0.14) come to about $2.04 an ordinary share after tax against the $2.12 reported (basic). From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 16.07,
+   "prev_fy_pretax_margin_note": "FY24 profit before tax $8,691M / total revenue $54,073M (FY2024 20-F)",
+   "prev_fy_gross_margin": 79.96,
+   "prev_fy_sales_growth": 18.0,
+   "prev_fy_us_pct": 20.6,
+   "prev_fy_intl_pct": 13.4,
+   "tax_rate": 0.1899,
+   "tax_note": "FY24 taxation $1,650M / profit before tax $8,691M (FY2024 20-F)",
+   "fcf_label": "FY24",
+   "fcf_b": 9.94,
+   "fcf_note": "net cash inflow from operating activities $11,861M less purchase of property, plant and equipment $1,924M",
+   "cash_b": 5.49,
+   "cash_note": "cash and cash equivalents $5,488M at year end",
+   "dividend_annual": 1.55,
+   "dividend_note": "the two dividends for 2024, $3.10 in all per ordinary share (FY2024 20-F)",
+   "cash_return_text": "'Net cash distributions to shareholders were $4,591 million (2023: $4,448 million), including proceeds from the issue of share capital of $38 million (2023: $33 million) less dividends paid of $4,629 million (2023: $4,481 million).' (FY2024 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     20.275,
+     18.3
+    ],
+    [
+     "Cardiovascular, Renal & Metabolism",
+     12.448,
+     17.6
+    ],
+    [
+     "Rare Disease",
+     8.668,
+     11.6
+    ],
+    [
+     "Respiratory & Immunology",
+     7.416,
+     21.4
+    ],
+    [
+     "Other medicines",
+     1.073,
+     -8.8
+    ],
+    [
+     "Vaccines & Immune Therapies",
+     1.058,
+     4.5
+    ]
+   ],
+   "groups_basis": "FY24 product sales by therapy area (FY2024 20-F)",
+   "why": "'A number of our products are subject to generic competition in one or more markets.' (FY2024 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2024 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of fossil fuels only as its own energy use ('displace fossil energy sources close to where we consume that energy')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of electric vehicles only as its own fleet ('continuing the transition to electric vehicles in our road fleet (EV100) by the end of 2025')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'crypto'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of generative AI only as a gain for its own industry ('Generative AI is estimated to produce $60 billion to $110 billion in economic value annually for the pharmaceutical industry')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of GLP-1 only as a medicine of its own in development ('AZD5004, an investigational oral once-daily GLP-1RA for the treatment of obesity')"
+    }
+   },
+   "eps_excluded": {
+    "2019": "a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone",
+    "2021": "a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone"
+   }
+  },
+  {
+   "published": "2026-02-25",
+   "sources": [
+    "AZ66",
+    "AZ71",
+    "AZ77",
+    "AZ82",
+    "AZ87",
+    "AZ92",
+    "AZ97",
+    "AZ104"
+   ],
+   "company": "AstraZeneca PLC",
+   "exchange": "NYSE",
+   "fy_label": "FY25",
+   "business_line": "prescription medicines (American Depositary Shares, each representing half an ordinary share)",
+   "eps_statutory": {
+    "2016": 2.76,
+    "2017": 2.37,
+    "2018": 1.7,
+    "2019": 1.03,
+    "2020": 2.44,
+    "2021": 0.08,
+    "2022": 2.11,
+    "2023": 3.81,
+    "2024": 4.5,
+    "2025": 6.54
+   },
+   "eps_normalized": {
+    "2016": 2.76,
+    "2017": 2.37,
+    "2018": 1.7,
+    "2020": 2.44,
+    "2022": 2.11,
+    "2023": 3.81,
+    "2024": 4.5,
+    "2025": 6.54
+   },
+   "eps_sources": {
+    "2016": "AZ77",
+    "2017": "AZ82",
+    "2018": "AZ87",
+    "2019": "AZ92",
+    "2020": "AZ97",
+    "2021": "AZ97",
+    "2022": "AZ97",
+    "2023": "AZ104",
+    "2024": "AZ104",
+    "2025": "AZ104"
+   },
+   "revenue_usd_b": {
+    "2016": 23.002,
+    "2017": 22.465,
+    "2018": 22.09,
+    "2019": 24.384,
+    "2020": 26.617,
+    "2021": 37.417,
+    "2022": 44.351,
+    "2023": 45.811,
+    "2024": 54.073,
+    "2025": 58.739
+   },
+   "revenue_label": "total revenue (product sales, alliance revenue and collaboration revenue)",
+   "diluted_shares_m": {
+    "2016": 1266.0,
+    "2017": 1267.0,
+    "2018": 1267.0,
+    "2019": 1301.0,
+    "2020": 1313.0,
+    "2021": 1427.0,
+    "2022": 1560.0,
+    "2023": 1562.0,
+    "2024": 1563.0,
+    "2025": 1562.0
+   },
+   "shares_sources": {
+    "2016": "AZ66",
+    "2017": "AZ71",
+    "2018": "AZ77",
+    "2019": "AZ82",
+    "2020": "AZ87",
+    "2021": "AZ92",
+    "2022": "AZ97",
+    "2023": "AZ104",
+    "2024": "AZ104",
+    "2025": "AZ104"
+   },
+   "shares_note": "diluted average number of ordinary shares, millions (the earnings per share notes)",
+   "pe_window_start": "1999-04-06",
+   "normalization": "earnings per $0.25 ordinary share, each year from the latest filing that reports it: diluted, IFRS; as reported; 2009-2012 as the FY2013 20-F restates them for IAS 19 (2011), Employee Benefits ($5.16, $5.55, $7.25, $4.94); 2011 holds the gain on the sale of Astra Tech ($1,483 million, $1.08 a share by the Q4 2011 release's count): no published EPS excludes it alone, so it stays in, as reported; 2013 holds intangible impairments of $1.08 a share, most of them on Bydureon, below the year's $2.04, so it is not a distorted year (the AAPL FY2002 test); 2014 is not a distorted year either: the one-offs the 20-F lists (impairments, the legal and other items, and the costs of buying BMS's share of the diabetes alliance other than amortization) come to about $0.90 a share after tax against $0.98 reported; restructuring and amortization recur; 2017 holds a one-off deferred tax benefit of $617 million from the lower US rate, small against the year's $2.37, so it is not a distorted year; 2019 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone; 2021 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone; 2022 is not a distorted year, a close call: the one-offs the FY2022 20-F lists (intangible impairments of $241 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.77 a share, and other items net of a one-off deferred tax gain, $0.14) come to about $2.04 an ordinary share after tax against the $2.12 reported (basic). From 2007 the company's Core EPS also removes the amortization of acquired intangibles, which recurs, and the costs of a restructuring programme it calls 'ongoing restructuring costs', so it is not a figure excluding only one-offs and is shown only (the NKE FY2007, PFE, BMY, LLY and AMGN rule)",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 21.11,
+   "prev_fy_pretax_margin_note": "FY25 profit before tax $12,402M / total revenue $58,739M (FY2025 20-F)",
+   "prev_fy_gross_margin": 80.87,
+   "prev_fy_sales_growth": 8.6,
+   "prev_fy_us_pct": 8.3,
+   "prev_fy_intl_pct": 9.7,
+   "tax_rate": 0.1749,
+   "tax_note": "FY25 taxation $2,169M / profit before tax $12,402M (FY2025 20-F)",
+   "fcf_label": "FY25",
+   "fcf_b": 11.77,
+   "fcf_note": "net cash inflow from operating activities $14,575M less purchase of property, plant and equipment $2,810M",
+   "cash_b": 5.71,
+   "cash_note": "cash and cash equivalents $5,711M at year end",
+   "dividend_annual": 3.2,
+   "dividend_note": "the two dividends for 2025, $3.20 in all per ordinary share (FY2025 20-F)",
+   "cash_return_text": "'Net cash distributions to shareholders were $5,452 million (2024: $4,672 million), including proceeds from the issue of share capital of $40 million (2024: $38 million) less dividends paid of $4,971 million (2024: $4,629 million) and own shares purchased by the Employee Benefit Trust of $521 million (2024: $81 million).' (FY2025 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     23.698,
+     16.9
+    ],
+    [
+     "Cardiovascular, Renal & Metabolism",
+     12.764,
+     2.5
+    ],
+    [
+     "Rare Disease",
+     9.126,
+     5.3
+    ],
+    [
+     "Respiratory & Immunology",
+     8.167,
+     10.1
+    ],
+    [
+     "Other medicines",
+     0.972,
+     -9.4
+    ],
+    [
+     "Vaccines & Immune Therapies",
+     0.846,
+     -20.0
+    ]
+   ],
+   "groups_basis": "FY25 product sales by therapy area (FY2025 20-F)",
+   "why": "'A number of our products are subject to generic competition in one or more markets.' (FY2025 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2025 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of the cloud only as a tool it uses itself ('Enhanced Cloud asset monitoring')"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of fossil fuels only as its own energy use ('purchases biomethane certificates for some fossil gas usage in the UK, US and Europe')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of electric vehicles only as its own fleet ('we had transitioned over 80% of our total owned and leased road vehicle fleet to battery electric vehicles')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'crypto'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of generative AI only as a gain for its own industry ('Generative AI is estimated to unlock $4-7 billion in value annually for pharmaceutical companies')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2025 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of GLP-1 only as a medicine of its own in development ('AZD5004, an investigational oral once-daily GLP-1RA for the treatment of obesity')"
+    }
+   },
+   "eps_excluded": {
+    "2019": "a distorted year (the AAPL FY2002 test): the one-offs the FY2019 20-F lists (intangible impairments of $1,031 million, 'Other' charges, legal provisions among them, of $1,002 million, and a net credit of $229 million on the diabetes alliance other than amortization) come to about $1.16 an ordinary share after tax against the $1.03 reported, and no published EPS excludes them alone",
+    "2021": "a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone"
    }
   }
  ],
@@ -5502,6 +6622,928 @@
    "next_print": "Q4 2021 print (early February)",
    "eps_note": "diluted EPS -$1.10 against $0.49 per ordinary share; the company's Core EPS $1.08 per ordinary share (shown only)",
    "note": "total revenue is product sales $9,741M and collaboration revenue $125M, the income statement's headline from Q1 2015; the gross margin is on product sales; the figures hold Alexion from its purchase ('including Alexion from 21 July 2021') and the 2020 column does not"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-10",
+   "source": "AZ81",
+   "release": "Feb 10",
+   "release_time": "released before the open: 07:00 London time on 2022-02-10 (AZ81)",
+   "raw": {
+    "rev_m": 12011.0,
+    "rev_prior_m": 7410.0,
+    "ps_m": 11498.0,
+    "ps_prior_m": 7011.0,
+    "cos_m": 4625.0,
+    "cos_prior_m": 1525.0,
+    "pretax_m": -636.0,
+    "pretax_prior_m": 1167.0,
+    "diluted_shares_m": 3094.0,
+    "us_m": 3859.0,
+    "us_prior_m": 2340.0,
+    "intl_m": 7639.0,
+    "intl_prior_m": 4671.0
+   },
+   "sales_b": 12.011,
+   "sales_pct": 62.1,
+   "us_pct": 64.9,
+   "intl_pct": 63.5,
+   "geo_note": "US product sales $3,859M against $2,340M, the rest of the world (the total less the US) $7,639M against $4,671M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 59.78,
+   "gross_margin_bp": -1847.3,
+   "pretax_margin": -5.3,
+   "pretax_margin_bp": -2104.4,
+   "eps_q": -0.11,
+   "eps_q_prior": 0.39,
+   "diluted_shares_m": 3094.0,
+   "lc_pct": 63.0,
+   "lc_note": "total revenue: +63% at constant exchange rates, +62% actual; product sales alone +65%",
+   "cash_return_text": "dividends paid $3,856M in the year, against $3,572M (Q4 2021 release, cash flow statement)",
+   "next_print": "Q1 2022 print (late April)",
+   "eps_note": "diluted EPS -$0.22 against $0.78 per ordinary share; the company's Core EPS $1.67 per ordinary share (shown only)",
+   "note": "total revenue is product sales $11,498M and collaboration revenue $513M, the income statement's headline from Q1 2015; the gross margin is on product sales; the figures hold Alexion, bought on 21 July 2021 ('the contribution from Alexion from 21 July 2021'), and the year-ago column does not",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": null,
+    "revenue_usd_b": 37.417,
+    "diluted_shares_m": 2854.0,
+    "normalization_note": "2021 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the Q4 2021 release lists (intangible impairments of $2,085 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.75 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone (Q4 2021 release: diluted $0.08)",
+    "pretax_margin": -0.71,
+    "pretax_margin_note": "FY21 loss before tax $265M / total revenue $37,417M (Q4 2021 release)",
+    "gross_margin": 65.96,
+    "sales_growth": 40.6,
+    "us_pct": 38.9,
+    "intl_pct": 42.3,
+    "tax_rate": 0.1971,
+    "tax_note": "FY20's rate, FY20 taxation $772M / profit before tax $3,916M (FY2020 20-F): FY21 had a loss before tax of $265M and a tax credit of $380M (Q4 2021 release), so it has no rate of its own",
+    "excluded_note": "a distorted year (the AAPL FY2002 test): the one-offs the Q4 2021 release lists (intangible impairments of $2,085 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.75 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-29",
+   "source": "AZ83",
+   "release": "Apr 29",
+   "release_time": "released before the open: 07:00 London time on 2022-04-29 (AZ83)",
+   "raw": {
+    "rev_m": 11390.0,
+    "rev_prior_m": 7320.0,
+    "ps_m": 10980.0,
+    "ps_prior_m": 7257.0,
+    "cos_m": 3511.0,
+    "cos_prior_m": 1864.0,
+    "pretax_m": 553.0,
+    "pretax_prior_m": 1608.0,
+    "diluted_shares_m": 3122.0,
+    "us_m": 3986.0,
+    "us_prior_m": 2260.0,
+    "intl_m": 6994.0,
+    "intl_prior_m": 4997.0
+   },
+   "sales_b": 11.39,
+   "sales_pct": 55.6,
+   "us_pct": 76.4,
+   "intl_pct": 40.0,
+   "geo_note": "US product sales $3,986M against $2,260M, the rest of the world (the total less the US) $6,994M against $4,997M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 68.02,
+   "gross_margin_bp": -629.1,
+   "pretax_margin": 4.86,
+   "pretax_margin_bp": -1711.2,
+   "eps_q": 0.125,
+   "eps_q_prior": 0.59,
+   "diluted_shares_m": 3122.0,
+   "lc_pct": 60.0,
+   "lc_note": "total revenue: +60% at constant exchange rates, +56% actual; product sales alone +56%",
+   "cash_return_text": "dividends paid $2,971M in the quarter, against $2,469M (Q1 2022 release, cash flow statement)",
+   "next_print": "Q2 2022 print (late July)",
+   "eps_note": "diluted EPS $0.25 against $1.18 per ordinary share; the company's Core EPS $1.89 per ordinary share (shown only)",
+   "note": "total revenue is product sales $10,980M and collaboration revenue $410M, the income statement's headline from Q1 2015; the gross margin is on product sales; the figures hold Alexion, bought on 21 July 2021 ('$1,688m from medicines acquired with Alexion'), and the year-ago column does not"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-29",
+   "source": "AZ84",
+   "release": "Jul 29",
+   "release_time": "released before the open: 07:00 London time on 2022-07-29 (AZ84)",
+   "raw": {
+    "rev_m": 10771.0,
+    "rev_prior_m": 8220.0,
+    "ps_m": 10630.0,
+    "ps_prior_m": 8045.0,
+    "cos_m": 2998.0,
+    "cos_prior_m": 2191.0,
+    "pretax_m": 247.0,
+    "pretax_prior_m": 764.0,
+    "diluted_shares_m": 3120.0,
+    "us_m": 4246.0,
+    "us_prior_m": 2470.0,
+    "intl_m": 6384.0,
+    "intl_prior_m": 5575.0
+   },
+   "sales_b": 10.771,
+   "sales_pct": 31.0,
+   "us_pct": 71.9,
+   "intl_pct": 14.5,
+   "geo_note": "US product sales $4,246M against $2,470M, the rest of the world (the total less the US) $6,384M against $5,575M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 71.8,
+   "gross_margin_bp": -96.9,
+   "pretax_margin": 2.29,
+   "pretax_margin_bp": -700.1,
+   "eps_q": 0.115,
+   "eps_q_prior": 0.21,
+   "diluted_shares_m": 3120.0,
+   "lc_pct": 37.0,
+   "lc_note": "total revenue: +37% at constant exchange rates, +31% actual; product sales alone +38%",
+   "cash_return_text": "dividends paid $2,971M in the year to date, against $2,469M (Q2 2022 release, cash flow statement)",
+   "next_print": "Q3 2022 print (early November)",
+   "eps_note": "diluted EPS $0.23 against $0.42 per ordinary share; the company's Core EPS $1.72 per ordinary share (shown only)",
+   "note": "total revenue is product sales $10,630M and collaboration revenue $141M, the income statement's headline from Q1 2015; the gross margin is on product sales; the figures hold Alexion, bought on 21 July 2021 ('$1,776m from medicines acquired with Alexion'), and the year-ago column does not"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-11-10",
+   "source": "AZ85",
+   "release": "Nov 10",
+   "release_time": "released before the open: 07:00 London time on 2022-11-10 (AZ85)",
+   "raw": {
+    "rev_m": 10982.0,
+    "rev_prior_m": 9866.0,
+    "ps_m": 10590.0,
+    "ps_prior_m": 9741.0,
+    "cos_m": 2982.0,
+    "cos_prior_m": 3757.0,
+    "pretax_m": 922.0,
+    "pretax_prior_m": -2001.0,
+    "diluted_shares_m": 3118.0,
+    "us_m": 4437.0,
+    "us_prior_m": 3412.0,
+    "intl_m": 6153.0,
+    "intl_prior_m": 6329.0
+   },
+   "sales_b": 10.982,
+   "sales_pct": 11.3,
+   "us_pct": 30.0,
+   "intl_pct": -2.8,
+   "geo_note": "US product sales $4,437M against $3,412M, the rest of the world (the total less the US) $6,153M against $6,329M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 71.84,
+   "gross_margin_bp": 1041.0,
+   "pretax_margin": 8.4,
+   "pretax_margin_bp": 2867.7,
+   "eps_q": 0.525,
+   "eps_q_prior": -0.55,
+   "diluted_shares_m": 3118.0,
+   "lc_pct": 19.0,
+   "lc_note": "total revenue: +19% at constant exchange rates, +11% actual; product sales alone +16%",
+   "cash_return_text": "dividends paid $4,364M in the year to date, against $3,856M (Q3 2022 release, cash flow statement)",
+   "next_print": "Q4 2022 print (early February)",
+   "eps_note": "diluted EPS $1.05 against -$1.10 per ordinary share; the company's Core EPS $1.67 per ordinary share (shown only)",
+   "note": "total revenue is product sales $10,590M and collaboration revenue $392M, the income statement's headline from Q1 2015; the gross margin is on product sales; the year-ago column holds Alexion only from 21 July 2021"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-09",
+   "source": "AZ86",
+   "release": "Feb 9",
+   "release_time": "released before the open: 07:00 London time on 2023-02-09 (AZ86)",
+   "raw": {
+    "rev_m": 11207.0,
+    "rev_prior_m": 12011.0,
+    "ps_m": 10798.0,
+    "ps_prior_m": 11498.0,
+    "cos_m": 2900.0,
+    "cos_prior_m": 4625.0,
+    "pretax_m": 778.0,
+    "pretax_prior_m": -636.0,
+    "diluted_shares_m": 3118.0,
+    "us_m": 4584.0,
+    "us_prior_m": 3859.0,
+    "intl_m": 6214.0,
+    "intl_prior_m": 7639.0
+   },
+   "sales_b": 11.207,
+   "sales_pct": -6.7,
+   "us_pct": 18.8,
+   "intl_pct": -18.7,
+   "geo_note": "US product sales $4,584M against $3,859M, the rest of the world (the total less the US) $6,214M against $7,639M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 73.14,
+   "gross_margin_bp": 1336.8,
+   "pretax_margin": 6.94,
+   "pretax_margin_bp": 1223.7,
+   "eps_q": 0.29,
+   "eps_q_prior": -0.11,
+   "diluted_shares_m": 3118.0,
+   "lc_pct": 1.0,
+   "lc_note": "total revenue: +1% at constant exchange rates, -7% actual; product sales alone +2%",
+   "cash_return_text": "dividends paid $4,364M in the year, against $3,856M (Q4 2022 release, cash flow statement)",
+   "next_print": "Q1 2023 print (late April)",
+   "eps_note": "diluted EPS $0.58 against -$0.22 per ordinary share; the company's Core EPS $1.38 per ordinary share (shown only)",
+   "note": "total revenue is product sales $10,798M and collaboration revenue $409M, the income statement's headline from Q1 2015; the gross margin is on product sales",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 1.055,
+    "revenue_usd_b": 44.351,
+    "diluted_shares_m": 3120.0,
+    "normalization_note": "FY22 diluted $2.11 per ordinary share from the Q4 2022 release; 2022 is not a distorted year, a close call: the one-offs the Q4 2022 release lists (intangible impairments of $224 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.77 a share, and other items net of a one-off deferred tax gain, $0.14) come to about $2.03 an ordinary share after tax against the $2.12 reported (basic)",
+    "pretax_margin": 5.64,
+    "pretax_margin_note": "FY22 profit before tax $2,501M / total revenue $44,351M (Q4 2022 release)",
+    "gross_margin": 71.18,
+    "sales_growth": 18.5,
+    "us_pct": 43.8,
+    "intl_pct": 4.9,
+    "tax_rate": -0.3167,
+    "tax_note": "FY22 taxation a credit of $792M, / profit before tax $2,501M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-27",
+   "source": "AZ88",
+   "release": "Apr 27",
+   "release_time": "released before the open: ahead of the investor call at 11:45 London time on 2023-04-27 (AZ88)",
+   "raw": {
+    "rev_m": 10879.0,
+    "rev_prior_m": 11390.0,
+    "ps_m": 10566.0,
+    "ps_prior_m": 10980.0,
+    "cos_m": 1905.0,
+    "cos_prior_m": 3511.0,
+    "pretax_m": 2262.0,
+    "pretax_prior_m": 553.0,
+    "diluted_shares_m": 3120.0,
+    "us_m": 4073.0,
+    "us_prior_m": 3986.0,
+    "intl_m": 6493.0,
+    "intl_prior_m": 6994.0
+   },
+   "sales_b": 10.879,
+   "sales_pct": -4.5,
+   "us_pct": 2.2,
+   "intl_pct": -7.2,
+   "geo_note": "US product sales $4,073M against $3,986M, the rest of the world (the total less the US) $6,493M against $6,994M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 81.97,
+   "gross_margin_bp": 1394.7,
+   "pretax_margin": 20.79,
+   "pretax_margin_bp": 1593.7,
+   "eps_q": 0.58,
+   "eps_q_prior": 0.125,
+   "diluted_shares_m": 3120.0,
+   "lc_pct": 0.0,
+   "lc_note": "total revenue: +0% at constant exchange rates, -4% actual; product sales alone +1%",
+   "cash_return_text": "dividends paid $3,047M in the quarter, against $2,971M (Q1 2023 release, cash flow statement)",
+   "next_print": "Q2 2023 print (late July)",
+   "eps_note": "diluted EPS $1.16 against $0.25 per ordinary share; the company's Core EPS $1.92 per ordinary share (shown only)",
+   "note": "total revenue is product sales $10,566M, alliance revenue $286M and collaboration revenue $27M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-28",
+   "source": "AZ89",
+   "release": "Jul 28",
+   "release_time": "released before the open: its 6-K accepted 2023-07-28 08:46 ET, before the open (AZ89)",
+   "raw": {
+    "rev_m": 11416.0,
+    "rev_prior_m": 10771.0,
+    "ps_m": 10882.0,
+    "ps_prior_m": 10630.0,
+    "cos_m": 1960.0,
+    "cos_prior_m": 2998.0,
+    "pretax_m": 2088.0,
+    "pretax_prior_m": 247.0,
+    "diluted_shares_m": 3120.0,
+    "us_m": 4525.0,
+    "us_prior_m": 4246.0,
+    "intl_m": 6357.0,
+    "intl_prior_m": 6384.0
+   },
+   "sales_b": 11.416,
+   "sales_pct": 6.0,
+   "us_pct": 6.6,
+   "intl_pct": -0.4,
+   "geo_note": "US product sales $4,525M against $4,246M, the rest of the world (the total less the US) $6,357M against $6,384M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 81.99,
+   "gross_margin_bp": 1019.2,
+   "pretax_margin": 18.29,
+   "pretax_margin_bp": 1599.7,
+   "eps_q": 0.585,
+   "eps_q_prior": 0.115,
+   "diluted_shares_m": 3120.0,
+   "lc_pct": 9.0,
+   "lc_note": "total revenue: +9% at constant exchange rates, +6% actual; product sales alone +5%",
+   "cash_return_text": "dividends paid $3,069M in the year to date, against $2,971M (Q2 2023 release, cash flow statement)",
+   "next_print": "Q3 2023 print (early November)",
+   "eps_note": "diluted EPS $1.17 against $0.23 per ordinary share; the company's Core EPS $2.15 per ordinary share (shown only)",
+   "note": "total revenue is product sales $10,882M, alliance revenue $341M and collaboration revenue $193M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-09",
+   "source": "AZ90",
+   "release": "Nov 9",
+   "release_time": "released before the open: ahead of the investor call at 14:00 London time on 2023-11-09 (AZ90)",
+   "raw": {
+    "rev_m": 11492.0,
+    "rev_prior_m": 10982.0,
+    "ps_m": 11018.0,
+    "ps_prior_m": 10590.0,
+    "cos_m": 2095.0,
+    "cos_prior_m": 2982.0,
+    "pretax_m": 1652.0,
+    "pretax_prior_m": 922.0,
+    "diluted_shares_m": 3120.0,
+    "us_m": 4515.0,
+    "us_prior_m": 4437.0,
+    "intl_m": 6503.0,
+    "intl_prior_m": 6153.0
+   },
+   "sales_b": 11.492,
+   "sales_pct": 4.6,
+   "us_pct": 1.8,
+   "intl_pct": 5.7,
+   "geo_note": "US product sales $4,515M against $4,437M, the rest of the world (the total less the US) $6,503M against $6,153M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 80.99,
+   "gross_margin_bp": 914.4,
+   "pretax_margin": 14.38,
+   "pretax_margin_bp": 598.0,
+   "eps_q": 0.44,
+   "eps_q_prior": 0.525,
+   "diluted_shares_m": 3120.0,
+   "lc_pct": 6.0,
+   "lc_note": "total revenue: +6% at constant exchange rates, +5% actual; product sales alone +5%",
+   "cash_return_text": "dividends paid $4,479M in the year to date, against $4,364M (Q3 2023 release, cash flow statement)",
+   "next_print": "Q4 2023 print (early February)",
+   "eps_note": "diluted EPS $0.88 against $1.05 per ordinary share; the company's Core EPS $1.73 per ordinary share (shown only)",
+   "note": "total revenue is product sales $11,018M, alliance revenue $377M and collaboration revenue $97M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-08",
+   "source": "AZ91",
+   "release": "Feb 8",
+   "release_time": "released before the open: its 6-K accepted 2024-02-08 06:40 ET, before the open (AZ91)",
+   "raw": {
+    "rev_m": 12024.0,
+    "rev_prior_m": 11207.0,
+    "ps_m": 11323.0,
+    "ps_prior_m": 10798.0,
+    "cos_m": 2308.0,
+    "cos_prior_m": 2900.0,
+    "pretax_m": 897.0,
+    "pretax_prior_m": 778.0,
+    "diluted_shares_m": 3122.0,
+    "us_m": 4814.0,
+    "us_prior_m": 4584.0,
+    "intl_m": 6509.0,
+    "intl_prior_m": 6214.0
+   },
+   "sales_b": 12.024,
+   "sales_pct": 7.3,
+   "us_pct": 5.0,
+   "intl_pct": 4.7,
+   "geo_note": "US product sales $4,814M against $4,584M, the rest of the world (the total less the US) $6,509M against $6,214M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 79.62,
+   "gross_margin_bp": 647.4,
+   "pretax_margin": 7.46,
+   "pretax_margin_bp": 51.8,
+   "eps_q": 0.31,
+   "eps_q_prior": 0.29,
+   "diluted_shares_m": 3122.0,
+   "lc_pct": 8.0,
+   "lc_note": "total revenue: +8% at constant exchange rates, +7% actual; product sales alone +5%",
+   "cash_return_text": "dividends paid $4,481M in the year, against $4,364M (Q4 2023 release, cash flow statement)",
+   "next_print": "Q1 2024 print (late April)",
+   "eps_note": "diluted EPS $0.62 against $0.58 per ordinary share; the company's Core EPS $1.45 per ordinary share (shown only)",
+   "note": "total revenue is product sales $11,323M, alliance revenue $424M and collaboration revenue $277M, the income statement's headline from Q1 2015; the gross margin is on product sales",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 1.905,
+    "revenue_usd_b": 45.811,
+    "diluted_shares_m": 3124.0,
+    "normalization_note": "FY23 diluted $3.81 per ordinary share from the Q4 2023 release",
+    "pretax_margin": 15.06,
+    "pretax_margin_note": "FY23 profit before tax $6,899M / total revenue $45,811M (Q4 2023 release)",
+    "gross_margin": 81.12,
+    "sales_growth": 3.3,
+    "us_pct": 4.1,
+    "intl_pct": 0.3,
+    "tax_rate": 0.136,
+    "tax_note": "FY23 taxation $938M / profit before tax $6,899M",
+    "revenue_label": "total revenue (product sales, alliance revenue and collaboration revenue)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-25",
+   "source": "AZ93",
+   "release": "Apr 25",
+   "release_time": "released before the open: its 6-K accepted 2024-04-25 06:26 ET, before the open (AZ93)",
+   "raw": {
+    "rev_m": 12679.0,
+    "rev_prior_m": 10879.0,
+    "ps_m": 12177.0,
+    "ps_prior_m": 10566.0,
+    "cos_m": 2218.0,
+    "cos_prior_m": 1905.0,
+    "pretax_m": 2800.0,
+    "pretax_prior_m": 2262.0,
+    "diluted_shares_m": 3120.0,
+    "us_m": 4827.0,
+    "us_prior_m": 4073.0,
+    "intl_m": 7350.0,
+    "intl_prior_m": 6493.0
+   },
+   "sales_b": 12.679,
+   "sales_pct": 16.5,
+   "us_pct": 18.5,
+   "intl_pct": 13.2,
+   "geo_note": "US product sales $4,827M against $4,073M, the rest of the world (the total less the US) $7,350M against $6,493M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 81.79,
+   "gross_margin_bp": -18.5,
+   "pretax_margin": 22.08,
+   "pretax_margin_bp": 129.1,
+   "eps_q": 0.7,
+   "eps_q_prior": 0.58,
+   "diluted_shares_m": 3120.0,
+   "lc_pct": 19.0,
+   "lc_note": "total revenue: +19% at constant exchange rates, +17% actual; product sales alone +18%",
+   "cash_return_text": "dividends paid $3,033M in the quarter, against $3,047M (Q1 2024 release, cash flow statement)",
+   "next_print": "Q2 2024 print (late July)",
+   "eps_note": "diluted EPS $1.40 against $1.16 per ordinary share; the company's Core EPS $2.06 per ordinary share (shown only)",
+   "note": "total revenue is product sales $12,177M, alliance revenue $457M and collaboration revenue $45M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-25",
+   "source": "AZ94",
+   "release": "Jul 25",
+   "release_time": "released before the open: its 6-K accepted 2024-07-25 09:06 ET, before the open (AZ94)",
+   "raw": {
+    "rev_m": 12938.0,
+    "rev_prior_m": 11416.0,
+    "ps_m": 12452.0,
+    "ps_prior_m": 10882.0,
+    "cos_m": 2183.0,
+    "cos_prior_m": 1960.0,
+    "pretax_m": 2397.0,
+    "pretax_prior_m": 2088.0,
+    "diluted_shares_m": 3120.0,
+    "us_m": 5234.0,
+    "us_prior_m": 4525.0,
+    "intl_m": 7218.0,
+    "intl_prior_m": 6357.0
+   },
+   "sales_b": 12.938,
+   "sales_pct": 13.3,
+   "us_pct": 15.7,
+   "intl_pct": 13.5,
+   "geo_note": "US product sales $5,234M against $4,525M, the rest of the world (the total less the US) $7,218M against $6,357M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 82.47,
+   "gross_margin_bp": 48.0,
+   "pretax_margin": 18.53,
+   "pretax_margin_bp": 23.7,
+   "eps_q": 0.62,
+   "eps_q_prior": 0.585,
+   "diluted_shares_m": 3120.0,
+   "lc_pct": 17.0,
+   "lc_note": "total revenue: +17% at constant exchange rates, +13% actual; product sales alone +18%",
+   "cash_return_text": "dividends paid $3,050M in the year to date, against $3,069M (Q2 2024 release, cash flow statement)",
+   "next_print": "Q3 2024 print (mid November)",
+   "eps_note": "diluted EPS $1.24 against $1.17 per ordinary share; the company's Core EPS $1.98 per ordinary share (shown only)",
+   "note": "total revenue is product sales $12,452M, alliance revenue $482M and collaboration revenue $4M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-11-12",
+   "source": "AZ95",
+   "release": "Nov 12",
+   "release_time": "released before the open: its 6-K accepted 2024-11-12 07:38 ET, before the open (AZ95)",
+   "raw": {
+    "rev_m": 13565.0,
+    "rev_prior_m": 11492.0,
+    "ps_m": 12947.0,
+    "ps_prior_m": 11018.0,
+    "cos_m": 3081.0,
+    "cos_prior_m": 2095.0,
+    "pretax_m": 1828.0,
+    "pretax_prior_m": 1652.0,
+    "diluted_shares_m": 3124.0,
+    "us_m": 5580.0,
+    "us_prior_m": 4515.0,
+    "intl_m": 7367.0,
+    "intl_prior_m": 6503.0
+   },
+   "sales_b": 13.565,
+   "sales_pct": 18.0,
+   "us_pct": 23.6,
+   "intl_pct": 13.3,
+   "geo_note": "US product sales $5,580M against $4,515M, the rest of the world (the total less the US) $7,367M against $6,503M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 76.2,
+   "gross_margin_bp": -478.3,
+   "pretax_margin": 13.48,
+   "pretax_margin_bp": -89.9,
+   "eps_q": 0.455,
+   "eps_q_prior": 0.44,
+   "diluted_shares_m": 3124.0,
+   "lc_pct": 21.0,
+   "lc_note": "total revenue: +21% at constant exchange rates, +18% actual; product sales alone +20%",
+   "cash_return_text": "dividends paid $4,626M in the year to date, against $4,479M (Q3 2024 release, cash flow statement)",
+   "next_print": "Q4 2024 print (early February)",
+   "eps_note": "diluted EPS $0.91 against $0.88 per ordinary share; the company's Core EPS $2.08 per ordinary share (shown only)",
+   "note": "total revenue is product sales $12,947M, alliance revenue $559M and collaboration revenue $59M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-06",
+   "source": "AZ96",
+   "release": "Feb 6",
+   "release_time": "released before the open: ahead of the investor call at 11:00 London time on 2025-02-06 (AZ96)",
+   "raw": {
+    "rev_m": 14891.0,
+    "rev_prior_m": 12024.0,
+    "ps_m": 13362.0,
+    "ps_prior_m": 11323.0,
+    "cos_m": 2725.0,
+    "cos_prior_m": 2308.0,
+    "pretax_m": 1666.0,
+    "pretax_prior_m": 897.0,
+    "diluted_shares_m": 3124.0,
+    "us_m": 6014.0,
+    "us_prior_m": 4814.0,
+    "intl_m": 7348.0,
+    "intl_prior_m": 6509.0
+   },
+   "sales_b": 14.891,
+   "sales_pct": 23.8,
+   "us_pct": 24.9,
+   "intl_pct": 12.9,
+   "geo_note": "US product sales $6,014M against $4,814M, the rest of the world (the total less the US) $7,348M against $6,509M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 79.61,
+   "gross_margin_bp": -1.0,
+   "pretax_margin": 11.19,
+   "pretax_margin_bp": 372.8,
+   "eps_q": 0.48,
+   "eps_q_prior": 0.31,
+   "diluted_shares_m": 3124.0,
+   "lc_pct": 25.0,
+   "lc_note": "total revenue: +25% at constant exchange rates, +24% actual; product sales alone +19%",
+   "cash_return_text": "dividends paid $4,629M in the year, against $4,481M (Q4 2024 release, cash flow statement)",
+   "next_print": "Q1 2025 print (late April)",
+   "eps_note": "diluted EPS $0.96 against $0.62 per ordinary share; the company's Core EPS $2.09 per ordinary share (shown only)",
+   "note": "total revenue is product sales $13,362M, alliance revenue $714M and collaboration revenue $815M, the income statement's headline from Q1 2015; the gross margin is on product sales",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 2.25,
+    "revenue_usd_b": 54.073,
+    "diluted_shares_m": 3126.0,
+    "normalization_note": "FY24 diluted $4.50 per ordinary share from the Q4 2024 release",
+    "pretax_margin": 16.07,
+    "pretax_margin_note": "FY24 profit before tax $8,691M / total revenue $54,073M (Q4 2024 release)",
+    "gross_margin": 79.96,
+    "sales_growth": 18.0,
+    "us_pct": 20.6,
+    "intl_pct": 13.4,
+    "tax_rate": 0.1899,
+    "tax_note": "FY24 taxation $1,650M / profit before tax $8,691M"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-29",
+   "source": "AZ98",
+   "release": "Apr 29",
+   "release_time": "released before the open: ahead of the investor call at 11:45 London time on 2025-04-29 (AZ98)",
+   "raw": {
+    "rev_m": 13588.0,
+    "rev_prior_m": 12679.0,
+    "ps_m": 12875.0,
+    "ps_prior_m": 12177.0,
+    "cos_m": 2241.0,
+    "cos_prior_m": 2218.0,
+    "pretax_m": 3402.0,
+    "pretax_prior_m": 2800.0,
+    "diluted_shares_m": 3122.0,
+    "us_m": 5232.0,
+    "us_prior_m": 4827.0,
+    "intl_m": 7643.0,
+    "intl_prior_m": 7350.0
+   },
+   "sales_b": 13.588,
+   "sales_pct": 7.2,
+   "us_pct": 8.4,
+   "intl_pct": 4.0,
+   "geo_note": "US product sales $5,232M against $4,827M, the rest of the world (the total less the US) $7,643M against $7,350M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 82.59,
+   "gross_margin_bp": 80.9,
+   "pretax_margin": 25.04,
+   "pretax_margin_bp": 295.3,
+   "eps_q": 0.935,
+   "eps_q_prior": 0.7,
+   "diluted_shares_m": 3122.0,
+   "lc_pct": 10.0,
+   "lc_note": "total revenue: +10% at constant exchange rates, +7% actual; product sales alone +9%",
+   "cash_return_text": "dividends paid $3,347M in the quarter, against $3,033M (Q1 2025 release, cash flow statement)",
+   "next_print": "Q2 2025 print (late July)",
+   "eps_note": "diluted EPS $1.87 against $1.40 per ordinary share; the company's Core EPS $2.49 per ordinary share (shown only)",
+   "note": "total revenue is product sales $12,875M, alliance revenue $639M and collaboration revenue $74M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-29",
+   "source": "AZ99",
+   "release": "Jul 29",
+   "release_time": "released before the open: its 6-K accepted 2025-07-29 07:58 ET, before the open (AZ99)",
+   "raw": {
+    "rev_m": 14457.0,
+    "rev_prior_m": 12938.0,
+    "ps_m": 13795.0,
+    "ps_prior_m": 12452.0,
+    "cos_m": 2473.0,
+    "cos_prior_m": 2183.0,
+    "pretax_m": 3127.0,
+    "pretax_prior_m": 2397.0,
+    "diluted_shares_m": 3118.0,
+    "us_m": 5852.0,
+    "us_prior_m": 5234.0,
+    "intl_m": 7943.0,
+    "intl_prior_m": 7218.0
+   },
+   "sales_b": 14.457,
+   "sales_pct": 11.7,
+   "us_pct": 11.8,
+   "intl_pct": 10.0,
+   "geo_note": "US product sales $5,852M against $5,234M, the rest of the world (the total less the US) $7,943M against $7,218M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 82.07,
+   "gross_margin_bp": -39.5,
+   "pretax_margin": 21.63,
+   "pretax_margin_bp": 310.3,
+   "eps_q": 0.785,
+   "eps_q_prior": 0.62,
+   "diluted_shares_m": 3118.0,
+   "lc_pct": 11.0,
+   "lc_note": "total revenue: +11% at constant exchange rates, +12% actual; product sales alone +10%",
+   "cash_return_text": "dividends paid $3,357M in the year to date, against $3,050M (Q2 2025 release, cash flow statement)",
+   "next_print": "Q3 2025 print (early November)",
+   "eps_note": "diluted EPS $1.57 against $1.24 per ordinary share; the company's Core EPS $2.17 per ordinary share (shown only)",
+   "note": "total revenue is product sales $13,795M, alliance revenue $654M and collaboration revenue $8M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-11-06",
+   "source": "AZ100",
+   "release": "Nov 6",
+   "release_time": "released before the open: its 6-K accepted 2025-11-06 07:36 ET, before the open (AZ100)",
+   "raw": {
+    "rev_m": 15191.0,
+    "rev_prior_m": 13565.0,
+    "ps_m": 14365.0,
+    "ps_prior_m": 12947.0,
+    "cos_m": 2801.0,
+    "cos_prior_m": 3081.0,
+    "pretax_m": 3244.0,
+    "pretax_prior_m": 1828.0,
+    "diluted_shares_m": 3122.0,
+    "us_m": 6046.0,
+    "us_prior_m": 5580.0,
+    "intl_m": 8319.0,
+    "intl_prior_m": 7367.0
+   },
+   "sales_b": 15.191,
+   "sales_pct": 12.0,
+   "us_pct": 8.4,
+   "intl_pct": 12.9,
+   "geo_note": "US product sales $6,046M against $5,580M, the rest of the world (the total less the US) $8,319M against $7,367M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 80.5,
+   "gross_margin_bp": 429.8,
+   "pretax_margin": 21.35,
+   "pretax_margin_bp": 787.9,
+   "eps_q": 0.81,
+   "eps_q_prior": 0.455,
+   "diluted_shares_m": 3122.0,
+   "lc_pct": 10.0,
+   "lc_note": "total revenue: +10% at constant exchange rates, +12% actual; product sales alone +9%",
+   "cash_return_text": "dividends paid $4,968M in the year to date, against $4,626M (Q3 2025 release, cash flow statement)",
+   "next_print": "Q4 2025 print (early February)",
+   "eps_note": "diluted EPS $1.62 against $0.91 per ordinary share; the company's Core EPS $2.38 per ordinary share (shown only)",
+   "note": "total revenue is product sales $14,365M, alliance revenue $815M and collaboration revenue $11M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-10",
+   "source": "AZ103",
+   "release": "Feb 10",
+   "release_time": "released before the open: ahead of the investor call at 11:45 London time on 2026-02-10 (AZ103)",
+   "raw": {
+    "rev_m": 15503.0,
+    "rev_prior_m": 14891.0,
+    "ps_m": 14538.0,
+    "ps_prior_m": 13362.0,
+    "cos_m": 3118.0,
+    "cos_prior_m": 2725.0,
+    "pretax_m": 2629.0,
+    "pretax_prior_m": 1666.0,
+    "diluted_shares_m": 1563.0,
+    "us_m": 6313.0,
+    "us_prior_m": 6014.0,
+    "intl_m": 8225.0,
+    "intl_prior_m": 7348.0
+   },
+   "sales_b": 15.503,
+   "sales_pct": 4.1,
+   "us_pct": 5.0,
+   "intl_pct": 11.9,
+   "geo_note": "US product sales $6,313M against $6,014M, the rest of the world (the total less the US) $8,225M against $7,348M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 78.55,
+   "gross_margin_bp": -105.4,
+   "pretax_margin": 16.96,
+   "pretax_margin_bp": 577.0,
+   "eps_q": 1.49,
+   "eps_q_prior": 0.96,
+   "diluted_shares_m": 1563.0,
+   "lc_pct": 2.0,
+   "lc_note": "total revenue: +2% at constant exchange rates, +4% actual; product sales alone +7%",
+   "cash_return_text": "dividends paid $4,971M in the year, against $4,629M (Q4 2025 release, cash flow statement)",
+   "next_print": "Q1 2026 print (late April)",
+   "eps_note": "diluted EPS $1.49 against $0.96 per ordinary share; the company's Core EPS $2.12 per ordinary share (shown only)",
+   "note": "total revenue is product sales $14,538M, alliance revenue $959M and collaboration revenue $6M, the income statement's headline from Q1 2015; the gross margin is on product sales",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 6.54,
+    "revenue_usd_b": 58.739,
+    "diluted_shares_m": 1562.0,
+    "normalization_note": "FY25 diluted $6.54 per ordinary share from the Q4 2025 release",
+    "pretax_margin": 21.11,
+    "pretax_margin_note": "FY25 profit before tax $12,402M / total revenue $58,739M (Q4 2025 release)",
+    "gross_margin": 80.87,
+    "sales_growth": 8.6,
+    "us_pct": 8.3,
+    "intl_pct": 9.7,
+    "tax_rate": 0.1749,
+    "tax_note": "FY25 taxation $2,169M / profit before tax $12,402M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-29",
+   "source": "AZ105",
+   "release": "Apr 29",
+   "release_time": "released before the open: its 6-K accepted 2026-04-29 07:23 ET, before the open (AZ105)",
+   "raw": {
+    "rev_m": 15288.0,
+    "rev_prior_m": 13588.0,
+    "ps_m": 14386.0,
+    "ps_prior_m": 12875.0,
+    "cos_m": 2678.0,
+    "cos_prior_m": 2241.0,
+    "pretax_m": 3914.0,
+    "pretax_prior_m": 3402.0,
+    "diluted_shares_m": 1561.0,
+    "us_m": 5679.0,
+    "us_prior_m": 5232.0,
+    "intl_m": 8707.0,
+    "intl_prior_m": 7643.0
+   },
+   "sales_b": 15.288,
+   "sales_pct": 12.5,
+   "us_pct": 8.5,
+   "intl_pct": 13.9,
+   "geo_note": "US product sales $5,679M against $5,232M, the rest of the world (the total less the US) $8,707M against $7,643M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 81.38,
+   "gross_margin_bp": -120.9,
+   "pretax_margin": 25.6,
+   "pretax_margin_bp": 56.5,
+   "eps_q": 1.97,
+   "eps_q_prior": 1.87,
+   "diluted_shares_m": 1561.0,
+   "lc_pct": 8.0,
+   "lc_note": "total revenue: +8% at constant exchange rates, +13% actual; product sales alone +7%",
+   "cash_return_text": "dividends paid $3,287M in the quarter, against $3,347M (Q1 2026 release, cash flow statement)",
+   "next_print": "Q2 2026 print (late July)",
+   "eps_note": "diluted EPS $1.97 against $1.87 per ordinary share; the company's Core EPS $2.58 per ordinary share (shown only)",
+   "note": "total revenue is product sales $14,386M, alliance revenue $825M and collaboration revenue $77M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-27",
+   "source": "AZ106",
+   "release": "Jul 27",
+   "release_time": "released before the open: its 6-K accepted 2026-07-27 07:51 ET, before the open (AZ106)",
+   "raw": {
+    "rev_m": 15384.0,
+    "rev_prior_m": 14457.0,
+    "ps_m": 14510.0,
+    "ps_prior_m": 13795.0,
+    "cos_m": 2523.0,
+    "cos_prior_m": 2473.0,
+    "pretax_m": 2799.0,
+    "pretax_prior_m": 3127.0,
+    "diluted_shares_m": 1560.0,
+    "us_m": 6026.0,
+    "us_prior_m": 5852.0,
+    "intl_m": 8484.0,
+    "intl_prior_m": 7943.0
+   },
+   "sales_b": 15.384,
+   "sales_pct": 6.4,
+   "us_pct": 3.0,
+   "intl_pct": 6.8,
+   "geo_note": "US product sales $6,026M against $5,852M, the rest of the world (the total less the US) $8,484M against $7,943M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 82.61,
+   "gross_margin_bp": 53.9,
+   "pretax_margin": 18.19,
+   "pretax_margin_bp": -343.5,
+   "eps_q": 1.61,
+   "eps_q_prior": 1.57,
+   "diluted_shares_m": 1560.0,
+   "lc_pct": 5.0,
+   "lc_note": "total revenue: +5% at constant exchange rates, +6% actual; product sales alone +4%",
+   "cash_return_text": "dividends paid $3,288M in the year to date, against $3,357M (Q2 2026 release, cash flow statement)",
+   "next_print": "Q3 2026 print (late October)",
+   "eps_note": "diluted EPS $1.61 against $1.57 per ordinary share; the company's Core EPS $2.63 per ordinary share (shown only)",
+   "note": "total revenue is product sales $14,510M, alliance revenue $874M and collaboration revenue $0M, the income statement's headline from Q1 2015; the gross margin is on product sales"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-30",
+   "source": "AZ107",
+   "release": "Oct 30",
+   "release_time": "released before the open: its 6-K accepted 2026-10-30 07:36 ET, before the open (AZ107)",
+   "raw": {
+    "rev_m": 16209.0,
+    "rev_prior_m": 15191.0,
+    "ps_m": 15066.0,
+    "ps_prior_m": 14365.0,
+    "cos_m": 2946.0,
+    "cos_prior_m": 2801.0,
+    "pretax_m": 3958.0,
+    "pretax_prior_m": 3244.0,
+    "diluted_shares_m": 1560.0,
+    "us_m": 6147.0,
+    "us_prior_m": 6046.0,
+    "intl_m": 8919.0,
+    "intl_prior_m": 8319.0
+   },
+   "sales_b": 16.209,
+   "sales_pct": 6.7,
+   "us_pct": 1.7,
+   "intl_pct": 7.2,
+   "geo_note": "US product sales $6,147M against $6,046M, the rest of the world (the total less the US) $8,919M against $8,319M (as reported in dollars; the release's product sales by region)",
+   "gross_margin": 80.45,
+   "gross_margin_bp": -5.5,
+   "pretax_margin": 24.42,
+   "pretax_margin_bp": 306.4,
+   "eps_q": 2.0,
+   "eps_q_prior": 1.62,
+   "diluted_shares_m": 1560.0,
+   "lc_pct": 7.0,
+   "lc_note": "total revenue: +7% at constant exchange rates, +7% actual; product sales alone +5%",
+   "cash_return_text": "dividends paid $4,955M in the year to date, against $4,968M (Q3 2026 release, cash flow statement)",
+   "next_print": "Q4 2026 print (early February)",
+   "eps_note": "diluted EPS $2.00 against $1.62 per ordinary share; the company's Core EPS $2.79 per ordinary share (shown only)",
+   "note": "total revenue is product sales $15,066M, alliance revenue $1,107M and collaboration revenue $36M, the income statement's headline from Q1 2015; the gross margin is on product sales"
   }
  ],
  "guides": [
@@ -6127,6 +8169,146 @@
    "adj_quote": "Growth in Core EPS to $5.05 to $5.40, in line with prior guidance",
    "adj_measure": "Core EPS",
    "note": "sales at constant exchange rates in words: 'Total revenue excluding the COVID-19 vaccine is expected to grow by a low-twenties percentage, in line with prior guidance. Including vaccine revenues in Q4 2021, revenue is expected to grow by a mid-to-high twenties percentage.' (Q3 2021 release)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-10",
+   "source": "AZ81",
+   "doc": "Q4 2021 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high teens percentage', 'Core EPS is expected to increase by a mid-to-high twenties percentage' (Q4 2021 release)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-29",
+   "source": "AZ83",
+   "doc": "Q1 2022 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high teens percentage', 'Core EPS is expected to increase by a mid-to-high twenties percentage' (Q1 2022 release)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-29",
+   "source": "AZ84",
+   "doc": "Q2 2022 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low twenties percentage', 'Core EPS is expected to increase by a mid-to-high twenties percentage' (Q2 2022 release)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-11-10",
+   "source": "AZ85",
+   "doc": "Q3 2022 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low twenties percentage', 'Core EPS is expected to increase by a high twenties to low thirties percentage' (Q3 2022 release)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-09",
+   "source": "AZ86",
+   "doc": "Q4 2022 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low-to-mid single-digit percentage', 'Core EPS is expected to increase by a high single-digit to low double-digit percentage' (Q4 2022 release)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-27",
+   "source": "AZ88",
+   "doc": "Q1 2023 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low-to-mid single-digit percentage', 'Core EPS is expected to increase by a high single-digit to low double-digit percentage' (Q1 2023 release)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-28",
+   "source": "AZ89",
+   "doc": "Q2 2023 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low-to-mid single-digit percentage', 'Core EPS is expected to increase by a high single-digit to low double-digit percentage' (Q2 2023 release)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-11-09",
+   "source": "AZ90",
+   "doc": "Q3 2023 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a mid single-digit percentage', 'Core EPS is expected to increase by a low double-digit to low-teens percentage' (Q3 2023 release)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-08",
+   "source": "AZ91",
+   "doc": "Q4 2023 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low double-digit to low teens percentage', 'Core EPS is expected to increase by a low double-digit to low teens percentage' (Q4 2023 release)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-25",
+   "source": "AZ93",
+   "doc": "Q1 2024 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a low double-digit to low teens percentage', 'Core EPS is expected to increase by a low double-digit to low teens percentage' (Q1 2024 release)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-25",
+   "source": "AZ94",
+   "doc": "Q2 2024 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a mid teens percentage', 'Core EPS is expected to increase by a mid teens percentage' (Q2 2024 release)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-11-12",
+   "source": "AZ95",
+   "doc": "Q3 2024 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high teens percentage', 'Core EPS is expected to increase by a high teens percentage' (Q3 2024 release)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-06",
+   "source": "AZ96",
+   "doc": "Q4 2024 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q4 2024 release)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-29",
+   "source": "AZ98",
+   "doc": "Q1 2025 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q1 2025 release)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-29",
+   "source": "AZ99",
+   "doc": "Q2 2025 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q2 2025 release)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-11-06",
+   "source": "AZ100",
+   "doc": "Q3 2025 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q3 2025 release)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-10",
+   "source": "AZ103",
+   "doc": "Q4 2025 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a mid-to-high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q4 2025 release)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-29",
+   "source": "AZ105",
+   "doc": "Q1 2026 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a mid-to-high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q1 2026 release)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-27",
+   "source": "AZ106",
+   "doc": "Q2 2026 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a mid-to-high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q2 2026 release)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-30",
+   "source": "AZ107",
+   "doc": "Q3 2026 release",
+   "note": "sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a mid-to-high single-digit percentage', 'Core EPS is expected to increase by a low double-digit percentage' (Q3 2026 release)"
   }
  ],
  "dividends": [
@@ -6213,6 +8395,36 @@
    "source": "AZ76",
    "annual": 1.4,
    "note": "the two dividends for 2020 per ordinary share: 'keeping the unchanged full-year dividend per share at $2.80' (Q4 2020 release)"
+  },
+  {
+   "published": "2022-02-10",
+   "source": "AZ81",
+   "annual": 1.435,
+   "note": "the two dividends for 2021 per ordinary share: 'This results in a total dividend declared for FY 2021 of $2.87' (Q4 2021 release)"
+  },
+  {
+   "published": "2023-02-09",
+   "source": "AZ86",
+   "annual": 1.45,
+   "note": "the two dividends for 2022 per ordinary share: 'making a total dividend declared for FY 2022 of $2.90 for the year' (Q4 2022 release)"
+  },
+  {
+   "published": "2024-02-08",
+   "source": "AZ91",
+   "annual": 1.45,
+   "note": "the two dividends for 2023 per ordinary share: 'making a total dividend declared for FY 2023 of $2.90 per share' (Q4 2023 release)"
+  },
+  {
+   "published": "2025-02-06",
+   "source": "AZ96",
+   "annual": 1.55,
+   "note": "the two dividends for 2024 per ordinary share: 'making a total annual dividend declared for FY 2024 of $3.10 per share' (Q4 2024 release)"
+  },
+  {
+   "published": "2026-02-10",
+   "source": "AZ103",
+   "annual": 3.2,
+   "note": "the two dividends for 2025 per ordinary share: 'Total dividend declared for FY 2025 increased by 3% to $3.20 per share' (Q4 2025 release)"
   }
  ],
  "first_interim_dividends": [
@@ -6271,6 +8483,26 @@
   {
    "published": "2021-07-29",
    "first_interim": 0.45
+  },
+  {
+   "published": "2022-07-29",
+   "first_interim": 0.465
+  },
+  {
+   "published": "2023-07-28",
+   "first_interim": 0.465
+  },
+  {
+   "published": "2024-07-25",
+   "first_interim": 0.5
+  },
+  {
+   "published": "2025-07-29",
+   "first_interim": 0.515
+  },
+  {
+   "published": "2026-07-27",
+   "first_interim": 1.06
   }
  ],
  "events": [],
@@ -6431,6 +8663,14 @@
    "source": "AZ47",
    "quote": "With effect from 27 July 2015, the Company's American Depositary Share (\"ADS\") ratio is two (2) ADSs per one (1) Ordinary Share.",
    "note": "each ADS became two (the ordinary shares did not change); every per-ordinary-share figure is halved from this day"
+  },
+  {
+   "effective": "2026-02-02",
+   "ratio": 0.5,
+   "published": "2026-02-02",
+   "source": "AZ102",
+   "quote": "AstraZeneca today begins trading its ordinary shares on the New York Stock Exchange (NYSE) for the first time",
+   "note": "the New York line is the ordinary share itself from this day, in place of an ADS of half a share (the notice of 20 January 2026: the ADSs, 'representing AstraZeneca's ordinary shares of $0.25 each (the \"Ordinary Shares\") on a two-for-one basis'; this notice: 'The prior listing of American Depositary Shares and the various US dollar bonds issued by the Company and AstraZeneca Finance LLC (AstraZeneca US Bonds) on Nasdaq in the US ceased on 30 January 2026.'); every per-ADS figure is doubled and the company's per-ordinary-share figures apply as published"
   }
  ],
  "rule_t": {
@@ -6820,6 +9060,14 @@
    "published": "2020-09-10",
    "source": "AZ74",
    "quote": "AstraZeneca ADRs and US-listed debt securities are expected to commence trading on Nasdaq from Friday 25 September 2020.",
+   "note": "display only"
+  },
+  {
+   "exchange": "NYSE",
+   "effective": "2026-02-02",
+   "published": "2026-01-20",
+   "source": "AZ101",
+   "quote": "the Ordinary Shares and Debt Securities are expected to commence trading on the NYSE from Monday, 2 February 2026.",
    "note": "display only"
   }
  ]
