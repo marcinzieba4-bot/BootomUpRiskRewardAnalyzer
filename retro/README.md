@@ -77353,8 +77353,8 @@ still read as recurring; Total Revenue taken as the revenue line; "in line with"
 None moves a class alone; on Core EPS the shares are RICH too.
 
 **For 2018-2021:** the Q4 2017 release (2018-02-02) comes first; its new revenue standard and IFRS 9 may restate comparatives. Every per-share fact is
-published per ordinary share and must be stored per ADS (`per_ads` in `gen_azn_2014.py`). 2014's $0.98 stays in the history to FY2023. The EV and CRYPTO themes
-go live in 2020 and need their `theme_reads` in the FY2019 vintage.
+published per ordinary share and must be stored per ADS (`per_ads` in `gen_azn_2014.py`). 2014's $0.98 stays in the history to FY2023. The EV theme goes live
+on 2020-01-01 (`theme_reads` in the FY2018 vintage, then in force) and CRYPTO on 2020-10-21 (FY2019); each new vintage keeps the other four.
 
 <!-- end of AZN -->
 
