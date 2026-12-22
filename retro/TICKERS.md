@@ -4517,6 +4517,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   distorted-year test); the FY2013 20-F restates 2009-2012 (IAS 19). Two ADSs to one share from 2015-07-27: the `splits` record halves earlier
   per-share facts, and later ones are stored per ADS (share counts doubled). Total Revenue from Q1 2015. "In line with" guides are 0% twice.
   RICH on all 209 dates; the five-year window moves 8, no other call alone but signals at XBULL (5). For 2018 on: README, "AZN 2014-2017".
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31; `gen_azn_2018.py`, AZ60-AZ80): EPS $2.37, $1.70, $1.03, $2.44 per ordinary share, stored per ADS. 2019
+  is excluded as distorted from its 20-F on (2020-03-04), not on its release's own figures. No comparative restated. Guides are Core EPS or words, so
+  BASE is the latest quarter's growth at constant rates, +48% in Q3 2021 with Alexion in it. Nasdaq from 2020-09-25 (`listings`). RICH on 198 dates,
+  FAIR on 4, CHEAP on 7 (from 2021-11-19, resting on that quarter). For 2022 on: README, "AZN 2018-2021".
 <!-- AZN notes end -->
 
 <!-- NOV notes start -->
