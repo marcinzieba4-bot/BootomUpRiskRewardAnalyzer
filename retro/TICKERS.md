@@ -4611,14 +4611,18 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- NOV notes end -->
 <!-- FCX notes start -->
   FCX (Freeport-McMoRan Copper & Gold Inc., NYSE: FCX, CIK 831259), the hundred-and-thirteenth ticker, sits in `staging/retrospective/FCX`
-  (2008-01-04 to 2009-12-31 so far, 105 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
+  (2008-01-04 to 2013-12-31, 314 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
   `retro/generators/fcx/gen_fcx.py`. Yahoo's one line is the former Class B stock; prices are x2 for the 2011 split and per-share facts are as
-  published (the builder refuses dates from 2011-02-02 until the split is encoded). EPS is GAAP diluted from continuing operations before
+  published before it. EPS is GAAP diluted from continuing operations before
   accounting changes; FY2008 (a loss, whose adjusted figure also removes recurring items) is excluded, so FY07's $7.41 anchors all of 2009.
   Phelps Dodge (2007-03-19) is in revenue and shares as published. No guide is an input: sales volumes are display only and BASE takes the
   quarter's revenue growth. Signals: copper sold, unit net cash cost (in cents), revenue, EPS, pre-tax margin. CYCLICAL from the FY2008 10-K.
   Dividend changes, the suspension of 2008-12-05 included, are dated records. A five-year P/E window would move 27 classes. The outcomes
   and FINDINGS.md are hindsight only.
+  2010-2013 is built too (209 dates to 2013-12-31, `gen_fcx_2010.py`): the 2-for-1 split applies from 2011-02-02 (`on_basis`, each year by the
+  filing it came from); FY2009-FY2012 are kept at GAAP and FY2008 stays a gap. Supplemental dividends are text, not a rate. Plains and McMoRan
+  Exploration are text from 2012-12-05 and in the figures as published from Q2 2013. CLOUD does not apply (no 10-K says "cloud"). A five-year
+  window would move 107 classes. For 2014: the name changes in July 2014, and ECOMMERCE goes live on 2015-01-01.
 <!-- FCX notes end -->
 <!-- LIN notes start -->
   LIN (Praxair, Inc., NYSE: PX, CIK 884905; LIN is the series key, the symbol of its successor from October 2018), the hundred-and-fourteenth ticker, sits in `staging/retrospective/LIN`

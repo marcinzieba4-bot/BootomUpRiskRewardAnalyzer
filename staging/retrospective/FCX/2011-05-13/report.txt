@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  FCX  ·  Freeport-McMoRan Copper & Gold Inc.  ·  $48.27  ·  RETROSPECTIVE as of 2011-05-13
+  Signal: ◉ BUY   Ratio B: 0.21x   Adj gap: +1.59  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2011-05-13; latest print Q1 2011 (Apr 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenue, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2011E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refined copper products       $ 12.05  $12.05  $20.24    +0.00    +8.19
+    +40.2% revenue in FY10
+  Copper in concentrates        $  7.43  $ 7.43  $12.48    +0.00    +5.05
+    +19.1% revenue in FY10
+  Gold                          $  3.10  $ 3.10  $ 5.21    +0.00    +2.11
+    -8.5% revenue in FY10
+  Molybdenum                    $  1.50  $ 1.50  $ 2.51    +0.00    +1.01
+    +44.3% revenue in FY10
+  Other                         $  0.77  $ 0.77  $ 1.30    +0.00    +0.53
+    +78.9% revenue in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.85  $24.85  $41.74    +0.00   +16.89
+  FY2011E = FY10 $18.982B × (1 + 30.9%: the Q1 2011 revenue growth (no revenue guide), YoY, applied to the year (no FY11 revenue guide)); split pro rata to FY10 revenues by product (FY2010 10-K, net of treatment and refining charges)
+  Q1 2011 (Apr 20): revenue $5.709B +30.9% YoY; copper sold -3.5%; unit net cash cost 79¢ a pound of copper (-3¢);
+  pre-tax margin 49.76% (+649.1bp); EPS $1.57 vs $1.00 (+57.0%)
+  Revenue: revenues $5,709M vs $4,363M a year earlier; copper sold from the mines 926M pounds vs 960M, gold 480K ounces vs 478K; consolidated unit net cash cost $0.79 a pound of copper vs $0.82; GAAP diluted EPS $1.57 vs $1.00; diluted shares 955M
+  FY11 outlook (Q1 2011 release, 2011-04-20, display only): 'Consolidated sales from mines for the year 2011 are expected to approximate 3.9 billion pounds of copper, 1.6 million ounces of gold and 73 million pounds of molybdenum, including 965 million pounds of copper, 365 thousand ounces of gold and 17 million pounds of molybdenum for second-quarter 2011.' — a volume outlook, no input of method r2 (the XOM production rule); BASE takes Q1 2011 revenue growth
+
+  FY2011E EPS check:  $24.850B × 44.8% pre-tax × (1−35.0%) ÷ 0.955B  =  $7.58  (FY2011E: no EPS guide in numbers, FY10's $4.57 (GAAP) stands)
+  FY2013E BEAR check: $24.850B × 44.8% ÷ 1.205B  =  $6.01  (scenario $2.88)
+  FY2013E BULL check: $41.740B × 45.2% ÷ 1.205B  =  $10.18  (scenario $8.60)
+  Every 1pp of pre-tax margin ≈ $0.169 EPS ≈ $2.03/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Copper sales volume                   -48.0%   ≥-23.0%     ≥1.0%    ≥47.0%     -3.5%  ◦ BASE  ██░░
+  Unit net cash cost per lb            +106.0¢    ≤53.0¢     ≤0.0¢   ≤-33.0¢     -3.0¢  ▲ BULL  ███░
+  Revenue growth                        -30.0%   ≥-12.0%     ≥6.0%    ≥76.0%    +30.9%  ▲ BULL  ███░
+  EPS growth                           -135.0%   ≥-57.0%    ≥20.0%   ≥449.0%    +57.0%  ▲ BULL  ███░
+  Pre-tax margin change               -1090.0bp  ≥-560.0bp  ≥-20.0bp  ≥2450.0bp  +649.1bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   1.32 / 4.00  (back-solved from $48.27 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 2.91  →  Gap +1.59  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 copper sold 3,896M pounds (-5.2%), unit net cash cost 79¢ a pound (+24¢) (FY2010 10-K; the unit cost from the Q4 2010 release, the year-ago figure without Africa, then in start-up); Q1 79¢ (-3¢ YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.6x FY11E vs a 12.0x 10-yr ex-FY08 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Growth vs own history: Q1 2011 revenue growth (no revenue guide) +30.9% vs a 15.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $4.090B, total debt approximated $4.8 billion (Q1 2011), FY10 free cash flow $4.861B (operating cash flow $6,273M less capital expenditures $1,412M (FY2010 10-K)), dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Copper sales volume                    -3.5%    -48.0%  -44.5%  Grades, mine sequencing and curtailments
+  Unit net cash cost per lb              -3.0¢   +106.0¢  +109.0¢  Energy, acid and lost by-product credits
+  Revenue growth                        +30.9%    -30.0%  -60.9%  Copper, gold and molybdenum prices fall
+  EPS growth                            +57.0%   -135.0%  -192.0%  Write-downs and costs outrun metal pr…
+  Pre-tax margin change               +649.1bp  -1090.0bp  -1739.1bp  Costs and charges outrun metal prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$57.69  (model)  /  $21.89 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: copper sold went from -4.9% (Q4 2010) to -3.5% YoY (Q1 2011), revenue +30.9%;
+  the bear case needs unit costs (-3¢ a pound now) rising faster than the metal
+  price, with the pre-tax margin (+649.1bp now) giving way. A copper miner's downturn shows up in the metal price first;
+  the bear needs prices to stop covering costs, debt and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.57  (FY2011E: no EPS guide in numbers, FY10's $4.57 (GAAP) stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2001 17.9x, 2002 11.8x, 2003 15.0x, 2004 33.4x, 2005 6.9x, 2006 6.6x, 2007 6.8x, 2009 3.8x, 2010 6.4x, 2011 10.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $36.56/share
+  Current $48.27 vs Updated EPP $36.56:  +32%  moderate distance to floor
+  Bear $21.89 vs Updated EPP $36.56:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Copper sales volume                          -23.0      -19.5   BASE floor (vs -4 now)
+  Unit net cash cost per lb                     53.0      +56.0   BASE floor (vs -3 now)
+  Revenue growth                               -12.0      -42.9   BASE floor (vs +31 now)
+  EPS growth                                   -57.0     -114.0   BASE floor (vs +57 now)
+  Pre-tax margin change                       -560.0    -1209.1   BASE floor (vs +649 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.57 × (1+16.6%)² = $6.21
+  At 12x P/E (conservative):  $74.50/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $74.50  (▲26.23 from $48.27)
+  Conservative total return:  +59% over 2yr  = +29%/yr
+
+  At 10.6x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2013E EPS of $3.85,
+  i.e. -8.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $28.35  –  $61.35  (at 60th pct of range)
+  Annual dividend:      $1.00/share  (yield 2.1%)
+  Realized vol:         41% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.78
+  1-sigma range (1yr):  $28.58  –  $67.96  ($48.27 ± 41%)
+  2-sigma range (1yr):  $8.88  –  $87.66
+  ────────────────────────────────────────────────────────────
+  Bear $21.89 requires:  ~1.3σ price move  (within normal vol range)
+  A copper producer whose revenue follows metal prices: the stock is +66% off its July
+  low (52 weeks) while copper sold went from -4.9% (Q4 2010) to -3.5% YoY (Q1 2011), revenue +30.9%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.88    7.6x  $  21.89     6.7%     67.3%   -60.6pp  EPS -20.6%/yr (worst year FY01-FY10 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        6.42   12.0x  $  77.04    23.5%     24.4%    -0.9pp  EPS +18.6%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        8.60   20.5x  $ 176.30    58.7%      7.0%   +51.7pp  EPS +37.2%/yr (FY01-FY10 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      35.70   38.7x  $1,381.59    11.1%      1.3%    +9.8pp  EPS +179.5%/yr (best 2-yr run FY01-FY10 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $276.27  /  Market EV: $64.03  /  Current: $48.27
+  Conservative EV (2yr, ④): $74.50 + $2.06 divs = $76.56 total value
+  Downside (→ Bear $21.89): 54.7%   Upside (→ Bull $176.30): 265.2%   Ratio B 0.21x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $48.27 the market needs $63.84 in two years —
+  at or below the BASE case. That is a market composite of 1.32 against a model
+  read of 2.91: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.21x     +32%    +1.59  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.08x     +32%    +1.91  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.50x     +32%    +1.25  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.19x     +32%    +1.61  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.22x     +32%    +1.57  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.21x     +32%    +1.89  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.21x      -4%    +1.79  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.21x     +32%    +1.65  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — revenue against the Q1 2011 revenue growth (no revenue guide): +30.9% YoY
+  (2) Unit costs — net cash cost -3¢ a pound of copper in Q1 2011: what must hold if the copper price does not
+  (3) The FY11 outlook — metal sales volumes, not revenue or EPS (Q1 2011 release): metal prices set revenue
+  (4) Volumes — copper sold -3.5% in Q1 2011 against revenue +30.9%: the gap is the price of copper, gold and molybdenum and the other metals' volumes
+  (5) Capital structure at 11x — dividend $1.00 a year, and 'a $0.50 per share supplemental common stock dividend to be paid on June 1, 2011'
+  ◉ BUY  |  EPP floor $36.56  |  ADD below ~$65.48  |  TRIM above $176.30
+════════════════════════════════════════════════════════════════════════
+

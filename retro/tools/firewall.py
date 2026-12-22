@@ -1011,6 +1011,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      cu_pct=-60.0, cost_chg=999.0, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0, eps_q=0.01,
                      eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, cash_b=99.0, debt_note="PLANTED", rev_note="PLANTED",
                      cu_note="PLANTED", cost_note="PLANTED", eps_note="PLANTED", adj_note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
+                     gap_text="PLANTED",                                       # the 2010-2013 print field (FCX 2010-2013)
                      raw=dict(rev_m=4, rev_prior_m=10, pretax_m=-2, pretax_prior_m=5, cu_mlb=4, cu_prior_mlb=10, cost_c=1000, cost_prior_c=1)),
          "OKE": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      nm_pct=-60.0, dist_pct=-60.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
@@ -5412,7 +5413,7 @@ try:
     if TICKER == "FCX":    # absurd full-year actuals on the planted print and on a later Q4 print whose year is excluded; a later vintage whose
                            # every text and figure the models quote is planted, excluding a year; a later display-only outlook for every guided
                            # year and the cutoff's year and the next (the generic plant's guide carries fields the builder refuses); a later
-                           # suspension of the dividend; a later split and distribution (FCX 2008-2009)
+                           # suspension of the dividend; a later split and distribution (FCX 2008-2009); a later deal (FCX 2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]}
         rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
@@ -5429,7 +5430,9 @@ try:
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED", pe_window_start="2099-01-01", why="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"}, note_sources=[last["source"]],
-                 kind="DURABLE" if v["kind"] == "CYCLICAL" else "CYCLICAL")
+                 kind="DURABLE" if v["kind"] == "CYCLICAL" else "CYCLICAL", cloud_words="PLANTED")    # cloud_words: FCX 2010-2013
+        f["deals"] = [d for d in f.get("deals", []) if d["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "status": "PLANTED", "text": "PLANTED"}]                       # (FCX 2010-2013)
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
