@@ -341,10 +341,10 @@ SPLITS = [
      "note": "before every per-share figure of the fact sheet: it restates nothing"},
     {"effective": "2004-09-07", "ratio": 2, "source": "GD8", "published": SOURCES["GD8"]["published"],
      "quote": quote(P10K[2006], "On March 8, 2002 and September 3, 2004, we implemented two-for-one stock splits in the form of a stock dividend."),
-     "note": "distributed Friday 2004-09-03; the price data's first split-adjusted session is Tuesday 2004-09-07"},
+     "note": "effective is the price data's first split-adjusted session, the trading day after the distribution"},
     {"effective": "2007-06-25", "ratio": 2, "source": "GD15", "published": SOURCES["GD15"]["published"],
      "quote": quote(S8K, "The stock dividend will be distributed on or about June 22, 2007."),
-     "note": "distributed Friday 2007-06-22; the price data's first split-adjusted session is Monday 2007-06-25"},
+     "note": "effective is the price data's first split-adjusted session, the trading day after the distribution"},
 ]
 
 # ══════════════════════════════════════════════════════════════════
@@ -550,12 +550,14 @@ def vintage(fy):
             "revenue_label": "total revenues", "diluted_shares_m": sh, "shares_published": spub, "shares_sources": ssrc,
             "shares_note": "diluted shares used in the per-share calculation, millions; 2003 and 2006 (GAAP losses) the count of the company's reconciliation",
             "margin_signal_name": "Pre-tax margin change", "prev_fy_pretax_margin": round(pre / c["total"] * 100, 2),
-            "prev_fy_pretax_margin_note": f"{y} income before taxes ${pre / 1000:,.1f}M / total revenues ${c['total'] / 1000:,.1f}M (FY{fy} 10-K)"
-            + (f"; the statement's loss of ${-c['pretax'] / 1000:,.1f}M before the ${ipr / 1000:,.1f}M of purchased in-process research and development" if ipr else ""),
+            "prev_fy_pretax_margin_note": (f"{y}: the FY{fy} 10-K's loss before taxes of ${-c['pretax'] / 1000:,.1f}M without its ${ipr / 1000:,.1f}M of purchased in-process research and "
+                                           f"development, on total revenues ${c['total'] / 1000:,.1f}M" if ipr else
+                                           f"{y} income before taxes ${pre / 1000:,.1f}M / total revenues ${c['total'] / 1000:,.1f}M (FY{fy} 10-K)"),
             "prev_fy_gross_margin": round((c["product"] - c["cos"]) / c["product"] * 100, 2), "prev_fy_sales_growth": pct(c["total"], c0["total"]),
             "prev_fy_us_pct": pct(g[fy][0], g[fy - 1][0]), "prev_fy_intl_pct": pct(g[fy][1] - g[fy][0], g[fy - 1][1] - g[fy - 1][0]),
             "geo_basis": "revenues by geography", "tax_rate": round(c["taxes"] / pre, 4),
-            "tax_note": f"{y} provision ${c['taxes'] / 1000:,.1f}M / pre-tax ${pre / 1000:,.1f}M (FY{fy} 10-K)", "fcf_label": y,
+            "tax_note": (f"{y} provision ${c['taxes'] / 1000:,.1f}M on the pre-tax figure above (FY{fy} 10-K)" if ipr else
+                                                                          f"{y} provision ${c['taxes'] / 1000:,.1f}M / pre-tax ${pre / 1000:,.1f}M (FY{fy} 10-K)"), "fcf_label": y,
             "fcf_b": round((ocf + capex) / 1e6, 2),
             "fcf_note": f"net cash provided by operating activities ${ocf / 1000:,.1f}M less capital expenditures and other ${-capex / 1000:,.1f}M",
             "cash_b": round(SEL[fy]["cash"][fy] / 1e6, 2), "cash_note": f"cash, cash equivalents and marketable securities ${SEL[fy]['cash'][fy] / 1000:,.1f}M at year-end",

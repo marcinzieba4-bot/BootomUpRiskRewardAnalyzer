@@ -259,14 +259,14 @@
    "shares_note": "diluted shares used in the per-share calculation, millions; 2003 and 2006 (GAAP losses) the count of the company's reconciliation",
    "margin_signal_name": "Pre-tax margin change",
    "prev_fy_pretax_margin": 58.02,
-   "prev_fy_pretax_margin_note": "FY06 income before taxes $1,755.8M / total revenues $3,026.1M (FY2006 10-K); the statement's loss of $638.2M before the $2,394.1M of purchased in-process research and development",
+   "prev_fy_pretax_margin_note": "FY06: the FY2006 10-K's loss before taxes of $638.2M without its $2,394.1M of purchased in-process research and development, on total revenues $3,026.1M",
    "prev_fy_gross_margin": 83.26,
    "prev_fy_sales_growth": 49.2,
    "prev_fy_us_pct": 48.1,
    "prev_fy_intl_pct": 50.3,
    "geo_basis": "revenues by geography",
    "tax_rate": 0.3142,
-   "tax_note": "FY06 provision $551.8M / pre-tax $1,755.8M (FY2006 10-K)",
+   "tax_note": "FY06 provision $551.8M on the pre-tax figure above (FY2006 10-K)",
    "fcf_label": "FY06",
    "fcf_b": 1.11,
    "fcf_note": "net cash provided by operating activities $1,218.1M less capital expenditures and other $105.2M",
@@ -1141,7 +1141,7 @@
    "source": "GD8",
    "published": "2007-02-28",
    "quote": "On March 8, 2002 and September 3, 2004, we implemented two-for-one stock splits in the form of a stock dividend.",
-   "note": "distributed Friday 2004-09-03; the price data's first split-adjusted session is Tuesday 2004-09-07"
+   "note": "effective is the price data's first split-adjusted session, the trading day after the distribution"
   },
   {
    "effective": "2007-06-25",
@@ -1149,7 +1149,7 @@
    "source": "GD15",
    "published": "2007-05-14",
    "quote": "The stock dividend will be distributed on or about June 22, 2007.",
-   "note": "distributed Friday 2007-06-22; the price data's first split-adjusted session is Monday 2007-06-25"
+   "note": "effective is the price data's first split-adjusted session, the trading day after the distribution"
   }
  ],
  "rule_t": {
