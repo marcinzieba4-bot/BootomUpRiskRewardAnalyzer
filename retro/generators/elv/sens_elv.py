@@ -4,7 +4,7 @@ scratch folder) and classify offline with retro_tool's own classifier. No outcom
 
     python3 retro/generators/elv/sens_elv.py <scratch-out>
 """
-import contextlib, copy, io, json, os, runpy, shutil, sys, types
+import contextlib, copy, io, json, multiprocessing, os, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT = sys.argv[1]
 sys.path.insert(0, os.path.join(REPO, "retro"))
@@ -159,7 +159,13 @@ for lab, k in (("BEAR", 0), ("XBULL", 3)):
         assert blk.count(f'float(LATEST["{key}"])') == 1, key
         blk = blk.replace(f'float(LATEST["{key}"])', str(float(B.ENGINE_THRESHOLDS[t][k])))
     V[f"every data signal at its {lab} value"] = (facts0, e[:i0] + blk + e[i1:], B)
-for name, (f, e, m) in V.items():
-    r = classify_all(f, e, "v", m)
-    c, t, mv, span = diff(base, r)
-    print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)
+
+
+def one(name):
+    f, e, m = V[name]
+    return name, diff(base, classify_all(f, e, "v%d" % list(V).index(name), m))
+
+
+with multiprocessing.get_context("fork").Pool() as pool:        # each variant in its own folder of the scratch output
+    for name, (c, t, mv, span) in pool.imap(one, list(V)):
+        print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)

@@ -351,7 +351,7 @@ def main():
             p["fy_actual"] = dict(fy=y, fy_label=f"FY{y % 100:02d}", eps_normalized=t["eps"][0], revenue_usd_b=round(t["rev"][0] / 1000, 4),
                                   diluted_shares_m=t["sh"][0], normalization_note=f"FY{y % 100:02d} ${t['eps'][0]:.2f} (GAAP, {q} release)",
                                   op_margin=round(t["og"][0] / t["rev"][0] * 100, 2),
-                                  op_margin_note=f"operating gain {m_(t['og'][0])} / operating revenue {m_(t['rev'][0])} ({q} release)",
+                                  op_margin_note=f"operating revenue less benefit, SG&A and drug costs / operating revenue {m_(t['rev'][0])} ({q} release)",
                                   pretax_margin=round(t["pti"][0] / t["rev"][0] * 100, 2),
                                   pretax_margin_note=f"income before income taxes {m_(t['pti'][0])} / operating revenue {m_(t['rev'][0])} ({q} release)",
                                   ber=round(t["ben"][0] / t["prem"][0] * 100, 2), sgar=round(t["sga"][0] / t["rev"][0] * 100, 2),
@@ -473,7 +473,7 @@ def main():
             diluted_shares_m={str(yy): SH[(ks[yy], yy)] for yy in yrs}, shares_sources={str(yy): sid[("10-K", ks[yy])] for yy in yrs},
             shares_published={str(yy): pub(("10-K", ks[yy])) for yy in yrs},
             normalization="GAAP diluted net income per share, each year from the latest 10-K that reports it; 2000 and 2001 on the shares of the "
-                          "November 2001 demutualization and initial public offering, as the 10-Ks print them; " + excluded_note,
+                          "November 2001 demutualization and initial public offering, as each 10-K prints them; " + excluded_note,
             margin_signal_name="Operating gain margin change", dividend_annual=0.0, dividend_note=f"none: '{div}' ({L} 10-K)",
             business_line="health benefits: " + ", ".join(SEGS[y]),
             groups=[[nm, round(v1 / 1000, 4), pct(v0, v1)] for nm, v1, v0 in zip(SEGS[y], g1, g0)],
