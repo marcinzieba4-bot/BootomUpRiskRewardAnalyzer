@@ -4367,6 +4367,10 @@ touching either directory.
   excluded with 2016 left a gap ("would leave neither", the MU reading), then from the Q4 2018 print it takes the years before it, so the
   history and window start with 2018 (gaps only: 91 classes); the Q1 2020 suspension voids the FY2020 guides, "at least" figures are bounds;
   the fiscal-year organic sales guides and else the quarter's organic growth are BASE; CHEAP 130, RICH 64, FAIR 15 (retro/README.md, "ABT 2018-2021").
+  From 2022: 259 dates to 2026-12-18, none refused; GAAP still; 2024 ($7.64, the $7.497 billion valuation allowance release) fails the
+  mirror test, excluded ("ex-FY24"), then from the Q4 2025 print the history and window start with 2025; 'at least' GAAP figures are
+  bounds and from 2025 every EPS guide is adjusted only (no field); organic sales ranges are BASE, those excluding COVID-19 tests and the
+  2026 comparable (pro forma, Exact Sciences) ones not; GENAI out of scope, GLP1 in scope off the watch list; CHEAP 161, RICH 51, FAIR 47 (retro/README.md, "ABT 2022-2026").
   BSX (Boston Scientific Corporation, NYSE: BSX, CIK 885725), the hundred-and-sixth ticker, sits in `staging/retrospective/BSX` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN machinery (`build_bsx.py`,
   `bsx_engine.py.tmpl`, `retro/generators/bsx/`); EPS 2002-2005 at the company's EPS excluding net special charges ($0.50, $0.62, $1.63,

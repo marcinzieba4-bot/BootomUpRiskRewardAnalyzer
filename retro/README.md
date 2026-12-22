@@ -73053,6 +73053,171 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
 
+### ABT 2022-2026: five more vintages, 2024 distorted by its valuation allowance release and the window from 2025, adjusted-only guides, Exact Sciences
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at 14a45f18ad (106 tickers), as the coordinating session named
+it; nothing else was merged in. The 2008-2021 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were
+built, validated, committed and run through the firewall. PFE's, BMY's, LLY's, TMO's, SYK's, ISRG's, PG's, AMGN's, ADBE's and MA's
+sections were read for method encodings only; the other tickers of this batch (ABBV, DHR, MRK, JNJ, BSX) are separate, and Exact
+Sciences' own facts and prices enter no ABT model. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 1800 <dir> --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/abt/gen_abt_2226.py <dir>    # appends 2022-2026 to the 2008-2021 sheet (--check compares, cutting it back)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abt_2226.json                     # 670/670
+python3 retro/build_abt.py --weekly 2008-01-01 2021-12-31; python3 retro/build_abt.py 2013-12-31   # regression: 732 models byte for byte
+python3 retro/build_abt.py --weekly 2022-01-01 2026-12-18                            # 259 dates, 2022-01-07 .. 2026-12-18
+python3 retro/generators/abt/controls_abt.py --from 2022-01-01 --to 2026-12-18 --start 2021-10-01 --end 2026-12-18
+python3 retro/generators/abt/sens_abt_2226.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name (the owner's email was not used), and Yahoo's chart API served the prices. Read: the earnings releases of
+Q4 2021 to Q3 2026 (8-K Item 2.02, exhibit 99.1: the sales summary in its three layouts, the definition of the growth measure, the
+consolidated statements of earnings for the quarter and the year to date or full year, the specified-items footnotes and the 'Details of
+Specified Items' tables of each Q4 release, the guidance paragraphs and the dividend sentences); the statements of earnings and cash flows,
+the segment and geographic notes, Items 1 and 1A and the dividend sentence of Item 7 of the FY2021-FY2025 10-Ks; the 8-K of 2022-02-18
+(Item 7.01, the voluntary recall of Similac-brand powder infant formulas made in Sturgis, Michigan); the 8-Ks of 2025-11-20 (the
+agreement to acquire Exact Sciences), 2026-03-23 (its completion) and 2026-10-21 (the intended separation of the Nutrition business); and
+every other 8-K of 2022-2026 by its items and exhibits (officers, by-laws, meeting votes, the 2024 and 2026 credit agreements, the 2026
+notes offering, the notice of 2026-04-17 of a proposed settlement of the infant formula shareholder derivative action, and the 7.01 of
+2026-08-20 on agreements resolving part of the preterm infant formula (NEC) litigation, which states no amount): none states a guided EPS
+or sales number. **Not read:** the 10-Qs beyond their listing (each release states the quarter's company-wide figures), the proxy
+statements, the conference calls and slides (never filed), Exact Sciences' own filings, and the 10-Ks beyond the parts named. Sources
+`AB86`-`AB114`; each source's date is EDGAR's acceptance time.
+
+Decided on 2026-12-22, before any 2022-2026 model was built or any outcome computed:
+
+- **Five vintages,** the FY2021 (after the close of 2022-02-18, so 2022-02-22, the Monday a holiday), FY2022 (2023-02-21), FY2023
+  (2024-02-20), FY2024 (2025-02-24) and FY2025 (2026-02-23) 10-Ks. None prints selected financial data (the FY2021 10-K has no Item 6,
+  the later ones 'ITEM 6. [RESERVED]'; asserted), so each vintage takes its statement of earnings' three years (the ACN FY21 rule): net
+  sales, earnings before taxes, taxes, earnings (from continuing operations to the FY2022 10-K, net earnings from FY2023, no discontinued
+  operation; asserted), diluted EPS and diluted shares, cost of products sold as the line excluding amortization plus the amortization (the
+  2013 definition); the earlier years are carried from the latest earlier vintage with their own sources (`carried_from`, the AWK and
+  PYPL encoding). No year is restated (asserted across every statement and the FY2020 vintage). Each 10-K came weeks after its Q4 release,
+  so each Q4 print extends the history to its 10-K (4 or 5 dates each). The Q4 2025 release prints 1,749 million diluted shares for 2025,
+  the FY2025 10-K 1,748 million: each as published, from its own date.
+- **EPS stays GAAP diluted EPS** (from continuing operations where the statement splits it), as decided in 2008: the releases' EPS
+  'excluding specified items' removes intangible amortization, restructuring and cost reduction and other costs, which recur; it is shown
+  only.
+- **2024 is distorted** (the batch's deciding call). The Q4 2024 release lists, for the year, "net after-tax benefits of $5.202 billion,
+  or $2.97 per share, for non-cash valuation allowance adjustments, intangible amortization, ...", and its tax footnote "2024 Taxes on
+  Earnings includes $7.497 billion in non-cash valuation allowance adjustments resulting from the restructuring of certain foreign
+  affiliates and the confirmation of certain tax filing positions.". Its 'Details of Specified Items' table gives the amortization
+  ($1,878 million pre-tax), the other items ($755 million pre-tax) and the items' tax line ($7,835 million, so $338 million on the pre-tax
+  items once the valuation allowance is taken out). With the recurring amortization left out at either end of its unstated tax effect, the
+  remaining listed items are net benefits of $6,742 million to $7,080 million, larger than the year's $13,402 million of net earnings
+  without them ($6,322 million to $6,660 million), and the valuation allowance alone ($7,497 million) exceeds the $5,905 million without
+  it: reported EPS ($7.64) is more than double the year's EPS without them, the mirror of the AAPL FY2002 test (the AVGO FY2018 rule); the
+  company's $4.67 also removes the amortization, so no figure excluding only one-offs is published. **From the Q4 2024 print** (2025-01-22)
+  2024 is excluded as the latest year with its own days ("ex-FY24"; `fy_actual.excluded`, the 2017 encoding). **From the Q4 2025 print**
+  (2026-01-22), 2025 kept, 2024 is no longer the latest year and takes the years before it, so the history and the P/E window start with
+  2025 (`eps_first_excluded`; the ACN FY02 and PFE 2003 rule, as for ABT's 2006, 2012 and 2017): one year of EPS, revenue and shares, the
+  bounds rule through the engine's HON lines, a window of 1.1 to 2.0 years. 2021 ($3.94), 2022 ($3.91), 2023 ($3.26) and 2025 ($3.72)
+  pass both tests by wide margins on the same reading (the rest of each year's listed items, $113 million to $911 million of net charges,
+  against $5,723 million to $7,071 million of earnings; asserted at both ends of the amortization's tax effect, and the generator refuses
+  to write if either end changes a verdict).
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** charges in, as published, as decided in 2008. FY2022 is guided "at
+  least" $3.43, $3.35 and $3.50 (the Q4 2021 to Q2 2022 releases: one-sided bounds, no field, the 2020 reading; the 8-K of 2022-02-18
+  confirms only the adjusted "at least $4.70"), so FY21's $3.94 stands to the Q3 2022 range ($3.75-3.81); FY2023 $3.05-3.25, $3.05-3.25,
+  $3.02-3.22, $3.14-3.18; FY2024 $3.20-3.40, $3.25-3.40, $3.30-3.40, $3.34-3.40. **From the Q4 2024 release every EPS guide is adjusted
+  only** ("Abbott projects full-year 2025 adjusted diluted earnings per share of $5.05 to $5.25", with "Abbott has not provided the related
+  GAAP financial measures on a forward-looking basis ..."), so it gives no field (`eps_adj_only`, new in `build_abt.py`; the LLY FY2026,
+  UNH 2016 and MMM 2022 reading) and the rollover rule's last full year in the history stands: FY23's $3.26 for FY2025E (2024 excluded)
+  and FY25's $3.72 for FY2026E. The adjusted ranges are shown only.
+- **Forward revenue growth.** The quarter's growth excluding exchange as each release states it: the sales summary's organic growth (the
+  'Total' row of layout E to Q4 2022, the 'Organic' row of the column-per-segment layout F from Q1 2023 to Q4 2025: excluding exchange and
+  the business exits and acquisitions each release names, the CSI acquisition in its first year among them, COVID-19 testing sales in),
+  and from Q1 2026 (layout G) the 'Total reported excl. foreign exchange impact' row, Exact Sciences (acquired 2026-03-23) in as published;
+  the releases' 'Organic (excluding COVID-19 tests)' and, in 2026, 'Comparable sales growth' (it adds Exact Sciences' prior-year sales:
+  pro forma) are shown only. The fiscal-year sales guides in numbers on the company's organic definition are BASE (`rev_guide`, the 2019
+  reading): FY2025 7.5-8.5% (the Q4 2024 and Q1 2025 releases), then the Q2 2025 release's "6.0% to 7.0% when including COVID-19
+  testing-related sales" (its 7.5-8.0% excluding them shown only; the Q3 2025 words keep it), FY2026 6.5-7.5% (the Q4 2025 release). No
+  field (`rev_text`): FY2022 none (the COVID-19 testing sales forecast is a component); FY2023 words ("high-single digits", "at least high
+  single-digits", "low double-digits", each excluding COVID-19 testing sales); FY2024's ranges (8.0-10.0% to 9.5-10.0%), which leave out
+  COVID-19 testing sales, a continuing product line's sales, so not on the company's organic definition (decided here; the latest
+  quarter's organic growth stands); and the 2026 'comparable' ranges of the Q1 to Q3 2026 releases (6.5-7.5%, then "approximately 6.0%"),
+  pro forma, which also end the year's organic field (`rev_basis_end`, new: the D and SRE basis-statement reading), so BASE takes the
+  latest quarter's growth excluding exchange from 2026-04-17 (+3.8%, then +12.2% and +14.8% with Exact Sciences). The Q4 2024 release's
+  2025 'adjusted operating margin' of 23.5-24.0% (then "approximately 23.5%") removes amortization and the specified items: display only,
+  no guided step (the 2008 reading of Abbott's specified-items margin outlooks). The U.S. and international signals stay the reported
+  columns (rows in layouts F and G).
+- **Dividends,** each quarterly rate from the first filing that states it: $0.47 (Q4 2021 release), $0.51 (Q4 2022), $0.55 (Q4 2023),
+  $0.59 (Q4 2024), $0.63 (Q4 2025); the 10-Ks state only the year's total (asserted: three quarters at the old rate and one at the new).
+- **Deals and the Nutrition separation** (`deals`, new in `build_abt.py`, text only in the balance line): the Exact Sciences agreement
+  (2025-11-20, pending text), its completion (2026-03-23; in the figures as published from the Q1 2026 print, pro forma unused) and the
+  intended separation of the Nutrition business ("by the end of 2027", 2026-10-21; an intention: text). The last 9 dates carry a false
+  calendar-year warning from that 2027.
+- **Live themes.** GENAI (2022-11-30) is read as out of scope: its scope names no health care business, and the only AI words of any
+  Abbott 10-K of the range are the FY2025 10-K's competitive risk ("the development of new technologies, including disruptive
+  technologies such as artificial intelligence, healthcare products and medicines, ... could significantly change the competitive
+  landscape ..."), a technology any rival may use (`genai_reading`). GLP1 (2023-08-08) is read as in scope, its scope naming diabetes and
+  cardio devices that Abbott sells, but off the watch list: no FY2021-FY2025 10-K names GLP-1 drugs, obesity or weight loss (asserted),
+  and the one release that names them (Q3 2023) calls FreeStyle Libre and GLP-1 medications complementary, no acknowledgement of a risk
+  to demand (`glp1_reading`, `theme_quotes`, text only; the PEP, MNST and SYK GLP1 rule). The other seven live themes stay out of scope on
+  each 10-K's words (no cloud, e-commerce, streaming, electric vehicle or crypto words; no reserves or refining; the climate words are the
+  risk factors' "global climate change, extreme weather and natural disasters"). No 10-K calls the business cyclical (asserted):
+  DURABLE. Yahoo books no factor in the range. No anachronism added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates,** none refused; the 9 dates from 2026-10-22 carry a false calendar-year warning (the
+  Nutrition separation's "by the end of 2027", the company's own date, in the balance line).
+- **Regression:** the 732 models of 2008-2021 rebuild byte for byte with the new builder and sheet; `gen_abt_2226.py --check`
+  reproduces the sheet byte for byte from the filings.
+- **Controls** (`controls_abt.py`, in memory, from 2021-10-01): each print's growth ex-exchange and quarter EPS, U.S. growth, each Q4 print's
+  full-year EPS, each vintage's last kept year, each GAAP EPS guide, each organic sales guide, each 'at least' bound's, adjusted-only
+  guide's, sales-guide and margin text, each comparable basis end (dropped), each deal's and GLP-1 quote's text and each dividend rate: 99
+  controls, none changes an earlier date, 96 change the first weekly date on or after their publication, 3 inert (the Q4 2024 print's
+  full-year EPS, excluded by design, and the Q2 and Q3 2026 comparable guides' basis ends, after the Q1 2026 one).
+- **Leak scan:** 0 hits in 115,241 (model, later token) pairs; positive control 259 of 259. **Forward references:** 0 in 84 facts.
+  **Self-text scan:** 29 misses in 1,227 tokens against 54 filings, none a leak: the computed bounds of the 2024 test ($5,905M to
+  $7,080M, and $7,497M for the release's "$7.497 billion"), the carried 2017 note's $4,047M (the Q4 2017 release, outside this download),
+  the method words "SYK GLP1 rule" and "ISRG GLP1" and "mid-April".
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): 0 files changed and no
+  planted text at all 32 cutoffs (2022-01-01, every print, vintage, guide, dividend, deal and quote date, GENAI's 2022-11-30, GLP1's
+  2023-08-08 and 2026-12-19: 732 to 991 dates each); the plants now include later adjusted-only guides, sales-guide texts, organic ranges,
+  a comparable basis end, margin outlooks, deals of every kind, a GLP-1 quote, theme readings, carried years and a comparable growth. The
+  price caches parse after the runs. (A first run of the controls alongside the firewall read a price cache the firewall was rewriting and
+  stopped with a JSON error; it was rerun alone.)
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 161, RICH 51, FAIR 47 of 259 dates;** legacy tier BUY 206, ACCUMULATE 30, WATCHLIST 23.
+- **CHEAP on all 55 dates to 2023-01-20:** FY21E $3.60 (the Q3 2021 range) on the 3 dates of January 2022, then FY21's $3.94 (the 2022
+  GAAP figures being bounds) and FY22E $3.78 at 25-38x against a window (2018 on) whose median falls from 39x to 36x, BASE on the
+  COVID-19 testing quarters' organic growth (+22.4% on the first dates, then +7.7% to +17.5%, +1.3% from the Q3 2022 print).
+- **RICH on 46 of the 52 dates from the Q4 2022 print to 2024-01-19** (FY23E $3.12-3.16 at 29-37x, BASE on 2023's falling organic
+  growth with COVID-19 testing in, -14.5% to -1.5%), CHEAP on 5 and FAIR on 1 in October-November 2023.
+- **CHEAP on all 52 dates from the Q4 2023 print to 2025-01-17** (FY24E $3.30-3.37 at 30-35x, around the window's median).
+- **FAIR on 46 of the 52 dates from the Q4 2024 print to 2026-01-16** (2024 excluded and the 2025 guides adjusted only, so FY23's $3.26
+  stands at 37-41x against a 7-8-year window less 2024's days, median 34-36x; BASE the 2025 organic guides), RICH on 4, CHEAP on 2.
+- **CHEAP on 47 of the 48 dates from the Q4 2025 print** (the window from 2025 only, 1.1 to 2.0 years: FY25's $3.72 at 24-29x against a
+  median of 32-35x), RICH on 2026-02-27.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed, classified offline; `sens_abt_2226.py`; no outcome
+consulted):
+- **the adjusted basis** (history and guides at the company's figures excluding specified items, 2024 kept): 118 classes (58 CHEAP and 47
+  FAIR to RICH), the largest; **the adjusted EPS ranges alone as current-year EPS:** 98 (51 RICH and 47 FAIR to CHEAP);
+- **2024 kept at GAAP $7.64** (the mirror test not applied, the history from 2018 throughout): 60 classes (46 FAIR to CHEAP, from
+  2025-01-31), the batch's deciding call; **2024 as a gap only** (excluded with its days, the history keeping 2018-2023 beside 2025): 1;
+- **the organic sales guides unused:** 11; **the 2026 quarters at comparable growth:** 3; **the 2026 comparable ranges as BASE**, or
+  **the Q4 2025 organic range standing through 2026:** 1 each; **the ranges excluding COVID-19 tests as BASE:** 0; **the 'at least'
+  bounds read as points:** 0; **BASE on reported growth in the quarters:** 0;
+- **a five-year P/E window:** 73 classes; **every data signal at its BEAR value:** 117; **at its XBULL value:** 95.
+
+Judgement calls that could carry hindsight:
+- 2024 read as distorted by the mirror test on the release's listed items (the valuation allowance release), then taking the years
+  before it, so the window runs from 2025 from the Q4 2025 print (60 classes against 2024 kept; 1 against a gap only);
+- GAAP EPS rather than the adjusted figure (as decided in 2008; 98-118 classes), and the adjusted-only guides of 2025-2026 read as no field;
+- the 'at least' GAAP figures of 2022 read as bounds (0 classes);
+- the sales guides: organic ranges on the company's definition as BASE, the ranges excluding COVID-19 testing sales and the 2026
+  comparable (pro forma) ranges as no field, the comparable ranges ending the organic field (0-11 classes each);
+- from Q1 2026 the quarter's 'Total reported excl. foreign exchange impact' (Exact Sciences in as published) as BASE's quarterly input (3);
+- GENAI read as out of scope and GLP1 as in scope but off the watch list (label only);
+- the frozen signals and rule-T thresholds of 2008, chosen by a builder who knows the later years;
+- DURABLE rather than another kind (label only), and the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
+
 ## BSX (Boston Scientific Corporation): the hundred-and-sixth ticker, in staging, 2008-2009
 
 The BSX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

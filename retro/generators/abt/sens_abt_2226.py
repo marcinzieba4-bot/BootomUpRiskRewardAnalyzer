@@ -98,8 +98,9 @@ ADJ = {"2018": 2.88, "2019": 3.24, "2020": 3.65, "2021": 5.21, "2022": 5.34, "20
 f = copy.deepcopy(facts0)
 for v in f["history_vintages"]:
     if NEW(v):
-        for k in ("revenue_usd_b", "diluted_shares_m"):
-            v[k] = dict(sorted({**V24[k], **v[k]}.items()))
+        if v["fy_label"] == "FY25":
+            for k in ("revenue_usd_b", "diluted_shares_m"):
+                v[k] = dict(sorted({**V24[k], **v[k]}.items()))
         v["eps_normalized"] = {y: ADJ[y] for y in v["revenue_usd_b"]}
         v.pop("eps_excluded", None)
         v["eps_first_excluded"] = dict(V24["eps_first_excluded"]); v["pe_window_start"] = "2018-01-01"
