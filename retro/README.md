@@ -79598,8 +79598,8 @@ python3 retro/generators/lin/sens_lin_2010.py SCRATCH
 outlook), the FY2009-FY2012 10-Ks (five-year summaries, statements, segment and price tables, the dividend, repurchase and risk passages),
 six 10-Qs for one table, and every other 8-K by item with a search for guidance. The other 8-Ks change no guided number: the one of
 2010-12-15 (the Spanish tax charge) and that of 2013-03-01 repeat the quarter's EPS guide without the charge; the rest are price increases,
-notes, officers, the Brazilian antitrust fine of 2010-09-02 and the two NuCO2 notices. **Not read:** the 10-Qs beyond that table and a search
-for their outlook, the 10-Ks beyond the passages named, the proxies and call slides. The Q4 2013 release and the FY2013 10-K were
+notes, officers, the Brazilian antitrust fine of 2010-09-02 and the two NuCO2 notices. All twelve 10-Qs repeat their release's sales and
+adjusted EPS outlook. **Not read:** the 10-Qs beyond that table and that outlook, the 10-Ks beyond the passages named, the proxies and call slides. The Q4 2013 release and the FY2013 10-K were
 downloaded for the listing and not opened. The source ids are `PX27`-`PX52`.
 
 - **Company, listing, price.** Praxair, Inc., NYSE: PX in every model; no later name, symbol or merger appears. Yahoo's close equals
@@ -79627,7 +79627,7 @@ downloaded for the listing and not opened. The source ids are `PX27`-`PX52`.
 - **Dividends** from each 10-K; $0.55 a quarter counts from 2012-01-25, when the Q4 2011 release's own 8-K declares it (the OKE rule; 5 dates,
   display only). The Q4 2012 release says "9% dividend increase" without a rate, so $0.60 waits for the 10-K.
 - **CLOUD** is live from 2012-10-30 and does not apply: its scope is on-premise hardware, storage, databases and data-center outsourcing.
-  Praxair sells gases and coatings, and neither the FY2011 nor the FY2012 10-K uses the word "cloud". From 2012-11-02 (61 dates) the "why"
+  Praxair sells gases and coatings, and neither the FY2011 nor the FY2012 10-K uses the word "cloud". From 2012-11-02 (62 dates) the "why"
   quotes both live themes' scopes and that reading; no class or score depends on it.
 - **NuCO2** first appears in the 8-K of 2013-02-05 (accepted 07:13 ET). The anachronism list had an approximate 2013-04-24 and is corrected. No
   model names it: the notice gives no change to a guided number. Its sales are inside the 2013 reported and currency-free growth.
@@ -79679,7 +79679,7 @@ Judgement calls that could carry hindsight:
 - adjusted EPS for 2010 (25 classes): the company's figure removes a $0.80 tax settlement. The rule is old, but this is its largest use here;
 - the ten-year window (30) and 2000-2001 at GAAP (29), both decided for 2008-2009;
 - the sales guides with currency in them, which drive the turn to RICH in July 2012; the rule was set for 2009's guide, before this range was read;
-- Q4 2012's missing currency figure scored at BASE (at most 8 classes);
+- Q4 2012's missing currency figure scored at BASE (8 classes at the BULL threshold);
 - 2005 kept at $2.50 against a newer company figure (11);
 - CLOUD out of scope and DURABLE rather than CYCLICAL (label and text only).
 
