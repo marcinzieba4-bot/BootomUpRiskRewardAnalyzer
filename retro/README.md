@@ -71735,6 +71735,168 @@ classes); reading the sales guides (the stated operational growth first, else th
 ten-year window holding 2008-2012's lower multiples and 2011's -27.0% (the BEAR every RICH date rests on); and the theme readings.
 Nothing about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
 
+### JNJ 2018-2021: 209 dates, 2018-01-05 to 2021-12-31, none refused
+
+The owner asked for 2018-2021 ("same rules as before"); the code is branch `claude/loving-albattani-a2z88z` at c2c6ee9fd5, the
+coordinating session's merge (106 tickers), and the batch is on branch `claude/jnj-retro-2018-2021b` (a first session on
+`claude/jnj-retro-2018-2021` was stopped by a safeguard before writing any fact; its notes were leads only, each checked here against
+the filings). A full-data batch: on 2026-12-22 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"); prices are the Yahoo series already cached. Built in a new session without opening JNJ's 2008-2017
+`outcome.json` files, `SERIES.md` or `FINDINGS.md`. The filings were read in short, targeted excerpts (a grep for the line wanted),
+and the generator extracts and asserts every figure.
+
+```bash
+python3 retro/tools/edgar.py index 200406 DIR
+python3 retro/tools/edgar.py fetch 200406 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K 10-Q 10-K 10-K/A 8-K/A
+python3 -I retro/generators/jnj/gen_jnj_1821.py DIR         # appends to retro/facts/JNJ.json (--check: byte for byte)
+python3 -I retro/tools/verbatim.py DIR/checklist_jnj_1821.json      # 413/413
+python3 retro/build_jnj.py --weekly 2018-01-01 2021-12-31    # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/JNJ/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/jnj/controls_jnj.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/jnj/sens_jnj_1821.py SCRATCH       # the calls below
+python3 retro/tools/forward_refs.py JNJ --from 2018-01-01; python3 retro/tools/leak_scan.py JNJ --from 2018-01-01 --to 2021-12-31
+python3 -I retro/tools/selftext.py JNJ --filings DIR --from 2018-01-01 --allow Summary April JJ TV 2008 2002 '$5,386M' '$5,823M' '$4,347M' '$4,271M'
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c JNJ; done
+```
+
+`gen_jnj_1821.py` reads the committed sheet as its base and asserts every 2008-2017 source (JJ1-JJ76), vintage, print, guide,
+dividend, fiscal year end and the rule-T block unchanged; it only appends (JJ77-JJ100, numbered in order of publication), and the 522
+earlier models rebuild byte for byte. Read, by the session's model directly: the FY2017-FY2020 10-Ks (cover; Item 1's General,
+segment and largest-product sentences; Item 6's Summary of Operations and Statistical Data for FY2017-FY2019; the statements of
+earnings and cash flows, balance sheet, segment note and January dividend declaration; the theme words named below); the sixteen
+earnings releases of Q4 2017 to Q3 2021 (the text exhibit with its guidance sentences or table and its special-items sentences, the
+table exhibit's statement of earnings, reconciliation of net earnings to adjusted net earnings and supplementary sales data; the
+exhibits are 99.15 and 99.2O to Q2 2019, 99.1 and 99.2 from Q3 2019); the 8-K of 2019-10-23; the dividend 8-Ks of April 2018 and
+2019 and the Q1 2021 10-Q's dividend sentence; and every other 8-K of 2018-2021 by its items and a guidance and per-share search of
+its exhibits (the LifeScan sale, the Ci:z Holdings and Auris Health acquisitions, the Advanced Sterilization Products sale, the $5
+billion repurchase program of 2018-12-17, the AL-8176 impairment 8-K of 2019-03-21, the Cerenovus sales recast 7.01 of 2018-05-14,
+the litigation and appeal 8-Ks, the Consumer Health separation announcement of 2021-11-12, the debt offerings, and the officer,
+director, bylaw and vote 8-Ks). **Not read:** the 10-Qs beyond the Q1 2021 dividend sentence, the 10-Ks beyond the passages named
+(risk factors, legal proceedings), the proxy statements and the webcast slides (not filed). Decided before any 2018-2021 model was
+classified:
+
+- **Prices as traded, NYSE: JNJ, Johnson & Johnson throughout.** Yahoo books no split or distribution in 2018-2021; each Summary's
+  year-end close equals Yahoo's (asserted for 2017-2019). The Consumer Health separation announced on 2021-11-12 is text only (no
+  filing of the range records a distribution).
+- **Fiscal calendar.** FY2017 to FY2020 end 2017-12-31, 2018-12-30, 2019-12-29 and 2021-01-03, each from its own 10-K's cover;
+  fiscal 2020 is a 53-week year (its fourth quarter 14 weeks, as published).
+- **Release timing.** Every earnings 8-K was accepted before the open on its release day (07:12-08:06 ET), so each print's week is
+  dated the next trading day (2018-01-24 to 2021-10-20). Every 10-K was accepted after the close (counting from 2018-02-22,
+  2019-02-21, 2020-02-19 and 2021-02-23), so each Q4 print extends the history on four dates.
+- **History: each year from the latest filing that reports it,** the ten fiscal years to the latest one, from Item 6's Summary for the
+  FY2017-FY2019 10-Ks (no Exhibit 13 is filed) and, as the FY2020 10-K reserves Item 6 ("Item 6. Reserved"), from its statement of
+  earnings and segment note for 2018-2020, the earlier years carried from the FY2019 vintage (the 2018 and 2019 figures asserted
+  equal). FY18 $5.61, FY19 $5.63, FY20 $5.51 (GAAP diluted). The FY2018 Summary reclassifies earlier years' cost of products sold for
+  ASU 2017-07 (FY17 $25,354M to $25,439M), the sales, pre-tax earnings and EPS unchanged (asserted).
+- **FY2017 is excluded as a distorted year** (the AAPL FY2002 test; the NKE FY2018 and AMGN FY2017 encoding): its Q4 release lists
+  "a provisional amount of approximately $13.6 billion associated with the recent enactment of tax legislation" among its after-tax
+  special items, more than the year's $1,300M of GAAP net earnings ($0.47 a share), and no filing publishes a figure excluding only
+  one-offs (the company's adjusted $7.30 also removes the recurring after-tax intangible amortization expense). It is excluded as the
+  latest year from the Q4 2017 print and then a gap (`eps_excluded`, "10-yr ex-FY17": its days leave the P/E window), so FY16's $5.93
+  stands for FY2018E until the Q4 2018 print. FY2018-FY2020 pass both tests: FY2018's after-tax special items $3.1 billion (the
+  release's own sentence) against $15,297M; FY2019's reconciliation lists $4,347M after tax besides the amortization (the $4,015M
+  litigation expense above all) against $15,119M; FY2020's $4,271M before tax (the charges alone $5,891M) against $14,714M.
+- **GAAP EPS; the adjusted figures and guides stay out, as decided in 2008** (they remove in-process research and development, the
+  litigation items listed in every year from 2008 and, from 2015, the after-tax intangible amortization expense). Shown in each print's
+  EPS note and in the guide line; the guidance tables from Q1 2019 say so themselves: "Johnson & Johnson does not provide GAAP
+  financial measures on a forward-looking basis ..." (quoted). So the last full year's GAAP EPS stands on every date (the rollover
+  rule): FY16's $5.93 (FY17 excluded), then FY18's $5.61, FY19's $5.63 and FY20's $5.51. The adjusted EPS guides run $8.00-8.20 to
+  $8.13-8.18 (FY2018), $8.50-8.65 to $8.62-8.67 (FY2019), $8.95-9.10, $7.50-7.90 after COVID-19, then $7.95-8.05 (FY2020), and
+  $9.40-9.60 to $9.77-9.82 (FY2021).
+- **Forward revenue growth: the sales guides, as in 2016-2017.** Every release guides full-year sales in dollars with the operational
+  growth (excluding currency) the range reflects; the operational growth is method r2's local-currency guide (`rev_lc_pct`), the dollar
+  range sets the bridge (`rev_guide_usd_b`). Q4 2017 to Q4 2018 in the text (FY2018 3.5-4.5% to 5.5-6.0%; FY2019 0.0-1.0%, the
+  "expected adjusted operational growth in the range of 2.0% to 3.0%", which also excludes acquisitions and divestitures, in the note);
+  from Q1 2019 a table whose "Operational Sales" row is the operational growth and whose "Estimated Reported Sales" row is the dollar
+  range, read in the column of the release's own month (the April 2021 table puts the current month last): FY2019 0.5-1.5% to 2.5-3.0%,
+  FY2020 4.5-5.5%, then -3.5% to 0.0% (Q1 2020, COVID-19 in), -1.3% to 0.5%, 0.0-1.0%, FY2021 7.5-9.0%, 8.2-9.4%, then 12.0-13.0% and
+  12.4-13.0%. The July and October 2021 tables give the base business beside the guide including the COVID-19 vaccine; the guide on the
+  whole company's sales, the vaccine included, is used, as the figures include it (decided here; the base business moves no class).
+  No release guides a quarter and none withdraws a guide (the COVID-19 cut of 2020-04-14 is a new range). No margin guide, so no
+  guided step.
+- **A print revised: the 8-K of 2019-10-23** (Items 2.02 and 7.01, after the close, from 2019-10-24) amends the Q3 2019 schedules for
+  the opioid litigation agreement in principle ("The Company would contribute $4 billion, ..."): pre-tax earnings $5,647M to $1,647M and
+  GAAP EPS $1.81 to $0.66, sales and cost of products sold unchanged. It is a `restated` entry on that print, read from its date (the
+  JPM, SCHW and NFLX encoding; new in `build_jnj.py`), and the Q3 2020 release's year-ago column equals it (asserted).
+- **Year-ago columns:** each equals the year-ago release's own (or its revision), asserted, but the 2018 releases' year-ago cost of
+  products sold, which they print reclassified for ASU 2017-07 (shown in the print's note; up to $150M).
+- **Dividends** from the first filing that states each rate: $0.90 (8-K of 2018-04-30, from 2018-05-01), $0.95 (8-K of 2019-04-26, from
+  2019-04-29), $1.01 (the Q1 2020 release, 2020-04-14) and $1.06 (the Q1 2021 10-Q, from 2021-05-03; neither the Q1 2021 release nor
+  the 8-K of 2021-04-26 states it); the FY2017 and FY2020 10-Ks' January declarations ($0.84, $1.01); the FY2018 and FY2019 10-Ks
+  state none, so those vintages carry the latest rate declared before them (asserted). Repurchases are text.
+- **Acquisitions and divestitures as published:** the LifeScan sale (8-K of 2018-10-02), Ci:z Holdings (8-K of 2019-01-17), Auris
+  Health and the Advanced Sterilization Products sale (8-Ks of 2019-04-01) are in the figures as each filing states them; pro forma
+  figures unused.
+- **Signals and rule T unchanged** (the fiscal 1997-2006 thresholds, frozen). Charges stay in, as published: Q4 2017's pre-tax margin
+  falls 1,121bp, Q2 2020's 1,276bp and Q4 2020's 1,300bp, each against its year-ago quarter as published.
+- **Durability: DURABLE, risk 2,** as before; the "why" quotes each 10-K's Item 1 (the health care field, the three segments, the
+  largest product: REMICADE® 8.3% of net trade sales in 2017, then STELARA® 6.3%, 7.8% and 9.3% of revenues, with REMICADE®'s
+  biosimilar competition).
+- **Live themes:** EV (live 2020-01-01) and CRYPTO (2020-10-21) join CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION, each read on the
+  vintage 10-K's own words (`theme_reads`, each word present or absent asserted), all out of scope: no 10-K of the range contains
+  "cloud", "streaming", "electric vehicle", "crypto", "blockchain", "bitcoin" or "digital currency"; the FY2019 10-K's one "online"
+  and the FY2020 10-K's "sold online (eCommerce)" are Johnson & Johnson's own Consumer channel (the PG reading); the FY2020 10-K's
+  greenhouse gas and climate change words are a risk to the business's own operations, which hold no reserves or refinery (quoted).
+  The watch list stays empty.
+- **Adds nothing:** the reaffirmations; the deal 8-Ks (the Ci:z 8-K's "Any EPS impact of the transaction will be included in the 2019
+  guidance"); the 7.01 sales recast of 2018-05-14; the AL-8176 impairment 8-K; the repurchase program; the Consumer Health separation
+  announcement (pending through the range).
+- **No anachronism added:** the FY2020 "why" names DARZALEX® and IMBRUVICA®, dated earlier on the list.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Generator:** every figure from its own row, each identity asserted (U.S. plus international equals total sales; pre-tax less tax
+  equals net earnings; every year each Summary shares with the base and with each other agrees; the FY2020 statements' 2018-2019 equal
+  the FY2019 Summary's; the segments add to the worldwide total; each Q4 release's year equals the 10-K that follows; each year-ago
+  column equals the year-ago release's own or its revision; the revision's sales, costs and shares equal the release's); 413 strings
+  checked word for word against their own filings (413/413).
+- **Controls** (`controls_jnj.py` over 2018-2021, now with a control on the excluded year's revenue and on the revision): each print's operational growth and quarter EPS, each Q4 print's full-year EPS (FY2017's revenue, its EPS being
+  excluded), the Q3 2019 revision's EPS, each vintage's last year, each EPS guide, each sales guide, each dividend rate and each fiscal
+  year end: 85 controls, none changes an earlier date; all 61 of this range's print, revision, vintage, guide and dividend controls
+  change the first weekly date on or after their publication, and of the 24 fiscal year ends 9 move later dates and 15 are inert (a
+  three-day shift that moves past no trading day the window reads).
+- **Scans:** `forward_refs.py` 0 forward references in 65 facts; `selftext.py` 0 misses in 919 tokens against 62 dated filings (with the
+  earlier batches' allow list plus "2002", the method's AAPL FY2002 test, "$5,386M" and "$5,823M", the 2017 releases' first-published
+  costs of products sold the 2018 notes cite, and "$4,347M" and "$4,271M", the generator's own sums of the reconciliations' lines);
+  `leak_scan.py` 0 hits in 72,105 (model, later token) pairs, the positive control finding the latest print's own token in 209 of 209.
+- **Regression:** the 522 models of 2008-2017 rebuild byte for byte; the builder's new branch (a print's revision) is reached only
+  from 2019-10-24.
+- **Firewall:** after the build and validation were committed, before any outcome: 0 files changed and no planted text at all 28
+  cutoffs (2018-01-05, every print, revision, vintage, dividend and guide date of the range, the live dates of EV and CRYPTO, and
+  2022-01-01: 522 to 731 dates each). The plants are the 2008-2017 ones plus, new, a later revision (`restated`) of every print
+  published before the cutoff, with absurd pre-tax earnings and EPS.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all 209 dates.** The price is 20.4-24.8x the last full year's EPS in 2018 (the 92nd-100th percentile of the
+  window, median 17.4-17.9x), 21.6-26.0x in 2019 (84th-99th), 21.3-28.0x in 2020 (75th-100th, median 18.3-18.8x) and 28.3-32.6x in 2021
+  (91st-100th, median 18.8-19.5x), 33-96% above the EPP floor. BEAR is 2011's -27.0%/yr to 2021-02-19, then 2015's -3.9%/yr (FY14 $5.70 to
+  FY15 $5.48) from the FY2020 10-K (whose ten years start in 2011; 2011's change leaves with 2010).
+- **BULL** is the history's EPS CAGR or BASE where higher (+1.8% to +13.1%/yr); **XBULL** is 2012-2014's +21.5%/yr on every date (FY12 $3.86 to FY14 $5.70).
+- **BASE** follows the sales guides plus the net buyback: +4.4% to +6.7%/yr in 2018, +0.7% to +6.1%/yr in 2019, 0% to +5.4%/yr in 2020
+  and +0.9% to +13.1%/yr in 2021 (the vaccine-inclusive guides of July and October).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_jnj_1821.py`):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| the adjusted EPS guides as current-year EPS (the 2008 deciding call) | 73 (53 RICH to CHEAP, 20 to FAIR; 2018-05-04 to 2021-12-31) | 82 |
+| FY2017 kept at GAAP $0.47 (not excluded; the batch's own call) | 0 | 0 |
+| FY2017 at a derived $5.42 (without the provisional tax charge) | 0 | 0 |
+| the sales guides read as dollar growth (the stated operational growth unused) | 0 | 0 |
+| no sales guide read (the latest quarter's operational growth) | 3 (RICH to FAIR, 2021-10-01 to 2021-10-15) | 3 |
+| the 2021 base-business guides (the vaccine left out) | 0 | 0 |
+| the 8-K of 2019-10-23 revision not read | 0 | 0 |
+| a five-year P/E window | 3 (RICH to FAIR, 2021-10-01 to 2021-10-15) | 10 |
+| every data signal at its BEAR value | 0 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+Judgement calls that could carry hindsight: keeping the 2008 reading of the adjusted measure (GAAP EPS, no EPS guide field; the guides
+as fields move 73 classes, the call every RICH date rests on); excluding FY2017 (inert here); reading the guidance tables' operational
+growth as the local-currency guide and using the July and October 2021 guides with the COVID-19 vaccine (each inert or nearly so); the
+revision read from its date; the ten-year window holding 2011's -27.0% and 2008-2012's lower multiples; and the theme readings. Nothing
+about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
+
 ## ABBV (AbbVie Inc.): the hundred-and-first ticker, in staging, built from 2013-03-15 to 2013-12-31 (2008-2013 requested; every date before refused)
 
 The ABBV series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

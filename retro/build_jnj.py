@@ -36,6 +36,8 @@ Usage
   python3 retro/build_jnj.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_jnj.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_jnj.py --weekly 2010-01-04 2013-12-31     # 2010-2013 (retro/README.md, "JNJ 2010-2013")
+  python3 retro/build_jnj.py --weekly 2018-01-01 2021-12-31     # 2018-2021 (retro/README.md, "JNJ 2018-2021"): FY2017 excluded,
+                                                                # the Q3 2019 revision ('restated'), EV and CRYPTO read
   python3 retro/build_jnj.py --weekly 2014-01-06 2017-12-31     # 2014-2017 (retro/README.md, "JNJ 2014-2017"): from the Q4 2015
                                                                 # release the sales guides in dollars feed BASE (the stated
                                                                 # operational growth where given, else growth on the last year)
@@ -167,6 +169,17 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert cal["fy_ends"][y] == end, (y, end)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
+    # (2018-2021) a print revised by a later filing ('restated': the 8-K of 2019-10-23 amending the Q3 2019 schedules) takes the
+    # revised figures from that filing's date, earlier dates keep the first-published ones (the JPM, SCHW and NFLX encoding)
+    def revised(p):
+        rs = [r for r in p.get("restated", []) if r["published"] <= as_of]
+        if not rs:
+            return p
+        r = rs[-1]
+        return {**p, **{k: v for k, v in r.items() if k not in ("published", "source", "raw", "note")},
+                "raw": {**p["raw"], **r["raw"]}, "restated_source": r["source"],
+                "note": (p["note"] + "; " if p.get("note") else "") + r["note"]}
+    facts = {**facts, "prints": [revised(p) for p in facts["prints"]]}
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     # on_basis (the shared split helper) divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it
@@ -401,7 +414,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
+    ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], p.get("restated_source")) if x]
+           + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
            + sorted({cal["fy_end_sources"][str(fy(d))] for d in window if str(fy(d)) in fy_ends}, key=lambda x: int(x[2:])))
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]

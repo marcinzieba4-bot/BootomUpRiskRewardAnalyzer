@@ -96,6 +96,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
+    python3 retro/tools/firewall.py 2022-01-01 JNJ          # JNJ 2018-2021: also a planted later revision of every earlier print
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -3074,6 +3075,15 @@ try:
         # (JNJ 2010-2013) the later vintage reading every live theme with planted words, the CLOUD reading among them
         v["theme_reads"] = {k: {"in_scope": False, "acknowledged": False, "reading": "PLANTED"}
                             for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+        # (JNJ 2018-2021) a later revision ('restated') of every print published before CUTOFF, with absurd figures
+        for x in f["prints"]:
+            r = x.get("raw", {})
+            if x["published"] < cutoff and r.get("rev_m"):
+                pre = r["rev_m"] * 0.005
+                t1, t0 = pre / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
+                x.setdefault("restated", []).append({"published": later, "source": x["source"], "raw": {"pretax_m": pre},
+                                                     "pretax_margin": round(t1, 2), "pretax_margin_bp": round((t1 - t0) * 100, 1),
+                                                     "eps_q": 9.99, "eps_note": "PLANTED", "note": "PLANTED"})
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
