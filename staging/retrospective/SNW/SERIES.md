@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $86.89 | Sanofi Q3 2021 results release | 2.50 | +1.79 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.5% | +4.6pp | +9.5% | ✓ |
 | 2021-12-24 | $87.86 | Sanofi Q3 2021 results release | 2.50 | +1.78 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.1% | +6.7pp | +8.3% | ✓ |
 | 2021-12-31 | $88.58 | Sanofi Q3 2021 results release | 2.50 | +1.78 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.7% | +6.9pp | +7.4% | ✓ |
+| 2022-01-07 | $88.60 | Sanofi Q3 2021 results release | 2.50 | +1.78 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.9% | +10.7pp | +7.4% | ✓ |
+| 2022-01-14 | $90.62 | Sanofi Q3 2021 results release | 2.50 | +1.76 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.8% | +8.4pp | +5.1% | ✓ |
+| 2022-01-21 | $90.94 | Sanofi Q3 2021 results release | 2.50 | +1.76 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.6% | -1.5pp | +4.8% | ✗ |
+| 2022-01-28 | $94.26 | Sanofi Q3 2021 results release | 2.50 | +1.74 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.6% | -7.6pp | +1.2% | ✗ |
+| 2022-02-04 | $90.29 | Sanofi Q4 2021 results release | 2.15 | +0.39 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.2% | -7.9pp | +5.7% | ✓ |
+| 2022-02-11 | $93.83 | Sanofi Q4 2021 results release | 2.15 | +0.29 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.1% | -16.7pp | +1.7% | ✗ |
+| 2022-02-18 | $93.03 | Sanofi Q4 2021 results release | 2.15 | +0.32 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.9% | -17.1pp | +2.5% | ✗ |
+| 2022-02-25 | $93.87 | Sanofi Q4 2021 results release | 2.15 | +0.28 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.5% | -15.5pp | +1.6% | ✗ |
+| 2022-03-04 | $87.81 | Sanofi Q4 2021 results release | 2.15 | +0.65 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.3% | -14.2pp | +8.5% | ✗ |
+| 2022-03-11 | $93.62 | Sanofi Q4 2021 results release | 2.15 | +0.28 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.3% | -22.5pp | +1.8% | ✗ |
+| 2022-03-18 | $93.29 | Sanofi Q4 2021 results release | 2.15 | +0.30 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.3% | -16.1pp | +2.1% | ✗ |
+| 2022-03-25 | $93.12 | Sanofi Q4 2021 results release | 2.15 | +0.30 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.2% | -13.5pp | +2.2% | ✓ |
+| 2022-04-01 | $94.14 | Sanofi Q4 2021 results release | 2.15 | +0.27 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.5% | -13.7pp | +0.9% | ✓ |
+| 2022-04-08 | $104.46 | Sanofi Q4 2021 results release | 2.15 | +0.04 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.6% | -28.5pp | -9.3% | ✓ |
+| 2022-04-14 | $103.14 | Sanofi Q4 2021 results release | 2.15 | +0.07 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -9.0% | -28.7pp | -8.3% | ✓ |
+| 2022-04-22 | $101.40 | Sanofi Q4 2021 results release | 2.15 | +0.10 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -5.7% | -26.1pp | -7.1% | ✓ |
+| 2022-04-29 | $101.18 | Sanofi Q1 2022 results release | 2.45 | +0.60 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.9% | -28.9pp | -7.1% | ✗ |
+| 2022-05-06 | $97.05 | Sanofi Q1 2022 results release | 2.45 | +0.70 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -2.5% | -31.3pp | -3.8% | ✗ |
+| 2022-05-13 | $99.79 | Sanofi Q1 2022 results release | 2.45 | +0.63 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.2% | -32.7pp | -6.6% | ✗ |
+| 2022-05-20 | $102.30 | Sanofi Q1 2022 results release | 2.45 | +0.57 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -5.7% | -45.1pp | -9.1% | ✗ |
+| 2022-05-27 | $102.38 | Sanofi Q1 2022 results release | 2.45 | +0.57 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -5.1% | -35.7pp | -9.3% | ✗ |
+| 2022-06-03 | $100.06 | Sanofi Q1 2022 results release | 2.45 | +0.62 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.6% | -34.4pp | -7.3% | ✗ |
+| 2022-06-10 | $96.87 | Sanofi Q1 2022 results release | 2.45 | +0.71 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +0.7% | -40.1pp | -4.4% | ✗ |
+| 2022-06-17 | $94.17 | Sanofi Q1 2022 results release | 2.45 | +0.79 | 1.21x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +0.9% | -51.8pp | -1.8% | ✗ |
+| 2022-06-24 | $100.56 | Sanofi Q1 2022 results release | 2.45 | +0.61 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.9% | -45.4pp | -8.2% | ✗ |
+| 2022-07-01 | $97.52 | Sanofi Q1 2022 results release | 2.45 | +0.69 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +1.7% | -44.9pp | -5.5% | ✗ |
+| 2022-07-08 | $99.33 | Sanofi Q1 2022 results release | 2.45 | +0.64 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.1% | -46.2pp | -7.3% | ✗ |
+| 2022-07-15 | $100.20 | Sanofi Q1 2022 results release | 2.45 | +0.62 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -0.4% | -49.7pp | -8.1% | ✗ |
+| 2022-07-22 | $97.36 | Sanofi Q1 2022 results release | 2.45 | +0.70 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +3.6% | -40.2pp | -5.5% | ✗ |
+| 2022-07-29 | $97.21 | Sanofi Q2 2022 results release | 2.30 | +0.53 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +6.1% | -29.4pp | -5.4% | ✗ |
+| 2022-08-05 | $97.51 | Sanofi Q2 2022 results release | 2.30 | +0.52 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +4.2% | -24.2pp | -5.7% | ✗ |
+| 2022-08-12 | $85.46 | Sanofi Q2 2022 results release | 2.30 | +1.00 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.5% | -7.5pp | +7.6% | ✗ |
+| 2022-08-19 | $81.66 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.4% | -6.3pp | +12.6% | ✗ |
+| 2022-08-26 | $81.89 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.1% | -9.6pp | +12.3% | ✗ |
+| 2022-09-02 | $81.44 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.7% | -9.4pp | +13.0% | ✓ |
+| 2022-09-09 | $81.20 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.3% | +1.6pp | +13.4% | ✓ |
+| 2022-09-16 | $81.86 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.2% | -13.9pp | +12.6% | ✓ |
+| 2022-09-23 | $78.81 | Sanofi Q2 2022 results release | 2.30 | +1.10 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.2% | -18.3pp | +17.0% | ✓ |
+| 2022-09-30 | $78.40 | Sanofi Q2 2022 results release | 2.30 | +1.10 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | -23.8pp | +17.6% | ✓ |
+| 2022-10-07 | $80.16 | Sanofi Q2 2022 results release | 2.30 | +1.08 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.0% | -25.3pp | +15.0% | ✓ |
+| 2022-10-14 | $81.57 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | -33.7pp | +13.0% | ✓ |
+| 2022-10-21 | $81.57 | Sanofi Q2 2022 results release | 2.30 | +1.06 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.4% | -28.2pp | +12.9% | ✗ |
+| 2022-10-28 | $86.20 | Sanofi Q3 2022 results release | 2.15 | +0.87 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.4% | -27.4pp | +6.9% | ✗ |
+| 2022-11-04 | $87.88 | Sanofi Q3 2022 results release | 2.15 | +0.84 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -35.5pp | +5.2% | ✗ |
+| 2022-11-11 | $82.43 | Sanofi Q3 2022 results release | 2.15 | +0.92 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.0% | -28.6pp | +12.4% | ✗ |
+| 2022-11-18 | $86.04 | Sanofi Q3 2022 results release | 2.15 | +0.87 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.8% | -37.1pp | +7.9% | ✗ |
+| 2022-11-25 | $87.54 | Sanofi Q3 2022 results release | 2.15 | +0.85 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.4% | -37.5pp | +6.2% | ✗ |
+| 2022-12-02 | $85.77 | Sanofi Q3 2022 results release | 2.15 | +0.87 | 0.94x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.6% | -36.1pp | +8.5% | ✗ |
+| 2022-12-09 | $88.73 | Sanofi Q3 2022 results release | 2.15 | +0.82 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.7% | -45.5pp | +5.0% | ✗ |
+| 2022-12-16 | $87.62 | Sanofi Q3 2022 results release | 2.15 | +0.85 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.7% | -51.7pp | +6.4% | ✗ |
+| 2022-12-23 | $90.98 | Sanofi Q3 2022 results release | 2.15 | +0.77 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.9% | -50.0pp | +2.5% | ✗ |
+| 2022-12-30 | $89.84 | Sanofi Q3 2022 results release | 2.15 | +0.79 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.8% | -45.6pp | +3.8% | ✗ |
+| 2023-01-06 | $91.12 | Sanofi Q3 2022 results release | 2.15 | +0.57 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.9% | -45.0pp | +2.4% | ✗ |
+| 2023-01-13 | $91.18 | Sanofi Q3 2022 results release | 2.15 | +0.56 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.2% | -37.1pp | +2.4% | ✗ |
+| 2023-01-20 | $90.73 | Sanofi Q3 2022 results release | 2.15 | +0.57 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.0% | -37.4pp | +2.9% | ✗ |
+| 2023-01-27 | $89.55 | Sanofi Q3 2022 results release | 2.15 | +0.58 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.3% | -29.8pp | +4.4% | ✗ |
+| 2023-02-03 | $85.14 | Sanofi Q4 2022 results release | 2.10 | +0.70 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.3% | -17.0pp | +10.1% | ✗ |
+| 2023-02-10 | $88.70 | Sanofi Q4 2022 results release | 2.10 | +0.64 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.3% | -26.3pp | +6.1% | ✗ |
+| 2023-02-17 | $89.10 | Sanofi Q4 2022 results release | 2.10 | +0.64 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.0% | -28.1pp | +6.0% | ✗ |
+| 2023-02-24 | $89.91 | Sanofi Q4 2022 results release | 2.10 | +0.87 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.1% | -31.0pp | +5.4% | ✗ |
+| 2023-03-03 | $89.18 | Sanofi Q4 2022 results release | 2.10 | +0.88 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.0% | -18.9pp | +6.6% | ✗ |
+| 2023-03-10 | $89.55 | Sanofi Q4 2022 results release | 2.10 | +0.87 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.4% | -18.4pp | +6.6% | ✗ |
+| 2023-03-17 | $89.80 | Sanofi Q4 2022 results release | 2.10 | +0.87 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.9% | -20.7pp | +6.7% | ✗ |
+| 2023-03-24 | $97.10 | Sanofi Q4 2022 results release | 2.10 | +0.80 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.5% | -34.0pp | -0.9% | ✗ |
+| 2023-03-31 | $100.24 | Sanofi Q4 2022 results release | 2.10 | +0.75 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.5% | -28.7pp | -3.8% | ✗ |
+| 2023-04-06 | $102.44 | Sanofi Q4 2022 results release | 2.10 | +0.73 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.9% | -26.0pp | -5.7% | ✗ |
+| 2023-04-14 | $102.04 | Sanofi Q4 2022 results release | 2.10 | +0.73 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.8% | -36.9pp | -5.3% | ✗ |
+| 2023-04-21 | $102.88 | Sanofi Q4 2022 results release | 2.10 | +0.72 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.7% | -32.8pp | -5.9% | ✗ |
+| 2023-04-28 | $100.00 | Sanofi Q1 2023 results release | 2.35 | +1.10 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.4% | -35.4pp | -3.2% | ✗ |
+| 2023-05-05 | $101.56 | Sanofi Q1 2023 results release | 2.35 | +1.08 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.7% | -38.2pp | -4.6% | ✗ |
+| 2023-05-12 | $99.30 | Sanofi Q1 2023 results release | 2.35 | +1.10 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.1% | -41.9pp | -2.4% | ✗ |
+| 2023-05-19 | $101.62 | Sanofi Q1 2023 results release | 2.35 | +1.06 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.9% | -43.6pp | -4.7% | ✗ |
+| 2023-05-26 | $99.40 | Sanofi Q1 2023 results release | 2.35 | +1.10 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.7% | -36.5pp | -2.5% | ✗ |
+| 2023-06-02 | $94.98 | Sanofi Q1 2023 results release | 2.35 | +1.15 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.5% | -43.2pp | +2.1% | ✗ |
+| 2023-06-09 | $95.40 | Sanofi Q1 2023 results release | 2.35 | +1.14 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.3% | -43.0pp | +1.6% | ✗ |
+| 2023-06-16 | $95.66 | Sanofi Q1 2023 results release | 2.35 | +1.14 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.2% | -42.1pp | +1.3% | ✗ |
+| 2023-06-23 | $98.60 | Sanofi Q1 2023 results release | 2.35 | +1.10 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.0% | -49.7pp | -1.8% | ✗ |
+| 2023-06-30 | $98.20 | Sanofi Q1 2023 results release | 2.35 | +1.10 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.5% | -51.0pp | -1.6% | ✗ |
+| 2023-07-07 | $93.95 | Sanofi Q1 2023 results release | 2.35 | +1.15 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.1% | -48.8pp | +2.7% | ✗ |
+| 2023-07-14 | $93.70 | Sanofi Q1 2023 results release | 2.35 | +1.15 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.6% | -44.8pp | +2.8% | ✗ |
+| 2023-07-21 | $98.61 | Sanofi Q1 2023 results release | 2.35 | +1.09 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.8% | -50.9pp | -2.5% | ✗ |
+| 2023-07-28 | $94.96 | Sanofi Q2 2023 results release | 1.80 | +0.52 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.9% | -44.3pp | +1.0% | ✗ |
+| 2023-08-04 | $93.92 | Sanofi Q2 2023 results release | 1.80 | +0.53 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.5% | -48.9pp | +1.8% | ✗ |
+| 2023-08-11 | $97.07 | Sanofi Q2 2023 results release | 1.80 | +0.49 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.3% | -54.1pp | -1.7% | ✗ |
+| 2023-08-18 | $98.00 | Sanofi Q2 2023 results release | 1.80 | +0.47 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.8% | -55.4pp | -2.9% | ✗ |
+| 2023-08-25 | $98.71 | Sanofi Q2 2023 results release | 1.80 | +0.46 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.8% | -54.0pp | -3.9% | ✗ |
+| 2023-09-01 | $98.61 | Sanofi Q2 2023 results release | 1.80 | +0.46 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.3% | -52.4pp | -4.1% | ✗ |
+| 2023-09-08 | $100.34 | Sanofi Q2 2023 results release | 1.80 | +0.43 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -13.5% | -62.3pp | -6.2% | ✗ |
+| 2023-09-15 | $102.80 | Sanofi Q2 2023 results release | 1.80 | +0.39 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -15.2% | -67.1pp | -8.9% | ✗ |
+| 2023-09-22 | $102.10 | Sanofi Q2 2023 results release | 1.80 | +0.41 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -13.9% | -72.1pp | -8.7% | ✗ |
+| 2023-09-29 | $101.48 | Sanofi Q2 2023 results release | 1.80 | +0.42 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -15.3% | -73.9pp | -8.6% | ✗ |
+| 2023-10-06 | $102.20 | Sanofi Q2 2023 results release | 1.80 | +0.40 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.6% | -68.2pp | -9.6% | ✗ |
+| 2023-10-13 | $103.38 | Sanofi Q2 2023 results release | 1.80 | +0.38 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -11.2% | -68.1pp | -11.0% | ✗ |
+| 2023-10-20 | $98.83 | Sanofi Q2 2023 results release | 1.80 | +0.45 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.6% | -67.4pp | -7.2% | ✗ |
+| 2023-10-27 | $81.44 | Sanofi Q3 2023 results release | 1.80 | +0.64 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.6% | -52.7pp | +12.4% | ✗ |
+| 2023-11-03 | $85.35 | Sanofi Q3 2023 results release | 1.80 | +0.60 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.9% | -49.6pp | +7.0% | ✗ |
+| 2023-11-10 | $85.14 | Sanofi Q3 2023 results release | 1.80 | +0.60 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.0% | -46.9pp | +7.0% | ✗ |
+| 2023-11-17 | $85.89 | Sanofi Q3 2023 results release | 1.80 | +0.59 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.6% | -37.2pp | +5.9% | ✗ |
+| 2023-11-24 | $86.38 | Sanofi Q3 2023 results release | 1.80 | +0.58 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.4% | -41.6pp | +5.2% | ✗ |
+| 2023-12-01 | $85.78 | Sanofi Q3 2023 results release | 1.80 | +0.59 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.9% | -41.4pp | +5.8% | ✗ |
+| 2023-12-08 | $86.13 | Sanofi Q3 2023 results release | 1.80 | +0.58 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.0% | -45.7pp | +5.2% | ✗ |
+| 2023-12-15 | $87.70 | Sanofi Q3 2023 results release | 1.80 | +0.57 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.7% | -47.0pp | +3.2% | ✗ |
+| 2023-12-22 | $89.34 | Sanofi Q3 2023 results release | 1.80 | +0.55 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.1% | -47.7pp | +1.1% | ✗ |
+| 2023-12-29 | $89.76 | Sanofi Q3 2023 results release | 1.80 | +0.54 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.2% | -47.6pp | +0.5% | ✗ |
+| 2024-01-05 | $93.48 | Sanofi Q3 2023 results release | 1.80 | +0.50 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.9% | -55.0pp | -3.7% | ✗ |
+| 2024-01-12 | $95.65 | Sanofi Q3 2023 results release | 1.80 | +0.46 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.8% | -54.7pp | -6.2% | ✗ |
+| 2024-01-19 | $94.04 | Sanofi Q3 2023 results release | 1.80 | +0.49 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.8% | -54.2pp | -4.9% | ✗ |
+| 2024-01-26 | $92.08 | Sanofi Q3 2023 results release | 1.80 | +0.51 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.9% | -50.0pp | -3.3% | ✗ |
+| 2024-02-02 | $87.57 | Sanofi Q4 2023 results release | 1.65 | -0.25 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.6% | -42.9pp | +1.2% | ✗ |
+| 2024-02-09 | $86.50 | Sanofi Q4 2023 results release | 1.65 | -0.23 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +1.7% | -39.6pp | +1.9% | ✗ |
+| 2024-02-16 | $86.46 | Sanofi Q4 2023 results release | 1.65 | -0.23 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.6% | -41.0pp | +1.4% | ✗ |
+| 2024-02-23 | $89.71 | Sanofi Q4 2023 results release | 1.65 | -0.32 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.4% | -38.6pp | -2.8% | ✗ |
+| 2024-03-01 | $87.31 | Sanofi Q4 2023 results release | 1.65 | -0.25 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.9% | -33.6pp | -0.6% | ✗ |
+| 2024-03-08 | $87.69 | Sanofi Q4 2023 results release | 1.65 | -0.26 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.1% | -38.3pp | -1.7% | ✗ |
+| 2024-03-15 | $88.20 | Sanofi Q4 2023 results release | 1.65 | -0.28 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -4.7% | -37.1pp | -3.0% | ✗ |
+| 2024-03-22 | $88.65 | Sanofi Q4 2023 results release | 1.65 | -0.29 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -3.6% | -30.8pp | -4.2% | ✗ |
+| 2024-03-28 | $90.96 | Sanofi Q4 2023 results release | 1.65 | -0.37 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.4% | -25.4pp | -7.1% | ✗ |
+| 2024-04-05 | $87.34 | Sanofi Q4 2023 results release | 1.65 | -0.25 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.3% | -26.0pp | -3.6% | ✗ |
+| 2024-04-12 | $86.47 | Sanofi Q4 2023 results release | 1.65 | -0.24 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +1.6% | -34.2pp | -2.9% | ✗ |
+| 2024-04-19 | $86.89 | Sanofi Q4 2023 results release | 1.65 | -0.25 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.2% | -43.1pp | -3.5% | ✗ |
+| 2024-04-26 | $91.23 | Sanofi Q1 2024 results release | 1.50 | -0.64 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.8% | -47.1pp | -8.3% | ✓ |
+| 2024-05-03 | $91.30 | Sanofi Q1 2024 results release | 1.50 | -0.64 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.2% | -48.0pp | -8.7% | ✓ |
+| 2024-05-10 | $94.33 | Sanofi Q1 2024 results release | 1.50 | -0.72 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.0% | -54.4pp | -12.0% | ✓ |
+| 2024-05-17 | $89.17 | Sanofi Q1 2024 results release | 1.50 | -0.58 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.0% | -50.4pp | -7.3% | ✓ |
+| 2024-05-24 | $89.52 | Sanofi Q1 2024 results release | 1.50 | -0.59 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.1% | -48.7pp | -8.0% | ✓ |
+| 2024-05-31 | $89.76 | Sanofi Q1 2024 results release | 1.50 | -0.60 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.2% | -53.4pp | -8.6% | ✓ |
+| 2024-06-07 | $91.13 | Sanofi Q1 2024 results release | 1.50 | -0.64 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.6% | -46.5pp | -10.2% | ✓ |
+| 2024-06-14 | $86.43 | Sanofi Q1 2024 results release | 1.50 | -0.51 | 1.73x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -2.1% | -41.4pp | -5.6% | ✓ |
+| 2024-06-21 | $87.62 | Sanofi Q1 2024 results release | 1.50 | -0.53 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -6.2% | -46.0pp | -7.1% | ✓ |
+| 2024-06-28 | $89.94 | Sanofi Q1 2024 results release | 1.50 | -0.60 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.6% | -44.2pp | -9.7% | ✓ |
+| 2024-07-05 | $90.94 | Sanofi Q1 2024 results release | 1.50 | -0.63 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.8% | -44.7pp | -10.8% | ✓ |
+| 2024-07-12 | $94.40 | Sanofi Q1 2024 results release | 1.50 | -0.72 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.7% | -48.2pp | -14.3% | ✓ |
+| 2024-07-19 | $92.36 | Sanofi Q1 2024 results release | 1.50 | -0.67 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.6% | -45.6pp | -12.5% | ✓ |
+| 2024-07-26 | $96.82 | Sanofi Q2 2024 results release | 2.00 | -0.15 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.2% | -51.6pp | -16.7% | ✓ |
+| 2024-08-02 | $96.15 | Sanofi Q2 2024 results release | 2.00 | -0.14 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.2% | -57.1pp | -16.2% | ✓ |
+| 2024-08-09 | $96.25 | Sanofi Q2 2024 results release | 2.00 | -0.14 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.4% | -61.2pp | -16.5% | ✓ |
+| 2024-08-16 | $98.57 | Sanofi Q2 2024 results release | 2.00 | -0.19 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.2% | -57.9pp | -18.6% | ✓ |
+| 2024-08-23 | $100.34 | Sanofi Q2 2024 results release | 2.00 | -0.24 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.3% | -52.1pp | -20.2% | ✓ |
+| 2024-08-30 | $101.20 | Sanofi Q2 2024 results release | 2.00 | -0.25 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.7% | -54.8pp | -21.0% | ✓ |
+| 2024-09-06 | $104.54 | Sanofi Q2 2024 results release | 2.00 | -0.33 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -19.4% | -64.6pp | -23.7% | ✓ |
+| 2024-09-13 | $103.40 | Sanofi Q2 2024 results release | 2.00 | -0.31 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -21.4% | -60.0pp | -22.9% | ✓ |
+| 2024-09-20 | $103.54 | Sanofi Q2 2024 results release | 2.00 | -0.31 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -20.7% | -57.4pp | -23.1% | ✓ |
+| 2024-09-27 | $102.98 | Sanofi Q2 2024 results release | 2.00 | -0.31 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -22.5% | -60.1pp | -22.8% | ✓ |
+| 2024-10-04 | $101.72 | Sanofi Q2 2024 results release | 2.00 | -0.28 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -22.5% | -59.4pp | -22.1% | ✓ |
+| 2024-10-11 | $100.14 | Sanofi Q2 2024 results release | 2.00 | -0.24 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -20.6% | -57.4pp | -21.1% | ✓ |
+| 2024-10-18 | $100.82 | Sanofi Q2 2024 results release | 2.00 | -0.25 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -20.7% | -53.8pp | -21.9% | ✓ |
+| 2024-10-25 | $100.08 | Sanofi Q3 2024 results release | 2.65 | +0.55 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -17.9% | -51.7pp | -21.6% | ✗ |
+| 2024-11-01 | $98.70 | Sanofi Q3 2024 results release | 2.65 | +0.59 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.1% | -46.0pp | -20.7% | ✗ |
+| 2024-11-08 | $95.74 | Sanofi Q3 2024 results release | 2.65 | +0.65 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.1% | -29.5pp | -18.3% | ✗ |
+| 2024-11-15 | $91.31 | Sanofi Q3 2024 results release | 2.65 | +0.78 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.7% | -26.6pp | -14.4% | ✗ |
+| 2024-11-22 | $93.17 | Sanofi Q3 2024 results release | 2.65 | +0.73 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.2% | -18.6pp | -16.2% | ✗ |
+| 2024-11-29 | $92.09 | Sanofi Q3 2024 results release | 2.65 | +0.76 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.8% | -8.6pp | -15.0% | ✓ |
+| 2024-12-06 | $92.18 | Sanofi Q3 2024 results release | 2.65 | +0.75 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.8% | -5.4pp | -14.8% | ✓ |
+| 2024-12-13 | $89.17 | Sanofi Q3 2024 results release | 2.65 | +0.86 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.3% | +0.1pp | -11.6% | ✓ |
+| 2024-12-20 | $91.28 | Sanofi Q3 2024 results release | 2.65 | +0.78 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.0% | -10.6pp | -13.3% | ✓ |
+| 2024-12-27 | $93.28 | Sanofi Q3 2024 results release | 2.65 | +0.71 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -15.0% | - |
+| 2025-01-03 | $92.87 | Sanofi Q3 2024 results release | 2.65 | +0.73 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -14.7% | - |
+| 2025-01-10 | $95.61 | Sanofi Q3 2024 results release | 2.65 | +0.66 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -17.2% | - |
+| 2025-01-17 | $98.19 | Sanofi Q3 2024 results release | 2.65 | +0.60 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -19.4% | - |
+| 2025-01-24 | $100.16 | Sanofi Q3 2024 results release | 2.65 | +0.54 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -21.0% | - |
+| 2025-01-31 | $104.40 | Sanofi Q4 2024 results release | 2.30 | +0.09 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -24.2% | - |
+| 2025-02-07 | $103.36 | Sanofi Q4 2024 results release | 2.30 | +0.11 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -23.5% | - |
+| 2025-02-14 | $103.70 | Sanofi Q4 2024 results release | 2.30 | +0.02 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -23.8% | - |
+| 2025-02-21 | $104.12 | Sanofi Q4 2024 results release | 2.30 | +0.01 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -24.0% | - |
+| 2025-02-28 | $104.36 | Sanofi Q4 2024 results release | 2.30 | +0.00 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -24.3% | - |
+| 2025-03-07 | $109.62 | Sanofi Q4 2024 results release | 2.30 | -0.10 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -27.9% | - |
+| 2025-03-14 | $106.22 | Sanofi Q4 2024 results release | 2.30 | -0.04 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -25.5% | - |
+| 2025-03-21 | $105.84 | Sanofi Q4 2024 results release | 2.30 | -0.03 | 2.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -25.2% | - |
+| 2025-03-28 | $103.40 | Sanofi Q4 2024 results release | 2.30 | +0.01 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -23.5% | - |
+| 2025-04-04 | $96.00 | Sanofi Q4 2024 results release | 2.30 | +0.19 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | -17.6% | - |
+| 2025-04-11 | $89.62 | Sanofi Q4 2024 results release | 2.30 | +0.38 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -11.8% | - |
+| 2025-04-17 | $90.71 | Sanofi Q4 2024 results release | 2.30 | +0.34 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -12.9% | - |
+| 2025-04-25 | $92.36 | Sanofi Q1 2025 results release | 2.25 | +0.22 | 1.91x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -14.5% | - |
+| 2025-05-02 | $97.92 | Sanofi Q1 2025 results release | 2.25 | +0.06 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -19.4% | - |
+| 2025-05-09 | $92.92 | Sanofi Q1 2025 results release | 2.25 | +0.19 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | -14.9% | - |
+| 2025-05-16 | $91.79 | Sanofi Q1 2025 results release | 2.25 | +0.23 | 1.96x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -13.7% | - |
+| 2025-05-23 | $92.14 | Sanofi Q1 2025 results release | 2.25 | +0.21 | 1.99x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -13.9% | - |
+| 2025-05-30 | $87.52 | Sanofi Q1 2025 results release | 2.25 | +0.36 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -9.2% | - |
+| 2025-06-06 | $88.41 | Sanofi Q1 2025 results release | 2.25 | +0.33 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -10.0% | - |
+| 2025-06-13 | $86.80 | Sanofi Q1 2025 results release | 2.25 | +0.38 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -8.2% | - |
+| 2025-06-20 | $83.22 | Sanofi Q1 2025 results release | 2.25 | +0.49 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -4.0% | - |
+| 2025-06-27 | $82.49 | Sanofi Q1 2025 results release | 2.25 | +0.51 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -2.9% | - |
+| 2025-07-04 | $83.29 | Sanofi Q1 2025 results release | 2.25 | +0.48 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -3.5% | - |
+| 2025-07-11 | $83.03 | Sanofi Q1 2025 results release | 2.25 | +0.49 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -3.0% | - |
+| 2025-07-18 | $83.12 | Sanofi Q1 2025 results release | 2.25 | +0.48 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -2.9% | - |
+| 2025-07-25 | $85.11 | Sanofi Q1 2025 results release | 2.25 | +0.41 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -4.9% | - |
+| 2025-08-01 | $80.34 | Sanofi Q2 2025 results release | 2.35 | +0.67 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +1.0% | - |
+| 2025-08-08 | $80.93 | Sanofi Q2 2025 results release | 2.35 | +0.65 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +0.6% | - |
+| 2025-08-15 | $84.95 | Sanofi Q2 2025 results release | 2.35 | +0.51 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -3.7% | - |
+| 2025-08-22 | $87.34 | Sanofi Q2 2025 results release | 2.35 | +0.43 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -6.1% | - |
+| 2025-08-29 | $84.49 | Sanofi Q2 2025 results release | 2.35 | +0.53 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -2.7% | - |
+| 2025-09-05 | $79.50 | Sanofi Q2 2025 results release | 2.35 | +0.88 | 1.41x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +3.9% | - |
+| 2025-09-12 | $80.70 | Sanofi Q2 2025 results release | 2.35 | +0.65 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +3.1% | - |
+| 2025-09-19 | $80.46 | Sanofi Q2 2025 results release | 2.35 | +0.64 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +4.2% | - |
+| 2025-09-26 | $78.32 | Sanofi Q2 2025 results release | 2.35 | +0.91 | 1.36x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.1% | - |
+| 2025-10-03 | $86.80 | Sanofi Q2 2025 results release | 2.35 | +0.44 | 1.84x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -1.2% | - |
+| 2025-10-10 | $83.34 | Sanofi Q2 2025 results release | 2.35 | +0.54 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +4.6% | - |
+| 2025-10-17 | $86.43 | Sanofi Q2 2025 results release | 2.35 | +0.44 | 1.86x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +2.8% | - |
+| 2025-10-24 | $88.79 | Sanofi Q3 2025 results release | 2.00 | -0.06 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +2.1% | - |
+| 2025-10-31 | $87.60 | Sanofi Q3 2025 results release | 2.00 | -0.03 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +5.8% | - |
+| 2025-11-07 | $85.44 | Sanofi Q3 2025 results release | 2.00 | +0.04 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +10.2% | - |
+| 2025-11-14 | $89.59 | Sanofi Q3 2025 results release | 2.00 | -0.09 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +6.6% | - |
+| 2025-11-21 | $86.32 | Sanofi Q3 2025 results release | 2.00 | +0.01 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +13.2% | - |
+| 2025-11-28 | $85.76 | Sanofi Q3 2025 results release | 2.00 | +0.02 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +15.0% | - |
+| 2025-12-05 | $85.00 | Sanofi Q3 2025 results release | 2.00 | +0.04 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +15.4% | - |
+| 2025-12-12 | $83.32 | Sanofi Q3 2025 results release | 2.00 | +0.09 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +17.4% | - |
+| 2025-12-19 | $82.38 | Sanofi Q3 2025 results release | 2.00 | +0.12 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +19.5% | - |
+| 2025-12-24 | $81.61 | Sanofi Q3 2025 results release | 2.00 | +0.15 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-01-02 | $82.32 | Sanofi Q3 2025 results release | 2.00 | +0.12 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-01-09 | $84.44 | Sanofi Q3 2025 results release | 2.00 | +0.05 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-16 | $80.78 | Sanofi Q3 2025 results release | 2.00 | +0.17 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-01-23 | $79.31 | Sanofi Q3 2025 results release | 2.00 | +0.40 | 1.72x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $79.20 | Sanofi Q4 2025 results release | 1.85 | +0.06 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-06 | $80.36 | Sanofi Q4 2025 results release | 1.85 | +0.01 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-02-13 | $77.62 | Sanofi Q4 2025 results release | 1.85 | +0.12 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-20 | $79.58 | Sanofi Q4 2025 results release | 1.85 | +0.03 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-02-27 | $82.20 | Sanofi Q4 2025 results release | 1.85 | -0.07 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-03-06 | $76.39 | Sanofi Q4 2025 results release | 1.85 | +0.16 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-13 | $76.39 | Sanofi Q4 2025 results release | 1.85 | +0.16 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-20 | $77.79 | Sanofi Q4 2025 results release | 1.85 | +0.10 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-27 | $81.99 | Sanofi Q4 2025 results release | 1.85 | -0.06 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-02 | $82.58 | Sanofi Q4 2025 results release | 1.85 | -0.09 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-10 | $80.19 | Sanofi Q4 2025 results release | 1.85 | +0.01 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-04-17 | $82.02 | Sanofi Q4 2025 results release | 1.85 | -0.06 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-24 | $80.08 | Sanofi Q1 2026 results release | 2.20 | +0.36 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-30 | $79.82 | Sanofi Q1 2026 results release | 2.20 | +0.37 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-08 | $73.10 | Sanofi Q1 2026 results release | 2.20 | +0.59 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-15 | $73.96 | Sanofi Q1 2026 results release | 2.20 | +0.58 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-22 | $76.88 | Sanofi Q1 2026 results release | 2.20 | +0.49 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-29 | $75.29 | Sanofi Q1 2026 results release | 2.20 | +0.55 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-05 | $77.95 | Sanofi Q1 2026 results release | 2.20 | +0.45 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-12 | $76.59 | Sanofi Q1 2026 results release | 2.20 | +0.50 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-19 | $74.14 | Sanofi Q1 2026 results release | 2.20 | +0.57 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-26 | $75.07 | Sanofi Q1 2026 results release | 2.20 | +0.55 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-07-03 | $75.81 | Sanofi Q1 2026 results release | 2.20 | +0.53 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-10 | $76.23 | Sanofi Q1 2026 results release | 2.20 | +0.52 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-17 | $77.34 | Sanofi Q1 2026 results release | 2.20 | +0.47 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-24 | $76.03 | Sanofi Q1 2026 results release | 2.20 | +0.52 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-31 | $74.47 | Sanofi Q2 2026 results release | 2.55 | +0.79 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-07 | $75.31 | Sanofi Q2 2026 results release | 2.55 | +0.77 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-14 | $75.52 | Sanofi Q2 2026 results release | 2.55 | +0.76 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-21 | $78.94 | Sanofi Q2 2026 results release | 2.55 | +0.64 | 1.91x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-08-28 | $77.25 | Sanofi Q2 2026 results release | 2.55 | +0.69 | 1.78x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-04 | $76.26 | Sanofi Q2 2026 results release | 2.55 | +0.73 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-11 | $73.26 | Sanofi Q2 2026 results release | 2.55 | +0.84 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-18 | $74.05 | Sanofi Q2 2026 results release | 2.55 | +0.81 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-25 | $71.79 | Sanofi Q2 2026 results release | 2.55 | +1.09 | 1.43x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $70.81 | Sanofi Q2 2026 results release | 2.55 | +1.11 | 1.38x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $71.52 | Sanofi Q2 2026 results release | 2.55 | +1.10 | 1.41x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $71.94 | Sanofi Q2 2026 results release | 2.55 | +1.08 | 1.44x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $74.12 | Sanofi Q2 2026 results release | 2.55 | +0.80 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-30 | $79.74 | Sanofi Q3 2026 results release | 2.45 | +0.64 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-06 | $83.74 | Sanofi Q3 2026 results release | 2.45 | +0.49 | 1.83x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-13 | $87.60 | Sanofi Q3 2026 results release | 2.45 | +0.35 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-20 | $84.92 | Sanofi Q3 2026 results release | 2.45 | +0.44 | 1.92x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $97.65 | Sanofi Q3 2026 results release | 2.45 | +0.09 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $99.63 | Sanofi Q3 2026 results release | 2.45 | +0.04 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $98.33 | Sanofi Q3 2026 results release | 2.45 | +0.08 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $96.92 | Sanofi Q3 2026 results release | 2.45 | +0.11 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
