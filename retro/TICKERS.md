@@ -4621,7 +4621,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and FINDINGS.md are hindsight only.
 <!-- FCX notes end -->
 <!-- LIN notes start -->
-  LIN (in progress)
+  LIN (Praxair, Inc., NYSE: PX, CIK 884905; LIN is the series key, the symbol of its successor from October 2018), the hundred-and-fourteenth ticker, sits in `staging/retrospective/LIN`
+  (2008-01-04 to 2009-12-31 so far, 105 dates, none refused): its own fact sheet, generator, builder and engine (MMM's, with Praxair's signals). Every model names Praxair and PX only; Yahoo's LIN closes equal the
+  10-Ks' quarter-end closes, with the 2-for-1 split of 2003-12-16 halving earlier per-share facts. EPS is the company's figure without one-offs where printed (1997 $2.57, 2005 $2.50, 2008 $4.20); 2000 and 2001 stay
+  GAAP, as no filing prints them without only their charges (9 classes, 49 tiers). Current-year EPS is the guide's midpoint. BASE takes the year's sales guide: growth as published in 2007-2008, dollars read as
+  growth in 2009 ($9B, -16.6%). Signals: sales without currency, EPS, sales, operating margin and return on capital changes, thresholds by rule T over 1997-2006 (six years for the first). DURABLE: the 10-Ks call the
+  customers' businesses cyclical, not its own. RICH 76, CHEAP 24 (2008-09-26 to 2009-01-29, 2009-02-20 to 03-20), FAIR 5; a five-year window moves 22 classes. Later ranges append with their own
+  generator; 2018's accounts need a basis decision (README, "LIN").
 <!-- LIN notes end -->
 <!-- PPG notes start -->
   PPG (in progress)
