@@ -66,6 +66,29 @@ RULE_T_KEYS = {"us": (1, False), "intl": (1, False), "sales": (1, False), "gross
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
 
 
+def one_year_engine(engine):
+    """(BSX 2014-2017) The engine for a history of one EPS year (the bounds rule of method r2): no EPS CAGR, so BULL is BASE's rate
+    (its "at least BASE" floor), and the span reads the year alone. From the FY2014 vintage's ten years (2005-2014) cut at the Q4 2015
+    print, FY11's $0.29 is the only year kept (2006-2010 and 2012-2016 excluded, 2005 out of the ten years). An engine string passed
+    in (a sensitivity's edited copy) is transformed the same way; templates/bsx2_engine.py.tmpl must equal one_year_engine(ENGINE)."""
+    reps = (
+        ('# retro/README.md, "BSX").\n',
+         '# retro/README.md, "BSX"). The one-year copy (BSX 2014-2017): with a single EPS year in the history, BULL is BASE\'s rate.\n'),
+        ('_SPAN             = f"FY{_FY[0] % 100:02d}-FY{_FY[-1] % 100:02d}" + ',
+         '_SPAN             = (f"FY{_FY[0] % 100:02d}" if len(_FY) == 1 else f"FY{_FY[0] % 100:02d}-FY{_FY[-1] % 100:02d}") + '),
+        ('    "BULL":  _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]),   # EPS CAGR over the history\n',
+         '    "BULL":  _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]) if len(_FY) > 1 else -math.inf,   # EPS CAGR (one '
+         'year: none, BASE\'s rate below)\n'),
+        ('    "BULL":  f"EPS +{SCENARIO_CAGR[\'BULL\']*100:.1f}%/yr ({_SPAN} CAGR); P/E holds its 75th pct",\n',
+         '    "BULL":  (f"EPS +{SCENARIO_CAGR[\'BULL\']*100:.1f}%/yr ({_SPAN} CAGR); P/E holds its 75th pct" if len(_FY) > 1 else\n'
+         '              f"EPS +{SCENARIO_CAGR[\'BULL\']*100:.1f}%/yr (no EPS CAGR in {_SPAN} alone: BASE\'s rate); P/E holds its 75th pct"),\n'),
+    )
+    for a, b in reps:
+        assert engine.count(a) == 1, a
+        engine = engine.replace(a, b)
+    return engine
+
+
 def fiscal_year_end(n):
     """Boston Scientific's fiscal year n is the calendar year n."""
     return dt.date(n, 12, 31)
@@ -518,6 +541,8 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if len(eps_hist) == 1:          # (BSX 2014-2017) one EPS year in the history: the bounds-rule copy of the engine
+        engine = one_year_engine(engine)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
@@ -534,6 +559,8 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE.replace("bsx_engine", "bsx2_engine"), encoding="utf-8") as fh:
+        assert fh.read() == one_year_engine(engine), "templates/bsx2_engine.py.tmpl must equal one_year_engine(bsx_engine.py.tmpl)"
     raw, spx = load_series("BSX"), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:

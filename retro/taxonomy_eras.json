@@ -5407,6 +5407,36 @@
     "first_seen": "2013-02-22",
     "approx": true,
     "note": "Boston Scientific's drug-eluting coronary stent (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 35 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Millipede",
+    "first_seen": "2018-02-01",
+    "approx": true,
+    "note": "the mitral annuloplasty company Boston Scientific invested in and later acquired (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 26 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "SpaceOAR",
+    "first_seen": "2018-09-11",
+    "approx": true,
+    "note": "the hydrogel spacer of Augmenix, which Boston Scientific acquired in 2018 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 28 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Augmenix",
+    "first_seen": "2018-09-11",
+    "approx": true,
+    "note": "the SpaceOAR maker Boston Scientific acquired in 2018 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 20 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Vertiflex",
+    "first_seen": "2019-05-09",
+    "approx": true,
+    "note": "the spinal stenosis company Boston Scientific acquired in 2019 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 30 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Baylis",
+    "first_seen": "2021-10-06",
+    "approx": true,
+    "note": "Baylis Medical, the transseptal access company Boston Scientific acquired in 2021 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 29 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }

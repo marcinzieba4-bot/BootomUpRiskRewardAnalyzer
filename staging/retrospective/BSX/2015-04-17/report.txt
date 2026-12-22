@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  BSX  ·  Boston Scientific Corporation  ·  $18.40  ·  RETROSPECTIVE as of 2015-04-17
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.82  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2015-04-17; latest print Q4 2014 (Feb 4)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Interventional Cardiolog  $     2.1  $   2.1  $   2.1      +0.0      +0.0
+    +3.0% revenues in FY14
+  Cardiac Rhythm Managemen  $     1.9  $   1.9  $   2.0      +0.0      +0.1
+    +1.4% revenues in FY14
+  Endoscopy                 $     1.3  $   1.3  $   1.4      +0.0      +0.1
+    +3.4% revenues in FY14
+  Peripheral Interventions  $     0.9  $   0.9  $   0.9      +0.0      +0.0
+    +5.1% revenues in FY14
+  Urology and Women’s Heal  $     0.5  $   0.5  $   0.6      +0.0      +0.1
+    +5.9% revenues in FY14
+  Neuromodulation           $     0.5  $   0.5  $   0.5      +0.0      +0.0
+    +4.2% revenues in FY14
+  Electrophysiology         $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    +46.5% revenues in FY14
+  Divested Businesses       $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    -93.1% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     7.4  $   7.4  $   7.7      +0.0      +0.3
+  FY2015E = FY14 $7.38B × (1 + 0.3%: FY15 net sales guide midpoint (Q4 2014 release)); split pro rata to FY14 net sales by global business (FY2014 10-K, MD&A)
+  Q4 2014 (Feb 4): net sales $1.89B +2.7%; U.S. net sales n/r; international +0.0%; gross margin 70.38% (+57.2bp);
+  pre-tax margin -29.36% (-3256.9bp); EPS $-0.23 vs $0.08
+  U.S. and international net sales: not reported in dollars: the worldwide sales table is by business unit (from 2013) and no filing public on AS_OF splits the quarter's net sales into U.S. and international; the release states international +0% as reported ('Q4 2014 International Net Sales as compared to Q4 2013: Percentage change in net sales | 0% | 8% | (8)%'), used as the signal; the other is n/r; worldwide net sales +3% as reported, +7% on a constant currency basis (the worldwide sales table: 'Worldwide Net Sales | 1,887 | 1,838 | 3% | (71) | 4% | 7%'); GAAP diluted EPS $0.06 against $0.08; restated by the FY2014 10-K (the 8-K of 2015-02-17: 'Boston Scientific expects to record a pre-tax litigation-related charge of approximately $600 million within its fourth quarter 2014 results as a recognized subsequent event.'): income before income taxes $46M to $(554)M (the year's $(509)M less the release's nine months), GAAP EPS $0.06 to $(0.23) (the 10-K's quarterly results); net sales unchanged
+  Guides (Q4 2014 release): Q1 2015 net sales $1.74-1.8B (-1.9% to +1.5%), GAAP EPS $0.07-0.11 (a quarter: no fiscal-year field); FY15 GAAP EPS $0.42-0.48; the company's adjusted EPS $0.88-0.92 (shown only: it also removes amortization expense, which recurs); FY15 net sales $7.3-7.5B (the segment bridge)
+
+  FY2015E EPS check:  $7.4B × -6.9% pre-tax × (1−76.6%) ÷ 1.350B  =  $-0.09  (FY2015E GAAP EPS, guide midpoint)
+  FY2017E BEAR check: $7.4B × -6.9% ÷ 1.487B  =  $-0.08  (scenario $0.45)
+  FY2017E BULL check: $7.7B × -6.5% ÷ 1.487B  =  $-0.08  (scenario $0.40)
+  Every 1pp of pre-tax margin ≈ $0.01 EPS ≈ $0/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth              -29.0%   ≥-9.0%   ≥10.0%   ≥82.0%       n/r  ◦ BASE  ██░░
+  International net sales growth     -17.0%   ≥-1.0%   ≥15.0%   ≥37.0%     +0.0%  ◦ BASE  ██░░
+  Net sales growth                   -31.0%   ≥-6.0%   ≥19.0%   ≥62.0%     +2.7%  ◦ BASE  ██░░
+  Gross margin change               -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥470.0bp   +57.2bp  ▲ BULL  ███░
+  Pre-tax margin change             -11470.0bp  ≥-5940.0bp  ≥-410.0bp  ≥3210.0bp  -3256.9bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $18 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.20  →  Adj composite 1.98  →  Gap -1.82  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 net sales +3.3% (U.S. net sales +3.8%, international +4.5%), Interventional Cardiology 28% of net sales; Q4 gross margin 70.38% (+57.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 40.9x FY15E vs a 21.0x 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2015 net sales guide -1.9% to +1.5% vs a -1.5% 9-yr median  (+0.13 × 20%  =  +0.026)
+    +  FY14 year-end cash and cash equivalents $0.59B, FY14 free cash flow $1.01B, dividend $0.00 a year, no dividend; 'During 2014, we repurchased approximately 10 million shares of our common stock for $125 million.' 'As of December 31, 2014, we had approximately $535 million remaining available under the 2013 share repurchase program.' (FY2014 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth                  n/r    -29.0%     n/r  Stent and defibrillator markets shrin…
+  International net sales growth       +0.0%    -17.0%  -17.0%  Price cuts, competition and currency …
+  Net sales growth                     +2.7%    -31.0%  -33.7%  Franchise declines outrun new products
+  Gross margin change                +57.2bp  -1190.0bp  -1247.2bp  Price and mix pressure raise cost of …
+  Pre-tax margin change             -3256.9bp  -11470.0bp  -8213.1bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7  (model)  /  $6 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: U.S. net sales growth went from n/r (Q3 2014) to n/r (Q4 2014);
+  the bear case needs U.S. demand losses that international growth (+0.0% now)
+  and the cost base no longer absorb. Stent and defibrillator market swings drive the decline, by the company's own account
+  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.45  (FY2015E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2005 12.6x, 2011 17.6x, 2015 29.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $8/share
+  Current $18 vs Updated EPP $8:  +141%  ⚠ far above floor — large drawdown room
+  Bear $6 vs Updated EPP $8:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                       -9.0        n/r   BASE floor (not reported now)
+  International net sales growth              -1.0       -1.0   BASE floor (vs +0 now)
+  Net sales growth                            -6.0       -8.7   BASE floor (vs +3 now)
+  Gross margin change                       -620.0     -677.2   BASE floor (vs +57 now)
+  Pre-tax margin change                    -5940.0    -2683.1   BASE floor (vs -3257 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.45 × (1+0.0%)² = $0.45
+  At 21x P/E (conservative):  $9/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $9  (▼9 from $18)
+  Conservative total return:  -49% over 2yr  = -24%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (40.9x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2017E EPS of $0.88,
+  i.e. 39.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $11.10  –  $18.40  (at 100th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.90
+  1-sigma range (1yr):  $14  –  $23  ($18 ± 26%)
+  2-sigma range (1yr):  $9  –  $28
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A medical device company with a 0.9 beta: the stock is +62% off its October
+  low while U.S. net sales growth went from n/r (Q3 2014) to n/r (Q4 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.45  13.9x  $      6    15.5%      1.2%   +14.3pp  Flat EPS (no EPS change in FY05-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.40  21.0x  $      8    54.1%      4.3%   +49.8pp  EPS +-5.2%/yr (Q1 2015 guide + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 median
+  BULL        0.40  24.8x  $     10    25.6%     15.0%   +10.6pp  EPS +-5.2%/yr (FY05-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 CAGR); P/E holds its 75th pct
+  XBULL       0.40  32.8x  $     13     4.8%     79.5%   -74.6pp  EPS +-5.2%/yr (no 2-yr run in FY05-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $8  /  Market EV: $12  /  Current: $18
+  Conservative EV (2yr, ④): $9 + $0.00 divs = $9 total value
+  Downside (→ Bear $6): 67.4%   Upside (→ Bull $10): -45.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $18 the market needs $24 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 1.98: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +141%    -1.82  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +141%    -1.79  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +141%    -1.79  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +141%    -1.79  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +141%    -1.82  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +141%    -1.52  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +104%    -1.82  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +141%    -1.82  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2015 print — the next read on U.S. net sales (n/r now) and the guide
+  (2) Gross margin — +57.2bp in Q4 2014: cost of products sold against price and mix, what must hold if U.S. net sales do not
+  (3) FY15 GAAP EPS guide $0.42-0.48 (Q4 2014 release)
+  (4) Pre-tax margin — -29.36% in Q4 2014 (-3256.9bp): where litigation, purchased R&D, restructuring and impairment charges land
+  (5) Capital return at 41x — no dividend; 'During 2014, we repurchased approximately 10 million shares of our common stock for $125 million.' 'As of December 31, 2014, we had approximately $535 million remaining available under the 2013 share repurchase program.' (FY2014 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $8  |  ADD below ~$7  |  TRIM above $10
+════════════════════════════════════════════════════════════════════════
+
