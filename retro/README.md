@@ -72383,7 +72383,9 @@ Controls and checks (before any outcome):
   references:** 0 in 53 facts (a first draft's FY2012 guide note named the later Q3 2012 release; rewritten before any outcome).
   **Self-text scan:** 0 misses in 519 tokens with "The FY" and "Five" (method words) allowed; a first draft named Accu-Sort and Kollmorgen
   Electro-Optical in the Q4 2011 print's note, names first filed in the FY2011 10-K, and was rewritten.
-- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): FIREWALL_RESULT.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 23 cutoffs (every print, vintage, guide and split date of the range, CLOUD's 2012-10-30 and 2014-01-01: 108 to 314 dates each, the
+  2008-2009 models included), 0 files changed and no planted text.
   The DHR plants now include a later EPS range for every guided year and the cutoff's year and the next (in the new encoding), the planted
   full year's basis and restate label, and the later vintage's cloud reading and key text; the planted later split goes only on a Yahoo
   split date without a record (the NEE rule).
