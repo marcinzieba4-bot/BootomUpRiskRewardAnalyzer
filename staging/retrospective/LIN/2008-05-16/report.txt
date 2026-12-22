@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PX  ·  Praxair, Inc.  ·  $95.04  ·  RETROSPECTIVE as of 2008-05-16
+  Signal: ✕ AVOID   Ratio B: 4.57x   Adj gap: -0.88  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2008-05-16; latest print Q1 2008 (2008-04-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America             $     5.9  $   5.9  $   6.9      +0.0      +1.0
+    +10.4% revenues in 2007
+  Europe                    $     1.5  $   1.5  $   1.8      +0.0      +0.3
+    +15.6% revenues in 2007
+  South America             $     1.8  $   1.8  $   2.1      +0.0      +0.3
+    +19.0% revenues in 2007
+  Asia                      $     0.9  $   0.9  $   1.0      +0.0      +0.1
+    +17.3% revenues in 2007
+  Surface Technologies      $     0.6  $   0.6  $   0.7      +0.0      +0.1
+    +8.5% revenues in 2007
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    10.7  $  10.7  $  12.5      +0.0      +1.8
+  FY2008E = FY07 $9.40B × (1 + 14.6%: FY08 sales guide midpoint); split pro rata to 2007 sales by segment
+  Q1 2008 (2008-04-23): sales $2.66B +22.4%; without currency +15.0%, return on capital 14.8% (+0.0bp);
+  operating margin 18.74% (+21.0bp); EPS $0.99 vs $0.81 (+22.2%), the company's adjusted figures where given
+  Activity: Q1 2008 sales +22.4%, without currency +15.0%; operating profit $499M and diluted EPS $0.99 excluding the pension settlement charge of $17 million ($0.03 a share); $482M and $0.96 as reported; currency added $162M to sales
+  FY08 guide: EPS $4.10-4.25 (Q1 2008 release; excluding the first quarter's pension settlement charge); sales +13-16% (Q1 2008 release); Q2 2008 EPS $1.02-1.06 (Q1 2008 release; display only)
+
+  FY2008E EPS check:  $10.7B × 17.2% pre-tax × (1−26.0%) ÷ 0.320B  =  $4.24  (FY2008E: the Q1 2008 release's $4.10-4.25 a diluted share (excluding the first quarter's pension settlement charge), midpoint = $4.175)
+  FY2010E BEAR check: $10.7B × 17.2% ÷ 0.320B  =  $4.25  (scenario $2.88)
+  FY2010E BULL check: $12.5B × 17.6% ÷ 0.320B  =  $5.08  (scenario $5.48)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth ex currency            -3.0%    ≥2.0%    ≥7.0%   ≥14.0%    +15.0%  ★ XBULL  ████
+  EPS growth (adjusted)              -52.0%  ≥-17.0%   ≥18.0%   ≥26.0%    +22.2%  ▲ BULL  ███░
+  Sales growth                       -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%    +22.4%  ★ XBULL  ████
+  Op. margin chg (adjusted)         -340.0bp  ≥-160.0bp  ≥20.0bp  ≥140.0bp   +21.0bp  ▲ BULL  ███░
+  After-tax ROC change              -330.0bp  ≥-160.0bp  ≥10.0bp  ≥180.0bp    +0.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.05 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $95 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.05  →  Gap -0.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 sales +13.0%, without currency +9.0%; Q1 ex currency +15.0%, operating margin 18.74% (+21bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.8x FY08E vs a 17.9x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY08 sales guide +13-16% vs a 8.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY07 free cash flow $0.58B (operating cash flow $1.958B less capital spending $1.376B), dividend $1.50 a year, On July 25, 2007, the company's board of directors approved a $1 billion share repurchase program  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth ex currency            +15.0%     -3.0%  -18.0%  Volumes fall with industrial output
+  EPS growth (adjusted)               +22.2%    -52.0%  -74.2%  Volume deleverage outruns cost actions
+  Sales growth                        +22.4%    -16.0%  -38.4%  Volumes and a stronger dollar cut sales
+  Op. margin chg (adjusted)          +21.0bp  -340.0bp  -361.0bp  Deleverage and energy costs hit margins
+  After-tax ROC change                +0.0bp  -330.0bp  -330.0bp  New plants earn less than planned
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers industrial gases
+
+  Bear composite:  1.00  →  Bear scenario price: ~$61  (model)  /  $45 (defined)
+  Bear probability (proxy model):  4.4%
+
+  KEY TRIGGER: Sales growth ex currency went from +12.2% (Q4 2007) to +15.0% (Q1 2008);
+  the bear case needs EPS (+22.2% now) and sales
+  (+22.4% now) to give way as well. On-site gases are
+  sold under long-term contracts; the bear needs volume to fall in most regions at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.17  (FY2008E: the Q1 2008 release's $4.10-4.25 a diluted share (excluding the first quarter's pension settlement charge), midpoint = $4.175)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 12.0x, 1999 11.9x, 2000 14.0x, 2001 14.1x, 2002 13.7x, 2003 14.3x, 2004 16.5x, 2005 16.4x, 2006 17.0x, 2007 16.3x, 2008 18.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $58/share
+  Current $95 vs Updated EPP $58:  +63%  ⚠ far above floor — large drawdown room
+  Bear $45 vs Updated EPP $58:  -23%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth ex currency                     2.0      -13.0   BASE floor (vs +15 now)
+  EPS growth (adjusted)                      -17.0      -39.2   BASE floor (vs +22 now)
+  Sales growth                                -4.0      -26.4   BASE floor (vs +22 now)
+  Op. margin chg (adjusted)                 -160.0     -181.0   BASE floor (vs +21 now)
+  After-tax ROC change                      -160.0     -160.0   BASE floor (vs +0 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.17 × (1+12.6%)² = $5.29
+  At 17x P/E (conservative):  $90/share
+  + Cumul. dividends (2yr):  +$3.09/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $90  (▼5 from $95)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  12.6% EPS growth is what is left once the premium multiple (22.8x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2010E EPS of $5.41,
+  i.e. 13.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $66.87  –  $97.09  (at 93th pct of range)
+  Annual dividend:      $1.50/share  (yield 1.6%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 1.10
+  1-sigma range (1yr):  $65  –  $125  ($95 ± 31%)
+  2-sigma range (1yr):  $36  –  $154
+  ────────────────────────────────────────────────────────────
+  Bear $45 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  An industrial gas company with a 1.1 beta: the stock is +40% off its May
+  low while Sales growth ex currency went from +12.2% (Q4 2007) to +15.0% (Q1 2008).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.88  15.5x  $     45     4.4%      1.2%    +3.1pp  EPS -16.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        5.48  17.9x  $     98    15.2%      4.3%   +10.9pp  EPS +14.6%/yr (FY08 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.48  19.3x  $    106    53.1%     15.0%   +38.1pp  EPS +14.6%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.13  20.8x  $    128    27.3%     79.5%   -52.2pp  EPS +21.2%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $108  /  Market EV: $122  /  Current: $95
+  Conservative EV (2yr, ④): $90 + $3.09 divs = $93 total value
+  Downside (→ Bear $45): 52.7%   Upside (→ Bull $106): 11.5%   Ratio B 4.57x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $95 the market needs $126 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 3.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.57x     +63%    -0.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.43x     +63%    -0.14  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    18.59x     +63%    -0.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.51x     +63%    -0.72  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.54x     +63%    -0.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.57x     +63%    -0.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.57x     +34%    -0.78  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.57x     +63%    -0.32  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2008 print — the next read on sales ex currency (+15.0% now) and return on capital (14.8% now)
+  (2) Margins — operating +21.0bp in Q1 2008 (adjusted): volume, price against energy costs, productivity
+  (3) The FY08 outlook — EPS $4.10-4.25 (Q1 2008 release, excluding the first quarter's pension settlement charge)
+  (4) FY08 sales guide +13-16% (Q1 2008 release)
+  (5) Capital return at 23x — On July 25, 2007, the company's board of directors approved a $1 billion share repurchase program: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $58  |  ADD below ~$83  |  TRIM above $106
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LIN",
+ "company": "Praxair, Inc.",
+ "as_of": "2008-05-09",
+ "price_date": "2008-05-09",
+ "price": 92.47,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial gas signals with Praxair's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Praxair is the largest industrial gases supplier in North and South America, is rapidly growing in Asia, and has strong, well-established businesses in Europe.' The 10-K's risk factors: 'many of the Company’s customers are in businesses that are cyclical in nature, such as the chemicals, metals and refining industries.' It calls its customers' businesses cyclical, not its own",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Praxair is the largest industrial gases supplier in North and South America, is rapidly growing in Asia, and has strong, well-established businesses in Europe.' The 10-K's risk factors: 'many of the Company’s customers are in businesses that are cyclical in nature, such as the chemicals, metals and refining industries.' It calls its customers' businesses cyclical, not its own. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.51x; +58% to EPP floor; model-vs-market gap -0.69; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.51,
+  "ratio_b_fmt": "3.51x",
+  "epp": 58.45,
+  "epp_gap_pct": 58.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.05,
+  "sca": 0.1,
+  "adj_composite": 3.05,
+  "market_composite": 3.74,
+  "adj_gap": -0.69,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 0.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.88,
+    "pe": 15.5,
+    "price": 45,
+    "desc": "EPS -16.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.48,
+    "pe": 17.9,
+    "price": 98,
+    "desc": "EPS +14.6%/yr (FY08 sales guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.48,
+    "pe": 19.3,
+    "price": 106,
+    "desc": "EPS +14.6%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.13,
+    "pe": 20.8,
+    "price": 128,
+    "desc": "EPS +21.2%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.51,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.02,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 9.49,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.81,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.7,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.51,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.51,
+   "epp_gap_pct": 30.3,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.51,
+   "epp_gap_pct": 58.2,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PX (retrospective, 2008-05-09) ✕ AVOID — Ratio B 3.51x (51.3% downside to Bear $45 / +14.6% upside to Bull $106) | Adj composite 3.05 vs market 3.74: gap -0.69 [OVERVALUED] | +58% above the EPP floor $58 (14x FY08E $4.17) | Conservative 2-yr case: +0.6% total (+0.3%/yr) | At 22.1x FY08E the 15% hurdle price $122 sits above the BULL case; sales ex currency +15.0% and EPS +22.2% (adjusted) in Q1 2008, forward revenues +13-16% (FY08 sales guide); no theme in the registry is live for an industrial gas company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PX11",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 11:27 ET, during the session",
+   "title": "Praxair, Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000119312508039697/0001193125-08-039697.txt",
+   "supports": "history vintage FY2007"
+  },
+  {
+   "id": "PX6",
+   "published": "2003-03-10",
+   "filed": "accepted 2003-03-07 17:36 ET, after the close: counts from 2003-03-10",
+   "title": "Praxair, Inc. FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000095015903000198/0000950159-03-000198.txt",
+   "supports": "rule T: 2002's operating margin and sales without currency, 1999's sales; 1998 sales, diluted EPS and diluted shares"
+  },
+  {
+   "id": "PX7",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-08 12:18 ET, during the session",
+   "title": "Praxair, Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000095015904000258/0000950159-04-000258.txt",
+   "supports": "rule T: 2003's sales without currency, 2000's sales; 1999 sales, diluted EPS and diluted shares; the 2003 stock split"
+  },
+  {
+   "id": "PX8",
+   "published": "2005-03-03",
+   "filed": "accepted 2005-03-02 17:08 ET, after the close: counts from 2005-03-03",
+   "title": "Praxair, Inc. FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000088490505000075/0000884905-05-000075.txt",
+   "supports": "rule T: 2004's sales without currency, 2001's sales and return on capital; 2000 sales, diluted EPS and diluted shares"
+  },
+  {
+   "id": "PX9",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-01 17:13 ET, after the close: counts from 2006-03-02",
+   "title": "Praxair, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000088490506000030/0000884905-06-000030.txt",
+   "supports": "rule T: 2005's sales without currency, 2002's sales and return on capital; 2001 sales, diluted EPS and diluted shares"
+  },
+  {
+   "id": "PX10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:08 ET, after the close: counts from 2007-03-01",
+   "title": "Praxair, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000119312507042590/0001193125-07-042590.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 sales, operating margin and return on capital"
+  },
+  {
+   "id": "PX13",
+   "published": "2006-01-25",
+   "filed": "accepted 2006-01-25 06:15 ET, before the open",
+   "title": "Praxair Q4 2005 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752306000590/0001157523-06-000590.txt",
+   "supports": "2005 diluted EPS excluding the third quarter's income tax charge"
+  },
+  {
+   "id": "PX18",
+   "published": "2008-01-23",
+   "filed": "accepted 2008-01-23 07:51 ET, before the open",
+   "title": "Praxair Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752308000457/0001157523-08-000457.txt",
+   "supports": "the Q4 2007 print: the statement of income, the currency effect on sales, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX19",
+   "published": "2008-04-23",
+   "filed": "accepted 2008-04-23 08:53 ET, before the open",
+   "title": "Praxair Q1 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752308003154/0001157523-08-003154.txt",
+   "supports": "the Q1 2008 print: the statement of income, the currency effect on sales, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX14",
+   "published": "2007-01-24",
+   "filed": "accepted 2007-01-24 07:38 ET, before the open",
+   "title": "Praxair Q4 2006 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752307000539/0001157523-07-000539.txt",
+   "supports": "the Q4 2006 print: the statement of income, the currency effect on sales, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-05-09",
+   "title": "Yahoo Finance daily prices, Praxair, Inc. common stock (NYSE: PX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/LIN/history",
+   "supports": "close $92.47 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-05-11"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
