@@ -5365,6 +5365,30 @@
     "first_seen": "2020-10-28",
     "approx": true,
     "note": "Boston Scientific's pulsed field ablation system, from the 2021 Farapulse acquisition (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 60 hits, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Asthmatx",
+    "first_seen": "2010-09-20",
+    "approx": true,
+    "note": "the bronchial thermoplasty company Boston Scientific agreed to acquire in 2010 (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 36 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Rhythmia",
+    "first_seen": "2012-10-09",
+    "approx": true,
+    "note": "the electrophysiology mapping company Boston Scientific agreed to acquire in 2012 (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 57 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Vessix",
+    "first_seen": "2012-11-19",
+    "approx": true,
+    "note": "the renal denervation company Boston Scientific acquired in 2012 (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 25 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Promus PREMIER",
+    "first_seen": "2013-02-22",
+    "approx": true,
+    "note": "Boston Scientific's drug-eluting coronary stent (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 35 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }

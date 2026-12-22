@@ -127,20 +127,24 @@ def check_print(p):
     m, m0 = (r["rev_m"] - r["cos_m"]) / r["rev_m"] * 100, (r["rev_prior_m"] - r["cos_prior_m"]) / r["rev_prior_m"] * 100
     t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
-            "us_pct": round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
-            "intl_pct": round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
+            "us_pct": None if r["us_m"] is None else round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
+            "intl_pct": None if r["intl_m"] is None else round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": float(r["diluted_shares_m"])}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (p[k] is not None and v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
+    if r["us_m"] is None:      # (BSX 2010-2013) from the Q1 2013 release no U.S. and international split of net sales: n/r
+        assert p["published"] >= "2013-01-01" and r["intl_m"] is None, p["quarter"]
+        return
     # U.S. plus international (plus divested businesses) add to the quarter's net sales, this year and the year before
     assert abs(r["us_m"] + r["intl_m"] + r["divested_m"] - r["rev_m"]) < 1.5, (p["quarter"], "U.S. + international")
     assert abs(r["us_prior_m"] + r["intl_prior_m"] + r["divested_prior_m"] - r["rev_prior_m"]) < 1.5, (p["quarter"], "year-ago")
 
 
 def restate(p, as_of):
-    """A print updated by a later 8-K before its 10-Q or 10-K (the 8-Ks of 2009-02-26 and 2009-11-06): from that 8-K's date the
-    print takes its pre-tax income, margin and EPS (the JPM and SCHW 'restated' encoding)."""
+    """A print updated by a later 8-K before its 10-Q or 10-K (the 8-Ks of 2009-02-26 and 2009-11-06), or by its own 10-Q (the Q1 2011,
+    Q2 2012 and Q3 2012 10-Qs, BSX 2010-2013): from that filing's date the print takes its pre-tax income, margin and EPS (the JPM
+    and SCHW 'restated' encoding)."""
     p = json.loads(json.dumps(p))
     for r in p.get("restated", []):
         if r["published"] <= as_of:
@@ -216,9 +220,12 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):                        # the 10-K vintage, once out, wins
             y = str(a["fy"])
-            assert a["eps_normalized"] is None, (as_of, "every Q4 print of 2007-2008 reports a loss year")
-            h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]},
-                     fy_label=a["fy_label"],
+            if a["eps_normalized"] is None:        # a loss year (2007-2010, 2012): excluded, as the latest year and then a gap
+                h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
+            else:                                  # (BSX 2010-2013) a kept year (FY2011, GAAP): it joins the EPS history
+                h.update(eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+                         eps_basis={**h.get("eps_basis", {}), y: a["eps_basis"]})
+            h.update(fy_label=a["fy_label"],
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]} {a["normalization_note"]}',
@@ -227,6 +234,17 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_us_pct=a["us_pct"], prev_fy_intl_pct=a["intl_pct"],
                      tax_rate=a["tax_rate"], tax_note=a["tax_note"],
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            # (BSX 2010-2013) the history holds the ten fiscal years to the latest one: a Q4 print's year drops the earliest (the HON,
+            # UPS, WM and TMO rule; first met on 2013-01-29, when the Q4 2012 print's year drops 2002)
+            first = a["fy"] - 9
+            if a["fy"] >= 2012 and min(int(k) for k in h["revenue_usd_b"]) < first:
+                cut = lambda d: {k: v for k, v in d.items() if int(k) >= first}
+                h.update(eps_normalized=cut(h["eps_normalized"]), eps_excluded=cut(h.get("eps_excluded", {})),
+                         revenue_usd_b=cut(h["revenue_usd_b"]), diluted_shares_m=cut(h["diluted_shares_m"]),
+                         normalization=h["normalization"].replace("2001 is a loss with no figure excluding only one-offs, so the history "
+                                                                  "and the P/E window start with 2002; ",
+                                                                  f"the ten fiscal years to the latest one, so {first - 1} leaves the "
+                                                                  "history; "))
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -245,7 +263,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:              # a guide dated AS_OF meets AS_OF's close only if it was public before it
-        assert g["published"] < as_of or "before the open" in facts["sources"][g["source"]]["filed"], (as_of, g["source"])
+        filed = facts["sources"][g["source"]]["filed"]   # (BSX 2010-2013) accepted after the previous day's close: public before the open
+        assert g["published"] < as_of or "before the open" in filed or filed[:10] < as_of, (as_of, g["source"])
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, ga, gr = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b")
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
@@ -256,7 +275,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
                else "no fiscal-year GAAP EPS guide in a filing (the releases guide the next quarter)")
-        eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} excluding net special charges stands" +
+        basis = h.get("eps_basis", {}).get(str(last_fy), "excluding net special charges")   # (BSX 2010-2013) FY11 is GAAP
+        basis = "at GAAP" if basis == "GAAP" else basis
+        eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} {basis} stands" +
                      (f" (FY{last_fy % 100 + 1:02d}" + (f"-FY{(cur_fy - 1) % 100:02d}" if cur_fy - 1 > last_fy + 1 else "") +
                       " excluded: GAAP losses with no figure excluding only one-offs)" if cur_fy - 1 > last_fy else ""))
     fy_prev_s = f"FY{max(rev) % 100:02d}"
@@ -285,6 +306,10 @@ def build(as_of, facts, raw, spx, engine, out):
                 ([f"the company's adjusted EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes amortization expense, "
                   "which recurs)"] if ga else []) + \
                 ([f"{fy_now} net sales {usd_rng(*gr['rev_guide_usd_b'])} (the segment bridge)"] if gr else [])
+        # (BSX 2010-2013) words on the year's guide since its last numeric range (the 8-Ks of 2010-03-15 and 2010-04-15): the range stands
+        words = [w for w in facts.get("adds_nothing", {}).values()
+                 if w.get("guide_fy") == cur_fy and guides[-1]["published"] <= w["published"] <= as_of]
+        bits += [f"since then the {w['doc']}: '{w['quote']}' (words: the last numeric range stands)" for w in words]
         guide_text = (f"Guides ({latest['quarter']} release" + "".join(f", {g['doc']}" for g in guides if g["doc"] != f"{latest['quarter']} release")
                       + "): " + "; ".join(bits))
     else:
@@ -298,6 +323,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── dividend: none (each 10-K: no cash dividend) ──
     dividend, dividend_note, dividend_src = h["dividend_annual"], h["dividend_note"], None
+    # (BSX 2010-2013) a share repurchase program announced after the vintage: text only (the buyback reaches BASE through the shares)
+    bb = [b for b in facts.get("buyback_programs", []) if h["published"] < b["published"] <= as_of]
+    if bb:
+        h = {**h, "cash_return_text": h["cash_return_text"] + "".join(f"; since then {b['text']} ({b['source']})" for b in bb)}
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -337,9 +366,16 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for Boston Scientific first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), \
+        (as_of, "a live theme needs its scope reading for Boston Scientific first", live)
     why = (h["why"] + f"; of the live themes, OFFSHORE is scoped to '{live[0][2]}', which names no medical device maker, so the "
            "watch list is empty")
+    if len(live) > 1:   # (BSX 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the SYK and MMM wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + f"; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, "
+               f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}")
+        theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to "
+                         "IT); none has dated evidence")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A {fy_now} GAAP EPS guide in a filing — none yet (the releases guide the next quarter)")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
@@ -358,8 +394,10 @@ def build(as_of, facts, raw, spx, engine, out):
     company, exchange = h["company"], h["exchange"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
+           + [w["source"] for w in facts.get("adds_nothing", {}).values()
+              if w.get("guide_fy") == cur_fy and guides and guides[-1]["published"] <= w["published"] <= as_of]
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
-           + [latest["q_guide"]["year_ago_source"]] + ([latest["restated_source"]] if latest.get("restated_source") else [])
+           + [b["source"] for b in bb] + [latest["q_guide"]["year_ago_source"]] + ([latest["restated_source"]] if latest.get("restated_source") else [])
            + [r["source"] for p in prints for r in p.get("restated", []) if r["published"] <= as_of])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
