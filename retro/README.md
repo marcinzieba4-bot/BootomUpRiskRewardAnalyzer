@@ -79523,7 +79523,13 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 16,688 (model, later token) pairs; positive control in 105 of 105. **Forward references:** 5, all quotations of
   outlooks naming the years they cover. **Self-text scan:** 2 misses in 401 tokens, both the "FC" of the source ids.
 - **Regression:** no shared code is changed; `firewall.py` gains FCX's entries and `taxonomy_eras.json` the five terms.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  14 cutoffs (2008-01-04, 2008-01-24, 2008-02-29, 2008-04-24, 2008-07-23, 2008-09-10, 2008-10-22, 2008-12-05, 2009-01-27, 2009-02-27,
+  2009-04-23, 2009-07-22, 2009-10-22 and 2010-01-01: 0 to 105 dates each), 0 files changed and no planted text. The plants: a print with
+  absurd figures, notes and full-year actuals, two later Q4 prints (one excluding its year), a later vintage with every text and figure
+  planted and the other kind, later outlooks for every guided year, later dividend records, a later split, distribution, name and listing,
+  and prices from the cutoff multiplied by 10. Positive controls: a planted print dated 2008-06-03 reaches 2008-06-06 and not
+  2008-05-30, and one whose source is published after AS_OF is refused.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP and BUY on all 105 dates,** and on all eight robustness variants of each. By anchor and print:
