@@ -3,6 +3,7 @@
  "_doc_2010_2013": "Gilead Sciences, Inc. 2010-2013, appended by retro/generators/gild/gen_gild_2010.py (retro/README.md, 'GILD 2010-2013'). GAAP diluted EPS from 2007, the company's one-off-free full-year figures for 2002-2006 as before. Vintages: the FY2009-FY2012 10-Ks, each year from the latest filing that reports it. The product sales guides enter from the first filing that prints them. Per-share figures as printed; the split effective 2013-01-28 is a splits record.",
  "_doc_2014_2017": "Gilead Sciences, Inc. 2014-2017, appended by retro/generators/gild/gen_gild_2014.py (retro/README.md, 'GILD 2014-2017'). GAAP diluted EPS from 2007. Vintages: the FY2013-FY2016 10-Ks, each year from the latest filing that reports it. Every release prints a full-year product sales guide; the first two of 2014 exclude Sovaldi, so their base year does too. Dividend rates enter with the first filing that states them, the FY2014-FY2016 10-Ks.",
  "_doc_2018_2021": "Gilead Sciences, Inc. 2018-2021, appended by retro/generators/gild/gen_gild_2018.py (retro/README.md, 'GILD 2018-2021'). Vintages: the FY2017-FY2020 10-Ks. FY2017 (the Tax Reform charge) and FY2020 (acquired research) fail the one-off test and are excluded with their own days. GAAP EPS ranges exist from the Q4 2019 release. Antiviral sales by region are added up from the product lines once the releases drop their total (from Q2 2018).",
+ "_doc_2022_2026": "Gilead Sciences, Inc. 2022-2026, appended by retro/generators/gild/gen_gild_2022.py (retro/README.md, 'GILD 2022-2026'). Vintages: the FY2021-FY2025 10-Ks. FY2024 (acquired research and a research impairment) fails the one-off test and is excluded with its own days, and so are the three EPS ranges of 2024 that hold those charges; the ranges of May to October 2026 have a loss at their midpoint. Liver disease is one line from Q1 2024.",
  "ticker": "GILD",
  "sources": {
   "GD1": {
@@ -612,6 +613,181 @@
    "filed": "2021-10-28 16:09 ET, after the close",
    "title": "Gilead Sciences, Inc. Q3 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209521000024/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD88": {
+   "published": "2022-02-24",
+   "filed": "2022-02-23 16:55 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000007/gild-20211231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  "GD89": {
+   "published": "2023-02-23",
+   "filed": "2023-02-22 16:18 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000007/gild-20221231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  "GD90": {
+   "published": "2024-02-26",
+   "filed": "2024-02-23 16:44 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209524000007/gild-20231231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  "GD91": {
+   "published": "2025-03-03",
+   "filed": "2025-02-28 16:21 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000006/gild-20241231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  "GD92": {
+   "published": "2026-02-25",
+   "filed": "2026-02-24 16:18 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  "GD93": {
+   "published": "2022-02-02",
+   "filed": "2022-02-01 16:07 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD94": {
+   "published": "2022-04-29",
+   "filed": "2022-04-28 16:07 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000010/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD95": {
+   "published": "2022-08-03",
+   "filed": "2022-08-02 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000016/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD96": {
+   "published": "2022-10-28",
+   "filed": "2022-10-27 16:04 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000022/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD97": {
+   "published": "2023-02-03",
+   "filed": "2023-02-02 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD98": {
+   "published": "2023-04-28",
+   "filed": "2023-04-27 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000014/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD99": {
+   "published": "2023-08-04",
+   "filed": "2023-08-03 16:07 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000022/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD100": {
+   "published": "2023-11-08",
+   "filed": "2023-11-07 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000029/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD101": {
+   "published": "2024-02-07",
+   "filed": "2024-02-06 16:04 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209524000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD102": {
+   "published": "2024-04-26",
+   "filed": "2024-04-25 16:04 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209524000010/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD103": {
+   "published": "2024-08-09",
+   "filed": "2024-08-08 16:06 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209524000020/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD104": {
+   "published": "2024-11-07",
+   "filed": "2024-11-06 16:09 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209524000025/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD105": {
+   "published": "2025-02-12",
+   "filed": "2025-02-11 16:04 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD106": {
+   "published": "2025-04-25",
+   "filed": "2025-04-24 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000009/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD107": {
+   "published": "2025-08-08",
+   "filed": "2025-08-07 16:26 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000030/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD108": {
+   "published": "2025-10-31",
+   "filed": "2025-10-30 16:04 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000044/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD109": {
+   "published": "2026-02-11",
+   "filed": "2026-02-10 16:02 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD110": {
+   "published": "2026-05-08",
+   "filed": "2026-05-07 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000022/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD111": {
+   "published": "2026-08-05",
+   "filed": "2026-08-04 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000028/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  "GD112": {
+   "published": "2026-10-30",
+   "filed": "2026-10-29 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
    "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
   }
  },
@@ -3791,6 +3967,1242 @@
    "eps_first_excluded": {},
    "normalization": "diluted EPS, each figure as its filing prints it and put on the AS_OF share basis; the company's non-GAAP EPS also removes amortization of purchased intangibles, which recurs, and to 2019 stock-based compensation, so it is shown only, and GAAP stands: FY11 $1.77; FY12 $1.64; FY13 $1.81; FY14 $7.35; FY15 $11.91; FY16 $9.94; FY18 $4.17; FY19 $4.22; FY11's listed item stays in: 'During 2011, we recorded $26.6 million of impairment charges in research and development (R&D) expense related to certain in-process research and development (IPR&D) assets acquired from CGI Pharmaceuticals, Inc.'; FY12's listed item stays in: 'During 2012, we recorded $100.1 million and $93.8 million of stock-based compensation in research and development (R&D) expenses and selling, general and administrative expenses, respectively, related to the acquisition of Pharmasset.'; FY16's largest one-off stays in: 'In 2016, the estimated fair value of our IPR&D related to momelotinib and simtuzumab was written down to zero due to termination of clinical developments of such programs, and as a result, we recorded impairment charges of $432 million within Research and development expenses on our Consolidated Statements of Income'; FY18's listed one-offs stay in (up-front collaboration payments $216M, research impairments $696M, other acquisition costs $36M, a discrete tax charge $588M, Tax Reform adjustments $4M, equity gains $(87M) after tax, against $5,455M of net income); FY19's listed one-offs stay in (up-front collaboration payments $3,294M, research impairments $623M, equity gains $(1,241M), a discrete tax benefit $(1,240M) after tax, against $5,386M of net income)",
    "key_tail": "Its revenues rest on its HIV products, by the company's own risk\n  factors; the bear needs a lost place in HIV treatment or prevention, or lower prices there."
+  },
+  {
+   "published": "2022-02-24",
+   "sources": [
+    "GD50",
+    "GD67",
+    "GD68",
+    "GD69",
+    "GD70",
+    "GD88",
+    "GD71",
+    "GD75",
+    "GD79",
+    "GD84",
+    "GD93"
+   ],
+   "company": "Gilead Sciences, Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY21",
+   "business_line": "biopharmaceuticals (antivirals for HIV, viral hepatitis and COVID-19, cell therapy and oncology products, AmBisome, royalties on partners' products)",
+   "eps_gaap": {
+    "2012": 1.64,
+    "2013": 1.81,
+    "2014": 7.35,
+    "2015": 11.91,
+    "2016": 9.94,
+    "2017": 3.51,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2020": 0.1,
+    "2021": 4.93
+   },
+   "eps_normalized": {
+    "2012": 1.64,
+    "2013": 1.81,
+    "2014": 7.35,
+    "2015": 11.91,
+    "2016": 9.94,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2021": 4.93
+   },
+   "eps_published": {
+    "2012": "2017-02-28",
+    "2013": "2018-02-27",
+    "2014": "2019-02-26",
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2021": "2022-02-24"
+   },
+   "eps_sources": {
+    "2012": "GD50",
+    "2013": "GD67",
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2021": "GD88"
+   },
+   "eps_excluded": {
+    "2017": "GAAP $3.51; the Q4 2017 release lists one-off items after tax of $5,796M (the Tax Reform charge $5,490M, acquired research $222M, transaction costs $48M, other acquisition costs $36M) against $4,628M of net income, and its non-GAAP $8.84 also removes recurring stock compensation and amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2020": "GAAP $0.10; the Q4 2020 release lists one-off items after tax of $7,835M (acquired research and its impairments $5,672M, other acquisition costs $445M, equity losses $1,718M) against $123M of net income, and its non-GAAP $7.09 also removes recurring amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)"
+   },
+   "revenue_usd_b": {
+    "2012": 9.702,
+    "2013": 11.202,
+    "2014": 24.89,
+    "2015": 32.639,
+    "2016": 30.39,
+    "2017": 26.107,
+    "2018": 22.127,
+    "2019": 22.449,
+    "2020": 24.689,
+    "2021": 27.305
+   },
+   "revenue_sources": {
+    "2012": "GD50",
+    "2013": "GD67",
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD88",
+    "2021": "GD88"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2012": 1583.0,
+    "2013": 1695.0,
+    "2014": 1647.0,
+    "2015": 1521.0,
+    "2016": 1358.0,
+    "2017": 1319.0,
+    "2018": 1308.0,
+    "2019": 1277.0,
+    "2020": 1263.0,
+    "2021": 1262.0
+   },
+   "shares_published": {
+    "2012": "2017-02-28",
+    "2013": "2018-02-27",
+    "2014": "2019-02-26",
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2017": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2020": "2022-02-24",
+    "2021": "2022-02-24"
+   },
+   "shares_sources": {
+    "2012": "GD50",
+    "2013": "GD67",
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD88",
+    "2021": "GD88"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 30.32,
+   "prev_fy_pretax_margin_note": "FY21 income before taxes $8,278.0M / total revenues $27,305.0M (FY2021 10-K)",
+   "prev_fy_gross_margin": 75.56,
+   "prev_fy_sales_growth": 10.6,
+   "prev_fy_us_pct": 5.8,
+   "prev_fy_intl_pct": 24.2,
+   "geo_basis": "revenues by geography",
+   "product_sales_m": 27008.0,
+   "tax_rate": 0.2509,
+   "tax_note": "FY21 provision $2,077.0M / pre-tax $8,278.0M (FY2021 10-K)",
+   "fcf_label": "FY21",
+   "fcf_b": 10.8,
+   "fcf_note": "net cash provided by operating activities $11,384.0M less capital expenditures $579.0M",
+   "cash_b": 7.83,
+   "cash_note": "cash, cash equivalents and marketable securities $7,829.0M at year-end (Q4 2021 release)",
+   "dividend_annual": 2.92,
+   "dividend_note": "$0.73 a quarter, annualized: 'On February 1, 2022, we announced that our Board of Directors declared a quarterly cash dividend increase of 2.8% from $0.71 to $0.73 per share of our common stock' (FY2021 10-K, the first filing that states the rate)",
+   "cash_return_text": "dividends paid $3,605.0M and repurchases of common stock $546.0M in 2021 (FY2021 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Biktarvy",
+     8.624,
+     18.8
+    ],
+    [
+     "Veklury",
+     5.565,
+     98.0
+    ],
+    [
+     "Genvoya",
+     2.879,
+     -13.8
+    ],
+    [
+     "Descovy",
+     1.7,
+     -8.7
+    ],
+    [
+     "Odefsey",
+     1.568,
+     -6.2
+    ],
+    [
+     "Sofosbuvir/Velpatasvir",
+     1.462,
+     -8.6
+    ],
+    [
+     "Vemlidy",
+     0.814,
+     23.9
+    ],
+    [
+     "Yescarta",
+     0.695,
+     23.4
+    ],
+    [
+     "AmBisome",
+     0.54,
+     23.9
+    ],
+    [
+     "Symtuza revenue share",
+     0.531,
+     8.8
+    ],
+    [
+     "Other products",
+     0.51,
+     9.9
+    ],
+    [
+     "Trodelvy",
+     0.38,
+     675.5
+    ],
+    [
+     "Truvada",
+     0.371,
+     -74.4
+    ],
+    [
+     "Royalty, contract and other",
+     0.297,
+     -11.1
+    ],
+    [
+     "Complera/Eviplera",
+     0.258,
+     -4.1
+    ],
+    [
+     "Ledipasvir/Sofosbuvir",
+     0.212,
+     -22.1
+    ],
+    [
+     "Letairis",
+     0.206,
+     -34.4
+    ],
+    [
+     "Stribild",
+     0.189,
+     -3.6
+    ],
+    [
+     "Tecartus",
+     0.176,
+     300.0
+    ],
+    [
+     "Atripla",
+     0.145,
+     -58.5
+    ],
+    [
+     "Viread",
+     0.111,
+     -40.0
+    ],
+    [
+     "Zydelig",
+     0.062,
+     -13.9
+    ],
+    [
+     "Ranexa",
+     0.01,
+     11.1
+    ]
+   ],
+   "groups_basis": "FY21 product sales by product and other revenues (FY2021 10-K)",
+   "why": "'Gilead Sciences, Inc. (“Gilead,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2021 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affects our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical",
+   "pe_window_start": "2012-01-01",
+   "eps_first_excluded": {},
+   "normalization": "diluted EPS, each figure as its filing prints it and put on the AS_OF share basis; the company's non-GAAP EPS also removes amortization of purchased intangibles, which recurs, and to 2019 stock-based compensation, so it is shown only, and GAAP stands: FY12 $1.64; FY13 $1.81; FY14 $7.35; FY15 $11.91; FY16 $9.94; FY18 $4.17; FY19 $4.22; FY21 $4.93; FY12's listed item stays in: 'During 2012, we recorded $100.1 million and $93.8 million of stock-based compensation in research and development (R&D) expenses and selling, general and administrative expenses, respectively, related to the acquisition of Pharmasset.'; FY16's largest one-off stays in: 'In 2016, the estimated fair value of our IPR&D related to momelotinib and simtuzumab was written down to zero due to termination of clinical developments of such programs, and as a result, we recorded impairment charges of $432 million within Research and development expenses on our Consolidated Statements of Income'; FY18's listed one-offs stay in (up-front collaboration payments $216M, research impairments $696M, other acquisition costs $36M, a discrete tax charge $588M, Tax Reform adjustments $4M, equity gains $(87M) after tax, against $5,455M of net income); FY19's listed one-offs stay in (up-front collaboration payments $3,294M, research impairments $623M, equity gains $(1,241M), a discrete tax benefit $(1,240M) after tax, against $5,386M of net income); FY21's listed one-offs stay in (acquired research $125M, acquisition and other costs $192M, equity losses $631M, discrete tax charges $267M, a legal settlement before tax $1,250M, a collaboration opt-in payment before tax $625M, the rest after tax, against $6,225M of net income)",
+   "key_tail": "Its revenues rest on its HIV products, by the company's own risk\n  factors; the bear needs a lost place in HIV treatment or prevention, or lower prices there."
+  },
+  {
+   "published": "2023-02-23",
+   "sources": [
+    "GD67",
+    "GD68",
+    "GD69",
+    "GD70",
+    "GD88",
+    "GD89",
+    "GD71",
+    "GD75",
+    "GD79",
+    "GD84",
+    "GD93",
+    "GD97"
+   ],
+   "company": "Gilead Sciences, Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY22",
+   "business_line": "biopharmaceuticals (antivirals for HIV, viral hepatitis and COVID-19, cell therapy and oncology products, AmBisome, royalties on partners' products)",
+   "eps_gaap": {
+    "2013": 1.81,
+    "2014": 7.35,
+    "2015": 11.91,
+    "2016": 9.94,
+    "2017": 3.51,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2020": 0.1,
+    "2021": 4.93,
+    "2022": 3.64
+   },
+   "eps_normalized": {
+    "2013": 1.81,
+    "2014": 7.35,
+    "2015": 11.91,
+    "2016": 9.94,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2021": 4.93,
+    "2022": 3.64
+   },
+   "eps_published": {
+    "2013": "2018-02-27",
+    "2014": "2019-02-26",
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2021": "2023-02-23",
+    "2022": "2023-02-23"
+   },
+   "eps_sources": {
+    "2013": "GD67",
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2021": "GD89",
+    "2022": "GD89"
+   },
+   "eps_excluded": {
+    "2017": "GAAP $3.51; the Q4 2017 release lists one-off items after tax of $5,796M (the Tax Reform charge $5,490M, acquired research $222M, transaction costs $48M, other acquisition costs $36M) against $4,628M of net income, and its non-GAAP $8.84 also removes recurring stock compensation and amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2020": "GAAP $0.10; the Q4 2020 release lists one-off items after tax of $7,835M (acquired research and its impairments $5,672M, other acquisition costs $445M, equity losses $1,718M) against $123M of net income, and its non-GAAP $7.09 also removes recurring amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)"
+   },
+   "revenue_usd_b": {
+    "2013": 11.202,
+    "2014": 24.89,
+    "2015": 32.639,
+    "2016": 30.39,
+    "2017": 26.107,
+    "2018": 22.127,
+    "2019": 22.449,
+    "2020": 24.689,
+    "2021": 27.305,
+    "2022": 27.281
+   },
+   "revenue_sources": {
+    "2013": "GD67",
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD89",
+    "2022": "GD89"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2013": 1695.0,
+    "2014": 1647.0,
+    "2015": 1521.0,
+    "2016": 1358.0,
+    "2017": 1319.0,
+    "2018": 1308.0,
+    "2019": 1277.0,
+    "2020": 1263.0,
+    "2021": 1262.0,
+    "2022": 1262.0
+   },
+   "shares_published": {
+    "2013": "2018-02-27",
+    "2014": "2019-02-26",
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2017": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2020": "2023-02-23",
+    "2021": "2023-02-23",
+    "2022": "2023-02-23"
+   },
+   "shares_sources": {
+    "2013": "GD67",
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD89",
+    "2022": "GD89"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 21.31,
+   "prev_fy_pretax_margin_note": "FY22 income before taxes $5,814.0M / total revenues $27,281.0M (FY2022 10-K)",
+   "prev_fy_gross_margin": 79.03,
+   "prev_fy_sales_growth": -0.1,
+   "prev_fy_us_pct": -2.0,
+   "prev_fy_intl_pct": 4.5,
+   "geo_basis": "revenues by geography",
+   "product_sales_m": 26982.0,
+   "tax_rate": 0.2147,
+   "tax_note": "FY22 provision $1,248.0M / pre-tax $5,814.0M (FY2022 10-K)",
+   "fcf_label": "FY22",
+   "fcf_b": 8.34,
+   "fcf_note": "net cash provided by operating activities $9,072.0M less capital expenditures $728.0M",
+   "cash_b": 7.63,
+   "cash_note": "cash, cash equivalents and marketable securities $7,630.0M at year-end (Q4 2022 release)",
+   "dividend_annual": 3.0,
+   "dividend_note": "$0.75 a quarter, annualized: 'On February 2, 2023, we announced that our Board of Directors declared a quarterly cash dividend increase of 2.7% from $0.73 to $0.75 per share of our common stock' (FY2022 10-K, the first filing that states the rate)",
+   "cash_return_text": "dividends paid $3,709.0M and repurchases of common stock $1,396.0M in 2022 (FY2022 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Biktarvy",
+     10.39,
+     20.5
+    ],
+    [
+     "Veklury",
+     3.905,
+     -29.8
+    ],
+    [
+     "Genvoya",
+     2.404,
+     -16.5
+    ],
+    [
+     "Descovy",
+     1.872,
+     10.1
+    ],
+    [
+     "Sofosbuvir/Velpatasvir",
+     1.53,
+     4.7
+    ],
+    [
+     "Odefsey",
+     1.469,
+     -6.3
+    ],
+    [
+     "Yescarta",
+     1.16,
+     66.9
+    ],
+    [
+     "Vemlidy",
+     0.842,
+     3.4
+    ],
+    [
+     "Trodelvy",
+     0.68,
+     78.9
+    ],
+    [
+     "Symtuza revenue share",
+     0.53,
+     -0.2
+    ],
+    [
+     "Other products",
+     0.528,
+     -27.4
+    ],
+    [
+     "AmBisome",
+     0.497,
+     -8.0
+    ],
+    [
+     "Tecartus",
+     0.299,
+     69.9
+    ],
+    [
+     "Royalty, contract and other",
+     0.299,
+     0.7
+    ],
+    [
+     "Complera/Eviplera",
+     0.2,
+     -22.5
+    ],
+    [
+     "Letairis",
+     0.196,
+     -4.9
+    ],
+    [
+     "Truvada",
+     0.147,
+     -60.4
+    ],
+    [
+     "Stribild",
+     0.127,
+     -32.8
+    ],
+    [
+     "Ledipasvir/Sofosbuvir",
+     0.115,
+     -45.8
+    ],
+    [
+     "Viread",
+     0.091,
+     -18.0
+    ]
+   ],
+   "groups_basis": "FY22 product sales by product and other revenues (FY2022 10-K)",
+   "why": "'Gilead Sciences, Inc. (“Gilead,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2022 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affects our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical",
+   "pe_window_start": "2013-01-01",
+   "eps_first_excluded": {},
+   "normalization": "diluted EPS, each figure as its filing prints it and put on the AS_OF share basis; the company's non-GAAP EPS also removes amortization of purchased intangibles, which recurs, and to 2019 stock-based compensation, so it is shown only, and GAAP stands: FY13 $1.81; FY14 $7.35; FY15 $11.91; FY16 $9.94; FY18 $4.17; FY19 $4.22; FY21 $4.93; FY22 $3.64; FY16's largest one-off stays in: 'In 2016, the estimated fair value of our IPR&D related to momelotinib and simtuzumab was written down to zero due to termination of clinical developments of such programs, and as a result, we recorded impairment charges of $432 million within Research and development expenses on our Consolidated Statements of Income'; FY18's listed one-offs stay in (up-front collaboration payments $216M, research impairments $696M, other acquisition costs $36M, a discrete tax charge $588M, Tax Reform adjustments $4M, equity gains $(87M) after tax, against $5,455M of net income); FY19's listed one-offs stay in (up-front collaboration payments $3,294M, research impairments $623M, equity gains $(1,241M), a discrete tax benefit $(1,240M) after tax, against $5,386M of net income); FY21's listed one-offs stay in (acquired research $125M, acquisition and other costs $192M, equity losses $631M, discrete tax charges $267M, a legal settlement before tax $1,250M, a collaboration opt-in payment before tax $625M, the rest after tax, against $6,225M of net income); FY22's listed one-offs stay in (research impairments $2,057M, other acquisition costs $(12M), other items $106M, equity losses $630M, discrete tax charges $175M, acquired research before tax $944M, a collaboration's termination before tax $406M, the rest after tax, against $4,592M of net income)",
+   "key_tail": "Its revenues rest on its HIV products, by the company's own risk\n  factors; the bear needs a lost place in HIV treatment or prevention, or lower prices there."
+  },
+  {
+   "published": "2024-02-26",
+   "sources": [
+    "GD68",
+    "GD69",
+    "GD70",
+    "GD88",
+    "GD89",
+    "GD90",
+    "GD71",
+    "GD75",
+    "GD79",
+    "GD84",
+    "GD93",
+    "GD97",
+    "GD101"
+   ],
+   "company": "Gilead Sciences, Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY23",
+   "business_line": "biopharmaceuticals (antivirals for HIV, viral hepatitis and COVID-19, cell therapy and oncology products, AmBisome, royalties on partners' products)",
+   "eps_gaap": {
+    "2014": 7.35,
+    "2015": 11.91,
+    "2016": 9.94,
+    "2017": 3.51,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2020": 0.1,
+    "2021": 4.93,
+    "2022": 3.64,
+    "2023": 4.5
+   },
+   "eps_normalized": {
+    "2014": 7.35,
+    "2015": 11.91,
+    "2016": 9.94,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2021": 4.93,
+    "2022": 3.64,
+    "2023": 4.5
+   },
+   "eps_published": {
+    "2014": "2019-02-26",
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2021": "2024-02-26",
+    "2022": "2024-02-26",
+    "2023": "2024-02-26"
+   },
+   "eps_sources": {
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2021": "GD90",
+    "2022": "GD90",
+    "2023": "GD90"
+   },
+   "eps_excluded": {
+    "2017": "GAAP $3.51; the Q4 2017 release lists one-off items after tax of $5,796M (the Tax Reform charge $5,490M, acquired research $222M, transaction costs $48M, other acquisition costs $36M) against $4,628M of net income, and its non-GAAP $8.84 also removes recurring stock compensation and amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2020": "GAAP $0.10; the Q4 2020 release lists one-off items after tax of $7,835M (acquired research and its impairments $5,672M, other acquisition costs $445M, equity losses $1,718M) against $123M of net income, and its non-GAAP $7.09 also removes recurring amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)"
+   },
+   "revenue_usd_b": {
+    "2014": 24.89,
+    "2015": 32.639,
+    "2016": 30.39,
+    "2017": 26.107,
+    "2018": 22.127,
+    "2019": 22.449,
+    "2020": 24.689,
+    "2021": 27.305,
+    "2022": 27.281,
+    "2023": 27.116
+   },
+   "revenue_sources": {
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD90",
+    "2022": "GD90",
+    "2023": "GD90"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2014": 1647.0,
+    "2015": 1521.0,
+    "2016": 1358.0,
+    "2017": 1319.0,
+    "2018": 1308.0,
+    "2019": 1277.0,
+    "2020": 1263.0,
+    "2021": 1262.0,
+    "2022": 1262.0,
+    "2023": 1258.0
+   },
+   "shares_published": {
+    "2014": "2019-02-26",
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2017": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2020": "2023-02-23",
+    "2021": "2024-02-26",
+    "2022": "2024-02-26",
+    "2023": "2024-02-26"
+   },
+   "shares_sources": {
+    "2014": "GD68",
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD90",
+    "2022": "GD90",
+    "2023": "GD90"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 25.3,
+   "prev_fy_pretax_margin_note": "FY23 income before taxes $6,859.0M / total revenues $27,116.0M (FY2023 10-K)",
+   "prev_fy_gross_margin": 75.87,
+   "prev_fy_sales_growth": -0.6,
+   "prev_fy_us_pct": 2.9,
+   "prev_fy_intl_pct": -8.6,
+   "geo_basis": "revenues by geography",
+   "product_sales_m": 26934.0,
+   "tax_rate": 0.1818,
+   "tax_note": "FY23 provision $1,247.0M / pre-tax $6,859.0M (FY2023 10-K)",
+   "fcf_label": "FY23",
+   "fcf_b": 7.42,
+   "fcf_note": "net cash provided by operating activities $8,006.0M less capital expenditures $585.0M",
+   "cash_b": 8.43,
+   "cash_note": "cash, cash equivalents and marketable debt securities $8,428.0M at year-end (Q4 2023 release)",
+   "dividend_annual": 3.08,
+   "dividend_note": "$0.77 a quarter, annualized: 'In February 2024, we announced that our Board of Directors declared a quarterly cash dividend increase of 2.7% from $0.75 to $0.77 per share of our common stock' (FY2023 10-K)",
+   "cash_return_text": "dividends paid $3,809.0M and repurchases of common stock $1,000.0M in 2023 (FY2023 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Biktarvy",
+     11.85,
+     14.1
+    ],
+    [
+     "Veklury",
+     2.184,
+     -44.1
+    ],
+    [
+     "Genvoya",
+     2.06,
+     -14.3
+    ],
+    [
+     "Descovy",
+     1.985,
+     6.0
+    ],
+    [
+     "Sofosbuvir/Velpatasvir",
+     1.537,
+     0.5
+    ],
+    [
+     "Yescarta",
+     1.498,
+     29.1
+    ],
+    [
+     "Odefsey",
+     1.35,
+     -8.1
+    ],
+    [
+     "Trodelvy",
+     1.063,
+     56.3
+    ],
+    [
+     "Vemlidy",
+     0.862,
+     2.4
+    ],
+    [
+     "Symtuza revenue share",
+     0.529,
+     -0.2
+    ],
+    [
+     "Other products",
+     0.515,
+     -2.5
+    ],
+    [
+     "AmBisome",
+     0.492,
+     -1.0
+    ],
+    [
+     "Tecartus",
+     0.37,
+     23.7
+    ],
+    [
+     "Royalty, contract and other",
+     0.182,
+     -39.1
+    ],
+    [
+     "Letairis",
+     0.142,
+     -27.6
+    ],
+    [
+     "Complera/Eviplera",
+     0.129,
+     -35.5
+    ],
+    [
+     "Truvada",
+     0.114,
+     -22.4
+    ],
+    [
+     "Stribild",
+     0.101,
+     -20.5
+    ],
+    [
+     "Viread",
+     0.083,
+     -8.8
+    ],
+    [
+     "Ledipasvir/Sofosbuvir",
+     0.07,
+     -39.1
+    ]
+   ],
+   "groups_basis": "FY23 product sales by product and other revenues (FY2023 10-K)",
+   "why": "'Gilead Sciences, Inc. (including its consolidated subsidiaries, referred to as “Gilead,” the “company,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2023 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affects our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical",
+   "pe_window_start": "2014-01-01",
+   "eps_first_excluded": {},
+   "normalization": "diluted EPS, each figure as its filing prints it and put on the AS_OF share basis; the company's non-GAAP EPS also removes amortization of purchased intangibles, which recurs, and to 2019 stock-based compensation, so it is shown only, and GAAP stands: FY14 $7.35; FY15 $11.91; FY16 $9.94; FY18 $4.17; FY19 $4.22; FY21 $4.93; FY22 $3.64; FY23 $4.50; FY16's largest one-off stays in: 'In 2016, the estimated fair value of our IPR&D related to momelotinib and simtuzumab was written down to zero due to termination of clinical developments of such programs, and as a result, we recorded impairment charges of $432 million within Research and development expenses on our Consolidated Statements of Income'; FY18's listed one-offs stay in (up-front collaboration payments $216M, research impairments $696M, other acquisition costs $36M, a discrete tax charge $588M, Tax Reform adjustments $4M, equity gains $(87M) after tax, against $5,455M of net income); FY19's listed one-offs stay in (up-front collaboration payments $3,294M, research impairments $623M, equity gains $(1,241M), a discrete tax benefit $(1,240M) after tax, against $5,386M of net income); FY21's listed one-offs stay in (acquired research $125M, acquisition and other costs $192M, equity losses $631M, discrete tax charges $267M, a legal settlement before tax $1,250M, a collaboration opt-in payment before tax $625M, the rest after tax, against $6,225M of net income); FY22's listed one-offs stay in (research impairments $2,057M, other acquisition costs $(12M), other items $106M, equity losses $630M, discrete tax charges $175M, acquired research before tax $944M, a collaboration's termination before tax $406M, the rest after tax, against $4,592M of net income); FY23's listed one-offs stay in (restructuring $431M, research impairments $35M, other acquisition costs $(29M), equity losses $180M, discrete tax charges $326M, other items $40M, acquired research before tax $1,155M, a litigation settlement before tax $525M, the rest after tax, against $5,665M of net income)",
+   "key_tail": "Its revenues rest on its HIV products, by the company's own risk\n  factors; the bear needs a lost place in HIV treatment or prevention, or lower prices there."
+  },
+  {
+   "published": "2025-03-03",
+   "sources": [
+    "GD69",
+    "GD70",
+    "GD88",
+    "GD89",
+    "GD90",
+    "GD91",
+    "GD71",
+    "GD75",
+    "GD79",
+    "GD84",
+    "GD93",
+    "GD97",
+    "GD101",
+    "GD105"
+   ],
+   "company": "Gilead Sciences, Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY24",
+   "business_line": "biopharmaceuticals (antivirals for HIV, viral hepatitis and COVID-19, cell therapy and oncology products, AmBisome, royalties on partners' products)",
+   "eps_gaap": {
+    "2015": 11.91,
+    "2016": 9.94,
+    "2017": 3.51,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2020": 0.1,
+    "2021": 4.93,
+    "2022": 3.64,
+    "2023": 4.5,
+    "2024": 0.38
+   },
+   "eps_normalized": {
+    "2015": 11.91,
+    "2016": 9.94,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2021": 4.93,
+    "2022": 3.64,
+    "2023": 4.5
+   },
+   "eps_published": {
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2021": "2024-02-26",
+    "2022": "2025-03-03",
+    "2023": "2025-03-03"
+   },
+   "eps_sources": {
+    "2015": "GD69",
+    "2016": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2021": "GD90",
+    "2022": "GD91",
+    "2023": "GD91"
+   },
+   "eps_excluded": {
+    "2017": "GAAP $3.51; the Q4 2017 release lists one-off items after tax of $5,796M (the Tax Reform charge $5,490M, acquired research $222M, transaction costs $48M, other acquisition costs $36M) against $4,628M of net income, and its non-GAAP $8.84 also removes recurring stock compensation and amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2020": "GAAP $0.10; the Q4 2020 release lists one-off items after tax of $7,835M (acquired research and its impairments $5,672M, other acquisition costs $445M, equity losses $1,718M) against $123M of net income, and its non-GAAP $7.09 also removes recurring amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2024": "GAAP $0.38; the Q4 2024 release lists one-off items of $8,390M (research impairments $3,129M, restructuring $151M, other acquisition costs $134M, equity losses $313M, a discrete tax benefit $(243M), acquired research before tax $4,663M) against $480M of net income, and its non-GAAP $4.62 also removes recurring amortization and keeps the acquired research, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)"
+   },
+   "revenue_usd_b": {
+    "2015": 32.639,
+    "2016": 30.39,
+    "2017": 26.107,
+    "2018": 22.127,
+    "2019": 22.449,
+    "2020": 24.689,
+    "2021": 27.305,
+    "2022": 27.281,
+    "2023": 27.116,
+    "2024": 28.754
+   },
+   "revenue_sources": {
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD90",
+    "2022": "GD91",
+    "2023": "GD91",
+    "2024": "GD91"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2015": 1521.0,
+    "2016": 1358.0,
+    "2017": 1319.0,
+    "2018": 1308.0,
+    "2019": 1277.0,
+    "2020": 1263.0,
+    "2021": 1262.0,
+    "2022": 1262.0,
+    "2023": 1258.0,
+    "2024": 1255.0
+   },
+   "shares_published": {
+    "2015": "2020-02-25",
+    "2016": "2021-02-26",
+    "2017": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2020": "2023-02-23",
+    "2021": "2024-02-26",
+    "2022": "2025-03-03",
+    "2023": "2025-03-03",
+    "2024": "2025-03-03"
+   },
+   "shares_sources": {
+    "2015": "GD69",
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD90",
+    "2022": "GD91",
+    "2023": "GD91",
+    "2024": "GD91"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 2.4,
+   "prev_fy_pretax_margin_note": "FY24 income before taxes $690.0M / total revenues $28,754.0M (FY2024 10-K)",
+   "prev_fy_gross_margin": 78.15,
+   "prev_fy_sales_growth": 6.0,
+   "prev_fy_us_pct": 5.9,
+   "prev_fy_intl_pct": 6.3,
+   "geo_basis": "revenues by geography",
+   "product_sales_m": 28610.0,
+   "tax_rate": 0.3058,
+   "tax_note": "FY24 provision $211.0M / pre-tax $690.0M (FY2024 10-K)",
+   "fcf_label": "FY24",
+   "fcf_b": 10.3,
+   "fcf_note": "net cash provided by operating activities $10,828.0M less capital expenditures $523.0M",
+   "cash_b": 9.99,
+   "cash_note": "cash, cash equivalents and marketable debt securities $9,991.0M at year-end (Q4 2024 release)",
+   "dividend_annual": 3.16,
+   "dividend_note": "$0.79 a quarter, annualized: 'on February 11, 2025, we announced that our Board of Directors declared a quarterly dividend of $0.79 per share of our common stock' (FY2024 10-K)",
+   "cash_return_text": "dividends paid $3,918.0M and repurchases of common stock $1,150.0M in 2024 (FY2024 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Biktarvy",
+     13.423,
+     13.3
+    ],
+    [
+     "Descovy",
+     2.113,
+     6.4
+    ],
+    [
+     "Veklury",
+     1.799,
+     -17.6
+    ],
+    [
+     "Genvoya",
+     1.762,
+     -14.5
+    ],
+    [
+     "Sofosbuvir/Velpatasvir",
+     1.596,
+     3.8
+    ],
+    [
+     "Yescarta",
+     1.57,
+     4.8
+    ],
+    [
+     "Trodelvy",
+     1.315,
+     23.7
+    ],
+    [
+     "Odefsey",
+     1.288,
+     -4.6
+    ],
+    [
+     "Other products",
+     1.257,
+     8.9
+    ],
+    [
+     "Vemlidy",
+     0.959,
+     11.3
+    ],
+    [
+     "Symtuza revenue share",
+     0.592,
+     11.9
+    ],
+    [
+     "AmBisome",
+     0.533,
+     8.3
+    ],
+    [
+     "Tecartus",
+     0.403,
+     8.9
+    ],
+    [
+     "Royalty, contract and other",
+     0.144,
+     -20.9
+    ]
+   ],
+   "groups_basis": "FY24 product sales by product and other revenues (FY2024 10-K)",
+   "why": "'Gilead Sciences, Inc. (including its consolidated subsidiaries, referred to as “Gilead,” the “company,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2024 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affects our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical",
+   "pe_window_start": "2015-01-01",
+   "eps_first_excluded": {},
+   "normalization": "diluted EPS, each figure as its filing prints it and put on the AS_OF share basis; the company's non-GAAP EPS also removes amortization of purchased intangibles, which recurs, and to 2019 stock-based compensation, so it is shown only, and GAAP stands: FY15 $11.91; FY16 $9.94; FY18 $4.17; FY19 $4.22; FY21 $4.93; FY22 $3.64; FY23 $4.50; FY16's largest one-off stays in: 'In 2016, the estimated fair value of our IPR&D related to momelotinib and simtuzumab was written down to zero due to termination of clinical developments of such programs, and as a result, we recorded impairment charges of $432 million within Research and development expenses on our Consolidated Statements of Income'; FY18's listed one-offs stay in (up-front collaboration payments $216M, research impairments $696M, other acquisition costs $36M, a discrete tax charge $588M, Tax Reform adjustments $4M, equity gains $(87M) after tax, against $5,455M of net income); FY19's listed one-offs stay in (up-front collaboration payments $3,294M, research impairments $623M, equity gains $(1,241M), a discrete tax benefit $(1,240M) after tax, against $5,386M of net income); FY21's listed one-offs stay in (acquired research $125M, acquisition and other costs $192M, equity losses $631M, discrete tax charges $267M, a legal settlement before tax $1,250M, a collaboration opt-in payment before tax $625M, the rest after tax, against $6,225M of net income); FY22's listed one-offs stay in (research impairments $2,057M, other acquisition costs $(12M), other items $106M, equity losses $630M, discrete tax charges $175M, acquired research before tax $944M, a collaboration's termination before tax $406M, the rest after tax, against $4,592M of net income); FY23's listed one-offs stay in (restructuring $431M, research impairments $35M, other acquisition costs $(29M), equity losses $180M, discrete tax charges $326M, other items $40M, acquired research before tax $1,155M, a litigation settlement before tax $525M, the rest after tax, against $5,665M of net income)",
+   "key_tail": "Its revenues rest on its HIV products, by the company's own risk\n  factors; the bear needs a lost place in HIV treatment or prevention, or lower prices there."
+  },
+  {
+   "published": "2026-02-25",
+   "sources": [
+    "GD70",
+    "GD88",
+    "GD89",
+    "GD90",
+    "GD91",
+    "GD92",
+    "GD71",
+    "GD75",
+    "GD79",
+    "GD84",
+    "GD93",
+    "GD97",
+    "GD101",
+    "GD105",
+    "GD109"
+   ],
+   "company": "Gilead Sciences, Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY25",
+   "business_line": "biopharmaceuticals (antivirals for HIV, viral hepatitis and COVID-19, cell therapy and oncology products, AmBisome, royalties on partners' products)",
+   "eps_gaap": {
+    "2016": 9.94,
+    "2017": 3.51,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2020": 0.1,
+    "2021": 4.93,
+    "2022": 3.64,
+    "2023": 4.5,
+    "2024": 0.38,
+    "2025": 6.78
+   },
+   "eps_normalized": {
+    "2016": 9.94,
+    "2018": 4.17,
+    "2019": 4.22,
+    "2021": 4.93,
+    "2022": 3.64,
+    "2023": 4.5,
+    "2025": 6.78
+   },
+   "eps_published": {
+    "2016": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2021": "2024-02-26",
+    "2022": "2025-03-03",
+    "2023": "2026-02-25",
+    "2025": "2026-02-25"
+   },
+   "eps_sources": {
+    "2016": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2021": "GD90",
+    "2022": "GD91",
+    "2023": "GD92",
+    "2025": "GD92"
+   },
+   "eps_excluded": {
+    "2017": "GAAP $3.51; the Q4 2017 release lists one-off items after tax of $5,796M (the Tax Reform charge $5,490M, acquired research $222M, transaction costs $48M, other acquisition costs $36M) against $4,628M of net income, and its non-GAAP $8.84 also removes recurring stock compensation and amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2020": "GAAP $0.10; the Q4 2020 release lists one-off items after tax of $7,835M (acquired research and its impairments $5,672M, other acquisition costs $445M, equity losses $1,718M) against $123M of net income, and its non-GAAP $7.09 also removes recurring amortization, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)",
+    "2024": "GAAP $0.38; the Q4 2024 release lists one-off items of $8,390M (research impairments $3,129M, restructuring $151M, other acquisition costs $134M, equity losses $313M, a discrete tax benefit $(243M), acquired research before tax $4,663M) against $480M of net income, and its non-GAAP $4.62 also removes recurring amortization and keeps the acquired research, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)"
+   },
+   "revenue_usd_b": {
+    "2016": 30.39,
+    "2017": 26.107,
+    "2018": 22.127,
+    "2019": 22.449,
+    "2020": 24.689,
+    "2021": 27.305,
+    "2022": 27.281,
+    "2023": 27.116,
+    "2024": 28.754,
+    "2025": 29.443
+   },
+   "revenue_sources": {
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD90",
+    "2022": "GD91",
+    "2023": "GD92",
+    "2024": "GD92",
+    "2025": "GD92"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2016": 1358.0,
+    "2017": 1319.0,
+    "2018": 1308.0,
+    "2019": 1277.0,
+    "2020": 1263.0,
+    "2021": 1262.0,
+    "2022": 1262.0,
+    "2023": 1258.0,
+    "2024": 1255.0,
+    "2025": 1255.0
+   },
+   "shares_published": {
+    "2016": "2021-02-26",
+    "2017": "2021-02-26",
+    "2018": "2021-02-26",
+    "2019": "2022-02-24",
+    "2020": "2023-02-23",
+    "2021": "2024-02-26",
+    "2022": "2025-03-03",
+    "2023": "2026-02-25",
+    "2024": "2026-02-25",
+    "2025": "2026-02-25"
+   },
+   "shares_sources": {
+    "2016": "GD70",
+    "2017": "GD70",
+    "2018": "GD70",
+    "2019": "GD88",
+    "2020": "GD89",
+    "2021": "GD90",
+    "2022": "GD91",
+    "2023": "GD92",
+    "2024": "GD92",
+    "2025": "GD92"
+   },
+   "shares_note": "diluted shares used in the per-share calculation, millions",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 33.27,
+   "prev_fy_pretax_margin_note": "FY25 income before taxes $9,796.0M / total revenues $29,443.0M (FY2025 10-K)",
+   "prev_fy_gross_margin": 78.44,
+   "prev_fy_sales_growth": 2.4,
+   "prev_fy_us_pct": 1.4,
+   "prev_fy_intl_pct": 4.9,
+   "geo_basis": "revenues by geography",
+   "product_sales_m": 28915.0,
+   "tax_rate": 0.1313,
+   "tax_note": "FY25 provision $1,286.0M / pre-tax $9,796.0M (FY2025 10-K)",
+   "fcf_label": "FY25",
+   "fcf_b": 9.46,
+   "fcf_note": "net cash provided by operating activities $10,019.0M less capital expenditures $563.0M",
+   "cash_b": 10.61,
+   "cash_note": "cash, cash equivalents and marketable debt securities $10,605.0M at year-end (Q4 2025 release)",
+   "dividend_annual": 3.28,
+   "dividend_note": "$0.82 a quarter, annualized: 'On February 10, 2026, we announced that our Board of Directors declared a quarterly dividend of $0.82 per share of our common stock' (FY2025 10-K)",
+   "cash_return_text": "dividends paid $4,003.0M and repurchases of common stock $1,922.0M in 2025 (FY2025 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Biktarvy",
+     14.334,
+     6.8
+    ],
+    [
+     "Descovy",
+     2.758,
+     30.5
+    ],
+    [
+     "Other products",
+     1.665,
+     32.5
+    ],
+    [
+     "Genvoya",
+     1.498,
+     -15.0
+    ],
+    [
+     "Yescarta",
+     1.495,
+     -4.8
+    ],
+    [
+     "Trodelvy",
+     1.397,
+     6.2
+    ],
+    [
+     "Sofosbuvir/Velpatasvir",
+     1.272,
+     -20.3
+    ],
+    [
+     "Odefsey",
+     1.167,
+     -9.4
+    ],
+    [
+     "Vemlidy",
+     1.07,
+     11.6
+    ],
+    [
+     "Veklury",
+     0.911,
+     -49.4
+    ],
+    [
+     "Royalty, contract and other",
+     0.528,
+     266.7
+    ],
+    [
+     "AmBisome",
+     0.509,
+     -4.5
+    ],
+    [
+     "Symtuza revenue share",
+     0.495,
+     -16.4
+    ],
+    [
+     "Tecartus",
+     0.344,
+     -14.6
+    ]
+   ],
+   "groups_basis": "FY25 product sales by product and other revenues (FY2025 10-K)",
+   "why": "'Gilead Sciences, Inc. (including its consolidated subsidiaries, referred to as “Gilead,” the “company,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2025 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affect our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical",
+   "pe_window_start": "2016-01-01",
+   "eps_first_excluded": {},
+   "normalization": "diluted EPS, each figure as its filing prints it and put on the AS_OF share basis; the company's non-GAAP EPS also removes amortization of purchased intangibles, which recurs, and to 2019 stock-based compensation, so it is shown only, and GAAP stands: FY16 $9.94; FY18 $4.17; FY19 $4.22; FY21 $4.93; FY22 $3.64; FY23 $4.50; FY25 $6.78; FY16's largest one-off stays in: 'In 2016, the estimated fair value of our IPR&D related to momelotinib and simtuzumab was written down to zero due to termination of clinical developments of such programs, and as a result, we recorded impairment charges of $432 million within Research and development expenses on our Consolidated Statements of Income'; FY18's listed one-offs stay in (up-front collaboration payments $216M, research impairments $696M, other acquisition costs $36M, a discrete tax charge $588M, Tax Reform adjustments $4M, equity gains $(87M) after tax, against $5,455M of net income); FY19's listed one-offs stay in (up-front collaboration payments $3,294M, research impairments $623M, equity gains $(1,241M), a discrete tax benefit $(1,240M) after tax, against $5,386M of net income); FY21's listed one-offs stay in (acquired research $125M, acquisition and other costs $192M, equity losses $631M, discrete tax charges $267M, a legal settlement before tax $1,250M, a collaboration opt-in payment before tax $625M, the rest after tax, against $6,225M of net income); FY22's listed one-offs stay in (research impairments $2,057M, other acquisition costs $(12M), other items $106M, equity losses $630M, discrete tax charges $175M, acquired research before tax $944M, a collaboration's termination before tax $406M, the rest after tax, against $4,592M of net income); FY23's listed one-offs stay in (restructuring $431M, research impairments $35M, other acquisition costs $(29M), equity losses $180M, discrete tax charges $326M, other items $40M, acquired research before tax $1,155M, a litigation settlement before tax $525M, the rest after tax, against $5,665M of net income); FY25's listed one-offs stay in (research impairments $453M, restructuring $113M, other acquisition costs $43M, other items $63M, equity gains $(431M), a discrete tax benefit $(353M), acquired research before tax $1,024M, a sale of intellectual property before tax $(383M), the rest after tax, against $8,510M of net income)",
+   "key_tail": "Its revenues rest on its HIV products, by the company's own risk\n  factors; the bear needs a lost place in HIV treatment or prevention, or lower prices there."
   }
  ],
  "prints": [
@@ -6817,6 +8229,1212 @@
    "next_print": "Q4 2021 print (early February)",
    "eps_note": "GAAP diluted EPS $2.05 against $0.29; the company's non-GAAP $2.65 is shown only (it removes the amortization of purchased intangibles, which recurs)",
    "note": "royalty, contract and other revenues $65.0M against $84.0M a year earlier, in total revenues as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-02",
+   "source": "GD93",
+   "release": "Feb 2",
+   "release_time": "8-K accepted 2022-02-01 16:07 ET, after the close; public before the open of 2022-02-02",
+   "period_end": "2021-12-31",
+   "raw": {
+    "rev_m": 7244.0,
+    "rev_prior_m": 7421.0,
+    "product_m": 7160.0,
+    "product_prior_m": 7328.0,
+    "cos_m": 2627.0,
+    "cos_prior_m": 1398.0,
+    "pretax_m": 759.0,
+    "pretax_prior_m": 1814.0,
+    "us_m": 4904.0,
+    "us_prior_m": 5021.0,
+    "intl_m": 1649.0,
+    "intl_prior_m": 1841.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1262.0
+   },
+   "sales_b": 7.244,
+   "sales_pct": -2.4,
+   "us_pct": -2.3,
+   "intl_pct": -10.4,
+   "geo_note": "U.S. antiviral product sales $4,904.0M -2.3%, Europe and other international $1,649.0M -10.4% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 63.31,
+   "gross_margin_bp": -1761.2,
+   "pretax_margin": 10.48,
+   "pretax_margin_bp": -1396.7,
+   "eps_q": 0.3,
+   "eps_q_prior": 1.23,
+   "diluted_shares_m": 1262.0,
+   "lc_pct": -2.4,
+   "lc_stated": false,
+   "lc_note": "total revenues -2.4% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.71 a share in the quarter; 'During the fourth quarter 2021, Gilead repaid $1.0 billion in debt, paid cash dividends of $894 million and utilized $49 million to repurchase common stock.'",
+   "next_print": "Q1 2022 print (late April)",
+   "eps_note": "GAAP diluted EPS $0.30 against $1.23; the company's non-GAAP $0.69 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $84.0M against $93.0M a year earlier, in total revenues as published; acquired in-process research and development $0.0M against $64.0M, in the pre-tax margin as published; the release prints whole millions; the quarter carries 'a $1.25 billion charge related to a legal settlement and a charge of $625 million related to the Arcus Biosciences, Inc. (“Arcus”) collaboration opt-in', in the margins as published",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_gaap": 4.93,
+    "eps_normalized": 4.93,
+    "revenue_usd_b": 27.305,
+    "diluted_shares_m": 1262.0,
+    "pretax_margin": 30.32,
+    "pretax_margin_note": "FY21 income before taxes $8,278.0M / total revenues $27,305.0M (Q4 2021 release)",
+    "gross_margin": 75.56,
+    "sales_growth": 10.6,
+    "us_pct": 4.3,
+    "intl_pct": 23.9,
+    "geo_basis": "antiviral product sales",
+    "tax_rate": 0.2509,
+    "tax_note": "FY21 provision $2,077.0M / pre-tax $8,278.0M",
+    "one_off_test": {
+     "net_income_m": 6225.0,
+     "items_m": [
+      [
+       "acquired research",
+       125.0
+      ],
+      [
+       "acquisition and other costs",
+       192.0
+      ],
+      [
+       "equity losses",
+       631.0
+      ],
+      [
+       "discrete tax charges",
+       267.0
+      ],
+      [
+       "a legal settlement before tax",
+       1250.0
+      ],
+      [
+       "a collaboration opt-in payment before tax",
+       625.0
+      ]
+     ],
+     "charges_m": 3090.0,
+     "benefits_m": 0,
+     "net_m": 3090.0,
+     "distorted": false,
+     "eps_ratio": 0.668,
+     "words": "acquired research $125M, acquisition and other costs $192M, equity losses $631M, discrete tax charges $267M, a legal settlement before tax $1,250M, a collaboration opt-in payment before tax $625M"
+    },
+    "normalization_note": "FY21 $4.93 GAAP diluted EPS from the Q4 2021 release (the company's non-GAAP $7.28 also removes amortization, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-29",
+   "source": "GD94",
+   "release": "Apr 29",
+   "release_time": "8-K accepted 2022-04-28 16:07 ET, after the close; public before the open of 2022-04-29",
+   "period_end": "2022-03-31",
+   "raw": {
+    "rev_m": 6590.0,
+    "rev_prior_m": 6423.0,
+    "product_m": 6534.0,
+    "product_prior_m": 6340.0,
+    "cos_m": 1424.0,
+    "cos_prior_m": 1361.0,
+    "pretax_m": -152.0,
+    "pretax_prior_m": 2264.0,
+    "us_m": 3942.0,
+    "us_prior_m": 3945.0,
+    "intl_m": 1935.0,
+    "intl_prior_m": 1891.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1262.0
+   },
+   "sales_b": 6.59,
+   "sales_pct": 2.6,
+   "us_pct": -0.1,
+   "intl_pct": 2.3,
+   "geo_note": "U.S. antiviral product sales $3,942.0M -0.1%, Europe and other international $1,935.0M +2.3% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 78.21,
+   "gross_margin_bp": -32.7,
+   "pretax_margin": -2.31,
+   "pretax_margin_bp": -3755.5,
+   "eps_q": 0.02,
+   "eps_q_prior": 1.37,
+   "diluted_shares_m": 1262.0,
+   "lc_pct": 2.6,
+   "lc_stated": false,
+   "lc_note": "total revenues +2.6% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.73 a share in the quarter; 'During the first quarter of 2022, Gilead made a $725 million collaboration opt-in payment to Arcus Biosciences, Inc., repaid $500 million of debt, paid dividends of $945 million and repurchased $352 million of common stock.'",
+   "next_print": "Q2 2022 print (late July)",
+   "eps_note": "GAAP diluted EPS $0.02 against $1.37; the company's non-GAAP $2.12 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $56.0M against $83.0M a year earlier, in total revenues as published; acquired in-process research and development $0.0M against $62.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-08-03",
+   "source": "GD95",
+   "release": "Aug 3",
+   "release_time": "8-K accepted 2022-08-02 16:05 ET, after the close; public before the open of 2022-08-03",
+   "period_end": "2022-06-30",
+   "raw": {
+    "rev_m": 6260.0,
+    "rev_prior_m": 6217.0,
+    "product_m": 6138.0,
+    "product_prior_m": 6152.0,
+    "cos_m": 1442.0,
+    "cos_prior_m": 1390.0,
+    "pretax_m": 1503.0,
+    "pretax_prior_m": 1817.0,
+    "us_m": 3787.0,
+    "us_prior_m": 3877.0,
+    "intl_m": 1567.0,
+    "intl_prior_m": 1676.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1260.0
+   },
+   "sales_b": 6.26,
+   "sales_pct": 0.7,
+   "us_pct": -2.3,
+   "intl_pct": -6.5,
+   "geo_note": "U.S. antiviral product sales $3,787.0M -2.3%, Europe and other international $1,567.0M -6.5% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 76.51,
+   "gross_margin_bp": -89.9,
+   "pretax_margin": 24.01,
+   "pretax_margin_bp": -521.7,
+   "eps_q": 0.91,
+   "eps_q_prior": 1.21,
+   "diluted_shares_m": 1260.0,
+   "lc_pct": 0.7,
+   "lc_stated": false,
+   "lc_note": "total revenues +0.7% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.73 a share in the quarter; 'During the second quarter of 2022, Gilead made a $300 million collaboration upfront payment to Dragonfly, paid dividends of $920 million and repurchased $72 million of common stock.'",
+   "next_print": "Q3 2022 print (late October)",
+   "eps_note": "GAAP diluted EPS $0.91 against $1.21; the company's non-GAAP $1.58 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $122.0M against $65.0M a year earlier, in total revenues as published; acquired in-process research and development $330.0M against $138.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-28",
+   "source": "GD96",
+   "release": "Oct 28",
+   "release_time": "8-K accepted 2022-10-27 16:04 ET, after the close; public before the open of 2022-10-28",
+   "period_end": "2022-09-30",
+   "raw": {
+    "rev_m": 7042.0,
+    "rev_prior_m": 7421.0,
+    "product_m": 6978.0,
+    "product_prior_m": 7356.0,
+    "cos_m": 1395.0,
+    "cos_prior_m": 1223.0,
+    "pretax_m": 2432.0,
+    "pretax_prior_m": 3438.0,
+    "us_m": 4411.0,
+    "us_prior_m": 5157.0,
+    "intl_m": 1789.0,
+    "intl_prior_m": 1631.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1261.0
+   },
+   "sales_b": 7.042,
+   "sales_pct": -5.1,
+   "us_pct": -14.5,
+   "intl_pct": 9.7,
+   "geo_note": "U.S. antiviral product sales $4,411.0M -14.5%, Europe and other international $1,789.0M +9.7% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 80.01,
+   "gross_margin_bp": -336.6,
+   "pretax_margin": 34.54,
+   "pretax_margin_bp": -1179.2,
+   "eps_q": 1.42,
+   "eps_q_prior": 2.05,
+   "diluted_shares_m": 1261.0,
+   "lc_pct": -5.1,
+   "lc_stated": false,
+   "lc_note": "total revenues -5.1% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.73 a share in the quarter; 'During the third quarter of 2022, Gilead repaid $1.0 billion of debt, made a cash payment of $414 million to acquire MiroBio, paid dividends of $928 million and repurchased $180 million of common stock.'",
+   "next_print": "Q4 2022 print (early February)",
+   "eps_note": "GAAP diluted EPS $1.42 against $2.05; the company's non-GAAP $1.90 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $64.0M against $65.0M a year earlier, in total revenues as published; acquired in-process research and development $448.0M against $65.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-03",
+   "source": "GD97",
+   "release": "Feb 3",
+   "release_time": "8-K accepted 2023-02-02 16:03 ET, after the close; public before the open of 2023-02-03",
+   "period_end": "2022-12-31",
+   "raw": {
+    "rev_m": 7389.0,
+    "rev_prior_m": 7244.0,
+    "product_m": 7333.0,
+    "product_prior_m": 7160.0,
+    "cos_m": 1396.0,
+    "cos_prior_m": 2627.0,
+    "pretax_m": 2031.0,
+    "pretax_prior_m": 759.0,
+    "us_m": 4693.0,
+    "us_prior_m": 4904.0,
+    "intl_m": 1772.0,
+    "intl_prior_m": 1649.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1264.0
+   },
+   "sales_b": 7.389,
+   "sales_pct": 2.0,
+   "us_pct": -4.3,
+   "intl_pct": 7.5,
+   "geo_note": "U.S. antiviral product sales $4,693.0M -4.3%, Europe and other international $1,772.0M +7.5% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 80.96,
+   "gross_margin_bp": 1765.3,
+   "pretax_margin": 27.49,
+   "pretax_margin_bp": 1700.9,
+   "eps_q": 1.3,
+   "eps_q_prior": 0.3,
+   "diluted_shares_m": 1264.0,
+   "lc_pct": 2.0,
+   "lc_stated": false,
+   "lc_note": "total revenues +2.0% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.73 a share in the quarter; 'During the fourth quarter 2022, Gilead paid cash dividends of $916 million and utilized $791 million to repurchase common stock.'",
+   "next_print": "Q1 2023 print (late April)",
+   "eps_note": "GAAP diluted EPS $1.30 against $0.30; the company's non-GAAP $1.67 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $56.0M against $84.0M a year earlier, in total revenues as published; acquired in-process research and development $158.0M against $669.0M, in the pre-tax margin as published; the release prints whole millions",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_gaap": 3.64,
+    "eps_normalized": 3.64,
+    "revenue_usd_b": 27.281,
+    "diluted_shares_m": 1262.0,
+    "pretax_margin": 21.31,
+    "pretax_margin_note": "FY22 income before taxes $5,814.0M / total revenues $27,281.0M (Q4 2022 release)",
+    "gross_margin": 79.03,
+    "sales_growth": -0.1,
+    "us_pct": -5.9,
+    "intl_pct": 3.1,
+    "geo_basis": "antiviral product sales",
+    "tax_rate": 0.2147,
+    "tax_note": "FY22 provision $1,248.0M / pre-tax $5,814.0M",
+    "one_off_test": {
+     "net_income_m": 4592.0,
+     "items_m": [
+      [
+       "research impairments",
+       2057.0
+      ],
+      [
+       "other acquisition costs",
+       -12.0
+      ],
+      [
+       "other items",
+       106.0
+      ],
+      [
+       "equity losses",
+       630.0
+      ],
+      [
+       "discrete tax charges",
+       175.0
+      ],
+      [
+       "acquired research before tax",
+       944.0
+      ],
+      [
+       "a collaboration's termination before tax",
+       406.0
+      ]
+     ],
+     "charges_m": 4318.0,
+     "benefits_m": 12.0,
+     "net_m": 4306.0,
+     "distorted": false,
+     "eps_ratio": 0.516,
+     "words": "research impairments $2,057M, other acquisition costs $(12M), other items $106M, equity losses $630M, discrete tax charges $175M, acquired research before tax $944M, a collaboration's termination before tax $406M"
+    },
+    "normalization_note": "FY22 $3.64 GAAP diluted EPS from the Q4 2022 release (the company's non-GAAP $7.26 also removes amortization, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-28",
+   "source": "GD98",
+   "release": "Apr 28",
+   "release_time": "8-K accepted 2023-04-27 16:05 ET, after the close; public before the open of 2023-04-28",
+   "period_end": "2023-03-31",
+   "raw": {
+    "rev_m": 6352.0,
+    "rev_prior_m": 6590.0,
+    "product_m": 6306.0,
+    "product_prior_m": 6534.0,
+    "cos_m": 1401.0,
+    "cos_prior_m": 1424.0,
+    "pretax_m": 1300.0,
+    "pretax_prior_m": -152.0,
+    "us_m": 3934.0,
+    "us_prior_m": 3942.0,
+    "intl_m": 1502.0,
+    "intl_prior_m": 1935.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1261.0
+   },
+   "sales_b": 6.352,
+   "sales_pct": -3.6,
+   "us_pct": -0.2,
+   "intl_pct": -22.4,
+   "geo_note": "U.S. antiviral product sales $3,934.0M -0.2%, Europe and other international $1,502.0M -22.4% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 77.78,
+   "gross_margin_bp": -42.3,
+   "pretax_margin": 20.47,
+   "pretax_margin_bp": 2277.3,
+   "eps_q": 0.8,
+   "eps_q_prior": 0.02,
+   "diluted_shares_m": 1261.0,
+   "lc_pct": -3.6,
+   "lc_stated": false,
+   "lc_note": "total revenues -3.6% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.75 a share in the quarter; 'During the first quarter of 2023, Gilead paid dividends of $969 million and repurchased $400 million of common stock.'",
+   "next_print": "Q2 2023 print (early August)",
+   "eps_note": "GAAP diluted EPS $0.80 against $0.02; the company's non-GAAP $1.37 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $46.0M against $56.0M a year earlier, in total revenues as published; acquired in-process research and development $481.0M against $8.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-08-04",
+   "source": "GD99",
+   "release": "Aug 4",
+   "release_time": "8-K accepted 2023-08-03 16:07 ET, after the close; public before the open of 2023-08-04",
+   "period_end": "2023-06-30",
+   "raw": {
+    "rev_m": 6599.0,
+    "rev_prior_m": 6260.0,
+    "product_m": 6564.0,
+    "product_prior_m": 6138.0,
+    "cos_m": 1442.0,
+    "cos_prior_m": 1442.0,
+    "pretax_m": 1588.0,
+    "pretax_prior_m": 1503.0,
+    "us_m": 4231.0,
+    "us_prior_m": 3787.0,
+    "intl_m": 1361.0,
+    "intl_prior_m": 1567.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1258.0
+   },
+   "sales_b": 6.599,
+   "sales_pct": 5.4,
+   "us_pct": 11.7,
+   "intl_pct": -13.1,
+   "geo_note": "U.S. antiviral product sales $4,231.0M +11.7%, Europe and other international $1,361.0M -13.1% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 78.03,
+   "gross_margin_bp": 152.5,
+   "pretax_margin": 24.06,
+   "pretax_margin_bp": 5.5,
+   "eps_q": 0.83,
+   "eps_q_prior": 0.91,
+   "diluted_shares_m": 1258.0,
+   "lc_pct": 5.4,
+   "lc_stated": false,
+   "lc_note": "total revenues +5.4% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.75 a share in the quarter; 'During the second quarter of 2023, Gilead paid dividends of $944 million and repurchased $150 million of common stock.'",
+   "next_print": "Q3 2023 print (late October)",
+   "eps_note": "GAAP diluted EPS $0.83 against $0.91; the company's non-GAAP $1.34 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $35.0M against $122.0M a year earlier, in total revenues as published; acquired in-process research and development $236.0M against $330.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-08",
+   "source": "GD100",
+   "release": "Nov 8",
+   "release_time": "8-K accepted 2023-11-07 16:03 ET, after the close; public before the open of 2023-11-08",
+   "period_end": "2023-09-30",
+   "raw": {
+    "rev_m": 7051.0,
+    "rev_prior_m": 7042.0,
+    "product_m": 6994.0,
+    "product_prior_m": 6978.0,
+    "cos_m": 1565.0,
+    "cos_prior_m": 1395.0,
+    "pretax_m": 2318.0,
+    "pretax_prior_m": 2432.0,
+    "us_m": 4441.0,
+    "us_prior_m": 4411.0,
+    "intl_m": 1569.0,
+    "intl_prior_m": 1789.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1257.0
+   },
+   "sales_b": 7.051,
+   "sales_pct": 0.1,
+   "us_pct": 0.7,
+   "intl_pct": -12.3,
+   "geo_note": "U.S. antiviral product sales $4,441.0M +0.7%, Europe and other international $1,569.0M -12.3% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 77.62,
+   "gross_margin_bp": -238.5,
+   "pretax_margin": 32.87,
+   "pretax_margin_bp": -166.1,
+   "eps_q": 1.73,
+   "eps_q_prior": 1.42,
+   "diluted_shares_m": 1257.0,
+   "lc_pct": 0.1,
+   "lc_stated": false,
+   "lc_note": "total revenues +0.1% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.75 a share in the quarter; 'During the third quarter of 2023, Gilead repaid $2.3 billion of debt, paid dividends of $953 million and repurchased $300 million of common stock.'",
+   "next_print": "Q4 2023 print (early February)",
+   "eps_note": "GAAP diluted EPS $1.73 against $1.42; the company's non-GAAP $2.29 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $56.0M against $64.0M a year earlier, in total revenues as published; acquired in-process research and development $91.0M against $448.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-07",
+   "source": "GD101",
+   "release": "Feb 7",
+   "release_time": "8-K accepted 2024-02-06 16:04 ET, after the close; public before the open of 2024-02-07",
+   "period_end": "2023-12-31",
+   "raw": {
+    "rev_m": 7115.0,
+    "rev_prior_m": 7389.0,
+    "product_m": 7070.0,
+    "product_prior_m": 7333.0,
+    "cos_m": 2090.0,
+    "cos_prior_m": 1396.0,
+    "pretax_m": 1653.0,
+    "pretax_prior_m": 2031.0,
+    "us_m": 4633.0,
+    "us_prior_m": 4693.0,
+    "intl_m": 1471.0,
+    "intl_prior_m": 1772.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1256.0
+   },
+   "sales_b": 7.115,
+   "sales_pct": -3.7,
+   "us_pct": -1.3,
+   "intl_pct": -17.0,
+   "geo_note": "U.S. antiviral product sales $4,633.0M -1.3%, Europe and other international $1,471.0M -17.0% (HIV, hepatitis C, hepatitis B/D and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 70.44,
+   "gross_margin_bp": -1052.4,
+   "pretax_margin": 23.23,
+   "pretax_margin_bp": -425.4,
+   "eps_q": 1.14,
+   "eps_q_prior": 1.3,
+   "diluted_shares_m": 1256.0,
+   "lc_pct": -3.7,
+   "lc_stated": false,
+   "lc_note": "total revenues -3.7% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.75 a share in the quarter; 'During the fourth quarter 2023, Gilead paid cash dividends of $943 million and utilized $150 million to repurchase common stock.'",
+   "next_print": "Q1 2024 print (late April)",
+   "eps_note": "GAAP diluted EPS $1.14 against $1.30; the company's non-GAAP $1.72 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $45.0M against $56.0M a year earlier, in total revenues as published; acquired in-process research and development $347.0M against $158.0M, in the pre-tax margin as published; the release prints whole millions",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_gaap": 4.5,
+    "eps_normalized": 4.5,
+    "revenue_usd_b": 27.116,
+    "diluted_shares_m": 1258.0,
+    "pretax_margin": 25.3,
+    "pretax_margin_note": "FY23 income before taxes $6,859.0M / total revenues $27,116.0M (Q4 2023 release)",
+    "gross_margin": 75.87,
+    "sales_growth": -0.6,
+    "us_pct": 2.4,
+    "intl_pct": -16.4,
+    "geo_basis": "antiviral product sales",
+    "tax_rate": 0.1818,
+    "tax_note": "FY23 provision $1,247.0M / pre-tax $6,859.0M",
+    "one_off_test": {
+     "net_income_m": 5665.0,
+     "items_m": [
+      [
+       "restructuring",
+       431.0
+      ],
+      [
+       "research impairments",
+       35.0
+      ],
+      [
+       "other acquisition costs",
+       -29.0
+      ],
+      [
+       "equity losses",
+       180.0
+      ],
+      [
+       "discrete tax charges",
+       326.0
+      ],
+      [
+       "other items",
+       40.0
+      ],
+      [
+       "acquired research before tax",
+       1155.0
+      ],
+      [
+       "a litigation settlement before tax",
+       525.0
+      ]
+     ],
+     "charges_m": 2692.0,
+     "benefits_m": 29.0,
+     "net_m": 2663.0,
+     "distorted": false,
+     "eps_ratio": 0.68,
+     "words": "restructuring $431M, research impairments $35M, other acquisition costs $(29M), equity losses $180M, discrete tax charges $326M, other items $40M, acquired research before tax $1,155M, a litigation settlement before tax $525M"
+    },
+    "normalization_note": "FY23 $4.50 GAAP diluted EPS from the Q4 2023 release (the company's non-GAAP $6.72 also removes amortization, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-26",
+   "source": "GD102",
+   "release": "Apr 26",
+   "release_time": "8-K accepted 2024-04-25 16:04 ET, after the close; public before the open of 2024-04-26",
+   "period_end": "2024-03-31",
+   "raw": {
+    "rev_m": 6686.0,
+    "rev_prior_m": 6352.0,
+    "product_m": 6647.0,
+    "product_prior_m": 6306.0,
+    "cos_m": 1552.0,
+    "cos_prior_m": 1401.0,
+    "pretax_m": -4486.0,
+    "pretax_prior_m": 1300.0,
+    "us_m": 4105.0,
+    "us_prior_m": 3934.0,
+    "intl_m": 1529.0,
+    "intl_prior_m": 1503.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1247.0
+   },
+   "sales_b": 6.686,
+   "sales_pct": 5.3,
+   "us_pct": 4.3,
+   "intl_pct": 1.7,
+   "geo_note": "U.S. antiviral product sales $4,105.0M +4.3%, Europe and other international $1,529.0M +1.7% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 76.65,
+   "gross_margin_bp": -113.2,
+   "pretax_margin": -67.1,
+   "pretax_margin_bp": -8756.1,
+   "eps_q": -3.34,
+   "eps_q_prior": 0.8,
+   "diluted_shares_m": 1247.0,
+   "lc_pct": 5.3,
+   "lc_stated": false,
+   "lc_note": "total revenues +5.3% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.77 a share in the quarter; 'During the first quarter 2024, Gilead paid dividends of $990 million and repurchased $400 million of common stock.'",
+   "next_print": "Q2 2024 print (early August)",
+   "eps_note": "GAAP diluted EPS $(3.34) against $0.80; the company's non-GAAP $(1.32) is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $39.0M against $46.0M a year earlier, in total revenues as published; acquired in-process research and development $4,131.0M against $481.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-09",
+   "source": "GD103",
+   "release": "Aug 9",
+   "release_time": "8-K accepted 2024-08-08 16:06 ET, after the close; public before the open of 2024-08-09",
+   "period_end": "2024-06-30",
+   "raw": {
+    "rev_m": 6954.0,
+    "rev_prior_m": 6599.0,
+    "product_m": 6912.0,
+    "product_prior_m": 6564.0,
+    "cos_m": 1544.0,
+    "cos_prior_m": 1442.0,
+    "pretax_m": 2053.0,
+    "pretax_prior_m": 1588.0,
+    "us_m": 4328.0,
+    "us_prior_m": 4231.0,
+    "intl_m": 1463.0,
+    "intl_prior_m": 1362.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1251.0
+   },
+   "sales_b": 6.954,
+   "sales_pct": 5.4,
+   "us_pct": 2.3,
+   "intl_pct": 7.4,
+   "geo_note": "U.S. antiviral product sales $4,328.0M +2.3%, Europe and other international $1,463.0M +7.4% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up)",
+   "gross_margin": 77.66,
+   "gross_margin_bp": -37.0,
+   "pretax_margin": 29.52,
+   "pretax_margin_bp": 545.8,
+   "eps_q": 1.29,
+   "eps_q_prior": 0.83,
+   "diluted_shares_m": 1251.0,
+   "lc_pct": 5.4,
+   "lc_stated": false,
+   "lc_note": "total revenues +5.4% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.77 a share in the quarter; 'During the second quarter 2024, Gilead paid dividends of $972 million and repurchased $100 million of common stock.'",
+   "next_print": "Q3 2024 print (early November)",
+   "eps_note": "GAAP diluted EPS $1.29 against $0.83; the company's non-GAAP $2.01 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $41.0M against $35.0M a year earlier, in total revenues as published; acquired in-process research and development $38.0M against $236.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-11-07",
+   "source": "GD104",
+   "release": "Nov 7",
+   "release_time": "8-K accepted 2024-11-06 16:09 ET, after the close; public before the open of 2024-11-07",
+   "period_end": "2024-09-30",
+   "raw": {
+    "rev_m": 7545.0,
+    "rev_prior_m": 7051.0,
+    "product_m": 7515.0,
+    "product_prior_m": 6994.0,
+    "cos_m": 1574.0,
+    "cos_prior_m": 1565.0,
+    "pretax_m": 956.0,
+    "pretax_prior_m": 2318.0,
+    "us_m": 4947.0,
+    "us_prior_m": 4441.0,
+    "intl_m": 1551.0,
+    "intl_prior_m": 1568.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1254.0
+   },
+   "sales_b": 7.545,
+   "sales_pct": 7.0,
+   "us_pct": 11.4,
+   "intl_pct": -1.1,
+   "geo_note": "U.S. antiviral product sales $4,947.0M +11.4%, Europe and other international $1,551.0M -1.1% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up; the liver line holds some Livdelzi, no antiviral, which the release does not state apart)",
+   "gross_margin": 79.06,
+   "gross_margin_bp": 143.2,
+   "pretax_margin": 12.67,
+   "pretax_margin_bp": -2020.4,
+   "eps_q": 1.0,
+   "eps_q_prior": 1.73,
+   "diluted_shares_m": 1254.0,
+   "lc_pct": 7.0,
+   "lc_stated": false,
+   "lc_note": "total revenues +7.0% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.77 a share in the quarter; 'During the third quarter 2024 Gilead paid dividends of $983 million and repurchased $300 million of common stock.'",
+   "next_print": "Q4 2024 print (early February)",
+   "eps_note": "GAAP diluted EPS $1.00 against $1.73; the company's non-GAAP $2.02 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $30.0M against $56.0M a year earlier, in total revenues as published; acquired in-process research and development $505.0M against $91.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-12",
+   "source": "GD105",
+   "release": "Feb 12",
+   "release_time": "8-K accepted 2025-02-11 16:04 ET, after the close; public before the open of 2025-02-12",
+   "period_end": "2024-12-31",
+   "raw": {
+    "rev_m": 7569.0,
+    "rev_prior_m": 7115.0,
+    "product_m": 7536.0,
+    "product_prior_m": 7070.0,
+    "cos_m": 1581.0,
+    "cos_prior_m": 2090.0,
+    "pretax_m": 2168.0,
+    "pretax_prior_m": 1653.0,
+    "us_m": 5031.0,
+    "us_prior_m": 4633.0,
+    "intl_m": 1478.0,
+    "intl_prior_m": 1471.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1259.0
+   },
+   "sales_b": 7.569,
+   "sales_pct": 6.4,
+   "us_pct": 8.6,
+   "intl_pct": 0.5,
+   "geo_note": "U.S. antiviral product sales $5,031.0M +8.6%, Europe and other international $1,478.0M +0.5% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up; the liver line holds some Livdelzi, no antiviral, which the release does not state apart)",
+   "gross_margin": 79.02,
+   "gross_margin_bp": 858.2,
+   "pretax_margin": 28.64,
+   "pretax_margin_bp": 541.1,
+   "eps_q": 1.42,
+   "eps_q_prior": 1.14,
+   "diluted_shares_m": 1259.0,
+   "lc_pct": 6.4,
+   "lc_stated": false,
+   "lc_note": "total revenues +6.4% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.77 a share in the quarter; 'During the fourth quarter 2024, Gilead issued senior unsecured notes in an aggregate principal amount of $3.5 billion, paid cash dividends of $973 million and utilized $350 million to repurchase common stock.'",
+   "next_print": "Q1 2025 print (late April)",
+   "eps_note": "GAAP diluted EPS $1.42 against $1.14; the company's non-GAAP $1.90 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $33.0M against $45.0M a year earlier, in total revenues as published; acquired in-process research and development $-11.0M against $347.0M, in the pre-tax margin as published; the release prints whole millions",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_gaap": 0.38,
+    "eps_normalized": 0.38,
+    "revenue_usd_b": 28.754,
+    "diluted_shares_m": 1255.0,
+    "pretax_margin": 2.4,
+    "pretax_margin_note": "FY24 income before taxes $690.0M / total revenues $28,754.0M (Q4 2024 release)",
+    "gross_margin": 78.15,
+    "sales_growth": 6.0,
+    "us_pct": 6.8,
+    "intl_pct": 2.0,
+    "geo_basis": "antiviral product sales",
+    "tax_rate": 0.3058,
+    "tax_note": "FY24 provision $211.0M / pre-tax $690.0M",
+    "one_off_test": {
+     "net_income_m": 480.0,
+     "items_m": [
+      [
+       "research impairments",
+       3129.0
+      ],
+      [
+       "restructuring",
+       151.0
+      ],
+      [
+       "other acquisition costs",
+       134.0
+      ],
+      [
+       "equity losses",
+       313.0
+      ],
+      [
+       "a discrete tax benefit",
+       -243.0
+      ],
+      [
+       "acquired research before tax",
+       4663.0
+      ]
+     ],
+     "charges_m": 8390.0,
+     "benefits_m": 243.0,
+     "net_m": 8147.0,
+     "distorted": true,
+     "eps_ratio": 0.056,
+     "words": "research impairments $3,129M, restructuring $151M, other acquisition costs $134M, equity losses $313M, a discrete tax benefit $(243M), acquired research before tax $4,663M"
+    },
+    "normalization_note": "FY24 is excluded",
+    "excluded": "GAAP $0.38; the Q4 2024 release lists one-off items of $8,390M (research impairments $3,129M, restructuring $151M, other acquisition costs $134M, equity losses $313M, a discrete tax benefit $(243M), acquired research before tax $4,663M) against $480M of net income, and its non-GAAP $4.62 also removes recurring amortization and keeps the acquired research, so no published figure excludes only them: a distorted year, excluded with its own days (method r2)"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-25",
+   "source": "GD106",
+   "release": "Apr 25",
+   "release_time": "8-K accepted 2025-04-24 16:03 ET, after the close; public before the open of 2025-04-25",
+   "period_end": "2025-03-31",
+   "raw": {
+    "rev_m": 6667.0,
+    "rev_prior_m": 6686.0,
+    "product_m": 6613.0,
+    "product_prior_m": 6647.0,
+    "cos_m": 1540.0,
+    "cos_prior_m": 1552.0,
+    "pretax_m": 1649.0,
+    "pretax_prior_m": -4486.0,
+    "us_m": 4198.0,
+    "us_prior_m": 4105.0,
+    "intl_m": 1451.0,
+    "intl_prior_m": 1529.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1259.0
+   },
+   "sales_b": 6.667,
+   "sales_pct": -0.3,
+   "us_pct": 2.3,
+   "intl_pct": -5.1,
+   "geo_note": "U.S. antiviral product sales $4,198.0M +2.3%, Europe and other international $1,451.0M -5.1% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up; the liver line holds some Livdelzi, no antiviral, which the release does not state apart)",
+   "gross_margin": 76.71,
+   "gross_margin_bp": 6.1,
+   "pretax_margin": 24.73,
+   "pretax_margin_bp": 9182.9,
+   "eps_q": 1.04,
+   "eps_q_prior": -3.34,
+   "diluted_shares_m": 1259.0,
+   "lc_pct": -0.3,
+   "lc_stated": false,
+   "lc_note": "total revenues -0.3% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.79 a share in the quarter; 'During the first quarter 2025, Gilead paid dividends of $1.0 billion and repurchased $730 million of common stock.'",
+   "next_print": "Q2 2025 print (early August)",
+   "eps_note": "GAAP diluted EPS $1.04 against $(3.34); the company's non-GAAP $1.81 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $54.0M against $39.0M a year earlier, in total revenues as published; acquired in-process research and development $253.0M against $4,131.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-08-08",
+   "source": "GD107",
+   "release": "Aug 8",
+   "release_time": "8-K accepted 2025-08-07 16:26 ET, after the close; public before the open of 2025-08-08",
+   "period_end": "2025-06-30",
+   "raw": {
+    "rev_m": 7082.0,
+    "rev_prior_m": 6954.0,
+    "product_m": 7054.0,
+    "product_prior_m": 6912.0,
+    "cos_m": 1501.0,
+    "cos_prior_m": 1544.0,
+    "pretax_m": 2429.0,
+    "pretax_prior_m": 2053.0,
+    "us_m": 4560.0,
+    "us_prior_m": 4328.0,
+    "intl_m": 1442.0,
+    "intl_prior_m": 1463.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1255.0
+   },
+   "sales_b": 7.082,
+   "sales_pct": 1.8,
+   "us_pct": 5.4,
+   "intl_pct": -1.4,
+   "geo_note": "U.S. antiviral product sales $4,560.0M +5.4%, Europe and other international $1,442.0M -1.4% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up; the liver line holds some Livdelzi, no antiviral, which the release does not state apart)",
+   "gross_margin": 78.72,
+   "gross_margin_bp": 105.9,
+   "pretax_margin": 34.3,
+   "pretax_margin_bp": 477.6,
+   "eps_q": 1.56,
+   "eps_q_prior": 1.29,
+   "diluted_shares_m": 1255.0,
+   "lc_pct": 1.8,
+   "lc_stated": false,
+   "lc_note": "total revenues +1.8% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.79 a share in the quarter; 'During the second quarter 2025, Gilead paid dividends of $994 million and repurchased $527 million of common stock.'",
+   "next_print": "Q3 2025 print (early November)",
+   "eps_note": "GAAP diluted EPS $1.56 against $1.29; the company's non-GAAP $2.01 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $27.0M against $41.0M a year earlier, in total revenues as published; acquired in-process research and development $61.0M against $38.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-31",
+   "source": "GD108",
+   "release": "Oct 31",
+   "release_time": "8-K accepted 2025-10-30 16:04 ET, after the close; public before the open of 2025-10-31",
+   "period_end": "2025-09-30",
+   "raw": {
+    "rev_m": 7769.0,
+    "rev_prior_m": 7545.0,
+    "product_m": 7345.0,
+    "product_prior_m": 7515.0,
+    "cos_m": 1569.0,
+    "cos_prior_m": 1574.0,
+    "pretax_m": 3641.0,
+    "pretax_prior_m": 956.0,
+    "us_m": 4853.0,
+    "us_prior_m": 4947.0,
+    "intl_m": 1519.0,
+    "intl_prior_m": 1551.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1254.0
+   },
+   "sales_b": 7.769,
+   "sales_pct": 3.0,
+   "us_pct": -1.9,
+   "intl_pct": -2.1,
+   "geo_note": "U.S. antiviral product sales $4,853.0M -1.9%, Europe and other international $1,519.0M -2.1% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up; the liver line holds some Livdelzi, no antiviral, which the release does not state apart)",
+   "gross_margin": 78.64,
+   "gross_margin_bp": -41.7,
+   "pretax_margin": 46.87,
+   "pretax_margin_bp": 3419.5,
+   "eps_q": 2.43,
+   "eps_q_prior": 1.0,
+   "diluted_shares_m": 1254.0,
+   "lc_pct": 3.0,
+   "lc_stated": false,
+   "lc_note": "total revenues +3.0% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.79 a share in the quarter; 'During the third quarter 2025, Gilead paid dividends of $1.0 billion and repurchased $435 million of common stock.'",
+   "next_print": "Q4 2025 print (mid-February)",
+   "eps_note": "GAAP diluted EPS $2.43 against $1.00; the company's non-GAAP $2.47 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $424.0M against $30.0M a year earlier, in total revenues as published; acquired in-process research and development $170.0M against $505.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-11",
+   "source": "GD109",
+   "release": "Feb 11",
+   "release_time": "8-K accepted 2026-02-10 16:02 ET, after the close; public before the open of 2026-02-11",
+   "period_end": "2025-12-31",
+   "raw": {
+    "rev_m": 7925.0,
+    "rev_prior_m": 7569.0,
+    "product_m": 7903.0,
+    "product_prior_m": 7536.0,
+    "cos_m": 1623.0,
+    "cos_prior_m": 1581.0,
+    "pretax_m": 2078.0,
+    "pretax_prior_m": 2168.0,
+    "us_m": 5382.0,
+    "us_prior_m": 5031.0,
+    "intl_m": 1474.0,
+    "intl_prior_m": 1478.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1253.0
+   },
+   "sales_b": 7.925,
+   "sales_pct": 4.7,
+   "us_pct": 7.0,
+   "intl_pct": -0.3,
+   "geo_note": "U.S. antiviral product sales $5,382.0M +7.0%, Europe and other international $1,474.0M -0.3% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up; the liver line holds some Livdelzi, no antiviral, which the release does not state apart)",
+   "gross_margin": 79.46,
+   "gross_margin_bp": 44.3,
+   "pretax_margin": 26.22,
+   "pretax_margin_bp": -242.2,
+   "eps_q": 1.74,
+   "eps_q_prior": 1.42,
+   "diluted_shares_m": 1253.0,
+   "lc_pct": 4.7,
+   "lc_stated": false,
+   "lc_note": "total revenues +4.7% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.79 a share in the quarter; 'During the fourth quarter 2025, Gilead paid dividends of $1.0 billion and repurchased $230 million of common stock.'",
+   "next_print": "Q1 2026 print (late April)",
+   "eps_note": "GAAP diluted EPS $1.74 against $1.42; the company's non-GAAP $1.86 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $22.0M against $33.0M a year earlier, in total revenues as published; acquired in-process research and development $539.0M against $-11.0M, in the pre-tax margin as published; the release prints whole millions",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_gaap": 6.78,
+    "eps_normalized": 6.78,
+    "revenue_usd_b": 29.443,
+    "diluted_shares_m": 1255.0,
+    "pretax_margin": 33.27,
+    "pretax_margin_note": "FY25 income before taxes $9,796.0M / total revenues $29,443.0M (Q4 2025 release)",
+    "gross_margin": 78.44,
+    "sales_growth": 2.4,
+    "us_pct": 3.2,
+    "intl_pct": -2.2,
+    "geo_basis": "antiviral product sales",
+    "tax_rate": 0.1313,
+    "tax_note": "FY25 provision $1,286.0M / pre-tax $9,796.0M",
+    "one_off_test": {
+     "net_income_m": 8510.0,
+     "items_m": [
+      [
+       "research impairments",
+       453.0
+      ],
+      [
+       "restructuring",
+       113.0
+      ],
+      [
+       "other acquisition costs",
+       43.0
+      ],
+      [
+       "other items",
+       63.0
+      ],
+      [
+       "equity gains",
+       -431.0
+      ],
+      [
+       "a discrete tax benefit",
+       -353.0
+      ],
+      [
+       "acquired research before tax",
+       1024.0
+      ],
+      [
+       "a sale of intellectual property before tax",
+       -383.0
+      ]
+     ],
+     "charges_m": 1696.0,
+     "benefits_m": 1167.0,
+     "net_m": 529.0,
+     "distorted": false,
+     "eps_ratio": 0.941,
+     "words": "research impairments $453M, restructuring $113M, other acquisition costs $43M, other items $63M, equity gains $(431M), a discrete tax benefit $(353M), acquired research before tax $1,024M, a sale of intellectual property before tax $(383M)"
+    },
+    "normalization_note": "FY25 $6.78 GAAP diluted EPS from the Q4 2025 release (the company's non-GAAP $8.15 also removes amortization, which recurs: shown only)"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-08",
+   "source": "GD110",
+   "release": "May 8",
+   "release_time": "8-K accepted 2026-05-07 16:03 ET, after the close; public before the open of 2026-05-08",
+   "period_end": "2026-03-31",
+   "raw": {
+    "rev_m": 6960.0,
+    "rev_prior_m": 6667.0,
+    "product_m": 6946.0,
+    "product_prior_m": 6613.0,
+    "cos_m": 1445.0,
+    "cos_prior_m": 1540.0,
+    "pretax_m": 2580.0,
+    "pretax_prior_m": 1649.0,
+    "us_m": 4363.0,
+    "us_prior_m": 4158.0,
+    "intl_m": 1445.0,
+    "intl_prior_m": 1451.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1254.0
+   },
+   "sales_b": 6.96,
+   "sales_pct": 4.4,
+   "us_pct": 4.9,
+   "intl_pct": -0.4,
+   "geo_note": "U.S. antiviral product sales $4,363.0M +4.9%, Europe and other international $1,445.0M -0.4% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up, without Livdelzi, no antiviral, which has its own line)",
+   "gross_margin": 79.2,
+   "gross_margin_bp": 248.4,
+   "pretax_margin": 37.07,
+   "pretax_margin_bp": 1233.5,
+   "eps_q": 1.61,
+   "eps_q_prior": 1.04,
+   "diluted_shares_m": 1254.0,
+   "lc_pct": 4.4,
+   "lc_stated": false,
+   "lc_note": "total revenues +4.4% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.82 a share in the quarter; 'The decrease was primarily driven by $2.8 billion of debt repayments, $1.0 billion of dividend payments and $419 million of common stock repurchases, partially offset by $2.5 billion of operating cash flow.'",
+   "next_print": "Q2 2026 print (early August)",
+   "eps_note": "GAAP diluted EPS $1.61 against $1.04; the company's non-GAAP $2.03 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $14.0M against $54.0M a year earlier, in total revenues as published; acquired in-process research and development $107.0M against $253.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-08-05",
+   "source": "GD111",
+   "release": "Aug 5",
+   "release_time": "8-K accepted 2026-08-04 16:03 ET, after the close; public before the open of 2026-08-05",
+   "period_end": "2026-06-30",
+   "raw": {
+    "rev_m": 7803.0,
+    "rev_prior_m": 7082.0,
+    "product_m": 7627.0,
+    "product_prior_m": 7054.0,
+    "cos_m": 1579.0,
+    "cos_prior_m": 1501.0,
+    "pretax_m": -10254.0,
+    "pretax_prior_m": 2429.0,
+    "us_m": 4959.0,
+    "us_prior_m": 4486.0,
+    "intl_m": 1466.0,
+    "intl_prior_m": 1438.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1243.0
+   },
+   "sales_b": 7.803,
+   "sales_pct": 10.2,
+   "us_pct": 10.5,
+   "intl_pct": 1.9,
+   "geo_note": "U.S. antiviral product sales $4,959.0M +10.5%, Europe and other international $1,466.0M +1.9% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up, without Livdelzi, no antiviral, which has its own line)",
+   "gross_margin": 79.3,
+   "gross_margin_bp": 57.6,
+   "pretax_margin": -131.41,
+   "pretax_margin_bp": -16570.9,
+   "eps_q": -8.45,
+   "eps_q_prior": 1.56,
+   "diluted_shares_m": 1243.0,
+   "lc_pct": 10.2,
+   "lc_stated": false,
+   "lc_note": "total revenues +10.2% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.82 a share in the quarter; 'During the second quarter 2026, Gilead paid dividends of $1.0 billion and repurchased $355 million of common stock.'",
+   "next_print": "Q3 2026 print (late October)",
+   "eps_note": "GAAP diluted EPS $(8.45) against $1.56; the company's non-GAAP $(6.75) is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $176.0M against $27.0M a year earlier, in total revenues as published; acquired in-process research and development $11,183.0M against $61.0M, in the pre-tax margin as published; the release prints whole millions"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-30",
+   "source": "GD112",
+   "release": "Oct 30",
+   "release_time": "8-K accepted 2026-10-29 16:03 ET, after the close; public before the open of 2026-10-30",
+   "period_end": "2026-09-30",
+   "raw": {
+    "rev_m": 8300.0,
+    "rev_prior_m": 7769.0,
+    "product_m": 8289.0,
+    "product_prior_m": 7345.0,
+    "cos_m": 1571.0,
+    "cos_prior_m": 1569.0,
+    "pretax_m": 3063.0,
+    "pretax_prior_m": 3641.0,
+    "us_m": 5672.0,
+    "us_prior_m": 4760.0,
+    "intl_m": 1388.0,
+    "intl_prior_m": 1508.0,
+    "fx_m": null,
+    "fx_on": null,
+    "diluted_shares_m": 1251.0
+   },
+   "sales_b": 8.3,
+   "sales_pct": 6.8,
+   "us_pct": 19.2,
+   "intl_pct": -8.0,
+   "geo_note": "U.S. antiviral product sales $5,672.0M +19.2%, Europe and other international $1,388.0M -8.0% (HIV, liver disease and COVID-19 products of the release's product sales summary, added up, without Livdelzi, no antiviral, which has its own line)",
+   "gross_margin": 81.05,
+   "gross_margin_bp": 240.9,
+   "pretax_margin": 36.9,
+   "pretax_margin_bp": -996.2,
+   "eps_q": 1.94,
+   "eps_q_prior": 2.43,
+   "diluted_shares_m": 1251.0,
+   "lc_pct": 6.8,
+   "lc_stated": false,
+   "lc_note": "total revenues +6.8% as reported (the release states no currency effect)",
+   "cash_return_text": "cash dividends declared $0.82 a share in the quarter; 'During the third quarter 2026, Gilead paid dividends of $1.0 billion and repurchased $370 million of common stock.'",
+   "next_print": "Q4 2026 print (mid-February)",
+   "eps_note": "GAAP diluted EPS $1.94 against $2.43; the company's non-GAAP $2.55 is shown only (it removes the amortization of purchased intangibles, which recurs)",
+   "note": "royalty, contract and other revenues $11.0M against $424.0M a year earlier, in total revenues as published; acquired in-process research and development $18.0M against $170.0M, in the pre-tax margin as published; the release prints whole millions"
   }
  ],
  "guides": [
@@ -7479,6 +10097,549 @@
    "one_offs_per_share_min": 1.5,
    "prior_source": "GD70",
    "prior_product_sales_m": 24355.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-02",
+   "source": "GD93",
+   "doc": "Q4 2021 release",
+   "product_sales_guide_m": [
+    23800.0,
+    24300.0
+   ],
+   "product_sales_quote": "Total product sales between $23.8 billion and $24.3 billion",
+   "gross_margin_words": "85% - 86%",
+   "prior_fy": 2021,
+   "eps_guide": [
+    4.7,
+    5.2
+   ],
+   "eps_quote": "GAAP projected diluted EPS $4.70 - $5.20",
+   "eps_adj": [
+    6.2,
+    6.7
+   ],
+   "eps_impact": "$1.50",
+   "excluded_per_share": 1.5,
+   "one_offs_per_share": 0.0,
+   "prior_source": "GD93",
+   "prior_product_sales_m": 27008.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-29",
+   "source": "GD94",
+   "doc": "Q1 2022 release",
+   "product_sales_guide_m": [
+    23800.0,
+    24300.0
+   ],
+   "product_sales_quote": "Total product sales between $23.8 billion and $24.3 billion",
+   "gross_margin_words": "85% - 86%",
+   "prior_fy": 2021,
+   "eps_guide": [
+    3.0,
+    3.5
+   ],
+   "eps_quote": "GAAP projected diluted EPS $3.00- $3.50",
+   "eps_adj": [
+    6.2,
+    6.7
+   ],
+   "eps_impact": "$3.20",
+   "excluded_per_share": 3.2,
+   "one_offs_per_share": 1.7,
+   "prior_source": "GD88",
+   "prior_product_sales_m": 27008.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-08-03",
+   "source": "GD95",
+   "doc": "Q2 2022 release",
+   "product_sales_guide_m": [
+    24500.0,
+    25000.0
+   ],
+   "product_sales_quote": "Total product sales between $24.5 billion and $25.0 billion",
+   "gross_margin_words": "85% - $86%",
+   "prior_fy": 2021,
+   "eps_guide": [
+    2.9,
+    3.3
+   ],
+   "eps_quote": "GAAP projected diluted EPS $2.90 - $3.30",
+   "eps_adj": [
+    6.35,
+    6.75
+   ],
+   "eps_impact": "$3.45",
+   "excluded_per_share": 3.45,
+   "one_offs_per_share": 2.22,
+   "prior_source": "GD88",
+   "prior_product_sales_m": 27008.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-28",
+   "source": "GD96",
+   "doc": "Q3 2022 release",
+   "product_sales_guide_m": [
+    25900.0,
+    26200.0
+   ],
+   "product_sales_quote": "Total product sales between $25.9 billion and $26.2 billion",
+   "gross_margin_words": "86% - 87%",
+   "prior_fy": 2021,
+   "eps_guide": [
+    3.35,
+    3.55
+   ],
+   "eps_quote": "GAAP projected diluted EPS $3.35 - $3.55",
+   "eps_adj": [
+    6.95,
+    7.15
+   ],
+   "eps_impact": "$3.60",
+   "excluded_per_share": 3.6,
+   "one_offs_per_share": 2.72,
+   "prior_source": "GD88",
+   "prior_product_sales_m": 27008.0
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-03",
+   "source": "GD97",
+   "doc": "Q4 2022 release",
+   "product_sales_guide_m": [
+    26000.0,
+    26500.0
+   ],
+   "product_sales_quote": "Total product sales between $26.0 billion and $26.5 billion",
+   "gross_margin_words": "86.0%",
+   "prior_fy": 2022,
+   "eps_guide": [
+    5.3,
+    5.7
+   ],
+   "eps_quote": "GAAP projected diluted EPS $5.30 - $5.70",
+   "eps_adj": [
+    6.6,
+    7.0
+   ],
+   "eps_impact": "$1.30",
+   "excluded_per_share": 1.3,
+   "one_offs_per_share": 0.0,
+   "prior_source": "GD97",
+   "prior_product_sales_m": 26982.0
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-28",
+   "source": "GD98",
+   "doc": "Q1 2023 release",
+   "product_sales_guide_m": [
+    26000.0,
+    26500.0
+   ],
+   "product_sales_quote": "Total product sales between $26.0 billion and $26.5 billion",
+   "gross_margin_words": "86.0%",
+   "prior_fy": 2022,
+   "eps_guide": [
+    4.75,
+    5.15
+   ],
+   "eps_quote": "GAAP projected diluted EPS $4.75 - $5.15",
+   "eps_adj": [
+    6.6,
+    7.0
+   ],
+   "eps_impact": "$1.85",
+   "excluded_per_share": 1.85,
+   "one_offs_per_share": 0.93,
+   "prior_source": "GD89",
+   "prior_product_sales_m": 26982.0
+  },
+  {
+   "fy": 2023,
+   "published": "2023-08-04",
+   "source": "GD99",
+   "doc": "Q2 2023 release",
+   "product_sales_guide_m": [
+    26300.0,
+    26700.0
+   ],
+   "product_sales_quote": "Total product sales between $26.3 billion and $26.7 billion",
+   "gross_margin_words": "86.0%",
+   "prior_fy": 2022,
+   "eps_guide": [
+    4.5,
+    4.85
+   ],
+   "eps_quote": "GAAP projected diluted EPS $4.50 - $4.85",
+   "eps_adj": [
+    6.45,
+    6.8
+   ],
+   "eps_impact": "$1.95",
+   "excluded_per_share": 1.95,
+   "one_offs_per_share": 1.22,
+   "prior_source": "GD89",
+   "prior_product_sales_m": 26982.0
+  },
+  {
+   "fy": 2023,
+   "published": "2023-11-08",
+   "source": "GD100",
+   "doc": "Q3 2023 release",
+   "product_sales_guide_m": [
+    26700.0,
+    26900.0
+   ],
+   "product_sales_quote": "Total product sales between $26.7 billion and $26.9 billion",
+   "gross_margin_words": "86.0%",
+   "prior_fy": 2022,
+   "eps_guide": [
+    4.55,
+    4.75
+   ],
+   "eps_quote": "GAAP projected diluted EPS $4.55 - $4.75",
+   "eps_adj": [
+    6.65,
+    6.85
+   ],
+   "eps_impact": "$2.10",
+   "excluded_per_share": 2.1,
+   "one_offs_per_share": 1.44,
+   "prior_source": "GD89",
+   "prior_product_sales_m": 26982.0
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-07",
+   "source": "GD101",
+   "doc": "Q4 2023 release",
+   "product_sales_guide_m": [
+    27100.0,
+    27500.0
+   ],
+   "product_sales_quote": "Total product sales between $27.1 billion and $27.5 billion",
+   "gross_margin_words": "85.0% - 86.0%",
+   "prior_fy": 2023,
+   "eps_guide": [
+    5.15,
+    5.55
+   ],
+   "eps_quote": "GAAP projected diluted EPS $5.15 - $5.55",
+   "eps_adj": [
+    6.85,
+    7.25
+   ],
+   "eps_impact": "$1.70",
+   "excluded_per_share": 1.7,
+   "one_offs_per_share": 0.0,
+   "prior_source": "GD101",
+   "prior_product_sales_m": 26934.0
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-26",
+   "source": "GD102",
+   "doc": "Q1 2024 release",
+   "product_sales_guide_m": [
+    27100.0,
+    27500.0
+   ],
+   "product_sales_quote": "Product sales 27,100 27,500",
+   "gross_margin_words": "85.0% - 86.0%",
+   "prior_fy": 2023,
+   "eps_guide": [
+    0.1,
+    0.5
+   ],
+   "eps_quote": "GAAP projected diluted EPS $0.10 - $0.50",
+   "eps_adj": [
+    3.45,
+    3.85
+   ],
+   "eps_impact": "$3.35",
+   "excluded_per_share": 3.35,
+   "one_offs_per_share": 4.96,
+   "distorted": "the range leaves in about $4.96 a share of one-off charges ($3.35 left out of the non-GAAP range less the $1.70 the year's first guide left out, and $3.31 before tax of acquired research booked so far), more than its $0.30 midpoint",
+   "prior_source": "GD90",
+   "prior_product_sales_m": 26934.0
+  },
+  {
+   "fy": 2024,
+   "published": "2024-08-09",
+   "source": "GD103",
+   "doc": "Q2 2024 release",
+   "product_sales_guide_m": [
+    27100.0,
+    27500.0
+   ],
+   "product_sales_quote": "Product sales 27,100 27,500",
+   "gross_margin_words": "85.0% - 86.0%",
+   "prior_fy": 2023,
+   "eps_guide": [
+    0.0,
+    0.3
+   ],
+   "eps_quote": "GAAP projected diluted EPS $0.00 - $0.30",
+   "eps_adj": [
+    3.6,
+    3.9
+   ],
+   "eps_impact": "$3.60",
+   "excluded_per_share": 3.6,
+   "one_offs_per_share": 5.24,
+   "distorted": "the range leaves in about $5.24 a share of one-off charges ($3.60 left out of the non-GAAP range less the $1.70 the year's first guide left out, and $3.34 before tax of acquired research booked so far), more than its $0.15 midpoint",
+   "prior_source": "GD90",
+   "prior_product_sales_m": 26934.0
+  },
+  {
+   "fy": 2024,
+   "published": "2024-11-07",
+   "source": "GD104",
+   "doc": "Q3 2024 release",
+   "product_sales_guide_m": [
+    27800.0,
+    28100.0
+   ],
+   "product_sales_quote": "Product sales 27,800 28,100",
+   "gross_margin_words": "86.0%",
+   "prior_fy": 2023,
+   "eps_guide": [
+    0.05,
+    0.25
+   ],
+   "eps_quote": "GAAP projected diluted EPS $0.05 - $0.25",
+   "eps_adj": [
+    4.25,
+    4.45
+   ],
+   "eps_impact": "$4.20",
+   "excluded_per_share": 4.2,
+   "one_offs_per_share": 6.25,
+   "distorted": "the range leaves in about $6.25 a share of one-off charges ($4.20 left out of the non-GAAP range less the $1.70 the year's first guide left out, and $3.75 before tax of acquired research booked so far), more than its $0.15 midpoint",
+   "prior_source": "GD90",
+   "prior_product_sales_m": 26934.0
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-12",
+   "source": "GD105",
+   "doc": "Q4 2024 release",
+   "product_sales_guide_m": [
+    28200.0,
+    28600.0
+   ],
+   "product_sales_quote": "Product sales 28,200 28,600",
+   "gross_margin_words": "85.0% - 86.0%",
+   "prior_fy": 2024,
+   "eps_guide": [
+    5.95,
+    6.35
+   ],
+   "eps_quote": "GAAP projected diluted EPS $5.95 - $6.35",
+   "eps_adj": [
+    7.7,
+    8.1
+   ],
+   "eps_impact": "$1.75",
+   "excluded_per_share": 1.75,
+   "one_offs_per_share": 0.0,
+   "prior_source": "GD105",
+   "prior_product_sales_m": 28610.0
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-25",
+   "source": "GD106",
+   "doc": "Q1 2025 release",
+   "product_sales_guide_m": [
+    28200.0,
+    28600.0
+   ],
+   "product_sales_quote": "Product sales 28,200 28,600",
+   "gross_margin_words": "85.0% - 86.0%",
+   "prior_fy": 2024,
+   "eps_guide": [
+    5.65,
+    6.05
+   ],
+   "eps_quote": "GAAP projected diluted EPS $5.65 - $6.05",
+   "eps_adj": [
+    7.7,
+    8.1
+   ],
+   "eps_impact": "$2.05",
+   "excluded_per_share": 2.05,
+   "one_offs_per_share": 0.5,
+   "prior_source": "GD91",
+   "prior_product_sales_m": 28610.0
+  },
+  {
+   "fy": 2025,
+   "published": "2025-08-08",
+   "source": "GD107",
+   "doc": "Q2 2025 release",
+   "product_sales_guide_m": [
+    28300.0,
+    28700.0
+   ],
+   "product_sales_quote": "Product sales 28,300 28,700",
+   "gross_margin_words": "~ 86.0%",
+   "prior_fy": 2024,
+   "eps_guide": [
+    5.85,
+    6.15
+   ],
+   "eps_quote": "GAAP projected diluted EPS $5.85 - $6.15",
+   "eps_adj": [
+    7.95,
+    8.25
+   ],
+   "eps_impact": "$2.10",
+   "excluded_per_share": 2.1,
+   "one_offs_per_share": 0.6,
+   "prior_source": "GD91",
+   "prior_product_sales_m": 28610.0
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-31",
+   "source": "GD108",
+   "doc": "Q3 2025 release",
+   "product_sales_guide_m": [
+    28400.0,
+    28700.0
+   ],
+   "product_sales_quote": "Product sales 28,400 28,700",
+   "gross_margin_words": "~ 86.0%",
+   "prior_fy": 2024,
+   "eps_guide": [
+    6.65,
+    6.85
+   ],
+   "eps_quote": "GAAP projected diluted EPS $6.65 - $6.85",
+   "eps_adj": [
+    8.05,
+    8.25
+   ],
+   "eps_impact": "$1.40",
+   "excluded_per_share": 1.4,
+   "one_offs_per_share": 0.39,
+   "prior_source": "GD91",
+   "prior_product_sales_m": 28610.0
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-11",
+   "source": "GD109",
+   "doc": "Q4 2025 release",
+   "product_sales_guide_m": [
+    29600.0,
+    30000.0
+   ],
+   "product_sales_quote": "Product sales 29,600 30,000",
+   "gross_margin_words": "~ 87.0%",
+   "prior_fy": 2025,
+   "eps_guide": [
+    6.75,
+    7.15
+   ],
+   "eps_quote": "GAAP projected diluted EPS $6.75 - $7.15",
+   "eps_adj": [
+    8.45,
+    8.85
+   ],
+   "eps_impact": "$1.70",
+   "excluded_per_share": 1.7,
+   "one_offs_per_share": 0.0,
+   "prior_source": "GD109",
+   "prior_product_sales_m": 28915.0
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-08",
+   "source": "GD110",
+   "doc": "Q1 2026 release",
+   "product_sales_guide_m": [
+    30000.0,
+    30400.0
+   ],
+   "product_sales_quote": "Product sales 30,000 30,400",
+   "gross_margin_words": "~ 87.0%",
+   "prior_fy": 2025,
+   "eps_guide": [
+    -3.25,
+    -2.85
+   ],
+   "eps_quote": "GAAP projected diluted earnings (loss) per share $(3.25) - $(2.85)",
+   "eps_adj": [
+    -1.05,
+    -0.65
+   ],
+   "eps_impact": "$2.20",
+   "excluded_per_share": 2.2,
+   "one_offs_per_share": 0.59,
+   "prior_source": "GD92",
+   "prior_product_sales_m": 28915.0
+  },
+  {
+   "fy": 2026,
+   "published": "2026-08-05",
+   "source": "GD111",
+   "doc": "Q2 2026 release",
+   "product_sales_guide_m": [
+    30100.0,
+    30400.0
+   ],
+   "product_sales_quote": "Product sales 30,100 30,400",
+   "gross_margin_words": "~ 87.0%",
+   "prior_fy": 2025,
+   "eps_guide": [
+    -3.75,
+    -3.4
+   ],
+   "eps_quote": "GAAP projected diluted earnings (loss) per share $(3.75) - $(3.40)",
+   "eps_adj": [
+    -0.65,
+    -0.3
+   ],
+   "eps_impact": "$3.10",
+   "excluded_per_share": 3.1,
+   "one_offs_per_share": 10.48,
+   "prior_source": "GD92",
+   "prior_product_sales_m": 28915.0
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-30",
+   "source": "GD112",
+   "doc": "Q3 2026 release",
+   "product_sales_guide_m": [
+    31000.0,
+    31300.0
+   ],
+   "product_sales_quote": "Product sales 31,000 31,300",
+   "gross_margin_words": "~ 87.0%",
+   "prior_fy": 2025,
+   "eps_guide": [
+    -4.4,
+    -4.05
+   ],
+   "eps_quote": "GAAP projected diluted earnings (loss) per share $(4.40) - $(4.05)",
+   "eps_adj": [
+    -1.2,
+    -0.85
+   ],
+   "eps_impact": "$3.20",
+   "excluded_per_share": 3.2,
+   "one_offs_per_share": 10.6,
+   "prior_source": "GD92",
+   "prior_product_sales_m": 28915.0
   }
  ],
  "dividends": [
@@ -7523,6 +10684,36 @@
    "source": "GD70",
    "quarterly": 0.71,
    "note": "$0.71 a quarter, annualized: 'On February 4, 2021, we announced that our Board of Directors declared a quarterly cash dividend increase of 4.4% from $0.68 to $0.71 per share of our common stock' (FY2020 10-K, the first filing that states the rate)"
+  },
+  {
+   "published": "2022-02-24",
+   "source": "GD88",
+   "quarterly": 0.73,
+   "note": "$0.73 a quarter, annualized: 'On February 1, 2022, we announced that our Board of Directors declared a quarterly cash dividend increase of 2.8% from $0.71 to $0.73 per share of our common stock' (FY2021 10-K, the first filing that states the rate)"
+  },
+  {
+   "published": "2023-02-23",
+   "source": "GD89",
+   "quarterly": 0.75,
+   "note": "$0.75 a quarter, annualized: 'On February 2, 2023, we announced that our Board of Directors declared a quarterly cash dividend increase of 2.7% from $0.73 to $0.75 per share of our common stock' (FY2022 10-K, the first filing that states the rate)"
+  },
+  {
+   "published": "2024-02-07",
+   "source": "GD101",
+   "quarterly": 0.77,
+   "note": "$0.77 a quarter, annualized: the Board 'declared a quarterly dividend of $0.77 per share of common stock for the first quarter of 2024.' (Q4 2023 release, the first filing that states the rate)"
+  },
+  {
+   "published": "2025-02-12",
+   "source": "GD105",
+   "quarterly": 0.79,
+   "note": "$0.79 a quarter, annualized: the Board 'declared a quarterly dividend of $0.79 per share of common stock for the first quarter of 2025.' (Q4 2024 release, the first filing that states the rate)"
+  },
+  {
+   "published": "2026-02-11",
+   "source": "GD109",
+   "quarterly": 0.82,
+   "note": "$0.82 a quarter, annualized: the Board 'declared a quarterly dividend of $0.82 per share of common stock for the first quarter of 2026.' (Q4 2025 release, the first filing that states the rate)"
   }
  ],
  "events": [],
@@ -7575,7 +10766,9 @@
   "STREAMING": "names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2014 contains the word 'streaming'",
   "ENERGY_TRANSITION": "names no biopharmaceutical business in its scope, and the FY2014 10-K puts climate change down as a cost: 'we believe that our primary risk related to climate change is increased energy costs.'",
   "EV": "names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2018 contains the words 'electric vehicle'",
-  "CRYPTO": "names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2019 contains 'crypto', 'bitcoin' or 'blockchain'"
+  "CRYPTO": "names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2019 contains 'crypto', 'bitcoin' or 'blockchain'",
+  "GENAI": "names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2021 contains the words 'artificial intelligence'",
+  "GLP1": "names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2022 contains 'GLP-1' or 'semaglutide'"
  },
  "rule_t": {
   "_doc": "Rule T over the changes of the decade to the vintage public on 2008-01-04 (the FY2006 10-K), each from the latest 10-K published by then that reports both years: total revenues 1997-2006 (1997 from the FY2000 10-K's selected data); U.S. and international revenues (the geographic note: all revenues by the customer's or partner's location, international the total less the United States), the gross margin on product sales (product sales less cost of goods sold) and the pre-tax margin on total revenues 1998-2006 (the FY1999 10-K405, after the NeXstar pooling, starts with 1997). XBULL is the best change, BULL the median, BASE the worst, BEAR one median-to-worst step beyond the worst; rounded half up to whole percent and to 10 bp. Seams stay in, as published: the 2001 gains on the sale of the oncology assets, the 2003 and 2006 purchased in-process research and development, all in the pre-tax margin, and the FY2005 10-K's move of product-related contract revenue to ship-to location",
