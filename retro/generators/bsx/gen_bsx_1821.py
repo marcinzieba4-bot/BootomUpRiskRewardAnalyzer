@@ -996,8 +996,8 @@ def vintage(fy):
         "groups": [[n, round(v_ / 1000, 3), pct(v_, v0) if v0 else None] for n, v_, v0 in sorted(grp, key=lambda x: -x[1])],
         "groups_basis": f"FY{fy % 100:02d} net sales by business (FY{fy} 10-K, MD&A)",
         "geo_basis": ("U.S. and the rest of net sales from the segment note's net sales by geography" if fy == 2017 else
-                      "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region (Specialty Pharmaceuticals "
-                      "outside both)"),
+                      "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region" +
+                      (" (Specialty Pharmaceuticals outside both)" if fy >= 2019 else "")),
         "why": f"'{quote(p, why_m.group(0))}' (FY{fy} 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY{fy} calls the business cyclical",
         "cloud_note": cloud_note,
     }

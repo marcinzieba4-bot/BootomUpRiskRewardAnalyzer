@@ -3411,7 +3411,7 @@
     ]
    ],
    "groups_basis": "FY18 net sales by business (FY2018 10-K, MD&A)",
-   "geo_basis": "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region (Specialty Pharmaceuticals outside both)",
+   "geo_basis": "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region",
    "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2018 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2018 calls the business cyclical",
    "cloud_note": "the FY2018 10-K's only cloud words are an accounting standard's title ('In August 2018, the FASB issued ASC Update No. 2018-15, Intangibles – Goodwill and Other – Internal-Use Software (Subtopic 350-40): Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract.'), the accounting for a customer's implementation costs in a cloud computing arrangement: no Boston Scientific 10-K names cloud computing as its market or a competitor",
    "theme_reads": {
